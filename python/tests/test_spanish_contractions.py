@@ -42,11 +42,9 @@ def test_the_preposition_contracts_with_the_article(preposition, name, expected)
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_no_spanish_sheet_has_an_uncontracted_article(stype, content):
     for seed in (1, 7, 42, 311):
-        sheet = settlement_full(
-            SYSTEM.generate_settlement(stype, seed=seed, content=content), Language.ES
-        )
+        sheet = settlement_full(SYSTEM.generate_settlement(stype, seed=seed), Language.ES)
         found = [m.group(0) for m in BAD.finditer(sheet)]
-        assert not found, f"{stype.name} seed={seed} content={content}: {found[:3]}"
+        assert not found, f"{stype.name} seed={seed}: {found[:3]}"
 
 
 def _spanish_goldens():

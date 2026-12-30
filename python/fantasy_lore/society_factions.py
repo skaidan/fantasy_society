@@ -37,15 +37,6 @@ T = SettlementType
 
 # Number of factions per type (the least and the most)
 COUNTS: dict[SettlementType, tuple[int, int]] = {
-    T.VILLAGE: (0, 1),
-    T.TRADING_POST: (1, 2),
-    T.FORTIFICATION: (1, 2),
-    T.VILLA: (2, 3),
-    T.CITY: (3, 4),
-    T.CAPITAL: (5, 6),
-}
-# Content version 10: about twice as many factions
-COUNTS_10: dict[SettlementType, tuple[int, int]] = {
     T.VILLAGE: (1, 3),
     T.TRADING_POST: (2, 4),
     T.FORTIFICATION: (2, 4),
@@ -378,7 +369,7 @@ class _Draft:
 
 
 def _choose_kinds(s: Settlement, rng: random.Random, infos: dict[str, _Info]) -> list[_Draft]:
-    low, high = COUNTS_10[s.settlement_type]
+    low, high = COUNTS[s.settlement_type]
     if not infos:
         return []
     count = rng.randint(low, high)

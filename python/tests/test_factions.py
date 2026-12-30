@@ -10,7 +10,7 @@ from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType, faction_lore, tables
 from fantasy_lore import society_factions as sf
-from fantasy_lore.faction_goals import GOALS, KINDS, METHODS
+from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS
 from fantasy_lore.faction_names import NAMES
 from fantasy_lore.festivals import festivals_section
 from fantasy_lore.hooks import lore_text
@@ -25,20 +25,13 @@ T = SettlementType
 
 
 @functools.cache
-def generate_9(stype, seed):
-    """The settlement of content version 9: the counts and kinds of the first versions."""
-    return EnclaveGenerator().generate_settlement(stype, seed=seed, content=9)
+def generated(stype, seed):
+    """A settlement, shared by the tests of this module."""
+    return EnclaveGenerator().generate_settlement(stype, seed=seed)
 
 
 SEEDS = range(1, 201)
-RANGES = {
-    T.VILLAGE: (0, 1),
-    T.TRADING_POST: (1, 2),
-    T.FORTIFICATION: (1, 2),
-    T.VILLA: (2, 3),
-    T.CITY: (3, 4),
-    T.CAPITAL: (5, 6),
-}
+RANGES = sf.COUNTS
 
 
 def all_cases():
@@ -48,7 +41,7 @@ def all_cases():
 @pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
 def test_counts_per_type(t):
     low, high = RANGES[t]
-    seen = Counter(len(generate_9(t, sd).society.factions) for sd in SEEDS)
+    seen = Counter(len(generated(t, sd).society.factions) for sd in SEEDS)
     assert set(seen) <= set(range(low, high + 1)), (t, seen)
     assert len(seen) >= 1
 
@@ -199,14 +192,14 @@ def test_crime_labels_cover_the_tables():
 @pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
 def test_every_kind_drawn_is_a_known_one(t):
     for sd in SEEDS:
-        assert {f.kind for f in generate_9(t, sd).society.factions} <= set(KINDS)
+        assert {f.kind for f in generated(t, sd).society.factions} <= set(ALL_KINDS)
 
 
 def test_every_kind_is_reachable():
     reached = set()
     for sd in SEEDS:
         for t in T:
-            reached |= {f.kind for f in generate_9(t, sd).society.factions}
+            reached |= {f.kind for f in generated(t, sd).society.factions}
         if reached >= set(KINDS):
             break  # every kind has been drawn: the other seeds cannot undo it
     assert reached >= set(KINDS)
@@ -238,9 +231,10 @@ def test_criminal_groups_follow_the_crime_rate():
 
 def test_influence_tells_the_factions_apart():
     for t, sd in all_cases():
-        levels = Counter(f.influence for f in generate_9(t, sd).society.factions)
+        levels = Counter(f.influence for f in generated(t, sd).society.factions)
+        share = max(2, -(-sum(levels.values()) // 5))  # one faction in five in a large settlement
         assert levels[5] <= 1, (t, sd)
-        assert all(levels[n] <= 2 for n in (2, 3, 4)), (t, sd)
+        assert all(levels[n] <= share for n in (2, 3, 4)), (t, sd)
 
 
 def test_factions_that_share_people_are_not_at_odds():

@@ -42,9 +42,9 @@ def test_every_burg_page_is_the_page_of_the_run(tmp_path, fmt, lang):
         assert burg_page(entries, burg_id, fmt=fmt, language=lang) == expected[burg_id]
 
 
-def test_players_coherent_and_content_are_the_runs(tmp_path):
+def test_players_and_coherent_are_the_runs(tmp_path):
     entries, _ = load_entries(DATA, quiet)
-    for kwargs in ({"players": True}, {"coherent": True}, {"content": 1}, {"content": 7}):
+    for kwargs in ({"players": True}, {"coherent": True}):
         expected = written(tmp_path, "markdown", Language.ES, **kwargs)
         for burg_id in (3, 20):
             assert (
@@ -73,8 +73,6 @@ def test_refusals_are_the_runs():
         burg_page(entries, 3, state="Nowhere")
     with pytest.raises(RunError, match="no burg 1 of the state 'Launland'"):
         burg_page(entries, 1, state="Launland")
-    with pytest.raises(ValueError, match="content version 99 does not exist"):
-        burg_page(entries, 3, content=99)
 
 
 def files_json(skip: int | None = None) -> str:
@@ -90,11 +88,11 @@ def files_json(skip: int | None = None) -> str:
 def test_the_bridge_loads_a_world_and_renders_a_burg():
     assert web.load_world(files_json()) == 8
     entries, _ = load_entries(DATA, quiet)
-    assert web.render_world(20, "html", "es", False, False, None, None) == burg_page(
+    assert web.render_world(20, "html", "es", False, False, None) == burg_page(
         entries, 20, fmt="html", language=Language.ES
     )
-    assert web.render_world(3, "json", "en", True, False, 3, "Launland") == burg_page(
-        entries, 3, fmt="json", players=True, content=3, state="Launland"
+    assert web.render_world(3, "json", "en", True, False, "Launland") == burg_page(
+        entries, 3, fmt="json", players=True, state="Launland"
     )
 
 
@@ -102,8 +100,6 @@ def test_the_bridge_refuses_with_the_commands_messages():
     web.load_world(files_json())
     with pytest.raises(web.RenderError, match="no burg 999 in the world"):
         web.render_world(999, "html", "en")
-    with pytest.raises(web.RenderError, match="content version 99 does not exist"):
-        web.render_world(3, "html", "en", content=99)
     with pytest.raises(web.RenderError, match="unknown format"):
         web.render_world(3, "pdf", "en")
     with pytest.raises(web.RenderError, match="unknown language"):

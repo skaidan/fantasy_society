@@ -1,17 +1,14 @@
-"""Content version 15: Spanish agreement with feminine and plural faction names.
+"""Spanish agreement with feminine and plural faction names.
 
-A faction has a Spanish gender and number, read from its name. From version 15 the Spanish texts
-that name a faction, or are said about one, are read through a table of corrected texts
-(``agreement_texts_15``) before the marks are filled. Versions 1 to 14 give the old texts, no
-mark is ever left in a text, and the table holds only texts that exist as options, changed only
-by marks.
+A faction has a Spanish gender and number, read from its name, and the texts that depend on it are
+read through ``faction_agreement.AGREEMENT_15``.
 """
 
 import re
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType, content
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore import faction_agreement as fa
 from fantasy_lore import world_ties as wt
 from fantasy_lore.enclave import settlement_to_dict
@@ -233,72 +230,46 @@ def test_every_marked_text_is_filled_for_each_grammar(family, kind):
         assert not LEFT_OVER.search(fa.agreed(line, grammars)), line
 
 
-def test_versions_up_to_fourteen_read_the_old_text_and_fifteen_the_marked_one():
-    old = "<a> <a:ha|han> hecho de <b> su voz ante quienes mandan."
-    assert fa.original(old) in fa.AGREEMENT_15
-    for version in (1, 9, 14):
-        with content.using_content(version):
-            for key in list(fa.AGREEMENT_15)[:50]:
-                assert fa.corrected(key) == key
-    with content.using_content(15):
-        for key, marked in list(fa.AGREEMENT_15.items())[:50]:
-            assert fa.corrected(key) == marked
-        assert fa.corrected("un texto cualquiera") == "un texto cualquiera"
-
-
 def test_a_truth_that_follows_a_frame_is_corrected_in_the_frame_and_in_the_stake():
     frame = FRAMES[0][1]
     stake = next(k for k in fa.AGREEMENT_15 if k.startswith("<f> lo pactó a puerta cerrada"))
-    with content.using_content(15):
-        text = fa.corrected(f"{frame} {stake}")
+    text = fa.corrected(f"{frame} {stake}")
     assert text.startswith(fa.FRAMES_15[frame] + " ") and text.endswith(fa.AGREEMENT_15[stake])
-    with content.using_content(14):
-        assert fa.corrected(f"{frame} {stake}") == f"{frame} {stake}"
 
 
 # -- relations --------------------------------------------------------------------------------------
 
 
-def _reason(kind, pair, text, a, b, version):
+def _reason(kind, pair, text, a, b):
     options = REASONS[kind, pair]
     index = next(i for i, (_en, es) in enumerate(options) if es == text)
-    with content.using_content(version):
-        return render_reason(kind, pair, index, a, b).es
+    return render_reason(kind, pair, index, a, b).es
 
 
 def test_a_reason_agrees_with_feminine_and_plural_factions():
     text = "<a> aún debe a <b> el coste de un banquete que dio sin poder pagarlo."
     lanzas, puerta = faction(FACTIONS["fp"], "a"), faction(FACTIONS["fs"], "b")
     libro = faction(FACTIONS["ms"], "c")
-    assert _reason("debt", "ff", text, lanzas, puerta, 15) == (
+    assert _reason("debt", "ff", text, lanzas, puerta) == (
         "Las Lanzas Libres aún deben a la Puerta Roja el coste de un banquete que dieron "
         "sin poder pagarlo."
     )
-    assert _reason("debt", "ff", text, puerta, lanzas, 15) == (
+    assert _reason("debt", "ff", text, puerta, lanzas) == (
         "La Puerta Roja aún debe a las Lanzas Libres el coste de un banquete que dio "
         "sin poder pagarlo."
     )
-    assert _reason("debt", "ff", text, libro, puerta, 15) == (
+    assert _reason("debt", "ff", text, libro, puerta) == (
         "El Libro Gris aún debe a la Puerta Roja el coste de un banquete que dio sin poder pagarlo."
-    )
-    # versions up to 14 read every faction as masculine and singular
-    assert _reason("debt", "ff", text, lanzas, puerta, 14) == (
-        "Las Lanzas Libres aún debe a la Puerta Roja el coste de un banquete que dio "
-        "sin poder pagarlo."
     )
 
 
 def test_two_feminine_factions_are_one_another_the_other_and_two_masculine_are_the_other_too():
     text = "<a> y <b> han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene."
-    assert _reason(
-        "alliance", "ff", text, faction(FACTIONS["fp"]), faction(FACTIONS["fs"]), 15
-    ) == (
+    assert _reason("alliance", "ff", text, faction(FACTIONS["fp"]), faction(FACTIONS["fs"])) == (
         "Las Lanzas Libres y La Puerta Roja han acordado no meterse en los asuntos de la otra, "
         "y el acuerdo se mantiene."
     )
-    assert _reason(
-        "alliance", "ff", text, faction(FACTIONS["fp"]), faction(FACTIONS["ms"]), 15
-    ) == (
+    assert _reason("alliance", "ff", text, faction(FACTIONS["fp"]), faction(FACTIONS["ms"])) == (
         "Las Lanzas Libres y El Libro Gris han acordado no meterse en los asuntos del otro, "
         "y el acuerdo se mantiene."
     )
@@ -312,13 +283,12 @@ def test_every_reason_of_a_faction_is_filled_for_each_grammar_and_never_leaves_a
         if pair == "pp":
             continue
         for index in range(len(options)):
-            with content.using_content(15):
-                if pair == "ff":
-                    text = render_reason(name, pair, index, me, other)
-                elif pair == "fp":
-                    continue
-                else:
-                    continue
+            if pair == "ff":
+                text = render_reason(name, pair, index, me, other)
+            elif pair == "fp":
+                continue
+            else:
+                continue
             assert not LEFT_OVER.search(text.es) and "<" not in text.es, (name, index)
 
 
@@ -344,19 +314,9 @@ SEEDS = range(20)
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_version_fifteen_changes_words_and_nothing_else(stype):
-    """The draws do not move: the same factions, people and bonds, the same English."""
+def test_no_mark_is_left_in_a_settlement_in_either_language(stype):
     for seed in SEEDS:
-        old = SYSTEM.generate_settlement(stype, seed=seed, content=14)
-        new = SYSTEM.generate_settlement(stype, seed=seed, content=15)
-        assert _skeleton(old) == _skeleton(new), (stype, seed)
-
-
-@pytest.mark.parametrize("stype", list(SettlementType))
-@pytest.mark.parametrize("version", [1, 14, 15])
-def test_no_mark_is_left_in_a_settlement_in_either_language(stype, version):
-    for seed in SEEDS:
-        settlement = SYSTEM.generate_settlement(stype, seed=seed, content=version)
+        settlement = SYSTEM.generate_settlement(stype, seed=seed)
         for language in Language:
             text = settlement_full(settlement, language)
             assert not LEFT_OVER.search(text), (stype, seed, language)
@@ -368,12 +328,11 @@ def test_no_mark_is_left_in_a_settlement_in_either_language(stype, version):
 def test_a_goal_or_a_method_is_one_of_the_pool_read_for_the_name_of_its_faction():
     seen = 0
     for seed in range(40):
-        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed, content=15)
+        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed)
         for f in settlement.society.factions:
             kind = fa.grammar(f.name.es)
-            with content.using_content(15):
-                goals = {fa.said(g[2], {"f": kind}) for g in GOALS[f.kind]}
-                methods = {fa.said(m[1], {"f": kind}) for m in METHODS[f.kind]}
+            goals = {fa.said(g[2], {"f": kind}) for g in GOALS[f.kind]}
+            methods = {fa.said(m[1], {"f": kind}) for m in METHODS[f.kind]}
             assert f.goal.es in goals and f.method.es in methods, (seed, f.name.es)
             seen += 1
     assert seen > 100
@@ -394,14 +353,9 @@ def test_a_goal_of_a_plural_feminine_faction_agrees():
             "fp": "comprar las granjas de las familias que les deben dinero",
         },
     }
-    with content.using_content(15):
-        for old, by_grammar in texts.items():
-            for kind, expected in by_grammar.items():
-                assert fa.said(old, {"f": kind}) == expected
-    with content.using_content(14):
-        assert fa.said(
-            "ser nombrada en el consejo del señor antes que la otra casa", {"f": "fp"}
-        ) == ("ser nombrada en el consejo del señor antes que la otra casa")
+    for old, by_grammar in texts.items():
+        for kind, expected in by_grammar.items():
+            assert fa.said(old, {"f": kind}) == expected
 
 
 # -- rumours ----------------------------------------------------------------------------------------
@@ -410,23 +364,20 @@ def test_a_goal_of_a_plural_feminine_faction_agrees():
 def test_a_rumour_and_its_truth_agree_with_the_faction():
     text = "<f> <f:ha|han> aireado las salas viejas y colgado los estandartes, y nadie sabe para quién."
     old = fa.original(text)
-    with content.using_content(15):
-        assert fa.said(old, {"f": "fp"}).startswith("<f> han aireado")
-        assert fa.said(old, {"f": "ms"}).startswith("<f> ha aireado")
+    assert fa.said(old, {"f": "fp"}).startswith("<f> han aireado")
+    assert fa.said(old, {"f": "ms"}).startswith("<f> ha aireado")
     frame = FRAMES[0][1]
     stake = "Una banda rival lo sabe."
-    with content.using_content(15):
-        truth = fa.said(f"{frame} {stake}", {"f": "mp"})
+    truth = fa.said(f"{frame} {stake}", {"f": "mp"})
     assert truth.startswith("<f>, que dirige <a>, quieren <goal>. Actúan <method>.")
-    with content.using_content(15):
-        one = fa.said(f"{frame} {stake}", {"f": "fs"})
+    one = fa.said(f"{frame} {stake}", {"f": "fs"})
     assert one.startswith("<f>, que dirige <a>, quiere <goal>. Actúa <method>.")
 
 
 def test_the_hooks_of_a_settlement_with_a_plural_faction_say_it_in_the_plural():
     found = 0
     for seed in range(60):
-        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed, content=15)
+        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed)
         plural = [f for f in settlement.society.factions if fa.grammar(f.name.es).endswith("p")]
         for hook in settlement.hooks:
             for f in plural:
@@ -460,25 +411,20 @@ def test_a_tie_between_two_factions_agrees_with_both_names():
     marked = next(k for k in fa.AGREEMENT_15 if k == text)
     assert marked
     mine, theirs = _town("Alba"), _town("Brea")
-    with content.using_content(15):
-        said = wt._fill(text, Language.ES, me, you, mine, theirs)
+    said = wt._fill(text, Language.ES, me, you, mine, theirs)
     assert said == (
         "Las Lanzas Libres compran y venden con El Libro Gris, de Brea; casi nada de lo que se "
         "venden se encuentra más cerca."
     )
-    with content.using_content(14):
-        old = wt._fill(text, Language.ES, me, you, mine, theirs)
-    assert old.startswith("Las Lanzas Libres compra y vende con")
     both = "<me> y <you> ponen las dos marcas en parte de su mercancía"
     assert both  # a text that needs no mark is untouched
     text = "<me> manda carretas <you_a>, en <town>, cada temporada, y las dos ajustan cuentas en la feria."
-    with content.using_content(15):
-        assert "y las dos ajustan" in wt._fill(
-            text, Language.ES, faction(FACTIONS["fs"]), faction(FACTIONS["fp"], "y"), mine, theirs
-        )
-        assert "y los dos ajustan" in wt._fill(
-            text, Language.ES, faction(FACTIONS["fs"]), faction(FACTIONS["ms"], "y"), mine, theirs
-        )
+    assert "y las dos ajustan" in wt._fill(
+        text, Language.ES, faction(FACTIONS["fs"]), faction(FACTIONS["fp"], "y"), mine, theirs
+    )
+    assert "y los dos ajustan" in wt._fill(
+        text, Language.ES, faction(FACTIONS["fs"]), faction(FACTIONS["ms"], "y"), mine, theirs
+    )
 
 
 # -- the paragraph and the lines of the game master -------------------------------------------------
@@ -487,7 +433,7 @@ def test_a_tie_between_two_factions_agrees_with_both_names():
 def test_the_opening_of_the_paragraph_of_a_plural_faction_is_plural():
     saw = False
     for seed in range(60):
-        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed, content=15)
+        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed)
         text = settlement.lore.es if hasattr(settlement.lore, "es") else ""
         for f in settlement.society.factions:
             if f.public and fa.grammar(f.name.es).endswith("p") and f.name.es in text:
@@ -497,7 +443,7 @@ def test_the_opening_of_the_paragraph_of_a_plural_faction_is_plural():
 
 
 def test_the_lines_of_the_game_master_use_the_plural_for_a_plural_name():
-    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3, content=15)
+    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3)
     plural = faction(FACTIONS["fp"])
     plural = Faction(
         id="x",
@@ -509,8 +455,5 @@ def test_the_lines_of_the_game_master_use_the_plural_for_a_plural_name():
         public=False,
     )
     settlement.society.factions = [plural]
-    with content.using_content(15):
-        text = factions_master(settlement, Language.ES)
+    text = factions_master(settlement, Language.ES)
     assert "Quieren comprar. Actúan prestando poco." in text
-    settlement.content = 14
-    assert "Quiere comprar. Actúa prestando poco." in factions_master(settlement, Language.ES)

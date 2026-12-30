@@ -647,7 +647,7 @@ from .world_ties_text_13 import COLOURS_13, SECRETS_13, WORDINGS_13  # noqa: E40
 
 for _table, _more in ((WORDINGS, WORDINGS_13), (SECRETS, SECRETS_13), (COLOURS, COLOURS_13)):
     for _key, _options in _more.items():
-        _table[_key] = (*_table.get(_key, ()), *(w for w in _options))
+        _table[_key] = (*_table.get(_key, ()), *_options)
 
 HEADING = {"en": "TIES WITH OTHER TOWNS", "es": "LAZOS CON OTRAS POBLACIONES"}
 SECRET_LABEL = {"en": "For the game master", "es": "Para el máster"}

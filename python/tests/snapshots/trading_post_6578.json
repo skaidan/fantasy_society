@@ -2,7 +2,6 @@
   "settlement_type": "trading_post",
   "name": "Tarnwick",
   "seed": 6578,
-  "content": 1,
   "location": {
     "label": "Tundra",
     "description": "Very cold environment"
@@ -94,12 +93,12 @@
         "es": "La Amapola Serena"
       },
       "trait": {
-        "en": "Bills are paid in whatever the patient can spare: a basket of eggs, a mended roof, a day of company.",
-        "es": "Las cuentas se pagan con lo que el paciente pueda dar: una cesta de huevos, un tejado arreglado, un día de compañía."
+        "en": "A midwife leaves a bag on the table while taking tea, and the keeper never touches it.",
+        "es": "Quien asiste en los partos deja la bolsa sobre la mesa mientras toma té, y quien atiende nunca la toca."
       },
       "story": {
-        "en": "A ledger of every illness treated here is kept, but the pages are written in a cipher that only three people ever learned.",
-        "es": "Aquí se guarda un registro de todas las enfermedades tratadas, pero las páginas están escritas en una clave que solo tres personas llegaron a aprender."
+        "en": "An old rival of the keeper once came to be treated after a fall and left praising the house's care, and the two now correspond about remedies.",
+        "es": "Una persona que rivalizaba con quien atiende vino a curarse tras una caída y se fue alabando los cuidados de la casa, y ahora se escriben sobre remedios."
       }
     },
     {
@@ -110,135 +109,253 @@
         "es": "La Vela Humilde"
       },
       "trait": {
-        "en": "Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.",
-        "es": "Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta."
+        "en": "The stone is the colour of dried blood in the morning and of pale milk at dusk.",
+        "es": "La piedra es del color de la sangre seca por la mañana y de leche pálida al anochecer."
       },
       "story": {
-        "en": "Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.",
-        "es": "Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar."
+        "en": "A pair of lovers met here every year for a lifetime and the two worn hollows in the grass are said to be where they stood.",
+        "es": "Una pareja de enamorados se encontró aquí cada año durante toda una vida, y se dice que las dos hendiduras gastadas en la hierba son donde se ponían."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "gerrin-halbrek",
-        "name": "Gerrin Halbrek",
-        "gender": "m",
-        "age": 66,
-        "family": "family-halbrek",
+        "id": "zandrine-berenik",
+        "name": "Zandrine Berenik",
+        "gender": "f",
+        "age": 54,
+        "family": "family-berenik",
         "profession": {
-          "en": "mayor",
-          "es": "alcalde"
+          "en": "reeve",
+          "es": "corregidora"
         },
         "role": "ruler",
         "trait": {
-          "en": "wears the same grey every day and is proud of the mending",
-          "es": "viste siempre del mismo gris y presume de los remiendos"
+          "en": "sleeps badly before a ruling and very well after it, whatever it was",
+          "es": "duerme mal antes de una sentencia y muy bien después, sea cual sea"
         },
         "motivation": {
-          "en": "give one really good feast",
-          "es": "ofrecer, una sola vez, un banquete como Dios manda"
+          "en": "put up every traveller stranded on the road by a gale",
+          "es": "alojar a todo viajero que un vendaval deje varado en el camino"
         },
         "secret": {
-          "en": "broke a vow once and still keeps the pieces",
-          "es": "rompió un juramento una vez y aún conserva los pedazos"
+          "en": "has a pot that is never empty and a promise never to ask why",
+          "es": "tiene una olla que nunca se vacía y una promesa de no preguntar por qué"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "amris-tolvane",
-        "name": "Amris Tolvane",
-        "gender": "f",
-        "age": 70,
-        "family": "family-tolvane",
+        "id": "osvel-lenbrake",
+        "name": "Osvel Lenbrake",
+        "gender": "m",
+        "age": 65,
+        "family": "family-lenbrake",
         "profession": {
           "en": "keeper of the cult site",
-          "es": "guardiana del lugar de culto"
+          "es": "guardián del lugar de culto"
         },
         "role": "worship",
         "trait": {
-          "en": "never accepts a gift without giving something small in return",
-          "es": "nunca acepta un regalo sin dar algo pequeño a cambio"
+          "en": "wears the same grey every day and is proud of the mending",
+          "es": "viste siempre del mismo gris y presume de los remiendos"
         },
         "motivation": {
-          "en": "repay a favour once done by a stranger",
-          "es": "devolver un favor que le hizo un desconocido"
+          "en": "mend the old altar cloth with the same pattern",
+          "es": "remendar el viejo paño del altar con el mismo dibujo"
         },
         "secret": {
-          "en": "gave a blessing she did not mean",
-          "es": "dio una bendición que no sentía"
+          "en": "cannot remember the end of a certain prayer and has been mumbling to cover it",
+          "es": "no recuerda el final de cierta plegaria y la murmura para disimularlo"
         },
         "district": null,
         "place": 1
       },
       {
-        "id": "belmar-halbrek",
-        "name": "Belmar Halbrek",
+        "id": "aurelo-marlane",
+        "name": "Aurelo Marlane",
         "gender": "m",
-        "age": 69,
-        "family": "family-halbrek",
+        "age": 57,
+        "family": "family-marlane",
         "profession": {
-          "en": "healer",
-          "es": "curandero"
+          "en": "midwife",
+          "es": "partero"
         },
         "role": "keeper",
         "trait": {
-          "en": "washes his hands between the sentences of bad news",
-          "es": "se lava las manos entre frase y frase cuando da malas noticias"
+          "en": "gives a sweet to every patient and then forgets to take one",
+          "es": "da un caramelo a cada paciente y luego se olvida de tomar uno"
         },
         "motivation": {
-          "en": "find out what a sealed letter says",
-          "es": "averiguar qué dice una carta que sigue sellada"
+          "en": "cure a stubborn wound that three healers could not close",
+          "es": "curar una herida terca que tres curanderos no lograron cerrar"
         },
         "secret": {
-          "en": "was somebody else in another place and left that life behind",
-          "es": "fue otra persona en otro lugar y dejó esa vida atrás"
+          "en": "sells weapons to both sides of a quarrel that has not yet begun",
+          "es": "vende armas a los dos bandos de una disputa que aún no ha empezado"
         },
         "district": null,
         "place": 0
+      },
+      {
+        "id": "jadrek-marlane",
+        "name": "Jadrek Marlane",
+        "gender": "m",
+        "age": 31,
+        "family": "family-marlane",
+        "profession": {
+          "en": "street preacher",
+          "es": "predicador callejero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "sweeps the shrine at dawn before lighting anything, \"so the gods see it clean\"",
+          "es": "barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio»"
+        },
+        "motivation": {
+          "en": "find the lost bell of the lead ewe",
+          "es": "encontrar la esquila perdida de la oveja guía"
+        },
+        "secret": {
+          "en": "once built something that fell down, and has paid the victims in secret for years",
+          "es": "construyó una vez algo que se derrumbó, y lleva años pagando en secreto a las víctimas"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "kirsel-falgard",
+        "name": "Kirsel Falgard",
+        "gender": "f",
+        "age": 53,
+        "family": "family-falgard",
+        "profession": {
+          "en": "painter",
+          "es": "pintora"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "speaks in proverbs when worried and in riddles when happy",
+          "es": "habla en refranes cuando se preocupa y en acertijos cuando se alegra"
+        },
+        "motivation": {
+          "en": "bite into a fruit that ripens only beyond the southern mountains",
+          "es": "morder una fruta que solo madura más allá de las montañas del sur"
+        },
+        "secret": {
+          "en": "keeps a lantern that burns without oil and never lights it where anybody can see",
+          "es": "guarda una linterna que arde sin aceite y nunca la enciende donde la vea alguien"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "isvard-versel",
+        "name": "Isvard Versel",
+        "gender": "m",
+        "age": 50,
+        "family": "family-versel",
+        "profession": {
+          "en": "trapper",
+          "es": "trampero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "carries a lark's feather as a charm against the morning",
+          "es": "lleva una pluma de alondra como amuleto contra la mañana"
+        },
+        "motivation": {
+          "en": "spend a day without telling anybody what he thinks",
+          "es": "pasar un día sin decir a nadie lo que piensa"
+        },
+        "secret": {
+          "en": "is learning another trade in secret in order to leave this one",
+          "es": "aprende otro oficio en secreto para dejar el actual"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-halbrek",
-        "surname": "Halbrek",
+        "id": "family-berenik",
+        "surname": "Berenik",
         "standing": "common",
-        "head": "gerrin-halbrek",
+        "head": "zandrine-berenik",
         "members": [
           {
-            "name": "Gerrin Halbrek",
-            "gender": "m",
-            "age": 66,
+            "name": "Zandrine Berenik",
+            "gender": "f",
+            "age": 54,
             "kinship": "head",
-            "person": "gerrin-halbrek"
+            "person": "zandrine-berenik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "lives alone since the children grew up and left",
+          "es": "vive sola desde que los hijos se hicieron mayores y se marcharon"
+        }
+      },
+      {
+        "id": "family-lenbrake",
+        "surname": "Lenbrake",
+        "standing": "common",
+        "head": "osvel-lenbrake",
+        "members": [
+          {
+            "name": "Osvel Lenbrake",
+            "gender": "m",
+            "age": 65,
+            "kinship": "head",
+            "person": "osvel-lenbrake"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "sent the household away when trouble came and never called it back",
+          "es": "despidió a los suyos cuando llegaron los problemas y nunca los hizo volver"
+        }
+      },
+      {
+        "id": "family-marlane",
+        "surname": "Marlane",
+        "standing": "common",
+        "head": "aurelo-marlane",
+        "members": [
+          {
+            "name": "Aurelo Marlane",
+            "gender": "m",
+            "age": 57,
+            "kinship": "head",
+            "person": "aurelo-marlane"
           },
           {
-            "name": "Belmar Halbrek",
-            "gender": "m",
-            "age": 69,
+            "name": "Dessa Marlane",
+            "gender": "f",
+            "age": 55,
             "kinship": "spouse",
-            "person": "belmar-halbrek"
-          },
-          {
-            "name": "Ilvane Halbrek",
-            "gender": "f",
-            "age": 49,
-            "kinship": "child",
             "person": null
           },
           {
-            "name": "Rolan Halbrek",
+            "name": "Jadrek Marlane",
             "gender": "m",
-            "age": 7,
+            "age": 31,
+            "kinship": "child",
+            "person": "jadrek-marlane"
+          },
+          {
+            "name": "Kesmar Marlane",
+            "gender": "m",
+            "age": 19,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Adrel Halbrek",
-            "gender": "f",
-            "age": 3,
+            "name": "Enrel Marlane",
+            "gender": "m",
+            "age": 11,
             "kinship": "child",
             "person": null
           }
@@ -250,22 +367,49 @@
         }
       },
       {
-        "id": "family-tolvane",
-        "surname": "Tolvane",
-        "standing": "poor",
-        "head": "amris-tolvane",
+        "id": "family-falgard",
+        "surname": "Falgard",
+        "standing": "common",
+        "head": "kirsel-falgard",
         "members": [
           {
-            "name": "Amris Tolvane",
+            "name": "Kirsel Falgard",
             "gender": "f",
-            "age": 70,
+            "age": 53,
             "kinship": "head",
-            "person": "amris-tolvane"
+            "person": "kirsel-falgard"
           },
           {
-            "name": "Arlo Tolvane",
+            "name": "Yvanne Falgard",
+            "gender": "f",
+            "age": 36,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-versel",
+        "surname": "Versel",
+        "standing": "poor",
+        "head": "isvard-versel",
+        "members": [
+          {
+            "name": "Isvard Versel",
             "gender": "m",
-            "age": 92,
+            "age": 50,
+            "kinship": "head",
+            "person": "isvard-versel"
+          },
+          {
+            "name": "Zerella Versel",
+            "gender": "f",
+            "age": 73,
             "kinship": "parent",
             "person": null
           }
@@ -279,142 +423,1229 @@
     ],
     "factions": [
       {
-        "id": "faction-grey-mask",
-        "kind": "criminal",
+        "id": "faction-old-plane",
+        "kind": "guild",
         "name": {
-          "en": "The Grey Mask",
-          "es": "La Máscara Gris"
+          "en": "The Old Plane",
+          "es": "El Cepillo Viejo"
         },
-        "leader": "belmar-halbrek",
+        "leader": "aurelo-marlane",
         "members": [],
         "goal": {
-          "en": "get hold of a ledger that names its friends",
-          "es": "hacerse con un libro de cuentas que nombra a sus amigos"
+          "en": "win the right to cut timber for guild use at a low fee",
+          "es": "ganar el derecho a cortar madera para uso del gremio por una tasa baja"
         },
         "method": {
-          "en": "keeping the favour of the people nobody else helps",
-          "es": "ganándose el favor de la gente a la que nadie más ayuda"
+          "en": "holding a yearly count of every tool and every debt",
+          "es": "haciendo cada año un recuento de cada herramienta y cada deuda"
         },
-        "influence": 3,
-        "public": false
+        "influence": 1,
+        "public": true
       },
       {
-        "id": "faction-white-compass",
-        "kind": "caravaneers",
+        "id": "faction-penny-and-the-prayer",
+        "kind": "charity",
         "name": {
-          "en": "The White Compass",
-          "es": "La Brújula Blanca"
+          "en": "The Penny and the Prayer",
+          "es": "La Moneda y la Plegaria"
         },
-        "leader": "gerrin-halbrek",
+        "leader": "osvel-lenbrake",
         "members": [
-          "amris-tolvane"
+          "jadrek-marlane"
         ],
         "goal": {
-          "en": "learn which routes the bandits have been using",
-          "es": "averiguar qué rutas han usado los bandidos"
+          "en": "outbid a rival charity for the gifts of the pilgrims",
+          "es": "superar a una caridad rival en los donativos de los peregrinos"
         },
         "method": {
-          "en": "paying a share to whoever guides it through the hills",
-          "es": "pagando una parte a quien la guía por las colinas"
+          "en": "shaming the stingy gently at the feast of giving",
+          "es": "avergonzando con suavidad a los tacaños en la fiesta de dar"
         },
-        "influence": 4,
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-white-mule",
+        "kind": "caravaneers",
+        "name": {
+          "en": "The White Mule",
+          "es": "La Mula Blanca"
+        },
+        "leader": "kirsel-falgard",
+        "members": [
+          "zandrine-berenik",
+          "jadrek-marlane",
+          "isvard-versel"
+        ],
+        "goal": {
+          "en": "train the younger drivers before they lose a wagon",
+          "es": "formar a los conductores jóvenes antes de que pierdan un carro"
+        },
+        "method": {
+          "en": "keeping a list of honest innkeepers along the road",
+          "es": "llevando una lista de posaderos honrados del camino"
+        },
+        "influence": 1,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-grey-mask",
+        "source": "faction-penny-and-the-prayer",
         "source_type": "faction",
-        "target": "faction-white-compass",
+        "target": "faction-old-plane",
         "target_type": "faction",
-        "kind": "rivalry",
+        "kind": "debt",
         "reason": {
-          "en": "Neither The Grey Mask nor The White Compass doubts that the other will be gone within a year.",
-          "es": "Ni La Máscara Gris ni La Brújula Blanca dudan de que el otro bando habrá desaparecido en un año."
-        },
-        "known": false
-      },
-      {
-        "source": "amris-tolvane",
-        "source_type": "person",
-        "target": "belmar-halbrek",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Belmar Halbrek spoke against Amris Tolvane at an important meeting, and she has the date written down.",
-          "es": "Belmar Halbrek habló contra Amris Tolvane en una reunión importante, y ella tiene anotada la fecha."
+          "en": "The Penny and the Prayer holds its meeting place on terms that The Old Plane set.",
+          "es": "La Moneda y la Plegaria ocupa su lugar de reunión en las condiciones que fijó El Cepillo Viejo."
         },
         "known": true
       },
       {
-        "source": "gerrin-halbrek",
-        "source_type": "person",
-        "target": "faction-grey-mask",
+        "source": "faction-penny-and-the-prayer",
+        "source_type": "faction",
+        "target": "faction-white-mule",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Grey Mask helped Gerrin Halbrek to set up in business and expects not to be forgotten.",
-          "es": "La Máscara Gris ayudó a Gerrin Halbrek a montar su negocio y espera que no se lo olvide."
+          "en": "The Penny and the Prayer was founded with money from The White Mule that has never been repaid in full.",
+          "es": "La Moneda y la Plegaria se fundó con dinero de la Mula Blanca que nunca se ha devuelto del todo."
         },
         "known": false
       },
       {
-        "source": "amris-tolvane",
+        "source": "isvard-versel",
         "source_type": "person",
-        "target": "gerrin-halbrek",
+        "target": "zandrine-berenik",
         "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Isvard Versel refuses to buy from anyone who has cheated Zandrine Berenik.",
+          "es": "Isvard Versel se niega a comprar a quien haya engañado a Zandrine Berenik."
+        },
+        "known": false
+      },
+      {
+        "source": "kirsel-falgard",
+        "source_type": "person",
+        "target": "faction-old-plane",
+        "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "Amris Tolvane borrowed from Gerrin Halbrek the money to start out and has not yet finished paying it back.",
-          "es": "Amris Tolvane pidió prestado a Gerrin Halbrek el dinero para empezar y aún no ha acabado de devolverlo."
+          "en": "Kirsel Falgard owes The Old Plane twelve days of work every year and no longer remembers the loan behind it.",
+          "es": "Kirsel Falgard debe al Cepillo Viejo doce jornadas de trabajo cada año y ya no recuerda el préstamo que las originó."
         },
         "known": true
+      },
+      {
+        "source": "aurelo-marlane",
+        "source_type": "person",
+        "target": "osvel-lenbrake",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Aurelo Marlane and Osvel Lenbrake brought in a neighbour's last sheaves by moonlight, and the only pay was thanks.",
+          "es": "Aurelo Marlane y Osvel Lenbrake recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-old-plane",
+        "source_type": "faction",
+        "target": "jadrek-marlane",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Jadrek Marlane won a lawsuit that cost The Old Plane a quarter of its land.",
+          "es": "Jadrek Marlane ganó un pleito que costó al Cepillo Viejo la cuarta parte de sus tierras."
+        },
+        "known": true
+      },
+      {
+        "source": "jadrek-marlane",
+        "source_type": "person",
+        "target": "zandrine-berenik",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Zandrine Berenik returned a borrowed horse lame, and Jadrek Marlane has not lent anything since.",
+          "es": "Zandrine Berenik devolvió cojo el caballo que Jadrek Marlane le había prestado, y Jadrek Marlane no ha vuelto a prestar nada."
+        },
+        "known": false
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "road_blessing",
+      "name": {
+        "en": "The Blessing of the Roads",
+        "es": "La Bendición de los Caminos"
+      },
+      "season": "spring",
+      "text": {
+        "en": "All the roads that meet at Tarnwick are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question.",
+        "es": "Todos los caminos que se juntan en Tarnwick son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas."
+      },
+      "leader": {
+        "en": "The White Mule",
+        "es": "La Mula Blanca"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-white-mule"
+    },
+    {
+      "key": "many_tongues",
+      "name": {
+        "en": "The Feast of Many Tongues",
+        "es": "La Fiesta de las Mil Lenguas"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The foreign residents of Tarnwick cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one.",
+        "es": "Los residentes extranjeros de Tarnwick cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro."
+      },
+      "leader": {
+        "en": "The White Mule",
+        "es": "La Mula Blanca"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-white-mule",
+      "hook": {
+        "en": "This year old resentments between two of the foreign communities may flare on the day.",
+        "es": "Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día."
+      },
+      "hook_secret": false
+    }
+  ],
+  "customs": [
+    {
+      "key": "mountain_echo_silence",
+      "text": {
+        "en": "When the snow lies heavy on the slope above Tarnwick, people speak softly and use hand signals in the high lanes. A bell is never rung on a day of heavy snow.",
+        "es": "Cuando la nieve pesa mucho en la ladera sobre Tarnwick, la gente habla bajo y usa señas en las callejas altas. Un día de mucha nieve no se toca nunca una campana."
+      }
+    },
+    {
+      "key": "post_coin_lamp",
+      "text": {
+        "en": "A coin is left under the lamp at the door of the post when a traveller arrives safely, and another when they leave. The coins pay for the oil, and nobody knows who counts them.",
+        "es": "Se deja una moneda bajo el farol de la puerta del puesto cuando un viajero llega a salvo, y otra cuando se va. Las monedas pagan el aceite, y nadie sabe quién las cuenta."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "curse",
+        "deserter",
+        "door_paint",
+        "banned_song",
+        "salt_on_sill",
+        "real_danger"
+      ],
+      "text": {
+        "en": "Over a debt that was refused, a deserter from a faraway army cursed the doorstep of the Calm Poppy in a fury. For a year nothing happened, and then everything did. The door of the Calm Poppy has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Whoever ruled Tarnwick then forbade the tale to be sung in the market, and that is why it is sung there so often.",
+        "es": "Por una deuda que no se quiso pagar, un desertor de un ejército lejano maldijo el umbral de la Amapola Serena con furia. Durante un año no pasó nada, y luego pasó todo. La puerta de la Amapola Serena nunca ha aceptado pintura: se ampolla y se descascarilla, y cada primavera vuelve a asomar la madera vieja y gris. Quien gobernaba Tarnwick entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo."
+      },
+      "saying": {
+        "en": "On the anniversary a pinch of salt is left on the threshold of the Calm Poppy, and if it is gone by morning the year will be a good one.",
+        "es": "En el aniversario se deja un pellizco de sal en el umbral de la Amapola Serena, y si por la mañana ha desaparecido el año será bueno."
+      },
+      "truth": {
+        "en": "The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.",
+        "es": "El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "lost_child",
+        "white_bear",
+        "votive_shoes",
+        "forgotten_cause",
+        "lullaby",
+        "unpaid_debt"
+      ],
+      "text": {
+        "en": "A child of Tarnwick slipped away from the Humble Candle one evening and was found three days later, unharmed and silent. It had last been seen with a white bear with a man's eyes. Rows of small worn shoes line the wall of the Humble Candle, left by people who walked a long way to be there. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.",
+        "es": "Un niño de Tarnwick se escapó de la Vela Humilde una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un oso blanco con ojos de hombre. Hileras de zapatos pequeños y gastados cubren la pared de la Vela Humilde, dejados por quienes caminaron mucho para llegar hasta allí. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos."
+      },
+      "saying": {
+        "en": "Mothers sing a lullaby that mentions the Humble Candle and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.",
+        "es": "Las madres cantan una nana que menciona la Vela Humilde y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa."
+      },
+      "truth": {
+        "en": "A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Tarnwick.",
+        "es": "En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Tarnwick."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: little grain grows in the cold",
+          "es": "precio alto: en el frío crece poco grano"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 8,
+        "shown": {
+          "en": "8 copper",
+          "es": "8 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: food is hard to come by",
+          "es": "precio alto: la comida escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: food is hard to come by",
+          "es": "precio alto: la comida escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: barley is scarce",
+          "es": "precio alto: la cebada escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 gold and 5 silver",
+          "es": "5 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: heating the water costs wood",
+          "es": "precio alto: calentar el agua cuesta leña"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 8300,
+        "shown": {
+          "en": "83 gold",
+          "es": "83 monedas de oro"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 650,
+        "shown": {
+          "en": "6 gold and 5 silver",
+          "es": "6 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1650,
+        "shown": {
+          "en": "16 gold and 5 silver",
+          "es": "16 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 150,
+        "shown": {
+          "en": "1 gold and 5 silver",
+          "es": "1 moneda de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1150,
+        "shown": {
+          "en": "11 gold and 5 silver",
+          "es": "11 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2000,
+        "shown": {
+          "en": "20 gold",
+          "es": "20 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 750,
+        "shown": {
+          "en": "7 gold and 5 silver",
+          "es": "7 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3800,
+        "shown": {
+          "en": "38 gold",
+          "es": "38 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 230,
+        "shown": {
+          "en": "2 gold and 3 silver",
+          "es": "2 monedas de oro y 3 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: trees are scarce",
+          "es": "precio alto: los árboles escasean"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 copper",
+          "es": "13 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: guides are many",
+          "es": "precio bajo: los guías son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: the roads meet here",
+          "es": "precio bajo: aquí se cruzan los caminos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 gold and 6 silver",
+          "es": "2 monedas de oro y 6 de plata"
+        }
+      },
+      {
+        "key": "local_trade",
+        "group": "local",
+        "name": {
+          "en": "a day's room in a warehouse",
+          "es": "un día de sitio en un almacén"
+        },
+        "copper": 18,
+        "shown": {
+          "en": "18 copper",
+          "es": "18 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_cold",
+        "group": "local",
+        "name": {
+          "en": "a fur cloak",
+          "es": "una capa de piel"
+        },
+        "copper": 180,
+        "shown": {
+          "en": "1 gold and 8 silver",
+          "es": "1 moneda de oro y 8 de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the fourth day of every week",
+        "es": "El cuarto día de cada semana"
+      },
+      "where": {
+        "en": "in the yard beside the road",
+        "es": "en el patio junto al camino"
+      },
+      "sells": {
+        "en": "goods from far away; furs and dried meat",
+        "es": "mercancías de lejos; pieles y carne seca"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in summer",
+        "es": "Una vez al año, en verano, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Furs",
+        "name": {
+          "en": "furs",
+          "es": "pieles"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Furs: the cold makes them better than any from the south; they send them to a city several days off whenever there is enough to load.",
+          "es": "Pieles: con este frío salen de mejor calidad que lo que llega del sur; las mandan a una ciudad a varios días de viaje en cuanto hay para una carga."
+        }
+      },
+      {
+        "good": "Tack",
+        "name": {
+          "en": "tack",
+          "es": "arreos"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Tack: the trade is taught only inside the family; it leaves by road to the far towns along the highway.",
+          "es": "Arreos: el oficio solo se enseña dentro de la familia; salen por el camino rumbo a los pueblos lejanos de la calzada."
+        }
+      },
+      {
+        "good": "Leather",
+        "name": {
+          "en": "leather",
+          "es": "cuero"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the winter camps",
+              "es": "los campamentos de invierno"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Leather: the merchants put out the raw stuff and collect the finished work; the dealers count on the winter camps to take it.",
+          "es": "Cuero: los mercaderes reparten la materia y recogen la labor hecha; los tratantes cuentan con los campamentos de invierno para colocarlo."
+        }
+      },
+      {
+        "good": "Preserved food",
+        "name": {
+          "en": "preserved food",
+          "es": "conservas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Preserved food: the temple takes a measure of it before anyone sells; loaded carts take the road to the villages round about every few days.",
+          "es": "Conservas: el templo aparta una medida antes de que nadie venda; cada pocos días salen carros cargados por el camino a las aldeas de los alrededores."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Iron",
+        "name": {
+          "en": "iron",
+          "es": "hierro"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Iron: the carriers on the road from the nearest market town charge dearly.",
+          "es": "Hierro: los porteadores del camino de la villa de mercado más cercana cobran caro el viaje."
+        }
+      },
+      {
+        "good": "Spices",
+        "name": {
+          "en": "spices",
+          "es": "especias"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Spices: they come up the road from the nearest market town and are gone within days.",
+          "es": "Especias: llegan por el camino de la villa de mercado más cercana y en pocos días no quedan."
+        }
+      },
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Incense: the storekeepers order it from the far towns along the highway.",
+          "es": "Incienso: los tenderos lo hacen traer de los pueblos lejanos de la calzada."
+        }
+      }
+    ],
+    "through": [
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wine: it changes hands here on the way from the winter camps to a city several days off.",
+          "es": "Vino: aquí cambia de manos en el viaje de los campamentos de invierno a una ciudad a varios días de viaje."
+        },
+        "sources": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the winter camps",
+              "es": "los campamentos de invierno"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "Weights and quality are checked by the people of the Old Plane, who fine without hurry and without mercy.",
+          "es": "Las pesas y la calidad las revisa la gente del Cepillo Viejo, que multa sin prisa y sin piedad."
+        }
+      },
+      {
+        "text": {
+          "en": "Nothing is bought or sold on the holy day, and the rule is kept.",
+          "es": "En el día sagrado no se compra ni se vende, y la norma se cumple."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Golden leek scramble",
+          "es": "Revuelto dorado de puerros"
+        },
+        "text": {
+          "en": "With black pepper and split pea; eaten as hot as the mouth can bear.",
+          "es": "Lleva pimienta negra y guisantes secos; se come quemando, según sale del fuego."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Tarnwick rock lichen skewers",
+          "es": "Brochetas de liquen de roca al estilo de Tarnwick"
+        },
+        "text": {
+          "en": "Nothing but leek, dill and patience; what the carters ask for when they unhitch.",
+          "es": "No llevan más que puerros, eneldo y paciencia; es lo que piden los carreteros en cuanto desenganchan."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Hare croquettes seared on a hot slate",
+          "es": "Croquetas de liebre a la piedra"
+        },
+        "text": {
+          "en": "Served with cabbage and mutton fat on the side; eaten during the Blessing of the Roads and seldom at any other time.",
+          "es": "Se sirven con col y sebo de carnero aparte; se comen durante «La Bendición de los Caminos» y casi nunca fuera de esas fechas."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Spiced reindeer milk cheese",
+          "es": "Queso especiado de reno"
+        },
+        "text": {
+          "en": "Flavoured with dill, finished with rock lichen; nobody boasts of it, and many would miss it.",
+          "es": "Se prepara con eneldo y se remata con liquen de roca; nadie presume de él y muchos lo echarían de menos."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Mulled wine",
+          "es": "Vino caliente con especias"
+        },
+        "text": {
+          "en": "Warmed with peel and whatever spice can be found; drunk warm through the long evenings; it is brought in from outside and priced to match.",
+          "es": "Templado con cortezas y la especia que haya; se bebe tibio en las veladas largas; hay que traerlo de fuera, y el precio lo dice."
+        },
+        "price": {
+          "en": "A bottle costs 2 silver.",
+          "es": "La botella cuesta 2 monedas de plata."
+        }
+      },
+      {
+        "name": {
+          "en": "Watered wine",
+          "es": "Vino aguado"
+        },
+        "text": {
+          "en": "Cut with water so that it lasts the afternoon; the usual drink with any meal; none is made here, and every cask has paid a carrier.",
+          "es": "Rebajado con agua para que dure la tarde; es lo que se bebe con cualquier comida; aquí no se hace, y cada tonel ha pagado porte."
+        },
+        "price": {
+          "en": "A bottle costs 2 silver.",
+          "es": "La botella cuesta 2 monedas de plata."
+        }
+      },
+      {
+        "name": {
+          "en": "Smoked leaf tea",
+          "es": "Infusión ahumada"
+        },
+        "text": {
+          "en": "Leaves dried over the fire and boiled long; what people order without looking at the board.",
+          "es": "Hojas secadas al fuego y hervidas largo rato; es lo que la gente pide sin mirar la pizarra."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Sign of the Laughing Coin",
+          "es": "La Enseña de la Moneda Risueña"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Red wine",
+          "es": "Vino tinto"
+        },
+        "text": {
+          "en": "Rough when young, kinder after a year.",
+          "es": "Áspero de joven, más amable al cabo de un año."
+        },
+        "crowd": {
+          "en": "Young people out of earshot of their parents.",
+          "es": "Jóvenes lejos del oído de sus padres."
+        },
+        "price": {
+          "en": "8 copper",
+          "es": "8 monedas de cobre"
+        }
+      },
+      {
+        "name": {
+          "en": "The Rest of the Candle",
+          "es": "El Reposo de la Vela"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Mead",
+          "es": "Hidromiel"
+        },
+        "text": {
+          "en": "Honey left to work through the winter.",
+          "es": "Miel que ha fermentado todo el invierno."
+        },
+        "crowd": {
+          "en": "Storytellers, and those who come to interrupt them.",
+          "es": "Cuentacuentos, y quienes vienen a interrumpirlos."
+        },
+        "price": {
+          "en": "8 copper",
+          "es": "8 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Salt is never passed from hand to hand, only set down.",
+        "es": "La sal nunca se pasa de mano en mano, solo se deja sobre la mesa."
       }
     ]
   },
   "details": null,
   "lore": {
-    "en": "Trading Post: Tarnwick\n\nLOCATION: Tundra - Very cold environment\nAGE: Old\nSPECIALTY: Information hub\n\nThis medium trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is ramshackle and close to falling apart, and its people are distant, though they can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Elected leader\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker\nServices: Inn, Caravan Master, Healer\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nA healer's house goes by the name of The Calm Poppy. Bills are paid in whatever the patient can spare: a basket of eggs, a mended roof, a day of company. A ledger of every illness treated here is kept, but the pages are written in a cipher that only three people ever learned.\n\nThen there is The Humble Candle, a cult site. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.\n\nPEOPLE:\nGerrin Halbrek, 66, is the mayor of Tarnwick. Those who meet him notice that he wears the same grey every day and is proud of the mending. He hopes to give one really good feast. He comes from the Halbrek family, common folk, and shares a home with his husband and three children.\n\nAmris Tolvane, an elderly woman, leads the worship at The Humble Candle as a keeper of the cult site. Her people, the Tolvane family, are people of little means. At home she has her father. She never accepts a gift without giving something small in return. She would give a great deal to repay a favour once done by a stranger.\n\nBelmar Halbrek is the healer of The Calm Poppy, and is 69 years old. The first thing you notice is that he washes his hands between the sentences of bad news. He is the husband of Gerrin Halbrek, who heads the Halbrek family. He is determined to find out what a sealed letter says.\n\nFACTIONS:\nThe White Compass is a league of caravan hands, led by Gerrin Halbrek, a mayor. Little is decided here without hearing it. Its declared aim is to learn which routes the bandits have been using. Amris Tolvane is one of its people.\n\nSome ties between neighbours are common knowledge. Belmar Halbrek spoke against Amris Tolvane at an important meeting, and she has the date written down. Amris Tolvane borrowed from Gerrin Halbrek the money to start out and has not yet finished paying it back.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. Three nights running the night bell of The Calm Poppy was rung and nobody was at the door; each morning a sealed jar waited on the step.\n3. Whenever Amris Tolvane proposes something, Belmar Halbrek proposes the opposite, and people have started betting on it.",
-    "es": "Puesto comercial: Tarnwick\n\nUBICACIÓN: Tundra - Entorno muy frío\nANTIGÜEDAD: Vieja\nESPECIALIDAD: Centro de información\n\nEste puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está destartalado y a punto de venirse abajo, y sus habitantes son distantes, aunque pueden resultar agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Congestionada\n- Liderazgo: Líder electo\n- Fuerzas del orden: Ninguna\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: taberna, carnicero, curandero, tejedor, carpintero, torre del mago, banco, escriba, fabricante de armaduras, cantero, joyero, artesano del cuero\nServicios: posada, maestro de caravanas, curandero\nLugares de culto: lugar de culto, templo\n\nLUGARES DESTACADOS:\nUna casa de curandero lleva el nombre de la Amapola Serena. Las cuentas se pagan con lo que el paciente pueda dar: una cesta de huevos, un tejado arreglado, un día de compañía. Aquí se guarda un registro de todas las enfermedades tratadas, pero las páginas están escritas en una clave que solo tres personas llegaron a aprender.\n\nOtro nombre conocido es La Vela Humilde, un lugar de culto. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.\n\nGENTE:\nGerrin Halbrek, de 66 años, es el alcalde de Tarnwick. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Aspira a ofrecer, una sola vez, un banquete como Dios manda. Es de la familia Halbrek, gente corriente, y comparte casa con su esposo y tres hijos.\n\nAmris Tolvane, una mujer ya mayor, dirige el culto de la Vela Humilde como guardiana del lugar de culto. Los Tolvane, su familia, son gente de pocos recursos. En su casa tiene a su padre. Nunca acepta un regalo sin dar algo pequeño a cambio. Daría lo que fuera por devolver un favor que le hizo un desconocido.\n\nBelmar Halbrek tiene 69 años y es el curandero de la Amapola Serena. Lo primero que se nota es que se lava las manos entre frase y frase cuando da malas noticias. Es el esposo de Gerrin Halbrek, cabeza de la familia Halbrek. Se ha propuesto averiguar qué dice una carta que sigue sellada.\n\nFACCIONES:\nLa Brújula Blanca es una hermandad de caravaneros que dirige Gerrin Halbrek, alcalde. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es averiguar qué rutas han usado los bandidos. Entre los suyos está Amris Tolvane.\n\nHay lazos entre vecinos que todo el mundo conoce. Belmar Halbrek habló contra Amris Tolvane en una reunión importante, y ella tiene anotada la fecha. Amris Tolvane pidió prestado a Gerrin Halbrek el dinero para empezar y aún no ha acabado de devolverlo.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Tres noches seguidas sonó la campana nocturna de la Amapola Serena y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.\n3. Cuando Amris Tolvane propone algo, Belmar Halbrek propone lo contrario, y ya hay quien apuesta por ello."
+    "en": "Trading Post: Tarnwick\n\nLOCATION: Tundra - Very cold environment\nAGE: Old\nSPECIALTY: Information hub\n\nThis medium trading post serves as a meeting place for travelers, and only the odd small group stops by.\nThe settlement is a rundown wreck, close to collapse, and its people are aloof, though they can be agreeable.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Elected leader\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker\nServices: Inn, Caravan Master, Healer\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nThe Calm Poppy is a healer's house, and worth a visit. A midwife leaves a bag on the table while taking tea, and the keeper never touches it. An old rival of the keeper once came to be treated after a fall and left praising the house's care, and the two now correspond about remedies.\n\nNor should The Humble Candle, a cult site, be forgotten. The stone is the colour of dried blood in the morning and of pale milk at dusk. A pair of lovers met here every year for a lifetime and the two worn hollows in the grass are said to be where they stood.\n\nPEOPLE:\nIt is worth asking after Zandrine Berenik, a woman in her mid-fifties, who governs Tarnwick as a reeve. She is counted among the Berenik family, common folk. She lives alone since the children grew up and left. Those who meet her notice that she sleeps badly before a ruling and very well after it, whatever it was. She is looking for a way to put up every traveller stranded on the road by a gale.\n\nOsvel Lenbrake is a keeper of the cult site at The Humble Candle, and leads the worship there. He is an elderly man. Nobody doubts that he wears the same grey every day and is proud of the mending. He was born into the Lenbrake family, common folk. He sent the household away when trouble came and never called it back. He would give a great deal to mend the old altar cloth with the same pattern.\n\nAurelo Marlane is a midwife and runs The Calm Poppy. He has lived 57 years. He longs to cure a stubborn wound that three healers could not close. He is someone who gives a sweet to every patient and then forgets to take one. He shares a roof with his wife and three sons: the Marlane family, common folk.\n\nJadrek Marlane, 31, holds no rank in Tarnwick, but as a street preacher is heeded all the same. He is the son of Aurelo Marlane, who heads the Marlane family. Sooner or later, he intends to find the lost bell of the lead ewe. There is one thing to know: he sweeps the shrine at dawn before lighting anything, \"so the gods see it clean\".\n\nKirsel Falgard wears no title in Tarnwick, yet as a painter speaks for many, and is 53 years old. She lives in hope of being able to bite into a fruit that ripens only beyond the southern mountains. She comes of the Falgard family, common folk, and shares her table with a 36-year-old daughter. She is, above all, someone who speaks in proverbs when worried and in riddles when happy.\n\nAt 50, Isvard Versel holds no office in Tarnwick, though as a trapper he is often asked for advice. He lives with his mother, as part of the Versel family, people of little means. The first thing you notice is that he carries a lark's feather as a charm against the morning. He means to spend a day without telling anybody what he thinks.\n\nFACTIONS:\nThe Old Plane is a guild of craftsfolk run by Aurelo Marlane, a midwife. These days it is busy trying to win the right to cut timber for guild use at a low fee. It is easy to overlook. The Penny and the Prayer holds its meeting place on terms that The Old Plane set. Kirsel Falgard owes The Old Plane twelve days of work every year and no longer remembers the loan behind it. Jadrek Marlane won a lawsuit that cost The Old Plane a quarter of its land.\n\nOsvel Lenbrake, a keeper of the cult site, is the head of The Penny and the Prayer, a religious charity. Jadrek Marlane is among its members. What it wants is to outbid a rival charity for the gifts of the pilgrims. It is heard now and then, and seldom obeyed.\n\nKirsel Falgard, a painter, leads The White Mule, a league of caravan hands. It counts for little in the streets. For now it is working to train the younger drivers before they lose a wagon. It can count on Zandrine Berenik, Jadrek Marlane and Isvard Versel.\n\nSome ties between neighbours are common knowledge. Aurelo Marlane and Osvel Lenbrake brought in a neighbour's last sheaves by moonlight, and the only pay was thanks.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Tarnwick are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. The order of the day is set by The White Mule.\n\nThe Feast of Many Tongues (autumn): The foreign residents of Tarnwick cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. It is organised by The White Mule. This year old resentments between two of the foreign communities may flare on the day.\n\nCustoms:\n- When the snow lies heavy on the slope above Tarnwick, people speak softly and use hand signals in the high lanes. A bell is never rung on a day of heavy snow.\n- A coin is left under the lamp at the door of the post when a traveller arrives safely, and another when they leave. The coins pay for the oil, and nobody knows who counts them.\n\nRUMOURS:\n1. A cart of goods was stolen in broad daylight, and the driver says the thief waved to him pleasantly as he drove off.\n2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.\n3. A mule of The White Mule came back alone, still laden, with the harness cut.",
+    "es": "Puesto comercial: Tarnwick\n\nUBICACIÓN: Tundra - Entorno muy frío\nANTIGÜEDAD: Vieja\nESPECIALIDAD: Centro de información\n\nEste puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y solo se deja ver algún grupo pequeño de vez en cuando.\nEl asentamiento está maltrecho y a punto de derrumbarse, y sus habitantes son reservados, aunque pueden ser amables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Congestionada\n- Liderazgo: Líder electo\n- Fuerzas del orden: Ninguna\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: taberna, carnicero, curandero, tejedor, carpintero, torre del mago, banco, escriba, fabricante de armaduras, cantero, joyero, artesano del cuero\nServicios: posada, maestro de caravanas, curandero\nLugares de culto: lugar de culto, templo\n\nLUGARES DESTACADOS:\nLa Amapola Serena es una casa de curandero, y merece una visita. Quien asiste en los partos deja la bolsa sobre la mesa mientras toma té, y quien atiende nunca la toca. Una persona que rivalizaba con quien atiende vino a curarse tras una caída y se fue alabando los cuidados de la casa, y ahora se escriben sobre remedios.\n\nTampoco hay que olvidar La Vela Humilde, un lugar de culto. La piedra es del color de la sangre seca por la mañana y de leche pálida al anochecer. Una pareja de enamorados se encontró aquí cada año durante toda una vida, y se dice que las dos hendiduras gastadas en la hierba son donde se ponían.\n\nGENTE:\nConviene preguntar por Zandrine Berenik, una mujer de unos cincuenta y cinco, que gobierna Tarnwick como corregidora. Se cuenta entre los Berenik, gente corriente. Vive sola desde que los hijos se hicieron mayores y se marcharon. Quien la conoce nota que duerme mal antes de una sentencia y muy bien después, sea cual sea. Busca la manera de alojar a todo viajero que un vendaval deje varado en el camino.\n\nOsvel Lenbrake es guardián del lugar de culto de la Vela Humilde y dirige allí el culto. Es un hombre ya mayor. Nadie duda de que viste siempre del mismo gris y presume de los remiendos. Nació en la familia Lenbrake, gente corriente. Despidió a los suyos cuando llegaron los problemas y nunca los hizo volver. Daría lo que fuera por remendar el viejo paño del altar con el mismo dibujo.\n\nAurelo Marlane es partero y lleva La Amapola Serena. Tiene 57 años. Anhela curar una herida terca que tres curanderos no lograron cerrar. Es alguien que da un caramelo a cada paciente y luego se olvida de tomar uno. Comparte techo con su esposa y tres hijos: la familia Marlane, gente corriente.\n\nJadrek Marlane, de 31 años, no tiene rango en Tarnwick, pero, como predicador callejero, se le hace caso igualmente. Es el hijo de Aurelo Marlane, cabeza de la familia Marlane. Tarde o temprano pretende encontrar la esquila perdida de la oveja guía. Hay algo que conviene saber: barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio».\n\nKirsel Falgard tiene 53 años y no lleva título en Tarnwick, pero, como pintora, habla en nombre de muchos. Vive con la esperanza de poder morder una fruta que solo madura más allá de las montañas del sur. Viene de la familia Falgard, gente corriente, y comparte su mesa con una hija de 36 años. Es, sobre todo, alguien que habla en refranes cuando se preocupa y en acertijos cuando se alegra.\n\nA los 50 años, Isvard Versel no ejerce cargo oficial en Tarnwick, aunque, como trampero, a menudo le piden consejo. Vive con su madre, dentro de la familia Versel, gente de pocos recursos. Lo primero que se nota es que lleva una pluma de alondra como amuleto contra la mañana. Tiene la intención de pasar un día sin decir a nadie lo que piensa.\n\nFACCIONES:\nEl Cepillo Viejo es un gremio de gente de oficio que lleva Aurelo Marlane, partero. Estos días se afana en ganar el derecho a cortar madera para uso del gremio por una tasa baja. Es fácil no reparar en él. La Moneda y la Plegaria ocupa su lugar de reunión en las condiciones que fijó El Cepillo Viejo. Kirsel Falgard debe al Cepillo Viejo doce jornadas de trabajo cada año y ya no recuerda el préstamo que las originó. Jadrek Marlane ganó un pleito que costó al Cepillo Viejo la cuarta parte de sus tierras.\n\nOsvel Lenbrake, guardián del lugar de culto, es quien encabeza La Moneda y la Plegaria, una hermandad de caridad. Jadrek Marlane está entre sus miembros. Lo que busca es superar a una caridad rival en los donativos de los peregrinos. Se la oye de vez en cuando y pocas veces se la obedece.\n\nKirsel Falgard, pintora, dirige La Mula Blanca, una hermandad de caravaneros. Cuenta poco en las calles. Por ahora trabaja para formar a los conductores jóvenes antes de que pierdan un carro. Puede contar con Zandrine Berenik, Jadrek Marlane e Isvard Versel.\n\nHay lazos entre vecinos que todo el mundo conoce. Aurelo Marlane y Osvel Lenbrake recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias.\n\nFIESTAS Y COSTUMBRES:\nLa Bendición de los Caminos (primavera): Todos los caminos que se juntan en Tarnwick son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas. La Mula Blanca fija el orden de la jornada.\n\nLa Fiesta de las Mil Lenguas (otoño): Los residentes extranjeros de Tarnwick cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro. Corre a cargo de la Mula Blanca. Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día.\n\nCostumbres:\n- Cuando la nieve pesa mucho en la ladera sobre Tarnwick, la gente habla bajo y usa señas en las callejas altas. Un día de mucha nieve no se toca nunca una campana.\n- Se deja una moneda bajo el farol de la puerta del puesto cuando un viajero llega a salvo, y otra cuando se va. Las monedas pagan el aceite, y nadie sabe quién las cuenta.\n\nRUMORES:\n1. Robaron un carro de mercancías a plena luz del día, y el cochero dice que el ladrón le saludó con amabilidad al marcharse.\n2. Entre las ofrendas que se dejan en La Vela Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\n3. Una mula de la Mula Blanca volvió sola, aún cargada, con el arnés cortado."
   },
   "hooks": [
     {
-      "key": "place_worship",
+      "key": "crime_moderate",
       "rumour": {
-        "en": "The faithful say the offering box at the place of worship is always empty on the morning after a full house.",
-        "es": "Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia."
+        "en": "A cart of goods was stolen in broad daylight, and the driver says the thief waved to him pleasantly as he drove off.",
+        "es": "Robaron un carro de mercancías a plena luz del día, y el cochero dice que el ladrón le saludó con amabilidad al marcharse."
       },
       "truth": {
-        "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
-        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
+        "en": "The thief was a former employee, sacked unfairly, who took what he was owed and no more. The cart's owner had refused to pay him. It is a robbery but also a debt, and a fair settlement would make it right. The driver does not mind.",
+        "es": "El ladrón era un antiguo empleado, despedido injustamente, que se llevó lo que se le debía y nada más. El dueño del carro se había negado a pagarle. Es un robo pero también una deuda, y un arreglo justo lo zanjaría. Al cochero no le importa."
       },
       "sources": [
-        "worship_places"
+        "crime_rate"
       ]
     },
     {
-      "key": "np_healer_jars",
+      "key": "np_shrine_notes",
       "rumour": {
-        "en": "Three nights running the night bell of The Calm Poppy was rung and nobody was at the door; each morning a sealed jar waited on the step.",
-        "es": "Tres noches seguidas sonó la campana nocturna de la Amapola Serena y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado."
+        "en": "Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.",
+        "es": "Entre las ofrendas que se dejan en La Vela Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido."
       },
       "truth": {
-        "en": "The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.",
-        "es": "Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa."
+        "en": "The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.",
+        "es": "El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "society_f1a50fb7",
+      "key": "society_695bb8c1",
       "rumour": {
-        "en": "Whenever Amris Tolvane proposes something, Belmar Halbrek proposes the opposite, and people have started betting on it.",
-        "es": "Cuando Amris Tolvane propone algo, Belmar Halbrek propone lo contrario, y ya hay quien apuesta por ello."
+        "en": "A mule of The White Mule came back alone, still laden, with the harness cut.",
+        "es": "Una mula de la Mula Blanca volvió sola, aún cargada, con el arnés cortado."
       },
       "truth": {
-        "en": "Beneath the habit there is a real grievance. Belmar Halbrek spoke against Amris Tolvane at an important meeting, and she has the date written down. Whoever settles that will have both as friends; whoever uses it will have both as enemies.",
-        "es": "Bajo la costumbre hay un agravio real. Belmar Halbrek habló contra Amris Tolvane en una reunión importante, y ella tiene anotada la fecha. Quien lo resuelva se ganará la amistad de Amris Tolvane y de Belmar Halbrek; quien lo aproveche, su enemistad."
+        "en": "Under Kirsel Falgard, The White Mule exists for one thing: to train the younger drivers before they lose a wagon. It works by keeping a list of honest innkeepers along the road. There was a fight by the roadside over a stolen cargo, and the survivor is hiding. The White Mule wants the survivor found before the thieves do. The cargo is still on the mule and belongs to somebody important.",
+        "es": "Bajo Kirsel Falgard, La Mula Blanca persigue un fin: formar a los conductores jóvenes antes de que pierdan un carro. Para ello actúa llevando una lista de posaderos honrados del camino. Hubo una pelea junto al camino por una carga robada, y el superviviente se esconde. La Mula Blanca quiere encontrarlo antes que los ladrones. La carga sigue en la mula y pertenece a alguien importante."
       },
       "sources": [
         "society"

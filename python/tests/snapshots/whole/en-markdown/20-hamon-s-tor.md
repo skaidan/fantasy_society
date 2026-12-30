@@ -16,7 +16,6 @@ tags: [settlement, village]
 
 - **Type:** VILLAGE
 - **Seed:** 1234567890020
-- **Content:** 1
 - **Location:** Coast - Near water and maritime trade
 - **Size:** Tiny
 - **Age:** Old
@@ -84,50 +83,175 @@ tags: [settlement, village]
 ## NOTABLE PLACES
 
 - The Generous Ladle (Baker)
-  - Hooks, hams, braids of onions and strings of dried peppers hang so thickly that tall visitors must duck.
-  - A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+  - The whole place smells of cinnamon, pepper and wet stone, and a stranger's first sneeze is a kind of welcome.
+  - The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.
 - The Silent Horseshoe (Blacksmith)
-  - A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.
-  - A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
+  - A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night.
+  - The smith once copied a rusty old knife brought in by a customer and by mistake handed back the original; the customer left with the rust, none the wiser.
 
 ## PEOPLE
 
-- Ronan Fenvik, respected neighbour (man, 61 years): informal leader
-  - squares every paper on the table before beginning to speak; wants to have the last word with an old friend
-- Marsia Keldrake, captain of the guard (woman, 31 years): keeps order
-  - opens the door before anyone has knocked; wants to recover something that was taken years ago
-- Casmira Selbrek, priestess (woman, 49 years): leads worship
-  - can recite the weather of every day of the past year if asked; wants to answer a doubt that has outlasted every prayer
-- Nilda Fenvik, baker (woman, 34 years): runs a place
+- Brandel Prugren, old shepherd (man, 69 years): informal leader
+  - wears a mismatched pair of earrings, and says the missing ones are coming; wants to keep a garden alive through one bad year
+- Tavric Corrimar, watch commander (man, 51 years): keeps order
+  - cuts a stick at every crossroads and never uses it; wants to catch the thief who has outwitted three patrols
+- Ontara Prugren, steward (woman, 71 years): leads worship
+  - holds a stare a moment too long, then smiles as if nothing had happened; wants to find the best spot for the swing and be first on it
+- Gundela Fantor, oven keeper (woman, 34 years): runs a place
   - The Generous Ladle
-  - gives a pinch of salt with every deal, for luck; wants to see two old friends reconciled
-- Virena Varrik, smith (woman, 51 years): runs a place
+  - keeps a stool for the one customer who is always on her feet; wants to find the buyer for a very odd thing that has sat on the shelf for years
+- Cedrin Fantor, farrier (man, 39 years): runs a place
   - The Silent Horseshoe
-  - writes with the left hand and eats with the right, and is proud of it; wants to see the business grow beyond a single house
+  - keeps the accounts in a book full of little drawn animals instead of figures; wants to see the business grow beyond a single house
 
 ## FAMILIES
 
-- Fenvik (common)
-  - Ronan Fenvik, 61: head of the family
-  - Nilda Fenvik, 34: daughter
-- Keldrake (craft)
-  - Marsia Keldrake, 31: head of the family
-  - Brisen Keldrake, 36: husband
-- Selbrek (craft)
-  - Casmira Selbrek, 49: head of the family
-  - Zinna Selbrek, 9: daughter
-- Varrik (common)
-  - Virena Varrik, 51: head of the family
-  - Herlan Varrik, 50: husband
+- Prugren (common)
+  - Brandel Prugren, 69: head of the family
+  - Ontara Prugren, 71: wife
+  - Ilmara Prugren, 40: daughter
+- Corrimar (craft)
+  - Tavric Corrimar, 51: head of the family
+  - nursed his parents to the end and has kept their house since
+- Fantor (craft)
+  - Gundela Fantor, 34: head of the family
+  - Cedrin Fantor, 39: husband
+  - Enrel Fantor, 56: father
+  - Ermina Fantor, 13: daughter
 
 ## TIES WITH OTHER TOWNS
 
-- Ronan Fenvik taught Ulrica Darbrek, who now works in Millminster, everything she knows of the trade.
-- Marsia Keldrake was raised under the same roof as Odmar Hartbrek of Millminster, and the two call each other brother or sister, though no blood joins them.
-- Nilda Fenvik writes to Renelle Vorlane in Zassen at the turn of every season, and the answers are never late.
-  - For the game master: Somebody at the post house reads every letter between Nilda Fenvik and Renelle Vorlane and sells what is worth selling.
-- Fressa Venbrek of Zassen once lent a week of patrols to Marsia Keldrake in a bad season, and the favour has not yet been called in.
-  - For the game master: Both take coin from the same smuggler to let certain carts through.
+- Brandel Prugren writes to Garvard Yarkoven in Millminster at the turn of every season, and the answers are never late.
+  - For the game master: What the letters say about the weather is a code for something else: a harvest, a rumour, a tax to come.
+- The hymns of Hamon's Tor and Millminster share a tune, and Ontara Prugren and Korvan Lundmar each blame the other for borrowing it.
+- Brandel Prugren keeps the first thing Irsenne Bolverin, now in Zassen, ever made, on a shelf where visitors cannot miss it.
+- Basko Zildar of Zassen is a half-brother of Cedrin Fantor, and carried a surname that Cedrin Fantor had not heard until a year ago.
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (2)
+
+- The Silver Run (spring)
+  - When the fish begin to run, nets are hung across the water at dawn and the whole of Hamon's Tor turns out to haul. The first catch is cooked on the spot and shared with every hand that pulled, and the best-wrung net is hung over the door of its owner.
+  - Brandel Prugren (old shepherd) opens it and keeps order.
+- The Day of the Low Tide (autumn)
+  - On the lowest tide of the year the whole shore of Hamon's Tor is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back.
+  - The people follow the lead of Brandel Prugren (old shepherd) on that day.
+
+### Customs (1)
+
+- Every stranger who spends a night is asked three questions before being given a bed: where they come from, where they are going, and what they fear. The answers are never written down, but they are not forgotten.
+
+## LOCAL LEGENDS
+
+- The Generous Ladle
+  - In a hard year a brotherhood that nobody names aloud made a bargain with something that answered in the Generous Ladle, and the harvest that followed was the heaviest anyone remembered. The price was never named, and everyone found it convenient not to ask. In the floor of the Generous Ladle there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. Whoever ruled Hamon's Tor then forbade the tale to be sung in the market, and that is why it is sung there so often.
+  - Told today: The first loaf of the year is left at the Generous Ladle, and nobody may touch it until it goes stale; if it vanishes sooner, somebody in Hamon's Tor is hungrier than they admit.
+- The Silent Horseshoe
+  - In a storm a ship broke up on the rocks within sight of the Silent Horseshoe. Three brothers from beyond the hills came ashore from the wreck, and the cargo was never accounted for. Chalk drawings appear on the wall beside the Silent Horseshoe that nobody in Hamon's Tor admits to making, and they are always of the same tall figure. Three brothers from beyond the hills left Hamon's Tor soon afterwards, and nobody ever saw them on the road again.
+  - Told today: A bride who passes the Silent Horseshoe on her wedding day must carry a handful of grain, and the groom must not look behind him.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 tower = 10 bridges = 100 bricks
+
+### Food and drink
+
+- A loaf of bread: 2 bricks
+- A basket of fresh fish: 4 bricks (cheap: the fishers land it every day)
+- A plain meal: 6 bricks
+- A good meal: 2 bridges and 5 bricks
+- A mug of ale: 4 bricks
+- A bottle of wine: 2 bridges
+- A bottle of fine wine: 6 towers
+- A waterskin of clean water: 2 bricks
+
+### Lodging
+
+- A bed in the common room: 9 bricks
+- A private room: 4 bridges and 5 bricks
+- A night's stabling for a horse: 7 bricks (cheap: the people live with their horses)
+- A hot bath: 5 bricks
+
+### Travel
+
+- A riding horse: 65 towers (cheap: the people are born in the saddle)
+- A mule: 7 towers (cheap: the people keep pack animals)
+- A cart: 13 towers and 5 bridges
+- A day's passage by boat: 16 bricks (cheap: the fishing boats take passengers)
+
+### Arms and gear
+
+- A dagger: 2 towers and 1 bridge
+- A sword: 16 towers
+- A bow: 15 towers and 5 bridges (cheap: the woods are close)
+- A shield: 10 towers and 5 bridges
+- A shirt of mail: 53 towers
+- Fifty feet of rope: 1 tower and 1 bridge
+- A lantern: 3 towers and 2 bridges
+- A bundle of firewood: 3 bricks (cheap: the forest is at the door)
+
+### Services
+
+- A visit from a healer: 6 bridges and 5 bricks (cheap: healers are many)
+- A letter written by a scribe: 2 bridges and 5 bricks (dear: few can write here)
+- A guide for a day: 1 tower and 2 bridges (dear: crime makes travel dangerous)
+- A messenger to the next town: 8 bridges (dear: the next town is across the water)
+- A lawyer for one case: 2 towers and 6 bridges
+- A hired hand for a day: 14 bricks (cheap: boat hands are many)
+- A hired sword for a day: 4 towers and 7 bridges (dear: few fighters live here)
+
+### Made here
+
+- A barrel of salted fish: 4 bridges (cheap: it is made here)
+- A load of timber: 9 bridges
+
+- **Market days:** No fixed market: traders sell from carts and doorsteps whenever they pass through
+- **Great fair:** A great fair is held every year with The Silver Run (spring)
+
+## TRADE
+
+### Makes and sells
+
+- Fish: the island has little else to offer, but plenty of this; the dealers count on Ad Ostia to take it.
+- Wood: the cutters work in gangs and are paid by the load; the trail to Millminster allows only what a mule can bear, so they pack it small.
+
+### Buys
+
+- Incense: without the trade with Castrum Decimum there would be none.
+- Tools: the storekeepers order them from Lal'raz.
+
+### Trade note
+
+- Cutting and selling timber without the warden's mark is a serious offence.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Kentian thick rabbit pudding
+  - Served with leek and mushroom on the side; shared with the neighbours whenever there is enough.
+- Hamon's Tor peppery sardine ember-baked parcels
+  - Flavoured with chard, finished with mushroom; eaten from one shared dish on the ground.
+- Braised smoked fish chowder
+  - Mutton fat and plenty of nettle go into it; no table goes without it during the Silver Run.
+- Slow-cooked blackberry cake
+  - The secret, they say, is the birch syrup and the bilberry; nobody boasts of it, and many would miss it.
+
+### What people drink
+
+- Cider
+  - Sour and sharp, poured from a height; shared from one jug at the table.
+  - A mug costs 4 bricks.
+- Black ale
+  - Heavy and bitter, a meal in itself; kept by for visitors.
+  - A mug costs 4 bricks.
+- Buttermilk
+  - What is left in the churn, nothing wasted; drunk late, when the day's work is over.
+
+### At table
+
+- The first loaf of each batch is left at the shrine for Redwald Deities.
 
 ## MODIFIERS
 
@@ -144,15 +268,15 @@ LOCATION: Coast - Near water and maritime trade\
 AGE: Old\
 SPECIALTY: Fishing - Aquatic resources
 
-This tiny village lives mostly from fishing and the resources of the water.\
-The community is homogeneous and shares a single dominant culture. Houses are somewhat spread out.\
-Most people live in poverty. The villagers are neutral and tolerate outsiders.
+This tiny village depends chiefly on the catch from its waters.\
+The community is uniform, sharing one prevailing culture. Homes are a little scattered.\
+Most people are poor. The villagers are neutral and tolerate outsiders.
 
-The village has suffered 3 adversities: a catastrophic famine caused by a food shortage, a severe betrayal through treachery or theft and a catastrophic plague after an outbreak of disease.
+The village has suffered 3 adversities: a devastating famine after food ran short, a serious betrayal, whether by treachery or theft and a devastating plague once disease broke out.
 
-Hamon's Tor belongs to the Kingdom of Launland. It lies in Houndshire County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Redwald Deities, which honours Offa, The Friendly. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire. The nearest places are Millminster (336 km to the west, by a trail), Zassen (716 km to the north-east) and Lal'raz (786 km to the east). Its coat of arms is blazoned per bend nowy, or, and fretty sable and argent, a Celtic cross gules, a pierced mullet of six points azure.
+Hamon's Tor is part of the Kingdom of Launland. It is found in Houndshire County, and the lands about it are temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Redwald Deities, which reveres Offa, The Friendly. Launland is a rival of Rhaesh Titi and overlord of Jimarhaesh and Oxshire. Not far off are Millminster (336 km to the west, by a trail), Zassen (716 km to the north-east) and Lal'raz (786 km to the east). The place bears arms blazoned per bend nowy, or, and fretty sable and argent, a Celtic cross gules, a pierced mullet of six points azure.
 
-It is an open place, with no walls. No map of its streets and buildings exists, so they are left to the storyteller.
+The place lies open, with no wall to close it. No map of its streets and buildings exists, so they are left to the storyteller.
 
 COMMUNITY:
 
@@ -169,46 +293,69 @@ Services: Blacksmith\
 Worship: Temple, Shrine
 
 NOTABLE PLACES:\
-The Generous Ladle, a bakery, deserves a mention. Hooks, hams, braids of onions and strings of dried peppers hang so thickly that tall visitors must duck. A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.
+The Generous Ladle is a bakery. The whole place smells of cinnamon, pepper and wet stone, and a stranger's first sneeze is a kind of welcome. The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.
 
-The Silent Horseshoe is a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
+A smithy goes by the name of The Silent Horseshoe. A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night. The smith once copied a rusty old knife brought in by a customer and by mistake handed back the original; the customer left with the rust, none the wiser.
 
 PEOPLE:\
-Ronan Fenvik, 61, holds no title in Hamon's Tor, but as a respected neighbour is the one people listen to. Those who meet him notice that he squares every paper on the table before beginning to speak. He hopes to have the last word with an old friend. He comes from the Fenvik family, common folk, and shares a home with a 34-year-old daughter.
+Brandel Prugren has no office in Hamon's Tor, yet as an old shepherd is the one people turn to. He has lived 69 years. He is, above all, someone who wears a mismatched pair of earrings, and says the missing ones are coming. He would give a great deal to keep a garden alive through one bad year. He leads the Prugren family, common folk, and lives with his wife and a 40-year-old daughter.
 
-Marsia Keldrake, a woman in her early thirties, is the captain of the guard, in charge of keeping order in Hamon's Tor. Her people, the Keldrake family, are craftsfolk. At home she has her husband. She opens the door before anyone has knocked. She would give a great deal to recover something that was taken years ago.
+It is worth asking after Tavric Corrimar, a man in his early fifties, who answers for the order of Hamon's Tor as a watch commander. He is counted among the Corrimar family, craftsfolk. He nursed his parents to the end and has kept their house since. What he wants most is to catch the thief who has outwitted three patrols. One learns quickly that he cuts a stick at every crossroads and never uses it.
 
-Casmira Selbrek leads the worship of Hamon's Tor as a priestess, and is 49 years old. The first thing you notice is that she can recite the weather of every day of the past year if asked. She was born into the Selbrek family, craftsfolk, and lives with a 9-year-old daughter. She is determined to answer a doubt that has outlasted every prayer.
+Ontara Prugren, 71, serves the faithful of Hamon's Tor as a steward. She is someone who holds a stare a moment too long, then smiles as if nothing had happened. She is the wife of Brandel Prugren, who heads the Prugren family. She dreams of the day she can find the best spot for the swing and be first on it.
 
-At 34, Nilda Fenvik is the baker of The Generous Ladle. She is the daughter of Ronan Fenvik, who heads the Fenvik family. She is someone who gives a pinch of salt with every deal, for luck. She wants to see two old friends reconciled.
+Among those who matter here is Gundela Fantor, 34, who is an oven keeper and runs The Generous Ladle. She is determined to find the buyer for a very odd thing that has sat on the shelf for years. She keeps a stool for the one customer who is always on her feet. She lives with her husband, her father and a 13-year-old daughter, as part of the Fantor family, craftsfolk.
 
-Virena Varrik runs The Silent Horseshoe as a smith. She is a woman in her early fifties. Those who meet her notice that she writes with the left hand and eats with the right, and is proud of it. Her people, the Varrik family, are common folk. At home she has her husband. What she wants most is to see the business grow beyond a single house.
+Cedrin Fantor (39) runs The Silent Horseshoe as a farrier. He is the husband of Gundela Fantor, who heads the Fantor family. It is hard to miss that he keeps the accounts in a book full of little drawn animals instead of figures. He lives in hope of being able to see the business grow beyond a single house.
 
 TIES:\
-Some ties between neighbours are common knowledge. Casmira Selbrek owes Nilda Fenvik a large sum from a venture that went wrong, and both pretend it is small. Nilda Fenvik and Virena Varrik were equals until one of them prospered, and they have not been since.
+Some ties between neighbours are common knowledge. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. Brandel Prugren paid the fine that kept Tavric Corrimar out of the stocks, and Tavric Corrimar is working it off by the week.
+
+FESTIVALS AND CUSTOMS:\
+The Silver Run (spring): When the fish begin to run, nets are hung across the water at dawn and the whole of Hamon's Tor turns out to haul. The first catch is cooked on the spot and shared with every hand that pulled, and the best-wrung net is hung over the door of its owner. Brandel Prugren (old shepherd) opens it and keeps order.
+
+The Day of the Low Tide (autumn): On the lowest tide of the year the whole shore of Hamon's Tor is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back. The people follow the lead of Brandel Prugren (old shepherd) on that day.
+
+Customs:
+
+- Every stranger who spends a night is asked three questions before being given a bed: where they come from, where they are going, and what they fear. The answers are never written down, but they are not forgotten.
 
 RUMOURS:\
-1\. Someone has ordered the same piece of work three times at The Silent Horseshoe under three different names, and has refused every delivery.\
-2\. The tide keeps bringing in cargo from a wreck, and each time a different person claims it.\
-3\. Marsia Keldrake falls silent whenever a certain night of last year is mentioned.
+1\. A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key.\
+2\. They say a bride was seen crying in the dress shop, and that it was happiness.\
+3\. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade):
 
-1\. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.\
-2\. A wreck lies in shallow water and every storm loosens more of its cargo. Locals are quietly salvaging it, but it belongs to a distant owner whose agents have just arrived. The salvagers will fight to keep the rest: mediate a share, or lead the agents to the wreck.\
-3\. Marsia Keldrake and Ronan Fenvik share what happened that night. Marsia Keldrake and Ronan Fenvik each have a key to a place that is officially closed. Each depends on the other's silence, and if one speaks both fall. Whoever gets one of them drunk or desperate may learn it.
+1\. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.\
+2\. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.\
+3\. The letter is about what Cedrin Fantor and Ontara Prugren share, and it holds a proposal that neither family has heard. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. The wrong house has read it and has begun to make plans. A quick visit could still save the proposal.
 
 SECRETS:
 
-- Ronan Fenvik (respected neighbour): Writes letters to somebody who has died and never sends them.
-- Marsia Keldrake (captain of the guard): Once ran away from something and lets others call it courage.
-- Casmira Selbrek (priestess): Keeps a forbidden book hidden in a bread box.
-- Nilda Fenvik (baker): Once cheated a client and has been repaying it in secret.
-- Virena Varrik (smith): Quietly overcharges whoever never checks.
+- Brandel Prugren (old shepherd): Wants to be remembered for a work that others did, and has been buying up the credit.
+- Tavric Corrimar (watch commander): Keeps a bottle of a very rare spirit meant for a special day that always seems to pass.
+- Ontara Prugren (steward): Has doubts that grow with every service.
+- Gundela Fantor (oven keeper): Conceals the fact that the best product is made by somebody else entirely.
+- Cedrin Fantor (farrier): Has a private ritual that involves a cup, a candle and an empty chair.
+
+FACTIONS AT WORK:
+
+- The Patient Raven (hidden: a band of criminals), led by Cedrin Fantor with Gundela Fantor. It wants to smuggle in a load of untaxed wine before the roads are watched. It works by renting out hiding places by the night. Influence 5 of 5.
 
 SECRET RELATIONS:
 
-- Shared secret: Marsia Keldrake and Ronan Fenvik each have a key to a place that is officially closed.
+- Debt: Brandel Prugren owes a favour to The Patient Raven from a bad winter.
+- Alliance: Gundela Fantor and Tavric Corrimar rebuilt a burned workshop between them, and neither has ever sent the other a bill.
+
+LEGEND TRUTHS:
+
+- The Generous Ladle: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Hamon's Tor.
+- The Silent Horseshoe: What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.
+
+TRADE SECRETS:
+
+- Behind the honest stalls, the real hand on the trade is that of the Patient Raven.
 
 ## Nearby towns in this world
 
@@ -217,3 +364,10 @@ SECRET RELATIONS:
 - [Lal'raz](1-lal-raz.md) (786 km to the east)
 - [Ad Ostia](2-ad-ostia.md) (895 km to the east)
 - [Castrum Decimum](94-castrum-decimum.md) (940 km to the east)
+
+## Trade partners in this world
+
+- [Ad Ostia](2-ad-ostia.md)
+- [Millminster](3-millminster.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Lal'raz](1-lal-raz.md)

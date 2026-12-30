@@ -2,7 +2,6 @@
   "settlement_type": "village",
   "name": "Hamon's Tor",
   "seed": 1234567890020,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"
@@ -93,12 +92,12 @@
         "es": "El Cucharón Generoso"
       },
       "trait": {
-        "en": "Hooks, hams, braids of onions and strings of dried peppers hang so thickly that tall visitors must duck.",
-        "es": "De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse."
+        "en": "The whole place smells of cinnamon, pepper and wet stone, and a stranger's first sneeze is a kind of welcome.",
+        "es": "Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida."
       },
       "story": {
-        "en": "A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.",
-        "es": "Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo."
+        "en": "The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.",
+        "es": "Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros."
       }
     },
     {
@@ -109,143 +108,143 @@
         "es": "La Herradura Silenciosa"
       },
       "trait": {
-        "en": "A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.",
-        "es": "Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció."
+        "en": "A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night.",
+        "es": "Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche."
       },
       "story": {
-        "en": "A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.",
-        "es": "Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció."
+        "en": "The smith once copied a rusty old knife brought in by a customer and by mistake handed back the original; the customer left with the rust, none the wiser.",
+        "es": "Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "ronan-fenvik",
-        "name": "Ronan Fenvik",
+        "id": "brandel-prugren",
+        "name": "Brandel Prugren",
         "gender": "m",
-        "age": 61,
-        "family": "family-fenvik",
+        "age": 69,
+        "family": "family-prugren",
         "profession": {
-          "en": "respected neighbour",
-          "es": "vecino respetado"
+          "en": "old shepherd",
+          "es": "viejo pastor"
         },
         "role": "informal_leader",
         "trait": {
-          "en": "squares every paper on the table before beginning to speak",
-          "es": "alinea los papeles de la mesa antes de empezar a hablar"
+          "en": "wears a mismatched pair of earrings, and says the missing ones are coming",
+          "es": "lleva dos pendientes desparejados y dice que los que faltan están al llegar"
         },
         "motivation": {
-          "en": "have the last word with an old friend",
-          "es": "tener la última palabra con un viejo amigo"
+          "en": "keep a garden alive through one bad year",
+          "es": "mantener vivo un jardín durante un año malo"
         },
         "secret": {
-          "en": "writes letters to somebody who has died and never sends them",
-          "es": "escribe cartas a alguien que ya murió y nunca las envía"
+          "en": "wants to be remembered for a work that others did, and has been buying up the credit",
+          "es": "quiere que lo recuerden por una obra que hicieron otros, y va comprando los méritos"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "marsia-keldrake",
-        "name": "Marsia Keldrake",
-        "gender": "f",
-        "age": 31,
-        "family": "family-keldrake",
+        "id": "tavric-corrimar",
+        "name": "Tavric Corrimar",
+        "gender": "m",
+        "age": 51,
+        "family": "family-corrimar",
         "profession": {
-          "en": "captain of the guard",
-          "es": "capitana de la guardia"
+          "en": "watch commander",
+          "es": "comandante de la ronda"
         },
         "role": "law",
         "trait": {
-          "en": "opens the door before anyone has knocked",
-          "es": "abre la puerta antes de que nadie llame"
+          "en": "cuts a stick at every crossroads and never uses it",
+          "es": "corta una vara en cada cruce de caminos y nunca la usa"
         },
         "motivation": {
-          "en": "recover something that was taken years ago",
-          "es": "recuperar algo que le quitaron hace años"
+          "en": "catch the thief who has outwitted three patrols",
+          "es": "atrapar al ladrón que ha burlado a tres patrullas"
         },
         "secret": {
-          "en": "once ran away from something and lets others call it courage",
-          "es": "huyó una vez de algo y deja que los demás lo llamen valor"
+          "en": "keeps a bottle of a very rare spirit meant for a special day that always seems to pass",
+          "es": "guarda una botella de un aguardiente rarísimo para un día especial que siempre parece pasar de largo"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "casmira-selbrek",
-        "name": "Casmira Selbrek",
+        "id": "ontara-prugren",
+        "name": "Ontara Prugren",
         "gender": "f",
-        "age": 49,
-        "family": "family-selbrek",
+        "age": 71,
+        "family": "family-prugren",
         "profession": {
-          "en": "priestess",
-          "es": "sacerdotisa"
+          "en": "steward",
+          "es": "mayordoma"
         },
         "role": "worship",
         "trait": {
-          "en": "can recite the weather of every day of the past year if asked",
-          "es": "sabe recitar el tiempo que hizo cada día del último año si se lo piden"
+          "en": "holds a stare a moment too long, then smiles as if nothing had happened",
+          "es": "sostiene la mirada un instante de más y luego sonríe como si nada"
         },
         "motivation": {
-          "en": "answer a doubt that has outlasted every prayer",
-          "es": "responder a una duda que ha sobrevivido a todas las oraciones"
+          "en": "find the best spot for the swing and be first on it",
+          "es": "encontrar el mejor sitio para el columpio y ser la primera en usarlo"
         },
         "secret": {
-          "en": "keeps a forbidden book hidden in a bread box",
-          "es": "guarda un libro prohibido escondido en una panera"
+          "en": "has doubts that grow with every service",
+          "es": "tiene dudas que crecen con cada oficio"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "nilda-fenvik",
-        "name": "Nilda Fenvik",
+        "id": "gundela-fantor",
+        "name": "Gundela Fantor",
         "gender": "f",
         "age": 34,
-        "family": "family-fenvik",
+        "family": "family-fantor",
         "profession": {
-          "en": "baker",
-          "es": "panadera"
+          "en": "oven keeper",
+          "es": "hornera"
         },
         "role": "keeper",
         "trait": {
-          "en": "gives a pinch of salt with every deal, for luck",
-          "es": "regala una pizca de sal con cada trato, para dar suerte"
+          "en": "keeps a stool for the one customer who is always on her feet",
+          "es": "guarda un taburete para el único cliente que siempre va de pie"
         },
         "motivation": {
-          "en": "see two old friends reconciled",
-          "es": "ver reconciliarse a dos viejos amigos"
+          "en": "find the buyer for a very odd thing that has sat on the shelf for years",
+          "es": "dar con el comprador de una cosa muy rara que lleva años en el estante"
         },
         "secret": {
-          "en": "once cheated a client and has been repaying it in secret",
-          "es": "estafó una vez a un cliente y se lo devuelve en secreto"
+          "en": "conceals the fact that the best product is made by somebody else entirely",
+          "es": "oculta que el mejor producto lo fabrica otra persona"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "virena-varrik",
-        "name": "Virena Varrik",
-        "gender": "f",
-        "age": 51,
-        "family": "family-varrik",
+        "id": "cedrin-fantor",
+        "name": "Cedrin Fantor",
+        "gender": "m",
+        "age": 39,
+        "family": "family-fantor",
         "profession": {
-          "en": "smith",
-          "es": "herrera"
+          "en": "farrier",
+          "es": "herrador"
         },
         "role": "keeper",
         "trait": {
-          "en": "writes with the left hand and eats with the right, and is proud of it",
-          "es": "escribe con la izquierda y come con la derecha, y presume de ello"
+          "en": "keeps the accounts in a book full of little drawn animals instead of figures",
+          "es": "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras"
         },
         "motivation": {
           "en": "see the business grow beyond a single house",
           "es": "ver crecer el negocio más allá de una sola casa"
         },
         "secret": {
-          "en": "quietly overcharges whoever never checks",
-          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+          "en": "has a private ritual that involves a cup, a candle and an empty chair",
+          "es": "tiene un ritual privado con una copa, una vela y una silla vacía"
         },
         "district": null,
         "place": 1
@@ -253,76 +252,29 @@
     ],
     "families": [
       {
-        "id": "family-fenvik",
-        "surname": "Fenvik",
+        "id": "family-prugren",
+        "surname": "Prugren",
         "standing": "common",
-        "head": "ronan-fenvik",
+        "head": "brandel-prugren",
         "members": [
           {
-            "name": "Ronan Fenvik",
+            "name": "Brandel Prugren",
             "gender": "m",
-            "age": 61,
+            "age": 69,
             "kinship": "head",
-            "person": "ronan-fenvik"
+            "person": "brandel-prugren"
           },
           {
-            "name": "Nilda Fenvik",
+            "name": "Ontara Prugren",
             "gender": "f",
-            "age": 34,
-            "kinship": "child",
-            "person": "nilda-fenvik"
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-keldrake",
-        "surname": "Keldrake",
-        "standing": "craft",
-        "head": "marsia-keldrake",
-        "members": [
-          {
-            "name": "Marsia Keldrake",
-            "gender": "f",
-            "age": 31,
-            "kinship": "head",
-            "person": "marsia-keldrake"
-          },
-          {
-            "name": "Brisen Keldrake",
-            "gender": "m",
-            "age": 36,
+            "age": 71,
             "kinship": "spouse",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-selbrek",
-        "surname": "Selbrek",
-        "standing": "craft",
-        "head": "casmira-selbrek",
-        "members": [
-          {
-            "name": "Casmira Selbrek",
-            "gender": "f",
-            "age": 49,
-            "kinship": "head",
-            "person": "casmira-selbrek"
+            "person": "ontara-prugren"
           },
           {
-            "name": "Zinna Selbrek",
+            "name": "Ilmara Prugren",
             "gender": "f",
-            "age": 9,
+            "age": 40,
             "kinship": "child",
             "person": null
           }
@@ -334,23 +286,57 @@
         }
       },
       {
-        "id": "family-varrik",
-        "surname": "Varrik",
-        "standing": "common",
-        "head": "virena-varrik",
+        "id": "family-corrimar",
+        "surname": "Corrimar",
+        "standing": "craft",
+        "head": "tavric-corrimar",
         "members": [
           {
-            "name": "Virena Varrik",
-            "gender": "f",
+            "name": "Tavric Corrimar",
+            "gender": "m",
             "age": 51,
             "kinship": "head",
-            "person": "virena-varrik"
+            "person": "tavric-corrimar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "nursed his parents to the end and has kept their house since",
+          "es": "cuidó de sus padres hasta el final y desde entonces conserva su casa"
+        }
+      },
+      {
+        "id": "family-fantor",
+        "surname": "Fantor",
+        "standing": "craft",
+        "head": "gundela-fantor",
+        "members": [
+          {
+            "name": "Gundela Fantor",
+            "gender": "f",
+            "age": 34,
+            "kinship": "head",
+            "person": "gundela-fantor"
           },
           {
-            "name": "Herlan Varrik",
+            "name": "Cedrin Fantor",
             "gender": "m",
-            "age": 50,
+            "age": 39,
             "kinship": "spouse",
+            "person": "cedrin-fantor"
+          },
+          {
+            "name": "Enrel Fantor",
+            "gender": "m",
+            "age": 56,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Ermina Fantor",
+            "gender": "f",
+            "age": 13,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -361,41 +347,76 @@
         }
       }
     ],
-    "factions": [],
+    "factions": [
+      {
+        "id": "faction-patient-raven",
+        "kind": "criminal",
+        "name": {
+          "en": "The Patient Raven",
+          "es": "El Cuervo Paciente"
+        },
+        "leader": "cedrin-fantor",
+        "members": [
+          "gundela-fantor"
+        ],
+        "goal": {
+          "en": "smuggle in a load of untaxed wine before the roads are watched",
+          "es": "introducir una carga de vino sin gravar antes de que vigilen los caminos"
+        },
+        "method": {
+          "en": "renting out hiding places by the night",
+          "es": "alquilando escondites por noches"
+        },
+        "influence": 5,
+        "public": false
+      }
+    ],
     "relations": [
       {
-        "source": "marsia-keldrake",
+        "source": "brandel-prugren",
         "source_type": "person",
-        "target": "ronan-fenvik",
-        "target_type": "person",
-        "kind": "shared_secret",
+        "target": "faction-patient-raven",
+        "target_type": "faction",
+        "kind": "debt",
         "reason": {
-          "en": "Marsia Keldrake and Ronan Fenvik each have a key to a place that is officially closed.",
-          "es": "Marsia Keldrake y Ronan Fenvik tienen cada uno llave de un lugar que oficialmente está cerrado."
+          "en": "Brandel Prugren owes a favour to The Patient Raven from a bad winter.",
+          "es": "Brandel Prugren debe un favor al Cuervo Paciente de un mal invierno."
         },
         "known": false
       },
       {
-        "source": "casmira-selbrek",
+        "source": "gundela-fantor",
         "source_type": "person",
-        "target": "nilda-fenvik",
+        "target": "tavric-corrimar",
         "target_type": "person",
-        "kind": "debt",
+        "kind": "alliance",
         "reason": {
-          "en": "Casmira Selbrek owes Nilda Fenvik a large sum from a venture that went wrong, and both pretend it is small.",
-          "es": "Casmira Selbrek debe a Nilda Fenvik una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa."
+          "en": "Gundela Fantor and Tavric Corrimar rebuilt a burned workshop between them, and neither has ever sent the other a bill.",
+          "es": "Gundela Fantor y Tavric Corrimar reconstruyeron a medias un taller quemado, y ni Gundela Fantor ni Tavric Corrimar han pasado nunca la cuenta a la otra persona."
+        },
+        "known": false
+      },
+      {
+        "source": "cedrin-fantor",
+        "source_type": "person",
+        "target": "ontara-prugren",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair.",
+          "es": "En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación."
         },
         "known": true
       },
       {
-        "source": "nilda-fenvik",
+        "source": "tavric-corrimar",
         "source_type": "person",
-        "target": "virena-varrik",
+        "target": "brandel-prugren",
         "target_type": "person",
-        "kind": "rivalry",
+        "kind": "debt",
         "reason": {
-          "en": "Nilda Fenvik and Virena Varrik were equals until one of them prospered, and they have not been since.",
-          "es": "Nilda Fenvik y Virena Varrik iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten."
+          "en": "Brandel Prugren paid the fine that kept Tavric Corrimar out of the stocks, and Tavric Corrimar is working it off by the week.",
+          "es": "Brandel Prugren pagó la multa que libró a Tavric Corrimar del cepo, y Tavric Corrimar la va saldando semana a semana."
         },
         "known": true
       }
@@ -523,66 +544,919 @@
   },
   "ties": [
     {
-      "kind": "apprentice",
-      "town": "Millminster",
-      "town_id": 3,
-      "text": {
-        "en": "Ronan Fenvik taught Ulrica Darbrek, who now works in Millminster, everything she knows of the trade.",
-        "es": "Ronan Fenvik enseñó el oficio a Ulrica Darbrek, que ahora trabaja en Millminster."
-      },
-      "people": [
-        "ronan-fenvik"
-      ],
-      "factions": []
-    },
-    {
-      "kind": "foster",
-      "town": "Millminster",
-      "town_id": 3,
-      "text": {
-        "en": "Marsia Keldrake was raised under the same roof as Odmar Hartbrek of Millminster, and the two call each other brother or sister, though no blood joins them.",
-        "es": "Marsia Keldrake se crió bajo el mismo techo que Odmar Hartbrek, de Millminster, y los dos se llaman hermanos, aunque no los une la sangre."
-      },
-      "people": [
-        "marsia-keldrake"
-      ],
-      "factions": []
-    },
-    {
       "kind": "letters",
-      "town": "Zassen",
-      "town_id": 16,
+      "town": "Millminster",
+      "town_id": 3,
       "text": {
-        "en": "Nilda Fenvik writes to Renelle Vorlane in Zassen at the turn of every season, and the answers are never late.",
-        "es": "Nilda Fenvik escribe a Renelle Vorlane, en Zassen, al cambiar cada estación, y las respuestas nunca se retrasan."
+        "en": "Brandel Prugren writes to Garvard Yarkoven in Millminster at the turn of every season, and the answers are never late.",
+        "es": "Brandel Prugren escribe a Garvard Yarkoven, en Millminster, al cambiar cada estación, y las respuestas nunca se retrasan."
       },
       "secret": {
-        "en": "Somebody at the post house reads every letter between Nilda Fenvik and Renelle Vorlane and sells what is worth selling.",
-        "es": "Alguien de la casa de postas lee todas las cartas entre Nilda Fenvik y Renelle Vorlane y vende lo que vale la pena vender."
+        "en": "What the letters say about the weather is a code for something else: a harvest, a rumour, a tax to come.",
+        "es": "Lo que las cartas dicen del tiempo es una clave para otra cosa: una cosecha, un rumor, un impuesto por venir."
       },
       "people": [
-        "nilda-fenvik"
+        "brandel-prugren"
       ],
       "factions": []
     },
     {
-      "kind": "watch",
+      "kind": "pilgrims",
+      "town": "Millminster",
+      "town_id": 3,
+      "text": {
+        "en": "The hymns of Hamon's Tor and Millminster share a tune, and Ontara Prugren and Korvan Lundmar each blame the other for borrowing it.",
+        "es": "Los himnos de Hamon's Tor y de Millminster comparten una melodía, y Ontara Prugren y Korvan Lundmar se acusan mutuamente de habérsela tomado prestada."
+      },
+      "people": [
+        "ontara-prugren"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "apprentice",
       "town": "Zassen",
       "town_id": 16,
       "text": {
-        "en": "Fressa Venbrek of Zassen once lent a week of patrols to Marsia Keldrake in a bad season, and the favour has not yet been called in.",
-        "es": "Fressa Venbrek, de Zassen, prestó una semana de patrullas a Marsia Keldrake en una mala temporada, y el favor aún no se ha cobrado."
-      },
-      "secret": {
-        "en": "Both take coin from the same smuggler to let certain carts through.",
-        "es": "Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas."
+        "en": "Brandel Prugren keeps the first thing Irsenne Bolverin, now in Zassen, ever made, on a shelf where visitors cannot miss it.",
+        "es": "Brandel Prugren guarda en un estante, donde las visitas no pueden dejar de verla, la primera pieza que hizo Irsenne Bolverin, ahora en Zassen."
       },
       "people": [
-        "marsia-keldrake"
+        "brandel-prugren"
+      ],
+      "factions": []
+    },
+    {
+      "kind": "half_siblings",
+      "town": "Zassen",
+      "town_id": 16,
+      "text": {
+        "en": "Basko Zildar of Zassen is a half-brother of Cedrin Fantor, and carried a surname that Cedrin Fantor had not heard until a year ago.",
+        "es": "Basko Zildar, de Zassen, es medio hermano de Cedrin Fantor, y llevaba un apellido que Cedrin Fantor no había oído hasta hace un año."
+      },
+      "people": [
+        "cedrin-fantor"
       ],
       "factions": []
     }
   ],
+  "festivals": [
+    {
+      "key": "fish_run",
+      "name": {
+        "en": "The Silver Run",
+        "es": "La Carrera de Plata"
+      },
+      "season": "spring",
+      "text": {
+        "en": "When the fish begin to run, nets are hung across the water at dawn and the whole of Hamon's Tor turns out to haul. The first catch is cooked on the spot and shared with every hand that pulled, and the best-wrung net is hung over the door of its owner.",
+        "es": "Cuando empieza a remontar el pescado, al alba se tienden las redes por el agua y todo Hamon's Tor sale a tirar de ellas. La primera captura se guisa allí mismo y se reparte entre todas las manos que tiraron, y la red mejor escurrida se cuelga sobre la puerta de su dueño."
+      },
+      "leader": {
+        "en": "Brandel Prugren (old shepherd)",
+        "es": "Brandel Prugren (viejo pastor)"
+      },
+      "leader_kind": "person",
+      "leader_id": "brandel-prugren"
+    },
+    {
+      "key": "tide_low",
+      "name": {
+        "en": "The Day of the Low Tide",
+        "es": "El Día de la Marea Baja"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "On the lowest tide of the year the whole shore of Hamon's Tor is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back.",
+        "es": "En la marea más baja del año se recorre a pie toda la costa de Hamon's Tor, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua."
+      },
+      "leader": {
+        "en": "Brandel Prugren (old shepherd)",
+        "es": "Brandel Prugren (viejo pastor)"
+      },
+      "leader_kind": "person",
+      "leader_id": "brandel-prugren"
+    }
+  ],
+  "customs": [
+    {
+      "key": "hamlet_three_questions",
+      "text": {
+        "en": "Every stranger who spends a night is asked three questions before being given a bed: where they come from, where they are going, and what they fear. The answers are never written down, but they are not forgotten.",
+        "es": "A todo forastero que pasa una noche se le hacen tres preguntas antes de darle cama: de dónde viene, adónde va y qué teme. Las respuestas no se escriben, pero tampoco se olvidan."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "pact",
+        "hidden_faction",
+        "bare_footprints",
+        "banned_song",
+        "first_loaf",
+        "unpaid_debt"
+      ],
+      "text": {
+        "en": "In a hard year a brotherhood that nobody names aloud made a bargain with something that answered in the Generous Ladle, and the harvest that followed was the heaviest anyone remembered. The price was never named, and everyone found it convenient not to ask. In the floor of the Generous Ladle there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. Whoever ruled Hamon's Tor then forbade the tale to be sung in the market, and that is why it is sung there so often.",
+        "es": "En un año duro una hermandad que nadie nombra en voz alta cerró un trato con algo que respondió en el Cucharón Generoso, y la cosecha que siguió fue la más abundante que nadie recordaba. El precio nunca se dijo, y a todos les convino no preguntar. En el suelo del Cucharón Generoso hay huellas de pies descalzos hundidas en la piedra, y apuntan hacia la bodega. Por mucho que se friegue el suelo, siguen ahí. Quien gobernaba Hamon's Tor entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo."
+      },
+      "saying": {
+        "en": "The first loaf of the year is left at the Generous Ladle, and nobody may touch it until it goes stale; if it vanishes sooner, somebody in Hamon's Tor is hungrier than they admit.",
+        "es": "La primera hogaza del año se deja en el Cucharón Generoso, y nadie puede tocarla hasta que se pone dura; si desaparece antes, es que alguien en Hamon's Tor pasa más hambre de la que confiesa."
+      },
+      "truth": {
+        "en": "A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Hamon's Tor.",
+        "es": "En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Hamon's Tor."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "shipwreck",
+        "brothers",
+        "chalk_figure",
+        "left_town",
+        "bride_grain",
+        "false_proof"
+      ],
+      "text": {
+        "en": "In a storm a ship broke up on the rocks within sight of the Silent Horseshoe. Three brothers from beyond the hills came ashore from the wreck, and the cargo was never accounted for. Chalk drawings appear on the wall beside the Silent Horseshoe that nobody in Hamon's Tor admits to making, and they are always of the same tall figure. Three brothers from beyond the hills left Hamon's Tor soon afterwards, and nobody ever saw them on the road again.",
+        "es": "En una tormenta, un barco se hizo pedazos contra las rocas a la vista de la Herradura Silenciosa. Tres hermanos de más allá de las colinas llegaron a tierra desde el naufragio, y la carga nunca apareció en ninguna cuenta. En el muro junto a la Herradura Silenciosa aparecen dibujos de tiza que nadie en Hamon's Tor reconoce haber hecho, siempre de la misma figura alta. Tres hermanos de más allá de las colinas se fueron de Hamon's Tor poco después, y nadie volvió a verlos en el camino."
+      },
+      "saying": {
+        "en": "A bride who passes the Silent Horseshoe on her wedding day must carry a handful of grain, and the groom must not look behind him.",
+        "es": "La novia que pasa ante la Herradura Silenciosa el día de su boda debe llevar un puñado de grano, y el novio no debe mirar atrás."
+      },
+      "truth": {
+        "en": "What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.",
+        "es": "Lo que se enseña como prueba lo hizo, hace menos de una vida, un artesano local, a quien pagaron para que no lo contara."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "state",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "tower",
+            "es": "torre"
+          },
+          "plural": {
+            "en": "towers",
+            "es": "torres"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "bridge",
+            "es": "puente"
+          },
+          "plural": {
+            "en": "bridges",
+            "es": "puentes"
+          },
+          "gender": "m"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "brick",
+            "es": "ladrillo"
+          },
+          "plural": {
+            "en": "bricks",
+            "es": "ladrillos"
+          },
+          "gender": "m"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 bricks",
+          "es": "2 ladrillos"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the fishers land it every day",
+          "es": "precio bajo: los pescadores lo traen cada día"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 bridges and 5 bricks",
+          "es": "2 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 bridges",
+          "es": "2 puentes"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 600,
+        "shown": {
+          "en": "6 towers",
+          "es": "6 torres"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 bricks",
+          "es": "2 ladrillos"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 bricks",
+          "es": "9 ladrillos"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 bridges and 5 bricks",
+          "es": "4 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 bricks",
+          "es": "7 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people live with their horses",
+          "es": "precio bajo: la gente vive con sus caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 bricks",
+          "es": "5 ladrillos"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6500,
+        "shown": {
+          "en": "65 towers",
+          "es": "65 torres"
+        },
+        "why": {
+          "en": "cheap: the people are born in the saddle",
+          "es": "precio bajo: la gente nace en la silla"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 700,
+        "shown": {
+          "en": "7 towers",
+          "es": "7 torres"
+        },
+        "why": {
+          "en": "cheap: the people keep pack animals",
+          "es": "precio bajo: la gente cría bestias de carga"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1350,
+        "shown": {
+          "en": "13 towers and 5 bridges",
+          "es": "13 torres y 5 puentes"
+        }
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 16,
+        "shown": {
+          "en": "16 bricks",
+          "es": "16 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the fishing boats take passengers",
+          "es": "precio bajo: las barcas de pesca llevan pasajeros"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 210,
+        "shown": {
+          "en": "2 towers and 1 bridge",
+          "es": "2 torres y 1 puente"
+        }
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1600,
+        "shown": {
+          "en": "16 towers",
+          "es": "16 torres"
+        }
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1550,
+        "shown": {
+          "en": "15 towers and 5 bridges",
+          "es": "15 torres y 5 puentes"
+        },
+        "why": {
+          "en": "cheap: the woods are close",
+          "es": "precio bajo: el bosque está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1050,
+        "shown": {
+          "en": "10 towers and 5 bridges",
+          "es": "10 torres y 5 puentes"
+        }
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 5300,
+        "shown": {
+          "en": "53 towers",
+          "es": "53 torres"
+        }
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 110,
+        "shown": {
+          "en": "1 tower and 1 bridge",
+          "es": "1 torre y 1 puente"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 320,
+        "shown": {
+          "en": "3 towers and 2 bridges",
+          "es": "3 torres y 2 puentes"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 bricks",
+          "es": "3 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 bridges and 5 bricks",
+          "es": "6 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 bridges and 5 bricks",
+          "es": "2 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 tower and 2 bridges",
+          "es": "1 torre y 2 puentes"
+        },
+        "why": {
+          "en": "dear: crime makes travel dangerous",
+          "es": "precio alto: el crimen hace peligrosos los viajes"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 80,
+        "shown": {
+          "en": "8 bridges",
+          "es": "8 puentes"
+        },
+        "why": {
+          "en": "dear: the next town is across the water",
+          "es": "precio alto: el pueblo vecino está al otro lado del agua"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 towers and 6 bridges",
+          "es": "2 torres y 6 puentes"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 14,
+        "shown": {
+          "en": "14 bricks",
+          "es": "14 ladrillos"
+        },
+        "why": {
+          "en": "cheap: boat hands are many",
+          "es": "precio bajo: los marineros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 470,
+        "shown": {
+          "en": "4 towers and 7 bridges",
+          "es": "4 torres y 7 puentes"
+        },
+        "why": {
+          "en": "dear: few fighters live here",
+          "es": "precio alto: aquí viven pocos guerreros"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_fish",
+        "group": "local",
+        "name": {
+          "en": "a barrel of salted fish",
+          "es": "un barril de pescado salado"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 bridges",
+          "es": "4 puentes"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 bridges",
+          "es": "9 puentes"
+        }
+      }
+    ],
+    "market": {
+      "rule": "none",
+      "when": {
+        "en": "No fixed market: traders sell from carts and doorsteps whenever they pass through",
+        "es": "No hay mercado fijo: los mercaderes venden desde sus carros y a pie de puerta cuando pasan"
+      },
+      "fair": {
+        "en": "A great fair is held every year with The Silver Run (spring)",
+        "es": "Cada año se celebra una gran feria durante «La Carrera de Plata» (primavera)"
+      },
+      "fair_festival": "fish_run"
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Fish",
+        "name": {
+          "en": "fish",
+          "es": "pescado"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Ad Ostia",
+              "es": "Ad Ostia"
+            },
+            "burg": 2
+          }
+        ],
+        "text": {
+          "en": "Fish: the island has little else to offer, but plenty of this; the dealers count on Ad Ostia to take it.",
+          "es": "Pescado: la isla tiene poco más que ofrecer, pero lo da de sobra; los tratantes cuentan con Ad Ostia para colocarlo."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Millminster",
+              "es": "Millminster"
+            },
+            "burg": 3
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Wood: the cutters work in gangs and are paid by the load; the trail to Millminster allows only what a mule can bear, so they pack it small.",
+          "es": "Madera: las cuadrillas trabajan a destajo, a tanto la carga; el sendero a Millminster solo admite lo que aguanta un mulo, así que la embalan en fardos pequeños."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Castrum Decimum",
+              "es": "Castrum Decimum"
+            },
+            "burg": 94
+          }
+        ],
+        "text": {
+          "en": "Incense: without the trade with Castrum Decimum there would be none.",
+          "es": "Incienso: sin el trato con Castrum Decimum no habría existencias."
+        }
+      },
+      {
+        "good": "Tools",
+        "name": {
+          "en": "tools",
+          "es": "herramientas"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Lal'raz",
+              "es": "Lal'raz"
+            },
+            "burg": 1
+          }
+        ],
+        "text": {
+          "en": "Tools: the storekeepers order them from Lal'raz.",
+          "es": "Herramientas: los tenderos las hacen traer de Lal'raz."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Behind the honest stalls, the real hand on the trade is that of the Patient Raven.",
+          "es": "Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Cuervo Paciente."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "Cutting and selling timber without the warden's mark is a serious offence.",
+          "es": "Cortar y vender madera sin la marca del guardabosques es falta grave."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Kentian thick rabbit pudding",
+          "es": "Budín espeso de conejo al estilo Kentian"
+        },
+        "text": {
+          "en": "Served with leek and mushroom on the side; shared with the neighbours whenever there is enough.",
+          "es": "Se sirve con puerros y setas aparte; se comparte con los vecinos cuando sobra."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Hamon's Tor peppery sardine ember-baked parcels",
+          "es": "Envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor"
+        },
+        "text": {
+          "en": "Flavoured with chard, finished with mushroom; eaten from one shared dish on the ground.",
+          "es": "Se preparan con acelgas y se rematan con setas; se comen de una fuente común puesta en el suelo."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Braised smoked fish chowder",
+          "es": "Cazuela guisada de pescado ahumado"
+        },
+        "text": {
+          "en": "Mutton fat and plenty of nettle go into it; no table goes without it during the Silver Run.",
+          "es": "Lleva sebo de carnero y ortigas a manos llenas; no falta en ninguna mesa durante «La Carrera de Plata»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Slow-cooked blackberry cake",
+          "es": "Bizcocho meloso de moras"
+        },
+        "text": {
+          "en": "The secret, they say, is the birch syrup and the bilberry; nobody boasts of it, and many would miss it.",
+          "es": "Dicen que el secreto está en añadir savia de abedul y arándanos; nadie presume de él y muchos lo echarían de menos."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Cider",
+          "es": "Sidra"
+        },
+        "text": {
+          "en": "Sour and sharp, poured from a height; shared from one jug at the table.",
+          "es": "Ácida y seca, escanciada desde lo alto; se comparte de una sola jarra en la mesa."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      },
+      {
+        "name": {
+          "en": "Black ale",
+          "es": "Cerveza negra"
+        },
+        "text": {
+          "en": "Heavy and bitter, a meal in itself; kept by for visitors.",
+          "es": "Espesa y amarga, casi una comida; se guarda para las visitas."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      },
+      {
+        "name": {
+          "en": "Buttermilk",
+          "es": "Suero de mantequilla"
+        },
+        "text": {
+          "en": "What is left in the churn, nothing wasted; drunk late, when the day's work is over.",
+          "es": "Lo que queda en la mantequera, que aquí nada se tira; se bebe tarde, acabada la jornada."
+        }
+      }
+    ],
+    "taverns": [],
+    "more": 0,
+    "customs": [
+      {
+        "en": "The first loaf of each batch is left at the shrine for Redwald Deities.",
+        "es": "La primera hogaza de cada hornada se deja en el santuario de Redwald Deities."
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",
@@ -592,47 +1466,45 @@
     "adversities_count": 3
   },
   "lore": {
-    "en": "Village: Hamon's Tor\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Old\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village lives mostly from fishing and the resources of the water.\nThe community is homogeneous and shares a single dominant culture. Houses are somewhat spread out.\nMost people live in poverty. The villagers are neutral and tolerate outsiders.\n\nThe village has suffered 3 adversities: a catastrophic famine caused by a food shortage, a severe betrayal through treachery or theft and a catastrophic plague after an outbreak of disease.\n\nHamon's Tor belongs to the Kingdom of Launland. It lies in Houndshire County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Redwald Deities, which honours Offa, The Friendly. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire. The nearest places are Millminster (336 km to the west, by a trail), Zassen (716 km to the north-east) and Lal'raz (786 km to the east). Its coat of arms is blazoned per bend nowy, or, and fretty sable and argent, a Celtic cross gules, a pierced mullet of six points azure.\n\nIt is an open place, with no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: No formal leader\n- Law Enforcement: Organized guard\n- Crime Rate: Very High - Constant crime\n- Population Wealth: Poor\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Healer, Tailor, Baker, Tinker\nServices: Blacksmith\nWorship: Temple, Shrine\n\nNOTABLE PLACES:\nThe Generous Ladle, a bakery, deserves a mention. Hooks, hams, braids of onions and strings of dried peppers hang so thickly that tall visitors must duck. A thief who broke in one night left a note thanking the owners for the pie he found on the table, and a coin to pay for it.\n\nThe Silent Horseshoe is a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.\n\nPEOPLE:\nRonan Fenvik, 61, holds no title in Hamon's Tor, but as a respected neighbour is the one people listen to. Those who meet him notice that he squares every paper on the table before beginning to speak. He hopes to have the last word with an old friend. He comes from the Fenvik family, common folk, and shares a home with a 34-year-old daughter.\n\nMarsia Keldrake, a woman in her early thirties, is the captain of the guard, in charge of keeping order in Hamon's Tor. Her people, the Keldrake family, are craftsfolk. At home she has her husband. She opens the door before anyone has knocked. She would give a great deal to recover something that was taken years ago.\n\nCasmira Selbrek leads the worship of Hamon's Tor as a priestess, and is 49 years old. The first thing you notice is that she can recite the weather of every day of the past year if asked. She was born into the Selbrek family, craftsfolk, and lives with a 9-year-old daughter. She is determined to answer a doubt that has outlasted every prayer.\n\nAt 34, Nilda Fenvik is the baker of The Generous Ladle. She is the daughter of Ronan Fenvik, who heads the Fenvik family. She is someone who gives a pinch of salt with every deal, for luck. She wants to see two old friends reconciled.\n\nVirena Varrik runs The Silent Horseshoe as a smith. She is a woman in her early fifties. Those who meet her notice that she writes with the left hand and eats with the right, and is proud of it. Her people, the Varrik family, are common folk. At home she has her husband. What she wants most is to see the business grow beyond a single house.\n\nTIES:\nSome ties between neighbours are common knowledge. Casmira Selbrek owes Nilda Fenvik a large sum from a venture that went wrong, and both pretend it is small. Nilda Fenvik and Virena Varrik were equals until one of them prospered, and they have not been since.\n\nRUMOURS:\n1. Someone has ordered the same piece of work three times at The Silent Horseshoe under three different names, and has refused every delivery.\n2. The tide keeps bringing in cargo from a wreck, and each time a different person claims it.\n3. Marsia Keldrake falls silent whenever a certain night of last year is mentioned.",
-    "es": "Pueblo: Hamon's Tor\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Vieja\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la pesca y de los recursos acuáticos.\nLa comunidad es homogénea y comparte una única cultura dominante. Las casas quedan algo separadas entre sí.\nLa mayoría vive en la pobreza. Sus gentes son neutrales y toleran a los forasteros.\n\nEl pueblo ha sufrido 3 adversidades: una hambruna por escasez de alimentos de gravedad catastrófica, una traición por deslealtad o robo de gravedad alta y una peste a raíz de un brote de enfermedad de gravedad catastrófica.\n\nHamon's Tor pertenece al estado de Kingdom of Launland. Se halla en Houndshire County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Redwald Deities, que venera a Offa, The Friendly. Launland es rival de Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire. Los lugares más cercanos son Millminster (a 336 km al oeste, por un sendero), Zassen (a 716 km al noreste) y Lal'raz (a 786 km al este). Su escudo se blasona tronchado anudado, de oro, y fretado de sable y plata, una cruz céltica de gules, una estrella de seis puntas perforada de azur.\n\nEs un lugar abierto, sin murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Guardia organizada\n- Delincuencia: Muy alta - Delincuencia constante\n- Riqueza de la población: Pobre\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre, panadero, calderero\nServicios: herrero\nLugares de culto: templo, santuario\n\nLUGARES DESTACADOS:\nEl Cucharón Generoso, una panadería, merece una mención. De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse. Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.\n\nLa Herradura Silenciosa es una herrería. Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció. Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.\n\nGENTE:\nRonan Fenvik, de 61 años, no tiene cargo en Hamon's Tor, pero, como vecino respetado, es a quien todos escuchan. Quien lo conoce nota que alinea los papeles de la mesa antes de empezar a hablar. Aspira a tener la última palabra con un viejo amigo. Es de la familia Fenvik, gente corriente, y comparte casa con una hija de 34 años.\n\nMarsia Keldrake, una mujer de treinta y pocos, es la capitana de la guardia, a cargo del orden en Hamon's Tor. Los Keldrake, su familia, son gente de oficio. En su casa tiene a su esposo. Abre la puerta antes de que nadie llame. Daría lo que fuera por recuperar algo que le quitaron hace años.\n\nCasmira Selbrek tiene 49 años y dirige el culto de Hamon's Tor como sacerdotisa. Lo primero que se nota es que sabe recitar el tiempo que hizo cada día del último año si se lo piden. Nació en la familia Selbrek, gente de oficio, y vive con una hija de 9 años. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.\n\nA los 34 años, Nilda Fenvik es la panadera del Cucharón Generoso. Es la hija de Ronan Fenvik, cabeza de la familia Fenvik. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Quiere ver reconciliarse a dos viejos amigos.\n\nVirena Varrik lleva La Herradura Silenciosa como herrera. Es una mujer de cincuenta y pocos. Quien la conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Los Varrik, su familia, son gente corriente. En su casa tiene a su esposo. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nLAZOS:\nHay lazos entre vecinos que todo el mundo conoce. Casmira Selbrek debe a Nilda Fenvik una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Nilda Fenvik y Virena Varrik iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.\n\nRUMORES:\n1. Alguien ha encargado tres veces la misma pieza en La Herradura Silenciosa con tres nombres distintos, y ha rechazado todas las entregas.\n2. La marea sigue trayendo carga de un naufragio, y cada vez la reclama alguien distinto.\n3. Marsia Keldrake se queda en silencio cada vez que alguien menciona cierta noche del año pasado."
+    "en": "Village: Hamon's Tor\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Old\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village depends chiefly on the catch from its waters.\nThe community is uniform, sharing one prevailing culture. Homes are a little scattered.\nMost people are poor. The villagers are neutral and tolerate outsiders.\n\nThe village has suffered 3 adversities: a devastating famine after food ran short, a serious betrayal, whether by treachery or theft and a devastating plague once disease broke out.\n\nHamon's Tor is part of the Kingdom of Launland. It is found in Houndshire County, and the lands about it are temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Redwald Deities, which reveres Offa, The Friendly. Launland is a rival of Rhaesh Titi and overlord of Jimarhaesh and Oxshire. Not far off are Millminster (336 km to the west, by a trail), Zassen (716 km to the north-east) and Lal'raz (786 km to the east). The place bears arms blazoned per bend nowy, or, and fretty sable and argent, a Celtic cross gules, a pierced mullet of six points azure.\n\nThe place lies open, with no wall to close it. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: No formal leader\n- Law Enforcement: Organized guard\n- Crime Rate: Very High - Constant crime\n- Population Wealth: Poor\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Healer, Tailor, Baker, Tinker\nServices: Blacksmith\nWorship: Temple, Shrine\n\nNOTABLE PLACES:\nThe Generous Ladle is a bakery. The whole place smells of cinnamon, pepper and wet stone, and a stranger's first sneeze is a kind of welcome. The sourdough starter is said to be older than the oldest oven, and has been fed through every kind of hardship.\n\nA smithy goes by the name of The Silent Horseshoe. A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night. The smith once copied a rusty old knife brought in by a customer and by mistake handed back the original; the customer left with the rust, none the wiser.\n\nPEOPLE:\nBrandel Prugren has no office in Hamon's Tor, yet as an old shepherd is the one people turn to. He has lived 69 years. He is, above all, someone who wears a mismatched pair of earrings, and says the missing ones are coming. He would give a great deal to keep a garden alive through one bad year. He leads the Prugren family, common folk, and lives with his wife and a 40-year-old daughter.\n\nIt is worth asking after Tavric Corrimar, a man in his early fifties, who answers for the order of Hamon's Tor as a watch commander. He is counted among the Corrimar family, craftsfolk. He nursed his parents to the end and has kept their house since. What he wants most is to catch the thief who has outwitted three patrols. One learns quickly that he cuts a stick at every crossroads and never uses it.\n\nOntara Prugren, 71, serves the faithful of Hamon's Tor as a steward. She is someone who holds a stare a moment too long, then smiles as if nothing had happened. She is the wife of Brandel Prugren, who heads the Prugren family. She dreams of the day she can find the best spot for the swing and be first on it.\n\nAmong those who matter here is Gundela Fantor, 34, who is an oven keeper and runs The Generous Ladle. She is determined to find the buyer for a very odd thing that has sat on the shelf for years. She keeps a stool for the one customer who is always on her feet. She lives with her husband, her father and a 13-year-old daughter, as part of the Fantor family, craftsfolk.\n\nCedrin Fantor (39) runs The Silent Horseshoe as a farrier. He is the husband of Gundela Fantor, who heads the Fantor family. It is hard to miss that he keeps the accounts in a book full of little drawn animals instead of figures. He lives in hope of being able to see the business grow beyond a single house.\n\nTIES:\nSome ties between neighbours are common knowledge. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. Brandel Prugren paid the fine that kept Tavric Corrimar out of the stocks, and Tavric Corrimar is working it off by the week.\n\nFESTIVALS AND CUSTOMS:\nThe Silver Run (spring): When the fish begin to run, nets are hung across the water at dawn and the whole of Hamon's Tor turns out to haul. The first catch is cooked on the spot and shared with every hand that pulled, and the best-wrung net is hung over the door of its owner. Brandel Prugren (old shepherd) opens it and keeps order.\n\nThe Day of the Low Tide (autumn): On the lowest tide of the year the whole shore of Hamon's Tor is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back. The people follow the lead of Brandel Prugren (old shepherd) on that day.\n\nCustoms:\n- Every stranger who spends a night is asked three questions before being given a bed: where they come from, where they are going, and what they fear. The answers are never written down, but they are not forgotten.\n\nRUMOURS:\n1. A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key.\n2. They say a bride was seen crying in the dress shop, and that it was happiness.\n3. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.",
+    "es": "Pueblo: Hamon's Tor\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Vieja\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, depende sobre todo de lo que dan las aguas y de la pesca.\nLa comunidad es uniforme y comparte una sola cultura predominante. Las viviendas están algo dispersas.\nLa mayoría es pobre. Sus gentes son neutrales y toleran a los forasteros.\n\nEl pueblo ha sufrido 3 adversidades: una hambruna debida a la escasez de víveres de gravedad devastadora, una traición por infidelidad o hurto de gravedad considerable y una peste originada por una epidemia de gravedad devastadora.\n\nHamon's Tor forma parte del estado de Kingdom of Launland. Se encuentra en Houndshire County, y las tierras de su entorno son de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Redwald Deities, que reverencia a Offa, The Friendly. Launland es rival de Rhaesh Titi y ostenta el señorío sobre Jimarhaesh y Oxshire. A poca distancia están Millminster (a 336 km al oeste, por un sendero), Zassen (a 716 km al noreste) y Lal'raz (a 786 km al este). El lugar lleva un escudo que se blasona tronchado anudado, de oro, y fretado de sable y plata, una cruz céltica de gules, una estrella de seis puntas perforada de azur.\n\nEl lugar queda abierto, sin muralla que lo cierre. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Guardia organizada\n- Delincuencia: Muy alta - Delincuencia constante\n- Riqueza de la población: Pobre\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: curandero, sastre, panadero, calderero\nServicios: herrero\nLugares de culto: templo, santuario\n\nLUGARES DESTACADOS:\nEl Cucharón Generoso es una panadería. Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida. Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.\n\nUna herrería lleva el nombre de la Herradura Silenciosa. Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche. Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada.\n\nGENTE:\nBrandel Prugren no ocupa ningún cargo en Hamon's Tor, pero, como viejo pastor, es a quien todos acuden. Tiene 69 años. Es, sobre todo, alguien que lleva dos pendientes desparejados y dice que los que faltan están al llegar. Daría lo que fuera por mantener vivo un jardín durante un año malo. Encabeza a la familia Prugren, gente corriente, y vive con su esposa y una hija de 40 años.\n\nConviene preguntar por Tavric Corrimar, un hombre de cincuenta y pocos, que responde del orden de Hamon's Tor como comandante de la ronda. Se cuenta entre los Corrimar, gente de oficio. Cuidó de sus padres hasta el final y desde entonces conserva su casa. Lo que más desea es atrapar al ladrón que ha burlado a tres patrullas. Enseguida se aprende que corta una vara en cada cruce de caminos y nunca la usa.\n\nOntara Prugren, de 71 años, atiende a los fieles de Hamon's Tor como mayordoma. Es alguien que sostiene la mirada un instante de más y luego sonríe como si nada. Es la esposa de Brandel Prugren, cabeza de la familia Prugren. Sueña con el día en que pueda encontrar el mejor sitio para el columpio y ser la primera en usarlo.\n\nEntre quienes cuentan aquí está Gundela Fantor, de 34 años, que es hornera y lleva El Cucharón Generoso. Se ha propuesto dar con el comprador de una cosa muy rara que lleva años en el estante. Guarda un taburete para el único cliente que siempre va de pie. Vive con su esposo, su padre y una hija de 13 años, dentro de la familia Fantor, gente de oficio.\n\nCedrin Fantor (39) lleva La Herradura Silenciosa como herrador. Es el esposo de Gundela Fantor, cabeza de la familia Fantor. Es difícil no darse cuenta de que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Vive con la esperanza de poder ver crecer el negocio más allá de una sola casa.\n\nLAZOS:\nHay lazos entre vecinos que todo el mundo conoce. En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación. Brandel Prugren pagó la multa que libró a Tavric Corrimar del cepo, y Tavric Corrimar la va saldando semana a semana.\n\nFIESTAS Y COSTUMBRES:\nLa Carrera de Plata (primavera): Cuando empieza a remontar el pescado, al alba se tienden las redes por el agua y todo Hamon's Tor sale a tirar de ellas. La primera captura se guisa allí mismo y se reparte entre todas las manos que tiraron, y la red mejor escurrida se cuelga sobre la puerta de su dueño. Brandel Prugren (viejo pastor) abre los actos y vela por el orden.\n\nEl Día de la Marea Baja (otoño): En la marea más baja del año se recorre a pie toda la costa de Hamon's Tor, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua. Ese día la gente sigue lo que dispone Brandel Prugren (viejo pastor).\n\nCostumbres:\n- A todo forastero que pasa una noche se le hacen tres preguntas antes de darle cama: de dónde viene, adónde va y qué teme. Las respuestas no se escriben, pero tampoco se olvidan.\n\nRUMORES:\n1. Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave.\n2. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\n3. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada."
   },
   "hooks": [
     {
       "key": "np_smith_orders",
       "rumour": {
-        "en": "Someone has ordered the same piece of work three times at The Silent Horseshoe under three different names, and has refused every delivery.",
-        "es": "Alguien ha encargado tres veces la misma pieza en La Herradura Silenciosa con tres nombres distintos, y ha rechazado todas las entregas."
+        "en": "A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key.",
+        "es": "Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave."
       },
       "truth": {
-        "en": "The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.",
-        "es": "El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno."
+        "en": "The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.",
+        "es": "Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "loc_coast",
+      "key": "wedding",
       "rumour": {
-        "en": "The tide keeps bringing in cargo from a wreck, and each time a different person claims it.",
-        "es": "La marea sigue trayendo carga de un naufragio, y cada vez la reclama alguien distinto."
+        "en": "They say a bride was seen crying in the dress shop, and that it was happiness.",
+        "es": "Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad."
       },
       "truth": {
-        "en": "A wreck lies in shallow water and every storm loosens more of its cargo. Locals are quietly salvaging it, but it belongs to a distant owner whose agents have just arrived. The salvagers will fight to keep the rest: mediate a share, or lead the agents to the wreck.",
-        "es": "Un naufragio yace en aguas someras y cada temporal suelta más carga. Los vecinos la rescatan en silencio, pero pertenece a un dueño lejano cuyos agentes acaban de llegar. Los rescatadores pelearán por lo que queda: cabe mediar para repartir la carga, o llevar a los agentes hasta el casco."
+        "en": "It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.",
+        "es": "No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten."
       },
-      "sources": [
-        "location"
-      ]
+      "sources": []
     },
     {
-      "key": "society_7cb3f744",
+      "key": "society_425328cc",
       "rumour": {
-        "en": "Marsia Keldrake falls silent whenever a certain night of last year is mentioned.",
-        "es": "Marsia Keldrake se queda en silencio cada vez que alguien menciona cierta noche del año pasado."
+        "en": "A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.",
+        "es": "Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada."
       },
       "truth": {
-        "en": "Marsia Keldrake and Ronan Fenvik share what happened that night. Marsia Keldrake and Ronan Fenvik each have a key to a place that is officially closed. Each depends on the other's silence, and if one speaks both fall. Whoever gets one of them drunk or desperate may learn it.",
-        "es": "Marsia Keldrake y Ronan Fenvik saben lo que pasó aquella noche. Marsia Keldrake y Ronan Fenvik tienen cada uno llave de un lugar que oficialmente está cerrado. Dependen de su mutuo silencio: si Marsia Keldrake habla, Ronan Fenvik cae también, y al revés. Quien consiga que Marsia Keldrake o Ronan Fenvik beba de más podrá enterarse."
+        "en": "The letter is about what Cedrin Fantor and Ontara Prugren share, and it holds a proposal that neither family has heard. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. The wrong house has read it and has begun to make plans. A quick visit could still save the proposal.",
+        "es": "La carta trata de lo que comparten Cedrin Fantor y Ontara Prugren, y contiene una propuesta que ninguna familia ha oído. En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación. La casa equivocada la ha leído y ha empezado a hacer planes. Una visita rápida aún podría salvar la propuesta."
       },
       "sources": [
         "society"
@@ -671,6 +1543,28 @@
         "name": "Castrum Decimum",
         "file": "94-castrum-decimum.json",
         "where": "940 km to the east"
+      }
+    ],
+    "partners": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json"
+      },
+      {
+        "id": 3,
+        "name": "Millminster",
+        "file": "3-millminster.json"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json"
       }
     ]
   }

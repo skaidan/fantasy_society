@@ -1,11 +1,5 @@
-"""The rumours about the society of content version 4: size, order and the rules of each text.
-
-The texts are written in ``hook_society_rel_4``, ``hook_society_roles_4``, ``hook_society_fac_4``
-and ``hook_society_hid_4`` and built into templates by ``hook_society_catalog``. Versions 1 to 3
-are untouched (their counts are pinned here); every text of version 4 is held to the rules that
-the code and the design put on a rumour of the society: the marks resolve for both genders, a
-secret relation is told without naming the other end, nothing claims what a map may deny, and no
-text is a near-duplicate of another.
+"""The rumours about the society: the rules of the texts of the ``hook_society_*_4`` blocks, held
+to both languages.
 """
 
 import itertools
@@ -13,12 +7,10 @@ import re
 
 import pytest
 
-from fantasy_lore import SettlementType, content
-from fantasy_lore.content import since
-from fantasy_lore.hook_society import fill, neutral_key
+from fantasy_lore import SettlementType
+from fantasy_lore.hook_society import fill
 from fantasy_lore.hook_society_catalog import TEMPLATES
 from fantasy_lore.hook_society_fac_4 import FACTIONS as FACTIONS_4
-from fantasy_lore.hook_society_factions import FRAMES
 from fantasy_lore.hook_society_hid_4 import HIDDEN as HIDDEN_4
 from fantasy_lore.hook_society_people import JOINS, RELATIONS, RELATIONS_B, ROLES
 from fantasy_lore.hook_society_rel_4 import RELATIONS as RELATIONS_4
@@ -28,8 +20,6 @@ from fantasy_lore.i18n import Language
 from fantasy_lore.map_rules import CLAIMS
 from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
 
-V1_TEMPLATES = 56
-V1_VARIANTS = 112
 ALL_NEW = [
     (f"{name}:{key}", text)
     for name, table in (
@@ -91,29 +81,9 @@ def parts(entry) -> tuple[str, str, str, str]:
 # -- size and order ------------------------------------------------------------------------------
 
 
-def test_the_content_version_is_at_least_four_and_the_old_templates_stay_where_they_were():
-    assert content.CONTENT_VERSION >= 4
-    old = [t for t in TEMPLATES if since(t) == 1]
-    assert len(old) == V1_TEMPLATES
-    assert sum(len([v for v in t.variants if v.since == 1]) for t in old) == V1_VARIANTS
-    for t in old:  # append only: what a version sees is a prefix of the variants
-        versions = [v.since for v in t.variants]
-        assert versions == sorted(versions)
-    assert [t.key for t in TEMPLATES[:V1_TEMPLATES]] == [t.key for t in old]
-
-
-def test_content_three_sees_the_catalogue_of_version_three():
-    seen = content.visible(TEMPLATES, 3)
-    assert len(seen) == V1_TEMPLATES
-    assert sum(len(content.visible(t.variants, 3)) for t in seen) == V1_VARIANTS
-
-
-def test_version_four_reaches_the_target_of_the_design():
-    new = [v for t in TEMPLATES for v in t.variants if v.since == 4]
-    assert len(new) == len(ALL_NEW)
-    assert len(new) >= 380
-    assert V1_VARIANTS + len(new) >= 500
-    assert sum(1 for t in TEMPLATES if since(t) == 4) >= 70
+def test_the_catalogue_reaches_the_target_of_the_design():
+    assert sum(len(t.variants) for t in TEMPLATES) >= 500
+    assert len(TEMPLATES) >= 70
     assert len({t.key for t in TEMPLATES}) == len(TEMPLATES)
 
 
@@ -129,10 +99,6 @@ def test_every_kind_has_new_texts():
     assert all(len(t) >= 10 for t in JOINS_4.values())
     assert all(len(t) >= 12 for t in FACTIONS_4.values())
     assert len(HIDDEN_4["criminal"]) >= 12
-
-
-def test_the_new_frames_are_version_four_and_after_the_old_ones():
-    assert [since(f) for f in FRAMES] == [1, 1, 4, 4, 4]
 
 
 # -- the texts -----------------------------------------------------------------------------------
@@ -224,7 +190,7 @@ def test_a_spanish_text_has_no_english_leftovers(where, text):
 
 def test_no_text_is_a_near_duplicate_of_another():
     """Word-set similarity of the rumours and of the truths, against every other text of every
-    version: the closest pair of the new ones stays well apart."""
+    list: the closest pair stays well apart."""
     from fantasy_lore.hook_society_factions import FACTIONS, HIDDEN
 
     old = [
@@ -258,12 +224,12 @@ def test_no_text_is_a_near_duplicate_of_another():
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_content_four_settlements_tell_clean_rumours(stype):
+def test_settlements_tell_clean_rumours(stype):
     from support import SYSTEM
 
     told = 0
     for seed in range(1, 41):
-        s = SYSTEM.generate_settlement(stype, seed=seed, content=4)
+        s = SYSTEM.generate_settlement(stype, seed=seed)
         for h in s.hooks:
             if h.sources != ["society"]:
                 continue
@@ -272,18 +238,6 @@ def test_content_four_settlements_tell_clean_rumours(stype):
                 assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", x), x
                 assert "  " not in x
     assert told > 0
-
-
-def test_version_three_never_shows_a_new_text():
-    from support import SYSTEM
-
-    new = {neutral_key(t.key) for t in TEMPLATES if since(t) == 4}
-    for stype in SettlementType:
-        for seed in range(1, 21):
-            s = SYSTEM.generate_settlement(stype, seed=seed, content=3)
-            for h in s.hooks:
-                if h.sources == ["society"]:
-                    assert h.key not in new
 
 
 def test_a_rumour_names_the_leader_and_the_faction_it_is_about():

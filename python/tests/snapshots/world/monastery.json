@@ -2,7 +2,6 @@
   "settlement_type": "villa",
   "name": "Vigdiszar",
   "seed": 1234567890069,
-  "content": 1,
   "location": {
     "label": "Forest",
     "description": ""
@@ -100,12 +99,12 @@
         "es": "La Cerradura Paciente"
       },
       "trait": {
-        "en": "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
-        "es": "Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten."
+        "en": "Papers are never thrown away but folded into boats and stacked in the cellar.",
+        "es": "Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano."
       },
       "story": {
-        "en": "It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.",
-        "es": "Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar."
+        "en": "A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.",
+        "es": "Quien practicaba la magia pidió una vez un préstamo a cambio de una promesa de viento, y recibió una negativa cortés y un paraguas."
       }
     },
     {
@@ -116,208 +115,395 @@
         "es": "La Rueda Polvorienta"
       },
       "trait": {
-        "en": "A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.",
-        "es": "En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado."
+        "en": "A journey is not sold until the traveller has walked once round the building, to test their boots.",
+        "es": "No se vende un viaje hasta que el viajero ha dado una vuelta al edificio para probar el calzado."
       },
       "story": {
-        "en": "A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.",
-        "es": "Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación."
+        "en": "An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.",
+        "es": "El último diario de un viejo guía resultó contener solo páginas en blanco, y la casa todavía lo abre para leerlo en voz alta cada aniversario."
       }
     },
     {
       "kind": "Temple",
       "group": "worship",
       "name": {
-        "en": "Temple of the Faithful Dawn",
-        "es": "Templo de la Aurora Fiel"
+        "en": "Temple of the Gentle Lamp",
+        "es": "Templo de la Lámpara Suave"
       },
       "trait": {
-        "en": "Visitors are asked to say one true thing aloud before entering, and the priest never comments on it.",
-        "es": "Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta."
+        "en": "Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year.",
+        "es": "Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año."
       },
       "story": {
-        "en": "A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says. Its keepers follow Colonese Religion, which honours Flavia, The Pure.",
-        "es": "Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure."
+        "en": "Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.",
+        "es": "Alguien que hacía pan dejaba una hogaza en el escalón cada mañana, y tras morir esa persona la hogaza siguió apareciendo, aún caliente, otro año más. Sus guardianes siguen Colonese Religion, en la que se honra a Flavia, The Pure."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "brenna-kasmoor",
-        "name": "Brenna Kasmoor",
+        "id": "ivrisa-danovik",
+        "name": "Ivrisa Danovik",
         "gender": "f",
-        "age": 59,
-        "family": "family-kasmoor",
+        "age": 52,
+        "family": "family-danovik",
         "profession": {
-          "en": "mayor",
-          "es": "alcaldesa"
+          "en": "burgomaster",
+          "es": "burgomaestre"
         },
         "role": "ruler",
         "trait": {
-          "en": "laughs a moment late, as if the joke had to travel first",
-          "es": "se ríe un instante tarde, como si el chiste tuviera que viajar primero"
+          "en": "plays chess with a servant on the first day of each season and always loses on purpose",
+          "es": "juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito"
         },
         "motivation": {
-          "en": "put an unfair rule right without admitting it was unfair",
-          "es": "corregir una norma injusta sin admitir que lo era"
+          "en": "be given a hint about a decision that cannot be made by reason",
+          "es": "recibir una pista sobre una decisión que la razón no puede tomar"
         },
         "secret": {
-          "en": "has never read the old laws in full",
-          "es": "nunca ha leído las leyes antiguas enteras"
+          "en": "shares a secret with a rival, and neither dares to be the first to reveal it",
+          "es": "comparte un secreto con un rival, y ninguno de los dos se atreve a revelarlo primero"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "nessa-valmoor",
-        "name": "Nessa Valmoor",
+        "id": "karsa-zordell",
+        "name": "Karsa Zordell",
         "gender": "f",
-        "age": 30,
-        "family": "family-valmoor",
+        "age": 36,
+        "family": "family-zordell",
         "profession": {
-          "en": "captain of the guard",
-          "es": "capitana de la guardia"
+          "en": "gate captain",
+          "es": "capitana de la puerta"
         },
         "role": "law",
         "trait": {
-          "en": "speaks of herself in the third person when annoyed",
-          "es": "habla de sí en tercera persona cuando se enfada"
+          "en": "wears a whistle on a cord and has been heard to blow it only once",
+          "es": "lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez"
         },
         "motivation": {
-          "en": "see a younger recruit do the job better",
-          "es": "ver a un recluta más joven hacer el trabajo mejor"
+          "en": "see her name carved on something that will last",
+          "es": "ver su nombre grabado en algo que dure"
         },
         "secret": {
-          "en": "knows who was behind an old case and has told nobody",
-          "es": "sabe quién estaba detrás de un caso antiguo y no se lo ha dicho a nadie"
+          "en": "acts fiercer than she is, and has never struck anyone",
+          "es": "aparenta más ferocidad de la que tiene y nunca ha golpeado a nadie"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "merrin-roslane",
-        "name": "Merrin Roslane",
+        "id": "lavenne-tirdorn",
+        "name": "Lavenne Tirdorn",
         "gender": "f",
-        "age": 34,
-        "family": "family-roslane",
+        "age": 30,
+        "family": "family-tirdorn",
         "profession": {
-          "en": "keeper of the shrine",
-          "es": "guardiana del santuario"
+          "en": "warden",
+          "es": "custodia"
         },
         "role": "worship",
         "trait": {
-          "en": "speaks softly and expects to be heard at the back",
-          "es": "habla bajo y espera que se le oiga desde el fondo"
+          "en": "sits very long in silence, and nobody dares ask if she sleeps",
+          "es": "se queda sentada mucho tiempo en silencio, y nadie se atreve a preguntar si duerme"
         },
         "motivation": {
-          "en": "be heard by somebody who does not believe",
-          "es": "ser escuchado por alguien que no cree"
+          "en": "build a drum so deep that it can be felt in the ground",
+          "es": "construir un tambor tan hondo que se sienta en el suelo"
         },
         "secret": {
-          "en": "once forged a signature and was never found out",
-          "es": "falsificó una firma una vez y nunca lo han descubierto"
+          "en": "keeps the bones of a small beast under the bed, for luck, and does not remember why",
+          "es": "guarda los huesos de una bestia pequeña bajo la cama, por suerte, y no recuerda por qué"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "ottilie-brekmor",
-        "name": "Ottilie Brekmor",
-        "gender": "f",
-        "age": 42,
-        "family": "family-brekmor",
+        "id": "corbin-tirdorn",
+        "name": "Corbin Tirdorn",
+        "gender": "m",
+        "age": 60,
+        "family": "family-tirdorn",
         "profession": {
-          "en": "banker",
-          "es": "banquera"
+          "en": "ledger keeper",
+          "es": "llevador de cuentas"
         },
         "role": "keeper",
         "trait": {
-          "en": "sharpens a small knife while listening and never uses it",
-          "es": "afila una navajita mientras escucha y jamás la usa"
+          "en": "runs from bees, wasps and honest compliments",
+          "es": "huye de las abejas, de las avispas y de los elogios sinceros"
         },
         "motivation": {
-          "en": "see the business grow beyond a single house",
-          "es": "ver crecer el negocio más allá de una sola casa"
+          "en": "ship a load of goods by river and have it arrive dry",
+          "es": "enviar una carga de mercancías por el río y que llegue seca"
         },
         "secret": {
-          "en": "quietly overcharges whoever never checks",
-          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+          "en": "hides the goods of an outlaw in a warehouse and has been paid in advance",
+          "es": "esconde en un almacén los bienes de un proscrito y ha cobrado por adelantado"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "derrin-bramvik",
-        "name": "Derrin Bramvik",
+        "id": "kalvira-yarrin",
+        "name": "Kalvira Yarrin",
         "gender": "f",
-        "age": 44,
-        "family": "family-bramvik",
+        "age": 40,
+        "family": "family-yarrin",
         "profession": {
-          "en": "guide",
-          "es": "guía"
+          "en": "tracker",
+          "es": "rastreadora"
         },
         "role": "keeper",
         "trait": {
-          "en": "goes about with a dog at her heel that nobody has ever heard bark",
-          "es": "va con un perro pegado a los talones al que nadie ha oído ladrar"
+          "en": "owns a very good knife and a very bad story about how she got it",
+          "es": "tiene un cuchillo excelente y una historia pésima sobre cómo lo consiguió"
         },
         "motivation": {
-          "en": "leave behind the memory of one good deed",
-          "es": "dejar el recuerdo de una buena obra"
+          "en": "be paid in full for a job that was done years ago",
+          "es": "cobrar por entero un trabajo hecho hace años"
         },
         "secret": {
-          "en": "is terrified of deep water",
-          "es": "siente verdadero pánico al agua profunda"
+          "en": "has been rehearsing for a role in the midsummer play, and is dreadful, and the cast dare not tell her",
+          "es": "ensaya un papel para la función de verano, y actúa fatal, y el reparto no se atreve a decírselo"
         },
         "district": null,
         "place": 1
       },
       {
-        "id": "yorric-casvane",
-        "name": "Yorric Casvane",
+        "id": "derric-zordell",
+        "name": "Derric Zordell",
         "gender": "m",
-        "age": 61,
-        "family": "family-casvane",
+        "age": 37,
+        "family": "family-zordell",
         "profession": {
-          "en": "priest",
-          "es": "sacerdote"
+          "en": "steward",
+          "es": "mayordomo"
         },
         "role": "keeper",
         "trait": {
-          "en": "kneels easily, to the young and to the old as readily as in prayer",
-          "es": "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración"
+          "en": "scatters grain on the steps for sparrows, as a sacrament of its own",
+          "es": "esparce grano en los escalones para los gorriones, como un sacramento propio"
         },
         "motivation": {
-          "en": "take one long rest somewhere warm",
-          "es": "descansar una larga temporada en un lugar cálido"
+          "en": "teach by example for a whole year and never preach once",
+          "es": "enseñar con el ejemplo todo un año sin predicar ni una vez"
         },
         "secret": {
-          "en": "gave a blessing he did not mean",
-          "es": "dio una bendición que no sentía"
+          "en": "shares the shrine with an outcast that nobody else will see and says that the person is his cousin",
+          "es": "comparte el santuario con un marginado al que nadie quiere ver y dice que es su primo"
         },
         "district": null,
         "place": 2
+      },
+      {
+        "id": "neresse-uskovel",
+        "name": "Neresse Uskovel",
+        "gender": "f",
+        "age": 43,
+        "family": "family-uskovel",
+        "profession": {
+          "en": "minstrel",
+          "es": "juglaresa"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "keeps a dish of small coins by the door, for whoever needs one",
+          "es": "deja un plato de monedas menudas junto a la puerta, para quien las necesite"
+        },
+        "motivation": {
+          "en": "find the first wild strawberries of the summer",
+          "es": "encontrar las primeras fresas silvestres del verano"
+        },
+        "secret": {
+          "en": "has been quietly selling parts of an inherited house, room by room",
+          "es": "vende en silencio partes de una casa heredada, estancia por estancia"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "bonira-sarmark",
+        "name": "Bonira Sarmark",
+        "gender": "f",
+        "age": 52,
+        "family": "family-sarmark",
+        "profession": {
+          "en": "sellsword captain",
+          "es": "capitana de mercenarios"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "never lets a younger recruit carry the heavier pack",
+          "es": "nunca deja que un recluta cargue con el fardo más pesado"
+        },
+        "motivation": {
+          "en": "find out what a sealed letter says",
+          "es": "averiguar qué dice una carta que sigue sellada"
+        },
+        "secret": {
+          "en": "sells the army's surplus on the quiet, a little at a time",
+          "es": "vende el excedente del ejército por lo bajo, poco a poco"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "mirana-gorkell",
+        "name": "Mirana Gorkell",
+        "gender": "f",
+        "age": 39,
+        "family": "family-gorkell",
+        "profession": {
+          "en": "carter",
+          "es": "carretera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "asks every visitor to tell of their home road and compares it to ours, unfavourably",
+          "es": "pide a cada visitante que cuente el camino de su tierra y lo compara con el nuestro, para mal"
+        },
+        "motivation": {
+          "en": "give a stranger the best seat by the fire",
+          "es": "ofrecer a un forastero el mejor asiento junto al fuego"
+        },
+        "secret": {
+          "en": "cast a minor curse in anger and now cannot find a way to lift it",
+          "es": "lanzó una maldición menor por ira y ahora no sabe cómo levantarla"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-kasmoor",
-        "surname": "Kasmoor",
-        "standing": "merchant",
-        "head": "brenna-kasmoor",
+        "id": "family-danovik",
+        "surname": "Danovik",
+        "standing": "craft",
+        "head": "ivrisa-danovik",
         "members": [
           {
-            "name": "Brenna Kasmoor",
+            "name": "Ivrisa Danovik",
             "gender": "f",
-            "age": 59,
+            "age": 52,
             "kinship": "head",
-            "person": "brenna-kasmoor"
+            "person": "ivrisa-danovik"
           },
           {
-            "name": "Orrin Kasmoor",
+            "name": "Calrek Danovik",
             "gender": "m",
-            "age": 56,
+            "age": 47,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Zelmira Danovik",
+            "gender": "f",
+            "age": 16,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-zordell",
+        "surname": "Zordell",
+        "standing": "craft",
+        "head": "karsa-zordell",
+        "members": [
+          {
+            "name": "Karsa Zordell",
+            "gender": "f",
+            "age": 36,
+            "kinship": "head",
+            "person": "karsa-zordell"
+          },
+          {
+            "name": "Derric Zordell",
+            "gender": "m",
+            "age": 37,
+            "kinship": "spouse",
+            "person": "derric-zordell"
+          },
+          {
+            "name": "Rilan Zordell",
+            "gender": "m",
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Vedrine Zordell",
+            "gender": "f",
+            "age": 8,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Orrin Zordell",
+            "gender": "m",
+            "age": 7,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tirdorn",
+        "surname": "Tirdorn",
+        "standing": "noble",
+        "head": "lavenne-tirdorn",
+        "members": [
+          {
+            "name": "Lavenne Tirdorn",
+            "gender": "f",
+            "age": 30,
+            "kinship": "head",
+            "person": "lavenne-tirdorn"
+          },
+          {
+            "name": "Corbin Tirdorn",
+            "gender": "m",
+            "age": 60,
+            "kinship": "parent",
+            "person": "corbin-tirdorn"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-yarrin",
+        "surname": "Yarrin",
+        "standing": "merchant",
+        "head": "kalvira-yarrin",
+        "members": [
+          {
+            "name": "Kalvira Yarrin",
+            "gender": "f",
+            "age": 40,
+            "kinship": "head",
+            "person": "kalvira-yarrin"
+          },
+          {
+            "name": "Dervisa Yarrin",
+            "gender": "f",
+            "age": 32,
             "kinship": "sibling",
             "person": null
           }
@@ -329,138 +515,91 @@
         }
       },
       {
-        "id": "family-valmoor",
-        "surname": "Valmoor",
-        "standing": "common",
-        "head": "nessa-valmoor",
-        "members": [
-          {
-            "name": "Nessa Valmoor",
-            "gender": "f",
-            "age": 30,
-            "kinship": "head",
-            "person": "nessa-valmoor"
-          },
-          {
-            "name": "Elvane Valmoor",
-            "gender": "f",
-            "age": 50,
-            "kinship": "parent",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-roslane",
-        "surname": "Roslane",
-        "standing": "craft",
-        "head": "merrin-roslane",
-        "members": [
-          {
-            "name": "Merrin Roslane",
-            "gender": "f",
-            "age": 34,
-            "kinship": "head",
-            "person": "merrin-roslane"
-          },
-          {
-            "name": "Barrel Roslane",
-            "gender": "m",
-            "age": 35,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Lorcan Roslane",
-            "gender": "m",
-            "age": 59,
-            "kinship": "parent",
-            "person": null
-          },
-          {
-            "name": "Evanne Roslane",
-            "gender": "f",
-            "age": 17,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-brekmor",
-        "surname": "Brekmor",
-        "standing": "merchant",
-        "head": "ottilie-brekmor",
-        "members": [
-          {
-            "name": "Ottilie Brekmor",
-            "gender": "f",
-            "age": 42,
-            "kinship": "head",
-            "person": "ottilie-brekmor"
-          },
-          {
-            "name": "Gerrin Brekmor",
-            "gender": "m",
-            "age": 26,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-bramvik",
-        "surname": "Bramvik",
-        "standing": "craft",
-        "head": "derrin-bramvik",
-        "members": [
-          {
-            "name": "Derrin Bramvik",
-            "gender": "f",
-            "age": 44,
-            "kinship": "head",
-            "person": "derrin-bramvik"
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "came here alone and has no family in the settlement",
-          "es": "llegó sola y no tiene aquí a nadie de su sangre"
-        }
-      },
-      {
-        "id": "family-casvane",
-        "surname": "Casvane",
+        "id": "family-uskovel",
+        "surname": "Uskovel",
         "standing": "poor",
-        "head": "yorric-casvane",
+        "head": "neresse-uskovel",
         "members": [
           {
-            "name": "Yorric Casvane",
-            "gender": "m",
-            "age": 61,
+            "name": "Neresse Uskovel",
+            "gender": "f",
+            "age": 43,
             "kinship": "head",
-            "person": "yorric-casvane"
+            "person": "neresse-uskovel"
           },
           {
-            "name": "Berit Casvane",
-            "gender": "f",
-            "age": 59,
+            "name": "Tavo Uskovel",
+            "gender": "m",
+            "age": 47,
             "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-sarmark",
+        "surname": "Sarmark",
+        "standing": "common",
+        "head": "bonira-sarmark",
+        "members": [
+          {
+            "name": "Bonira Sarmark",
+            "gender": "f",
+            "age": 52,
+            "kinship": "head",
+            "person": "bonira-sarmark"
+          },
+          {
+            "name": "Ubrina Sarmark",
+            "gender": "f",
+            "age": 78,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-gorkell",
+        "surname": "Gorkell",
+        "standing": "poor",
+        "head": "mirana-gorkell",
+        "members": [
+          {
+            "name": "Mirana Gorkell",
+            "gender": "f",
+            "age": 39,
+            "kinship": "head",
+            "person": "mirana-gorkell"
+          },
+          {
+            "name": "Lorcan Gorkell",
+            "gender": "m",
+            "age": 41,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Rafelle Gorkell",
+            "gender": "f",
+            "age": 14,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Ronan Gorkell",
+            "gender": "m",
+            "age": 7,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -473,108 +612,196 @@
     ],
     "factions": [
       {
-        "id": "faction-old-key",
-        "kind": "merchants",
+        "id": "faction-hands-that-catch",
+        "kind": "midwives",
         "name": {
-          "en": "The Old Key",
-          "es": "La Llave Vieja"
+          "en": "The Hands That Catch",
+          "es": "Las Manos que Reciben"
         },
-        "leader": "ottilie-brekmor",
-        "members": [
-          "brenna-kasmoor"
-        ],
+        "leader": "lavenne-tirdorn",
+        "members": [],
         "goal": {
-          "en": "have the tolls lowered for its own caravans",
-          "es": "lograr que bajen los peajes para sus caravanas"
+          "en": "keep the secrets of every family whose children the circle has delivered",
+          "es": "guardar los secretos de cada familia cuyos hijos ha asistido el círculo"
         },
         "method": {
-          "en": "trading only through its own trusted agents",
-          "es": "comerciando solo a través de sus propios agentes de confianza"
+          "en": "meeting every new moon at the oldest member's kitchen table",
+          "es": "reuniéndose cada luna nueva en la mesa de cocina de la miembro más anciana"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-white-chisel",
+        "kind": "guild",
+        "name": {
+          "en": "The White Chisel",
+          "es": "El Cincel Blanco"
+        },
+        "leader": "derric-zordell",
+        "members": [],
+        "goal": {
+          "en": "win the goodwill of the townsfolk after a scandal of bad work",
+          "es": "recuperar la simpatía de la gente tras un escándalo de mala obra"
+        },
+        "method": {
+          "en": "raising its favourites to the top rank before they have earned it",
+          "es": "subiendo de categoría a sus favoritos antes de que lo merezcan"
         },
         "influence": 4,
         "public": true
       },
       {
-        "id": "faction-steady-raven",
+        "id": "faction-golden-mask",
         "kind": "criminal",
         "name": {
-          "en": "The Steady Raven",
-          "es": "El Cuervo Firme"
+          "en": "The Golden Mask",
+          "es": "La Máscara Dorada"
         },
-        "leader": "derrin-bramvik",
+        "leader": "kalvira-yarrin",
         "members": [
-          "yorric-casvane"
+          "corbin-tirdorn"
         ],
         "goal": {
-          "en": "find out who has been informing on its shipments",
-          "es": "descubrir quién ha estado delatando sus cargamentos"
+          "en": "collect the debts that moneylenders will not chase themselves",
+          "es": "cobrar las deudas que los prestamistas no se atreven a reclamar"
         },
         "method": {
-          "en": "paying small debts for the desperate and collecting later",
-          "es": "pagando pequeñas deudas a los desesperados y cobrando después"
+          "en": "drawing up debts in names that cannot be traced",
+          "es": "extendiendo pagarés a nombre de personas imposibles de rastrear"
         },
         "influence": 4,
+        "public": false
+      },
+      {
+        "id": "faction-false-bottom",
+        "kind": "smugglers",
+        "name": {
+          "en": "The False Bottom",
+          "es": "El Doble Fondo"
+        },
+        "leader": "mirana-gorkell",
+        "members": [
+          "karsa-zordell"
+        ],
+        "goal": {
+          "en": "bribe a customs officer who has begun to count too carefully",
+          "es": "sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado"
+        },
+        "method": {
+          "en": "splitting a large cargo among many small carts",
+          "es": "repartiendo un cargamento grande entre muchas carretas pequeñas"
+        },
+        "influence": 3,
         "public": false
       }
     ],
     "relations": [
       {
-        "source": "faction-old-key",
+        "source": "faction-false-bottom",
         "source_type": "faction",
-        "target": "faction-steady-raven",
+        "target": "faction-hands-that-catch",
         "target_type": "faction",
         "kind": "old_grudge",
         "reason": {
-          "en": "The Old Key and The Steady Raven parted ways long ago, and each side tells it differently.",
-          "es": "La Llave Vieja y El Cuervo Firme se separaron hace mucho, y cada parte lo cuenta de otra manera."
+          "en": "The False Bottom remembers the day The Hands That Catch turned its members out of a hall rented in good faith.",
+          "es": "El Doble Fondo recuerda el día en que Las Manos que Reciben echaron a sus miembros de una sala alquilada de buena fe."
         },
         "known": false
       },
       {
-        "source": "brenna-kasmoor",
-        "source_type": "person",
-        "target": "merrin-roslane",
-        "target_type": "person",
+        "source": "faction-golden-mask",
+        "source_type": "faction",
+        "target": "faction-white-chisel",
+        "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "Brenna Kasmoor and Merrin Roslane were both passed over for the same post and agreed that it would not happen again.",
-          "es": "Cuando pasaron por alto a Brenna Kasmoor y a Merrin Roslane para el mismo puesto, se juraron que no volvería a ocurrir."
+          "en": "The Golden Mask and The White Chisel pay one offering to the temple between them, and the priests have stopped asking who gave more.",
+          "es": "La Máscara Dorada y El Cincel Blanco pagan a medias una sola ofrenda al templo, y los sacerdotes han dejado de preguntar quién dio más."
         },
-        "known": true
+        "known": false
       },
       {
-        "source": "derrin-bramvik",
+        "source": "bonira-sarmark",
         "source_type": "person",
-        "target": "nessa-valmoor",
+        "target": "ivrisa-danovik",
         "target_type": "person",
-        "kind": "old_grudge",
+        "kind": "blackmail",
         "reason": {
-          "en": "Derrin Bramvik has not forgiven Nessa Valmoor for a harsh word said at a funeral.",
-          "es": "Derrin Bramvik no ha perdonado a Nessa Valmoor una palabra dura dicha en un entierro."
+          "en": "Bonira Sarmark knows that Ivrisa Danovik forged a signature on a will, and mentions it whenever it is useful.",
+          "es": "Bonira Sarmark sabe que Ivrisa Danovik falsificó una firma en un testamento, y lo recuerda siempre que le conviene."
+        },
+        "known": false
+      },
+      {
+        "source": "karsa-zordell",
+        "source_type": "person",
+        "target": "kalvira-yarrin",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Karsa Zordell has worked beside Kalvira Yarrin for twenty years and never taken a day off without asking leave.",
+          "es": "Karsa Zordell trabaja con Kalvira Yarrin desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso."
         },
         "known": true
       },
       {
-        "source": "faction-steady-raven",
-        "source_type": "faction",
-        "target": "ottilie-brekmor",
+        "source": "mirana-gorkell",
+        "source_type": "person",
+        "target": "neresse-uskovel",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Mirana Gorkell has volunteered for every job that Neresse Uskovel disliked giving out.",
+          "es": "Mirana Gorkell se ha ofrecido para cada tarea que Neresse Uskovel no quería encargar."
+        },
+        "known": true
+      },
+      {
+        "source": "derric-zordell",
+        "source_type": "person",
+        "target": "lavenne-tirdorn",
         "target_type": "person",
         "kind": "rivalry",
         "reason": {
-          "en": "Ottilie Brekmor once refused The Steady Raven a favour in public, and it has not forgotten.",
-          "es": "Ottilie Brekmor negó en público un favor al Cuervo Firme, y no lo ha olvidado."
+          "en": "Derric Zordell and Lavenne Tirdorn both claim the same turn on the festival stage, and the programme cannot begin until one gives way.",
+          "es": "Derric Zordell y Lavenne Tirdorn reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda."
         },
-        "known": false
+        "known": true
       },
       {
-        "source": "ottilie-brekmor",
+        "source": "corbin-tirdorn",
         "source_type": "person",
-        "target": "yorric-casvane",
+        "target": "kalvira-yarrin",
         "target_type": "person",
-        "kind": "alliance",
+        "kind": "loyalty",
         "reason": {
-          "en": "Ottilie Brekmor spoke up for Yorric Casvane when nobody else would, and he has returned the favour more than once.",
-          "es": "Ottilie Brekmor salió en defensa de Yorric Casvane cuando nadie más lo hacía, y él ha devuelto el favor más de una vez."
+          "en": "Corbin Tirdorn walked to the next valley to fetch a healer for a child of Kalvira Yarrin.",
+          "es": "Corbin Tirdorn caminó hasta el valle vecino a buscar un curandero para un hijo de Kalvira Yarrin."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-hands-that-catch",
+        "source_type": "faction",
+        "target": "faction-white-chisel",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Hands That Catch promised The White Chisel a share of any inheritance it receives, and a will has just been read.",
+          "es": "Las Manos que Reciben prometieron al Cincel Blanco una parte de cualquier herencia que reciban, y acaba de leerse un testamento."
+        },
+        "known": true
+      },
+      {
+        "source": "derric-zordell",
+        "source_type": "person",
+        "target": "neresse-uskovel",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Derric Zordell and Neresse Uskovel keep orchards on either side of a hedge and compete for the first ripe fruit of the year.",
+          "es": "Derric Zordell y Neresse Uskovel tienen huertos a ambos lados de un seto y compiten por la primera fruta madura de cada año."
         },
         "known": true
       }
@@ -620,49 +847,1039 @@
     ],
     "features": []
   },
+  "festivals": [
+    {
+      "key": "elder_tree",
+      "name": {
+        "en": "The Dressing of the Old Tree",
+        "es": "El Vestido del Árbol Viejo"
+      },
+      "season": "spring",
+      "text": {
+        "en": "The oldest tree near Vigdiszar is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch.",
+        "es": "El árbol más viejo de los alrededores de Vigdiszar se viste con cintas, una por cada niño nacido desde la primavera pasada. La gente come a su sombra, le cuenta las novedades del año, y quien tiene un deseo ata un hilo a una rama baja."
+      },
+      "leader": {
+        "en": "Lavenne Tirdorn (warden)",
+        "es": "Lavenne Tirdorn (custodia)"
+      },
+      "leader_kind": "person",
+      "leader_id": "lavenne-tirdorn",
+      "hook": {
+        "en": "This year a woodcutter has marked the old tree for felling and counts on the crowd looking elsewhere.",
+        "es": "Este año un leñador ha marcado el árbol viejo para talarlo y cuenta con que la multitud mire hacia otro lado."
+      },
+      "hook_secret": true
+    },
+    {
+      "key": "flower_crowns",
+      "name": {
+        "en": "The Day of Crowns",
+        "es": "El Día de las Coronas"
+      },
+      "season": "summer",
+      "text": {
+        "en": "Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair.",
+        "es": "Todos se hacen una corona de flores u hojas verdes y la llevan todo el día, desde el niño más pequeño hasta el funcionario más severo. La mejor corona se elige por sorteo, no por belleza, y su autor recorre Vigdiszar en volandas sobre una silla."
+      },
+      "leader": {
+        "en": "The Hands That Catch",
+        "es": "Las Manos que Reciben"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-hands-that-catch"
+    },
+    {
+      "key": "guild_patron",
+      "name": {
+        "en": "The Day of Grandmother Ash",
+        "es": "El Día de la Abuela Ceniza"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The guild of Vigdiszar parades its banner and its tools behind a figure of its patron, Grandmother Ash, and ends the day with a banquet in its hall. New masters are presented to the people, and the best piece of work of the year is shown in the square.",
+        "es": "El gremio de Vigdiszar desfila con su estandarte y sus herramientas tras una figura de su patrón, la Abuela Ceniza, y termina la jornada con un banquete en su sede. Se presenta al pueblo a los nuevos maestros y se expone en la plaza la mejor obra del año."
+      },
+      "leader": {
+        "en": "The White Chisel",
+        "es": "El Cincel Blanco"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-white-chisel"
+    }
+  ],
+  "customs": [
+    {
+      "key": "midwives_first_bell",
+      "text": {
+        "en": "When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.",
+        "es": "Cuando se llama a las Manos que Reciben para un parto, se toca una campanilla en la puerta, y cada vecino que la oye enciende una vela hasta que el niño llora. Dicen que es mala suerte dejar que se apague una."
+      }
+    },
+    {
+      "key": "indoor_whistle",
+      "text": {
+        "en": "Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.",
+        "es": "Nadie silba dentro de casa, porque se dice que llama al viento a entrar. A un niño que silba se le hace apagar tres velas para espantarlo."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "fire",
+        "hidden_faction",
+        "iron_key",
+        "long_lawsuit",
+        "lovers_ribbon",
+        "faction_cover"
+      ],
+      "text": {
+        "en": "A fire began in the Patient Lock one dry night and burned until dawn. Some swear that a brotherhood that nobody names aloud started it, and others that the very same hands put it out; the tellers have never agreed. An iron key hangs on a nail in the Patient Lock. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. The dispute went to court and dragged on so long that both sides died of old age before it closed.",
+        "es": "Una noche seca empezó un incendio en la Cerradura Paciente y ardió hasta el amanecer. Unos aseguran que lo provocó una hermandad que nadie nombra en voz alta, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. Una llave de hierro cuelga de un clavo en la Cerradura Paciente. No abre ninguna cerradura conocida, y quien se la lleva la encuentra de nuevo en su clavo a la mañana siguiente. El litigio llegó a los tribunales y se alargó tanto que ambas partes murieron de viejas antes de que se cerrase."
+      },
+      "saying": {
+        "en": "Sweethearts tie a ribbon to the railing beside the Patient Lock, and a knot made there is thought to hold longer than any promise.",
+        "es": "Los enamorados atan una cinta a la barandilla junto a la Cerradura Paciente, y se cree que un nudo hecho allí aguanta más que cualquier promesa."
+      },
+      "truth": {
+        "en": "Members of the White Chisel tell the story at every chance, so that nobody asks what they really use the Patient Lock for.",
+        "es": "Los miembros del Cincel Blanco cuentan la historia siempre que pueden, para que nadie pregunte para qué usan en realidad la Cerradura Paciente."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "plague",
+        "priest",
+        "wrong_shadow",
+        "parting_blessing",
+        "knowing_cats",
+        "children_prank"
+      ],
+      "text": {
+        "en": "A sickness came to Vigdiszar in a year of late frost, and the first house to fall ill stood next to the Dusty Wheel. A priest of Flavia, The Pure who had lost their faith alone walked in and out of the sick houses and never caught it. At dusk the shadow of the Dusty Wheel falls in the wrong direction, and the old people say one should not stand in it. A priest of Flavia, The Pure who had lost their faith blessed the place before going, and since then it has never been robbed, flooded or burned.",
+        "es": "Una enfermedad llegó a Vigdiszar en un año de helada tardía, y la primera casa en enfermar estaba junto a la Rueda Polvorienta. Un sacerdote de Flavia, The Pure que había perdido la fe fue el único en entrar y salir de las casas apestadas sin contagiarse. Al anochecer la sombra de la Rueda Polvorienta cae en la dirección contraria, y los viejos dicen que no hay que ponerse en ella. Un sacerdote de Flavia, The Pure que había perdido la fe bendijo el lugar antes de marcharse, y desde entonces nunca lo han robado, inundado ni quemado."
+      },
+      "saying": {
+        "en": "The cats of Vigdiszar are said to know what really happened and to be unwilling to say it, which is no different from any other cat.",
+        "es": "Los gatos de Vigdiszar saben lo que pasó de verdad y no quieren contarlo, igual que todos los demás gatos."
+      },
+      "truth": {
+        "en": "It began as a prank by three children, who are now among the oldest people in Vigdiszar and have never admitted it.",
+        "es": "Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Vigdiszar y nunca lo han reconocido."
+      }
+    },
+    {
+      "place": 2,
+      "skeleton": [
+        "recanted_sermon",
+        "first_lord",
+        "oilless_lantern",
+        "small_memorial",
+        "no_back_turned",
+        "repeats"
+      ],
+      "text": {
+        "en": "The sermon the first lord of Vigdiszar gave at the Temple of the Gentle Lamp was judged heretical, and they were told to recant. They recanted every word, using exactly the same words, and nobody noticed. A lantern hangs by the door of the Temple of the Gentle Lamp that has never needed oil. Nobody lights it, and it goes out only when a stranger is on the road to Vigdiszar. A small memorial was set up near the Temple of the Gentle Lamp, and it is kept clean by people who could not say why.",
+        "es": "El sermón que el primer señor de Vigdiszar dio en el Templo de la Lámpara Suave se consideró herético, y le ordenaron retractarse. Se retractó de cada palabra con las mismas palabras, y nadie lo notó. Junto a la puerta del Templo de la Lámpara Suave cuelga un farol que nunca ha necesitado aceite. No lo enciende nadie, y solo se apaga cuando un forastero va de camino a Vigdiszar. Se levantó un pequeño monumento cerca del Templo de la Lámpara Suave, y lo mantienen limpio personas que no sabrían decir por qué."
+      },
+      "saying": {
+        "en": "Nobody turns their back on the Temple of the Gentle Lamp when passing it at night, not even those who say they do not believe.",
+        "es": "Nadie da la espalda al Templo de la Lámpara Suave al pasar de noche, ni siquiera quienes dicen que no creen."
+      },
+      "truth": {
+        "en": "It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.",
+        "es": "Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "state",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "lamp",
+            "es": "lámpara"
+          },
+          "plural": {
+            "en": "lamps",
+            "es": "lámparas"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "candle",
+            "es": "vela"
+          },
+          "plural": {
+            "en": "candles",
+            "es": "velas"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "wick",
+            "es": "mecha"
+          },
+          "plural": {
+            "en": "wicks",
+            "es": "mechas"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 wicks",
+          "es": "2 mechas"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 wicks",
+          "es": "7 mechas"
+        }
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 wicks",
+          "es": "7 mechas"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 candles and 5 wicks",
+          "es": "3 velas y 5 mechas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 wicks",
+          "es": "5 mechas"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 candles and 5 wicks",
+          "es": "2 velas y 5 mechas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 800,
+        "shown": {
+          "en": "8 lamps",
+          "es": "8 lámparas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 wicks",
+          "es": "2 mechas"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 wicks",
+          "es": "13 mechas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 candles and 5 wicks",
+          "es": "6 velas y 5 mechas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 wicks",
+          "es": "9 mechas"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 wicks",
+          "es": "6 mechas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6600,
+        "shown": {
+          "en": "66 lamps",
+          "es": "66 lámparas"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 lamps and 5 candles",
+          "es": "9 lámparas y 5 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1850,
+        "shown": {
+          "en": "18 lamps and 5 candles",
+          "es": "18 lámparas y 5 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 lamps and 4 candles",
+          "es": "2 lámparas y 4 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1850,
+        "shown": {
+          "en": "18 lamps and 5 candles",
+          "es": "18 lámparas y 5 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1750,
+        "shown": {
+          "en": "17 lamps and 5 candles",
+          "es": "17 lámparas y 5 velas"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1200,
+        "shown": {
+          "en": "12 lamps",
+          "es": "12 lámparas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 6100,
+        "shown": {
+          "en": "61 lamps",
+          "es": "61 lámparas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 110,
+        "shown": {
+          "en": "1 lamp and 1 candle",
+          "es": "1 lámpara y 1 vela"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 360,
+        "shown": {
+          "en": "3 lamps and 6 candles",
+          "es": "3 lámparas y 6 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 wicks",
+          "es": "3 mechas"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 lamp and 2 candles",
+          "es": "1 lámpara y 2 velas"
+        },
+        "why": {
+          "en": "dear: the nearest healer lives far off",
+          "es": "precio alto: el curandero más cercano vive lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 18,
+        "shown": {
+          "en": "18 wicks",
+          "es": "18 mechas"
+        }
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 lamp",
+          "es": "1 lámpara"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 70,
+        "shown": {
+          "en": "7 candles",
+          "es": "7 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 410,
+        "shown": {
+          "en": "4 lamps and 1 candle",
+          "es": "4 lámparas y 1 vela"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 candles and 5 wicks",
+          "es": "2 velas y 5 mechas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 440,
+        "shown": {
+          "en": "4 lamps and 4 candles",
+          "es": "4 lámparas y 4 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_faith",
+        "group": "local",
+        "name": {
+          "en": "a candle for the shrine",
+          "es": "una vela para el altar"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 wicks",
+          "es": "2 mechas"
+        }
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 lamp and 2 candles",
+          "es": "1 lámpara y 2 velas"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the third day of every week",
+        "es": "El tercer día de cada semana"
+      },
+      "where": {
+        "en": "in the main square",
+        "es": "en la plaza mayor"
+      },
+      "sells": {
+        "en": "candles, relics and food for pilgrims; timber and game",
+        "es": "velas, reliquias y comida para peregrinos; madera y caza"
+      },
+      "fair": {
+        "en": "A great fair is held every year with The Day of Grandmother Ash (autumn)",
+        "es": "Cada año se celebra una gran feria durante «El Día de la Abuela Ceniza» (otoño)"
+      },
+      "fair_festival": "guild_patron"
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Candles",
+        "name": {
+          "en": "candles",
+          "es": "velas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Candles: the workshops turn them out to order; most of them end up sold to a city several days off.",
+          "es": "Velas: los talleres las hacen por encargo; casi todas se acaban vendiendo a una ciudad a varios días de viaje."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wood: the woods around supply it, a stand at a time; loaded carts take the road to the nearest market town every few days.",
+          "es": "Madera: los bosques de alrededor la dan, tramo a tramo; cada pocos días salen carros cargados por el camino a la villa de mercado más cercana."
+        }
+      },
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the clearings deeper in the woods",
+              "es": "los claros del interior del bosque"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Incense: the dealers speak of it in whispers and in grades; once the trail is dry, packers set out to the clearings deeper in the woods.",
+          "es": "Incienso: los tratantes hablan de él en voz baja y por calidades; cuando el sendero se seca, los arrieros salen a los claros del interior del bosque."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wine: carts bring it by road from the villages round about.",
+          "es": "Vino: los carros lo traen por el camino de las aldeas de los alrededores."
+        }
+      },
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the clearings deeper in the woods",
+              "es": "los claros del interior del bosque"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Arms: nobody here makes enough, so more come from the clearings deeper in the woods.",
+          "es": "Armas: aquí no se producen bastantes, así que se traen de los claros del interior del bosque."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Prices are settled in private by people of the Golden Mask before the market opens.",
+          "es": "Los precios se pactan en privado entre gente de la Máscara Dorada antes de que abra el mercado."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "By charter, no stranger sells retail here without the leave of the White Chisel.",
+          "es": "Por fuero, ningún forastero vende al menudeo sin licencia del Cincel Blanco."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Crisp nettle tart",
+          "es": "Tarta crujiente de ortigas"
+        },
+        "text": {
+          "en": "Made with carrot and a little mushroom; every family swears its own way is the right one.",
+          "es": "Se hace con zanahorias y algo de setas; cada familia jura que su receta es la buena."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Wild boar haunch on the spit",
+          "es": "Pierna de jabalí al espetón"
+        },
+        "text": {
+          "en": "Flavoured with mushroom, finished with carrot; eaten standing up, between one job and the next.",
+          "es": "Se prepara con setas y se remata con zanahorias; se come de pie, entre una faena y la siguiente."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Vigdiszar egg salad",
+          "es": "Ensalada de huevos al estilo de Vigdiszar"
+        },
+        "text": {
+          "en": "With bean and garlic; the eldest at the table gets the first helping during the Day of Grandmother Ash.",
+          "es": "Lleva alubias y ajo; durante «El Día de la Abuela Ceniza» el primero en probarla es el más viejo de la mesa."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Parsnip roast cooked in the embers",
+          "es": "Asado de chirivías al rescoldo"
+        },
+        "text": {
+          "en": "Coarse salt and plenty of juniper go into it; a dish of the good houses, served on their best plates.",
+          "es": "Lleva sal gorda y enebro a manos llenas; plato de las casas acomodadas, que lo sirven en su mejor vajilla."
+        },
+        "kind": "rich"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Spiced root beer",
+          "es": "Cerveza de raíces"
+        },
+        "text": {
+          "en": "Fizzy, peppery and barely alcoholic; kept by for visitors.",
+          "es": "Burbujeante, picante y casi sin alcohol; se guarda para las visitas."
+        },
+        "price": {
+          "en": "A mug costs 5 wicks.",
+          "es": "La jarra cuesta 5 mechas."
+        }
+      },
+      {
+        "name": {
+          "en": "White wine",
+          "es": "Vino blanco"
+        },
+        "text": {
+          "en": "Dry and pale, cooled in the well when possible; shared from one jug at the table; it comes from elsewhere, so it is not cheap.",
+          "es": "Seco y claro, refrescado en el pozo cuando se puede; se comparte de una sola jarra en la mesa; llega de fuera, así que no sale barato."
+        },
+        "price": {
+          "en": "A bottle costs 2 candles and 5 wicks.",
+          "es": "La botella cuesta 2 velas y 5 mechas."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Ram's Lantern",
+          "es": "El Farol del Carnero"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Crisp pear cake",
+          "es": "Bizcocho crujiente de pera"
+        },
+        "text": {
+          "en": "Nothing but blackberry, honey and patience.",
+          "es": "No lleva más que moras, miel y paciencia."
+        },
+        "crowd": {
+          "en": "Anyone with a coin and a story.",
+          "es": "Cualquiera con una moneda y algo que contar."
+        },
+        "price": {
+          "en": "7 wicks",
+          "es": "7 mechas"
+        }
+      },
+      {
+        "name": {
+          "en": "The Door Below",
+          "es": "El Portal de Abajo"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Black ale",
+          "es": "Cerveza negra"
+        },
+        "text": {
+          "en": "Heavy and bitter, a meal in itself.",
+          "es": "Espesa y amarga, casi una comida."
+        },
+        "crowd": {
+          "en": "Pilgrims who fast by day and make up for it by night.",
+          "es": "Peregrinos que ayunan de día y lo compensan de noche."
+        },
+        "price": {
+          "en": "7 wicks",
+          "es": "7 mechas"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Among the Durinn, the eldest is served first and nobody starts until they do.",
+        "es": "Entre la gente Durinn, se sirve primero a los mayores y nadie empieza antes que ellos."
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar belongs to the Vician Theocracy. It lies in Vigdiszar Parish, and the country around it is temperate deciduous forest. Its people are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. Vicia is wary of Blesia and Runjord.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nThe Patient Lock, a bank, deserves a mention. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.\n\nThe Dusty Wheel is a guides' lodge. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.\n\nVisitors will hear of the Temple of the Faithful Dawn. Visitors are asked to say one true thing aloud before entering, and the priest never comments on it. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says. Its keepers follow Colonese Religion, which honours Flavia, The Pure.\n\nPEOPLE:\nBrenna Kasmoor, 59, is the mayor of Vigdiszar. Those who meet her notice that she laughs a moment late, as if the joke had to travel first. She hopes to put an unfair rule right without admitting it was unfair. She comes from the Kasmoor family, merchants, and shares a home with her brother.\n\nNessa Valmoor, a woman in her early thirties, is the captain of the guard, in charge of keeping order in Vigdiszar. Her people, the Valmoor family, are common folk. At home she has her mother. She speaks of herself in the third person when annoyed. She would give a great deal to see a younger recruit do the job better.\n\nMerrin Roslane leads the worship of Vigdiszar as a keeper of the shrine, and is 34 years old. The first thing you notice is that she speaks softly and expects to be heard at the back. She was born into the Roslane family, craftsfolk, and lives with her husband, her father and a 17-year-old daughter. She is determined to be heard by somebody who does not believe.\n\nAt 42, Ottilie Brekmor is the banker of The Patient Lock. She comes from the Brekmor family, merchants, and shares a home with a 26-year-old son. She is someone who sharpens a small knife while listening and never uses it. She wants to see the business grow beyond a single house.\n\nDerrin Bramvik runs The Dusty Wheel as a guide. She is a woman in her mid-forties. Those who meet her notice that she goes about with a dog at her heel that nobody has ever heard bark. Her people, the Bramvik family, are craftsfolk. She came here alone and has no family in the settlement. What she wants most is to leave behind the memory of one good deed.\n\nYorric Casvane, 61, is in charge of the Temple of the Faithful Dawn as a priest. He kneels easily, to the young and to the old as readily as in prayer. He hopes to take one long rest somewhere warm. He was born into the Casvane family, people of little means, and lives with his wife.\n\nFACTIONS:\nThe Old Key is a company of merchants, led by Ottilie Brekmor, a banker. Little is decided here without hearing it. Its declared aim is to have the tolls lowered for its own caravans. Brenna Kasmoor is one of its people.\n\nSome ties between neighbours are common knowledge. Brenna Kasmoor and Merrin Roslane were both passed over for the same post and agreed that it would not happen again. Derrin Bramvik has not forgiven Nessa Valmoor for a harsh word said at a funeral. Ottilie Brekmor spoke up for Yorric Casvane when nobody else would, and he has returned the favour more than once.\n\nRUMOURS:\n1. A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.\n2. Someone paid at The Patient Lock a debt written down generations ago, in the name of a family that no longer exists.\n3. The faithful say Merrin Roslane has changed the order of the service, and nobody dares ask why.",
-    "es": "Villa: Vigdiszar\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Religiosa - Centro espiritual\n\nEsta villa, de tamaño grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nVigdiszar pertenece al estado de Vician Theocracy. Se halla en Vigdiszar Parish, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Durinn, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. Vicia desconfía de Blesia y Runjord.\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Alta\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: banco, tejedor, panadero, sastre, carpintero, calderero, taberna, establos, cantero, artesano del cuero, posada, carnicero, fabricante de armaduras, joyero, alfarero, escriba\nServicios: guías\nLugares de culto: santuario, templo\n\nLUGARES DESTACADOS:\nLa Cerradura Paciente, un banco, merece una mención. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar.\n\nLa Rueda Polvorienta es una casa de guías. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación.\n\nCualquier visitante oirá hablar del Templo de la Aurora Fiel. Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure.\n\nGENTE:\nBrenna Kasmoor, de 59 años, es la alcaldesa de Vigdiszar. Quien la conoce nota que se ríe un instante tarde, como si el chiste tuviera que viajar primero. Aspira a corregir una norma injusta sin admitir que lo era. Es de la familia Kasmoor, mercaderes, y comparte casa con su hermano.\n\nNessa Valmoor, una mujer de treinta y pocos, es la capitana de la guardia, a cargo del orden en Vigdiszar. Los Valmoor, su familia, son gente corriente. En su casa tiene a su madre. Habla de sí en tercera persona cuando se enfada. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor.\n\nMerrin Roslane tiene 34 años y dirige el culto de Vigdiszar como guardiana del santuario. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Roslane, gente de oficio, y vive con su esposo, su padre y una hija de 17 años. Se ha propuesto ser escuchado por alguien que no cree.\n\nA los 42 años, Ottilie Brekmor es la banquera de la Cerradura Paciente. Es de la familia Brekmor, mercaderes, y comparte casa con un hijo de 26 años. Es alguien que afila una navajita mientras escucha y jamás la usa. Quiere ver crecer el negocio más allá de una sola casa.\n\nDerrin Bramvik lleva La Rueda Polvorienta como guía. Es una mujer de unos cuarenta y cinco. Quien la conoce nota que va con un perro pegado a los talones al que nadie ha oído ladrar. Los Bramvik, su familia, son gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Lo que más desea es dejar el recuerdo de una buena obra.\n\nYorric Casvane, de 61 años, está al frente del Templo de la Aurora Fiel como sacerdote. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Aspira a descansar una larga temporada en un lugar cálido. Nació en la familia Casvane, gente de pocos recursos, y vive con su esposa.\n\nFACCIONES:\nLa Llave Vieja es una compañía de mercaderes que dirige Ottilie Brekmor, banquera. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que bajen los peajes para sus caravanas. Entre los suyos está Brenna Kasmoor.\n\nHay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Brenna Kasmoor y a Merrin Roslane para el mismo puesto, se juraron que no volvería a ocurrir. Derrin Bramvik no ha perdonado a Nessa Valmoor una palabra dura dicha en un entierro. Ottilie Brekmor salió en defensa de Yorric Casvane cuando nadie más lo hacía, y él ha devuelto el favor más de una vez.\n\nRUMORES:\n1. Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después.\n2. Alguien saldó en La Cerradura Paciente una deuda anotada hace generaciones, a nombre de una familia que ya no existe.\n3. Los fieles dicen que Merrin Roslane ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+    "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar is part of the Vician Theocracy. It is found in Vigdiszar Parish, and the country around it is temperate deciduous forest. The folk here are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. In its dealings with its neighbours, Vicia is suspicious of Blesia and Runjord.\n\nIt has no walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nNot to be missed is The Patient Lock, a bank. Papers are never thrown away but folded into boats and stacked in the cellar. A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.\n\nThe Dusty Wheel is a guides' lodge. A journey is not sold until the traveller has walked once round the building, to test their boots. An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.\n\nThe Temple of the Gentle Lamp deserves a mention. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nIvrisa Danovik is the burgomaster who answers for Vigdiszar. She has lived 52 years. One learns quickly that she plays chess with a servant on the first day of each season and always loses on purpose. She would like nothing better than to be given a hint about a decision that cannot be made by reason. The Danovik family, craftsfolk, is her own, and she has her husband and a 16-year-old daughter under her roof.\n\nAt 36, Karsa Zordell watches over the order of Vigdiszar as a gate captain. She comes of the Zordell family, craftsfolk, and shares her table with her husband and three children. She is determined to see her name carved on something that will last. Nobody doubts that she wears a whistle on a cord and has been heard to blow it only once.\n\nLavenne Tirdorn, a woman in her early thirties, leads the worship of Vigdiszar as a warden. She lives in hope of being able to build a drum so deep that it can be felt in the ground. It is hard to miss that she sits very long in silence, and nobody dares ask if she sleeps. She is the head of the Tirdorn family, of noble stock, and has her father at home.\n\nAmong those who matter here is Corbin Tirdorn, 60, who runs The Patient Lock as a ledger keeper. He is the father of Lavenne Tirdorn, who heads the Tirdorn family. People say that he runs from bees, wasps and honest compliments. He hopes to ship a load of goods by river and have it arrive dry.\n\nKalvira Yarrin has seen 40 winters, and looks after The Dusty Wheel as a tracker. She wants to be paid in full for a job that was done years ago. She leads the Yarrin family, merchants, and lives with her sister. The first thing you notice is that she owns a very good knife and a very bad story about how she got it.\n\nDerric Zordell (37) is in charge of the Temple of the Gentle Lamp as a steward. There is one thing to know: he scatters grain on the steps for sparrows, as a sacrament of its own. He dreams of the day he can teach by example for a whole year and never preach once. He is the husband of Karsa Zordell, who heads the Zordell family.\n\nNeresse Uskovel is a woman in her early forties, and holds no title in Vigdiszar, but as a minstrel is the one people listen to. She would give a great deal to find the first wild strawberries of the summer. She is the sort who keeps a dish of small coins by the door, for whoever needs one. She belongs to the Uskovel family, people of little means, and keeps a household with her husband.\n\nBonira Sarmark wears no title in Vigdiszar, yet as a sellsword captain speaks for many. She is a woman in her early fifties. It is said of her that she never lets a younger recruit carry the heavier pack. She keeps her home with her mother. The Sarmark family are common folk. She longs to find out what a sealed letter says.\n\nMirana Gorkell, 39, holds no office in Vigdiszar, though as a carter she is often asked for advice. Her people, the Gorkell family, are people of little means. At home she has her husband and two children. She asks every visitor to tell of their home road and compares it to ours, unfavourably. She means to give a stranger the best seat by the fire.\n\nFACTIONS:\nThe Hands That Catch, a circle of midwives and wise women, takes its lead from Lavenne Tirdorn, a warden. It makes itself heard in a small way. For now it is working to keep the secrets of every family whose children the circle has delivered. The Hands That Catch promised The White Chisel a share of any inheritance it receives, and a will has just been read.\n\nThe White Chisel answers to Derric Zordell, a steward. It is a guild of craftsfolk. Its stated purpose is to win the goodwill of the townsfolk after a scandal of bad work. It is a force to be reckoned with in the settlement.\n\nSome ties between neighbours are common knowledge. Karsa Zordell has worked beside Kalvira Yarrin for twenty years and never taken a day off without asking leave. Mirana Gorkell has volunteered for every job that Neresse Uskovel disliked giving out. Derric Zordell and Lavenne Tirdorn both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Corbin Tirdorn walked to the next valley to fetch a healer for a child of Kalvira Yarrin. Derric Zordell and Neresse Uskovel keep orchards on either side of a hedge and compete for the first ripe fruit of the year.\n\nFESTIVALS AND CUSTOMS:\nThe Dressing of the Old Tree (spring): The oldest tree near Vigdiszar is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch. Lavenne Tirdorn (warden) opens it and keeps order.\n\nThe Day of Crowns (summer): Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair. It is organised by The Hands That Catch.\n\nThe Day of Grandmother Ash (autumn): The guild of Vigdiszar parades its banner and its tools behind a figure of its patron, Grandmother Ash, and ends the day with a banquet in its hall. New masters are presented to the people, and the best piece of work of the year is shown in the square. On the day, the last word belongs to the members of The White Chisel.\n\nCustoms:\n- When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.\n- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.\n\nRUMOURS:\n1. The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.\n2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.\n3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.",
+    "es": "Villa: Vigdiszar\n\nUBICACIÓN: Bosque\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Religiosa - Centro espiritual\n\nEsta villa, de tamaño grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nVigdiszar forma parte del estado de Vician Theocracy. Se encuentra en Vigdiszar Parish, y el paisaje de alrededor es de bosque caducifolio templado. La gente de aquí pertenece a la cultura Durinn, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. En sus tratos con los vecinos, Vicia no se fía de Blesia y Runjord.\n\nNo tiene murallas. Sus calles y edificios no tienen mapa, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Mayormente homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Alta\n- Riqueza: Pudiente\n- Actitud: Amistosa\n\nESTABLECIMIENTOS:\nTiendas: banco, tejedor, panadero, sastre, carpintero, calderero, taberna, establos, cantero, artesano del cuero, posada, carnicero, fabricante de armaduras, joyero, alfarero, escriba\nServicios: guías\nLugares de culto: santuario, templo\n\nLUGARES DESTACADOS:\nNo hay que dejar de ver La Cerradura Paciente, un banco. Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano. Quien practicaba la magia pidió una vez un préstamo a cambio de una promesa de viento, y recibió una negativa cortés y un paraguas.\n\nLa Rueda Polvorienta es una casa de guías. No se vende un viaje hasta que el viajero ha dado una vuelta al edificio para probar el calzado. El último diario de un viejo guía resultó contener solo páginas en blanco, y la casa todavía lo abre para leerlo en voz alta cada aniversario.\n\nEl Templo de la Lámpara Suave merece una mención. Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año. Alguien que hacía pan dejaba una hogaza en el escalón cada mañana, y tras morir esa persona la hogaza siguió apareciendo, aún caliente, otro año más. Sus guardianes siguen Colonese Religion, en la que se honra a Flavia, The Pure.\n\nGENTE:\nIvrisa Danovik es la burgomaestre que responde de Vigdiszar. Tiene 52 años. Enseguida se aprende que juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito. Nada le gustaría más que recibir una pista sobre una decisión que la razón no puede tomar. La familia Danovik, gente de oficio, es la suya, y bajo su techo tiene a su esposo y una hija de 16 años.\n\nA los 36 años, Karsa Zordell vela por el orden de Vigdiszar como capitana de la puerta. Viene de la familia Zordell, gente de oficio, y comparte su mesa con su esposo y tres hijos. Se ha propuesto ver su nombre grabado en algo que dure. Nadie duda de que lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez.\n\nLavenne Tirdorn, una mujer de treinta y pocos, dirige el culto de Vigdiszar como custodia. Vive con la esperanza de poder construir un tambor tan hondo que se sienta en el suelo. Es difícil no darse cuenta de que se queda sentada mucho tiempo en silencio, y nadie se atreve a preguntar si duerme. Es cabeza de la familia Tirdorn, de sangre noble, y tiene a su padre en casa.\n\nEntre quienes cuentan aquí está Corbin Tirdorn, de 60 años, que lleva La Cerradura Paciente como llevador de cuentas. Es el padre de Lavenne Tirdorn, cabeza de la familia Tirdorn. Dicen que huye de las abejas, de las avispas y de los elogios sinceros. Aspira a enviar una carga de mercancías por el río y que llegue seca.\n\nKalvira Yarrin ha visto pasar 40 inviernos y se ocupa de la Rueda Polvorienta como rastreadora. Quiere cobrar por entero un trabajo hecho hace años. Encabeza a la familia Yarrin, mercaderes, y vive con su hermana. Lo primero que se nota es que tiene un cuchillo excelente y una historia pésima sobre cómo lo consiguió.\n\nDerric Zordell (37) está al frente del Templo de la Lámpara Suave como mayordomo. Hay algo que conviene saber: esparce grano en los escalones para los gorriones, como un sacramento propio. Sueña con el día en que pueda enseñar con el ejemplo todo un año sin predicar ni una vez. Es el esposo de Karsa Zordell, cabeza de la familia Zordell.\n\nNeresse Uskovel es una mujer de cuarenta y pocos, y no tiene cargo en Vigdiszar, pero, como juglaresa, es a quien todos escuchan. Daría lo que fuera por encontrar las primeras fresas silvestres del verano. Es esa clase de persona que deja un plato de monedas menudas junto a la puerta, para quien las necesite. Pertenece a la familia Uskovel, gente de pocos recursos, y mantiene casa con su esposo.\n\nBonira Sarmark no lleva título en Vigdiszar, pero, como capitana de mercenarios, habla en nombre de muchos. Es una mujer de cincuenta y pocos. De ella se dice que nunca deja que un recluta cargue con el fardo más pesado. Su hogar lo comparte con su madre. Los Sarmark son gente corriente. Anhela averiguar qué dice una carta que sigue sellada.\n\nMirana Gorkell, de 39 años, no ejerce cargo oficial en Vigdiszar, aunque, como carretera, a menudo le piden consejo. Los Gorkell, su familia, son gente de pocos recursos. En su casa tiene a su esposo y dos hijos. Pide a cada visitante que cuente el camino de su tierra y lo compara con el nuestro, para mal. Tiene la intención de ofrecer a un forastero el mejor asiento junto al fuego.\n\nFACCIONES:\nLas Manos que Reciben, un círculo de parteras y sabias, siguen la guía de Lavenne Tirdorn, custodia. Se hacen oír, aunque sin alzar mucho la voz. Por ahora trabajan para guardar los secretos de cada familia cuyos hijos ha asistido el círculo. Las Manos que Reciben prometieron al Cincel Blanco una parte de cualquier herencia que reciban, y acaba de leerse un testamento.\n\nEl Cincel Blanco responde ante Derric Zordell, mayordomo. Es un gremio de gente de oficio. Su propósito declarado es recuperar la simpatía de la gente tras un escándalo de mala obra. Es una fuerza con la que hay que contar en el lugar.\n\nHay lazos entre vecinos que todo el mundo conoce. Karsa Zordell trabaja con Kalvira Yarrin desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Mirana Gorkell se ha ofrecido para cada tarea que Neresse Uskovel no quería encargar. Derric Zordell y Lavenne Tirdorn reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda. Corbin Tirdorn caminó hasta el valle vecino a buscar un curandero para un hijo de Kalvira Yarrin. Derric Zordell y Neresse Uskovel tienen huertos a ambos lados de un seto y compiten por la primera fruta madura de cada año.\n\nFIESTAS Y COSTUMBRES:\nEl Vestido del Árbol Viejo (primavera): El árbol más viejo de los alrededores de Vigdiszar se viste con cintas, una por cada niño nacido desde la primavera pasada. La gente come a su sombra, le cuenta las novedades del año, y quien tiene un deseo ata un hilo a una rama baja. Lavenne Tirdorn (custodia) abre los actos y vela por el orden.\n\nEl Día de las Coronas (verano): Todos se hacen una corona de flores u hojas verdes y la llevan todo el día, desde el niño más pequeño hasta el funcionario más severo. La mejor corona se elige por sorteo, no por belleza, y su autor recorre Vigdiszar en volandas sobre una silla. Corre a cargo de las Manos que Reciben.\n\nEl Día de la Abuela Ceniza (otoño): El gremio de Vigdiszar desfila con su estandarte y sus herramientas tras una figura de su patrón, la Abuela Ceniza, y termina la jornada con un banquete en su sede. Se presenta al pueblo a los nuevos maestros y se expone en la plaza la mejor obra del año. Ese día manda El Cincel Blanco.\n\nCostumbres:\n- Cuando se llama a las Manos que Reciben para un parto, se toca una campanilla en la puerta, y cada vecino que la oye enciende una vela hasta que el niño llora. Dicen que es mala suerte dejar que se apague una.\n- Nadie silba dentro de casa, porque se dice que llama al viento a entrar. A un niño que silba se le hace apagar tres velas para espantarlo.\n\nRUMORES:\n1. Los guías de la Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.\n2. Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina.\n3. Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada."
   },
   "hooks": [
     {
-      "key": "crime_high",
+      "key": "np_travel_guide",
       "rumour": {
-        "en": "A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.",
-        "es": "Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después."
+        "en": "The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.",
+        "es": "Los guías de la Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta."
       },
       "truth": {
-        "en": "She is a runaway apprentice who steals only to buy back her younger brother's indenture from a cruel master. She will return everything if that debt is cancelled. The master has heard of her and is paying someone to catch her, and he will not ask first.",
-        "es": "Es una aprendiza fugada que roba solo para rescatar el contrato de su hermano pequeño, en manos de un maestro cruel. Lo devolvería todo a cambio de que se cancele esa deuda. El maestro ha oído hablar de ella y paga a alguien para atraparla, sin hacer preguntas."
-      },
-      "sources": [
-        "crime_rate"
-      ]
-    },
-    {
-      "key": "np_bank_debt",
-      "rumour": {
-        "en": "Someone paid at The Patient Lock a debt written down generations ago, in the name of a family that no longer exists.",
-        "es": "Alguien saldó en La Cerradura Paciente una deuda anotada hace generaciones, a nombre de una familia que ya no existe."
-      },
-      "truth": {
-        "en": "The payer is the last survivor of the family, under a false name. The receipt cancels a lien on ruined land that a noble now holds, and the noble's agents will pay well for it or for the payer's silence. Escort the survivor to court, or sell the receipt.",
-        "es": "Quien pagó es la última superviviente de la familia, con un nombre falso. El recibo cancela un gravamen sobre unas tierras arruinadas que ahora tiene un noble, y los agentes del noble pagarán bien por él o por el silencio de la superviviente. Cabe acompañarla ante el tribunal, o vender el recibo."
+        "en": "They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.",
+        "es": "Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "society_d249305c",
+      "key": "whistler",
       "rumour": {
-        "en": "The faithful say Merrin Roslane has changed the order of the service, and nobody dares ask why.",
-        "es": "Los fieles dicen que Merrin Roslane ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+        "en": "They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.",
+        "es": "Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina."
       },
       "truth": {
-        "en": "Merrin Roslane wants to be heard by somebody who does not believe, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Merrin Roslane will lose the faithful's trust.",
-        "es": "Merrin Roslane quiere ser escuchado por alguien que no cree, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Merrin Roslane perderá la confianza de los fieles."
+        "en": "It is a lonely night watchman who follows people to see them home safely, and who whistles so as not to startle them. He is painfully shy. He has also seen things on his rounds, and could name a thief if someone made him feel welcome.",
+        "es": "Es un vigilante nocturno solitario que acompaña a la gente para verla llegar sana a casa, y silba para no asustarla. Es extremadamente tímido. También ha visto cosas en sus rondas, y podría dar el nombre de un ladrón si alguien le hiciera sentirse bienvenido."
+      },
+      "sources": []
+    },
+    {
+      "key": "society_1d68d0eb",
+      "rumour": {
+        "en": "Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.",
+        "es": "Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada."
+      },
+      "truth": {
+        "en": "The notebook holds the small debts of everybody on the street, in order that Bonira Sarmark can arrange who owes whom. It is more kindness than threat. If the notebook is read, however, it will look like a threat.",
+        "es": "La libreta recoge las pequeñas deudas de todos en la calle, para que Bonira Sarmark pueda organizar quién debe a quién. Es más amabilidad que amenaza. Pero si la leen, parecerá una amenaza."
       },
       "sources": [
         "society"

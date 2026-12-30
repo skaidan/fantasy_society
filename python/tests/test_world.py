@@ -660,6 +660,7 @@ def test_the_faith_is_in_the_places_of_worship_and_the_religious_order():
     assert saw_order
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_without_a_religion_the_places_say_nothing_of_a_faith():
     s = generate(with_world(1, religion=None))
     assert all("Faith" not in p.story.en for p in s.notable_places)
@@ -679,6 +680,7 @@ def test_the_culture_is_in_the_paragraph_and_our_names_for_people_stay():
 # -- the lore, the report and the renderers ------------------------------------------------------------------
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_paragraph_tells_the_world_in_both_languages():
     s = generate(base(1))
     en, es = s.lore.en, s.lore.es
@@ -696,6 +698,7 @@ def test_the_paragraph_tells_the_world_in_both_languages():
     assert "Shas'nek desconfía de Blesia." in es
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_neighbours_are_told_by_relation():
     neighbours = [
         {"name": "Ana", "relation": "Ally"},
@@ -756,6 +759,7 @@ def test_the_players_copy_has_the_world_too():
     assert "State: Shas'nek Theocracy" in players
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_a_part_the_world_lacks_is_left_out():
     bare = with_world(
         1, state=None, province=None, culture=None, religion=None, biome=None, height=None
@@ -774,7 +778,7 @@ def test_a_part_the_world_lacks_is_left_out():
         "Height:",
     ):
         assert label not in full
-    assert "belongs to" not in s.lore.en
+    assert f"{s.name} belongs to" not in s.lore.en  # the sentence of the state
     data = base(1)
     data["world"] = {"generator": "azgaar", "version": "1", "port": False, "capitalOfState": False}
     assert "\nWORLD\n" not in settlement_full(generate(data), Language.EN)
@@ -859,6 +863,7 @@ def _hook_keys(data, seeds=range(1, 61)):
         ("Suzerain", "world_tribute_due"),
     ],
 )
+@pytest.mark.usefixtures("first_wording")
 def test_a_relation_gives_its_hook_and_the_hook_names_the_neighbour(relation, key):
     assert key == "world_" + HOOK_BY_RELATION[relation]
     data = with_world(2, neighbours=[{"name": "Zorbia", "relation": relation}])
@@ -867,7 +872,7 @@ def test_a_relation_gives_its_hook_and_the_hook_names_the_neighbour(relation, ke
         d = copy.deepcopy(data)
         d["seed"] = seed
         for hook in generate(d).hooks:
-            if hook.key == key:
+            if hook.key.startswith(key):  # the pact is a friendship too
                 found += 1
                 for text in (hook.rumour.en, hook.rumour.es):
                     assert "Zorbia" in text

@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                TRADING_POST
   Seed:                6578
-  Content:             1
   Location:            Tundra - Very cold environment
   Size:                Medium
   Age:                 Old
@@ -55,45 +54,186 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Calm Poppy (Healer)
-      Bills are paid in whatever the patient can spare: a basket of eggs, a mended roof, a day of company.
-      A ledger of every illness treated here is kept, but the pages are written in a cipher that only three people ever learned.
+      A midwife leaves a bag on the table while taking tea, and the keeper never touches it.
+      An old rival of the keeper once came to be treated after a fall and left praising the house's care, and the two now correspond about remedies.
     - The Humble Candle (Cult Location)
-      Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
-      Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+      The stone is the colour of dried blood in the morning and of pale milk at dusk.
+      A pair of lovers met here every year for a lifetime and the two worn hollows in the grass are said to be where they stood.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Gerrin Halbrek, mayor (man, 66 years): rules
-      wears the same grey every day and is proud of the mending; wants to give one really good feast
-    - Amris Tolvane, keeper of the cult site (woman, 70 years): leads worship
+    - Zandrine Berenik, reeve (woman, 54 years): rules
+      sleeps badly before a ruling and very well after it, whatever it was; wants to put up every traveller stranded on the road by a gale
+    - Osvel Lenbrake, keeper of the cult site (man, 65 years): leads worship
       The Humble Candle
-      never accepts a gift without giving something small in return; wants to repay a favour once done by a stranger
-    - Belmar Halbrek, healer (man, 69 years): runs a place
+      wears the same grey every day and is proud of the mending; wants to mend the old altar cloth with the same pattern
+    - Aurelo Marlane, midwife (man, 57 years): runs a place
       The Calm Poppy
-      washes his hands between the sentences of bad news; wants to find out what a sealed letter says
+      gives a sweet to every patient and then forgets to take one; wants to cure a stubborn wound that three healers could not close
+    - Jadrek Marlane, street preacher (man, 31 years): informal leader
+      sweeps the shrine at dawn before lighting anything, "so the gods see it clean"; wants to find the lost bell of the lead ewe
+    - Kirsel Falgard, painter (woman, 53 years): informal leader
+      speaks in proverbs when worried and in riddles when happy; wants to bite into a fruit that ripens only beyond the southern mountains
+    - Isvard Versel, trapper (man, 50 years): informal leader
+      carries a lark's feather as a charm against the morning; wants to spend a day without telling anybody what he thinks
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Halbrek (common)
-        Gerrin Halbrek, 66: head of the family
-        Belmar Halbrek, 69: husband
-        Ilvane Halbrek, 49: daughter
-        Rolan Halbrek, 7: son
-        Adrel Halbrek, 3: daughter
-    - Tolvane (poor)
-        Amris Tolvane, 70: head of the family
-        Arlo Tolvane, 92: father
+    - Berenik (common)
+        Zandrine Berenik, 54: head of the family
+        lives alone since the children grew up and left
+    - Lenbrake (common)
+        Osvel Lenbrake, 65: head of the family
+        sent the household away when trouble came and never called it back
+    - Marlane (common)
+        Aurelo Marlane, 57: head of the family
+        Dessa Marlane, 55: wife
+        Jadrek Marlane, 31: son
+        Kesmar Marlane, 19: son
+        Enrel Marlane, 11: son
+    - Falgard (common)
+        Kirsel Falgard, 53: head of the family
+        Yvanne Falgard, 36: daughter
+    - Versel (poor)
+        Isvard Versel, 50: head of the family
+        Zerella Versel, 73: mother
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The White Compass (league of caravan hands; influence 4 of 5): led by Gerrin Halbrek
-      Members: Amris Tolvane
-      Aim: learn which routes the bandits have been using
+    - The Old Plane (guild of craftsfolk; influence 1 of 5): led by Aurelo Marlane
+      Aim: win the right to cut timber for guild use at a low fee
+    - The Penny and the Prayer (religious charity; influence 2 of 5): led by Osvel Lenbrake
+      Members: Jadrek Marlane
+      Aim: outbid a rival charity for the gifts of the pilgrims
+    - The White Mule (league of caravan hands; influence 1 of 5): led by Kirsel Falgard
+      Members: Zandrine Berenik, Jadrek Marlane, Isvard Versel
+      Aim: train the younger drivers before they lose a wagon
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Rivalry: Amris Tolvane - Belmar Halbrek
-    - Debt: Amris Tolvane > Gerrin Halbrek
+    - Debt: The Penny and the Prayer > The Old Plane
+    - Debt: Kirsel Falgard > The Old Plane
+    - Alliance: Aurelo Marlane - Osvel Lenbrake
+    - Rivalry: The Old Plane - Jadrek Marlane
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Blessing of the Roads (spring)
+      All the roads that meet at Tarnwick are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question.
+      The order of the day is set by The White Mule.
+    - The Feast of Many Tongues (autumn)
+      The foreign residents of Tarnwick cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one.
+      It is organised by The White Mule.
+      This year old resentments between two of the foreign communities may flare on the day.
+
+  Customs (2):
+    - When the snow lies heavy on the slope above Tarnwick, people speak softly and use hand signals in the high lanes. A bell is never rung on a day of heavy snow.
+    - A coin is left under the lamp at the door of the post when a traveller arrives safely, and another when they leave. The coins pay for the oil, and nobody knows who counts them.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Calm Poppy
+      Over a debt that was refused, a deserter from a faraway army cursed the doorstep of the Calm Poppy in a fury. For a year nothing happened, and then everything did. The door of the Calm Poppy has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Whoever ruled Tarnwick then forbade the tale to be sung in the market, and that is why it is sung there so often.
+      Told today: On the anniversary a pinch of salt is left on the threshold of the Calm Poppy, and if it is gone by morning the year will be a good one.
+    - The Humble Candle
+      A child of Tarnwick slipped away from the Humble Candle one evening and was found three days later, unharmed and silent. It had last been seen with a white bear with a man's eyes. Rows of small worn shoes line the wall of the Humble Candle, left by people who walked a long way to be there. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+      Told today: Mothers sing a lullaby that mentions the Humble Candle and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 3 copper (dear: little grain grows in the cold)
+    - A basket of fresh fish: 6 copper
+    - A plain meal: 8 copper (dear: food is hard to come by)
+    - A good meal: 3 silver and 5 copper (dear: food is hard to come by)
+    - A mug of ale: 5 copper (dear: barley is scarce)
+    - A bottle of wine: 2 silver
+    - A bottle of fine wine: 5 gold and 5 silver
+    - A waterskin of clean water: 2 copper
+    Lodging:
+    - A bed in the common room: 9 copper
+    - A private room: 4 silver and 5 copper
+    - A night's stabling for a horse: 9 copper
+    - A hot bath: 6 copper (dear: heating the water costs wood)
+    Travel:
+    - A riding horse: 83 gold
+    - A mule: 6 gold and 5 silver (cheap: the people are poor)
+    - A cart: 16 gold and 5 silver
+    Arms and gear:
+    - A dagger: 1 gold and 5 silver (cheap: the people are poor)
+    - A sword: 11 gold and 5 silver (cheap: the people are poor)
+    - A bow: 20 gold
+    - A shield: 7 gold and 5 silver (cheap: the people are poor)
+    - A shirt of mail: 38 gold (cheap: the people are poor)
+    - Fifty feet of rope: 8 silver and 5 copper (cheap: the people are poor)
+    - A lantern: 2 gold and 3 silver (cheap: the people are poor)
+    - A bundle of firewood: 5 copper (dear: trees are scarce)
+    Services:
+    - A visit from a healer: 6 silver and 5 copper (cheap: healers are many)
+    - A letter written by a scribe: 13 copper (cheap: scribes are many)
+    - A guide for a day: 6 silver and 5 copper (cheap: guides are many)
+    - A messenger to the next town: 3 silver (cheap: the roads meet here)
+    - A lawyer for one case: 2 gold and 4 silver
+    - A hired hand for a day: 2 silver
+    - A hired sword for a day: 2 gold and 6 silver
+    Made here:
+    - A day's room in a warehouse: 18 copper (cheap: it is made here)
+    - A fur cloak: 1 gold and 8 silver (cheap: it is made here)
+  Market days:         On the fourth day of every week
+  Where:               In the yard beside the road
+  Sold most:           Goods from far away; furs and dried meat
+  Great fair:          A great fair is held once a year, in summer
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Furs: the cold makes them better than any from the south; they send them to a city several days off whenever there is enough to load.
+    - Tack: the trade is taught only inside the family; it leaves by road to the far towns along the highway.
+    - Leather: the merchants put out the raw stuff and collect the finished work; the dealers count on the winter camps to take it.
+    - Preserved food: the temple takes a measure of it before anyone sells; loaded carts take the road to the villages round about every few days.
+    Buys:
+    - Iron: the carriers on the road from the nearest market town charge dearly.
+    - Spices: they come up the road from the nearest market town and are gone within days.
+    - Incense: the storekeepers order it from the far towns along the highway.
+    Passes through:
+    - Wine: it changes hands here on the way from the winter camps to a city several days off.
+    Trade note:
+    - Weights and quality are checked by the people of the Old Plane, who fine without hurry and without mercy.
+    - Nothing is bought or sold on the holy day, and the rule is kept.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Golden leek scramble
+      With black pepper and split pea; eaten as hot as the mouth can bear.
+    - Tarnwick rock lichen skewers
+      Nothing but leek, dill and patience; what the carters ask for when they unhitch.
+    - Hare croquettes seared on a hot slate
+      Served with cabbage and mutton fat on the side; eaten during the Blessing of the Roads and seldom at any other time.
+    - Spiced reindeer milk cheese
+      Flavoured with dill, finished with rock lichen; nobody boasts of it, and many would miss it.
+    What people drink:
+    - Mulled wine
+      Warmed with peel and whatever spice can be found; drunk warm through the long evenings; it is brought in from outside and priced to match.
+      A bottle costs 2 silver.
+    - Watered wine
+      Cut with water so that it lasts the afternoon; the usual drink with any meal; none is made here, and every cask has paid a carrier.
+      A bottle costs 2 silver.
+    - Smoked leaf tea
+      Leaves dried over the fire and boiled long; what people order without looking at the board.
+    Taverns and inns:
+    - The Sign of the Laughing Coin (tavern)
+      House speciality: Red wine. Rough when young, kinder after a year.
+      Young people out of earshot of their parents.
+      A meal here: 8 copper.
+    - The Rest of the Candle (inn)
+      House speciality: Mead. Honey left to work through the winter.
+      Storytellers, and those who come to interrupt them.
+      A meal here: 8 copper.
+    At table:
+    - Salt is never passed from hand to hand, only set down.
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -110,8 +250,8 @@ LOCATION: Tundra - Very cold environment
 AGE: Old
 SPECIALTY: Information hub
 
-This medium trading post serves as a meeting place for travelers, and only small groups drop by now and then.
-The settlement is ramshackle and close to falling apart, and its people are distant, though they can be pleasant.
+This medium trading post serves as a meeting place for travelers, and only the odd small group stops by.
+The settlement is a rundown wreck, close to collapse, and its people are aloof, though they can be agreeable.
 
 POPULATION & GOVERNANCE:
 - Demographics: Single race - 100%
@@ -127,43 +267,71 @@ Services: Inn, Caravan Master, Healer
 Worship: Cult Location, Temple
 
 NOTABLE PLACES:
-A healer's house goes by the name of The Calm Poppy. Bills are paid in whatever the patient can spare: a basket of eggs, a mended roof, a day of company. A ledger of every illness treated here is kept, but the pages are written in a cipher that only three people ever learned.
+The Calm Poppy is a healer's house, and worth a visit. A midwife leaves a bag on the table while taking tea, and the keeper never touches it. An old rival of the keeper once came to be treated after a fall and left praising the house's care, and the two now correspond about remedies.
 
-Then there is The Humble Candle, a cult site. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+Nor should The Humble Candle, a cult site, be forgotten. The stone is the colour of dried blood in the morning and of pale milk at dusk. A pair of lovers met here every year for a lifetime and the two worn hollows in the grass are said to be where they stood.
 
 PEOPLE:
-Gerrin Halbrek, 66, is the mayor of Tarnwick. Those who meet him notice that he wears the same grey every day and is proud of the mending. He hopes to give one really good feast. He comes from the Halbrek family, common folk, and shares a home with his husband and three children.
+It is worth asking after Zandrine Berenik, a woman in her mid-fifties, who governs Tarnwick as a reeve. She is counted among the Berenik family, common folk. She lives alone since the children grew up and left. Those who meet her notice that she sleeps badly before a ruling and very well after it, whatever it was. She is looking for a way to put up every traveller stranded on the road by a gale.
 
-Amris Tolvane, an elderly woman, leads the worship at The Humble Candle as a keeper of the cult site. Her people, the Tolvane family, are people of little means. At home she has her father. She never accepts a gift without giving something small in return. She would give a great deal to repay a favour once done by a stranger.
+Osvel Lenbrake is a keeper of the cult site at The Humble Candle, and leads the worship there. He is an elderly man. Nobody doubts that he wears the same grey every day and is proud of the mending. He was born into the Lenbrake family, common folk. He sent the household away when trouble came and never called it back. He would give a great deal to mend the old altar cloth with the same pattern.
 
-Belmar Halbrek is the healer of The Calm Poppy, and is 69 years old. The first thing you notice is that he washes his hands between the sentences of bad news. He is the husband of Gerrin Halbrek, who heads the Halbrek family. He is determined to find out what a sealed letter says.
+Aurelo Marlane is a midwife and runs The Calm Poppy. He has lived 57 years. He longs to cure a stubborn wound that three healers could not close. He is someone who gives a sweet to every patient and then forgets to take one. He shares a roof with his wife and three sons: the Marlane family, common folk.
+
+Jadrek Marlane, 31, holds no rank in Tarnwick, but as a street preacher is heeded all the same. He is the son of Aurelo Marlane, who heads the Marlane family. Sooner or later, he intends to find the lost bell of the lead ewe. There is one thing to know: he sweeps the shrine at dawn before lighting anything, "so the gods see it clean".
+
+Kirsel Falgard wears no title in Tarnwick, yet as a painter speaks for many, and is 53 years old. She lives in hope of being able to bite into a fruit that ripens only beyond the southern mountains. She comes of the Falgard family, common folk, and shares her table with a 36-year-old daughter. She is, above all, someone who speaks in proverbs when worried and in riddles when happy.
+
+At 50, Isvard Versel holds no office in Tarnwick, though as a trapper he is often asked for advice. He lives with his mother, as part of the Versel family, people of little means. The first thing you notice is that he carries a lark's feather as a charm against the morning. He means to spend a day without telling anybody what he thinks.
 
 FACTIONS:
-The White Compass is a league of caravan hands, led by Gerrin Halbrek, a mayor. Little is decided here without hearing it. Its declared aim is to learn which routes the bandits have been using. Amris Tolvane is one of its people.
+The Old Plane is a guild of craftsfolk run by Aurelo Marlane, a midwife. These days it is busy trying to win the right to cut timber for guild use at a low fee. It is easy to overlook. The Penny and the Prayer holds its meeting place on terms that The Old Plane set. Kirsel Falgard owes The Old Plane twelve days of work every year and no longer remembers the loan behind it. Jadrek Marlane won a lawsuit that cost The Old Plane a quarter of its land.
 
-Some ties between neighbours are common knowledge. Belmar Halbrek spoke against Amris Tolvane at an important meeting, and she has the date written down. Amris Tolvane borrowed from Gerrin Halbrek the money to start out and has not yet finished paying it back.
+Osvel Lenbrake, a keeper of the cult site, is the head of The Penny and the Prayer, a religious charity. Jadrek Marlane is among its members. What it wants is to outbid a rival charity for the gifts of the pilgrims. It is heard now and then, and seldom obeyed.
+
+Kirsel Falgard, a painter, leads The White Mule, a league of caravan hands. It counts for little in the streets. For now it is working to train the younger drivers before they lose a wagon. It can count on Zandrine Berenik, Jadrek Marlane and Isvard Versel.
+
+Some ties between neighbours are common knowledge. Aurelo Marlane and Osvel Lenbrake brought in a neighbour's last sheaves by moonlight, and the only pay was thanks.
+
+FESTIVALS AND CUSTOMS:
+The Blessing of the Roads (spring): All the roads that meet at Tarnwick are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. The order of the day is set by The White Mule.
+
+The Feast of Many Tongues (autumn): The foreign residents of Tarnwick cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. It is organised by The White Mule. This year old resentments between two of the foreign communities may flare on the day.
+
+Customs:
+- When the snow lies heavy on the slope above Tarnwick, people speak softly and use hand signals in the high lanes. A bell is never rung on a day of heavy snow.
+- A coin is left under the lamp at the door of the post when a traveller arrives safely, and another when they leave. The coins pay for the oil, and nobody knows who counts them.
 
 RUMOURS:
-1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
-2. Three nights running the night bell of The Calm Poppy was rung and nobody was at the door; each morning a sealed jar waited on the step.
-3. Whenever Amris Tolvane proposes something, Belmar Halbrek proposes the opposite, and people have started betting on it.
+1. A cart of goods was stolen in broad daylight, and the driver says the thief waved to him pleasantly as he drove off.
+2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.
+3. A mule of The White Mule came back alone, still laden, with the harness cut.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
-2. The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.
-3. Beneath the habit there is a real grievance. Belmar Halbrek spoke against Amris Tolvane at an important meeting, and she has the date written down. Whoever settles that will have both as friends; whoever uses it will have both as enemies.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+1. The thief was a former employee, sacked unfairly, who took what he was owed and no more. The cart's owner had refused to pay him. It is a robbery but also a debt, and a fair settlement would make it right. The driver does not mind.
+2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
+3. Under Kirsel Falgard, The White Mule exists for one thing: to train the younger drivers before they lose a wagon. It works by keeping a list of honest innkeepers along the road. There was a fight by the roadside over a stolen cargo, and the survivor is hiding. The White Mule wants the survivor found before the thieves do. The cargo is still on the mule and belongs to somebody important.
 
 SECRETS:
-- Gerrin Halbrek (mayor): Broke a vow once and still keeps the pieces.
-- Amris Tolvane (keeper of the cult site): Gave a blessing she did not mean.
-- Belmar Halbrek (healer): Was somebody else in another place and left that life behind.
+- Zandrine Berenik (reeve): Has a pot that is never empty and a promise never to ask why.
+- Osvel Lenbrake (keeper of the cult site): Cannot remember the end of a certain prayer and has been mumbling to cover it.
+- Aurelo Marlane (midwife): Sells weapons to both sides of a quarrel that has not yet begun.
+- Jadrek Marlane (street preacher): Once built something that fell down, and has paid the victims in secret for years.
+- Kirsel Falgard (painter): Keeps a lantern that burns without oil and never lights it where anybody can see.
+- Isvard Versel (trapper): Is learning another trade in secret in order to leave this one.
 
 FACTIONS AT WORK:
-- The Grey Mask (hidden: a band of criminals), led by Belmar Halbrek. It wants to get hold of a ledger that names its friends. It works by keeping the favour of the people nobody else helps. Influence 3 of 5.
-- The White Compass: works by paying a share to whoever guides it through the hills. Influence 4 of 5.
+- The Old Plane: works by holding a yearly count of every tool and every debt. Influence 1 of 5.
+- The Penny and the Prayer: works by shaming the stingy gently at the feast of giving. Influence 2 of 5.
+- The White Mule: works by keeping a list of honest innkeepers along the road. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Rivalry: Neither The Grey Mask nor The White Compass doubts that the other will be gone within a year.
-- Debt: The Grey Mask helped Gerrin Halbrek to set up in business and expects not to be forgotten.
+- Debt: The Penny and the Prayer was founded with money from The White Mule that has never been repaid in full.
+- Loyalty: Isvard Versel refuses to buy from anyone who has cheated Zandrine Berenik.
+- Old grudge: Zandrine Berenik returned a borrowed horse lame, and Jadrek Marlane has not lent anything since.
+
+LEGEND TRUTHS:
+- The Calm Poppy: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+- The Humble Candle: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Tarnwick.
 
 ==========================================================================================

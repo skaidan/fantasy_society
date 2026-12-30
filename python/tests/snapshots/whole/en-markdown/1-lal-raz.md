@@ -16,7 +16,6 @@ tags: [settlement, capital]
 
 - **Type:** CAPITAL
 - **Seed:** 1234567890001
-- **Content:** 1
 - **Location:** Coastal Harbor
 - **Size:** Huge
 - **Age:** Historic
@@ -136,116 +135,371 @@ tags: [settlement, capital]
 ## NOTABLE PLACES
 
 - The Seven Anvils (Armor Smith)
-  - No order is taken after dusk, and the forge is banked with a prayer-like muttering.
-  - A set of iron hinges here was made for a door that no longer exists, and the owners keep them oiled in case it is ever found.
+  - A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost.
+  - A trick of the draught makes the flames in the forge lean toward whoever is lying, and the smith is said to charge less when they do.
 - The Patient Saddle (Stables)
-  - Each stall has a name board, and the names are the horses' own as well as the previous tenants'.
-  - The oldest stall is kept empty on purpose, and visitors are told it is reserved for an animal that has not yet arrived.
-- The Curious Lantern (Mage Shop)
-  - Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful.
-  - The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.
-- The Green Pillow (Grand Inns)
+  - A battered saddle hangs by the door and is never for sale, however much is offered.
+  - A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
+- The Hidden Moth (Mage Shop)
+  - A heavy wooden chest stands against the wall, tied with three ribbons, and no one has seen it opened.
+  - The head of the house is said to have once traded a name for a favour, and now answers to whatever is shouted.
+- The Nine Keys (Grand Inns)
   - Breakfast is served on a single long table, and sitting anywhere but the end is thought rude.
-  - The innkeeper's family has kept the same ledger for four generations, and in it every guest's name is followed by a single word describing them.
-- The Golden Abacus (Banking Houses)
-  - Every clerk wears a pair of cotton gloves, and the ledger is never touched with bare hands.
-  - The rule that no loan is made on a Monday dates from a mistake the founder never lived down.
-- Altar of the Humble Rain (Altars)
-  - Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
-  - It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from. Its keepers follow Lal'raz Faith, which honours Kassesh, The White Transcendent.
+  - A drunk guest once climbed onto the roof to sing to the moon and was found in the morning asleep in the chimney, perfectly clean.
+- The Steady Abacus (Banking Houses)
+  - Papers are never thrown away but folded into boats and stacked in the cellar.
+  - A clerk once vanished with the day's takings, and the money returned a year later with interest and an apology.
+- Altar of the Open Star (Altars)
+  - A path of flat stones leads to it, and each stone bears the name of someone who gave a coin for it.
+  - A letter addressed to the shrine arrived by courier and was answered, in an unknown hand, in the same week; the reply is pinned to a post. Its keepers hold to Lal'raz Faith, which honours Kassesh, The White Transcendent.
 
 ## PEOPLE
 
-- Malric Nelbrake, high priest (man, 64 years): rules
-  - never sits with his back to a door; wants to meet somebody who has read every book he owns
-- Alvira Trebmar, garrison general (woman, 49 years): keeps order
-  - calls every room a position; wants to learn what became of somebody she once travelled with
-- Benna Varravin, prelate (woman, 70 years): leads worship
-  - speaks softly and expects to be heard at the back; wants to bring back one of the faithful who stopped coming
-- Herrin Colvane, armorer (woman, 32 years): runs a place
+- Adrel Beslund, oracle (woman, 45 years): rules
+  - rubs the head of a hammer for luck before every blow of the day; wants to settle the matter of the border stones once and for all
+- Dessa Kargate, garrison governor (woman, 58 years): keeps order
+  - stops mid-stride at a sound nobody else caught, and is usually right; wants to see the old door of the watchhouse mended before the next storm
+- Lorna Besmarch, canon (woman, 65 years): leads worship
+  - loses gracefully and wins with an apology; wants to spend one season living only on what the wood gives
+- Dorvan Siltor, mail maker (man, 57 years): runs a place
   - The Seven Anvils
-  - knows the price of everything and the use of very little; wants to win the trust of the hardest client around
-- Aurelo Kendmoor, ostler (man, 55 years): runs a place
+  - gives travellers directions that are correct and entirely useless; wants to rid the shelves of everything bought in a hurry
+- Otmar Besmarch, horse breaker (man, 31 years): runs a place
   - The Patient Saddle
-  - wears the same grey every day and is proud of the mending; wants to clear the last of a very old credit
-- Korvan Colvane, mage (man, 35 years): runs a place
-  - The Curious Lantern
-  - turns up with mud on his boots in every season; wants to build something that will outlast him
-- Brevin Norrimar, innkeeper (woman, 44 years): runs a place
-  - The Green Pillow
-  - keeps the accounts in a book full of little drawn animals instead of figures; wants to see the business grow beyond a single house
-- Radmar Fendmoor, banker (man, 56 years): runs a place
-  - The Golden Abacus
-  - weighs every coin in the palm before putting it away; wants to settle the one account that has stayed open for years
-- Randel Norrimar, keeper of the altar (man, 35 years): runs a place
-  - The Altar of the Humble Rain
-  - never accepts a gift without giving something small in return; wants to make peace with a neighbour before it is too late
+  - will sooner give a thing away than sell it for less than it is worth; wants to see two stubborn neighbours finally share a well
+- Osmara Pardovan, enchanter (woman, 48 years): runs a place
+  - The Hidden Moth
+  - never lets a smile reach the eyes, and wears a good many of them; wants to make the finest loaf anyone has ever tasted, just once
+- Benna Fanmark, innkeeper (woman, 64 years): runs a place
+  - The Nine Keys
+  - crosses her arms and then, noticing, folds them behind the back instead; wants to see a customer leave smiling with something that is just right
+- Vundek Ardane, factor of the house (man, 67 years): runs a place
+  - The Steady Abacus
+  - offers a seat and a cup to everyone, so that nobody leaves unsold; wants to fill a whole cart with one honest day's work
+- Quenara Pruholt, sexton (woman, 57 years): runs a place
+  - The Altar of the Open Star
+  - dresses plainly in a robe of exactly one colour, mended in another; wants to ask a rival to teach her something
+- Mordela Jordun, fixer (woman, 32 years): informal leader
+  - salutes magpies with a bow, one for sorrow and two for joy; wants to weed the whole garden in a single afternoon
+- Ardeva Silsel, scholar without a chair (woman, 64 years): informal leader
+  - stretches her back with a groan whenever a decision is near; wants to find the answer to the riddle that has been asked for a hundred years
+- Kessa Kestrin, old huntsman (woman, 64 years): informal leader
+  - tastes whatever is on offer at a feast and finishes none of it; wants to stretch out in a field of tall grass and look at the clouds
+- Mirkal Corbel, foreign trader (man, 55 years): informal leader
+  - weighs a coin on the palm, then on the scale, then on the conscience; wants to build a store of grain that would last through two bad winters
+- Zavira Tirmarch, moneychanger (woman, 48 years): informal leader
+  - eats the same supper every night and calls it "variety"; wants to ride a horse across the whole valley without once using the whip
+- Oleva Edelmarch, wealthy merchant (woman, 52 years): informal leader
+  - invents small tools nobody needs and gives them away; wants to keep a regular customer who tells every friend about the shop
+- Tavaro Juldorn, herbalist (man, 38 years): informal leader
+  - praises the goods of a rival stall so loudly that people go to look; wants to wrestle in the fair and be thrown with good humour
+- Melvina Fradar, painter (woman, 52 years): informal leader
+  - will not eat anything that is not hot, and complains of the cold; wants to speak the name of somebody that is never spoken at the table
+- Dorrel Ebbrake, disgraced priest (man, 62 years): informal leader
+  - starts a rumour for the pleasure of watching it come back changed; wants to have a long walk to the hermit's cell, and a good talk at the end
+- Adomin Fanmark, minstrel (man, 29 years): informal leader
+  - holds a grudge against objects that have tripped him; wants to hear the old skipping rhymes taken up by another generation
+- Jaspen Grenness, carter (man, 41 years): informal leader
+  - raises two fingers to every passer-by, whether known or not; wants to lose a bet and pay it happily
+- Tilvar Zildar, scion of an old house (man, 56 years): informal leader
+  - looks up at every flock of birds, whatever he is doing; wants to rebuild the roof of a house that has stood empty for years
 
 ## FAMILIES
 
-- Nelbrake (common)
-  - Malric Nelbrake, 64: head of the family
-  - Leona Nelbrake, 19: daughter
-  - Naldo Nelbrake, 3: grandson
-- Trebmar (noble)
-  - Alvira Trebmar, 49: head of the family
-  - Helmina Trebmar, 68: mother
-- Varravin (craft)
-  - Benna Varravin, 70: head of the family
-  - Kendric Varravin, 68: husband
-- Colvane (craft)
-  - Herrin Colvane, 32: head of the family
-  - Korvan Colvane, 35: husband
-  - Derrin Colvane, 13: daughter
-  - Tarvin Colvane, 11: son
-- Kendmoor (common)
-  - Aurelo Kendmoor, 55: head of the family
-  - Liora Kendmoor, 55: wife
-  - Esmera Kendmoor, 28: daughter
-  - Corbin Kendmoor, 12: son
-- Norrimar (common)
-  - Brevin Norrimar, 44: head of the family
-  - Randel Norrimar, 35: brother
-- Fendmoor (merchant)
-  - Radmar Fendmoor, 56: head of the family
-  - Fenna Fendmoor, 51: wife
-  - Dalmar Fendmoor, 31: son
+- Beslund (noble)
+  - Adrel Beslund, 45: head of the family
+  - Salmar Beslund, 43: husband
+  - Isarn Beslund, 62: father
+  - Bartol Beslund, 11: son
+- Kargate (noble)
+  - Dessa Kargate, 58: head of the family
+  - Quedon Kargate, 56: husband
+- Besmarch (common)
+  - Lorna Besmarch, 65: head of the family
+  - Rosdon Besmarch, 70: husband
+  - Serafel Besmarch, 33: daughter
+  - Otmar Besmarch, 31: son
+- Siltor (craft)
+  - Dorvan Siltor, 57: head of the family
+  - Quisenne Siltor, 57: wife
+  - Abrelle Siltor, 30: daughter
+  - Nerval Siltor, 14: son
+- Pardovan (merchant)
+  - Osmara Pardovan, 48: head of the family
+  - Ismin Pardovan, 31: son
+- Fanmark (common)
+  - Benna Fanmark, 64: head of the family
+  - Grevan Fanmark, 62: husband
+  - Ibrella Fanmark, 89: mother
+  - Adomin Fanmark, 29: son
+- Ardane (merchant)
+  - Vundek Ardane, 67: head of the family
+  - came back after years away to find nobody left at home
+- Pruholt (poor)
+  - Quenara Pruholt, 57: head of the family
+  - Malric Pruholt, 54: husband
+  - Nolsia Pruholt, 75: mother
+  - Calrek Pruholt, 27: son
+- Jordun (poor)
+  - Mordela Jordun, 32: head of the family
+  - Gorvan Jordun, 55: father
+- Silsel (common)
+  - Ardeva Silsel, 64: head of the family
+  - Tandrelle Silsel, 47: daughter
+- Kestrin (common)
+  - Kessa Kestrin, 64: head of the family
+  - Senna Kestrin, 58: wife
+- Corbel (merchant)
+  - Mirkal Corbel, 55: head of the family
+  - Amrik Corbel, 84: father
+- Tirmarch (craft)
+  - Zavira Tirmarch, 48: head of the family
+  - Ravard Tirmarch, 51: husband
+  - Dunvira Tirmarch, 11: daughter
+  - Silvane Tirmarch, 4: daughter
+- Edelmarch (merchant)
+  - Oleva Edelmarch, 52: head of the family
+  - Ralvik Edelmarch, 55: husband
+  - Kesara Edelmarch, 72: mother
+  - Doresse Edelmarch, 36: daughter
+- Juldorn (common)
+  - Tavaro Juldorn, 38: head of the family
+  - Zinna Juldorn, 35: wife
+  - Soren Juldorn, 19: son
+  - Vaskia Juldorn, 15: daughter
+  - Haldrisa Juldorn, 9: daughter
+- Fradar (craft)
+  - Melvina Fradar, 52: head of the family
+  - Cadrik Fradar, 52: husband
+- Ebbrake (poor)
+  - Dorrel Ebbrake, 62: head of the family
+  - Ingvar Ebbrake, 61: husband
+  - Sigrun Ebbrake, 34: daughter
+  - Mavrik Ebbrake, 12: son
+- Grenness (common)
+  - Jaspen Grenness, 41: head of the family
+  - Virena Grenness, 37: wife
+  - Odelle Grenness, 1: daughter
+- Zildar (noble)
+  - Tilvar Zildar, 56: head of the family
+  - Esmerel Zildar, 79: mother
 
 ## FACTIONS
 
-- The Old Sword (noble house; influence 3 of 5): led by Alvira Trebmar
-  - Aim: see an heir of the house confirmed before the year ends
-- The Quiet Anvil (guild of craftsfolk; influence 4 of 5): led by Korvan Colvane
-  - Members: Herrin Colvane
-  - Aim: make the guild's patron day a holiday for everybody
-- The Grey Ledger (company of merchants; influence 3 of 5): led by Radmar Fendmoor
-  - Members: Aurelo Kendmoor
-  - Aim: win the contract to supply the settlement through the winter
-- The Steady Swan (party of the court; influence 4 of 5): led by Malric Nelbrake
-  - Members: Herrin Colvane
-  - Aim: uncover who has been writing the anonymous letters
-- The Quiet Fountain (league of burghers; influence 2 of 5): led by Brevin Norrimar
-  - Members: Benna Varravin
-  - Aim: pay for new paving of the main streets before the rains
+- The Weary Pilgrims of the Road (brotherhood of beggars; influence 3 of 5): led by Quenara Pruholt
+  - Aim: pool the day's alms in one pot so that none go hungry
+- The Order of the Empty Throne (party of the old dynasty's loyalists; influence 4 of 5): led by Tilvar Zildar
+  - Aim: gather a secret fund to support the rightful heir when the day comes
+- The Patient Anvil (guild of craftsfolk; influence 3 of 5): led by Dorvan Siltor
+  - Members: Melvina Fradar
+  - Aim: buy raw materials in bulk so every member pays less
+- The Patient Ledger (company of merchants; influence 4 of 5): led by Vundek Ardane
+  - Members: Benna Fanmark, Otmar Besmarch, Mirkal Corbel
+  - Aim: decode the price lists that foreign merchants send in cipher
+- The Settled Strangers (council of foreign residents; influence 2 of 5): led by Zavira Tirmarch
+  - Members: Mirkal Corbel, Benna Fanmark
+  - Aim: find out who among the locals wishes the community to leave
+- The Brothers of the Cold Earth (brotherhood of gravediggers; influence 2 of 5): led by Mordela Jordun
+  - Members: Oleva Edelmarch, Kessa Kestrin
+  - Aim: teach the village that the dead are not to be feared
+- The Long Ladder (party of reformers; influence 1 of 5): led by Adomin Fanmark
+  - Members: Ardeva Silsel
+  - Aim: replace the old custom of judging by favour with written rules
+- The Grey Mirror (party of the court; influence 1 of 5): led by Jaspen Grenness
+  - Aim: have a day of prayer proclaimed for the sovereign's recovery
 
 ## KNOWN BONDS
 
-- Old grudge: The Grey Ledger - The Steady Swan
-- Debt: The Steady Swan \> The Quiet Fountain
-- Loyalty: Radmar Fendmoor \> Malric Nelbrake
-- Debt: Brevin Norrimar \> Alvira Trebmar
-- Alliance: Aurelo Kendmoor - Benna Varravin
-- Alliance: Aurelo Kendmoor - Malric Nelbrake
-- Rivalry: Brevin Norrimar - Malric Nelbrake
-- Loyalty: Herrin Colvane \> Brevin Norrimar
-- Old grudge: The Old Sword - The Quiet Fountain
+- Alliance: The Patient Anvil - The Weary Pilgrims of the Road
+- Debt: The Grey Mirror \> The Long Ladder
+- Alliance: Oleva Edelmarch - Osmara Pardovan
+- Loyalty: Vundek Ardane \> Adrel Beslund
+- Loyalty: Dorvan Siltor \> Zavira Tirmarch
+- Old grudge: Adomin Fanmark - Quenara Pruholt
+- Loyalty: Lorna Besmarch \> Ardeva Silsel
+- Rivalry: The Patient Ledger - Tavaro Juldorn
+- Old grudge: Dorrel Ebbrake - Otmar Besmarch
 
 ## TIES WITH OTHER TOWNS
 
-- Korvan Colvane has a cousin in Ad Ostia: Barrel Brannel. The two have not met in years, but they send word at every festival. Neither Shas'nek nor Blesia would approve.
-- Herrin Colvane learned as an adult that Odmar Hartbrek of Millminster is a half-brother, and they have been in touch ever since.
-- Malric Nelbrake grew up with Renelle Vorlane, who left for Zassen years ago, and the two have stayed close.
-- Radmar Fendmoor's niece, Melvina Kendmoor, lives in Deepdean. Both of them still talk of paying the other a visit.
+- Ardeva Silsel has a cousin in Ad Ostia: Ilmar Tannor. The two have not met in years, but they send word at every festival. The officers of Shas'nek and Blesia would call it treason.
+- Mirkal Corbel was the first to write to Durbal Pruness of Millminster when the secret came out, and waited a season for the answer.
+- On feast days Osmara Pardovan and Senna Gerrane light a candle at the same hour, one in Lal'raz and one in Zassen, and tell nobody.
+  - For the game master: An old will leaves an inheritance to both of them, and it can be claimed only by a meeting that neither side would allow.
+- Osmara Pardovan says that Osmund Roslane, an uncle who lives in Deepdean, has the family chin and the family temper; Osmund Roslane says the same of Osmara Pardovan.
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (4)
+
+- The Night of Masks (autumn)
+  - Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.
+- The Lighting of the Great Forge (autumn)
+  - The smiths of Lal'raz bring out the oldest forge, wash it and relight it from a coal carried from the first fire of the year. They strike the anvil to the beat of a rhyme, and every child is allowed one stroke on a hot nail.
+  - It falls to The Patient Anvil to see that nothing is missing.
+- The Day of the Open Hand (winter)
+  - For one day the poor of Lal'raz are served first at every table and in every shop, and whoever is rich waits at the back. The beggars sit on benches in the square and are given the best of whatever the town can spare.
+  - The running of it is in the hands of The Weary Pilgrims of the Road.
+- The Night of the Great Light (winter)
+  - On the stormiest night expected, the beacon above Lal'raz is lit by the oldest sailor and fed with a bundle of wood from every boat. The crews who are out at sea answer with their own lamps, and the shore sits up until the last answer is seen.
+
+### Customs (3)
+
+- A sailor who comes ashore for the first time in a season is given a cup before anyone asks his name, and a bed before anyone asks his business. This is called the hospitality of the water.
+- The tide is announced from the highest roof of Lal'raz by a horn, and nobody who lives by the sea may be late to a meal because of it. A child who learns the tides before the letters is thought lucky.
+- The last shovelful of earth at any burial is thrown by a member of The Brothers of the Cold Earth, never by a relative, and it is thrown with the left hand. Nobody in Lal'raz remembers why.
+
+## LOCAL LEGENDS
+
+- The Seven Anvils
+  - Two rivals settled a quarrel with swords at dawn in front of the Seven Anvils. A priest of Kassesh, The White Transcendent who had lost their faith watched from the doorway and alone saw how it really ended. In the floor of the Seven Anvils there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. Peace was made at last by marrying two families who had never spoken, at a wedding that nobody remembers being invited to.
+  - Told today: The story is told to strangers on their first evening in Lal'raz, so that nobody can say afterwards that they were not warned.
+- The Patient Saddle
+  - A child of Lal'raz slipped away from the Patient Saddle one evening and was found three days later, unharmed and silent. It had last been seen with a hermit who came down from the hills once a year. A single coin minted in no known town is nailed to the beam above the entrance of the Patient Saddle. Thieves have tried; the coin has stayed. Out of it came a law of Lal'raz: from then on a visitor must be given bread before being asked a name.
+  - Told today: Debts made within sight of the Patient Saddle are paid on time, because it is said that its walls keep the accounts.
+- The Hidden Moth
+  - Long ago, three pilgrims on their way somewhere else broke into the Hidden Moth by night and carried off the one thing the place was proud of. Nobody dared to report it, for fear of the answer. An oak beside the Hidden Moth is hollow enough to shelter ten people. The old people say it was a door once, and that all it needs is the right key. A lamp has been kept lit at the Hidden Moth every night since, and whoever forgets to trim it does not forget twice.
+  - Told today: Mothers sing a lullaby that mentions the Hidden Moth and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+- The Nine Keys
+  - A fire began in the Nine Keys one dry night and burned until dawn. Some swear that a brotherhood that nobody names aloud started it, and others that the very same hands put it out; the tellers have never agreed. A tall mirror hangs inside the Nine Keys and shows the room as it was on a night long ago. It has been covered with a cloth ever since. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+  - Told today: After sunset it is bad luck to call the Nine Keys by its name, so people say 'the place down the lane' instead.
+- The Steady Abacus
+  - One bitter winter, when the stores of Lal'raz were nearly empty, a stranger in a grey cloak stood in the Steady Abacus and asked for help. By morning the larders were full, and nobody could say how. Chalk drawings appear on the wall beside the Steady Abacus that nobody in Lal'raz admits to making, and they are always of the same tall figure. A small memorial was set up near the Steady Abacus, and it is kept clean by people who could not say why.
+  - Told today: Recruits are marched past the Steady Abacus on their first night and must salute as they pass, and anyone who forgets gets extra watches.
+- Altar of the Open Star
+  - The sermon a surveyor with a chain and a bad temper gave at the Altar of the Open Star was judged heretical, and they were told to recant. They recanted every word, using exactly the same words, and nobody noticed. Anyone who calls out inside the Altar of the Open Star is answered a moment later by a voice that is not their own, and which says something different. The place was rebuilt, bigger and plainer, and the builders took care to leave one corner exactly as it was.
+  - Told today: Children dare each other to touch the door of the Altar of the Open Star at dusk, and the bravest wait until the first star is out.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 throne = 10 sceptres = 100 thorns
+
+### Food and drink
+
+- A loaf of bread: 3 thorns (dear: the place is rich)
+- A basket of fresh fish: 6 thorns
+- A plain meal: 8 thorns (dear: the place is rich)
+- A good meal: 4 sceptres and 5 thorns (dear: the place is rich)
+- A mug of ale: 5 thorns (dear: the place is rich)
+- A bottle of wine: 2 sceptres and 5 thorns (dear: the place is rich)
+- A bottle of fine wine: 8 thrones and 5 sceptres (dear: the place is rich)
+- A waterskin of clean water: 3 thorns (dear: the place is rich)
+
+### Lodging
+
+- A bed in the common room: 2 sceptres and 5 thorns (dear: the place is rich)
+- A private room: 1 throne and 2 sceptres (dear: the place is rich)
+- A night's stabling for a horse: 13 thorns (dear: the place is rich)
+- A hot bath: 9 thorns (dear: the place is rich)
+
+### Travel
+
+- A riding horse: 80 thrones
+- A mule: 11 thrones and 5 sceptres (dear: the place is rich)
+- A cart: 22 thrones (dear: the place is rich)
+- A day's passage by boat: 2 sceptres
+
+### Arms and gear
+
+- A dagger: 1 throne and 7 sceptres (cheap: smiths and soldiers are many)
+- A sword: 12 thrones and 5 sceptres (cheap: the garrison keeps the smiths busy)
+- A bow: 16 thrones and 5 sceptres (cheap: the woods are close)
+- A shield: 8 thrones and 5 sceptres (cheap: the garrison keeps the smiths busy)
+- A shirt of mail: 42 thrones (cheap: smiths and soldiers are many)
+- Fifty feet of rope: 7 sceptres (cheap: the ships use rope)
+- A lantern: 3 thrones and 5 sceptres (dear: the place is rich)
+- A bundle of firewood: 4 thorns
+
+### Services
+
+- A visit from a healer: 1 throne and 3 sceptres (dear: the place is rich)
+- A letter written by a scribe: 2 sceptres and 5 thorns (dear: the place is rich)
+- A guide for a day: 1 throne and 2 sceptres (dear: the place is rich)
+- A messenger to the next town: 6 sceptres (dear: the place is rich)
+- A lawyer for one case: 8 thrones (dear: the place is rich)
+- A hired hand for a day: 3 sceptres (dear: the place is rich)
+- A hired sword for a day: 3 thrones and 7 sceptres (dear: the place is rich)
+
+### Made here
+
+- A bundle of arrows: 1 throne
+- A load of timber: 1 throne and 4 sceptres (dear: the place is rich)
+
+- **Market days:** On the sixth day of every week
+- **Where:** In the main square
+- **Sold most:** Arms, mail and horses; goods off the ships
+- **Great fair:** A great fair is held once a year, in autumn
+
+## TRADE
+
+### Makes and sells
+
+- Arms: the workshops turn them out to order; the dealers count on Ad Ostia to take them.
+- Wood: the yards measure it with a notched pole; the surplus goes to Zassen.
+- Tack: the makers borrow from the buyers to get materials; most of it ends up sold to Vigdiszar.
+
+### Buys
+
+- Wine: the place buys it from Castrum Decimum.
+- Tools: they have to be brought in from Hamon's Tor.
+- Wool: nobody here makes enough, so more comes from Ad Ostia.
+
+### Passes through
+
+- Incense: brokers buy it from Vigdiszar and sell it on to Castrum Decimum without ever unpacking it.
+- Furs: they are moved from hold to cart on the quay, from Zassen to Hamon's Tor.
+
+### Trade note
+
+- The warehouses, the scales and most of the carts belong to the Patient Ledger.
+- Strangers are asked to pay in coin and in full.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Braised cheese pie
+  - Sage and plenty of juniper go into it; the boat crews take it with them when they put out.
+- Aj'Snaga mess of boiled lentil
+  - Made with nettle and a little seaweed; sold hot from doorways on cold mornings.
+- Peppery cow's milk cheese
+  - Served with hill herbs and rosemary on the side; eaten from one shared dish on the ground.
+- Thick cabbage broth
+  - Flavoured with sage, finished with seaweed; the whole street cooks it together for the Night of Masks.
+- Slow-cooked bitter orange cream pudding
+  - With apple and honey; eaten late, by candlelight, after business is done.
+
+### What people drink
+
+- White wine
+  - Dry and pale, cooled in the well when possible; what people order without looking at the board; it comes from elsewhere, so it is not cheap.
+  - A bottle costs 2 sceptres and 5 thorns.
+- Smoked leaf tea
+  - Leaves dried over the fire and boiled long; the sailors' first order ashore.
+- Fermented mare's milk
+  - Sour, fizzy and offered to every guest; drunk late, when the day's work is over.
+- Spiced root beer
+  - Fizzy, peppery and barely alcoholic; shared from one jug at the table.
+  - A mug costs 5 thorns.
+
+### Taverns and inns
+
+- The Nine Keys (inn)
+  - House speciality: Golden blackberry tart. Nothing but honey, bilberry and patience.
+  - Guards coming off duty, still in their boots.
+  - A meal here: 8 thorns.
+- The Sign of the Fat Shield (inn)
+  - House speciality: Lal'raz sour goat cheese. Seasoned with mutton fat and fennel.
+  - Sailors spending their pay faster than they earned it.
+  - A meal here: 8 thorns.
+- The Rest on the Corner (tavern)
+  - House speciality: Goat roast from the bread oven. The secret, they say, is the mutton fat and the carrot.
+  - Riders who leave their animals tied at the door.
+  - A meal here: 8 thorns.
+
+### At table
+
+- Among the Aj'Snaga, a guest is fed before being asked where they come from.
 
 ## NARRATIVE (LORE)
 
@@ -266,7 +520,7 @@ Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
 MAJOR LANDMARKS:\
 University, Great Library, Museum, Harbor Complex, Grand Palace, Central Temple, Theater, Monument District
 
-Lal'raz is the capital of the Shas'nek Theocracy. It lies in Lal'raz Parish, and the country around it is temperate deciduous forest. Its people are of the Aj'Snaga culture, and the faith here is Lal'raz Faith, which honours Kassesh, The White Transcendent. Shas'nek is wary of Blesia. The nearest places are Zassen (110 km to the north-west, by road), Ad Ostia (204 km to the south-east, by road) and Castrum Decimum (301 km to the south-east). Its coat of arms is blazoned azure, a drakkar or. The name Lal'raz means "red meadow".
+Lal'raz serves as the capital of the Shas'nek Theocracy. It sits in Lal'raz Parish, and the country around it is temperate deciduous forest. Its people belong to the Aj'Snaga culture, and the faith here is Lal'raz Faith, which honours Kassesh, The White Transcendent. Shas'nek is wary of Blesia. Not far off are Zassen (110 km to the north-west, by road), Ad Ostia (204 km to the south-east, by road) and Castrum Decimum (301 km to the south-east). The place bears arms blazoned azure, a drakkar or. The name Lal'raz translates as "red meadow".
 
 Walls enclose the settlement. No map of its streets and buildings exists, so they are left to the storyteller.
 
@@ -286,91 +540,171 @@ Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guar
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
 
 NOTABLE PLACES:\
-The Seven Anvils, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A set of iron hinges here was made for a door that no longer exists, and the owners keep them oiled in case it is ever found.
+Among the places to know is The Seven Anvils, an armorer's forge. A fine layer of iron dust coats everything, and every visitor leaves with a faint rust-coloured outline of their hand on the doorpost. A trick of the draught makes the flames in the forge lean toward whoever is lying, and the smith is said to charge less when they do.
 
-The Patient Saddle is a stable. Each stall has a name board, and the names are the horses' own as well as the previous tenants'. The oldest stall is kept empty on purpose, and visitors are told it is reserved for an animal that has not yet arrived.
+Not to be missed is The Patient Saddle, a stable. A battered saddle hangs by the door and is never for sale, however much is offered. A famous horse-thief is said to have broken in once, found the horses so well kept that he stayed a week to work, and left an apology.
 
-Visitors will hear of The Curious Lantern, a mage's shop. Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful. The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.
+The Hidden Moth, a mage's shop, deserves a mention. A heavy wooden chest stands against the wall, tied with three ribbons, and no one has seen it opened. The head of the house is said to have once traded a name for a favour, and now answers to whatever is shouted.
 
-A grand inn goes by the name of The Green Pillow. Breakfast is served on a single long table, and sitting anywhere but the end is thought rude. The innkeeper's family has kept the same ledger for four generations, and in it every guest's name is followed by a single word describing them.
+Another place worth knowing is The Nine Keys, a grand inn. Breakfast is served on a single long table, and sitting anywhere but the end is thought rude. A drunk guest once climbed onto the roof to sing to the moon and was found in the morning asleep in the chimney, perfectly clean.
 
-Then there is The Golden Abacus, a banking house. Every clerk wears a pair of cotton gloves, and the ledger is never touched with bare hands. The rule that no loan is made on a Monday dates from a mistake the founder never lived down.
+Here is The Steady Abacus, a banking house. Papers are never thrown away but folded into boats and stacked in the cellar. A clerk once vanished with the day's takings, and the money returned a year later with interest and an apology.
 
-The Altar of the Humble Rain deserves a mention. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from. Its keepers follow Lal'raz Faith, which honours Kassesh, The White Transcendent.
+The Altar of the Open Star is a place the faithful know well. A path of flat stones leads to it, and each stone bears the name of someone who gave a coin for it. A letter addressed to the shrine arrived by courier and was answered, in an unknown hand, in the same week; the reply is pinned to a post. Its keepers hold to Lal'raz Faith, which honours Kassesh, The White Transcendent.
 
 PEOPLE:\
-Malric Nelbrake, 64, is the high priest of Lal'raz. Those who meet him notice that he never sits with his back to a door. He hopes to meet somebody who has read every book he owns. He comes from the Nelbrake family, common folk, and shares a home with a 19-year-old daughter and a grandson.
+Adrel Beslund governs Lal'raz as an oracle. She is a woman in her mid-forties. Sooner or later, she intends to settle the matter of the border stones once and for all. She is, above all, someone who rubs the head of a hammer for luck before every blow of the day. She shares a roof with her husband, her father and an 11-year-old son: the Beslund family, of noble stock.
 
-Alvira Trebmar, a woman in her late forties, is the garrison general, in charge of keeping order in Lal'raz. Her people, the Trebmar family, are of noble stock. At home she has her mother. She calls every room a position. She would give a great deal to learn what became of somebody she once travelled with.
+Dessa Kargate, 58, is the garrison governor, in charge of keeping order in Lal'raz. She means to see the old door of the watchhouse mended before the next storm. She leads the Kargate family, of noble stock, and lives with her husband. The first thing you notice is that she stops mid-stride at a sound nobody else caught, and is usually right.
 
-Benna Varravin leads the worship of Lal'raz as a prelate, and is 70 years old. The first thing you notice is that she speaks softly and expects to be heard at the back. She was born into the Varravin family, craftsfolk, and lives with her husband. She is determined to bring back one of the faithful who stopped coming.
+Lorna Besmarch, aged 65, looks after the worship of Lal'raz as a canon. She is someone who loses gracefully and wins with an apology. She lives with her husband and two children, as part of the Besmarch family, common folk. She has made up her mind to spend one season living only on what the wood gives.
 
-At 32, Herrin Colvane is the armorer of The Seven Anvils. She comes from the Colvane family, craftsfolk, and shares a home with her husband and two children. She is someone who knows the price of everything and the use of very little. She wants to win the trust of the hardest client around.
+Dorvan Siltor has seen 57 winters, and runs The Seven Anvils as a mail maker. There is one thing to know: he gives travellers directions that are correct and entirely useless. He hopes to rid the shelves of everything bought in a hurry. He belongs to the Siltor family, craftsfolk, and keeps a household with his wife and two children.
 
-Aurelo Kendmoor runs The Patient Saddle as an ostler. He is a man in his mid-fifties. Those who meet him notice that he wears the same grey every day and is proud of the mending. His people, the Kendmoor family, are common folk. At home he has his wife and two children. What he wants most is to clear the last of a very old credit.
+Here lives Otmar Besmarch, 31, who is the horse breaker of The Patient Saddle. He is the son of Lorna Besmarch, who heads the Besmarch family. What he wants most is to see two stubborn neighbours finally share a well. One learns quickly that he will sooner give a thing away than sell it for less than it is worth.
 
-Korvan Colvane, 35, is in charge of The Curious Lantern as a mage. He turns up with mud on his boots in every season. He hopes to build something that will outlast him. He is the husband of Herrin Colvane, who heads the Colvane family.
+Osmara Pardovan is a woman in her late forties, and answers for The Hidden Moth as an enchanter. She longs to make the finest loaf anyone has ever tasted, just once. People say that she never lets a smile reach the eyes, and wears a good many of them. She is the head of the Pardovan family, merchants, and has a 31-year-old son at home.
 
-Brevin Norrimar, a woman in her mid-forties, is the innkeeper of The Green Pillow. The first thing you notice is that she keeps the accounts in a book full of little drawn animals instead of figures. She comes from the Norrimar family, common folk, and shares a home with her brother. She would give a great deal to see the business grow beyond a single house.
+Benna Fanmark, a woman in her mid-sixties, works as an innkeeper at The Nine Keys. Everyone who deals with her learns that she crosses her arms and then, noticing, folds them behind the back instead. The Fanmark family, common folk, is her own, and she has her husband, her mother and a 29-year-old son under her roof. She is looking for a way to see a customer leave smiling with something that is just right.
 
-Radmar Fendmoor runs The Golden Abacus as a banker, and is 56 years old. He is someone who weighs every coin in the palm before putting it away. He is determined to settle the one account that has stayed open for years. His people, the Fendmoor family, are merchants. At home he has his wife and a 31-year-old son.
+Among those who matter here is Vundek Ardane, 67, who keeps The Steady Abacus as a factor of the house. He comes of the Ardane family, merchants. He came back after years away to find nobody left at home. It is hard to miss that he offers a seat and a cup to everyone, so that nobody leaves unsold. He lives in hope of being able to fill a whole cart with one honest day's work.
 
-At 35, Randel Norrimar looks after the Altar of the Humble Rain. He is the brother of Brevin Norrimar, who heads the Norrimar family. Those who meet him notice that he never accepts a gift without giving something small in return. He wants to make peace with a neighbour before it is too late.
+It is worth asking after Quenara Pruholt, a woman in her late fifties, who takes care of the Altar of the Open Star. Nobody doubts that she dresses plainly in a robe of exactly one colour, mended in another. She wants to ask a rival to teach her something. She comes from the Pruholt family, people of little means, and shares a home with her husband, her mother and a 27-year-old son.
+
+At 32, Mordela Jordun holds no title in Lal'raz, but as a fixer is the one people listen to. She is determined to weed the whole garden in a single afternoon. She salutes magpies with a bow, one for sorrow and two for joy. She comes of the Jordun family, people of little means, and shares her table with her father.
+
+Ardeva Silsel (64) wears no title in Lal'raz, yet as a scholar without a chair speaks for many. More than anything, she wants to find the answer to the riddle that has been asked for a hundred years. She is one of the Silsel family, common folk. She lives with a 47-year-old daughter. It is said of her that she stretches her back with a groan whenever a decision is near.
+
+Kessa Kestrin holds no office in Lal'raz, though as an old huntsman she is often asked for advice, and is 64 years old. Those who meet her notice that she tastes whatever is on offer at a feast and finishes none of it. She keeps her home with her wife. The Kestrin family are common folk. She would like nothing better than to stretch out in a field of tall grass and look at the clouds.
+
+Mirkal Corbel has no office in Lal'raz, yet as a foreign trader is the one people turn to. He has lived 55 years. He is the sort who weighs a coin on the palm, then on the scale, then on the conscience. He would give a great deal to build a store of grain that would last through two bad winters. He shares a roof with his father: the Corbel family, merchants.
+
+Zavira Tirmarch holds no rank in Lal'raz, but as a moneychanger is heeded all the same. She is a woman in her late forties. She leads the Tirmarch family, craftsfolk, and lives with her husband and two daughters. She dreams of the day she can ride a horse across the whole valley without once using the whip. She is, above all, someone who eats the same supper every night and calls it "variety".
+
+Oleva Edelmarch, 52, has no official say in Lal'raz, but as a wealthy merchant her word carries. Sooner or later, she intends to keep a regular customer who tells every friend about the shop. The first thing you notice is that she invents small tools nobody needs and gives them away. She lives with her husband, her mother and a 36-year-old daughter, as part of the Edelmarch family, merchants.
+
+Tavaro Juldorn, aged 38, holds no title in Lal'raz, but as a herbalist is the one people listen to. He is someone who praises the goods of a rival stall so loudly that people go to look. He belongs to the Juldorn family, common folk, and keeps a household with his wife and three children. He means to wrestle in the fair and be thrown with good humour.
+
+Melvina Fradar has seen 52 winters, and wears no title in Lal'raz, yet as a painter speaks for many. She was born into the Fradar family, craftsfolk, and lives with her husband. There is one thing to know: she will not eat anything that is not hot, and complains of the cold. She has made up her mind to speak the name of somebody that is never spoken at the table.
+
+Here lives Dorrel Ebbrake, 62, who holds no office in Lal'raz, though as a disgraced priest he is often asked for advice. One learns quickly that he starts a rumour for the pleasure of watching it come back changed. He hopes to have a long walk to the hermit's cell, and a good talk at the end. He is the head of the Ebbrake family, people of little means, and has his husband and two children at home.
+
+Adomin Fanmark is a young man, and has no office in Lal'raz, yet as a minstrel is the one people turn to. What he wants most is to hear the old skipping rhymes taken up by another generation. People say that he holds a grudge against objects that have tripped him. He is the son of Benna Fanmark, who heads the Fanmark family.
+
+Jaspen Grenness, a man in his early forties, holds no rank in Lal'raz, but as a carter is heeded all the same. He longs to lose a bet and pay it happily. His people, the Grenness family, are common folk. At home he has his wife and a 1-year-old daughter. Everyone who deals with him learns that he raises two fingers to every passer-by, whether known or not.
+
+Among those who matter here is Tilvar Zildar, 56, who has no official say in Lal'raz, but as a scion of an old house his word carries. It is hard to miss that he looks up at every flock of birds, whatever he is doing. He comes from the Zildar family, of noble stock, and shares a home with his mother. He is looking for a way to rebuild the roof of a house that has stood empty for years.
 
 FACTIONS:\
-The Old Sword is a noble house, led by Alvira Trebmar, a garrison general. It has enough weight to tip a close decision. Its declared aim is to see an heir of the house confirmed before the year ends. The Old Sword and The Quiet Fountain parted ways long ago, and each side tells it differently.
+The Weary Pilgrims of the Road is a brotherhood of beggars. At its head is Quenara Pruholt, a sexton. For now it is working to pool the day's alms in one pot so that none go hungry. It is one of the voices that count. The Patient Anvil and The Weary Pilgrims of the Road walked behind one banner in the last great procession, and a few of their members still wear both colours.
 
-Korvan Colvane, a mage, leads The Quiet Anvil, a guild of craftsfolk. For now it is working to make the guild's patron day a holiday for everybody. It counts Herrin Colvane among its members. It is one of the strongest voices in the settlement.
+The Order of the Empty Throne, a party of the old dynasty's loyalists, takes its lead from Tilvar Zildar, a scion of an old house. Its aim is to gather a secret fund to support the rightful heir when the day comes. Few dare to cross it openly.
 
-The Grey Ledger, a company of merchants, is headed by Radmar Fendmoor, a banker. Aurelo Kendmoor is one of its people. It wants to win the contract to supply the settlement through the winter. Anyone who wants to be heard here takes its opinion into account. The Steady Swan took a contract that The Grey Ledger had spent a year trying to win.
+The Patient Anvil answers to Dorvan Siltor, a mail maker. It is a guild of craftsfolk. It has Melvina Fradar among its own. Its opinion is asked for more often than it is ignored. Its declared aim is to buy raw materials in bulk so every member pays less.
 
-The Steady Swan is a party of the court, led by Malric Nelbrake, a high priest. Few dare to cross it openly. Its declared aim is to uncover who has been writing the anonymous letters. It counts Herrin Colvane among its members. The Steady Swan pays The Quiet Fountain a share every year and calls it a gift.
+The head of The Patient Ledger, a company of merchants, is Vundek Ardane, a factor of the house. It is one of the strongest voices in the settlement. It numbers Benna Fanmark, Otmar Besmarch and Mirkal Corbel among its people. In the open, it is trying to decode the price lists that foreign merchants send in cipher. The Patient Ledger would like to see Tavaro Juldorn out of his post.
 
-Brevin Norrimar, an innkeeper, leads The Quiet Fountain, a league of burghers. For now it is working to pay for new paving of the main streets before the rains. Benna Varravin is one of its people. It is heard now and then, and seldom obeyed.
+The Settled Strangers is a council of foreign residents run by Zavira Tirmarch, a moneychanger. A few doors open to it, and a few stay shut. It wants to find out who among the locals wishes the community to leave. Its members include Mirkal Corbel and Benna Fanmark.
 
-Some ties between neighbours are common knowledge. Radmar Fendmoor has stood at Malric Nelbrake's side through two disasters, and will through the next. Brevin Norrimar owes Alvira Trebmar a large sum from a venture that went wrong, and both pretend it is small. Aurelo Kendmoor spoke up for Benna Varravin when nobody else would, and she has returned the favour more than once. Aurelo Kendmoor and Malric Nelbrake want the same things for the settlement and have learned to ask for them together. Brevin Norrimar and Malric Nelbrake want the same customers and have said so in public. Brevin Norrimar sat with Herrin Colvane through the worst week of her life.
+Mordela Jordun, a fixer, leads The Brothers of the Cold Earth, a brotherhood of gravediggers. It can count on Oleva Edelmarch and Kessa Kestrin. It has set itself to teach the village that the dead are not to be feared. It is small, but it is not ignored.
+
+The Long Ladder is a party of reformers. Its head is Adomin Fanmark, a minstrel. It numbers Ardeva Silsel among its people. It hardly counts in the settlement. What it wants is to replace the old custom of judging by favour with written rules. The Grey Mirror holds its meeting place on terms that The Long Ladder set.
+
+The Grey Mirror is a party of the court, led by Jaspen Grenness, a carter. These days it is busy trying to have a day of prayer proclaimed for the sovereign's recovery. Few have heard of it, and fewer take it seriously.
+
+Some ties between neighbours are common knowledge. Oleva Edelmarch and Osmara Pardovan served together through a hard winter and have backed each other ever since. Vundek Ardane carries the errands of Adrel Beslund to anyone at any hour. Dorvan Siltor sided with Zavira Tirmarch in a vote that cost him friends. Quenara Pruholt never returned the visit that Adomin Fanmark made when Quenara Pruholt's house burned. Lorna Besmarch keeps Ardeva Silsel's confidences, and has never had to be asked twice. Otmar Besmarch sold Dorrel Ebbrake a sick ox and never apologised.
+
+FESTIVALS AND CUSTOMS:\
+The Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.
+
+The Lighting of the Great Forge (autumn): The smiths of Lal'raz bring out the oldest forge, wash it and relight it from a coal carried from the first fire of the year. They strike the anvil to the beat of a rhyme, and every child is allowed one stroke on a hot nail. It falls to The Patient Anvil to see that nothing is missing.
+
+The Day of the Open Hand (winter): For one day the poor of Lal'raz are served first at every table and in every shop, and whoever is rich waits at the back. The beggars sit on benches in the square and are given the best of whatever the town can spare. The running of it is in the hands of The Weary Pilgrims of the Road.
+
+The Night of the Great Light (winter): On the stormiest night expected, the beacon above Lal'raz is lit by the oldest sailor and fed with a bundle of wood from every boat. The crews who are out at sea answer with their own lamps, and the shore sits up until the last answer is seen.
+
+Customs:
+
+- A sailor who comes ashore for the first time in a season is given a cup before anyone asks his name, and a bed before anyone asks his business. This is called the hospitality of the water.
+- The tide is announced from the highest roof of Lal'raz by a horn, and nobody who lives by the sea may be late to a meal because of it. A child who learns the tides before the letters is thought lucky.
+- The last shovelful of earth at any burial is thrown by a member of The Brothers of the Cold Earth, never by a relative, and it is thrown with the left hand. Nobody in Lal'raz remembers why.
 
 RUMOURS:\
-1\. A guest of The Green Pillow left a letter addressed to whoever sleeps in the room next, and the last three guests have answered it.\
-2\. Among the offerings left at the Altar of the Humble Rain, a folded note is found each dawn, and the offering beside it is gone.\
-3\. The priests have stopped the evening song at the great temple without a word of explanation.\
-4\. Offers have come to Herrin Colvane from elsewhere, and Herrin Colvane keeps refusing them for Brevin Norrimar's sake.\
-5\. Members of The Quiet Anvil are seen at The Curious Lantern every evening, whatever the weather.
+1\. A guest of The Nine Keys left a letter addressed to whoever sleeps in the room next, and the last three guests have answered it.\
+2\. A visitor to the Altar of the Open Star left a single white flower every day for a week and then stopped, and a second visitor has begun to bring red ones.\
+3\. Strangers in plain coats have started counting windows and chimneys, and they will not say who sent them.\
+4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
+5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
-2\. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.\
-3\. One priest found that the offerings are being siphoned and the rest agreed to fall silent until the thief confesses. The thief is among them and is growing desperate. Find out who, before the silence becomes a scandal or a crime.\
-4\. Three offers so far, the last from someone who knows exactly whom to approach. Herrin Colvane has not told Brevin Norrimar. If Brevin Norrimar learns it, she will be moved; if the other side learns that the price is not money, they will find it.\
-5\. Korvan Colvane belongs to The Quiet Anvil and runs The Curious Lantern, and the evening meetings serve its aim: to make the guild's patron day a holiday for everybody. The place is a convenient front. If it closes or changes hands, The Quiet Anvil must find another, and its rivals would be glad.
+2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
+3\. They are assessors for a new levy that has not yet been announced, and they have been ordered not to speak. A friendly bribe could persuade one of them to hint at the sum. The levy is high, and a quiet arrangement among the households might lower the count.\
+4\. Adrel Beslund has noticed and is saving it. The levy is small; the example is not. Jaspen Grenness is testing how far The Grey Mirror can go in its aim to have a day of prayer proclaimed for the sovereign's recovery before Adrel Beslund reacts. When Adrel Beslund does, it will be firm.\
+5\. The novices were not at fault: they had begun to see that Lorna Besmarch pursues an aim of her own in ways the faith does not approve. Lorna Besmarch sent them away to protect them, and will not say so. Find them and they may speak.
 
 SECRETS:
 
-- Malric Nelbrake (high priest): Does not believe in the cause he is known for.
-- Alvira Trebmar (garrison general): Keeps the name of a fallen comrade for whom she is saving.
-- Benna Varravin (prelate): Saved a life once and never told anyone because of what it cost.
-- Herrin Colvane (armorer): Keeps a lock of hair in a locket and says it is a charm.
-- Aurelo Kendmoor (ostler): Owes a favour to somebody who will one day come to collect.
-- Korvan Colvane (mage): Owes a debt of honour to people who no longer remember it.
-- Brevin Norrimar (innkeeper): Holds a debt that could ruin somebody respected.
-- Radmar Fendmoor (banker): Quietly overcharges whoever never checks.
-- Randel Norrimar (keeper of the altar): Gave a blessing he did not mean.
+- Adrel Beslund (oracle): Sends a share of every harvest to a roadside shrine, and says it is for the birds.
+- Dessa Kargate (garrison governor): Slips a small keepsake into a sleeve at every host's house, and has never once been caught.
+- Lorna Besmarch (canon): Is a coward in the dark and sleeps with a candle burning behind the bed.
+- Dorvan Siltor (mail maker): Sells plain water as a cure-all and dreads the day somebody tests it.
+- Otmar Besmarch (horse breaker): Once sold a counterfeit that was so good it became the standard.
+- Osmara Pardovan (enchanter): Has been feeding the birds at the window of a person who has died, because that person did.
+- Benna Fanmark (innkeeper): Has been teaching a talented apprentice the trade, and secretly planning to sell it all behind the apprentice's back.
+- Vundek Ardane (factor of the house): Was somebody else in another place, a tax collector hated enough to be hunted in the end.
+- Quenara Pruholt (sexton): Gave a blessing she did not mean.
+- Mordela Jordun (fixer): Has never actually learned to ride and borrows horses only to lead them.
+- Ardeva Silsel (scholar without a chair): Underpays the labourers by a copper a week and calls it a fee for the tools.
+- Kessa Kestrin (old huntsman): Keeps a ledger of every slight and has given up trying to add them up.
+- Mirkal Corbel (foreign trader): Has bought up the debts of a neighbour and will let them stand while the neighbour stays loyal.
+- Zavira Tirmarch (moneychanger): Has been quietly dropping prices to ruin a competitor, financed by an unknown backer.
+- Oleva Edelmarch (wealthy merchant): Runs a hidden sale from the back room on the nights of the full moon.
+- Tavaro Juldorn (herbalist): Knows where a cache of stolen goods lies and has told nobody, as it belongs to a friend.
+- Melvina Fradar (painter): Sends gifts anonymously to a person who once turned her away.
+- Dorrel Ebbrake (disgraced priest): Was refused by an order of his own faith and joined another without telling.
+- Adomin Fanmark (minstrel): Has two ambitious apprentices and has told each that the other is not as talented.
+- Jaspen Grenness (carter): Has a tame crow that steals small things and brings them back.
+- Tilvar Zildar (scion of an old house): Has an illness that makes him faint at the sight of fire, and has told everybody it is the heat.
 
 FACTIONS AT WORK:
 
-- The Old Sword: works by sending gifts at every wedding and every funeral. Influence 3 of 5.
-- The Quiet Anvil: works by slipping a coin to whoever checks the weights and measures. Influence 4 of 5.
-- The Grey Ledger: works by buying a rival's debts and holding them. Influence 3 of 5.
-- The Steady Swan: works by offering shelter to the favourites of fallen ministers. Influence 4 of 5.
-- The Quiet Fountain: works by publishing the names of those who dodge the taxes. Influence 2 of 5.
+- The Weary Pilgrims of the Road: works by walking in a long line behind the blind and the lame. Influence 3 of 5.
+- The Order of the Empty Throne: works by telling the old stories to children at the fireside in the evening. Influence 4 of 5.
+- The Swept Hearth Society (hidden: a following of a wandering prophet), led by Dorrel Ebbrake. It wants to collect enough to build a place where the prophet can speak in the dry season. It works by refusing to carry any weapon, even against thieves on the road. Influence 5 of 5.
+- The Patient Anvil: works by meeting behind closed doors before every public vote. Influence 3 of 5.
+- The Patient Ledger: works by keeping a ledger of every favour owed in the market. Influence 4 of 5.
+- The Settled Strangers: works by sending the cleverest child to learn the local law. Influence 2 of 5.
+- The Brothers of the Cold Earth: works by writing the name on a plain stone with a chisel. Influence 2 of 5.
+- The Eyes Beneath the Floor (hidden: a secret cult), led by Osmara Pardovan with Melvina Fradar and Oleva Edelmarch. It wants to expel a member who has questioned the old teaching. It works by leaving a single black feather as a sign of favour. Influence 1 of 5.
+- The Long Ladder: works by reading the laws aloud in the square on feast days. Influence 1 of 5.
+- The Grey Mirror: works by choosing what the sovereign hears first each day. Influence 1 of 5.
 
 SECRET RELATIONS:
 
-- Debt: The Old Sword promised The Quiet Anvil a favour in return for a loan, and the day to pay is near.
-- Blackmail: Herrin Colvane kept the note that Randel Norrimar wrote in anger and brings it out when a vote is close.
-- Loyalty: Benna Varravin gave Korvan Colvane a first chance when nobody else would, and he repays it with loyalty.
-- Old grudge: The founders of The Old Sword and The Steady Swan fell out, and the quarrel has outlived them.
+- Alliance: The Order of the Empty Throne and The Settled Strangers founded a school together, and each still names one of its teachers.
+- Old grudge: The Brothers of the Cold Earth and The Swept Hearth Society fought over a stray herd that was never found.
+- Alliance: The Eyes Beneath the Floor stood surety for The Patient Ledger before those who rule, and The Patient Ledger has never given it cause to regret it.
+- Blackmail: Dessa Kargate knows what Melvina Fradar did on a night years ago and reminds her of it whenever a favour is needed.
+- Blackmail: The Eyes Beneath the Floor keeps the name of Tilvar Zildar off a list of those who dodged the levy, for a price.
+- Blackmail: Mordela Jordun keeps a letter from Jaspen Grenness promising a verdict in return for a payment.
+- Rivalry: Mirkal Corbel keeps a private list of the mistakes of The Patient Anvil.
+- Debt: Kessa Kestrin paid off the creditors of Benna Fanmark, who now owes the money to Kessa Kestrin alone.
+
+FESTIVAL HOOKS:
+
+- The Night of Masks: This year a rival means to use the masks to settle a score in the dark.
+- The Day of the Open Hand: This year a rich man has been seen disguised in the queue, and nobody knows what he wants.
+
+LEGEND TRUTHS:
+
+- The Seven Anvils: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
+- The Patient Saddle: There really is something under the Patient Saddle: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+- The Hidden Moth: A descendant of the one at the heart of the story lives in Lal'raz without knowing it, and a letter that will change that is already on the road.
+- The Nine Keys: The only person who saw what really happened is still alive, very old, and lives in Lal'raz. They will talk to anyone who brings honey cake.
+- The Steady Abacus: The only written account is kept by a bookbinder in Lal'raz, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.
+- Altar of the Open Star: Whoever keeps the law in Lal'raz holds a closed file on the matter and has twice refused to let anyone read it.
 
 ## Nearby towns in this world
 
@@ -379,3 +713,11 @@ SECRET RELATIONS:
 - [Castrum Decimum](94-castrum-decimum.md) (301 km to the south-east)
 - [Vigdiszar](69-vigdiszar.md) (454 km to the south-east)
 - [Hamon's Tor](20-hamon-s-tor.md) (786 km to the west)
+
+## Trade partners in this world
+
+- [Ad Ostia](2-ad-ostia.md)
+- [Zassen](16-zassen.md)
+- [Vigdiszar](69-vigdiszar.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Hamon's Tor](20-hamon-s-tor.md)

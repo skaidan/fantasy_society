@@ -44,7 +44,6 @@ from typing import Any, ClassVar
 import fantasy_lore
 from fantasy_lore import dice, tables
 from fantasy_lore.city_profile import load_city_profile
-from fantasy_lore.content import check_content, using_content
 from fantasy_lore.district_lore import district_paragraphs
 from fantasy_lore.enclave import EnclaveGenerator
 from fantasy_lore.hooks import lore_text
@@ -661,9 +660,9 @@ def pools() -> list[Pool]:
     soc = "society stream; not used before in this settlement"
     role = soc + "; half the draws take the role's"
     own = "own stream"
-    # the frames are counted: in versions 1 to 8 by position in the list, from version 9 on by
-    # position in an order of the settlement and the slot (``content.framed``), with no stream
-    order = " (version 9: in the settlement's own order)"
+    # the frames are counted by position in an order of the settlement and the slot
+    # (``pickers.framed``), with no stream
+    order = " (in the settlement's own order)"
     return [
         Pool("society_traits", "TRAITS", soc, "any person"),
         Pool("society_traits", "ROLE_TRAITS", role, "role of the person", "keyed"),
@@ -960,19 +959,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     parser.add_argument("--profiles", type=Path, help="a folder of profiles, instead of --count")
     parser.add_argument("--json", type=Path, help="also write the numbers to this file")
-    parser.add_argument(
-        "--content",
-        type=int,
-        default=None,
-        help="content version of every settlement (default: the latest)",
-    )
     args = parser.parse_args(argv)
-    with using_content(check_content(args.content)):
-        if args.profiles is not None:
-            run = run_profiles(args.profiles)
-        else:
-            types = [SettlementType(t) for t in args.type] if args.type else list(SettlementType)
-            run = run_mixed(args.count, args.seed, types)
+    if args.profiles is not None:
+        run = run_profiles(args.profiles)
+    else:
+        types = [SettlementType(t) for t in args.type] if args.type else list(SettlementType)
+        run = run_mixed(args.count, args.seed, types)
     sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[union-attr]
     print(report(run))
     if args.json is not None:

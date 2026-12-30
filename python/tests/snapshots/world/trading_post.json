@@ -2,7 +2,6 @@
   "settlement_type": "trading_post",
   "name": "Deepdean",
   "seed": 1234567890030,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"
@@ -105,12 +104,12 @@
         "es": "El Prisma Plateado"
       },
       "trait": {
-        "en": "A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.",
-        "es": "En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora."
+        "en": "A soft chime sounds in the walls each time a door opens, and the pitch depends on who has entered.",
+        "es": "Un tañido suave suena en las paredes cada vez que se abre una puerta, y el tono depende de quien haya entrado."
       },
       "story": {
-        "en": "An experiment gone wrong once turned every candle in the house blue for a month, and the owners kept the blue candles as a precaution.",
-        "es": "Un experimento fallido volvió azules todas las velas de la casa durante un mes, y los dueños conservaron las velas azules por precaución."
+        "en": "The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.",
+        "es": "El letrero sobre la puerta ha cambiado de texto tres veces sin que nadie lo repintara, y los dueños aseguran que no les importa."
       }
     },
     {
@@ -121,200 +120,306 @@
         "es": "La Lanzadera Firme"
       },
       "trait": {
-        "en": "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
-        "es": "Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió."
+        "en": "Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away.",
+        "es": "Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca."
       },
       "story": {
-        "en": "The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.",
-        "es": "La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual."
+        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
+        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "danvel-hendrake",
-        "name": "Danvel Hendrake",
-        "gender": "m",
-        "age": 65,
-        "family": "family-hendrake",
+        "id": "ardeva-calderin",
+        "name": "Ardeva Calderin",
+        "gender": "f",
+        "age": 43,
+        "family": "family-calderin",
         "profession": {
-          "en": "mayor",
-          "es": "alcalde"
+          "en": "chief magistrate",
+          "es": "magistrada principal"
         },
         "role": "ruler",
+        "trait": {
+          "en": "rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look",
+          "es": "premia al portador de malas noticias con una copa de vino y al de buenas con una mirada larga"
+        },
+        "motivation": {
+          "en": "find a dress or coat in the very colour of the dawn",
+          "es": "encontrar un vestido o un abrigo del color mismo del alba"
+        },
+        "secret": {
+          "en": "has been receiving threats for months and says nothing, so as not to look weak",
+          "es": "recibe amenazas desde hace meses y no dice nada para no parecer débil"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "zavira-cellarin",
+        "name": "Zavira Cellarin",
+        "gender": "f",
+        "age": 28,
+        "family": "family-cellarin",
+        "profession": {
+          "en": "guard lieutenant",
+          "es": "teniente de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "looks at a stranger's boots before looking at the face",
+          "es": "se fija en las botas de cada forastero antes que en su cara"
+        },
+        "motivation": {
+          "en": "restore the good name of somebody blamed unjustly",
+          "es": "devolver el buen nombre a alguien a quien se culpó sin razón"
+        },
+        "secret": {
+          "en": "once chased the wrong person and still wonders what became of the right one",
+          "es": "persiguió una vez a la persona equivocada y aún se pregunta qué fue de la acertada"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "torben-nelbrake",
+        "name": "Torben Nelbrake",
+        "gender": "m",
+        "age": 63,
+        "family": "family-nelbrake",
+        "profession": {
+          "en": "master of rites",
+          "es": "maestro de ritos"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "carries a small bowl for collecting rain and offers it to the sick",
+          "es": "lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos"
+        },
+        "motivation": {
+          "en": "mend the old altar cloth with the same pattern",
+          "es": "remendar el viejo paño del altar con el mismo dibujo"
+        },
+        "secret": {
+          "en": "was promised a promotion by a patron for a favour that has not yet been asked",
+          "es": "le prometió un ascenso un protector a cambio de un favor que aún no le han pedido"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ravissa-calderin",
+        "name": "Ravissa Calderin",
+        "gender": "f",
+        "age": 37,
+        "family": "family-calderin",
+        "profession": {
+          "en": "astronomer",
+          "es": "astrónoma"
+        },
+        "role": "keeper",
         "trait": {
           "en": "chews a sprig of mint and points with it",
           "es": "mastica una ramita de menta y señala con ella"
         },
         "motivation": {
-          "en": "leave one decision to somebody else",
-          "es": "dejar una decisión en manos de otra persona"
+          "en": "be rid of a nightmare that comes every year",
+          "es": "librarse de una pesadilla que vuelve cada año"
         },
         "secret": {
-          "en": "has never read the old laws in full",
-          "es": "nunca ha leído las leyes antiguas enteras"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "melvina-kendmoor",
-        "name": "Melvina Kendmoor",
-        "gender": "f",
-        "age": 39,
-        "family": "family-kendmoor",
-        "profession": {
-          "en": "captain of the guard",
-          "es": "capitana de la guardia"
-        },
-        "role": "law",
-        "trait": {
-          "en": "wears a whistle on a cord and has been heard to blow it only once",
-          "es": "lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez"
-        },
-        "motivation": {
-          "en": "put right a mistake nobody else remembers",
-          "es": "enmendar un error que nadie más recuerda"
-        },
-        "secret": {
-          "en": "takes small gifts for looking the other way and calls them thanks",
-          "es": "acepta pequeños regalos por mirar hacia otro lado y los llama agradecimientos"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "marvela-hendrake",
-        "name": "Marvela Hendrake",
-        "gender": "f",
-        "age": 71,
-        "family": "family-hendrake",
-        "profession": {
-          "en": "keeper of the cult site",
-          "es": "guardiana del lugar de culto"
-        },
-        "role": "worship",
-        "trait": {
-          "en": "will lend anything except her pen",
-          "es": "presta cualquier cosa menos la pluma"
-        },
-        "motivation": {
-          "en": "answer a doubt that has outlasted every prayer",
-          "es": "responder a una duda que ha sobrevivido a todas las oraciones"
-        },
-        "secret": {
-          "en": "keeps a forbidden book hidden in a bread box",
-          "es": "guarda un libro prohibido escondido en una panera"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "edrina-pellmoor",
-        "name": "Edrina Pellmoor",
-        "gender": "f",
-        "age": 43,
-        "family": "family-pellmoor",
-        "profession": {
-          "en": "tower mage",
-          "es": "maga de la torre"
-        },
-        "role": "keeper",
-        "trait": {
-          "en": "ties and unties a bit of string while others talk",
-          "es": "anuda y desanuda un trozo de cordel mientras los demás hablan"
-        },
-        "motivation": {
-          "en": "make peace with a neighbour before it is too late",
-          "es": "hacer las paces con un vecino antes de que sea tarde"
-        },
-        "secret": {
-          "en": "is slowly going deaf and reads lips to hide it",
-          "es": "va perdiendo el oído y lee los labios para disimularlo"
+          "en": "takes a rebuke meant for a friend and bears it without a word",
+          "es": "recibe una reprimenda destinada a un amigo y la soporta sin decir nada"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "ilmar-selmoor",
-        "name": "Ilmar Selmoor",
+        "id": "harlan-dremond",
+        "name": "Harlan Dremond",
         "gender": "m",
-        "age": 27,
-        "family": "family-selmoor",
+        "age": 60,
+        "family": "family-dremond",
         "profession": {
           "en": "weaver",
           "es": "tejedor"
         },
         "role": "keeper",
         "trait": {
-          "en": "never sits with his back to a door",
-          "es": "nunca se sienta de espaldas a una puerta"
+          "en": "listens with the whole body, leaning forward and nodding too much",
+          "es": "escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado"
         },
         "motivation": {
-          "en": "close one deal that nobody else could match",
-          "es": "cerrar un trato que nadie más pudiera igualar"
+          "en": "be forgiven for something without having to say what it was",
+          "es": "obtener perdón por algo sin tener que decir qué fue"
         },
         "secret": {
-          "en": "quietly overcharges whoever never checks",
-          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+          "en": "holds a debt that could ruin somebody respected",
+          "es": "posee una deuda capaz de arruinar a alguien respetado"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "quenara-casvane",
+        "name": "Quenara Casvane",
+        "gender": "f",
+        "age": 57,
+        "family": "family-casvane",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rica mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "can name the origin of any cloth, spice or timber with a sniff",
+          "es": "reconoce el origen de cualquier tela, especia o madera con un olfateo"
+        },
+        "motivation": {
+          "en": "refuse an offer that insults the goods and have it respected",
+          "es": "rechazar una oferta que ofende al género y que se respete"
+        },
+        "secret": {
+          "en": "has been marking up the cost of freight to customers while a carter secretly gives a rebate",
+          "es": "recarga a los clientes el coste del transporte mientras un carretero le hace en secreto un descuento"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "vorkia-alverand",
+        "name": "Vorkia Alverand",
+        "gender": "f",
+        "age": 33,
+        "family": "family-alverand",
+        "profession": {
+          "en": "trapper",
+          "es": "trampera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "shifts her weight from foot to foot when told good news",
+          "es": "cambia el peso de un pie al otro cuando le dan una buena noticia"
+        },
+        "motivation": {
+          "en": "be caught in a thunderstorm on a hilltop and laugh about it",
+          "es": "sorprenderse en una tormenta en lo alto de una colina y reírse luego"
+        },
+        "secret": {
+          "en": "spends evenings in a place nobody would expect, and wears a hood there",
+          "es": "pasa las tardes en un sitio que nadie imaginaría, y allí lleva capucha"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "dalmin-gritor",
+        "name": "Dalmin Gritor",
+        "gender": "m",
+        "age": 69,
+        "family": "family-gritor",
+        "profession": {
+          "en": "old huntsman",
+          "es": "viejo cazador"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "cooks too much and presses the rest on whoever is near",
+          "es": "cocina de más y le planta el resto a quien tiene cerca"
+        },
+        "motivation": {
+          "en": "find the source of the strange noise in the walls",
+          "es": "descubrir el origen del ruido extraño en las paredes"
+        },
+        "secret": {
+          "en": "rewrote the story of a famous victory so that he appears in it",
+          "es": "reescribió la historia de una famosa victoria para aparecer en ella"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-hendrake",
-        "surname": "Hendrake",
+        "id": "family-calderin",
+        "surname": "Calderin",
         "standing": "common",
-        "head": "danvel-hendrake",
+        "head": "ardeva-calderin",
         "members": [
           {
-            "name": "Danvel Hendrake",
-            "gender": "m",
-            "age": 65,
+            "name": "Ardeva Calderin",
+            "gender": "f",
+            "age": 43,
             "kinship": "head",
-            "person": "danvel-hendrake"
+            "person": "ardeva-calderin"
           },
           {
-            "name": "Marvela Hendrake",
+            "name": "Ravissa Calderin",
             "gender": "f",
-            "age": 71,
-            "kinship": "sibling",
-            "person": "marvela-hendrake"
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-kendmoor",
-        "surname": "Kendmoor",
-        "standing": "common",
-        "head": "melvina-kendmoor",
-        "members": [
-          {
-            "name": "Melvina Kendmoor",
-            "gender": "f",
-            "age": 39,
-            "kinship": "head",
-            "person": "melvina-kendmoor"
+            "age": 37,
+            "kinship": "spouse",
+            "person": "ravissa-calderin"
           },
           {
-            "name": "Kelmira Kendmoor",
+            "name": "Mirel Calderin",
+            "gender": "f",
+            "age": 13,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Aldis Calderin",
+            "gender": "f",
+            "age": 5,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Corisa Calderin",
             "gender": "f",
             "age": 2,
             "kinship": "child",
             "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-cellarin",
+        "surname": "Cellarin",
+        "standing": "common",
+        "head": "zavira-cellarin",
+        "members": [
+          {
+            "name": "Zavira Cellarin",
+            "gender": "f",
+            "age": 28,
+            "kinship": "head",
+            "person": "zavira-cellarin"
           },
           {
-            "name": "Harlan Kendmoor",
+            "name": "Fendor Cellarin",
             "gender": "m",
-            "age": 0,
+            "age": 32,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Madrin Cellarin",
+            "gender": "m",
+            "age": 4,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Kesara Cellarin",
+            "gender": "f",
+            "age": 3,
             "kinship": "child",
             "person": null
           }
@@ -326,70 +431,151 @@
         }
       },
       {
-        "id": "family-pellmoor",
-        "surname": "Pellmoor",
+        "id": "family-nelbrake",
+        "surname": "Nelbrake",
         "standing": "common",
-        "head": "edrina-pellmoor",
+        "head": "torben-nelbrake",
         "members": [
           {
-            "name": "Edrina Pellmoor",
-            "gender": "f",
-            "age": 43,
+            "name": "Torben Nelbrake",
+            "gender": "m",
+            "age": 63,
             "kinship": "head",
-            "person": "edrina-pellmoor"
+            "person": "torben-nelbrake"
           },
           {
-            "name": "Ulmar Pellmoor",
+            "name": "Adrel Nelbrake",
+            "gender": "f",
+            "age": 73,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-dremond",
+        "surname": "Dremond",
+        "standing": "common",
+        "head": "harlan-dremond",
+        "members": [
+          {
+            "name": "Harlan Dremond",
             "gender": "m",
-            "age": 37,
+            "age": 60,
+            "kinship": "head",
+            "person": "harlan-dremond"
+          },
+          {
+            "name": "Yestra Dremond",
+            "gender": "f",
+            "age": 89,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-casvane",
+        "surname": "Casvane",
+        "standing": "common",
+        "head": "quenara-casvane",
+        "members": [
+          {
+            "name": "Quenara Casvane",
+            "gender": "f",
+            "age": 57,
+            "kinship": "head",
+            "person": "quenara-casvane"
+          },
+          {
+            "name": "Lekard Casvane",
+            "gender": "m",
+            "age": 60,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-alverand",
+        "surname": "Alverand",
+        "standing": "common",
+        "head": "vorkia-alverand",
+        "members": [
+          {
+            "name": "Vorkia Alverand",
+            "gender": "f",
+            "age": 33,
+            "kinship": "head",
+            "person": "vorkia-alverand"
+          },
+          {
+            "name": "Enrel Alverand",
+            "gender": "m",
+            "age": 29,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Felmar Pellmoor",
+            "name": "Ilvane Alverand",
+            "gender": "f",
+            "age": 10,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-gritor",
+        "surname": "Gritor",
+        "standing": "common",
+        "head": "dalmin-gritor",
+        "members": [
+          {
+            "name": "Dalmin Gritor",
             "gender": "m",
-            "age": 64,
+            "age": 69,
+            "kinship": "head",
+            "person": "dalmin-gritor"
+          },
+          {
+            "name": "Asmira Gritor",
+            "gender": "f",
+            "age": 72,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Quillan Gritor",
+            "gender": "m",
+            "age": 89,
             "kinship": "parent",
             "person": null
           },
           {
-            "name": "Merrin Pellmoor",
-            "gender": "f",
-            "age": 6,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-selmoor",
-        "surname": "Selmoor",
-        "standing": "common",
-        "head": "ilmar-selmoor",
-        "members": [
-          {
-            "name": "Ilmar Selmoor",
+            "name": "Falmor Gritor",
             "gender": "m",
-            "age": 27,
-            "kinship": "head",
-            "person": "ilmar-selmoor"
-          },
-          {
-            "name": "Isaura Selmoor",
-            "gender": "f",
-            "age": 24,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Delric Selmoor",
-            "gender": "m",
-            "age": 8,
+            "age": 38,
             "kinship": "child",
             "person": null
           }
@@ -403,106 +589,154 @@
     ],
     "factions": [
       {
-        "id": "faction-red-chisel",
-        "kind": "guild",
+        "id": "faction-steady-ledger",
+        "kind": "merchants",
         "name": {
-          "en": "The Red Chisel",
-          "es": "El Cincel Rojo"
+          "en": "The Steady Ledger",
+          "es": "El Libro Firme"
         },
-        "leader": "ilmar-selmoor",
+        "leader": "harlan-dremond",
         "members": [],
         "goal": {
-          "en": "win a seat where the rules of the place are made",
-          "es": "conseguir un puesto donde se dictan las normas del lugar"
+          "en": "have the tolls lowered for its own caravans",
+          "es": "lograr que bajen los peajes para sus caravanas"
         },
         "method": {
-          "en": "slipping a coin to whoever checks the weights and measures",
-          "es": "untando a quien controla pesos y medidas"
+          "en": "offering a just price to the first buyer and a high one to the rest",
+          "es": "ofreciendo un precio justo al primer comprador y uno alto a los demás"
         },
-        "influence": 1,
+        "influence": 2,
         "public": true
       },
       {
-        "id": "faction-patient-lens",
-        "kind": "scholars",
+        "id": "faction-quiet-candle",
+        "kind": "temple",
         "name": {
-          "en": "The Patient Lens",
-          "es": "La Lente Paciente"
+          "en": "The Quiet Candle",
+          "es": "La Vela Callada"
         },
-        "leader": "edrina-pellmoor",
+        "leader": "torben-nelbrake",
         "members": [],
         "goal": {
-          "en": "recover the notes of a master who died without heirs",
-          "es": "recuperar los apuntes de un maestro que murió sin herederos"
+          "en": "win a garden where the herbs for the sick can be grown",
+          "es": "conseguir un huerto donde cultivar las hierbas para los enfermos"
         },
         "method": {
-          "en": "offering its learning to both sides of a quarrel",
-          "es": "ofreciendo su saber a ambos lados de una disputa"
+          "en": "blessing the fields of those who give a tenth, and only those",
+          "es": "bendiciendo los campos de quienes dan el diezmo, y solo esos"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-nameless-clerks",
+        "kind": "spies",
+        "name": {
+          "en": "The Nameless Clerks",
+          "es": "Los Escribientes sin Nombre"
+        },
+        "leader": "zavira-cellarin",
+        "members": [
+          "dalmin-gritor",
+          "ravissa-calderin",
+          "quenara-casvane"
+        ],
+        "goal": {
+          "en": "buy a share in a business that sends goods to the border",
+          "es": "comprar una parte de un negocio que envíe mercancías a la frontera"
+        },
+        "method": {
+          "en": "hiding a message in the hollow of a walking stick",
+          "es": "ocultando un mensaje en el hueco de un bastón"
         },
         "influence": 1,
-        "public": true
+        "public": false
       }
     ],
     "relations": [
       {
-        "source": "faction-patient-lens",
+        "source": "faction-nameless-clerks",
         "source_type": "faction",
-        "target": "faction-red-chisel",
+        "target": "faction-steady-ledger",
         "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "The Patient Lens and The Red Chisel have agreed not to meddle in each other's business, and the agreement has held.",
-          "es": "La Lente Paciente y El Cincel Rojo han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene."
-        },
-        "known": true
-      },
-      {
-        "source": "ilmar-selmoor",
-        "source_type": "person",
-        "target": "danvel-hendrake",
-        "target_type": "person",
-        "kind": "blackmail",
-        "reason": {
-          "en": "Ilmar Selmoor kept the note that Danvel Hendrake wrote in anger and brings it out when a vote is close.",
-          "es": "Ilmar Selmoor guardó la nota que Danvel Hendrake escribió con rabia y la saca a relucir cuando una votación anda reñida."
+          "en": "The Nameless Clerks and The Steady Ledger speak well of each other to strangers, and the strangers have noticed.",
+          "es": "Los Escribientes sin Nombre y El Libro Firme se elogian ante los forasteros, y los forasteros se han dado cuenta."
         },
         "known": false
       },
       {
-        "source": "faction-patient-lens",
+        "source": "faction-quiet-candle",
         "source_type": "faction",
-        "target": "melvina-kendmoor",
-        "target_type": "person",
-        "kind": "alliance",
+        "target": "faction-steady-ledger",
+        "target_type": "faction",
+        "kind": "old_grudge",
         "reason": {
-          "en": "Melvina Kendmoor once saved a member of The Patient Lens from a fine and never charged for it.",
-          "es": "Melvina Kendmoor libró de una multa a un miembro de la Lente Paciente y nunca cobró por ello."
+          "en": "The founders of The Quiet Candle and The Steady Ledger quarrelled over a bell, and it was never hung.",
+          "es": "Los fundadores de la Vela Callada y del Libro Firme se pelearon por una campana, y nunca se colgó."
         },
         "known": true
       },
       {
-        "source": "faction-patient-lens",
-        "source_type": "faction",
-        "target": "marvela-hendrake",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "The Patient Lens has made Marvela Hendrake its voice with those who rule.",
-          "es": "La Lente Paciente ha hecho de Marvela Hendrake su voz ante quienes mandan."
-        },
-        "known": true
-      },
-      {
-        "source": "marvela-hendrake",
+        "source": "zavira-cellarin",
         "source_type": "person",
-        "target": "edrina-pellmoor",
+        "target": "ardeva-calderin",
         "target_type": "person",
-        "kind": "blackmail",
+        "kind": "debt",
         "reason": {
-          "en": "Edrina Pellmoor would pay dearly for a letter in her own hand that Marvela Hendrake keeps locked away.",
-          "es": "Edrina Pellmoor pagaría muy caro por una carta de su puño y letra que Marvela Hendrake guarda bajo llave."
+          "en": "Zavira Cellarin sold Ardeva Calderin a cow that turned out to be barren, and owes the price back.",
+          "es": "Zavira Cellarin vendió a Ardeva Calderin una vaca que resultó estéril, y debe devolver el precio."
         },
         "known": false
+      },
+      {
+        "source": "faction-steady-ledger",
+        "source_type": "faction",
+        "target": "ravissa-calderin",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Steady Ledger sells below cost whatever Ravissa Calderin sells, and has done so for a year.",
+          "es": "El Libro Firme vende por debajo del coste lo mismo que vende Ravissa Calderin, y lleva un año haciéndolo."
+        },
+        "known": true
+      },
+      {
+        "source": "dalmin-gritor",
+        "source_type": "person",
+        "target": "harlan-dremond",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Harlan Dremond broke a promise to build a cart for Dalmin Gritor, and Dalmin Gritor had to carry the harvest home on foot.",
+          "es": "Harlan Dremond incumplió la promesa de construir un carro para Dalmin Gritor, y Dalmin Gritor tuvo que acarrear la cosecha a pie."
+        },
+        "known": false
+      },
+      {
+        "source": "quenara-casvane",
+        "source_type": "person",
+        "target": "torben-nelbrake",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Torben Nelbrake knocked down the lean-to that Quenara Casvane had built against a shared wall.",
+          "es": "Torben Nelbrake derribó el cobertizo que Quenara Casvane había levantado contra el muro compartido."
+        },
+        "known": true
+      },
+      {
+        "source": "vorkia-alverand",
+        "source_type": "person",
+        "target": "ardeva-calderin",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour.",
+          "es": "Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora."
+        },
+        "known": true
       }
     ]
   },
@@ -541,47 +775,1085 @@
     ],
     "features": []
   },
+  "festivals": [
+    {
+      "key": "boats_blessing",
+      "name": {
+        "en": "The Blessing of the Boats",
+        "es": "La Bendición de las Barcas"
+      },
+      "season": "spring",
+      "text": {
+        "en": "Every boat of Deepdean is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.",
+        "es": "Todas las barcas de Deepdean se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada."
+      },
+      "leader": {
+        "en": "The Quiet Candle",
+        "es": "La Vela Callada"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-quiet-candle",
+      "hook": {
+        "en": "This year a storm is brewing out at sea, and the launch may have to be put off.",
+        "es": "Este año se está formando una tormenta mar adentro y puede que haya que aplazar la botadura."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "wheel_day",
+      "name": {
+        "en": "The Day of the Wheel",
+        "es": "El Día de la Rueda"
+      },
+      "season": "summer",
+      "text": {
+        "en": "The carters of Deepdean bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year.",
+        "es": "Los carreteros de Deepdean sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año."
+      },
+      "hook": {
+        "en": "This year the roads are rutted and an axle may break in front of the whole crowd.",
+        "es": "Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "names_dead",
+      "name": {
+        "en": "The Night of Names",
+        "es": "La Noche de los Nombres"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves.",
+        "es": "Pasada la puesta de sol se leen en voz alta, uno a uno, los nombres de todos los que murieron durante el año, y se deja una lucecita por cada uno. Nadie habla entre un nombre y otro, y las luces se dejan consumir solas."
+      },
+      "leader": {
+        "en": "Torben Nelbrake (master of rites)",
+        "es": "Torben Nelbrake (maestro de ritos)"
+      },
+      "leader_kind": "person",
+      "leader_id": "torben-nelbrake",
+      "hook": {
+        "en": "This year one name on the list was added by someone who wants a living person to be taken for dead.",
+        "es": "Este año alguien ha añadido a la lista un nombre para que una persona viva pase por muerta."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "coast_no_whistle",
+      "text": {
+        "en": "Nobody whistles on the shore, in a boat or on a quay, for fear of calling up the wind. A person who forgets scratches the mast three times and spits over the side.",
+        "es": "Nadie silba en la orilla, en una barca ni en un muelle, por miedo a llamar al viento. Quien se olvida rasca tres veces el mástil y escupe por la borda."
+      }
+    },
+    {
+      "key": "indoor_whistle",
+      "text": {
+        "en": "Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.",
+        "es": "Nadie silba dentro de casa, porque se dice que llama al viento a entrar. A un niño que silba se le hace apagar tres velas para espantarlo."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "foundling",
+        "pilgrims",
+        "bare_footprints",
+        "great_dyke",
+        "owing_favour",
+        "repeats"
+      ],
+      "text": {
+        "en": "A baby was left on the step of the Silver Prism in a basket lined with fine cloth. Three pilgrims on their way somewhere else took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. In the floor of the Silver Prism there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. A dyke was built afterwards, far higher than it needed to be, and Deepdean explains this as plain caution.",
+        "es": "Dejaron a un bebé en el escalón del Prisma Plateado, en una cesta forrada de tela fina. Tres peregrinos que iban de camino a otra parte lo acogieron y lo criaron, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. En el suelo del Prisma Plateado hay huellas de pies descalzos hundidas en la piedra, y apuntan hacia la bodega. Por mucho que se friegue el suelo, siguen ahí. Después se construyó un dique mucho más alto de lo necesario, y en Deepdean lo explican como simple prudencia."
+      },
+      "saying": {
+        "en": "'To owe the Silver Prism a favour' is how people say that somebody will end up paying back far more than they borrowed.",
+        "es": "«Deberle un favor al Prisma Plateado» es la manera de decir que alguien acabará pagando mucho más de lo que pidió."
+      },
+      "truth": {
+        "en": "It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.",
+        "es": "Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "duel",
+        "brothers",
+        "ferry_rope",
+        "left_town",
+        "hurry_past",
+        "small_sting"
+      ],
+      "text": {
+        "en": "Two rivals settled a quarrel with swords at dawn in front of the Steady Shuttle. Three brothers from beyond the hills watched from the doorway and alone saw how it really ended. A rope worn smooth hangs from an iron ring on the bank near the Steady Shuttle. It sways against the current, and nobody has ever seen a boat tied to it. Three brothers from beyond the hills left Deepdean soon afterwards, and nobody ever saw them on the road again.",
+        "es": "Dos rivales zanjaron una disputa a espada, al amanecer, delante de la Lanzadera Firme. Tres hermanos de más allá de las colinas lo miraron desde la puerta y fueron los únicos en ver cómo terminó de verdad. Una soga gastada y lisa cuelga de una argolla de hierro en la orilla cerca de la Lanzadera Firme. Se mece contra la corriente, y nadie ha visto nunca un barco amarrado a ella. Tres hermanos de más allá de las colinas se fueron de Deepdean poco después, y nadie volvió a verlos en el camino."
+      },
+      "saying": {
+        "en": "Everyone hurries past the Steady Shuttle after dark, and everyone says it is only because they are cold.",
+        "es": "Todos pasan deprisa ante la Lanzadera Firme al anochecer, y todos dicen que es solo porque tienen frío."
+      },
+      "truth": {
+        "en": "Something real remains of it, and it is small. Whoever spends a full week at the Steady Shuttle starts to lose little things: keys first, then names, then the way home.",
+        "es": "Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Lanzadera Firme empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "state",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "tower",
+            "es": "torre"
+          },
+          "plural": {
+            "en": "towers",
+            "es": "torres"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "bridge",
+            "es": "puente"
+          },
+          "plural": {
+            "en": "bridges",
+            "es": "puentes"
+          },
+          "gender": "m"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "brick",
+            "es": "ladrillo"
+          },
+          "plural": {
+            "en": "bricks",
+            "es": "ladrillos"
+          },
+          "gender": "m"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 bricks",
+          "es": "2 ladrillos"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the sea is at the door",
+          "es": "precio bajo: el mar está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 bridges and 5 bricks",
+          "es": "2 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 14,
+        "shown": {
+          "en": "14 bricks",
+          "es": "14 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 360,
+        "shown": {
+          "en": "3 towers and 6 bridges",
+          "es": "3 torres y 6 puentes"
+        },
+        "why": {
+          "en": "cheap: the port brings goods in",
+          "es": "precio bajo: el puerto trae mercancías"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 brick",
+          "es": "1 ladrillo"
+        },
+        "why": {
+          "en": "cheap: water is everywhere",
+          "es": "precio bajo: el agua está por todas partes"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 bricks",
+          "es": "9 ladrillos"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 bridges and 5 bricks",
+          "es": "4 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 bricks",
+          "es": "7 ladrillos"
+        },
+        "why": {
+          "en": "cheap: there are stables and horse-dealers",
+          "es": "precio bajo: hay cuadras y tratantes de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 bricks",
+          "es": "3 ladrillos"
+        },
+        "why": {
+          "en": "cheap: water is plentiful",
+          "es": "precio bajo: el agua abunda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 4600,
+        "shown": {
+          "en": "46 towers",
+          "es": "46 torres"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 900,
+        "shown": {
+          "en": "9 towers",
+          "es": "9 torres"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1250,
+        "shown": {
+          "en": "12 towers and 5 bridges",
+          "es": "12 torres y 5 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 bricks",
+          "es": "12 ladrillos"
+        },
+        "why": {
+          "en": "cheap: many boats call here",
+          "es": "precio bajo: aquí atracan muchos barcos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 130,
+        "shown": {
+          "en": "1 tower and 3 bridges",
+          "es": "1 torre y 3 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1000,
+        "shown": {
+          "en": "10 towers",
+          "es": "10 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 towers and 5 bridges",
+          "es": "9 torres y 5 puentes"
+        },
+        "why": {
+          "en": "cheap: the woods are close",
+          "es": "precio bajo: el bosque está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 650,
+        "shown": {
+          "en": "6 towers and 5 bridges",
+          "es": "6 torres y 5 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3300,
+        "shown": {
+          "en": "33 towers",
+          "es": "33 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 50,
+        "shown": {
+          "en": "5 bridges",
+          "es": "5 puentes"
+        },
+        "why": {
+          "en": "cheap: the ships use rope",
+          "es": "precio bajo: los barcos gastan cuerda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 200,
+        "shown": {
+          "en": "2 towers",
+          "es": "2 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 bricks",
+          "es": "3 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 bridges and 5 bricks",
+          "es": "6 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 bricks",
+          "es": "13 ladrillos"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 bridges and 5 bricks",
+          "es": "6 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: guides are many",
+          "es": "precio bajo: los guías son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 bridges and 5 bricks",
+          "es": "3 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the roads meet here",
+          "es": "precio bajo: aquí se cruzan los caminos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 towers and 4 bridges",
+          "es": "2 torres y 4 puentes"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 bridges",
+          "es": "2 puentes"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 270,
+        "shown": {
+          "en": "2 towers and 7 bridges",
+          "es": "2 torres y 7 puentes"
+        }
+      },
+      {
+        "key": "local_trade",
+        "group": "local",
+        "name": {
+          "en": "a day's room in a warehouse",
+          "es": "un día de sitio en un almacén"
+        },
+        "copper": 18,
+        "shown": {
+          "en": "18 bricks",
+          "es": "18 ladrillos"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 bridges and 5 bricks",
+          "es": "8 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "daily",
+      "when": {
+        "en": "Every day, from first light until dusk; the big market is on the fourth day of the week",
+        "es": "Todos los días, desde el alba hasta el anochecer; el mercado grande es el cuarto día de la semana"
+      },
+      "where": {
+        "en": "in the yard beside the road",
+        "es": "en el patio junto al camino"
+      },
+      "sells": {
+        "en": "goods from far away; goods off the ships",
+        "es": "mercancías de lejos; mercancías de los barcos"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in spring",
+        "es": "Una vez al año, en primavera, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the fishing harbours along the shore",
+              "es": "los puertos pesqueros de la costa"
+            }
+          }
+        ],
+        "route": "sea",
+        "text": {
+          "en": "Wood: the foresters' guild decides which trees may fall; it waits on the quay for the next ship from the fishing harbours along the shore.",
+          "es": "Madera: el gremio de leñadores decide qué árboles caen; espera en el muelle el siguiente barco de los puertos pesqueros de la costa."
+        }
+      },
+      {
+        "good": "Ropes",
+        "name": {
+          "en": "ropes",
+          "es": "cuerdas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Ropes: the makers borrow from the buyers to get materials; the road to the far towns along the highway carries the greater part.",
+          "es": "Cuerdas: los artesanos piden adelantos a los compradores para el material; por el camino a los pueblos lejanos de la calzada se va la mayor parte."
+        }
+      },
+      {
+        "good": "Salt",
+        "name": {
+          "en": "salt",
+          "es": "sal"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the ports across the water",
+              "es": "los puertos del otro lado del mar"
+            }
+          }
+        ],
+        "route": "sea",
+        "text": {
+          "en": "Salt: it comes from the flats along the shore; the surplus goes to the ports across the water.",
+          "es": "Sal: se saca de los llanos de la costa; lo que sobra va a los puertos del otro lado del mar."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Tools",
+        "name": {
+          "en": "tools",
+          "es": "herramientas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a port two days away",
+              "es": "un puerto a dos días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Tools: they come up the road from a port two days away and are gone within days.",
+          "es": "Herramientas: llegan por el camino de un puerto a dos días de viaje y en pocos días no quedan."
+        }
+      },
+      {
+        "good": "Candles",
+        "name": {
+          "en": "candles",
+          "es": "velas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Candles: carts bring them by road from a city several days off.",
+          "es": "Velas: los carros las traen por el camino de una ciudad a varios días de viaje."
+        }
+      },
+      {
+        "good": "Hemp",
+        "name": {
+          "en": "hemp",
+          "es": "cáñamo"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Hemp: when rain closes the road from the nearest market town, prices jump.",
+          "es": "Cáñamo: cuando la lluvia corta el camino de la villa de mercado más cercana, los precios se disparan."
+        }
+      }
+    ],
+    "through": [
+      {
+        "good": "Tea",
+        "name": {
+          "en": "tea",
+          "es": "té"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the clearings deeper in the woods",
+              "es": "los claros del interior del bosque"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Tea: nobody here uses it, but plenty live off moving it from the villages round about to the clearings deeper in the woods.",
+          "es": "Té: aquí nadie lo gasta, pero muchos viven de moverlo de las aldeas de los alrededores a los claros del interior del bosque."
+        },
+        "sources": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "Anyone who wants to sell in quantity has to speak to the Steady Ledger first.",
+          "es": "Quien quiera vender al por mayor tiene que hablar antes al Libro Firme."
+        }
+      },
+      {
+        "text": {
+          "en": "Iron is the one thing nobody will give credit for.",
+          "es": "Lo único que nadie fía es el hierro."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Angshire crisp perch fritters",
+          "es": "Buñuelos crujientes de perca al estilo Angshire"
+        },
+        "text": {
+          "en": "Nothing but juniper, marsh tuber and patience; eaten at noon by those who work outdoors.",
+          "es": "No llevan más que enebro, tubérculos de pantano y paciencia; los come a mediodía quien trabaja al aire libre."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Potted paste of cod from the crock",
+          "es": "Paté de bacalao de tinaja"
+        },
+        "text": {
+          "en": "The secret, they say, is the garlic and the dill; the eldest at the table gets the first helping during the Day of the Wheel.",
+          "es": "Dicen que el secreto está en añadir ajo y eneldo; durante «El Día de la Rueda» el primero en probarlo es el más viejo de la mesa."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Angshire chestnut flour flatbread",
+          "es": "Torta de harina de castaña al estilo Angshire"
+        },
+        "text": {
+          "en": "Made with mushroom and a little juniper; the poorest households stretch it over two days.",
+          "es": "Se hace con setas y algo de enebro; las casas más pobres la estiran dos días."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Mead",
+          "es": "Hidromiel"
+        },
+        "text": {
+          "en": "Honey left to work through the winter; kept by for visitors.",
+          "es": "Miel que ha fermentado todo el invierno; se guarda para las visitas."
+        }
+      },
+      {
+        "name": {
+          "en": "Brown ale",
+          "es": "Cerveza tostada"
+        },
+        "text": {
+          "en": "Malty and a little cloudy; the sailors' first order ashore.",
+          "es": "Con sabor a malta y algo turbia; es lo primero que piden los marineros al bajar a tierra."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Anvil's Welcome",
+          "es": "La Acogida del Yunque"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Cider",
+          "es": "Sidra"
+        },
+        "text": {
+          "en": "Sour and sharp, poured from a height.",
+          "es": "Ácida y seca, escanciada desde lo alto."
+        },
+        "crowd": {
+          "en": "Dockhands and the clerks who count their loads.",
+          "es": "Estibadores y los escribientes que les cuentan los bultos."
+        },
+        "price": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      },
+      {
+        "name": {
+          "en": "The Cat's Welcome",
+          "es": "La Acogida del Gato"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Angshire rabbit casserole",
+          "es": "Cazuela de conejo al estilo Angshire"
+        },
+        "text": {
+          "en": "With mushroom and marsh tuber.",
+          "es": "Lleva setas y tubérculos de pantano."
+        },
+        "crowd": {
+          "en": "Fishers smelling of the morning catch.",
+          "es": "Pescadores que huelen a la pesca de la mañana."
+        },
+        "price": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "The Angshire never turn a fish over on the plate, for fear of sinking a boat.",
+        "es": "La gente Angshire nunca da la vuelta al pescado en el plato, por miedo a hundir una barca."
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Trading Post: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Established\nSPECIALTY: Unusual shipping methods\n\nThis huge trading post serves as a meeting place for travelers, and it is always full of people coming and going.\nThe settlement is clean and soberly decorated, and its people are open and celebrate the arrival of visitors.\n\nDeepdean belongs to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. Its people are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on friendly terms with Runjord.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Balanced\n- Leadership: Elected leader\n- Law Enforcement: Small guard\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Alchemist, Tavern, Cooper, Carpenter, Leatherworker, Weaver, Mason, Bank, Artist, Potter, Armor Smith, Scribe, Herbalist, Blacksmith\nServices: Stables, Caravan Master, Inn\nWorship: Cult Location\n\nNOTABLE PLACES:\nVisitors will hear of The Silver Prism, a mage's tower. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. An experiment gone wrong once turned every candle in the house blue for a month, and the owners kept the blue candles as a precaution.\n\nA weaver's workshop goes by the name of The Steady Shuttle. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.\n\nPEOPLE:\nDanvel Hendrake, 65, is the mayor of Deepdean. Those who meet him notice that he chews a sprig of mint and points with it. He hopes to leave one decision to somebody else. He comes from the Hendrake family, common folk, and shares a home with his sister.\n\nMelvina Kendmoor, a woman in her late thirties, is the captain of the guard, in charge of keeping order in Deepdean. Her people, the Kendmoor family, are common folk. At home she has two children. She wears a whistle on a cord and has been heard to blow it only once. She would give a great deal to put right a mistake nobody else remembers.\n\nMarvela Hendrake leads the worship of Deepdean as a keeper of the cult site, and is 71 years old. The first thing you notice is that she will lend anything except her pen. She is the sister of Danvel Hendrake, who heads the Hendrake family. She is determined to answer a doubt that has outlasted every prayer.\n\nAt 43, Edrina Pellmoor is the tower mage of The Silver Prism. She comes from the Pellmoor family, common folk, and shares a home with her husband, her father and a 6-year-old daughter. She is someone who ties and unties a bit of string while others talk. She wants to make peace with a neighbour before it is too late.\n\nIlmar Selmoor runs The Steady Shuttle as a weaver. He is a young man. Those who meet him notice that he never sits with his back to a door. His people, the Selmoor family, are common folk. At home he has his wife and an 8-year-old son. What he wants most is to close one deal that nobody else could match.\n\nFACTIONS:\nThe Red Chisel is a guild of craftsfolk, led by Ilmar Selmoor, a weaver. Its weight in the settlement is slight. Its declared aim is to win a seat where the rules of the place are made. The Patient Lens and The Red Chisel have agreed not to meddle in each other's business, and the agreement has held.\n\nEdrina Pellmoor, a tower mage, leads The Patient Lens, a circle of scholars. For now it is working to recover the notes of a master who died without heirs. Few outside its own walls give it a thought. Melvina Kendmoor once saved a member of The Patient Lens from a fine and never charged for it. The Patient Lens has made Marvela Hendrake its voice with those who rule.\n\nRUMOURS:\n1. A commission refused at The Steady Shuttle for being rushed has been taken up by three other workshops here, and none can deliver it.\n2. Somebody chalks a tally mark on a doorpost every morning, one more each day, and nobody admits to having seen who does it.\n3. The faithful say Marvela Hendrake has changed the order of the service, and nobody dares ask why.",
-    "es": "Puesto comercial: Deepdean\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Métodos de envío atípicos\n\nEste puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y siempre está lleno de gente que va y viene.\nEl asentamiento está limpio y decorado con sobriedad, y sus habitantes son abiertos y celebran la llegada de visitantes.\n\nDeepdean pertenece al estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland tiene buenas relaciones con Runjord.\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Equilibrada\n- Liderazgo: Líder electo\n- Fuerzas del orden: Pequeña guardia local\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: torre del mago, alquimista, taberna, tonelero, carpintero, artesano del cuero, tejedor, cantero, banco, artista, alfarero, fabricante de armaduras, escriba, herborista, herrero\nServicios: establos, maestro de caravanas, posada\nLugares de culto: lugar de culto\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar del Prisma Plateado, una torre de mago. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. Un experimento fallido volvió azules todas las velas de la casa durante un mes, y los dueños conservaron las velas azules por precaución.\n\nUn taller de tejedor lleva el nombre de la Lanzadera Firme. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.\n\nGENTE:\nDanvel Hendrake, de 65 años, es el alcalde de Deepdean. Quien lo conoce nota que mastica una ramita de menta y señala con ella. Aspira a dejar una decisión en manos de otra persona. Es de la familia Hendrake, gente corriente, y comparte casa con su hermana.\n\nMelvina Kendmoor, una mujer de treinta y tantos, es la capitana de la guardia, a cargo del orden en Deepdean. Los Kendmoor, su familia, son gente corriente. En su casa tiene a dos hijos. Lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez. Daría lo que fuera por enmendar un error que nadie más recuerda.\n\nMarvela Hendrake tiene 71 años y dirige el culto de Deepdean como guardiana del lugar de culto. Lo primero que se nota es que presta cualquier cosa menos la pluma. Es la hermana de Danvel Hendrake, cabeza de la familia Hendrake. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.\n\nA los 43 años, Edrina Pellmoor es la maga de la torre del Prisma Plateado. Es de la familia Pellmoor, gente corriente, y comparte casa con su esposo, su padre y una hija de 6 años. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere hacer las paces con un vecino antes de que sea tarde.\n\nIlmar Selmoor lleva La Lanzadera Firme como tejedor. Es un hombre joven. Quien lo conoce nota que nunca se sienta de espaldas a una puerta. Los Selmoor, su familia, son gente corriente. En su casa tiene a su esposa y un hijo de 8 años. Lo que más desea es cerrar un trato que nadie más pudiera igualar.\n\nFACCIONES:\nEl Cincel Rojo es un gremio de gente de oficio que dirige Ilmar Selmoor, tejedor. Su peso en el lugar es escaso. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar. La Lente Paciente y El Cincel Rojo han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.\n\nEdrina Pellmoor, maga de la torre, dirige La Lente Paciente, un círculo de estudiosos. Por ahora trabaja para recuperar los apuntes de un maestro que murió sin herederos. Pocos fuera de sus puertas piensan en él. Melvina Kendmoor libró de una multa a un miembro de la Lente Paciente y nunca cobró por ello. La Lente Paciente ha hecho de Marvela Hendrake su voz ante quienes mandan.\n\nRUMORES:\n1. Un encargo rechazado en La Lanzadera Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.\n2. Alguien dibuja con tiza una raya en un marco de puerta cada mañana, una más cada día, y nadie reconoce haber visto quién es.\n3. Los fieles dicen que Marvela Hendrake ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
+    "en": "Trading Post: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Established\nSPECIALTY: Unusual shipping methods\n\nThis huge trading post serves as a meeting place for travelers, and it is always full of people coming and going.\nThe settlement is tidy and plainly decorated, and its people are outgoing and cheer the arrival of visitors.\n\nDeepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Balanced\n- Leadership: Elected leader\n- Law Enforcement: Small guard\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Alchemist, Tavern, Cooper, Carpenter, Leatherworker, Weaver, Mason, Bank, Artist, Potter, Armor Smith, Scribe, Herbalist, Blacksmith\nServices: Stables, Caravan Master, Inn\nWorship: Cult Location\n\nNOTABLE PLACES:\nA mage's tower is called The Silver Prism. A soft chime sounds in the walls each time a door opens, and the pitch depends on who has entered. The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.\n\nA weaver's workshop goes by the name of The Steady Shuttle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nArdeva Calderin, a woman in her early forties, is the chief magistrate who rules Deepdean. She has made up her mind to find a dress or coat in the very colour of the dawn. Those who meet her notice that she rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look. She belongs to the Calderin family, common folk, and keeps a household with her wife and three daughters.\n\nZavira Cellarin watches over the order of Deepdean as a guard lieutenant, and is 28 years old. She comes of the Cellarin family, common folk, and shares her table with her husband and two children. She would give a great deal to restore the good name of somebody blamed unjustly. The first thing you notice is that she looks at a stranger's boots before looking at the face.\n\nAmong those who matter here is Torben Nelbrake, 63, who looks after the worship of Deepdean as a master of rites. He is someone who carries a small bowl for collecting rain and offers it to the sick. He is one of the Nelbrake family, common folk. He lives with his sister. He hopes to mend the old altar cloth with the same pattern.\n\nRavissa Calderin has charge of The Silver Prism as an astronomer. She has lived 37 years. She dreams of the day she can be rid of a nightmare that comes every year. She is the wife of Ardeva Calderin, who heads the Calderin family. People say that she chews a sprig of mint and points with it.\n\nHarlan Dremond has seen 60 winters, and answers for The Steady Shuttle as a weaver. His people, the Dremond family, are common folk. At home he has his mother. Nobody doubts that he listens with the whole body, leaning forward and nodding too much. He wants to be forgiven for something without having to say what it was.\n\nAt 57, Quenara Casvane holds no office in Deepdean, though as a wealthy merchant she is often asked for advice. She longs to refuse an offer that insults the goods and have it respected. There is one thing to know: she can name the origin of any cloth, spice or timber with a sniff. She comes from the Casvane family, common folk, and shares a home with her husband.\n\nVorkia Alverand, 33, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that she shifts her weight from foot to foot when told good news. She shares a roof with her husband and a 10-year-old daughter: the Alverand family, common folk. More than anything, she wants to be caught in a thunderstorm on a hilltop and laugh about it.\n\nIt is worth asking after Dalmin Gritor, an elderly man, who holds no title in Deepdean, but as an old huntsman is the one people listen to. He cooks too much and presses the rest on whoever is near. Sooner or later, he intends to find the source of the strange noise in the walls. The Gritor family, common folk, is his own, and he has his wife, his father and a 38-year-old son under his roof.\n\nFACTIONS:\nThe Steady Ledger is a company of merchants, and its leader is Harlan Dremond, a weaver. It makes no secret of wanting to have the tolls lowered for its own caravans. Some listen when it speaks, though most do not. The founders of The Quiet Candle and The Steady Ledger quarrelled over a bell, and it was never hung. The Steady Ledger sells below cost whatever Ravissa Calderin sells, and has done so for a year.\n\nThe Quiet Candle is a religious order of Angshire Spirits. At its head is Torben Nelbrake, a master of rites. It hopes to win a garden where the herbs for the sick can be grown. Few fear it, and a few rely on it.\n\nSome ties between neighbours are common knowledge. Torben Nelbrake knocked down the lean-to that Quenara Casvane had built against a shared wall. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Deepdean is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. It opens with a ceremony of The Quiet Candle. This year a storm is brewing out at sea, and the launch may have to be put off.\n\nThe Day of the Wheel (summer): The carters of Deepdean bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. Torben Nelbrake (master of rites) opens it and keeps order.\n\nCustoms:\n- Nobody whistles on the shore, in a boat or on a quay, for fear of calling up the wind. A person who forgets scratches the mast three times and spits over the side.\n- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.\n\nRUMOURS:\n1. The herbalists and the cooks of the place have all been invited to a feast in Runjord, and they will not say why.\n2. Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.\n3. Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.",
+    "es": "Puesto comercial: Deepdean\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Métodos de envío atípicos\n\nEste puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y siempre está lleno de gente que va y viene.\nEl asentamiento está aseado y sencillamente decorado, y sus habitantes son abiertos y festejan la llegada de forasteros.\n\nDeepdean depende del estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. La gente de aquí pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland se lleva bien con Runjord.\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Una sola raza - 100%\n- Densidad de población: Equilibrada\n- Liderazgo: Líder electo\n- Fuerzas del orden: Pequeña guardia local\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: torre del mago, alquimista, taberna, tonelero, carpintero, artesano del cuero, tejedor, cantero, banco, artista, alfarero, fabricante de armaduras, escriba, herborista, herrero\nServicios: establos, maestro de caravanas, posada\nLugares de culto: lugar de culto\n\nLUGARES DESTACADOS:\nUna torre de mago se llama El Prisma Plateado. Un tañido suave suena en las paredes cada vez que se abre una puerta, y el tono depende de quien haya entrado. El letrero sobre la puerta ha cambiado de texto tres veces sin que nadie lo repintara, y los dueños aseguran que no les importa.\n\nUn taller de tejedor lleva el nombre de la Lanzadera Firme. Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nGENTE:\nArdeva Calderin, una mujer de cuarenta y pocos, es la magistrada principal que gobierna Deepdean. Ha decidido encontrar un vestido o un abrigo del color mismo del alba. Quien la conoce nota que premia al portador de malas noticias con una copa de vino y al de buenas con una mirada larga. Pertenece a la familia Calderin, gente corriente, y mantiene casa con su esposa y tres hijas.\n\nZavira Cellarin tiene 28 años y vela por el orden de Deepdean como teniente de la guardia. Viene de la familia Cellarin, gente corriente, y comparte su mesa con su esposo y dos hijos. Daría lo que fuera por devolver el buen nombre a alguien a quien se culpó sin razón. Lo primero que se nota es que se fija en las botas de cada forastero antes que en su cara.\n\nEntre quienes cuentan aquí está Torben Nelbrake, de 63 años, que se ocupa del culto de Deepdean como maestro de ritos. Es alguien que lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos. Es de los Nelbrake, gente corriente. Vive con su hermana. Aspira a remendar el viejo paño del altar con el mismo dibujo.\n\nRavissa Calderin tiene a su cargo El Prisma Plateado como astrónoma. Tiene 37 años. Sueña con el día en que pueda librarse de una pesadilla que vuelve cada año. Es la esposa de Ardeva Calderin, cabeza de la familia Calderin. Dicen que mastica una ramita de menta y señala con ella.\n\nHarlan Dremond ha visto pasar 60 inviernos y responde de la Lanzadera Firme como tejedor. Los Dremond, su familia, son gente corriente. En su casa tiene a su madre. Nadie duda de que escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado. Quiere obtener perdón por algo sin tener que decir qué fue.\n\nA los 57 años, Quenara Casvane no ejerce cargo oficial en Deepdean, aunque, como rica mercader, a menudo le piden consejo. Anhela rechazar una oferta que ofende al género y que se respete. Hay algo que conviene saber: reconoce el origen de cualquier tela, especia o madera con un olfateo. Es de la familia Casvane, gente corriente, y comparte casa con su esposo.\n\nVorkia Alverand, de 33 años, no ocupa ningún cargo en Deepdean, pero, como trampera, es a quien todos acuden. Es difícil no darse cuenta de que cambia el peso de un pie al otro cuando le dan una buena noticia. Comparte techo con su esposo y una hija de 10 años: la familia Alverand, gente corriente. Más que nada, quiere sorprenderse en una tormenta en lo alto de una colina y reírse luego.\n\nConviene preguntar por Dalmin Gritor, un hombre ya mayor, que no tiene cargo en Deepdean, pero, como viejo cazador, es a quien todos escuchan. Cocina de más y le planta el resto a quien tiene cerca. Tarde o temprano pretende descubrir el origen del ruido extraño en las paredes. La familia Gritor, gente corriente, es la suya, y bajo su techo tiene a su esposa, su padre y un hijo de 38 años.\n\nFACCIONES:\nEl Libro Firme es una compañía de mercaderes, y su líder es Harlan Dremond, tejedor. No oculta que quiere que bajen los peajes para sus caravanas. Algunos escuchan cuando habla, aunque la mayoría no. Los fundadores de la Vela Callada y del Libro Firme se pelearon por una campana, y nunca se colgó. El Libro Firme vende por debajo del coste lo mismo que vende Ravissa Calderin, y lleva un año haciéndolo.\n\nLa Vela Callada es una orden religiosa de Angshire Spirits. A su cabeza está Torben Nelbrake, maestro de ritos. Espera conseguir un huerto donde cultivar las hierbas para los enfermos. Pocos la temen, y unos cuantos cuentan con ella.\n\nHay lazos entre vecinos que todo el mundo conoce. Torben Nelbrake derribó el cobertizo que Quenara Casvane había levantado contra el muro compartido. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora.\n\nFIESTAS Y COSTUMBRES:\nLa Bendición de las Barcas (primavera): Todas las barcas de Deepdean se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada. La Vela Callada abre los actos con su ceremonia propia. Este año se está formando una tormenta mar adentro y puede que haya que aplazar la botadura.\n\nEl Día de la Rueda (verano): Los carreteros de Deepdean sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año. Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.\n\nLa Noche de los Nombres (otoño): Pasada la puesta de sol se leen en voz alta, uno a uno, los nombres de todos los que murieron durante el año, y se deja una lucecita por cada uno. Nadie habla entre un nombre y otro, y las luces se dejan consumir solas. Torben Nelbrake (maestro de ritos) abre los actos y vela por el orden.\n\nCostumbres:\n- Nadie silba en la orilla, en una barca ni en un muelle, por miedo a llamar al viento. Quien se olvida rasca tres veces el mástil y escupe por la borda.\n- Nadie silba dentro de casa, porque se dice que llama al viento a entrar. A un niño que silba se le hace apagar tres velas para espantarlo.\n\nRUMORES:\n1. A los herbolarios y a los cocineros del lugar los han invitado a un banquete en Runjord, y no quieren decir por qué.\n2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.\n3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin."
   },
   "hooks": [
     {
-      "key": "np_craft_commission",
+      "key": "world_friendship",
       "rumour": {
-        "en": "A commission refused at The Steady Shuttle for being rushed has been taken up by three other workshops here, and none can deliver it.",
-        "es": "Un encargo rechazado en La Lanzadera Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo."
+        "en": "The herbalists and the cooks of the place have all been invited to a feast in Runjord, and they will not say why.",
+        "es": "A los herbolarios y a los cocineros del lugar los han invitado a un banquete en Runjord, y no quieren decir por qué."
       },
       "truth": {
-        "en": "The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.",
-        "es": "Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador."
+        "en": "The neighbouring court wants to learn the local recipes and cures, and is paying well for them. The invited are taking more than they should. Go with them to learn what is given away, or warn the elders.",
+        "es": "La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos."
+      },
+      "sources": [
+        "world"
+      ]
+    },
+    {
+      "key": "np_mage_rings",
+      "rumour": {
+        "en": "Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.",
+        "es": "Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada."
+      },
+      "truth": {
+        "en": "The owl has a hidden thread that someone pulls to make it blink, and the puller sits behind a curtain and judges honesty by instinct. The puller is a shrewd observer and takes a fee from those who want an honest partner. The trade is useful but a few people resent it.",
+        "es": "El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "tally_marks",
+      "key": "society_3cc4b545",
       "rumour": {
-        "en": "Somebody chalks a tally mark on a doorpost every morning, one more each day, and nobody admits to having seen who does it.",
-        "es": "Alguien dibuja con tiza una raya en un marco de puerta cada mañana, una más cada día, y nadie reconoce haber visto quién es."
+        "en": "Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.",
+        "es": "Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin."
       },
       "truth": {
-        "en": "The marks count the days to the end of a bargain struck long ago with something that comes to collect. The one who chalks them is a clerk who made the bargain on everybody's behalf and is too ashamed to say so. The last day is close: the place can renegotiate, hand over what was promised, or flee.",
-        "es": "Las rayas cuentan los días que faltan para el final de un pacto sellado hace tiempo con algo que viene a cobrar. Quien las traza es un escribiente que cerró el trato en nombre de todos y le da vergüenza confesarlo. El último día se acerca: se puede renegociar, entregar lo prometido o huir."
-      },
-      "sources": []
-    },
-    {
-      "key": "society_d249305c",
-      "rumour": {
-        "en": "The faithful say Marvela Hendrake has changed the order of the service, and nobody dares ask why.",
-        "es": "Los fieles dicen que Marvela Hendrake ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué."
-      },
-      "truth": {
-        "en": "Marvela Hendrake wants to answer a doubt that has outlasted every prayer, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Marvela Hendrake will lose the faithful's trust.",
-        "es": "Marvela Hendrake quiere responder a una duda que ha sobrevivido a todas las oraciones, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Marvela Hendrake perderá la confianza de los fieles."
+        "en": "It is true, and Ardeva Calderin knows the money came from somewhere but not whence. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour. Vorkia Alverand asked the buyer to keep silence, and the buyer is a rival of Ardeva Calderin. Whoever buys it back for Vorkia Alverand will win a debt of gratitude from both.",
+        "es": "Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos."
       },
       "sources": [
         "society"

@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                TRADING_POST
   Seed:                1234567890030
-  Content:             1
   Location:            Coast - Near water and maritime trade
   Size:                Huge
   Age:                 Established
@@ -75,58 +74,195 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Silver Prism (Mage's Tower)
-      A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.
-      An experiment gone wrong once turned every candle in the house blue for a month, and the owners kept the blue candles as a precaution.
+      A soft chime sounds in the walls each time a door opens, and the pitch depends on who has entered.
+      The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.
     - The Steady Shuttle (Weaver)
-      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
-      The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+      Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away.
+      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Danvel Hendrake, mayor (man, 65 years): rules
-      chews a sprig of mint and points with it; wants to leave one decision to somebody else
-    - Melvina Kendmoor, captain of the guard (woman, 39 years): keeps order
-      wears a whistle on a cord and has been heard to blow it only once; wants to put right a mistake nobody else remembers
-    - Marvela Hendrake, keeper of the cult site (woman, 71 years): leads worship
-      will lend anything except her pen; wants to answer a doubt that has outlasted every prayer
-    - Edrina Pellmoor, tower mage (woman, 43 years): runs a place
+    - Ardeva Calderin, chief magistrate (woman, 43 years): rules
+      rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look; wants to find a dress or coat in the very colour of the dawn
+    - Zavira Cellarin, guard lieutenant (woman, 28 years): keeps order
+      looks at a stranger's boots before looking at the face; wants to restore the good name of somebody blamed unjustly
+    - Torben Nelbrake, master of rites (man, 63 years): leads worship
+      carries a small bowl for collecting rain and offers it to the sick; wants to mend the old altar cloth with the same pattern
+    - Ravissa Calderin, astronomer (woman, 37 years): runs a place
       The Silver Prism
-      ties and unties a bit of string while others talk; wants to make peace with a neighbour before it is too late
-    - Ilmar Selmoor, weaver (man, 27 years): runs a place
+      chews a sprig of mint and points with it; wants to be rid of a nightmare that comes every year
+    - Harlan Dremond, weaver (man, 60 years): runs a place
       The Steady Shuttle
-      never sits with his back to a door; wants to close one deal that nobody else could match
+      listens with the whole body, leaning forward and nodding too much; wants to be forgiven for something without having to say what it was
+    - Quenara Casvane, wealthy merchant (woman, 57 years): informal leader
+      can name the origin of any cloth, spice or timber with a sniff; wants to refuse an offer that insults the goods and have it respected
+    - Vorkia Alverand, trapper (woman, 33 years): informal leader
+      shifts her weight from foot to foot when told good news; wants to be caught in a thunderstorm on a hilltop and laugh about it
+    - Dalmin Gritor, old huntsman (man, 69 years): informal leader
+      cooks too much and presses the rest on whoever is near; wants to find the source of the strange noise in the walls
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Hendrake (common)
-        Danvel Hendrake, 65: head of the family
-        Marvela Hendrake, 71: sister
-    - Kendmoor (common)
-        Melvina Kendmoor, 39: head of the family
-        Kelmira Kendmoor, 2: daughter
-        Harlan Kendmoor, 0: son
-    - Pellmoor (common)
-        Edrina Pellmoor, 43: head of the family
-        Ulmar Pellmoor, 37: husband
-        Felmar Pellmoor, 64: father
-        Merrin Pellmoor, 6: daughter
-    - Selmoor (common)
-        Ilmar Selmoor, 27: head of the family
-        Isaura Selmoor, 24: wife
-        Delric Selmoor, 8: son
+    - Calderin (common)
+        Ardeva Calderin, 43: head of the family
+        Ravissa Calderin, 37: wife
+        Mirel Calderin, 13: daughter
+        Aldis Calderin, 5: daughter
+        Corisa Calderin, 2: daughter
+    - Cellarin (common)
+        Zavira Cellarin, 28: head of the family
+        Fendor Cellarin, 32: husband
+        Madrin Cellarin, 4: son
+        Kesara Cellarin, 3: daughter
+    - Nelbrake (common)
+        Torben Nelbrake, 63: head of the family
+        Adrel Nelbrake, 73: sister
+    - Dremond (common)
+        Harlan Dremond, 60: head of the family
+        Yestra Dremond, 89: mother
+    - Casvane (common)
+        Quenara Casvane, 57: head of the family
+        Lekard Casvane, 60: husband
+    - Alverand (common)
+        Vorkia Alverand, 33: head of the family
+        Enrel Alverand, 29: husband
+        Ilvane Alverand, 10: daughter
+    - Gritor (common)
+        Dalmin Gritor, 69: head of the family
+        Asmira Gritor, 72: wife
+        Quillan Gritor, 89: father
+        Falmor Gritor, 38: son
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Red Chisel (guild of craftsfolk; influence 1 of 5): led by Ilmar Selmoor
-      Aim: win a seat where the rules of the place are made
-    - The Patient Lens (circle of scholars; influence 1 of 5): led by Edrina Pellmoor
-      Aim: recover the notes of a master who died without heirs
+    - The Steady Ledger (company of merchants; influence 2 of 5): led by Harlan Dremond
+      Aim: have the tolls lowered for its own caravans
+    - The Quiet Candle (religious order; influence 2 of 5): led by Torben Nelbrake
+      Aim: win a garden where the herbs for the sick can be grown
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Alliance: The Patient Lens - The Red Chisel
-    - Alliance: The Patient Lens - Melvina Kendmoor
-    - Alliance: The Patient Lens - Marvela Hendrake
+    - Old grudge: The Quiet Candle - The Steady Ledger
+    - Rivalry: The Steady Ledger - Ravissa Calderin
+    - Old grudge: Quenara Casvane - Torben Nelbrake
+    - Loyalty: Vorkia Alverand > Ardeva Calderin
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Blessing of the Boats (spring)
+      Every boat of Deepdean is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.
+      It opens with a ceremony of The Quiet Candle.
+      This year a storm is brewing out at sea, and the launch may have to be put off.
+    - The Day of the Wheel (summer)
+      The carters of Deepdean bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year.
+      This year the roads are rutted and an axle may break in front of the whole crowd.
+    - The Night of Names (autumn)
+      After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves.
+      Torben Nelbrake (master of rites) opens it and keeps order.
+
+  Customs (2):
+    - Nobody whistles on the shore, in a boat or on a quay, for fear of calling up the wind. A person who forgets scratches the mast three times and spits over the side.
+    - Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Silver Prism
+      A baby was left on the step of the Silver Prism in a basket lined with fine cloth. Three pilgrims on their way somewhere else took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. In the floor of the Silver Prism there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. A dyke was built afterwards, far higher than it needed to be, and Deepdean explains this as plain caution.
+      Told today: 'To owe the Silver Prism a favour' is how people say that somebody will end up paying back far more than they borrowed.
+    - The Steady Shuttle
+      Two rivals settled a quarrel with swords at dawn in front of the Steady Shuttle. Three brothers from beyond the hills watched from the doorway and alone saw how it really ended. A rope worn smooth hangs from an iron ring on the bank near the Steady Shuttle. It sways against the current, and nobody has ever seen a boat tied to it. Three brothers from beyond the hills left Deepdean soon afterwards, and nobody ever saw them on the road again.
+      Told today: Everyone hurries past the Steady Shuttle after dark, and everyone says it is only because they are cold.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 tower = 10 bridges = 100 bricks
+    Food and drink:
+    - A loaf of bread: 2 bricks
+    - A basket of fresh fish: 4 bricks (cheap: the sea is at the door)
+    - A plain meal: 6 bricks
+    - A good meal: 2 bridges and 5 bricks
+    - A mug of ale: 4 bricks
+    - A bottle of wine: 14 bricks (cheap: the people are poor)
+    - A bottle of fine wine: 3 towers and 6 bridges (cheap: the port brings goods in)
+    - A waterskin of clean water: 1 brick (cheap: water is everywhere)
+    Lodging:
+    - A bed in the common room: 9 bricks
+    - A private room: 4 bridges and 5 bricks
+    - A night's stabling for a horse: 7 bricks (cheap: there are stables and horse-dealers)
+    - A hot bath: 3 bricks (cheap: water is plentiful)
+    Travel:
+    - A riding horse: 46 towers (cheap: horses are bred and sold here)
+    - A mule: 9 towers
+    - A cart: 12 towers and 5 bridges (cheap: the people are poor)
+    - A day's passage by boat: 12 bricks (cheap: many boats call here)
+    Arms and gear:
+    - A dagger: 1 tower and 3 bridges (cheap: the people are poor)
+    - A sword: 10 towers (cheap: the people are poor)
+    - A bow: 9 towers and 5 bridges (cheap: the woods are close)
+    - A shield: 6 towers and 5 bridges (cheap: the people are poor)
+    - A shirt of mail: 33 towers (cheap: the people are poor)
+    - Fifty feet of rope: 5 bridges (cheap: the ships use rope)
+    - A lantern: 2 towers (cheap: the people are poor)
+    - A bundle of firewood: 3 bricks (cheap: the forest is at the door)
+    Services:
+    - A visit from a healer: 6 bridges and 5 bricks (cheap: healers are many)
+    - A letter written by a scribe: 13 bricks (cheap: scribes are many)
+    - A guide for a day: 6 bridges and 5 bricks (cheap: guides are many)
+    - A messenger to the next town: 3 bridges and 5 bricks (cheap: the roads meet here)
+    - A lawyer for one case: 2 towers and 4 bridges
+    - A hired hand for a day: 2 bridges
+    - A hired sword for a day: 2 towers and 7 bridges
+    Made here:
+    - A day's room in a warehouse: 18 bricks (cheap: it is made here)
+    - A load of timber: 8 bridges and 5 bricks (cheap: the people are poor)
+  Market days:         Every day, from first light until dusk; the big market is on the fourth day of the week
+  Where:               In the yard beside the road
+  Sold most:           Goods from far away; goods off the ships
+  Great fair:          A great fair is held once a year, in spring
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Wood: the foresters' guild decides which trees may fall; it waits on the quay for the next ship from the fishing harbours along the shore.
+    - Ropes: the makers borrow from the buyers to get materials; the road to the far towns along the highway carries the greater part.
+    - Salt: it comes from the flats along the shore; the surplus goes to the ports across the water.
+    Buys:
+    - Tools: they come up the road from a port two days away and are gone within days.
+    - Candles: carts bring them by road from a city several days off.
+    - Hemp: when rain closes the road from the nearest market town, prices jump.
+    Passes through:
+    - Tea: nobody here uses it, but plenty live off moving it from the villages round about to the clearings deeper in the woods.
+    Trade note:
+    - Anyone who wants to sell in quantity has to speak to the Steady Ledger first.
+    - Iron is the one thing nobody will give credit for.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Angshire crisp perch fritters
+      Nothing but juniper, marsh tuber and patience; eaten at noon by those who work outdoors.
+    - Potted paste of cod from the crock
+      The secret, they say, is the garlic and the dill; the eldest at the table gets the first helping during the Day of the Wheel.
+    - Angshire chestnut flour flatbread
+      Made with mushroom and a little juniper; the poorest households stretch it over two days.
+    What people drink:
+    - Mead
+      Honey left to work through the winter; kept by for visitors.
+    - Brown ale
+      Malty and a little cloudy; the sailors' first order ashore.
+      A mug costs 4 bricks.
+    Taverns and inns:
+    - The Anvil's Welcome (tavern)
+      House speciality: Cider. Sour and sharp, poured from a height.
+      Dockhands and the clerks who count their loads.
+      A meal here: 6 bricks.
+    - The Cat's Welcome (inn)
+      House speciality: Angshire rabbit casserole. With mushroom and marsh tuber.
+      Fishers smelling of the morning catch.
+      A meal here: 6 bricks.
+    At table:
+    - The Angshire never turn a fish over on the plate, for fear of sinking a boat.
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -144,9 +280,9 @@ AGE: Established
 SPECIALTY: Unusual shipping methods
 
 This huge trading post serves as a meeting place for travelers, and it is always full of people coming and going.
-The settlement is clean and soberly decorated, and its people are open and celebrate the arrival of visitors.
+The settlement is tidy and plainly decorated, and its people are outgoing and cheer the arrival of visitors.
 
-Deepdean belongs to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. Its people are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on friendly terms with Runjord.
+Deepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord.
 
 It has no walls. No map of its streets and buildings exists, so they are left to the storyteller.
 
@@ -164,49 +300,80 @@ Services: Stables, Caravan Master, Inn
 Worship: Cult Location
 
 NOTABLE PLACES:
-Visitors will hear of The Silver Prism, a mage's tower. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. An experiment gone wrong once turned every candle in the house blue for a month, and the owners kept the blue candles as a precaution.
+A mage's tower is called The Silver Prism. A soft chime sounds in the walls each time a door opens, and the pitch depends on who has entered. The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.
 
-A weaver's workshop goes by the name of The Steady Shuttle. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+A weaver's workshop goes by the name of The Steady Shuttle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
 
 PEOPLE:
-Danvel Hendrake, 65, is the mayor of Deepdean. Those who meet him notice that he chews a sprig of mint and points with it. He hopes to leave one decision to somebody else. He comes from the Hendrake family, common folk, and shares a home with his sister.
+Ardeva Calderin, a woman in her early forties, is the chief magistrate who rules Deepdean. She has made up her mind to find a dress or coat in the very colour of the dawn. Those who meet her notice that she rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look. She belongs to the Calderin family, common folk, and keeps a household with her wife and three daughters.
 
-Melvina Kendmoor, a woman in her late thirties, is the captain of the guard, in charge of keeping order in Deepdean. Her people, the Kendmoor family, are common folk. At home she has two children. She wears a whistle on a cord and has been heard to blow it only once. She would give a great deal to put right a mistake nobody else remembers.
+Zavira Cellarin watches over the order of Deepdean as a guard lieutenant, and is 28 years old. She comes of the Cellarin family, common folk, and shares her table with her husband and two children. She would give a great deal to restore the good name of somebody blamed unjustly. The first thing you notice is that she looks at a stranger's boots before looking at the face.
 
-Marvela Hendrake leads the worship of Deepdean as a keeper of the cult site, and is 71 years old. The first thing you notice is that she will lend anything except her pen. She is the sister of Danvel Hendrake, who heads the Hendrake family. She is determined to answer a doubt that has outlasted every prayer.
+Among those who matter here is Torben Nelbrake, 63, who looks after the worship of Deepdean as a master of rites. He is someone who carries a small bowl for collecting rain and offers it to the sick. He is one of the Nelbrake family, common folk. He lives with his sister. He hopes to mend the old altar cloth with the same pattern.
 
-At 43, Edrina Pellmoor is the tower mage of The Silver Prism. She comes from the Pellmoor family, common folk, and shares a home with her husband, her father and a 6-year-old daughter. She is someone who ties and unties a bit of string while others talk. She wants to make peace with a neighbour before it is too late.
+Ravissa Calderin has charge of The Silver Prism as an astronomer. She has lived 37 years. She dreams of the day she can be rid of a nightmare that comes every year. She is the wife of Ardeva Calderin, who heads the Calderin family. People say that she chews a sprig of mint and points with it.
 
-Ilmar Selmoor runs The Steady Shuttle as a weaver. He is a young man. Those who meet him notice that he never sits with his back to a door. His people, the Selmoor family, are common folk. At home he has his wife and an 8-year-old son. What he wants most is to close one deal that nobody else could match.
+Harlan Dremond has seen 60 winters, and answers for The Steady Shuttle as a weaver. His people, the Dremond family, are common folk. At home he has his mother. Nobody doubts that he listens with the whole body, leaning forward and nodding too much. He wants to be forgiven for something without having to say what it was.
+
+At 57, Quenara Casvane holds no office in Deepdean, though as a wealthy merchant she is often asked for advice. She longs to refuse an offer that insults the goods and have it respected. There is one thing to know: she can name the origin of any cloth, spice or timber with a sniff. She comes from the Casvane family, common folk, and shares a home with her husband.
+
+Vorkia Alverand, 33, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that she shifts her weight from foot to foot when told good news. She shares a roof with her husband and a 10-year-old daughter: the Alverand family, common folk. More than anything, she wants to be caught in a thunderstorm on a hilltop and laugh about it.
+
+It is worth asking after Dalmin Gritor, an elderly man, who holds no title in Deepdean, but as an old huntsman is the one people listen to. He cooks too much and presses the rest on whoever is near. Sooner or later, he intends to find the source of the strange noise in the walls. The Gritor family, common folk, is his own, and he has his wife, his father and a 38-year-old son under his roof.
 
 FACTIONS:
-The Red Chisel is a guild of craftsfolk, led by Ilmar Selmoor, a weaver. Its weight in the settlement is slight. Its declared aim is to win a seat where the rules of the place are made. The Patient Lens and The Red Chisel have agreed not to meddle in each other's business, and the agreement has held.
+The Steady Ledger is a company of merchants, and its leader is Harlan Dremond, a weaver. It makes no secret of wanting to have the tolls lowered for its own caravans. Some listen when it speaks, though most do not. The founders of The Quiet Candle and The Steady Ledger quarrelled over a bell, and it was never hung. The Steady Ledger sells below cost whatever Ravissa Calderin sells, and has done so for a year.
 
-Edrina Pellmoor, a tower mage, leads The Patient Lens, a circle of scholars. For now it is working to recover the notes of a master who died without heirs. Few outside its own walls give it a thought. Melvina Kendmoor once saved a member of The Patient Lens from a fine and never charged for it. The Patient Lens has made Marvela Hendrake its voice with those who rule.
+The Quiet Candle is a religious order of Angshire Spirits. At its head is Torben Nelbrake, a master of rites. It hopes to win a garden where the herbs for the sick can be grown. Few fear it, and a few rely on it.
+
+Some ties between neighbours are common knowledge. Torben Nelbrake knocked down the lean-to that Quenara Casvane had built against a shared wall. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour.
+
+FESTIVALS AND CUSTOMS:
+The Blessing of the Boats (spring): Every boat of Deepdean is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. It opens with a ceremony of The Quiet Candle. This year a storm is brewing out at sea, and the launch may have to be put off.
+
+The Day of the Wheel (summer): The carters of Deepdean bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. This year the roads are rutted and an axle may break in front of the whole crowd.
+
+The Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. Torben Nelbrake (master of rites) opens it and keeps order.
+
+Customs:
+- Nobody whistles on the shore, in a boat or on a quay, for fear of calling up the wind. A person who forgets scratches the mast three times and spits over the side.
+- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.
 
 RUMOURS:
-1. A commission refused at The Steady Shuttle for being rushed has been taken up by three other workshops here, and none can deliver it.
-2. Somebody chalks a tally mark on a doorpost every morning, one more each day, and nobody admits to having seen who does it.
-3. The faithful say Marvela Hendrake has changed the order of the service, and nobody dares ask why.
+1. The herbalists and the cooks of the place have all been invited to a feast in Runjord, and they will not say why.
+2. Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.
+3. Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
-2. The marks count the days to the end of a bargain struck long ago with something that comes to collect. The one who chalks them is a clerk who made the bargain on everybody's behalf and is too ashamed to say so. The last day is close: the place can renegotiate, hand over what was promised, or flee.
-3. Marvela Hendrake wants to answer a doubt that has outlasted every prayer, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Marvela Hendrake will lose the faithful's trust.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+1. The neighbouring court wants to learn the local recipes and cures, and is paying well for them. The invited are taking more than they should. Go with them to learn what is given away, or warn the elders.
+2. The owl has a hidden thread that someone pulls to make it blink, and the puller sits behind a curtain and judges honesty by instinct. The puller is a shrewd observer and takes a fee from those who want an honest partner. The trade is useful but a few people resent it.
+3. It is true, and Ardeva Calderin knows the money came from somewhere but not whence. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour. Vorkia Alverand asked the buyer to keep silence, and the buyer is a rival of Ardeva Calderin. Whoever buys it back for Vorkia Alverand will win a debt of gratitude from both.
 
 SECRETS:
-- Danvel Hendrake (mayor): Has never read the old laws in full.
-- Melvina Kendmoor (captain of the guard): Takes small gifts for looking the other way and calls them thanks.
-- Marvela Hendrake (keeper of the cult site): Keeps a forbidden book hidden in a bread box.
-- Edrina Pellmoor (tower mage): Is slowly going deaf and reads lips to hide it.
-- Ilmar Selmoor (weaver): Quietly overcharges whoever never checks.
+- Ardeva Calderin (chief magistrate): Has been receiving threats for months and says nothing, so as not to look weak.
+- Zavira Cellarin (guard lieutenant): Once chased the wrong person and still wonders what became of the right one.
+- Torben Nelbrake (master of rites): Was promised a promotion by a patron for a favour that has not yet been asked.
+- Ravissa Calderin (astronomer): Takes a rebuke meant for a friend and bears it without a word.
+- Harlan Dremond (weaver): Holds a debt that could ruin somebody respected.
+- Quenara Casvane (wealthy merchant): Has been marking up the cost of freight to customers while a carter secretly gives a rebate.
+- Vorkia Alverand (trapper): Spends evenings in a place nobody would expect, and wears a hood there.
+- Dalmin Gritor (old huntsman): Rewrote the story of a famous victory so that he appears in it.
 
 FACTIONS AT WORK:
-- The Red Chisel: works by slipping a coin to whoever checks the weights and measures. Influence 1 of 5.
-- The Patient Lens: works by offering its learning to both sides of a quarrel. Influence 1 of 5.
+- The Steady Ledger: works by offering a just price to the first buyer and a high one to the rest. Influence 2 of 5.
+- The Quiet Candle: works by blessing the fields of those who give a tenth, and only those. Influence 2 of 5.
+- The Nameless Clerks (hidden: a ring of foreign spies), led by Zavira Cellarin with Dalmin Gritor, Ravissa Calderin and Quenara Casvane. It wants to buy a share in a business that sends goods to the border. It works by hiding a message in the hollow of a walking stick. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Blackmail: Ilmar Selmoor kept the note that Danvel Hendrake wrote in anger and brings it out when a vote is close.
-- Blackmail: Edrina Pellmoor would pay dearly for a letter in her own hand that Marvela Hendrake keeps locked away.
+- Alliance: The Nameless Clerks and The Steady Ledger speak well of each other to strangers, and the strangers have noticed.
+- Debt: Zavira Cellarin sold Ardeva Calderin a cow that turned out to be barren, and owes the price back.
+- Old grudge: Harlan Dremond broke a promise to build a cart for Dalmin Gritor, and Dalmin Gritor had to carry the harvest home on foot.
+
+FESTIVAL HOOKS:
+- The Night of Names: This year one name on the list was added by someone who wants a living person to be taken for dead.
+
+LEGEND TRUTHS:
+- The Silver Prism: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
+- The Steady Shuttle: Something real remains of it, and it is small. Whoever spends a full week at the Steady Shuttle starts to lose little things: keys first, then names, then the way home.
 
 ==========================================================================================

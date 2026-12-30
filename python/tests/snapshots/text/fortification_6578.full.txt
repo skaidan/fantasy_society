@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                FORTIFICATION
   Seed:                6578
-  Content:             1
   Location:            Plains Fort
   Size:                Small
   Age:                 Recent
@@ -67,80 +66,200 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Laughing Owl (Tavern)
-      Dice are forbidden, but there is always a game of knucklebones going in the corner.
-      Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.
+      Every cup is topped with a sprig of mint, and an order without it is taken as an insult to the house.
+      The order of the seats at the long table is said to follow a seating plan drawn by the founder, and nobody has dared to rearrange it.
     - The Red Crucible (Blacksmith)
-      A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.
-      A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
+      A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night.
+      A pair of silver spurs made here for a dispatch rider were so light that the horse was said to run without touching the ground.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Gerrin Halbrek, commander (man, 53 years): rules
-      receives petitioners standing, so that nobody lingers; wants to find somebody who left without saying why
-    - Vanrel Varravin, garrison officer (woman, 50 years): officer under the command
-      stands straight as a spear even at ease; wants to see every one of her people home alive
-    - Kendric Adlerin, chaplain (man, 55 years): leads worship
-      chews a sprig of mint and points with it; wants to finish a work of devotion that others abandoned
-    - Merrin Gerrane, tavern keeper (woman, 63 years): runs a place
+    - Zandrine Berenik, commander (woman, 47 years): rules
+      walks the corridors at night to check the lamps, and nobody dares mention it; wants to put up every traveller stranded on the road by a gale
+    - Osvel Lenbrake, gate officer (man, 45 years): officer under the command
+      wears the same grey every day and is proud of the mending; wants to be given the post he has always wanted
+    - Aurelo Marlane, lay reader (man, 59 years): leads worship
+      fasts for a day whenever he has been proud of something; wants to lead a procession in which everybody walks in step, for once
+    - Jadrek Marlane, wine seller (man, 33 years): runs a place
       The Laughing Owl
-      whistles through a gap in her teeth; wants to win the trust of the hardest client around
-    - Garrel Vendrake, smith (man, 59 years): runs a place
+      polishes the same three goods each morning and never sells them; wants to find the lost bell of the lead ewe
+    - Kirsel Falgard, smith (woman, 49 years): runs a place
       The Red Crucible
-      laughs a moment late, as if the joke had to travel first; wants to settle the one account that has stayed open for years
+      greets a returning customer with the name of the last thing bought; wants to teach a clumsy cook to boil an egg without a disaster
+    - Rovena Zelvanik, street preacher (woman, 59 years): informal leader
+      wears out the left boot far faster than the right and cannot say why; wants to mend the old stairs so that they stop complaining
+    - Elbren Brismar, painter (man, 47 years): informal leader
+      keeps a stone with a hole in it to see through, "just in case"; wants to reach the top of the cliff by the hard way, with no rope
+    - Gorella Brekmor, trapper (woman, 52 years): informal leader
+      praises the goods of a rival stall so loudly that people go to look; wants to judge a contest of tarts without making an enemy
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Halbrek (craft)
-        Gerrin Halbrek, 53: head of the family
-        Belmar Halbrek, 56: husband
-        Serafel Halbrek, 14: daughter
-        Adrel Halbrek, 7: daughter
-        Maelis Halbrek, 3: daughter
-    - Varravin (common)
-        Vanrel Varravin, 50: head of the family
-        Vidal Varravin, 73: father
-    - Adlerin (common)
-        Kendric Adlerin, 55: head of the family
-        Belmira Adlerin, 29: daughter
-        Ermina Adlerin, 1: granddaughter
-    - Gerrane (craft)
-        Merrin Gerrane, 63: head of the family
-        Erlan Gerrane, 40: son
-        Amelin Gerrane, 14: granddaughter
-    - Vendrake (craft)
-        Garrel Vendrake, 59: head of the family
-        Mirel Vendrake, 61: wife
-        Elsbet Vendrake, 37: daughter
+    - Berenik (common)
+        Zandrine Berenik, 47: head of the family
+        lives alone since the children grew up and left
+    - Lenbrake (common)
+        Osvel Lenbrake, 45: head of the family
+        never had children, and the house has grown quiet around him
+    - Marlane (common)
+        Aurelo Marlane, 59: head of the family
+        Dessa Marlane, 57: wife
+        Jadrek Marlane, 33: son
+        Kesmar Marlane, 21: son
+        Enrel Marlane, 13: son
+    - Falgard (craft)
+        Kirsel Falgard, 49: head of the family
+        Kelmira Falgard, 25: daughter
+    - Zelvanik (poor)
+        Rovena Zelvanik, 59: head of the family
+        Gadmir Zelvanik, 63: husband
+        Jadira Zelvanik, 39: daughter
+        Isendra Zelvanik, 29: daughter
+        Idelsa Zelvanik, 17: daughter
+    - Brismar (craft)
+        Elbren Brismar, 47: head of the family
+        sent the household away when trouble came and never called it back
+    - Brekmor (poor)
+        Gorella Brekmor, 52: head of the family
+        Sabrel Brekmor, 33: daughter
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The White Pike (brotherhood of veterans; influence 5 of 5): led by Gerrin Halbrek
-      Members: Kendric Adlerin
-      Aim: raise a stone for the dead of the last siege
+    - The White Shuttle (guild of craftsfolk; influence 2 of 5): led by Elbren Brismar
+      Members: Kirsel Falgard
+      Aim: forbid any member to teach the craft to someone outside the guild
+    - The Grey Brazier (brotherhood of veterans; influence 4 of 5): led by Zandrine Berenik
+      Aim: see a respected sergeant promoted at last
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Old grudge: Garrel Vendrake - Gerrin Halbrek
-    - Love: Kendric Adlerin - Merrin Gerrane
-    - Loyalty: Gerrin Halbrek > Vanrel Varravin
-    - Old grudge: Kendric Adlerin - Vanrel Varravin
+    - Debt: Kirsel Falgard > Osvel Lenbrake
+    - Rivalry: Elbren Brismar - Jadrek Marlane
+    - Debt: Rovena Zelvanik > Zandrine Berenik
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Feast of the Lamb of the Hills (autumn)
+      The faithful of Hayburg gather in the great hall of the temple for a long procession of banners and incense in honour of the Lamb of the Hills. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.
+      Aurelo Marlane (lay reader) takes charge of it every year.
+    - The Night of the Locked Gate (winter)
+      On the longest night of the year the gate of Hayburg is shut and barred, and nobody may enter or leave until dawn. Inside the walls the garrison and the households eat together, and the watch exchanges its duties for one hour with whoever asks.
+      Osvel Lenbrake (gate officer) is the one who gives the signal to begin.
+
+  Customs (2):
+    - The sentries on the night watch take a candle with them and let it burn down; if it goes out before the change, they must explain why. Nobody has yet blamed the wind twice.
+    - The garrison salutes the oldest woman of Hayburg as if she were the commander, whenever she crosses the yard. She is said to have outlasted nine of them.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Laughing Owl
+      Two young people from feuding families used to meet in secret at the Laughing Owl, until the night the first lord of Hayburg found them. What followed is never told in full. An iron key hangs on a nail in the Laughing Owl. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. Out of it came a law of Hayburg: from then on a visitor must be given bread before being asked a name.
+      Told today: Visitors are told to knock twice at the door of the Laughing Owl: once for those who live there, and once for whatever else is listening.
+    - The Red Crucible
+      A great feast was held at the Red Crucible in honour of a stranger in a grey cloak. By the end of the night the guest of honour was gone, and so was every spoon. A small grave with no name lies at the edge of the land of the Red Crucible, and fresh flowers appear on it although nobody admits to bringing them. In the end the matter was closed with a silence everyone agreed on, and children are still hushed when they ask about it.
+      Told today: Sweethearts tie a ribbon to the railing beside the Red Crucible, and a knot made there is thought to hold longer than any promise.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 2 copper
+    - A basket of fresh fish: 8 copper (dear: the sea is far away)
+    - A plain meal: 6 copper
+    - A good meal: 2 silver and 5 copper
+    - A mug of ale: 4 copper
+    - A bottle of wine: 17 copper (cheap: the people are poor)
+    - A bottle of fine wine: 4 gold and 7 silver (cheap: trade is the business of the place)
+    - A waterskin of clean water: 2 copper
+    Lodging:
+    - A bed in the common room: 9 copper
+    - A private room: 4 silver and 5 copper
+    - A night's stabling for a horse: 9 copper
+    - A hot bath: 5 copper
+    Travel:
+    - A riding horse: 49 gold (cheap: it is good horse country)
+    - A mule: 7 gold
+    - A cart: 10 gold (cheap: the roads are flat)
+    Arms and gear:
+    - A dagger: 1 gold and 2 silver (cheap: smiths and soldiers are many)
+    - A sword: 9 gold (cheap: smiths and soldiers are many)
+    - A bow: 16 gold and 5 silver (cheap: the people are poor)
+    - A shield: 6 gold (cheap: smiths and soldiers are many)
+    - A shirt of mail: 30 gold (cheap: smiths and soldiers are many)
+    - Fifty feet of rope: 9 silver
+    - A lantern: 2 gold and 5 silver (cheap: the people are poor)
+    - A bundle of firewood: 5 copper (dear: few trees grow on the plains)
+    Services:
+    - A visit from a healer: 6 silver and 5 copper (cheap: healers are many)
+    - A letter written by a scribe: 2 silver and 5 copper (dear: few can write here)
+    - A guide for a day: 9 silver
+    - A messenger to the next town: 4 silver and 5 copper
+    - A lawyer for one case: 2 gold and 6 silver
+    - A hired hand for a day: 19 copper
+    - A hired sword for a day: 2 gold (cheap: soldiers are many)
+    Made here:
+    - A day's room in a warehouse: 2 silver (cheap: it is made here)
+    - A sack of grain: 6 silver
+  Market days:         Every day, from first light until dusk
+  Where:               In the main yard
+  Sold most:           Goods from far away; arms, mail and horses
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Grain: the temple takes a measure of it before anyone sells; most of it ends up sold to the villages round about.
+    - Cattle: the grassland all around is good for breeding; the best lots are saved for the farming towns of the lowlands.
+    Buys:
+    - Arms: supplies arrive from a city several days off, never quite on time.
+    - Oil: without the trade with the herding camps there would be none.
+    Trade note:
+    - By charter, no stranger sells retail here without the leave of the White Shuttle.
+    - Nothing is bought or sold on the holy day, and the rule is kept.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Golden millet griddle cakes
+      With mustard seed and chickpea; the soldiers of the watch get them twice a week.
+    - Hayburg chickpea pancakes
+      Nothing but beet, fennel and patience; every family swears its own way is the right one.
+    - Lamb roast in a salt crust
+      Served with carrot and fennel on the side; eaten during the Feast of the Lamb of the Hills and seldom at any other time.
+    - Smoked onion pickles
+      Flavoured with fennel, finished with carrot; nobody boasts of them, and many would miss them.
+    What people drink:
+    - Small beer
+      Weak enough for children and safer than the well; the watch is allowed one measure a night.
+      A mug costs 4 copper.
+    - Fermented mare's milk
+      Sour, fizzy and offered to every guest; shared from one jug at the table.
+    - Honey water
+      Water and honey, a treat for children and the sick; the usual drink with any meal.
+    Taverns and inns:
+    - The Laughing Owl (tavern)
+      House speciality: Grain spirit. Clear, fierce and measured in small cups.
+      A crowd that sings when it has had enough.
+      A meal here: 6 copper.
+    At table:
+    - A knife pointed across the table is taken as a challenge.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
-Fortification: Hayburg - Newly constructed modest stronghold
+Fortification: Hayburg - Freshly raised small fortified post
 
 LOCATION: Plains Fort
 
-This newly constructed fortress defends valuable regional resources. Its large garrison of 175 soldiers maintains order and security under the command of a military commander. Life inside is that of a disciplined military community. Its everyday work is that of a trade checkpoint.
+This freshly raised fortress safeguards valuable resources of the region. Its sizable garrison of 175 soldiers maintains order and security with a military commander in charge. Life inside is that of a disciplined military community. Day to day, it works as a checkpoint for trade.
 
 STRUCTURAL STATUS:
-The fortification is in excellent condition, with recent repairs. Currently, morale is acceptable among the stationed forces.
+The fortification is in superb condition, with fresh repairs. Currently, morale is adequate among the stationed forces.
 
 TACTICAL POSITION:
-Relations with its neighbors are strained and difficult. It is open to merchants and officials, so traffic is steady.
+Dealings with its neighbors are tense and awkward. It admits merchants and officials, so people come and go steadily.
 
 ORDER & RESOURCES:
-Some petty crime goes on within the ranks. Supplies are basic, with little to spare.
+A little petty crime occurs among the troops. Stores are meager, with little to spare.
 
 MILITARY INFRASTRUCTURE:
 Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the infirmary, the kitchen and the command center for garrison support.
@@ -149,52 +268,81 @@ SERVICES & AMENITIES:
 The garrison relies on its quartermaster, tavern, healer, armorer and blacksmith for essential needs. Trade within the walls is handled by its herbalist. For spiritual comfort there is a chapel and a shrine.
 
 NOTABLE PLACES:
-A tavern goes by the name of The Laughing Owl. Dice are forbidden, but there is always a game of knucklebones going in the corner. Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.
+The Laughing Owl is a name worth knowing: a tavern. Every cup is topped with a sprig of mint, and an order without it is taken as an insult to the house. The order of the seats at the long table is said to follow a seating plan drawn by the founder, and nobody has dared to rearrange it.
 
-Then there is The Red Crucible, a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.
+Not to be missed is The Red Crucible, a smithy. A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night. A pair of silver spurs made here for a dispatch rider were so light that the horse was said to run without touching the ground.
 
 PEOPLE:
-Gerrin Halbrek, 53, is the commander of Hayburg. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to find somebody who left without saying why. He comes from the Halbrek family, craftsfolk, and shares a home with his husband and three daughters.
+Zandrine Berenik is the commander who rules Hayburg, and is 47 years old. She carries the name of the Berenik family, common folk. She lives alone since the children grew up and left. It is hard to miss that she walks the corridors at night to check the lamps, and nobody dares mention it. She has made up her mind to put up every traveller stranded on the road by a gale.
 
-Vanrel Varravin, a woman in her early fifties, serves as a garrison officer and answers to those who command Hayburg. Her people, the Varravin family, are common folk. At home she has her father. She stands straight as a spear even at ease. She would give a great deal to see every one of her people home alive.
+Osvel Lenbrake takes orders from those who command Hayburg, serving as a gate officer. He is a man in his mid-forties. People say that he wears the same grey every day and is proud of the mending. He wants to be given the post he has always wanted. His people, the Lenbrake family, are common folk. He never had children, and the house has grown quiet around him.
 
-Kendric Adlerin leads the worship of Hayburg as a chaplain, and is 55 years old. The first thing you notice is that he chews a sprig of mint and points with it. He was born into the Adlerin family, common folk, and lives with a 29-year-old daughter and a granddaughter. He is determined to finish a work of devotion that others abandoned.
+Among those who matter here is Aurelo Marlane, 59, who is a lay reader in charge of the worship of Hayburg. He is one of the Marlane family, common folk. He lives with his wife and three sons. Sooner or later, he intends to lead a procession in which everybody walks in step, for once. He is the sort who fasts for a day whenever he has been proud of something.
 
-At 63, Merrin Gerrane is the tavern keeper of The Laughing Owl. She comes from the Gerrane family, craftsfolk, and shares a home with a 40-year-old son and a granddaughter. She is someone who whistles through a gap in her teeth. She wants to win the trust of the hardest client around.
+At 33, Jadrek Marlane looks after The Laughing Owl as a wine seller. More than anything, he wants to find the lost bell of the lead ewe. He polishes the same three goods each morning and never sells them. He is the son of Aurelo Marlane, who heads the Marlane family.
 
-Garrel Vendrake runs The Red Crucible as a smith. He is a man in his late fifties. Those who meet him notice that he laughs a moment late, as if the joke had to travel first. His people, the Vendrake family, are craftsfolk. At home he has his wife and a 37-year-old daughter. What he wants most is to settle the one account that has stayed open for years.
+Here lives Kirsel Falgard, 49, who is the smith of The Red Crucible. Everyone who deals with her learns that she greets a returning customer with the name of the last thing bought. She shares a roof with a 25-year-old daughter: the Falgard family, craftsfolk. She hopes to teach a clumsy cook to boil an egg without a disaster.
+
+Rovena Zelvanik is a woman in her late fifties, and holds no title in Hayburg, but as a street preacher is the one people listen to. She keeps her home with her husband and three daughters. The Zelvanik family are people of little means. Those who meet her notice that she wears out the left boot far faster than the right and cannot say why. She is determined to mend the old stairs so that they stop complaining.
+
+Elbren Brismar (47) wears no title in Hayburg, yet as a painter speaks for many. He belongs to the Brismar family, craftsfolk. He sent the household away when trouble came and never called it back. He is looking for a way to reach the top of the cliff by the hard way, with no rope. He is someone who keeps a stone with a hole in it to see through, "just in case".
+
+Gorella Brekmor, aged 52, has no office in Hayburg, yet as a trapper is the one people turn to. What she wants most is to judge a contest of tarts without making an enemy. She comes of the Brekmor family, people of little means, and shares her table with a 33-year-old daughter. The first thing you notice is that she praises the goods of a rival stall so loudly that people go to look.
 
 FACTIONS:
-The White Pike is a brotherhood of veterans, led by Gerrin Halbrek, a commander. At present no voice in the settlement is louder than its own. Its declared aim is to raise a stone for the dead of the last siege. Kendric Adlerin is one of its people.
+Elbren Brismar, a painter, leads The White Shuttle, a guild of craftsfolk. It numbers Kirsel Falgard among its people. It wants to forbid any member to teach the craft to someone outside the guild. Some listen when it speaks, though most do not.
 
-Some ties between neighbours are common knowledge. Garrel Vendrake and Gerrin Halbrek were partners once, and how it ended is not discussed. Kendric Adlerin and Merrin Gerrane met again after years apart and are giving each other a second chance. Vanrel Varravin gave Gerrin Halbrek a first chance when nobody else would, and he repays it with loyalty. Kendric Adlerin has not forgiven Vanrel Varravin for a harsh word said at a funeral.
+The head of The Grey Brazier, a brotherhood of veterans, is Zandrine Berenik, a commander. Its word reaches well beyond its own door. It makes no secret of wanting to see a respected sergeant promoted at last.
+
+Some ties between neighbours are common knowledge. Kirsel Falgard owes Osvel Lenbrake a season of labour for the seed grain that kept her family fed. Elbren Brismar says Jadrek Marlane sold a sick horse to a cousin of Elbren Brismar, and Jadrek Marlane says the horse was sound. Zandrine Berenik paid the damages of a tavern brawl that Rovena Zelvanik started, and keeps the receipt.
+
+FESTIVALS AND CUSTOMS:
+The Feast of the Lamb of the Hills (autumn): The faithful of Hayburg gather in the great hall of the temple for a long procession of banners and incense in honour of the Lamb of the Hills. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Aurelo Marlane (lay reader) takes charge of it every year.
+
+The Night of the Locked Gate (winter): On the longest night of the year the gate of Hayburg is shut and barred, and nobody may enter or leave until dawn. Inside the walls the garrison and the households eat together, and the watch exchanges its duties for one hour with whoever asks. Osvel Lenbrake (gate officer) is the one who gives the signal to begin.
+
+Customs:
+- The sentries on the night watch take a candle with them and let it burn down; if it goes out before the change, they must explain why. Nobody has yet blamed the wind twice.
+- The garrison salutes the oldest woman of Hayburg as if she were the commander, whenever she crosses the yard. She is said to have outlasted nine of them.
 
 OVERVIEW:
 This fortress represents an important military installation, maintaining manageable circumstances.
 
 RUMOURS:
-1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
+1. They say the forge has not gone cold in a year, and that the smith sleeps on the floor beside it.
 2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.
-3. Vanrel Varravin was heard arguing behind a closed door, and was on duty the next morning as if nothing had happened.
+3. Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+1. The smith is working off a large debt by fulfilling a contract that grows each time he completes a piece, and he cannot afford to stop. His creditor is deliberately adding clauses. A lawyer who read the contract would find the trap and help him out.
 2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
-3. Vanrel Varravin argued over what she wants most, to see every one of her people home alive, and lost. The loss was bitter, and bitter officers sell their silence. Offer Vanrel Varravin a way to win and you gain a loyal soldier.
+3. The judge knows something about both that would settle it, and cannot say it without ruining the one who would lose. Elbren Brismar and Jadrek Marlane sense it and press harder. If the judge is pushed, the secret will reach the street before the verdict does.
 
 SECRETS:
-- Gerrin Halbrek (commander): Owes a favour to somebody who will one day come to collect.
-- Vanrel Varravin (garrison officer): Disobeyed an order once and was right.
-- Kendric Adlerin (chaplain): Keeps a private vow that contradicts a public one.
-- Merrin Gerrane (tavern keeper): Has money from a source she will not name.
-- Garrel Vendrake (smith): Quietly overcharges whoever never checks.
+- Zandrine Berenik (commander): Has a pot that is never empty and a promise never to ask why.
+- Osvel Lenbrake (gate officer): Sold the battle plan of a campaign to a foreign agent, and watched it fail as promised.
+- Aurelo Marlane (lay reader): Removed a boundary stone by night, and the neighbour who lost an acre never knew.
+- Jadrek Marlane (wine seller): Once built something that fell down, and has paid the victims in secret for years.
+- Kirsel Falgard (smith): Sells a "lucky" item from the same box at triple the price, and has done for years.
+- Rovena Zelvanik (street preacher): Keeps every love token ever given, however old, and burns one on each anniversary.
+- Elbren Brismar (painter): Pays a healer to say that an illness is only a passing chill, so as to keep a promise to travel.
+- Gorella Brekmor (trapper): Keeps a wolf cub in the barn, fed on scraps, and tells the neighbours it is a large dog.
 
 FACTIONS AT WORK:
-- The Grey Mask (hidden: a band of criminals), led by Merrin Gerrane with Garrel Vendrake. It wants to get hold of a ledger that names its friends. It works by keeping the favour of the people nobody else helps. Influence 4 of 5.
-- The White Pike: works by putting its own men on every duty that matters. Influence 5 of 5.
+- The Long Shots (hidden: a gambling ring), led by Jadrek Marlane. It wants to settle by lot the quarrel of two players who both claim the pot. It works by borrowing a respected name to give the games a good face. Influence 3 of 5.
+- The White Shuttle: works by shaming rule-breakers in front of the whole market. Influence 2 of 5.
+- The Grey Brazier: works by marching the long way round so that all can see the colours. Influence 4 of 5.
 
 SECRET RELATIONS:
-- Old grudge: A fire once broke out where The Grey Mask meets, and somebody from The White Pike was seen leaving.
-- Blackmail: The Grey Mask holds a signed paper that Vanrel Varravin would rather nobody read.
+- Old grudge: The Long Shots told the authorities where The Grey Brazier kept its stores.
+- Debt: The Long Shots owes The White Shuttle thirty days of labour from each of its members, a debt older than anyone who leads it now.
+- Shared secret: Aurelo Marlane and Gorella Brekmor lit a signal fire on the wrong night, and the consequences were hushed up.
+
+FESTIVAL HOOKS:
+- The Night of the Locked Gate: This year a visitor is shut inside who should not be there, and the officer on duty knows it.
+
+LEGEND TRUTHS:
+- The Laughing Owl: There really is something under the Laughing Owl: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+- The Red Crucible: It is not over. Whatever began it still happens every few years, and Gorella Brekmor keeps a private count of the dates.
 
 ==========================================================================================

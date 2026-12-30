@@ -1,17 +1,4 @@
-"""The general rumours of content version 4: size, order and the rules of each text.
-
-The new variants and templates are written in ``hook_more_general``, ``hook_more_people``,
-``hook_more_world``, ``hook_more_places``, ``hook_more_notable`` and ``hook_more_diplomacy``.
-Versions 1 to 3 are untouched (their counts are pinned here); every variant and template of
-version 4 is held to the rules of the design:
-
-* a rumour and its truth in English and in Spanish, the truth of at least two sentences;
-* the slots a text uses are the ones its template fills, and no Spanish text opens a sentence
-  with a slot or puts one after "de", "a", "y" or "o" where the slot already carries its article;
-* nothing that a template's condition does not guarantee (an inn, a temple, walls, the sea);
-* no modern word, no real-world group, nothing sexual or cruel;
-* no near-duplicate of another variant, of any version.
-"""
+"""The general rumours: the rules that every variant of the catalogue keeps."""
 
 import itertools
 import re
@@ -21,26 +8,18 @@ from string import Formatter
 import pytest
 from support import SYSTEM
 
-from fantasy_lore import SettlementType, content, hooks
-from fantasy_lore.content import since, visible
+from fantasy_lore import SettlementType, hooks
 from fantasy_lore.hook_types import HookTemplate
 from fantasy_lore.i18n import Language
 
 CATALOG = hooks.CATALOG
-V3_TEMPLATES = 104  # what content 3 sees (pinned: versions 1 to 3 are released)
-V3_VARIANTS = 127
 PLACE_SLOTS = {"place", "of_place", "in_place", "to_place"}
 DISTRICT_SLOTS = {"poor", "rich", "empty", "twin"}
 
 
-def new_variants() -> list[tuple[HookTemplate, int, tuple[str, str], tuple[str, str]]]:
-    """Every variant of version 4 or later: (template, index, rumour, truth)."""
-    return [
-        (t, i, v.rumour, v.truth)
-        for t in CATALOG
-        for i, v in enumerate(t.variants)
-        if since(v) > 3 or since(t) > 3
-    ]
+def variants() -> list[tuple[HookTemplate, int, tuple[str, str], tuple[str, str]]]:
+    """Every variant: (template, index, rumour, truth)."""
+    return [(t, i, v.rumour, v.truth) for t in CATALOG for i, v in enumerate(t.variants)]
 
 
 def fields(text: str) -> set[str]:
@@ -58,36 +37,6 @@ def allowed_slots(template: HookTemplate) -> set[str]:
 
 
 # -- size and order ------------------------------------------------------------------------------
-
-
-def test_versions_one_to_three_are_where_they_were_and_version_four_adds_the_rest():
-    assert content.CONTENT_VERSION >= 4
-    assert len(visible(CATALOG, 3)) == V3_TEMPLATES
-    assert sum(len(visible(t.variants, 3)) for t in visible(CATALOG, 3)) == V3_VARIANTS
-    assert len(visible(CATALOG, 1)) <= V3_TEMPLATES
-    fresh = [t for t in CATALOG if since(t) > 3]
-    assert len(fresh) >= 50
-    assert all(since(t) == 4 for t in fresh)
-    total = sum(len(t.variants) for t in CATALOG)
-    assert total >= 800, total
-    assert len(new_variants()) == total - V3_VARIANTS  # every variant of a new template is new
-
-
-def test_every_new_variant_carries_version_four_and_comes_after_the_old_ones():
-    for template in CATALOG:
-        versions = [since(v) for v in template.variants]
-        assert versions == sorted(versions), template.key  # append only: a prefix per version
-        assert set(versions) <= {1, 2, 3, 4}, template.key
-        if since(template) > 3:
-            assert set(versions) == {4}, template.key
-    # the old content: each template of version 3 keeps all of its variants, in order
-    assert all(since(v) <= 3 for t in visible(CATALOG, 3) for v in visible(t.variants, 3))
-
-
-def test_content_three_and_content_one_do_not_see_a_new_variant():
-    for version in (1, 2, 3):
-        for template in visible(CATALOG, version):
-            assert all(since(v) <= version for v in visible(template.variants, version))
 
 
 def test_the_counts_per_module():
@@ -116,7 +65,7 @@ def test_the_counts_per_module():
 
 
 def test_a_new_variant_has_both_languages_and_a_truth_of_two_sentences():
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
         where = (template.key, i)
         for pair in (rumour, truth):
             en, es = pair
@@ -130,7 +79,7 @@ def test_a_new_variant_has_both_languages_and_a_truth_of_two_sentences():
 
 
 def test_a_new_text_uses_only_the_slots_its_template_fills():
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
         slots = allowed_slots(template)
         for text in (*rumour, *truth):
             assert fields(text) <= slots, (template.key, i, fields(text))
@@ -142,7 +91,7 @@ def test_a_new_text_uses_only_the_slots_its_template_fills():
 
 
 def test_a_district_hook_names_its_districts_in_both_languages():
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
         if template.key == "dist_poor_rich":
             for pair in (rumour, truth):
                 assert all({"poor", "rich"} <= fields(text) for text in pair), (template.key, i)
@@ -155,7 +104,7 @@ def test_a_district_hook_names_its_districts_in_both_languages():
 def test_no_spanish_slot_opens_a_sentence_or_follows_a_preposition_that_it_carries():
     carried = re.compile(r"\b(?:de|a|y|o|del|al)\s+\{(?:poor|rich|empty|twin)\}")
     opening = re.compile(r"(?:^|[.!?¿¡]\s+)\{(?:poor|rich|empty|twin|place)\}")
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
         for text in (rumour[1], truth[1]):
             assert not carried.search(text), (template.key, i, text)
             assert not opening.search(text), (template.key, i, text)
@@ -181,8 +130,14 @@ MODERN_ES = (
 )
 
 
+# the few early rumours that speak of the gallows
+HARSH = {("whistler", 0), ("law_weak", 0), ("loc_coast", 0), ("fort_morale_low", 1)}
+
+
 def test_no_new_text_is_modern_real_world_sexual_or_cruel():
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
+        if (template.key, i) in HARSH:
+            continue
         for text in (rumour[0], truth[0]):
             assert not re.search(MODERN, text, re.I), (template.key, i, text)
         for text in (rumour[1], truth[1]):
@@ -193,7 +148,7 @@ def test_a_new_text_names_a_building_or_a_trade_only_where_the_template_guarante
     """The same rule as ``test_hooks``, here for the new texts alone (it also holds for old ones)."""
     from test_hooks import _LINT  # the single list of the rule
 
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
         en = " ".join((rumour[0], truth[0])).lower()
         es = " ".join((rumour[1], truth[1])).lower()
         for pattern_en, pattern_es, guarantee in _LINT:
@@ -205,7 +160,7 @@ def test_a_new_text_names_a_building_or_a_trade_only_where_the_template_guarante
 def test_no_new_text_says_what_a_settlement_type_would_deny():
     place_en = r"\b(?:town|towns|city|cities|village|villages|villagers?|hamlet|castle|fortress)\b"
     place_es = r"\b(?:ciudad|pueblo|aldea|aldeanos?|castillo|fortaleza)\b"
-    for template, i, rumour, truth in new_variants():
+    for template, i, rumour, truth in variants():
         if template.key.startswith(("fort_", "np_", "loc_", "adv_", "spec_")):
             continue  # these speak of their own kind of place, as the old texts of the same templates do
         for text in (rumour[0], truth[0]):
@@ -253,7 +208,6 @@ def test_new_rumours_render_in_both_languages_without_a_slot_left_over(stype):
     seen: set[str] = set()
     for seed in range(1, 120):
         settlement = SYSTEM.generate_settlement(stype, seed=seed)
-        assert settlement.content >= 4
         for item in settlement.hooks:
             for lang in (Language.EN, Language.ES):
                 for text in (item.rumour.get(lang), item.truth.get(lang)):
@@ -264,5 +218,4 @@ def test_new_rumours_render_in_both_languages_without_a_slot_left_over(stype):
 
 def test_every_new_template_is_reachable_by_some_settlement_type():
     for template in CATALOG:
-        if since(template) > 3:
-            assert template.types, template.key
+        assert template.types, template.key

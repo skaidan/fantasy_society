@@ -303,9 +303,10 @@ def test_user_given_names_are_never_translated(system: EnclaveGenerator) -> None
     assert s.name == "Ciudad #5" and "Ciudad: Ciudad #5" in s.lore.es
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_both_languages_come_from_the_same_rolls(system: EnclaveGenerator) -> None:
     # the English lore is exactly what the generator wrote before the Spanish one existed
-    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42, content=10)
+    s = system.generate_settlement(SettlementType.FORTIFICATION, seed=42)
     assert s.lore.en.startswith(
         f"Fortification: {s.name} - Long-standing well-established fortification"
     )

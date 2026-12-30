@@ -11,8 +11,8 @@ from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore import faction_agreement as fa
-from fantasy_lore.content import since
 from fantasy_lore.faction_goals import ALL_KINDS as FACTION_KINDS
+from fantasy_lore.faction_goals import NEW_KINDS
 from fantasy_lore.hook_society import Ctx, fill, neutral_key, slots_for
 from fantasy_lore.hook_society_catalog import TEMPLATES
 from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
@@ -100,11 +100,9 @@ def test_every_template_renders_in_both_languages(t_, chunk):
                     slots = slots_for(ctx, subject, language)
                     for pair in (variant.rumour, variant.truth):
                         text = pair[0 if language is Language.EN else 1]
-                        # every gender combination of the people and of the faction, and (from
-                        # content version 17, whose texts carry their marks) of its name
-                        readings = [text]
-                        if since(variant) >= 17:
-                            readings = [fa.agreed(text, {"f": g}) for g in fa.GRAMMARS]
+                        # every gender combination of the people and of the faction, and of its
+                        # name (the marks of the texts)
+                        readings = [fa.agreed(text, {"f": g}) for g in fa.GRAMMARS]
                         for ga, gb, gf in itertools.product("fm", repeat=3):
                             for read in readings:
                                 out = fill(read, slots, ga, gb, gf, language)
@@ -316,11 +314,15 @@ def test_frequency_of_templates_is_even_enough():
     for t, sd in cases():
         for h in society_hooks(generate(t, sd)):
             counts[BY_NEUTRAL[h.key].key] += 1
-    old = [t for t in TEMPLATES if since(t) < 17]
-    assert len([k for k in counts if since(BY_KEY[k]) < 17]) >= len(old) - 14
-    # the templates of the newer kinds of faction (version 17) are rarer: most of them still come up
-    new = [t for t in TEMPLATES if since(t) >= 17]
-    assert len([k for k in counts if since(BY_KEY[k]) >= 17]) >= len(new) // 2
+
+    def newer(t):
+        return t.predicate[0] == "faction" and t.predicate[1] in NEW_KINDS
+
+    old = [t for t in TEMPLATES if not newer(t)]
+    assert len([k for k in counts if not newer(BY_KEY[k])]) >= len(old) - 14
+    # the templates of the newer kinds of faction are rarer: most of them still come up
+    new = [t for t in TEMPLATES if newer(t)]
+    assert len([k for k in counts if newer(BY_KEY[k])]) >= len(new) // 2
     assert max(counts.values()) < 0.2 * sum(counts.values())
 
 

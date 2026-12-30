@@ -16,7 +16,6 @@ tags: [settlement, village]
 
 - **Tipo:** Pueblo
 - **Semilla:** 1234567890020
-- **Contenido:** 1
 - **Ubicación:** Costa - Cerca del agua y del comercio marítimo
 - **Tamaño:** Diminuto
 - **Antigüedad:** Vieja
@@ -84,50 +83,175 @@ tags: [settlement, village]
 ## LUGARES DESTACADOS
 
 - El Cucharón Generoso (Panadero)
-  - De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse.
-  - Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.
+  - Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida.
+  - Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.
 - La Herradura Silenciosa (Herrero)
-  - Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció.
-  - Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.
+  - Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche.
+  - Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada.
 
 ## GENTE
 
-- Ronan Fenvik, vecino respetado (hombre, 61 años): líder informal
-  - alinea los papeles de la mesa antes de empezar a hablar; quiere tener la última palabra con un viejo amigo
-- Marsia Keldrake, capitana de la guardia (mujer, 31 años): mantiene el orden
-  - abre la puerta antes de que nadie llame; quiere recuperar algo que le quitaron hace años
-- Casmira Selbrek, sacerdotisa (mujer, 49 años): dirige el culto
-  - sabe recitar el tiempo que hizo cada día del último año si se lo piden; quiere responder a una duda que ha sobrevivido a todas las oraciones
-- Nilda Fenvik, panadera (mujer, 34 años): lleva un lugar
+- Brandel Prugren, viejo pastor (hombre, 69 años): líder informal
+  - lleva dos pendientes desparejados y dice que los que faltan están al llegar; quiere mantener vivo un jardín durante un año malo
+- Tavric Corrimar, comandante de la ronda (hombre, 51 años): mantiene el orden
+  - corta una vara en cada cruce de caminos y nunca la usa; quiere atrapar al ladrón que ha burlado a tres patrullas
+- Ontara Prugren, mayordoma (mujer, 71 años): dirige el culto
+  - sostiene la mirada un instante de más y luego sonríe como si nada; quiere encontrar el mejor sitio para el columpio y ser la primera en usarlo
+- Gundela Fantor, hornera (mujer, 34 años): lleva un lugar
   - El Cucharón Generoso
-  - regala una pizca de sal con cada trato, para dar suerte; quiere ver reconciliarse a dos viejos amigos
-- Virena Varrik, herrera (mujer, 51 años): lleva un lugar
+  - guarda un taburete para el único cliente que siempre va de pie; quiere dar con el comprador de una cosa muy rara que lleva años en el estante
+- Cedrin Fantor, herrador (hombre, 39 años): lleva un lugar
   - La Herradura Silenciosa
-  - escribe con la izquierda y come con la derecha, y presume de ello; quiere ver crecer el negocio más allá de una sola casa
+  - lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere ver crecer el negocio más allá de una sola casa
 
 ## FAMILIAS
 
-- Fenvik (corriente)
-  - Ronan Fenvik, 61: cabeza de familia
-  - Nilda Fenvik, 34: hija
-- Keldrake (artesana)
-  - Marsia Keldrake, 31: cabeza de familia
-  - Brisen Keldrake, 36: esposo
-- Selbrek (artesana)
-  - Casmira Selbrek, 49: cabeza de familia
-  - Zinna Selbrek, 9: hija
-- Varrik (corriente)
-  - Virena Varrik, 51: cabeza de familia
-  - Herlan Varrik, 50: esposo
+- Prugren (corriente)
+  - Brandel Prugren, 69: cabeza de familia
+  - Ontara Prugren, 71: esposa
+  - Ilmara Prugren, 40: hija
+- Corrimar (artesana)
+  - Tavric Corrimar, 51: cabeza de familia
+  - cuidó de sus padres hasta el final y desde entonces conserva su casa
+- Fantor (artesana)
+  - Gundela Fantor, 34: cabeza de familia
+  - Cedrin Fantor, 39: esposo
+  - Enrel Fantor, 56: padre
+  - Ermina Fantor, 13: hija
 
 ## LAZOS CON OTRAS POBLACIONES
 
-- Ronan Fenvik enseñó el oficio a Ulrica Darbrek, que ahora trabaja en Millminster.
-- Marsia Keldrake se crió bajo el mismo techo que Odmar Hartbrek, de Millminster, y los dos se llaman hermanos, aunque no los une la sangre.
-- Nilda Fenvik escribe a Renelle Vorlane, en Zassen, al cambiar cada estación, y las respuestas nunca se retrasan.
-  - Para el máster: Alguien de la casa de postas lee todas las cartas entre Nilda Fenvik y Renelle Vorlane y vende lo que vale la pena vender.
-- Fressa Venbrek, de Zassen, prestó una semana de patrullas a Marsia Keldrake en una mala temporada, y el favor aún no se ha cobrado.
-  - Para el máster: Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas.
+- Brandel Prugren escribe a Garvard Yarkoven, en Millminster, al cambiar cada estación, y las respuestas nunca se retrasan.
+  - Para el máster: Lo que las cartas dicen del tiempo es una clave para otra cosa: una cosecha, un rumor, un impuesto por venir.
+- Los himnos de Hamon's Tor y de Millminster comparten una melodía, y Ontara Prugren y Korvan Lundmar se acusan mutuamente de habérsela tomado prestada.
+- Brandel Prugren guarda en un estante, donde las visitas no pueden dejar de verla, la primera pieza que hizo Irsenne Bolverin, ahora en Zassen.
+- Basko Zildar, de Zassen, es medio hermano de Cedrin Fantor, y llevaba un apellido que Cedrin Fantor no había oído hasta hace un año.
+
+## FIESTAS Y COSTUMBRES
+
+### Fiestas (2)
+
+- La Carrera de Plata (primavera)
+  - Cuando empieza a remontar el pescado, al alba se tienden las redes por el agua y todo Hamon's Tor sale a tirar de ellas. La primera captura se guisa allí mismo y se reparte entre todas las manos que tiraron, y la red mejor escurrida se cuelga sobre la puerta de su dueño.
+  - Brandel Prugren (viejo pastor) abre los actos y vela por el orden.
+- El Día de la Marea Baja (otoño)
+  - En la marea más baja del año se recorre a pie toda la costa de Hamon's Tor, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua.
+  - Ese día la gente sigue lo que dispone Brandel Prugren (viejo pastor).
+
+### Costumbres (1)
+
+- A todo forastero que pasa una noche se le hacen tres preguntas antes de darle cama: de dónde viene, adónde va y qué teme. Las respuestas no se escriben, pero tampoco se olvidan.
+
+## LEYENDAS LOCALES
+
+- El Cucharón Generoso
+  - En un año duro una hermandad que nadie nombra en voz alta cerró un trato con algo que respondió en el Cucharón Generoso, y la cosecha que siguió fue la más abundante que nadie recordaba. El precio nunca se dijo, y a todos les convino no preguntar. En el suelo del Cucharón Generoso hay huellas de pies descalzos hundidas en la piedra, y apuntan hacia la bodega. Por mucho que se friegue el suelo, siguen ahí. Quien gobernaba Hamon's Tor entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo.
+  - Hoy se dice: La primera hogaza del año se deja en el Cucharón Generoso, y nadie puede tocarla hasta que se pone dura; si desaparece antes, es que alguien en Hamon's Tor pasa más hambre de la que confiesa.
+- La Herradura Silenciosa
+  - En una tormenta, un barco se hizo pedazos contra las rocas a la vista de la Herradura Silenciosa. Tres hermanos de más allá de las colinas llegaron a tierra desde el naufragio, y la carga nunca apareció en ninguna cuenta. En el muro junto a la Herradura Silenciosa aparecen dibujos de tiza que nadie en Hamon's Tor reconoce haber hecho, siempre de la misma figura alta. Tres hermanos de más allá de las colinas se fueron de Hamon's Tor poco después, y nadie volvió a verlos en el camino.
+  - Hoy se dice: La novia que pasa ante la Herradura Silenciosa el día de su boda debe llevar un puñado de grano, y el novio no debe mirar atrás.
+
+## PRECIOS Y MERCADO
+
+- **Monedas:** 1 torre = 10 puentes = 100 ladrillos
+
+### Comida y bebida
+
+- Una hogaza de pan: 2 ladrillos
+- Una cesta de pescado fresco: 4 ladrillos (precio bajo: los pescadores lo traen cada día)
+- Una comida sencilla: 6 ladrillos
+- Una buena comida: 2 puentes y 5 ladrillos
+- Una jarra de cerveza: 4 ladrillos
+- Una botella de vino: 2 puentes
+- Una botella de vino fino: 6 torres
+- Un odre de agua limpia: 2 ladrillos
+
+### Alojamiento
+
+- Una cama en la sala común: 9 ladrillos
+- Una habitación privada: 4 puentes y 5 ladrillos
+- Una noche de cuadra para un caballo: 7 ladrillos (precio bajo: la gente vive con sus caballos)
+- Un baño caliente: 5 ladrillos
+
+### Viaje
+
+- Un caballo de montar: 65 torres (precio bajo: la gente nace en la silla)
+- Una mula: 7 torres (precio bajo: la gente cría bestias de carga)
+- Un carro: 13 torres y 5 puentes
+- Un día de pasaje en barco: 16 ladrillos (precio bajo: las barcas de pesca llevan pasajeros)
+
+### Armas y equipo
+
+- Una daga: 2 torres y 1 puente
+- Una espada: 16 torres
+- Un arco: 15 torres y 5 puentes (precio bajo: el bosque está cerca)
+- Un escudo: 10 torres y 5 puentes
+- Una cota de malla: 53 torres
+- Quince metros de cuerda: 1 torre y 1 puente
+- Una linterna: 3 torres y 2 puentes
+- Un haz de leña: 3 ladrillos (precio bajo: el bosque está a la puerta)
+
+### Servicios
+
+- La visita de un curandero: 6 puentes y 5 ladrillos (precio bajo: los curanderos son muchos)
+- Una carta escrita por un escriba: 2 puentes y 5 ladrillos (precio alto: aquí pocos saben escribir)
+- Un guía por un día: 1 torre y 2 puentes (precio alto: el crimen hace peligrosos los viajes)
+- Un mensajero hasta el pueblo vecino: 8 puentes (precio alto: el pueblo vecino está al otro lado del agua)
+- Un abogado para un caso: 2 torres y 6 puentes
+- Un jornalero por un día: 14 ladrillos (precio bajo: los marineros son muchos)
+- Un mercenario por un día: 4 torres y 7 puentes (precio alto: aquí viven pocos guerreros)
+
+### Hecho aquí
+
+- Un barril de pescado salado: 4 puentes (precio bajo: se hace aquí)
+- Una carga de madera: 9 puentes
+
+- **Días de mercado:** No hay mercado fijo: los mercaderes venden desde sus carros y a pie de puerta cuando pasan
+- **Gran feria:** Cada año se celebra una gran feria durante «La Carrera de Plata» (primavera)
+
+## COMERCIO
+
+### Hace y vende
+
+- Pescado: la isla tiene poco más que ofrecer, pero lo da de sobra; los tratantes cuentan con Ad Ostia para colocarlo.
+- Madera: las cuadrillas trabajan a destajo, a tanto la carga; el sendero a Millminster solo admite lo que aguanta un mulo, así que la embalan en fardos pequeños.
+
+### Compra
+
+- Incienso: sin el trato con Castrum Decimum no habría existencias.
+- Herramientas: los tenderos las hacen traer de Lal'raz.
+
+### Apunte comercial
+
+- Cortar y vender madera sin la marca del guardabosques es falta grave.
+
+## COMER Y BEBER
+
+### Qué se come
+
+- Budín espeso de conejo al estilo Kentian
+  - Se sirve con puerros y setas aparte; se comparte con los vecinos cuando sobra.
+- Envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor
+  - Se preparan con acelgas y se rematan con setas; se comen de una fuente común puesta en el suelo.
+- Cazuela guisada de pescado ahumado
+  - Lleva sebo de carnero y ortigas a manos llenas; no falta en ninguna mesa durante «La Carrera de Plata».
+- Bizcocho meloso de moras
+  - Dicen que el secreto está en añadir savia de abedul y arándanos; nadie presume de él y muchos lo echarían de menos.
+
+### Qué se bebe
+
+- Sidra
+  - Ácida y seca, escanciada desde lo alto; se comparte de una sola jarra en la mesa.
+  - La jarra cuesta 4 ladrillos.
+- Cerveza negra
+  - Espesa y amarga, casi una comida; se guarda para las visitas.
+  - La jarra cuesta 4 ladrillos.
+- Suero de mantequilla
+  - Lo que queda en la mantequera, que aquí nada se tira; se bebe tarde, acabada la jornada.
+
+### En la mesa
+
+- La primera hogaza de cada hornada se deja en el santuario de Redwald Deities.
 
 ## MODIFICADORES
 
@@ -144,15 +268,15 @@ UBICACIÓN: Costa - Cerca del agua y del comercio marítimo\
 ANTIGÜEDAD: Vieja\
 ESPECIALIDAD: Pesca - Recursos acuáticos
 
-Este pueblo, de tamaño diminuto, vive sobre todo de la pesca y de los recursos acuáticos.\
-La comunidad es homogénea y comparte una única cultura dominante. Las casas quedan algo separadas entre sí.\
-La mayoría vive en la pobreza. Sus gentes son neutrales y toleran a los forasteros.
+Este pueblo, de tamaño diminuto, depende sobre todo de lo que dan las aguas y de la pesca.\
+La comunidad es uniforme y comparte una sola cultura predominante. Las viviendas están algo dispersas.\
+La mayoría es pobre. Sus gentes son neutrales y toleran a los forasteros.
 
-El pueblo ha sufrido 3 adversidades: una hambruna por escasez de alimentos de gravedad catastrófica, una traición por deslealtad o robo de gravedad alta y una peste a raíz de un brote de enfermedad de gravedad catastrófica.
+El pueblo ha sufrido 3 adversidades: una hambruna debida a la escasez de víveres de gravedad devastadora, una traición por infidelidad o hurto de gravedad considerable y una peste originada por una epidemia de gravedad devastadora.
 
-Hamon's Tor pertenece al estado de Kingdom of Launland. Se halla en Houndshire County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Redwald Deities, que venera a Offa, The Friendly. Launland es rival de Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire. Los lugares más cercanos son Millminster (a 336 km al oeste, por un sendero), Zassen (a 716 km al noreste) y Lal'raz (a 786 km al este). Su escudo se blasona tronchado anudado, de oro, y fretado de sable y plata, una cruz céltica de gules, una estrella de seis puntas perforada de azur.
+Hamon's Tor forma parte del estado de Kingdom of Launland. Se encuentra en Houndshire County, y las tierras de su entorno son de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Redwald Deities, que reverencia a Offa, The Friendly. Launland es rival de Rhaesh Titi y ostenta el señorío sobre Jimarhaesh y Oxshire. A poca distancia están Millminster (a 336 km al oeste, por un sendero), Zassen (a 716 km al noreste) y Lal'raz (a 786 km al este). El lugar lleva un escudo que se blasona tronchado anudado, de oro, y fretado de sable y plata, una cruz céltica de gules, una estrella de seis puntas perforada de azur.
 
-Es un lugar abierto, sin murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+El lugar queda abierto, sin muralla que lo cierre. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
 
 COMUNIDAD:
 
@@ -169,46 +293,69 @@ Servicios: herrero\
 Lugares de culto: templo, santuario
 
 LUGARES DESTACADOS:\
-El Cucharón Generoso, una panadería, merece una mención. De los ganchos cuelgan jamones, trenzas de cebolla y ristras de pimientos secos tan apretados que los visitantes altos deben agacharse. Un ladrón que entró una noche dejó una nota agradeciendo a los dueños el pastel hallado en la mesa, y una moneda para pagarlo.
+El Cucharón Generoso es una panadería. Todo el local huele a canela, pimienta y piedra mojada, y el primer estornudo de un forastero es una forma de bienvenida. Se dice que la masa fermentada es más vieja que el horno más antiguo, y la han alimentado en toda clase de apuros.
 
-La Herradura Silenciosa es una herrería. Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció. Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.
+Una herrería lleva el nombre de la Herradura Silenciosa. Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche. Quien forja copió una vez un viejo cuchillo oxidado que trajo un cliente y por error devolvió el original; el cliente se fue con el óxido, sin saber nada.
 
 GENTE:\
-Ronan Fenvik, de 61 años, no tiene cargo en Hamon's Tor, pero, como vecino respetado, es a quien todos escuchan. Quien lo conoce nota que alinea los papeles de la mesa antes de empezar a hablar. Aspira a tener la última palabra con un viejo amigo. Es de la familia Fenvik, gente corriente, y comparte casa con una hija de 34 años.
+Brandel Prugren no ocupa ningún cargo en Hamon's Tor, pero, como viejo pastor, es a quien todos acuden. Tiene 69 años. Es, sobre todo, alguien que lleva dos pendientes desparejados y dice que los que faltan están al llegar. Daría lo que fuera por mantener vivo un jardín durante un año malo. Encabeza a la familia Prugren, gente corriente, y vive con su esposa y una hija de 40 años.
 
-Marsia Keldrake, una mujer de treinta y pocos, es la capitana de la guardia, a cargo del orden en Hamon's Tor. Los Keldrake, su familia, son gente de oficio. En su casa tiene a su esposo. Abre la puerta antes de que nadie llame. Daría lo que fuera por recuperar algo que le quitaron hace años.
+Conviene preguntar por Tavric Corrimar, un hombre de cincuenta y pocos, que responde del orden de Hamon's Tor como comandante de la ronda. Se cuenta entre los Corrimar, gente de oficio. Cuidó de sus padres hasta el final y desde entonces conserva su casa. Lo que más desea es atrapar al ladrón que ha burlado a tres patrullas. Enseguida se aprende que corta una vara en cada cruce de caminos y nunca la usa.
 
-Casmira Selbrek tiene 49 años y dirige el culto de Hamon's Tor como sacerdotisa. Lo primero que se nota es que sabe recitar el tiempo que hizo cada día del último año si se lo piden. Nació en la familia Selbrek, gente de oficio, y vive con una hija de 9 años. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.
+Ontara Prugren, de 71 años, atiende a los fieles de Hamon's Tor como mayordoma. Es alguien que sostiene la mirada un instante de más y luego sonríe como si nada. Es la esposa de Brandel Prugren, cabeza de la familia Prugren. Sueña con el día en que pueda encontrar el mejor sitio para el columpio y ser la primera en usarlo.
 
-A los 34 años, Nilda Fenvik es la panadera del Cucharón Generoso. Es la hija de Ronan Fenvik, cabeza de la familia Fenvik. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Quiere ver reconciliarse a dos viejos amigos.
+Entre quienes cuentan aquí está Gundela Fantor, de 34 años, que es hornera y lleva El Cucharón Generoso. Se ha propuesto dar con el comprador de una cosa muy rara que lleva años en el estante. Guarda un taburete para el único cliente que siempre va de pie. Vive con su esposo, su padre y una hija de 13 años, dentro de la familia Fantor, gente de oficio.
 
-Virena Varrik lleva La Herradura Silenciosa como herrera. Es una mujer de cincuenta y pocos. Quien la conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Los Varrik, su familia, son gente corriente. En su casa tiene a su esposo. Lo que más desea es ver crecer el negocio más allá de una sola casa.
+Cedrin Fantor (39) lleva La Herradura Silenciosa como herrador. Es el esposo de Gundela Fantor, cabeza de la familia Fantor. Es difícil no darse cuenta de que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Vive con la esperanza de poder ver crecer el negocio más allá de una sola casa.
 
 LAZOS:\
-Hay lazos entre vecinos que todo el mundo conoce. Casmira Selbrek debe a Nilda Fenvik una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Nilda Fenvik y Virena Varrik iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
+Hay lazos entre vecinos que todo el mundo conoce. En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación. Brandel Prugren pagó la multa que libró a Tavric Corrimar del cepo, y Tavric Corrimar la va saldando semana a semana.
+
+FIESTAS Y COSTUMBRES:\
+La Carrera de Plata (primavera): Cuando empieza a remontar el pescado, al alba se tienden las redes por el agua y todo Hamon's Tor sale a tirar de ellas. La primera captura se guisa allí mismo y se reparte entre todas las manos que tiraron, y la red mejor escurrida se cuelga sobre la puerta de su dueño. Brandel Prugren (viejo pastor) abre los actos y vela por el orden.
+
+El Día de la Marea Baja (otoño): En la marea más baja del año se recorre a pie toda la costa de Hamon's Tor, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua. Ese día la gente sigue lo que dispone Brandel Prugren (viejo pastor).
+
+Costumbres:
+
+- A todo forastero que pasa una noche se le hacen tres preguntas antes de darle cama: de dónde viene, adónde va y qué teme. Las respuestas no se escriben, pero tampoco se olvidan.
 
 RUMORES:\
-1\. Alguien ha encargado tres veces la misma pieza en La Herradura Silenciosa con tres nombres distintos, y ha rechazado todas las entregas.\
-2\. La marea sigue trayendo carga de un naufragio, y cada vez la reclama alguien distinto.\
-3\. Marsia Keldrake se queda en silencio cada vez que alguien menciona cierta noche del año pasado.
+1\. Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave.\
+2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
+3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
 
-1\. El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno.\
-2\. Un naufragio yace en aguas someras y cada temporal suelta más carga. Los vecinos la rescatan en silencio, pero pertenece a un dueño lejano cuyos agentes acaban de llegar. Los rescatadores pelearán por lo que queda: cabe mediar para repartir la carga, o llevar a los agentes hasta el casco.\
-3\. Marsia Keldrake y Ronan Fenvik saben lo que pasó aquella noche. Marsia Keldrake y Ronan Fenvik tienen cada uno llave de un lugar que oficialmente está cerrado. Dependen de su mutuo silencio: si Marsia Keldrake habla, Ronan Fenvik cae también, y al revés. Quien consiga que Marsia Keldrake o Ronan Fenvik beba de más podrá enterarse.
+1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
+2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
+3\. La carta trata de lo que comparten Cedrin Fantor y Ontara Prugren, y contiene una propuesta que ninguna familia ha oído. En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación. La casa equivocada la ha leído y ha empezado a hacer planes. Una visita rápida aún podría salvar la propuesta.
 
 SECRETOS:
 
-- Ronan Fenvik (vecino respetado): Escribe cartas a alguien que ya murió y nunca las envía.
-- Marsia Keldrake (capitana de la guardia): Huyó una vez de algo y deja que los demás lo llamen valor.
-- Casmira Selbrek (sacerdotisa): Guarda un libro prohibido escondido en una panera.
-- Nilda Fenvik (panadera): Estafó una vez a un cliente y se lo devuelve en secreto.
-- Virena Varrik (herrera): Cobra de más, sin hacer ruido, a quien nunca comprueba.
+- Brandel Prugren (viejo pastor): Quiere que lo recuerden por una obra que hicieron otros, y va comprando los méritos.
+- Tavric Corrimar (comandante de la ronda): Guarda una botella de un aguardiente rarísimo para un día especial que siempre parece pasar de largo.
+- Ontara Prugren (mayordoma): Tiene dudas que crecen con cada oficio.
+- Gundela Fantor (hornera): Oculta que el mejor producto lo fabrica otra persona.
+- Cedrin Fantor (herrador): Tiene un ritual privado con una copa, una vela y una silla vacía.
+
+FACCIONES EN ACCIÓN:
+
+- El Cuervo Paciente (oculto: una banda criminal), dirigido por Cedrin Fantor con Gundela Fantor. Quiere introducir una carga de vino sin gravar antes de que vigilen los caminos. Actúa alquilando escondites por noches. Influencia 5 de 5.
 
 RELACIONES SECRETAS:
 
-- Secreto compartido: Marsia Keldrake y Ronan Fenvik tienen cada uno llave de un lugar que oficialmente está cerrado.
+- Deuda: Brandel Prugren debe un favor al Cuervo Paciente de un mal invierno.
+- Alianza: Gundela Fantor y Tavric Corrimar reconstruyeron a medias un taller quemado, y ni Gundela Fantor ni Tavric Corrimar han pasado nunca la cuenta a la otra persona.
+
+VERDAD DE LAS LEYENDAS:
+
+- El Cucharón Generoso: En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Hamon's Tor.
+- La Herradura Silenciosa: Lo que se enseña como prueba lo hizo, hace menos de una vida, un artesano local, a quien pagaron para que no lo contara.
+
+LO QUE NO CUENTA EL COMERCIO:
+
+- Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Cuervo Paciente.
 
 ## Poblaciones cercanas de este mundo
 
@@ -217,3 +364,10 @@ RELACIONES SECRETAS:
 - [Lal'raz](1-lal-raz.md) (a 786 km al este)
 - [Ad Ostia](2-ad-ostia.md) (a 895 km al este)
 - [Castrum Decimum](94-castrum-decimum.md) (a 940 km al este)
+
+## Socios comerciales de este mundo
+
+- [Ad Ostia](2-ad-ostia.md)
+- [Millminster](3-millminster.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Lal'raz](1-lal-raz.md)

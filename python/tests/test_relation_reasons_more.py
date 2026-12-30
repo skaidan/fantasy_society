@@ -1,15 +1,6 @@
-"""The relation reasons of content version 5: size, order and the rules of each text.
+"""The relation reasons: size and the rules of each text.
 
-The reasons are written in ``relation_reasons_5`` and appended by ``relation_reasons`` with
-``added_pairs(5, ...)``: every (kind, pair) list has 8 reasons in versions 1 to 4 and 40 in
-version 5, the version-1 reasons are a prefix, and each new reason is held to the rules:
-
-* a whole sentence that starts with a slot or a capital word, ends in a full stop and names both
-  ends (``<a>`` and ``<b>``, with the forms of a faction only where the end is a faction);
-* the gender of a person shows only in a mark: ``{m|f}`` for the source, ``[m|f]`` for the
-  target, and never one for a faction; a person's name is the only other way to name them;
-* nothing the map may deny (``map_rules.CLAIMS``);
-* no near-duplicate of another reason of the same list, and no frame used again and again.
+Every (kind, pair) list has forty reasons; the ones after the first eight are held to the rules.
 """
 
 import difflib
@@ -18,10 +9,8 @@ import re
 from collections import Counter
 
 import pytest
-from support import SYSTEM
 
-from fantasy_lore import SettlementType, content
-from fantasy_lore.content import since, visible
+from fantasy_lore import SettlementType
 from fantasy_lore.i18n import LocalizedText
 from fantasy_lore.map_rules import CLAIMS
 from fantasy_lore.models import Faction, Person
@@ -65,25 +54,15 @@ def ends(pair: str, ga: str, gb: str) -> tuple[Person | Faction, Person | Factio
 
 
 def new_reasons(kind: str, pair: str) -> list[tuple[int, tuple[str, str]]]:
-    return [(i, r) for i, r in enumerate(REASONS[kind, pair]) if since(r) == 5]
+    return [(i, r) for i, r in enumerate(REASONS[kind, pair]) if i >= 8]
 
 
 # -- size and order ------------------------------------------------------------------------------
 
 
-def test_the_content_version_is_at_least_five():
-    assert content.CONTENT_VERSION >= 5
-
-
 @pytest.mark.parametrize(("kind", "pair"), KEYS)
-def test_each_list_has_forty_reasons_in_version_five_and_eight_in_the_others(kind, pair):
-    reasons = REASONS[kind, pair]
-    assert len(reasons) == TOTAL
-    versions = [since(r) for r in reasons]
-    assert versions == [1] * 8 + [5] * NEW  # append only: what a version sees is a prefix
-    for version in (1, 2, 3, 4):
-        assert visible(reasons, version) == reasons[:8]
-    assert visible(reasons, 5) == reasons
+def test_each_list_has_forty_reasons(kind, pair):
+    assert len(REASONS[kind, pair]) == TOTAL
 
 
 def test_every_pair_of_every_kind_has_a_list():
@@ -170,7 +149,7 @@ def test_no_two_reasons_of_a_list_are_alike(kind, pair):
     reasons = REASONS[kind, pair]
     assert len({en for en, _ in reasons}) == TOTAL and len({es for _, es in reasons}) == TOTAL
     for (i, (a, _)), (j, (b, _)) in itertools.combinations(enumerate(reasons), 2):
-        if i < 8 and j < 8:  # version 1 is not edited
+        if i < 8 and j < 8:  # the first eight are not held to this
             continue
         matcher = difflib.SequenceMatcher(None, a, b)
         assert matcher.quick_ratio() < SIMILAR or matcher.ratio() < SIMILAR, (kind, pair, i, j)
@@ -196,32 +175,12 @@ def _indexes(s, relation) -> list[int]:
     pair = ("p" if relation.source_type == "person" else "f") + (
         "p" if relation.target_type == "person" else "f"
     )
-    # the reasons are read as the version of the settlement reads them (the Spanish of version 15
-    # agrees with the names of the factions)
-    with content.using_content(s.content):
-        return [
-            i
-            for i in range(len(REASONS[relation.kind, pair]))
-            if render_reason(relation.kind, pair, i, source, target) == relation.reason
-        ]
+    # the Spanish reasons agree with the names of the factions
+    return [
+        i
+        for i in range(len(REASONS[relation.kind, pair]))
+        if render_reason(relation.kind, pair, i, source, target) == relation.reason
+    ]
 
 
 CASES = [(t, seed) for t in SettlementType for seed in (3, 11, 42, 97)]
-
-
-def test_content_four_draws_only_the_first_eight_and_content_five_draws_new_ones():
-    old, new, total = 0, 0, 0
-    for stype, seed in CASES:
-        for version in (4, 5):
-            s = SYSTEM.generate_settlement(stype, seed=seed, content=version)
-            for r in s.society.relations:
-                found = _indexes(s, r)
-                assert found, (stype, seed, r.reason.en)
-                total += 1
-                if version == 4:
-                    assert min(found) < 8 and max(found) < 8, (stype, seed, r.reason.en)
-                elif min(found) >= 8:
-                    new += 1
-                else:
-                    old += 1
-    assert total and new > old  # most of the reasons of a settlement are new ones

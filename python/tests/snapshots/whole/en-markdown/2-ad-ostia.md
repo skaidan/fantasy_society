@@ -16,7 +16,6 @@ tags: [settlement, capital]
 
 - **Type:** CAPITAL
 - **Seed:** 1234567890002
-- **Content:** 1
 - **Location:** Coastal Harbor
 - **Size:** Huge
 - **Age:** Ancient
@@ -137,124 +136,357 @@ tags: [settlement, capital]
 ## NOTABLE PLACES
 
 - The Warm Ladle (Baker)
-  - A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later.
-  - A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.
-- The Steady Loom (Tailor)
-  - The maker works with the door open and talks to the work as if it could answer.
-  - A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
-- The Drunken Stag (Tavern)
-  - The ale comes in mismatched mugs, and each regular has one that nobody else may touch.
-  - The back room is kept for a family that stopped coming years ago, and the owners still lay the table on the first night of every month.
-- The Dusty Mare (Stables)
-  - The ostler knows each animal by its footfall alone and calls its name before it comes through the gate.
-  - A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
-- The Red Ember (Blacksmiths)
-  - An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.
-  - A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
-- Altar of the Forgotten Stone (Altars)
-  - Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.
-  - A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+  - The first loaf of the day is always broken and given away at the door, whoever happens to be passing.
+  - A famous critic once sampled everything in the shop and wrote nothing at all, which the owner considers the highest praise.
+- The Steady Shuttle (Tailor)
+  - A small forge or kiln glows in the corner, and the maker always seems to be waiting on it with great patience.
+  - The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+- The Drunken Owl (Tavern)
+  - A single cloak hangs on a hook by the fire, and nobody has ever claimed it.
+  - The cellar is said to hold a barrel sealed by the first owner, who left word that it be opened only when someone wins a wager that nobody remembers making.
+- The Dusty Hoof (Stables)
+  - Straw is laid fresh in the stalls every morning and the old straw is carried out in a procession of barrows.
+  - A weary courier once fell asleep in the saddle and woke in the yard, with the horse standing patiently and no memory of how they arrived.
+- The Patient Crucible (Blacksmiths)
+  - The smith never works on the first day of the week and spends it polishing the same single bar.
+  - In a bad year, the forge made a thousand ploughshares on credit, and the debt was paid back in grain, with a little extra for the anvil.
+- Altar of the Gentle Lantern (Altars)
+  - The grass around it is always greener than elsewhere, and the keeper insists no one waters it.
+  - The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn. Its keepers hold to Romian Beliefs, which honours Lepidus, The Teal Antelope.
 
 ## PEOPLE
 
-- Amris Lundmar, empress (woman, 54 years): rules
-  - asks every petitioner to repeat the request in fewer words; wants to leave one decision to somebody else
-- Teodor Yelmar, garrison general (man, 56 years): keeps order
-  - starts every story with the weather of that day; wants to be believed the first time
-- Barrel Brannel, prelate (man, 39 years): leads worship
-  - whistles through a gap in his teeth; wants to be heard by somebody who does not believe
-- Rurik Prestmar, baker (man, 58 years): runs a place
+- Neresse Pelsel, high queen (woman, 52 years): rules
+  - fears fords and trusts only bridges, however rotten; wants to get up in the morning looking forward to the day
+- Zolena Dunvik, garrison colonel (woman, 49 years): keeps order
+  - asks a suspect about the weather first, to hear how the voice sounds; wants to walk the old processional road once, in full, barefoot
+- Zandrine Beslund, prelate (woman, 69 years): leads worship
+  - bids good evening at noon and good morning at dusk; wants to hear the confession of the person who most needs to speak and has not
+- Ilmus Vesmoor, master baker (man, 58 years): runs a place
   - The Warm Ladle
-  - ties and unties a bit of string while others talk; wants to close one deal that nobody else could match
-- Edrina Elmarin, tailor (woman, 47 years): runs a place
-  - The Steady Loom
-  - knows the price of everything and the use of very little; wants to repay a favour once done by a stranger
-- Jorund Tarnmoor, tavern keeper (man, 48 years): runs a place
-  - The Drunken Stag
-  - weighs every coin in the palm before putting it away; wants to clear the last of a very old credit
-- Tamrel Armoor, ostler (woman, 31 years): runs a place
-  - The Dusty Mare
-  - names a price and then looks away, as if it were embarrassing; wants to settle the one account that has stayed open for years
-- Lorna Varravin, smith (woman, 36 years): runs a place
-  - The Red Ember
-  - speaks of herself in the third person when annoyed; wants to put right a mistake nobody else remembers
-- Asmira Durvale, keeper of the altar (woman, 32 years): runs a place
-  - The Altar of the Forgotten Stone
-  - squares every paper on the table before beginning to speak; wants to meet somebody who has read every book she owns
+  - frowns at good news and beams at bad, from sheer nerves; wants to find the end of a rope that has no end
+- Halvek Dunvik, hatter (man, 26 years): runs a place
+  - The Steady Shuttle
+  - shuts the shop for an hour each noon and sleeps in front of the door; wants to have a quiet drink with an old enemy and say nothing hurtful
+- Borik Varnoden, wine seller (man, 44 years): runs a place
+  - The Drunken Owl
+  - waits in line at every counter, even when nobody is behind; wants to juggle five balls without dropping any
+- Lovrek Vermere, horse breaker (man, 44 years): runs a place
+  - The Dusty Hoof
+  - sends a gift to anyone who has complained, usually something unsold; wants to catch snowflakes on a dark sleeve and count the shapes
+- Isendra Tannor, toolsmith (woman, 50 years): runs a place
+  - The Patient Crucible
+  - throws in something small for free and then mentions it for a week; wants to find out what lies at the bottom of the old well
+- Ilmar Tannor, altar warden (man, 44 years): runs a place
+  - The Altar of the Gentle Lantern
+  - spends the first hour of every day deciding what to do with the second; wants to be believed by somebody who has not believed anything for years
+- Banella Persovan, minstrel (woman, 35 years): informal leader
+  - carries a spare lace, a spare nail and a spare apology; wants to see a fair judgement given in a dispute over a boundary
+- Tilde Derivant, foreign trader (woman, 55 years): informal leader
+  - stands on one leg like a heron when kept waiting; wants to find out why one corner of the barley always ripens a week late
+- Ferrisse Sondrel, painter (woman, 49 years): informal leader
+  - blesses the first and the last of every harvest with a handful of grain; wants to find a coin in an old coat and spend it on something foolish
+- Silvane Kellard, scion of an old house (woman, 52 years): informal leader
+  - turns toward the window whenever the sun comes out, mid-sentence; wants to find the clearing that the hunters say moves
+- Mattis Persovan, public scribe (man, 37 years): informal leader
+  - stops by every cook-stall and orders "whatever the cook is proudest of"; wants to walk through the deep wood at night without a lantern
+- Lasara Cressand, disgraced priest (woman, 51 years): informal leader
+  - nurses every stray, on the ground that somebody once did the same; wants to sit down to a meal with somebody she has wronged and say sorry
+- Mirel Casvane, master craftsman (woman, 41 years): informal leader
+  - watches the clouds and mutters a forecast no one asked for; wants to find the courage to knock on a door that has been closed for years
+- Calvise Gunmark, head of an old family (woman, 56 years): informal leader
+  - leaves a lamp lit in the window every night, for nobody in particular; wants to watch an old rival fail, politely
+- Tarsa Renmier, sellsword captain (woman, 52 years): informal leader
+  - keeps a lucky arrowhead sewn into the coat, and will not say whose it was; wants to mend a favourite shirt until it is more patch than shirt
 
 ## FAMILIES
 
-- Lundmar (noble)
-  - Amris Lundmar, 54: head of the family
-  - Ferrisa Lundmar, 20: daughter
-- Yelmar (craft)
-  - Teodor Yelmar, 56: head of the family
-  - Odrisa Yelmar, 72: mother
-- Brannel (common)
-  - Barrel Brannel, 39: head of the family
-  - Sorrel Brannel, 34: wife
-  - Marek Brannel, 18: son
-  - Brandel Brannel, 6: son
-  - Mirana Brannel, 6: daughter
-- Prestmar (common)
-  - Rurik Prestmar, 58: head of the family
-  - Rovena Prestmar, 53: wife
-- Elmarin (craft)
-  - Edrina Elmarin, 47: head of the family
-  - Danvel Elmarin, 45: husband
-  - Faren Elmarin, 24: son
-  - Naldo Elmarin, 3: son
-- Tarnmoor (common)
-  - Jorund Tarnmoor, 48: head of the family
-  - Perrine Tarnmoor, 42: wife
-  - Aldis Tarnmoor, 19: daughter
-  - Hadrel Tarnmoor, 8: son
-- Armoor (common)
-  - Tamrel Armoor, 31: head of the family
-  - Calder Armoor, 28: husband
-  - Elsbet Armoor, 12: daughter
-  - Gorvan Armoor, 1: son
-- Varravin (common)
-  - Lorna Varravin, 36: head of the family
-  - Drumil Varravin, 39: husband
-  - Corbin Varravin, 14: son
-- Durvale (poor)
-  - Asmira Durvale, 32: head of the family
-  - Dorrel Durvale, 29: husband
-  - Olrina Durvale, 51: mother
-  - Selmar Durvale, 13: son
+- Pelsel (noble)
+  - Neresse Pelsel, 52: head of the family
+  - Cuvel Pelsel, 47: husband
+- Dunvik (craft)
+  - Zolena Dunvik, 49: head of the family
+  - Halvek Dunvik, 26: son
+- Beslund (noble)
+  - Zandrine Beslund, 69: head of the family
+  - Edmar Beslund, 86: father
+- Vesmoor (common)
+  - Ilmus Vesmoor, 58: head of the family
+  - Rikena Vesmoor, 57: wife
+- Varnoden (craft)
+  - Borik Varnoden, 44: head of the family
+  - lives alone, and the work takes all his time
+- Vermere (craft)
+  - Lovrek Vermere, 44: head of the family
+  - Mansela Vermere, 38: wife
+  - Rafelle Vermere, 19: daughter
+  - Marvus Vermere, 4: son
+- Tannor (common)
+  - Isendra Tannor, 50: head of the family
+  - Ilmar Tannor, 44: husband
+- Persovan (common)
+  - Banella Persovan, 35: head of the family
+  - Mattis Persovan, 37: husband
+- Derivant (merchant)
+  - Tilde Derivant, 55: head of the family
+  - Vandin Derivant, 61: husband
+  - Korvan Derivant, 32: son
+  - Yurena Derivant, 28: daughter
+  - Ulanna Derivant, 15: daughter
+- Sondrel (common)
+  - Ferrisse Sondrel, 49: head of the family
+  - Kessa Sondrel, 44: wife
+  - Drumil Sondrel, 26: son
+  - Zelvana Sondrel, 9: daughter
+  - Gorlen Sondrel, 4: son
+- Kellard (noble)
+  - Silvane Kellard, 52: head of the family
+  - Kalmero Kellard, 61: brother
+- Cressand (poor)
+  - Lasara Cressand, 51: head of the family
+  - Brandel Cressand, 57: husband
+- Casvane (craft)
+  - Mirel Casvane, 41: head of the family
+  - Garrel Casvane, 37: husband
+  - Kamrisa Casvane, 65: mother
+  - Herlan Casvane, 2: son
+- Gunmark (merchant)
+  - Calvise Gunmark, 56: head of the family
+  - Odmar Gunmark, 58: husband
+  - Oldrek Gunmark, 28: son
+  - Kelmira Gunmark, 22: daughter
+  - Edrina Gunmark, 11: daughter
+- Renmier (common)
+  - Tarsa Renmier, 52: head of the family
+  - Kobrisa Renmier, 35: daughter
 
 ## FACTIONS
 
-- The Quiet Crown (noble house; influence 5 of 5): led by Amris Lundmar
-  - Aim: find the papers that prove an old claim
-- The Patient Loom (guild of craftsfolk; influence 3 of 5): led by Edrina Elmarin
-  - Aim: make the guild's patron day a holiday for everybody
-- The Old Key (company of merchants; influence 4 of 5): led by Rurik Prestmar
-  - Aim: agree one exchange rate for foreign coin and make it stick
-- The Patient Voice (popular movement; influence 3 of 5): led by Jorund Tarnmoor
-  - Members: Lorna Varravin
-  - Aim: get the unfair fines of the last year cancelled
-- The Old Mirror (party of the court; influence 4 of 5): led by Asmira Durvale
-  - Members: Barrel Brannel
-  - Aim: be granted the lands of a family that has fallen from favour
+- The Whisper of the Doorway (brotherhood of beggars; influence 3 of 5): led by Ilmar Tannor
+  - Aim: open a small stall where the lame can sell cheap trinkets
+- The Scholars of the Great Work (circle of alchemists; influence 4 of 5): led by Mattis Persovan
+  - Aim: set clear rules for who may hold the key to the dangerous cabinet
+- The Morning Star Company (following of a wandering prophet; influence 4 of 5): led by Lasara Cressand
+  - Aim: discover whether the prophet was once something else before the vision
+- The Muddy Boots (mercenary company; influence 4 of 5): led by Isendra Tannor
+  - Aim: learn what the patron is really asking the company to do
+- The Sons of the Malt House (fellowship of bakers and brewers; influence 3 of 5): led by Ilmus Vesmoor
+  - Aim: agree on the days when no brewing is allowed during a drought
+- The Patient Banner (noble house; influence 5 of 5): led by Neresse Pelsel
+  - Members: Zandrine Beslund
+  - Aim: plant the empty hillside with vines and build a name on the wine
+- The Golden Loom (guild of craftsfolk; influence 3 of 5): led by Mirel Casvane
+  - Members: Halvek Dunvik
+  - Aim: keep young masters from leaving for richer towns
+- The House of the Ash Tree (rival noble house; influence 2 of 5): led by Silvane Kellard
+  - Members: Calvise Gunmark, Tilde Derivant
+  - Aim: win back the old family seat from its present owners
+- The Next Page (party of reformers; influence 2 of 5): led by Ferrisse Sondrel
+  - Members: Calvise Gunmark
+  - Aim: protect the common folk from forced labour for the lord
+- The Red Drum (popular movement; influence 1 of 5): led by Tarsa Renmier
+  - Members: Tilde Derivant
+  - Aim: take in the families who lost their homes in the last storm
 
 ## KNOWN BONDS
 
-- Debt: The Patient Voice \> The Quiet Crown
-- Alliance: The Old Key - The Patient Loom
-- Debt: Jorund Tarnmoor \> Barrel Brannel
-- Rivalry: Lorna Varravin - Tamrel Armoor
-- Rivalry: Rurik Prestmar - Teodor Yelmar
-- Old grudge: The Old Mirror - The Patient Loom
-- Debt: The Old Mirror \> The Patient Voice
+- Alliance: The Morning Star Company - The Muddy Boots
+- Alliance: The Next Page - The Sons of the Malt House
+- Old grudge: The Patient Banner - The Red Drum
+- Alliance: The Golden Loom - The House of the Ash Tree
+- Debt: Ilmar Tannor \> Ilmus Vesmoor
+- Loyalty: Zolena Dunvik \> Lovrek Vermere
+- Rivalry: Isendra Tannor - Tilde Derivant
+- Alliance: Calvise Gunmark - Ferrisse Sondrel
+- Loyalty: Mirel Casvane \> Mattis Persovan
+- Old grudge: Lasara Cressand - Neresse Pelsel
+- Loyalty: Isendra Tannor \> Lovrek Vermere
+- Debt: The Next Page \> The House of the Ash Tree
 
 ## TIES WITH OTHER TOWNS
 
-- Barrel Brannel has a cousin in Lal'raz: Korvan Colvane. The two have not met in years, but they send word at every festival. Neither Blesia nor Shas'nek would approve.
-- Teodor Yelmar has family in Vigdiszar: Ottilie Brekmor, whom the quarrel between Blesia and Vicia has made a stranger. Letters still pass, but quietly.
-- Asmira Durvale carries a tool that Tadeo Aspendrake of Castrum Decimum gave her on the day the apprenticeship ended.
-- Edrina Elmarin is a cousin of Halvira Irrimar of Castrum Decimum: their mothers were sisters, and the two houses still send each other gifts at midwinter.
+- Ilmar Tannor has a cousin in Lal'raz: Ardeva Silsel. The two have not met in years, but they send word at every festival. The officers of Blesia and Shas'nek would call it treason.
+- On feast days Halvek Dunvik and Derric Zordell light a candle at the same hour, one in Ad Ostia and one in Vigdiszar, and tell nobody.
+  - For the game master: An officer has offered Halvek Dunvik a pardon, a post or a pension if Derric Zordell can be persuaded to cross over.
+- Tarsa Renmier and Calvor Firdun of Castrum Decimum sign their letters with nicknames that only the two of them understand. Since Blesia and Vicia fell out, it is spoken of only behind closed doors.
+  - For the game master: The letters are the only record of a promise that would shame one of the two families if it were read out.
+- Kin of Lasara Cressand live in Castrum Decimum: Ibarr Verdolan is one of them, and in these times a visit would be reported on both sides of the line.
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (4)
+
+- The Day of the Founders (spring)
+  - The story of how Ad Ostia began is acted out by the children in the main square, with a cardboard wall, a borrowed cow and a very serious founder. Afterwards the oldest families raise a toast to the first well, and every newcomer of the year is handed a key.
+  - Neresse Pelsel (high queen), who rules Ad Ostia, opens it in person.
+- The Tourney of the Blunt Lances (summer)
+  - Lists are marked out beside Ad Ostia and riders in bright cloth gallop at each other with lances tipped in wool. Honour and a gilded spur go to the best, and the loser is bound to give a feast to the winner's household.
+  - The order of the day is set by The Patient Banner.
+- The Day of the First Mushroom (autumn)
+  - After the first autumn rains everybody goes into the woods with baskets and a knife. The pickers meet at dusk to show their finds to the oldest healer, who tells them which to eat, which to dry and which to throw into the river.
+  - On the day, the last word belongs to the members of The Sons of the Malt House.
+- The Silver Run (autumn)
+  - When the fish begin to run, nets are hung across the water at dawn and the whole of Ad Ostia turns out to haul. The first catch is cooked on the spot and shared with every hand that pulled, and the best-wrung net is hung over the door of its owner.
+  - The running of it is in the hands of The Golden Loom.
+  - This year the shoals are thinner than in other years, and tempers over the best spots may run high.
+
+### Customs (3)
+
+- A horse stabled at The Dusty Hoof for the first time is named by the first child who touches it, and the name is written on the wall of the stall. Some stalls are covered with names.
+- Servants and tenants of The Patient Banner wear a thread of the house's colour on their left wrist, and anyone seen without it is asked, firmly, whom they belong to. A thread that is torn is replaced the same day.
+- Members of The Scholars of the Great Work never leave a furnace unattended and never answer a knock while one burns, so that a visitor is left waiting on the step. Neighbours have learned to take the hint and come back.
+
+## LOCAL LEGENDS
+
+- The Warm Ladle
+  - A child of Ad Ostia slipped away from the Warm Ladle one evening and was found three days later, unharmed and silent. It had last been seen with a hermit who came down from the hills once a year. A line is cut into the wall of the Warm Ladle, higher than a tall man's head, with a date beside it that nobody can read. No flood in living memory has come anywhere near it. Whatever was left of it was buried under the floor of the Warm Ladle, and the floor was laid again with the same stones in the same order.
+  - Told today: It is said that contracts signed at the Warm Ladle hold, and that a handshake there is worth more than a seal anywhere else.
+- The Steady Shuttle
+  - One spring the water rose until it lapped at the door of the Steady Shuttle, and people blamed a great white stag, who had been seen on the bank the night before. Chalk drawings appear on the wall beside the Steady Shuttle that nobody in Ad Ostia admits to making, and they are always of the same tall figure. In time everybody forgave everybody, except the dead, who were asked to wait.
+  - Told today: 'As quiet as the Steady Shuttle at midnight' is what people say of anyone who is up to something.
+- The Drunken Owl
+  - In a time of troubles the heir of Ad Ostia was hidden at the Drunken Owl, in the keeping of a surveyor with a chain and a bad temper. Nobody has ever agreed on what became of the child. A dark stain on the floorboards of the Drunken Owl comes back every time it is scraped away, and it is always the same shape. Every year on the night it happened, they say, a figure comes back and stands at the door for a while.
+  - Told today: When the wind blows from the side where the Drunken Owl stands, the old people shut their shutters and bring the washing in, whatever the sky says.
+- The Dusty Hoof
+  - Over a debt that was refused, a great-grandmother of Ilmar Tannor cursed the doorstep of the Dusty Hoof in a fury. For a year nothing happened, and then everything did. A flat stone by the threshold of the Dusty Hoof is warm in all weathers. Children are told not to sit on it, and they sit on it. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+  - Told today: The bench by the Dusty Hoof is kept for the one who is not there, and anyone who sits on it is politely asked to move.
+- The Patient Crucible
+  - A stranger in a grey cloak built the bridge near the Patient Crucible in a single night, in return for the first living thing that crossed it. That was a goat, and the whole district agreed that the bargain had been kept only on a technicality. The little footbridge near the Patient Crucible has one plank that sounds different from the rest, and nobody has ever dared to replace it. A monument was begun and never finished: the mason died before he could cut the last letter of the name.
+  - Told today: Debts made within sight of the Patient Crucible are paid on time, because it is said that its walls keep the accounts.
+- Altar of the Gentle Lantern
+  - The first stone of the Altar of the Gentle Lantern was laid by an ancestor of Neresse Pelsel who ruled in those days, on a spot chosen because a spring had appeared there overnight. Anyone who calls out inside the Altar of the Gentle Lantern is answered a moment later by a voice that is not their own, and which says something different. The family of Zandrine Beslund kept what was saved, and still shows it at weddings to anyone who asks politely.
+  - Told today: Mothers sing a lullaby that mentions the Altar of the Gentle Lantern and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 tower = 10 bridges = 100 bricks
+
+### Food and drink
+
+- A loaf of bread: 3 bricks (dear: it is a big place and demand is high)
+- A basket of fresh fish: 6 bricks
+- A plain meal: 8 bricks (dear: it is a big place and demand is high)
+- A good meal: 4 bridges and 5 bricks (dear: the place is rich)
+- A mug of ale: 5 bricks (dear: it is a big place and demand is high)
+- A bottle of wine: 2 bridges
+- A bottle of fine wine: 6 towers and 5 bridges
+- A waterskin of clean water: 2 bricks
+
+### Lodging
+
+- A bed in the common room: 2 bridges and 5 bricks (dear: room inside the walls is scarce)
+- A private room: 1 tower and 1 bridge (dear: room inside the walls is scarce)
+- A night's stabling for a horse: 12 bricks (dear: it is a big place and demand is high)
+- A hot bath: 6 bricks (dear: it is a big place and demand is high)
+
+### Travel
+
+- A riding horse: 71 towers
+- A mule: 14 towers and 5 bridges (dear: few mules are bred near the sea)
+- A cart: 20 towers (dear: the place is rich)
+- A day's passage by boat: 19 bricks
+
+### Arms and gear
+
+- A dagger: 1 tower and 8 bridges
+- A sword: 10 towers (cheap: the garrison keeps the smiths busy)
+- A bow: 13 towers (cheap: the woods are close)
+- A shield: 6 towers and 5 bridges (cheap: the garrison keeps the smiths busy)
+- A shirt of mail: 45 towers
+- Fifty feet of rope: 6 bridges (cheap: the ships use rope)
+- A lantern: 2 towers and 7 bridges
+- A bundle of firewood: 3 bricks (cheap: the forest is at the door)
+
+### Services
+
+- A visit from a healer: 1 tower and 2 bridges (dear: it is a big place and demand is high)
+- A letter written by a scribe: 2 bridges and 5 bricks (dear: it is a big place and demand is high)
+- A guide for a day: 1 tower and 2 bridges (dear: it is a big place and demand is high)
+- A messenger to the next town: 6 bridges (dear: it is a big place and demand is high)
+- A lawyer for one case: 7 towers and 5 bridges (dear: the courts of the realm sit here)
+- A hired hand for a day: 3 bridges (dear: it is a big place and demand is high)
+- A hired sword for a day: 3 towers and 6 bridges (dear: it is a big place and demand is high)
+
+### Made here
+
+- A candle for the shrine: 2 bricks
+- A load of timber: 1 tower and 3 bridges (dear: the place is rich)
+
+- **Market days:** Every day, from first light until dusk; the big market is on the second day of the week
+- **Where:** In the main square
+- **Sold most:** Candles, relics and food for pilgrims; goods off the ships
+- **Great fair:** A great fair is held every year with The Silver Run (autumn)
+
+## TRADE
+
+### Makes and sells
+
+- Candles: the yards by the water take a good share of them; the best lots are saved for Deepdean.
+- Wood: rafts of it wait at the bank for high water; it goes on pack animals to Castrum Decimum, by a rough trail.
+- Incense: the temple buys the finest and blesses the rest; the surplus goes to Lal'raz.
+- Cloth: the merchants put out the raw stuff and collect the finished work; there are steady orders from Zassen.
+
+### Buys
+
+- Paper: the storekeepers order it from Vigdiszar.
+- Iron: an agent goes to Deepdean twice a season to buy it.
+- Grain: pack mules bring it over the trail from Castrum Decimum.
+- Cheese: supplies arrive from Zassen, never quite on time.
+- Spices: without the trade with Lal'raz there would be none.
+
+### Passes through
+
+- Salt: it changes hands here on the way from Vigdiszar to Castrum Decimum.
+- Amber: brokers buy it from Lal'raz and sell it on to Deepdean without ever unpacking it.
+
+### Trade note
+
+- By charter, no stranger sells retail here without the leave of the Golden Loom.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Rough-cut sheep's milk cheese
+  - Nothing but leek, split pea and patience; sold from stalls until the lamps go out.
+- Fresh carrot salad
+  - Flavoured with marsh tuber, finished with sage; the boat crews take it with them when they put out.
+- Romian pigeon pudding
+  - With samphire and mushroom; a supper for the days when there is no time to cook.
+- Ad Ostia marinated potted paste of frog legs
+  - Made with garlic and a little black pepper; a breakfast that lasts until midday.
+- Trout dumplings from the steam pot
+  - The secret, they say, is the fennel and the lard; the eldest at the table gets the first helping during the Silver Run.
+
+### What people drink
+
+- Spiced root beer
+  - Fizzy, peppery and barely alcoholic; shared from one jug at the table.
+  - A mug costs 5 bricks.
+- Smoked leaf tea
+  - Leaves dried over the fire and boiled long; the sailors' first order ashore.
+- Pine needle tea
+  - Resinous and said to keep sickness away; kept by for visitors.
+
+### Taverns and inns
+
+- The Drunken Owl (tavern)
+  - House speciality: Berry cordial. Red, sour and stored in stoppered jars.
+  - Old friends arguing about the same things every week.
+  - A meal here: 8 bricks.
+- The Pine's Thirst (inn)
+  - House speciality: Nettle mash from the bread oven. Served with lard and cumin on the side.
+  - Pilgrims who fast by day and make up for it by night.
+  - A meal here: 8 bricks.
+- The Ladle's Ladle (inn)
+  - House speciality: Rough-cut oat pottage. Cabbage and plenty of seaweed go into it.
+  - Woodcutters and charcoal burners, sooty and hungry.
+  - A meal here: 8 bricks.
+
+### At table
+
+- The first loaf of each batch is left at the shrine for Romian Beliefs.
+- The first cup of the evening is tipped on the floor for Lepidus, The Teal Antelope.
 
 ## NARRATIVE (LORE)
 
@@ -275,9 +507,9 @@ Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
 MAJOR LANDMARKS:\
 Theater, Gates, University, Museum, Central Temple, Academy, Great Library, Harbor Complex
 
-Ad Ostia is the capital of the Blesian Empire. It lies in Condica County, and the country around it is temperate rainforest. Its people are of the Romian culture, and the faith here is Romian Beliefs, which honours Lepidus, The Teal Antelope. Blesia is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi. The nearest places are Castrum Decimum (98 km to the south-east, by a trail), Lal'raz (204 km to the north-west, by road) and Vigdiszar (252 km to the south-east). Its coat of arms is blazoned argent, a gyron azure, two castles azure. The name Ad Ostia means "the mouth".
+The Blesian Empire has its capital in Ad Ostia. It is found in Condica County, and the lands about it are temperate rainforest. Its people are of the Romian culture, and the faith here is Romian Beliefs, which reveres Lepidus, The Teal Antelope. Blesia is on friendly terms with Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi. Not far off are Castrum Decimum (98 km to the south-east, by a trail), Lal'raz (204 km to the north-west, by road) and Vigdiszar (252 km to the south-east). The place bears arms blazoned argent, a gyron azure, two castles azure. The name Ad Ostia means "the mouth".
 
-It is a walled place. No map of its streets and buildings exists, so they are left to the storyteller.
+It is a walled place. There is no map of its streets and buildings, so the storyteller shapes them.
 
 COMMUNITY:
 
@@ -295,93 +527,169 @@ Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guar
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
 
 NOTABLE PLACES:\
-A bakery goes by the name of The Warm Ladle. A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later. A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.
+The Warm Ladle is a name worth knowing: a bakery. The first loaf of the day is always broken and given away at the door, whoever happens to be passing. A famous critic once sampled everything in the shop and wrote nothing at all, which the owner considers the highest praise.
 
-Then there is The Steady Loom, a tailor's shop. The maker works with the door open and talks to the work as if it could answer. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+Not to be missed is The Steady Shuttle, a tailor's shop. A small forge or kiln glows in the corner, and the maker always seems to be waiting on it with great patience. The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
 
-The Drunken Stag, a tavern, deserves a mention. The ale comes in mismatched mugs, and each regular has one that nobody else may touch. The back room is kept for a family that stopped coming years ago, and the owners still lay the table on the first night of every month.
+A tavern is called The Drunken Owl. A single cloak hangs on a hook by the fire, and nobody has ever claimed it. The cellar is said to hold a barrel sealed by the first owner, who left word that it be opened only when someone wins a wager that nobody remembers making.
 
-The Dusty Mare is a stable. The ostler knows each animal by its footfall alone and calls its name before it comes through the gate. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+The Dusty Hoof, a stable, deserves a mention. Straw is laid fresh in the stalls every morning and the old straw is carried out in a procession of barrows. A weary courier once fell asleep in the saddle and woke in the yard, with the horse standing patiently and no memory of how they arrived.
 
-Visitors will hear of The Red Ember, a smithy. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+The Patient Crucible is a smithy, and worth a visit. The smith never works on the first day of the week and spends it polishing the same single bar. In a bad year, the forge made a thousand ploughshares on credit, and the debt was paid back in grain, with a little extra for the anvil.
 
-The Altar of the Forgotten Stone is a place the faithful know well. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Romian Beliefs, which honours Lepidus, The Teal Antelope.
+Another place of worship is the Altar of the Gentle Lantern. The grass around it is always greener than elsewhere, and the keeper insists no one waters it. The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn. Its keepers hold to Romian Beliefs, which honours Lepidus, The Teal Antelope.
 
 PEOPLE:\
-Amris Lundmar, 54, is the empress of Ad Ostia. Those who meet her notice that she asks every petitioner to repeat the request in fewer words. She hopes to leave one decision to somebody else. She comes from the Lundmar family, of noble stock, and shares a home with a 20-year-old daughter.
+Neresse Pelsel has seen 52 winters, and is the high queen of Ad Ostia. More than anything, she wants to get up in the morning looking forward to the day. It is said of her that she fears fords and trusts only bridges, however rotten. She lives with her husband, as part of the Pelsel family, of noble stock.
 
-Teodor Yelmar, a man in his mid-fifties, is the garrison general, in charge of keeping order in Ad Ostia. His people, the Yelmar family, are craftsfolk. At home he has his mother. He starts every story with the weather of that day. He would give a great deal to be believed the first time.
+Among those who matter here is Zolena Dunvik, 49, who watches over the order of Ad Ostia as a garrison colonel. The Dunvik family, craftsfolk, is her own, and she has a 26-year-old son under her roof. She wants to walk the old processional road once, in full, barefoot. People say that she asks a suspect about the weather first, to hear how the voice sounds.
 
-Barrel Brannel leads the worship of Ad Ostia as a prelate, and is 39 years old. The first thing you notice is that he whistles through a gap in his teeth. He was born into the Brannel family, common folk, and lives with his wife and three children. He is determined to be heard by somebody who does not believe.
+Zandrine Beslund guides the worship of Ad Ostia as a prelate. She has lived 69 years. She keeps her home with her father. The Beslund family are of noble stock. Those who meet her notice that she bids good evening at noon and good morning at dusk. She hopes to hear the confession of the person who most needs to speak and has not.
 
-At 58, Rurik Prestmar is the baker of The Warm Ladle. He comes from the Prestmar family, common folk, and shares a home with his wife. He is someone who ties and unties a bit of string while others talk. He wants to close one deal that nobody else could match.
+Ilmus Vesmoor, aged 58, manages The Warm Ladle as a master baker. It is hard to miss that he frowns at good news and beams at bad, from sheer nerves. He comes from the Vesmoor family, common folk, and shares a home with his wife. What he wants most is to find the end of a rope that has no end.
 
-Edrina Elmarin runs The Steady Loom as a tailor. She is a woman in her late forties. Those who meet her notice that she knows the price of everything and the use of very little. Her people, the Elmarin family, are craftsfolk. At home she has her husband and two sons. What she wants most is to repay a favour once done by a stranger.
+Halvek Dunvik, a young man, answers for The Steady Shuttle as a hatter. He is determined to have a quiet drink with an old enemy and say nothing hurtful. He is the son of Zolena Dunvik, who heads the Dunvik family. One learns quickly that he shuts the shop for an hour each noon and sleeps in front of the door.
 
-Jorund Tarnmoor, 48, is in charge of The Drunken Stag as a tavern keeper. He weighs every coin in the palm before putting it away. He hopes to clear the last of a very old credit. He was born into the Tarnmoor family, common folk, and lives with his wife and two children.
+Borik Varnoden, 44, is a wine seller and runs The Drunken Owl. He has made up his mind to juggle five balls without dropping any. There is one thing to know: he waits in line at every counter, even when nobody is behind. He was born into the Varnoden family, craftsfolk. He lives alone, and the work takes all his time.
 
-Tamrel Armoor, a woman in her early thirties, is the ostler of The Dusty Mare. The first thing you notice is that she names a price and then looks away, as if it were embarrassing. She comes from the Armoor family, common folk, and shares a home with her husband and two children. She would give a great deal to settle the one account that has stayed open for years.
+Lovrek Vermere runs The Dusty Hoof as a horse breaker. He is a man in his mid-forties. He belongs to the Vermere family, craftsfolk, and keeps a household with his wife and two children. He is someone who sends a gift to anyone who has complained, usually something unsold. He dreams of the day he can catch snowflakes on a dark sleeve and count the shapes.
 
-Lorna Varravin runs The Red Ember as a smith, and is 36 years old. She is someone who speaks of herself in the third person when annoyed. She is determined to put right a mistake nobody else remembers. Her people, the Varravin family, are common folk. At home she has her husband and a 14-year-old son.
+Isendra Tannor looks after The Patient Crucible as a toolsmith, and is 50 years old. She is, above all, someone who throws in something small for free and then mentions it for a week. She lives in hope of being able to find out what lies at the bottom of the old well. She comes of the Tannor family, common folk, and shares her table with her husband.
 
-At 32, Asmira Durvale looks after the Altar of the Forgotten Stone. She was born into the Durvale family, people of little means, and lives with her husband, her mother and a 13-year-old son. Those who meet her notice that she squares every paper on the table before beginning to speak. She wants to meet somebody who has read every book she owns.
+Here lives Ilmar Tannor, 44, who takes care of the Altar of the Gentle Lantern. He spends the first hour of every day deciding what to do with the second. He is the husband of Isendra Tannor, who heads the Tannor family. He would give a great deal to be believed by somebody who has not believed anything for years.
+
+Banella Persovan is a woman in her mid-thirties, and holds no office in Ad Ostia, though as a minstrel she is often asked for advice. She means to see a fair judgement given in a dispute over a boundary. She is the sort who carries a spare lace, a spare nail and a spare apology. She is the head of the Persovan family, common folk, and has her husband at home.
+
+It is worth asking after Tilde Derivant, a woman in her mid-fifties, who holds no rank in Ad Ostia, but as a foreign trader is heeded all the same. She shares a roof with her husband and three children: the Derivant family, merchants. She is looking for a way to find out why one corner of the barley always ripens a week late. Nobody doubts that she stands on one leg like a heron when kept waiting.
+
+At 49, Ferrisse Sondrel has no official say in Ad Ostia, but as a painter her word carries. She is one of the Sondrel family, common folk. She lives with her wife and three children. Everyone who deals with her learns that she blesses the first and the last of every harvest with a handful of grain. She longs to find a coin in an old coat and spend it on something foolish.
+
+Silvane Kellard (52) holds no title in Ad Ostia, but as a scion of an old house is the one people listen to. The first thing you notice is that she turns toward the window whenever the sun comes out, mid-sentence. She lives with her brother, as part of the Kellard family, of noble stock. Sooner or later, she intends to find the clearing that the hunters say moves.
+
+Mattis Persovan has seen 37 winters, and wears no title in Ad Ostia, yet as a public scribe speaks for many. He would like nothing better than to walk through the deep wood at night without a lantern. He is the husband of Banella Persovan, who heads the Persovan family. It is said of him that he stops by every cook-stall and orders "whatever the cook is proudest of".
+
+Among those who matter here is Lasara Cressand, 51, who has no office in Ad Ostia, yet as a disgraced priest is the one people turn to. More than anything, she wants to sit down to a meal with somebody she has wronged and say sorry. People say that she nurses every stray, on the ground that somebody once did the same. She keeps her home with her husband. The Cressand family are people of little means.
+
+Mirel Casvane holds no office in Ad Ostia, though as a master craftsman she is often asked for advice. She has lived 41 years. She comes from the Casvane family, craftsfolk, and shares a home with her husband, her mother and a 2-year-old son. Those who meet her notice that she watches the clouds and mutters a forecast no one asked for. She wants to find the courage to knock on a door that has been closed for years.
+
+Calvise Gunmark, aged 56, holds no rank in Ad Ostia, but as a head of an old family is heeded all the same. It is hard to miss that she leaves a lamp lit in the window every night, for nobody in particular. She hopes to watch an old rival fail, politely. She leads the Gunmark family, merchants, and lives with her husband and three children.
+
+Tarsa Renmier, a woman in her early fifties, has no official say in Ad Ostia, but as a sellsword captain her word carries. One learns quickly that she keeps a lucky arrowhead sewn into the coat, and will not say whose it was. Her people, the Renmier family, are common folk. At home she has a 35-year-old daughter. What she wants most is to mend a favourite shirt until it is more patch than shirt.
 
 FACTIONS:\
-The Quiet Crown is a noble house, led by Amris Lundmar, an empress. At present no voice in the settlement is louder than its own. Its declared aim is to find the papers that prove an old claim. The Patient Voice owes The Quiet Crown favours from the time it was weak, and The Quiet Crown has a long memory.
+The Whisper of the Doorway, a brotherhood of beggars, is headed by Ilmar Tannor, an altar warden. Its stated purpose is to open a small stall where the lame can sell cheap trinkets. It carries some weight in the settlement.
 
-Edrina Elmarin, a tailor, leads The Patient Loom, a guild of craftsfolk. For now it is working to make the guild's patron day a holiday for everybody. It carries some weight in the settlement. The Old Key lends its strength to The Patient Loom in the market, and The Patient Loom lends its name in return. The Old Mirror and The Patient Loom still dispute which of them rightly owns a banner.
+The Scholars of the Great Work, a circle of alchemists, takes its lead from Mattis Persovan, a public scribe. Many wait to learn what it thinks before they act. Its aim is to set clear rules for who may hold the key to the dangerous cabinet.
 
-The Old Key, a company of merchants, is headed by Rurik Prestmar, a baker. It wants to agree one exchange rate for foreign coin and make it stick. It is listened to in most of the streets.
+The head of The Morning Star Company, a following of a wandering prophet, is Lasara Cressand, a disgraced priest. Its word reaches well beyond its own door. Its declared aim is to discover whether the prophet was once something else before the vision. The Morning Star Company sends its youngest members to learn from The Muddy Boots, and The Muddy Boots sends its own to learn from The Morning Star Company.
 
-The Patient Voice is a popular movement, led by Jorund Tarnmoor, a tavern keeper. It is neither the loudest voice nor the quietest. Its declared aim is to get the unfair fines of the last year cancelled. It counts Lorna Varravin among its members. The Old Mirror promised The Patient Voice a favour in return for a loan, and the day to pay is near.
+Isendra Tannor, a toolsmith, speaks for The Muddy Boots, a mercenary company. It is hard to carry a point against it. It intends to learn what the patron is really asking the company to do.
 
-Asmira Durvale, a keeper of the altar, leads The Old Mirror, a party of the court. For now it is working to be granted the lands of a family that has fallen from favour. Barrel Brannel is one of its people. Little is decided here without hearing it.
+The Sons of the Malt House is a fellowship of bakers and brewers, led by Ilmus Vesmoor, a master baker. Its people are working to agree on the days when no brewing is allowed during a drought. It cannot be left out, though it does not take the lead. The Next Page and The Sons of the Malt House pay one offering to the temple between them, and the priests have stopped asking who gave more.
 
-Some ties between neighbours are common knowledge. Jorund Tarnmoor owes Barrel Brannel a debt of honour for a lie that he once told on his behalf. Lorna Varravin and Tamrel Armoor want the same customers and have said so in public. Teodor Yelmar spoke against Rurik Prestmar at an important meeting, and he has the date written down.
+The Patient Banner is a noble house run by Neresse Pelsel, a high queen. Its members include Zandrine Beslund. In the open, it is trying to plant the empty hillside with vines and build a name on the wine. Its word is close to law here. The Patient Banner and The Red Drum broke apart over whether to swear loyalty to the new ruler.
+
+The Golden Loom is a guild of craftsfolk. At its head is Mirel Casvane, a master craftsman. It has Halvek Dunvik among its own. Its opinion is asked for more often than it is ignored. These days it is busy trying to keep young masters from leaving for richer towns. The Golden Loom and The House of the Ash Tree walked behind one banner in the last great procession, and a few of their members still wear both colours.
+
+The House of the Ash Tree is a rival noble house. Its head is Silvane Kellard, a scion of an old house. It wants to win back the old family seat from its present owners. Also in its ranks are Calvise Gunmark and Tilde Derivant. A few doors open to it, and a few stay shut. The House of the Ash Tree covered the funeral costs of those The Next Page lost in a bad year and has not yet asked for repayment.
+
+Ferrisse Sondrel, a painter, is the head of The Next Page, a party of reformers. It is heard now and then, and seldom obeyed. It counts Calvise Gunmark among its members. For now it is working to protect the common folk from forced labour for the lord.
+
+The Red Drum is a popular movement, and its leader is Tarsa Renmier, a sellsword captain. It can count on Tilde Derivant. It has set itself to take in the families who lost their homes in the last storm. It counts for little in the streets.
+
+Some ties between neighbours are common knowledge. Ilmar Tannor owes Ilmus Vesmoor for the labour of rebuilding a garden wall that the cart of Ilmar Tannor knocked down. Zolena Dunvik has volunteered for every job that Lovrek Vermere disliked giving out. Isendra Tannor and Tilde Derivant have argued for years over a party wall, and neither will give an inch. Calvise Gunmark and Ferrisse Sondrel rebuilt a burned workshop between them, and neither has ever sent the other a bill. Mirel Casvane hid Mattis Persovan from creditors in a haystack for two nights. Years ago Neresse Pelsel took a place that Lasara Cressand had been promised. Isendra Tannor introduces herself everywhere as one of Lovrek Vermere's people.
+
+FESTIVALS AND CUSTOMS:\
+The Day of the Founders (spring): The story of how Ad Ostia began is acted out by the children in the main square, with a cardboard wall, a borrowed cow and a very serious founder. Afterwards the oldest families raise a toast to the first well, and every newcomer of the year is handed a key. Neresse Pelsel (high queen), who rules Ad Ostia, opens it in person.
+
+The Tourney of the Blunt Lances (summer): Lists are marked out beside Ad Ostia and riders in bright cloth gallop at each other with lances tipped in wool. Honour and a gilded spur go to the best, and the loser is bound to give a feast to the winner's household. The order of the day is set by The Patient Banner.
+
+The Day of the First Mushroom (autumn): After the first autumn rains everybody goes into the woods with baskets and a knife. The pickers meet at dusk to show their finds to the oldest healer, who tells them which to eat, which to dry and which to throw into the river. On the day, the last word belongs to the members of The Sons of the Malt House.
+
+The Silver Run (autumn): When the fish begin to run, nets are hung across the water at dawn and the whole of Ad Ostia turns out to haul. The first catch is cooked on the spot and shared with every hand that pulled, and the best-wrung net is hung over the door of its owner. The running of it is in the hands of The Golden Loom. This year the shoals are thinner than in other years, and tempers over the best spots may run high.
+
+Customs:
+
+- A horse stabled at The Dusty Hoof for the first time is named by the first child who touches it, and the name is written on the wall of the stall. Some stalls are covered with names.
+- Servants and tenants of The Patient Banner wear a thread of the house's colour on their left wrist, and anyone seen without it is asked, firmly, whom they belong to. A thread that is torn is replaced the same day.
+- Members of The Scholars of the Great Work never leave a furnace unattended and never answer a knock while one burns, so that a visitor is left waiting on the step. Neighbours have learned to take the hint and come back.
 
 RUMOURS:\
-1\. The actors say last night's play had a scene nobody wrote, and the audience wept.\
-2\. A song nobody knew a month ago is sung every night at The Drunken Stag, and its second verse names a ford, a day and an hour.\
-3\. Nobody has seen the ruler in public for a season, and this year's coins all carry a different profile.\
-4\. Both the Tarnmoor and the Brannel families sent a gift to the same feast, and everybody has an opinion about which was better.\
-5\. Those who go to The Red Ember say Lorna Varravin has started closing early, and gives no reason.
+1\. An unseen hand has begun to leave the bills of the poor, paid and stamped, on the counter at The Warm Ladle, and the staff cannot say who.\
+2\. They say the tune played at The Drunken Owl on festival nights is a lullaby, and that every old campaigner who hears it must leave the room.\
+3\. It is said the court has begun to sell titles, cheap, and that several of the new nobles have never left the place they were born.\
+4\. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.\
+5\. Three households are said to follow Calvise Gunmark's advice on when to plant, to marry or to sell.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
 
-1\. A playwright smuggles a dangerous truth into performances as an unscripted scene: an accusation against a powerful local. The powerful want it stopped and have sent men to find the author. Hide the playwright, or help to silence the play.\
-2\. A deserter wrote it to warn the family left behind: a force of hired blades will cross that ford on that day to seize their land. The deserter dares not return, and the family does not know the song is about them. Carry the warning, or learn who pays the blades.\
-3\. The ruler is gravely ill and the court hides it while two factions argue over a regency; the new profile is a trial run. The chamberlain is losing control. Whoever announces the illness first claims the right to name the regent: choose a side, press for the truth, or leave before the storm.\
-4\. The gifts were a message between Jorund Tarnmoor and Barrel Brannel, and only they understood it. If a third party reads it right, it holds the key to both families; if it reads it wrong, it may cause a quarrel between them.\
-5\. Lorna Varravin closes early to spend the evenings on what she most wants, which is to put right a mistake nobody else remembers. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.
+1\. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.\
+2\. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.\
+3\. The sale is a desperate means of paying a war debt, and the buyers are mostly honest merchants. The old nobility are furious and plan a protest. A skilled mediator could persuade the old families to accept the new ones in exchange for a share of the revenue.\
+4\. Ferrisse Sondrel leads The Next Page with a single aim: to protect the common folk from forced labour for the lord. It works by carrying a copy of the law in the pocket for any quarrel. The reformers hope that shame will make the councillors vote openly. Instead, three of them now vote through a proxy and the practice has spread. A clerk of the council could show how the proxies are paid.\
+5\. It is two households, and one that pretends. The pretender hopes to use the connection for its own wish. Calvise Gunmark knows, and uses the pretender to a private aim. The balance is delicate, and a single wrong piece of advice would upset it.
 
 SECRETS:
 
-- Amris Lundmar (empress): Meets by night somebody nobody has ever seen by day.
-- Teodor Yelmar (garrison general): Ran from a battle once and nobody has questioned the official story.
-- Barrel Brannel (prelate): Has doubts that grow with every service.
-- Rurik Prestmar (baker): Quietly pays for the studies of a gifted stranger.
-- Edrina Elmarin (tailor): Has never learned to read well and hides it behind a good memory.
-- Jorund Tarnmoor (tavern keeper): Once cheated a client and has been repaying it in secret.
-- Tamrel Armoor (ostler): Has money from a source she will not name.
-- Lorna Varravin (smith): Keeps a second set of accounts that matches nothing.
-- Asmira Durvale (keeper of the altar): Does not believe in the cause she is known for.
+- Neresse Pelsel (high queen): Fears being found unfit and checks every decision with a trusted stranger.
+- Zolena Dunvik (garrison colonel): Sees two people of rank quarrel in secret, and cannot decide whom to tell.
+- Zandrine Beslund (prelate): Once lied to the faithful for their own good.
+- Ilmus Vesmoor (master baker): Witnessed a theft by somebody respected and has told nobody, waiting for a better moment.
+- Halvek Dunvik (hatter): Has bought up the debts of the customers who owe him for goods, to keep them close.
+- Borik Varnoden (wine seller): Carries a letter that nobody has been able to deliver.
+- Lovrek Vermere (horse breaker): Once sold the same warehouse to two buyers in two days and has left both with a claim on the other.
+- Isendra Tannor (toolsmith): Pays a regular fee to a stranger who has never explained what it is for.
+- Ilmar Tannor (altar warden): Has a withered hand under the glove, and a story about how it happened that is not true.
+- Banella Persovan (minstrel): Goes to every wake in the area for the food, and weeps with real talent.
+- Tilde Derivant (foreign trader): Let a fire spread to a rival's barn by not shouting soon enough, and has told nobody.
+- Ferrisse Sondrel (painter): Gives most of her wage to a cause that is mocked in public.
+- Silvane Kellard (scion of an old house): Stays in office out of fear of what the successor would do, not out of any love of the work.
+- Mattis Persovan (public scribe): Pays a healer to say that an illness is only a passing chill, so as to keep a promise to travel.
+- Lasara Cressand (disgraced priest): Has been quietly teaching herself to dance, and fears being seen.
+- Mirel Casvane (master craftsman): Reached the end of a long road to find that the person she sought had left the day before.
+- Calvise Gunmark (head of an old family): Sold a stranger a horse, a bed and a lie about the road ahead, and has heard the stranger did not arrive.
+- Tarsa Renmier (sellsword captain): Pays for the upkeep of a place of rest that carries somebody else's name.
 
 FACTIONS AT WORK:
 
-- The Quiet Crown: works by lending the house's name to anyone who needs it, at a price. Influence 5 of 5.
-- The Patient Loom: works by shaming rule-breakers in front of the whole market. Influence 3 of 5.
-- The Old Key: works by hiring the carters that nobody else can find. Influence 4 of 5.
-- The Patient Voice: works by turning every funeral into a meeting. Influence 3 of 5.
-- The Red Mask (hidden: a band of criminals), led by Tamrel Armoor with Lorna Varravin. It wants to take over the empty houses at the edge of the settlement. It works by leaving the stubborn a warning they cannot ignore. Influence 1 of 5.
-- The Old Mirror: works by holding the best seats at every ceremony. Influence 4 of 5.
+- The Whisper of the Doorway: works by trading small favours with the cooks of the great houses. Influence 3 of 5.
+- The Scholars of the Great Work: works by making friends with the apothecary and quarrelling with the physician. Influence 4 of 5.
+- The Morning Star Company: works by sitting in silence outside the temple until someone asks them why. Influence 4 of 5.
+- The Muddy Boots: works by telling stories of past victories at every inn. Influence 4 of 5.
+- The Sons of the Malt House: works by making the apprentice carry the first loaf to the temple. Influence 3 of 5.
+- The Patient Banner: works by treating every public office as the family's due. Influence 5 of 5.
+- The Golden Loom: works by raising a banner at every public procession. Influence 3 of 5.
+- The Silver Mask (hidden: a band of criminals), led by Borik Varnoden with Lovrek Vermere and Halvek Dunvik. It wants to bring an independent thief under the band's rules. It works by making the honest suspicious of one another. Influence 1 of 5.
+- The House of the Ash Tree: works by sending anonymous letters of complaint to the lord's steward. Influence 2 of 5.
+- The Skinned Knuckles (hidden: a gang of street youths), led by Banella Persovan with Lovrek Vermere. It wants to write down a code that every new recruit must learn by heart. It works by splitting up in the crowd and meeting again at the usual stoop. Influence 2 of 5.
+- The Next Page: works by carrying a copy of the law in the pocket for any quarrel. Influence 2 of 5.
+- The Red Drum: works by pointing out loudly that the rich eat while the poor wait. Influence 1 of 5.
 
 SECRET RELATIONS:
 
-- Rivalry: The Old Mirror and The Red Mask tell the settlement opposite stories about the same event.
-- Shared secret: Asmira Durvale knows what Edrina Elmarin knows, and the other way round, and they greet each other very politely.
-- Blackmail: The Patient Voice has the only copy of a contract that Amris Lundmar signed under another name.
-- Alliance: The Patient Voice and The Red Mask trade favours in an account that neither keeps entirely clean.
-- Alliance: The Old Key and The Red Mask need each other to get anything past those who say no.
+- Debt: The Silver Mask owes The Whisper of the Doorway a cask of lamp oil each season for a favour from long ago.
+- Rivalry: Years ago The Scholars of the Great Work took away the best members of The Skinned Knuckles, and The Skinned Knuckles has been waiting for the right moment.
+- Blackmail: Tarsa Renmier keeps a confession that Silvane Kellard wrote during a fever, and uses it when it is needed.
+- Alliance: Banella Persovan and Zandrine Beslund were both passed over for the same post and agreed that it would not happen again.
+- Shared secret: Borik Varnoden knows what Halvek Dunvik knows, and the other way round, and they greet each other very politely.
+- Debt: Banella Persovan borrowed Isendra Tannor's best coat for a hearing and returned it scorched, and a new one is still owed.
+
+FESTIVAL HOOKS:
+
+- The Day of the Founders: This year the true tale of the founding is not the one in the play, and an old family would like it left that way.
+
+LEGEND TRUTHS:
+
+- The Warm Ladle: A hermit who came down from the hills once a year had nothing to do with it. The deed was done by members of the Silver Mask, who let the blame fall elsewhere and have kept quiet ever since.
+- The Steady Shuttle: The whole tale is an invention. The grandfather of Calvise Gunmark made it up to raise the price of the Steady Shuttle when he sold it, and the family has never corrected it.
+- The Drunken Owl: The only person who saw what really happened is still alive, very old, and lives in Ad Ostia. They will talk to anyone who brings honey cake.
+- The Dusty Hoof: It is not over. Whatever began it still happens every few years, and Ilmar Tannor keeps a private count of the dates.
+- The Patient Crucible: The families of Ilmar Tannor and Mirel Casvane each tell the legend with themselves as the heroes, because the right to the plot beside the Patient Crucible depends on which version is believed.
+- Altar of the Gentle Lantern: A real remedy lies behind the legend, and a few among the Red Drum still make it in secret, because it works too well to be sold.
+
+TRADE SECRETS:
+
+- Prices are settled in private by people of the Silver Mask before the market opens.
 
 ## Nearby towns in this world
 
@@ -390,3 +698,11 @@ SECRET RELATIONS:
 - [Vigdiszar](69-vigdiszar.md) (252 km to the south-east)
 - [Zassen](16-zassen.md) (312 km to the north-west)
 - [Deepdean](30-deepdean.md) (638 km to the south-east, by sea)
+
+## Trade partners in this world
+
+- [Deepdean](30-deepdean.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Lal'raz](1-lal-raz.md)
+- [Zassen](16-zassen.md)
+- [Vigdiszar](69-vigdiszar.md)

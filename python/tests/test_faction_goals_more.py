@@ -1,17 +1,7 @@
-"""The faction goals and methods of content version 6: size, order and the rules of each text.
+"""The faction goals and methods of the first fourteen kinds: size and the rules of each text.
 
-The texts are written in ``faction_goals_6`` and appended by ``faction_goals`` with
-``added(6, ...)``: every kind has 10 goals and 10 methods in versions 1 to 5 and 60 of each in
-version 6, the older ones are a prefix, and each new one is held to the rules:
-
-* a goal is an infinitive and a method a gerund, both a phrase with no capital and no full stop,
-  read after "wants to" / "Quiere" and after "works by" / "Actúa" without changing a word;
-* no first person, no gendered pronoun, nothing the map may deny (``map_rules.CLAIMS``);
-* every goal has a theme, and every theme is there often enough for a rivalry to find a match;
-* the goals that a faction would not say in public are marked private, and a public faction
-  never gets one;
-* no near-duplicate of another option of the same kind, and English goals are unique (the theme
-  of a faction is looked up by them).
+Every kind has sixty goals and sixty methods; the fifty after the first ten are held to the rules
+of the design (``_forms``, themes, grammar, no claim the map may deny, no near-duplicate).
 """
 
 import dataclasses
@@ -23,8 +13,7 @@ from collections import Counter
 import pytest
 from support import SYSTEM
 
-from fantasy_lore import SettlementType, content
-from fantasy_lore.content import since, visible
+from fantasy_lore import SettlementType
 from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS, PRIVATE, public_goals
 from fantasy_lore.faction_lore import _clause_es, factions_master, factions_section
 from fantasy_lore.i18n import Language, LocalizedText
@@ -49,18 +38,14 @@ ES_INFINITIVE = re.compile(r"^[a-zñáéíóú]+(ar|er|ir|ír|ér|ár)(se)?\b")
 
 
 def new_goals(kind: str) -> list[tuple[int, tuple[str, str, str]]]:
-    return [(i, g) for i, g in enumerate(GOALS[kind]) if since(g) == 6]
+    return [(i, g) for i, g in enumerate(GOALS[kind]) if i >= OLD]
 
 
 def new_methods(kind: str) -> list[tuple[int, tuple[str, str]]]:
-    return [(i, m) for i, m in enumerate(METHODS[kind]) if since(m) == 6]
+    return [(i, m) for i, m in enumerate(METHODS[kind]) if i >= OLD]
 
 
 # -- size and order ------------------------------------------------------------------------------
-
-
-def test_the_content_version_is_at_least_six():
-    assert content.CONTENT_VERSION >= 6
 
 
 def test_there_are_fourteen_kinds():
@@ -68,15 +53,8 @@ def test_there_are_fourteen_kinds():
 
 
 @pytest.mark.parametrize("kind", KINDS)
-def test_each_kind_has_sixty_in_version_six_and_ten_in_the_others(kind):
-    for pool in (GOALS[kind], METHODS[kind]):
-        assert len(pool) == TOTAL
-        assert [since(o) for o in pool] == [1] * OLD + [
-            6
-        ] * NEW  # append only: a version is a prefix
-        for version in (1, 2, 3, 4, 5):
-            assert visible(pool, version) == pool[:OLD]
-        assert visible(pool, 6) == pool
+def test_each_kind_has_sixty(kind):
+    assert len(GOALS[kind]) == len(METHODS[kind]) == TOTAL
 
 
 # -- the rules of a text -------------------------------------------------------------------------
@@ -136,15 +114,13 @@ def test_every_theme_is_there_often_enough_in_the_new_goals(kind):
 def test_private_goals_are_marked_and_the_public_ones_stay_many(kind):
     private = PRIVATE[kind]
     assert all(0 <= i < TOTAL for i in private)
-    assert private >= PRIVATE_OLD.get(
-        kind, set()
-    )  # the private goals of version 1 are still private
+    assert private >= PRIVATE_OLD.get(kind, set())  # the first private goals stay private
     new_private = [i for i in private if i >= OLD]
     if kind in MANY_PRIVATE:
         assert 8 <= len(new_private) <= 12, (kind, len(new_private))
     else:
         assert 2 <= len(new_private) <= 6, (kind, len(new_private))
-    assert len(public_goals(kind)) == TOTAL - len(private)  # in the version 6 draw
+    assert len(public_goals(kind)) == TOTAL - len(private)
     assert TOTAL - len(private) >= 38
 
 
@@ -161,7 +137,7 @@ PRIVATE_OLD = {
 }
 
 
-def test_the_private_goals_of_version_one_are_not_moved():
+def test_the_private_goals_among_the_first_ten():
     for kind in KINDS:
         assert {i for i in PRIVATE[kind] if i < OLD} == PRIVATE_OLD.get(kind, set())
 
@@ -182,7 +158,7 @@ def test_english_goals_and_methods_are_unique_in_a_kind(kind):
 def test_no_two_goals_or_methods_of_a_kind_are_alike(kind):
     for pool, column in ((GOALS[kind], 1), (METHODS[kind], 0)):
         for (i, a), (j, b) in itertools.combinations(enumerate(pool), 2):
-            if i < OLD and j < OLD:  # version 1 is not edited
+            if i < OLD and j < OLD:  # the first ten are not held to this
                 continue
             matcher = difflib.SequenceMatcher(None, a[column], b[column])
             assert matcher.quick_ratio() < SIMILAR or matcher.ratio() < SIMILAR, (kind, i, j)
@@ -242,27 +218,6 @@ CASES = [(t, seed) for t in SettlementType for seed in range(1, 41)]
 
 def _index(pool, text: str, column: int) -> int:
     return [o[column] for o in pool].index(text)
-
-
-def test_content_five_draws_only_the_first_ten_and_content_six_draws_new_ones():
-    old = new = hidden_private = 0
-    for stype, seed in CASES:
-        for version in (5, 6):
-            s = SYSTEM.generate_settlement(stype, seed=seed, content=version)
-            for f in s.society.factions:
-                goal = _index(GOALS[f.kind], f.goal.en, 1)
-                method = _index(METHODS[f.kind], f.method.en, 0)
-                if version == 5:
-                    assert goal < OLD and method < OLD, (stype, seed, f.kind)
-                else:
-                    new += (goal >= OLD) + (method >= OLD)
-                    old += (goal < OLD) + (method < OLD)
-                    if f.public:
-                        assert goal not in PRIVATE[f.kind], (stype, seed, f.goal.en)
-                    elif goal in PRIVATE[f.kind]:
-                        hidden_private += 1
-    assert new > 4 * old  # most of the goals and methods of a settlement are new ones
-    assert hidden_private  # and a hidden faction does get a private goal now and then
 
 
 def test_the_theme_of_every_faction_is_found_and_rivals_share_one():

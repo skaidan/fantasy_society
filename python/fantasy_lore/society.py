@@ -317,11 +317,11 @@ class _Builder:
     def _pick(
         self, kind: str, general, by_role, tags: tuple[str, ...], gender: str, forbid=()
     ) -> LocalizedText:
-        def allowed(pair) -> bool:
-            return not any(pair[0].startswith(f) for f in forbid)
-
-        pool = [x for x in general if allowed(x)]
-        special = [x for t in tags for x in by_role.get(t, []) if allowed(x)]
+        pool = general
+        special = [x for t in tags for x in by_role.get(t, [])]
+        if forbid:  # ``str.startswith`` takes a tuple: one test a text, not one a prefix
+            pool = [x for x in pool if not x[0].startswith(forbid)]
+            special = [x for x in special if not x[0].startswith(forbid)]
         taken = self.used[kind]
         if special and self.rng.random() < ROLE_TEXT_CHANCE:
             fresh = [x for x in special if x not in taken] or special

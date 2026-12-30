@@ -1,23 +1,17 @@
-"""Content version 17: rumours about the factions of the kinds that version 10 added.
-
-Before version 17 the catalogue had texts of their own kind for the fourteen first kinds only. The
-texts of version 17 (``hook_society_new``) give each of the thirty-six newer kinds at least six
-rumours for a public faction and, when the kind can be hidden, at least four for a hidden one, in
-the format of version 4. Every Spanish text agrees with the faction name through the marks of
-``faction_agreement``. Versions 1 to 16 still give exactly what they gave.
+"""Rumours about the factions of the newer kinds (``hook_society_new``): each of the thirty-six
+kinds has rumours of its own, whole in both languages.
 """
 
 import re
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType, content
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore import faction_agreement as fa
-from fantasy_lore.content import since
 from fantasy_lore.faction_goals import KINDS, NEW_KINDS
 from fantasy_lore.hook_society import fill, neutral_key
 from fantasy_lore.hook_society_catalog import FACTION_TOPICS, TEMPLATES
-from fantasy_lore.hook_society_factions import FACTIONS, FRAMES, HIDDEN
+from fantasy_lore.hook_society_factions import FACTIONS, HIDDEN
 from fantasy_lore.hook_society_new import FACTIONS as FACTIONS_17
 from fantasy_lore.hook_society_new import HIDDEN as HIDDEN_17
 from fantasy_lore.i18n import Language
@@ -63,15 +57,15 @@ def parts(entry) -> tuple[str, str, str, str]:
 # -- size, order and what each kind has ----------------------------------------------------------
 
 
-def test_the_content_version_is_at_least_seventeen_and_every_new_template_is_version_17():
-    assert content.CONTENT_VERSION >= 17
-    new = [t for t in TEMPLATES if since(t) == 17]
+def _is_newer(t) -> bool:
+    return t.predicate[0] == "faction" and t.predicate[1] in NEW_KINDS
+
+
+def test_the_templates_of_the_newer_kinds_come_after_the_others():
+    new = [t for t in TEMPLATES if _is_newer(t)]
     assert len(new) >= 70
     assert [t.key for t in TEMPLATES[-len(new) :]] == [t.key for t in new]
     assert len({t.key for t in TEMPLATES}) == len(TEMPLATES)
-    for t in new:
-        assert {v.since for v in t.variants} == {17}
-        assert t.predicate[0] == "faction" and t.predicate[1] in NEW_KINDS
 
 
 def test_every_newer_kind_has_the_rumours_that_it_can_have():
@@ -89,28 +83,15 @@ def test_the_templates_of_a_kind_hold_all_its_texts_in_order():
     for public, table in ((True, FACTIONS_17), (False, HIDDEN_17)):
         for kind, texts in table.items():
             made = [
-                v
-                for t in TEMPLATES
-                if since(t) == 17 and t.predicate == ("faction", kind, public)
-                for v in t.variants
+                v for t in TEMPLATES if t.predicate == ("faction", kind, public) for v in t.variants
             ]
             assert len(made) == len(texts), (kind, public)
             assert [v.rumour[0] for v in made] == [t[0] for t in texts]
 
 
-def test_the_old_kinds_keep_their_own_templates_and_topics_only_gain_the_new_kinds():
+def test_the_crime_rate_stays_a_topic_of_criminals_and_topics_name_known_kinds():
     assert FACTION_TOPICS["criminal"] == ("crime_rate",)
     assert all(k in NEW_KINDS or k in KINDS for k in FACTION_TOPICS)
-    for kind in set(FACTIONS_17) | set(HIDDEN_17):
-        for t in TEMPLATES:
-            if t.predicate[:2] == ("faction", kind):
-                assert since(t) == 17, t.key
-
-
-def test_version_sixteen_sees_no_template_of_the_new_texts():
-    seen = content.visible(TEMPLATES, 16)
-    assert all(since(t) <= 16 for t in seen)
-    assert len(seen) == len(TEMPLATES) - sum(1 for t in TEMPLATES if since(t) == 17)
 
 
 # -- the texts -----------------------------------------------------------------------------------
@@ -218,19 +199,16 @@ def test_no_text_is_a_near_duplicate_of_another():
 
 
 def test_the_new_frames_are_all_there_for_the_new_texts():
-    assert [since(f) for f in FRAMES] == [1, 1, 4, 4, 4]
-    for template in (t for t in TEMPLATES if since(t) == 17):
-        assert len(content.visible(template.variants, 17)) == len(template.variants)
+    for template in (t for t in TEMPLATES if _is_newer(t)):
         # a truth opens with one of the frames: the faction, the leader, the goal and the method
         for variant in template.variants:
             assert variant.truth[0].startswith(("<f>", "<a>", "Under <a>"))
 
 
 def test_the_truth_of_each_text_reads_through_the_frame_and_the_marks_in_spanish():
-    for template in (t for t in TEMPLATES if since(t) == 17):
+    for template in (t for t in TEMPLATES if _is_newer(t)):
         for variant in template.variants:
-            with content.using_content(17):
-                said = fa.said(variant.truth[1], {"f": "fp"})
+            said = fa.said(variant.truth[1], {"f": "fp"})
             assert not LEFT_OVER.search(said), said
             assert "<f:" not in said
 
@@ -239,52 +217,33 @@ def test_the_truth_of_each_text_reads_through_the_frame_and_the_marks_in_spanish
 
 
 def _new_keys() -> set[str]:
-    return {neutral_key(t.key) for t in TEMPLATES if since(t) == 17}
+    return {neutral_key(t.key) for t in TEMPLATES if _is_newer(t)}
 
 
-def _hooks_of_17(stype, seed, version):
+def _newer_hooks(stype, seed):
     keys = _new_keys()
-    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=version)
+    settlement = SYSTEM.generate_settlement(stype, seed=seed)
     return settlement, [h for h in settlement.hooks if h.key in keys]
 
 
-def test_a_faction_of_a_newer_kind_draws_its_own_rumour_from_version_17_and_never_before():
+def test_a_faction_of_a_newer_kind_draws_its_own_rumour():
     found = 0
     for stype in SettlementType:
         for seed in range(1, 31):
-            settlement, hooks = _hooks_of_17(stype, seed, 17)
+            settlement, hooks = _newer_hooks(stype, seed)
             if not hooks:
                 continue
             found += 1
-            assert settlement.content == 17
             kinds = {f.kind for f in settlement.society.factions}
             assert kinds & set(NEW_KINDS)
-            for version in (10, 15, 16):
-                other, none = _hooks_of_17(stype, seed, version)
-                assert not none
-                assert other.content == version
     assert found >= 20
-
-
-def test_version_seventeen_changes_what_version_sixteen_gives_for_such_a_settlement():
-    changed = 0
-    for seed in range(1, 31):
-        _s, hooks = _hooks_of_17(SettlementType.VILLAGE, seed, 17)
-        if not hooks:
-            continue
-        old = SYSTEM.generate_settlement(SettlementType.VILLAGE, seed=seed, content=16)
-        new = SYSTEM.generate_settlement(SettlementType.VILLAGE, seed=seed, content=17)
-        assert [h.rumour.en for h in old.hooks] != [h.rumour.en for h in new.hooks]
-        assert [f.kind for f in old.society.factions] == [f.kind for f in new.society.factions]
-        changed += 1
-    assert changed >= 2
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
 def test_a_rumour_of_the_new_kinds_reads_clean_in_both_languages(stype):
     told = 0
     for seed in range(1, 41):
-        settlement, hooks = _hooks_of_17(stype, seed, 17)
+        settlement, hooks = _newer_hooks(stype, seed)
         names = {f.name.en for f in settlement.society.factions}
         for h in hooks:
             told += 1

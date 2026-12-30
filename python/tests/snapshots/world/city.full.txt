@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CITY
   Seed:                1234567890003
-  Content:             1
   Location:            River
   Size:                Large
   Age:                 Mature
@@ -30,7 +29,7 @@ DISTRICTS
 ------------------------------------------------------------------------------------------
     - Common District: Medium, Poor
     - Harbor: Medium, Poor
-    - Administrative Center: Large, Moderate
+    - Administrative Center: Large
     - Slums: Small, Rich
     - Merchant District: Small, Poor
 
@@ -106,93 +105,286 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Stubborn Flame (Blacksmith)
-      A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
-      Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.
+      No order is taken after dusk, and the forge is banked with a prayer-like muttering.
+      The first hammer was forged from a ploughshare as a promise of peace, and it has never been used for anything but gentle work.
     - The Patient Spindle (Weaver)
-      Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.
-      A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
-    - The Silver Comet (Mages Guild)
-      The door has three different handles, and only one of them opens it.
-      The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
-    - The Faithful Compass (Guides)
-      The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy.
-      An argument between two guides over a shortcut ended in a challenge to a race, and the loser has paid for the winner's supper ever since.
+      A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning.
+      The maker once repaired a precious object so well that its keeper refused to believe it had ever been broken, and demanded a refund.
+    - The Blue Mirror (Mages Guild)
+      A shelf of potions is arranged by smell, and a hand-lettered card warns that the lavender one is not for drinking.
+      A merchant once demanded a charm against bad luck and was sold an umbrella, which worked.
+    - The Dusty Signpost (Guides)
+      The floor creaks in a pattern of three long steps and one short, and the guides cross it carefully so as not to play it.
+      A tin whistle left by a traveller plays itself on windy nights, always the same four notes, and always a little flat.
     - Shrine of the Three Candles (Shrines)
-      Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
-      A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.
+      An old ladder leans against it, and it is not clear whether it is for climbing or for offerings.
+      At the turn of the year the keeper walks three times around the stone reciting the names of those who asked for help, and the stone is believed to remember them. Its keepers follow Faith of the God of Time, in which Swein, The Wise is honoured.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Benna Benvane, queen (woman, 64 years): rules
+    - Enora Kerrmoor, queen (woman, 31 years): rules
       Administrative Center
-      has a laugh that can be heard from very far away; wants to settle a question of honour quietly
-    - Selmar Darbrek, marshal of the guard (man, 44 years): keeps order
-      Slums
-      has a scar across one palm and tells a different story about it each time; wants to see a younger recruit do the job better
-    - Mirana Ardane, senior priestess (woman, 67 years): leads worship
+      sweeps the doorstep twice a day, whatever the weather; wants to meet a ghostly traveller on the road and be polite
+    - Jusenne Gorsel, marshal of the guard (woman, 52 years): keeps order
+      Administrative Center
+      does not run, even when running is clearly called for; wants to face the thing that has frightened her since the dark of childhood
+    - Lovrek Drerin, master of rites (man, 30 years): leads worship
+      Common District
+      teaches the old chants only to those who ask three times; wants to see the shrine at the crossroads honoured again
+    - Marvus Tornmoor, farrier (man, 51 years): runs a place
+      The Stubborn Flame; Merchant District
+      treats a regular customer as a friend and an occasional one as a mystery; wants to win the trust of the hardest client around
+    - Talvine Ostrand, tapestry weaver (woman, 66 years): runs a place
+      The Patient Spindle; Slums
+      hangs a lucky horseshoe, a lucky ribbon and a lucky onion over the door; wants to find the buyer for a very odd thing that has sat on the shelf for years
+    - Prisenne Ivovale, lorekeeper of the mages (woman, 67 years): runs a place
+      The Blue Mirror; Administrative Center
+      dances in the street at the smallest excuse, alone if need be; wants to be first to cut the hay in a dry spring
+    - Lindrava Hellbrek, guide (woman, 40 years): runs a place
+      The Dusty Signpost; Merchant District
+      promises delivery "before the next full moon" and means the one after; wants to get paid on the first day instead of the fifth
+    - Belaro Ostrand, keeper of the shrine (man, 69 years): runs a place
+      The Shrine of the Three Candles; Slums
+      arranges the cups by size and glares at anyone who disturbs them; wants to weave a blanket thick enough to turn back a blizzard
+    - Bervard Quarrel, painter (man, 54 years): informal leader
+      Harbor
+      flinches at the sound of a dropped tray, even when it is far away; wants to put an end to a feud that older people than he began
+    - Orvard Edelmarch, public scribe (man, 49 years): informal leader
       Merchant District
-      pats horses and tables alike with the same two fingers; wants to be forgiven for something without having to say what it was
-    - Dorina Delmore, smith (woman, 32 years): runs a place
-      The Stubborn Flame; Slums
-      carries a little notebook and shows it to nobody; wants to see the business grow beyond a single house
-    - Hedric Aspendrake, weaver (man, 50 years): runs a place
-      The Patient Spindle; Administrative Center
-      always gets the day of the month wrong, and nobody has dared to correct it; wants to plant something that takes twenty years to bear fruit
-    - Camrin Holvane, guildmaster of the mages (man, 48 years): runs a place
-      The Silver Comet; Common District
-      writes with the left hand and eats with the right, and is proud of it; wants to see an apprentice become a master
-    - Pelira Kerrmoor, guide (woman, 56 years): runs a place
-      The Faithful Compass; Administrative Center
-      gives a pinch of salt with every deal, for luck; wants to settle the one account that has stayed open for years
-    - Irena Berravel, keeper of the shrine (woman, 62 years): runs a place
-      The Shrine of the Three Candles; Harbor
-      squares every paper on the table before beginning to speak; wants to see two old friends reconciled
+      never dyes anything and wears the colours of the undyed wool; wants to have a quiet drink with an old enemy and say nothing hurtful
+    - Nolsia Ostrand, sellsword captain (woman, 43 years): informal leader
+      Slums
+      raises a fist rather than waving, and is sometimes misread; wants to make a soldier of somebody who has never held a blade
+    - Calrek Siltor, old beggar (man, 66 years): informal leader
+      Harbor
+      works best at night, by lantern, and complains of it by day; wants to take on an apprentice who is better than he was
+    - Melchor Hulmond, wealthy merchant (man, 39 years): informal leader
+      Administrative Center
+      talks to the goods as they are wrapped, to wish them a good journey; wants to lay out a garden in the shape of a spiral
+    - Quilla Tornmoor, moneychanger (woman, 50 years): informal leader
+      Merchant District
+      chooses the dish with the best name rather than the best smell; wants to sell everything and keep nothing, for a change
+    - Halolf Rostand, carter (man, 33 years): informal leader
+      Merchant District
+      cannot walk past running water without trailing a hand in it; wants to return a lost purse without anyone noticing it was lost
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Benvane (noble) - Administrative Center
-        Benna Benvane, 64: head of the family
-        Edrina Benvane, 87: mother
-    - Darbrek (common) - Slums
-        Selmar Darbrek, 44: head of the family
-        Varek Darbrek, 26: son
-    - Ardane (craft) - Merchant District
-        Mirana Ardane, 67: head of the family
-        Aldis Ardane, 31: daughter
-    - Delmore (craft) - Slums
-        Dorina Delmore, 32: head of the family
-        Lisenne Delmore, 54: mother
-    - Aspendrake (craft) - Administrative Center
-        Hedric Aspendrake, 50: head of the family
-        Vanrel Aspendrake, 46: wife
-        Rurik Aspendrake, 21: son
-    - Holvane (craft) - Common District
-        Camrin Holvane, 48: head of the family
-        Bartol Holvane, 77: father
-    - Kerrmoor (merchant) - Administrative Center
-        Pelira Kerrmoor, 56: head of the family
-        Lorvin Kerrmoor, 37: son
-    - Berravel (common) - Harbor
-        Irena Berravel, 62: head of the family
-        Eldric Berravel, 65: husband
+    - Kerrmoor (noble) - Administrative Center
+        Enora Kerrmoor, 31: head of the family
+        Jorlin Kerrmoor, 36: husband
+        Atrenne Kerrmoor, 13: daughter
+        Orlek Kerrmoor, 5: son
+    - Gorsel (common) - Administrative Center
+        Jusenne Gorsel, 52: head of the family
+        Abrisse Gorsel, 33: daughter
+        Tavo Gorsel, 25: son
+    - Drerin (common) - Common District
+        Lovrek Drerin, 30: head of the family
+        Bastelle Drerin, 27: wife
+        Ulmero Drerin, 9: son
+        Lekard Drerin, 8: son
+        Jesmer Drerin, 8: son
+    - Tornmoor (craft) - Merchant District
+        Marvus Tornmoor, 51: head of the family
+        Quilla Tornmoor, 50: wife
+    - Ostrand (common) - Slums
+        Talvine Ostrand, 66: head of the family
+        Belaro Ostrand, 69: husband
+        Nolsia Ostrand, 43: daughter
+        Delvan Ostrand, 28: son
+    - Ivovale (noble) - Administrative Center
+        Prisenne Ivovale, 67: head of the family
+        Mattis Ivovale, 77: brother
+    - Hellbrek (craft) - Merchant District
+        Lindrava Hellbrek, 40: head of the family
+        Varlus Hellbrek, 18: son
+    - Quarrel (common) - Harbor
+        Bervard Quarrel, 54: head of the family
+        Rolan Quarrel, 21: son
+    - Edelmarch (craft) - Merchant District
+        Orvard Edelmarch, 49: head of the family
+        Lesbet Edelmarch, 73: mother
+    - Siltor (poor) - Harbor
+        Calrek Siltor, 66: head of the family
+        Sabrel Siltor, 19: daughter
+        Perrine Siltor, 1: granddaughter
+    - Hulmond (merchant) - Administrative Center
+        Melchor Hulmond, 39: head of the family
+        Kasdor Hulmond, 66: father
+    - Rostand (common) - Merchant District
+        Halolf Rostand, 33: head of the family
+        Irena Rostand, 36: sister
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Red Compass (circle of scholars; influence 4 of 5): led by Camrin Holvane
-      Aim: be allowed to advise on the rules that the settlement makes
-    - The Faithful Coin (company of merchants; influence 4 of 5): led by Hedric Aspendrake
-      Members: Pelira Kerrmoor
-      Aim: take over the best sites along the main road
-    - The Red Plane (guild of craftsfolk; influence 3 of 5): led by Dorina Delmore
-      Aim: pass a rule that only members may take on apprentices
+    - The Silver Nails (company of monster hunters; influence 5 of 5): led by Nolsia Ostrand
+      Aim: drive the wolves back from the edge of the farmland
+    - The Red Candle (religious order; influence 4 of 5): led by Lovrek Drerin
+      Aim: keep the glebe lands that a neighbour is trying to buy
+    - The Order of the Mortar and Pestle (order of healers and herbalists; influence 4 of 5): led by Belaro Ostrand
+      Aim: keep the feast of the order's patron of healing
+    - The Quiet Seal (company of merchants; influence 3 of 5): led by Melchor Hulmond
+      Members: Talvine Ostrand
+      Aim: fund a chapel for travellers at the edge of the settlement
+    - The Fellowship of the Long Sleep (brotherhood of gravediggers; influence 3 of 5): led by Calrek Siltor
+      Members: Quilla Tornmoor
+      Aim: win a fair wage from the temple for the hardest work of all
+    - The Faithful Keystone (league of burghers; influence 2 of 5): led by Marvus Tornmoor
+      Members: Lindrava Hellbrek, Enora Kerrmoor, Quilla Tornmoor
+      Aim: put the keys of the strongbox in more than one hand
+    - The Cat Friends (league of ratcatchers; influence 2 of 5): led by Halolf Rostand
+      Members: Bervard Quarrel, Lindrava Hellbrek
+      Aim: burn a candle for the apprentice who died of the plague
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Alliance: The Faithful Coin - The Red Compass
-    - Loyalty: Hedric Aspendrake > Dorina Delmore
-    - Alliance: Irena Berravel - Selmar Darbrek
-    - Alliance: Benna Benvane - Mirana Ardane
-    - Debt: Camrin Holvane > Benna Benvane
+    - Alliance: The Order of the Mortar and Pestle - The Silver Nails
+    - Debt: The Fellowship of the Long Sleep > The Red Candle
+    - Debt: The Cat Friends > The Quiet Seal
+    - Debt: The Faithful Keystone > The Red Candle
+    - Loyalty: Talvine Ostrand > The Red Candle
+    - Love: Calrek Siltor - Melchor Hulmond
+    - Loyalty: Belaro Ostrand > Lovrek Drerin
+    - Rivalry: The Red Candle - Prisenne Ivovale
+    - Alliance: Calrek Siltor - Lovrek Drerin
+    - Debt: Orvard Edelmarch > Quilla Tornmoor
+    - Debt: Lindrava Hellbrek > Talvine Ostrand
+    - Alliance: Halolf Rostand - Jusenne Gorsel
+    - Rivalry: Bervard Quarrel - Lovrek Drerin
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Day of True Measures (spring)
+      All the scales, weights and measures of Millminster are carried to the main square and checked against the standard by an official. Those found false are broken in public, and the honest ones receive a ribbon to hang on the stall.
+      The running of it is in the hands of The Quiet Seal.
+    - The Day of the Apprentices (summer)
+      For one day the apprentices of Millminster give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+      This year a master has refused to lend his tools, and the apprentices are in a sulk.
+    - The Night of Names (autumn)
+      After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves.
+      It is organised by The Fellowship of the Long Sleep.
+
+  Customs (3):
+    - Whoever takes the last piece of food from a shared dish must recite a rhyme, usually a rude one, and the table answers it with a groan. Nobody has ever been seen to refuse.
+    - Quarrels are settled on the bench by the door of Millminster: both sides sit down, side by side, and nobody may leave until both have laughed or one has apologised. The neighbours bring tea and listen in.
+    - A deal is sealed by clasping hands and spitting into the dust together, and a deal sealed that way is never taken to a judge. Folk who break one find that nobody will deal with them again.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Stubborn Flame
+      On a foggy night a great-grandfather of Talvine Ostrand lit a great fire on the shore beside the Stubborn Flame. Three ships found land by its glow, and a fourth did not. An iron key hangs on a nail in the Stubborn Flame. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. Because of it, the Stubborn Flame has never paid the tax on candles, and the clerks of the treasury have never found the paper that says so.
+      Told today: The story is told to strangers on their first evening in Millminster, so that nobody can say afterwards that they were not warned.
+    - The Patient Spindle
+      A fire began in the Patient Spindle one dry night and burned until dawn. Some swear that a great-grandmother of Prisenne Ivovale started it, and others that the very same hands put it out; the tellers have never agreed. There is a corner of the Patient Spindle that stays cold in the middle of summer, and the cats will not cross it. In the end the blame was laid on a goat, which was in no position to deny it.
+      Told today: When the wind blows from the side where the Patient Spindle stands, the old people shut their shutters and bring the washing in, whatever the sky says.
+    - The Blue Mirror
+      A sickness came to Millminster in a year of late frost, and the first house to fall ill stood next to the Blue Mirror. A company of hired swords alone walked in and out of the sick houses and never caught it. An oak beside the Blue Mirror is hollow enough to shelter ten people. The old people say it was a door once, and that all it needs is the right key. In the end the matter was closed with a silence everyone agreed on, and children are still hushed when they ask about it.
+      Told today: The cats of Millminster are said to know what really happened and to be unwilling to say it, which is no different from any other cat.
+    - The Dusty Signpost
+      During a siege, enemy diggers tunnelled towards the Dusty Signpost. A surveyor with a chain and a bad temper heard the picks through the floor at night and said nothing for a week, to see where the tunnel would come out. A line is cut into the wall of the Dusty Signpost, higher than a tall man's head, with a date beside it that nobody can read. No flood in living memory has come anywhere near it. Nothing has been built on the land beside the Dusty Signpost since, and the weeds there grow in a ring.
+      Told today: On the anniversary a pinch of salt is left on the threshold of the Dusty Signpost, and if it is gone by morning the year will be a good one.
+    - Shrine of the Three Candles
+      The sermon a band of travelling players gave at the Shrine of the Three Candles was judged heretical, and they were told to recant. They recanted every word, using exactly the same words, and nobody noticed. The little footbridge near the Shrine of the Three Candles has one plank that sounds different from the rest, and nobody has ever dared to replace it. The family of Lovrek Drerin kept what was saved, and still shows it at weddings to anyone who asks politely.
+      Told today: Visitors are told to knock twice at the door of the Shrine of the Three Candles: once for those who live there, and once for whatever else is listening.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 tower = 10 bridges = 100 bricks
+    Food and drink:
+    - A loaf of bread: 2 bricks
+    - A basket of fresh fish: 5 bricks (cheap: the sea is at the door)
+    - A plain meal: 7 bricks (dear: it is a big place and demand is high)
+    - A good meal: 4 bridges (dear: the place is rich)
+    - A mug of ale: 5 bricks (dear: it is a big place and demand is high)
+    - A bottle of wine: 2 bridges
+    - A bottle of fine wine: 7 towers (dear: the place is rich)
+    - A waterskin of clean water: 2 bricks
+    Lodging:
+    - A bed in the common room: 14 bricks (dear: it is a big place and demand is high)
+    - A private room: 7 bridges (dear: it is a big place and demand is high)
+    - A night's stabling for a horse: 10 bricks
+    - A hot bath: 5 bricks
+    Travel:
+    - A riding horse: 88 towers (dear: there is little room to breed horses)
+    - A mule: 13 towers (dear: few mules are bred near the sea)
+    - A cart: 18 towers (dear: the place is rich)
+    - A day's passage by boat: 2 bridges and 5 bricks (dear: the place is rich)
+    Arms and gear:
+    - A dagger: 2 towers and 1 bridge
+    - A sword: 16 towers
+    - A bow: 15 towers (cheap: the woods are close)
+    - A shield: 10 towers and 5 bridges
+    - A shirt of mail: 52 towers
+    - Fifty feet of rope: 1 tower
+    - A lantern: 3 towers and 2 bridges
+    - A bundle of firewood: 3 bricks (cheap: the forest is at the door)
+    Services:
+    - A visit from a healer: 1 tower
+    - A letter written by a scribe: 2 bridges
+    - A guide for a day: 1 tower
+    - A messenger to the next town: 9 bridges and 5 bricks (dear: the next town is across the water)
+    - A lawyer for one case: 6 towers (dear: the courts of the realm sit here)
+    - A hired hand for a day: 2 bridges and 5 bricks (dear: it is a big place and demand is high)
+    - A hired sword for a day: 3 towers and 1 bridge
+    Made here:
+    - A day's room in a warehouse: 2 bridges and 5 bricks (cheap: it is made here)
+    - A load of timber: 1 tower and 2 bridges (dear: the place is rich)
+  Market days:         Every day, from first light until dusk; the big market is on the first day of the week
+  Where:               In the main square
+  Sold most:           Goods from far away; fish and salt
+  Great fair:          A great fair is held every year with The Day of True Measures (spring)
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Wood: the yards of the Common District are piled high with it; it goes on pack animals to the clearings deeper in the woods, by a rough trail.
+    - Leather: you can hear the looms and the mallets from the street; the surplus goes to the landings upriver.
+    - Honey: the best of the year goes straight into the storehouses; the boatmen carry it to the river towns downstream.
+    Buys:
+    - Wine: when rain closes the road from a city several days off, prices jump.
+    - Grain: it comes by sea from the fishing harbours along the shore.
+    - Hemp: carts bring it by road from a port two days away.
+    - Stone: the storekeepers order it from the villages round about.
+    - Cheese: people pay whatever is asked for it, grumbling about the mainland.
+    Trade note:
+    - The warehouses, the scales and most of the carts belong to the Quiet Seal.
+    - Nothing is bought or sold on the holy day, and the rule is kept.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Marinated sheep's milk cheese
+      Nothing but seaweed, dill and patience; the boat crews take it with them when they put out.
+    - Marinated cow's milk cheese
+      Made with butter and a little thyme; every family swears its own way is the right one.
+    - Lentil casserole from the bread oven
+      Served with dill and bean on the side; saved up for, and eaten during the Night of Names.
+    - Kentian marinated monkfish spread
+      With carrot and nettle; ordered days ahead by those who can pay.
+    - Kentian spiced seaweed mash
+      Flavoured with hill herbs, finished with juniper; nobody boasts of it, and many would miss it.
+    What people drink:
+    - White wine
+      Dry and pale, cooled in the well when possible; the usual drink with any meal; it is brought in from outside and priced to match.
+      A bottle costs 2 bridges.
+    - Mead
+      Honey left to work through the winter; poured when a bargain is struck.
+    - Grain spirit
+      Clear, fierce and measured in small cups; what people order without looking at the board; none is made here, and every cask has paid a carrier.
+    - Watered wine
+      Cut with water so that it lasts the afternoon; drunk late, when the day's work is over; it comes from elsewhere, so it is not cheap.
+      A bottle costs 2 bridges.
+    Taverns and inns:
+    - The Salty Owl Arms (tavern, in the Common District)
+      House speciality: Millminster thick pork pudding. The secret, they say, is the lentil and the carrot.
+      Old friends arguing about the same things every week.
+      A meal here: 5 bricks.
+    - The Eel and the Empty Jug (inn, in the Common District)
+      House speciality: Kentian buckwheat cake. Bilberry and plenty of butter go into it.
+      Anyone with a coin and a story.
+      A meal here: 5 bricks.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -204,21 +396,21 @@ GOVERNMENT: Monarchy
 SIZE: Large Urban Center
 SPECIALTY: Trade Hub - Major commerce
 
-Millminster is the capital of the Kingdom of Launland. It lies in Millminster County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Faith of the God of Time, which honours Swein, The Wise. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire.
+Millminster serves as the capital of the Kingdom of Launland. It is found in Millminster County, and the lands about it are temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Faith of the God of Time, which reveres Swein, The Wise. Launland is vying with Rhaesh Titi and suzerain over Jimarhaesh and Oxshire.
 
-A wall rings Millminster. No map of its streets and buildings exists, so they are left to the storyteller.
+A wall girdles Millminster. There is no map of its streets and buildings, so the storyteller shapes them.
 
 This large city is divided into 5 distinct districts:
 
-The Common District, with a middling population, gives shelter to people with very little money.
+The Common District lives on thin soup and long hours; its population is middling.
 
-The Harbor is a seafaring district with little money; it has a middling population.
+The Harbor, of middling size, sews sails from scraps and caulks hulls with hope.
 
-The Administrative Center, with a large population, lives by administration and official business, on a steady salary.
+The Administrative Center keeps its ledgers of births, deeds and wills in neat rows; the population is large.
 
-The Slums offer comfortable living to those who can afford it; their population is small.
+The Slums, of small size, have chimneys that smoke all winter and larders that never empty.
 
-The Merchant District, with a small population, depends on trade, but there is little profit in it.
+The Merchant District sells on credit and waits a long time to be paid; it has a small population.
 
 COMMUNITY:
 - Visitor Flow: Very High - Major destination
@@ -238,74 +430,128 @@ Services: Mages Guild, Information Broker, Guard Hire, Guides, Blacksmith, Banki
 Worship: Great Temple, Shrines, Sacred Sites, Cathedral, Altars
 
 NOTABLE PLACES:
-Visitors will hear of The Stubborn Flame, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. Once, a fire in the next building was stopped when the smith opened the quench trough and let it run through the street.
+The Stubborn Flame is a name worth knowing: a smithy. No order is taken after dusk, and the forge is banked with a prayer-like muttering. The first hammer was forged from a ploughshare as a promise of peace, and it has never been used for anything but gentle work.
 
-A weaver's workshop goes by the name of The Patient Spindle. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+A weaver's workshop is called The Patient Spindle. A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning. The maker once repaired a precious object so well that its keeper refused to believe it had ever been broken, and demanded a refund.
 
-Then there is The Silver Comet, a mages' guildhall. The door has three different handles, and only one of them opens it. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+Another place worth knowing is The Blue Mirror, a mages' guildhall. A shelf of potions is arranged by smell, and a hand-lettered card warns that the lavender one is not for drinking. A merchant once demanded a charm against bad luck and was sold an umbrella, which worked.
 
-The Faithful Compass, a guides' lodge, deserves a mention. The guide's boots, resoled so many times that nobody knows their original leather, sit on a shelf like a trophy. An argument between two guides over a shortcut ended in a challenge to a race, and the loser has paid for the winner's supper ever since.
+A guides' lodge goes by the name of The Dusty Signpost. The floor creaks in a pattern of three long steps and one short, and the guides cross it carefully so as not to play it. A tin whistle left by a traveller plays itself on windy nights, always the same four notes, and always a little flat.
 
-The Shrine of the Three Candles is a place of worship. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.
+Nor is the Shrine of the Three Candles to be forgotten. An old ladder leans against it, and it is not clear whether it is for climbing or for offerings. At the turn of the year the keeper walks three times around the stone reciting the names of those who asked for help, and the stone is believed to remember them. Its keepers follow Faith of the God of Time, in which Swein, The Wise is honoured.
 
 PEOPLE:
-Benna Benvane, 64, is the queen of Millminster. Those who meet her notice that she has a laugh that can be heard from very far away. She hopes to settle a question of honour quietly. She comes from the Benvane family, of noble stock, and shares a home in the Administrative Center with her mother.
+Enora Kerrmoor holds the rule of Millminster as a queen, and is 31 years old. Those who meet her notice that she sweeps the doorstep twice a day, whatever the weather. She means to meet a ghostly traveller on the road and be polite. She was born into the Kerrmoor family, of noble stock, and lives in the Administrative Center with her husband and two children.
 
-Selmar Darbrek, a man in his mid-forties, is the marshal of the guard, in charge of keeping order in Millminster. His people, the Darbrek family, are common folk. At home he has a 26-year-old son. He has a scar across one palm and tells a different story about it each time. He would give a great deal to see a younger recruit do the job better.
+Among those who matter here is Jusenne Gorsel, 52, who keeps the peace in Millminster as a marshal of the guard. She belongs to the Gorsel family, common folk, and keeps a household with two children. She wants to face the thing that has frightened her since the dark of childhood. Everyone who deals with her learns that she does not run, even when running is clearly called for.
 
-Mirana Ardane leads the worship of Millminster as a senior priestess, and is 67 years old. The first thing you notice is that she pats horses and tables alike with the same two fingers. She was born into the Ardane family, craftsfolk, and lives in the Merchant District with a 31-year-old daughter. She is determined to be forgiven for something without having to say what it was.
+At 30, Lovrek Drerin serves the faithful of Millminster as a master of rites. His people, the Drerin family, are common folk. At home in the Common District he has his wife and three sons. It is hard to miss that he teaches the old chants only to those who ask three times. Sooner or later, he intends to see the shrine at the crossroads honoured again.
 
-At 32, Dorina Delmore is the smith of The Stubborn Flame. She comes from the Delmore family, craftsfolk, and shares a home with her mother. She is someone who carries a little notebook and shows it to nobody. She wants to see the business grow beyond a single house.
+Marvus Tornmoor has seen 51 winters, and is a farrier and runs The Stubborn Flame. He would like nothing better than to win the trust of the hardest client around. Nobody doubts that he treats a regular customer as a friend and an occasional one as a mystery. He comes from the Tornmoor family, craftsfolk, and shares a home with his wife.
 
-Hedric Aspendrake runs The Patient Spindle as a weaver. He is a man in his early fifties. Those who meet him notice that he always gets the day of the month wrong, and nobody has dared to correct it. His people, the Aspendrake family, are craftsfolk. At home in the Administrative Center he has his wife and a 21-year-old son. What he wants most is to plant something that takes twenty years to bear fruit.
+Talvine Ostrand, aged 66, is the tapestry weaver of The Patient Spindle. She longs to find the buyer for a very odd thing that has sat on the shelf for years. She comes of the Ostrand family, common folk, and shares her table in the Slums with her husband and two children. People say that she hangs a lucky horseshoe, a lucky ribbon and a lucky onion over the door.
 
-Camrin Holvane, 48, is in charge of The Silver Comet as a guildmaster of the mages. He writes with the left hand and eats with the right, and is proud of it. He hopes to see an apprentice become a master. He was born into the Holvane family, craftsfolk, and lives with his father.
+Prisenne Ivovale, an elderly woman, runs The Blue Mirror as a lorekeeper of the mages. There is one thing to know: she dances in the street at the smallest excuse, alone if need be. She has made up her mind to be first to cut the hay in a dry spring. She is the head of the Ivovale family, of noble stock, and has her brother at home.
 
-Pelira Kerrmoor, a woman in her mid-fifties, is the guide of The Faithful Compass. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She comes from the Kerrmoor family, merchants, and shares a home in the Administrative Center with a 37-year-old son. She would give a great deal to settle the one account that has stayed open for years.
+Here lives Lindrava Hellbrek, 40, who manages The Dusty Signpost as a guide. The Hellbrek family, craftsfolk, is her own, and she has an 18-year-old son under her roof in the Merchant District. She is, above all, someone who promises delivery "before the next full moon" and means the one after. She is determined to get paid on the first day instead of the fifth.
 
-Irena Berravel tends the Shrine of the Three Candles, and is 62 years old. She is someone who squares every paper on the table before beginning to speak. She is determined to see two old friends reconciled. Her people, the Berravel family, are common folk. At home she has her husband.
+Belaro Ostrand is an elderly man, and has the Shrine of the Three Candles in his care. It is said of him that he arranges the cups by size and glares at anyone who disturbs them. He is the husband of Talvine Ostrand, who heads the Ostrand family. He hopes to weave a blanket thick enough to turn back a blizzard.
+
+Bervard Quarrel, 54, holds no office in Millminster, though as a painter he is often asked for advice. He would give a great deal to put an end to a feud that older people than he began. He is the sort who flinches at the sound of a dropped tray, even when it is far away. He leads the Quarrel family, common folk, and lives in the Harbor with a 21-year-old son.
+
+Orvard Edelmarch has no official say in Millminster, but as a public scribe his word carries. He has lived 49 years. One learns quickly that he never dyes anything and wears the colours of the undyed wool. He lives in hope of being able to have a quiet drink with an old enemy and say nothing hurtful. He is one of the Edelmarch family, craftsfolk. He lives with his mother.
+
+It is worth asking after Nolsia Ostrand, a woman in her early forties, who has no office in Millminster, yet as a sellsword captain is the one people turn to. She is the daughter of Talvine Ostrand, who heads the Ostrand family. She is looking for a way to make a soldier of somebody who has never held a blade. She raises a fist rather than waving, and is sometimes misread.
+
+Calrek Siltor wears no title in Millminster, yet as an old beggar speaks for many. He is an elderly man. He shares a roof with a 19-year-old daughter and a granddaughter: the Siltor family, people of little means. The first thing you notice is that he works best at night, by lantern, and complains of it by day. More than anything, he wants to take on an apprentice who is better than he was.
+
+Melchor Hulmond (39) holds no title in Millminster, but as a wealthy merchant is the one people listen to. What he wants most is to lay out a garden in the shape of a spiral. He is someone who talks to the goods as they are wrapped, to wish them a good journey. He was born into the Hulmond family, merchants, and lives in the Administrative Center with his father.
+
+Quilla Tornmoor holds no rank in Millminster, but as a moneychanger is heeded all the same, and is 50 years old. She dreams of the day she can sell everything and keep nothing, for a change. She is the wife of Marvus Tornmoor, who heads the Tornmoor family. Those who meet her notice that she chooses the dish with the best name rather than the best smell.
+
+Among those who matter here is Halolf Rostand, 33, who holds no office in Millminster, though as a carter he is often asked for advice. Everyone who deals with him learns that he cannot walk past running water without trailing a hand in it. He means to return a lost purse without anyone noticing it was lost. His people, the Rostand family, are common folk. At home in the Merchant District he has his sister.
 
 FACTIONS:
-The Red Compass is a circle of scholars, led by Camrin Holvane, a guildmaster of the mages. Little is decided here without hearing it. Its declared aim is to be allowed to advise on the rules that the settlement makes. The Faithful Coin and The Red Compass need each other to get anything past those who say no.
+The head of The Silver Nails, a company of monster hunters, is Nolsia Ostrand, a sellsword captain. It has the last word on most things that matter. In the open, it is trying to drive the wolves back from the edge of the farmland. The Order of the Mortar and Pestle and The Silver Nails divide the settlement between them and call it order.
 
-Hedric Aspendrake, a weaver, leads The Faithful Coin, a company of merchants. For now it is working to take over the best sites along the main road. It counts Pelira Kerrmoor among its members. It is one of the strongest voices in the settlement.
+The Red Candle is a religious order of Faith of the God of Time, led by Lovrek Drerin, a master of rites. Little is decided here without hearing it. It intends to keep the glebe lands that a neighbour is trying to buy. The Fellowship of the Long Sleep owes The Red Candle the grain of a bad harvest, to be repaid in kind. The Red Candle paid the fine that would have broken The Faithful Keystone up, and holds its charter as surety. The Red Candle fed Talvine Ostrand through a hard year, and she has not forgotten it. The Red Candle let it be known that no member would be seen with Prisenne Ivovale.
 
-The Red Plane, a guild of craftsfolk, is headed by Dorina Delmore, a smith. It wants to pass a rule that only members may take on apprentices. Anyone who wants to be heard here takes its opinion into account.
+The Order of the Mortar and Pestle is an order of healers and herbalists. Its head is Belaro Ostrand, a keeper of the shrine. It hopes to keep the feast of the order's patron of healing. Its word reaches well beyond its own door.
 
-Some ties between neighbours are common knowledge. Hedric Aspendrake carries out Dorina Delmore's orders before they are fully given. Irena Berravel and Selmar Darbrek want the same things for the settlement and have learned to ask for them together. Benna Benvane and Mirana Ardane have closed deals on a handshake for years. Camrin Holvane owes Benna Benvane a large sum from a venture that went wrong, and both pretend it is small.
+Melchor Hulmond, a wealthy merchant, leads The Quiet Seal, a company of merchants. Also in its ranks is Talvine Ostrand. It has set itself to fund a chapel for travellers at the edge of the settlement. It carries some weight in the settlement. The Cat Friends borrowed the banner of The Quiet Seal for a procession, and the cloth was lost.
+
+Calrek Siltor, an old beggar, is the head of The Fellowship of the Long Sleep, a brotherhood of gravediggers. It counts Quilla Tornmoor among its members. It has its share of a say here. It makes no secret of wanting to win a fair wage from the temple for the hardest work of all.
+
+Marvus Tornmoor, a farrier, speaks for The Faithful Keystone, a league of burghers. It makes itself heard in a small way. Among its people are Lindrava Hellbrek, Enora Kerrmoor and Quilla Tornmoor. Its stated purpose is to put the keys of the strongbox in more than one hand.
+
+The Cat Friends is a league of ratcatchers. At its head is Halolf Rostand, a carter. These days it is busy trying to burn a candle for the apprentice who died of the plague. Few fear it, and a few rely on it. Bervard Quarrel and Lindrava Hellbrek are among its members.
+
+Some ties between neighbours are common knowledge. Calrek Siltor and Melchor Hulmond played in the same street as children and still call each other by the pet names of then. Belaro Ostrand and Lovrek Drerin swore the same oath on the same night, and Belaro Ostrand still counts it binding. Calrek Siltor and Lovrek Drerin go on the same pilgrimage every spring and carry each other's offerings. Quilla Tornmoor let Orvard Edelmarch sleep in the barn for a winter, and Orvard Edelmarch promised to repay the lodging in labour. Lindrava Hellbrek promised Talvine Ostrand the first lamb of every spring for three years, and the third spring is coming. Halolf Rostand and Jusenne Gorsel rebuilt a burned workshop between them, and neither has ever sent the other a bill. Bervard Quarrel and Lovrek Drerin sit on opposite sides of the hall at every gathering, and nobody dares seat them together.
+
+FESTIVALS AND CUSTOMS:
+The Day of True Measures (spring): All the scales, weights and measures of Millminster are carried to the main square and checked against the standard by an official. Those found false are broken in public, and the honest ones receive a ribbon to hang on the stall. The running of it is in the hands of The Quiet Seal.
+
+The Day of the Apprentices (summer): For one day the apprentices of Millminster give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+The Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. It is organised by The Fellowship of the Long Sleep.
+
+Customs:
+- Whoever takes the last piece of food from a shared dish must recite a rhyme, usually a rude one, and the table answers it with a groan. Nobody has ever been seen to refuse.
+- Quarrels are settled on the bench by the door of Millminster: both sides sit down, side by side, and nobody may leave until both have laughed or one has apologised. The neighbours bring tea and listen in.
+- A deal is sealed by clasping hands and spitting into the dust together, and a deal sealed that way is never taken to a judge. Folk who break one find that nobody will deal with them again.
 
 RUMOURS:
-1. The rings left in the dish at The Silver Comet have begun to vanish one by one, and everyone who left one dreams of the same door.
-2. People say the third arch of the oldest bridge sings when a liar crosses it.
-3. Someone has ordered the same piece of work three times at The Stubborn Flame under three different names, and has refused every delivery.
-4. The weights in the market were changed overnight, and the inspector saw nothing.
-5. Apprentices of The Red Plane have been seen carrying tools from shop to shop after dark.
+1. Drivers say the same red-painted wagon has left The Dusty Signpost on the first day of every month for a year, always empty, and never comes back.
+2. The counting-house has been burning a lamp all night for a week, and a clerk has been seen carrying out a heavy sack at dawn.
+3. A customer returned a tool to The Stubborn Flame saying it was cursed, and since then three more have come back with the same complaint.
+4. The Silver Nails has stopped paying a certain levy, and Enora Kerrmoor has let it pass.
+5. Calrek Siltor and Melchor Hulmond have planted the same row of flowers on both sides of the fence between their yards.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
-2. The song is wind through a crack that widens every season. The engineer who measured it has been ignored for a year. The bridge will fail soon, with a crowd on it, unless someone acts; the repairs need stone that a guild withholds for a price.
-3. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
-4. The Faithful Coin, led by Hedric Aspendrake, wants to take over the best sites along the main road, and it goes about it by paying the guards of the market to look elsewhere. The inspector is paid by The Faithful Coin, whose profit depends on it. If the fraud is proved, The Faithful Coin will sacrifice the inspector; if it is not, the next change will be bigger.
-5. The Red Plane, led by Dorina Delmore, wants to pass a rule that only members may take on apprentices, and it goes about it by shaming rule-breakers in front of the whole market. Whatever The Red Plane wants decides who may open a workshop here. If nobody steps in, the small shops will be bought or closed within the season.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+1. Each wagon is a different one, repainted. They carry a single passenger hidden under the boards: debtors who are being smuggled out by someone who hates the creditors. Only a little is asked for the passage. Join the scheme, or tell the creditors.
+2. The sack contains the ledgers, which are being copied and hidden in case of an audit or a raid. The banker is prudent, not guilty, and has learned of a rival who plans to accuse him falsely. He would welcome a witness of good name.
+3. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.
+4. Enora Kerrmoor has noticed and is saving it. The levy is small; the example is not. Nolsia Ostrand is testing how far The Silver Nails can go in its aim to drive the wolves back from the edge of the farmland before Enora Kerrmoor reacts. When Enora Kerrmoor does, it will be firm.
+5. It is a sign more than a garden: the flowers are a promise that each means to keep what has been said. A frost or a trampling would be taken as an omen by both, and a malicious person knows it.
 
 SECRETS:
-- Benna Benvane (queen): Talks to a dead friend when alone.
-- Selmar Darbrek (marshal of the guard): Is terrified of deep water.
-- Mirana Ardane (senior priestess): Keeps a forbidden book hidden in a bread box.
-- Dorina Delmore (smith): Has memorised a map of a place nobody has found.
-- Hedric Aspendrake (weaver): Is not from here and has changed his accent to hide it.
-- Camrin Holvane (guildmaster of the mages): Meets by night somebody nobody has ever seen by day.
-- Pelira Kerrmoor (guide): Once cheated a client and has been repaying it in secret.
-- Irena Berravel (keeper of the shrine): Keeps a private vow that contradicts a public one.
+- Enora Kerrmoor (queen): Dismissed a popular officer for reasons that only a private grudge explains.
+- Jusenne Gorsel (marshal of the guard): Can never remember a name and has devised a system of nicknames that is working poorly.
+- Lovrek Drerin (master of rites): Has been mistaken for a holy person and has not corrected the error, because the awe is good for the shrine.
+- Marvus Tornmoor (farrier): Has a partner whom nobody knows about.
+- Talvine Ostrand (tapestry weaver): Practises a banned rite in the cellar and says it is a bread oven.
+- Prisenne Ivovale (lorekeeper of the mages): Sings very well and refuses to, because a rival once said it was a pity about the face.
+- Lindrava Hellbrek (guide): Keeps a stranger's journal that was left behind at the door, and has read it all.
+- Belaro Ostrand (keeper of the shrine): Sold a relic that was a fake and then discovered that the buyer was a believer, and has been paying the buyer back in prayers.
+- Bervard Quarrel (painter): Joined a reform movement to spy on it, and has begun to believe in it.
+- Orvard Edelmarch (public scribe): Is sewing gold thread into the hem of a coat, one stitch a month, for a day he will have to run.
+- Nolsia Ostrand (sellsword captain): Loses at dice on purpose to win favour with a powerful man, and loses more than she wins.
+- Calrek Siltor (old beggar): Carried a wounded raider home once and has told nobody, for the raider was kin to a neighbour.
+- Melchor Hulmond (wealthy merchant): Makes a point of being seen to give to the poor and quietly raises the prices the same week.
+- Quilla Tornmoor (moneychanger): Cheats a distant acquaintance of a yearly payment by moving house every spring.
+- Halolf Rostand (carter): Is sworn to deliver an object to a person who is not named, and carries it everywhere.
 
 FACTIONS AT WORK:
-- The Red Compass: works by meeting at night to read what is not meant for all. Influence 4 of 5.
-- The Faithful Coin: works by paying the guards of the market to look elsewhere. Influence 4 of 5.
-- The Red Plane: works by shaming rule-breakers in front of the whole market. Influence 3 of 5.
+- The Silver Nails: works by sharing the loot of a hunt by an old, strict rule. Influence 5 of 5.
+- The Red Candle: works by sending its novices to teach the children to read. Influence 4 of 5.
+- The Order of the Mortar and Pestle: works by training the young in the art of binding wounds. Influence 4 of 5.
+- The Quiet Seal: works by taking over a partner's share in a bad year. Influence 3 of 5.
+- The Fellowship of the Long Sleep: works by passing the old digger's spade to the next in line. Influence 3 of 5.
+- The Faithful Keystone: works by sharing out the work of the city's festivals. Influence 2 of 5.
+- The Cat Friends: works by setting a bait of cheese and honey. Influence 2 of 5.
 
 SECRET RELATIONS:
-- Debt: The Red Plane pays The Red Compass a share every year and calls it a gift.
-- Alliance: Pelira Kerrmoor and The Red Compass share a rival, and that is enough.
-- Debt: The Red Plane helped Camrin Holvane to set up in business and expects not to be forgotten.
+- Blackmail: Lindrava Hellbrek knows that Bervard Quarrel swore falsely before the court about a boundary.
+- Old grudge: The Quiet Seal will not forget that Quilla Tornmoor struck it a poor bargain in a time of need.
+- Loyalty: Orvard Edelmarch refuses to buy from anyone who has cheated Halolf Rostand.
+- Shared secret: Enora Kerrmoor and Marvus Tornmoor opened a sealed grave once and agreed to close it again.
+- Loyalty: Jusenne Gorsel was once Nolsia Ostrand's apprentice and still stands when Nolsia Ostrand enters a room.
+
+LEGEND TRUTHS:
+- The Stubborn Flame: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Millminster.
+- The Patient Spindle: It is not over. Whatever began it still happens every few years, and Prisenne Ivovale keeps a private count of the dates.
+- The Blue Mirror: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+- The Dusty Signpost: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
+- Shrine of the Three Candles: A real remedy lies behind the legend, and a few among the Red Candle still make it in secret, because it works too well to be sold.
 
 ==========================================================================================

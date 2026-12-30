@@ -2,7 +2,6 @@
   "settlement_type": "village",
   "name": "Deepdean",
   "seed": 1234567890030,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"
@@ -94,12 +93,12 @@
         "es": "La Cadena Sonora"
       },
       "trait": {
-        "en": "An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.",
-        "es": "En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada."
+        "en": "Prices are scratched in chalk on the anvil's face, and the numbers rise whenever the smith is in a bad mood.",
+        "es": "Los precios se escriben con tiza en la cara del yunque, y las cifras suben cuando quien forja está de mal humor."
       },
       "story": {
-        "en": "A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.",
-        "es": "Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo."
+        "en": "A knife made here is said to cut cleanly through anything except a promise, and many have tried.",
+        "es": "Se dice que un cuchillo hecho aquí corta limpiamente cualquier cosa salvo una promesa, y muchos lo han intentado."
       }
     },
     {
@@ -110,164 +109,216 @@
         "es": "El Telar Afilado"
       },
       "trait": {
-        "en": "Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.",
-        "es": "Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente."
+        "en": "A bench is polished to a mirror shine by years of elbows, and the maker works only on one end of it.",
+        "es": "Un banco está pulido como un espejo por años de codos, y quien trabaja solo usa uno de sus extremos."
       },
       "story": {
-        "en": "The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.",
-        "es": "Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió."
+        "en": "The maker was once offered a fortune for the secret of a particular finish and gave it away free, on the grounds that no one would manage it.",
+        "es": "A quien trabaja le ofrecieron una vez una fortuna por el secreto de cierto acabado, y lo regaló con el argumento de que nadie lo lograría."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "danvel-hendrake",
-        "name": "Danvel Hendrake",
+        "id": "osmund-roslane",
+        "name": "Osmund Roslane",
         "gender": "m",
         "age": 71,
-        "family": "family-hendrake",
+        "family": "family-roslane",
         "profession": {
-          "en": "hereditary elder",
-          "es": "anciano de linaje"
+          "en": "clan elder",
+          "es": "anciano del clan"
         },
         "role": "ruler",
         "trait": {
-          "en": "chews a sprig of mint and points with it",
-          "es": "mastica una ramita de menta y señala con ella"
+          "en": "adjusts a cap that is already straight",
+          "es": "se recoloca una gorra que ya estaba derecha"
         },
         "motivation": {
-          "en": "leave one decision to somebody else",
-          "es": "dejar una decisión en manos de otra persona"
+          "en": "leave a rule behind that people will still follow without knowing why",
+          "es": "dejar una norma que la gente siga sin saber por qué"
         },
         "secret": {
-          "en": "has never read the old laws in full",
-          "es": "nunca ha leído las leyes antiguas enteras"
+          "en": "once forged a signature and was never found out",
+          "es": "falsificó una firma una vez y nunca lo han descubierto"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "melvina-kendmoor",
-        "name": "Melvina Kendmoor",
-        "gender": "f",
-        "age": 37,
-        "family": "family-kendmoor",
+        "id": "ilmus-delmore",
+        "name": "Ilmus Delmore",
+        "gender": "m",
+        "age": 44,
+        "family": "family-delmore",
         "profession": {
-          "en": "watch sergeant",
-          "es": "sargento de la ronda"
+          "en": "watch master",
+          "es": "maestro de la ronda"
         },
         "role": "law",
         "trait": {
-          "en": "wears a whistle on a cord and has been heard to blow it only once",
-          "es": "lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez"
+          "en": "eats the same supper every night and calls it \"variety\"",
+          "es": "cena lo mismo cada noche y lo llama «variedad»"
         },
         "motivation": {
-          "en": "put right a mistake nobody else remembers",
-          "es": "enmendar un error que nadie más recuerda"
+          "en": "be praised in public and know how to take it",
+          "es": "recibir un elogio en público y saber aceptarlo"
         },
         "secret": {
-          "en": "takes small gifts for looking the other way and calls them thanks",
-          "es": "acepta pequeños regalos por mirar hacia otro lado y los llama agradecimientos"
+          "en": "knows which stones of the old bridge are loose, and which are the weight-bearing ones",
+          "es": "sabe qué piedras del viejo puente están sueltas y cuáles son las que sostienen el peso"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "evrin-merbrek",
-        "name": "Evrin Merbrek",
+        "id": "joro-kendmoor",
+        "name": "Joro Kendmoor",
         "gender": "m",
-        "age": 31,
-        "family": "family-merbrek",
+        "age": 39,
+        "family": "family-kendmoor",
         "profession": {
-          "en": "priest",
-          "es": "sacerdote"
+          "en": "deacon",
+          "es": "diácono"
         },
         "role": "worship",
         "trait": {
-          "en": "squints at everyone as if they were small print",
-          "es": "entrecierra los ojos ante todo el mundo, como si fuera letra pequeña"
+          "en": "talks to the road ahead, softly, as to a reluctant mule",
+          "es": "habla al camino que tiene delante, bajito, como a una mula reacia"
         },
         "motivation": {
-          "en": "find a worthy successor",
-          "es": "encontrar a quien merezca tomar el relevo"
+          "en": "lie awake listening to the rain on the thatch",
+          "es": "quedarse despierto escuchando la lluvia sobre la paja"
         },
         "secret": {
-          "en": "gave a blessing he did not mean",
-          "es": "dio una bendición que no sentía"
+          "en": "has a gift of healing that is not officially allowed, and uses it in the night",
+          "es": "tiene un don curativo que no está permitido oficialmente, y lo usa de noche"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "orlan-karravin",
-        "name": "Orlan Karravin",
-        "gender": "m",
-        "age": 24,
-        "family": "family-karravin",
+        "id": "rovena-gorsel",
+        "name": "Rovena Gorsel",
+        "gender": "f",
+        "age": 55,
+        "family": "family-gorsel",
         "profession": {
           "en": "smith",
-          "es": "herrero"
+          "es": "herrera"
         },
         "role": "keeper",
         "trait": {
-          "en": "names a price and then looks away, as if it were embarrassing",
-          "es": "dice un precio y mira hacia otro lado, como si le diera apuro"
+          "en": "watches every newcomer for a week before saying a word to them",
+          "es": "observa a cada recién llegado durante una semana antes de dirigirle la palabra"
         },
         "motivation": {
           "en": "close one deal that nobody else could match",
           "es": "cerrar un trato que nadie más pudiera igualar"
         },
         "secret": {
-          "en": "keeps a second set of accounts that matches nothing",
-          "es": "lleva una segunda contabilidad que no coincide con nada"
+          "en": "has given a false account of a lost shipment to the investors and has hidden the true cargo",
+          "es": "ha dado a los inversores una cuenta falsa de un envío perdido y ha escondido la carga verdadera"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "merrin-merbrek",
-        "name": "Merrin Merbrek",
+        "id": "halsa-kendmoor",
+        "name": "Halsa Kendmoor",
         "gender": "f",
-        "age": 29,
-        "family": "family-merbrek",
+        "age": 34,
+        "family": "family-kendmoor",
         "profession": {
-          "en": "potter",
-          "es": "alfarera"
+          "en": "glazer",
+          "es": "vidriadora"
         },
         "role": "keeper",
         "trait": {
-          "en": "gives a pinch of salt with every deal, for luck",
-          "es": "regala una pizca de sal con cada trato, para dar suerte"
+          "en": "narrows her eyes at kindness, as if it were a trick",
+          "es": "entrecierra los ojos ante la amabilidad, como ante una trampa"
         },
         "motivation": {
-          "en": "take one long rest somewhere warm",
-          "es": "descansar una larga temporada en un lugar cálido"
+          "en": "find a supplier whose goods are always as good as the sample",
+          "es": "encontrar un proveedor cuyo género sea siempre tan bueno como la muestra"
         },
         "secret": {
-          "en": "is carrying an illness and tells nobody",
-          "es": "arrastra una enfermedad y no se lo cuenta a nadie"
+          "en": "has been smuggling spices past the toll under a cart of straw, and fears the toll-keeper's new dog",
+          "es": "pasa especias de contrabando bajo un carro de paja, y teme al nuevo perro del guarda del peaje"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "adrolf-gorsel",
+        "name": "Adrolf Gorsel",
+        "gender": "m",
+        "age": 56,
+        "family": "family-gorsel",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rico mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "says \"as I always say\" before things he has never said",
+          "es": "dice «como siempre digo» antes de cosas que no ha dicho jamás"
+        },
+        "motivation": {
+          "en": "win the trust of the hardest client around",
+          "es": "ganarse la confianza del cliente más duro de la región"
+        },
+        "secret": {
+          "en": "keeps a second set of weights for people who never check",
+          "es": "tiene un segundo juego de pesas para quien nunca comprueba"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "lindrava-kelmoor",
+        "name": "Lindrava Kelmoor",
+        "gender": "f",
+        "age": 60,
+        "family": "family-kelmoor",
+        "profession": {
+          "en": "trapper",
+          "es": "trampera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "carries a spoon of her own and uses it for everything, even soup",
+          "es": "lleva una cuchara propia y la usa para todo, sopa incluida"
+        },
+        "motivation": {
+          "en": "sing a duet with somebody whose voice is a perfect match",
+          "es": "cantar a dúo con alguien cuya voz encaje a la perfección"
+        },
+        "secret": {
+          "en": "covers the cost of a cure for a person who would be too ashamed to accept it",
+          "es": "cubre el coste de una cura para una persona que se avergonzaría de aceptarla"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-hendrake",
-        "surname": "Hendrake",
+        "id": "family-roslane",
+        "surname": "Roslane",
         "standing": "common",
-        "head": "danvel-hendrake",
+        "head": "osmund-roslane",
         "members": [
           {
-            "name": "Danvel Hendrake",
+            "name": "Osmund Roslane",
             "gender": "m",
             "age": 71,
             "kinship": "head",
-            "person": "danvel-hendrake"
+            "person": "osmund-roslane"
           },
           {
-            "name": "Marvela Hendrake",
+            "name": "Rastine Roslane",
             "gender": "f",
             "age": 77,
             "kinship": "sibling",
@@ -281,29 +332,56 @@
         }
       },
       {
+        "id": "family-delmore",
+        "surname": "Delmore",
+        "standing": "common",
+        "head": "ilmus-delmore",
+        "members": [
+          {
+            "name": "Ilmus Delmore",
+            "gender": "m",
+            "age": 44,
+            "kinship": "head",
+            "person": "ilmus-delmore"
+          },
+          {
+            "name": "Bertan Delmore",
+            "gender": "m",
+            "age": 19,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
         "id": "family-kendmoor",
         "surname": "Kendmoor",
         "standing": "common",
-        "head": "melvina-kendmoor",
+        "head": "joro-kendmoor",
         "members": [
           {
-            "name": "Melvina Kendmoor",
-            "gender": "f",
-            "age": 37,
-            "kinship": "head",
-            "person": "melvina-kendmoor"
-          },
-          {
-            "name": "Kelmira Kendmoor",
-            "gender": "f",
-            "age": 2,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Harlan Kendmoor",
+            "name": "Joro Kendmoor",
             "gender": "m",
-            "age": 0,
+            "age": 39,
+            "kinship": "head",
+            "person": "joro-kendmoor"
+          },
+          {
+            "name": "Halsa Kendmoor",
+            "gender": "f",
+            "age": 34,
+            "kinship": "spouse",
+            "person": "halsa-kendmoor"
+          },
+          {
+            "name": "Cenara Kendmoor",
+            "gender": "f",
+            "age": 9,
             "kinship": "child",
             "person": null
           }
@@ -315,45 +393,24 @@
         }
       },
       {
-        "id": "family-merbrek",
-        "surname": "Merbrek",
+        "id": "family-gorsel",
+        "surname": "Gorsel",
         "standing": "common",
-        "head": "evrin-merbrek",
+        "head": "rovena-gorsel",
         "members": [
           {
-            "name": "Evrin Merbrek",
-            "gender": "m",
-            "age": 31,
+            "name": "Rovena Gorsel",
+            "gender": "f",
+            "age": 55,
             "kinship": "head",
-            "person": "evrin-merbrek"
+            "person": "rovena-gorsel"
           },
           {
-            "name": "Merrin Merbrek",
-            "gender": "f",
-            "age": 29,
-            "kinship": "spouse",
-            "person": "merrin-merbrek"
-          },
-          {
-            "name": "Perric Merbrek",
+            "name": "Adrolf Gorsel",
             "gender": "m",
-            "age": 3,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Zinna Merbrek",
-            "gender": "f",
-            "age": 3,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Kirsel Merbrek",
-            "gender": "f",
-            "age": 2,
-            "kinship": "child",
-            "person": null
+            "age": 56,
+            "kinship": "spouse",
+            "person": "adrolf-gorsel"
           }
         ],
         "district": null,
@@ -363,43 +420,36 @@
         }
       },
       {
-        "id": "family-karravin",
-        "surname": "Karravin",
+        "id": "family-kelmoor",
+        "surname": "Kelmoor",
         "standing": "common",
-        "head": "orlan-karravin",
+        "head": "lindrava-kelmoor",
         "members": [
           {
-            "name": "Orlan Karravin",
-            "gender": "m",
-            "age": 24,
+            "name": "Lindrava Kelmoor",
+            "gender": "f",
+            "age": 60,
             "kinship": "head",
-            "person": "orlan-karravin"
+            "person": "lindrava-kelmoor"
           },
           {
-            "name": "Ilvane Karravin",
-            "gender": "f",
-            "age": 29,
+            "name": "Helmer Kelmoor",
+            "gender": "m",
+            "age": 59,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Benric Karravin",
+            "name": "Derric Kelmoor",
             "gender": "m",
-            "age": 4,
-            "kinship": "child",
+            "age": 84,
+            "kinship": "parent",
             "person": null
           },
           {
-            "name": "Derric Karravin",
-            "gender": "m",
-            "age": 3,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Serafel Karravin",
+            "name": "Lemarra Kelmoor",
             "gender": "f",
-            "age": 1,
+            "age": 35,
             "kinship": "child",
             "person": null
           }
@@ -413,21 +463,43 @@
     ],
     "factions": [
       {
-        "id": "faction-silver-chisel",
-        "kind": "guild",
+        "id": "faction-silver-tower",
+        "kind": "noble",
         "name": {
-          "en": "The Silver Chisel",
-          "es": "El Cincel Plateado"
+          "en": "The Silver Tower",
+          "es": "La Torre Plateada"
         },
-        "leader": "orlan-karravin",
+        "leader": "osmund-roslane",
         "members": [],
         "goal": {
-          "en": "pass a rule that only members may take on apprentices",
-          "es": "lograr una norma que reserve a los socios el tomar aprendices"
+          "en": "pay the dowry that the house promised and cannot afford",
+          "es": "pagar la dote que la casa prometió y no puede costear"
         },
         "method": {
-          "en": "buying raw materials in bulk and rationing them among members",
-          "es": "comprando materia prima al por mayor y racionándola entre los socios"
+          "en": "making sure a vacant office goes to a cousin's friend",
+          "es": "procurando que un cargo vacante recaiga en el amigo de un primo"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-patient-plane",
+        "kind": "guild",
+        "name": {
+          "en": "The Patient Plane",
+          "es": "El Cepillo Paciente"
+        },
+        "leader": "halsa-kendmoor",
+        "members": [
+          "rovena-gorsel"
+        ],
+        "goal": {
+          "en": "pay for a candle to burn all winter for every member who died",
+          "es": "costear una vela que arda todo el invierno por cada socio fallecido"
+        },
+        "method": {
+          "en": "ordering members to buy only from one another",
+          "es": "ordenando a los socios comprar solo entre sí"
         },
         "influence": 1,
         "public": true
@@ -435,40 +507,100 @@
     ],
     "relations": [
       {
-        "source": "faction-silver-chisel",
+        "source": "faction-patient-plane",
         "source_type": "faction",
-        "target": "danvel-hendrake",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "The Silver Chisel has held a grudge against Danvel Hendrake since a quarrel years ago.",
-          "es": "El Cincel Plateado guarda rencor a Danvel Hendrake desde una disputa de hace años."
-        },
-        "known": true
-      },
-      {
-        "source": "evrin-merbrek",
-        "source_type": "person",
-        "target": "melvina-kendmoor",
-        "target_type": "person",
+        "target": "faction-silver-tower",
+        "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "Evrin Merbrek and Melvina Kendmoor were both passed over for the same post and agreed that it would not happen again.",
-          "es": "Cuando pasaron por alto a Evrin Merbrek y a Melvina Kendmoor para el mismo puesto, se juraron que no volvería a ocurrir."
+          "en": "The Patient Plane and The Silver Tower have an understanding that neither will recruit from the other's ranks.",
+          "es": "El Cepillo Paciente y La Torre Plateada han pactado no captar gente de las filas ajenas."
         },
         "known": false
       },
       {
-        "source": "merrin-merbrek",
+        "source": "lindrava-kelmoor",
         "source_type": "person",
-        "target": "orlan-karravin",
+        "target": "adrolf-gorsel",
         "target_type": "person",
-        "kind": "rivalry",
+        "kind": "loyalty",
         "reason": {
-          "en": "Merrin Merbrek and Orlan Karravin have argued for years over a party wall, and neither will give an inch.",
-          "es": "Merrin Merbrek y Orlan Karravin llevan años discutiendo por una pared medianera, y ninguno cede un palmo."
+          "en": "Lindrava Kelmoor came back after years away only because Adrolf Gorsel asked.",
+          "es": "Lindrava Kelmoor volvió tras años fuera solo porque Adrolf Gorsel se lo pidió."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-silver-tower",
+        "source_type": "faction",
+        "target": "halsa-kendmoor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Silver Tower pays a teacher for the children of Halsa Kendmoor's street, and Halsa Kendmoor sends it volunteers whenever it asks.",
+          "es": "La Torre Plateada paga a un maestro para los niños de la calle de Halsa Kendmoor, y Halsa Kendmoor le manda voluntarios cuando los pide."
         },
         "known": true
+      },
+      {
+        "source": "rovena-gorsel",
+        "source_type": "person",
+        "target": "ilmus-delmore",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Rovena Gorsel has carried Ilmus Delmore's banner in three processions.",
+          "es": "Rovena Gorsel ha llevado el estandarte de Ilmus Delmore en tres procesiones."
+        },
+        "known": true
+      },
+      {
+        "source": "osmund-roslane",
+        "source_type": "person",
+        "target": "faction-patient-plane",
+        "target_type": "faction",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Osmund Roslane learned a trade from a member of The Patient Plane and speaks well of all the rest.",
+          "es": "Osmund Roslane aprendió un oficio de un miembro del Cepillo Paciente y habla bien de todos los demás."
+        },
+        "known": true
+      },
+      {
+        "source": "joro-kendmoor",
+        "source_type": "person",
+        "target": "faction-patient-plane",
+        "target_type": "faction",
+        "kind": "loyalty",
+        "reason": {
+          "en": "The Patient Plane defended Joro Kendmoor before the whole settlement once, and he has not forgotten it.",
+          "es": "El Cepillo Paciente defendió a Joro Kendmoor una vez ante todo el lugar, y él no lo ha olvidado."
+        },
+        "known": true
+      },
+      {
+        "source": "halsa-kendmoor",
+        "source_type": "person",
+        "target": "lindrava-kelmoor",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Lindrava Kelmoor hired a pleader to defend Halsa Kendmoor, and Halsa Kendmoor has not yet paid the fee.",
+          "es": "Lindrava Kelmoor contrató a un abogado para defender a Halsa Kendmoor, y Halsa Kendmoor aún no ha pagado los honorarios."
+        },
+        "known": true
+      },
+      {
+        "source": "osmund-roslane",
+        "source_type": "person",
+        "target": "lindrava-kelmoor",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Osmund Roslane will keep quiet about Lindrava Kelmoor's lapse for as long as she votes as asked.",
+          "es": "Osmund Roslane callará el desliz de Lindrava Kelmoor mientras ella vote como se le pide."
+        },
+        "known": false
       }
     ]
   },
@@ -586,11 +718,11 @@
       "town": "Lal'raz",
       "town_id": 1,
       "text": {
-        "en": "Melvina Kendmoor's uncle, Radmar Fendmoor, lives in Lal'raz. Both of them still talk of paying the other a visit.",
-        "es": "Radmar Fendmoor, tío de Melvina Kendmoor, vive en Lal'raz. Los dos hablan todavía de visitarse."
+        "en": "Osmund Roslane says that Osmara Pardovan, a niece who lives in Lal'raz, has the family chin and the family temper; Osmara Pardovan says the same of Osmund Roslane.",
+        "es": "Osmund Roslane dice que Osmara Pardovan, una sobrina que vive en Lal'raz, tiene la barbilla y el genio de la familia; Osmara Pardovan dice lo mismo de Osmund Roslane."
       },
       "people": [
-        "melvina-kendmoor"
+        "osmund-roslane"
       ],
       "factions": []
     },
@@ -599,32 +731,1015 @@
       "town": "Vigdiszar",
       "town_id": 69,
       "text": {
-        "en": "The Silver Chisel buys from and sells to The Old Key of Vigdiszar; most of what each sells the other cannot be found nearer.",
-        "es": "El Cincel Plateado compra y vende con La Llave Vieja, de Vigdiszar; casi nada de lo que se venden se encuentra más cerca."
+        "en": "The Patient Plane sells its best cloth to The White Chisel of Vigdiszar at a fair price, and The White Chisel sells the dyes to match.",
+        "es": "El Cepillo Paciente vende su mejor paño al Cincel Blanco, de Vigdiszar, a buen precio, y El Cincel Blanco vende los tintes para igualarlo."
       },
       "people": [],
       "factions": [
-        "faction-silver-chisel"
+        "faction-patient-plane"
       ]
     },
     {
-      "kind": "councils",
+      "kind": "childhood",
       "town": "Castrum Decimum",
       "town_id": 94,
       "text": {
-        "en": "Danvel Hendrake has sat across the same table as Halvira Irrimar of Castrum Decimum more than once, and each knows what the other will not concede.",
-        "es": "Danvel Hendrake se ha sentado más de una vez a la misma mesa que Halvira Irrimar, de Castrum Decimum, y cada uno sabe lo que el otro no cederá."
-      },
-      "secret": {
-        "en": "Each keeps a private record of what the other has conceded, for the day it is needed.",
-        "es": "Cada uno guarda un registro privado de lo que el otro ha cedido, para el día que haga falta."
+        "en": "Joro Kendmoor grew up with Yavrek Unvarel in Castrum Decimum before coming here, and the two have stayed close.",
+        "es": "Joro Kendmoor se crió con Yavrek Unvarel en Castrum Decimum antes de venir aquí, y los dos han seguido unidos."
       },
       "people": [
-        "danvel-hendrake"
+        "joro-kendmoor"
       ],
       "factions": []
     }
   ],
+  "festivals": [
+    {
+      "key": "many_tongues",
+      "name": {
+        "en": "The Feast of Many Tongues",
+        "es": "La Fiesta de las Mil Lenguas"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The foreign residents of Deepdean cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one.",
+        "es": "Los residentes extranjeros de Deepdean cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro."
+      },
+      "hook": {
+        "en": "This year old resentments between two of the foreign communities may flare on the day.",
+        "es": "Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "names_dead",
+      "name": {
+        "en": "The Night of Names",
+        "es": "La Noche de los Nombres"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves.",
+        "es": "Pasada la puesta de sol se leen en voz alta, uno a uno, los nombres de todos los que murieron durante el año, y se deja una lucecita por cada uno. Nadie habla entre un nombre y otro, y las luces se dejan consumir solas."
+      },
+      "leader": {
+        "en": "Joro Kendmoor (deacon)",
+        "es": "Joro Kendmoor (diácono)"
+      },
+      "leader_kind": "person",
+      "leader_id": "joro-kendmoor",
+      "hook": {
+        "en": "This year one name on the list was added by someone who wants a living person to be taken for dead.",
+        "es": "Este año alguien ha añadido a la lista un nombre para que una persona viva pase por muerta."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "guild_first_stroke",
+      "text": {
+        "en": "In the workshop of The Patient Plane the first stroke of each day is struck by the oldest hand, who has done it for longer than most people can remember.",
+        "es": "En el taller del Cepillo Paciente el primer golpe de cada día lo da la mano más vieja, que lleva haciéndolo desde hace más tiempo del que la mayoría recuerda."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "plague",
+        "ferry_sisters",
+        "nameless_grave",
+        "unfinished_monument",
+        "marsh_lamp",
+        "false_proof"
+      ],
+      "text": {
+        "en": "A sickness came to Deepdean in a year of late frost, and the first house to fall ill stood next to the Ringing Chain. Two sisters who ran the ferry alone walked in and out of the sick houses and never caught it. A small grave with no name lies at the edge of the land of the Ringing Chain, and fresh flowers appear on it although nobody admits to bringing them. A monument was begun and never finished: the mason died before he could cut the last letter of the name.",
+        "es": "Una enfermedad llegó a Deepdean en un año de helada tardía, y la primera casa en enfermar estaba junto a la Cadena Sonora. Dos hermanas que llevaban el transbordador fueron las únicas en entrar y salir de las casas apestadas sin contagiarse. Una tumba pequeña y sin nombre se halla en el borde de los terrenos de la Cadena Sonora, y aparecen flores frescas en ella aunque nadie confiesa haberlas llevado. Se empezó un monumento que nunca se terminó: el cantero murió antes de grabar la última letra del nombre."
+      },
+      "saying": {
+        "en": "Nobody carries a lamp past the Ringing Chain towards the marsh after dark, and nobody who has done it will say why.",
+        "es": "Nadie lleva una lámpara más allá de la Cadena Sonora en dirección al pantano después del anochecer, y nadie que lo haya hecho quiere decir por qué."
+      },
+      "truth": {
+        "en": "What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.",
+        "es": "Lo que se enseña como prueba lo hizo, hace menos de una vida, un artesano local, a quien pagaron para que no lo contara."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "curse",
+        "players",
+        "chalk_figure",
+        "forgotten_cause",
+        "no_whistling",
+        "sealed_cellar"
+      ],
+      "text": {
+        "en": "Over a debt that was refused, a band of travelling players cursed the doorstep of the Sharp Loom in a fury. For a year nothing happened, and then everything did. Chalk drawings appear on the wall beside the Sharp Loom that nobody in Deepdean admits to making, and they are always of the same tall figure. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.",
+        "es": "Por una deuda que no se quiso pagar, un grupo de cómicos ambulantes maldijo el umbral del Telar Afilado con furia. Durante un año no pasó nada, y luego pasó todo. En el muro junto al Telar Afilado aparecen dibujos de tiza que nadie en Deepdean reconoce haber hecho, siempre de la misma figura alta. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos."
+      },
+      "saying": {
+        "en": "Nobody whistles near the Sharp Loom; people say it calls something better left asleep.",
+        "es": "Nadie silba cerca del Telar Afilado: el silbido llama a algo que más vale dejar dormido."
+      },
+      "truth": {
+        "en": "There really is something under the Sharp Loom: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.",
+        "es": "De verdad hay algo bajo el Telar Afilado: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "state",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "tower",
+            "es": "torre"
+          },
+          "plural": {
+            "en": "towers",
+            "es": "torres"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "bridge",
+            "es": "puente"
+          },
+          "plural": {
+            "en": "bridges",
+            "es": "puentes"
+          },
+          "gender": "m"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "brick",
+            "es": "ladrillo"
+          },
+          "plural": {
+            "en": "bricks",
+            "es": "ladrillos"
+          },
+          "gender": "m"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 bricks",
+          "es": "2 ladrillos"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the fishers land it every day",
+          "es": "precio bajo: los pescadores lo traen cada día"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 bridges and 5 bricks",
+          "es": "2 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 16,
+        "shown": {
+          "en": "16 bricks",
+          "es": "16 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 430,
+        "shown": {
+          "en": "4 towers and 3 bridges",
+          "es": "4 torres y 3 puentes"
+        },
+        "why": {
+          "en": "cheap: the port brings goods in",
+          "es": "precio bajo: el puerto trae mercancías"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 brick",
+          "es": "1 ladrillo"
+        },
+        "why": {
+          "en": "cheap: water is everywhere",
+          "es": "precio bajo: el agua está por todas partes"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 bricks",
+          "es": "9 ladrillos"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 bridges and 5 bricks",
+          "es": "4 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 bricks",
+          "es": "9 ladrillos"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 bricks",
+          "es": "3 ladrillos"
+        },
+        "why": {
+          "en": "cheap: water is plentiful",
+          "es": "precio bajo: el agua abunda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6300,
+        "shown": {
+          "en": "63 towers",
+          "es": "63 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 900,
+        "shown": {
+          "en": "9 towers",
+          "es": "9 torres"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1250,
+        "shown": {
+          "en": "12 towers and 5 bridges",
+          "es": "12 torres y 5 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 bricks",
+          "es": "12 ladrillos"
+        },
+        "why": {
+          "en": "cheap: a sea route starts here",
+          "es": "precio bajo: aquí empieza una ruta marítima"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 160,
+        "shown": {
+          "en": "1 tower and 6 bridges",
+          "es": "1 torre y 6 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1200,
+        "shown": {
+          "en": "12 towers",
+          "es": "12 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1150,
+        "shown": {
+          "en": "11 towers and 5 bridges",
+          "es": "11 torres y 5 puentes"
+        },
+        "why": {
+          "en": "cheap: the woods are close",
+          "es": "precio bajo: el bosque está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 800,
+        "shown": {
+          "en": "8 towers",
+          "es": "8 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3900,
+        "shown": {
+          "en": "39 towers",
+          "es": "39 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 bridges and 5 bricks",
+          "es": "6 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the ships use rope",
+          "es": "precio bajo: los barcos gastan cuerda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 towers and 4 bridges",
+          "es": "2 torres y 4 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 bricks",
+          "es": "3 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 bridges and 5 bricks",
+          "es": "8 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the temple tends the sick",
+          "es": "precio bajo: el templo cuida de los enfermos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 bridges and 5 bricks",
+          "es": "2 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 bridges",
+          "es": "9 puentes"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 bridges and 5 bricks",
+          "es": "4 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 towers and 4 bridges",
+          "es": "2 torres y 4 puentes"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 14,
+        "shown": {
+          "en": "14 bricks",
+          "es": "14 ladrillos"
+        },
+        "why": {
+          "en": "cheap: boat hands are many",
+          "es": "precio bajo: los marineros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 350,
+        "shown": {
+          "en": "3 towers and 5 bridges",
+          "es": "3 torres y 5 puentes"
+        },
+        "why": {
+          "en": "dear: few fighters live here",
+          "es": "precio alto: aquí viven pocos guerreros"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_fish",
+        "group": "local",
+        "name": {
+          "en": "a barrel of salted fish",
+          "es": "un barril de pescado salado"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 bridges",
+          "es": "4 puentes"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 bridges and 5 bricks",
+          "es": "8 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "none",
+      "when": {
+        "en": "No fixed market: traders sell from carts and doorsteps whenever they pass through",
+        "es": "No hay mercado fijo: los mercaderes venden desde sus carros y a pie de puerta cuando pasan"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Fish",
+        "name": {
+          "en": "fish",
+          "es": "pescado"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Lal'raz",
+              "es": "Lal'raz"
+            },
+            "burg": 1
+          }
+        ],
+        "text": {
+          "en": "Fish: the boats go out on the night tide for it; most of it ends up sold to Lal'raz.",
+          "es": "Pescado: las barcas salen con la marea de la noche a buscarlo; casi todo se acaba vendiendo a Lal'raz."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Ad Ostia",
+              "es": "Ad Ostia"
+            },
+            "burg": 2
+          }
+        ],
+        "route": "sea",
+        "text": {
+          "en": "Wood: the foresters' guild decides which trees may fall; they stow it in the holds and sail to Ad Ostia.",
+          "es": "Madera: el gremio de leñadores decide qué árboles caen; la estiban en las bodegas y ponen rumbo a Ad Ostia."
+        }
+      },
+      {
+        "good": "Salt",
+        "name": {
+          "en": "salt",
+          "es": "sal"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Castrum Decimum",
+              "es": "Castrum Decimum"
+            },
+            "burg": 94
+          }
+        ],
+        "text": {
+          "en": "Salt: it is dug by hand and sorted at the mouth of the workings; the dealers count on Castrum Decimum to take it.",
+          "es": "Sal: se saca a mano y se escoge a la boca del tajo; los tratantes cuentan con Castrum Decimum para colocarla."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Iron",
+        "name": {
+          "en": "iron",
+          "es": "hierro"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Zassen",
+              "es": "Zassen"
+            },
+            "burg": 16
+          }
+        ],
+        "text": {
+          "en": "Iron: without the trade with Zassen there would be none.",
+          "es": "Hierro: sin el trato con Zassen no habría existencias."
+        }
+      },
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Vigdiszar",
+              "es": "Vigdiszar"
+            },
+            "burg": 69
+          }
+        ],
+        "text": {
+          "en": "Wine: the place buys it from Vigdiszar.",
+          "es": "Vino: el lugar lo trae de Vigdiszar."
+        }
+      }
+    ],
+    "through": [
+      {
+        "good": "Tin",
+        "name": {
+          "en": "tin",
+          "es": "estaño"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Vigdiszar",
+              "es": "Vigdiszar"
+            },
+            "burg": 69
+          }
+        ],
+        "text": {
+          "en": "Tin: nobody here uses it, but plenty live off moving it from Lal'raz to Vigdiszar.",
+          "es": "Estaño: aquí nadie lo gasta, pero muchos viven de moverlo de Lal'raz a Vigdiszar."
+        },
+        "sources": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Lal'raz",
+              "es": "Lal'raz"
+            },
+            "burg": 1
+          }
+        ]
+      },
+      {
+        "good": "Sugar",
+        "name": {
+          "en": "sugar",
+          "es": "azúcar"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Zassen",
+              "es": "Zassen"
+            },
+            "burg": 16
+          }
+        ],
+        "text": {
+          "en": "Sugar: the place takes a cut of everything bound from Ad Ostia to Zassen.",
+          "es": "Azúcar: el lugar saca tajada de todo lo que va de Ad Ostia a Zassen."
+        },
+        "sources": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Ad Ostia",
+              "es": "Ad Ostia"
+            },
+            "burg": 2
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "By charter, no stranger sells retail here without the leave of the Patient Plane.",
+          "es": "Por fuero, ningún forastero vende al menudeo sin licencia del Cepillo Paciente."
+        }
+      },
+      {
+        "text": {
+          "en": "Iron is the one thing nobody will give credit for.",
+          "es": "Lo único que nadie fía es el hierro."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Angshire crisp pike croquettes",
+          "es": "Croquetas crujientes de lucio al estilo Angshire"
+        },
+        "text": {
+          "en": "Nothing but juniper, split pea and patience; eaten at noon by those who work outdoors.",
+          "es": "No llevan más que enebro, guisantes secos y paciencia; las come a mediodía quien trabaja al aire libre."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Potted paste of sardine from the crock",
+          "es": "Paté de sardina de tinaja"
+        },
+        "text": {
+          "en": "The secret, they say, is the parsnip and the sage; the eldest at the table gets the first helping during the Night of Names.",
+          "es": "Dicen que el secreto está en añadir chirivías y salvia; durante «La Noche de los Nombres» el primero en probarlo es el más viejo de la mesa."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Angshire split pea casserole",
+          "es": "Cazuela de guisantes secos al estilo Angshire"
+        },
+        "text": {
+          "en": "Made with seaweed and a little juniper; the poorest households stretch it over two days.",
+          "es": "Se hace con algas y algo de enebro; las casas más pobres la estiran dos días."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Cider",
+          "es": "Sidra"
+        },
+        "text": {
+          "en": "Sour and sharp, poured from a height; kept by for visitors.",
+          "es": "Ácida y seca, escanciada desde lo alto; se guarda para las visitas."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      },
+      {
+        "name": {
+          "en": "Brown ale",
+          "es": "Cerveza tostada"
+        },
+        "text": {
+          "en": "Malty and a little cloudy; the sailors' first order ashore.",
+          "es": "Con sabor a malta y algo turbia; es lo primero que piden los marineros al bajar a tierra."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Acorn's Ladle",
+          "es": "El Cucharón de la Bellota"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Birch sap wine",
+          "es": "Vino de abedul"
+        },
+        "text": {
+          "en": "Tapped in early spring, clear and faintly sweet.",
+          "es": "Sangrado al empezar la primavera, claro y apenas dulce."
+        },
+        "crowd": {
+          "en": "Day labourers who pay when they are paid.",
+          "es": "Jornaleros que pagan cuando les pagan."
+        },
+        "price": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Followers of Angshire Spirits say a few words over the food before anyone touches it.",
+        "es": "Los fieles de Angshire Spirits dicen unas palabras sobre la comida antes de que nadie la toque."
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Catastrophic)",
@@ -634,47 +1749,47 @@
     "adversities_count": 3
   },
   "lore": {
-    "en": "Village: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village lives mostly from fishing and the resources of the water.\nThe community is mostly homogeneous, split roughly 80/20. Houses stand far apart from one another.\nMost people live in destitution. The villagers are unfriendly and wary.\n\nThe village has suffered 3 adversities: a catastrophic incursion, an external attack, a catastrophic famine caused by a food shortage and a catastrophic incursion, an external attack.\n\nDeepdean belongs to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. Its people are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on friendly terms with Runjord. The nearest places are Vigdiszar (416 km to the west), Castrum Decimum (552 km to the north-west) and Ad Ostia (638 km to the north-west, by sea). Its coat of arms is blazoned azure, an anchor argent. The name Deepdean means \"deep hollow\".\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: Hereditary elder\n- Law Enforcement: Local watch\n- Crime Rate: Moderate - Average crime\n- Population Wealth: Impoverished\n- Community Attitude: Unfriendly - Wary\n\nESTABLISHMENTS:\nShops: Blacksmith, Leatherworker, Weaver, Potter\nServices: Blacksmith, Inn\nWorship: Temple, Altar\n\nNOTABLE PLACES:\nA smithy goes by the name of The Ringing Chain. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.\n\nThen there is The Sharp Loom, a pottery. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.\n\nPEOPLE:\nDanvel Hendrake, 71, is the hereditary elder of Deepdean. Those who meet him notice that he chews a sprig of mint and points with it. He hopes to leave one decision to somebody else. He comes from the Hendrake family, common folk, and shares a home with his sister.\n\nMelvina Kendmoor, a woman in her late thirties, is the watch sergeant, in charge of keeping order in Deepdean. Her people, the Kendmoor family, are common folk. At home she has two children. She wears a whistle on a cord and has been heard to blow it only once. She would give a great deal to put right a mistake nobody else remembers.\n\nEvrin Merbrek leads the worship of Deepdean as a priest, and is 31 years old. The first thing you notice is that he squints at everyone as if they were small print. He was born into the Merbrek family, common folk, and lives with his wife and three children. He is determined to find a worthy successor.\n\nAt 24, Orlan Karravin is the smith of The Ringing Chain. He comes from the Karravin family, common folk, and shares a home with his wife and three children. He is someone who names a price and then looks away, as if it were embarrassing. He wants to close one deal that nobody else could match.\n\nMerrin Merbrek runs The Sharp Loom as a potter. She is a young woman. Those who meet her notice that she gives a pinch of salt with every deal, for luck. She is the wife of Evrin Merbrek, who heads the Merbrek family. What she wants most is to take one long rest somewhere warm.\n\nFACTIONS:\nThe Silver Chisel is a guild of craftsfolk, led by Orlan Karravin, a smith. Its weight in the settlement is slight. Its declared aim is to pass a rule that only members may take on apprentices. The Silver Chisel has held a grudge against Danvel Hendrake since a quarrel years ago.\n\nSome ties between neighbours are common knowledge. Merrin Merbrek and Orlan Karravin have argued for years over a party wall, and neither will give an inch.\n\nRUMOURS:\n1. A bent nail from The Ringing Chain is driven into the door of three houses here, and nobody will say who put it there.\n2. Some of the first settlers are leaving by night, and they take their doors with them.\n3. Those who go to The Sharp Loom say Merrin Merbrek has started closing early, and gives no reason.",
-    "es": "Pueblo: Deepdean\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la pesca y de los recursos acuáticos.\nLa comunidad es mayormente homogénea, con un reparto de 80/20. Las casas quedan muy separadas unas de otras.\nLa mayoría vive en la miseria. Sus gentes son antipáticas y recelosas.\n\nEl pueblo ha sufrido 3 adversidades: una incursión, un ataque externo, de gravedad catastrófica, una hambruna por escasez de alimentos de gravedad catastrófica y una incursión, un ataque externo, de gravedad catastrófica.\n\nDeepdean pertenece al estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland tiene buenas relaciones con Runjord. Los lugares más cercanos son Vigdiszar (a 416 km al oeste), Castrum Decimum (a 552 km al noroeste) y Ad Ostia (a 638 km al noroeste, por mar). Su escudo se blasona de azur, un ancla de plata. El nombre Deepdean significa \"hondonada profunda\".\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Anciano hereditario\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Moderada - Delincuencia media\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Antipática - Cautelosa\n\nESTABLECIMIENTOS:\nTiendas: herrero, artesano del cuero, tejedor, alfarero\nServicios: herrero, posada\nLugares de culto: templo, altar\n\nLUGARES DESTACADOS:\nUna herrería lleva el nombre de la Cadena Sonora. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.\n\nOtro nombre conocido es El Telar Afilado, una alfarería. Las herramientas cuelgan de un tablero con el contorno dibujado de cada una, de modo que si falta alguna queda un hueco evidente. Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.\n\nGENTE:\nDanvel Hendrake, de 71 años, es el anciano de linaje de Deepdean. Quien lo conoce nota que mastica una ramita de menta y señala con ella. Aspira a dejar una decisión en manos de otra persona. Es de la familia Hendrake, gente corriente, y comparte casa con su hermana.\n\nMelvina Kendmoor, una mujer de treinta y tantos, es la sargento de la ronda, a cargo del orden en Deepdean. Los Kendmoor, su familia, son gente corriente. En su casa tiene a dos hijos. Lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez. Daría lo que fuera por enmendar un error que nadie más recuerda.\n\nEvrin Merbrek tiene 31 años y dirige el culto de Deepdean como sacerdote. Lo primero que se nota es que entrecierra los ojos ante todo el mundo, como si fuera letra pequeña. Nació en la familia Merbrek, gente corriente, y vive con su esposa y tres hijos. Se ha propuesto encontrar a quien merezca tomar el relevo.\n\nA los 24 años, Orlan Karravin es el herrero de la Cadena Sonora. Es de la familia Karravin, gente corriente, y comparte casa con su esposa y tres hijos. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Quiere cerrar un trato que nadie más pudiera igualar.\n\nMerrin Merbrek lleva El Telar Afilado como alfarera. Es una mujer joven. Quien la conoce nota que regala una pizca de sal con cada trato, para dar suerte. Es la esposa de Evrin Merbrek, cabeza de la familia Merbrek. Lo que más desea es descansar una larga temporada en un lugar cálido.\n\nFACCIONES:\nEl Cincel Plateado es un gremio de gente de oficio que dirige Orlan Karravin, herrero. Su peso en el lugar es escaso. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. El Cincel Plateado guarda rencor a Danvel Hendrake desde una disputa de hace años.\n\nHay lazos entre vecinos que todo el mundo conoce. Merrin Merbrek y Orlan Karravin llevan años discutiendo por una pared medianera, y ninguno cede un palmo.\n\nRUMORES:\n1. Un clavo torcido de la Cadena Sonora está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\n2. Algunos de los primeros pobladores se marchan de noche, y se llevan las puertas.\n3. Quienes frecuentan El Telar Afilado dicen que Merrin Merbrek ha empezado a cerrar temprano, sin dar motivo."
+    "en": "Village: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Fishing - Aquatic resources\n\nThis tiny village depends chiefly on the catch from its waters.\nThe community is mostly homogeneous, split roughly 80/20. Houses stand far apart from one another.\nMost people are destitute. The villagers are standoffish and wary.\n\nThe village has suffered 3 adversities: a devastating incursion, a raid by outsiders, a devastating famine after food ran short and a devastating incursion, a raid by outsiders.\n\nDeepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord. The nearest places are Vigdiszar (416 km to the west), Castrum Decimum (552 km to the north-west) and Ad Ostia (638 km to the north-west, by sea). Its coat of arms is blazoned azure, an anchor argent. The name Deepdean translates as \"deep hollow\".\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: Hereditary elder\n- Law Enforcement: Local watch\n- Crime Rate: Moderate - Average crime\n- Population Wealth: Impoverished\n- Community Attitude: Unfriendly - Wary\n\nESTABLISHMENTS:\nShops: Blacksmith, Leatherworker, Weaver, Potter\nServices: Blacksmith, Inn\nWorship: Temple, Altar\n\nNOTABLE PLACES:\nA smithy is called The Ringing Chain. Prices are scratched in chalk on the anvil's face, and the numbers rise whenever the smith is in a bad mood. A knife made here is said to cut cleanly through anything except a promise, and many have tried.\n\nA pottery goes by the name of The Sharp Loom. A bench is polished to a mirror shine by years of elbows, and the maker works only on one end of it. The maker was once offered a fortune for the secret of a particular finish and gave it away free, on the grounds that no one would manage it.\n\nPEOPLE:\nOsmund Roslane, an elderly man, is the clan elder who rules Deepdean. He has made up his mind to leave a rule behind that people will still follow without knowing why. Those who meet him notice that he adjusts a cap that is already straight. He belongs to the Roslane family, common folk, and keeps a household with his sister.\n\nIlmus Delmore watches over the order of Deepdean as a watch master, and is 44 years old. He comes of the Delmore family, common folk, and shares his table with a 19-year-old son. He would give a great deal to be praised in public and know how to take it. The first thing you notice is that he eats the same supper every night and calls it \"variety\".\n\nAmong those who matter here is Joro Kendmoor, 39, who looks after the worship of Deepdean as a deacon. He is someone who talks to the road ahead, softly, as to a reluctant mule. He is one of the Kendmoor family, common folk. He lives with his wife and a 9-year-old daughter. He hopes to lie awake listening to the rain on the thatch.\n\nRovena Gorsel has charge of The Ringing Chain as a smith. She has lived 55 years. She dreams of the day she can close one deal that nobody else could match. She was born into the Gorsel family, common folk, and lives with her husband. People say that she watches every newcomer for a week before saying a word to them.\n\nHalsa Kendmoor has seen 34 winters, and answers for The Sharp Loom as a glazer. She is the wife of Joro Kendmoor, who heads the Kendmoor family. Nobody doubts that she narrows her eyes at kindness, as if it were a trick. She wants to find a supplier whose goods are always as good as the sample.\n\nAt 56, Adrolf Gorsel holds no office in Deepdean, though as a wealthy merchant he is often asked for advice. He longs to win the trust of the hardest client around. There is one thing to know: he says \"as I always say\" before things he has never said. He is the husband of Rovena Gorsel, who heads the Gorsel family.\n\nLindrava Kelmoor, 60, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that she carries a spoon of her own and uses it for everything, even soup. She shares a roof with her husband, her father and a 35-year-old daughter: the Kelmoor family, common folk. More than anything, she wants to sing a duet with somebody whose voice is a perfect match.\n\nFACTIONS:\nThe Silver Tower is a noble house, and its leader is Osmund Roslane, a clan elder. It makes no secret of wanting to pay the dowry that the house promised and cannot afford. It matters here without ruling here. The Silver Tower pays a teacher for the children of Halsa Kendmoor's street, and Halsa Kendmoor sends it volunteers whenever it asks.\n\nThe Patient Plane is a guild of craftsfolk. At its head is Halsa Kendmoor, a glazer. It hopes to pay for a candle to burn all winter for every member who died. Also in its ranks is Rovena Gorsel. It is easy to overlook. Osmund Roslane learned a trade from a member of The Patient Plane and speaks well of all the rest. The Patient Plane defended Joro Kendmoor before the whole settlement once, and he has not forgotten it.\n\nSome ties between neighbours are common knowledge. Rovena Gorsel has carried Ilmus Delmore's banner in three processions. Lindrava Kelmoor hired a pleader to defend Halsa Kendmoor, and Halsa Kendmoor has not yet paid the fee.\n\nFESTIVALS AND CUSTOMS:\nThe Feast of Many Tongues (autumn): The foreign residents of Deepdean cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. This year old resentments between two of the foreign communities may flare on the day.\n\nThe Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. Joro Kendmoor (deacon) takes charge of it every year.\n\nCustoms:\n- In the workshop of The Patient Plane the first stroke of each day is struck by the oldest hand, who has done it for longer than most people can remember.\n\nRUMOURS:\n1. A bundle of nails delivered to The Ringing Chain was found to contain one made of gold, and the customer who ordered them refuses to collect.\n2. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\n3. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.",
+    "es": "Pueblo: Deepdean\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Pesca - Recursos acuáticos\n\nEste pueblo, de tamaño diminuto, depende sobre todo de lo que dan las aguas y de la pesca.\nLa comunidad es mayormente homogénea, con un reparto de 80/20. Las casas quedan muy separadas unas de otras.\nLa mayoría pasa verdaderas penurias. Sus gentes son esquivas y cautelosas.\n\nEl pueblo ha sufrido 3 adversidades: una incursión, un ataque venido de fuera, de gravedad devastadora, una hambruna debida a la escasez de víveres de gravedad devastadora y una incursión, un ataque venido de fuera, de gravedad devastadora.\n\nDeepdean depende del estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. La gente de aquí pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland se lleva bien con Runjord. Los lugares más cercanos son Vigdiszar (a 416 km al oeste), Castrum Decimum (a 552 km al noroeste) y Ad Ostia (a 638 km al noroeste, por mar). Su escudo se blasona de azur, un ancla de plata. El nombre Deepdean se traduce como \"hondonada profunda\".\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Anciano hereditario\n- Fuerzas del orden: Vigilancia local\n- Delincuencia: Moderada - Delincuencia media\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Antipática - Cautelosa\n\nESTABLECIMIENTOS:\nTiendas: herrero, artesano del cuero, tejedor, alfarero\nServicios: herrero, posada\nLugares de culto: templo, altar\n\nLUGARES DESTACADOS:\nUna herrería se llama La Cadena Sonora. Los precios se escriben con tiza en la cara del yunque, y las cifras suben cuando quien forja está de mal humor. Se dice que un cuchillo hecho aquí corta limpiamente cualquier cosa salvo una promesa, y muchos lo han intentado.\n\nUna alfarería lleva el nombre del Telar Afilado. Un banco está pulido como un espejo por años de codos, y quien trabaja solo usa uno de sus extremos. A quien trabaja le ofrecieron una vez una fortuna por el secreto de cierto acabado, y lo regaló con el argumento de que nadie lo lograría.\n\nGENTE:\nOsmund Roslane, un hombre ya mayor, es el anciano del clan que gobierna Deepdean. Ha decidido dejar una norma que la gente siga sin saber por qué. Quien lo conoce nota que se recoloca una gorra que ya estaba derecha. Pertenece a la familia Roslane, gente corriente, y mantiene casa con su hermana.\n\nIlmus Delmore tiene 44 años y vela por el orden de Deepdean como maestro de la ronda. Viene de la familia Delmore, gente corriente, y comparte su mesa con un hijo de 19 años. Daría lo que fuera por recibir un elogio en público y saber aceptarlo. Lo primero que se nota es que cena lo mismo cada noche y lo llama «variedad».\n\nEntre quienes cuentan aquí está Joro Kendmoor, de 39 años, que se ocupa del culto de Deepdean como diácono. Es alguien que habla al camino que tiene delante, bajito, como a una mula reacia. Es de los Kendmoor, gente corriente. Vive con su esposa y una hija de 9 años. Aspira a quedarse despierto escuchando la lluvia sobre la paja.\n\nRovena Gorsel tiene a su cargo La Cadena Sonora como herrera. Tiene 55 años. Sueña con el día en que pueda cerrar un trato que nadie más pudiera igualar. Nació en la familia Gorsel, gente corriente, y vive con su esposo. Dicen que observa a cada recién llegado durante una semana antes de dirigirle la palabra.\n\nHalsa Kendmoor ha visto pasar 34 inviernos y responde del Telar Afilado como vidriadora. Es la esposa de Joro Kendmoor, cabeza de la familia Kendmoor. Nadie duda de que entrecierra los ojos ante la amabilidad, como ante una trampa. Quiere encontrar un proveedor cuyo género sea siempre tan bueno como la muestra.\n\nA los 56 años, Adrolf Gorsel no ejerce cargo oficial en Deepdean, aunque, como rico mercader, a menudo le piden consejo. Anhela ganarse la confianza del cliente más duro de la región. Hay algo que conviene saber: dice «como siempre digo» antes de cosas que no ha dicho jamás. Es el esposo de Rovena Gorsel, cabeza de la familia Gorsel.\n\nLindrava Kelmoor, de 60 años, no ocupa ningún cargo en Deepdean, pero, como trampera, es a quien todos acuden. Es difícil no darse cuenta de que lleva una cuchara propia y la usa para todo, sopa incluida. Comparte techo con su esposo, su padre y una hija de 35 años: la familia Kelmoor, gente corriente. Más que nada, quiere cantar a dúo con alguien cuya voz encaje a la perfección.\n\nFACCIONES:\nLa Torre Plateada es una casa noble, y su líder es Osmund Roslane, anciano del clan. No oculta que quiere pagar la dote que la casa prometió y no puede costear. Importa en el lugar sin llegar a mandar. La Torre Plateada paga a un maestro para los niños de la calle de Halsa Kendmoor, y Halsa Kendmoor le manda voluntarios cuando los pide.\n\nEl Cepillo Paciente es un gremio de gente de oficio. A su cabeza está Halsa Kendmoor, vidriadora. Espera costear una vela que arda todo el invierno por cada socio fallecido. También figura en sus filas Rovena Gorsel. Es fácil no reparar en él. Osmund Roslane aprendió un oficio de un miembro del Cepillo Paciente y habla bien de todos los demás. El Cepillo Paciente defendió a Joro Kendmoor una vez ante todo el lugar, y él no lo ha olvidado.\n\nHay lazos entre vecinos que todo el mundo conoce. Rovena Gorsel ha llevado el estandarte de Ilmus Delmore en tres procesiones. Lindrava Kelmoor contrató a un abogado para defender a Halsa Kendmoor, y Halsa Kendmoor aún no ha pagado los honorarios.\n\nFIESTAS Y COSTUMBRES:\nLa Fiesta de las Mil Lenguas (otoño): Los residentes extranjeros de Deepdean cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro. Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día.\n\nLa Noche de los Nombres (otoño): Pasada la puesta de sol se leen en voz alta, uno a uno, los nombres de todos los que murieron durante el año, y se deja una lucecita por cada uno. Nadie habla entre un nombre y otro, y las luces se dejan consumir solas. Cada año se ocupa de todo Joro Kendmoor (diácono).\n\nCostumbres:\n- En el taller del Cepillo Paciente el primer golpe de cada día lo da la mano más vieja, que lleva haciéndolo desde hace más tiempo del que la mayoría recuerda.\n\nRUMORES:\n1. Un fardo de clavos entregado en La Cadena Sonora resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos.\n2. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\n3. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué."
   },
   "hooks": [
     {
       "key": "np_smith_nails",
       "rumour": {
-        "en": "A bent nail from The Ringing Chain is driven into the door of three houses here, and nobody will say who put it there.",
-        "es": "Un clavo torcido de la Cadena Sonora está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso."
+        "en": "A bundle of nails delivered to The Ringing Chain was found to contain one made of gold, and the customer who ordered them refuses to collect.",
+        "es": "Un fardo de clavos entregado en La Cadena Sonora resultó contener uno de oro, y el cliente que los encargó se niega a recogerlos."
       },
       "truth": {
-        "en": "The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.",
-        "es": "Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa."
+        "en": "The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.",
+        "es": "El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "age_new",
+      "key": "attitude_hostile",
       "rumour": {
-        "en": "Some of the first settlers are leaving by night, and they take their doors with them.",
-        "es": "Algunos de los primeros pobladores se marchan de noche, y se llevan las puertas."
+        "en": "They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.",
+        "es": "Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca."
       },
       "truth": {
-        "en": "Their patron has doubled the rent without warning, and the leavers fear a trap. The patron's agent arrives soon to collect. Negotiate a fair rent, help the families flee, or find out what the patron really wants the land for.",
-        "es": "Su patrono ha duplicado la renta sin avisar, y los que se van temen una trampa. El agente del patrono llega pronto a cobrar. Se puede negociar una renta justa, ayudar a las familias a huir o averiguar para qué quiere realmente la tierra."
+        "en": "The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.",
+        "es": "Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada."
       },
       "sources": [
-        "age"
+        "attitude"
       ]
     },
     {
-      "key": "society_b0972667",
+      "key": "society_e222f466",
       "rumour": {
-        "en": "Those who go to The Sharp Loom say Merrin Merbrek has started closing early, and gives no reason.",
-        "es": "Quienes frecuentan El Telar Afilado dicen que Merrin Merbrek ha empezado a cerrar temprano, sin dar motivo."
+        "en": "Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.",
+        "es": "Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué."
       },
       "truth": {
-        "en": "Merrin Merbrek closes early to spend the evenings on what she most wants, which is to take one long rest somewhere warm. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.",
-        "es": "Merrin Merbrek cierra temprano para dedicar las tardes a lo que más desea, que es descansar una larga temporada en un lugar cálido. El negocio pierde clientela y un rival se ha dado cuenta. Quien encuentre a alguien que atienda por las tardes, o recupere la clientela, contará con su gratitud."
+        "en": "Osmund Roslane asked for it as part of a price. Osmund Roslane will keep quiet about Lindrava Kelmoor's lapse for as long as she votes as asked. Lindrava Kelmoor obeys to keep the rest quiet. Whoever offers Lindrava Kelmoor a way out without exposing the secret will gain a loyal ally.",
+        "es": "Osmund Roslane lo pidió como parte de un precio. Osmund Roslane callará el desliz de Lindrava Kelmoor mientras ella vote como se le pide. Lindrava Kelmoor obedece para que lo demás siga callado. Quien ofrezca a Lindrava Kelmoor una salida sin exponer el secreto ganará un aliado leal."
       },
       "sources": [
         "society"
@@ -713,6 +1828,33 @@
         "name": "Zassen",
         "file": "16-zassen.json",
         "where": "948 km to the north-west"
+      }
+    ],
+    "partners": [
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "file": "16-zassen.json"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json"
       }
     ]
   }

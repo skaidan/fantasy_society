@@ -1,6 +1,6 @@
-"""Content version 19: local legends.
+"""Local legends.
 
-From version 19 every notable place of a settlement has a legend (what happened, what people say
+Every notable place of a settlement has a legend (what happened, what people say
 now and, for the game master, what is really so), built from six independent pieces. The pieces are
 in ``legend_pieces_*``, the choice in ``legends`` and ``legend_space``; the design and the guarantee
 of low repetition are in ``docs/LOCAL_LEGENDS.md``. Versions 1 to 18 give exactly what they gave: no
@@ -17,13 +17,12 @@ from collections import Counter
 from pathlib import Path
 
 import pytest
-from support import SYSTEM, check_golden, fresh, generate, profile_of
+from support import SYSTEM, fresh, generate, profile_of
 
-from fantasy_lore import SettlementType, content
+from fantasy_lore import SettlementType
 from fantasy_lore import legend_space as space
 from fantasy_lore import legends as lg
 from fantasy_lore.city_profile import parse_city_profile
-from fantasy_lore.content_labels import LABELS
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export_foundry import foundry_files
 from fantasy_lore.export_obsidian import obsidian_files
@@ -62,24 +61,17 @@ def legend_text(legend, language: Language) -> str:
 # -- the catalogue -------------------------------------------------------------------------------
 
 
-def test_the_version_is_at_least_nineteen_and_has_a_label():
-    assert content.CONTENT_VERSION >= 19
-    assert LABELS[19] == ("local legends", "leyendas locales")
-
-
-def test_the_tables_hold_the_full_volume_of_the_design_and_all_are_added_in_version_19():
+def test_the_tables_hold_the_full_volume_of_the_design():
     for pool, least in zip(lg.POOLS, lg.TARGETS, strict=True):
         assert len(pool) >= least
-        assert all(content.since(piece) == 19 for piece in pool)
-    assert lg.sizes(19) == tuple(len(pool) for pool in lg.POOLS)
-    assert lg.sizes(18) == (0, 0, 0, 0, 0, 0)
+    assert lg.sizes() == tuple(len(pool) for pool in lg.POOLS)
 
 
 def test_the_number_of_combinations_is_computed_from_the_tables():
     sizes = [len(pool) for pool in lg.POOLS]
-    assert lg.combinations(19) == math.prod(sizes)
-    assert lg.combinations(19) >= math.prod(lg.TARGETS) >= 2_700_000_000
-    print(f"pieces {sizes}: {lg.combinations(19):,} skeletons")
+    assert lg.combinations() == math.prod(sizes)
+    assert lg.combinations() >= math.prod(lg.TARGETS) >= 2_700_000_000
+    print(f"pieces {sizes}: {lg.combinations():,} skeletons")
 
 
 def test_the_full_volume_of_the_design_is_2_7_billion_skeletons():
@@ -95,7 +87,7 @@ def test_the_keys_are_unique_in_their_table():
 
 def test_each_table_is_big_enough_for_a_lane():
     # the lanes of the space: each slot needs many skeletons to choose from
-    assert lg.combinations(19) // space.LANES >= 2000
+    assert lg.combinations() // space.LANES >= 2000
 
 
 SLOT_NAMES = {
@@ -178,10 +170,9 @@ SAMPLE = 3000
 def _share(tokens: frozenset[str], seed: int) -> float:
     """The share of the skeletons whose six pieces fit ``tokens`` (a sample of ``SAMPLE``)."""
     rng = random.Random(seed)
-    pools = lg.pools(19)
     fit = 0
     for _ in range(SAMPLE):
-        chosen = [pool[rng.randrange(len(pool))] for pool in pools]
+        chosen = [pool[rng.randrange(len(pool))] for pool in lg.POOLS]
         fit += lg.violations(chosen, tokens) == 0
     return fit / SAMPLE
 
@@ -204,7 +195,7 @@ def test_every_kind_of_place_has_enough_skeletons_in_every_type_of_settlement(st
                 share = _share(tokens, zlib.crc32(f"{name}/{family}/{group}".encode()))
                 assert share >= FLOOR, (name, family, group, share)
                 worst = min(worst, share)
-    print(f"{stype.value}: the poorest place fits {worst:.3%} of {lg.combinations(19):,}")
+    print(f"{stype.value}: the poorest place fits {worst:.3%} of {lg.combinations():,}")
 
 
 @pytest.mark.parametrize(
@@ -274,7 +265,7 @@ def test_encode_and_decode_are_inverse_and_the_last_table_varies_fastest():
 
 
 def test_the_lanes_of_different_slots_never_meet():
-    shape = lg.sizes(19)
+    shape = lg.sizes()
     seen: dict[tuple[int, ...], tuple[int, int]] = {}
     for slot in list(range(40)) + [space.LANES - 1]:
         for step in range(space.lane_size(slot, space.total(shape)))[:200]:
@@ -294,33 +285,12 @@ def test_the_lanes_hold_burg_ids_up_to_100000_without_sharing_a_slot():
 
 
 def test_the_lane_of_the_last_slot_is_long_enough_to_find_a_skeleton_that_fits():
-    shape = lg.sizes(19)
+    shape = lg.sizes()
     assert space.lane_size(space.LANES - 1, space.total(shape)) >= 2000
     assert space.lane_size(0, space.total(shape)) >= 2000
 
 
 # -- a settlement ----------------------------------------------------------------------------
-
-
-@pytest.mark.parametrize("version", [1, 5, 18])
-@pytest.mark.parametrize("stype", list(T))
-def test_no_version_before_19_has_legends(version, stype):
-    s = SYSTEM.generate_settlement(stype, seed=11, content=version)
-    assert s.legends == []
-    assert "legends" not in settlement_to_dict(s)
-    for language in (EN, ES):
-        text = settlement_full(s, language)
-        assert lg.HEADING[language] not in text
-        assert lg.TRUTH_HEADING[language] not in text
-
-
-@pytest.mark.parametrize("stype", list(T))
-def test_a_version_19_settlement_is_the_version_18_one_plus_the_legends(stype):
-    old = settlement_to_dict(SYSTEM.generate_settlement(stype, seed=21, content=18))
-    new = settlement_to_dict(SYSTEM.generate_settlement(stype, seed=21, content=19))
-    assert new.pop("legends") and "legends" not in old
-    assert new.pop("content") == 19 and old.pop("content") == 18
-    assert new == old
 
 
 @pytest.mark.parametrize(("stype", "seed"), SWEEP[::6])
@@ -330,7 +300,7 @@ def test_every_notable_place_has_a_legend_that_fits_it(stype, seed):
     base = lg.base_of(s)
     for legend in s.legends:
         tokens = lg.place_tokens(base, s.notable_places[legend.place])
-        chosen = lg.skeleton_pieces(legend.skeleton, s.content)
+        chosen = lg.skeleton_pieces(legend.skeleton)
         assert lg.violations(chosen, tokens) == 0, (legend.skeleton, legend.place)
         for language in (EN, ES):
             for part in (legend.text, legend.saying, legend.truth):
@@ -639,7 +609,7 @@ def _run_big_world(entries):
     plan = make_plan([])
     towns, settlements = {}, {}
     for entry in entries:
-        s = generate_burg(SYSTEM, entry, False, content.CONTENT_VERSION, legends.key)
+        s = generate_burg(SYSTEM, entry, False, legends.key)
         settlements[entry.id] = s
         towns[entry.id] = make_town(s, entry.id, plan)
     for entry in entries:
@@ -708,7 +678,7 @@ def test_a_wandering_legend_is_the_same_story_in_a_burg_nearby_and_fits_its_plac
             assert source_id in [n.id for n in by_id[burg].profile.world.nearby]
             assert any(x.skeleton == legend.skeleton for x in source.legends)
             tokens = lg.place_tokens(lg.base_of(s), s.notable_places[legend.place])
-            assert lg.violations(lg.skeleton_pieces(legend.skeleton, s.content), tokens) == 0
+            assert lg.violations(lg.skeleton_pieces(legend.skeleton), tokens) == 0
 
 
 def test_a_single_burg_page_tells_the_same_legends_as_the_whole_run(big_world):
@@ -767,7 +737,7 @@ def test_10000_settlements_standing_alone_never_repeat_a_skeleton_inside_one_and
         used: set[tuple[int, int]] = set()
         mine = set()
         for slot, tokens in enumerate(contexts[seed % len(contexts)]):
-            digits = lg.choose(f"{seed}/Test town", slot, tokens, 19, frozenset(used))
+            digits = lg.choose(f"{seed}/Test town", slot, tokens, frozenset(used))
             used.update(enumerate(digits))
             assert digits not in mine
             mine.add(digits)
@@ -810,15 +780,6 @@ def _golden_text(s, language: Language) -> str:
         lines += [item.text, *[f"  {d}" for d in item.details], ""]
     lines.append(lg.legends_master(s, language))
     return "\n".join(lines) + "\n"
-
-
-@pytest.mark.parametrize("language", [EN, ES])
-@pytest.mark.parametrize(("stype", "seed"), CASES_19)
-def test_content_nineteen_legend_goldens(stype, seed, language):
-    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=19)
-    suffix = "" if language is EN else ".es"
-    name = f"{stype.value}_{seed}{suffix}.txt"
-    check_golden(GOLDEN_DIR / name, _golden_text(settlement, language))
 
 
 def test_fresh_copies_are_not_shared():

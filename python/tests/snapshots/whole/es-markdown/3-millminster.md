@@ -16,7 +16,6 @@ tags: [settlement, capital]
 
 - **Tipo:** Capital
 - **Semilla:** 1234567890003
-- **Contenido:** 1
 - **Ubicación:** Paso del río
 - **Tamaño:** Enorme
 - **Antigüedad:** Consolidada
@@ -137,113 +136,363 @@ tags: [settlement, capital]
 ## LUGARES DESTACADOS
 
 - El Cincel Fino (Alfarero)
-  - Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
-  - Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
+  - Junto a la puerta hay un barril de agua y de un clavo cuelga un trapo empapado en aceite, y el olor de ambos es la firma del taller.
+  - Se dice que una herramienta muy vieja, pasada de mano en mano y reparada tantas veces que no queda nada de la original, sigue siendo la misma.
 - Las Siete Jarras (Taberna)
-  - Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra.
-  - Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
-- La Moneda Plateada (Casas de banca)
-  - Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada.
-  - Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
-- La Linterna Severa (Compañías de guardia)
-  - Cada contratado lleva una pequeña ficha de madera con un número, y quien dirige la compañía reconoce cada ficha por el peso.
-  - Un duelo entre dos miembros se resolvió aquí dejando que cada uno custodiara la puerta del otro una noche, y la costumbre de intercambiar puestos permanece.
-- La Polilla Gris (Guarida de ladrones)
-  - Una sola vela arde en la ventana de una sala que por lo demás se mantiene a oscuras, y no se espera que los visitantes pregunten por ella.
-  - Se dice que un mapa clavado en la pared del fondo muestra dónde está escondido cada secreto de la casa, aunque la mitad es deliberadamente falsa.
-- Catedral de la Semilla Olvidada (Gran catedral)
-  - Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa.
-  - La primera piedra la puso una constructora que lo había perdido todo, y los fieles dicen que cada muro nuevo que levantó sostuvo al anterior. Sus guardianes siguen Faith of the God of Time, que venera a Swein, The Wise.
+  - La única ventana es redonda y no tiene cristal; de noche se cierra con un postigo en forma de luna.
+  - Hace décadas dos clientes jugaron un barril a cuál de ellos moriría antes, y la apuesta sigue sin saldarse porque ninguno cede.
+- El Cofre Paciente (Casas de banca)
+  - Nadie alza la voz, y el sonido más fuerte es el rasgueo de las plumas.
+  - Una moneda que siempre cae de canto se exhibe en una vitrina, y se dice que quien la tuvo era de una cautela extraordinaria.
+- El Estandarte Vigilante (Compañías de guardia)
+  - Sobre el mostrador cuelga un cartel sencillo: «guardamos lo que se nos dice que guardemos, y nada más».
+  - Se cuenta una historia extraña de un guardia que contestó a una llamada a medianoche y nunca ha dicho quién era.
+- El Susurro Callado (Guarida de ladrones)
+  - Se pide a los clientes que dejen el sombrero, y se les devuelve cambiado, lo cual los anfitriones consideran una cortesía.
+  - Alguien que intentó robar el lugar encontró todos los cajones abiertos y todos los objetos de valor ya desaparecidos, y se fue bastante confuso.
+- Catedral de la Lluvia Fiel (Gran catedral)
+  - Un viejo grabado de la vida de la figura protectora está clavado en la pared, con las esquinas ennegrecidas por los pulgares de incontables lectores.
+  - Una lámpara encendida por alguien que no volvió sigue ardiendo, y el aceite se paga con regalos anónimos que se dejan en el alféizar. Sus guardianes siguen Faith of the God of Time, en la que se honra a Swein, The Wise.
 
 ## GENTE
 
-- Lemar Skarmoor, rey constitucional (hombre, 38 años): gobierna
-  - recibe de pie a quien viene a pedir, para que nadie se eternice; quiere viajar a un lugar donde nadie conozca su nombre
-- Olrina Oakhalvane, comandante de la guardia urbana (mujer, 53 años): mantiene el orden
-  - sabe recitar el tiempo que hizo cada día del último año si se lo piden; quiere conocer a alguien que haya leído todos los libros que tiene
-- Amelin Skelmar, prelada (mujer, 46 años): dirige el culto
-  - La Catedral de la Semilla Olvidada
-  - habla bajo y espera que se le oiga desde el fondo; quiere ser escuchado por alguien que no cree
-- Ilmar Sundrake, alfarero (hombre, 58 años): lleva un lugar
+- Enora Kerrmoor, reina constitucional (mujer, 31 años): gobierna
+  - barre el umbral dos veces al día, haga el tiempo que haga; quiere cruzarse con un viajero fantasmal en el camino y ser cortés
+- Dervon Quillmar, comandante de la guardia urbana (hombre, 58 años): mantiene el orden
+  - deja cada juego cuando va ganando y cada discusión cuando va perdiendo; quiere pasar un día entero sin que nadie lo moleste
+- Korvan Lundmar, prelado (hombre, 69 años): dirige el culto
+  - La Catedral de la Lluvia Fiel
+  - se come la manzana con el corazón y todo, y advierte a otros que no lo hagan; quiere encontrar una hora tranquila cada día para rezar, por ocupado que esté
+- Ubrik Juldrake, ladrillero (hombre, 59 años): lleva un lugar
   - El Cincel Fino
-  - lleva atado a una bota un cascabel diminuto para que nadie se sobresalte; quiere demostrar que un viejo rival estaba equivocado
-- Ronan Redbrake, tabernero (hombre, 31 años): lleva un lugar
+  - lleva una bolsita de lavanda seca y la huele antes de cada reunión difícil; quiere hacer una venta a alguien que entró solo para resguardarse de la lluvia
+- Calrek Drerund, dueño de la cervecería (hombre, 29 años): lleva un lugar
   - Las Siete Jarras
-  - nunca termina una frase que hable del futuro; quiere ganarse la confianza del cliente más duro de la región
-- Ulrica Darbrek, banquera (mujer, 35 años): lleva un lugar
-  - La Moneda Plateada
-  - tiene una carcajada que se oye desde muy lejos; quiere ver crecer el negocio más allá de una sola casa
-- Hedra Carvane, capitana de compañía (mujer, 48 años): lleva un lugar
-  - La Linterna Severa
-  - habla con una mano siempre cerca del cinto; quiere atrapar a quien siempre se escurre
-- Odmar Hartbrek, dueño de la guarida (hombre, 37 años): lleva un lugar
-  - La Polilla Gris
-  - rechaza la primera taza que le ofrecen y acepta siempre la segunda; quiere recuperar la confianza de alguien a quien falló
+  - tararea una melodía distinta para cada oficio, y las mezcla cuando está cansado; quiere contar a los vecinos de un matón lo que ha estado haciendo
+- Mondrin Velmoor, cambista (hombre, 47 años): lleva un lugar
+  - El Cofre Paciente
+  - vende todo con una anécdota que no puede ser cierta; quiere ver toda la calle engalanada con cintas para una boda
+- Ulmon Danovik, pagador de la compañía (hombre, 43 años): lleva un lugar
+  - El Estandarte Vigilante
+  - observa las suelas de los zapatos de quien pasa y sabe por dónde ha andado; quiere calmar a un borracho sin un golpe y acompañarlo a casa
+- Korvella Lorenik, maestra ladrona (mujer, 35 años): lleva un lugar
+  - El Susurro Callado
+  - pesa cada moneda en una balanza minúscula que lleva para ello; quiere encontrar el lugar que describió un viajero, tal como lo describió
+- Durbal Pruness, pintor (hombre, 35 años): líder informal
+  - se corta el pelo sin ayuda y enseña el resultado con desafío; quiere recuperar el uso de una mano que se lastimó hace mucho
+- Garvard Yarkoven, escribano público (hombre, 49 años): líder informal
+  - sale al alba «para ganarle al calor» y llega pasado mediodía, de mal humor; quiere acampar una noche junto a las ruinas que todos evitan
+- Dunric Zanvard, capitán de mercenarios (hombre, 55 años): líder informal
+  - se quita los guanteletes solo para comer y para dar la mano; quiere probar el vino del año de mejor cosecha
+- Salvine Denholt, vieja mendiga (mujer, 71 años): líder informal
+  - dice «ya te lo dije» con voz dulce, que es peor; quiere remendar una red tan bien que los peces se rindan
+- Gaudrena Tellmar, rica mercader (mujer, 59 años): líder informal
+  - ha cerrado la tienda un día para asistir a la boda de un cliente; quiere encontrar un perfume que huela exactamente a un verano que ya no está
+- Kalmero Dremond, cambista (hombre, 61 años): líder informal
+  - bebe cualquier vino siempre que le llamen «una cosita del valle»; quiere saltar el arroyo que nadie ha saltado nunca
+- Ferran Colgarn, carretero (hombre, 45 años): líder informal
+  - tiene un gran oído para una melodía desafinada y mal oído para una mentira; quiere cantar afinado una vez, delante de la gente
+- Kolben Dalmoor, herbolario (hombre, 67 años): líder informal
+  - va con un perro pegado a los talones al que nadie ha oído ladrar; quiere descubrir el secreto de un componedor de huesos guardado durante generaciones
+- Isdor Fanmond, estudioso sin cátedra (hombre, 62 años): líder informal
+  - tiene un sombrero para cada humor y se le ha visto con cuatro en una tarde; quiere saber qué fue de alguien con quien compartió camino
+- Gundar Velmoor, cabeza de una familia antigua (hombre, 65 años): líder informal
+  - canta el estribillo un compás tarde, a propósito, para que se advierta; quiere llenar el desván de algo que no sean ratones
+- Arlisa Fosmere, trampera (mujer, 53 años): líder informal
+  - nunca mira atrás al irse de un lugar, «porque estropea la partida»; quiere ver pasar una helada dura sin perder ni una plantita
 
 ## FAMILIAS
 
-- Skarmoor (noble)
-  - Lemar Skarmoor, 38: cabeza de familia
-  - Keldan Skarmoor, 37: esposo
-- Oakhalvane (corriente)
-  - Olrina Oakhalvane, 53: cabeza de familia
-  - Lavenne Oakhalvane, 54: esposa
-  - Otmar Oakhalvane, 36: hijo
-  - Tristel Oakhalvane, 33: hijo
-  - Elvane Oakhalvane, 16: hija
-- Skelmar (corriente)
-  - Amelin Skelmar, 46: cabeza de familia
-  - Nilda Skelmar, 43: esposa
-  - Talvine Skelmar, 64: madre
-  - Naldo Skelmar, 18: hijo
-- Sundrake (artesana)
-  - Ilmar Sundrake, 58: cabeza de familia
-  - Esmera Sundrake, 26: hija
-- Redbrake (artesana)
-  - Ronan Redbrake, 31: cabeza de familia
-  - Ferran Redbrake, 1: hijo
-- Darbrek (mercantil)
-  - Ulrica Darbrek, 35: cabeza de familia
-  - vive sola, y el trabajo le ocupa todo el tiempo
-- Carvane (pobre)
-  - Hedra Carvane, 48: cabeza de familia
-  - Merrin Carvane, 69: madre
-- Hartbrek (pobre)
-  - Odmar Hartbrek, 37: cabeza de familia
-  - Danessa Hartbrek, 36: esposa
+- Kerrmoor (noble)
+  - Enora Kerrmoor, 31: cabeza de familia
+  - Jorlin Kerrmoor, 36: esposo
+  - Atrenne Kerrmoor, 13: hija
+  - Orlek Kerrmoor, 5: hijo
+- Quillmar (corriente)
+  - Dervon Quillmar, 58: cabeza de familia
+  - Alenne Quillmar, 27: hija
+- Lundmar (artesana)
+  - Korvan Lundmar, 69: cabeza de familia
+  - Marvela Lundmar, 66: esposa
+  - Belaro Lundmar, 86: padre
+  - Sarnia Lundmar, 34: hija
+- Juldrake (artesana)
+  - Ubrik Juldrake, 59: cabeza de familia
+  - Morvina Juldrake, 29: hija
+- Drerund (artesana)
+  - Calrek Drerund, 29: cabeza de familia
+  - Dessa Drerund, 34: esposa
+- Velmoor (mercantil)
+  - Mondrin Velmoor, 47: cabeza de familia
+  - Gundar Velmoor, 65: padre
+- Danovik (corriente)
+  - Ulmon Danovik, 43: cabeza de familia
+  - Soraya Danovik, 27: hija
+- Lorenik (pobre)
+  - Korvella Lorenik, 35: cabeza de familia
+  - Vardon Lorenik, 52: padre
+- Pruness (artesana)
+  - Durbal Pruness, 35: cabeza de familia
+  - Adrel Pruness, 33: esposa
+  - Lekard Pruness, 17: hijo
+  - Calvise Pruness, 9: hija
+  - Radmar Pruness, 0: hijo
+- Yarkoven (artesana)
+  - Garvard Yarkoven, 49: cabeza de familia
+  - Yurena Yarkoven, 49: esposa
+  - Dracen Yarkoven, 19: hijo
+  - Stavira Yarkoven, 14: hija
+  - Zelvana Yarkoven, 12: hija
+- Zanvard (corriente)
+  - Dunric Zanvard, 55: cabeza de familia
+  - Qualden Zanvard, 76: padre
+- Denholt (pobre)
+  - Salvine Denholt, 71: cabeza de familia
+  - Lyndra Denholt, 30: hija
+- Tellmar (mercantil)
+  - Gaudrena Tellmar, 59: cabeza de familia
+  - Kesmar Tellmar, 61: esposo
+- Dremond (mercantil)
+  - Kalmero Dremond, 61: cabeza de familia
+  - Cenara Dremond, 59: esposa
+  - Hasdrik Dremond, 33: hijo
+- Colgarn (corriente)
+  - Ferran Colgarn, 45: cabeza de familia
+  - Kobrisa Colgarn, 75: madre
+- Dalmoor (corriente)
+  - Kolben Dalmoor, 67: cabeza de familia
+  - Rikena Dalmoor, 86: madre
+- Fanmond (corriente)
+  - Isdor Fanmond, 62: cabeza de familia
+  - Tristel Fanmond, 88: padre
+- Fosmere (corriente)
+  - Arlisa Fosmere, 53: cabeza de familia
+  - Garsenne Fosmere, 29: hija
+  - Rurik Fosmere, 4: nieto
 
 ## FACCIONES
 
-- La Campana Fiel (orden religiosa; influencia 4 de 5): dirige Amelin Skelmar
-  - Objetivo: cobrar los diezmos atrasados desde hace tres años
-- El Cepillo Rojo (gremio de gente de oficio; influencia 4 de 5): dirige Ronan Redbrake
-  - Miembros: Ilmar Sundrake
-  - Objetivo: lograr una norma que reserve a los socios el tomar aprendices
-- El Perro Verde (círculo de la guardia; influencia 3 de 5): dirige Hedra Carvane
-  - Objetivo: dar con quien ha estado forzando las cerraduras de los almacenes
-- La Moneda Blanca (compañía de mercaderes; influencia 3 de 5): dirige Ulrica Darbrek
-  - Miembros: Ilmar Sundrake
-  - Objetivo: comprar los almacenes que están vacíos
-- El Cisne Plateado (partido de la corte; influencia 5 de 5): dirige Lemar Skarmoor
-  - Miembros: Odmar Hartbrek
-  - Objetivo: recibir las tierras de una familia caída en desgracia
+- La Campana Callada (orden religiosa; influencia 4 de 5): dirige Korvan Lundmar
+  - Objetivo: ganarse a los jóvenes que faltan a los oficios
+- Los Cuencos Abiertos (hermandad de mendigos; influencia 3 de 5): dirige Salvine Denholt
+  - Objetivo: abrir un pequeño puesto donde los cojos vendan bagatelas
+- Los Jinetes de la Almenara (compañía de guardacaminos; influencia 4 de 5): dirige Ferran Colgarn
+  - Miembros: Dunric Zanvard
+  - Objetivo: saber quién avisa a los ladrones cuando viene una carreta rica
+- La Compañía de la Pluma Fina (cofradía de escribanos públicos; influencia 3 de 5): dirige Garvard Yarkoven
+  - Objetivo: escribir las peticiones de los pequeños agricultores que buscan un alquiler justo
+- Las Parteras del Umbral (círculo de parteras y sabias; influencia 3 de 5): dirige Gundar Velmoor
+  - Objetivo: guardar los secretos de cada familia cuyos hijos ha asistido el círculo
+- La Luna de Cobre (círculo de alquimistas; influencia 2 de 5): dirige Isdor Fanmond
+  - Objetivo: trasladar el taller lejos de los vecinos que se quejan del humo
+- La Balanza Verde (compañía de mercaderes; influencia 2 de 5): dirige Mondrin Velmoor
+  - Miembros: Kalmero Dremond
+  - Objetivo: asumir el patronazgo del hospicio y de los pobres que lo llenan
+- La Compañía del Sótano y el Desván (liga de cazarratas; influencia 2 de 5): dirige Kolben Dalmoor
+  - Objetivo: fijar una norma para las trampas para que ningún gato salga herido
+- La Cortina Negra (partido de la corte; influencia 5 de 5): dirige Enora Kerrmoor
+  - Miembros: Ubrik Juldrake, Kalmero Dremond, Durbal Pruness
+  - Objetivo: ver concertado un matrimonio que una a dos grandes familias
+- Los Hacedores de Hoyos de la Hora Callada (hermandad de sepultureros; influencia 1 de 5): dirige Ulmon Danovik
+  - Miembros: Dunric Zanvard
+  - Objetivo: saber quién yace en la tumba sin nombre más allá del seto
 
 ## VÍNCULOS CONOCIDOS
 
-- Alianza: La Campana Fiel - El Cisne Plateado
-- Deuda: El Cepillo Rojo \> La Moneda Blanca
-- Lealtad: Ilmar Sundrake \> La Campana Fiel
-- Viejo rencor: Odmar Hartbrek - Olrina Oakhalvane
-- Lealtad: Lemar Skarmoor \> Ulrica Darbrek
-- Deuda: El Cepillo Rojo \> El Cisne Plateado
-- Deuda: Hedra Carvane \> Odmar Hartbrek
+- Deuda: La Cortina Negra \> La Campana Callada
+- Rivalidad: Las Parteras del Umbral - Los Hacedores de Hoyos de la Hora Callada
+- Deuda: Kolben Dalmoor \> Mondrin Velmoor
+- Viejo rencor: Durbal Pruness - Korvan Lundmar
+- Lealtad: Isdor Fanmond \> Garvard Yarkoven
+- Deuda: Calrek Drerund \> La Cortina Negra
+- Alianza: La Compañía de la Pluma Fina - Korvella Lorenik
+- Lealtad: Ferran Colgarn \> Ubrik Juldrake
+- Deuda: Dunric Zanvard \> Dervon Quillmar
+- Deuda: Los Jinetes de la Almenara \> La Balanza Verde
+- Lealtad: Durbal Pruness \> Dunric Zanvard
 
 ## LAZOS CON OTRAS POBLACIONES
 
-- Odmar Hartbrek supo ya de adulto que Herrin Colvane, de Lal'raz, es media hermana, y desde entonces se escriben.
-- En Zassen vive una prima de Hedra Carvane: Tirsa Brenmoor. Hace años que no se ven, pero se mandan recado en cada fiesta.
-- Ulrica Darbrek aprendió el oficio con Ronan Fenvik, que ahora vive en Hamon's Tor, y no ha olvidado nada.
-- Odmar Hartbrek se crió bajo el mismo techo que Marsia Keldrake, de Hamon's Tor, y los dos se llaman hermanos, aunque no los une la sangre.
+- Mirkal Corbel, de Lal'raz, fue el primero en escribir a Durbal Pruness cuando se supo la verdad, y esperó una estación la respuesta.
+- En Zassen vive una prima de Isdor Fanmond: Fiora Gunmark. Hace años que no se ven, pero se mandan recado en cada fiesta.
+- Garvard Yarkoven escribe a Brandel Prugren, en Hamon's Tor, al cambiar cada estación, y las respuestas nunca se retrasan.
+  - Para el máster: Lo que las cartas dicen del tiempo es una clave para otra cosa: una cosecha, un rumor, un impuesto por venir.
+- Los himnos de Millminster y de Hamon's Tor comparten una melodía, y Korvan Lundmar y Ontara Prugren se acusan mutuamente de habérsela tomado prestada.
+
+## FIESTAS Y COSTUMBRES
+
+### Fiestas (4)
+
+- El Día de las Medidas Justas (primavera)
+  - Todas las balanzas, pesas y medidas de Millminster se llevan a la plaza mayor y un funcionario las contrasta con el patrón. Las falsas se rompen en público, y las honradas reciben una cinta para colgar en el puesto.
+  - Al frente de los actos está La Balanza Verde.
+- El Día de las Puertas Abiertas (primavera)
+  - Durante un día no se cierra ninguna puerta de Millminster, y cualquier vecino puede entrar, sentarse y recibir una taza de lo que haya en la casa. Se supone que las disputas se arreglan en el umbral, y en cada alféizar se deja un puñado de sal.
+- El Día de los Aprendices (verano)
+  - Durante un día los aprendices de Millminster dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices.
+  - Este año un maestro se ha negado a prestar sus herramientas y los aprendices están enfurruñados.
+- El Día de las Peticiones (otoño)
+  - Quien gobierna Millminster se sienta en la sala grande de la mañana a la noche, y cualquier súbdito que ponga por escrito una petición puede llevarla para que se lea en voz alta. Las raras, las pequeñas y las sentidas se responden el mismo día, y las demás reciben la promesa de una respuesta antes de que acabe el año.
+  - Se espera que asista Enora Kerrmoor (reina constitucional), que gobierna Millminster.
+  - Este año han sobrado tantas peticiones del año pasado que la corte quizá no pueda con ellas.
+
+### Costumbres (3)
+
+- En la corte, la profundidad de una reverencia indica el rango, y los vecinos de Millminster se saludan en la calle con la misma medida. Al forastero que se inclina demasiado se le supone vendiendo algo.
+- El portero del Cofre Paciente hace sonar cada moneda que se le lleva sobre una piedra-campana, y se dice que el sonido cuenta su historia. A la moneda que suena apagada se le devuelve con un cortés pesar.
+- Los miembros de la Luna de Cobre nunca dejan un horno sin vigilar y nunca contestan a una llamada mientras uno arde, así que el visitante se queda esperando en el escalón. Los vecinos han aprendido a captar la indirecta y volver más tarde.
+
+## LEYENDAS LOCALES
+
+- El Cincel Fino
+  - Por una apuesta, el primer señor de Millminster prometió pasar una noche entera en el Cincel Fino con una sola vela. Por la mañana la vela seguía encendida y la puerta estaba atrancada por dentro, pero quien se había quedado no dejó rastro. Una mancha oscura en las tablas del suelo del Cincel Fino vuelve cada vez que se raspa, y siempre tiene la misma forma. Se fundó una feria para recordar aquel día, y hoy es la más concurrida de la comarca, aunque sus mercaderes ya no recuerdan qué conmemora.
+  - Hoy se dice: Todos pasan deprisa ante el Cincel Fino al anochecer, y todos dicen que es solo porque tienen frío.
+- Las Siete Jarras
+  - Antes de irse para siempre, un forastero con capa gris enterró algo pesado cerca de las Siete Jarras y no dijo a nadie dónde. Solo se sabe que hicieron falta dos personas para cargarlo, y que no era oro. Hay una mesa en las Siete Jarras que nunca se reserva y rara vez se ocupa. Cuando un forastero se sienta a ella, toda la sala calla y quien cocina saca el mejor pan. De aquello salió una ley de Millminster: desde entonces a todo visitante se le da pan antes de preguntarle el nombre.
+  - Hoy se dice: En el aniversario se deja un pellizco de sal en el umbral de las Siete Jarras, y si por la mañana ha desaparecido el año será bueno.
+- El Cofre Paciente
+  - Un niño de Millminster se escapó del Cofre Paciente una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un ermitaño que bajaba de las colinas una vez al año. Después de cada tormenta aparecen escamas de plata en el alféizar del Cofre Paciente, y no son de ningún pez que conozcan los pescadores. Se zanjó con plata y un apretón de manos, y la plata se gastó tan deprisa que pocos recuerdan quién la puso.
+  - Hoy se dice: El banco junto al Cofre Paciente se guarda para quien no está, y a quien se sienta en él se le pide con educación que se mueva.
+- El Estandarte Vigilante
+  - Dejaron a un bebé en el escalón del Estandarte Vigilante, en una cesta forrada de tela fina. Un antepasado de Enora Kerrmoor que gobernó en aquellos días lo acogió y lo crió, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. Un cuerno cuelga de un gancho junto a la puerta del Estandarte Vigilante. Solo se ha tocado dos veces, y las dos veces llegó algo distinto de lo que anunciaba. Desde entonces no se ha construido nada en el terreno junto al Estandarte Vigilante, y la maleza crece allí en círculo.
+  - Hoy se dice: Los niños se preguntan «¿Qué se queda quieto y sabe siempre quién ha pasado?», y la única respuesta correcta es el nombre del Estandarte Vigilante.
+- El Susurro Callado
+  - Fue en el Susurro Callado donde un agrimensor con una cadena y mal genio vendió un secreto de Millminster a sus enemigos por una bolsa de plata. En menos de un mes el daño estaba hecho, y el secreto ya no se pudo recuperar. Cerca del Susurro Callado hay una pasarela con un tablón que suena distinto a los demás, y nadie se ha atrevido nunca a cambiarlo. La calleja donde ocurrió cambió de nombre tres veces, y cada nombre nuevo se acercaba más a lo que todos se negaban a decir.
+  - Hoy se dice: Las madres cantan una nana que menciona el Susurro Callado y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa.
+- Catedral de la Lluvia Fiel
+  - En una guerra con los vecinos, una hermandad que nadie nombra en voz alta defendió a la Catedral de la Lluvia Fiel contra los asaltantes durante tres días con sus noches. Una moneda acuñada en ninguna ciudad conocida está clavada en la viga sobre la entrada de la Catedral de la Lluvia Fiel. Los ladrones lo han intentado; la moneda sigue allí. Al final se echó la culpa a una cabra, que no estaba en condiciones de negarlo.
+  - Hoy se dice: «Más callado que la Catedral de la Lluvia Fiel a medianoche» se aplica a quien trama algo.
+
+## PRECIOS Y MERCADO
+
+- **Monedas:** 1 torre = 10 puentes = 100 ladrillos
+
+### Comida y bebida
+
+- Una hogaza de pan: 3 ladrillos (precio alto: el lugar es rico)
+- Una cesta de pescado fresco: 6 ladrillos
+- Una comida sencilla: 8 ladrillos (precio alto: el lugar es rico)
+- Una buena comida: 7 puentes (precio alto: el lugar es rico)
+- Una jarra de cerveza: 6 ladrillos (precio alto: el lugar es rico)
+- Una botella de vino: 3 puentes (precio alto: el lugar es rico)
+- Una botella de vino fino: 7 torres y 5 puentes (precio alto: el lugar es rico)
+- Un odre de agua limpia: 2 ladrillos
+
+### Alojamiento
+
+- Una cama en la sala común: 2 puentes y 5 ladrillos (precio alto: el lugar es rico)
+- Una habitación privada: 1 torre y 3 puentes (precio alto: el lugar es rico)
+- Una noche de cuadra para un caballo: 14 ladrillos (precio alto: el lugar es rico)
+- Un baño caliente: 7 ladrillos (precio alto: el lugar es rico)
+
+### Viaje
+
+- Un caballo de montar: 110 torres (precio alto: el lugar es rico)
+- Una mula: 12 torres (precio alto: el lugar es rico)
+- Un carro: 23 torres (precio alto: el lugar es rico)
+- Un día de pasaje en barco: 3 puentes (precio alto: el lugar es rico)
+
+### Armas y equipo
+
+- Una daga: 2 torres y 6 puentes (precio alto: el lugar es rico)
+- Una espada: 14 torres
+- Un arco: 19 torres
+- Un escudo: 9 torres y 5 puentes
+- Una cota de malla: 66 torres (precio alto: el lugar es rico)
+- Quince metros de cuerda: 1 torre y 1 puente
+- Una linterna: 4 torres (precio alto: el lugar es rico)
+- Un haz de leña: 4 ladrillos
+
+### Servicios
+
+- La visita de un curandero: 1 torre y 4 puentes (precio alto: el lugar es rico)
+- Una carta escrita por un escriba: 3 puentes (precio alto: el lugar es rico)
+- Un guía por un día: 1 torre y 4 puentes (precio alto: el lugar es rico)
+- Un mensajero hasta el pueblo vecino: 1 torre y 3 puentes (precio alto: el lugar es rico)
+- Un abogado para un caso: 8 torres (precio alto: el lugar es rico)
+- Un jornalero por un día: 4 puentes y 5 ladrillos (precio alto: las casas grandes se llevan todos los brazos)
+- Un mercenario por un día: 4 torres y 2 puentes (precio alto: el lugar es rico)
+
+### Hecho aquí
+
+- Un abrigo a medida: 10 torres y 5 puentes (precio alto: el lugar es rico)
+- Una carga de madera: 1 torre y 5 puentes (precio alto: el lugar es rico)
+
+- **Días de mercado:** Todos los días, desde el alba hasta el anochecer; el mercado grande es el primer día de la semana
+- **Dónde:** En la plaza mayor
+- **Lo que más se vende:** Telas finas y lujos; pescado y sal
+- **Gran feria:** Cada año se celebra una gran feria durante «El Día de las Medidas Justas» (primavera)
+
+## COMERCIO
+
+### Hace y vende
+
+- Ropa: el gremio fija el ancho, el peso y el precio; las mejores partidas se reservan para Castrum Decimum.
+- Madera: se apila un año a secar antes de que nadie la compre; lo que sobra va a Hamon's Tor.
+- Joyas: una caja pequeña de joyas vale el jornal de una temporada; los mercaderes las pagan por adelantado y se las llevan a Lal'raz.
+- Cuero: se aclara en el río, aguas abajo del agua de beber; los tratantes cuentan con Zassen para colocarlo.
+- Miel: el templo aparta una medida antes de que nadie venda; vienen compradores de Ad Ostia a buscarla.
+
+### Compra
+
+- Vino: casi todo lo que se gasta aquí viene de Zassen.
+- Armas: si el sendero de Hamon's Tor se anega o se cierra, toca apañarse sin ellas.
+- Grano: se paga lo que pidan, refunfuñando contra Lal'raz.
+- Cáñamo: los tratantes de Castrum Decimum lo traen y se van con la bolsa llena.
+- Piedra: los tenderos la hacen traer de Ad Ostia.
+
+### Apunte comercial
+
+- El comercio está en manos de la Balanza Verde: no hay compra grande sin su conocimiento.
+- En el día sagrado no se compra ni se vende, y la norma se cumple.
+
+## COMER Y BEBER
+
+### Qué se come
+
+- Queso adobado de cabra
+  - No lleva más que algas, eneldo y paciencia; las tripulaciones se lo llevan al hacerse a la mar.
+- Queso adobado de vaca
+  - Se hace con setas y algo de romero; se come de una fuente común puesta en el suelo.
+- Budín especiado de moras
+  - Se sirve con miel y manzana aparte; cada familia jura que su receta es la buena.
+- Pasta para untar adobada de mejillones al estilo Kentian
+  - Lleva zanahorias y ortigas; aquí nadie se cansa de ella, o nadie lo confiesa.
+- Guiso espeso de cordero
+  - Se prepara con hierbas del monte y se remata con enebro; se vende en tableros mientras dura «El Día de las Peticiones».
+- Empanada tostada de perdiz al estilo Kentian
+  - Lleva sebo de carnero y cebolla a manos llenas; los mercaderes cierran sus mayores tratos con ella delante.
+
+### Qué se bebe
+
+- Hidromiel
+  - Miel que ha fermentado todo el invierno; se bebe tarde, acabada la jornada.
+- Agua de cebada
+  - Fresca, sencilla y buena para la resaca; es lo que la gente pide sin mirar la pizarra.
+- Té negro
+  - Fuerte, y endulzado por quien puede; se guarda para las visitas.
+- Cerveza de raíces
+  - Burbujeante, picante y casi sin alcohol; es lo que se bebe con cualquier comida.
+  - La jarra cuesta 6 ladrillos.
+
+### Tabernas y posadas
+
+- Las Siete Jarras (taberna)
+  - Especialidad de la casa: Croquetas de sardina al rescoldo. Dicen que el secreto está en añadir sebo de carnero y berros.
+  - Criados de casas grandes que repiten lo que han oído.
+  - Una comida aquí: 8 ladrillos.
+- El Zaguán de la Bellota Alegre (posada)
+  - Especialidad de la casa: Vino de abedul. Sangrado al empezar la primavera, claro y apenas dulce.
+  - Escribanos y oficinistas que hablan en voz baja.
+  - Una comida aquí: 8 ladrillos.
+- El Pino de la Casa (posada)
+  - Especialidad de la casa: Estofado especiado de setas al estilo Kentian. No lleva más que sal gorda, guisantes secos y paciencia.
+  - Gente variada y callada que va a lo suyo.
+  - Una comida aquí: 8 ladrillos.
+
+### En la mesa
+
+- La gente Kentian no come la primera pesca de la primavera, que devuelve al agua.
 
 ## RELATO (LORE)
 
@@ -264,9 +513,9 @@ palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeria
 LUGARES EMBLEMÁTICOS:\
 templo central, complejo portuario, gran palacio, museo, gran biblioteca, distrito de los monumentos, puertas, teatro
 
-Millminster es la capital del estado de Kingdom of Launland. Se halla en Millminster County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Faith of the God of Time, que venera a Swein, The Wise. Launland es rival de Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire. Los lugares más cercanos son Hamon's Tor (a 336 km al este, por un sendero), Zassen (a 1.050 km al este) y Lal'raz (a 1.122 km al este). Su escudo se blasona de púrpura, un billete de plata. El nombre Millminster significa "ciudad del molino".
+Millminster hace de capital del estado de Kingdom of Launland. Se encuentra en Millminster County, y las tierras de su entorno son de bosque caducifolio templado. Su gente pertenece a la cultura Kentian, y la fe de aquí es Faith of the God of Time, que reverencia a Swein, The Wise. Launland compite con Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire. Los lugares más próximos son Hamon's Tor (a 336 km al este, por un sendero), Zassen (a 1.050 km al este) y Lal'raz (a 1.122 km al este). Su escudo se blasona de púrpura, un billete de plata. El nombre Millminster se traduce como "ciudad del molino".
 
-Una muralla rodea Millminster. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+Una muralla ciñe Millminster. No hay mapa de sus calles y edificios, así que el narrador los dibuja a su gusto.
 
 COMUNIDAD:
 
@@ -284,87 +533,168 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:\
-El Cincel Fino, una alfarería, merece una mención. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
+El Cincel Fino es un nombre que conviene conocer: una alfarería. Junto a la puerta hay un barril de agua y de un clavo cuelga un trapo empapado en aceite, y el olor de ambos es la firma del taller. Se dice que una herramienta muy vieja, pasada de mano en mano y reparada tantas veces que no queda nada de la original, sigue siendo la misma.
 
-Las Siete Jarras es una taberna. Quien atiende la taberna recibe a los forasteros con una pregunta en vez de una bebida y anota la respuesta en una pizarra. Una disputa por un guiso acabó una vez con los dos bandos compartiendo la olla, y la receta no ha cambiado desde entonces.
+Una taberna se llama Las Siete Jarras. La única ventana es redonda y no tiene cristal; de noche se cierra con un postigo en forma de luna. Hace décadas dos clientes jugaron un barril a cuál de ellos moriría antes, y la apuesta sigue sin saldarse porque ninguno cede.
 
-Cualquier visitante oirá hablar de la Moneda Plateada, una casa de banca. Una balanza preside el mostrador, y a los visitantes se les pesa en moneda solo tras haberlos pesado con la mirada. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.
+Otro lugar que conviene conocer es El Cofre Paciente, una casa de banca. Nadie alza la voz, y el sonido más fuerte es el rasgueo de las plumas. Una moneda que siempre cae de canto se exhibe en una vitrina, y se dice que quien la tuvo era de una cautela extraordinaria.
 
-Una compañía de guardias lleva el nombre de la Linterna Severa. Cada contratado lleva una pequeña ficha de madera con un número, y quien dirige la compañía reconoce cada ficha por el peso. Un duelo entre dos miembros se resolvió aquí dejando que cada uno custodiara la puerta del otro una noche, y la costumbre de intercambiar puestos permanece.
+Una compañía de guardias lleva el nombre del Estandarte Vigilante. Sobre el mostrador cuelga un cartel sencillo: «guardamos lo que se nos dice que guardemos, y nada más». Se cuenta una historia extraña de un guardia que contestó a una llamada a medianoche y nunca ha dicho quién era.
 
-Otro nombre conocido es La Polilla Gris, una guarida de ladrones. Una sola vela arde en la ventana de una sala que por lo demás se mantiene a oscuras, y no se espera que los visitantes pregunten por ella. Se dice que un mapa clavado en la pared del fondo muestra dónde está escondido cada secreto de la casa, aunque la mitad es deliberadamente falsa.
+El Susurro Callado es una guarida de ladrones, y merece una visita. Se pide a los clientes que dejen el sombrero, y se les devuelve cambiado, lo cual los anfitriones consideran una cortesía. Alguien que intentó robar el lugar encontró todos los cajones abiertos y todos los objetos de valor ya desaparecidos, y se fue bastante confuso.
 
-La Catedral de la Semilla Olvidada merece una mención. Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa. La primera piedra la puso una constructora que lo había perdido todo, y los fieles dicen que cada muro nuevo que levantó sostuvo al anterior. Sus guardianes siguen Faith of the God of Time, que venera a Swein, The Wise.
+La Catedral de la Lluvia Fiel es un lugar sagrado. Un viejo grabado de la vida de la figura protectora está clavado en la pared, con las esquinas ennegrecidas por los pulgares de incontables lectores. Una lámpara encendida por alguien que no volvió sigue ardiendo, y el aceite se paga con regalos anónimos que se dejan en el alféizar. Sus guardianes siguen Faith of the God of Time, en la que se honra a Swein, The Wise.
 
 GENTE:\
-Lemar Skarmoor, de 38 años, es el rey constitucional de Millminster. Quien lo conoce nota que recibe de pie a quien viene a pedir, para que nadie se eternice. Aspira a viajar a un lugar donde nadie conozca su nombre. Es de la familia Skarmoor, de sangre noble, y comparte casa con su esposo.
+Enora Kerrmoor tiene 31 años y ejerce el gobierno de Millminster como reina constitucional. Quien la conoce nota que barre el umbral dos veces al día, haga el tiempo que haga. Tiene la intención de cruzarse con un viajero fantasmal en el camino y ser cortés. Nació en la familia Kerrmoor, de sangre noble, y vive con su esposo y dos hijos.
 
-Olrina Oakhalvane, una mujer de cincuenta y pocos, es la comandante de la guardia urbana, a cargo del orden en Millminster. Los Oakhalvane, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos. Sabe recitar el tiempo que hizo cada día del último año si se lo piden. Daría lo que fuera por conocer a alguien que haya leído todos los libros que tiene.
+Entre quienes cuentan aquí está Dervon Quillmar, de 58 años, que guarda la paz en Millminster como comandante de la guardia urbana. Pertenece a la familia Quillmar, gente corriente, y mantiene casa con una hija de 27 años. Quiere pasar un día entero sin que nadie lo moleste. Quien trata con él aprende pronto que deja cada juego cuando va ganando y cada discusión cuando va perdiendo.
 
-Amelin Skelmar tiene 46 años y dirige el culto de la Catedral de la Semilla Olvidada como prelada. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Skelmar, gente corriente, y vive con su esposa, su madre y un hijo de 18 años. Se ha propuesto ser escuchado por alguien que no cree.
+A los 69 años, Korvan Lundmar es prelado de la Catedral de la Lluvia Fiel y dirige allí el culto. Los Lundmar, su familia, son gente de oficio. En su casa tiene a su esposa, su padre y una hija de 34 años. Es difícil no darse cuenta de que se come la manzana con el corazón y todo, y advierte a otros que no lo hagan. Tarde o temprano pretende encontrar una hora tranquila cada día para rezar, por ocupado que esté.
 
-A los 58 años, Ilmar Sundrake es el alfarero del Cincel Fino. Es de la familia Sundrake, gente de oficio, y comparte casa con una hija de 26 años. Es alguien que lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Quiere demostrar que un viejo rival estaba equivocado.
+Ubrik Juldrake ha visto pasar 59 inviernos y es ladrillero y lleva El Cincel Fino. Nada le gustaría más que hacer una venta a alguien que entró solo para resguardarse de la lluvia. Nadie duda de que lleva una bolsita de lavanda seca y la huele antes de cada reunión difícil. Es de la familia Juldrake, gente de oficio, y comparte casa con una hija de 29 años.
 
-Ronan Redbrake lleva Las Siete Jarras como tabernero. Es un hombre de treinta y pocos. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Redbrake, su familia, son gente de oficio. En su casa tiene a un hijo de 1 año. Lo que más desea es ganarse la confianza del cliente más duro de la región.
+Calrek Drerund, con 29 años, es el dueño de la cervecería de las Siete Jarras. Anhela contar a los vecinos de un matón lo que ha estado haciendo. Viene de la familia Drerund, gente de oficio, y comparte su mesa con su esposa. Dicen que tararea una melodía distinta para cada oficio, y las mezcla cuando está cansado.
 
-Ulrica Darbrek, de 35 años, está al frente de la Moneda Plateada como banquera. Tiene una carcajada que se oye desde muy lejos. Aspira a ver crecer el negocio más allá de una sola casa. Nació en la familia Darbrek, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
+Mondrin Velmoor, un hombre de cuarenta y tantos, lleva El Cofre Paciente como cambista. Hay algo que conviene saber: vende todo con una anécdota que no puede ser cierta. Ha decidido ver toda la calle engalanada con cintas para una boda. Es cabeza de la familia Velmoor, mercaderes, y tiene a su padre en casa.
 
-Hedra Carvane, una mujer de cuarenta y tantos, es la capitana de compañía de la Linterna Severa. Lo primero que se nota es que habla con una mano siempre cerca del cinto. Es de la familia Carvane, gente de pocos recursos, y comparte casa con su madre. Daría lo que fuera por atrapar a quien siempre se escurre.
+Aquí vive Ulmon Danovik, de 43 años, que administra El Estandarte Vigilante como pagador de la compañía. La familia Danovik, gente corriente, es la suya, y bajo su techo tiene a una hija de 27 años. Es, sobre todo, alguien que observa las suelas de los zapatos de quien pasa y sabe por dónde ha andado. Se ha propuesto calmar a un borracho sin un golpe y acompañarlo a casa.
 
-Odmar Hartbrek tiene 37 años y lleva La Polilla Gris como dueño de la guarida. Es alguien que rechaza la primera taza que le ofrecen y acepta siempre la segunda. Se ha propuesto recuperar la confianza de alguien a quien falló. Los Hartbrek, su familia, son gente de pocos recursos. En su casa tiene a su esposa.
+Korvella Lorenik es una mujer de unos treinta y cinco, y tiene a su cargo El Susurro Callado como maestra ladrona. De ella se dice que pesa cada moneda en una balanza minúscula que lleva para ello. Su hogar lo comparte con su padre. Los Lorenik son gente de pocos recursos. Aspira a encontrar el lugar que describió un viajero, tal como lo describió.
+
+Durbal Pruness, de 35 años, no ejerce cargo oficial en Millminster, aunque, como pintor, a menudo le piden consejo. Daría lo que fuera por recuperar el uso de una mano que se lastimó hace mucho. Es esa clase de persona que se corta el pelo sin ayuda y enseña el resultado con desafío. Encabeza a la familia Pruness, gente de oficio, y vive con su esposa y tres hijos.
+
+Garvard Yarkoven no tiene mando oficial en Millminster, pero, como escribano público, su palabra pesa. Tiene 49 años. Enseguida se aprende que sale al alba «para ganarle al calor» y llega pasado mediodía, de mal humor. Vive con la esperanza de poder acampar una noche junto a las ruinas que todos evitan. Es de los Yarkoven, gente de oficio. Vive con su esposa y tres hijos.
+
+Conviene preguntar por Dunric Zanvard, un hombre de unos cincuenta y cinco, que no ocupa ningún cargo en Millminster, pero, como capitán de mercenarios, es a quien todos acuden. Vive con su padre, dentro de la familia Zanvard, gente corriente. Busca la manera de probar el vino del año de mejor cosecha. Se quita los guanteletes solo para comer y para dar la mano.
+
+Salvine Denholt no lleva título en Millminster, pero, como vieja mendiga, habla en nombre de muchos. Es una mujer ya mayor. Comparte techo con una hija de 30 años: la familia Denholt, gente de pocos recursos. Lo primero que se nota es que dice «ya te lo dije» con voz dulce, que es peor. Más que nada, quiere remendar una red tan bien que los peces se rindan.
+
+Gaudrena Tellmar (59) no tiene cargo en Millminster, pero, como rica mercader, es a quien todos escuchan. Lo que más desea es encontrar un perfume que huela exactamente a un verano que ya no está. Es alguien que ha cerrado la tienda un día para asistir a la boda de un cliente. Nació en la familia Tellmar, mercaderes, y vive con su esposo.
+
+Kalmero Dremond tiene 61 años y no tiene rango en Millminster, pero, como cambista, se le hace caso igualmente. Sueña con el día en que pueda saltar el arroyo que nadie ha saltado nunca. Pertenece a la familia Dremond, mercaderes, y mantiene casa con su esposa y un hijo de 33 años. Quien lo conoce nota que bebe cualquier vino siempre que le llamen «una cosita del valle».
+
+Entre quienes cuentan aquí está Ferran Colgarn, de 45 años, que no ejerce cargo oficial en Millminster, aunque, como carretero, a menudo le piden consejo. Quien trata con él aprende pronto que tiene un gran oído para una melodía desafinada y mal oído para una mentira. Tiene la intención de cantar afinado una vez, delante de la gente. Los Colgarn, su familia, son gente corriente. En su casa tiene a su madre.
+
+A los 67 años, Kolben Dalmoor no tiene mando oficial en Millminster, pero, como herbolario, su palabra pesa. Es de la familia Dalmoor, gente corriente, y comparte casa con su madre. Es difícil no darse cuenta de que va con un perro pegado a los talones al que nadie ha oído ladrar. Quiere descubrir el secreto de un componedor de huesos guardado durante generaciones.
+
+Isdor Fanmond ha visto pasar 62 inviernos y no ocupa ningún cargo en Millminster, pero, como estudioso sin cátedra, es a quien todos acuden. Nadie duda de que tiene un sombrero para cada humor y se le ha visto con cuatro en una tarde. Viene de la familia Fanmond, gente corriente, y comparte su mesa con su padre. Tarde o temprano pretende saber qué fue de alguien con quien compartió camino.
+
+Gundar Velmoor, con 65 años, no lleva título en Millminster, pero, como cabeza de una familia antigua, habla en nombre de muchos. Nada le gustaría más que llenar el desván de algo que no sean ratones. Dicen que canta el estribillo un compás tarde, a propósito, para que se advierta. Es el padre de Mondrin Velmoor, cabeza de la familia Velmoor.
+
+Arlisa Fosmere, una mujer de cincuenta y pocos, no tiene cargo en Millminster, pero, como trampera, es a quien todos escuchan. Hay algo que conviene saber: nunca mira atrás al irse de un lugar, «porque estropea la partida». Anhela ver pasar una helada dura sin perder ni una plantita. La familia Fosmere, gente corriente, es la suya, y bajo su techo tiene a una hija de 29 años y un nieto.
 
 FACCIONES:\
-La Campana Fiel es una orden religiosa de Faith of the God of Time que dirige Amelin Skelmar, prelada. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. La Campana Fiel y El Cisne Plateado se sientan a la misma mesa cuando hay algo que repartir. Ilmar Sundrake ha rechazado todas las ofertas de los rivales de la Campana Fiel.
+La cabeza de la Campana Callada, una orden religiosa de Faith of the God of Time, es Korvan Lundmar, prelado. Es una de las voces más fuertes del lugar. A las claras, intenta ganarse a los jóvenes que faltan a los oficios. La Campana Callada pagó la multa que habría disuelto a la Cortina Negra, y guarda su carta como garantía.
 
-Ronan Redbrake, tabernero, dirige El Cepillo Rojo, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Ilmar Sundrake entre sus miembros. Es una de las voces más fuertes del lugar. El Cepillo Rojo firmó con La Moneda Blanca un papel que ahora desearía haber leído. El Cisne Plateado pagó los entierros de los miembros del Cepillo Rojo muertos en un mal año y aún no ha pedido que se lo devuelvan.
+Los Cuencos Abiertos son una hermandad de mendigos que dirige Salvine Denholt, vieja mendiga. Son una de las voces que cuentan. Pretenden abrir un pequeño puesto donde los cojos vendan bagatelas.
 
-Al frente del Perro Verde, un círculo de la guardia, está Hedra Carvane, capitana de compañía. Quiere dar con quien ha estado forzando las cerraduras de los almacenes. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Los Jinetes de la Almenara son una compañía de guardacaminos. Su responsable es Ferran Colgarn, carretero. Esperan saber quién avisa a los ladrones cuando viene una carreta rica. Su palabra llega bastante más lejos que su puerta. Entre sus miembros está Dunric Zanvard. Los Jinetes de la Almenara ocupan su lugar de reunión en las condiciones que fijó La Balanza Verde.
 
-La Moneda Blanca es una compañía de mercaderes que dirige Ulrica Darbrek, banquera. No es la voz más fuerte ni la más débil. Su objetivo declarado es comprar los almacenes que están vacíos. Cuenta con Ilmar Sundrake entre sus miembros.
+Garvard Yarkoven, escribano público, dirige La Compañía de la Pluma Fina, una cofradía de escribanos públicos. Se ha propuesto escribir las peticiones de los pequeños agricultores que buscan un alquiler justo. Tiene su peso en el lugar. Korvella Lorenik se casó en la sede de la Compañía de la Pluma Fina y defiende ese lugar cada vez que lo desprecian.
 
-Lemar Skarmoor, rey constitucional, dirige El Cisne Plateado, un partido de la corte. Por ahora trabaja para recibir las tierras de una familia caída en desgracia. Entre los suyos está Odmar Hartbrek. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya.
+Gundar Velmoor, cabeza de una familia antigua, es quien encabeza Las Parteras del Umbral, un círculo de parteras y sabias. Tienen su parte de voz en el lugar. No ocultan que quieren guardar los secretos de cada familia cuyos hijos ha asistido el círculo. Las Parteras del Umbral y Los Hacedores de Hoyos de la Hora Callada discrepan sobre a cuál de los dos grupos iba dirigida una vieja carta.
 
-Hay lazos entre vecinos que todo el mundo conoce. Odmar Hartbrek y Olrina Oakhalvane se enemistaron por un libro prestado que nunca volvió. Lemar Skarmoor cumple las órdenes de Ulrica Darbrek antes de que acaben de darse. Hedra Carvane debe a Odmar Hartbrek una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa.
+Isdor Fanmond, estudioso sin cátedra, habla en nombre de la Luna de Cobre, un círculo de alquimistas. Se hace oír, aunque sin alzar mucho la voz. Su propósito declarado es trasladar el taller lejos de los vecinos que se quejan del humo.
+
+La Balanza Verde es una compañía de mercaderes. A su cabeza está Mondrin Velmoor, cambista. Estos días se afana en asumir el patronazgo del hospicio y de los pobres que lo llenan. Pocos la temen, y unos cuantos cuentan con ella. Entre los suyos está Kalmero Dremond.
+
+La Compañía del Sótano y el Desván, una liga de cazarratas, sigue la guía de Kolben Dalmoor, herbolario. Lo que busca es fijar una norma para las trampas para que ningún gato salga herido. No es un gran poder, pero tampoco es nada.
+
+Al frente de la Cortina Negra, un partido de la corte, está Enora Kerrmoor, reina constitucional. Puede contar con Ubrik Juldrake, Kalmero Dremond y Durbal Pruness. Por ahora trabaja para ver concertado un matrimonio que una a dos grandes familias. Tiene la última palabra en casi todo lo que importa. Calrek Drerund debe a la Cortina Negra el precio de un caballo que le sacó de un apuro.
+
+Los Hacedores de Hoyos de la Hora Callada responden ante Ulmon Danovik, pagador de la compañía. Son una hermandad de sepultureros. Su voz es débil, y pocos se vuelven a oírla. Cuentan a Dunric Zanvard entre los suyos. Su objetivo declarado es saber quién yace en la tumba sin nombre más allá del seto.
+
+Hay lazos entre vecinos que todo el mundo conoce. Kolben Dalmoor pidió prestado a Mondrin Velmoor el coste de un banquete de bodas y lo devuelve moneda a moneda. Korvan Lundmar nunca devolvió la visita que Durbal Pruness le hizo cuando se quemó la casa de Korvan Lundmar. Garvard Yarkoven confía a Isdor Fanmond la llave del arcón, e Isdor Fanmond nunca le ha dado motivo para arrepentirse. Ferran Colgarn trabaja con Ubrik Juldrake desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Dunric Zanvard debe a Dervon Quillmar el trabajo de reconstruir un muro de huerto que derribó el carro de Dunric Zanvard. Durbal Pruness recibió una paliza destinada a Dunric Zanvard y no pidió nada a cambio.
+
+FIESTAS Y COSTUMBRES:\
+El Día de las Medidas Justas (primavera): Todas las balanzas, pesas y medidas de Millminster se llevan a la plaza mayor y un funcionario las contrasta con el patrón. Las falsas se rompen en público, y las honradas reciben una cinta para colgar en el puesto. Al frente de los actos está La Balanza Verde.
+
+El Día de las Puertas Abiertas (primavera): Durante un día no se cierra ninguna puerta de Millminster, y cualquier vecino puede entrar, sentarse y recibir una taza de lo que haya en la casa. Se supone que las disputas se arreglan en el umbral, y en cada alféizar se deja un puñado de sal.
+
+El Día de los Aprendices (verano): Durante un día los aprendices de Millminster dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices. Este año un maestro se ha negado a prestar sus herramientas y los aprendices están enfurruñados.
+
+El Día de las Peticiones (otoño): Quien gobierna Millminster se sienta en la sala grande de la mañana a la noche, y cualquier súbdito que ponga por escrito una petición puede llevarla para que se lea en voz alta. Las raras, las pequeñas y las sentidas se responden el mismo día, y las demás reciben la promesa de una respuesta antes de que acabe el año. Se espera que asista Enora Kerrmoor (reina constitucional), que gobierna Millminster. Este año han sobrado tantas peticiones del año pasado que la corte quizá no pueda con ellas.
+
+Costumbres:
+
+- En la corte, la profundidad de una reverencia indica el rango, y los vecinos de Millminster se saludan en la calle con la misma medida. Al forastero que se inclina demasiado se le supone vendiendo algo.
+- El portero del Cofre Paciente hace sonar cada moneda que se le lleva sobre una piedra-campana, y se dice que el sonido cuenta su historia. A la moneda que suena apagada se le devuelve con un cortés pesar.
+- Los miembros de la Luna de Cobre nunca dejan un horno sin vigilar y nunca contestan a una llamada mientras uno arde, así que el visitante se queda esperando en el escalón. Los vecinos han aprendido a captar la indirecta y volver más tarde.
 
 RUMORES:\
-1\. Los escribientes dicen que las cuentas de la tesorería cuadran hasta la última moneda, y eso es justo lo que les inquieta.\
-2\. Cada semana se enciende una vela en la Catedral de la Semilla Olvidada por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.\
-3\. Las monedas que se gastan estos días en Las Siete Jarras no las acuñó ninguna ceca de la región, y no dejan de aparecer en otras manos.\
-4\. Más gente de la habitual sale llorando de los oficios de la Campana Fiel, y nadie dice qué se predicó.\
-5\. La gente vigila a las familias Carvane y Hartbrek: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
+1\. Se dice que el mago ha dejado de vender amuletos, y que la gente ha empezado a sospechar que algo ha salido mal.\
+2\. Cada semana se enciende una vela en la Catedral de la Lluvia Fiel por una persona que nadie de la congregación ha oído nombrar jamás, y nunca la enciende la misma mano.\
+3\. Un cliente en El Cofre Paciente pagó por completo una deuda que se daba por perdida, y un encargado le dio las gracias ante todos, y luego huyó.\
+4\. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.\
+5\. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
 
-1\. Un falsificador cuadra los libros cada noche con dinero prestado por una casa de banca, que ahora lo tiene en sus manos. Cualquier auditoría lo revelaría. El falsificador quiere salirse y nombrará a los banqueros si lo protegen.\
+1\. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.\
 2\. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.\
-3\. Una banda de contrabandistas trae moneda extranjera por la frontera y la gasta en pequeñas cantidades, en la taberna y en otros sitios, antes de que la rastreen. Un mercader a quien pagaron con ella quiere encontrar a la banda. Cabe seguir las monedas hasta su origen, o vender a la banda el nombre del mercader.\
-4\. Amelin Skelmar dirige La Campana Fiel con un solo objetivo: cobrar los diezmos atrasados desde hace tres años. Actúa ayunando en público hasta que se oigan sus peticiones. Un sermón nuevo lleva a los fieles hacia lo que quiere La Campana Fiel. Es sincero y peligroso; quien lo conteste con desprecio perderá a la gente, y quien lo haga con razones quizá la gane.\
-5\. Cada familia tiene un criado que informa a la otra, y cada una cree ser la única que escucha. El vínculo entre Hedra Carvane y Odmar Hartbrek lo conoce todo el mundo, pero no lo que cada cual le pide al otro en privado. Los criados servirían para hacer llegar un mensaje, o una mentira si alguien se los gana.
+3\. Le habían pagado para hacerlo un rival del deudor, que quería humillar al acreedor del deudor. El pago era una trampa: el dinero estaba marcado y se rastreó hasta un robo. La casa es ahora investigada en silencio. Cabe hallar al rival, o avisar al deudor.\
+4\. Korvan Lundmar dirige La Campana Callada con un solo objetivo: ganarse a los jóvenes que faltan a los oficios. Actúa negándose a bendecir una boda hasta que se arreglen las viejas riñas. En el cruce se paga una deuda de la orden a alguien que no puede ser nombrado. La linterna es la señal para que se acerque. Quien tome la linterna recibirá lo que iba para otro.\
+5\. La Compañía de la Pluma Fina, que dirige Garvard Yarkoven, quiere escribir las peticiones de los pequeños agricultores que buscan un alquiler justo. Actúa llevando un taburete, un pupitre y una pluma de repuesto a la gran feria. El cliente es un hombre que desea enviar una carta que nadie pueda leer, y el escribano la escribe con una letra que no se puede copiar. Los enemigos del hombre pagarían por el nombre del escribano. El escribano ha rechazado un soborno y tiene miedo.
 
 SECRETOS:
 
-- Lemar Skarmoor (rey constitucional): Habla a solas con un amigo muerto.
-- Olrina Oakhalvane (comandante de la guardia urbana): Guarda la llave de una casa que no es suya.
-- Amelin Skelmar (prelada): Dio una bendición que no sentía.
-- Ilmar Sundrake (alfarero): Tiene una deuda de honor con gente que ya ni la recuerda.
-- Ronan Redbrake (tabernero): Guarda un mechón de pelo en un medallón y dice que es un amuleto.
-- Ulrica Darbrek (banquera): Va perdiendo el oído y lee los labios para disimularlo.
-- Hedra Carvane (capitana de compañía): Tiene un juego de llaves de repuesto que no consta en ningún registro.
-- Odmar Hartbrek (dueño de la guarida): Huyó una vez de algo y deja que los demás lo llamen valor.
+- Enora Kerrmoor (reina constitucional): Destituyó a un oficial querido por razones que solo explica un rencor privado.
+- Dervon Quillmar (comandante de la guardia urbana): Hace trampas en un juego de habilidad que se disputa cada año por un premio pequeño, y gana.
+- Korvan Lundmar (prelado): Sabe la receta de un tinte, un veneno o un pan, y cuál de los tres es secreto.
+- Ubrik Juldrake (ladrillero): Vende a cierto cliente a un precio que no cubre ni el coste, por razones que no dice.
+- Calrek Drerund (dueño de la cervecería): Tiene una enfermedad lenta que se extiende desde la mano izquierda, y ha empezado a escribir con la derecha.
+- Mondrin Velmoor (cambista): Escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo.
+- Ulmon Danovik (pagador de la compañía): Cubre todos los espejos de la casa en el aniversario de un suceso que no nombra.
+- Korvella Lorenik (maestra ladrona): Arrastra una enfermedad lenta y piensa ocultarla hasta que esté recogida la cosecha.
+- Durbal Pruness (pintor): Guarda en el desván un caballito de madera que perteneció a alguien que luego se hizo famoso por su mala fama.
+- Garvard Yarkoven (escribano público): Copia la obra de un artesano famoso y la firma, y ha empezado a creérselo.
+- Dunric Zanvard (capitán de mercenarios): Ha aceptado un duelo por el honor de un amigo, y espera que la otra parte no se presente.
+- Salvine Denholt (vieja mendiga): Es quien denuncia en anónimo los fallos de cierto funcionario, y el funcionario es un amigo.
+- Gaudrena Tellmar (rica mercader): Da peso corto los viernes, cuando los compradores tienen prisa.
+- Kalmero Dremond (cambista): Compra barato a vendedores desesperados que no saben que el comprador tiene un encargo fijo a diez veces el precio.
+- Ferran Colgarn (carretero): Tiene un acuerdo con un jefe de bandoleros para que no lo roben, a cambio de un favor sin nombre.
+- Kolben Dalmoor (herbolario): Ha preparado una pócima que hace dormir tres días y la usa para aliviar penas, no para curar.
+- Isdor Fanmond (estudioso sin cátedra): Guarda un hueso de un lugar sagrado que nunca debió salir de allí.
+- Gundar Velmoor (cabeza de una familia antigua): Compra pescado a un furtivo y lo vende como captura de una barca con licencia.
+- Arlisa Fosmere (trampera): Juró no volver a pisar cierta casa, y tiene que dar un largo rodeo para evitarla.
 
 FACCIONES EN ACCIÓN:
 
-- La Campana Fiel: actúa ayunando en público hasta que se oigan sus peticiones. Influencia 4 de 5.
-- El Cepillo Rojo: actúa señalando ante todo el mercado a quien rompe las normas. Influencia 4 de 5.
-- El Perro Verde: actúa adiestrando gratis a los jóvenes del lugar. Influencia 3 de 5.
-- La Moneda Blanca: actúa prestando sumas pequeñas que nadie puede devolver a tiempo. Influencia 3 de 5.
-- El Cisne Plateado: actúa manteniendo al soberano entretenido y bien informado. Influencia 5 de 5.
+- La Campana Callada: actúa negándose a bendecir una boda hasta que se arreglen las viejas riñas. Influencia 4 de 5.
+- Los Cuencos Abiertos: actúan enviando a los más jóvenes a hacer recados a los tenderos. Influencia 3 de 5.
+- Los Jinetes de la Almenara: actúan escoltando las carretas lentas en columna. Influencia 4 de 5.
+- El Quinto Naipe (oculto: un círculo de apostadores), dirigido por Calrek Drerund con Korvella Lorenik. Quiere dar trabajo a quienes los dados dejaron sin nada. Actúa haciendo prometer silencio a cada perdedor ante una copa de vino. Influencia 4 de 5.
+- La Compañía de la Pluma Fina: actúa llevando un taburete, un pupitre y una pluma de repuesto a la gran feria. Influencia 3 de 5.
+- Las Parteras del Umbral: actúan transmitiendo el oficio de madre a hija y de tía a sobrina. Influencia 3 de 5.
+- La Luna de Cobre: actúa cambiando polvos raros con viajeros de paso por las cosas más extrañas. Influencia 2 de 5.
+- La Balanza Verde: actúa vendiendo por debajo del precio hasta que los demás ceden. Influencia 2 de 5.
+- La Compañía del Sótano y el Desván: actúa sellando los viejos agujeros con piedra y mortero. Influencia 2 de 5.
+- La Cortina Negra: actúa susurrando al soberano en el momento que más importa. Influencia 5 de 5.
+- Los Hacedores de Hoyos de la Hora Callada: actúan alisando la tierra sobre una tumba nueva con el plano de la pala. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
 
-- Deuda: El Cisne Plateado abasteció a crédito al Perro Verde durante un invierno duro.
-- Chantaje: Amelin Skelmar sabe quién es en realidad Hedra Carvane, y ella paga para que siga siendo así.
-- Chantaje: Olrina Oakhalvane pagaría muy caro por una carta de su puño y letra que Ronan Redbrake guarda bajo llave.
+- Alianza: La Compañía del Sótano y el Desván y Los Cuencos Abiertos se intercambian favores en una cuenta que ninguno lleva del todo limpia.
+- Deuda: La Compañía de la Pluma Fina vendió a los Jinetes de la Almenara toda su producción de un año y solo ha entregado la mitad.
+- Deuda: La Luna de Cobre debe al Quinto Naipe un barril de aceite para lámparas cada temporada por un viejo favor.
+- Rivalidad: El Quinto Naipe y La Balanza Verde compiten por hacer el mayor donativo al templo cada año.
+- Rivalidad: Gaudrena Tellmar y Salvine Denholt sobresalen en el mismo oficio, y cada cual dice que la otra persona le copia.
+- Viejo rencor: Kalmero Dremond vendió un buey enfermo a Enora Kerrmoor y nunca pidió perdón.
+- Alianza: Arlisa Fosmere y Ulmon Danovik caminaron tres días para recuperar un carro robado y volvieron con el carro y con un respeto duradero.
+- Rivalidad: Durbal Pruness y Gundar Velmoor afirman cada cual haber abierto el viejo sendero hacia el pasto de altura.
+- Alianza: La Luna de Cobre y La Balanza Verde sostienen un arca común para costear una fiesta que reclaman como propia.
+- Alianza: Las Parteras del Umbral y El Quinto Naipe se guardan mutuamente las mercancías, secas y a salvo, cuando los caminos están malos.
+- Rivalidad: Arlisa Fosmere y Kolben Dalmoor tienen huertos a ambos lados de un seto y compiten por la primera fruta madura de cada año.
+
+VERDAD DE LAS LEYENDAS:
+
+- El Cincel Fino: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.
+- Las Siete Jarras: Un antiguo juramento de la Balanza Verde obliga a sus miembros a vigilar las Siete Jarras cada año la noche del suceso, y ninguno sabe decir de qué.
+- El Cofre Paciente: En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Millminster.
+- El Estandarte Vigilante: Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Kolben Dalmoor ya ha ido a verlo.
+- El Susurro Callado: Quien gobierna Millminster fomenta el cuento porque mantiene a la gente lejos del Susurro Callado después del anochecer, lo que le conviene para un asunto privado.
+- Catedral de la Lluvia Fiel: Dentro de la Luna de Cobre los enterradores saben que la tumba del cuento se cavó dos veces, y cuál de las dos está vacía.
 
 ## Poblaciones cercanas de este mundo
 
@@ -373,3 +703,11 @@ RELACIONES SECRETAS:
 - [Lal'raz](1-lal-raz.md) (a 1.122 km al este)
 - [Ad Ostia](2-ad-ostia.md) (a 1.227 km al este)
 - [Castrum Decimum](94-castrum-decimum.md) (a 1.266 km al este)
+
+## Socios comerciales de este mundo
+
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Hamon's Tor](20-hamon-s-tor.md)
+- [Lal'raz](1-lal-raz.md)
+- [Zassen](16-zassen.md)
+- [Ad Ostia](2-ad-ostia.md)

@@ -1,4 +1,4 @@
-"""Content version 18: festivals and customs.
+"""Festivals and customs.
 
 From version 18 every settlement keeps two to four festivals a year (fewer for a hamlet or a fort,
 more for a city or a capital) and one to three local customs. The kinds are catalogued in
@@ -8,19 +8,16 @@ the JSON, no section in the text.
 """
 
 import copy
-import dataclasses
 import json
 import re
 from collections import Counter
 from pathlib import Path
 
 import pytest
-from support import SYSTEM, check_golden, fresh, generate, profile_of
+from support import SYSTEM, fresh, generate
 
-from fantasy_lore import SettlementType, content
+from fantasy_lore import SettlementType
 from fantasy_lore import festivals as fest
-from fantasy_lore.content import since
-from fantasy_lore.content_labels import LABELS
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export import settlement_markdown, settlement_tree, settlements_html
 from fantasy_lore.faction_agreement import agreed, grammar
@@ -68,17 +65,12 @@ def festival_text(f, language: Language) -> str:
 # -- the catalogue -------------------------------------------------------------------------------
 
 
-def test_the_version_is_at_least_eighteen_and_has_a_label():
-    assert content.CONTENT_VERSION >= 18
-    assert LABELS[18] == ("festivals and customs", "fiestas y costumbres")
-
-
-def test_the_pools_are_big_and_every_kind_is_added_in_version_18():
+def test_the_pools_are_big():
     assert len(fest.FESTIVALS) >= 80
     assert len(fest.CUSTOMS) >= 120
     assert len(fest.PATRONS) >= 40
     for pool in (fest.FESTIVALS, fest.CUSTOMS, fest.PATRONS, fest.LEAD_PERSON, fest.LEAD_FACTION):
-        assert {since(option) for option in pool} == {18}
+        assert pool
     assert len({k.key for k in fest.FESTIVALS}) == len(fest.FESTIVALS)
     assert len({k.key for k in fest.CUSTOMS}) == len(fest.CUSTOMS)
 
@@ -189,23 +181,10 @@ def test_the_patrons_and_the_leader_sentences_agree_in_both_languages():
 # -- present from 18, absent before --------------------------------------------------------------
 
 
-@pytest.mark.parametrize("version", [1, 2, 9, 16, 17])
 @pytest.mark.parametrize("stype", list(SettlementType))
-def test_no_version_before_18_has_festivals_or_customs(version, stype):
-    s = SYSTEM.generate_settlement(stype, seed=11, content=version)
-    assert s.content == version and not s.festivals and not s.customs
-    data = settlement_to_dict(s)
-    assert "festivals" not in data and "customs" not in data
-    for language in (EN, ES):
-        assert "FESTIVALS" not in lore_text(s, language) and "FIESTAS" not in lore_text(s, language)
-        full = settlement_full(s, language)
-        assert "FESTIVALS AND CUSTOMS" not in full and "FIESTAS Y COSTUMBRES" not in full
-
-
-@pytest.mark.parametrize("stype", list(SettlementType))
-def test_version_18_has_them_in_every_format(stype):
+def test_they_are_in_every_format(stype):
     s = generate(stype, 7)
-    assert s.content >= 18 and s.festivals and s.customs
+    assert s.festivals and s.customs
     data = settlement_to_dict(s)
     assert len(data["festivals"]) == len(s.festivals) and len(data["customs"]) == len(s.customs)
     for language in (EN, ES):
@@ -236,20 +215,6 @@ def test_obsidian_and_foundry_have_the_block_in_the_settlement_note(fmt, languag
         assert f.name.get(language) in joined
     for c in s.customs:
         assert c.text.get(language) in joined
-
-
-def test_a_whole_world_run_has_them_from_18_only(tmp_path):
-    from test_world_run import run
-
-    for fmt, marker in (("json", '"festivals"'), ("markdown", "FESTIVALS AND CUSTOMS")):
-        new = tmp_path / f"new-{fmt}"
-        run(new, fmt=fmt)
-        pages = [p for p in new.iterdir() if p.stem != "index"]
-        assert pages
-        assert all(marker in p.read_text("utf-8") for p in pages)
-        old = tmp_path / f"old-{fmt}"
-        run(old, fmt=fmt, content=17)
-        assert all(marker not in p.read_text("utf-8") for p in old.iterdir())
 
 
 # -- how many ------------------------------------------------------------------------------------
@@ -643,26 +608,6 @@ def test_a_festival_without_a_hook_has_no_hook_in_the_json():
 # -- nothing else moves --------------------------------------------------------------------------
 
 
-@pytest.mark.parametrize("stype", list(SettlementType))
-@pytest.mark.parametrize("profile", [None, "underhill", "moonlight"])
-def test_a_version_18_settlement_is_the_version_17_one_plus_the_new_section(stype, profile):
-    if profile and stype in (T.TRADING_POST, T.FORTIFICATION):
-        pytest.skip("a map is for the types that have districts")
-    loaded = profile_of(profile) if profile else None
-    for seed in (1, 2, 3, 40, 500):
-        old = SYSTEM.generate_settlement(stype, seed=seed, profile=loaded, content=17)
-        new = SYSTEM.generate_settlement(stype, seed=seed, profile=loaded, content=18)
-        before, after = dataclasses.asdict(old), dataclasses.asdict(new)
-        for key in ("content", "lore", "festivals", "customs"):
-            before.pop(key), after.pop(key)
-        assert before == after, (stype, seed)
-        for language in (EN, ES):
-            old_lore, new_lore = old.lore.get(language), new.lore.get(language)
-            section = fest.festivals_section(new, language)
-            assert section and section in new_lore
-            assert new_lore.replace(f"\n\n{section}", "").replace(f"{section}\n\n", "") == old_lore
-
-
 def test_the_same_seed_gives_the_same_festivals_and_the_stream_is_its_own():
     a = SYSTEM.generate_settlement(T.CITY, seed=77)
     b = SYSTEM.generate_settlement(T.CITY, seed=77)
@@ -672,7 +617,7 @@ def test_the_same_seed_gives_the_same_festivals_and_the_stream_is_its_own():
     # nothing that the other streams drew depends on the festivals: the census and the coherence
     # rules change neither the people nor the places, whatever the festivals are
     plain = SYSTEM.generate_settlement(T.VILLAGE, seed=5, census=True)
-    again = SYSTEM.generate_settlement(T.VILLAGE, seed=5, census=True, content=17)
+    again = SYSTEM.generate_settlement(T.VILLAGE, seed=5, census=True)
     assert plain.society.people == again.society.people
     assert plain.notable_places == again.notable_places and plain.hooks == again.hooks
 
@@ -722,16 +667,6 @@ CASES_18 = [
     ("city_underhill", T.CITY, 18003, "underhill"),
     ("fortification", T.FORTIFICATION, 18011, None),
 ]
-
-
-@pytest.mark.parametrize("language", list(Language))
-@pytest.mark.parametrize(("name", "stype", "seed", "profile"), CASES_18)
-def test_content_eighteen_festival_goldens(name, stype, seed, profile, language):
-    loaded = profile_of(profile) if profile else None
-    settlement = SYSTEM.generate_settlement(stype, seed=seed, profile=loaded, content=18)
-    assert settlement.content == 18
-    suffix = "" if language is Language.EN else ".es"
-    check_golden(GOLDEN_DIR / f"{name}{suffix}.txt", settlement_full(settlement, language))
 
 
 # -- every kind renders -------------------------------------------------------------------------

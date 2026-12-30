@@ -2,7 +2,6 @@
   "settlement_type": "villa",
   "name": "Zassen",
   "seed": 1234567890016,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": ""
@@ -98,8 +97,8 @@
         "es": "El Sello Cuidadoso"
       },
       "trait": {
-        "en": "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
-        "es": "Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten."
+        "en": "The oldest customers have their own chair with a plaque, and no one else sits in it.",
+        "es": "Los clientes más antiguos tienen su silla propia con una placa, y nadie más se sienta en ella."
       },
       "story": {
         "en": "The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.",
@@ -114,12 +113,12 @@
         "es": "El Huso Paciente"
       },
       "trait": {
-        "en": "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
-        "es": "Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió."
+        "en": "Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away.",
+        "es": "Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca."
       },
       "story": {
-        "en": "It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.",
-        "es": "Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva."
+        "en": "The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.",
+        "es": "Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más."
       }
     },
     {
@@ -130,230 +129,369 @@
         "es": "Las Nueve Estrellas"
       },
       "trait": {
-        "en": "Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.",
-        "es": "Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta."
+        "en": "Coins of every age are pressed into a crack that has been widened by the years into a smile.",
+        "es": "Monedas de todas las épocas están hundidas en una grieta que los años han ensanchado hasta convertirla en sonrisa."
       },
       "story": {
-        "en": "A line of old marks scratched into its base is read by the keepers as a calendar, though no one has found a year that matches. Its keepers follow Serpents Spirits.",
-        "es": "Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits."
+        "en": "Whoever tries to count the pebbles at the base gets a different number every time, and the keeper says that this is the honest answer. Its keepers follow Serpents Spirits.",
+        "es": "Quien intenta contar los guijarros de la base obtiene un número distinto cada vez, y quien lo cuida dice que esa es la respuesta honrada. Sus guardianes siguen Serpents Spirits."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "elvane-dervane",
-        "name": "Elvane Dervane",
+        "id": "irsenne-bolverin",
+        "name": "Irsenne Bolverin",
         "gender": "f",
-        "age": 51,
-        "family": "family-dervane",
+        "age": 42,
+        "family": "family-bolverin",
         "profession": {
           "en": "oligarch",
           "es": "oligarca"
         },
         "role": "councillor",
         "trait": {
-          "en": "is never seen without ink on a finger",
-          "es": "nunca se le ve sin tinta en algún dedo"
+          "en": "keeps a plain wooden chair in the best room, \"to remember where all this began\"",
+          "es": "tiene una silla de madera corriente en la mejor sala, «para recordar cómo empezó todo»"
         },
         "motivation": {
-          "en": "see her name carved on something that will last",
-          "es": "ver su nombre grabado en algo que dure"
+          "en": "go where the roads run out, and a little further",
+          "es": "ir donde se acaban los caminos, y un poco más allá"
         },
         "secret": {
-          "en": "has never read the old laws in full",
-          "es": "nunca ha leído las leyes antiguas enteras"
+          "en": "copied out a friend's last words and edited them before reading them to the gathered neighbours",
+          "es": "copió las últimas palabras de un amigo y las corrigió antes de leerlas a los vecinos reunidos"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "tirsa-brenmoor",
-        "name": "Tirsa Brenmoor",
+        "id": "orsela-bolverin",
+        "name": "Orsela Bolverin",
         "gender": "f",
-        "age": 38,
-        "family": "family-brenmoor",
+        "age": 40,
+        "family": "family-bolverin",
         "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
+          "en": "magnate",
+          "es": "magnate"
         },
         "role": "councillor",
         "trait": {
-          "en": "counts the coins twice and writes nothing down",
-          "es": "cuenta las monedas dos veces y no apunta nada"
+          "en": "keeps a small stone that \"knows when it will rain\" and consults it solemnly",
+          "es": "guarda una piedrecita que «sabe cuándo va a llover» y la consulta con solemnidad"
         },
         "motivation": {
-          "en": "find somebody who left without saying why",
-          "es": "dar con alguien que se marchó sin decir por qué"
+          "en": "be known as somebody whose word is better than a contract",
+          "es": "tener fama de que su palabra vale más que un contrato"
+        },
+        "secret": {
+          "en": "has been tested by an outsider who offered a bribe, and reported neither the offer nor the offender",
+          "es": "fue puesta a prueba por un forastero que ofreció un soborno, y no denunció ni la oferta ni al autor"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "sorrel-verdell",
+        "name": "Sorrel Verdell",
+        "gender": "f",
+        "age": 50,
+        "family": "family-verdell",
+        "profession": {
+          "en": "patrician",
+          "es": "patricia"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "keeps the best room for guests who never come",
+          "es": "reserva la mejor habitación para unas visitas que nunca llegan"
+        },
+        "motivation": {
+          "en": "walk through the whole place unrecognised for one afternoon",
+          "es": "recorrer todo el lugar una tarde sin que nadie la reconozca"
+        },
+        "secret": {
+          "en": "pays a spy in a rival community and has been feeding that spy false news on purpose",
+          "es": "paga a un espía de una comunidad rival y le da noticias falsas a propósito"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "basko-zildar",
+        "name": "Basko Zildar",
+        "gender": "m",
+        "age": 42,
+        "family": "family-zildar",
+        "profession": {
+          "en": "captain of the guard",
+          "es": "capitán de la guardia"
+        },
+        "role": "law",
+        "trait": {
+          "en": "sets the day's work out in pebbles and moves them as the hours pass",
+          "es": "dispone el trabajo del día en guijarros y los va moviendo según pasan las horas"
+        },
+        "motivation": {
+          "en": "make a habit of an evening walk and keep it up",
+          "es": "coger la costumbre de pasear al atardecer y mantenerla"
+        },
+        "secret": {
+          "en": "is on friendly terms with the leader of the local thieves, and calls it intelligence",
+          "es": "mantiene buenas relaciones con el jefe de los ladrones del lugar, y lo llama información"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "senna-gerrane",
+        "name": "Senna Gerrane",
+        "gender": "f",
+        "age": 74,
+        "family": "family-gerrane",
+        "profession": {
+          "en": "keeper of the old stones",
+          "es": "guardiana de las piedras antiguas"
+        },
+        "role": "worship",
+        "trait": {
+          "en": "sighs at the end of every tale, as though it were the last",
+          "es": "suspira al final de cada relato, como si fuera el último"
+        },
+        "motivation": {
+          "en": "make a gift worth more than her wage",
+          "es": "hacer un regalo que valga más que su jornal"
         },
         "secret": {
           "en": "found a sum of money years ago and kept it",
           "es": "encontró una suma de dinero hace años y se la quedó"
         },
         "district": null,
-        "place": null
-      },
-      {
-        "id": "ronan-dervane",
-        "name": "Ronan Dervane",
-        "gender": "m",
-        "age": 46,
-        "family": "family-dervane",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "goes out alone at dawn and pretends it is a secret",
-          "es": "sale a pasear al amanecer sin compañía y finge que es un secreto"
-        },
-        "motivation": {
-          "en": "see the accounts balance, just once, for everybody",
-          "es": "ver cuadrar las cuentas, aunque solo sea una vez, para todos"
-        },
-        "secret": {
-          "en": "broke a vow once and still keeps the pieces",
-          "es": "rompió un juramento una vez y aún conserva los pedazos"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "fressa-venbrek",
-        "name": "Fressa Venbrek",
-        "gender": "f",
-        "age": 39,
-        "family": "family-venbrek",
-        "profession": {
-          "en": "captain of the guard",
-          "es": "capitana de la guardia"
-        },
-        "role": "law",
-        "trait": {
-          "en": "ties and unties a bit of string while others talk",
-          "es": "anuda y desanuda un trozo de cordel mientras los demás hablan"
-        },
-        "motivation": {
-          "en": "see an apprentice become a master",
-          "es": "ver cómo un aprendiz llega a maestro"
-        },
-        "secret": {
-          "en": "sells small favours to anyone who asks",
-          "es": "vende pequeños favores a quien se los pide"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "renelle-vorlane",
-        "name": "Renelle Vorlane",
-        "gender": "f",
-        "age": 63,
-        "family": "family-vorlane",
-        "profession": {
-          "en": "keeper of the sacred site",
-          "es": "guardiana del lugar sagrado"
-        },
-        "role": "worship",
-        "trait": {
-          "en": "blesses things nobody asked to have blessed, such as boots and bread",
-          "es": "bendice cosas que nadie ha pedido, como las botas o el pan"
-        },
-        "motivation": {
-          "en": "teach what she knows to somebody willing to listen",
-          "es": "enseñar lo que sabe a alguien que quiera escuchar"
-        },
-        "secret": {
-          "en": "carries a letter that nobody has been able to deliver",
-          "es": "lleva encima una carta que nadie ha podido entregar"
-        },
-        "district": null,
         "place": 2
       },
       {
-        "id": "garmina-ostmar",
-        "name": "Garmina Ostmar",
+        "id": "gorella-zildar",
+        "name": "Gorella Zildar",
         "gender": "f",
-        "age": 67,
-        "family": "family-ostmar",
+        "age": 48,
+        "family": "family-zildar",
         "profession": {
-          "en": "banker",
-          "es": "banquera"
+          "en": "money changer",
+          "es": "cambista"
         },
         "role": "keeper",
         "trait": {
-          "en": "weighs every coin in the palm before putting it away",
-          "es": "sopesa cada moneda en la palma antes de guardarla"
+          "en": "treats a regular customer as a friend and an occasional one as a mystery",
+          "es": "trata a un cliente habitual como a un amigo y a uno ocasional como a un misterio"
         },
         "motivation": {
-          "en": "settle the one account that has stayed open for years",
-          "es": "cerrar la única cuenta que lleva años abierta"
+          "en": "offer a gift to a neighbour on the very day it is needed",
+          "es": "ofrecer un regalo a un vecino justo el día en que lo necesita"
         },
         "secret": {
-          "en": "has read other people's letters and says nothing about it",
-          "es": "ha leído cartas ajenas y no dice nada al respecto"
+          "en": "keeps a lamp in the window every night for a ship that is never going to come",
+          "es": "mantiene una lámpara en la ventana cada noche para un barco que no va a llegar"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "nessa-sernmar",
-        "name": "Nessa Sernmar",
+        "id": "fiora-gunmark",
+        "name": "Fiora Gunmark",
         "gender": "f",
         "age": 66,
-        "family": "family-sernmar",
+        "family": "family-gunmark",
         "profession": {
-          "en": "tinker",
-          "es": "calderera"
+          "en": "knife grinder",
+          "es": "afiladora"
         },
         "role": "keeper",
         "trait": {
-          "en": "keeps the accounts in a book full of little drawn animals instead of figures",
-          "es": "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras"
+          "en": "chalks a mark on every beam she approves",
+          "es": "marca con tiza cada viga que aprueba"
         },
         "motivation": {
-          "en": "clear the last of a very old credit",
-          "es": "saldar el último resto de un crédito muy antiguo"
+          "en": "be a favourite stop on the road of every traveller",
+          "es": "ser parada favorita en el camino de todo viajero"
         },
         "secret": {
-          "en": "keeps the key to a house that is not her own",
-          "es": "guarda la llave de una casa que no es suya"
+          "en": "is the only one who knows that a very popular product is made in a very dirty way",
+          "es": "es la única que sabe que un producto muy popular se hace de modo muy sucio"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "evanne-zormier",
+        "name": "Evanne Zormier",
+        "gender": "f",
+        "age": 55,
+        "family": "family-zormier",
+        "profession": {
+          "en": "street preacher",
+          "es": "predicadora callejera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "rings the bell by hand, and counts the strokes under her breath",
+          "es": "toca la campana a mano y cuenta los toques entre dientes"
+        },
+        "motivation": {
+          "en": "find where the echo comes from in the long cave",
+          "es": "averiguar de dónde viene el eco en la cueva larga"
+        },
+        "secret": {
+          "en": "has been tracing a circle of salt around the bed since a stranger gave warning",
+          "es": "traza un círculo de sal alrededor de la cama desde que un forastero le hizo una advertencia"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "norvane-isennor",
+        "name": "Norvane Isennor",
+        "gender": "f",
+        "age": 47,
+        "family": "family-isennor",
+        "profession": {
+          "en": "old beggar",
+          "es": "vieja mendiga"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "carries a plumb line and checks the walls of every house she enters",
+          "es": "lleva una plomada y comprueba las paredes de cada casa en que entra"
+        },
+        "motivation": {
+          "en": "make a gift that is useful for twenty years",
+          "es": "hacer un regalo que sirva durante veinte años"
+        },
+        "secret": {
+          "en": "has won the archery prize at every feast for years by paying the one rival who could beat her",
+          "es": "ha ganado el premio de tiro con arco en cada fiesta durante años pagando al único rival que podía vencerla"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "alenne-melgarn",
+        "name": "Alenne Melgarn",
+        "gender": "f",
+        "age": 67,
+        "family": "family-melgarn",
+        "profession": {
+          "en": "disgraced priest",
+          "es": "sacerdotisa caída en desgracia"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "hoards bottle stoppers, bone buttons and odd gloves",
+          "es": "atesora tapones de botella, botones de hueso y guantes desparejados"
+        },
+        "motivation": {
+          "en": "carry a blessing to the furthest farm and back before dark",
+          "es": "llevar una bendición a la granja más lejana y volver antes de que anochezca"
+        },
+        "secret": {
+          "en": "brings medicine to a house that has refused help, and leaves before it is opened",
+          "es": "lleva medicinas a una casa que rechazó la ayuda, y se va antes de que abran"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-dervane",
-        "surname": "Dervane",
-        "standing": "craft",
-        "head": "elvane-dervane",
+        "id": "family-bolverin",
+        "surname": "Bolverin",
+        "standing": "merchant",
+        "head": "irsenne-bolverin",
         "members": [
           {
-            "name": "Elvane Dervane",
+            "name": "Irsenne Bolverin",
             "gender": "f",
-            "age": 51,
+            "age": 42,
             "kinship": "head",
-            "person": "elvane-dervane"
+            "person": "irsenne-bolverin"
           },
           {
-            "name": "Ronan Dervane",
-            "gender": "m",
-            "age": 46,
-            "kinship": "spouse",
-            "person": "ronan-dervane"
-          },
-          {
-            "name": "Lesbet Dervane",
+            "name": "Orsela Bolverin",
             "gender": "f",
-            "age": 14,
+            "age": 40,
+            "kinship": "sibling",
+            "person": "orsela-bolverin"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-verdell",
+        "surname": "Verdell",
+        "standing": "merchant",
+        "head": "sorrel-verdell",
+        "members": [
+          {
+            "name": "Sorrel Verdell",
+            "gender": "f",
+            "age": 50,
+            "kinship": "head",
+            "person": "sorrel-verdell"
+          },
+          {
+            "name": "Edrina Verdell",
+            "gender": "f",
+            "age": 30,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-zildar",
+        "surname": "Zildar",
+        "standing": "craft",
+        "head": "basko-zildar",
+        "members": [
+          {
+            "name": "Basko Zildar",
+            "gender": "m",
+            "age": 42,
+            "kinship": "head",
+            "person": "basko-zildar"
+          },
+          {
+            "name": "Gorella Zildar",
+            "gender": "f",
+            "age": 48,
+            "kinship": "spouse",
+            "person": "gorella-zildar"
+          },
+          {
+            "name": "Yorric Zildar",
+            "gender": "m",
+            "age": 18,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Hedra Dervane",
+            "name": "Palvin Zildar",
+            "gender": "m",
+            "age": 16,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Ferrisse Zildar",
             "gender": "f",
             "age": 13,
             "kinship": "child",
@@ -367,103 +505,29 @@
         }
       },
       {
-        "id": "family-brenmoor",
-        "surname": "Brenmoor",
-        "standing": "craft",
-        "head": "tirsa-brenmoor",
-        "members": [
-          {
-            "name": "Tirsa Brenmoor",
-            "gender": "f",
-            "age": 38,
-            "kinship": "head",
-            "person": "tirsa-brenmoor"
-          },
-          {
-            "name": "Kaelin Brenmoor",
-            "gender": "f",
-            "age": 7,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-venbrek",
-        "surname": "Venbrek",
+        "id": "family-gerrane",
+        "surname": "Gerrane",
         "standing": "common",
-        "head": "fressa-venbrek",
+        "head": "senna-gerrane",
         "members": [
           {
-            "name": "Fressa Venbrek",
+            "name": "Senna Gerrane",
             "gender": "f",
-            "age": 39,
+            "age": 74,
             "kinship": "head",
-            "person": "fressa-venbrek"
+            "person": "senna-gerrane"
           },
           {
-            "name": "Ingvar Venbrek",
+            "name": "Berolf Gerrane",
             "gender": "m",
-            "age": 58,
-            "kinship": "parent",
+            "age": 72,
+            "kinship": "spouse",
             "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-vorlane",
-        "surname": "Vorlane",
-        "standing": "poor",
-        "head": "renelle-vorlane",
-        "members": [
-          {
-            "name": "Renelle Vorlane",
-            "gender": "f",
-            "age": 63,
-            "kinship": "head",
-            "person": "renelle-vorlane"
           },
           {
-            "name": "Rahel Vorlane",
+            "name": "Madrenne Gerrane",
             "gender": "f",
-            "age": 59,
-            "kinship": "sibling",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-ostmar",
-        "surname": "Ostmar",
-        "standing": "craft",
-        "head": "garmina-ostmar",
-        "members": [
-          {
-            "name": "Garmina Ostmar",
-            "gender": "f",
-            "age": 67,
-            "kinship": "head",
-            "person": "garmina-ostmar"
-          },
-          {
-            "name": "Amris Ostmar",
-            "gender": "f",
-            "age": 46,
+            "age": 33,
             "kinship": "child",
             "person": null
           }
@@ -475,29 +539,138 @@
         }
       },
       {
-        "id": "family-sernmar",
-        "surname": "Sernmar",
+        "id": "family-gunmark",
+        "surname": "Gunmark",
         "standing": "merchant",
-        "head": "nessa-sernmar",
+        "head": "fiora-gunmark",
         "members": [
           {
-            "name": "Nessa Sernmar",
+            "name": "Fiora Gunmark",
             "gender": "f",
             "age": 66,
             "kinship": "head",
-            "person": "nessa-sernmar"
+            "person": "fiora-gunmark"
           },
           {
-            "name": "Isendra Sernmar",
+            "name": "Kesara Gunmark",
             "gender": "f",
-            "age": 31,
+            "age": 26,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-zormier",
+        "surname": "Zormier",
+        "standing": "common",
+        "head": "evanne-zormier",
+        "members": [
+          {
+            "name": "Evanne Zormier",
+            "gender": "f",
+            "age": 55,
+            "kinship": "head",
+            "person": "evanne-zormier"
+          },
+          {
+            "name": "Aldmund Zormier",
+            "gender": "m",
+            "age": 49,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Sarvan Zormier",
+            "gender": "m",
+            "age": 71,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Vumarra Zormier",
+            "gender": "f",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-isennor",
+        "surname": "Isennor",
+        "standing": "poor",
+        "head": "norvane-isennor",
+        "members": [
+          {
+            "name": "Norvane Isennor",
+            "gender": "f",
+            "age": 47,
+            "kinship": "head",
+            "person": "norvane-isennor"
+          },
+          {
+            "name": "Mirelda Isennor",
+            "gender": "f",
+            "age": 20,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Salvine Sernmar",
+            "name": "Nessa Isennor",
             "gender": "f",
-            "age": 26,
+            "age": 20,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-melgarn",
+        "surname": "Melgarn",
+        "standing": "poor",
+        "head": "alenne-melgarn",
+        "members": [
+          {
+            "name": "Alenne Melgarn",
+            "gender": "f",
+            "age": 67,
+            "kinship": "head",
+            "person": "alenne-melgarn"
+          },
+          {
+            "name": "Jarmel Melgarn",
+            "gender": "m",
+            "age": 68,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Sevanna Melgarn",
+            "gender": "f",
+            "age": 92,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Amrik Melgarn",
+            "gender": "m",
+            "age": 31,
             "kinship": "child",
             "person": null
           }
@@ -511,67 +684,111 @@
     ],
     "factions": [
       {
-        "id": "faction-grey-flame",
-        "kind": "temple",
+        "id": "faction-motley-company",
+        "kind": "troupe",
         "name": {
-          "en": "The Grey Flame",
-          "es": "La Llama Gris"
+          "en": "The Motley Company",
+          "es": "La Compañía de los Harapos de Colores"
         },
-        "leader": "renelle-vorlane",
+        "leader": "fiora-gunmark",
         "members": [],
         "goal": {
-          "en": "collect the tithes that are three years overdue",
-          "es": "cobrar los diezmos atrasados desde hace tres años"
+          "en": "claim a field at the edge of the place for the summer plays",
+          "es": "reclamar un campo en el borde del lugar para las obras de verano"
         },
         "method": {
-          "en": "preaching on the day the market is fullest",
-          "es": "predicando el día en que el mercado está más lleno"
+          "en": "singing the news in the form of a song",
+          "es": "cantando las noticias en forma de canción"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-followers-of-the-cracked-staff",
+        "kind": "followers",
+        "name": {
+          "en": "The Followers of the Cracked Staff",
+          "es": "Los Seguidores del Bastón Agrietado"
+        },
+        "leader": "evanne-zormier",
+        "members": [],
+        "goal": {
+          "en": "bring families that have quarrelled for years to share one table",
+          "es": "lograr que familias enfrentadas durante años compartan una misma mesa"
+        },
+        "method": {
+          "en": "writing the sayings of the prophet on scraps and passing them out",
+          "es": "escribiendo los dichos del profeta en retazos y repartiéndolos"
+        },
+        "influence": 2,
+        "public": false
+      },
+      {
+        "id": "faction-daybreak-circle",
+        "kind": "reformers",
+        "name": {
+          "en": "The Daybreak Circle",
+          "es": "El Círculo del Amanecer"
+        },
+        "leader": "alenne-melgarn",
+        "members": [
+          "sorrel-verdell",
+          "gorella-zildar",
+          "orsela-bolverin"
+        ],
+        "goal": {
+          "en": "replace the old custom of judging by favour with written rules",
+          "es": "sustituir la vieja costumbre de juzgar por favor con reglas escritas"
+        },
+        "method": {
+          "en": "reviewing the budget line by line and publishing the sums",
+          "es": "revisando el presupuesto línea a línea y publicando las cifras"
         },
         "influence": 3,
         "public": true
       },
       {
-        "id": "faction-golden-torch",
-        "kind": "popular",
+        "id": "faction-sisters-of-the-open-door",
+        "kind": "widows",
         "name": {
-          "en": "The Golden Torch",
-          "es": "La Antorcha Dorada"
+          "en": "The Sisters of the Open Door",
+          "es": "Las Hermanas de la Puerta Abierta"
         },
-        "leader": "garmina-ostmar",
+        "leader": "norvane-isennor",
         "members": [
-          "nessa-sernmar"
+          "sorrel-verdell",
+          "orsela-bolverin"
         ],
         "goal": {
-          "en": "force the price of bread down before winter",
-          "es": "bajar el precio del pan antes del invierno"
+          "en": "win back the strip of field that the family lost with a death",
+          "es": "recuperar la franja de campo que la familia perdió con una muerte"
         },
         "method": {
-          "en": "gathering in the square whenever a rule is announced",
-          "es": "reuniéndose en la plaza cada vez que se anuncia una norma"
+          "en": "sharing the cost of a good lawyer in a dispute over an inheritance",
+          "es": "repartiendo el coste de un buen abogado en una disputa de herencia"
         },
         "influence": 1,
         "public": true
       },
       {
-        "id": "faction-steady-table",
+        "id": "faction-steady-pantry",
         "kind": "household",
         "name": {
-          "en": "The Steady Table",
-          "es": "La Mesa Firme"
+          "en": "The Steady Pantry",
+          "es": "La Despensa Firme"
         },
-        "leader": "elvane-dervane",
+        "leader": "irsenne-bolverin",
         "members": [
-          "tirsa-brenmoor",
-          "ronan-dervane",
-          "nessa-sernmar"
+          "senna-gerrane",
+          "gorella-zildar"
         ],
         "goal": {
-          "en": "see the household's wages paid on time again",
-          "es": "conseguir que vuelvan a pagarse a tiempo los salarios de la casa"
+          "en": "have the saint of the house honoured on the saint's day",
+          "es": "lograr que se honre al santo de la casa en su día"
         },
         "method": {
-          "en": "whispering in the right ear at the right hour",
-          "es": "susurrando al oído oportuno a la hora oportuna"
+          "en": "telling every guest a different version of the family's history",
+          "es": "contando a cada invitado una versión distinta de la historia de la familia"
         },
         "influence": 3,
         "public": true
@@ -579,112 +796,148 @@
     ],
     "relations": [
       {
-        "source": "faction-grey-flame",
+        "source": "faction-daybreak-circle",
         "source_type": "faction",
-        "target": "faction-steady-table",
+        "target": "faction-motley-company",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Steady Table covered the funeral costs of those The Grey Flame lost in a bad year and has not yet asked for repayment.",
-          "es": "La Mesa Firme pagó los entierros de los miembros de la Llama Gris muertos en un mal año y aún no ha pedido que se lo devuelvan."
+          "en": "The Daybreak Circle promised The Motley Company a favour in return for a loan, and the day to pay is near.",
+          "es": "El Círculo del Amanecer prometió un favor a la Compañía de los Harapos de Colores a cambio de un préstamo, y se acerca la fecha de pagarlo."
         },
-        "known": false
+        "known": true
       },
       {
-        "source": "faction-golden-torch",
+        "source": "faction-followers-of-the-cracked-staff",
         "source_type": "faction",
-        "target": "faction-grey-flame",
+        "target": "faction-sisters-of-the-open-door",
         "target_type": "faction",
-        "kind": "rivalry",
+        "kind": "old_grudge",
         "reason": {
-          "en": "The Golden Torch accuses The Grey Flame of cheating and The Grey Flame accuses The Golden Torch of lying; both are partly right.",
-          "es": "La Antorcha Dorada acusa a la Llama Gris de hacer trampas y La Llama Gris acusa a la Antorcha Dorada de mentir; las dos partes tienen algo de razón."
+          "en": "The Followers of the Cracked Staff and The Sisters of the Open Door fought over a stray herd that was never found.",
+          "es": "Los Seguidores del Bastón Agrietado y Las Hermanas de la Puerta Abierta se pelearon por un rebaño perdido que nunca apareció."
         },
         "known": false
       },
       {
-        "source": "faction-grey-flame",
+        "source": "faction-sisters-of-the-open-door",
         "source_type": "faction",
-        "target": "elvane-dervane",
+        "target": "faction-steady-pantry",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Sisters of the Open Door pays The Steady Pantry a share every year and calls it a gift.",
+          "es": "Las Hermanas de la Puerta Abierta pagan cada año una parte a la Despensa Firme y lo llaman regalo."
+        },
+        "known": true
+      },
+      {
+        "source": "alenne-melgarn",
+        "source_type": "person",
+        "target": "norvane-isennor",
         "target_type": "person",
         "kind": "old_grudge",
         "reason": {
-          "en": "The Grey Flame blames Elvane Dervane for the collapse of its early plans.",
-          "es": "La Llama Gris culpa a Elvane Dervane de que sus primeros planes se vinieran abajo."
-        },
-        "known": true
-      },
-      {
-        "source": "tirsa-brenmoor",
-        "source_type": "person",
-        "target": "fressa-venbrek",
-        "target_type": "person",
-        "kind": "debt",
-        "reason": {
-          "en": "Tirsa Brenmoor lost a wager to Fressa Venbrek and pays a little every month.",
-          "es": "Tirsa Brenmoor perdió una apuesta con Fressa Venbrek y va pagando un poco cada mes."
-        },
-        "known": true
-      },
-      {
-        "source": "renelle-vorlane",
-        "source_type": "person",
-        "target": "ronan-dervane",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Ronan Dervane spoke against Renelle Vorlane at an important meeting, and she has the date written down.",
-          "es": "Ronan Dervane habló contra Renelle Vorlane en una reunión importante, y ella tiene anotada la fecha."
-        },
-        "known": true
-      },
-      {
-        "source": "faction-grey-flame",
-        "source_type": "faction",
-        "target": "nessa-sernmar",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "The Grey Flame would like to see Nessa Sernmar out of her post.",
-          "es": "La Llama Gris querría ver a Nessa Sernmar fuera de su puesto."
+          "en": "Norvane Isennor repeated in public what Alenne Melgarn said in grief at a funeral.",
+          "es": "Norvane Isennor repitió en público lo que Alenne Melgarn dijo en un funeral, aún en pleno duelo."
         },
         "known": false
       },
       {
-        "source": "garmina-ostmar",
+        "source": "gorella-zildar",
         "source_type": "person",
-        "target": "nessa-sernmar",
+        "target": "faction-motley-company",
+        "target_type": "faction",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Gorella Zildar spent a week in the cells rather than say where a member of The Motley Company was.",
+          "es": "Gorella Zildar pasó una semana en el calabozo antes que decir dónde estaba un miembro de la Compañía de los Harapos de Colores."
+        },
+        "known": true
+      },
+      {
+        "source": "irsenne-bolverin",
+        "source_type": "person",
+        "target": "senna-gerrane",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Irsenne Bolverin and Senna Gerrane trade seedlings every spring and swear that their orchards taste alike.",
+          "es": "Irsenne Bolverin y Senna Gerrane intercambian esquejes cada primavera y juran que sus huertos saben igual."
+        },
+        "known": true
+      },
+      {
+        "source": "basko-zildar",
+        "source_type": "person",
+        "target": "fiora-gunmark",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Basko Zildar would lie to anyone for Fiora Gunmark, and has.",
+          "es": "Basko Zildar mentiría a cualquiera por Fiora Gunmark, y ya lo ha hecho."
+        },
+        "known": true
+      },
+      {
+        "source": "evanne-zormier",
+        "source_type": "person",
+        "target": "sorrel-verdell",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Evanne Zormier has worked beside Sorrel Verdell for twenty years and never taken a day off without asking leave.",
+          "es": "Evanne Zormier trabaja con Sorrel Verdell desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso."
+        },
+        "known": true
+      },
+      {
+        "source": "gorella-zildar",
+        "source_type": "person",
+        "target": "orsela-bolverin",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Gorella Zildar and Orsela Bolverin both know what the old priest whispered at the end, and have not repeated it.",
+          "es": "Gorella Zildar y Orsela Bolverin saben lo que el viejo sacerdote susurró al final, y no lo han repetido."
+        },
+        "known": false
+      },
+      {
+        "source": "evanne-zormier",
+        "source_type": "person",
+        "target": "fiora-gunmark",
         "target_type": "person",
         "kind": "rivalry",
         "reason": {
-          "en": "Garmina Ostmar thinks Nessa Sernmar should have left the settlement long ago, and the feeling is mutual.",
-          "es": "Garmina Ostmar cree que Nessa Sernmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+          "en": "Evanne Zormier and Fiora Gunmark trained under the same teacher, and each claims to have got more out of it.",
+          "es": "Evanne Zormier y Fiora Gunmark se formaron con el mismo maestro, y cada cual dice haber sacado más provecho."
         },
         "known": true
       },
       {
-        "source": "faction-golden-torch",
+        "source": "faction-motley-company",
         "source_type": "faction",
-        "target": "faction-steady-table",
+        "target": "faction-sisters-of-the-open-door",
         "target_type": "faction",
-        "kind": "debt",
+        "kind": "old_grudge",
         "reason": {
-          "en": "The Golden Torch signed a paper for The Steady Table that it now wishes it had read.",
-          "es": "La Antorcha Dorada firmó con La Mesa Firme un papel que ahora desearía haber leído."
+          "en": "The Motley Company and The Sisters of the Open Door still dispute which of them rightly owns a banner.",
+          "es": "La Compañía de los Harapos de Colores y Las Hermanas de la Puerta Abierta aún se disputan a quién pertenece una bandera."
         },
         "known": true
       },
       {
-        "source": "elvane-dervane",
-        "source_type": "person",
-        "target": "fressa-venbrek",
-        "target_type": "person",
-        "kind": "debt",
+        "source": "faction-followers-of-the-cracked-staff",
+        "source_type": "faction",
+        "target": "faction-steady-pantry",
+        "target_type": "faction",
+        "kind": "alliance",
         "reason": {
-          "en": "Elvane Dervane still owes Fressa Venbrek the price of a window broken years ago, and the sum has grown.",
-          "es": "Elvane Dervane sigue debiendo a Fressa Venbrek el precio de un cristal roto hace años, y la suma ha crecido."
+          "en": "The Followers of the Cracked Staff and The Steady Pantry planted a single hedge between their lands and trim it in turns.",
+          "es": "Los Seguidores del Bastón Agrietado y La Despensa Firme plantaron un único seto entre sus tierras y lo podan por turnos."
         },
-        "known": true
+        "known": false
       }
     ]
   },
@@ -820,15 +1073,19 @@
   },
   "ties": [
     {
-      "kind": "childhood",
+      "kind": "split_family",
       "town": "Lal'raz",
       "town_id": 1,
       "text": {
-        "en": "Renelle Vorlane grew up with Malric Nelbrake in Lal'raz before coming here, and the two have stayed close.",
-        "es": "Renelle Vorlane se crió con Malric Nelbrake en Lal'raz antes de venir aquí, y los dos han seguido unidos."
+        "en": "On feast days Senna Gerrane and Osmara Pardovan light a candle at the same hour, one in Zassen and one in Lal'raz, and tell nobody.",
+        "es": "En los días de fiesta Senna Gerrane y Osmara Pardovan encienden una vela a la misma hora, una en Zassen y otra en Lal'raz, y no se lo cuentan a nadie."
+      },
+      "secret": {
+        "en": "An old will leaves an inheritance to both of them, and it can be claimed only by a meeting that neither side would allow.",
+        "es": "Un viejo testamento deja una herencia a las dos, y solo puede reclamarse con un encuentro que ningún lado permitiría."
       },
       "people": [
-        "renelle-vorlane"
+        "senna-gerrane"
       ],
       "factions": []
     },
@@ -837,92 +1094,1100 @@
       "town": "Millminster",
       "town_id": 3,
       "text": {
-        "en": "Tirsa Brenmoor has a cousin in Millminster: Hedra Carvane. The two have not met in years, but they send word at every festival.",
-        "es": "En Millminster vive una prima de Tirsa Brenmoor: Hedra Carvane. Hace años que no se ven, pero se mandan recado en cada fiesta."
+        "en": "Fiora Gunmark has a cousin in Millminster: Isdor Fanmond. The two have not met in years, but they send word at every festival.",
+        "es": "En Millminster vive un primo de Fiora Gunmark: Isdor Fanmond. Hace años que no se ven, pero se mandan recado en cada fiesta."
       },
       "people": [
-        "tirsa-brenmoor"
+        "fiora-gunmark"
       ],
       "factions": []
     },
     {
-      "kind": "letters",
+      "kind": "apprentice",
       "town": "Hamon's Tor",
       "town_id": 20,
       "text": {
-        "en": "Renelle Vorlane writes to Nilda Fenvik in Hamon's Tor at the turn of every season, and the answers are never late.",
-        "es": "Renelle Vorlane escribe a Nilda Fenvik, en Hamon's Tor, al cambiar cada estación, y las respuestas nunca se retrasan."
-      },
-      "secret": {
-        "en": "Somebody at the post house reads every letter between Renelle Vorlane and Nilda Fenvik and sells what is worth selling.",
-        "es": "Alguien de la casa de postas lee todas las cartas entre Renelle Vorlane y Nilda Fenvik y vende lo que vale la pena vender."
+        "en": "Brandel Prugren of Hamon's Tor keeps the first thing Irsenne Bolverin ever made, on a shelf where visitors cannot miss it.",
+        "es": "Brandel Prugren, de Hamon's Tor, guarda en un estante, donde las visitas no pueden dejar de verla, la primera pieza que hizo Irsenne Bolverin."
       },
       "people": [
-        "renelle-vorlane"
+        "irsenne-bolverin"
       ],
       "factions": []
     },
     {
-      "kind": "watch",
+      "kind": "half_siblings",
       "town": "Hamon's Tor",
       "town_id": 20,
       "text": {
-        "en": "Fressa Venbrek once lent a week of patrols to Marsia Keldrake of Hamon's Tor in a bad season, and the favour has not yet been called in.",
-        "es": "Fressa Venbrek prestó una semana de patrullas a Marsia Keldrake, de Hamon's Tor, en una mala temporada, y el favor aún no se ha cobrado."
-      },
-      "secret": {
-        "en": "Both take coin from the same smuggler to let certain carts through.",
-        "es": "Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas."
+        "en": "Cedrin Fantor of Hamon's Tor is a half-brother of Basko Zildar, and carried a surname that Basko Zildar had not heard until a year ago.",
+        "es": "Cedrin Fantor, de Hamon's Tor, es medio hermano de Basko Zildar, y llevaba un apellido que Basko Zildar no había oído hasta hace un año."
       },
       "people": [
-        "fressa-venbrek"
+        "basko-zildar"
       ],
       "factions": []
     }
   ],
+  "festivals": [
+    {
+      "key": "boats_blessing",
+      "name": {
+        "en": "The Blessing of the Boats",
+        "es": "La Bendición de las Barcas"
+      },
+      "season": "spring",
+      "text": {
+        "en": "Every boat of Zassen is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.",
+        "es": "Todas las barcas de Zassen se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada."
+      },
+      "leader": {
+        "en": "Senna Gerrane (keeper of the old stones)",
+        "es": "Senna Gerrane (guardiana de las piedras antiguas)"
+      },
+      "leader_kind": "person",
+      "leader_id": "senna-gerrane"
+    },
+    {
+      "key": "tide_low",
+      "name": {
+        "en": "The Day of the Low Tide",
+        "es": "El Día de la Marea Baja"
+      },
+      "season": "summer",
+      "text": {
+        "en": "On the lowest tide of the year the whole shore of Zassen is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back.",
+        "es": "En la marea más baja del año se recorre a pie toda la costa de Zassen, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua."
+      },
+      "leader": {
+        "en": "Norvane Isennor (old beggar)",
+        "es": "Norvane Isennor (vieja mendiga)"
+      },
+      "leader_kind": "person",
+      "leader_id": "norvane-isennor"
+    },
+    {
+      "key": "drowned_names",
+      "name": {
+        "en": "The Reading of the Drowned",
+        "es": "La Lectura de los Ahogados"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them.",
+        "es": "Esposas, esposos e hijos de quienes no volvieron se reúnen en la orilla al anochecer. Se leen en voz alta los nombres de los ahogados, y se empujan al agua barquitas con velas para que se alejen hasta donde pueda seguirlas la luz."
+      },
+      "leader": {
+        "en": "The Sisters of the Open Door",
+        "es": "Las Hermanas de la Puerta Abierta"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-sisters-of-the-open-door",
+      "hook": {
+        "en": "This year the sea has been rough for weeks and more names than usual may be added to the list.",
+        "es": "Este año el mar lleva semanas bravo y quizá se añadan más nombres de lo habitual a la lista."
+      },
+      "hook_secret": false
+    }
+  ],
+  "customs": [
+    {
+      "key": "mirror_covered",
+      "text": {
+        "en": "When someone dies, every mirror in the house is covered with a cloth until the burial is over. People say the dead should not see themselves leave.",
+        "es": "Cuando alguien muere, se cubren con un paño todos los espejos de la casa hasta que acaba el entierro. Se dice que los muertos no deben verse a sí mismos marchar."
+      }
+    },
+    {
+      "key": "town_midday_pause",
+      "text": {
+        "en": "At midday a bell is struck in Zassen and everything stops for a count of ten: carts, hammers, voices. The only people who ignore it are children and officials, and the children are forgiven.",
+        "es": "Al mediodía suena una campana en Zassen y todo se detiene durante una cuenta de diez: carros, martillos, voces. Los únicos que no le hacen caso son los niños y los funcionarios, y a los niños se les perdona."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "lost_child",
+        "forest_spirit",
+        "answering_voice",
+        "everyone_forgave",
+        "told_on_arrival",
+        "torn_page"
+      ],
+      "text": {
+        "en": "A child of Zassen slipped away from the Careful Seal one evening and was found three days later, unharmed and silent. It had last been seen with a forest spirit with antlers of green wood. Anyone who calls out inside the Careful Seal is answered a moment later by a voice that is not their own, and which says something different. In time everybody forgave everybody, except the dead, who were asked to wait.",
+        "es": "Un niño de Zassen se escapó del Sello Cuidadoso una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un espíritu del bosque con astas de madera verde. A quien llama a voces dentro del Sello Cuidadoso, le responde un momento después una voz que no es la suya y que dice algo distinto. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen."
+      },
+      "saying": {
+        "en": "The story is told to strangers on their first evening in Zassen, so that nobody can say afterwards that they were not warned.",
+        "es": "La historia se cuenta a los forasteros la primera tarde que pasan en Zassen, para que luego nadie pueda decir que no se le avisó."
+      },
+      "truth": {
+        "en": "The only written account is kept by a bookbinder in Zassen, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.",
+        "es": "El único relato escrito lo guarda un encuadernador de Zassen, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "flood",
+        "surveyor",
+        "unfinished_piece",
+        "left_town",
+        "riddle",
+        "still_going"
+      ],
+      "text": {
+        "en": "One spring the water rose until it lapped at the door of the Patient Spindle, and people blamed a surveyor with a chain and a bad temper, who had been seen on the bank the night before. One unfinished piece lies on the workbench at the Patient Spindle. The workers go around it and never touch it, and every apprentice is told on the first day which piece it is. A surveyor with a chain and a bad temper left Zassen soon afterwards, and nobody ever saw them on the road again.",
+        "es": "Una primavera el agua subió hasta lamer la puerta del Huso Paciente, y la gente culpó a un agrimensor con una cadena y mal genio, a quien habían visto en la orilla la noche anterior. Una pieza sin terminar descansa en el banco de trabajo del Huso Paciente. Quienes trabajan allí la rodean sin tocarla, y a cada aprendiz le dicen el primer día cuál es. Un agrimensor con una cadena y mal genio se fue de Zassen poco después, y nadie volvió a verlo en el camino."
+      },
+      "saying": {
+        "en": "Children ask each other 'What stands still and always knows who has passed?', and the only right answer is the name of the Patient Spindle.",
+        "es": "Los niños se preguntan «¿Qué se queda quieto y sabe siempre quién ha pasado?», y la única respuesta correcta es el nombre del Huso Paciente."
+      },
+      "truth": {
+        "en": "It is not over. Whatever began it still happens every few years, and Fiora Gunmark keeps a private count of the dates.",
+        "es": "No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Fiora Gunmark lleva en privado la cuenta de las fechas."
+      }
+    },
+    {
+      "place": 2,
+      "skeleton": [
+        "foundling",
+        "public_faction",
+        "door_paint",
+        "rebuilt_plainer",
+        "lullaby",
+        "children_prank"
+      ],
+      "text": {
+        "en": "A baby was left on the step of the Nine Stars in a basket lined with fine cloth. The Daybreak Circle took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. The door of the Nine Stars has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. The place was rebuilt, bigger and plainer, and the builders took care to leave one corner exactly as it was.",
+        "es": "Dejaron a un bebé en el escalón de las Nueve Estrellas, en una cesta forrada de tela fina. El Círculo del Amanecer lo acogió y lo crió, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. La puerta de las Nueve Estrellas nunca ha aceptado pintura: se ampolla y se descascarilla, y cada primavera vuelve a asomar la madera vieja y gris. Reconstruyeron el lugar, más grande y más sencillo, y los albañiles se cuidaron de dejar un rincón exactamente como estaba."
+      },
+      "saying": {
+        "en": "Mothers sing a lullaby that mentions the Nine Stars and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.",
+        "es": "Las madres cantan una nana que menciona las Nueve Estrellas y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa."
+      },
+      "truth": {
+        "en": "It began as a prank by three children, who are now among the oldest people in Zassen and have never admitted it.",
+        "es": "Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Zassen y nunca lo han reconocido."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "state",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "tower",
+            "es": "torre"
+          },
+          "plural": {
+            "en": "towers",
+            "es": "torres"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "bridge",
+            "es": "puente"
+          },
+          "plural": {
+            "en": "bridges",
+            "es": "puentes"
+          },
+          "gender": "m"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "brick",
+            "es": "ladrillo"
+          },
+          "plural": {
+            "en": "bricks",
+            "es": "ladrillos"
+          },
+          "gender": "m"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 bricks",
+          "es": "2 ladrillos"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 bricks",
+          "es": "5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the sea is at the door",
+          "es": "precio bajo: el mar está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 bridges",
+          "es": "3 puentes"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 bricks",
+          "es": "4 ladrillos"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 bricks",
+          "es": "17 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 490,
+        "shown": {
+          "en": "4 towers and 9 bridges",
+          "es": "4 torres y 9 puentes"
+        },
+        "why": {
+          "en": "cheap: the port brings goods in",
+          "es": "precio bajo: el puerto trae mercancías"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 bricks",
+          "es": "2 ladrillos"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 11,
+        "shown": {
+          "en": "11 bricks",
+          "es": "11 ladrillos"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 55,
+        "shown": {
+          "en": "5 bridges and 5 bricks",
+          "es": "5 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 8,
+        "shown": {
+          "en": "8 bricks",
+          "es": "8 ladrillos"
+        },
+        "why": {
+          "en": "cheap: there are stables and horse-dealers",
+          "es": "precio bajo: hay cuadras y tratantes de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 bricks",
+          "es": "5 ladrillos"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 5100,
+        "shown": {
+          "en": "51 towers",
+          "es": "51 torres"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 750,
+        "shown": {
+          "en": "7 towers and 5 bridges",
+          "es": "7 torres y 5 puentes"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1400,
+        "shown": {
+          "en": "14 towers",
+          "es": "14 torres"
+        }
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 bricks",
+          "es": "13 ladrillos"
+        },
+        "why": {
+          "en": "cheap: many boats call here",
+          "es": "precio bajo: aquí atracan muchos barcos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 160,
+        "shown": {
+          "en": "1 tower and 6 bridges",
+          "es": "1 torre y 6 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1200,
+        "shown": {
+          "en": "12 towers",
+          "es": "12 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1200,
+        "shown": {
+          "en": "12 towers",
+          "es": "12 torres"
+        },
+        "why": {
+          "en": "cheap: the woods are close",
+          "es": "precio bajo: el bosque está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 800,
+        "shown": {
+          "en": "8 towers",
+          "es": "8 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 4100,
+        "shown": {
+          "en": "41 towers",
+          "es": "41 torres"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 bridges and 5 bricks",
+          "es": "6 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the ships use rope",
+          "es": "precio bajo: los barcos gastan cuerda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 towers and 4 bridges",
+          "es": "2 torres y 4 puentes"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 bricks",
+          "es": "3 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 tower",
+          "es": "1 torre"
+        }
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 bridges",
+          "es": "3 puentes"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 tower",
+          "es": "1 torre"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 bridges and 5 bricks",
+          "es": "3 puentes y 5 ladrillos"
+        },
+        "why": {
+          "en": "cheap: the road is busy",
+          "es": "precio bajo: el camino está concurrido"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 300,
+        "shown": {
+          "en": "3 towers",
+          "es": "3 torres"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 bridges and 5 bricks",
+          "es": "2 puentes y 5 ladrillos"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 310,
+        "shown": {
+          "en": "3 towers and 1 bridge",
+          "es": "3 torres y 1 puente"
+        }
+      },
+      {
+        "key": "local_faith",
+        "group": "local",
+        "name": {
+          "en": "a candle for the shrine",
+          "es": "una vela para el altar"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 brick",
+          "es": "1 ladrillo"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 95,
+        "shown": {
+          "en": "9 bridges and 5 bricks",
+          "es": "9 puentes y 5 ladrillos"
+        }
+      }
+    ],
+    "market": {
+      "rule": "monthly",
+      "when": {
+        "en": "A small fair once a month, on the first day of the month",
+        "es": "Una pequeña feria una vez al mes, el primer día del mes"
+      },
+      "where": {
+        "en": "in the main square",
+        "es": "en la plaza mayor"
+      },
+      "sells": {
+        "en": "candles, relics and food for pilgrims; goods off the ships",
+        "es": "velas, reliquias y comida para peregrinos; mercancías de los barcos"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in spring",
+        "es": "Una vez al año, en primavera, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Candles",
+        "name": {
+          "en": "candles",
+          "es": "velas"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Lal'raz",
+              "es": "Lal'raz"
+            },
+            "burg": 1
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Candles: nothing leaves before the guild has looked it over; carters haul them by road to Lal'raz.",
+          "es": "Velas: nada sale sin que el gremio le haya echado un ojo; los carreteros las acarrean por el camino hasta Lal'raz."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Hamon's Tor",
+              "es": "Hamon's Tor"
+            },
+            "burg": 20
+          }
+        ],
+        "text": {
+          "en": "Wood: smoke and sawdust mark the places of work; the surplus goes to Hamon's Tor.",
+          "es": "Madera: el humo y el serrín delatan dónde se trabaja; lo que sobra va a Hamon's Tor."
+        }
+      },
+      {
+        "good": "Beer",
+        "name": {
+          "en": "beer",
+          "es": "cerveza"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Castrum Decimum",
+              "es": "Castrum Decimum"
+            },
+            "burg": 94
+          }
+        ],
+        "text": {
+          "en": "Beer: it rests in cool cellars until a buyer comes; most of it ends up sold to Castrum Decimum.",
+          "es": "Cerveza: reposa en bodegas frescas hasta que aparece comprador; casi toda se acaba vendiendo a Castrum Decimum."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Paper",
+        "name": {
+          "en": "paper",
+          "es": "papel"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Ad Ostia",
+              "es": "Ad Ostia"
+            },
+            "burg": 2
+          }
+        ],
+        "text": {
+          "en": "Paper: an agent goes to Ad Ostia twice a season to buy it.",
+          "es": "Papel: un agente va dos veces por temporada a Ad Ostia a comprarlo."
+        }
+      },
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Vigdiszar",
+              "es": "Vigdiszar"
+            },
+            "burg": 69
+          }
+        ],
+        "text": {
+          "en": "Grain: the storekeepers order it from Vigdiszar.",
+          "es": "Grano: los tenderos lo hacen traer de Vigdiszar."
+        }
+      }
+    ],
+    "through": [
+      {
+        "good": "Wool",
+        "name": {
+          "en": "wool",
+          "es": "lana"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Hamon's Tor",
+              "es": "Hamon's Tor"
+            },
+            "burg": 20
+          }
+        ],
+        "text": {
+          "en": "Wool: brokers buy it from Lal'raz and sell it on to Hamon's Tor without ever unpacking it.",
+          "es": "Lana: los corredores la compran de Lal'raz y la revenden a Hamon's Tor sin llegar a desembalarla."
+        },
+        "sources": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Lal'raz",
+              "es": "Lal'raz"
+            },
+            "burg": 1
+          }
+        ]
+      },
+      {
+        "good": "Amber",
+        "name": {
+          "en": "amber",
+          "es": "ámbar"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Vigdiszar",
+              "es": "Vigdiszar"
+            },
+            "burg": 69
+          }
+        ],
+        "text": {
+          "en": "Amber: the inns are full of those who carry it from Ad Ostia to Vigdiszar.",
+          "es": "Ámbar: las posadas se llenan de quienes lo llevan de Ad Ostia a Vigdiszar."
+        },
+        "sources": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Ad Ostia",
+              "es": "Ad Ostia"
+            },
+            "burg": 2
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "Sales above a certain sum must be written down by a notary.",
+          "es": "Las ventas que pasan de cierta suma se anotan ante escribano."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Braised carrot mash",
+          "es": "Puré guisado de zanahorias"
+        },
+        "text": {
+          "en": "Served with dill and turnip on the side; what most households put on the table at dusk.",
+          "es": "Se sirve con eneldo y nabos aparte; es lo que casi todas las casas ponen a la mesa al anochecer."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Marinated potted paste of lamb",
+          "es": "Paté adobado de cordero"
+        },
+        "text": {
+          "en": "With seaweed and bean; the eldest at the table gets the first helping during the Blessing of the Boats.",
+          "es": "Lleva algas y alubias; durante «La Bendición de las Barcas» el primero en probarlo es el más viejo de la mesa."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Aj'Snaga rough-cut apple fritters",
+          "es": "Buñuelos rústicos de manzana al estilo Aj'Snaga"
+        },
+        "text": {
+          "en": "Flavoured with walnut, finished with honey; cheap and filling, the food of the poor quarter.",
+          "es": "Se preparan con nueces y se rematan con miel; cuestan poco y llenan mucho: es comida de barrio pobre."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Black ale",
+          "es": "Cerveza negra"
+        },
+        "text": {
+          "en": "Heavy and bitter, a meal in itself; poured when a bargain is struck.",
+          "es": "Espesa y amarga, casi una comida; se sirve al cerrar un trato."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      },
+      {
+        "name": {
+          "en": "Cider",
+          "es": "Sidra"
+        },
+        "text": {
+          "en": "Sour and sharp, poured from a height; the usual drink with any meal.",
+          "es": "Ácida y seca, escanciada desde lo alto; es lo que se bebe con cualquier comida."
+        },
+        "price": {
+          "en": "A mug costs 4 bricks.",
+          "es": "La jarra cuesta 4 ladrillos."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Miller's Rose",
+          "es": "La Rosa del Molinero"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Mushroom ember-baked parcels from the bread oven",
+          "es": "Envueltos a la ceniza de setas al horno de leña"
+        },
+        "text": {
+          "en": "Nothing but leek, dill and patience.",
+          "es": "No llevan más que puerros, eneldo y paciencia."
+        },
+        "crowd": {
+          "en": "A quiet, mixed lot who mind their own business.",
+          "es": "Gente variada y callada que va a lo suyo."
+        },
+        "price": {
+          "en": "6 bricks",
+          "es": "6 ladrillos"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Among the Aj'Snaga, the eldest is served first and nobody starts until they do.",
+        "es": "Entre la gente Aj'Snaga, se sirve primero a los mayores y nadie empieza antes que ellos."
+      },
+      {
+        "en": "Followers of Serpents Spirits say a few words over the food before anyone touches it.",
+        "es": "Los fieles de Serpents Spirits dicen unas palabras sobre la comida antes de que nadie la toque."
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Villa: Zassen\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nZassen belongs to the Blesian Empire. It lies in Osshishass County, and the country around it is temperate deciduous forest. Its people are of the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). Its coat of arms is blazoned or, an orle vert, a flamberge gules. The name Zassen means \"new bay\".\n\nNo wall encloses the settlement. No map of its streets and buildings exists, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Baker, Armor Smith, Butcher, Carpenter, Tailor, Alchemist, Leatherworker, Stables, Potter, Bank, Inn, Mason, Weaver, Tinker\nServices: Banking\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nThe Careful Seal is a bank. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nVisitors will hear of The Patient Spindle, a tinker's workshop. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nA sacred site goes by the name of The Nine Stars. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. A line of old marks scratched into its base is read by the keepers as a calendar, though no one has found a year that matches. Its keepers follow Serpents Spirits.\n\nPEOPLE:\nElvane Dervane, 51, is one of those who govern Zassen, as an oligarch. Those who meet her notice that she is never seen without ink on a finger. She hopes to see her name carved on something that will last. She comes from the Dervane family, craftsfolk, and shares a home with her husband and two daughters.\n\nTirsa Brenmoor, a woman in her late thirties, sits among the rulers of Zassen as an oligarch. Her people, the Brenmoor family, are craftsfolk. At home she has a 7-year-old daughter. She counts the coins twice and writes nothing down. She would give a great deal to find somebody who left without saying why.\n\nRonan Dervane shares in the government of Zassen as an oligarch, and is 46 years old. The first thing you notice is that he goes out alone at dawn and pretends it is a secret. He is the husband of Elvane Dervane, who heads the Dervane family. He is determined to see the accounts balance, just once, for everybody.\n\nAt 39, Fressa Venbrek is the captain of the guard, in charge of keeping order in Zassen. She comes from the Venbrek family, common folk, and shares a home with her father. She is someone who ties and unties a bit of string while others talk. She wants to see an apprentice become a master.\n\nRenelle Vorlane leads the worship at The Nine Stars. She is a woman in her early sixties. Those who meet her notice that she blesses things nobody asked to have blessed, such as boots and bread. Her people, the Vorlane family, are people of little means. At home she has her sister. What she wants most is to teach what she knows to somebody willing to listen.\n\nGarmina Ostmar, 67, is the banker of The Careful Seal. She weighs every coin in the palm before putting it away. She hopes to settle the one account that has stayed open for years. She was born into the Ostmar family, craftsfolk, and lives with a 46-year-old daughter.\n\nNessa Sernmar, an elderly woman, runs The Patient Spindle as a tinker. The first thing you notice is that she keeps the accounts in a book full of little drawn animals instead of figures. She comes from the Sernmar family, merchants, and shares a home with two daughters. She would give a great deal to clear the last of a very old credit.\n\nFACTIONS:\nThe Grey Flame is a religious order of Serpents Spirits, led by Renelle Vorlane, a keeper of the sacred site. It has enough weight to tip a close decision. Its declared aim is to collect the tithes that are three years overdue. The Grey Flame blames Elvane Dervane for the collapse of its early plans.\n\nGarmina Ostmar, a banker, leads The Golden Torch, a popular movement. For now it is working to force the price of bread down before winter. It counts Nessa Sernmar among its members. Few outside its own walls give it a thought. The Golden Torch signed a paper for The Steady Table that it now wishes it had read.\n\nThe Steady Table, a circle of retainers, is headed by Elvane Dervane, an oligarch. Among its people are Tirsa Brenmoor, Ronan Dervane and Nessa Sernmar. It wants to see the household's wages paid on time again. Anyone who wants to be heard here takes its opinion into account.\n\nSome ties between neighbours are common knowledge. Tirsa Brenmoor lost a wager to Fressa Venbrek and pays a little every month. Ronan Dervane spoke against Renelle Vorlane at an important meeting, and she has the date written down. Garmina Ostmar thinks Nessa Sernmar should have left the settlement long ago, and the feeling is mutual. Elvane Dervane still owes Fressa Venbrek the price of a window broken years ago, and the sum has grown.\n\nRUMOURS:\n1. A cart came in at dusk from the border with Rhaesh Mahrisi, and the sentries would not say what it carried.\n2. Among the offerings left at The Nine Stars, a folded note is found each dawn, and the offering beside it is gone.\n3. People say The Golden Torch meets in a different cellar each week.",
-    "es": "Villa: Zassen\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Religiosa - Centro espiritual\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nZassen pertenece al estado de Blesian Empire. Se halla en Osshishass County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Aj'Snaga, y la fe de aquí es Serpents Spirits. Blesia tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi. Los lugares más cercanos son Lal'raz (a 110 km al sureste, por camino), Ad Ostia (a 312 km al sureste) y Castrum Decimum (a 406 km al sureste). Su escudo se blasona de oro, una orla de sinople, una espada de hoja ondulada de gules. El nombre Zassen significa \"bahía nueva\".\n\nNinguna muralla cierra el recinto. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: panadero, fabricante de armaduras, carnicero, carpintero, sastre, alquimista, artesano del cuero, establos, alfarero, banco, posada, cantero, tejedor, calderero\nServicios: servicios bancarios\nLugares de culto: altar, lugar sagrado\n\nLUGARES DESTACADOS:\nEl Sello Cuidadoso es un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.\n\nCualquier visitante oirá hablar del Huso Paciente, un taller de calderero. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.\n\nUn lugar sagrado lleva el nombre de las Nueve Estrellas. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits.\n\nGENTE:\nElvane Dervane, de 51 años, forma parte de quienes gobiernan Zassen como oligarca. Quien la conoce nota que nunca se le ve sin tinta en algún dedo. Aspira a ver su nombre grabado en algo que dure. Es de la familia Dervane, gente de oficio, y comparte casa con su esposo y dos hijas.\n\nTirsa Brenmoor, una mujer de treinta y tantos, se sienta entre quienes gobiernan Zassen como oligarca. Los Brenmoor, su familia, son gente de oficio. En su casa tiene a una hija de 7 años. Cuenta las monedas dos veces y no apunta nada. Daría lo que fuera por dar con alguien que se marchó sin decir por qué.\n\nRonan Dervane tiene 46 años y comparte el gobierno de Zassen como oligarca. Lo primero que se nota es que sale a pasear al amanecer sin compañía y finge que es un secreto. Es el esposo de Elvane Dervane, cabeza de la familia Dervane. Se ha propuesto ver cuadrar las cuentas, aunque solo sea una vez, para todos.\n\nA los 39 años, Fressa Venbrek es la capitana de la guardia, a cargo del orden en Zassen. Es de la familia Venbrek, gente corriente, y comparte casa con su padre. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver cómo un aprendiz llega a maestro.\n\nRenelle Vorlane dirige el culto de las Nueve Estrellas. Es una mujer de sesenta y pocos. Quien la conoce nota que bendice cosas que nadie ha pedido, como las botas o el pan. Los Vorlane, su familia, son gente de pocos recursos. En su casa tiene a su hermana. Lo que más desea es enseñar lo que sabe a alguien que quiera escuchar.\n\nGarmina Ostmar, de 67 años, es la banquera del Sello Cuidadoso. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Ostmar, gente de oficio, y vive con una hija de 46 años.\n\nNessa Sernmar, una mujer ya mayor, lleva El Huso Paciente como calderera. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Sernmar, mercaderes, y comparte casa con dos hijas. Daría lo que fuera por saldar el último resto de un crédito muy antiguo.\n\nFACCIONES:\nLa Llama Gris es una orden religiosa de Serpents Spirits que dirige Renelle Vorlane, guardiana del lugar sagrado. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. La Llama Gris culpa a Elvane Dervane de que sus primeros planes se vinieran abajo.\n\nGarmina Ostmar, banquera, dirige La Antorcha Dorada, un movimiento popular. Por ahora trabaja para bajar el precio del pan antes del invierno. Cuenta con Nessa Sernmar entre sus miembros. Pocos fuera de sus puertas piensan en él. La Antorcha Dorada firmó con La Mesa Firme un papel que ahora desearía haber leído.\n\nAl frente de la Mesa Firme, un círculo de allegados, está Elvane Dervane, oligarca. Entre los suyos están Tirsa Brenmoor, Ronan Dervane y Nessa Sernmar. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.\n\nHay lazos entre vecinos que todo el mundo conoce. Tirsa Brenmoor perdió una apuesta con Fressa Venbrek y va pagando un poco cada mes. Ronan Dervane habló contra Renelle Vorlane en una reunión importante, y ella tiene anotada la fecha. Garmina Ostmar cree que Nessa Sernmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Elvane Dervane sigue debiendo a Fressa Venbrek el precio de un cristal roto hace años, y la suma ha crecido.\n\nRUMORES:\n1. Al anochecer llegó un carro de la frontera con Rhaesh Mahrisi y los centinelas no quisieron decir qué traía.\n2. Entre las ofrendas que se dejan en Las Nueve Estrellas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\n3. Dicen que La Antorcha Dorada se reúne cada semana en un sótano distinto."
+    "en": "Villa: Zassen\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nZassen is part of the Blesian Empire. It sits in Osshishass County, and the land around it is temperate deciduous forest. Its people belong to the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on good terms with Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). The place bears arms blazoned or, an orle vert, a flamberge gules. Zassen is a name that means \"new bay\".\n\nNo wall closes the place in. There is no map of its streets and buildings, so the storyteller shapes them.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Baker, Armor Smith, Butcher, Carpenter, Tailor, Alchemist, Leatherworker, Stables, Potter, Bank, Inn, Mason, Weaver, Tinker\nServices: Banking\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nVisitors will hear of The Careful Seal, a bank. The oldest customers have their own chair with a plaque, and no one else sits in it. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nA tinker's workshop is called The Patient Spindle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.\n\nThe Nine Stars, a sacred site, deserves a mention. Coins of every age are pressed into a crack that has been widened by the years into a smile. Whoever tries to count the pebbles at the base gets a different number every time, and the keeper says that this is the honest answer. Its keepers follow Serpents Spirits.\n\nPEOPLE:\nIrsenne Bolverin has seen 42 winters, and counts among the rulers of Zassen as an oligarch. She was born into the Bolverin family, merchants, and lives with her sister. One learns quickly that she keeps a plain wooden chair in the best room, \"to remember where all this began\". Sooner or later, she intends to go where the roads run out, and a little further.\n\nOrsela Bolverin, a woman in her early forties, helps to govern Zassen as a magnate. Everyone who deals with her learns that she keeps a small stone that \"knows when it will rain\" and consults it solemnly. She would like nothing better than to be known as somebody whose word is better than a contract. She is the sister of Irsenne Bolverin, who heads the Bolverin family.\n\nIt is worth asking after Sorrel Verdell, a woman in her early fifties, who has a say in how Zassen is governed, as a patrician. She wants to walk through the whole place unrecognised for one afternoon. She belongs to the Verdell family, merchants, and keeps a household with a 30-year-old daughter. She is the sort who keeps the best room for guests who never come.\n\nHere lives Basko Zildar, 42, who is the captain of the guard, in charge of keeping order in Zassen. He lives in hope of being able to make a habit of an evening walk and keep it up. It is said of him that he sets the day's work out in pebbles and moves them as the hours pass. He lives with his wife and three children, as part of the Zildar family, craftsfolk.\n\nAt 74, Senna Gerrane tends The Nine Stars and leads the worship there. She comes from the Gerrane family, common folk, and shares a home with her husband and a 33-year-old daughter. She dreams of the day she can make a gift worth more than her wage. Those who meet her notice that she sighs at the end of every tale, as though it were the last.\n\nGorella Zildar is the money changer of The Careful Seal. She is a woman in her late forties. She is the wife of Basko Zildar, who heads the Zildar family. She treats a regular customer as a friend and an occasional one as a mystery. She means to offer a gift to a neighbour on the very day it is needed.\n\nFiora Gunmark (66) runs The Patient Spindle as a knife grinder. What she wants most is to be a favourite stop on the road of every traveller. Her people, the Gunmark family, are merchants. At home she has a 26-year-old daughter. The first thing you notice is that she chalks a mark on every beam she approves.\n\nAmong those who matter here is Evanne Zormier, 55, who holds no title in Zassen, but as a street preacher is the one people listen to. There is one thing to know: she rings the bell by hand, and counts the strokes under her breath. She keeps her home with her husband, her father and a 23-year-old daughter. The Zormier family are common folk. She longs to find where the echo comes from in the long cave.\n\nNorvane Isennor is a woman in her late forties, and holds no rank in Zassen, but as an old beggar is heeded all the same. She has made up her mind to make a gift that is useful for twenty years. It is hard to miss that she carries a plumb line and checks the walls of every house she enters. She is one of the Isennor family, people of little means. She lives with two daughters.\n\nAlenne Melgarn wears no title in Zassen, yet as a disgraced priest speaks for many, and is 67 years old. She shares a roof with her husband, her mother and a 31-year-old son: the Melgarn family, people of little means. Nobody doubts that she hoards bottle stoppers, bone buttons and odd gloves. She is looking for a way to carry a blessing to the furthest farm and back before dark.\n\nFACTIONS:\nThe Motley Company is a company of players. At its head is Fiora Gunmark, a knife grinder. It is heard now and then, and seldom obeyed. It wants to claim a field at the edge of the place for the summer plays. The Daybreak Circle promised The Motley Company a favour in return for a loan, and the day to pay is near. Gorella Zildar spent a week in the cells rather than say where a member of The Motley Company was. The Motley Company and The Sisters of the Open Door still dispute which of them rightly owns a banner.\n\nThe Daybreak Circle is a party of reformers, led by Alenne Melgarn, a disgraced priest. It can count on Sorrel Verdell, Gorella Zildar and Orsela Bolverin. Its people are working to replace the old custom of judging by favour with written rules. It cannot be left out, though it does not take the lead.\n\nThe Sisters of the Open Door answers to Norvane Isennor, an old beggar. It is a circle of widows. It numbers Sorrel Verdell and Orsela Bolverin among its people. Few outside its own walls give it a thought. What it wants is to win back the strip of field that the family lost with a death. The Sisters of the Open Door pays The Steady Pantry a share every year and calls it a gift.\n\nThe head of The Steady Pantry, a circle of retainers, is Irsenne Bolverin, an oligarch. It hopes to have the saint of the house honoured on the saint's day. Its opinion is asked for more often than it is ignored. Also in its ranks are Senna Gerrane and Gorella Zildar.\n\nSome ties between neighbours are common knowledge. Irsenne Bolverin and Senna Gerrane trade seedlings every spring and swear that their orchards taste alike. Basko Zildar would lie to anyone for Fiora Gunmark, and has. Evanne Zormier has worked beside Sorrel Verdell for twenty years and never taken a day off without asking leave. Evanne Zormier and Fiora Gunmark trained under the same teacher, and each claims to have got more out of it.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Zassen is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Senna Gerrane (keeper of the old stones) leads the day.\n\nThe Day of the Low Tide (summer): On the lowest tide of the year the whole shore of Zassen is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back. It is led by Norvane Isennor (old beggar).\n\nThe Reading of the Drowned (autumn): Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them. On the day, the last word belongs to the members of The Sisters of the Open Door. This year the sea has been rough for weeks and more names than usual may be added to the list.\n\nCustoms:\n- When someone dies, every mirror in the house is covered with a cloth until the burial is over. People say the dead should not see themselves leave.\n- At midday a bell is struck in Zassen and everything stops for a count of ten: carts, hammers, voices. The only people who ignore it are children and officials, and the children are forgiven.\n\nRUMOURS:\n1. People say a rich stranger has been buying rags and scraps for good coin, and the poor are glad of the custom.\n2. Strangers from Runjord have been asking too many questions about who keeps the roads.\n3. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.",
+    "es": "Villa: Zassen\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Religiosa - Centro espiritual\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nZassen forma parte del estado de Blesian Empire. Está en Osshishass County, y la tierra de alrededor es de bosque caducifolio templado. Su gente es de cultura Aj'Snaga, y la fe de aquí es Serpents Spirits. Blesia se lleva bien con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y hace la guerra a Rhaesh Mahrisi. Los lugares más cercanos son Lal'raz (a 110 km al sureste, por camino), Ad Ostia (a 312 km al sureste) y Castrum Decimum (a 406 km al sureste). El lugar lleva un escudo que se blasona de oro, una orla de sinople, una espada de hoja ondulada de gules. Zassen es un nombre que significa \"bahía nueva\".\n\nNinguna muralla ciñe el lugar. No hay mapa de sus calles y edificios, así que el narrador los dibuja a su gusto.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: panadero, fabricante de armaduras, carnicero, carpintero, sastre, alquimista, artesano del cuero, establos, alfarero, banco, posada, cantero, tejedor, calderero\nServicios: servicios bancarios\nLugares de culto: altar, lugar sagrado\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar del Sello Cuidadoso, un banco. Los clientes más antiguos tienen su silla propia con una placa, y nadie más se sienta en ella. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.\n\nUn taller de calderero se llama El Huso Paciente. Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca. Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más.\n\nLas Nueve Estrellas, un lugar sagrado, merece una mención. Monedas de todas las épocas están hundidas en una grieta que los años han ensanchado hasta convertirla en sonrisa. Quien intenta contar los guijarros de la base obtiene un número distinto cada vez, y quien lo cuida dice que esa es la respuesta honrada. Sus guardianes siguen Serpents Spirits.\n\nGENTE:\nIrsenne Bolverin ha visto pasar 42 inviernos y cuenta entre quienes gobiernan Zassen como oligarca. Nació en la familia Bolverin, mercaderes, y vive con su hermana. Enseguida se aprende que tiene una silla de madera corriente en la mejor sala, «para recordar cómo empezó todo». Tarde o temprano pretende ir donde se acaban los caminos, y un poco más allá.\n\nOrsela Bolverin, una mujer de cuarenta y pocos, ayuda a gobernar Zassen como magnate. Quien trata con ella aprende pronto que guarda una piedrecita que «sabe cuándo va a llover» y la consulta con solemnidad. Nada le gustaría más que tener fama de que su palabra vale más que un contrato. Es la hermana de Irsenne Bolverin, cabeza de la familia Bolverin.\n\nConviene preguntar por Sorrel Verdell, una mujer de cincuenta y pocos, que tiene voz en el gobierno de Zassen como patricia. Quiere recorrer todo el lugar una tarde sin que nadie la reconozca. Pertenece a la familia Verdell, mercaderes, y mantiene casa con una hija de 30 años. Es esa clase de persona que reserva la mejor habitación para unas visitas que nunca llegan.\n\nAquí vive Basko Zildar, de 42 años, que es el capitán de la guardia, a cargo del orden en Zassen. Vive con la esperanza de poder coger la costumbre de pasear al atardecer y mantenerla. De él se dice que dispone el trabajo del día en guijarros y los va moviendo según pasan las horas. Vive con su esposa y tres hijos, dentro de la familia Zildar, gente de oficio.\n\nA los 74 años, Senna Gerrane cuida Las Nueve Estrellas, donde dirige el culto. Es de la familia Gerrane, gente corriente, y comparte casa con su esposo y una hija de 33 años. Sueña con el día en que pueda hacer un regalo que valga más que su jornal. Quien la conoce nota que suspira al final de cada relato, como si fuera el último.\n\nGorella Zildar es la cambista del Sello Cuidadoso. Es una mujer de cuarenta y tantos. Es la esposa de Basko Zildar, cabeza de la familia Zildar. Trata a un cliente habitual como a un amigo y a uno ocasional como a un misterio. Tiene la intención de ofrecer un regalo a un vecino justo el día en que lo necesita.\n\nFiora Gunmark (66) lleva El Huso Paciente como afiladora. Lo que más desea es ser parada favorita en el camino de todo viajero. Los Gunmark, su familia, son mercaderes. En su casa tiene a una hija de 26 años. Lo primero que se nota es que marca con tiza cada viga que aprueba.\n\nEntre quienes cuentan aquí está Evanne Zormier, de 55 años, que no tiene cargo en Zassen, pero, como predicadora callejera, es a quien todos escuchan. Hay algo que conviene saber: toca la campana a mano y cuenta los toques entre dientes. Su hogar lo comparte con su esposo, su padre y una hija de 23 años. Los Zormier son gente corriente. Anhela averiguar de dónde viene el eco en la cueva larga.\n\nNorvane Isennor es una mujer de cuarenta y tantos, y no tiene rango en Zassen, pero, como vieja mendiga, se le hace caso igualmente. Ha decidido hacer un regalo que sirva durante veinte años. Es difícil no darse cuenta de que lleva una plomada y comprueba las paredes de cada casa en que entra. Es de los Isennor, gente de pocos recursos. Vive con dos hijas.\n\nAlenne Melgarn tiene 67 años y no lleva título en Zassen, pero, como sacerdotisa caída en desgracia, habla en nombre de muchos. Comparte techo con su esposo, su madre y un hijo de 31 años: la familia Melgarn, gente de pocos recursos. Nadie duda de que atesora tapones de botella, botones de hueso y guantes desparejados. Busca la manera de llevar una bendición a la granja más lejana y volver antes de que anochezca.\n\nFACCIONES:\nLa Compañía de los Harapos de Colores es una compañía de comediantes. A su cabeza está Fiora Gunmark, afiladora. Se la oye de vez en cuando y pocas veces se la obedece. Quiere reclamar un campo en el borde del lugar para las obras de verano. El Círculo del Amanecer prometió un favor a la Compañía de los Harapos de Colores a cambio de un préstamo, y se acerca la fecha de pagarlo. Gorella Zildar pasó una semana en el calabozo antes que decir dónde estaba un miembro de la Compañía de los Harapos de Colores. La Compañía de los Harapos de Colores y Las Hermanas de la Puerta Abierta aún se disputan a quién pertenece una bandera.\n\nEl Círculo del Amanecer es un partido de reformistas que dirige Alenne Melgarn, sacerdotisa caída en desgracia. Puede contar con Sorrel Verdell, Gorella Zildar y Orsela Bolverin. Los suyos trabajan para sustituir la vieja costumbre de juzgar por favor con reglas escritas. No se le puede dejar fuera, aunque no lleve la voz cantante.\n\nLas Hermanas de la Puerta Abierta responden ante Norvane Isennor, vieja mendiga. Son un círculo de viudas. Cuentan a Sorrel Verdell y Orsela Bolverin entre los suyos. Pocos fuera de sus puertas piensan en ellas. Lo que buscan es recuperar la franja de campo que la familia perdió con una muerte. Las Hermanas de la Puerta Abierta pagan cada año una parte a la Despensa Firme y lo llaman regalo.\n\nLa cabeza de la Despensa Firme, un círculo de allegados, es Irsenne Bolverin, oligarca. Espera que se honre al santo de la casa en su día. Se pide su opinión más a menudo de lo que se la ignora. También figuran en sus filas Senna Gerrane y Gorella Zildar.\n\nHay lazos entre vecinos que todo el mundo conoce. Irsenne Bolverin y Senna Gerrane intercambian esquejes cada primavera y juran que sus huertos saben igual. Basko Zildar mentiría a cualquiera por Fiora Gunmark, y ya lo ha hecho. Evanne Zormier trabaja con Sorrel Verdell desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Evanne Zormier y Fiora Gunmark se formaron con el mismo maestro, y cada cual dice haber sacado más provecho.\n\nFIESTAS Y COSTUMBRES:\nLa Bendición de las Barcas (primavera): Todas las barcas de Zassen se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada. Preside Senna Gerrane (guardiana de las piedras antiguas).\n\nEl Día de la Marea Baja (verano): En la marea más baja del año se recorre a pie toda la costa de Zassen, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua. Corre a cargo de Norvane Isennor (vieja mendiga).\n\nLa Lectura de los Ahogados (otoño): Esposas, esposos e hijos de quienes no volvieron se reúnen en la orilla al anochecer. Se leen en voz alta los nombres de los ahogados, y se empujan al agua barquitas con velas para que se alejen hasta donde pueda seguirlas la luz. Ese día mandan Las Hermanas de la Puerta Abierta. Este año el mar lleva semanas bravo y quizá se añadan más nombres de lo habitual a la lista.\n\nCostumbres:\n- Cuando alguien muere, se cubren con un paño todos los espejos de la casa hasta que acaba el entierro. Se dice que los muertos no deben verse a sí mismos marchar.\n- Al mediodía suena una campana en Zassen y todo se detiene durante una cuenta de diez: carros, martillos, voces. Los únicos que no le hacen caso son los niños y los funcionarios, y a los niños se les perdona.\n\nRUMORES:\n1. La gente dice que un forastero rico compra trapos y retales a buen precio, y los pobres agradecen el negocio.\n2. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\n3. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas."
   },
   "hooks": [
     {
-      "key": "world_conflict",
+      "key": "wealth_poor",
       "rumour": {
-        "en": "A cart came in at dusk from the border with Rhaesh Mahrisi, and the sentries would not say what it carried.",
-        "es": "Al anochecer llegó un carro de la frontera con Rhaesh Mahrisi y los centinelas no quisieron decir qué traía."
+        "en": "People say a rich stranger has been buying rags and scraps for good coin, and the poor are glad of the custom.",
+        "es": "La gente dice que un forastero rico compra trapos y retales a buen precio, y los pobres agradecen el negocio."
       },
       "truth": {
-        "en": "It carries the bodies of local volunteers who fell in the war, and the letters they wrote. The families do not know yet. Break the news with care, or find who is delaying it and why.",
-        "es": "Trae los cuerpos de voluntarios del lugar caídos en la guerra y las cartas que escribieron. Las familias aún no lo saben. Se puede dar la noticia con cuidado, o averiguar quién la retrasa y por qué."
+        "en": "The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.",
+        "es": "Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar."
+      },
+      "sources": [
+        "wealth"
+      ]
+    },
+    {
+      "key": "world_tension",
+      "rumour": {
+        "en": "Strangers from Runjord have been asking too many questions about who keeps the roads.",
+        "es": "Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos."
+      },
+      "truth": {
+        "en": "They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.",
+        "es": "Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas."
       },
       "sources": [
         "world"
       ]
     },
     {
-      "key": "np_shrine_notes",
+      "key": "society_b14c8c1e",
       "rumour": {
-        "en": "Among the offerings left at The Nine Stars, a folded note is found each dawn, and the offering beside it is gone.",
-        "es": "Entre las ofrendas que se dejan en Las Nueve Estrellas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido."
+        "en": "Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.",
+        "es": "Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas."
       },
       "truth": {
-        "en": "The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.",
-        "es": "El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo."
-      },
-      "sources": [
-        "notable_places"
-      ]
-    },
-    {
-      "key": "society_fc58859a",
-      "rumour": {
-        "en": "People say The Golden Torch meets in a different cellar each week.",
-        "es": "Dicen que La Antorcha Dorada se reúne cada semana en un sótano distinto."
-      },
-      "truth": {
-        "en": "Garmina Ostmar leads The Golden Torch with a single aim: to force the price of bread down before winter. It works by gathering in the square whenever a rule is announced. It moves not from fear but from habit, and the cellars belong to those it trusts. A listener at one door would hear plans that are bolder than the people think.",
-        "es": "Garmina Ostmar dirige La Antorcha Dorada con un solo objetivo: bajar el precio del pan antes del invierno. Actúa reuniéndose en la plaza cada vez que se anuncia una norma. Cambia de sitio no por miedo sino por costumbre, y los sótanos son de gente de confianza. Quien escuche tras una puerta oirá planes más audaces de lo que cree la gente."
+        "en": "The copyist is a young person who hopes to reach a private aim as Alenne Melgarn did, without the years of work. People already take the imitation for the original. Alenne Melgarn is flattered and a little frightened. A word of guidance would shape the young one.",
+        "es": "Quien copia es una persona joven que espera lograr un propósito privado como lo hizo Alenne Melgarn, sin los años de trabajo. La gente ya toma la imitación por el original. Alenne Melgarn está halagada y un poco asustada. Una palabra de guía moldearía a esa persona joven."
       },
       "sources": [
         "society"
@@ -961,6 +2226,33 @@
         "name": "Hamon's Tor",
         "file": "20-hamon-s-tor.json",
         "where": "716 km to the south-west"
+      }
+    ],
+    "partners": [
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json"
+      },
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "file": "20-hamon-s-tor.json"
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "file": "94-castrum-decimum.json"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json"
       }
     ]
   }

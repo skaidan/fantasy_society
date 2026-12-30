@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                FORTIFICATION
   Seed:                1
-  Content:             1
   Location:            River Crossing
   Size:                Massive
   Age:                 Recent
@@ -64,70 +63,193 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Red Bellows (Blacksmith)
-      The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.
-      A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
-    - The Patient Crate (Quartermaster)
-      A brass scale and a notched ruler hang at the door, and no one is exempt from being measured.
-      A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.
+      A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.
+      A famous duellist once sharpened both blades for a meeting the next day and returned to pay for them both, standing at the door with empty hands.
+    - The Careful Crate (Quartermaster)
+      Goods are signed out in a thick book, and the quartermaster reads the previous entry aloud before writing a new one.
+      A vote was held to decide whether salt should be stored with the sugar, and the argument has outlived both the sugar and the salt.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Renelle Lorrik, castellan (woman, 44 years): rules
-      arrives last, leaves first and still seems to have heard everything; wants to settle a question of honour quietly
-    - Ferran Prestmar, garrison officer (man, 26 years): officer under the command
-      eats an onion like an apple in front of everyone; wants to keep a garden alive through one bad year
-    - Alenne Zelbrek, chaplain (woman, 68 years): leads worship
-      laughs at serious things and goes quiet at jokes; wants to finish a task begun years ago
-    - Jovena Prestmar, smith (woman, 29 years): runs a place
+    - Merrin Holdorn, castellan (woman, 53 years): rules
+      keeps a cup of cold tea on the table to prove the meeting was long; wants to take the advice that is hardest to hear
+    - Delric Coldun, ensign (man, 49 years): officer under the command
+      sighs before every request, then grants it; wants to find the right word for a friend who needs to hear it
+    - Halbren Skarmoor, chaplain (man, 66 years): leads worship
+      sits very long in silence, and nobody dares ask if he sleeps; wants to hear the confession of the person who most needs to speak and has not
+    - Sildan Dornik, smith (man, 51 years): runs a place
       The Red Bellows
-      gives a pinch of salt with every deal, for luck; wants to settle the one account that has stayed open for years
-    - Torben Maldrake, quartermaster (man, 29 years): runs a place
-      The Patient Crate
-      opens the door before anyone has knocked; wants to take one long rest somewhere warm
+      makes room on the bench for anyone, then complains of the crowding; wants to stir a kettle for a whole day and not let it catch
+    - Isolf Fracoll, storekeeper (man, 38 years): runs a place
+      The Careful Crate
+      shuts the shop for an hour each noon and sleeps in front of the door; wants to get paid on the first day instead of the fifth
+    - Doresse Calderin, wealthy merchant (woman, 43 years): informal leader
+      wears one glove and loses the other on purpose; wants to count the shooting stars on the warmest night of summer
+    - Lemar Balkor, scion of an old house (man, 35 years): informal leader
+      hums while working, always a little flat, and never stops when told; wants to stop a runaway cart without being hurt
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Lorrik (noble)
-        Renelle Lorrik, 44: head of the family
-        came here alone and has no family in the settlement
-    - Prestmar (common)
-        Ferran Prestmar, 26: head of the family
-        Jovena Prestmar, 29: wife
-    - Zelbrek (noble)
-        Alenne Zelbrek, 68: head of the family
-        Otmar Zelbrek, 70: brother
-    - Maldrake (common)
-        Torben Maldrake, 29: head of the family
-        Ilmara Maldrake, 5: daughter
-        Karsa Maldrake, 3: daughter
+    - Holdorn (noble)
+        Merrin Holdorn, 53: head of the family
+        is the last of her line here and keeps the old house open
+    - Coldun (common)
+        Delric Coldun, 49: head of the family
+        Ermina Coldun, 17: daughter
+    - Skarmoor (common)
+        Halbren Skarmoor, 66: head of the family
+        Kalsarine Skarmoor, 65: wife
+    - Dornik (craft)
+        Sildan Dornik, 51: head of the family
+        Salvine Dornik, 22: daughter
+        Nolvana Dornik, 12: daughter
+    - Fracoll (common)
+        Isolf Fracoll, 38: head of the family
+        Orsela Fracoll, 13: daughter
+        Rolfina Fracoll, 12: daughter
+    - Calderin (merchant)
+        Doresse Calderin, 43: head of the family
+        Herlan Calderin, 46: husband
+    - Balkor (noble)
+        Lemar Balkor, 35: head of the family
+        Furvina Balkor, 29: wife
+        Sarolf Balkor, 9: son
+        Vidal Balkor, 1: son
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Red Oak (noble house; influence 5 of 5): led by Renelle Lorrik
-      Members: Alenne Zelbrek
-      Aim: arrange a marriage that brings the house a better name
-    - The Faithful Shuttle (guild of craftsfolk; influence 3 of 5): led by Torben Maldrake
-      Members: Jovena Prestmar
-      Aim: pass a rule that only members may take on apprentices
+    - The Steady Wall (circle of the guard; influence 3 of 5): led by Delric Coldun
+      Aim: clear the abandoned houses where the outlaws shelter
+    - The Golden Scar (brotherhood of veterans; influence 4 of 5): led by Merrin Holdorn
+      Members: Sildan Dornik, Halbren Skarmoor
+      Aim: build a hall for the veterans at the edge of the settlement
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Old grudge: Alenne Zelbrek - Renelle Lorrik
-    - Old grudge: The Red Oak - Ferran Prestmar
+    - Debt: The Golden Scar > The Steady Wall
+    - Alliance: The Steady Wall - Isolf Fracoll
+    - Rivalry: The Steady Wall - Sildan Dornik
+    - Alliance: Delric Coldun - Doresse Calderin
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Reading of the Drowned (autumn)
+      Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them.
+      Halbren Skarmoor (chaplain) takes charge of it every year.
+      This year the sea has been rough for weeks and more names than usual may be added to the list.
+    - The Remembrance of the Fallen (autumn)
+      The veterans of Durnwatch march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them.
+      On the day, the last word belongs to the members of The Golden Scar.
+
+  Customs (1):
+    - Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Red Bellows
+      In a time of troubles the heir of Durnwatch was hidden at the Red Bellows, in the keeping of the first lord of Durnwatch. Nobody has ever agreed on what became of the child. Anyone who calls out inside the Red Bellows is answered a moment later by a voice that is not their own, and which says something different. The matter ended with a shrug, which is how most things end here.
+      Told today: Everyone hurries past the Red Bellows after dark, and everyone says it is only because they are cold.
+    - The Careful Crate
+      A child of Durnwatch slipped away from the Careful Crate one evening and was found three days later, unharmed and silent. It had last been seen with two sisters who ran the ferry. The door of the Careful Crate has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. In the end the matter was closed with a silence everyone agreed on, and children are still hushed when they ask about it.
+      Told today: Nobody in Durnwatch makes a promise inside the Careful Crate; they step outside first, and then they mean it.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 2 copper
+    - A basket of fresh fish: 5 copper (cheap: the river is full of fish)
+    - A plain meal: 7 copper
+    - A good meal: 3 silver and 5 copper (dear: the place is rich)
+    - A mug of ale: 4 copper
+    - A bottle of wine: 2 silver and 5 copper (dear: the place is rich)
+    - A bottle of fine wine: 7 gold and 5 silver (dear: the place is rich)
+    - A waterskin of clean water: 2 copper
+    Lodging:
+    - A bed in the common room: 12 copper (dear: the place is rich)
+    - A private room: 6 silver (dear: the place is rich)
+    - A night's stabling for a horse: 12 copper (dear: the place is rich)
+    - A hot bath: 4 copper (cheap: water is plentiful)
+    Travel:
+    - A riding horse: 89 gold (dear: the place is rich)
+    - A mule: 9 gold and 5 silver (dear: the place is rich)
+    - A cart: 17 gold and 5 silver (dear: the place is rich)
+    - A day's passage by boat: 2 silver and 5 copper (dear: the place is rich)
+    Arms and gear:
+    - A dagger: 1 gold and 7 silver (cheap: smiths and soldiers are many)
+    - A sword: 13 gold (cheap: smiths and soldiers are many)
+    - A bow: 24 gold (dear: the place is rich)
+    - A shield: 8 gold and 5 silver (cheap: smiths and soldiers are many)
+    - A shirt of mail: 43 gold (cheap: smiths and soldiers are many)
+    - Fifty feet of rope: 1 gold and 1 silver
+    - A lantern: 3 gold and 6 silver (dear: the place is rich)
+    - A bundle of firewood: 4 copper
+    Services:
+    - A visit from a healer: 8 silver and 5 copper (cheap: healers are many)
+    - A letter written by a scribe: 3 silver (dear: few can write here)
+    - A guide for a day: 1 gold and 2 silver (dear: the place is rich)
+    - A messenger to the next town: 6 silver (dear: the place is rich)
+    - A lawyer for one case: 3 gold and 8 silver (dear: the place is rich)
+    - A hired hand for a day: 2 silver
+    - A hired sword for a day: 2 gold and 6 silver (cheap: soldiers are many)
+    Made here:
+    - A bundle of arrows: 8 silver and 5 copper (cheap: it is made here)
+  Market days:         On the fifth day of every week
+  Where:               In the main yard
+  Sold most:           Arms, mail and horses; fish and goods from upriver
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Arms: each piece is stamped so that faults can be traced; the dealers count on the landings upriver to take them.
+    - Tack: the trade is taught only inside the family; at high water the boats take it to the river towns downstream.
+    - Fish: it is netted in the slow water below the landing; loaded carts take the road to a city several days off every few days.
+    Buys:
+    - Wine: carts bring it by road from the villages round about.
+    - Incense: it comes up the road from the nearest market town and is gone within days.
+    Trade note:
+    - Nothing is bought or sold on the holy day, and the rule is kept.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Sweet-and-sour watercress broth
+      Turnip and plenty of onion go into it; what most households put on the table at dusk.
+    - Perch ember-baked parcels from the iron pan
+      Made with watercress and a little dill; made in one big batch at the start of the week.
+    - Durnwatch smoked fish soup
+      Served with onion and watercress on the side; no table goes without it during the Reading of the Drowned.
+    - Slow-cooked duck ragout
+      The secret, they say, is the dill and the mint; ordered days ahead by those who can pay.
+    What people drink:
+    - Vinegar water
+      The drink of those who march or dig; shared from one jug at the table.
+    - Watered wine
+      Cut with water so that it lasts the afternoon; drunk late, when the day's work is over; none is made here, and every cask has paid a carrier.
+      A bottle costs 2 silver and 5 copper.
+    Taverns and inns:
+    - The Hungry Goat Tap (tavern)
+      House speciality: Durnwatch egg omelette. Nothing but onion, mint and patience.
+      A quiet, mixed lot who mind their own business.
+      A meal here: 7 copper.
+    At table:
+    - Whoever pours for others must not pour their own cup.
+    - A place is left at the table during the Reading of the Drowned for whoever could not come.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
-Fortification: Durnwatch - Newly constructed towering bastion of power
+Fortification: Durnwatch - Newly constructed colossal bastion of might
 
 LOCATION: River Crossing
 
-This newly constructed castle maintains strict control over regional trade. Its large garrison of 270 soldiers maintains order and security under the command of a local noble. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.
+This newly constructed castle maintains strict control over regional trade. Its large garrison of 270 soldiers maintains order and security with a local noble in charge. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.
 
 STRUCTURAL STATUS:
-The fortification is in excellent condition, with recent repairs. Currently, morale is concerning among the stationed forces.
+The fortification is in superb condition, with fresh repairs. Currently, morale is troubling among the stationed forces.
 
 TACTICAL POSITION:
-It maintains neutral relations with the surrounding settlements. The flow of visitors is regulated.
+It stays neutral toward the surrounding settlements. The flow of visitors is regulated.
 
 ORDER & RESOURCES:
 Some petty crime goes on within the ranks. Its resources are abundant.
@@ -136,57 +258,84 @@ MILITARY INFRASTRUCTURE:
 Key facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations.
 
 SERVICES & AMENITIES:
-The garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is a chapel and a shrine.
+The garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is an oratory and a sanctuary.
 
 NOTABLE PLACES:
-The Red Bellows is a smithy. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
+The Red Bellows is a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A famous duellist once sharpened both blades for a meeting the next day and returned to pay for them both, standing at the door with empty hands.
 
-Visitors will hear of The Patient Crate, a quartermaster's store. A brass scale and a notched ruler hang at the door, and no one is exempt from being measured. A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.
+A quartermaster's store is called The Careful Crate. Goods are signed out in a thick book, and the quartermaster reads the previous entry aloud before writing a new one. A vote was held to decide whether salt should be stored with the sugar, and the argument has outlived both the sugar and the salt.
 
 PEOPLE:
-Renelle Lorrik, 44, is the castellan of Durnwatch. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.
+Merrin Holdorn is the castellan who answers for Durnwatch. She has lived 53 years. She was born into the Holdorn family, of noble stock. She is the last of her line here and keeps the old house open. She is, above all, someone who keeps a cup of cold tea on the table to prove the meeting was long. Sooner or later, she intends to take the advice that is hardest to hear.
 
-Ferran Prestmar, a young man, serves as a garrison officer and answers to those who command Durnwatch. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.
+Delric Coldun, a man in his late forties, is an ensign who answers to the rulers of Durnwatch. Nobody doubts that he sighs before every request, then grants it. He was born into the Coldun family, common folk, and lives with a 17-year-old daughter. He dreams of the day he can find the right word for a friend who needs to hear it.
 
-Alenne Zelbrek leads the worship of Durnwatch as a chaplain, and is 68 years old. The first thing you notice is that she laughs at serious things and goes quiet at jokes. She was born into the Zelbrek family, of noble stock, and lives with her brother. She is determined to finish a task begun years ago.
+Halbren Skarmoor guides the worship of Durnwatch as a chaplain. He is an elderly man. He leads the Skarmoor family, common folk, and lives with his wife. He longs to hear the confession of the person who most needs to speak and has not. He is someone who sits very long in silence, and nobody dares ask if he sleeps.
 
-At 29, Jovena Prestmar is the smith of The Red Bellows. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is someone who gives a pinch of salt with every deal, for luck. She wants to settle the one account that has stayed open for years.
+Among those who matter here is Sildan Dornik, 51, who looks after The Red Bellows as a smith. He would like nothing better than to stir a kettle for a whole day and not let it catch. He is the head of the Dornik family, craftsfolk, and has two daughters at home. The first thing you notice is that he makes room on the bench for anyone, then complains of the crowding.
 
-Torben Maldrake runs The Patient Crate as a quartermaster. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. His people, the Maldrake family, are common folk. At home he has two daughters. What he wants most is to take one long rest somewhere warm.
+Isolf Fracoll is a man in his late thirties, and runs The Careful Crate as a storekeeper. It is hard to miss that he shuts the shop for an hour each noon and sleeps in front of the door. He has made up his mind to get paid on the first day instead of the fifth. He lives with two daughters, as part of the Fracoll family, common folk.
+
+Here lives Doresse Calderin, 43, who holds no rank in Durnwatch, but as a wealthy merchant is heeded all the same. The Calderin family, merchants, is her own, and she has her husband under her roof. It is said of her that she wears one glove and loses the other on purpose. What she wants most is to count the shooting stars on the warmest night of summer.
+
+Lemar Balkor has no official say in Durnwatch, but as a scion of an old house his word carries, and is 35 years old. He comes of the Balkor family, of noble stock, and shares his table with his wife and two sons. He is determined to stop a runaway cart without being hurt. People say that he hums while working, always a little flat, and never stops when told.
 
 FACTIONS:
-The Red Oak is a noble house, led by Renelle Lorrik, a castellan. At present no voice in the settlement is louder than its own. Its declared aim is to arrange a marriage that brings the house a better name. Alenne Zelbrek is one of its people. Ferran Prestmar deserted The Red Oak in a hard year, and has never been forgiven.
+Delric Coldun, an ensign, leads The Steady Wall, a circle of the guard. It carries some weight in the settlement. These days it is busy trying to clear the abandoned houses where the outlaws shelter. The Steady Wall paid the costs of the last trial of The Golden Scar, and the account is still not settled. The Steady Wall keeps a seat of honour for Isolf Fracoll at its yearly feast, and nobody else is allowed to take it. Sildan Dornik refuses to pay the dues that The Steady Wall says everyone in the trade must pay.
 
-Torben Maldrake, a quartermaster, leads The Faithful Shuttle, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Jovena Prestmar among its members. It carries some weight in the settlement.
+The Golden Scar is a brotherhood of veterans. At its head is Merrin Holdorn, a castellan. It numbers Sildan Dornik and Halbren Skarmoor among its people. What it wants is to build a hall for the veterans at the edge of the settlement. It is hard to carry a point against it.
 
-Some ties between neighbours are common knowledge. Alenne Zelbrek has not forgiven Renelle Lorrik for a harsh word said at a funeral.
+Some ties between neighbours are common knowledge. Delric Coldun and Doresse Calderin share out work that neither could carry alone, and each speaks well of the other.
+
+FESTIVALS AND CUSTOMS:
+The Reading of the Drowned (autumn): Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them. Halbren Skarmoor (chaplain) takes charge of it every year. This year the sea has been rough for weeks and more names than usual may be added to the list.
+
+The Remembrance of the Fallen (autumn): The veterans of Durnwatch march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them. On the day, the last word belongs to the members of The Golden Scar.
+
+Customs:
+- Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.
 
 OVERVIEW:
 This castle represents an important military installation, struggling with manageable circumstances.
 
 RUMOURS:
-1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
-2. Someone has ordered the same piece of work three times at The Red Bellows under three different names, and has refused every delivery.
-3. Torben Maldrake, who leads The Faithful Shuttle, was seen leaving Renelle Lorrik's house by the kitchen door.
+1. A group of travellers camped outside the post last week and left a pile of strange bones that the soldiers will not touch.
+2. Folk say a cart with no driver rolls by the edge of the place at the turn of each month, and the wheels leave no tracks.
+3. Merrin Holdorn was heard laughing for the first time in a year, and servants say it came from a letter.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
-2. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
-3. Torben Maldrake went to ask a favour for The Faithful Shuttle: to pass a rule that only members may take on apprentices. Renelle Lorrik said neither yes nor no, and the rumour that they are in league is the best thing that could happen to The Faithful Shuttle, so Torben Maldrake does not deny it. A denial from Renelle Lorrik would undo it.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+1. The bones are from a large beast, and the travellers were hunters who left the remains as a courtesy to the post's cook. The soldiers' superstition has made a mountain of a meal. The beast was a bear that had been terrorising a nearby holding, and the hunters deserve thanks.
+2. The wheels are wrapped in felt and the driver lies flat under the canvas, so the cart looks driverless. He is a tax evader moving untaxed cargo, and the felt is a clever trick. His horse is old and the trick will fail soon. He may pay a bribe for silence.
+3. The letter is good news for those who share that aim, but it is from somebody Merrin Holdorn has not forgiven. She laughed because it was too late to matter. A reply would reopen a door that Merrin Holdorn thought shut.
 
 SECRETS:
-- Renelle Lorrik (castellan): Cannot remember how she got the scar everyone asks about.
-- Ferran Prestmar (garrison officer): Ran from a battle once and nobody has questioned the official story.
-- Alenne Zelbrek (chaplain): Keeps a private vow that contradicts a public one.
-- Jovena Prestmar (smith): Keeps a second set of accounts that matches nothing.
-- Torben Maldrake (quartermaster): Was somebody else in another place and left that life behind.
+- Merrin Holdorn (castellan): Has thrown a rival's allies off the committees by moving the meetings to hours that suit only herself.
+- Delric Coldun (ensign): Once ran away from something and lets others call it courage.
+- Halbren Skarmoor (chaplain): Has a favourite ewe with a name and a headstone, and will not have the shepherd eat mutton.
+- Sildan Dornik (smith): Has been digging, a little each night, under the floor of the house, and does not know why.
+- Isolf Fracoll (storekeeper): Works only when somebody is watching, and pretends otherwise.
+- Doresse Calderin (wealthy merchant): Laughs too loudly at jokes she does not understand, and has done so for years.
+- Lemar Balkor (scion of an old house): Has been spreading a rumour about a friend to protect a more serious secret of that friend.
 
 FACTIONS AT WORK:
-- The Red Oak: works by calling in favours that go back three generations. Influence 5 of 5.
-- The Faithful Shuttle: works by holding feasts that nobody in the trade can afford to miss. Influence 3 of 5.
+- The Old Mask (hidden: a band of criminals), led by Isolf Fracoll with Sildan Dornik. It wants to find out who is hiring a rival band, and for what. It works by never taking more from one house than it can bear. Influence 3 of 5.
+- The Steady Wall: works by keeping a list of who has been seen where. Influence 3 of 5.
+- The Dusk Haulers (hidden: a ring of smugglers), led by Doresse Calderin. It wants to learn which of the carriers talks too much over a drink. It works by paying a small fee to the old women who watch the lanes. Influence 2 of 5.
+- The Golden Scar: works by hiding the weapons of its comrades when the law comes looking. Influence 4 of 5.
 
 SECRET RELATIONS:
-- Debt: The Red Oak covered the funeral costs of those The Faithful Shuttle lost in a bad year and has not yet asked for repayment.
-- Rivalry: The quarrel of Jovena Prestmar and Torben Maldrake began as a joke at a wedding and no longer has a name.
+- Rivalry: The Dusk Haulers and The Old Mask have stolen each other's best members so often that a few have changed sides twice.
+- Blackmail: Halbren Skarmoor holds a note of debt signed by Lemar Balkor's late father, and threatens to call it in.
+- Debt: The Dusk Haulers may call on Merrin Holdorn for one day's work each month until a debt is paid.
+
+FESTIVAL HOOKS:
+- The Remembrance of the Fallen: This year a veteran has begun to say that one of the names was a deserter, and has proof.
+
+LEGEND TRUTHS:
+- The Red Bellows: Something real remains of it, and it is small. Whoever spends a full week at the Red Bellows starts to lose little things: keys first, then names, then the way home.
+- The Careful Crate: An old oath of the Steady Wall binds its members to guard the Careful Crate every year on the night it happened, and none of them can say what from.
+
+TRADE SECRETS:
+- Prices are settled in private by people of the Old Mask before the market opens.
 
 ==========================================================================================

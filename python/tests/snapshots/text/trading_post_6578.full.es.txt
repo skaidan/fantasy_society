@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Puesto comercial
   Semilla:                   6578
-  Contenido:                 1
   Ubicación:                 Tundra - Entorno muy frío
   Tamaño:                    Mediano
   Antigüedad:                Vieja
@@ -55,45 +54,186 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - La Amapola Serena (Curandero)
-      Las cuentas se pagan con lo que el paciente pueda dar: una cesta de huevos, un tejado arreglado, un día de compañía.
-      Aquí se guarda un registro de todas las enfermedades tratadas, pero las páginas están escritas en una clave que solo tres personas llegaron a aprender.
+      Quien asiste en los partos deja la bolsa sobre la mesa mientras toma té, y quien atiende nunca la toca.
+      Una persona que rivalizaba con quien atiende vino a curarse tras una caída y se fue alabando los cuidados de la casa, y ahora se escriben sobre remedios.
     - La Vela Humilde (Lugar de culto)
-      Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta.
-      Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+      La piedra es del color de la sangre seca por la mañana y de leche pálida al anochecer.
+      Una pareja de enamorados se encontró aquí cada año durante toda una vida, y se dice que las dos hendiduras gastadas en la hierba son donde se ponían.
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Gerrin Halbrek, alcalde (hombre, 66 años): gobierna
-      viste siempre del mismo gris y presume de los remiendos; quiere ofrecer, una sola vez, un banquete como Dios manda
-    - Amris Tolvane, guardiana del lugar de culto (mujer, 70 años): dirige el culto
+    - Zandrine Berenik, corregidora (mujer, 54 años): gobierna
+      duerme mal antes de una sentencia y muy bien después, sea cual sea; quiere alojar a todo viajero que un vendaval deje varado en el camino
+    - Osvel Lenbrake, guardián del lugar de culto (hombre, 65 años): dirige el culto
       La Vela Humilde
-      nunca acepta un regalo sin dar algo pequeño a cambio; quiere devolver un favor que le hizo un desconocido
-    - Belmar Halbrek, curandero (hombre, 69 años): lleva un lugar
+      viste siempre del mismo gris y presume de los remiendos; quiere remendar el viejo paño del altar con el mismo dibujo
+    - Aurelo Marlane, partero (hombre, 57 años): lleva un lugar
       La Amapola Serena
-      se lava las manos entre frase y frase cuando da malas noticias; quiere averiguar qué dice una carta que sigue sellada
+      da un caramelo a cada paciente y luego se olvida de tomar uno; quiere curar una herida terca que tres curanderos no lograron cerrar
+    - Jadrek Marlane, predicador callejero (hombre, 31 años): líder informal
+      barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio»; quiere encontrar la esquila perdida de la oveja guía
+    - Kirsel Falgard, pintora (mujer, 53 años): líder informal
+      habla en refranes cuando se preocupa y en acertijos cuando se alegra; quiere morder una fruta que solo madura más allá de las montañas del sur
+    - Isvard Versel, trampero (hombre, 50 años): líder informal
+      lleva una pluma de alondra como amuleto contra la mañana; quiere pasar un día sin decir a nadie lo que piensa
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Halbrek (corriente)
-        Gerrin Halbrek, 66: cabeza de familia
-        Belmar Halbrek, 69: esposo
-        Ilvane Halbrek, 49: hija
-        Rolan Halbrek, 7: hijo
-        Adrel Halbrek, 3: hija
-    - Tolvane (pobre)
-        Amris Tolvane, 70: cabeza de familia
-        Arlo Tolvane, 92: padre
+    - Berenik (corriente)
+        Zandrine Berenik, 54: cabeza de familia
+        vive sola desde que los hijos se hicieron mayores y se marcharon
+    - Lenbrake (corriente)
+        Osvel Lenbrake, 65: cabeza de familia
+        despidió a los suyos cuando llegaron los problemas y nunca los hizo volver
+    - Marlane (corriente)
+        Aurelo Marlane, 57: cabeza de familia
+        Dessa Marlane, 55: esposa
+        Jadrek Marlane, 31: hijo
+        Kesmar Marlane, 19: hijo
+        Enrel Marlane, 11: hijo
+    - Falgard (corriente)
+        Kirsel Falgard, 53: cabeza de familia
+        Yvanne Falgard, 36: hija
+    - Versel (pobre)
+        Isvard Versel, 50: cabeza de familia
+        Zerella Versel, 73: madre
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - La Brújula Blanca (hermandad de caravaneros; influencia 4 de 5): dirige Gerrin Halbrek
-      Miembros: Amris Tolvane
-      Objetivo: averiguar qué rutas han usado los bandidos
+    - El Cepillo Viejo (gremio de gente de oficio; influencia 1 de 5): dirige Aurelo Marlane
+      Objetivo: ganar el derecho a cortar madera para uso del gremio por una tasa baja
+    - La Moneda y la Plegaria (hermandad de caridad; influencia 2 de 5): dirige Osvel Lenbrake
+      Miembros: Jadrek Marlane
+      Objetivo: superar a una caridad rival en los donativos de los peregrinos
+    - La Mula Blanca (hermandad de caravaneros; influencia 1 de 5): dirige Kirsel Falgard
+      Miembros: Zandrine Berenik, Jadrek Marlane, Isvard Versel
+      Objetivo: formar a los conductores jóvenes antes de que pierdan un carro
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Rivalidad: Amris Tolvane - Belmar Halbrek
-    - Deuda: Amris Tolvane > Gerrin Halbrek
+    - Deuda: La Moneda y la Plegaria > El Cepillo Viejo
+    - Deuda: Kirsel Falgard > El Cepillo Viejo
+    - Alianza: Aurelo Marlane - Osvel Lenbrake
+    - Rivalidad: El Cepillo Viejo - Jadrek Marlane
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (2):
+    - La Bendición de los Caminos (primavera)
+      Todos los caminos que se juntan en Tarnwick son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas.
+      La Mula Blanca fija el orden de la jornada.
+    - La Fiesta de las Mil Lenguas (otoño)
+      Los residentes extranjeros de Tarnwick cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro.
+      Corre a cargo de la Mula Blanca.
+      Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día.
+
+  Costumbres (2):
+    - Cuando la nieve pesa mucho en la ladera sobre Tarnwick, la gente habla bajo y usa señas en las callejas altas. Un día de mucha nieve no se toca nunca una campana.
+    - Se deja una moneda bajo el farol de la puerta del puesto cuando un viajero llega a salvo, y otra cuando se va. Las monedas pagan el aceite, y nadie sabe quién las cuenta.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - La Amapola Serena
+      Por una deuda que no se quiso pagar, un desertor de un ejército lejano maldijo el umbral de la Amapola Serena con furia. Durante un año no pasó nada, y luego pasó todo. La puerta de la Amapola Serena nunca ha aceptado pintura: se ampolla y se descascarilla, y cada primavera vuelve a asomar la madera vieja y gris. Quien gobernaba Tarnwick entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo.
+      Hoy se dice: En el aniversario se deja un pellizco de sal en el umbral de la Amapola Serena, y si por la mañana ha desaparecido el año será bueno.
+    - La Vela Humilde
+      Un niño de Tarnwick se escapó de la Vela Humilde una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un oso blanco con ojos de hombre. Hileras de zapatos pequeños y gastados cubren la pared de la Vela Humilde, dejados por quienes caminaron mucho para llegar hasta allí. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos.
+      Hoy se dice: Las madres cantan una nana que menciona la Vela Humilde y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+    Comida y bebida:
+    - Una hogaza de pan: 3 monedas de cobre (precio alto: en el frío crece poco grano)
+    - Una cesta de pescado fresco: 6 monedas de cobre
+    - Una comida sencilla: 8 monedas de cobre (precio alto: la comida escasea)
+    - Una buena comida: 3 monedas de plata y 5 de cobre (precio alto: la comida escasea)
+    - Una jarra de cerveza: 5 monedas de cobre (precio alto: la cebada escasea)
+    - Una botella de vino: 2 monedas de plata
+    - Una botella de vino fino: 5 monedas de oro y 5 de plata
+    - Un odre de agua limpia: 2 monedas de cobre
+    Alojamiento:
+    - Una cama en la sala común: 9 monedas de cobre
+    - Una habitación privada: 4 monedas de plata y 5 de cobre
+    - Una noche de cuadra para un caballo: 9 monedas de cobre
+    - Un baño caliente: 6 monedas de cobre (precio alto: calentar el agua cuesta leña)
+    Viaje:
+    - Un caballo de montar: 83 monedas de oro
+    - Una mula: 6 monedas de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Un carro: 16 monedas de oro y 5 de plata
+    Armas y equipo:
+    - Una daga: 1 moneda de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Una espada: 11 monedas de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Un arco: 20 monedas de oro
+    - Un escudo: 7 monedas de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Una cota de malla: 38 monedas de oro (precio bajo: la gente es pobre)
+    - Quince metros de cuerda: 8 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Una linterna: 2 monedas de oro y 3 de plata (precio bajo: la gente es pobre)
+    - Un haz de leña: 5 monedas de cobre (precio alto: los árboles escasean)
+    Servicios:
+    - La visita de un curandero: 6 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+    - Una carta escrita por un escriba: 13 monedas de cobre (precio bajo: los escribas son muchos)
+    - Un guía por un día: 6 monedas de plata y 5 de cobre (precio bajo: los guías son muchos)
+    - Un mensajero hasta el pueblo vecino: 3 monedas de plata (precio bajo: aquí se cruzan los caminos)
+    - Un abogado para un caso: 2 monedas de oro y 4 de plata
+    - Un jornalero por un día: 2 monedas de plata
+    - Un mercenario por un día: 2 monedas de oro y 6 de plata
+    Hecho aquí:
+    - Un día de sitio en un almacén: 18 monedas de cobre (precio bajo: se hace aquí)
+    - Una capa de piel: 1 moneda de oro y 8 de plata (precio bajo: se hace aquí)
+  Días de mercado:           El cuarto día de cada semana
+  Dónde:                     En el patio junto al camino
+  Lo que más se vende:       Mercancías de lejos; pieles y carne seca
+  Gran feria:                Una vez al año, en verano, se celebra una gran feria
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Pieles: con este frío salen de mejor calidad que lo que llega del sur; las mandan a una ciudad a varios días de viaje en cuanto hay para una carga.
+    - Arreos: el oficio solo se enseña dentro de la familia; salen por el camino rumbo a los pueblos lejanos de la calzada.
+    - Cuero: los mercaderes reparten la materia y recogen la labor hecha; los tratantes cuentan con los campamentos de invierno para colocarlo.
+    - Conservas: el templo aparta una medida antes de que nadie venda; cada pocos días salen carros cargados por el camino a las aldeas de los alrededores.
+    Compra:
+    - Hierro: los porteadores del camino de la villa de mercado más cercana cobran caro el viaje.
+    - Especias: llegan por el camino de la villa de mercado más cercana y en pocos días no quedan.
+    - Incienso: los tenderos lo hacen traer de los pueblos lejanos de la calzada.
+    De paso:
+    - Vino: aquí cambia de manos en el viaje de los campamentos de invierno a una ciudad a varios días de viaje.
+    Apunte comercial:
+    - Las pesas y la calidad las revisa la gente del Cepillo Viejo, que multa sin prisa y sin piedad.
+    - En el día sagrado no se compra ni se vende, y la norma se cumple.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Revuelto dorado de puerros
+      Lleva pimienta negra y guisantes secos; se come quemando, según sale del fuego.
+    - Brochetas de liquen de roca al estilo de Tarnwick
+      No llevan más que puerros, eneldo y paciencia; es lo que piden los carreteros en cuanto desenganchan.
+    - Croquetas de liebre a la piedra
+      Se sirven con col y sebo de carnero aparte; se comen durante «La Bendición de los Caminos» y casi nunca fuera de esas fechas.
+    - Queso especiado de reno
+      Se prepara con eneldo y se remata con liquen de roca; nadie presume de él y muchos lo echarían de menos.
+    Qué se bebe:
+    - Vino caliente con especias
+      Templado con cortezas y la especia que haya; se bebe tibio en las veladas largas; hay que traerlo de fuera, y el precio lo dice.
+      La botella cuesta 2 monedas de plata.
+    - Vino aguado
+      Rebajado con agua para que dure la tarde; es lo que se bebe con cualquier comida; aquí no se hace, y cada tonel ha pagado porte.
+      La botella cuesta 2 monedas de plata.
+    - Infusión ahumada
+      Hojas secadas al fuego y hervidas largo rato; es lo que la gente pide sin mirar la pizarra.
+    Tabernas y posadas:
+    - La Enseña de la Moneda Risueña (taberna)
+      Especialidad de la casa: Vino tinto. Áspero de joven, más amable al cabo de un año.
+      Jóvenes lejos del oído de sus padres.
+      Una comida aquí: 8 monedas de cobre.
+    - El Reposo de la Vela (posada)
+      Especialidad de la casa: Hidromiel. Miel que ha fermentado todo el invierno.
+      Cuentacuentos, y quienes vienen a interrumpirlos.
+      Una comida aquí: 8 monedas de cobre.
+    En la mesa:
+    - La sal nunca se pasa de mano en mano, solo se deja sobre la mesa.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -110,8 +250,8 @@ UBICACIÓN: Tundra - Entorno muy frío
 ANTIGÜEDAD: Vieja
 ESPECIALIDAD: Centro de información
 
-Este puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.
-El asentamiento está destartalado y a punto de venirse abajo, y sus habitantes son distantes, aunque pueden resultar agradables.
+Este puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y solo se deja ver algún grupo pequeño de vez en cuando.
+El asentamiento está maltrecho y a punto de derrumbarse, y sus habitantes son reservados, aunque pueden ser amables.
 
 POBLACIÓN Y GOBIERNO:
 - Demografía: Una sola raza - 100%
@@ -127,43 +267,71 @@ Servicios: posada, maestro de caravanas, curandero
 Lugares de culto: lugar de culto, templo
 
 LUGARES DESTACADOS:
-Una casa de curandero lleva el nombre de la Amapola Serena. Las cuentas se pagan con lo que el paciente pueda dar: una cesta de huevos, un tejado arreglado, un día de compañía. Aquí se guarda un registro de todas las enfermedades tratadas, pero las páginas están escritas en una clave que solo tres personas llegaron a aprender.
+La Amapola Serena es una casa de curandero, y merece una visita. Quien asiste en los partos deja la bolsa sobre la mesa mientras toma té, y quien atiende nunca la toca. Una persona que rivalizaba con quien atiende vino a curarse tras una caída y se fue alabando los cuidados de la casa, y ahora se escriben sobre remedios.
 
-Otro nombre conocido es La Vela Humilde, un lugar de culto. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+Tampoco hay que olvidar La Vela Humilde, un lugar de culto. La piedra es del color de la sangre seca por la mañana y de leche pálida al anochecer. Una pareja de enamorados se encontró aquí cada año durante toda una vida, y se dice que las dos hendiduras gastadas en la hierba son donde se ponían.
 
 GENTE:
-Gerrin Halbrek, de 66 años, es el alcalde de Tarnwick. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Aspira a ofrecer, una sola vez, un banquete como Dios manda. Es de la familia Halbrek, gente corriente, y comparte casa con su esposo y tres hijos.
+Conviene preguntar por Zandrine Berenik, una mujer de unos cincuenta y cinco, que gobierna Tarnwick como corregidora. Se cuenta entre los Berenik, gente corriente. Vive sola desde que los hijos se hicieron mayores y se marcharon. Quien la conoce nota que duerme mal antes de una sentencia y muy bien después, sea cual sea. Busca la manera de alojar a todo viajero que un vendaval deje varado en el camino.
 
-Amris Tolvane, una mujer ya mayor, dirige el culto de la Vela Humilde como guardiana del lugar de culto. Los Tolvane, su familia, son gente de pocos recursos. En su casa tiene a su padre. Nunca acepta un regalo sin dar algo pequeño a cambio. Daría lo que fuera por devolver un favor que le hizo un desconocido.
+Osvel Lenbrake es guardián del lugar de culto de la Vela Humilde y dirige allí el culto. Es un hombre ya mayor. Nadie duda de que viste siempre del mismo gris y presume de los remiendos. Nació en la familia Lenbrake, gente corriente. Despidió a los suyos cuando llegaron los problemas y nunca los hizo volver. Daría lo que fuera por remendar el viejo paño del altar con el mismo dibujo.
 
-Belmar Halbrek tiene 69 años y es el curandero de la Amapola Serena. Lo primero que se nota es que se lava las manos entre frase y frase cuando da malas noticias. Es el esposo de Gerrin Halbrek, cabeza de la familia Halbrek. Se ha propuesto averiguar qué dice una carta que sigue sellada.
+Aurelo Marlane es partero y lleva La Amapola Serena. Tiene 57 años. Anhela curar una herida terca que tres curanderos no lograron cerrar. Es alguien que da un caramelo a cada paciente y luego se olvida de tomar uno. Comparte techo con su esposa y tres hijos: la familia Marlane, gente corriente.
+
+Jadrek Marlane, de 31 años, no tiene rango en Tarnwick, pero, como predicador callejero, se le hace caso igualmente. Es el hijo de Aurelo Marlane, cabeza de la familia Marlane. Tarde o temprano pretende encontrar la esquila perdida de la oveja guía. Hay algo que conviene saber: barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio».
+
+Kirsel Falgard tiene 53 años y no lleva título en Tarnwick, pero, como pintora, habla en nombre de muchos. Vive con la esperanza de poder morder una fruta que solo madura más allá de las montañas del sur. Viene de la familia Falgard, gente corriente, y comparte su mesa con una hija de 36 años. Es, sobre todo, alguien que habla en refranes cuando se preocupa y en acertijos cuando se alegra.
+
+A los 50 años, Isvard Versel no ejerce cargo oficial en Tarnwick, aunque, como trampero, a menudo le piden consejo. Vive con su madre, dentro de la familia Versel, gente de pocos recursos. Lo primero que se nota es que lleva una pluma de alondra como amuleto contra la mañana. Tiene la intención de pasar un día sin decir a nadie lo que piensa.
 
 FACCIONES:
-La Brújula Blanca es una hermandad de caravaneros que dirige Gerrin Halbrek, alcalde. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es averiguar qué rutas han usado los bandidos. Entre los suyos está Amris Tolvane.
+El Cepillo Viejo es un gremio de gente de oficio que lleva Aurelo Marlane, partero. Estos días se afana en ganar el derecho a cortar madera para uso del gremio por una tasa baja. Es fácil no reparar en él. La Moneda y la Plegaria ocupa su lugar de reunión en las condiciones que fijó El Cepillo Viejo. Kirsel Falgard debe al Cepillo Viejo doce jornadas de trabajo cada año y ya no recuerda el préstamo que las originó. Jadrek Marlane ganó un pleito que costó al Cepillo Viejo la cuarta parte de sus tierras.
 
-Hay lazos entre vecinos que todo el mundo conoce. Belmar Halbrek habló contra Amris Tolvane en una reunión importante, y ella tiene anotada la fecha. Amris Tolvane pidió prestado a Gerrin Halbrek el dinero para empezar y aún no ha acabado de devolverlo.
+Osvel Lenbrake, guardián del lugar de culto, es quien encabeza La Moneda y la Plegaria, una hermandad de caridad. Jadrek Marlane está entre sus miembros. Lo que busca es superar a una caridad rival en los donativos de los peregrinos. Se la oye de vez en cuando y pocas veces se la obedece.
+
+Kirsel Falgard, pintora, dirige La Mula Blanca, una hermandad de caravaneros. Cuenta poco en las calles. Por ahora trabaja para formar a los conductores jóvenes antes de que pierdan un carro. Puede contar con Zandrine Berenik, Jadrek Marlane e Isvard Versel.
+
+Hay lazos entre vecinos que todo el mundo conoce. Aurelo Marlane y Osvel Lenbrake recogieron a la luz de la luna las últimas gavillas de un vecino, y el único pago fueron las gracias.
+
+FIESTAS Y COSTUMBRES:
+La Bendición de los Caminos (primavera): Todos los caminos que se juntan en Tarnwick son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas. La Mula Blanca fija el orden de la jornada.
+
+La Fiesta de las Mil Lenguas (otoño): Los residentes extranjeros de Tarnwick cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro. Corre a cargo de la Mula Blanca. Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día.
+
+Costumbres:
+- Cuando la nieve pesa mucho en la ladera sobre Tarnwick, la gente habla bajo y usa señas en las callejas altas. Un día de mucha nieve no se toca nunca una campana.
+- Se deja una moneda bajo el farol de la puerta del puesto cuando un viajero llega a salvo, y otra cuando se va. Las monedas pagan el aceite, y nadie sabe quién las cuenta.
 
 RUMORES:
-1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.
-2. Tres noches seguidas sonó la campana nocturna de la Amapola Serena y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.
-3. Cuando Amris Tolvane propone algo, Belmar Halbrek propone lo contrario, y ya hay quien apuesta por ello.
+1. Robaron un carro de mercancías a plena luz del día, y el cochero dice que el ladrón le saludó con amabilidad al marcharse.
+2. Entre las ofrendas que se dejan en La Vela Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
+3. Una mula de la Mula Blanca volvió sola, aún cargada, con el arnés cortado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa.
-2. Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa.
-3. Bajo la costumbre hay un agravio real. Belmar Halbrek habló contra Amris Tolvane en una reunión importante, y ella tiene anotada la fecha. Quien lo resuelva se ganará la amistad de Amris Tolvane y de Belmar Halbrek; quien lo aproveche, su enemistad.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+1. El ladrón era un antiguo empleado, despedido injustamente, que se llevó lo que se le debía y nada más. El dueño del carro se había negado a pagarle. Es un robo pero también una deuda, y un arreglo justo lo zanjaría. Al cochero no le importa.
+2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
+3. Bajo Kirsel Falgard, La Mula Blanca persigue un fin: formar a los conductores jóvenes antes de que pierdan un carro. Para ello actúa llevando una lista de posaderos honrados del camino. Hubo una pelea junto al camino por una carga robada, y el superviviente se esconde. La Mula Blanca quiere encontrarlo antes que los ladrones. La carga sigue en la mula y pertenece a alguien importante.
 
 SECRETOS:
-- Gerrin Halbrek (alcalde): Rompió un juramento una vez y aún conserva los pedazos.
-- Amris Tolvane (guardiana del lugar de culto): Dio una bendición que no sentía.
-- Belmar Halbrek (curandero): Fue otra persona en otro lugar y dejó esa vida atrás.
+- Zandrine Berenik (corregidora): Tiene una olla que nunca se vacía y una promesa de no preguntar por qué.
+- Osvel Lenbrake (guardián del lugar de culto): No recuerda el final de cierta plegaria y la murmura para disimularlo.
+- Aurelo Marlane (partero): Vende armas a los dos bandos de una disputa que aún no ha empezado.
+- Jadrek Marlane (predicador callejero): Construyó una vez algo que se derrumbó, y lleva años pagando en secreto a las víctimas.
+- Kirsel Falgard (pintora): Guarda una linterna que arde sin aceite y nunca la enciende donde la vea alguien.
+- Isvard Versel (trampero): Aprende otro oficio en secreto para dejar el actual.
 
 FACCIONES EN ACCIÓN:
-- La Máscara Gris (oculta: una banda criminal), dirigida por Belmar Halbrek. Quiere hacerse con un libro de cuentas que nombra a sus amigos. Actúa ganándose el favor de la gente a la que nadie más ayuda. Influencia 3 de 5.
-- La Brújula Blanca: actúa pagando una parte a quien la guía por las colinas. Influencia 4 de 5.
+- El Cepillo Viejo: actúa haciendo cada año un recuento de cada herramienta y cada deuda. Influencia 1 de 5.
+- La Moneda y la Plegaria: actúa avergonzando con suavidad a los tacaños en la fiesta de dar. Influencia 2 de 5.
+- La Mula Blanca: actúa llevando una lista de posaderos honrados del camino. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Rivalidad: Ni La Máscara Gris ni La Brújula Blanca dudan de que el otro bando habrá desaparecido en un año.
-- Deuda: La Máscara Gris ayudó a Gerrin Halbrek a montar su negocio y espera que no se lo olvide.
+- Deuda: La Moneda y la Plegaria se fundó con dinero de la Mula Blanca que nunca se ha devuelto del todo.
+- Lealtad: Isvard Versel se niega a comprar a quien haya engañado a Zandrine Berenik.
+- Viejo rencor: Zandrine Berenik devolvió cojo el caballo que Jadrek Marlane le había prestado, y Jadrek Marlane no ha vuelto a prestar nada.
+
+VERDAD DE LAS LEYENDAS:
+- La Amapola Serena: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+- La Vela Humilde: En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Tarnwick.
 
 ==========================================================================================

@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Puesto comercial
   Semilla:                   42
-  Contenido:                 1
   Ubicación:                 Bosque - Entre árboles frondosos
   Tamaño:                    Pequeño
   Antigüedad:                Reciente
@@ -48,53 +47,167 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - El Mojón Temprano (Guías)
-      Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora.
-      Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
-    - La Semilla Luminosa (Lugar de culto)
-      Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín.
-      Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+      De cada viga cuelgan postales, hojas secas y monedas extranjeras que enviaron quienes se marcharon.
+      Cada guía nuevo debe recorrer una ruta con los ojos vendados junto a la persona más veterana, y esta nunca ha dicho el nombre de la ruta.
+    - Las Siete Campanas (Lugar de culto)
+      Monedas de todas las épocas están hundidas en una grieta que los años han ensanchado hasta convertirla en sonrisa.
+      Corre el rumor de que una moneda dejada aquí a medianoche se devuelve convertida en algo que quien la dejó necesita más.
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Teodor Iselbrek, señor (hombre, 42 años): gobierna
-      se pellizca el lóbulo de la oreja izquierda cuando piensa; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
-    - Sabrel Edmoor, mariscal de la guardia (mujer, 35 años): mantiene el orden
-      se come una cebolla como si fuera una manzana, delante de todos; quiere atrapar a quien siempre se escurre
-    - Verran Edmoor, guardián del lugar de culto (hombre, 37 años): dirige el culto
-      La Semilla Luminosa
-      tiene una cicatriz en la palma y cada vez cuenta una historia distinta; quiere oír, por una vez, una opinión sincera sobre su trabajo
-    - Tirsa Malvane, guía (mujer, 31 años): lleva un lugar
+    - Gadrissa Brannel, condesa (mujer, 69 años): gobierna
+      remienda cada rotura con un hilo de distinto color, a propósito; quiere terminar de pagar el coste de la última obra
+    - Perric Veltor, preboste (hombre, 49 años): mantiene el orden
+      tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada»; quiere demostrar que una vieja sospecha era cierta
+    - Ulvus Veltor, oficiante (hombre, 53 años): dirige el culto
+      Las Siete Campanas
+      se sienta en el borde de todas las sillas, listo para marcharse; quiere reunir a dos congregaciones enfrentadas en un mismo rito
+    - Keldan Grenness, guía (hombre, 63 años): lleva un lugar
       El Mojón Temprano
-      recuerda cada nombre tras oírlo una vez y lo repite demasiado; quiere tener un caballo de los buenos
+      va delante y es siempre el primero en preguntar si alguien conoce el camino; quiere hacer un regalo que sirva durante veinte años
+    - Hobrin Grenness, maestro artesano (hombre, 45 años): líder informal
+      nunca se sienta antes de que la persona de más rango de la sala haya elegido sitio; quiere llevar un farol por la nieve a alguien que espera
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Iselbrek (corriente)
-        Teodor Iselbrek, 42: cabeza de familia
-        Lucenne Iselbrek, 36: esposa
-        Caldra Iselbrek, 19: hija
-        Melchor Iselbrek, 16: hijo
-    - Edmoor (corriente)
-        Sabrel Edmoor, 35: cabeza de familia
-        Verran Edmoor, 37: esposo
-        Quenna Edmoor, 17: hija
-        Dalmira Edmoor, 8: hija
-        Valmira Edmoor, 4: hija
-    - Malvane (corriente)
-        Tirsa Malvane, 31: cabeza de familia
-        Osmund Malvane, 24: hermano
+    - Brannel (corriente)
+        Gadrissa Brannel, 69: cabeza de familia
+        Tonella Brannel, 67: esposa
+        Furvina Brannel, 45: hija
+        Varnel Brannel, 36: hijo
+        Davor Brannel, 2: hijo
+    - Veltor (corriente)
+        Perric Veltor, 49: cabeza de familia
+        Ulvus Veltor, 53: esposo
+        Quenna Veltor, 22: hija
+        Iravenne Veltor, 12: hija
+    - Grenness (corriente)
+        Keldan Grenness, 63: cabeza de familia
+        Nolsia Grenness, 69: esposa
+        Borik Grenness, 47: hijo
+        Hobrin Grenness, 45: hijo
+        Kelmira Grenness, 27: hija
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - La Lámpara Blanca (orden religiosa; influencia 1 de 5): dirige Verran Edmoor
-      Objetivo: abrir una casa para enfermos y ancianos antes del invierno
-    - El Hito Callado (hermandad de caravaneros; influencia 2 de 5): dirige Tirsa Malvane
-      Objetivo: acordar una tarifa única de transporte y hacer que todos la respeten
+    - La Linterna Vieja (círculo de la guardia; influencia 1 de 5): dirige Perric Veltor
+      Objetivo: despejar las casas abandonadas donde se refugian los forajidos
+    - Los Hospederos de la Larga Caminata (hermandad de hospederos de peregrinos; influencia 1 de 5): dirige Ulvus Veltor
+      Objetivo: descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera
+    - La Brújula Negra (hermandad de caravaneros; influencia 1 de 5): dirige Keldan Grenness
+      Miembros: Hobrin Grenness, Gadrissa Brannel
+      Objetivo: pagar oraciones por el regreso a salvo de la caravana
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Rivalidad: Sabrel Edmoor - Tirsa Malvane
-    - Rivalidad: Teodor Iselbrek - Verran Edmoor
+    - Viejo rencor: La Brújula Negra - La Linterna Vieja
+    - Alianza: Keldan Grenness - Perric Veltor
+    - Viejo rencor: La Brújula Negra - Los Hospederos de la Larga Caminata
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (3):
+    - El Gran Mercado (primavera)
+      Durante tres días los puestos de Quellweald se desbordan por todas las callejas, y llegan mercaderes de lejos con géneros que no se ven el resto del año. La medida oficial cuelga a la puerta, y una campana abre y cierra el comercio de cada jornada.
+      Corre a cargo de la Brújula Negra.
+    - El Día de las Medidas Justas (primavera)
+      Todas las balanzas, pesas y medidas de Quellweald se llevan a la plaza mayor y un funcionario las contrasta con el patrón. Las falsas se rompen en público, y las honradas reciben una cinta para colgar en el puesto.
+      Gadrissa Brannel (condesa), que gobierna Quellweald, lo abre en persona.
+    - El Regreso de las Caravanas (otoño)
+      Cuando las grandes caravanas se avistan como polvo en el horizonte, se manda a un muchacho a correr para tocar la campana de Quellweald. Cada casa pone un plato para un forastero, y al primer conductor que llega se le obsequian dátiles y un sitio junto al fuego.
+      La Brújula Negra fija el orden de la jornada.
+
+  Costumbres (2):
+    - La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río.
+    - No se alza ningún hacha después del anochecer, y las herramientas se dejan apoyadas en el tocón en que se usaron, para que el bosque sepa quién lo trabaja. Un árbol talado se sustituye siempre por una bellota.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - El Mojón Temprano
+      Por una apuesta, un recaudador de impuestos y un escribiente nervioso prometieron pasar una noche entera en el Mojón Temprano con una sola vela. Por la mañana la vela seguía encendida y la puerta estaba atrancada por dentro, pero quien se había quedado no dejó rastro. Una brida cuelga en la pared del Mojón Temprano, de una clavija sin nombre de caballo. Siempre está engrasada, y nadie ha visto quién la engrasa. Al final se echó la culpa a una cabra, que no estaba en condiciones de negarlo.
+      Hoy se dice: Nadie da la espalda al Mojón Temprano al pasar de noche, ni siquiera quienes dicen que no creen.
+    - Las Siete Campanas
+      Una noche seca empezó un incendio en las Siete Campanas y ardió hasta el amanecer. Unos aseguran que lo provocó un desertor de un ejército lejano, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. Un roble junto a las Siete Campanas está lo bastante hueco para dar cobijo a diez personas. Los viejos dicen que antes fue una puerta, y que solo hace falta la llave adecuada. Dentro del año se compuso una canción sobre ello, con una melodía alegre que no encaja con la letra.
+      Hoy se dice: Si llueve la noche del suceso, Quellweald tendrá un buen año de cebollas, y nadie ha preguntado nunca por qué cebollas.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+    Comida y bebida:
+    - Una hogaza de pan: 2 monedas de cobre
+    - Una cesta de pescado fresco: 6 monedas de cobre
+    - Una comida sencilla: 6 monedas de cobre
+    - Una buena comida: 2 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Una jarra de cerveza: 4 monedas de cobre
+    - Una botella de vino: 15 monedas de cobre (precio bajo: la gente es pobre)
+    - Una botella de vino fino: 3 monedas de oro y 9 de plata (precio bajo: el comercio es el negocio del lugar)
+    - Un odre de agua limpia: 2 monedas de cobre
+    Alojamiento:
+    - Una cama en la sala común: 8 monedas de cobre (precio bajo: la gente es pobre)
+    - Una habitación privada: 4 monedas de plata (precio bajo: la gente es pobre)
+    - Una noche de cuadra para un caballo: 6 monedas de cobre (precio bajo: hay cuadras y tratantes de caballos)
+    - Un baño caliente: 4 monedas de cobre (precio bajo: la gente es pobre)
+    Viaje:
+    - Un caballo de montar: 43 monedas de oro (precio bajo: aquí se crían y venden caballos)
+    - Una mula: 6 monedas de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Un carro: 12 monedas de oro (precio bajo: la gente es pobre)
+    Armas y equipo:
+    - Una daga: 1 moneda de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Una espada: 11 monedas de oro (precio bajo: la gente es pobre)
+    - Un arco: 10 monedas de oro y 5 de plata (precio bajo: el bosque está cerca)
+    - Un escudo: 7 monedas de oro y 5 de plata (precio bajo: la gente es pobre)
+    - Una cota de malla: 37 monedas de oro (precio bajo: la gente es pobre)
+    - Quince metros de cuerda: 8 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Una linterna: 2 monedas de oro y 2 de plata (precio bajo: la gente es pobre)
+    - Un haz de leña: 3 monedas de cobre (precio bajo: el bosque está a la puerta)
+    Servicios:
+    - La visita de un curandero: 8 monedas de plata (precio bajo: el templo cuida de los enfermos)
+    - Una carta escrita por un escriba: 2 monedas de plata y 5 de cobre
+    - Un guía por un día: 6 monedas de plata (precio bajo: los guías son muchos)
+    - Un mensajero hasta el pueblo vecino: 3 monedas de plata (precio bajo: aquí se cruzan los caminos)
+    - Un abogado para un caso: 2 monedas de oro y 2 de plata
+    - Un jornalero por un día: 2 monedas de plata
+    - Un mercenario por un día: 2 monedas de oro y 4 de plata (precio bajo: la gente es pobre)
+    Hecho aquí:
+    - Una carga de madera: 8 monedas de plata (precio bajo: la gente es pobre)
+  Días de mercado:           El tercer día de cada semana
+  Dónde:                     En el patio junto al camino
+  Lo que más se vende:       Cosas sobre las que nadie pregunta; mercancías de lejos
+  Gran feria:                Cada año se celebra una gran feria durante «El Gran Mercado» (primavera)
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Madera: las cuadrillas trabajan a destajo, a tanto la carga; hay pedidos fijos de los claros del interior del bosque.
+    - Arreos: los martillazos y los juramentos empiezan con el primer sol; por el camino a los pueblos lejanos de la calzada se va la mayor parte.
+    - Carbón vegetal: los bosques de alrededor lo dan, tramo a tramo; las mejores partidas se reservan para una ciudad a varios días de viaje.
+    - Miel: el templo aparta una medida antes de que nadie venda; los carreteros la acarrean por el camino hasta la villa de mercado más cercana.
+    Compra:
+    - Velas: las remesas llegan de las aldeas de los alrededores, nunca del todo a tiempo.
+    - Especias: casi todo lo que se gasta aquí viene de los pueblos lejanos de la calzada.
+    - Herramientas: aquí no se producen bastantes, así que se traen de la villa de mercado más cercana.
+    Apunte comercial:
+    - Cortar y vender madera sin la marca del guardabosques es falta grave.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Gratinado de nabos al estilo de Quellweald
+      Lleva pimentón y hierbas del monte; es lo primero que se ofrece a quien llega de viaje.
+    - Caldo de trufas al estilo de Quellweald
+      Se sirve con tomillo y chirivías aparte; no falta en ninguna mesa durante «El Gran Mercado».
+    - Ensalada de moras en salmuera
+      Se hace con savia de abedul y algo de arándanos; se hace en un fuego compartido en los callejones.
+    Qué se bebe:
+    - Refresco de bayas
+      Rojo, ácido y guardado en tarros tapados; es lo que la gente pide sin mirar la pizarra.
+    - Hidromiel
+      Miel que ha fermentado todo el invierno; se sirve al cerrar un trato.
+    - Cerveza floja
+      Tan floja que la beben los niños, y más segura que el pozo; es lo que se bebe con cualquier comida.
+      La jarra cuesta 4 monedas de cobre.
+    En la mesa:
+    - No se habla de deudas mientras alguien come.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -111,8 +224,8 @@ UBICACIÓN: Bosque - Entre árboles frondosos
 ANTIGÜEDAD: Reciente
 ESPECIALIDAD: Contratistas sin escrúpulos - Mercenarios
 
-Este puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.
-El asentamiento está sucio y en mal estado, y sus habitantes se muestran antipáticos, desconfiados y temerosos.
+Este puesto comercial, de tamaño pequeño, sirve de punto de encuentro a los viajeros, y casi cada día se ven forasteros.
+El asentamiento está sucio y en mal estado, y sus habitantes son fríos, recelosos y miedosos.
 
 POBLACIÓN Y GOBIERNO:
 - Demografía: Una sola raza - 100%
@@ -128,47 +241,70 @@ Servicios: guías, establos
 Lugares de culto: lugar de culto, templo
 
 LUGARES DESTACADOS:
-Una casa de guías lleva el nombre del Mojón Temprano. Una campana cuelga junto a la puerta y se toca una vez en cada partida, a cualquier hora. Se guarda un registro de cada viaje, y la última página de cada entrada lleva una sola palabra elegida por el viajero al volver.
+Entre los lugares que conviene conocer está El Mojón Temprano, una casa de guías. De cada viga cuelgan postales, hojas secas y monedas extranjeras que enviaron quienes se marcharon. Cada guía nuevo debe recorrer una ruta con los ojos vendados junto a la persona más veterana, y esta nunca ha dicho el nombre de la ruta.
 
-Otro nombre conocido es La Semilla Luminosa, un lugar de culto. Una sola vela arde en un nicho, protegida del viento por una caperuza de barro ennegrecida de hollín. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+Las Siete Campanas, un lugar de culto, merece una mención. Monedas de todas las épocas están hundidas en una grieta que los años han ensanchado hasta convertirla en sonrisa. Corre el rumor de que una moneda dejada aquí a medianoche se devuelve convertida en algo que quien la dejó necesita más.
 
 GENTE:
-Teodor Iselbrek, de 42 años, es el señor de Quellweald. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, gente corriente, y comparte casa con su esposa y dos hijos.
+Gadrissa Brannel ha visto pasar 69 inviernos y está al frente de Quellweald como condesa. Quiere terminar de pagar el coste de la última obra. Quien trata con ella aprende pronto que remienda cada rotura con un hilo de distinto color, a propósito. Es de la familia Brannel, gente corriente, y comparte casa con su esposa y tres hijos.
 
-Sabrel Edmoor, una mujer de unos treinta y cinco, es la mariscal de la guardia, a cargo del orden en Quellweald. Los Edmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijas. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por atrapar a quien siempre se escurre.
+Perric Veltor tiene 49 años y hace respetar la paz de Quellweald como preboste. Su hogar lo comparte con su esposo y dos hijas. Los Veltor son gente corriente. Es difícil no darse cuenta de que tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada». Busca la manera de demostrar que una vieja sospecha era cierta.
 
-Verran Edmoor tiene 37 años y dirige el culto de la Semilla Luminosa como guardián del lugar de culto. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
+Aquí vive Ulvus Veltor, de 53 años, que es el oficiante de las Siete Campanas, donde dirige el culto. Hay algo que conviene saber: se sienta en el borde de todas las sillas, listo para marcharse. Tarde o temprano pretende reunir a dos congregaciones enfrentadas en un mismo rito. Es el esposo de Perric Veltor, cabeza de la familia Veltor.
 
-A los 31 años, Tirsa Malvane es la guía del Mojón Temprano. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
+Entre quienes cuentan aquí está Keldan Grenness, de 63 años, que responde del Mojón Temprano como guía. Lo primero que se nota es que va delante y es siempre el primero en preguntar si alguien conoce el camino. Es de los Grenness, gente corriente. Vive con su esposa y tres hijos. Más que nada, quiere hacer un regalo que sirva durante veinte años.
+
+Hobrin Grenness (45) no tiene cargo en Quellweald, pero, como maestro artesano, es a quien todos escuchan. Ha decidido llevar un farol por la nieve a alguien que espera. Es el hijo de Keldan Grenness, cabeza de la familia Grenness. Es alguien que nunca se sienta antes de que la persona de más rango de la sala haya elegido sitio.
 
 FACCIONES:
-La Lámpara Blanca es una orden religiosa que dirige Verran Edmoor, guardián del lugar de culto. Su peso en el lugar es escaso. Su objetivo declarado es abrir una casa para enfermos y ancianos antes del invierno.
+Perric Veltor, preboste, es quien encabeza La Linterna Vieja, un círculo de la guardia. Pocos han oído hablar de ella, y menos aún la toman en serio. Quiere despejar las casas abandonadas donde se refugian los forajidos. La Linterna Vieja compró la tierra para la que La Brújula Negra llevaba años ahorrando.
 
-Tirsa Malvane, guía, dirige El Hito Callado, una hermandad de caravaneros. Por ahora trabaja para acordar una tarifa única de transporte y hacer que todos la respeten. Pocos la temen, y unos cuantos cuentan con ella.
+Los Hospederos de la Larga Caminata son una hermandad de hospederos de peregrinos que lleva Ulvus Veltor, oficiante. Son una de las voces más pequeñas del lugar. Por ahora trabajan para descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera. La Brújula Negra y Los Hospederos de la Larga Caminata remontan su origen a una misma persona fundadora, y cada cual dice que la otra parte traicionó su voluntad.
 
-Hay lazos entre vecinos que todo el mundo conoce. Sabrel Edmoor y Tirsa Malvane llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Verran Edmoor habló contra Teodor Iselbrek en una reunión importante, y él tiene anotada la fecha.
+La Brújula Negra es una hermandad de caravaneros. Su responsable es Keldan Grenness, guía. Hobrin Grenness y Gadrissa Brannel están entre sus miembros. Lo que busca es pagar oraciones por el regreso a salvo de la caravana. Su peso en el lugar es escaso.
+
+Hay lazos entre vecinos que todo el mundo conoce. Un mal año unió a Keldan Grenness y a Perric Veltor, y el acuerdo ha durado más que el año.
+
+FIESTAS Y COSTUMBRES:
+El Gran Mercado (primavera): Durante tres días los puestos de Quellweald se desbordan por todas las callejas, y llegan mercaderes de lejos con géneros que no se ven el resto del año. La medida oficial cuelga a la puerta, y una campana abre y cierra el comercio de cada jornada. Corre a cargo de la Brújula Negra.
+
+El Día de las Medidas Justas (primavera): Todas las balanzas, pesas y medidas de Quellweald se llevan a la plaza mayor y un funcionario las contrasta con el patrón. Las falsas se rompen en público, y las honradas reciben una cinta para colgar en el puesto. Gadrissa Brannel (condesa), que gobierna Quellweald, lo abre en persona.
+
+El Regreso de las Caravanas (otoño): Cuando las grandes caravanas se avistan como polvo en el horizonte, se manda a un muchacho a correr para tocar la campana de Quellweald. Cada casa pone un plato para un forastero, y al primer conductor que llega se le obsequian dátiles y un sitio junto al fuego. La Brújula Negra fija el orden de la jornada.
+
+Costumbres:
+- La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río.
+- No se alza ningún hacha después del anochecer, y las herramientas se dejan apoyadas en el tocón en que se usaron, para que el bosque sepa quién lo trabaja. Un árbol talado se sustituye siempre por una bellota.
 
 RUMORES:
-1. Quienes caminan entre los árboles dicen que siempre acaban en el mismo tocón anudado, por más vueltas que den.
-2. Entre las ofrendas que se dejan en La Semilla Luminosa aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
-3. Teodor Iselbrek y Verran Edmoor no se hablan desde el último día de mercado, y cada cual lo cuenta a su manera.
+1. Dicen que un tío perdido hace tiempo ha vuelto con una fortuna y quiere dársela a la casa más pobre, y medio lugar proclama parentesco.
+2. Los viajeros dicen que el guía que los llevó por el paso los dejó al pie con una sonrisa y una factura del doble de lo acordado.
+3. Un peregrino con los pies llagados llamó a medianoche a la puerta de los Hospederos de la Larga Caminata, y los anfitriones velaron con él hasta el alba.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Una banda de proscritos marca tocones para guiar a los suyos, y a quien encuentra uno lo vigilan. No quieren problemas, solo que alguien lleve un mensaje a una familia del lugar; si se niegan, empezarán a coger lo que necesiten.
-2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
-3. La disputa es real, pero menor de lo que parece, y alguien a quien le conviene la mantiene viva llevando cuentos de una casa a la otra. Con la paz se pierde a un informante útil; si la disputa se aviva, Teodor Iselbrek o Verran Edmoor cometerá una imprudencia.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+1. El tío existe pero su fortuna es pequeña, y vino a poner a prueba la bondad de su familia antes de revelarla. Ya ha visto lo peor. La casa verdaderamente pobre es la que no reclamó nada, y todavía no la ha encontrado.
+2. El guía lo hacía para pagar un rescate: su hermana está retenida por un acreedor y él está desesperado. Ha cobrado de más según un patrón, y unos cuantos viajeros se han quejado a las autoridades. Si se le ayuda con el rescate, devolverá todo.
+3. Los Hospederos de la Larga Caminata, que dirige Ulvus Veltor, quieren descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera. Actúan manteniendo al fuego una olla de sopa de más toda la noche. Recorre el camino santo en nombre de un moribundo y lleva sus últimas monedas al santuario. Los anfitriones le han prometido un guía para el último tramo. El camino es más largo de lo que puede andar, y no lo sabe.
 
 SECRETOS:
-- Teodor Iselbrek (señor): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
-- Sabrel Edmoor (mariscal de la guardia): Dejó marchar una vez a alguien al que debía detener.
-- Verran Edmoor (guardián del lugar de culto): Dio una bendición que no sentía.
-- Tirsa Malvane (guía): Posee una deuda capaz de arruinar a alguien respetado.
+- Gadrissa Brannel (condesa): Vende a los viajeros el agua de un manantial comunal y se queda con las monedas.
+- Perric Veltor (preboste): Deja abierta una ventana del puesto para una persona que viene de noche a calentarse, y dice que es una corriente.
+- Ulvus Veltor (oficiante): Guarda un estante de cosas rotas, cada una el tesoro de alguien, para arreglarlas en secreto.
+- Keldan Grenness (guía): Tiene un socio del que nadie sabe nada.
+- Hobrin Grenness (maestro artesano): Nunca aprendió a leer bien y lo disimula con buena memoria.
 
 FACCIONES EN ACCIÓN:
-- La Lámpara Blanca: actúa enviando a sus novicios a enseñar a leer a los niños. Influencia 1 de 5.
-- El Hito Callado: actúa prestando una rueda de repuesto a quien lo recuerde después. Influencia 2 de 5.
+- La Linterna Vieja: actúa respondiendo ante el capitán y ante nadie más. Influencia 1 de 5.
+- Los Hospederos de la Larga Caminata: actúan manteniendo al fuego una olla de sopa de más toda la noche. Influencia 1 de 5.
+- La Brújula Negra: actúa fijando un precio al empezar el viaje y uno mayor al terminarlo. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Lámpara Blanca pagó los entierros de los miembros del Hito Callado muertos en un mal año y aún no ha pedido que se lo devuelvan.
+- Alianza: Los Hospederos de la Larga Caminata y La Linterna Vieja han pactado no captar gente de las filas ajenas.
+- Lealtad: Gadrissa Brannel lleva los recados de Hobrin Grenness a cualquier persona y a cualquier hora.
+- Secreto compartido: Keldan Grenness y Ulvus Veltor falsificaron una vez la misma firma, por una buena razón.
+
+VERDAD DE LAS LEYENDAS:
+- El Mojón Temprano: De verdad hay algo bajo el Mojón Temprano: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+- Las Siete Campanas: Un túnel va del sótano de las Siete Campanas a algún punto fuera de Quellweald. Los contrabandistas lo usan en cada luna nueva, y Gadrissa Brannel les vende las velas.
 
 ==========================================================================================

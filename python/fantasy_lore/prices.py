@@ -19,7 +19,7 @@ from .festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
 from .i18n import Language, LocalizedText, district_name, upper_first
 from .map_rules import lacks
 from .models import Currency, District, Market, Price, Prices, Settlement, SettlementType
-from .pickers import stable_pick
+from .pickers import settlement_key, stable_pick
 from .price_items import (
     DEFAULT_SELLS,
     GROUP_NAMES,
@@ -487,7 +487,7 @@ def market_level(s: Settlement, p: Place) -> int:
 
 
 def _day(s: Settlement) -> int:
-    return stable_pick(tuple(range(7)), f"{s.seed}/{s.name}/market-day")
+    return stable_pick(tuple(range(7)), f"{settlement_key(s)}/market-day")
 
 
 def _sells(tags: frozenset[str], specialty: tuple[str, ...]) -> tuple[str, str]:
@@ -517,7 +517,7 @@ def _when(level: int, s: Settlement) -> tuple[str, str]:
             f"El {ORDINAL_ES[day]} día de cada semana",
         )
     if level == MONTHLY:
-        moon = stable_pick(MOONS, f"{s.seed}/{s.name}/market-moon")
+        moon = stable_pick(MOONS, f"{settlement_key(s)}/market-moon")
         return (
             f"A small fair once a month, {moon[0]}",
             f"Una pequeña feria una vez al mes, {moon[1]}",
@@ -551,7 +551,7 @@ def _fair(s: Settlement) -> tuple[str, str, str]:
                 key,
             )
     if s.settlement_type in GREAT_FAIR_TYPES:
-        season = stable_pick(("spring", "summer", "autumn"), f"{s.seed}/{s.name}/fair-season")
+        season = stable_pick(("spring", "summer", "autumn"), f"{settlement_key(s)}/fair-season")
         return (
             f"A great fair is held once a year, in {SEASON_NAME[Language.EN][season]}",
             f"Una vez al año, en {SEASON_NAME[Language.ES][season]}, se celebra una gran feria",

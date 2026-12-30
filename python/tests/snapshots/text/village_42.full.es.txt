@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Pueblo
   Semilla:                   42
-  Contenido:                 1
   Ubicación:                 Bosque - Recursos forestales
   Tamaño:                    Diminuto
   Antigüedad:                Reciente
@@ -45,52 +44,148 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - El Huso Orgulloso (Sastre)
-      Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona.
-      Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+      Una pequeña fragua o un horno brilla en el rincón, y quien trabaja siempre parece esperarlo con gran paciencia.
+      Una persona artesana errante dejó aquí una pieza a medio hacer y dijo que volvería, y la pieza sigue inacabada en un estante.
     - Altar de las Tres Campanas (Altar)
-      Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara.
-      Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
+      Dos ojos tallados vigilan desde lo alto, y quien se demora descubre que no puede apartar la vista unos instantes.
+      Se dice que el día más largo la sombra del santuario señala un lugar donde hay algo enterrado, y que cada año alguien cava y solo encuentra un zapato viejo.
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Teodor Iselbrek, líder carismático (hombre, 40 años): gobierna
-      se pellizca el lóbulo de la oreja izquierda cuando piensa; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
-    - Sabrel Edmoor, sargento de la ronda (mujer, 27 años): mantiene el orden
-      se come una cebolla como si fuera una manzana, delante de todos; quiere atrapar a quien siempre se escurre
-    - Verran Edmoor, guardián del altar (hombre, 29 años): dirige el culto
+    - Berkina Isenvald, oradora (mujer, 28 años): gobierna
+      habla a la masa, al barro o a la lana, según el oficio, y espera respuestas; quiere ver a los forasteros elegir quedarse a vivir en el lugar
+    - Varnard Isensel, maestro de la ronda (hombre, 27 años): mantiene el orden
+      lleva la cuenta de los perros de la calle y de cuáles son de fiar; quiere recorrer toda la playa con la marea baja
+    - Senna Fanmond, sacristana (mujer, 61 años): dirige el culto
       El Altar de las Tres Campanas
-      tiene una cicatriz en la palma y cada vez cuenta una historia distinta; quiere oír, por una vez, una opinión sincera sobre su trabajo
-    - Tirsa Malvane, sastra (mujer, 27 años): lleva un lugar
+      tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada»; quiere hacer las paces con algo que se dijo junto a un lecho de muerte
+    - Tandrelle Isensel, sastra (mujer, 26 años): lleva un lugar
       El Huso Orgulloso
-      recuerda cada nombre tras oírlo una vez y lo repite demasiado; quiere tener un caballo de los buenos
+      salta por encima de las grietas del suelo y también de las sombras; quiere encontrar utilidad a los cachivaches del fondo de la tienda
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Iselbrek (corriente)
-        Teodor Iselbrek, 40: cabeza de familia
-        Lucenne Iselbrek, 34: esposa
-        Caldra Iselbrek, 18: hija
-        Melchor Iselbrek, 16: hijo
-    - Edmoor (corriente)
-        Sabrel Edmoor, 27: cabeza de familia
-        Verran Edmoor, 29: esposo
-        Quenna Edmoor, 8: hija
-        Dalmira Edmoor, 4: hija
-        Valmira Edmoor, 2: hija
-    - Malvane (corriente)
-        Tirsa Malvane, 27: cabeza de familia
-        Osmund Malvane, 20: hermano
+    - Isenvald (corriente)
+        Berkina Isenvald, 28: cabeza de familia
+        volvió tras años fuera y ya no quedaba nadie en casa
+    - Isensel (corriente)
+        Varnard Isensel, 27: cabeza de familia
+        Tandrelle Isensel, 26: esposa
+    - Fanmond (pobre)
+        Senna Fanmond, 61: cabeza de familia
+        Ilvarra Fanmond, 21: hija
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - La Hoz Firme (liga de campesinos; influencia 3 de 5): dirige Teodor Iselbrek
-      Miembros: Tirsa Malvane, Verran Edmoor
-      Objetivo: lograr que vuelva a cumplirse la vieja norma sobre el uso del agua
+    - La Estrella Negra (orden religiosa; influencia 2 de 5): dirige Senna Fanmond
+      Objetivo: arreglar la vieja riña entre dos familias que no comparten banco
+    - El Granero Dorado (liga de campesinos; influencia 3 de 5): dirige Berkina Isenvald
+      Miembros: Tandrelle Isensel
+      Objetivo: construir un salón donde el pueblo pueda reunirse cuando llueva
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Deuda: Tirsa Malvane > Verran Edmoor
-    - Lealtad: Sabrel Edmoor > Teodor Iselbrek
+    - Alianza: La Estrella Negra - El Granero Dorado
+    - Deuda: Varnard Isensel > Senna Fanmond
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (2):
+    - El Vestido del Árbol Viejo (primavera)
+      El árbol más viejo de los alrededores de Ildrenwood se viste con cintas, una por cada niño nacido desde la primavera pasada. La gente come a su sombra, le cuenta las novedades del año, y quien tiene un deseo ata un hilo a una rama baja.
+      Quien da la señal de comienzo es Senna Fanmond (sacristana).
+    - El Cierre de la Caza (otoño)
+      El último día de la temporada de caza los cazadores de Ildrenwood dejan sus arcos y trampas en una larga tabla, y las piezas cobradas se reparten por sorteo. El trofeo más feroz se cuelga en la sala común, y los cazadores juran dejar en paz los bosques hasta la primavera.
+      Preside quien gobierna Ildrenwood, Berkina Isenvald (oradora).
+
+  Costumbres (1):
+    - La persona más anciana del lugar guarda una silla tallada junto al fuego, y nadie más se sienta en ella, ni siquiera cuando el anciano no está. Cuando muere, la silla se lleva en silenciosa procesión al siguiente en edad.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - El Huso Orgulloso
+      Un invierno cruel, cuando las despensas de Ildrenwood estaban casi vacías, una buhonera de paso se plantó en el Huso Orgulloso y pidió ayuda. A la mañana siguiente las despensas estaban llenas, y nadie supo decir cómo. Una llave de hierro cuelga de un clavo en el Huso Orgulloso. No abre ninguna cerradura conocida, y quien se la lleva la encuentra de nuevo en su clavo a la mañana siguiente. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen.
+      Hoy se dice: Las madres cantan una nana que menciona el Huso Orgulloso y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa.
+    - Altar de las Tres Campanas
+      Se celebró un concurso de canto en el Altar de las Tres Campanas y un ermitaño que bajaba de las colinas una vez al año lo ganó con una canción que nadie recordaba haber oído antes. Los jueces guardaron en secreto el verso vencedor. La puerta del Altar de las Tres Campanas nunca ha aceptado pintura: se ampolla y se descascarilla, y cada primavera vuelve a asomar la madera vieja y gris. Durante una generación vinieron peregrinos, luego menos, y ahora solo una anciana cada primavera, a la que se recibe como si la multitud no se hubiera ido nunca.
+      Hoy se dice: Los gatos de Ildrenwood saben lo que pasó de verdad y no quieren contarlo, igual que todos los demás gatos.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+    Comida y bebida:
+    - Una hogaza de pan: 2 monedas de cobre
+    - Una cesta de pescado fresco: 5 monedas de cobre (precio bajo: la gente es pobre)
+    - Una comida sencilla: 5 monedas de cobre (precio bajo: la gente es pobre)
+    - Una buena comida: 2 monedas de plata (precio bajo: la gente es pobre)
+    - Una jarra de cerveza: 3 monedas de cobre (precio bajo: la gente es pobre)
+    - Una botella de vino: 16 monedas de cobre (precio bajo: la gente es pobre)
+    - Una botella de vino fino: 4 monedas de oro y 3 de plata (precio bajo: es un lugar pequeño y con poca demanda)
+    - Un odre de agua limpia: 2 monedas de cobre
+    Alojamiento:
+    - Una cama en la sala común: 7 monedas de cobre (precio bajo: la gente es pobre)
+    - Una habitación privada: 3 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Una noche de cuadra para un caballo: 7 monedas de cobre (precio bajo: la gente es pobre)
+    - Un baño caliente: 4 monedas de cobre (precio bajo: la gente es pobre)
+    Viaje:
+    - Un caballo de montar: 58 monedas de oro (precio bajo: la gente es pobre)
+    - Una mula: 6 monedas de oro (precio bajo: la gente es pobre)
+    - Un carro: 8 monedas de oro y 5 de plata (precio bajo: los carreteros son muchos)
+    Armas y equipo:
+    - Una daga: 1 moneda de oro y 6 de plata (precio bajo: los herreros son muchos)
+    - Una espada: 12 monedas de oro (precio bajo: los herreros son muchos)
+    - Un arco: 12 monedas de oro (precio bajo: el bosque está cerca)
+    - Un escudo: 11 monedas de oro y 5 de plata
+    - Una cota de malla: 41 monedas de oro (precio bajo: los herreros son muchos)
+    - Quince metros de cuerda: 6 monedas de plata y 5 de cobre (precio bajo: los cordeleros son muchos)
+    - Una linterna: 1 moneda de oro y 8 de plata (precio bajo: los caldereros son muchos)
+    - Un haz de leña: 2 monedas de cobre (precio bajo: el bosque está a la puerta)
+    Servicios:
+    - La visita de un curandero: 5 monedas de plata (precio bajo: los curanderos son muchos)
+    - Una carta escrita por un escriba: 19 monedas de cobre
+    - Un guía por un día: 7 monedas de plata (precio bajo: la gente es pobre)
+    - Un mensajero hasta el pueblo vecino: 3 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Un abogado para un caso: 1 moneda de oro y 9 de plata (precio bajo: es un lugar pequeño y con poca demanda)
+    - Un jornalero por un día: 16 monedas de cobre (precio bajo: la gente es pobre)
+    - Un mercenario por un día: 2 monedas de oro y 1 de plata (precio bajo: la gente es pobre)
+    Hecho aquí:
+    - Una herramienta bien hecha: 8 monedas de plata y 5 de cobre (precio bajo: se hace aquí)
+    - Una carga de madera: 8 monedas de plata (precio bajo: la gente es pobre)
+  Días de mercado:           Una pequeña feria una vez al mes, con la luna nueva
+  Dónde:                     En la plaza del pueblo
+  Lo que más se vende:       Telas, cerámica y herramientas; madera y caza
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Herramientas: son el orgullo de los talleres del lugar; las recuas las llevan a los claros del interior del bosque por el sendero.
+    - Madera: los mulos y las narrias la bajan arrastrando hasta los patios; los carreteros la acarrean por el camino hasta la villa de mercado más cercana.
+    Compra:
+    - Tintes: los tratantes de una ciudad a varios días de viaje los traen y se van con la bolsa llena.
+    - Velas: los tenderos las hacen traer de las aldeas de los alrededores.
+    Apunte comercial:
+    - Los préstamos para la compra de temporada suelen salir de la Estrella Negra.
+    - Aún se trueca mucho: un jornal por un saco, un cabrito por una olla.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Gratinado de zanahorias al estilo de Ildrenwood
+      Lleva mostaza en grano y hierbas del monte; es lo primero que se ofrece a quien llega de viaje.
+    - Caldo de trufas al estilo de Ildrenwood
+      Se sirve con ortigas y alubias aparte; no falta en ninguna mesa durante «El Vestido del Árbol Viejo».
+    - Ensalada de moras en salmuera
+      Se hace con miel y algo de ciruelas; se hace en un fuego compartido en los callejones.
+    Qué se bebe:
+    - Refresco de bayas
+      Rojo, ácido y guardado en tarros tapados; es lo que la gente pide sin mirar la pizarra.
+    - Hidromiel
+      Miel que ha fermentado todo el invierno; se sirve al cerrar un trato.
+    - Cerveza floja
+      Tan floja que la beben los niños, y más segura que el pozo; es lo que se bebe con cualquier comida.
+      La jarra cuesta 3 monedas de cobre.
+    En la mesa:
+    - Quien sirve a los demás no puede llenarse su propia copa.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -107,11 +202,11 @@ UBICACIÓN: Bosque - Recursos forestales
 ANTIGÜEDAD: Reciente
 ESPECIALIDAD: Artesanía - Productos artesanales
 
-Este pueblo, de tamaño diminuto, vive sobre todo de la artesanía y elabora productos artesanales.
-La comunidad es diversa y reúne orígenes muy variados. Las casas quedan muy separadas unas de otras.
-La mayoría vive en la miseria. Sus gentes son hostiles y desconfían de los forasteros.
+Este pueblo, de tamaño diminuto, se gana la vida sobre todo con el oficio artesano y fabrica productos hechos a mano.
+La comunidad es diversa, con gentes de orígenes muy distintos. Las casas se hallan muy distantes entre sí.
+La mayoría vive en la miseria. Sus gentes se muestran hostiles y desconfían de los extraños.
 
-El pueblo ha sufrido 1 adversidad: una incursión, un ataque externo, de gravedad moderada.
+El pueblo ha sufrido 1 adversidad: una incursión, un ataque venido de fuera, de gravedad mediana.
 
 COMUNIDAD:
 - Afluencia de visitantes: Muy baja - Aislamiento remoto
@@ -127,45 +222,59 @@ Servicios: molinero
 Lugares de culto: altar
 
 LUGARES DESTACADOS:
-Una sastrería lleva el nombre del Huso Orgulloso. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Se dice que un viejo banco del rincón lo talló la abuela de quien lleva el taller, y nadie se ha atrevido nunca a apoyarse en él.
+Aquí está El Huso Orgulloso, una sastrería. Una pequeña fragua o un horno brilla en el rincón, y quien trabaja siempre parece esperarlo con gran paciencia. Una persona artesana errante dejó aquí una pieza a medio hacer y dijo que volvería, y la pieza sigue inacabada en un estante.
 
-Otro lugar conocido es el Altar de las Tres Campanas. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Se dice que una promesa susurrada aquí se cumple con más frecuencia que una escrita.
+Otro lugar de culto es el Altar de las Tres Campanas. Dos ojos tallados vigilan desde lo alto, y quien se demora descubre que no puede apartar la vista unos instantes. Se dice que el día más largo la sombra del santuario señala un lugar donde hay algo enterrado, y que cada año alguien cava y solo encuentra un zapato viejo.
 
 GENTE:
-Teodor Iselbrek, de 40 años, es el líder carismático de Ildrenwood. Quien lo conoce nota que se pellizca el lóbulo de la oreja izquierda cuando piensa. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Iselbrek, gente corriente, y comparte casa con su esposa y dos hijos.
+A los 28 años, Berkina Isenvald dirige Ildrenwood como oradora. Tarde o temprano pretende ver a los forasteros elegir quedarse a vivir en el lugar. Enseguida se aprende que habla a la masa, al barro o a la lana, según el oficio, y espera respuestas. Pertenece a la familia Isenvald, gente corriente. Volvió tras años fuera y ya no quedaba nadie en casa.
 
-Sabrel Edmoor, una mujer joven, es la sargento de la ronda, a cargo del orden en Ildrenwood. Los Edmoor, su familia, son gente corriente. En su casa tiene a su esposo y tres hijas. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por atrapar a quien siempre se escurre.
+Varnard Isensel (27) es el maestro de la ronda, a cargo del orden en Ildrenwood. Es cabeza de la familia Isensel, gente corriente, y tiene a su esposa en casa. De él se dice que lleva la cuenta de los perros de la calle y de cuáles son de fiar. Sueña con el día en que pueda recorrer toda la playa con la marea baja.
 
-Verran Edmoor tiene 29 años y dirige el culto del Altar de las Tres Campanas. Lo primero que se nota es que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Es el esposo de Sabrel Edmoor, cabeza de la familia Edmoor. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.
+Senna Fanmond, de 61 años, sirve en el Altar de las Tres Campanas, donde dirige el culto. Vive con una hija de 21 años, dentro de la familia Fanmond, gente de pocos recursos. Ha decidido hacer las paces con algo que se dijo junto a un lecho de muerte. Hay algo que conviene saber: tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada».
 
-A los 27 años, Tirsa Malvane es la sastra del Huso Orgulloso. Es de la familia Malvane, gente corriente, y comparte casa con su hermano. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Quiere tener un caballo de los buenos.
+Entre quienes cuentan aquí está Tandrelle Isensel, de 26 años, que responde del Huso Orgulloso como sastra. Es alguien que salta por encima de las grietas del suelo y también de las sombras. Es la esposa de Varnard Isensel, cabeza de la familia Isensel. Más que nada, quiere encontrar utilidad a los cachivaches del fondo de la tienda.
 
 FACCIONES:
-La Hoz Firme es una liga de campesinos que dirige Teodor Iselbrek, líder carismático. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es que vuelva a cumplirse la vieja norma sobre el uso del agua. Entre los suyos están Tirsa Malvane y Verran Edmoor.
+Senna Fanmond, sacristana, habla en nombre de la Estrella Negra, una orden religiosa. Algunos escuchan cuando habla, aunque la mayoría no. Su meta es arreglar la vieja riña entre dos familias que no comparten banco. La Estrella Negra y El Granero Dorado han pactado no captar gente de las filas ajenas.
 
-Hay lazos entre vecinos que todo el mundo conoce. Tirsa Malvane perdió una apuesta con Verran Edmoor y va pagando un poco cada mes. Teodor Iselbrek dio una primera oportunidad a Sabrel Edmoor cuando nadie más quiso, y ella se lo agradece con lealtad.
+El Granero Dorado es una liga de campesinos que lleva Berkina Isenvald, oradora. Tiene su peso en el lugar. Tiene entre los suyos a Tandrelle Isensel. Quiere construir un salón donde el pueblo pueda reunirse cuando llueva.
+
+Hay lazos entre vecinos que todo el mundo conoce. Varnard Isensel debe a Senna Fanmond el precio de una vaca que murió cuando Varnard Isensel la tenía a su cargo.
+
+FIESTAS Y COSTUMBRES:
+El Vestido del Árbol Viejo (primavera): El árbol más viejo de los alrededores de Ildrenwood se viste con cintas, una por cada niño nacido desde la primavera pasada. La gente come a su sombra, le cuenta las novedades del año, y quien tiene un deseo ata un hilo a una rama baja. Quien da la señal de comienzo es Senna Fanmond (sacristana).
+
+El Cierre de la Caza (otoño): El último día de la temporada de caza los cazadores de Ildrenwood dejan sus arcos y trampas en una larga tabla, y las piezas cobradas se reparten por sorteo. El trofeo más feroz se cuelga en la sala común, y los cazadores juran dejar en paz los bosques hasta la primavera. Preside quien gobierna Ildrenwood, Berkina Isenvald (oradora).
+
+Costumbres:
+- La persona más anciana del lugar guarda una silla tallada junto al fuego, y nadie más se sienta en ella, ni siquiera cuando el anciano no está. Cuando muere, la silla se lleva en silenciosa procesión al siguiente en edad.
 
 RUMORES:
-1. Entre las ofrendas que se dejan en el Altar de las Tres Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
-2. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie.
-3. Los fieles dicen que Verran Edmoor ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+1. Dicen que los visitantes del Altar de las Tres Campanas se van la noche antes de una fiesta y vuelven al alba con una rama verde fresca.
+2. Una vendedora de remedios se ha instalado en la callejuela con un carro de tarros, y dice que cada uno cura un mal distinto y todos cuestan lo mismo.
+3. Vieron a Berkina Isenvald compartir un banco con alguien de quien dice no tener opinión.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
-2. Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo.
-3. Verran Edmoor quiere oír, por una vez, una opinión sincera sobre su trabajo, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Verran Edmoor perderá la confianza de los fieles.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+1. Las ramas se cortan de cierto árbol en una finca privada, y el terrateniente ha empezado a hallar su árbol pelado. No sabe por qué. Una petición sencilla al terrateniente permitiría que la costumbre continuase de forma legal.
+2. Los tarros contienen el mismo caldo de hierbas, y ella lo sabe, pero hace poco daño y da algunos gratis a los pobres. Lo que esconde es una fórmula robada de una verdadera medicina que no sabe preparar. El boticario al que se la robaron va dos días por detrás.
+3. Esa persona es Tandrelle Isensel, y la afirmación es una mentira. Se ven para comparar lo que cada uno recuerda, y las versiones han empezado a diferir. Berkina Isenvald y Tandrelle Isensel presenciaron un duelo que oficialmente nunca tuvo lugar. Si algún día discrepan en público, el secreto se escapará por la grieta.
 
 SECRETOS:
-- Teodor Iselbrek (líder carismático): Teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza.
-- Sabrel Edmoor (sargento de la ronda): Dejó marchar una vez a alguien al que debía detener.
-- Verran Edmoor (guardián del altar): Dio una bendición que no sentía.
-- Tirsa Malvane (sastra): Posee una deuda capaz de arruinar a alguien respetado.
+- Berkina Isenvald (oradora): Sabe la historia de cada casa de la zona y solo la usa para tener algo que temer.
+- Varnard Isensel (maestro de la ronda): No sabe cumplir una promesa a cierta persona y sigue haciéndola igualmente.
+- Senna Fanmond (sacristana): Sostiene que los astros prohíben ciertas bodas, y ha arreglado los astros para favorecer a un amigo.
+- Tandrelle Isensel (sastra): Guarda un estante de cosas rotas, cada una el tesoro de alguien, para arreglarlas en secreto.
 
 FACCIONES EN ACCIÓN:
-- La Hoz Firme: actúa negándose a vender a quien estafe a uno de ellos. Influencia 3 de 5.
+- La Estrella Negra: actúa guardando las fiestas sagradas exactamente como las fija la orden. Influencia 2 de 5.
+- El Granero Dorado: actúa limpiando las acequias a la misma hora cada año. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
-- Rivalidad: Sabrel Edmoor opina que La Hoz Firme tiene demasiado peso en el lugar, y lo dice.
-- Secreto compartido: Teodor Iselbrek y Verran Edmoor juraron no hablar nunca de la noche de la tormenta.
+- Secreto compartido: Berkina Isenvald y Tandrelle Isensel presenciaron un duelo que oficialmente nunca tuvo lugar.
+
+VERDAD DE LAS LEYENDAS:
+- El Huso Orgulloso: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.
+- Altar de las Tres Campanas: La verdad avergonzaría a los antepasados de Berkina Isenvald, que hicieron lo que la leyenda achaca a otra persona, y la familia ha pagado discretamente varios silencios.
 
 ==========================================================================================

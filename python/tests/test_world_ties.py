@@ -177,10 +177,9 @@ def test_where_a_place_is_in_each_language():
     assert nearby_where(far, Language.ES) == "al sur"
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_a_single_settlement_names_its_nearest_places_in_lore_and_in_the_world_row():
-    settlement = EnclaveGenerator().generate_settlement(
-        profile=parse_city_profile(profile(1)), content=11
-    )
+    settlement = EnclaveGenerator().generate_settlement(profile=parse_city_profile(profile(1)))
     en = settlement_full(settlement)
     es = settlement_full(settlement, language=Language.ES)
     assert "The nearest places are Zassen" in en

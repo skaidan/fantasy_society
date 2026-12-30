@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Ciudad
   Semilla:                   12345
-  Contenido:                 1
   Ubicación:                 Costa
   Tamaño:                    Grande
   Antigüedad:                Madura
@@ -32,17 +31,17 @@ DISTRITOS
     - Fortress: población pequeña, carácter acomodado
     - Iron Court: población grande, carácter acomodado
     - Downkey Water: población grande, carácter acomodado
-    - Wine Shade: población grande, carácter moderado
-    - Cherry Fair: población pequeña, carácter moderado
+    - Wine Shade: población grande
+    - Cherry Fair: población pequeña
     - Low Pass: población pequeña, carácter humilde
-    - Greyway Road: población mediana, carácter moderado
+    - Greyway Road: población mediana
     - West Underhill: población grande, carácter humilde
-    - North Docks: población pequeña, carácter moderado
-    - Deep Docks: población pequeña, carácter moderado
-    - The Forge: población mediana, carácter moderado
+    - North Docks: población pequeña
+    - Deep Docks: población pequeña
+    - The Forge: población mediana
     - North Docks: población mediana, carácter humilde
     - Noon Docks: población mediana, carácter humilde
-    - Blue Bank: población grande, carácter moderado
+    - Blue Bank: población grande
 
 MAPA
 ------------------------------------------------------------------------------------------
@@ -122,97 +121,301 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - La Venda Firme (Herborista, en Downkey Water)
-      Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no.
-      La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas.
-    - El Mazo Fino (Artesano del cuero, en Low Pass)
-      Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
-      Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
-    - El Cristal Plateado (Gremio de magos, en Green Mire)
-      En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra.
-      Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
-    - El Potro Paciente (Establos, en Green Mire)
-      En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí.
-      Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+      Quienes reposan lo hacen en catres con almohadas bordadas a mano, y cada almohada lleva una flor distinta.
+      Alguien del mismo oficio cambió una vez las etiquetas de una estantería de tarros para arruinar el nombre de quien atiende, y el resultado fue la mejor semana de curaciones de la casa.
+    - El Cincel Cuidadoso (Artesano del cuero, en Low Pass)
+      Cada tarde se enfría en el banco una tetera olvidada, y cada mañana se trae otra nueva.
+      La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+    - La Polilla Curiosa (Gremio de magos, en Green Mire)
+      La escalera tiene siete peldaños al subir y nueve al bajar, y los visitantes aprenden a contar ambos.
+      Una lección de levitación dejó los muebles en el techo un mes, y el sombrero de una visita sigue allí arriba.
+    - La Mula Orgullosa (Establos, en Green Mire)
+      Una trompeta de latón abollada cuelga junto a la puerta, y se toca una vez al alba para despertar a los animales, que apenas la necesitan.
+      Es costumbre poner a un caballo el nombre de quien paga su primer juego de herraduras, lo que ha dado nombres muy raros.
       Plano: https://watabou.github.io/dwellings/?seed=1514310183&tags=large,basement&floors=3&rooms=tavern&plan=FFE783&w=8&h=3
     - Altar de la Lluvia Luminosa (Altares, en North Docks)
-      Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta.
-      Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+      En un poste a su lado hay tablillas de madera con un deseo pintado cada una, y las más antiguas se han vuelto plateadas.
+      Hace años alguien prendió fuego a la paja del santuario, y la lluvia que lo apagó se recuerda cada primavera vertiendo un cubo de agua sobre la piedra. Sus guardianes siguen Romian Beliefs, que reverencia a Lepidus, The Teal Antelope.
       Plano: https://watabou.github.io/one-page-dungeon/?seed=1340255064&tags=small,temple,compact,single-level
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Brisel Kolvane, reina (mujer, 55 años): gobierna
+    - Lekard Lenbrake, regente (hombre, 53 años): gobierna
+      Iron Court
+      deja correr el silencio hasta que la otra parte lo llena con algo útil; quiere tener junto al fuego una silla en la que nadie más pueda sentarse
+    - Vumarra Valvard, mariscal de la guardia (mujer, 41 años): mantiene el orden
+      North Docks
+      saluda al borracho de la calleja por su nombre y al vecino más devoto por su mote; quiere deshacer una pelea callejera con una broma
+    - Delric Skelmar, deán (hombre, 48 años): dirige el culto
+      Wine Shade
+      habla bajo y espera que se le oiga desde el fondo; quiere ganar lo bastante en un buen negocio para descansar un año
+    - Berit Beldorn, recolectora de hierbas (mujer, 54 años): lleva un lugar
+      La Venda Firme; North Docks
+      nunca habla primero en una reunión y nunca habla el último; quiere ver salir curado a un paciente sin que mire atrás
+    - Fenna Griberg, arnesera (mujer, 49 años): lleva un lugar
+      El Cincel Cuidadoso; Low Pass
+      da un rodeo hacia el trabajo para pasar junto a un árbol favorito; quiere ser echada de menos por alguien cuando se marche
+    - Jesmer Drerund, maestro del gremio de magos (hombre, 65 años): lleva un lugar
+      La Polilla Curiosa; Green Mire
+      se vuelve hacia una campana lejana y se queda así hasta que cesa; quiere librarse de un apodo viejo que se pega como la brea
+    - Amris Rusmoor, tratante de caballos (mujer, 50 años): lleva un lugar
+      La Mula Orgullosa; Low Pass
+      deja los postigos entornados por la noche, «para los que llegan tarde»; quiere estar al fondo de la sala y oír cada palabra del narrador
+    - Grevan Pruvard, guardián del altar (hombre, 58 años): lleva un lugar
+      El Altar de la Lluvia Luminosa; Blue Bank
+      cree mucho en los presagios, siempre que digan lo que esperaba; quiere reunir el valor de llamar a una puerta cerrada desde hace años
+    - Lormund Venbrek, comerciante extranjero (hombre, 45 años): líder informal
+      Cherry Fair
+      se pasa la velada prometiendo irse, y se va al fin con los últimos invitados; quiere perder un trato con elegancia y ganar el siguiente
+    - Tavaro Kerkamp, hijo menor de una gran casa (hombre, 44 años): líder informal
+      Iron Court
+      lleva un diente de ajo al cuello contra las pesadillas; quiere encontrar un verso nuevo para una canción que todos conocen
+    - Lemar Beldorn, abogado (hombre, 48 años): líder informal
+      North Docks
+      cuida de todo animal sin dueño, porque alguien hizo lo mismo una vez; quiere hacer frente a la persona a la que lleva años evitando
+    - Davor Hargarn, sacerdote caído en desgracia (hombre, 57 años): líder informal
+      Cherry Fair
+      afila el mismo cuchillo cada tarde, hasta preocupar; quiere encontrar las palabras justas para una despedida que no las tiene
+    - Ludvik Kestrin, cambista (hombre, 40 años): líder informal
       Deep Docks
-      firma con un garabato que lleva más tiempo que la propia decisión; quiere saber de quién fiarse entre quienes lo adulan
-    - Asmira Gerrane, mariscal de la guardia (mujer, 47 años): mantiene el orden
-      Downkey Water
-      se ríe de lo serio y se queda en silencio ante los chistes; quiere oír, por una vez, una opinión sincera sobre su trabajo
-    - Savrin Penrake, prelado (hombre, 71 años): dirige el culto
+      huye de las abejas, de las avispas y de los elogios sinceros; quiere vender el género que no se mueve a alguien que de verdad lo necesite
+    - Derric Dalmoor, viejo cazador (hombre, 68 años): líder informal
       Low Pass
-      huele a incienso y a cera incluso lejos de cualquier altar; quiere evitar que lo que ha levantado caiga en malas manos
-    - Melvina Bellrake, herbolaria (mujer, 65 años): lleva un lugar
-      La Venda Firme; Greyway Road
-      prueba cada remedio antes de darlo; quiere dormir una noche entera sin que la llamen
-    - Alvira Jarvane, talabartera (mujer, 50 años): lleva un lugar
-      El Mazo Fino; North Docks
-      entrecierra los ojos ante todo el mundo, como si fuera letra pequeña; quiere saldar el último resto de un crédito muy antiguo
-    - Ulvane Bressin, maestra del gremio de magos (mujer, 72 años): lleva un lugar
-      El Cristal Plateado; Downkey Water
-      lleva una libretita encima y no se la enseña a nadie; quiere pasar un año entero sin deber un favor a nadie
-    - Naldo Albrane, encargado de las cuadras (hombre, 57 años): lleva un lugar
-      El Potro Paciente; Green Mire
-      lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere cerrar la única cuenta que lleva años abierta
-    - Nerval Baldmar, guardián del altar (hombre, 45 años): lleva un lugar
-      El Altar de la Lluvia Luminosa; Fortress
-      se detiene al final de cada oración como si esperara una respuesta; quiere ser escuchado por alguien que no cree
+      se hace amigo de cualquiera que se ría de sus bromas, y lo conserva toda la vida; quiere ser recordado por un único acto de bondad espontánea
+    - Bernek Oskarin, carretero (hombre, 34 años): líder informal
+      West Underhill
+      elogia una comida por lo que no fue, «no está salada, no está dura»; quiere ganar al campeón de pulsos, una vez
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Kolvane (noble) - Deep Docks
-        Brisel Kolvane, 55: cabeza de familia
-        Finlo Kolvane, 19: hijo
-    - Gerrane (corriente) - Downkey Water
-        Asmira Gerrane, 47: cabeza de familia
-        vive sola desde que enviudó
-    - Penrake (corriente) - Low Pass
-        Savrin Penrake, 71: cabeza de familia
-        Anselm Penrake, 23: hijo
-    - Bellrake (corriente) - Greyway Road
-        Melvina Bellrake, 65: cabeza de familia
-        Arlo Bellrake, 59: esposo
-        Kalvira Bellrake, 36: hija
-    - Jarvane (artesana) - North Docks
-        Alvira Jarvane, 50: cabeza de familia
-        Carvel Jarvane, 44: esposo
-    - Bressin (mercantil) - Downkey Water
-        Ulvane Bressin, 72: cabeza de familia
-        vive sola desde que los hijos se hicieron mayores y se marcharon
-    - Albrane (corriente) - Green Mire
-        Naldo Albrane, 57: cabeza de familia
-        Derrin Albrane, 60: esposa
-    - Baldmar (corriente) - Fortress
-        Nerval Baldmar, 45: cabeza de familia
-        Atrel Baldmar, 50: esposa
-        Aurelo Baldmar, 19: hijo
-        Tirsa Baldmar, 7: hija
-        Quillan Baldmar, 5: hijo
+    - Lenbrake (noble) - Iron Court
+        Lekard Lenbrake, 53: cabeza de familia
+        Ibarr Lenbrake, 22: hijo
+    - Valvard (corriente) - North Docks
+        Vumarra Valvard, 41: cabeza de familia
+        Qualden Valvard, 36: esposo
+        Heldrine Valvard, 20: hija
+        Bertan Valvard, 9: hijo
+        Dorvan Valvard, 9: hijo
+    - Skelmar (corriente) - Wine Shade
+        Delric Skelmar, 48: cabeza de familia
+        Rolfina Skelmar, 45: hermana
+    - Beldorn (artesana) - North Docks
+        Berit Beldorn, 54: cabeza de familia
+        Lemar Beldorn, 48: esposo
+    - Griberg (artesana) - Low Pass
+        Fenna Griberg, 49: cabeza de familia
+        Isolf Griberg, 47: esposo
+    - Drerund (mercantil) - Green Mire
+        Jesmer Drerund, 65: cabeza de familia
+        Yvanne Drerund, 86: madre
+    - Rusmoor (pobre) - Low Pass
+        Amris Rusmoor, 50: cabeza de familia
+        Orston Rusmoor, 44: esposo
+        Halmund Rusmoor, 18: hijo
+        Durbal Rusmoor, 18: hijo
+        Lurina Rusmoor, 8: hija
+    - Pruvard (corriente) - Blue Bank
+        Grevan Pruvard, 58: cabeza de familia
+        Merrin Pruvard, 61: esposa
+        Mirelda Pruvard, 32: hija
+        Rilda Pruvard, 28: hija
+    - Venbrek (mercantil) - Cherry Fair
+        Lormund Venbrek, 45: cabeza de familia
+        Vivrenne Venbrek, 18: hija
+    - Kerkamp (noble) - Iron Court
+        Tavaro Kerkamp, 44: cabeza de familia
+        Fressa Kerkamp, 19: hija
+        Tavo Kerkamp, 1: hijo
+    - Hargarn (pobre) - Cherry Fair
+        Davor Hargarn, 57: cabeza de familia
+        Kesara Hargarn, 56: esposa
+        Dessira Hargarn, 19: hija
+        Olrik Hargarn, 17: hijo
+    - Kestrin (mercantil) - Deep Docks
+        Ludvik Kestrin, 40: cabeza de familia
+        Ingrel Kestrin, 39: esposa
+        Lovrek Kestrin, 12: hijo
+        Tavric Kestrin, 11: hijo
+        Gorella Kestrin, 2: hija
+    - Dalmoor (corriente) - Low Pass
+        Derric Dalmoor, 68: cabeza de familia
+        Delora Dalmoor, 62: esposa
+        Elvane Dalmoor, 32: hija
+        Gadrissa Dalmoor, 20: hija
+        Dukira Dalmoor, 17: hija
+    - Oskarin (pobre) - West Underhill
+        Bernek Oskarin, 34: cabeza de familia
+        Peldrina Oskarin, 42: hermana
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - La Estrella Callada (orden religiosa; influencia 3 de 5): dirige Savrin Penrake
-      Objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta
-    - El Compás Viejo (círculo de estudiosos; influencia 4 de 5): dirige Ulvane Bressin
-      Miembros: Melvina Bellrake
-      Objetivo: descifrar un texto que nadie de aquí ha podido leer
-    - La Moneda Plateada (compañía de mercaderes; influencia 4 de 5): dirige Alvira Jarvane
-      Miembros: Naldo Albrane
-      Objetivo: comprar los almacenes que están vacíos
+    - Las Capas Remendadas (hermandad de mendigos; influencia 4 de 5): dirige Grevan Pruvard
+      Objetivo: descubrir qué mendigos son confidentes de la ronda
+    - La Estrella Vieja (orden religiosa; influencia 5 de 5): dirige Delric Skelmar
+      Objetivo: retirar de las manos del pueblo un texto herético
+    - El Arca de Hierro (casa de prestamistas; influencia 3 de 5): dirige Ludvik Kestrin
+      Objetivo: ocultar a los vecinos el verdadero tamaño de la fortuna de la casa
+    - Cascos y Cuernos (compañía de guardacaminos; influencia 3 de 5): dirige Amris Rusmoor
+      Miembros: Bernek Oskarin
+      Objetivo: encontrar la manera de dar de comer a los viajeros atrapados por la nieve
+    - El Compás Dorado (círculo de estudiosos; influencia 2 de 5): dirige Berit Beldorn
+      Objetivo: introducir un sistema único de pesas que se enseñe en todas las escuelas
+    - El Telar Fiel (gremio de gente de oficio; influencia 1 de 5): dirige Fenna Griberg
+      Miembros: Lemar Beldorn
+      Objetivo: conseguir que el sello del gremio valga como garantía de calidad en todas las ferias
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Deuda: El Compás Viejo > La Moneda Plateada
-    - Deuda: Ulvane Bressin > Naldo Albrane
-    - Deuda: Alvira Jarvane > Asmira Gerrane
+    - Viejo rencor: El Telar Fiel - La Estrella Vieja
+    - Deuda: Davor Hargarn > Tavaro Kerkamp
+    - Lealtad: Berit Beldorn > Jesmer Drerund
+    - Deuda: Lemar Beldorn > Grevan Pruvard
+    - Viejo rencor: Las Capas Remendadas - Derric Dalmoor
+    - Rivalidad: Bernek Oskarin - Lormund Venbrek
+    - Lealtad: Fenna Griberg > Ludvik Kestrin
+    - Alianza: Berit Beldorn - Derric Dalmoor
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (3):
+    - El Día de la Disputa (primavera)
+      Los estudiosos de Underhill discuten en público, en un entarimado de la plaza mayor, sobre cuestiones sacadas a suerte de un sombrero. La multitud vota con guijarros de colores, y el perdedor ha de llevar una corona de laurel de papel hasta la puesta de sol.
+      Corre a cargo del Compás Dorado.
+    - El Banquete del Puente (verano)
+      Se tiende una larga mesa a lo ancho del paso principal de Underhill, y durante una tarde nadie puede cruzar sin sentarse a comer un bocado. Los guardianes del puente custodian la caja del peaje, y lo que cae en ella paga las reparaciones del año siguiente.
+      Ese día manda El Telar Fiel.
+      Este año las maderas del puente están podridas y la mesa quizá sea más de adorno que para soportar peso.
+    - La Noche del Fuego de Colores (otoño)
+      Los alquimistas de Underhill instalan una hilera de pequeños hornos en la plaza mayor y muestran a la multitud lo que arde azul, verde o violeta. A los niños se les da un pellizco de polvo chispeante para arrojar a las llamas, y se aplaude con ganas el estallido más fuerte.
+      El Compás Dorado fija el orden de la jornada.
+
+  Costumbres (3):
+    - Con el primer cliente del día no se regatea y se le da un obsequio con la compra. Se dice que un puesto que despide al primer comprador con las manos vacías no prospera.
+    - En la ciudad cada barrio tiene un color, y la gente lleva un hilo de él en la manga cuando sale de sus calles. A quien no lleva color se le trata con recelo, y a quien lleva demasiados con envidia.
+    - A los visitantes de la Polilla Curiosa se les pide que digan su nombre completo en el umbral, y el nombre no se escribe nunca. La gente de Underhill dice que las puertas lo conocen después.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - La Venda Firme
+      A la puerta de la Venda Firme, una bisabuela de Jesmer Drerund juró un voto ante testigos y lo rompió antes del amanecer. Los testigos ya no volvieron a ser los mismos. Una espada oxidada está empotrada en el muro de la Venda Firme, con la punta hacia abajo. Dicen que se soltará el día en que haga falta. Desde entonces se mantiene una lámpara encendida en la Venda Firme todas las noches, y quien olvida despabilarla no lo olvida dos veces.
+      Hoy se dice: Nadie silba cerca de la Venda Firme: el silbido llama a algo que más vale dejar dormido.
+    - El Cincel Cuidadoso
+      En una ocasión Underhill contrató a cazadores del Compás Dorado para librarse de lo que rondaba el Cincel Cuidadoso. Los cazadores cobraron y se fueron, y lo que rondaba se quedó, con mejores modales. Una piedra lisa de la orilla descansa en el alféizar del Cincel Cuidadoso. Cada primavera aparece un poco más cerca de la puerta, y nadie reconoce haberla movido. Se empezó un monumento que nunca se terminó: el cantero murió antes de grabar la última letra del nombre.
+      Hoy se dice: La novia que pasa ante el Cincel Cuidadoso el día de su boda debe llevar un puñado de grano, y el novio no debe mirar atrás.
+    - La Polilla Curiosa
+      Dejaron a un bebé en el escalón de la Polilla Curiosa, en una cesta forrada de tela fina. El primer señor de Underhill lo acogió y lo crió, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. Después de cada tormenta aparecen escamas de plata en el alféizar de la Polilla Curiosa, y no son de ningún pez que conozcan los pescadores. El asunto acabó con un encogimiento de hombros, que es como terminan aquí casi todas las cosas.
+      Hoy se dice: Las deudas contraídas a la vista de la Polilla Curiosa se pagan a tiempo, porque sus paredes, según la gente, llevan las cuentas.
+    - La Mula Orgullosa
+      Un niño de Underhill se escapó de la Mula Orgullosa una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un ermitaño que bajaba de las colinas una vez al año. En las noches sin viento, una lucecita flota entre los juncos detrás de la Mula Orgullosa y mantiene siempre la misma distancia de quien camina hacia ella. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Underhill hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
+      Hoy se dice: El banco junto a la Mula Orgullosa se guarda para quien no está, y a quien se sienta en él se le pide con educación que se mueva.
+    - Altar de la Lluvia Luminosa
+      En unos tiempos revueltos el heredero de Underhill se ocultó en el Altar de la Lluvia Luminosa, bajo la custodia de un grupo de cómicos ambulantes. Nadie se ha puesto nunca de acuerdo sobre qué fue del niño. Hileras de zapatos pequeños y gastados cubren la pared del Altar de la Lluvia Luminosa, dejados por quienes caminaron mucho para llegar hasta allí. Dentro del año se compuso una canción sobre ello, con una melodía alegre que no encaja con la letra.
+      Hoy se dice: El mejor cotilleo de Underhill empieza en el Altar de la Lluvia Luminosa y llega al otro extremo de la población antes que quien lo contó.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 torre = 10 puentes = 100 ladrillos
+    Comida y bebida:
+    - Una hogaza de pan: 3 ladrillos (precio alto: el lugar es rico)
+    - Una cesta de pescado fresco: 6 ladrillos
+    - Una comida sencilla: 8 ladrillos (precio alto: el lugar es rico)
+    - Una buena comida: 4 puentes y 5 ladrillos (precio alto: el lugar es rico)
+    - Una jarra de cerveza: 5 ladrillos (precio alto: el lugar es rico)
+    - Una botella de vino: 2 puentes y 5 ladrillos
+    - Una botella de vino fino: 8 torres (precio alto: el lugar es rico)
+    - Un odre de agua limpia: 2 ladrillos
+    Alojamiento:
+    - Una cama en la sala común: 2 puentes y 5 ladrillos (precio alto: el sitio dentro de las murallas escasea)
+    - Una habitación privada: 1 torre y 2 puentes (precio alto: el sitio dentro de las murallas escasea)
+    - Una noche de cuadra para un caballo: 13 ladrillos (precio alto: el lugar es rico)
+    - Un baño caliente: 6 ladrillos (precio alto: el lugar es rico)
+    Viaje:
+    - Un caballo de montar: 75 torres
+    - Una mula: 15 torres (precio alto: cerca del mar se crían pocas mulas)
+    - Un carro: 21 torres (precio alto: el lugar es rico)
+    - Un día de pasaje en barco: 2 puentes y 5 ladrillos (precio alto: el lugar es rico)
+    Armas y equipo:
+    - Una daga: 1 torre y 5 puentes (precio bajo: los herreros y soldados son muchos)
+    - Una espada: 11 torres y 5 puentes (precio bajo: los herreros y soldados son muchos)
+    - Un arco: 15 torres y 5 puentes (precio bajo: el bosque está cerca)
+    - Un escudo: 7 torres y 5 puentes (precio bajo: los herreros y soldados son muchos)
+    - Una cota de malla: 39 torres (precio bajo: los herreros y soldados son muchos)
+    - Quince metros de cuerda: 7 puentes (precio bajo: los barcos gastan cuerda)
+    - Una linterna: 3 torres y 2 puentes
+    - Un haz de leña: 4 ladrillos
+    Servicios:
+    - La visita de un curandero: 1 torre y 2 puentes (precio alto: el lugar es rico)
+    - Una carta escrita por un escriba: 2 puentes y 5 ladrillos (precio alto: el lugar es rico)
+    - Un guía por un día: 1 torre y 4 puentes (precio alto: el lugar es rico)
+    - Un mensajero hasta el pueblo vecino: 9 puentes y 5 ladrillos (precio alto: el lugar es rico)
+    - Un abogado para un caso: 7 torres y 5 puentes (precio alto: el lugar es rico)
+    - Un jornalero por un día: 3 puentes (precio alto: es un lugar grande y la demanda es alta)
+    - Un mercenario por un día: 4 torres y 1 puente (precio alto: el lugar es rico)
+    Hecho aquí:
+    - Un haz de flechas: 1 torre
+    - Una carga de madera: 1 torre y 4 puentes (precio alto: el lugar es rico)
+  Días de mercado:           Todos los días, desde el alba hasta el anochecer; el mercado grande es el sexto día de la semana
+  Dónde:                     En el distrito llamado Iron Court
+  Lo que más se vende:       Armas, cotas de malla y caballos; mercancías de los barcos
+  Gran feria:                Una vez al año, en verano, se celebra una gran feria
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Armas: los talleres las hacen por encargo; los barqueros las llevan a los pueblos de río abajo.
+    - Madera: los patios del distrito llamado Greyway Road están a rebosar; los barcos la llevan por mar a los puertos pesqueros de la costa.
+    - Caza: la da la espesura a quien se atreve a entrar; casi toda se acaba vendiendo a un puerto a dos días de viaje.
+    Compra:
+    - Vino: el lugar lo trae de los puertos del otro lado del mar.
+    - Fruta: sin el trato con los embarcaderos de río arriba no habría existencias.
+    - Piedra: llega de los claros del interior del bosque en cargas pequeñas, por un sendero estrecho.
+    - Queso: los tenderos lo hacen traer de una ciudad a varios días de viaje.
+    De paso:
+    - Hierro: en el muelle pasa de la bodega al carro, de las aldeas de los alrededores a la villa de mercado más cercana.
+    Apunte comercial:
+    - Las pesas y la calidad las revisa la gente del Telar Fiel, que multa sin prisa y sin piedad.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Croquetas tostadas de pulpo
+      No llevan más que salvia, guisantes secos y paciencia; se comen de pie, entre una faena y la siguiente.
+    - Gratinado meloso de zanahorias
+      Lleva mantequilla y chirivías a manos llenas; los leñadores lo recalientan en sus propias hogueras.
+    - Puchero ahumado de codorniz al estilo de Cherry Fair
+      Se prepara con chirivías y se remata con zanahorias; se vende en las puertas las mañanas frías, recién hecho.
+    - Buñuelos de cangrejo a la piedra
+      Se hacen con berros y algo de manteca; toda la calle los prepara junta para «El Día de la Disputa».
+    - Caldo de oso
+      Dicen que el secreto está en añadir col y algas; no hay boda de buena familia sin él.
+    - Hogaza de harina de castaña al estilo de Deep Docks
+      Se adereza con salvia y hierbabuena; se hace con lo que queda al acabar el día.
+    Qué se bebe:
+    - Agua de cebada
+      Fresca, sencilla y buena para la resaca; es lo primero que piden los marineros al bajar a tierra.
+    - Infusión ahumada
+      Hojas secadas al fuego y hervidas largo rato; es lo que se bebe con cualquier comida.
+    - Cerveza negra
+      Espesa y amarga, casi una comida; es lo que la gente pide sin mirar la pizarra.
+      La jarra cuesta 5 ladrillos.
+    Tabernas y posadas:
+    - El Reposo de Abajo (posada, en el distrito llamado Downkey Water)
+      Especialidad de la casa: Refresco de bayas. Rojo, ácido y guardado en tarros tapados.
+      Barqueros a la espera de que alguien llame desde la otra orilla.
+      Una comida aquí: 12 ladrillos.
+    - La Garza que Espera (posada, en el distrito llamado Wine Shade)
+      Especialidad de la casa: Budín de naranja amarga envuelto en hojas. Se sirve con moras y miel aparte.
+      Viejos amigos que discuten de lo mismo cada semana.
+      Una comida aquí: 8 ladrillos.
+    - La Bellota que Canta (posada, en el distrito llamado Wine Shade)
+      Especialidad de la casa: Hidromiel. Miel que ha fermentado todo el invierno.
+      Vecinos que vienen tanto por las noticias como por la bebida.
+      Una comida aquí: 8 ladrillos.
+    - Y 26 tabernas y posadas más.
+    En la mesa:
+    - Los fieles de Romian Beliefs dicen unas palabras sobre la comida antes de que nadie la toque.
+    - En los días de ayuno de Romian Beliefs no se enciende el fuego de la cocina hasta la puesta de sol.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -224,41 +427,41 @@ GOBIERNO: Monarquía
 TAMAÑO: Gran centro urbano
 ESPECIALIDAD: Centro militar - Guarnición estratégica
 
-Underhill es la capital del estado de Blesian Empire. Se halla en Condica County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. Blesia tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.
+El estado de Blesian Empire tiene su capital en Underhill. Está en Condica County, y las tierras de su entorno son de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. En cuanto a sus vecinos, Blesia mantiene un trato cordial con Flubuz, recela de Shas'nek y Vicia, rivaliza con Runjord y hace la guerra a Rhaesh Mahrisi.
 
-Una muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
+Underhill se alza tras una muralla. Dispone de mercados en casi todos los barrios, casas mercantiles en las calles más concurridas y talleres por todas partes. Además, dispone de no pocos puestos de guardia, un buen número de edificios administrativos y no pocas casas señoriales.
 
 Esta gran ciudad se divide en 15 distritos diferenciados:
 
-Green Mire, de 174 habitantes, mezcla viviendas, comercio y oficios, y todo ello rinde bien. El Cristal Plateado se alza aquí. En el mismo distrito está El Potro Paciente.
+Green Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien. La Polilla Curiosa se alza aquí. También se alza aquí La Mula Orgullosa.
 
-Fortress es una sede administrativa bien dotada; tiene 5 habitantes.
+Fortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.
 
-Iron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes.
+Iron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos.
 
-Downkey Water tiene de todo un poco y dinero de sobra; allí viven 513 personas. Aquí se encuentra La Venda Firme.
+Downkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas. Aquí puede verse La Venda Firme.
 
-Wine Shade, de 667 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque.
+Wine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso.
 
-Cherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.
+Cherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes.
 
-Low Pass, de 133 habitantes, mezcla viviendas y trabajo, y nada de ello da mucho dinero. Aquí está El Mazo Fino.
+Low Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada. Aquí se encuentra El Cincel Cuidadoso.
 
-Greyway Road tiene un poco de todo; tiene 485 habitantes.
+Greyway Road es difícil de describir en una palabra; tiene 485 habitantes.
 
-West Underhill, de 689 habitantes, es variado y anda escaso de dinero.
+West Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea.
 
-North Docks compra y vende por un beneficio razonable; allí viven 83 personas.
+North Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.
 
-Deep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flote.
+Deep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.
 
-The Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.
+The Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes.
 
-Otro distrito llamado North Docks, de 431 habitantes, depende del comercio, que le deja poco beneficio. En este distrito se encuentra el Altar de la Lluvia Luminosa.
+Otro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas. En este distrito se encuentra el Altar de la Lluvia Luminosa.
 
-Noon Docks comercia con esfuerzo para ganar poco; tiene 185 habitantes.
+Noon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes.
 
-Blue Bank, de 804 habitantes, no es ni una cosa ni la otra, y va tirando.
+Blue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared.
 
 COMUNIDAD:
 - Afluencia de visitantes: Muy alta - Destino de primer orden
@@ -278,75 +481,137 @@ Servicios: gremio de magos, curanderos, guías, establos, herrero, alquiler de g
 Lugares de culto: catedral, gran templo, lugares sagrados, altares, santuarios
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar de la Venda Firme, una herboristería. Se encuentra en Downkey Water. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La receta del tónico de la casa se ha copiado muchas veces, y todas las copias fallan: quien atiende la casa dice que hacen falta las manos además de las hierbas.
+No hay que dejar de ver La Venda Firme, una herboristería. Su sitio está en Downkey Water. Quienes reposan lo hacen en catres con almohadas bordadas a mano, y cada almohada lleva una flor distinta. Alguien del mismo oficio cambió una vez las etiquetas de una estantería de tarros para arruinar el nombre de quien atiende, y el resultado fue la mejor semana de curaciones de la casa.
 
-Un taller de cuero lleva el nombre del Mazo Fino. Se alza en Low Pass. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+Cualquier visitante oirá hablar del Cincel Cuidadoso, un taller de cuero. Está en Low Pass. Cada tarde se enfría en el banco una tetera olvidada, y cada mañana se trae otra nueva. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
 
-Otro nombre conocido es El Cristal Plateado, un gremio de magos. Queda en Green Mire. En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra. Un cliente pagó una vez por completo un amuleto que, según insistía, nunca funcionó, y desde entonces vuelve cada año a quejarse.
+La Polilla Curiosa, un gremio de magos, merece una mención. Green Mire es donde está. La escalera tiene siete peldaños al subir y nueve al bajar, y los visitantes aprenden a contar ambos. Una lección de levitación dejó los muebles en el techo un mes, y el sombrero de una visita sigue allí arriba.
 
-El Potro Paciente, un establo, merece una mención. Está en Green Mire. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+Aquí está La Mula Orgullosa, un establo. Queda en Green Mire. Una trompeta de latón abollada cuelga junto a la puerta, y se toca una vez al alba para despertar a los animales, que apenas la necesitan. Es costumbre poner a un caballo el nombre de quien paga su primer juego de herraduras, lo que ha dado nombres muy raros.
 
-El Altar de la Lluvia Luminosa es un lugar de culto. Se encuentra en North Docks. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+El Altar de la Lluvia Luminosa es un lugar que los fieles conocen bien. Se levanta en North Docks. En un poste a su lado hay tablillas de madera con un deseo pintado cada una, y las más antiguas se han vuelto plateadas. Hace años alguien prendió fuego a la paja del santuario, y la lluvia que lo apagó se recuerda cada primavera vertiendo un cubo de agua sobre la piedra. Sus guardianes siguen Romian Beliefs, que reverencia a Lepidus, The Teal Antelope.
 
 GENTE:
-Brisel Kolvane, de 55 años, es la reina de Underhill. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, de sangre noble, y comparte casa en Deep Docks con un hijo de 19 años.
+Lekard Lenbrake tiene 53 años y está al frente de Underhill como regente. Quiere tener junto al fuego una silla en la que nadie más pueda sentarse. Viene de la familia Lenbrake, de sangre noble, y comparte su mesa en Iron Court con un hijo de 22 años. Es difícil no darse cuenta de que deja correr el silencio hasta que la otra parte lo llena con algo útil.
 
-Asmira Gerrane, una mujer de cuarenta y tantos, es la mariscal de la guardia, a cargo del orden en Underhill. Los Gerrane, su familia, son gente corriente. Vive sola desde que enviudó. Se ríe de lo serio y se queda en silencio ante los chistes. Daría lo que fuera por oír, por una vez, una opinión sincera sobre su trabajo.
+A los 41 años, Vumarra Valvard hace respetar la paz de Underhill como mariscal de la guardia. Daría lo que fuera por deshacer una pelea callejera con una broma. De ella se dice que saluda al borracho de la calleja por su nombre y al vecino más devoto por su mote. Vive con su esposo y tres hijos, dentro de la familia Valvard, gente corriente.
 
-Savrin Penrake tiene 71 años y dirige el culto de Underhill como prelado. Lo primero que se nota es que huele a incienso y a cera incluso lejos de cualquier altar. Nació en la familia Penrake, gente corriente, y vive en Low Pass con un hijo de 23 años. Se ha propuesto evitar que lo que ha levantado caiga en malas manos.
+Delric Skelmar dirige el culto de Underhill como deán. Tiene 48 años. Los Skelmar, su familia, son gente corriente. En su casa en Wine Shade tiene a su hermana. Tarde o temprano pretende ganar lo bastante en un buen negocio para descansar un año. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo.
 
-A los 65 años, Melvina Bellrake es la herbolaria de la Venda Firme. Es de la familia Bellrake, gente corriente, y comparte casa con su esposo y una hija de 36 años. Es alguien que prueba cada remedio antes de darlo. Quiere dormir una noche entera sin que la llamen.
+Berit Beldorn, con 54 años, administra La Venda Firme como recolectora de hierbas. Es de la familia Beldorn, gente de oficio, y comparte casa con su esposo. Enseguida se aprende que nunca habla primero en una reunión y nunca habla el último. Busca la manera de ver salir curado a un paciente sin que mire atrás.
 
-Alvira Jarvane lleva El Mazo Fino como talabartera. Es una mujer de cincuenta y pocos. Quien la conoce nota que entrecierra los ojos ante todo el mundo, como si fuera letra pequeña. Los Jarvane, su familia, son gente de oficio. En su casa en North Docks tiene a su esposo. Lo que más desea es saldar el último resto de un crédito muy antiguo.
+Fenna Griberg está al frente del Cincel Cuidadoso como arnesera. Es una mujer de cuarenta y tantos. Hay algo que conviene saber: da un rodeo hacia el trabajo para pasar junto a un árbol favorito. Aspira a ser echada de menos por alguien cuando se marche. Su hogar en Low Pass lo comparte con su esposo. Los Griberg son gente de oficio.
 
-Ulvane Bressin, de 72 años, está al frente del Cristal Plateado como maestra del gremio de magos. Lleva una libretita encima y no se la enseña a nadie. Aspira a pasar un año entero sin deber un favor a nadie. Nació en la familia Bressin, mercaderes. Vive sola desde que los hijos se hicieron mayores y se marcharon.
+Conviene preguntar por Jesmer Drerund, un hombre ya mayor, que lleva La Polilla Curiosa como maestro del gremio de magos. Vive con la esperanza de poder librarse de un apodo viejo que se pega como la brea. Comparte techo con su madre: la familia Drerund, mercaderes. Quien lo conoce nota que se vuelve hacia una campana lejana y se queda así hasta que cesa.
 
-Naldo Albrane, un hombre de cincuenta y tantos, es el encargado de las cuadras del Potro Paciente. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Albrane, gente corriente, y comparte casa en Green Mire con su esposa. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.
+Amris Rusmoor ha visto pasar 50 inviernos y es tratante de caballos y lleva La Mula Orgullosa. Nació en la familia Rusmoor, gente de pocos recursos, y vive en Low Pass con su esposo y tres hijos. Más que nada, quiere estar al fondo de la sala y oír cada palabra del narrador. Es esa clase de persona que deja los postigos entornados por la noche, «para los que llegan tarde».
 
-Nerval Baldmar tiene 45 años y cuida el Altar de la Lluvia Luminosa. Es alguien que se detiene al final de cada oración como si esperara una respuesta. Se ha propuesto ser escuchado por alguien que no cree. Los Baldmar, su familia, son gente corriente. En su casa tiene a su esposa y tres hijos.
+Grevan Pruvard, un hombre de cincuenta y tantos, tiene a su cargo el Altar de la Lluvia Luminosa. Cree mucho en los presagios, siempre que digan lo que esperaba. Es cabeza de la familia Pruvard, gente corriente, y tiene a su esposa y dos hijas en casa. Se ha propuesto reunir el valor de llamar a una puerta cerrada desde hace años.
+
+Lormund Venbrek, de 45 años, no tiene cargo en Underhill, pero, como comerciante extranjero, es a quien todos escuchan. Es de los Venbrek, mercaderes. Vive en Cherry Fair con una hija de 18 años. Es alguien que se pasa la velada prometiendo irse, y se va al fin con los últimos invitados. Lo que más desea es perder un trato con elegancia y ganar el siguiente.
+
+Tavaro Kerkamp es un hombre de unos cuarenta y cinco, y no ocupa ningún cargo en Underhill, pero, como hijo menor de una gran casa, es a quien todos acuden. Sueña con el día en que pueda encontrar un verso nuevo para una canción que todos conocen. La familia Kerkamp, de sangre noble, es la suya, y bajo su techo tiene a dos hijos. Quien trata con él aprende pronto que lleva un diente de ajo al cuello contra las pesadillas.
+
+Entre quienes cuentan aquí está Lemar Beldorn, de 48 años, que no tiene mando oficial en Underhill, pero, como abogado, su palabra pesa. Ha decidido hacer frente a la persona a la que lleva años evitando. Es, sobre todo, alguien que cuida de todo animal sin dueño, porque alguien hizo lo mismo una vez. Es el esposo de Berit Beldorn, cabeza de la familia Beldorn.
+
+Aquí vive Davor Hargarn, de 57 años, que no lleva título en Underhill, pero, como sacerdote caído en desgracia, habla en nombre de muchos. Pertenece a la familia Hargarn, gente de pocos recursos, y mantiene casa con su esposa y dos hijos. Nada le gustaría más que encontrar las palabras justas para una despedida que no las tiene. Nadie duda de que afila el mismo cuchillo cada tarde, hasta preocupar.
+
+Ludvik Kestrin (40) no ejerce cargo oficial en Underhill, aunque, como cambista, a menudo le piden consejo. Viene de la familia Kestrin, mercaderes, y comparte su mesa en Deep Docks con su esposa y tres hijos. Dicen que huye de las abejas, de las avispas y de los elogios sinceros. Tiene la intención de vender el género que no se mueve a alguien que de verdad lo necesite.
+
+Derric Dalmoor tiene 68 años y no tiene rango en Underhill, pero, como viejo cazador, se le hace caso igualmente. Es difícil no darse cuenta de que se hace amigo de cualquiera que se ría de sus bromas, y lo conserva toda la vida. Anhela ser recordado por un único acto de bondad espontánea. Vive con su esposa y tres hijas, dentro de la familia Dalmoor, gente corriente.
+
+A los 34 años, Bernek Oskarin no tiene cargo en Underhill, pero, como carretero, es a quien todos escuchan. Quiere ganar al campeón de pulsos, una vez. Los Oskarin, su familia, son gente de pocos recursos. En su casa en West Underhill tiene a su hermana. De él se dice que elogia una comida por lo que no fue, «no está salada, no está dura».
 
 FACCIONES:
-La Estrella Callada es una orden religiosa de Romian Beliefs que dirige Savrin Penrake, prelado. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.
+Las Capas Remendadas son una hermandad de mendigos, y su líder es Grevan Pruvard, guardián del altar. Su objetivo declarado es descubrir qué mendigos son confidentes de la ronda. Es difícil sacar adelante algo en su contra. Derric Dalmoor se llevó al mejor aprendiz de las Capas Remendadas a mitad de su formación.
 
-Ulvane Bressin, maestra del gremio de magos, dirige El Compás Viejo, un círculo de estudiosos. Por ahora trabaja para descifrar un texto que nadie de aquí ha podido leer. Cuenta con Melvina Bellrake entre sus miembros. Es una de las voces más fuertes del lugar. El Compás Viejo prometió un favor a la Moneda Plateada a cambio de un préstamo, y se acerca la fecha de pagarlo.
+La Estrella Vieja es una orden religiosa de Romian Beliefs. Su responsable es Delric Skelmar, deán. Tiene la última palabra en casi todo lo que importa. Su propósito declarado es retirar de las manos del pueblo un texto herético. El Telar Fiel recuerda un invierno en que La Estrella Vieja vendió el grano al triple.
 
-Al frente de la Moneda Plateada, una compañía de mercaderes, está Alvira Jarvane, talabartera. Entre los suyos está Naldo Albrane. Quiere comprar los almacenes que están vacíos. Se la escucha en casi todas las calles.
+El Arca de Hierro es una casa de prestamistas que dirige Ludvik Kestrin, cambista. Los suyos trabajan para ocultar a los vecinos el verdadero tamaño de la fortuna de la casa. No es la voz más fuerte ni la más débil.
 
-Hay lazos entre vecinos que todo el mundo conoce. Ulvane Bressin debe a Naldo Albrane una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. Alvira Jarvane pidió prestado a Asmira Gerrane el dinero para empezar y aún no ha acabado de devolverlo.
+Amris Rusmoor, tratante de caballos, es quien encabeza Cascos y Cuernos, una compañía de guardacaminos. Tienen su peso en el lugar. También figura en sus filas Bernek Oskarin. No ocultan que quieren encontrar la manera de dar de comer a los viajeros atrapados por la nieve.
+
+Berit Beldorn, recolectora de hierbas, dirige El Compás Dorado, un círculo de estudiosos. No es un gran poder, pero tampoco es nada. Quiere introducir un sistema único de pesas que se enseñe en todas las escuelas.
+
+El Telar Fiel responde ante Fenna Griberg, arnesera. Es un gremio de gente de oficio. Lo que busca es que el sello del gremio valga como garantía de calidad en todas las ferias. Es fácil no reparar en él. Entre los suyos está Lemar Beldorn.
+
+Hay lazos entre vecinos que todo el mundo conoce. Davor Hargarn vendió a Tavaro Kerkamp una vaca que resultó estéril, y debe devolver el precio. Berit Beldorn se puso de parte de Jesmer Drerund en una votación que le costó amistades. Lemar Beldorn debe a Grevan Pruvard un carro de leña de aquel invierno en que se le acabó la suya. Bernek Oskarin y Lormund Venbrek pujaron por el mismo solar, y la subasta acabó a gritos. Ludvik Kestrin acompañó a Fenna Griberg durante la peor semana de su vida. Berit Beldorn y Derric Dalmoor se casaron con miembros de familias enemistadas entre sí, y su amistad ha sobrevivido a ello.
+
+FIESTAS Y COSTUMBRES:
+El Día de la Disputa (primavera): Los estudiosos de Underhill discuten en público, en un entarimado de la plaza mayor, sobre cuestiones sacadas a suerte de un sombrero. La multitud vota con guijarros de colores, y el perdedor ha de llevar una corona de laurel de papel hasta la puesta de sol. Corre a cargo del Compás Dorado.
+
+El Banquete del Puente (verano): Se tiende una larga mesa a lo ancho del paso principal de Underhill, y durante una tarde nadie puede cruzar sin sentarse a comer un bocado. Los guardianes del puente custodian la caja del peaje, y lo que cae en ella paga las reparaciones del año siguiente. Ese día manda El Telar Fiel. Este año las maderas del puente están podridas y la mesa quizá sea más de adorno que para soportar peso.
+
+La Noche del Fuego de Colores (otoño): Los alquimistas de Underhill instalan una hilera de pequeños hornos en la plaza mayor y muestran a la multitud lo que arde azul, verde o violeta. A los niños se les da un pellizco de polvo chispeante para arrojar a las llamas, y se aplaude con ganas el estallido más fuerte. El Compás Dorado fija el orden de la jornada.
+
+Costumbres:
+- Con el primer cliente del día no se regatea y se le da un obsequio con la compra. Se dice que un puesto que despide al primer comprador con las manos vacías no prospera.
+- En la ciudad cada barrio tiene un color, y la gente lleva un hilo de él en la manga cuando sale de sus calles. A quien no lleva color se le trata con recelo, y a quien lleva demasiados con envidia.
+- A los visitantes de la Polilla Curiosa se les pide que digan su nombre completo en el umbral, y el nombre no se escribe nunca. La gente de Underhill dice que las puertas lo conocen después.
 
 RUMORES:
-1. Los anillos que se dejan en el cuenco del Cristal Plateado han empezado a desaparecer uno a uno, y todos los que dejaron uno sueñan con la misma puerta.
-2. Un caballo guardado en El Potro Paciente vuelve cada amanecer sudado y embarrado hasta la cincha, con la tierra de un lugar a un día de camino.
-3. Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos.
-4. La caja de limosnas de la Estrella Callada está cada semana más vacía, aunque los fieles dicen que dan como siempre.
-5. En las ventanas del Compás Viejo hay luz toda la noche, y los vecinos se quejan del olor.
+1. Dicen que una moneda dejada en el Altar de la Lluvia Luminosa rueda sola hasta la puerta de noche y sale a la calle.
+2. Dicen que un caballo dejado en La Mula Orgullosa por un día volvió con los cascos pintados de azul, y el viajero que lo poseía no sabe quién fue.
+3. Dicen que los dos mejores panaderos han puesto veneno en el horno del otro, y todo el lugar ha tomado partido.
+4. Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver.
+5. La Estrella Vieja envía cada noche a un hermano con una linterna a cierto cruce de caminos.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Siete anillos son las llaves de una tumba sellada lejos de aquí, ligados entre sí de modo que quien lleva uno sueña con la puerta. Un coleccionista, con un cómplice entre los clientes, reúne los siete, y tiene seis. Cabe hallar el séptimo antes que el coleccionista, o averiguar qué duerme tras la puerta.
-2. Un correo de contrabandistas paga el establo por adelantado y saca el caballo de noche hasta un escondite, de vuelta antes de que empiece la jornada. El escondite guarda bienes robados a una caravana, y el mercader que la perdió ya pregunta qué cuadras alojan caballos de desconocidos. Cabe seguir al caballo hasta el escondite, o esperar al correo al alba.
-3. La amistad es real, pero el camino lo mantienen seguro unos bandidos a sueldo que cobran a cada viajero en beneficio de un cargo del lugar. Si se denuncia al cargo, el camino vuelve a ser peligroso; si se calla, se comparte la ganancia.
-4. Savrin Penrake dirige La Estrella Callada con un solo objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta. Actúa bendiciendo el trabajo de quienes le son favorables. Alguien de dentro se queda con la diferencia, o La Estrella Callada la gasta de un modo que no puede confesar. Quien lo averigüe primero tendrá en sus manos la confianza de los fieles.
-5. El Compás Viejo, que dirige Ulvane Bressin, quiere descifrar un texto que nadie de aquí ha podido leer. Actúa prestando libros a quienes quedarán en deuda por ellos. Un experimento ha ido más lejos de lo previsto por El Compás Viejo y no puede detenerse sin pérdidas. Si se ayuda, se comparte el resultado; si se estorba, se cargará con las consecuencias.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+1. El suelo tiene una pendiente de una pulgada y las monedas ruedan hacia fuera. Un mendigo cojo espera en el callejón y las recoge. Lo hace desde hace años, y los visitantes están demasiado contentos con la historia para corregirla. Una pequeña tabla inclinada arreglaría la historia y el suelo.
+2. Un jinete rival los pintó como marca, para que sus amigos del camino reconocieran el caballo y detuvieran al viajero. El viajero lleva algo que el rival quiere. Cabe quitar la pintura y cambiar la ruta, o tender una trampa.
+3. No hay veneno: lo inventó un niño con una queja. Pero los panaderos, que fueron amigos, se han vuelto pendencieros, y su gremio ha tomado partido. Una ocasión compartida, una hogaza de fiesta, podría reconciliarlos si alguien lo organiza.
+4. Jesmer Drerund dirige La Polilla Gris, cuyo objetivo es chantajear a una persona respetable con un secreto que se compró. Lo intenta contratando a gente para armar una riña entre la multitud y robar en el revuelo. Pagó las deudas, y ahora es dueña del silencio del jugador. A este lo enviaron a otra población para que fuera su agente allí. Una carta del jugador revelaría dónde y para quién.
+5. Delric Skelmar dirige La Estrella Vieja con un solo objetivo: retirar de las manos del pueblo un texto herético. Actúa bendiciendo los campos de quienes dan el diezmo, y solo esos. En el cruce se paga una deuda de la orden a alguien que no puede ser nombrado. La linterna es la señal para que se acerque. Quien tome la linterna recibirá lo que iba para otro.
 
 SECRETOS:
-- Brisel Kolvane (reina): Guarda la llave de una casa que no es suya.
-- Asmira Gerrane (mariscal de la guardia): Se sabe de memoria el mapa de un lugar que nadie ha encontrado.
-- Savrin Penrake (prelado): Mintió una vez a los fieles por su propio bien.
-- Melvina Bellrake (herbolaria): Prometió algo a un desconocido moribundo y no lo ha cumplido.
-- Alvira Jarvane (talabartera): Se reúne de noche con alguien al que nadie ha visto de día.
-- Ulvane Bressin (maestra del gremio de magos): Fue otra persona en otro lugar y dejó esa vida atrás.
-- Naldo Albrane (encargado de las cuadras): Tiene dinero de una fuente que no nombra.
-- Nerval Baldmar (guardián del altar): Se lleva algo pequeño de cada casa que visita.
+- Lekard Lenbrake (regente): Conoce el paso por un viejo túnel y lo ha usado para esquivar a un acreedor.
+- Vumarra Valvard (mariscal de la guardia): Se despierta cada primavera con el nacimiento del pelo de otro color, y se lo tiñe antes de que nadie lo vea.
+- Delric Skelmar (deán): Convirtió un viejo armario en escondite, y un forastero lo usa desde hace meses.
+- Berit Beldorn (recolectora de hierbas): Usa un truco del oficio prohibido por todos los gremios, y por sus resultados lo envidian.
+- Fenna Griberg (arnesera): Vende una marca de sal de confianza que es en gran parte arena, y mantiene en la pobreza al verdadero fabricante.
+- Jesmer Drerund (maestro del gremio de magos): Nunca ha hablado con la persona a la que ama desde hace diez años, y le manda pan a la puerta.
+- Amris Rusmoor (tratante de caballos): Regaló por despecho un objeto muy querido y desde entonces intenta recomprarlo en secreto.
+- Grevan Pruvard (guardián del altar): Posee una espada de gran precio que nunca ha salido de su envoltorio.
+- Lormund Venbrek (comerciante extranjero): Cobra de más, sin hacer ruido, a quien nunca comprueba.
+- Tavaro Kerkamp (hijo menor de una gran casa): Oye pasos arriba cada noche en una casa que no tiene piso alto.
+- Lemar Beldorn (abogado): No soporta que lo superen y aprende de noche el oficio de un rival.
+- Davor Hargarn (sacerdote caído en desgracia): Pasó una joya robada por la frontera, y sigue escondida en la casa.
+- Ludvik Kestrin (cambista): Pasa especias de contrabando bajo un carro de paja, y teme al nuevo perro del guarda del peaje.
+- Derric Dalmoor (viejo cazador): Tiene un enemigo que además es admirador secreto, y alimenta la disputa para mantenerlo cerca.
+- Bernek Oskarin (carretero): Nunca paga la primera ronda, y lleva años organizándose para no ser el que tenga que hacerlo.
 
 FACCIONES EN ACCIÓN:
-- La Estrella Callada: actúa bendiciendo el trabajo de quienes le son favorables. Influencia 3 de 5.
-- El Compás Viejo: actúa prestando libros a quienes quedarán en deuda por ellos. Influencia 4 de 5.
-- La Moneda Plateada: actúa casando a sus hijos con familias que tienen buenos caminos. Influencia 4 de 5.
-- La Máscara Negra (oculta: una banda criminal), dirigida por Nerval Baldmar con Naldo Albrane y Melvina Bellrake. Quiere controlar todos los juegos de azar antes de la próxima feria. Actúa disfrazando a los suyos de carreteros y lavanderos. Influencia 3 de 5.
+- Las Capas Remendadas: actúan cantando canciones tristes a las puertas de los ricos. Influencia 4 de 5.
+- La Estrella Vieja: actúa bendiciendo los campos de quienes dan el diezmo, y solo esos. Influencia 5 de 5.
+- El Arca de Hierro: actúa subastando los bienes de un moroso el día de fiesta con más gente. Influencia 3 de 5.
+- Cascos y Cuernos: actúan pasando la noche por turnos en una choza junto al camino. Influencia 3 de 5.
+- El Compás Dorado: actúa añadiendo un prólogo vistoso al descubrimiento de otro. Influencia 2 de 5.
+- La Llave de Repuesto (oculta: una red de contrabandistas), dirigida por Vumarra Valvard con Bernek Oskarin. Quiere saber a qué hora cambian de turno los vigilantes del peaje. Actúa acarreando bienes los días de feria entre una multitud de vendedores honrados. Influencia 4 de 5.
+- La Polilla Gris (oculta: una banda criminal), dirigida por Jesmer Drerund. Quiere chantajear a una persona respetable con un secreto que se compró. Actúa contratando a gente para armar una riña entre la multitud y robar en el revuelo. Influencia 2 de 5.
+- El Coro de la Sala sin Luz (oculto: un culto secreto), dirigido por Davor Hargarn con Lormund Venbrek y Lemar Beldorn. Quiere mantener a los labradores lejos del campo donde las piedras se inclinan unas hacia otras. Actúa pintando un ojo en el interior de una puerta cerrada. Influencia 1 de 5.
+- El Telar Fiel: actúa haciendo cada año un recuento de cada herramienta y cada deuda. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Alianza: La Máscara Negra y La Estrella Callada tienen un rival en común, y un rival común hace amistades rápidas.
-- Lealtad: Nerval Baldmar cumple las órdenes de Melvina Bellrake antes de que acaben de darse.
-- Viejo rencor: Brisel Kolvane y Savrin Penrake se enemistaron por un libro prestado que nunca volvió.
+- Alianza: El Compás Dorado y Las Capas Remendadas se intercambian favores en una cuenta que ninguno lleva del todo limpia.
+- Deuda: La Llave de Repuesto debe pedir permiso al Arca de Hierro antes de gastar más de diez monedas de plata, hasta devolver un préstamo.
+- Alianza: La Polilla Gris y Cascos y Cuernos presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido.
+- Deuda: El Coro de la Sala sin Luz firmó con La Polilla Gris un papel que ahora desearía haber leído.
+- Lealtad: Lekard Lenbrake viste los colores de la Llave de Repuesto en los días de fiesta.
+- Deuda: Fenna Griberg acordó servir en todas las fiestas de la Polilla Gris durante un año para saldar una deuda.
+- Chantaje: Amris Rusmoor tiene el diario del cónyuge difunto de Vumarra Valvard, donde constan cosas que es mejor no nombrar.
+- Rivalidad: El Coro de la Sala sin Luz y Delric Skelmar dicen hablar en nombre de las calles más pobres.
+
+GANCHOS DE LAS FIESTAS:
+- La Noche del Fuego de Colores: Este año se prueba un polvo nuevo sin permiso de su dueño, y el humo no es sano.
+
+VERDAD DE LAS LEYENDAS:
+- La Venda Firme: Las familias de Jesmer Drerund y Grevan Pruvard cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto a la Venda Firme depende de qué versión se crea.
+- El Cincel Cuidadoso: Un antiguo juramento del Compás Dorado obliga a sus miembros a vigilar el Cincel Cuidadoso cada año la noche del suceso, y ninguno sabe decir de qué.
+- La Polilla Curiosa: Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Delric Skelmar ya ha ido a verlo.
+- La Mula Orgullosa: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
+- Altar de la Lluvia Luminosa: El cuento entero es un invento. El abuelo de Lekard Lenbrake lo ideó para subir el precio del Altar de la Lluvia Luminosa cuando se vendió, y la familia nunca lo ha desmentido.
+
+LO QUE NO CUENTA EL COMERCIO:
+- Los precios se pactan en privado entre gente de la Polilla Gris antes de que abra el mercado.
 
 ==========================================================================================

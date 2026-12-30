@@ -2,7 +2,6 @@
   "settlement_type": "village",
   "name": "Dorrinworth",
   "seed": 6578,
-  "content": 1,
   "location": {
     "label": "Valley",
     "description": "Protected lowlands"
@@ -91,12 +90,12 @@
         "es": "El Saco Lleno"
       },
       "trait": {
-        "en": "A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least.",
-        "es": "Un banco junto a la puerta se reserva para quien no tiene con qué pagar, a quien se sirve el último pero nunca el peor."
+        "en": "A shelf of well-thumbed recipe cards is nailed behind the counter, each with a thumbprint of flour.",
+        "es": "Tras el mostrador hay una balda de fichas de recetas manoseadas, cada una con la huella de un pulgar enharinado."
       },
       "story": {
-        "en": "A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.",
-        "es": "Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa."
+        "en": "The shop's greatest rival once opened right next door, and was gone within a month; the story is that the ovens simply would not light.",
+        "es": "La mayor rival de la casa abrió una vez justo al lado y desapareció en un mes; cuentan que sus hornos sencillamente no se encendían."
       }
     },
     {
@@ -107,221 +106,221 @@
         "es": "El Hilo Afilado"
       },
       "trait": {
-        "en": "A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.",
-        "es": "Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió."
+        "en": "Samples of grain, thread and clay are laid out on a tray, and visitors are asked to feel each before asking for anything.",
+        "es": "Muestras de grano, hilo y barro están dispuestas en una bandeja, y se pide a los visitantes que toquen cada una antes de pedir nada."
       },
       "story": {
-        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
-        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+        "en": "The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.",
+        "es": "Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "gerrin-halbrek",
-        "name": "Gerrin Halbrek",
+        "id": "gorlen-tessimar",
+        "name": "Gorlen Tessimar",
         "gender": "m",
         "age": 72,
-        "family": "family-halbrek",
+        "family": "family-tessimar",
         "profession": {
-          "en": "elder",
-          "es": "anciano"
+          "en": "speaker of the elders",
+          "es": "portavoz de los ancianos"
         },
         "role": "councillor",
         "trait": {
-          "en": "wears the same grey every day and is proud of the mending",
-          "es": "viste siempre del mismo gris y presume de los remiendos"
+          "en": "tells newcomers the tallest tale in the region and watches whether they believe it",
+          "es": "cuenta a los recién llegados la mentira más alta de la región y observa si se la creen"
         },
         "motivation": {
-          "en": "give one really good feast",
-          "es": "ofrecer, una sola vez, un banquete como Dios manda"
+          "en": "sew buttons of horn on a coat that will last a lifetime",
+          "es": "coser botones de asta en un abrigo que dure toda la vida"
         },
         "secret": {
-          "en": "broke a vow once and still keeps the pieces",
-          "es": "rompió un juramento una vez y aún conserva los pedazos"
+          "en": "dreams the news before it happens, and has stopped sharing the endings",
+          "es": "sueña las noticias antes de que ocurran, y ha dejado de compartir los finales"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "amris-tolvane",
-        "name": "Amris Tolvane",
+        "id": "atrel-ivosel",
+        "name": "Atrel Ivosel",
         "gender": "f",
         "age": 77,
-        "family": "family-tolvane",
+        "family": "family-ivosel",
+        "profession": {
+          "en": "keeper of the old ways",
+          "es": "guardiana de las viejas costumbres"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "tests every new aide by asking something to which there is no answer",
+          "es": "pone a prueba a cada nuevo ayudante con una pregunta sin respuesta"
+        },
+        "motivation": {
+          "en": "be generous without anyone knowing",
+          "es": "ser generosa sin que nadie lo sepa"
+        },
+        "secret": {
+          "en": "swore to a lie in a case about a stolen horse, and the horse has since been seen far away, alive and well",
+          "es": "juró una mentira en un pleito por un caballo robado, y el caballo se ha visto después lejos, vivo y sano"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ivonne-perberg",
+        "name": "Ivonne Perberg",
+        "gender": "f",
+        "age": 63,
+        "family": "family-perberg",
         "profession": {
           "en": "elder",
           "es": "anciana"
         },
         "role": "councillor",
         "trait": {
-          "en": "never decides anything before the second cup has gone cold",
-          "es": "nunca decide nada antes de que se enfríe la segunda taza"
+          "en": "keeps bees, and hums to them, and is stung anyway",
+          "es": "tiene abejas, les tararea y aun así la pican"
         },
         "motivation": {
-          "en": "repay a favour once done by a stranger",
-          "es": "devolver un favor que le hizo un desconocido"
+          "en": "hear the grievance of the humblest person in the place and set it right",
+          "es": "escuchar la queja de la persona más humilde del lugar y arreglarla"
         },
         "secret": {
-          "en": "quietly changed a ruling after it was announced",
-          "es": "cambió en silencio una decisión después de anunciarla"
+          "en": "nurses an illness in secret because the trade does not allow a sick hand",
+          "es": "cuida una enfermedad en secreto porque el oficio no admite una mano enferma"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "belmar-halbrek",
-        "name": "Belmar Halbrek",
-        "gender": "m",
+        "id": "hedra-irrimar",
+        "name": "Hedra Irrimar",
+        "gender": "f",
         "age": 75,
-        "family": "family-halbrek",
+        "family": "family-irrimar",
         "profession": {
-          "en": "elder",
-          "es": "anciano"
+          "en": "speaker of the elders",
+          "es": "portavoz de los ancianos"
         },
         "role": "councillor",
         "trait": {
-          "en": "receives petitioners standing, so that nobody lingers",
-          "es": "recibe de pie a quien viene a pedir, para que nadie se eternice"
+          "en": "likes to be told the weather by the newest servant and believes it",
+          "es": "le gusta que el criado más nuevo le diga el tiempo, y se lo cree"
         },
         "motivation": {
-          "en": "find out what a sealed letter says",
-          "es": "averiguar qué dice una carta que sigue sellada"
+          "en": "keep a little money back for a rainy day, then spend it on a sunny one",
+          "es": "guardar un poco de dinero para un día de lluvia y gastarlo en uno de sol"
         },
         "secret": {
-          "en": "meets by night somebody nobody has ever seen by day",
-          "es": "se reúne de noche con alguien al que nadie ha visto de día"
+          "en": "has lost the confidence of the people who matter and has not yet noticed",
+          "es": "ha perdido la confianza de quienes importan y aún no se ha dado cuenta"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "mattis-redbrake",
-        "name": "Mattis Redbrake",
-        "gender": "m",
-        "age": 70,
-        "family": "family-redbrake",
-        "profession": {
-          "en": "elder",
-          "es": "anciano"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "ties and unties a bit of string while others talk",
-          "es": "anuda y desanuda un trozo de cordel mientras los demás hablan"
-        },
-        "motivation": {
-          "en": "learn whom to trust among those who flatter",
-          "es": "saber de quién fiarse entre quienes lo adulan"
-        },
-        "secret": {
-          "en": "hid a mistake of his own behind the cover of tradition",
-          "es": "ocultó un error propio bajo la excusa de la tradición"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "hedra-redbrake",
-        "name": "Hedra Redbrake",
+        "id": "kovela-dalmerin",
+        "name": "Kovela Dalmerin",
         "gender": "f",
-        "age": 65,
-        "family": "family-redbrake",
+        "age": 77,
+        "family": "family-dalmerin",
         "profession": {
-          "en": "elder",
-          "es": "anciana"
+          "en": "elder of the hearth",
+          "es": "anciana del hogar"
         },
         "role": "councillor",
         "trait": {
-          "en": "arrives last, leaves first and still seems to have heard everything",
-          "es": "llega la última, se va la primera y aun así parece haberse enterado de todo"
+          "en": "tends a single flowering tree with the care of a bedridden friend",
+          "es": "cuida un solo árbol en flor con el esmero que se dedica a un amigo enfermo"
         },
         "motivation": {
-          "en": "see the accounts balance, just once, for everybody",
-          "es": "ver cuadrar las cuentas, aunque solo sea una vez, para todos"
+          "en": "see the harvest feast held in the great hall again",
+          "es": "ver otra vez el banquete de la cosecha en el gran salón"
         },
         "secret": {
-          "en": "keeps a list of those who would gladly see her gone",
-          "es": "guarda una lista de quienes verían con gusto su caída"
+          "en": "surprised an apprentice stealing and swore not to tell, and the apprentice has since risen far",
+          "es": "sorprendió a un aprendiz robando y juró no decirlo, y el aprendiz ha llegado muy lejos desde entonces"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "ilvane-halbrek",
-        "name": "Ilvane Halbrek",
+        "id": "karsa-ilmarek",
+        "name": "Karsa Ilmarek",
         "gender": "f",
-        "age": 49,
-        "family": "family-halbrek",
+        "age": 43,
+        "family": "family-ilmarek",
         "profession": {
-          "en": "priestess",
-          "es": "sacerdotisa"
+          "en": "deaconess",
+          "es": "diaconisa"
         },
         "role": "worship",
         "trait": {
-          "en": "never accepts a gift without giving something small in return",
-          "es": "nunca acepta un regalo sin dar algo pequeño a cambio"
+          "en": "answers every request with \"we shall see what the gods say\" and then says it",
+          "es": "responde a cada petición con «veremos qué dicen los dioses» y lo dice"
         },
         "motivation": {
-          "en": "take one long rest somewhere warm",
-          "es": "descansar una larga temporada en un lugar cálido"
+          "en": "fast for a season without being praised for it",
+          "es": "ayunar una temporada sin que la alaben por ello"
         },
         "secret": {
-          "en": "keeps a private vow that contradicts a public one",
-          "es": "guarda un voto privado que contradice uno público"
+          "en": "tells nobody that the tune she plays at every feast was written for a lover long ago",
+          "es": "no dice a nadie que la melodía que toca en cada fiesta se escribió para un amor de hace mucho"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "telvira-yorrimar",
-        "name": "Telvira Yorrimar",
-        "gender": "f",
-        "age": 53,
-        "family": "family-yorrimar",
+        "id": "jevran-versel",
+        "name": "Jevran Versel",
+        "gender": "m",
+        "age": 28,
+        "family": "family-versel",
         "profession": {
-          "en": "baker",
-          "es": "panadera"
+          "en": "pastry cook",
+          "es": "pastelero"
         },
         "role": "keeper",
         "trait": {
-          "en": "gives a pinch of salt with every deal, for luck",
-          "es": "regala una pizca de sal con cada trato, para dar suerte"
+          "en": "keeps a straight face through the funniest tales and laughs alone later",
+          "es": "mantiene la cara seria en las historias más graciosas y se ríe a solas más tarde"
         },
         "motivation": {
-          "en": "make one truly excellent thing before the end",
-          "es": "hacer una sola cosa verdaderamente excelente antes del final"
+          "en": "sell something to a person who swore never to buy from him",
+          "es": "vender algo a quien juró no comprarle nunca"
         },
         "secret": {
-          "en": "once cheated a client and has been repaying it in secret",
-          "es": "estafó una vez a un cliente y se lo devuelve en secreto"
+          "en": "has underpaid a supplier for so long that the supplier thinks it is the way of things",
+          "es": "paga a un proveedor por debajo de lo debido, y desde hace tanto que este cree que así son las cosas"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "nilda-varravin",
-        "name": "Nilda Varravin",
+        "id": "zerella-fradorn",
+        "name": "Zerella Fradorn",
         "gender": "f",
-        "age": 47,
-        "family": "family-varravin",
+        "age": 27,
+        "family": "family-fradorn",
         "profession": {
-          "en": "mason",
-          "es": "albañil"
+          "en": "master builder",
+          "es": "maestra de obras"
         },
         "role": "keeper",
         "trait": {
-          "en": "remembers every name after hearing it once and says it back far too often",
-          "es": "recuerda cada nombre tras oírlo una vez y lo repite demasiado"
+          "en": "drinks a glass of cold water in a single gulp and sighs like a sage",
+          "es": "bebe un vaso de agua fría de un trago y suspira como una sabia"
         },
         "motivation": {
-          "en": "keep what she has built from falling into the wrong hands",
-          "es": "evitar que lo que ha levantado caiga en malas manos"
+          "en": "be forgiven by an old friend for something that was never her fault",
+          "es": "ser perdonada por un viejo amigo por algo que nunca fue culpa suya"
         },
         "secret": {
-          "en": "has money from a source she will not name",
-          "es": "tiene dinero de una fuente que no nombra"
+          "en": "keeps a pebble for every journey she did not finish, in a bag that is getting heavy",
+          "es": "guarda un guijarro por cada viaje que no terminó, en una bolsa que cada vez pesa más"
         },
         "district": null,
         "place": 1
@@ -329,41 +328,41 @@
     ],
     "families": [
       {
-        "id": "family-halbrek",
-        "surname": "Halbrek",
-        "standing": "common",
-        "head": "gerrin-halbrek",
+        "id": "family-tessimar",
+        "surname": "Tessimar",
+        "standing": "craft",
+        "head": "gorlen-tessimar",
         "members": [
           {
-            "name": "Gerrin Halbrek",
+            "name": "Gorlen Tessimar",
             "gender": "m",
             "age": 72,
             "kinship": "head",
-            "person": "gerrin-halbrek"
+            "person": "gorlen-tessimar"
           },
           {
-            "name": "Belmar Halbrek",
+            "name": "Evrin Tessimar",
             "gender": "m",
             "age": 75,
             "kinship": "spouse",
-            "person": "belmar-halbrek"
+            "person": null
           },
           {
-            "name": "Ilvane Halbrek",
+            "name": "Serafel Tessimar",
             "gender": "f",
             "age": 49,
             "kinship": "child",
-            "person": "ilvane-halbrek"
+            "person": null
           },
           {
-            "name": "Rolan Halbrek",
+            "name": "Ruvan Tessimar",
             "gender": "m",
             "age": 7,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Adrel Halbrek",
+            "name": "Adrel Tessimar",
             "gender": "f",
             "age": 3,
             "kinship": "child",
@@ -377,20 +376,20 @@
         }
       },
       {
-        "id": "family-tolvane",
-        "surname": "Tolvane",
-        "standing": "craft",
-        "head": "amris-tolvane",
+        "id": "family-ivosel",
+        "surname": "Ivosel",
+        "standing": "common",
+        "head": "atrel-ivosel",
         "members": [
           {
-            "name": "Amris Tolvane",
+            "name": "Atrel Ivosel",
             "gender": "f",
             "age": 77,
             "kinship": "head",
-            "person": "amris-tolvane"
+            "person": "atrel-ivosel"
           },
           {
-            "name": "Arlo Tolvane",
+            "name": "Calder Ivosel",
             "gender": "m",
             "age": 80,
             "kinship": "sibling",
@@ -404,29 +403,90 @@
         }
       },
       {
-        "id": "family-redbrake",
-        "surname": "Redbrake",
+        "id": "family-perberg",
+        "surname": "Perberg",
         "standing": "common",
-        "head": "mattis-redbrake",
+        "head": "ivonne-perberg",
         "members": [
           {
-            "name": "Mattis Redbrake",
-            "gender": "m",
-            "age": 70,
-            "kinship": "head",
-            "person": "mattis-redbrake"
-          },
-          {
-            "name": "Hedra Redbrake",
+            "name": "Ivonne Perberg",
             "gender": "f",
-            "age": 65,
-            "kinship": "spouse",
-            "person": "hedra-redbrake"
+            "age": 63,
+            "kinship": "head",
+            "person": "ivonne-perberg"
           },
           {
-            "name": "Benric Redbrake",
+            "name": "Darrek Perberg",
             "gender": "m",
-            "age": 23,
+            "age": 68,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-irrimar",
+        "surname": "Irrimar",
+        "standing": "common",
+        "head": "hedra-irrimar",
+        "members": [
+          {
+            "name": "Hedra Irrimar",
+            "gender": "f",
+            "age": 75,
+            "kinship": "head",
+            "person": "hedra-irrimar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "is the last of her line here and keeps the old house open",
+          "es": "es la última de su linaje aquí y mantiene abierta la vieja casa"
+        }
+      },
+      {
+        "id": "family-dalmerin",
+        "surname": "Dalmerin",
+        "standing": "common",
+        "head": "kovela-dalmerin",
+        "members": [
+          {
+            "name": "Kovela Dalmerin",
+            "gender": "f",
+            "age": 77,
+            "kinship": "head",
+            "person": "kovela-dalmerin"
+          },
+          {
+            "name": "Sirvus Dalmerin",
+            "gender": "m",
+            "age": 72,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Celdra Dalmerin",
+            "gender": "f",
+            "age": 50,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Parlon Dalmerin",
+            "gender": "m",
+            "age": 39,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Aldon Dalmerin",
+            "gender": "m",
+            "age": 37,
             "kinship": "child",
             "person": null
           }
@@ -438,42 +498,83 @@
         }
       },
       {
-        "id": "family-yorrimar",
-        "surname": "Yorrimar",
-        "standing": "craft",
-        "head": "telvira-yorrimar",
+        "id": "family-ilmarek",
+        "surname": "Ilmarek",
+        "standing": "noble",
+        "head": "karsa-ilmarek",
         "members": [
           {
-            "name": "Telvira Yorrimar",
+            "name": "Karsa Ilmarek",
             "gender": "f",
-            "age": 53,
+            "age": 43,
             "kinship": "head",
-            "person": "telvira-yorrimar"
+            "person": "karsa-ilmarek"
+          },
+          {
+            "name": "Jaspen Ilmarek",
+            "gender": "m",
+            "age": 21,
+            "kinship": "child",
+            "person": null
           }
         ],
         "district": null,
         "note": {
-          "en": "lives alone, and the work takes all her time",
-          "es": "vive sola, y el trabajo le ocupa todo el tiempo"
+          "en": "",
+          "es": ""
         }
       },
       {
-        "id": "family-varravin",
-        "surname": "Varravin",
+        "id": "family-versel",
+        "surname": "Versel",
         "standing": "craft",
-        "head": "nilda-varravin",
+        "head": "jevran-versel",
         "members": [
           {
-            "name": "Nilda Varravin",
-            "gender": "f",
-            "age": 47,
+            "name": "Jevran Versel",
+            "gender": "m",
+            "age": 28,
             "kinship": "head",
-            "person": "nilda-varravin"
+            "person": "jevran-versel"
           },
           {
-            "name": "Hilmar Varravin",
+            "name": "Emelin Versel",
+            "gender": "f",
+            "age": 26,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Mondrin Versel",
             "gender": "m",
+            "age": 10,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-fradorn",
+        "surname": "Fradorn",
+        "standing": "craft",
+        "head": "zerella-fradorn",
+        "members": [
+          {
+            "name": "Zerella Fradorn",
+            "gender": "f",
             "age": 27,
+            "kinship": "head",
+            "person": "zerella-fradorn"
+          },
+          {
+            "name": "Jadira Fradorn",
+            "gender": "f",
+            "age": 1,
             "kinship": "child",
             "person": null
           }
@@ -487,100 +588,961 @@
     ],
     "factions": [
       {
-        "id": "faction-quiet-ox",
-        "kind": "farmers",
+        "id": "faction-courteous-thieves-of-duty",
+        "kind": "smugglers",
         "name": {
-          "en": "The Quiet Ox",
-          "es": "El Buey Callado"
+          "en": "The Courteous Thieves of Duty",
+          "es": "Los Ladrones Corteses del Arancel"
         },
-        "leader": "gerrin-halbrek",
-        "members": [
-          "amris-tolvane"
-        ],
+        "leader": "jevran-versel",
+        "members": [],
         "goal": {
-          "en": "pay off the debt that all the families owe to one lender",
-          "es": "saldar la deuda que todas las familias tienen con un mismo prestamista"
+          "en": "hire the unemployed young men of the district for easy errands",
+          "es": "contratar para recados fáciles a los jóvenes sin trabajo del barrio"
         },
         "method": {
-          "en": "sharing the oxen and the labour at the busy times",
-          "es": "compartiendo bueyes y brazos en las épocas de más trabajo"
+          "en": "paying a small fee to the old women who watch the lanes",
+          "es": "pagando una pequeña cuota a las ancianas que vigilan los callejones"
         },
         "influence": 3,
+        "public": false
+      },
+      {
+        "id": "faction-steady-plough",
+        "kind": "farmers",
+        "name": {
+          "en": "The Steady Plough",
+          "es": "El Arado Firme"
+        },
+        "leader": "hedra-irrimar",
+        "members": [
+          "ivonne-perberg",
+          "atrel-ivosel"
+        ],
+        "goal": {
+          "en": "have the old law on straying cattle obeyed again",
+          "es": "lograr que se vuelva a cumplir la vieja ley sobre el ganado extraviado"
+        },
+        "method": {
+          "en": "letting the land lie fallow in a pattern that nobody explains",
+          "es": "dejando la tierra en barbecho según un orden que nadie explica"
+        },
+        "influence": 2,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-quiet-ox",
+        "source": "faction-courteous-thieves-of-duty",
         "source_type": "faction",
-        "target": "hedra-redbrake",
-        "target_type": "person",
-        "kind": "rivalry",
+        "target": "faction-steady-plough",
+        "target_type": "faction",
+        "kind": "old_grudge",
         "reason": {
-          "en": "The Quiet Ox has set itself against Hedra Redbrake at every chance this year.",
-          "es": "El Buey Callado se ha puesto en contra de Hedra Redbrake a la menor ocasión este año."
+          "en": "The Courteous Thieves of Duty still resents a promise that The Steady Plough broke a generation ago.",
+          "es": "Los Ladrones Corteses del Arancel siguen guardando rencor por una promesa que El Arado Firme rompió hace una generación."
         },
         "known": false
       },
       {
-        "source": "belmar-halbrek",
+        "source": "jevran-versel",
         "source_type": "person",
-        "target": "nilda-varravin",
+        "target": "kovela-dalmerin",
         "target_type": "person",
         "kind": "old_grudge",
         "reason": {
-          "en": "Belmar Halbrek and Nilda Varravin fell out over a borrowed book that never came back.",
-          "es": "Belmar Halbrek y Nilda Varravin se enemistaron por un libro prestado que nunca volvió."
+          "en": "Kovela Dalmerin laughed when Jevran Versel forgot the words of a song at a feast, and the laughter spread.",
+          "es": "Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió."
         },
         "known": true
       },
       {
-        "source": "ilvane-halbrek",
+        "source": "hedra-irrimar",
         "source_type": "person",
-        "target": "telvira-yorrimar",
+        "target": "ivonne-perberg",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Hedra Irrimar married the person Ivonne Perberg had been courting, and the two have not spoken since.",
+          "es": "Hedra Irrimar se casó con la persona a quien cortejaba Ivonne Perberg, y desde entonces no se hablan."
+        },
+        "known": true
+      },
+      {
+        "source": "gorlen-tessimar",
+        "source_type": "person",
+        "target": "karsa-ilmarek",
         "target_type": "person",
         "kind": "alliance",
         "reason": {
-          "en": "Ilvane Halbrek and Telvira Yorrimar want the same things for the settlement and have learned to ask for them together.",
-          "es": "Ilvane Halbrek y Telvira Yorrimar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez."
-        },
-        "known": false
-      },
-      {
-        "source": "gerrin-halbrek",
-        "source_type": "person",
-        "target": "mattis-redbrake",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Gerrin Halbrek and Mattis Redbrake were partners once, and how it ended is not discussed.",
-          "es": "Gerrin Halbrek y Mattis Redbrake tuvieron un negocio en común, y no se habla de cómo acabó."
-        },
-        "known": false
-      },
-      {
-        "source": "amris-tolvane",
-        "source_type": "person",
-        "target": "nilda-varravin",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Amris Tolvane thinks Nilda Varravin should have left the settlement long ago, and the feeling is mutual.",
-          "es": "Amris Tolvane cree que Nilda Varravin debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+          "en": "When fire took Karsa Ilmarek's stock, Gorlen Tessimar opened a storeroom and asked for nothing.",
+          "es": "Cuando el fuego se llevó las existencias de Karsa Ilmarek, Gorlen Tessimar abrió un almacén y no pidió nada."
         },
         "known": true
       },
       {
-        "source": "gerrin-halbrek",
+        "source": "atrel-ivosel",
         "source_type": "person",
-        "target": "nilda-varravin",
+        "target": "zerella-fradorn",
         "target_type": "person",
-        "kind": "rivalry",
+        "kind": "shared_secret",
         "reason": {
-          "en": "Gerrin Halbrek and Nilda Varravin want the same customers and have said so in public.",
-          "es": "Gerrin Halbrek y Nilda Varravin se disputan la misma clientela y lo han dicho en público."
+          "en": "Atrel Ivosel and Zerella Fradorn have agreed that the thing in the cellar was a trick of the light.",
+          "es": "Atrel Ivosel y Zerella Fradorn han acordado que lo del sótano fue un juego de luces."
         },
-        "known": true
+        "known": false
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "cairn_day",
+      "name": {
+        "en": "The Day of the Cairns",
+        "es": "El Día de los Mojones"
+      },
+      "season": "summer",
+      "text": {
+        "en": "Travellers and locals climb to the cairns on the road out of Dorrinworth and add a stone for the year's journeys, good and bad. A new cairn is raised for anyone who has been lost on the way, and a coin is left for those who will pass after.",
+        "es": "Viajeros y vecinos suben a los mojones del camino que sale de Dorrinworth y añaden una piedra por los viajes del año, buenos y malos. Se levanta un mojón nuevo por quien se perdió en el camino, y se deja una moneda para los que pasen después."
+      }
+    },
+    {
+      "key": "open_council",
+      "name": {
+        "en": "The Day of the Open Council",
+        "es": "El Día del Consejo Abierto"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The council of Dorrinworth sits for one day in the open square and any resident may speak or ask a question. Votes are taken by a show of hands, and each decision is read aloud at the end so that nobody can say they were not told.",
+        "es": "El consejo de Dorrinworth sesiona un día al aire libre en la plaza y cualquier vecino puede hablar o preguntar. Las votaciones se hacen a mano alzada, y cada decisión se lee en voz alta al final para que nadie pueda decir que no se le informó."
+      },
+      "leader": {
+        "en": "Atrel Ivosel (keeper of the old ways)",
+        "es": "Atrel Ivosel (guardiana de las viejas costumbres)"
+      },
+      "leader_kind": "person",
+      "leader_id": "atrel-ivosel",
+      "hook": {
+        "en": "This year a decision has already been made behind closed doors, and the open day is for show.",
+        "es": "Este año ya se ha tomado una decisión a puerta cerrada y la jornada abierta es solo de cara a la galería."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "village_share_oven",
+      "text": {
+        "en": "The village keeps one big oven, and every family bakes there on its day, with a pinch of dough left for the next. Skipping one's day is thought a sign of bad news.",
+        "es": "La aldea tiene un solo horno grande, y cada familia hornea allí su día, dejando un puñado de masa para la siguiente. Saltarse el propio día se considera señal de malas noticias."
+      }
+    },
+    {
+      "key": "hat_off",
+      "text": {
+        "en": "Hats are lifted when passing the oldest house in Dorrinworth, whoever lives there now. Visitors who do not do so are not scolded, but they are watched.",
+        "es": "Se levanta el sombrero al pasar ante la casa más vieja de Dorrinworth, viva quien viva en ella ahora. A los visitantes que no lo hacen no se les riñe, pero se les vigila."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "market_brawl",
+        "ancestor_f",
+        "nameless_grave",
+        "kept_heirloom",
+        "skipping_rhyme",
+        "outside_seeker"
+      ],
+      "text": {
+        "en": "A quarrel over the weight of a sack of salt began at the Full Sack, and by nightfall half the market was fighting. At dawn the crowd found a great-grandmother of Kovela Dalmerin asleep in the horse trough, not in the least sorry. A small grave with no name lies at the edge of the land of the Full Sack, and fresh flowers appear on it although nobody admits to bringing them. The family of Kovela Dalmerin kept what was saved, and still shows it at weddings to anyone who asks politely.",
+        "es": "Una disputa por el peso de un saco de sal empezó en el Saco Lleno y, al caer la noche, medio mercado andaba a golpes. Al amanecer encontraron a una bisabuela de Kovela Dalmerin dormida en el abrevadero, sin el menor arrepentimiento. Una tumba pequeña y sin nombre se halla en el borde de los terrenos del Saco Lleno, y aparecen flores frescas en ella aunque nadie confiesa haberlas llevado. La familia de Kovela Dalmerin conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación."
+      },
+      "saying": {
+        "en": "Children skip rope to a rhyme about it: 'One for the door, two for the floor, three for the one who comes no more.'",
+        "es": "Los niños saltan a la comba con una cancioncilla sobre ello: «Uno, la puerta; dos, el rincón; tres, el que se fue sin decir adiós»."
+      },
+      "truth": {
+        "en": "Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Kovela Dalmerin has already been to see them.",
+        "es": "Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Kovela Dalmerin ya ha ido a verlo."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "plague",
+        "grove_keeper",
+        "warm_stone",
+        "yearly_visitor",
+        "first_loaf",
+        "half_true"
+      ],
+      "text": {
+        "en": "A sickness came to Dorrinworth in a year of late frost, and the first house to fall ill stood next to the Sharp Thread. The old keeper of the sacred grove alone walked in and out of the sick houses and never caught it. A flat stone by the threshold of the Sharp Thread is warm in all weathers. Children are told not to sit on it, and they sit on it. Every year on the night it happened, they say, a figure comes back and stands at the door for a while.",
+        "es": "Una enfermedad llegó a Dorrinworth en un año de helada tardía, y la primera casa en enfermar estaba junto al Hilo Afilado. La vieja guardiana de la arboleda sagrada fue la única en entrar y salir de las casas apestadas sin contagiarse. Una piedra plana junto al umbral del Hilo Afilado está caliente con cualquier tiempo. A los niños se les dice que no se sienten en ella, y se sientan. Cada año, en la noche en que ocurrió, dicen que vuelve una figura y se queda un rato ante la puerta."
+      },
+      "saying": {
+        "en": "The first loaf of the year is left at the Sharp Thread, and nobody may touch it until it goes stale; if it vanishes sooner, somebody in Dorrinworth is hungrier than they admit.",
+        "es": "La primera hogaza del año se deja en el Hilo Afilado, y nadie puede tocarla hasta que se pone dura; si desaparece antes, es que alguien en Dorrinworth pasa más hambre de la que confiesa."
+      },
+      "truth": {
+        "en": "It is half true: something of the sort did happen, but it was told first about another place, and travellers fitted it to the Sharp Thread long ago.",
+        "es": "Es verdad a medias: algo parecido ocurrió, pero se contó primero sobre otro lugar, y los viajeros lo adaptaron al Hilo Afilado hace mucho."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 copper",
+          "es": "1 moneda de cobre"
+        },
+        "why": {
+          "en": "cheap: the fields are close",
+          "es": "precio bajo: los campos están cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the farms are close",
+          "es": "precio bajo: las granjas están cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: barley grows close by",
+          "es": "precio bajo: la cebada crece cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 14,
+        "shown": {
+          "en": "14 copper",
+          "es": "14 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: vines grow in the valley",
+          "es": "precio bajo: hay viñas en el valle"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 430,
+        "shown": {
+          "en": "4 gold and 3 silver",
+          "es": "4 monedas de oro y 3 de plata"
+        },
+        "why": {
+          "en": "cheap: vines grow in the valley",
+          "es": "precio bajo: hay viñas en el valle"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 7300,
+        "shown": {
+          "en": "73 gold",
+          "es": "73 monedas de oro"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 800,
+        "shown": {
+          "en": "8 gold",
+          "es": "8 monedas de oro"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1450,
+        "shown": {
+          "en": "14 gold and 5 silver",
+          "es": "14 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 210,
+        "shown": {
+          "en": "2 gold and 1 silver",
+          "es": "2 monedas de oro y 1 de plata"
+        }
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1550,
+        "shown": {
+          "en": "15 gold and 5 silver",
+          "es": "15 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2100,
+        "shown": {
+          "en": "21 gold",
+          "es": "21 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1050,
+        "shown": {
+          "en": "10 gold and 5 silver",
+          "es": "10 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 5200,
+        "shown": {
+          "en": "52 gold",
+          "es": "52 monedas de oro"
+        }
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 310,
+        "shown": {
+          "en": "3 gold and 1 silver",
+          "es": "3 monedas de oro y 1 de plata"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 copper",
+          "es": "13 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 50,
+        "shown": {
+          "en": "5 silver",
+          "es": "5 monedas de plata"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 190,
+        "shown": {
+          "en": "1 gold and 9 silver",
+          "es": "1 moneda de oro y 9 de plata"
+        },
+        "why": {
+          "en": "cheap: the courts are open to all",
+          "es": "precio bajo: los tribunales están abiertos a todos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 copper",
+          "es": "13 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: farm hands are many",
+          "es": "precio bajo: los jornaleros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 420,
+        "shown": {
+          "en": "4 gold and 2 silver",
+          "es": "4 monedas de oro y 2 de plata"
+        },
+        "why": {
+          "en": "dear: few fighters live here",
+          "es": "precio alto: aquí viven pocos guerreros"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_farm",
+        "group": "local",
+        "name": {
+          "en": "a sack of grain",
+          "es": "un saco de grano"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the second day of every week",
+        "es": "El segundo día de cada semana"
+      },
+      "where": {
+        "en": "in the village square",
+        "es": "en la plaza del pueblo"
+      },
+      "sells": {
+        "en": "grain, vegetables and cheese; wine and fruit",
+        "es": "grano, verduras y queso; vino y fruta"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Grain: nearly every yard in the village has a hand in this; most of it ends up sold to the villages round about.",
+          "es": "Grano: casi no hay corral en el pueblo que no ponga su parte; casi todo se acaba vendiendo a las aldeas de los alrededores."
+        }
+      },
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the farming towns of the lowlands",
+              "es": "los pueblos labradores del llano"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wine: what the fields give is turned into something that keeps; the best lots are saved for the farming towns of the lowlands.",
+          "es": "Vino: lo que da el campo se convierte en algo que aguanta; las mejores partidas se reservan para los pueblos labradores del llano."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Incense: supplies arrive from a city several days off, never quite on time.",
+          "es": "Incienso: las remesas llegan de una ciudad a varios días de viaje, nunca del todo a tiempo."
+        }
+      },
+      {
+        "good": "Cloth",
+        "name": {
+          "en": "cloth",
+          "es": "paño"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the hill villages",
+              "es": "los pueblos de la sierra"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Cloth: without the trade with the hill villages there would be none.",
+          "es": "Paño: sin el trato con los pueblos de la sierra no habría existencias."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Two sets of accounts are common, and the true one is under a floorboard.",
+          "es": "Lo corriente es llevar dos cuentas, y la buena está bajo una tabla del suelo."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "Seed grain may not be sold outside the place before sowing.",
+          "es": "Antes de la siembra no se puede vender fuera el grano de simiente."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Golden chard scramble",
+          "es": "Revuelto dorado de acelgas"
+        },
+        "text": {
+          "en": "With dried red pepper and chickpea; shared with the neighbours whenever there is enough.",
+          "es": "Lleva pimentón y garbanzos; se comparte con los vecinos cuando sobra."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Dorrinworth sheep's milk cheese",
+          "es": "Queso de oveja al estilo de Dorrinworth"
+        },
+        "text": {
+          "en": "Nothing but beet, rosemary and patience; eaten in the fields at harvest time.",
+          "es": "No lleva más que remolacha, romero y paciencia; se come en el campo en tiempo de siega."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Egg omelette cooked in the embers",
+          "es": "Tortilla de huevos al rescoldo"
+        },
+        "text": {
+          "en": "The secret, they say, is the sage and the beet; a supper for the days when there is no time to cook.",
+          "es": "Dicen que el secreto está en añadir salvia y remolacha; cena para los días en que no hay tiempo de cocinar."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Quince sweetmeats",
+          "es": "Dulces de membrillo"
+        },
+        "text": {
+          "en": "Flavoured with hazelnut, finished with fig; sold from trestles while the Day of the Cairns lasts.",
+          "es": "Se preparan con avellanas y se rematan con higos; se venden en tableros mientras dura «El Día de los Mojones»."
+        },
+        "kind": "festival"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "White wine",
+          "es": "Vino blanco"
+        },
+        "text": {
+          "en": "Dry and pale, cooled in the well when possible; carried to the fields in clay jugs.",
+          "es": "Seco y claro, refrescado en el pozo cuando se puede; se lleva al campo en cántaros de barro."
+        },
+        "price": {
+          "en": "A bottle costs 14 copper.",
+          "es": "La botella cuesta 14 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Mulled wine",
+          "es": "Vino caliente con especias"
+        },
+        "text": {
+          "en": "Warmed with peel and whatever spice can be found; shared from one jug at the table.",
+          "es": "Templado con cortezas y la especia que haya; se comparte de una sola jarra en la mesa."
+        },
+        "price": {
+          "en": "A bottle costs 14 copper.",
+          "es": "La botella cuesta 14 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Berry cordial",
+          "es": "Refresco de bayas"
+        },
+        "text": {
+          "en": "Red, sour and stored in stoppered jars; the usual drink with any meal.",
+          "es": "Rojo, ácido y guardado en tarros tapados; es lo que se bebe con cualquier comida."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Ferryman's Barrel",
+          "es": "El Tonel del Barquero"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Split pea pottage in ale",
+          "es": "Potaje de guisantes secos a la cerveza"
+        },
+        "text": {
+          "en": "Bean and plenty of pumpkin go into it.",
+          "es": "Lleva alubias y calabaza a manos llenas."
+        },
+        "crowd": {
+          "en": "Young people out of earshot of their parents.",
+          "es": "Jóvenes lejos del oído de sus padres."
+        },
+        "price": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Debts are never mentioned while anyone is eating.",
+        "es": "No se habla de deudas mientras alguien come."
+      },
+      {
+        "en": "A place is left at the table during the Day of the Cairns for whoever could not come.",
+        "es": "Durante «El Día de los Mojones» se deja un sitio en la mesa para quien no pudo venir."
       }
     ]
   },
@@ -589,22 +1551,22 @@
     "adversities_count": 0
   },
   "lore": {
-    "en": "Village: Dorrinworth\n\nLOCATION: Valley - Protected lowlands\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis large village lives mostly from farming, its grain and its crops.\nSeveral cultures live side by side in the community. Houses stand close together.\nMost people have enough to get by. The villagers are neutral and tolerate outsiders.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Council of elders\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker\nServices: Inn\nWorship: Temple, Sacred Grove\n\nNOTABLE PLACES:\nA bakery goes by the name of The Full Sack. A bench by the door is reserved for anyone who has nothing to pay, and they are served last but never least. A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.\n\nThen there is The Sharp Thread, a mason's yard. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nGerrin Halbrek, 72, is one of those who govern Dorrinworth, as an elder. Those who meet him notice that he wears the same grey every day and is proud of the mending. He hopes to give one really good feast. He comes from the Halbrek family, common folk, and shares a home with his husband and three children.\n\nAmris Tolvane, an elderly woman, sits among the rulers of Dorrinworth as an elder. Her people, the Tolvane family, are craftsfolk. At home she has her brother. She never decides anything before the second cup has gone cold. She would give a great deal to repay a favour once done by a stranger.\n\nBelmar Halbrek shares in the government of Dorrinworth as an elder, and is 75 years old. The first thing you notice is that he receives petitioners standing, so that nobody lingers. He is the husband of Gerrin Halbrek, who heads the Halbrek family. He is determined to find out what a sealed letter says.\n\nAt 70, Mattis Redbrake has a say in how Dorrinworth is governed, as an elder. He comes from the Redbrake family, common folk, and shares a home with his wife and a 23-year-old son. He is someone who ties and unties a bit of string while others talk. He wants to learn whom to trust among those who flatter.\n\nHedra Redbrake is one of those who govern Dorrinworth, as an elder. She is an elderly woman. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She is the wife of Mattis Redbrake, who heads the Redbrake family. What she wants most is to see the accounts balance, just once, for everybody.\n\nIlvane Halbrek, 49, leads the worship of Dorrinworth as a priestess. She never accepts a gift without giving something small in return. She hopes to take one long rest somewhere warm. She is the daughter of Gerrin Halbrek, who heads the Halbrek family.\n\nTelvira Yorrimar, a woman in her early fifties, is the baker of The Full Sack. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She comes from the Yorrimar family, craftsfolk. She lives alone, and the work takes all her time. She would give a great deal to make one truly excellent thing before the end.\n\nNilda Varravin runs The Sharp Thread as a mason, and is 47 years old. She is someone who remembers every name after hearing it once and says it back far too often. She is determined to keep what she has built from falling into the wrong hands. Her people, the Varravin family, are craftsfolk. At home she has a 27-year-old son.\n\nFACTIONS:\nThe Quiet Ox is a league of farmers, led by Gerrin Halbrek, an elder. It has enough weight to tip a close decision. Its declared aim is to pay off the debt that all the families owe to one lender. Amris Tolvane is one of its people.\n\nSome ties between neighbours are common knowledge. Belmar Halbrek and Nilda Varravin fell out over a borrowed book that never came back. Amris Tolvane thinks Nilda Varravin should have left the settlement long ago, and the feeling is mutual. Gerrin Halbrek and Nilda Varravin want the same customers and have said so in public.\n\nRUMOURS:\n1. The farmers say the crops came up in neat rows nobody sowed, straight as a ruled line.\n2. The healer has been seen burying jars at night, far from any garden.\n3. The stones that mark the boundary of a field were moved in the night.",
-    "es": "Pueblo: Dorrinworth\n\nUBICACIÓN: Valle - Tierras bajas protegidas\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño grande, vive sobre todo de la agricultura y de sus cereales y cultivos.\nEn la comunidad conviven varias culturas. Las casas están muy juntas.\nLa mayoría tiene lo suficiente para vivir. Sus gentes son neutrales y toleran a los forasteros.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Consejo de ancianos\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: herrero, escriba, tejedor, alquimista, curandero, calderero, alfarero, carpintero, panadero, cantero, sastre, artesano del cuero\nServicios: posada\nLugares de culto: templo, arboleda sagrada\n\nLUGARES DESTACADOS:\nUna panadería lleva el nombre del Saco Lleno. Un banco junto a la puerta se reserva para quien no tiene con qué pagar, a quien se sirve el último pero nunca el peor. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.\n\nOtro nombre conocido es El Hilo Afilado, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nGENTE:\nGerrin Halbrek, de 72 años, forma parte de quienes gobiernan Dorrinworth como anciano. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Aspira a ofrecer, una sola vez, un banquete como Dios manda. Es de la familia Halbrek, gente corriente, y comparte casa con su esposo y tres hijos.\n\nAmris Tolvane, una mujer ya mayor, se sienta entre quienes gobiernan Dorrinworth como anciana. Los Tolvane, su familia, son gente de oficio. En su casa tiene a su hermano. Nunca decide nada antes de que se enfríe la segunda taza. Daría lo que fuera por devolver un favor que le hizo un desconocido.\n\nBelmar Halbrek tiene 75 años y comparte el gobierno de Dorrinworth como anciano. Lo primero que se nota es que recibe de pie a quien viene a pedir, para que nadie se eternice. Es el esposo de Gerrin Halbrek, cabeza de la familia Halbrek. Se ha propuesto averiguar qué dice una carta que sigue sellada.\n\nA los 70 años, Mattis Redbrake tiene voz en el gobierno de Dorrinworth como anciano. Es de la familia Redbrake, gente corriente, y comparte casa con su esposa y un hijo de 23 años. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere saber de quién fiarse entre quienes lo adulan.\n\nHedra Redbrake forma parte de quienes gobiernan Dorrinworth como anciana. Es una mujer ya mayor. Quien la conoce nota que llega la última, se va la primera y aun así parece haberse enterado de todo. Es la esposa de Mattis Redbrake, cabeza de la familia Redbrake. Lo que más desea es ver cuadrar las cuentas, aunque solo sea una vez, para todos.\n\nIlvane Halbrek, de 49 años, dirige el culto de Dorrinworth como sacerdotisa. Nunca acepta un regalo sin dar algo pequeño a cambio. Aspira a descansar una larga temporada en un lugar cálido. Es la hija de Gerrin Halbrek, cabeza de la familia Halbrek.\n\nTelvira Yorrimar, una mujer de cincuenta y pocos, es la panadera del Saco Lleno. Lo primero que se nota es que regala una pizca de sal con cada trato, para dar suerte. Es de la familia Yorrimar, gente de oficio. Vive sola, y el trabajo le ocupa todo el tiempo. Daría lo que fuera por hacer una sola cosa verdaderamente excelente antes del final.\n\nNilda Varravin tiene 47 años y lleva El Hilo Afilado como albañil. Es alguien que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Se ha propuesto evitar que lo que ha levantado caiga en malas manos. Los Varravin, su familia, son gente de oficio. En su casa tiene a un hijo de 27 años.\n\nFACCIONES:\nEl Buey Callado es una liga de campesinos que dirige Gerrin Halbrek, anciano. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es saldar la deuda que todas las familias tienen con un mismo prestamista. Entre los suyos está Amris Tolvane.\n\nHay lazos entre vecinos que todo el mundo conoce. Belmar Halbrek y Nilda Varravin se enemistaron por un libro prestado que nunca volvió. Amris Tolvane cree que Nilda Varravin debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Gerrin Halbrek y Nilda Varravin se disputan la misma clientela y lo han dicho en público.\n\nRUMORES:\n1. Los labradores dicen que los cultivos han salido en hileras perfectas que nadie sembró, rectas como una raya.\n2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n3. Han movido de noche las piedras que marcan el lindero de un campo."
+    "en": "Village: Dorrinworth\n\nLOCATION: Valley - Protected lowlands\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis large village lives mostly from farming, its grain and its crops.\nDifferent cultures live together in the community. Homes are built close together.\nMost people have enough to get by. The villagers are indifferent and put up with outsiders.\n\nCOMMUNITY:\n- Visitor Flow: Very Low - Remote isolation\n- Leadership: Council of elders\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Blacksmith, Scribe, Weaver, Alchemist, Healer, Tinker, Potter, Carpenter, Baker, Mason, Tailor, Leatherworker\nServices: Inn\nWorship: Temple, Sacred Grove\n\nNOTABLE PLACES:\nThe Full Sack, a bakery, deserves a mention. A shelf of well-thumbed recipe cards is nailed behind the counter, each with a thumbprint of flour. The shop's greatest rival once opened right next door, and was gone within a month; the story is that the ovens simply would not light.\n\nAmong the places to know is The Sharp Thread, a mason's yard. Samples of grain, thread and clay are laid out on a tray, and visitors are asked to feel each before asking for anything. The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.\n\nPEOPLE:\nHere lives Gorlen Tessimar, 72, who is one of the voices that govern Dorrinworth, as a speaker of the elders. Sooner or later, he intends to sew buttons of horn on a coat that will last a lifetime. It is said of him that he tells newcomers the tallest tale in the region and watches whether they believe it. He leads the Tessimar family, craftsfolk, and lives with his husband and three children.\n\nAtrel Ivosel counts among the rulers of Dorrinworth as a keeper of the old ways. She is an elderly woman. She dreams of the day she can be generous without anyone knowing. She is the head of the Ivosel family, common folk, and has her brother at home. The first thing you notice is that she tests every new aide by asking something to which there is no answer.\n\nIvonne Perberg has seen 63 winters, and helps to govern Dorrinworth as an elder. She was born into the Perberg family, common folk, and lives with her husband. Everyone who deals with her learns that she keeps bees, and hums to them, and is stung anyway. She would give a great deal to hear the grievance of the humblest person in the place and set it right.\n\nAt 75, Hedra Irrimar has a say in how Dorrinworth is governed, as a speaker of the elders. Her family name is Irrimar, and they are common folk. She is the last of her line here and keeps the old house open. She is determined to keep a little money back for a rainy day, then spend it on a sunny one. She is the sort who likes to be told the weather by the newest servant and believes it.\n\nKovela Dalmerin takes part in the government of Dorrinworth as an elder of the hearth, and is 77 years old. It is hard to miss that she tends a single flowering tree with the care of a bedridden friend. More than anything, she wants to see the harvest feast held in the great hall again. She comes from the Dalmerin family, common folk, and shares a home with her husband and three children.\n\nKarsa Ilmarek, 43, guides the worship of Dorrinworth as a deaconess. She lives in hope of being able to fast for a season without being praised for it. One learns quickly that she answers every request with \"we shall see what the gods say\" and then says it. The Ilmarek family, of noble stock, is her own, and she has a 21-year-old son under her roof.\n\nJevran Versel, aged 28, has charge of The Full Sack as a pastry cook. He lives with his wife and a 10-year-old son, as part of the Versel family, craftsfolk. He is, above all, someone who keeps a straight face through the funniest tales and laughs alone later. He is looking for a way to sell something to a person who swore never to buy from him.\n\nAmong those who matter here is Zerella Fradorn, 27, who spends her days at The Sharp Thread as a master builder. Those who meet her notice that she drinks a glass of cold water in a single gulp and sighs like a sage. She shares a roof with a 1-year-old daughter: the Fradorn family, craftsfolk. She has made up her mind to be forgiven by an old friend for something that was never her fault.\n\nFACTIONS:\nThe head of The Steady Plough, a league of farmers, is Hedra Irrimar, a speaker of the elders. It has set itself to have the old law on straying cattle obeyed again. A few doors open to it, and a few stay shut. Among its people are Ivonne Perberg and Atrel Ivosel.\n\nSome ties between neighbours are common knowledge. Kovela Dalmerin laughed when Jevran Versel forgot the words of a song at a feast, and the laughter spread. Hedra Irrimar married the person Ivonne Perberg had been courting, and the two have not spoken since. When fire took Karsa Ilmarek's stock, Gorlen Tessimar opened a storeroom and asked for nothing.\n\nFESTIVALS AND CUSTOMS:\nThe Day of the Cairns (summer): Travellers and locals climb to the cairns on the road out of Dorrinworth and add a stone for the year's journeys, good and bad. A new cairn is raised for anyone who has been lost on the way, and a coin is left for those who will pass after.\n\nThe Day of the Open Council (autumn): The council of Dorrinworth sits for one day in the open square and any resident may speak or ask a question. Votes are taken by a show of hands, and each decision is read aloud at the end so that nobody can say they were not told. The people follow the lead of Atrel Ivosel (keeper of the old ways) on that day.\n\nCustoms:\n- The village keeps one big oven, and every family bakes there on its day, with a pinch of dough left for the next. Skipping one's day is thought a sign of bad news.\n- Hats are lifted when passing the oldest house in Dorrinworth, whoever lives there now. Visitors who do not do so are not scolded, but they are watched.\n\nRUMOURS:\n1. They say the place is carefully fair to everybody, which is why nobody likes it.\n2. The healer has been seen burying jars at night, far from any garden.\n3. When the wall between the lands of Jevran Versel and Kovela Dalmerin fell down, each rebuilt a half and left a gap.",
+    "es": "Pueblo: Dorrinworth\n\nUBICACIÓN: Valle - Tierras bajas protegidas\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño grande, vive sobre todo de la agricultura y de sus cereales y cultivos.\nVarias culturas comparten la vida de la comunidad. Las viviendas se levantan muy pegadas.\nLa mayoría tiene lo suficiente para vivir. Sus gentes son indiferentes y soportan a los forasteros.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy baja - Aislamiento remoto\n- Liderazgo: Consejo de ancianos\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: herrero, escriba, tejedor, alquimista, curandero, calderero, alfarero, carpintero, panadero, cantero, sastre, artesano del cuero\nServicios: posada\nLugares de culto: templo, arboleda sagrada\n\nLUGARES DESTACADOS:\nEl Saco Lleno, una panadería, merece una mención. Tras el mostrador hay una balda de fichas de recetas manoseadas, cada una con la huella de un pulgar enharinado. La mayor rival de la casa abrió una vez justo al lado y desapareció en un mes; cuentan que sus hornos sencillamente no se encendían.\n\nEntre los lugares que conviene conocer está El Hilo Afilado, un taller de cantería. Muestras de grano, hilo y barro están dispuestas en una bandeja, y se pide a los visitantes que toquen cada una antes de pedir nada. Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más.\n\nGENTE:\nAquí vive Gorlen Tessimar, de 72 años, que es una de las voces que gobiernan Dorrinworth como portavoz de los ancianos. Tarde o temprano pretende coser botones de asta en un abrigo que dure toda la vida. De él se dice que cuenta a los recién llegados la mentira más alta de la región y observa si se la creen. Encabeza a la familia Tessimar, gente de oficio, y vive con su esposo y tres hijos.\n\nAtrel Ivosel cuenta entre quienes gobiernan Dorrinworth como guardiana de las viejas costumbres. Es una mujer ya mayor. Sueña con el día en que pueda ser generosa sin que nadie lo sepa. Es cabeza de la familia Ivosel, gente corriente, y tiene a su hermano en casa. Lo primero que se nota es que pone a prueba a cada nuevo ayudante con una pregunta sin respuesta.\n\nIvonne Perberg ha visto pasar 63 inviernos y ayuda a gobernar Dorrinworth como anciana. Nació en la familia Perberg, gente corriente, y vive con su esposo. Quien trata con ella aprende pronto que tiene abejas, les tararea y aun así la pican. Daría lo que fuera por escuchar la queja de la persona más humilde del lugar y arreglarla.\n\nA los 75 años, Hedra Irrimar tiene voz en el gobierno de Dorrinworth como portavoz de los ancianos. Su apellido es Irrimar, y los suyos son gente corriente. Es la última de su linaje aquí y mantiene abierta la vieja casa. Se ha propuesto guardar un poco de dinero para un día de lluvia y gastarlo en uno de sol. Es esa clase de persona que le gusta que el criado más nuevo le diga el tiempo, y se lo cree.\n\nKovela Dalmerin tiene 77 años y participa en el gobierno de Dorrinworth como anciana del hogar. Es difícil no darse cuenta de que cuida un solo árbol en flor con el esmero que se dedica a un amigo enfermo. Más que nada, quiere ver otra vez el banquete de la cosecha en el gran salón. Es de la familia Dalmerin, gente corriente, y comparte casa con su esposo y tres hijos.\n\nKarsa Ilmarek, de 43 años, guía el culto de Dorrinworth como diaconisa. Vive con la esperanza de poder ayunar una temporada sin que la alaben por ello. Enseguida se aprende que responde a cada petición con «veremos qué dicen los dioses» y lo dice. La familia Ilmarek, de sangre noble, es la suya, y bajo su techo tiene a un hijo de 21 años.\n\nJevran Versel, con 28 años, tiene a su cargo El Saco Lleno como pastelero. Vive con su esposa y un hijo de 10 años, dentro de la familia Versel, gente de oficio. Es, sobre todo, alguien que mantiene la cara seria en las historias más graciosas y se ríe a solas más tarde. Busca la manera de vender algo a quien juró no comprarle nunca.\n\nEntre quienes cuentan aquí está Zerella Fradorn, de 27 años, que pasa sus días en El Hilo Afilado como maestra de obras. Quien la conoce nota que bebe un vaso de agua fría de un trago y suspira como una sabia. Comparte techo con una hija de 1 año: la familia Fradorn, gente de oficio. Ha decidido ser perdonada por un viejo amigo por algo que nunca fue culpa suya.\n\nFACCIONES:\nLa cabeza del Arado Firme, una liga de campesinos, es Hedra Irrimar, portavoz de los ancianos. Se ha propuesto que se vuelva a cumplir la vieja ley sobre el ganado extraviado. Se le abren algunas puertas, y otras siguen cerradas. Entre los suyos están Ivonne Perberg y Atrel Ivosel.\n\nHay lazos entre vecinos que todo el mundo conoce. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. Hedra Irrimar se casó con la persona a quien cortejaba Ivonne Perberg, y desde entonces no se hablan. Cuando el fuego se llevó las existencias de Karsa Ilmarek, Gorlen Tessimar abrió un almacén y no pidió nada.\n\nFIESTAS Y COSTUMBRES:\nEl Día de los Mojones (verano): Viajeros y vecinos suben a los mojones del camino que sale de Dorrinworth y añaden una piedra por los viajes del año, buenos y malos. Se levanta un mojón nuevo por quien se perdió en el camino, y se deja una moneda para los que pasen después.\n\nEl Día del Consejo Abierto (otoño): El consejo de Dorrinworth sesiona un día al aire libre en la plaza y cualquier vecino puede hablar o preguntar. Las votaciones se hacen a mano alzada, y cada decisión se lee en voz alta al final para que nadie pueda decir que no se le informó. Ese día la gente sigue lo que dispone Atrel Ivosel (guardiana de las viejas costumbres).\n\nCostumbres:\n- La aldea tiene un solo horno grande, y cada familia hornea allí su día, dejando un puñado de masa para la siguiente. Saltarse el propio día se considera señal de malas noticias.\n- Se levanta el sombrero al pasar ante la casa más vieja de Dorrinworth, viva quien viva en ella ahora. A los visitantes que no lo hacen no se les riñe, pero se les vigila.\n\nRUMORES:\n1. Dicen que el lugar es cuidadosamente justo con todos, y que por eso no le gusta a nadie.\n2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n3. Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco."
   },
   "hooks": [
     {
-      "key": "spec_agriculture",
+      "key": "attitude_neutral",
       "rumour": {
-        "en": "The farmers say the crops came up in neat rows nobody sowed, straight as a ruled line.",
-        "es": "Los labradores dicen que los cultivos han salido en hileras perfectas que nadie sembró, rectas como una raya."
+        "en": "They say the place is carefully fair to everybody, which is why nobody likes it.",
+        "es": "Dicen que el lugar es cuidadosamente justo con todos, y que por eso no le gusta a nadie."
       },
       "truth": {
-        "en": "A stranger has been sowing by night a fast seed that tires the soil; he wants to prove it before selling it to a landlord. The first harvest is rich, the second will ruin the fields. Stop him, or share the seed and bear the cost.",
-        "es": "Un forastero siembra de noche una semilla veloz que cansa la tierra; quiere probarla antes de venderla a un terrateniente. La primera cosecha es buena, la segunda arruinará los campos. Cabe detener al forastero, o compartir la semilla y asumir el precio."
+        "en": "The fairness is enforced by a stern arbiter who has forbidden favouritism, and the people resent it. He is stubborn and incorruptible and has made enemies. A faction wants him removed and would pay handsomely to be rid of him.",
+        "es": "La justicia la impone un árbitro severo que ha prohibido el favoritismo, y la gente lo lleva mal. Es obstinado e incorruptible y se ha ganado enemigos. Una facción quiere apartarlo y pagaría bien por librarse de él."
       },
       "sources": [
-        "specialty"
+        "attitude"
       ]
     },
     {
@@ -622,14 +1584,14 @@
       ]
     },
     {
-      "key": "society_b3cc25b7",
+      "key": "society_711cc021",
       "rumour": {
-        "en": "The stones that mark the boundary of a field were moved in the night.",
-        "es": "Han movido de noche las piedras que marcan el lindero de un campo."
+        "en": "When the wall between the lands of Jevran Versel and Kovela Dalmerin fell down, each rebuilt a half and left a gap.",
+        "es": "Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco."
       },
       "truth": {
-        "en": "Gerrin Halbrek leads The Quiet Ox with a single aim: to pay off the debt that all the families owe to one lender. It works by sharing the oxen and the labour at the busy times. It moved the stones itself, to see whether anybody defends the old line. Nobody has made the connection yet, and the first to do so will have to choose between neighbours.",
-        "es": "Gerrin Halbrek dirige El Buey Callado con un solo objetivo: saldar la deuda que todas las familias tienen con un mismo prestamista. Actúa compartiendo bueyes y brazos en las épocas de más trabajo. Las piedras las movió su gente, para ver si alguien defiende la vieja linde. Aún nadie ha atado cabos, y el primero que lo haga tendrá que elegir entre vecinos."
+        "en": "Each is waiting for the other to close the gap first. Kovela Dalmerin laughed when Jevran Versel forgot the words of a song at a feast, and the laughter spread. The gap is now a path, and the path is used by people who should not be using it. Close it for them and both houses will say you have chosen a side.",
+        "es": "Cada uno espera que el otro cierre antes el hueco. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. El hueco ya es un sendero, y lo usa gente que no debería. Quien lo cierre por ellos oirá de las dos casas que ha elegido bando."
       },
       "sources": [
         "society"

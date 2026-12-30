@@ -10,13 +10,13 @@ Esta gran ciudad se divide en 6 distritos diferenciados:
 
 El Distrito mercantil, de población pequeña, vive del comercio y ha hecho fortuna con él.
 
-El Barrio de los templos gira en torno a su fe, y hay lo suficiente para todos; tiene una población numerosa.
+El Barrio de los templos reúne a los fieles a cada hora de oración; tiene una población numerosa.
 
-El Barrio noble, de población numerosa, conserva sus títulos, pero con poco dinero que los acompañe.
+El Barrio noble, de población numerosa, vive del recuerdo de tiempos mejores.
 
 El Centro administrativo es una sede administrativa bien dotada; su población es mediana.
 
-El Barrio popular, de población pequeña, es un lugar de buenas casas y comodidad tranquila.
+El Barrio popular, de población pequeña, es todo ventanas con cristales y postigos pintados.
 
 El Barrio de artesanos trabaja duro en sus oficios por muy poco dinero; la población es mediana.
 
@@ -38,69 +38,122 @@ Servicios: curanderos, gremio de magos, establos, herrero, maestro de caravanas,
 Lugares de culto: santuarios, altares, lugares sagrados, gran templo, catedral
 
 LUGARES DESTACADOS:
-La Lámpara Larga, una biblioteca, merece una mención. Los estantes suben hasta el techo, y una única escalera con ruedas la comparten todos los que entran. Un erudito que pasó aquí una temporada legó todo su cuaderno, y los bibliotecarios se niegan a catalogarlo para que nunca pueda llamarse acabado.
+Cualquier visitante oirá hablar de la Lámpara Larga, una biblioteca. Los visitantes firman en un largo rollo, que se guarda tras el estante más antiguo. Una niña se escondió una vez entre las estanterías dos días con un farol y una hogaza, y los bibliotecarios dicen que hoy conoce cada estante de memoria.
 
-Las Nueve Linternas es una taberna. Cada silla tiene las patas de un largo distinto, y los habituales saben cuál elegir. La cerveza de la casa sigue una receta que la primera dueña juraba haber comprado a un desconocido a cambio de una promesa que nunca explicó.
+El Cuervo Dorado es una taberna. Aquí nadie bebe de pie: te empujan un taburete antes de que pidas. Se cuenta que la receta del pan negro se cambió por una noche de alojamiento con alguien que decía haberla aprendido en sueños.
 
-Cualquier visitante oirá hablar del Dedal Fino, un taller de cantería. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.
+No hay que dejar de ver El Dedal Fino, un taller de cantería. Un gran tablero de bocetos, rechazados y aprobados, cubre una pared; una cruz roja marca los equivocados. Se dice que cada pieza hecha aquí lleva un pequeño error a propósito, pues se cree que la perfección es privilegio de otras cosas.
 
-El Santuario de la Vela Abierta es un lugar que los fieles conocen bien. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Una vez al año la gente de los alrededores se reúne aquí para compartir una comida, y el primer bocado se aparta siempre para quien falta.
+Cualquier visitante oirá hablar del Santuario de la Vela Abierta. Un anillo de piedras bajas a su alrededor se dice que es la huella de algo que estuvo aquí antes del santuario, y nadie ha puesto nunca un pie dentro. Una semilla que dejó caer un pájaro de paso cayó en la grieta y creció hasta ser el árbol que ahora da sombra al santuario; solo florece en invierno.
 
-Otro lugar conocido es la Catedral de la Cosecha Suave. El aire huele a cera de abeja y a piedra fría, y quien oficia habla en voz baja incluso fuera de las horas del culto. Un ladrón se escondió una vez entre las vigas durante la noche y se fue al amanecer, dejando todo lo que había robado en otra parte; los bienes fueron devueltos a sus dueños.
+La Catedral de la Cosecha Suave es un lugar que los fieles conocen bien. Las plegarias escritas se atan a una cuerda que recorre la nave, y la cuerda se comba con su peso. Una campana perdida durante un siglo la encontró en un estanque alguien que pescaba, y sonó por sí misma al traerla de vuelta.
 
 GENTE:
-Marek Tarravin, de 46 años, es el cónsul de Nethfork. Quien lo conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a saber qué fue de alguien con quien compartió camino. Es de la familia Tarravin, de sangre noble, y comparte casa en el Centro administrativo con su hermana.
+A los 68 años, Kirsel Lanbrek gobierna Nethfork como cónsul. Quien la conoce nota que tiene una silla en la sala en la que nadie más puede sentarse. Pertenece a la familia Lanbrek, mercaderes, y mantiene casa en el Centro administrativo con su hermano. Más que nada, quiere ver cómo todos los girasoles se vuelven hacia la mañana.
 
-Brenna Aldermir, una mujer de cuarenta y pocos, es la capitana de la ronda, a cargo del orden en Nethfork. Los Aldermir, su familia, son gente corriente. En su casa tiene a su esposo y dos hijos. Se fija en las botas de cada forastero antes que en su cara. Daría lo que fuera por atrapar a quien siempre se escurre.
+Entre quienes cuentan aquí está Asmira Ivosel, de 50 años, que vela por el orden de Nethfork como capitana de barrio. Anhela hacer un regalo demasiado grande para que el receptor pueda devolverlo. Los Ivosel, su familia, son gente de oficio. En su casa tiene a su hermano. Hay algo que conviene saber: prefiere zanjar una pelea hablando y odia que se lo agradezcan.
 
-Jorund Aldermir tiene 37 años y dirige el culto del Santuario de la Vela Abierta. Lo primero que se nota es que nunca acepta un regalo sin dar algo pequeño a cambio. Es el esposo de Brenna Aldermir, cabeza de la familia Aldermir. Se ha propuesto hacer las paces con algo que se dijo junto a un lecho de muerte.
+Conviene preguntar por Drumil Armoor, un hombre de unos cincuenta y cinco, que cuida el Santuario de la Vela Abierta y dirige allí las oraciones. Es de los Armoor, gente corriente. Vive en el Centro administrativo con dos hijos. Quien trata con él aprende pronto que se queda sentado mucho tiempo en silencio, y nadie se atreve a preguntar si duerme. Sueña con el día en que pueda guiar una procesión en la que todos caminen al mismo paso, por una vez.
 
-A los 33 años, Petra Dunmar es la bibliotecaria de la Lámpara Larga. Es de la familia Dunmar, gente de oficio, y comparte casa con su esposo. Es alguien que frota siempre el mismo botón de latón cuando la conversación se pone incómoda. Quiere pasar un día entero sin que nadie la moleste.
+Calder Ivosel (53) tiene a su cargo La Lámpara Larga como archivero. De él se dice que asegura notar el cambio de tiempo en la rodilla izquierda, y nunca se equivoca, solo se adelanta. Vive con la esperanza de poder silbar una melodía que haga sonreír a los desconocidos. Es el hermano de Asmira Ivosel, cabeza de la familia Ivosel.
 
-Lorna Nordrake lleva Las Nueve Linternas como tabernera. Es una mujer de cincuenta y pocos. Quien la conoce nota que nunca dice que no, solo «a ese precio, no». Los Nordrake, su familia, son gente de oficio. En su casa en el Distrito mercantil tiene a su esposo. Lo que más desea es cerrar la única cuenta que lleva años abierta.
+Lavenne Faldorn, una mujer de cincuenta y pocos, es tabernera y lleva El Cuervo Dorado. Tarde o temprano pretende recibir el último panal del año. Estrecha la mano de cada cliente con un apretón distinto, para ver quién se fija. La familia Faldorn, gente de oficio, es la suya, y bajo su techo en el Distrito mercantil tiene a una hija de 25 años.
 
-Telvira Zandrake, de 53 años, está al frente del Dedal Fino como albañil. Dice un precio y mira hacia otro lado, como si le diera apuro. Aspira a ganarse la confianza del cliente más duro de la región. Nació en la familia Zandrake, mercaderes. Vive sola, y el trabajo le ocupa todo el tiempo.
+Aquí vive Sabrel Zelvanik, de 53 años, que mantiene El Dedal Fino como albañil. Es, sobre todo, alguien que compra una baratija en cada lugar que atraviesa y nunca ha conservado ninguna. Encabeza a la familia Zelvanik, gente de oficio, y vive con su esposo y tres hijas. Aspira a poner una mesa tan hermosa que los invitados duden en sentarse.
 
-Jorel Seldrake, un hombre ya mayor, es el prelado de la Catedral de la Cosecha Suave. Lo primero que se nota es que nunca se le ve sin tinta en algún dedo. Es de la familia Seldrake, gente corriente, y comparte casa en el Barrio popular con un hijo de 43 años. Daría lo que fuera por responder a una duda que ha sobrevivido a todas las oraciones.
+Eldric Colvane es un hombre de cuarenta y tantos, y lleva la Catedral de la Cosecha Suave como obispo. Los Colvane, su familia, son gente corriente. Vive solo desde que una pareja de muchos años se marchó una primavera. Su casa está en el Barrio de artesanos. Es alguien que rodea el altar en sentido contrario los días de fiesta, «por variar». Ha decidido ver el gran cometa que prometían los viejos calendarios.
+
+Edrina Tavbrake ha visto pasar 55 inviernos y no tiene rango en Nethfork, pero, como juglaresa, se le hace caso igualmente. Vive con su padre, dentro de la familia Tavbrake, gente corriente. Nada le gustaría más que guardar una colección de cosas inútiles y querer a cada una. Nadie duda de que es la primera en abandonar una riña y la última en dejar de pensar en ella.
+
+Leofric Horsand tiene 61 años y no ejerce cargo oficial en Nethfork, aunque, como pintor, a menudo le piden consejo. Es difícil no darse cuenta de que se sobresalta cuando cae una bandeja, aunque suene lejos. Quiere entender del todo un solo refrán de un país extranjero. Nació en la familia Horsand, gente corriente, y vive en el Barrio de los templos con un hijo de 27 años y un nieto.
+
+Gadrissa Firdun, de 49 años, no tiene cargo en Nethfork, pero, como intermediaria, es a quien todos escuchan. Es esa clase de persona que cruza los brazos y, al darse cuenta, los pone a la espalda. Viene de la familia Firdun, gente de pocos recursos, y comparte su mesa con su esposo. Se ha propuesto ver una bestia rara que dicen que vive lejos de cualquier camino.
+
+Qualden Firdun no ocupa ningún cargo en Nethfork, pero, como viejo mendigo, es a quien todos acuden. Tiene 49 años. Daría lo que fuera por ser tomado por una persona corriente y alegrarse de ello. Es el esposo de Gadrissa Firdun, cabeza de la familia Firdun. Lo primero que se nota es que afirma haber conocido a todo personaje famoso de la región, y detalla sus costumbres.
+
+Telvira Granmere no lleva título en Nethfork, pero, como hija menor de una gran casa, habla en nombre de muchos. Es una mujer de treinta y pocos. Su hogar lo comparte con su esposo y dos hijas. Los Granmere son de sangre noble. Enseguida se aprende que tiene tres pares de anteojos y no se pone ninguno. Busca la manera de oír repicar a la vez todas las campanas de la comarca.
+
+Hunilde Quinness, con 30 años, no tiene mando oficial en Nethfork, pero, como estudiosa sin cátedra, su palabra pesa. Dicen que entrecierra los ojos ante la amabilidad, como ante una trampa. Lo que más desea es ganar la carrera a pie de la feria de primavera. Pertenece a la familia Quinness, gente corriente, y mantiene casa en el Barrio de artesanos con su esposo y dos hijos.
 
 FACCIONES:
-La Estrella Callada es una orden religiosa que dirige Jorund Aldermir, guardián del santuario. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.
+La Lámpara Fiel es una orden religiosa, y su líder es Drumil Armoor, guardián del santuario. No es la voz más fuerte ni la más débil. Los suyos trabajan para arreglar la vieja riña entre dos familias que no comparten banco. La Orden de la Alacena Vacía acusa a la Lámpara Fiel de hacer trampas y La Lámpara Fiel acusa a la Orden de la Alacena Vacía de mentir; las dos partes tienen algo de razón.
 
-Telvira Zandrake, albañil, dirige El Yunque Firme, un gremio de gente de oficio. Por ahora trabaja para obligar a los mercaderes a pagar el precio de siempre por la obra acabada. Cuenta con Petra Dunmar entre sus miembros. Es una de las voces más fuertes del lugar. La Veleta Roja y El Yunque Firme se intercambian favores en una cuenta que ninguno lleva del todo limpia.
+Telvira Granmere, hija menor de una gran casa, dirige La Sociedad del Juego de Pies, una escuela de duelistas. Por ahora trabaja para adiestrar a los hijos de los granjeros para defender sus propios campos. Es difícil sacar adelante algo en su contra. La Flauta Dorada guarda las llaves del almacén de la Sociedad del Juego de Pies en garantía de un préstamo. La Clave Vieja obtuvo la carta por la que La Sociedad del Juego de Pies había pagado.
 
-Al frente de la Veleta Roja, una liga de burgueses, está Lorna Nordrake, tabernera. Entre los suyos está Marek Tarravin. Quiere evitar que se acorten las viejas fiestas de la ciudad. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+El Martillo Callado es un gremio de gente de oficio. Su responsable es Sabrel Zelvanik, albañil. Aquí se decide poco sin escuchar su opinión. Espera impedir que los forasteros vendan género barato en el mercado.
 
-Hay lazos entre vecinos que todo el mundo conoce. Lorna Nordrake y Petra Dunmar llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Jorund Aldermir salió en defensa de Telvira Zandrake cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez. Marek Tarravin cree que Brenna Aldermir es la única persona que ve lo que necesita el lugar.
+La Flauta Dorada es un círculo de artistas y músicos. A su cabeza está Edrina Tavbrake, juglaresa. Leofric Horsand está entre sus miembros. Pretende impedir que los aprendices copien los mejores diseños del círculo. Tiene algo de influencia, lo bastante para hacerse notar.
+
+Lavenne Faldorn, tabernera, habla en nombre de la Clave Vieja, una liga de burgueses. Pocos han oído hablar de ella, y menos aún la toman en serio. No oculta que quiere que el sello de la ciudad solo se dé por voto del concejo.
+
+Al frente de la Orden de la Alacena Vacía, una liga de deudores, está Hunilde Quinness, estudiosa sin cátedra. Cuenta a Leofric Horsand y Qualden Firdun entre los suyos. Es una de las voces más pequeñas del lugar. Lo que busca es acudir en grupo a cada puerta donde se vaya a ejecutar un embargo.
+
+Hay lazos entre vecinos que todo el mundo conoce. Gadrissa Firdun se casó con la persona a quien cortejaba Lavenne Faldorn, y desde entonces no se hablan. Edrina Tavbrake perdió el anticipo de Qualden Firdun cuando se hundió un trato, y todavía no se lo ha devuelto. Hunilde Quinness escribió el verso con que todo el lugar canta aún la mala suerte de Calder Ivosel. Drumil Armoor y Sabrel Zelvanik cantan la misma voz en el coro, y cada cual cree que la otra persona desafina. Kirsel Lanbrek y Leofric Horsand quieren lo mismo para el lugar y han aprendido a pedirlo a la vez. Calder Ivosel y Edrina Tavbrake fueron muy cercanos hasta que discutieron por una cláusula de un testamento. Edrina Tavbrake debe a Leofric Horsand una suma considerable de un negocio que salió mal, y hacen como si fuera poca cosa. El perro de Telvira Granmere mordió a Calder Ivosel, y a Calder Ivosel le dijeron que fue culpa suya.
+
+FIESTAS Y COSTUMBRES:
+El Día de la Disputa (primavera): Los estudiosos de Nethfork discuten en público, en un entarimado de la plaza mayor, sobre cuestiones sacadas a suerte de un sombrero. La multitud vota con guijarros de colores, y el perdedor ha de llevar una corona de laurel de papel hasta la puesta de sol. Cada año se ocupa de todo Leofric Horsand (pintor).
+
+La Carrera de los Posaderos (verano): Los posaderos y cocineros de Nethfork corren por las calles con una bandeja llena en equilibrio, con una jarra y un huevo cocido. El primero que llega con todo intacto gana el derecho a colgar el rótulo del año sobre su puerta. Preside Gadrissa Firdun (intermediaria). Este año uno de los corredores es un tramposo conocido y la gente ya murmura.
+
+Los Talleres Abiertos (otoño): Durante un día todos los talleres de Nethfork abren sus puertas y dejan que cualquiera vea el trabajo. Los niños prueban el torno y el telar, los maestros enseñan sus secretos que no lo son, y se da un premio al banco mejor ordenado. El Martillo Callado fija el orden de la jornada. Este año un taller rival de fuera ha estado aceptando encargos y los maestros no los dejarán pasar por la puerta.
+
+Costumbres:
+- Los niños del pueblo piden un peaje por cruzar la calle los días de mercado: un guijarro, a pagar con una sonrisa. Pagado o no, una negativa se contesta con una rima que conoce toda la calle.
+- A los faroleros de Nethfork se les da una propina la primera noche del mes, y se considera mala suerte dejar una calle sin luz la noche siguiente. Algunos dicen que conocen todos los secretos de la ciudad.
 
 RUMORES:
-1. Un encargo rechazado en El Dedal Fino por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
+1. Un cliente dejó en El Dedal Fino un encargo a medias y una señal, y no ha vuelto, y las piezas las sigue terminando otra persona de noche.
 2. Entre las ofrendas que se dejan en el Santuario de la Vela Abierta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
-3. Una estantería de la biblioteca amanece reordenada cada noche, y los bibliotecarios juran que no la han tocado.
-4. Una petición con cien firmas de la Veleta Roja se ha perdido de camino al consejo.
-5. Dicen que La Estrella Callada espera a que Marek Tarravin cometa un error.
+3. Los bibliotecarios dicen que un lector pide un libro que no figura en el catálogo, y que cada vez la petición viene con distinta letra.
+4. Cada domingo Telvira Granmere, que dirige La Sociedad del Juego de Pies, envía a Kirsel Lanbrek una cesta de fruta, y la cesta vuelve vacía.
+5. Todos los miembros de la Orden de la Alacena Vacía llevaron ayer una cinta gris al templo, y los acreedores de los primeros bancos palidecieron.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+1. Un oficial que fue despedido las termina en secreto, porque el trabajo era diseño suyo y quiere verlo concluido. No pretende robar y firmaría la obra si se lo permitiesen. El taller quizá lo contrate si se le explica el asunto.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
-3. Un erudito al que vetaron la entrada se cuela de noche y deja mensajes cifrados a sus aliados en el orden de los libros; ese orden señala un manuscrito robado. Se puede atrapar al erudito, o unirse a la búsqueda del manuscrito.
-4. La Veleta Roja, que dirige Lorna Nordrake, quiere evitar que se acorten las viejas fiestas de la ciudad. Actúa alabando a los cargos en voz alta y vigilándolos en voz baja. No se perdió: alguien del consejo la retuvo. La Veleta Roja volverá a reunir las firmas, más furiosa. Quien dé con el culpable tendrá a ambas partes.
-5. No es cierto que La Estrella Callada quiera derribar a nadie: quiere poner fin a una enemistad entre dos familias antes de la próxima fiesta, y para ello necesita una decisión de Marek Tarravin, que aún no se ha decidido. Quien llegue antes a Marek Tarravin moldeará esa decisión, y Jorund Aldermir lo sabe.
+3. Una sociedad secreta de eruditos usa la petición como señal, para concertar reuniones entre las estanterías. El libro es una palabra clave. Los bibliotecarios no forman parte de ella, y uno ha empezado a escuchar a escondidas. La sociedad solo quiere que la dejen en paz.
+4. La fruta se come, pero las respuestas que deberían volver con la cesta no vuelven. Telvira Granmere quiere la ayuda de Kirsel Lanbrek para adiestrar a los hijos de los granjeros para defender sus propios campos y envía la misma oferta con una forma distinta cada semana. A Kirsel Lanbrek le divierte y aún no ha dicho que no.
+5. La Orden de la Alacena Vacía, que dirige Hunilde Quinness, quiere acudir en grupo a cada puerta donde se vaya a ejecutar un embargo. Actúa prestando una moneda del fondo a un miembro al borde de la ruina. Las cintas significan una huelga: nadie de la liga pagará una deuda hasta que se recorte el interés. La liga tiene miembros suficientes para ser peligrosa. Un prestamista que aceptara en silencio nuevas condiciones rompería la liga, y sería odiado.
 
 SECRETOS:
-- Marek Tarravin (cónsul): Nunca ha leído las leyes antiguas enteras.
-- Brenna Aldermir (capitana de la ronda): Dejó marchar una vez a alguien al que debía detener.
-- Jorund Aldermir (guardián del santuario): Cargó una vez con la culpa de un amigo y se arrepiente.
-- Petra Dunmar (bibliotecaria): Sabe quién empezó de verdad una vieja disputa, y no fue a quien se culpa.
-- Lorna Nordrake (tabernera): Juega más de lo que confiesa y pierde más de lo que juega.
-- Telvira Zandrake (albañil): Cobra de más, sin hacer ruido, a quien nunca comprueba.
-- Jorel Seldrake (prelado): Guarda la llave de una casa que no es suya.
+- Kirsel Lanbrek (cónsul): Lleva en una bolsita la semilla de un forastero y ha prometido plantarla donde nunca se encuentre.
+- Asmira Ivosel (capitana de barrio): Copió las últimas palabras de un amigo y las corrigió antes de leerlas a los vecinos reunidos.
+- Drumil Armoor (guardián del santuario): Movió de noche una piedra de lindero, y el vecino que perdió una parcela nunca lo supo.
+- Calder Ivosel (archivero): Hizo un pacto para librarse del próximo invierno cruel y no sabe qué ha ocupado su lugar.
+- Lavenne Faldorn (tabernera): Vende un objeto «de la suerte» sacado de la misma caja al triple de su precio, y lleva años haciéndolo.
+- Sabrel Zelvanik (albañil): Guarda todo recuerdo de amor que le han dado, por viejo que sea, y quema uno cada aniversario.
+- Eldric Colvane (obispo): Vende el mismo caballo, teñido de otro color cada vez, a cada forastero que pasa.
+- Edrina Tavbrake (juglaresa): Quebrantó una vez una regla de hospitalidad, y desde entonces tiene mala suerte en cada umbral.
+- Leofric Horsand (pintor): Lleva encima una carta que nadie ha podido entregar.
+- Gadrissa Firdun (intermediaria): Intervino una vez en una disputa y le dio las gracias el bando equivocado.
+- Qualden Firdun (viejo mendigo): Deja que un rival odiado dé por segura una herencia, para que siga trabajando.
+- Telvira Granmere (hija menor de una gran casa): Pasa moneda falsa en compras pequeñas, siempre en las mismas tres tiendas.
+- Hunilde Quinness (estudiosa sin cátedra): Guarda los ahorros de tres vecinos en una sola jarra, y se ha gastado una décima parte.
 
 FACCIONES EN ACCIÓN:
-- La Estrella Callada: actúa ayunando en público hasta que se oigan sus peticiones. Influencia 5 de 5.
-- El Yunque Firme: actúa pagando un pequeño fondo a los socios en apuros y pidiendo lealtad a cambio. Influencia 4 de 5.
-- La Daga Gris (oculta: una banda criminal), dirigida por Jorel Seldrake con Petra Dunmar. Quiere ocupar las casas vacías de las afueras. Actúa enterrando sus cosas en lugares de aspecto inocente. Influencia 4 de 5.
-- La Veleta Roja: actúa alabando a los cargos en voz alta y vigilándolos en voz baja. Influencia 3 de 5.
+- La Lámpara Fiel: actúa predicando sobre un vicio cada estación y descuidando los demás. Influencia 3 de 5.
+- La Sociedad del Juego de Pies: actúa organizando un combate de práctica entre dos viejos amigos para mostrar el camino. Influencia 4 de 5.
+- Los Huesos Rodantes (ocultos: un círculo de apostadores), dirigidos por Gadrissa Firdun. Quieren comprar un solar junto al camino donde los viajeros paran a probar suerte. Actúan mandando a los perdedores a casa con un trago y una palabra amable. Influencia 3 de 5.
+- El Martillo Callado: actúa dejando sin materiales ni clientes a un taller rebelde. Influencia 4 de 5.
+- El Resto Reformado (oculto: un grupo de herejes), dirigido por Calder Ivosel. Quiere sacar del distrito una copia oculta del libro. Actúa discutiendo los viejos puntos con jarras de cerveza. Influencia 2 de 5.
+- El Zorro Callado (oculto: una banda criminal), dirigido por Eldric Colvane. Quiere que un viajero rico pierda una fortuna a las cartas. Actúa dejando que se pierda por el camino la mercancía de un rival. Influencia 5 de 5.
+- La Flauta Dorada: actúa guardando un barril de sidra para cada ensayo largo. Influencia 2 de 5.
+- La Clave Vieja: actúa enviando a sus jóvenes a aprender leyes. Influencia 1 de 5.
+- La Orden de la Alacena Vacía: actúa prestando una moneda del fondo a un miembro al borde de la ruina. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: La Daga Gris ocupa su lugar de reunión en las condiciones que fijó La Estrella Callada.
-- Chantaje: Jorel Seldrake guardó la nota que Brenna Aldermir escribió con rabia y la saca a relucir cuando una votación anda reñida.
+- Alianza: El Martillo Callado y Los Huesos Rodantes redactaron una sola petición, y cada cual firmó primero en su copia.
+- Deuda: El Zorro Callado compró el derecho a usar el emblema del Resto Reformado y lo paga cada año.
+- Chantaje: Eldric Colvane tiene el diario del cónyuge difunto de Asmira Ivosel, donde constan cosas que es mejor no nombrar.
+- Viejo rencor: Telvira Granmere dejó su puesto sin vigilancia la noche en que robaron una de las salas de la Orden de la Alacena Vacía.
+- Chantaje: Eldric Colvane encontró el plan que Telvira Granmere trazó para marcharse con el fondo común, y vende su silencio por meses.
+
+VERDAD DE LAS LEYENDAS:
+- La Lámpara Larga: Es verdad a medias: algo parecido ocurrió, pero se contó primero sobre otro lugar, y los viajeros lo adaptaron a la Lámpara Larga hace mucho.
+- El Cuervo Dorado: Los miembros de la Sociedad del Juego de Pies cuentan la historia siempre que pueden, para que nadie pregunte para qué usan en realidad el Cuervo Dorado.
+- El Dedal Fino: La verdad avergonzaría a los antepasados de Kirsel Lanbrek, que hicieron lo que la leyenda achaca a otra persona, y la familia ha pagado discretamente varios silencios.
+- Santuario de la Vela Abierta: El único relato escrito lo guarda un encuadernador de Nethfork, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
+- Catedral de la Cosecha Suave: Los miembros de la Sociedad del Juego de Pies lo inventaron el invierno en que necesitaban nuevos reclutas, y los primeros reclutas fueron quienes aseguraron haberlo visto.
+
+LO QUE NO CUENTA EL COMERCIO:
+- Los precios se pactan en privado entre gente del Zorro Callado antes de que abra el mercado.

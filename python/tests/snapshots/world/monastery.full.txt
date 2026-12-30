@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                1234567890069
-  Content:             1
   Location:            Forest
   Size:                Large
   Age:                 Established
@@ -75,67 +74,201 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Patient Lock (Bank)
-      A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.
-      It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.
+      Papers are never thrown away but folded into boats and stacked in the cellar.
+      A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.
     - The Dusty Wheel (Guides)
-      A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.
-      A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.
-    - Temple of the Faithful Dawn (Temple)
-      Visitors are asked to say one true thing aloud before entering, and the priest never comments on it.
-      A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says. Its keepers follow Colonese Religion, which honours Flavia, The Pure.
+      A journey is not sold until the traveller has walked once round the building, to test their boots.
+      An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.
+    - Temple of the Gentle Lamp (Temple)
+      Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year.
+      Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Brenna Kasmoor, mayor (woman, 59 years): rules
-      laughs a moment late, as if the joke had to travel first; wants to put an unfair rule right without admitting it was unfair
-    - Nessa Valmoor, captain of the guard (woman, 30 years): keeps order
-      speaks of herself in the third person when annoyed; wants to see a younger recruit do the job better
-    - Merrin Roslane, keeper of the shrine (woman, 34 years): leads worship
-      speaks softly and expects to be heard at the back; wants to be heard by somebody who does not believe
-    - Ottilie Brekmor, banker (woman, 42 years): runs a place
+    - Ivrisa Danovik, burgomaster (woman, 52 years): rules
+      plays chess with a servant on the first day of each season and always loses on purpose; wants to be given a hint about a decision that cannot be made by reason
+    - Karsa Zordell, gate captain (woman, 36 years): keeps order
+      wears a whistle on a cord and has been heard to blow it only once; wants to see her name carved on something that will last
+    - Lavenne Tirdorn, warden (woman, 30 years): leads worship
+      sits very long in silence, and nobody dares ask if she sleeps; wants to build a drum so deep that it can be felt in the ground
+    - Corbin Tirdorn, ledger keeper (man, 60 years): runs a place
       The Patient Lock
-      sharpens a small knife while listening and never uses it; wants to see the business grow beyond a single house
-    - Derrin Bramvik, guide (woman, 44 years): runs a place
+      runs from bees, wasps and honest compliments; wants to ship a load of goods by river and have it arrive dry
+    - Kalvira Yarrin, tracker (woman, 40 years): runs a place
       The Dusty Wheel
-      goes about with a dog at her heel that nobody has ever heard bark; wants to leave behind the memory of one good deed
-    - Yorric Casvane, priest (man, 61 years): runs a place
-      The Temple of the Faithful Dawn
-      kneels easily, to the young and to the old as readily as in prayer; wants to take one long rest somewhere warm
+      owns a very good knife and a very bad story about how she got it; wants to be paid in full for a job that was done years ago
+    - Derric Zordell, steward (man, 37 years): runs a place
+      The Temple of the Gentle Lamp
+      scatters grain on the steps for sparrows, as a sacrament of its own; wants to teach by example for a whole year and never preach once
+    - Neresse Uskovel, minstrel (woman, 43 years): informal leader
+      keeps a dish of small coins by the door, for whoever needs one; wants to find the first wild strawberries of the summer
+    - Bonira Sarmark, sellsword captain (woman, 52 years): informal leader
+      never lets a younger recruit carry the heavier pack; wants to find out what a sealed letter says
+    - Mirana Gorkell, carter (woman, 39 years): informal leader
+      asks every visitor to tell of their home road and compares it to ours, unfavourably; wants to give a stranger the best seat by the fire
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Kasmoor (merchant)
-        Brenna Kasmoor, 59: head of the family
-        Orrin Kasmoor, 56: brother
-    - Valmoor (common)
-        Nessa Valmoor, 30: head of the family
-        Elvane Valmoor, 50: mother
-    - Roslane (craft)
-        Merrin Roslane, 34: head of the family
-        Barrel Roslane, 35: husband
-        Lorcan Roslane, 59: father
-        Evanne Roslane, 17: daughter
-    - Brekmor (merchant)
-        Ottilie Brekmor, 42: head of the family
-        Gerrin Brekmor, 26: son
-    - Bramvik (craft)
-        Derrin Bramvik, 44: head of the family
-        came here alone and has no family in the settlement
-    - Casvane (poor)
-        Yorric Casvane, 61: head of the family
-        Berit Casvane, 59: wife
+    - Danovik (craft)
+        Ivrisa Danovik, 52: head of the family
+        Calrek Danovik, 47: husband
+        Zelmira Danovik, 16: daughter
+    - Zordell (craft)
+        Karsa Zordell, 36: head of the family
+        Derric Zordell, 37: husband
+        Rilan Zordell, 12: son
+        Vedrine Zordell, 8: daughter
+        Orrin Zordell, 7: son
+    - Tirdorn (noble)
+        Lavenne Tirdorn, 30: head of the family
+        Corbin Tirdorn, 60: father
+    - Yarrin (merchant)
+        Kalvira Yarrin, 40: head of the family
+        Dervisa Yarrin, 32: sister
+    - Uskovel (poor)
+        Neresse Uskovel, 43: head of the family
+        Tavo Uskovel, 47: husband
+    - Sarmark (common)
+        Bonira Sarmark, 52: head of the family
+        Ubrina Sarmark, 78: mother
+    - Gorkell (poor)
+        Mirana Gorkell, 39: head of the family
+        Lorcan Gorkell, 41: husband
+        Rafelle Gorkell, 14: daughter
+        Ronan Gorkell, 7: son
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Old Key (company of merchants; influence 4 of 5): led by Ottilie Brekmor
-      Members: Brenna Kasmoor
-      Aim: have the tolls lowered for its own caravans
+    - The Hands That Catch (circle of midwives and wise women; influence 2 of 5): led by Lavenne Tirdorn
+      Aim: keep the secrets of every family whose children the circle has delivered
+    - The White Chisel (guild of craftsfolk; influence 4 of 5): led by Derric Zordell
+      Aim: win the goodwill of the townsfolk after a scandal of bad work
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Alliance: Brenna Kasmoor - Merrin Roslane
-    - Old grudge: Derrin Bramvik - Nessa Valmoor
-    - Alliance: Ottilie Brekmor - Yorric Casvane
+    - Loyalty: Karsa Zordell > Kalvira Yarrin
+    - Loyalty: Mirana Gorkell > Neresse Uskovel
+    - Rivalry: Derric Zordell - Lavenne Tirdorn
+    - Loyalty: Corbin Tirdorn > Kalvira Yarrin
+    - Debt: The Hands That Catch > The White Chisel
+    - Rivalry: Derric Zordell - Neresse Uskovel
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Dressing of the Old Tree (spring)
+      The oldest tree near Vigdiszar is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch.
+      Lavenne Tirdorn (warden) opens it and keeps order.
+    - The Day of Crowns (summer)
+      Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair.
+      It is organised by The Hands That Catch.
+    - The Day of Grandmother Ash (autumn)
+      The guild of Vigdiszar parades its banner and its tools behind a figure of its patron, Grandmother Ash, and ends the day with a banquet in its hall. New masters are presented to the people, and the best piece of work of the year is shown in the square.
+      On the day, the last word belongs to the members of The White Chisel.
+
+  Customs (2):
+    - When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.
+    - Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Patient Lock
+      A fire began in the Patient Lock one dry night and burned until dawn. Some swear that a brotherhood that nobody names aloud started it, and others that the very same hands put it out; the tellers have never agreed. An iron key hangs on a nail in the Patient Lock. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. The dispute went to court and dragged on so long that both sides died of old age before it closed.
+      Told today: Sweethearts tie a ribbon to the railing beside the Patient Lock, and a knot made there is thought to hold longer than any promise.
+    - The Dusty Wheel
+      A sickness came to Vigdiszar in a year of late frost, and the first house to fall ill stood next to the Dusty Wheel. A priest of Flavia, The Pure who had lost their faith alone walked in and out of the sick houses and never caught it. At dusk the shadow of the Dusty Wheel falls in the wrong direction, and the old people say one should not stand in it. A priest of Flavia, The Pure who had lost their faith blessed the place before going, and since then it has never been robbed, flooded or burned.
+      Told today: The cats of Vigdiszar are said to know what really happened and to be unwilling to say it, which is no different from any other cat.
+    - Temple of the Gentle Lamp
+      The sermon the first lord of Vigdiszar gave at the Temple of the Gentle Lamp was judged heretical, and they were told to recant. They recanted every word, using exactly the same words, and nobody noticed. A lantern hangs by the door of the Temple of the Gentle Lamp that has never needed oil. Nobody lights it, and it goes out only when a stranger is on the road to Vigdiszar. A small memorial was set up near the Temple of the Gentle Lamp, and it is kept clean by people who could not say why.
+      Told today: Nobody turns their back on the Temple of the Gentle Lamp when passing it at night, not even those who say they do not believe.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 lamp = 10 candles = 100 wicks
+    Food and drink:
+    - A loaf of bread: 2 wicks
+    - A basket of fresh fish: 7 wicks
+    - A plain meal: 7 wicks
+    - A good meal: 3 candles and 5 wicks (dear: the place is rich)
+    - A mug of ale: 5 wicks
+    - A bottle of wine: 2 candles and 5 wicks (dear: the place is rich)
+    - A bottle of fine wine: 8 lamps (dear: the place is rich)
+    - A waterskin of clean water: 2 wicks
+    Lodging:
+    - A bed in the common room: 13 wicks (dear: the place is rich)
+    - A private room: 6 candles and 5 wicks (dear: the place is rich)
+    - A night's stabling for a horse: 9 wicks
+    - A hot bath: 6 wicks (dear: the place is rich)
+    Travel:
+    - A riding horse: 66 lamps
+    - A mule: 9 lamps and 5 candles (dear: the place is rich)
+    - A cart: 18 lamps and 5 candles (dear: the place is rich)
+    Arms and gear:
+    - A dagger: 2 lamps and 4 candles (dear: the place is rich)
+    - A sword: 18 lamps and 5 candles (dear: the place is rich)
+    - A bow: 17 lamps and 5 candles
+    - A shield: 12 lamps (dear: the place is rich)
+    - A shirt of mail: 61 lamps (dear: the place is rich)
+    - Fifty feet of rope: 1 lamp and 1 candle
+    - A lantern: 3 lamps and 6 candles (dear: the place is rich)
+    - A bundle of firewood: 3 wicks (cheap: the forest is at the door)
+    Services:
+    - A visit from a healer: 1 lamp and 2 candles (dear: the nearest healer lives far off)
+    - A letter written by a scribe: 18 wicks
+    - A guide for a day: 1 lamp
+    - A messenger to the next town: 7 candles (dear: the place is rich)
+    - A lawyer for one case: 4 lamps and 1 candle (dear: the place is rich)
+    - A hired hand for a day: 2 candles and 5 wicks (dear: the place is rich)
+    - A hired sword for a day: 4 lamps and 4 candles (dear: the place is rich)
+    Made here:
+    - A candle for the shrine: 2 wicks
+    - A load of timber: 1 lamp and 2 candles (dear: the place is rich)
+  Market days:         On the third day of every week
+  Where:               In the main square
+  Sold most:           Candles, relics and food for pilgrims; timber and game
+  Great fair:          A great fair is held every year with The Day of Grandmother Ash (autumn)
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Candles: the workshops turn them out to order; most of them end up sold to a city several days off.
+    - Wood: the woods around supply it, a stand at a time; loaded carts take the road to the nearest market town every few days.
+    - Incense: the dealers speak of it in whispers and in grades; once the trail is dry, packers set out to the clearings deeper in the woods.
+    Buys:
+    - Wine: carts bring it by road from the villages round about.
+    - Arms: nobody here makes enough, so more come from the clearings deeper in the woods.
+    Trade note:
+    - By charter, no stranger sells retail here without the leave of the White Chisel.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Crisp nettle tart
+      Made with carrot and a little mushroom; every family swears its own way is the right one.
+    - Wild boar haunch on the spit
+      Flavoured with mushroom, finished with carrot; eaten standing up, between one job and the next.
+    - Vigdiszar egg salad
+      With bean and garlic; the eldest at the table gets the first helping during the Day of Grandmother Ash.
+    - Parsnip roast cooked in the embers
+      Coarse salt and plenty of juniper go into it; a dish of the good houses, served on their best plates.
+    What people drink:
+    - Spiced root beer
+      Fizzy, peppery and barely alcoholic; kept by for visitors.
+      A mug costs 5 wicks.
+    - White wine
+      Dry and pale, cooled in the well when possible; shared from one jug at the table; it comes from elsewhere, so it is not cheap.
+      A bottle costs 2 candles and 5 wicks.
+    Taverns and inns:
+    - The Ram's Lantern (tavern)
+      House speciality: Crisp pear cake. Nothing but blackberry, honey and patience.
+      Anyone with a coin and a story.
+      A meal here: 7 wicks.
+    - The Door Below (inn)
+      House speciality: Black ale. Heavy and bitter, a meal in itself.
+      Pilgrims who fast by day and make up for it by night.
+      A meal here: 7 wicks.
+    At table:
+    - Among the Durinn, the eldest is served first and nobody starts until they do.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -147,9 +280,9 @@ SPECIALTY: Religious - Spiritual center
 
 This large villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
-Vigdiszar belongs to the Vician Theocracy. It lies in Vigdiszar Parish, and the country around it is temperate deciduous forest. Its people are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. Vicia is wary of Blesia and Runjord.
+Vigdiszar is part of the Vician Theocracy. It is found in Vigdiszar Parish, and the country around it is temperate deciduous forest. The folk here are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. In its dealings with its neighbours, Vicia is suspicious of Blesia and Runjord.
 
-It has no walls. No map of its streets and buildings exists, so they are left to the storyteller.
+It has no walls. Its streets and buildings have no map, so they are left to the storyteller.
 
 COMMUNITY:
 - Visitor Flow: Moderate - Regular flow
@@ -167,54 +300,90 @@ Services: Guides
 Worship: Shrine, Temple
 
 NOTABLE PLACES:
-The Patient Lock, a bank, deserves a mention. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. It is said that the vault holds a pledge so old that nobody remembers who gave it or what it was meant to secure.
+Not to be missed is The Patient Lock, a bank. Papers are never thrown away but folded into boats and stacked in the cellar. A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.
 
-The Dusty Wheel is a guides' lodge. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. A party once set off with the most careful plans and returned a month early, carrying a goat and no explanation.
+The Dusty Wheel is a guides' lodge. A journey is not sold until the traveller has walked once round the building, to test their boots. An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.
 
-Visitors will hear of the Temple of the Faithful Dawn. Visitors are asked to say one true thing aloud before entering, and the priest never comments on it. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says. Its keepers follow Colonese Religion, which honours Flavia, The Pure.
+The Temple of the Gentle Lamp deserves a mention. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.
 
 PEOPLE:
-Brenna Kasmoor, 59, is the mayor of Vigdiszar. Those who meet her notice that she laughs a moment late, as if the joke had to travel first. She hopes to put an unfair rule right without admitting it was unfair. She comes from the Kasmoor family, merchants, and shares a home with her brother.
+Ivrisa Danovik is the burgomaster who answers for Vigdiszar. She has lived 52 years. One learns quickly that she plays chess with a servant on the first day of each season and always loses on purpose. She would like nothing better than to be given a hint about a decision that cannot be made by reason. The Danovik family, craftsfolk, is her own, and she has her husband and a 16-year-old daughter under her roof.
 
-Nessa Valmoor, a woman in her early thirties, is the captain of the guard, in charge of keeping order in Vigdiszar. Her people, the Valmoor family, are common folk. At home she has her mother. She speaks of herself in the third person when annoyed. She would give a great deal to see a younger recruit do the job better.
+At 36, Karsa Zordell watches over the order of Vigdiszar as a gate captain. She comes of the Zordell family, craftsfolk, and shares her table with her husband and three children. She is determined to see her name carved on something that will last. Nobody doubts that she wears a whistle on a cord and has been heard to blow it only once.
 
-Merrin Roslane leads the worship of Vigdiszar as a keeper of the shrine, and is 34 years old. The first thing you notice is that she speaks softly and expects to be heard at the back. She was born into the Roslane family, craftsfolk, and lives with her husband, her father and a 17-year-old daughter. She is determined to be heard by somebody who does not believe.
+Lavenne Tirdorn, a woman in her early thirties, leads the worship of Vigdiszar as a warden. She lives in hope of being able to build a drum so deep that it can be felt in the ground. It is hard to miss that she sits very long in silence, and nobody dares ask if she sleeps. She is the head of the Tirdorn family, of noble stock, and has her father at home.
 
-At 42, Ottilie Brekmor is the banker of The Patient Lock. She comes from the Brekmor family, merchants, and shares a home with a 26-year-old son. She is someone who sharpens a small knife while listening and never uses it. She wants to see the business grow beyond a single house.
+Among those who matter here is Corbin Tirdorn, 60, who runs The Patient Lock as a ledger keeper. He is the father of Lavenne Tirdorn, who heads the Tirdorn family. People say that he runs from bees, wasps and honest compliments. He hopes to ship a load of goods by river and have it arrive dry.
 
-Derrin Bramvik runs The Dusty Wheel as a guide. She is a woman in her mid-forties. Those who meet her notice that she goes about with a dog at her heel that nobody has ever heard bark. Her people, the Bramvik family, are craftsfolk. She came here alone and has no family in the settlement. What she wants most is to leave behind the memory of one good deed.
+Kalvira Yarrin has seen 40 winters, and looks after The Dusty Wheel as a tracker. She wants to be paid in full for a job that was done years ago. She leads the Yarrin family, merchants, and lives with her sister. The first thing you notice is that she owns a very good knife and a very bad story about how she got it.
 
-Yorric Casvane, 61, is in charge of the Temple of the Faithful Dawn as a priest. He kneels easily, to the young and to the old as readily as in prayer. He hopes to take one long rest somewhere warm. He was born into the Casvane family, people of little means, and lives with his wife.
+Derric Zordell (37) is in charge of the Temple of the Gentle Lamp as a steward. There is one thing to know: he scatters grain on the steps for sparrows, as a sacrament of its own. He dreams of the day he can teach by example for a whole year and never preach once. He is the husband of Karsa Zordell, who heads the Zordell family.
+
+Neresse Uskovel is a woman in her early forties, and holds no title in Vigdiszar, but as a minstrel is the one people listen to. She would give a great deal to find the first wild strawberries of the summer. She is the sort who keeps a dish of small coins by the door, for whoever needs one. She belongs to the Uskovel family, people of little means, and keeps a household with her husband.
+
+Bonira Sarmark wears no title in Vigdiszar, yet as a sellsword captain speaks for many. She is a woman in her early fifties. It is said of her that she never lets a younger recruit carry the heavier pack. She keeps her home with her mother. The Sarmark family are common folk. She longs to find out what a sealed letter says.
+
+Mirana Gorkell, 39, holds no office in Vigdiszar, though as a carter she is often asked for advice. Her people, the Gorkell family, are people of little means. At home she has her husband and two children. She asks every visitor to tell of their home road and compares it to ours, unfavourably. She means to give a stranger the best seat by the fire.
 
 FACTIONS:
-The Old Key is a company of merchants, led by Ottilie Brekmor, a banker. Little is decided here without hearing it. Its declared aim is to have the tolls lowered for its own caravans. Brenna Kasmoor is one of its people.
+The Hands That Catch, a circle of midwives and wise women, takes its lead from Lavenne Tirdorn, a warden. It makes itself heard in a small way. For now it is working to keep the secrets of every family whose children the circle has delivered. The Hands That Catch promised The White Chisel a share of any inheritance it receives, and a will has just been read.
 
-Some ties between neighbours are common knowledge. Brenna Kasmoor and Merrin Roslane were both passed over for the same post and agreed that it would not happen again. Derrin Bramvik has not forgiven Nessa Valmoor for a harsh word said at a funeral. Ottilie Brekmor spoke up for Yorric Casvane when nobody else would, and he has returned the favour more than once.
+The White Chisel answers to Derric Zordell, a steward. It is a guild of craftsfolk. Its stated purpose is to win the goodwill of the townsfolk after a scandal of bad work. It is a force to be reckoned with in the settlement.
+
+Some ties between neighbours are common knowledge. Karsa Zordell has worked beside Kalvira Yarrin for twenty years and never taken a day off without asking leave. Mirana Gorkell has volunteered for every job that Neresse Uskovel disliked giving out. Derric Zordell and Lavenne Tirdorn both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Corbin Tirdorn walked to the next valley to fetch a healer for a child of Kalvira Yarrin. Derric Zordell and Neresse Uskovel keep orchards on either side of a hedge and compete for the first ripe fruit of the year.
+
+FESTIVALS AND CUSTOMS:
+The Dressing of the Old Tree (spring): The oldest tree near Vigdiszar is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch. Lavenne Tirdorn (warden) opens it and keeps order.
+
+The Day of Crowns (summer): Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair. It is organised by The Hands That Catch.
+
+The Day of Grandmother Ash (autumn): The guild of Vigdiszar parades its banner and its tools behind a figure of its patron, Grandmother Ash, and ends the day with a banquet in its hall. New masters are presented to the people, and the best piece of work of the year is shown in the square. On the day, the last word belongs to the members of The White Chisel.
+
+Customs:
+- When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.
+- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.
 
 RUMOURS:
-1. A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.
-2. Someone paid at The Patient Lock a debt written down generations ago, in the name of a family that no longer exists.
-3. The faithful say Merrin Roslane has changed the order of the service, and nobody dares ask why.
+1. The guides of The Dusty Wheel have begun to ask every traveller the same question: "Which way did you come?" and write down the answer.
+2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.
+3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. She is a runaway apprentice who steals only to buy back her younger brother's indenture from a cruel master. She will return everything if that debt is cancelled. The master has heard of her and is paying someone to catch her, and he will not ask first.
-2. The payer is the last survivor of the family, under a false name. The receipt cancels a lien on ruined land that a noble now holds, and the noble's agents will pay well for it or for the payer's silence. Escort the survivor to court, or sell the receipt.
-3. Merrin Roslane wants to be heard by somebody who does not believe, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Merrin Roslane will lose the faithful's trust.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
+2. It is a lonely night watchman who follows people to see them home safely, and who whistles so as not to startle them. He is painfully shy. He has also seen things on his rounds, and could name a thief if someone made him feel welcome.
+3. The notebook holds the small debts of everybody on the street, in order that Bonira Sarmark can arrange who owes whom. It is more kindness than threat. If the notebook is read, however, it will look like a threat.
 
 SECRETS:
-- Brenna Kasmoor (mayor): Has never read the old laws in full.
-- Nessa Valmoor (captain of the guard): Knows who was behind an old case and has told nobody.
-- Merrin Roslane (keeper of the shrine): Once forged a signature and was never found out.
-- Ottilie Brekmor (banker): Quietly overcharges whoever never checks.
-- Derrin Bramvik (guide): Is terrified of deep water.
-- Yorric Casvane (priest): Gave a blessing he did not mean.
+- Ivrisa Danovik (burgomaster): Shares a secret with a rival, and neither dares to be the first to reveal it.
+- Karsa Zordell (gate captain): Acts fiercer than she is, and has never struck anyone.
+- Lavenne Tirdorn (warden): Keeps the bones of a small beast under the bed, for luck, and does not remember why.
+- Corbin Tirdorn (ledger keeper): Hides the goods of an outlaw in a warehouse and has been paid in advance.
+- Kalvira Yarrin (tracker): Has been rehearsing for a role in the midsummer play, and is dreadful, and the cast dare not tell her.
+- Derric Zordell (steward): Shares the shrine with an outcast that nobody else will see and says that the person is his cousin.
+- Neresse Uskovel (minstrel): Has been quietly selling parts of an inherited house, room by room.
+- Bonira Sarmark (sellsword captain): Sells the army's surplus on the quiet, a little at a time.
+- Mirana Gorkell (carter): Cast a minor curse in anger and now cannot find a way to lift it.
 
 FACTIONS AT WORK:
-- The Old Key: works by trading only through its own trusted agents. Influence 4 of 5.
-- The Steady Raven (hidden: a band of criminals), led by Derrin Bramvik with Yorric Casvane. It wants to find out who has been informing on its shipments. It works by paying small debts for the desperate and collecting later. Influence 4 of 5.
+- The Hands That Catch: works by meeting every new moon at the oldest member's kitchen table. Influence 2 of 5.
+- The White Chisel: works by raising its favourites to the top rank before they have earned it. Influence 4 of 5.
+- The Golden Mask (hidden: a band of criminals), led by Kalvira Yarrin with Corbin Tirdorn. It wants to collect the debts that moneylenders will not chase themselves. It works by drawing up debts in names that cannot be traced. Influence 4 of 5.
+- The False Bottom (hidden: a ring of smugglers), led by Mirana Gorkell with Karsa Zordell. It wants to bribe a customs officer who has begun to count too carefully. It works by splitting a large cargo among many small carts. Influence 3 of 5.
 
 SECRET RELATIONS:
-- Old grudge: The Old Key and The Steady Raven parted ways long ago, and each side tells it differently.
-- Rivalry: Ottilie Brekmor once refused The Steady Raven a favour in public, and it has not forgotten.
+- Old grudge: The False Bottom remembers the day The Hands That Catch turned its members out of a hall rented in good faith.
+- Alliance: The Golden Mask and The White Chisel pay one offering to the temple between them, and the priests have stopped asking who gave more.
+- Blackmail: Bonira Sarmark knows that Ivrisa Danovik forged a signature on a will, and mentions it whenever it is useful.
+
+FESTIVAL HOOKS:
+- The Dressing of the Old Tree: This year a woodcutter has marked the old tree for felling and counts on the crowd looking elsewhere.
+
+LEGEND TRUTHS:
+- The Patient Lock: Members of the White Chisel tell the story at every chance, so that nobody asks what they really use the Patient Lock for.
+- The Dusty Wheel: It began as a prank by three children, who are now among the oldest people in Vigdiszar and have never admitted it.
+- Temple of the Gentle Lamp: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
+
+TRADE SECRETS:
+- Prices are settled in private by people of the Golden Mask before the market opens.
 
 ==========================================================================================

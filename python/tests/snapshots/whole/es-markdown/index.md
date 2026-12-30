@@ -13,7 +13,7 @@
 ## Blesia
 
 - **Forma de gobierno:** monarquía (imperio)
-- **Relaciones:** Tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.
+- **Relaciones:** Mantiene un trato cordial con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y hace la guerra a Rhaesh Mahrisi.
 
 ### Condica
 
@@ -28,7 +28,7 @@
 ## Launland
 
 - **Forma de gobierno:** monarquía (reino)
-- **Relaciones:** Es rival de Rhaesh Titi y ejerce el señorío sobre Jimarhaesh y Oxshire.
+- **Relaciones:** Compite con Rhaesh Titi y tiene bajo su señorío a Jimarhaesh y Oxshire.
 
 ### Houndshire
 
@@ -65,7 +65,7 @@
 ## Vicia
 
 - **Forma de gobierno:** teocracia
-- **Relaciones:** Desconfía de Blesia y Runjord.
+- **Relaciones:** Recela de Blesia y Runjord.
 
 ### Humile Forum
 

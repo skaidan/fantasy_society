@@ -2,7 +2,6 @@
   "settlement_type": "city",
   "name": "Midcourt",
   "seed": 1,
-  "content": 1,
   "location": {
     "label": "Crossroads",
     "description": ""
@@ -154,8 +153,8 @@
         "es": "El Casco Seguro"
       },
       "trait": {
-        "en": "A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there.",
-        "es": "En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí."
+        "en": "A stone mounting block carved with strange runes stands in the yard, and the runes seem to change with the weather.",
+        "es": "Un poyo de piedra para montar, tallado con runas extrañas, se alza en el patio, y las runas parecen cambiar con el tiempo."
       },
       "story": {
         "en": "A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.",
@@ -170,460 +169,698 @@
         "es": "La Vela Cuidadosa"
       },
       "trait": {
-        "en": "Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.",
-        "es": "Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta."
+        "en": "Every letter is signed twice, once with the customer's name and once with a tiny drawing of the scribe's hand.",
+        "es": "Cada carta se firma dos veces, una con el nombre de quien encarga y otra con un dibujito de la mano de quien escribe."
       },
       "story": {
-        "en": "A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.",
-        "es": "Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella."
+        "en": "A story says that the first letter ever written here is still being answered, and the reply is not yet finished.",
+        "es": "Cuenta una historia que la primera carta escrita aquí aún se está contestando, y que la respuesta no ha terminado."
       }
     },
     {
       "kind": "Tinker",
       "group": "shop",
       "name": {
-        "en": "The Steady Thimble",
-        "es": "El Dedal Firme"
+        "en": "The Steady Plane",
+        "es": "El Cepillo Firme"
       },
       "trait": {
-        "en": "The maker will not take a commission without first being told who it is for and what they are like.",
-        "es": "Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona."
+        "en": "The window is stacked with samples in order of difficulty, and the hardest, at the top, has never been sold.",
+        "es": "La ventana está llena de muestras ordenadas por dificultad, y la más difícil, arriba del todo, nunca se ha vendido."
       },
       "story": {
-        "en": "A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.",
-        "es": "Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo."
+        "en": "A piece made here is said to carry a small mistake on purpose, since perfection is thought to be the privilege of other things.",
+        "es": "Se dice que cada pieza hecha aquí lleva un pequeño error a propósito, pues se cree que la perfección es privilegio de otras cosas."
       }
     },
     {
       "kind": "Bank",
       "group": "shop",
       "name": {
-        "en": "The Golden Scale",
-        "es": "La Balanza Dorada"
+        "en": "The Silver Ledger",
+        "es": "El Libro Plateado"
       },
       "trait": {
-        "en": "A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.",
-        "es": "Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten."
+        "en": "Receipts are written in two colours of ink, and the owner is proud of knowing which shade belongs to which year.",
+        "es": "Los recibos se escriben con dos colores de tinta, y quien lleva el banco se enorgullece de saber qué tono corresponde a cada año."
       },
       "story": {
-        "en": "A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.",
-        "es": "Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer."
+        "en": "A tall clock in the hall is told to run slow whenever a bad loan is about to be made.",
+        "es": "Se cuenta que un reloj alto del vestíbulo se atrasa cuando está a punto de concederse un mal préstamo."
       }
     },
     {
       "kind": "Shrines",
       "group": "worship",
       "name": {
-        "en": "Shrine of the Two Lamps",
-        "es": "Santuario de las Dos Lámparas"
+        "en": "Shrine of the Forgotten Stone",
+        "es": "Santuario de la Piedra Olvidada"
       },
       "trait": {
-        "en": "Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.",
-        "es": "Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara."
+        "en": "A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season.",
+        "es": "Una cuerda de hierba trenzada lo rodea, y se renueva al cambiar cada estación."
       },
       "story": {
-        "en": "Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.",
-        "es": "Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones."
+        "en": "A single stone from the shrine was taken to a far country once, and the thief's letter of apology, along with the stone, came back by post a year later.",
+        "es": "Una vez se llevaron una piedra del santuario a un país lejano, y la carta de disculpas de quien la tomó llegó, junto con la piedra, un año después."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "odelle-ovenmoor",
-        "name": "Odelle Ovenmoor",
-        "gender": "f",
-        "age": 59,
-        "family": "family-ovenmoor",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "signs with a flourish that takes longer than the decision itself",
-          "es": "firma con un garabato que lleva más tiempo que la propia decisión"
-        },
-        "motivation": {
-          "en": "put an unfair rule right without admitting it was unfair",
-          "es": "corregir una norma injusta sin admitir que lo era"
-        },
-        "secret": {
-          "en": "hid a mistake of her own behind the cover of tradition",
-          "es": "ocultó un error propio bajo la excusa de la tradición"
-        },
-        "district": 4,
-        "place": null
-      },
-      {
-        "id": "carine-yenbrek",
-        "name": "Carine Yenbrek",
-        "gender": "f",
-        "age": 41,
-        "family": "family-yenbrek",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "goes out alone at dawn and pretends it is a secret",
-          "es": "sale a pasear al amanecer sin compañía y finge que es un secreto"
-        },
-        "motivation": {
-          "en": "keep a garden alive through one bad year",
-          "es": "mantener vivo un jardín durante un año malo"
-        },
-        "secret": {
-          "en": "gave a false name on arriving and has used it ever since",
-          "es": "dio un nombre falso al llegar y lo ha usado desde entonces"
-        },
-        "district": 4,
-        "place": null
-      },
-      {
-        "id": "lavenne-yenbrek",
-        "name": "Lavenne Yenbrek",
-        "gender": "f",
-        "age": 47,
-        "family": "family-yenbrek",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "can recite the weather of every day of the past year if asked",
-          "es": "sabe recitar el tiempo que hizo cada día del último año si se lo piden"
-        },
-        "motivation": {
-          "en": "stop being afraid of one particular road",
-          "es": "dejar de temer a un camino concreto"
-        },
-        "secret": {
-          "en": "keeps a list of those who would gladly see her gone",
-          "es": "guarda una lista de quienes verían con gusto su caída"
-        },
-        "district": 4,
-        "place": null
-      },
-      {
-        "id": "norvane-berravel",
-        "name": "Norvane Berravel",
-        "gender": "f",
-        "age": 70,
-        "family": "family-berravel",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "asks every petitioner to repeat the request in fewer words",
-          "es": "pide a todo el que llega que repita su ruego con menos palabras"
-        },
-        "motivation": {
-          "en": "keep what she has built from falling into the wrong hands",
-          "es": "evitar que lo que ha levantado caiga en malas manos"
-        },
-        "secret": {
-          "en": "keeps a lucky charm so old that it is crumbling, and believes in it",
-          "es": "guarda un amuleto tan viejo que se deshace, y cree en él"
-        },
-        "district": 5,
-        "place": null
-      },
-      {
-        "id": "kelver-abrimar",
-        "name": "Kelver Abrimar",
+        "id": "kaspar-cerness",
+        "name": "Kaspar Cerness",
         "gender": "m",
-        "age": 33,
-        "family": "family-abrimar",
+        "age": 65,
+        "family": "family-cerness",
+        "profession": {
+          "en": "patrician",
+          "es": "patricio"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "never refers to a rival by name, only by the colour of the cloak",
+          "es": "nunca nombra a un rival, solo el color de su capa"
+        },
+        "motivation": {
+          "en": "bring home an ally who is worth three armies",
+          "es": "ganarse un aliado que valga por tres ejércitos"
+        },
+        "secret": {
+          "en": "received a legacy from a stranger and does not know why, and is afraid to find out",
+          "es": "recibió una herencia de un desconocido y no sabe por qué, y teme averiguarlo"
+        },
+        "district": 4,
+        "place": null
+      },
+      {
+        "id": "odrisa-rovane",
+        "name": "Odrisa Rovane",
+        "gender": "f",
+        "age": 53,
+        "family": "family-rovane",
+        "profession": {
+          "en": "magnate",
+          "es": "magnate"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "counts the chairs in a room before a meeting and again after it",
+          "es": "cuenta las sillas de una sala antes de una reunión y otra vez después"
+        },
+        "motivation": {
+          "en": "offer a feast that reconciles all the factions at one table",
+          "es": "ofrecer un banquete que reconcilie a todas las facciones en una mesa"
+        },
+        "secret": {
+          "en": "pays a healer to say that an illness is only a passing chill, so as to keep a promise to travel",
+          "es": "paga a un curandero para que diga que una enfermedad es solo un resfriado pasajero, para poder cumplir la promesa de un viaje"
+        },
+        "district": 4,
+        "place": null
+      },
+      {
+        "id": "jevran-yenkamp",
+        "name": "Jevran Yenkamp",
+        "gender": "m",
+        "age": 43,
+        "family": "family-yenkamp",
+        "profession": {
+          "en": "oligarch",
+          "es": "oligarca"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "makes room on the bench for anyone, then complains of the crowding",
+          "es": "hace sitio en el banco a cualquiera, y luego se queja del apretujón"
+        },
+        "motivation": {
+          "en": "take the advice that is hardest to hear",
+          "es": "seguir el consejo más difícil de oír"
+        },
+        "secret": {
+          "en": "takes something small from every house he visits",
+          "es": "se lleva algo pequeño de cada casa que visita"
+        },
+        "district": 0,
+        "place": null
+      },
+      {
+        "id": "ulmira-sollan",
+        "name": "Ulmira Sollan",
+        "gender": "f",
+        "age": 58,
+        "family": "family-sollan",
+        "profession": {
+          "en": "magnate",
+          "es": "magnate"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "asks visitors what they would change and takes no heed of it, nor does anything either",
+          "es": "pregunta a los visitantes qué cambiarían, y no toma nota ni hace nada tampoco"
+        },
+        "motivation": {
+          "en": "be remembered for one thing that did not need a war",
+          "es": "ser recordada por algo que no hiciera falta una guerra para lograr"
+        },
+        "secret": {
+          "en": "has been hiding the findings of an inspection that would have shut down a favourite scheme",
+          "es": "oculta las conclusiones de una inspección que habría paralizado un proyecto favorito"
+        },
+        "district": 3,
+        "place": null
+      },
+      {
+        "id": "lovrek-quivenar",
+        "name": "Lovrek Quivenar",
+        "gender": "m",
+        "age": 47,
+        "family": "family-quivenar",
         "profession": {
           "en": "captain of the city guard",
           "es": "capitán de la guardia urbana"
         },
         "role": "law",
         "trait": {
-          "en": "wears a whistle on a cord and has been heard to blow it only once",
-          "es": "lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez"
+          "en": "never travels without a bit of home soil in a pouch",
+          "es": "nunca viaja sin un puñado de tierra de su tierra en una bolsita"
         },
         "motivation": {
-          "en": "finish a task begun years ago",
-          "es": "terminar una tarea que empezó hace años"
+          "en": "find the courage to ask for what he deserves",
+          "es": "reunir valor para pedir lo que merece"
         },
         "secret": {
-          "en": "does not believe in the cause he is known for",
-          "es": "no cree en la causa por la que todos lo conocen"
+          "en": "lost the keys to the lockup for a day and found them in time",
+          "es": "perdió las llaves del calabozo un día y las encontró a tiempo"
         },
-        "district": 2,
+        "district": 1,
         "place": null
       },
       {
-        "id": "caldra-helmark",
-        "name": "Caldra Helmark",
+        "id": "prisenne-yarrin",
+        "name": "Prisenne Yarrin",
         "gender": "f",
-        "age": 46,
-        "family": "family-helmark",
+        "age": 38,
+        "family": "family-yarrin",
         "profession": {
           "en": "keeper of the shrine",
           "es": "guardiana del santuario"
         },
         "role": "worship",
         "trait": {
-          "en": "smells of incense and candle wax even far from any altar",
-          "es": "huele a incienso y a cera incluso lejos de cualquier altar"
+          "en": "walks barefoot in the sanctuary and in the mud with the same dignity",
+          "es": "anda descalza por el santuario y por el barro con la misma dignidad"
         },
         "motivation": {
-          "en": "bring back one of the faithful who stopped coming",
-          "es": "recuperar a un fiel que dejó de venir"
+          "en": "carry a blessing to the furthest farm and back before dark",
+          "es": "llevar una bendición a la granja más lejana y volver antes de que anochezca"
         },
         "secret": {
-          "en": "keeps a private vow that contradicts a public one",
-          "es": "guarda un voto privado que contradice uno público"
+          "en": "can dowse for lost coins and has found a neighbour's, and has kept the knowledge to herself",
+          "es": "sabe localizar monedas perdidas con una varilla y ha encontrado las de un vecino, y se lo ha callado"
         },
         "district": 0,
         "place": 4
       },
       {
-        "id": "casmira-embrel",
-        "name": "Casmira Embrel",
+        "id": "mirana-yennor",
+        "name": "Mirana Yennor",
         "gender": "f",
-        "age": 24,
-        "family": "family-embrel",
+        "age": 41,
+        "family": "family-yennor",
         "profession": {
-          "en": "ostler",
-          "es": "encargada de las cuadras"
+          "en": "horse trader",
+          "es": "tratante de caballos"
         },
         "role": "keeper",
         "trait": {
-          "en": "gives a pinch of salt with every deal, for luck",
-          "es": "regala una pizca de sal con cada trato, para dar suerte"
+          "en": "cannot pass a mirror without straightening her collar",
+          "es": "no puede pasar ante un espejo sin atusarse el cuello"
         },
         "motivation": {
-          "en": "own a really good horse",
-          "es": "tener un caballo de los buenos"
+          "en": "win the trust of the hardest client around",
+          "es": "ganarse la confianza del cliente más duro de la región"
         },
         "secret": {
-          "en": "found a sum of money years ago and kept it",
-          "es": "encontró una suma de dinero hace años y se la quedó"
+          "en": "once finished a race in first place by taking a shortcut that nobody saw, and has not run since",
+          "es": "terminó una vez una carrera en primer lugar por un atajo que nadie vio, y no ha vuelto a correr"
         },
-        "district": 0,
+        "district": 4,
         "place": 0
       },
       {
-        "id": "teodor-juldrake",
-        "name": "Teodor Juldrake",
+        "id": "cadrik-perlund",
+        "name": "Cadrik Perlund",
         "gender": "m",
-        "age": 64,
-        "family": "family-juldrake",
+        "age": 33,
+        "family": "family-perlund",
         "profession": {
-          "en": "scribe",
-          "es": "escriba"
+          "en": "copyist",
+          "es": "copista"
         },
         "role": "keeper",
         "trait": {
-          "en": "wears one glove and will not say where the other went",
-          "es": "lleva un solo guante y no dice dónde está el otro"
+          "en": "is quick to anger and quicker to repent",
+          "es": "se enfada pronto y se arrepiente antes"
         },
         "motivation": {
-          "en": "write down everything he has seen",
-          "es": "poner por escrito todo lo que ha visto"
+          "en": "skim a flat stone across the water more than ten times",
+          "es": "hacer rebotar una piedra plana en el agua más de diez veces"
         },
         "secret": {
-          "en": "is writing a book about everybody here and trusts nobody to read it",
-          "es": "escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo"
+          "en": "has been giving poor advice to a rival on purpose, for years, and it has been taken",
+          "es": "lleva años dando malos consejos a un rival a propósito, y este los sigue"
         },
-        "district": 4,
+        "district": 2,
         "place": 1
       },
       {
-        "id": "halvira-berravel",
-        "name": "Halvira Berravel",
+        "id": "bastelle-gorsel",
+        "name": "Bastelle Gorsel",
         "gender": "f",
-        "age": 25,
-        "family": "family-berravel",
+        "age": 41,
+        "family": "family-gorsel",
         "profession": {
-          "en": "tinker",
-          "es": "calderera"
+          "en": "tinsmith",
+          "es": "hojalatera"
         },
         "role": "keeper",
         "trait": {
-          "en": "clicks the beads of a small abacus even in the middle of a conversation",
-          "es": "hace chasquear las cuentas de un ábaco pequeño incluso en plena conversación"
+          "en": "says a good hedge is the best neighbour and acts accordingly",
+          "es": "dice que un buen seto es el mejor vecino y obra en consecuencia"
         },
         "motivation": {
-          "en": "close one deal that nobody else could match",
-          "es": "cerrar un trato que nadie más pudiera igualar"
+          "en": "find a vein of good stone in the quarry that everyone thought was empty",
+          "es": "hallar una veta de buena piedra en la cantera que todos creían agotada"
         },
         "secret": {
-          "en": "once cheated a client and has been repaying it in secret",
-          "es": "estafó una vez a un cliente y se lo devuelve en secreto"
+          "en": "has an exclusive contract with a supplier who is secretly the owner of a rival firm",
+          "es": "tiene un contrato en exclusiva con un proveedor que es en secreto el dueño de una firma rival"
         },
-        "district": 5,
+        "district": 1,
         "place": 2
       },
       {
-        "id": "lesbet-sundrake",
-        "name": "Lesbet Sundrake",
-        "gender": "f",
-        "age": 61,
-        "family": "family-sundrake",
+        "id": "yorric-faldorn",
+        "name": "Yorric Faldorn",
+        "gender": "m",
+        "age": 47,
+        "family": "family-faldorn",
         "profession": {
           "en": "banker",
-          "es": "banquera"
+          "es": "banquero"
         },
         "role": "keeper",
         "trait": {
-          "en": "stacks coins, cups or pebbles into neat towers while talking",
-          "es": "apila monedas, tazas o guijarros en torres ordenadas mientras habla"
+          "en": "is certain that sleeping at the foot of the bed brings misfortune",
+          "es": "está convencido de que dormir con los pies hacia la cabecera trae desgracia"
         },
         "motivation": {
-          "en": "settle the one account that has stayed open for years",
-          "es": "cerrar la única cuenta que lleva años abierta"
+          "en": "get one honest stranger to come back a second time",
+          "es": "lograr que un forastero honrado vuelva una segunda vez"
         },
         "secret": {
-          "en": "once took the blame for a friend and regrets it",
-          "es": "cargó una vez con la culpa de un amigo y se arrepiente"
+          "en": "passes off pebbles dyed blue as gems at a fair a long way from home",
+          "es": "hace pasar guijarros teñidos de azul por gemas en una feria muy lejos de casa"
         },
         "district": 5,
         "place": 3
+      },
+      {
+        "id": "fenvard-norvelin",
+        "name": "Fenvard Norvelin",
+        "gender": "m",
+        "age": 47,
+        "family": "family-norvelin",
+        "profession": {
+          "en": "younger son of a great house",
+          "es": "hijo menor de una gran casa"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "rubs his knees whenever rain is coming, and is a better guide than the sky",
+          "es": "se frota las rodillas cuando va a llover, y es mejor guía que el cielo"
+        },
+        "motivation": {
+          "en": "return to the place where he was happiest and find it unchanged",
+          "es": "volver al lugar donde fue más feliz y encontrarlo sin cambios"
+        },
+        "secret": {
+          "en": "has a pot that is never empty and a promise never to ask why",
+          "es": "tiene una olla que nunca se vacía y una promesa de no preguntar por qué"
+        },
+        "district": 2,
+        "place": null
+      },
+      {
+        "id": "oleva-ingmoor",
+        "name": "Oleva Ingmoor",
+        "gender": "f",
+        "age": 54,
+        "family": "family-ingmoor",
+        "profession": {
+          "en": "disgraced priest",
+          "es": "sacerdotisa caída en desgracia"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "arranges the cups by size and glares at anyone who disturbs them",
+          "es": "ordena las tazas por tamaños y fulmina a quien las mueve"
+        },
+        "motivation": {
+          "en": "see an offering come back doubled, as promised by the elders",
+          "es": "ver volver doblada una ofrenda, como prometían los antiguos"
+        },
+        "secret": {
+          "en": "has built a bench beside the tomb of a stranger who has died, and tends it without ever telling whose it is",
+          "es": "ha construido un banco junto a la tumba de un forastero que ha muerto, y lo cuida sin decir nunca de quién es"
+        },
+        "district": 0,
+        "place": null
+      },
+      {
+        "id": "lalvan-edmoor",
+        "name": "Lalvan Edmoor",
+        "gender": "m",
+        "age": 63,
+        "family": "family-edmoor",
+        "profession": {
+          "en": "physician",
+          "es": "médico"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "boils everything, including the spoons, the cups and the argument",
+          "es": "hierve todo, incluidas las cucharas, las tazas y la discusión"
+        },
+        "motivation": {
+          "en": "surprise somebody with exactly what they wanted",
+          "es": "sorprender a alguien con justo lo que quería"
+        },
+        "secret": {
+          "en": "brought down a stag in the lord's forest, and pays a poacher to carry the blame",
+          "es": "abatió un ciervo en el bosque del señor, y paga a un cazador furtivo para que cargue con la culpa"
+        },
+        "district": 4,
+        "place": null
+      },
+      {
+        "id": "lavenne-quivenar",
+        "name": "Lavenne Quivenar",
+        "gender": "f",
+        "age": 52,
+        "family": "family-quivenar",
+        "profession": {
+          "en": "carter",
+          "es": "carretera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "sits in the corner of any gathering and is soon surrounded",
+          "es": "se sienta en un rincón de cualquier reunión y pronto la rodean"
+        },
+        "motivation": {
+          "en": "wear a mask at the winter masquerade and not be recognised",
+          "es": "llevar máscara en el baile de invierno y que nadie la reconozca"
+        },
+        "secret": {
+          "en": "cannot enter a certain room in the house, and has told the others in it that it is full of junk",
+          "es": "no puede entrar en cierta habitación de la casa, y ha dicho a los de casa que está llena de trastos"
+        },
+        "district": 1,
+        "place": null
+      },
+      {
+        "id": "halolf-tanvald",
+        "name": "Halolf Tanvald",
+        "gender": "m",
+        "age": 32,
+        "family": "family-tanvald",
+        "profession": {
+          "en": "advocate",
+          "es": "abogado"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "always arrives slightly out of breath, as if the journey had been longer than it was",
+          "es": "llega siempre un poco sin aliento, como si el camino hubiera sido más largo"
+        },
+        "motivation": {
+          "en": "follow a white hare through the early morning mist",
+          "es": "seguir a una liebre blanca por la niebla de primera hora"
+        },
+        "secret": {
+          "en": "owns a mirror that shows the room a day ahead, and has covered it with a sack",
+          "es": "tiene un espejo que muestra la habitación con un día de adelanto, y lo ha cubierto con un saco"
+        },
+        "district": 4,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-ovenmoor",
-        "surname": "Ovenmoor",
-        "standing": "merchant",
-        "head": "odelle-ovenmoor",
+        "id": "family-cerness",
+        "surname": "Cerness",
+        "standing": "craft",
+        "head": "kaspar-cerness",
         "members": [
           {
-            "name": "Odelle Ovenmoor",
-            "gender": "f",
-            "age": 59,
-            "kinship": "head",
-            "person": "odelle-ovenmoor"
-          },
-          {
-            "name": "Dorrel Ovenmoor",
+            "name": "Kaspar Cerness",
             "gender": "m",
-            "age": 41,
-            "kinship": "child",
-            "person": null
+            "age": 65,
+            "kinship": "head",
+            "person": "kaspar-cerness"
           },
           {
-            "name": "Drumil Ovenmoor",
+            "name": "Esmerel Cerness",
+            "gender": "f",
+            "age": 71,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 4,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-rovane",
+        "surname": "Rovane",
+        "standing": "merchant",
+        "head": "odrisa-rovane",
+        "members": [
+          {
+            "name": "Odrisa Rovane",
+            "gender": "f",
+            "age": 53,
+            "kinship": "head",
+            "person": "odrisa-rovane"
+          },
+          {
+            "name": "Kovela Rovane",
+            "gender": "f",
+            "age": 62,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": 4,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-yenkamp",
+        "surname": "Yenkamp",
+        "standing": "craft",
+        "head": "jevran-yenkamp",
+        "members": [
+          {
+            "name": "Jevran Yenkamp",
+            "gender": "m",
+            "age": 43,
+            "kinship": "head",
+            "person": "jevran-yenkamp"
+          },
+          {
+            "name": "Mavrik Yenkamp",
+            "gender": "m",
+            "age": 69,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": 0,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-sollan",
+        "surname": "Sollan",
+        "standing": "craft",
+        "head": "ulmira-sollan",
+        "members": [
+          {
+            "name": "Ulmira Sollan",
+            "gender": "f",
+            "age": 58,
+            "kinship": "head",
+            "person": "ulmira-sollan"
+          },
+          {
+            "name": "Kolvar Sollan",
             "gender": "m",
             "age": 14,
-            "kinship": "grandchild",
+            "kinship": "child",
             "person": null
           }
         ],
-        "district": 4,
+        "district": 3,
         "note": {
           "en": "",
           "es": ""
         }
       },
       {
-        "id": "family-yenbrek",
-        "surname": "Yenbrek",
-        "standing": "craft",
-        "head": "carine-yenbrek",
-        "members": [
-          {
-            "name": "Carine Yenbrek",
-            "gender": "f",
-            "age": 41,
-            "kinship": "head",
-            "person": "carine-yenbrek"
-          },
-          {
-            "name": "Lavenne Yenbrek",
-            "gender": "f",
-            "age": 47,
-            "kinship": "spouse",
-            "person": "lavenne-yenbrek"
-          },
-          {
-            "name": "Alvar Yenbrek",
-            "gender": "m",
-            "age": 1,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": 4,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-berravel",
-        "surname": "Berravel",
-        "standing": "merchant",
-        "head": "norvane-berravel",
-        "members": [
-          {
-            "name": "Norvane Berravel",
-            "gender": "f",
-            "age": 70,
-            "kinship": "head",
-            "person": "norvane-berravel"
-          },
-          {
-            "name": "Hadrel Berravel",
-            "gender": "m",
-            "age": 41,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Halvira Berravel",
-            "gender": "f",
-            "age": 25,
-            "kinship": "child",
-            "person": "halvira-berravel"
-          }
-        ],
-        "district": 5,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-abrimar",
-        "surname": "Abrimar",
+        "id": "family-quivenar",
+        "surname": "Quivenar",
         "standing": "common",
-        "head": "kelver-abrimar",
+        "head": "lovrek-quivenar",
         "members": [
           {
-            "name": "Kelver Abrimar",
+            "name": "Lovrek Quivenar",
+            "gender": "m",
+            "age": 47,
+            "kinship": "head",
+            "person": "lovrek-quivenar"
+          },
+          {
+            "name": "Lavenne Quivenar",
+            "gender": "f",
+            "age": 52,
+            "kinship": "spouse",
+            "person": "lavenne-quivenar"
+          },
+          {
+            "name": "Viktor Quivenar",
+            "gender": "m",
+            "age": 64,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Rendisa Quivenar",
+            "gender": "f",
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 1,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-yarrin",
+        "surname": "Yarrin",
+        "standing": "poor",
+        "head": "prisenne-yarrin",
+        "members": [
+          {
+            "name": "Prisenne Yarrin",
+            "gender": "f",
+            "age": 38,
+            "kinship": "head",
+            "person": "prisenne-yarrin"
+          },
+          {
+            "name": "Casmero Yarrin",
+            "gender": "m",
+            "age": 35,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Brisel Yarrin",
+            "gender": "f",
+            "age": 65,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Alenne Yarrin",
+            "gender": "f",
+            "age": 13,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 0,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-yennor",
+        "surname": "Yennor",
+        "standing": "craft",
+        "head": "mirana-yennor",
+        "members": [
+          {
+            "name": "Mirana Yennor",
+            "gender": "f",
+            "age": 41,
+            "kinship": "head",
+            "person": "mirana-yennor"
+          },
+          {
+            "name": "Ilmus Yennor",
+            "gender": "m",
+            "age": 42,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 4,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-perlund",
+        "surname": "Perlund",
+        "standing": "craft",
+        "head": "cadrik-perlund",
+        "members": [
+          {
+            "name": "Cadrik Perlund",
             "gender": "m",
             "age": 33,
             "kinship": "head",
-            "person": "kelver-abrimar"
+            "person": "cadrik-perlund"
           },
           {
-            "name": "Ilvane Abrimar",
+            "name": "Tirsa Perlund",
             "gender": "f",
-            "age": 38,
+            "age": 36,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Velmar Abrimar",
+            "name": "Ilmar Perlund",
             "gender": "m",
-            "age": 17,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Roderic Abrimar",
-            "gender": "m",
-            "age": 15,
+            "age": 1,
             "kinship": "child",
             "person": null
           }
@@ -635,57 +872,118 @@
         }
       },
       {
-        "id": "family-helmark",
-        "surname": "Helmark",
-        "standing": "poor",
-        "head": "caldra-helmark",
+        "id": "family-gorsel",
+        "surname": "Gorsel",
+        "standing": "common",
+        "head": "bastelle-gorsel",
         "members": [
           {
-            "name": "Caldra Helmark",
+            "name": "Bastelle Gorsel",
             "gender": "f",
-            "age": 46,
+            "age": 41,
             "kinship": "head",
-            "person": "caldra-helmark"
+            "person": "bastelle-gorsel"
           },
           {
-            "name": "Rilda Helmark",
-            "gender": "f",
-            "age": 54,
+            "name": "Nirdan Gorsel",
+            "gender": "m",
+            "age": 48,
             "kinship": "sibling",
             "person": null
           }
         ],
-        "district": 0,
+        "district": 1,
         "note": {
           "en": "",
           "es": ""
         }
       },
       {
-        "id": "family-embrel",
-        "surname": "Embrel",
-        "standing": "common",
-        "head": "casmira-embrel",
+        "id": "family-faldorn",
+        "surname": "Faldorn",
+        "standing": "merchant",
+        "head": "yorric-faldorn",
         "members": [
           {
-            "name": "Casmira Embrel",
-            "gender": "f",
-            "age": 24,
+            "name": "Yorric Faldorn",
+            "gender": "m",
+            "age": 47,
             "kinship": "head",
-            "person": "casmira-embrel"
+            "person": "yorric-faldorn"
           },
           {
-            "name": "Viktor Embrel",
+            "name": "Borlus Faldorn",
             "gender": "m",
-            "age": 8,
+            "age": 15,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Soren Embrel",
+            "name": "Halbren Faldorn",
             "gender": "m",
             "age": 1,
             "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": 5,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-norvelin",
+        "surname": "Norvelin",
+        "standing": "merchant",
+        "head": "fenvard-norvelin",
+        "members": [
+          {
+            "name": "Fenvard Norvelin",
+            "gender": "m",
+            "age": 47,
+            "kinship": "head",
+            "person": "fenvard-norvelin"
+          },
+          {
+            "name": "Silvane Norvelin",
+            "gender": "f",
+            "age": 46,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": 2,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ingmoor",
+        "surname": "Ingmoor",
+        "standing": "poor",
+        "head": "oleva-ingmoor",
+        "members": [
+          {
+            "name": "Oleva Ingmoor",
+            "gender": "f",
+            "age": 54,
+            "kinship": "head",
+            "person": "oleva-ingmoor"
+          },
+          {
+            "name": "Parlon Ingmoor",
+            "gender": "m",
+            "age": 23,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Yselda Ingmoor",
+            "gender": "f",
+            "age": 0,
+            "kinship": "grandchild",
             "person": null
           }
         ],
@@ -696,30 +994,23 @@
         }
       },
       {
-        "id": "family-juldrake",
-        "surname": "Juldrake",
+        "id": "family-edmoor",
+        "surname": "Edmoor",
         "standing": "craft",
-        "head": "teodor-juldrake",
+        "head": "lalvan-edmoor",
         "members": [
           {
-            "name": "Teodor Juldrake",
+            "name": "Lalvan Edmoor",
             "gender": "m",
-            "age": 64,
+            "age": 63,
             "kinship": "head",
-            "person": "teodor-juldrake"
+            "person": "lalvan-edmoor"
           },
           {
-            "name": "Salvine Juldrake",
+            "name": "Nisarel Edmoor",
             "gender": "f",
-            "age": 3,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Vanrel Juldrake",
-            "gender": "f",
-            "age": 1,
-            "kinship": "child",
+            "age": 60,
+            "kinship": "spouse",
             "person": null
           }
         ],
@@ -730,41 +1021,27 @@
         }
       },
       {
-        "id": "family-sundrake",
-        "surname": "Sundrake",
-        "standing": "merchant",
-        "head": "lesbet-sundrake",
+        "id": "family-tanvald",
+        "surname": "Tanvald",
+        "standing": "craft",
+        "head": "halolf-tanvald",
         "members": [
           {
-            "name": "Lesbet Sundrake",
-            "gender": "f",
-            "age": 61,
+            "name": "Halolf Tanvald",
+            "gender": "m",
+            "age": 32,
             "kinship": "head",
-            "person": "lesbet-sundrake"
+            "person": "halolf-tanvald"
           },
           {
-            "name": "Evrin Sundrake",
+            "name": "Jorvik Tanvald",
             "gender": "m",
-            "age": 62,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Ronan Sundrake",
-            "gender": "m",
-            "age": 24,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Ludvik Sundrake",
-            "gender": "m",
-            "age": 23,
-            "kinship": "child",
+            "age": 58,
+            "kinship": "parent",
             "person": null
           }
         ],
-        "district": 5,
+        "district": 4,
         "note": {
           "en": "",
           "es": ""
@@ -773,90 +1050,188 @@
     ],
     "factions": [
       {
-        "id": "faction-golden-star",
+        "id": "faction-quiet-flame",
         "kind": "temple",
         "name": {
-          "en": "The Golden Star",
-          "es": "La Estrella Dorada"
+          "en": "The Quiet Flame",
+          "es": "La Llama Callada"
         },
-        "leader": "caldra-helmark",
+        "leader": "prisenne-yarrin",
         "members": [],
         "goal": {
-          "en": "bring back to worship the families who stopped coming",
-          "es": "devolver al culto a las familias que dejaron de venir"
+          "en": "decide whether the visions of a young initiate are true",
+          "es": "decidir si son verdaderas las visiones de una joven novicia"
         },
         "method": {
-          "en": "giving alms to the poor and keeping count of them",
-          "es": "dando limosna a los pobres y llevando la cuenta"
+          "en": "making peace between families and keeping a little of every fine",
+          "es": "haciendo la paz entre familias y quedándose con parte de cada multa"
         },
         "influence": 3,
         "public": true
       },
       {
-        "id": "faction-black-shuttle",
-        "kind": "guild",
+        "id": "faction-red-inkwell",
+        "kind": "scholars",
         "name": {
-          "en": "The Black Shuttle",
-          "es": "La Lanzadera Negra"
+          "en": "The Red Inkwell",
+          "es": "El Tintero Rojo"
         },
-        "leader": "halvira-berravel",
-        "members": [
-          "lavenne-yenbrek",
-          "teodor-juldrake"
-        ],
+        "leader": "cadrik-perlund",
+        "members": [],
         "goal": {
-          "en": "pass a rule that only members may take on apprentices",
-          "es": "lograr una norma que reserve a los socios el tomar aprendices"
+          "en": "rebuild the formula of a lost medicine from its fragments",
+          "es": "reconstruir a partir de fragmentos la fórmula de una medicina perdida"
         },
         "method": {
-          "en": "slowing every order of those who stand apart",
-          "es": "retrasando todos los encargos de quienes se mantienen aparte"
-        },
-        "influence": 3,
-        "public": true
-      },
-      {
-        "id": "faction-white-purse",
-        "kind": "merchants",
-        "name": {
-          "en": "The White Purse",
-          "es": "La Bolsa Blanca"
-        },
-        "leader": "lesbet-sundrake",
-        "members": [
-          "casmira-embrel",
-          "odelle-ovenmoor"
-        ],
-        "goal": {
-          "en": "see one of its own named to the body that rules the market",
-          "es": "ver a uno de los suyos en el cuerpo que manda en el mercado"
-        },
-        "method": {
-          "en": "underselling the others until they give in",
-          "es": "vendiendo por debajo del precio hasta que los demás ceden"
+          "en": "leaving gaps in a record that only it can fill",
+          "es": "dejando huecos en un registro que solo los suyos pueden llenar"
         },
         "influence": 2,
         "public": true
       },
       {
-        "id": "faction-golden-fountain",
-        "kind": "burghers",
+        "id": "faction-reed-and-rattle",
+        "kind": "artists",
         "name": {
-          "en": "The Golden Fountain",
-          "es": "La Fuente Dorada"
+          "en": "The Reed and Rattle",
+          "es": "La Caña y el Sonajero"
         },
-        "leader": "carine-yenbrek",
-        "members": [
-          "odelle-ovenmoor",
-          "norvane-berravel"
-        ],
+        "leader": "bastelle-gorsel",
+        "members": [],
         "goal": {
-          "en": "have the watch answer to the burghers and not to the great houses",
-          "es": "hacer que la guardia responda ante los vecinos y no ante las grandes casas"
+          "en": "rent the old barn at the edge of town for rehearsals",
+          "es": "alquilar el viejo granero a las afueras para los ensayos"
         },
         "method": {
-          "en": "paying for the repairs that the city will not",
-          "es": "pagando las reparaciones que la ciudad no hace"
+          "en": "writing songs about the lords and the poor alike",
+          "es": "escribiendo canciones sobre los señores y sobre los pobres por igual"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-lenders-of-the-long-table",
+        "kind": "moneylenders",
+        "name": {
+          "en": "The Lenders of the Long Table",
+          "es": "Los Prestamistas de la Mesa Larga"
+        },
+        "leader": "yorric-faldorn",
+        "members": [],
+        "goal": {
+          "en": "pay for a new altar and have the temple bless the ledgers",
+          "es": "pagar un altar nuevo y conseguir que el templo bendiga los libros"
+        },
+        "method": {
+          "en": "keeping the pledges of the poor in a locked room",
+          "es": "guardando las prendas de los pobres en una habitación cerrada"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-inkwell-fellowship",
+        "kind": "letterwriters",
+        "name": {
+          "en": "The Inkwell Fellowship",
+          "es": "La Hermandad del Tintero"
+        },
+        "leader": "halolf-tanvald",
+        "members": [],
+        "goal": {
+          "en": "work in peace beside the temple's own scribes with no jealousy",
+          "es": "trabajar en paz junto a los escribas del propio templo sin celos"
+        },
+        "method": {
+          "en": "placing a tiny private mark in each letter to prove it is genuine",
+          "es": "poniendo una diminuta marca privada en cada carta para probar que es auténtica"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-tea-and-tincture-circle",
+        "kind": "healers",
+        "name": {
+          "en": "The Tea and Tincture Circle",
+          "es": "El Corro del Té y la Tintura"
+        },
+        "leader": "lalvan-edmoor",
+        "members": [],
+        "goal": {
+          "en": "pray beside every bed where a patient is dying",
+          "es": "rezar junto a cada cama donde un enfermo agoniza"
+        },
+        "method": {
+          "en": "visiting sick strangers who have nobody else",
+          "es": "visitando a los forasteros enfermos que no tienen a nadie"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-toast-of-the-absent-king",
+        "kind": "loyalists",
+        "name": {
+          "en": "The Toast of the Absent King",
+          "es": "El Brindis del Rey Ausente"
+        },
+        "leader": "fenvard-norvelin",
+        "members": [
+          "ulmira-sollan",
+          "jevran-yenkamp",
+          "odrisa-rovane"
+        ],
+        "goal": {
+          "en": "train the young men of loyal families in the use of arms",
+          "es": "instruir en el manejo de las armas a los jóvenes de las familias leales"
+        },
+        "method": {
+          "en": "asking the old soldiers to teach the young the ways of the old guard",
+          "es": "pidiendo a los viejos soldados que enseñen a los jóvenes las costumbres de la antigua guardia"
+        },
+        "influence": 1,
+        "public": false
+      },
+      {
+        "id": "faction-hearth-across-the-sea",
+        "kind": "foreigners",
+        "name": {
+          "en": "The Hearth Across the Sea",
+          "es": "El Hogar Allende los Mares"
+        },
+        "leader": "lavenne-quivenar",
+        "members": [],
+        "goal": {
+          "en": "marry a daughter into a local family without losing the old customs",
+          "es": "casar a una hija con una familia del lugar sin perder las viejas costumbres"
+        },
+        "method": {
+          "en": "wearing a small badge of the homeland on feast days",
+          "es": "llevando una pequeña insignia de la patria en los días de fiesta"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-grey-clock",
+        "kind": "burghers",
+        "name": {
+          "en": "The Grey Clock",
+          "es": "El Reloj Gris"
+        },
+        "leader": "kaspar-cerness",
+        "members": [
+          "ulmira-sollan",
+          "jevran-yenkamp"
+        ],
+        "goal": {
+          "en": "keep the temple's property out of the city's tax rolls",
+          "es": "mantener los bienes del templo fuera de los registros de impuestos de la ciudad"
+        },
+        "method": {
+          "en": "sponsoring a clock or a statue with its name on it",
+          "es": "costeando un reloj o una estatua con su nombre"
         },
         "influence": 4,
         "public": true
@@ -864,112 +1239,1322 @@
     ],
     "relations": [
       {
-        "source": "faction-golden-star",
+        "source": "faction-quiet-flame",
         "source_type": "faction",
-        "target": "faction-white-purse",
+        "target": "faction-reed-and-rattle",
         "target_type": "faction",
-        "kind": "old_grudge",
+        "kind": "alliance",
         "reason": {
-          "en": "A fire once broke out where The Golden Star meets, and somebody from The White Purse was seen leaving.",
-          "es": "Una vez hubo un fuego donde se reúne La Estrella Dorada, y vieron salir de allí a alguien de la Bolsa Blanca."
+          "en": "The Quiet Flame and The Reed and Rattle share a patron and keep each other informed of what that patron says.",
+          "es": "La Llama Callada y La Caña y el Sonajero comparten un mismo mecenas y se cuentan lo que dice."
         },
-        "known": false
+        "known": true
       },
       {
-        "source": "faction-black-shuttle",
+        "source": "faction-red-inkwell",
         "source_type": "faction",
-        "target": "faction-golden-fountain",
+        "target": "faction-toast-of-the-absent-king",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Golden Fountain supplied The Black Shuttle on credit through a hard winter.",
-          "es": "La Fuente Dorada abasteció a crédito a la Lanzadera Negra durante un invierno duro."
-        },
-        "known": true
-      },
-      {
-        "source": "lesbet-sundrake",
-        "source_type": "person",
-        "target": "odelle-ovenmoor",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "Lesbet Sundrake and Odelle Ovenmoor have closed deals on a handshake for years.",
-          "es": "Lesbet Sundrake y Odelle Ovenmoor llevan años cerrando tratos con un apretón de manos."
-        },
-        "known": true
-      },
-      {
-        "source": "halvira-berravel",
-        "source_type": "person",
-        "target": "teodor-juldrake",
-        "target_type": "person",
-        "kind": "love",
-        "reason": {
-          "en": "Halvira Berravel and Teodor Juldrake met again after years apart and are giving each other a second chance.",
-          "es": "Halvira Berravel y Teodor Juldrake volvieron a encontrarse tras años de separación y se están dando una segunda oportunidad."
+          "en": "The Red Inkwell borrowed three of the best members of The Toast of the Absent King for a season and has not paid their wages.",
+          "es": "El Tintero Rojo tomó prestados a tres de los mejores miembros del Brindis del Rey Ausente durante una temporada y no ha pagado sus jornales."
         },
         "known": false
       },
       {
-        "source": "caldra-helmark",
+        "source": "faction-hearth-across-the-sea",
+        "source_type": "faction",
+        "target": "faction-lenders-of-the-long-table",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Hearth Across the Sea sends its youngest members to learn from The Lenders of the Long Table, and The Lenders of the Long Table sends its own to learn from The Hearth Across the Sea.",
+          "es": "El Hogar Allende los Mares envía a sus miembros más jóvenes a aprender con Los Prestamistas de la Mesa Larga, y Los Prestamistas de la Mesa Larga envían a los suyos a aprender con El Hogar Allende los Mares."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-inkwell-fellowship",
+        "source_type": "faction",
+        "target": "faction-tea-and-tincture-circle",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Inkwell Fellowship stood surety for The Tea and Tincture Circle before those who rule, and The Tea and Tincture Circle has never given it cause to regret it.",
+          "es": "La Hermandad del Tintero salió como garante del Corro del Té y la Tintura ante quienes mandan, y El Corro del Té y la Tintura nunca le ha dado motivos para lamentarlo."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-grey-clock",
+        "source_type": "faction",
+        "target": "faction-quiet-flame",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Grey Clock and The Quiet Flame have not spoken since a trial in which each blamed the other.",
+          "es": "El Reloj Gris y La Llama Callada no se hablan desde un juicio en que cada cual culpó a la otra parte."
+        },
+        "known": false
+      },
+      {
+        "source": "kaspar-cerness",
         "source_type": "person",
-        "target": "casmira-embrel",
+        "target": "prisenne-yarrin",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Kaspar Cerness and Prisenne Yarrin each claim to have first cleared the old path to the high pasture.",
+          "es": "Kaspar Cerness y Prisenne Yarrin afirman cada cual haber abierto el viejo sendero hacia el pasto de altura."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-toast-of-the-absent-king",
+        "source_type": "faction",
+        "target": "mirana-yennor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Toast of the Absent King keeps a seat of honour for Mirana Yennor at its yearly feast, and nobody else is allowed to take it.",
+          "es": "El Brindis del Rey Ausente reserva a Mirana Yennor un asiento de honor en su fiesta anual, y nadie más puede ocuparlo."
+        },
+        "known": false
+      },
+      {
+        "source": "ulmira-sollan",
+        "source_type": "person",
+        "target": "fenvard-norvelin",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Ulmira Sollan has worked beside Fenvard Norvelin for twenty years and never taken a day off without asking leave.",
+          "es": "Ulmira Sollan trabaja con Fenvard Norvelin desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso."
+        },
+        "known": true
+      },
+      {
+        "source": "cadrik-perlund",
+        "source_type": "person",
+        "target": "lalvan-edmoor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Cadrik Perlund and Lalvan Edmoor pooled their savings to buy an ox, and the ox has outlived two quarrels.",
+          "es": "Cadrik Perlund y Lalvan Edmoor juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas."
+        },
+        "known": true
+      },
+      {
+        "source": "jevran-yenkamp",
+        "source_type": "person",
+        "target": "oleva-ingmoor",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Jevran Yenkamp owes Oleva Ingmoor the price of a cow that died while Jevran Yenkamp had it in keeping.",
+          "es": "Jevran Yenkamp debe a Oleva Ingmoor el precio de una vaca que murió cuando Jevran Yenkamp la tenía a su cargo."
+        },
+        "known": false
+      },
+      {
+        "source": "odrisa-rovane",
+        "source_type": "person",
+        "target": "lovrek-quivenar",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Odrisa Rovane saw Lovrek Quivenar cheat at dice in a game that mattered, and keeps quiet only while Lovrek Quivenar pays.",
+          "es": "Odrisa Rovane vio a Lovrek Quivenar hacer trampa a los dados en una partida importante, y calla solo mientras Lovrek Quivenar pague."
+        },
+        "known": false
+      },
+      {
+        "source": "halolf-tanvald",
+        "source_type": "person",
+        "target": "lavenne-quivenar",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Halolf Tanvald says Lavenne Quivenar sold a sick horse to a cousin of Halolf Tanvald, and Lavenne Quivenar says the horse was sound.",
+          "es": "Halolf Tanvald dice que Lavenne Quivenar vendió un caballo enfermo a un primo suyo, y Lavenne Quivenar dice que estaba sano."
+        },
+        "known": true
+      },
+      {
+        "source": "bastelle-gorsel",
+        "source_type": "person",
+        "target": "yorric-faldorn",
         "target_type": "person",
         "kind": "shared_secret",
         "reason": {
-          "en": "Caldra Helmark and Casmira Embrel both know where something was buried, and neither will say what.",
-          "es": "Caldra Helmark y Casmira Embrel saben dónde se enterró algo, y ninguno dice qué."
+          "en": "The hermit on the hill gave a real name to Bastelle Gorsel and Yorric Faldorn once, and they have not repeated it.",
+          "es": "El ermitaño del monte dio su verdadero nombre a Bastelle Gorsel y a Yorric Faldorn una vez, y no lo han repetido."
         },
         "known": false
       },
       {
-        "source": "carine-yenbrek",
-        "source_type": "person",
-        "target": "norvane-berravel",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "Carine Yenbrek and Norvane Berravel grew up on neighbouring streets and still settle their affairs over the same table.",
-          "es": "Carine Yenbrek y Norvane Berravel se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa."
-        },
-        "known": true
-      },
-      {
-        "source": "kelver-abrimar",
-        "source_type": "person",
-        "target": "lavenne-yenbrek",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "Kelver Abrimar spoke up for Lavenne Yenbrek when nobody else would, and she has returned the favour more than once.",
-          "es": "Kelver Abrimar salió en defensa de Lavenne Yenbrek cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez."
-        },
-        "known": true
-      },
-      {
-        "source": "faction-black-shuttle",
+        "source": "faction-inkwell-fellowship",
         "source_type": "faction",
-        "target": "faction-golden-star",
+        "target": "faction-toast-of-the-absent-king",
         "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "The Black Shuttle and The Golden Star sit at the same table whenever something is to be shared out.",
-          "es": "La Lanzadera Negra y La Estrella Dorada se sientan a la misma mesa cuando hay algo que repartir."
+          "en": "The Inkwell Fellowship and The Toast of the Absent King sent a joint complaint about the road toll and got a hearing they would not have had apart.",
+          "es": "La Hermandad del Tintero y El Brindis del Rey Ausente presentaron una queja conjunta por el peaje del camino y consiguieron una audiencia que por separado no habrían tenido."
+        },
+        "known": false
+      },
+      {
+        "source": "mirana-yennor",
+        "source_type": "person",
+        "target": "prisenne-yarrin",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Prisenne Yarrin danced with the sweetheart of Mirana Yennor at the harvest feast, and the engagement ended that night.",
+          "es": "Prisenne Yarrin bailó con la pareja de Mirana Yennor en la fiesta de la cosecha, y el compromiso se acabó esa noche."
         },
         "known": true
       },
       {
-        "source": "faction-golden-fountain",
+        "source": "odrisa-rovane",
+        "source_type": "person",
+        "target": "prisenne-yarrin",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Odrisa Rovane and Prisenne Yarrin argue on opposite sides at every meeting and share a jug afterwards.",
+          "es": "Odrisa Rovane y Prisenne Yarrin discuten en bandos opuestos en cada reunión y comparten una jarra después."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-quiet-flame",
         "source_type": "faction",
-        "target": "faction-golden-star",
+        "target": "faction-toast-of-the-absent-king",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Quiet Flame has paid The Toast of the Absent King only half of what was agreed for the use of its well.",
+          "es": "La Llama Callada ha pagado al Brindis del Rey Ausente solo la mitad de lo acordado por usar su pozo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-red-inkwell",
+        "source_type": "faction",
+        "target": "faction-tea-and-tincture-circle",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The Red Inkwell and The Tea and Tincture Circle still dispute which of them rightly owns a banner.",
+          "es": "El Tintero Rojo y El Corro del Té y la Tintura aún se disputan a quién pertenece una bandera."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-hearth-across-the-sea",
+        "source_type": "faction",
+        "target": "faction-reed-and-rattle",
         "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "The Golden Fountain lends its strength to The Golden Star in the market, and The Golden Star lends its name in return.",
-          "es": "La Fuente Dorada presta su fuerza a la Estrella Dorada en el mercado, y a cambio La Estrella Dorada le presta su nombre."
+          "en": "The Hearth Across the Sea shares its schedule of night guards with The Reed and Rattle so that every lane has a lantern lit.",
+          "es": "El Hogar Allende los Mares comparte con La Caña y el Sonajero sus turnos de vigilancia nocturna para que cada callejón tenga una linterna encendida."
         },
         "known": true
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "letters_day",
+      "name": {
+        "en": "The Day of Letters",
+        "es": "El Día de las Cartas"
+      },
+      "season": "spring",
+      "text": {
+        "en": "The public scribes of Midcourt set up their desks in the square and write letters for the price of a smile. People send greetings to those far away, write the apology they never sent, and the best letter of the year is read aloud at dusk.",
+        "es": "Los escribanos públicos de Midcourt montan sus mesas en la plaza y escriben cartas a cambio de una sonrisa. La gente manda saludos a quienes están lejos, escribe la disculpa que nunca envió, y la mejor carta del año se lee en voz alta al anochecer."
+      },
+      "leader": {
+        "en": "The Inkwell Fellowship",
+        "es": "La Hermandad del Tintero"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-inkwell-fellowship",
+      "hook": {
+        "en": "This year one of the letters written today carries a message that someone will pay to keep unread.",
+        "es": "Este año una de las cartas escritas hoy lleva un mensaje que alguien pagaría por que no se leyese."
+      },
+      "hook_secret": true
+    },
+    {
+      "key": "many_tongues",
+      "name": {
+        "en": "The Feast of Many Tongues",
+        "es": "La Fiesta de las Mil Lenguas"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The foreign residents of Midcourt cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one.",
+        "es": "Los residentes extranjeros de Midcourt cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro."
+      },
+      "leader": {
+        "en": "The Hearth Across the Sea",
+        "es": "El Hogar Allende los Mares"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-hearth-across-the-sea",
+      "hook": {
+        "en": "This year old resentments between two of the foreign communities may flare on the day.",
+        "es": "Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "stranger_table",
+      "name": {
+        "en": "The Stranger's Table",
+        "es": "La Mesa del Forastero"
+      },
+      "season": "winter",
+      "text": {
+        "en": "A long table is set in the main hall of Midcourt and every traveller who walks in that day, without exception, is given a seat, a bowl and a toast. Locals take turns serving, and the oldest stories of the road are told by whoever has come the farthest.",
+        "es": "En el salón principal de Midcourt se pone una larga mesa y a todo viajero que entra ese día, sin excepción, se le da asiento, escudilla y un brindis. Los lugareños se turnan para servir, y las historias más viejas del camino las cuenta quien viene de más lejos."
+      },
+      "hook": {
+        "en": "This year one of the strangers is travelling under a false name, and somebody here knows who he truly is.",
+        "es": "Este año uno de los forasteros viaja con nombre falso y alguien de aquí sabe quién es en realidad."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "trade_open_hand_deal",
+      "text": {
+        "en": "A deal is sealed by clasping hands and spitting into the dust together, and a deal sealed that way is never taken to a judge. Folk who break one find that nobody will deal with them again.",
+        "es": "Un trato se sella dándose la mano y escupiendo juntos al polvo, y un trato sellado así nunca se lleva ante un juez. A quien rompe uno nadie le vuelve a tratar."
+      }
+    },
+    {
+      "key": "burghers_door_brass",
+      "text": {
+        "en": "The brass plate on the door of a member of The Grey Clock is polished every week, and it is thought a disgrace for one to be dull for more than three days. Rival members are known to notice.",
+        "es": "La placa de latón de la puerta de un miembro del Reloj Gris se pule cada semana, y se considera una vergüenza que esté deslucida más de tres días. Se sabe que los rivales se fijan."
+      }
+    },
+    {
+      "key": "artists_chalk_door",
+      "text": {
+        "en": "Members of The Reed and Rattle draw a small chalk figure on the door of any house that has been kind to them, and the sign is never washed off. A bare door is, in its way, a verdict.",
+        "es": "Los miembros de la Caña y el Sonajero dibujan una figurilla de tiza en la puerta de cualquier casa que haya sido amable con ellos, y la señal no se borra nunca. Una puerta sin marca es, a su manera, una sentencia."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "buried_thing",
+        "mercenaries",
+        "yard_well",
+        "hospitality_law",
+        "skipping_rhyme",
+        "older_house"
+      ],
+      "text": {
+        "en": "Before leaving for good, a company of hired swords buried something heavy close to the Sure Hoof and told nobody where. All that is known is that it took two people to carry, and that it was not gold. In the yard behind the Sure Hoof there is a well that nobody draws from after dark; the water is said to remember. Out of it came a law of Midcourt: from then on a visitor must be given bread before being asked a name.",
+        "es": "Antes de irse para siempre, una compañía de espadas a sueldo enterró algo pesado cerca del Casco Seguro y no dijo a nadie dónde. Solo se sabe que hicieron falta dos personas para cargarlo, y que no era oro. En el patio trasero del Casco Seguro hay un pozo del que nadie saca agua después de anochecer; dicen que el agua recuerda. De aquello salió una ley de Midcourt: desde entonces a todo visitante se le da pan antes de preguntarle el nombre."
+      },
+      "saying": {
+        "en": "Children skip rope to a rhyme about it: 'One for the door, two for the floor, three for the one who comes no more.'",
+        "es": "Los niños saltan a la comba con una cancioncilla sobre ello: «Uno, la puerta; dos, el rincón; tres, el que se fue sin decir adiós»."
+      },
+      "truth": {
+        "en": "It happened in the building that stood here before the Sure Hoof did, which burned down a generation later. The story simply walked into the new building, and nobody noticed.",
+        "es": "Ocurrió en el edificio que se alzaba aquí antes de que existiera el Casco Seguro, que ardió una generación después. El relato se mudó sin más al edificio nuevo, y nadie se dio cuenta."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "lost_child",
+        "ancestor_m",
+        "bare_footprints",
+        "fading_pilgrimage",
+        "lovers_ribbon",
+        "recruiting_trick"
+      ],
+      "text": {
+        "en": "A child of Midcourt slipped away from the Careful Candle one evening and was found three days later, unharmed and silent. It had last been seen with a great-grandfather of Halolf Tanvald. In the floor of the Careful Candle there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. Pilgrims came for a generation, then fewer, then only one old woman each spring, who is received as though the crowd had never left.",
+        "es": "Un niño de Midcourt se escapó de la Vela Cuidadosa una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un bisabuelo de Halolf Tanvald. En el suelo de la Vela Cuidadosa hay huellas de pies descalzos hundidas en la piedra, y apuntan hacia la bodega. Por mucho que se friegue el suelo, siguen ahí. Durante una generación vinieron peregrinos, luego menos, y ahora solo una anciana cada primavera, a la que se recibe como si la multitud no se hubiera ido nunca."
+      },
+      "saying": {
+        "en": "Sweethearts tie a ribbon to the railing beside the Careful Candle, and a knot made there is thought to hold longer than any promise.",
+        "es": "Los enamorados atan una cinta a la barandilla junto a la Vela Cuidadosa, y se cree que un nudo hecho allí aguanta más que cualquier promesa."
+      },
+      "truth": {
+        "en": "Members of the Lenders of the Long Table invented it the winter they needed new recruits, and the first recruits were the ones who claimed to have seen it.",
+        "es": "Los miembros de los Prestamistas de la Mesa Larga lo inventaron el invierno en que necesitaban nuevos reclutas, y los primeros reclutas fueron quienes aseguraron haberlo visto."
+      }
+    },
+    {
+      "place": 2,
+      "skeleton": [
+        "wager",
+        "pilgrims",
+        "warm_stone",
+        "rebuilt_plainer",
+        "salt_on_sill",
+        "still_going"
+      ],
+      "text": {
+        "en": "On a wager, three pilgrims on their way somewhere else promised to spend a whole night in the Steady Plane with a single candle. By morning the candle was still burning and the door was barred from inside, but whoever had stayed left no trace. A flat stone by the threshold of the Steady Plane is warm in all weathers. Children are told not to sit on it, and they sit on it. The place was rebuilt, bigger and plainer, and the builders took care to leave one corner exactly as it was.",
+        "es": "Por una apuesta, tres peregrinos que iban de camino a otra parte prometieron pasar una noche entera en el Cepillo Firme con una sola vela. Por la mañana la vela seguía encendida y la puerta estaba atrancada por dentro, pero quien se había quedado no dejó rastro. Una piedra plana junto al umbral del Cepillo Firme está caliente con cualquier tiempo. A los niños se les dice que no se sienten en ella, y se sientan. Reconstruyeron el lugar, más grande y más sencillo, y los albañiles se cuidaron de dejar un rincón exactamente como estaba."
+      },
+      "saying": {
+        "en": "On the anniversary a pinch of salt is left on the threshold of the Steady Plane, and if it is gone by morning the year will be a good one.",
+        "es": "En el aniversario se deja un pellizco de sal en el umbral del Cepillo Firme, y si por la mañana ha desaparecido el año será bueno."
+      },
+      "truth": {
+        "en": "It is not over. Whatever began it still happens every few years, and Jevran Yenkamp keeps a private count of the dates.",
+        "es": "No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Jevran Yenkamp lleva en privado la cuenta de las fechas."
+      }
+    },
+    {
+      "place": 3,
+      "skeleton": [
+        "pact",
+        "hermit",
+        "dark_stain",
+        "same_name",
+        "gossip",
+        "healers_remedy"
+      ],
+      "text": {
+        "en": "In a hard year a hermit who came down from the hills once a year made a bargain with something that answered in the Silver Ledger, and the harvest that followed was the heaviest anyone remembered. The price was never named, and everyone found it convenient not to ask. A dark stain on the floorboards of the Silver Ledger comes back every time it is scraped away, and it is always the same shape. Every child born that year was given the same name, and Midcourt still has so many people called by it that they are told apart by their trades.",
+        "es": "En un año duro un ermitaño que bajaba de las colinas una vez al año cerró un trato con algo que respondió en el Libro Plateado, y la cosecha que siguió fue la más abundante que nadie recordaba. El precio nunca se dijo, y a todos les convino no preguntar. Una mancha oscura en las tablas del suelo del Libro Plateado vuelve cada vez que se raspa, y siempre tiene la misma forma. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Midcourt hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio."
+      },
+      "saying": {
+        "en": "The best gossip in Midcourt starts at the Silver Ledger and reaches the far end of the town before the person who told it.",
+        "es": "El mejor cotilleo de Midcourt empieza en el Libro Plateado y llega al otro extremo de la población antes que quien lo contó."
+      },
+      "truth": {
+        "en": "A real remedy lies behind the legend, and a few among the Lenders of the Long Table still make it in secret, because it works too well to be sold.",
+        "es": "Tras la leyenda hay un remedio real, y unos pocos de los Prestamistas de la Mesa Larga aún lo preparan en secreto, porque funciona demasiado bien para venderlo."
+      }
+    },
+    {
+      "place": 4,
+      "skeleton": [
+        "wedding_slip",
+        "pedlar",
+        "answering_voice",
+        "everyone_forgave",
+        "riddle",
+        "heir_unaware"
+      ],
+      "text": {
+        "en": "The wedding feast of two proud houses was held at the Shrine of the Forgotten Stone. By midnight the bride and groom had each slipped away with somebody else, and a pedlar woman passing through had to explain it to both families. Anyone who calls out inside the Shrine of the Forgotten Stone is answered a moment later by a voice that is not their own, and which says something different. In time everybody forgave everybody, except the dead, who were asked to wait.",
+        "es": "El banquete de boda de dos casas orgullosas se celebró en el Santuario de la Piedra Olvidada. A medianoche, novia y novio se habían escabullido, cada uno con otra persona, y una buhonera de paso tuvo que explicárselo a las dos familias. A quien llama a voces dentro del Santuario de la Piedra Olvidada, le responde un momento después una voz que no es la suya y que dice algo distinto. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen."
+      },
+      "saying": {
+        "en": "Children ask each other 'What stands still and always knows who has passed?', and the only right answer is the name of the Shrine of the Forgotten Stone.",
+        "es": "Los niños se preguntan «¿Qué se queda quieto y sabe siempre quién ha pasado?», y la única respuesta correcta es el nombre del Santuario de la Piedra Olvidada."
+      },
+      "truth": {
+        "en": "A descendant of the one at the heart of the story lives in Midcourt without knowing it, and a letter that will change that is already on the road.",
+        "es": "Un descendiente de quien está en el centro de la historia vive en Midcourt sin saberlo, y una carta que lo cambiará ya está en camino."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 copper",
+          "es": "17 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 480,
+        "shown": {
+          "en": "4 gold and 8 silver",
+          "es": "4 monedas de oro y 8 de plata"
+        },
+        "why": {
+          "en": "cheap: trade is the business of the place",
+          "es": "precio bajo: el comercio es el negocio del lugar"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 10,
+        "shown": {
+          "en": "10 copper",
+          "es": "10 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 50,
+        "shown": {
+          "en": "5 silver",
+          "es": "5 monedas de plata"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: there are stables and horse-dealers",
+          "es": "precio bajo: hay cuadras y tratantes de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 5000,
+        "shown": {
+          "en": "50 gold",
+          "es": "50 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 750,
+        "shown": {
+          "en": "7 gold and 5 silver",
+          "es": "7 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1400,
+        "shown": {
+          "en": "14 gold",
+          "es": "14 monedas de oro"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 160,
+        "shown": {
+          "en": "1 gold and 6 silver",
+          "es": "1 moneda de oro y 6 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1200,
+        "shown": {
+          "en": "12 gold",
+          "es": "12 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1600,
+        "shown": {
+          "en": "16 gold",
+          "es": "16 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 800,
+        "shown": {
+          "en": "8 gold",
+          "es": "8 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 4000,
+        "shown": {
+          "en": "40 gold",
+          "es": "40 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: trade is the business of the place",
+          "es": "precio bajo: el comercio es el negocio del lugar"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 75,
+        "shown": {
+          "en": "7 silver and 5 copper",
+          "es": "7 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 15,
+        "shown": {
+          "en": "15 copper",
+          "es": "15 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 70,
+        "shown": {
+          "en": "7 silver",
+          "es": "7 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: guides are many",
+          "es": "precio bajo: los guías son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the roads meet here",
+          "es": "precio bajo: aquí se cruzan los caminos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 280,
+        "shown": {
+          "en": "2 gold and 8 silver",
+          "es": "2 monedas de oro y 8 de plata"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 210,
+        "shown": {
+          "en": "2 gold and 1 silver",
+          "es": "2 monedas de oro y 1 de plata"
+        },
+        "why": {
+          "en": "cheap: guards and soldiers are many",
+          "es": "precio bajo: los guardias y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_trade",
+        "group": "local",
+        "name": {
+          "en": "a day's room in a warehouse",
+          "es": "un día de sitio en un almacén"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "daily",
+      "when": {
+        "en": "Every day, from first light until dusk; the big market is on the third day of the week",
+        "es": "Todos los días, desde el alba hasta el anochecer; el mercado grande es el tercer día de la semana"
+      },
+      "where": {
+        "en": "in the district called Market Square",
+        "es": "en el distrito llamado Plaza del mercado"
+      },
+      "sells": {
+        "en": "goods from far away",
+        "es": "mercancías de lejos"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in summer",
+        "es": "Una vez al año, en verano, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Cloth",
+        "name": {
+          "en": "cloth",
+          "es": "paño"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Cloth: the workshops of the Noble Quarter have made their name with it; buyers from the far towns along the highway come for it.",
+          "es": "Paño: los talleres del barrio noble se han ganado la fama con él; vienen compradores de los pueblos lejanos de la calzada a buscarlo."
+        }
+      },
+      {
+        "good": "Leather",
+        "name": {
+          "en": "leather",
+          "es": "cuero"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Leather: widows run several of the best workshops; carters haul it by road to the villages round about.",
+          "es": "Cuero: varios de los mejores talleres los llevan viudas; los carreteros lo acarrean por el camino hasta las aldeas de los alrededores."
+        }
+      },
+      {
+        "good": "Soap",
+        "name": {
+          "en": "soap",
+          "es": "jabón"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Soap: a sound reputation brings buyers who ask for the maker by name; there are steady orders from the nearest market town.",
+          "es": "Jabón: la buena fama trae compradores que preguntan por el artesano por su nombre; hay pedidos fijos de la villa de mercado más cercana."
+        }
+      },
+      {
+        "good": "Ceramics",
+        "name": {
+          "en": "ceramics",
+          "es": "cerámica"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Ceramics: the artisans of the Noble Quarter make them; the dealers count on a city several days off to take them.",
+          "es": "Cerámica: los artesanos del barrio noble la fabrican; los tratantes cuentan con una ciudad a varios días de viaje para colocarla."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Fruit",
+        "name": {
+          "en": "fruit",
+          "es": "fruta"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Fruit: nobody here makes enough, so more comes from the far towns along the highway.",
+          "es": "Fruta: aquí no se produce bastante, así que se trae de los pueblos lejanos de la calzada."
+        }
+      },
+      {
+        "good": "Glass",
+        "name": {
+          "en": "glass",
+          "es": "vidrio"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Glass: carts bring it by road from a city several days off.",
+          "es": "Vidrio: los carros lo traen por el camino de una ciudad a varios días de viaje."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wood: when rain closes the road from the nearest market town, prices jump.",
+          "es": "Madera: cuando la lluvia corta el camino de la villa de mercado más cercana, los precios se disparan."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "The measures used in every sale are kept in the care of the Quiet Flame.",
+          "es": "Las medidas que se usan en cada venta las custodia la gente de la Llama Callada."
+        }
+      },
+      {
+        "text": {
+          "en": "Sales above a certain sum must be written down by a notary.",
+          "es": "Las ventas que pasan de cierta suma se anotan ante escribano."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Thick bitter orange compote",
+          "es": "Compota espesa de naranja amarga"
+        },
+        "text": {
+          "en": "Plum and plenty of cherry go into it; what most households put on the table at dusk.",
+          "es": "Lleva ciruelas y cerezas a manos llenas; es lo que casi todas las casas ponen a la mesa al anochecer."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Pork haunch from the iron pan",
+          "es": "Pierna de cerdo a la sartén"
+        },
+        "text": {
+          "en": "Made with carrot and a little lard; made in one big batch at the start of the week.",
+          "es": "Se hace con zanahorias y algo de manteca; se hace en gran cantidad al empezar la semana."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Midcourt carrot soup",
+          "es": "Sopa de zanahorias al estilo de Midcourt"
+        },
+        "text": {
+          "en": "Served with split pea and leek on the side; no table goes without it during the Feast of Many Tongues.",
+          "es": "Se sirve con guisantes secos y puerros aparte; no falta en ninguna mesa durante «La Fiesta de las Mil Lenguas»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Golden plum tart",
+          "es": "Tarta dorada de ciruelas"
+        },
+        "text": {
+          "en": "The secret, they say, is the bitter orange and the bilberry; ordered days ahead by those who can pay.",
+          "es": "Dicen que el secreto está en añadir naranja amarga y arándanos; quien puede pagarla la encarga con días de antelación."
+        },
+        "kind": "rich"
+      },
+      {
+        "name": {
+          "en": "Midcourt stuffed chicken croquettes",
+          "es": "Croquetas rellenas de pollo al estilo de Midcourt"
+        },
+        "text": {
+          "en": "Seasoned with sage and thyme; nobody boasts of them, and many would miss them.",
+          "es": "Se aderezan con salvia y tomillo; nadie presume de ellas y muchos las echarían de menos."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Black tea",
+          "es": "Té negro"
+        },
+        "text": {
+          "en": "Strong, sweetened by those who can; kept by for visitors.",
+          "es": "Fuerte, y endulzado por quien puede; se guarda para las visitas."
+        }
+      },
+      {
+        "name": {
+          "en": "Herb infusion",
+          "es": "Infusión de hierbas"
+        },
+        "text": {
+          "en": "Whatever grows nearby, steeped in boiling water; poured when a bargain is struck.",
+          "es": "Lo que crezca cerca, echado en agua hirviendo; se sirve al cerrar un trato."
+        }
+      },
+      {
+        "name": {
+          "en": "Brown ale",
+          "es": "Cerveza tostada"
+        },
+        "text": {
+          "en": "Malty and a little cloudy; what people order without looking at the board.",
+          "es": "Con sabor a malta y algo turbia; es lo que la gente pide sin mirar la pizarra."
+        },
+        "price": {
+          "en": "A mug costs 4 copper.",
+          "es": "La jarra cuesta 4 monedas de cobre."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Den of the Honest Eel",
+          "es": "La Guarida de la Anguila Honrada"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Midcourt sour tripe stew",
+          "es": "Guiso agrio de callos al estilo de Midcourt"
+        },
+        "text": {
+          "en": "With leek and lentil.",
+          "es": "Lleva puerros y lentejas."
+        },
+        "crowd": {
+          "en": "Storytellers, and those who come to interrupt them.",
+          "es": "Cuentacuentos, y quienes vienen a interrumpirlos."
+        },
+        "price": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        },
+        "district": {
+          "en": "the Noble Quarter",
+          "es": "el barrio noble"
+        }
+      },
+      {
+        "name": {
+          "en": "The Sheaf and Hat",
+          "es": "La Gavilla y el Sombrero"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Midcourt split pea mash",
+          "es": "Puré de guisantes secos al estilo de Midcourt"
+        },
+        "text": {
+          "en": "Nothing but coarse salt, leek and patience.",
+          "es": "No lleva más que sal gorda, puerros y paciencia."
+        },
+        "crowd": {
+          "en": "Young people out of earshot of their parents.",
+          "es": "Jóvenes lejos del oído de sus padres."
+        },
+        "price": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "district": {
+          "en": "the Market Square",
+          "es": "la plaza del mercado"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Whoever pours for others must not pour their own cup.",
+        "es": "Quien sirve a los demás no puede llenarse su propia copa."
+      },
+      {
+        "en": "It is bad form to leave the table before the pot is empty.",
+        "es": "Está mal visto levantarse antes de que se vacíe la olla."
       }
     ]
   },
@@ -981,61 +2566,61 @@
     ]
   },
   "lore": {
-    "en": "City: Midcourt\n\nLOCATION: Crossroads\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nThis large city is divided into 6 distinct districts:\n\nThe Slums, with a large population, are mostly homes, lived in without fuss.\n\nThe Military Quarter is a military district with a lean purse; it has a large population.\n\nThe Market Square, with a small population, lives by trade and earns enough to keep going.\n\nThe Administrative Center is an administrative district short of funds; its population is small.\n\nThe Merchant District, with a large population, lives by trade and has grown rich on it.\n\nThe Noble Quarter is where rank and fortune meet; the population is middling.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Strong\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nMonuments, Theater, Plazas\n\nESTABLISHMENTS:\nShops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library, Mason, Tinker, Butcher, Alchemist, Leatherworker, Weaver, Herbalist, Potter, Baker, Bank\nServices: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master\nWorship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple\n\nNOTABLE PLACES:\nThe Sure Hoof is a stable. A water trough carved from a single block of stone stands in the yard, and nobody remembers how it got there. A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.\n\nVisitors will hear of The Careful Candle, a scribe's office. Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.\n\nA tinker's workshop goes by the name of The Steady Thimble. The maker will not take a commission without first being told who it is for and what they are like. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.\n\nThen there is The Golden Scale, a bank. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.\n\nThe Shrine of the Two Lamps deserves a mention. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. Its first keeper was a child who said a voice asked her to look after it; she tended it for sixty years and never explained.\n\nPEOPLE:\nOdelle Ovenmoor, 59, is one of those who govern Midcourt, as an oligarch. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to put an unfair rule right without admitting it was unfair. She comes from the Ovenmoor family, merchants, and shares a home in the Merchant District with a 41-year-old son and a grandson.\n\nCarine Yenbrek, a woman in her early forties, sits among the rulers of Midcourt as an oligarch. Her people, the Yenbrek family, are craftsfolk. At home she has her wife and a 1-year-old son. She goes out alone at dawn and pretends it is a secret. She would give a great deal to keep a garden alive through one bad year.\n\nLavenne Yenbrek shares in the government of Midcourt as an oligarch, and is 47 years old. The first thing you notice is that she can recite the weather of every day of the past year if asked. She is the wife of Carine Yenbrek, who heads the Yenbrek family. She is determined to stop being afraid of one particular road.\n\nAt 70, Norvane Berravel has a say in how Midcourt is governed, as an oligarch. She comes from the Berravel family, merchants, and shares a home with two children. She is someone who asks every petitioner to repeat the request in fewer words. She wants to keep what she has built from falling into the wrong hands.\n\nKelver Abrimar is the captain of the city guard, in charge of keeping order in Midcourt. He is a man in his early thirties. Those who meet him notice that he wears a whistle on a cord and has been heard to blow it only once. His people, the Abrimar family, are common folk. At home in the Market Square he has his wife and two sons. What he wants most is to finish a task begun years ago.\n\nCaldra Helmark, 46, leads the worship at the Shrine of the Two Lamps. She smells of incense and candle wax even far from any altar. She hopes to bring back one of the faithful who stopped coming. She was born into the Helmark family, people of little means, and lives with her sister.\n\nCasmira Embrel, a young woman, is the ostler of The Sure Hoof. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She comes from the Embrel family, common folk, and shares a home in the Slums with two sons. She would give a great deal to own a really good horse.\n\nTeodor Juldrake runs The Careful Candle as a scribe, and is 64 years old. He is someone who wears one glove and will not say where the other went. He is determined to write down everything he has seen. His people, the Juldrake family, are craftsfolk. At home he has two daughters.\n\nAt 25, Halvira Berravel is in charge of The Steady Thimble as a tinker. She is the daughter of Norvane Berravel, who heads the Berravel family. Those who meet her notice that she clicks the beads of a small abacus even in the middle of a conversation. She wants to close one deal that nobody else could match.\n\nLesbet Sundrake is the banker of The Golden Scale. She is a woman in her early sixties. She stacks coins, cups or pebbles into neat towers while talking. What she wants most is to settle the one account that has stayed open for years. She comes from the Sundrake family, merchants, and shares a home with her husband and two sons.\n\nFACTIONS:\nThe Golden Star is a religious order, led by Caldra Helmark, a keeper of the shrine. It has enough weight to tip a close decision. Its declared aim is to bring back to worship the families who stopped coming. The Black Shuttle and The Golden Star sit at the same table whenever something is to be shared out. The Golden Fountain lends its strength to The Golden Star in the market, and The Golden Star lends its name in return.\n\nHalvira Berravel, a tinker, leads The Black Shuttle, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Lavenne Yenbrek and Teodor Juldrake among its members. It carries some weight in the settlement. The Golden Fountain supplied The Black Shuttle on credit through a hard winter.\n\nThe White Purse, a company of merchants, is headed by Lesbet Sundrake, a banker. Among its people are Casmira Embrel and Odelle Ovenmoor. It wants to see one of its own named to the body that rules the market. It has little weight, though some listen to it.\n\nThe Golden Fountain is a league of burghers, led by Carine Yenbrek, an oligarch. Few dare to cross it openly. Its declared aim is to have the watch answer to the burghers and not to the great houses. It counts Odelle Ovenmoor and Norvane Berravel among its members.\n\nSome ties between neighbours are common knowledge. Lesbet Sundrake and Odelle Ovenmoor have closed deals on a handshake for years. Carine Yenbrek and Norvane Berravel grew up on neighbouring streets and still settle their affairs over the same table. Kelver Abrimar spoke up for Lavenne Yenbrek when nobody else would, and she has returned the favour more than once.\n\nRUMOURS:\n1. Someone paid at The Golden Scale a debt written down generations ago, in the name of a family that no longer exists.\n2. A commission refused at The Steady Thimble for being rushed has been taken up by three other workshops here, and none can deliver it.\n3. The innkeeper says the guest in the end room paid a year in advance and has not left it once.\n4. Those who go to The Sure Hoof say Casmira Embrel has started closing early, and gives no reason.\n5. People watch the Yenbrek and Berravel households: when one has a guest, the other knows within the hour.",
-    "es": "Ciudad: Midcourt\n\nUBICACIÓN: Cruce de caminos\nANTIGÜEDAD: Joven\nGOBIERNO: Oligarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nEsta gran ciudad se divide en 6 distritos diferenciados:\n\nLos Barrios bajos, de población numerosa, son ante todo un lugar de viviendas, donde se vive sin sobresaltos.\n\nEl Barrio militar es un distrito militar de bolsa flaca; tiene una población numerosa.\n\nLa Plaza del mercado, de población pequeña, vive pendiente del comercio y saca de él lo justo para mantenerse.\n\nEl Centro administrativo es un distrito administrativo escaso de fondos; su población es pequeña.\n\nEl Distrito mercantil, de población numerosa, vive del comercio y ha hecho fortuna con él.\n\nEl Barrio noble es donde se dan la mano el rango y la fortuna; la población es mediana.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Fuertes\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Antipática\n\nLUGARES EMBLEMÁTICOS:\nmonumentos, teatro, plazas\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería, cantero, calderero, carnicero, alquimista, artesano del cuero, tejedor, herborista, alfarero, panadero, banco\nServicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas\nLugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo\n\nLUGARES DESTACADOS:\nEl Casco Seguro es un establo. En el patio hay un abrevadero tallado en un solo bloque de piedra, y nadie recuerda cómo llegó allí. Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.\n\nCualquier visitante oirá hablar de la Vela Cuidadosa, un despacho de escriba. Las cartas se leen en voz alta a quien no sabe leer, y quien lleva el despacho nunca repite lo dicho una vez cerrada la puerta. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.\n\nUn taller de calderero lleva el nombre del Dedal Firme. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un fuego destruyó una vez las existencias del taller, y a la mañana siguiente los vecinos llegaron cada uno con una cosa para que quien lleva el taller empezara de nuevo.\n\nOtro nombre conocido es La Balanza Dorada, un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. Un deudor saldó una vez un préstamo con un libro raro en lugar de moneda, y el libro permanece desde entonces en la cámara, sin leer.\n\nEl Santuario de las Dos Lámparas merece una mención. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Su primera guardiana fue una niña que decía que una voz le había pedido que lo cuidara; lo atendió durante sesenta años y nunca dio explicaciones.\n\nGENTE:\nOdelle Ovenmoor, de 59 años, forma parte de quienes gobiernan Midcourt como oligarca. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a corregir una norma injusta sin admitir que lo era. Es de la familia Ovenmoor, mercaderes, y comparte casa en el Distrito mercantil con un hijo de 41 años y un nieto.\n\nCarine Yenbrek, una mujer de cuarenta y pocos, se sienta entre quienes gobiernan Midcourt como oligarca. Los Yenbrek, su familia, son gente de oficio. En su casa tiene a su esposa y un hijo de 1 año. Sale a pasear al amanecer sin compañía y finge que es un secreto. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nLavenne Yenbrek tiene 47 años y comparte el gobierno de Midcourt como oligarca. Lo primero que se nota es que sabe recitar el tiempo que hizo cada día del último año si se lo piden. Es la esposa de Carine Yenbrek, cabeza de la familia Yenbrek. Se ha propuesto dejar de temer a un camino concreto.\n\nA los 70 años, Norvane Berravel tiene voz en el gobierno de Midcourt como oligarca. Es de la familia Berravel, mercaderes, y comparte casa con dos hijos. Es alguien que pide a todo el que llega que repita su ruego con menos palabras. Quiere evitar que lo que ha levantado caiga en malas manos.\n\nKelver Abrimar es el capitán de la guardia urbana, a cargo del orden en Midcourt. Es un hombre de treinta y pocos. Quien lo conoce nota que lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez. Los Abrimar, su familia, son gente corriente. En su casa en la Plaza del mercado tiene a su esposa y dos hijos. Lo que más desea es terminar una tarea que empezó hace años.\n\nCaldra Helmark, de 46 años, dirige el culto del Santuario de las Dos Lámparas. Huele a incienso y a cera incluso lejos de cualquier altar. Aspira a recuperar a un fiel que dejó de venir. Nació en la familia Helmark, gente de pocos recursos, y vive con su hermana.\n\nCasmira Embrel, una mujer joven, es la encargada de las cuadras del Casco Seguro. Lo primero que se nota es que regala una pizca de sal con cada trato, para dar suerte. Es de la familia Embrel, gente corriente, y comparte casa en los Barrios bajos con dos hijos. Daría lo que fuera por tener un caballo de los buenos.\n\nTeodor Juldrake tiene 64 años y lleva La Vela Cuidadosa como escriba. Es alguien que lleva un solo guante y no dice dónde está el otro. Se ha propuesto poner por escrito todo lo que ha visto. Los Juldrake, su familia, son gente de oficio. En su casa tiene a dos hijas.\n\nA los 25 años, Halvira Berravel está al frente del Dedal Firme como calderera. Es la hija de Norvane Berravel, cabeza de la familia Berravel. Quien la conoce nota que hace chasquear las cuentas de un ábaco pequeño incluso en plena conversación. Quiere cerrar un trato que nadie más pudiera igualar.\n\nLesbet Sundrake es la banquera de la Balanza Dorada. Es una mujer de sesenta y pocos. Apila monedas, tazas o guijarros en torres ordenadas mientras habla. Lo que más desea es cerrar la única cuenta que lleva años abierta. Es de la familia Sundrake, mercaderes, y comparte casa con su esposo y dos hijos.\n\nFACCIONES:\nLa Estrella Dorada es una orden religiosa que dirige Caldra Helmark, guardiana del santuario. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es devolver al culto a las familias que dejaron de venir. La Lanzadera Negra y La Estrella Dorada se sientan a la misma mesa cuando hay algo que repartir. La Fuente Dorada presta su fuerza a la Estrella Dorada en el mercado, y a cambio La Estrella Dorada le presta su nombre.\n\nHalvira Berravel, calderera, dirige La Lanzadera Negra, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Lavenne Yenbrek y Teodor Juldrake entre sus miembros. Tiene su peso en el lugar. La Fuente Dorada abasteció a crédito a la Lanzadera Negra durante un invierno duro.\n\nAl frente de la Bolsa Blanca, una compañía de mercaderes, está Lesbet Sundrake, banquera. Entre los suyos están Casmira Embrel y Odelle Ovenmoor. Quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Tiene poco peso, aunque hay quien le hace caso.\n\nLa Fuente Dorada es una liga de burgueses que dirige Carine Yenbrek, oligarca. Pocos se atreven a plantarle cara. Su objetivo declarado es que la guardia responda ante los vecinos y no ante las grandes casas. Cuenta con Odelle Ovenmoor y Norvane Berravel entre sus miembros.\n\nHay lazos entre vecinos que todo el mundo conoce. Lesbet Sundrake y Odelle Ovenmoor llevan años cerrando tratos con un apretón de manos. Carine Yenbrek y Norvane Berravel se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa. Kelver Abrimar salió en defensa de Lavenne Yenbrek cuando nadie más lo hacía, y ella ha devuelto el favor más de una vez.\n\nRUMORES:\n1. Alguien saldó en La Balanza Dorada una deuda anotada hace generaciones, a nombre de una familia que ya no existe.\n2. Un encargo rechazado en El Dedal Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.\n3. Quien lleva la posada dice que el huésped de la última habitación pagó un año por adelantado y no ha salido ni una vez.\n4. Quienes frecuentan El Casco Seguro dicen que Casmira Embrel ha empezado a cerrar temprano, sin dar motivo.\n5. La gente vigila a las familias Yenbrek y Berravel: cuando una tiene un invitado, la otra lo sabe en menos de una hora."
+    "en": "City: Midcourt\n\nLOCATION: Crossroads\nAGE: Young\nGOVERNMENT: Oligarchy\nSIZE: Large Urban Center\nSPECIALTY: Trade Hub - Major commerce\n\nThis large city is divided into 6 distinct districts:\n\nThe Slums, with a large population, live by the daily round of house and street.\n\nThe Military Quarter has barracks that need mending and pay that comes late; it has a large population.\n\nThe Market Square, with a small population, wakes early for the deals of the day.\n\nThe Administrative Center puts off every ruling for lack of funds; its population is small.\n\nThe Merchant District, with a large population, overflows with well-dressed brokers and well-fed clerks.\n\nThe Noble Quarter lives on old fortune, carefully kept and freely spent; the population is middling.\n\nCOMMUNITY:\n- Visitor Flow: Very High - Major destination\n- Demographics: Homogeneous\n- Population Density: High - Urban density\n- Law Enforcement: Strong\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Unfriendly\n\nMAJOR LANDMARKS:\nMonuments, Theater, Plazas\n\nESTABLISHMENTS:\nShops: Armor Smith, Tavern, Inn, Stables, Tailor, Jeweler, Blacksmith, Carpenter, Scribe, Library, Mason, Tinker, Butcher, Alchemist, Leatherworker, Weaver, Herbalist, Potter, Baker, Bank\nServices: Guard Hire, Information Broker, Guides, Blacksmith, Mages Guild, Stables, Healers, Caravan Master\nWorship: Sacred Sites, Altars, Shrines, Cathedral, Great Temple\n\nNOTABLE PLACES:\nA stable goes by the name of The Sure Hoof. A stone mounting block carved with strange runes stands in the yard, and the runes seem to change with the weather. A mare left here by a traveller who never returned is said to have raised three generations of foals, each with the same white sock.\n\nVisitors will hear of The Careful Candle, a scribe's office. Every letter is signed twice, once with the customer's name and once with a tiny drawing of the scribe's hand. A story says that the first letter ever written here is still being answered, and the reply is not yet finished.\n\nNor should The Steady Plane, a tinker's workshop, be forgotten. The window is stacked with samples in order of difficulty, and the hardest, at the top, has never been sold. A piece made here is said to carry a small mistake on purpose, since perfection is thought to be the privilege of other things.\n\nThe Silver Ledger is a bank, and worth a visit. Receipts are written in two colours of ink, and the owner is proud of knowing which shade belongs to which year. A tall clock in the hall is told to run slow whenever a bad loan is about to be made.\n\nAnother place of worship is the Shrine of the Forgotten Stone. A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season. A single stone from the shrine was taken to a far country once, and the thief's letter of apology, along with the stone, came back by post a year later.\n\nPEOPLE:\nIt is worth asking after Kaspar Cerness, an elderly man, who is among those who decide matters in Midcourt, as a patrician. He shares a roof in the Merchant District with his wife: the Cerness family, craftsfolk. One learns quickly that he never refers to a rival by name, only by the colour of the cloak. He would like nothing better than to bring home an ally who is worth three armies.\n\nOdrisa Rovane, 53, helps to govern Midcourt as a magnate. She comes from the Rovane family, merchants, and shares a home with her sister. More than anything, she wants to offer a feast that reconciles all the factions at one table. It is hard to miss that she counts the chairs in a room before a meeting and again after it.\n\nJevran Yenkamp sits among the rulers of Midcourt as an oligarch, and is 43 years old. He is the sort who makes room on the bench for anyone, then complains of the crowding. He is looking for a way to take the advice that is hardest to hear. He is one of the Yenkamp family, craftsfolk. He lives in the Slums with his father.\n\nUlmira Sollan (58) is one of the voices that govern Midcourt, as a magnate. What she wants most is to be remembered for one thing that did not need a war. She lives with a 14-year-old son, as part of the Sollan family, craftsfolk. She asks visitors what they would change and takes no heed of it, nor does anything either.\n\nLovrek Quivenar has seen 47 winters, and is the captain of the city guard, who sees that the rules of Midcourt are kept. He hopes to find the courage to ask for what he deserves. It is said of him that he never travels without a bit of home soil in a pouch. He comes of the Quivenar family, common folk, and shares his table in the Military Quarter with his wife, his father and a 12-year-old daughter.\n\nAmong those who matter here is Prisenne Yarrin, 38, who leads the worship at the Shrine of the Forgotten Stone as a keeper of the shrine. The Yarrin family, people of little means, is her own, and she has her husband, her mother and a 13-year-old daughter under her roof. There is one thing to know: she walks barefoot in the sanctuary and in the mud with the same dignity. She would give a great deal to carry a blessing to the furthest farm and back before dark.\n\nHere lives Mirana Yennor, 41, who runs The Sure Hoof as a horse trader. Nobody doubts that she cannot pass a mirror without straightening her collar. She means to win the trust of the hardest client around. She was born into the Yennor family, craftsfolk, and lives in the Merchant District with her husband.\n\nAt 33, Cadrik Perlund manages The Careful Candle as a copyist. People say that he is quick to anger and quicker to repent. He belongs to the Perlund family, craftsfolk, and keeps a household with his wife and a 1-year-old son. He wants to skim a flat stone across the water more than ten times.\n\nBastelle Gorsel, a woman in her early forties, is a tinsmith and runs The Steady Plane. She dreams of the day she can find a vein of good stone in the quarry that everyone thought was empty. She keeps her home in the Military Quarter with her brother. The Gorsel family are common folk. She is someone who says a good hedge is the best neighbour and acts accordingly.\n\nYorric Faldorn, aged 47, is the banker of The Silver Ledger. He is the head of the Faldorn family, merchants, and has two sons at home. The first thing you notice is that he is certain that sleeping at the foot of the bed brings misfortune. He lives in hope of being able to get one honest stranger to come back a second time.\n\nFenvard Norvelin has no office in Midcourt, yet as a younger son of a great house is the one people turn to. He has lived 47 years. He leads the Norvelin family, merchants, and lives in the Market Square with his sister. Sooner or later, he intends to return to the place where he was happiest and find it unchanged. Everyone who deals with him learns that he rubs his knees whenever rain is coming, and is a better guide than the sky.\n\nOleva Ingmoor holds no office in Midcourt, though as a disgraced priest she is often asked for advice. She is a woman in her mid-fifties. Those who meet her notice that she arranges the cups by size and glares at anyone who disturbs them. She longs to see an offering come back doubled, as promised by the elders. Her people, the Ingmoor family, are people of little means. At home she has a 23-year-old son and a granddaughter.\n\nLalvan Edmoor is a man in his early sixties, and holds no rank in Midcourt, but as a physician is heeded all the same. He is determined to surprise somebody with exactly what they wanted. He shares a roof in the Merchant District with his wife: the Edmoor family, craftsfolk. He is, above all, someone who boils everything, including the spoons, the cups and the argument.\n\nIt is worth asking after Lavenne Quivenar, a woman in her early fifties, who holds no title in Midcourt, but as a carter is the one people listen to. She has made up her mind to wear a mask at the winter masquerade and not be recognised. One learns quickly that she sits in the corner of any gathering and is soon surrounded. She is the wife of Lovrek Quivenar, who heads the Quivenar family.\n\nHalolf Tanvald, 32, has no official say in Midcourt, but as an advocate his word carries. He is one of the Tanvald family, craftsfolk. He lives in the Merchant District with his father. It is hard to miss that he always arrives slightly out of breath, as if the journey had been longer than it was. He would like nothing better than to follow a white hare through the early morning mist.\n\nFACTIONS:\nPrisenne Yarrin, a keeper of the shrine, is the head of The Quiet Flame, a religious order. It matters here without ruling here. In the open, it is trying to decide whether the visions of a young initiate are true. The Quiet Flame and The Reed and Rattle share a patron and keep each other informed of what that patron says.\n\nThe Red Inkwell, a circle of scholars, is headed by Cadrik Perlund, a copyist. It has set itself to rebuild the formula of a lost medicine from its fragments. Few fear it, and a few rely on it. The Red Inkwell and The Tea and Tincture Circle still dispute which of them rightly owns a banner.\n\nThe Reed and Rattle answers to Bastelle Gorsel, a tinsmith. It is a circle of artists and musicians. Its opinion is asked for more often than it is ignored. Its people are working to rent the old barn at the edge of town for rehearsals. The Hearth Across the Sea shares its schedule of night guards with The Reed and Rattle so that every lane has a lantern lit.\n\nThe Lenders of the Long Table is a house of moneylenders, led by Yorric Faldorn, a banker. It makes itself heard in a small way. What it wants is to pay for a new altar and have the temple bless the ledgers. The Hearth Across the Sea sends its youngest members to learn from The Lenders of the Long Table, and The Lenders of the Long Table sends its own to learn from The Hearth Across the Sea.\n\nThe Inkwell Fellowship is a fellowship of public scribes run by Halolf Tanvald, an advocate. These days it is busy trying to work in peace beside the temple's own scribes with no jealousy. Its weight in the settlement is slight. The Inkwell Fellowship stood surety for The Tea and Tincture Circle before those who rule, and The Tea and Tincture Circle has never given it cause to regret it.\n\nThe Tea and Tincture Circle is an order of healers and herbalists. At its head is Lalvan Edmoor, a physician. Few outside its own walls give it a thought. Its stated purpose is to pray beside every bed where a patient is dying.\n\nThe Hearth Across the Sea, a council of foreign residents, takes its lead from Lavenne Quivenar, a carter. Few have heard of it, and fewer take it seriously. Its declared aim is to marry a daughter into a local family without losing the old customs.\n\nThe head of The Grey Clock, a league of burghers, is Kaspar Cerness, a patrician. It intends to keep the temple's property out of the city's tax rolls. Many wait to learn what it thinks before they act. It has Ulmira Sollan and Jevran Yenkamp among its own.\n\nSome ties between neighbours are common knowledge. Kaspar Cerness and Prisenne Yarrin each claim to have first cleared the old path to the high pasture. Ulmira Sollan has worked beside Fenvard Norvelin for twenty years and never taken a day off without asking leave. Cadrik Perlund and Lalvan Edmoor pooled their savings to buy an ox, and the ox has outlived two quarrels. Halolf Tanvald says Lavenne Quivenar sold a sick horse to a cousin of Halolf Tanvald, and Lavenne Quivenar says the horse was sound. Prisenne Yarrin danced with the sweetheart of Mirana Yennor at the harvest feast, and the engagement ended that night. Odrisa Rovane and Prisenne Yarrin argue on opposite sides at every meeting and share a jug afterwards.\n\nFESTIVALS AND CUSTOMS:\nThe Day of Letters (spring): The public scribes of Midcourt set up their desks in the square and write letters for the price of a smile. People send greetings to those far away, write the apology they never sent, and the best letter of the year is read aloud at dusk. The order of the day is set by The Inkwell Fellowship.\n\nThe Feast of Many Tongues (autumn): The foreign residents of Midcourt cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. It is organised by The Hearth Across the Sea. This year old resentments between two of the foreign communities may flare on the day.\n\nThe Stranger's Table (winter): A long table is set in the main hall of Midcourt and every traveller who walks in that day, without exception, is given a seat, a bowl and a toast. Locals take turns serving, and the oldest stories of the road are told by whoever has come the farthest.\n\nCustoms:\n- A deal is sealed by clasping hands and spitting into the dust together, and a deal sealed that way is never taken to a judge. Folk who break one find that nobody will deal with them again.\n- The brass plate on the door of a member of The Grey Clock is polished every week, and it is thought a disgrace for one to be dull for more than three days. Rival members are known to notice.\n- Members of The Reed and Rattle draw a small chalk figure on the door of any house that has been kind to them, and the sign is never washed off. A bare door is, in its way, a verdict.\n\nRUMOURS:\n1. They say a dead man's account at The Silver Ledger has been drawn on every month for a year, in a hand that matches the dead man's.\n2. They say the best guide in the region has refused to take anyone out for a month, and that a purse of gold has been offered to change his mind.\n3. The counting-house has been burning a lamp all night for a week, and a clerk has been seen carrying out a heavy sack at dawn.\n4. People say Odrisa Rovane's vote is for sale, and Odrisa Rovane has begun to take offence at the price.\n5. People watch the Perlund and Edmoor households: when one has a guest, the other knows within the hour.",
+    "es": "Ciudad: Midcourt\n\nUBICACIÓN: Cruce de caminos\nANTIGÜEDAD: Joven\nGOBIERNO: Oligarquía\nTAMAÑO: Gran centro urbano\nESPECIALIDAD: Nudo comercial - Gran actividad comercial\n\nEsta gran ciudad se divide en 6 distritos diferenciados:\n\nLos Barrios bajos, de población numerosa, viven al ritmo diario de la casa y la calle.\n\nEl Barrio militar tiene cuarteles que necesitan arreglo y una paga que llega tarde; tiene una población numerosa.\n\nLa Plaza del mercado, de población pequeña, madruga para los tratos del día.\n\nEl Centro administrativo aplaza cada dictamen por falta de fondos; su población es pequeña.\n\nEl Distrito mercantil, de población numerosa, rebosa de corredores bien vestidos y escribientes bien alimentados.\n\nEl Barrio noble vive de una vieja fortuna, bien guardada y gastada sin reparo; la población es mediana.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Muy alta - Destino de primer orden\n- Demografía: Homogénea\n- Densidad de población: Alta - Densidad urbana\n- Fuerzas del orden: Fuertes\n- Delincuencia: Baja\n- Riqueza: Pobre\n- Actitud: Antipática\n\nLUGARES EMBLEMÁTICOS:\nmonumentos, teatro, plazas\n\nESTABLECIMIENTOS:\nTiendas: fabricante de armaduras, taberna, posada, establos, sastre, joyero, herrero, carpintero, escriba, librería, cantero, calderero, carnicero, alquimista, artesano del cuero, tejedor, herborista, alfarero, panadero, banco\nServicios: alquiler de guardias, corredor de información, guías, herrero, gremio de magos, establos, curanderos, maestro de caravanas\nLugares de culto: lugares sagrados, altares, santuarios, catedral, gran templo\n\nLUGARES DESTACADOS:\nUn establo lleva el nombre del Casco Seguro. Un poyo de piedra para montar, tallado con runas extrañas, se alza en el patio, y las runas parecen cambiar con el tiempo. Se cuenta que una yegua dejada aquí por un viajero que no volvió crio tres generaciones de potros, todos con la misma calceta blanca.\n\nCualquier visitante oirá hablar de la Vela Cuidadosa, un despacho de escriba. Cada carta se firma dos veces, una con el nombre de quien encarga y otra con un dibujito de la mano de quien escribe. Cuenta una historia que la primera carta escrita aquí aún se está contestando, y que la respuesta no ha terminado.\n\nTampoco hay que olvidar El Cepillo Firme, un taller de calderero. La ventana está llena de muestras ordenadas por dificultad, y la más difícil, arriba del todo, nunca se ha vendido. Se dice que cada pieza hecha aquí lleva un pequeño error a propósito, pues se cree que la perfección es privilegio de otras cosas.\n\nEl Libro Plateado es un banco, y merece una visita. Los recibos se escriben con dos colores de tinta, y quien lleva el banco se enorgullece de saber qué tono corresponde a cada año. Se cuenta que un reloj alto del vestíbulo se atrasa cuando está a punto de concederse un mal préstamo.\n\nOtro lugar de culto es el Santuario de la Piedra Olvidada. Una cuerda de hierba trenzada lo rodea, y se renueva al cambiar cada estación. Una vez se llevaron una piedra del santuario a un país lejano, y la carta de disculpas de quien la tomó llegó, junto con la piedra, un año después.\n\nGENTE:\nConviene preguntar por Kaspar Cerness, un hombre ya mayor, que está entre quienes deciden en Midcourt como patricio. Comparte techo en el Distrito mercantil con su esposa: la familia Cerness, gente de oficio. Enseguida se aprende que nunca nombra a un rival, solo el color de su capa. Nada le gustaría más que ganarse un aliado que valga por tres ejércitos.\n\nOdrisa Rovane, de 53 años, ayuda a gobernar Midcourt como magnate. Es de la familia Rovane, mercaderes, y comparte casa con su hermana. Más que nada, quiere ofrecer un banquete que reconcilie a todas las facciones en una mesa. Es difícil no darse cuenta de que cuenta las sillas de una sala antes de una reunión y otra vez después.\n\nJevran Yenkamp tiene 43 años y se sienta entre quienes gobiernan Midcourt como oligarca. Es esa clase de persona que hace sitio en el banco a cualquiera, y luego se queja del apretujón. Busca la manera de seguir el consejo más difícil de oír. Es de los Yenkamp, gente de oficio. Vive en los Barrios bajos con su padre.\n\nUlmira Sollan (58) es una de las voces que gobiernan Midcourt como magnate. Lo que más desea es ser recordada por algo que no hiciera falta una guerra para lograr. Vive con un hijo de 14 años, dentro de la familia Sollan, gente de oficio. Pregunta a los visitantes qué cambiarían, y no toma nota ni hace nada tampoco.\n\nLovrek Quivenar ha visto pasar 47 inviernos y es el capitán de la guardia urbana, que vela por que se cumplan las normas de Midcourt. Aspira a reunir valor para pedir lo que merece. De él se dice que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Viene de la familia Quivenar, gente corriente, y comparte su mesa en el Barrio militar con su esposa, su padre y una hija de 12 años.\n\nEntre quienes cuentan aquí está Prisenne Yarrin, de 38 años, que dirige el culto del Santuario de la Piedra Olvidada como guardiana del santuario. La familia Yarrin, gente de pocos recursos, es la suya, y bajo su techo tiene a su esposo, su madre y una hija de 13 años. Hay algo que conviene saber: anda descalza por el santuario y por el barro con la misma dignidad. Daría lo que fuera por llevar una bendición a la granja más lejana y volver antes de que anochezca.\n\nAquí vive Mirana Yennor, de 41 años, que lleva El Casco Seguro como tratante de caballos. Nadie duda de que no puede pasar ante un espejo sin atusarse el cuello. Tiene la intención de ganarse la confianza del cliente más duro de la región. Nació en la familia Yennor, gente de oficio, y vive en el Distrito mercantil con su esposo.\n\nA los 33 años, Cadrik Perlund administra La Vela Cuidadosa como copista. Dicen que se enfada pronto y se arrepiente antes. Pertenece a la familia Perlund, gente de oficio, y mantiene casa con su esposa y un hijo de 1 año. Quiere hacer rebotar una piedra plana en el agua más de diez veces.\n\nBastelle Gorsel, una mujer de cuarenta y pocos, es hojalatera y lleva El Cepillo Firme. Sueña con el día en que pueda hallar una veta de buena piedra en la cantera que todos creían agotada. Su hogar en el Barrio militar lo comparte con su hermano. Los Gorsel son gente corriente. Es alguien que dice que un buen seto es el mejor vecino y obra en consecuencia.\n\nYorric Faldorn, con 47 años, es el banquero del Libro Plateado. Es cabeza de la familia Faldorn, mercaderes, y tiene a dos hijos en casa. Lo primero que se nota es que está convencido de que dormir con los pies hacia la cabecera trae desgracia. Vive con la esperanza de poder lograr que un forastero honrado vuelva una segunda vez.\n\nFenvard Norvelin no ocupa ningún cargo en Midcourt, pero, como hijo menor de una gran casa, es a quien todos acuden. Tiene 47 años. Encabeza a la familia Norvelin, mercaderes, y vive en la Plaza del mercado con su hermana. Tarde o temprano pretende volver al lugar donde fue más feliz y encontrarlo sin cambios. Quien trata con él aprende pronto que se frota las rodillas cuando va a llover, y es mejor guía que el cielo.\n\nOleva Ingmoor no ejerce cargo oficial en Midcourt, aunque, como sacerdotisa caída en desgracia, a menudo le piden consejo. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que ordena las tazas por tamaños y fulmina a quien las mueve. Anhela ver volver doblada una ofrenda, como prometían los antiguos. Los Ingmoor, su familia, son gente de pocos recursos. En su casa tiene a un hijo de 23 años y una nieta.\n\nLalvan Edmoor es un hombre de sesenta y pocos, y no tiene rango en Midcourt, pero, como médico, se le hace caso igualmente. Se ha propuesto sorprender a alguien con justo lo que quería. Comparte techo en el Distrito mercantil con su esposa: la familia Edmoor, gente de oficio. Es, sobre todo, alguien que hierve todo, incluidas las cucharas, las tazas y la discusión.\n\nConviene preguntar por Lavenne Quivenar, una mujer de cincuenta y pocos, que no tiene cargo en Midcourt, pero, como carretera, es a quien todos escuchan. Ha decidido llevar máscara en el baile de invierno y que nadie la reconozca. Enseguida se aprende que se sienta en un rincón de cualquier reunión y pronto la rodean. Es la esposa de Lovrek Quivenar, cabeza de la familia Quivenar.\n\nHalolf Tanvald, de 32 años, no tiene mando oficial en Midcourt, pero, como abogado, su palabra pesa. Es de los Tanvald, gente de oficio. Vive en el Distrito mercantil con su padre. Es difícil no darse cuenta de que llega siempre un poco sin aliento, como si el camino hubiera sido más largo. Nada le gustaría más que seguir a una liebre blanca por la niebla de primera hora.\n\nFACCIONES:\nPrisenne Yarrin, guardiana del santuario, es quien encabeza La Llama Callada, una orden religiosa. Importa en el lugar sin llegar a mandar. A las claras, intenta decidir si son verdaderas las visiones de una joven novicia. La Llama Callada y La Caña y el Sonajero comparten un mismo mecenas y se cuentan lo que dice.\n\nAl frente del Tintero Rojo, un círculo de estudiosos, está Cadrik Perlund, copista. Se ha propuesto reconstruir a partir de fragmentos la fórmula de una medicina perdida. Pocos lo temen, y unos cuantos cuentan con él. El Tintero Rojo y El Corro del Té y la Tintura aún se disputan a quién pertenece una bandera.\n\nLa Caña y el Sonajero responde ante Bastelle Gorsel, hojalatera. Es un círculo de artistas y músicos. Se pide su opinión más a menudo de lo que se la ignora. Los suyos trabajan para alquilar el viejo granero a las afueras para los ensayos. El Hogar Allende los Mares comparte con La Caña y el Sonajero sus turnos de vigilancia nocturna para que cada callejón tenga una linterna encendida.\n\nLos Prestamistas de la Mesa Larga son una casa de prestamistas que dirige Yorric Faldorn, banquero. Se hacen oír, aunque sin alzar mucho la voz. Lo que buscan es pagar un altar nuevo y conseguir que el templo bendiga los libros. El Hogar Allende los Mares envía a sus miembros más jóvenes a aprender con Los Prestamistas de la Mesa Larga, y Los Prestamistas de la Mesa Larga envían a los suyos a aprender con El Hogar Allende los Mares.\n\nLa Hermandad del Tintero es una cofradía de escribanos públicos que lleva Halolf Tanvald, abogado. Estos días se afana en trabajar en paz junto a los escribas del propio templo sin celos. Su peso en el lugar es escaso. La Hermandad del Tintero salió como garante del Corro del Té y la Tintura ante quienes mandan, y El Corro del Té y la Tintura nunca le ha dado motivos para lamentarlo.\n\nEl Corro del Té y la Tintura es una orden de sanadores y herbolarios. A su cabeza está Lalvan Edmoor, médico. Pocos fuera de sus puertas piensan en él. Su propósito declarado es rezar junto a cada cama donde un enfermo agoniza.\n\nEl Hogar Allende los Mares, un consejo de residentes extranjeros, sigue la guía de Lavenne Quivenar, carretera. Pocos han oído hablar de él, y menos aún lo toman en serio. Su objetivo declarado es casar a una hija con una familia del lugar sin perder las viejas costumbres.\n\nLa cabeza del Reloj Gris, una liga de burgueses, es Kaspar Cerness, patricio. Pretende mantener los bienes del templo fuera de los registros de impuestos de la ciudad. Muchos esperan a saber qué opina antes de actuar. Tiene entre los suyos a Ulmira Sollan y Jevran Yenkamp.\n\nHay lazos entre vecinos que todo el mundo conoce. Kaspar Cerness y Prisenne Yarrin afirman cada cual haber abierto el viejo sendero hacia el pasto de altura. Ulmira Sollan trabaja con Fenvard Norvelin desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Cadrik Perlund y Lalvan Edmoor juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas. Halolf Tanvald dice que Lavenne Quivenar vendió un caballo enfermo a un primo suyo, y Lavenne Quivenar dice que estaba sano. Prisenne Yarrin bailó con la pareja de Mirana Yennor en la fiesta de la cosecha, y el compromiso se acabó esa noche. Odrisa Rovane y Prisenne Yarrin discuten en bandos opuestos en cada reunión y comparten una jarra después.\n\nFIESTAS Y COSTUMBRES:\nEl Día de las Cartas (primavera): Los escribanos públicos de Midcourt montan sus mesas en la plaza y escriben cartas a cambio de una sonrisa. La gente manda saludos a quienes están lejos, escribe la disculpa que nunca envió, y la mejor carta del año se lee en voz alta al anochecer. La Hermandad del Tintero fija el orden de la jornada.\n\nLa Fiesta de las Mil Lenguas (otoño): Los residentes extranjeros de Midcourt cocinan en plena calle los platos de sus tierras y enseñan a los vecinos saludos en su propia lengua. Un coro canta la misma canción breve en todas las lenguas que se conocen en el lugar, y se pide a los visitantes que enseñen una nueva al coro. Corre a cargo del Hogar Allende los Mares. Este año viejos rencores entre dos de las comunidades extranjeras pueden estallar ese día.\n\nLa Mesa del Forastero (invierno): En el salón principal de Midcourt se pone una larga mesa y a todo viajero que entra ese día, sin excepción, se le da asiento, escudilla y un brindis. Los lugareños se turnan para servir, y las historias más viejas del camino las cuenta quien viene de más lejos.\n\nCostumbres:\n- Un trato se sella dándose la mano y escupiendo juntos al polvo, y un trato sellado así nunca se lleva ante un juez. A quien rompe uno nadie le vuelve a tratar.\n- La placa de latón de la puerta de un miembro del Reloj Gris se pule cada semana, y se considera una vergüenza que esté deslucida más de tres días. Se sabe que los rivales se fijan.\n- Los miembros de la Caña y el Sonajero dibujan una figurilla de tiza en la puerta de cualquier casa que haya sido amable con ellos, y la señal no se borra nunca. Una puerta sin marca es, a su manera, una sentencia.\n\nRUMORES:\n1. Dicen que de la cuenta de un muerto en El Libro Plateado se ha retirado dinero cada mes durante un año, con una letra que coincide con la suya.\n2. Dicen que el mejor guía de la región se ha negado a sacar a nadie desde hace un mes, y que se ha ofrecido una bolsa de oro para hacerle cambiar de idea.\n3. La casa de cuentas ha tenido una lámpara encendida toda la noche durante una semana, y a un escribiente lo han visto sacar un saco pesado al alba.\n4. Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio.\n5. La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora."
   },
   "hooks": [
     {
       "key": "np_bank_debt",
       "rumour": {
-        "en": "Someone paid at The Golden Scale a debt written down generations ago, in the name of a family that no longer exists.",
-        "es": "Alguien saldó en La Balanza Dorada una deuda anotada hace generaciones, a nombre de una familia que ya no existe."
+        "en": "They say a dead man's account at The Silver Ledger has been drawn on every month for a year, in a hand that matches the dead man's.",
+        "es": "Dicen que de la cuenta de un muerto en El Libro Plateado se ha retirado dinero cada mes durante un año, con una letra que coincide con la suya."
       },
       "truth": {
-        "en": "The payer is the last survivor of the family, under a false name. The receipt cancels a lien on ruined land that a noble now holds, and the noble's agents will pay well for it or for the payer's silence. Escort the survivor to court, or sell the receipt.",
-        "es": "Quien pagó es la última superviviente de la familia, con un nombre falso. El recibo cancela un gravamen sobre unas tierras arruinadas que ahora tiene un noble, y los agentes del noble pagarán bien por él o por el silencio de la superviviente. Cabe acompañarla ante el tribunal, o vender el recibo."
+        "en": "The widow forges the signature to keep the household alive, and the house has quietly allowed it out of pity. The account is nearly empty. A new clerk who does not know has begun to ask questions. Smooth it over, or make it official.",
+        "es": "Su viuda falsifica su firma para mantener la casa, y la casa lo ha permitido en silencio por compasión. La cuenta está casi vacía. Un escribiente nuevo que no lo sabe ha empezado a preguntar. Cabe arreglarlo con discreción, o regularizarlo."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "np_craft_commission",
+      "key": "place_guides",
       "rumour": {
-        "en": "A commission refused at The Steady Thimble for being rushed has been taken up by three other workshops here, and none can deliver it.",
-        "es": "Un encargo rechazado en El Dedal Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo."
+        "en": "They say the best guide in the region has refused to take anyone out for a month, and that a purse of gold has been offered to change his mind.",
+        "es": "Dicen que el mejor guía de la región se ha negado a sacar a nadie desde hace un mes, y que se ha ofrecido una bolsa de oro para hacerle cambiar de idea."
       },
       "truth": {
-        "en": "The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.",
-        "es": "Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador."
+        "en": "He saw something on the last journey, a small party of armed men camping where no road runs, and he does not want to lead anyone near them again. The men are exiles hiding from a lord. They mean no harm, but would harm a witness.",
+        "es": "Vio algo en el último viaje, un pequeño grupo de hombres armados acampados donde no pasa ningún camino, y no quiere llevar a nadie cerca de ellos otra vez. Los hombres son desterrados que se esconden de un señor. No pretenden hacer daño, pero lo harían a un testigo."
       },
       "sources": [
-        "notable_places"
+        "services"
       ]
     },
     {
-      "key": "place_inn",
+      "key": "place_bank",
       "rumour": {
-        "en": "The innkeeper says the guest in the end room paid a year in advance and has not left it once.",
-        "es": "Quien lleva la posada dice que el huésped de la última habitación pagó un año por adelantado y no ha salido ni una vez."
+        "en": "The counting-house has been burning a lamp all night for a week, and a clerk has been seen carrying out a heavy sack at dawn.",
+        "es": "La casa de cuentas ha tenido una lámpara encendida toda la noche durante una semana, y a un escribiente lo han visto sacar un saco pesado al alba."
       },
       "truth": {
-        "en": "The guest is a fugitive hidden by a protector who has missed the last payment. The innkeeper is deciding whether to keep quiet, ask for more, or sell the secret to the pursuers, who are a week away. Help the fugitive out, or collect the price.",
-        "es": "El huésped es un fugitivo al que esconde un protector que ha faltado al último pago. Quien la lleva decide si calla, pide más o vende el secreto a los perseguidores, que están a una semana. Se puede ayudar al fugitivo a salir, o cobrar el precio."
+        "en": "The sack contains the ledgers, which are being copied and hidden in case of an audit or a raid. The banker is prudent, not guilty, and has learned of a rival who plans to accuse him falsely. He would welcome a witness of good name.",
+        "es": "El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre."
       },
       "sources": [
         "shops"
       ]
     },
     {
-      "key": "society_b0972667",
+      "key": "society_64dd8a0d",
       "rumour": {
-        "en": "Those who go to The Sure Hoof say Casmira Embrel has started closing early, and gives no reason.",
-        "es": "Quienes frecuentan El Casco Seguro dicen que Casmira Embrel ha empezado a cerrar temprano, sin dar motivo."
+        "en": "People say Odrisa Rovane's vote is for sale, and Odrisa Rovane has begun to take offence at the price.",
+        "es": "Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio."
       },
       "truth": {
-        "en": "Casmira Embrel closes early to spend the evenings on what she most wants, which is to own a really good horse. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.",
-        "es": "Casmira Embrel cierra temprano para dedicar las tardes a lo que más desea, que es tener un caballo de los buenos. El negocio pierde clientela y un rival se ha dado cuenta. Quien encuentre a alguien que atienda por las tardes, o recupere la clientela, contará con su gratitud."
+        "en": "It is half true: Odrisa Rovane would sell it, but only for something to reach a private aim, and nobody has offered that. The offers have been too low in money and too high in pretension. A good offer would be accepted at once.",
+        "es": "Es verdad a medias: Odrisa Rovane lo vendería, pero solo por algo con que lograr un propósito privado, y nadie lo ha ofrecido. Las ofertas han sido demasiado bajas en dinero y demasiado altas en pretensión. Una buena oferta se aceptaría de inmediato."
       },
       "sources": [
         "society"
@@ -1044,12 +2629,12 @@
     {
       "key": "society_f99efa54",
       "rumour": {
-        "en": "People watch the Yenbrek and Berravel households: when one has a guest, the other knows within the hour.",
-        "es": "La gente vigila a las familias Yenbrek y Berravel: cuando una tiene un invitado, la otra lo sabe en menos de una hora."
+        "en": "People watch the Perlund and Edmoor households: when one has a guest, the other knows within the hour.",
+        "es": "La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora."
       },
       "truth": {
-        "en": "Each family keeps a servant who reports to the other, and each believes it is the only one that listens. The tie between Carine Yenbrek and Norvane Berravel is known to all, but not what each asks of the other in private. Use the servants to carry a message, or turn them to carry a lie.",
-        "es": "Cada familia tiene un criado que informa a la otra, y cada una cree ser la única que escucha. El vínculo entre Carine Yenbrek y Norvane Berravel lo conoce todo el mundo, pero no lo que cada cual le pide al otro en privado. Los criados servirían para hacer llegar un mensaje, o una mentira si alguien se los gana."
+        "en": "Each family keeps a servant who reports to the other, and each believes it is the only one that listens. The tie between Cadrik Perlund and Lalvan Edmoor is known to all, but not what each asks of the other in private. Use the servants to carry a message, or turn them to carry a lie.",
+        "es": "Cada familia tiene un criado que informa a la otra, y cada una cree ser la única que escucha. El vínculo entre Cadrik Perlund y Lalvan Edmoor lo conoce todo el mundo, pero no lo que cada cual le pide al otro en privado. Los criados servirían para hacer llegar un mensaje, o una mentira si alguien se los gana."
       },
       "sources": [
         "society"

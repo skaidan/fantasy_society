@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CAPITAL
   Seed:                6578
-  Content:             1
   Location:            Confluence
   Size:                Huge
   Age:                 Historic
@@ -99,105 +98,329 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Cold Nail (Armor Smith)
-      The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.
-      The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
-    - The Careful Seal (Bank)
-      A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed.
-      The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
+      An anvil with a crack down the middle stands in the corner, still used for the one task nobody else would trust it with.
+      The anvil is said to have been carried here on the back of a mule that died the moment it was set down; a second, smaller anvil stands beside it as a memorial.
+    - The Silver Vault (Bank)
+      Coins are counted aloud in a dull voice, and everyone in the room is expected to count along silently.
+      A legendary debt of one feather was repaid with interest in the form of a very large bird, which is still in the cellar.
     - The Nine Herbs (Herbalist)
-      The windows are covered in paper cut into small stars, so the light falls in speckles on the floor.
-      A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.
-    - The Weary Wagon (Inn)
-      The beams are hung with dried herbs and old keys, and guests are asked to add one of their own.
-      It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.
-    - The Wandering Cauldron (Mage Shop)
-      Visitors are asked to leave their rings at the door, in a dish that is never emptied.
-      A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
-    - Cathedral of the Patient Rain (Grand Cathedral)
-      Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown.
-      A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.
+      Every patient is asked to name three things that make them laugh, and the keeper writes the answers on a slate.
+      A cure for hiccups was invented here by accident when a jar of pickled onions fell on a sleeper, and it is still prescribed, with a laugh.
+    - The Green Roof (Inn)
+      The stairs are so steep that a rope has been strung from the top for guests to hold, and it is polished by hands.
+      Someone once left a trunk as pledge for a night's lodging and never returned; it has been opened twice and found empty, yet it weighs more each year.
+    - The Blue Prism (Mage Shop)
+      A tall mirror shows the room slightly differently from how it is: the chairs are always better arranged.
+      A banished spirit of mischief is told to still hide in the house and to move one spoon a night out of resentment.
+    - Cathedral of the Gentle Veil (Grand Cathedral)
+      The fire in the small brazier is fed with olive wood only, and the ash is given out in pinches on the first morning of spring.
+      In a dry year the faithful prayed for a week without rest, and the first drops fell in the very hour the youngest of them fell asleep.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Gerrin Halbrek, constitutional king (man, 64 years): rules
-      receives petitioners standing, so that nobody lingers; wants to find somebody who left without saying why
-    - Vanrel Varravin, garrison general (woman, 62 years): keeps order
-      checks every door handle twice on the way home; wants to get through a whole season without drawing a blade
-    - Kendric Adlerin, prelate (man, 55 years): leads worship
-      The Cathedral of the Patient Rain
-      chews a sprig of mint and points with it; wants to finish a work of devotion that others abandoned
-    - Merrin Gerrane, armorer (woman, 61 years): runs a place
+    - Rikena Kilgate, regent (woman, 42 years): rules
+      bites her thumbnail and then hides the hand; wants to teach what she knows to somebody willing to listen
+    - Kolvar Pardovan, garrison governor (man, 47 years): keeps order
+      keeps a cudgel polished like a treasure and has hardly ever used it; wants to be given the post he has always wanted
+    - Emric Prubrand, canon (man, 56 years): leads worship
+      The Cathedral of the Gentle Veil
+      asks the gods for rain in a dry week and for dry weather in a wet one, and so is always heard; wants to pay the full wage to everyone who works for him, on time, every time
+    - Kobrisa Cressand, plate smith (woman, 61 years): runs a place
       The Cold Nail
-      names a price and then looks away, as if it were embarrassing; wants to make peace with a neighbour before it is too late
-    - Malric Sernmar, banker (man, 48 years): runs a place
-      The Careful Seal
-      speaks of himself in the third person when annoyed; wants to see the business grow beyond a single house
-    - Herrin Casvane, herbalist (woman, 34 years): runs a place
+      predicts the first frost by the onion skins, and is wrong, loudly; wants to get one honest stranger to come back a second time
+    - Jovena Hulmond, banker (woman, 45 years): runs a place
+      The Silver Vault
+      speaks of every item as if it were an old friend about to leave; wants to forgive a customer's debt without telling anyone
+    - Jadrek Verrund, herbalist (man, 32 years): runs a place
       The Nine Herbs
-      washes her hands between the sentences of bad news; wants to keep what she has built from falling into the wrong hands
-    - Aurelo Calvern, innkeeper (man, 37 years): runs a place
-      The Weary Wagon
-      knows the price of everything and the use of very little; wants to close one deal that nobody else could match
-    - Liora Tarnmoor, mage (woman, 69 years): runs a place
-      The Wandering Cauldron
-      opens the door before anyone has knocked; wants to write down everything she has seen
+      keeps a straight face through the funniest tales and laughs alone later; wants to find the cause of the rash that has passed through the whole house
+    - Zelvenne Fradar, landlady (woman, 31 years): runs a place
+      The Green Roof
+      drinks a glass of cold water in a single gulp and sighs like a sage; wants to get a straight answer from somebody who always evades
+    - Yavrek Oskarin, dealer in arcane reagents (man, 31 years): runs a place
+      The Blue Prism
+      never hurries, whatever is on fire; wants to have the whole street join in a song without being asked
+    - Orlek Tarravin, minstrel (man, 45 years): informal leader
+      never plays against friends, only against strangers; wants to stop being afraid of one particular road
+    - Corisa Lislan, painter (woman, 64 years): informal leader
+      has a belt so wide that she hangs half a household on it; wants to remember every neighbour's name and the names of their animals
+    - Lormund Farravel, fixer (man, 45 years): informal leader
+      keeps the oldest tool in the shop on a shelf, never used, always dusted; wants to grind a full sack of flour with his own mill wheel
+    - Quentar Berravel, old beggar (man, 53 years): informal leader
+      always arrives slightly out of breath, as if the journey had been longer than it was; wants to taste the wine of the year in which the best harvest was gathered
+    - Nardin Lomberik, younger son of a great house (man, 45 years): informal leader
+      forgets what he came for the instant he enters the room; wants to settle, once and for all, the argument that split the street
+    - Kessa Fenmere, scholar without a chair (woman, 37 years): informal leader
+      rubs the nose of every horse as if greeting an old acquaintance; wants to let somebody else take the credit and be content
+    - Gadmir Yorrimar, street preacher (man, 44 years): informal leader
+      never repeats a prayer twice in the same words, on principle; wants to build a dovecote that the doves actually move into
+    - Sedrik Cressand, moneychanger (man, 56 years): informal leader
+      keeps to the shady side of every lane, even in winter; wants to clear the last of a very old credit
+    - Sendra Quindun, public scribe (woman, 37 years): informal leader
+      chews a clove after every meal and offers one to everybody; wants to make one truly excellent thing before the end
+    - Delora Cerdar, foreign trader (woman, 57 years): informal leader
+      keeps a bowl of sweets on the counter and counts them at night; wants to find a use for the oddments at the back of the shop
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Halbrek (noble)
-        Gerrin Halbrek, 64: head of the family
-        Belmar Halbrek, 67: husband
-        Serafel Halbrek, 14: daughter
-        Adrel Halbrek, 7: daughter
-        Maelis Halbrek, 3: daughter
-    - Varravin (noble)
-        Vanrel Varravin, 62: head of the family
-        Vidal Varravin, 85: father
-    - Adlerin (common)
-        Kendric Adlerin, 55: head of the family
-        Belmira Adlerin, 29: daughter
-        Ermina Adlerin, 1: granddaughter
-    - Gerrane (craft)
-        Merrin Gerrane, 61: head of the family
-        came here alone and has no family in the settlement
-    - Sernmar (merchant)
-        Malric Sernmar, 48: head of the family
-        Melvina Sernmar, 71: mother
-    - Casvane (poor)
-        Herrin Casvane, 34: head of the family
-        Faren Casvane, 62: father
-    - Calvern (merchant)
-        Aurelo Calvern, 37: head of the family
-        Sendra Calvern, 37: wife
-        Hedra Calvern, 17: daughter
-    - Tarnmoor (merchant)
-        Liora Tarnmoor, 69: head of the family
-        Nerval Tarnmoor, 62: brother
+    - Kilgate (noble)
+        Rikena Kilgate, 42: head of the family
+        Nadrine Kilgate, 41: sister
+    - Pardovan (craft)
+        Kolvar Pardovan, 47: head of the family
+        Ulanna Pardovan, 18: daughter
+    - Prubrand (poor)
+        Emric Prubrand, 56: head of the family
+        Irena Prubrand, 20: daughter
+    - Cressand (craft)
+        Kobrisa Cressand, 61: head of the family
+        Sedrik Cressand, 56: husband
+        Carine Cressand, 34: daughter
+        Osvel Cressand, 23: son
+        Aldard Cressand, 21: son
+    - Hulmond (craft)
+        Jovena Hulmond, 45: head of the family
+        Ingvar Hulmond, 21: son
+    - Verrund (craft)
+        Jadrek Verrund, 32: head of the family
+        Elsbet Verrund, 30: wife
+        Mirvan Verrund, 10: son
+    - Fradar (craft)
+        Zelvenne Fradar, 31: head of the family
+        Iskara Fradar, 3: daughter
+    - Oskarin (merchant)
+        Yavrek Oskarin, 31: head of the family
+        lost his home to a fire and lodges alone in a single room
+    - Tarravin (poor)
+        Orlek Tarravin, 45: head of the family
+        Erlan Tarravin, 63: father
+    - Lislan (craft)
+        Corisa Lislan, 64: head of the family
+        Celdra Lislan, 83: mother
+    - Farravel (poor)
+        Lormund Farravel, 45: head of the family
+        Vivrenne Farravel, 48: wife
+        Brenna Farravel, 28: daughter
+    - Berravel (poor)
+        Quentar Berravel, 53: head of the family
+        Dessira Berravel, 80: mother
+    - Lomberik (noble)
+        Nardin Lomberik, 45: head of the family
+        Ibrella Lomberik, 69: mother
+    - Fenmere (poor)
+        Kessa Fenmere, 37: head of the family
+        Ulvek Fenmere, 31: husband
+    - Yorrimar (common)
+        Gadmir Yorrimar, 44: head of the family
+        Soraya Yorrimar, 43: wife
+        Odilma Yorrimar, 6: daughter
+    - Quindun (common)
+        Sendra Quindun, 37: head of the family
+        Suvira Quindun, 36: wife
+        Ferdel Quindun, 64: father
+        Valdra Quindun, 1: daughter
+    - Cerdar (merchant)
+        Delora Cerdar, 57: head of the family
+        Zinna Cerdar, 58: wife
+        Perlisa Cerdar, 33: daughter
+        Varisa Cerdar, 3: daughter
+        Amris Cerdar, 0: daughter
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Red Book (religious order; influence 4 of 5): led by Kendric Adlerin
-      Aim: collect the tithes that are three years overdue
-    - The Quiet Wall (circle of the guard; influence 3 of 5): led by Vanrel Varravin
-      Aim: stop the thefts that began this season
-    - The Silver Chisel (guild of craftsfolk; influence 4 of 5): led by Merrin Gerrane
-      Aim: recover the tools that were seized for an old debt
-    - The White Coin (company of merchants; influence 3 of 5): led by Malric Sernmar
-      Aim: see one of its own named to the body that rules the market
-    - The Faithful Sceptre (party of the court; influence 2 of 5): led by Herrin Casvane
-      Members: Gerrin Halbrek, Liora Tarnmoor
-      Aim: take over the collection of the realm's taxes in one province
+    - The Quiet Lamp (religious order; influence 3 of 5): led by Emric Prubrand
+      Aim: hold a vigil that lasts the whole night of the winter feast
+    - The Memory of the Crown (party of the old dynasty's loyalists; influence 3 of 5): led by Nardin Lomberik
+      Aim: defend the borders as they were drawn in the days of the old line
+    - The Midnight Pot (gambling ring; influence 3 of 5): led by Lormund Farravel
+      Aim: help the families of players who gambled away their rent
+    - The Tenders of the Old Roots (order of healers and herbalists; influence 4 of 5): led by Jadrek Verrund
+      Aim: persuade the priests that healing and prayer may go hand in hand
+    - The Tuneful Rabble (circle of artists and musicians; influence 4 of 5): led by Corisa Lislan
+      Members: Orlek Tarravin
+      Aim: give the old and the sick a concert they cannot reach themselves
+    - The Copper Moon (circle of alchemists; influence 2 of 5): led by Yavrek Oskarin
+      Members: Kessa Fenmere
+      Aim: teach the common people which herbs are safe and which are deadly
+    - The Quiet Anvil (guild of craftsfolk; influence 2 of 5): led by Kobrisa Cressand
+      Aim: break the habit of paying journeymen in goods and not coin
+    - The Heavy Pockets (league of debtors; influence 1 of 5): led by Gadmir Yorrimar
+      Members: Quentar Berravel, Sedrik Cressand
+      Aim: trace the real owner of the house that buys up every seized property
+    - The Grey Shawls (circle of widows; influence 1 of 5): led by Sendra Quindun
+      Members: Quentar Berravel, Kessa Fenmere, Orlek Tarravin
+      Aim: win the pension that the lord promised to the widows of the lord's soldiers
+    - The Grey Fan (party of the court; influence 5 of 5): led by Rikena Kilgate
+      Members: Sedrik Cressand
+      Aim: find the lost will of the old sovereign
+    - The Silver Fountain (league of burghers; influence 1 of 5): led by Delora Cerdar
+      Aim: pay the city's soldiers from the burghers' own purse and win a say over them
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Debt: The Quiet Wall > The Red Book
-    - Alliance: The Faithful Sceptre - The Silver Chisel
-    - Old grudge: Aurelo Calvern - Vanrel Varravin
-    - Rivalry: Gerrin Halbrek - Herrin Casvane
-    - Old grudge: Liora Tarnmoor - Malric Sernmar
-    - Debt: The Quiet Wall > The Silver Chisel
-    - Alliance: The Red Book - The Silver Chisel
-    - Old grudge: Malric Sernmar - Vanrel Varravin
+    - Debt: The Heavy Pockets > The Memory of the Crown
+    - Alliance: The Midnight Pot - The Quiet Anvil
+    - Old grudge: The Copper Moon - The Grey Fan
+    - Alliance: The Quiet Anvil - Sedrik Cressand
+    - Rivalry: The Tenders of the Old Roots - Kobrisa Cressand
+    - Rivalry: Lormund Farravel - Nardin Lomberik
+    - Alliance: Gadmir Yorrimar - Quentar Berravel
+    - Rivalry: Jovena Hulmond - Kessa Fenmere
+    - Love: Nardin Lomberik - Rikena Kilgate
+    - Alliance: Sendra Quindun - Zelvenne Fradar
+    - Debt: The Copper Moon > The Grey Shawls
+    - Rivalry: Gadmir Yorrimar - Orlek Tarravin
+    - Alliance: The Copper Moon - The Silver Fountain
+    - Loyalty: Kessa Fenmere > Jadrek Verrund
+    - Alliance: The Copper Moon - The Quiet Lamp
+    - Debt: The Quiet Lamp > The Grey Shawls
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (4):
+    - The Innkeepers' Race (summer)
+      The innkeepers and cooks of Narvbourne run through the streets balancing a full tray with a jug and a boiled egg. Whoever arrives first with everything intact wins the right to hang the year's sign above their door.
+      Kessa Fenmere (scholar without a chair) opens it and keeps order.
+      This year one of the racers is a notorious cheat, and the crowd is already muttering.
+    - The Day of Petitions (autumn)
+      The ruler of Narvbourne sits in the great hall from morning to night, and any subject who writes down a request may bring it to be read aloud. The odd, the small and the heartfelt are answered the same day, and the rest are promised a reply before the year ends.
+      The ruler of Narvbourne, Rikena Kilgate (regent), presides over it.
+    - The Cutting of the Reeds (autumn)
+      The people of Narvbourne wade into the marsh in a line and cut the reeds for the year's roofs and baskets. The tallest reed is kept for a flute, and at dusk a piper plays the first tune on it for the gathered families.
+      Corisa Lislan (painter) is the one who gives the signal to begin.
+    - The Night of Names (autumn)
+      After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves.
+      It opens with a ceremony of The Grey Shawls.
+
+  Customs (3):
+    - The first customer of the day is never haggled with and is given a small gift with the purchase. People say a stall that sends its first buyer away empty-handed will not do well.
+    - In the city each district has a colour, and people wear a thread of it on a sleeve when they go out of their own streets. A person without a colour is treated with suspicion, and one with too many with envy.
+    - Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say "enough to keep the house warm".
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Cold Nail
+      It was at the Cold Nail that a stranger in a grey cloak sold a secret of Narvbourne to its enemies for a purse of silver. Within the month the damage was done, and the secret could not be taken back. There is a corner of the Cold Nail that stays cold in the middle of summer, and the cats will not cross it. A stranger in a grey cloak blessed the place before going, and since then it has never been robbed, flooded or burned.
+      Told today: On the anniversary a pinch of salt is left on the threshold of the Cold Nail, and if it is gone by morning the year will be a good one.
+    - The Silver Vault
+      One spring the water rose until it lapped at the door of the Silver Vault, and people blamed a widow and her young son, who had been seen on the bank the night before. A lantern hangs by the door of the Silver Vault that has never needed oil. Nobody lights it, and it goes out only when a stranger is on the road to Narvbourne. The matter ended with a shrug, which is how most things end here.
+      Told today: If it rains on the night it all happened, Narvbourne will have a good year for onions, and nobody has ever asked why onions.
+    - The Nine Herbs
+      Two young people from feuding families used to meet in secret at the Nine Herbs, until the night three brothers from beyond the hills found them. What followed is never told in full. A single coin minted in no known town is nailed to the beam above the entrance of the Nine Herbs. Thieves have tried; the coin has stayed. A dyke was built afterwards, far higher than it needed to be, and Narvbourne explains this as plain caution.
+      Told today: Everyone hurries past the Nine Herbs after dark, and everyone says it is only because they are cold.
+    - The Green Roof
+      A great-grandmother of Kobrisa Cressand planned the best robbery in the history of Narvbourne over four months at the Green Roof. It went perfectly, except that they took the wrong cart. A flat stone by the threshold of the Green Roof is warm in all weathers. Children are told not to sit on it, and they sit on it. A monument was begun and never finished: the mason died before he could cut the last letter of the name.
+      Told today: When the wind blows from the side where the Green Roof stands, the old people shut their shutters and bring the washing in, whatever the sky says.
+    - The Blue Prism
+      At the door of the Blue Prism, a tax collector and a nervous clerk swore an oath before witnesses and broke it before sunrise. The witnesses were never quite the same afterwards. The door of the Blue Prism has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. A lamp has been kept lit at the Blue Prism every night since, and whoever forgets to trim it does not forget twice.
+      Told today: Nobody whistles near the Blue Prism; people say it calls something better left asleep.
+    - Cathedral of the Gentle Veil
+      A sickness came to Narvbourne in a year of late frost, and the first house to fall ill stood next to the Cathedral of the Gentle Veil. An ancestor of Rikena Kilgate who ruled in those days alone walked in and out of the sick houses and never caught it. A line is cut into the wall of the Cathedral of the Gentle Veil, higher than a tall man's head, with a date beside it that nobody can read. No flood in living memory has come anywhere near it. In the end the matter was closed with a silence everyone agreed on, and children are still hushed when they ask about it.
+      Told today: Sweethearts tie a ribbon to the railing beside the Cathedral of the Gentle Veil, and a knot made there is thought to hold longer than any promise.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 3 copper (dear: the place is rich)
+    - A basket of fresh fish: 6 copper
+    - A plain meal: 9 copper (dear: the place is rich)
+    - A good meal: 7 silver and 5 copper (dear: the place is rich)
+    - A mug of ale: 6 copper (dear: the place is rich)
+    - A bottle of wine: 3 silver and 5 copper (dear: the place is rich)
+    - A bottle of fine wine: 9 gold (dear: the place is rich)
+    - A waterskin of clean water: 2 copper
+    Lodging:
+    - A bed in the common room: 2 silver and 5 copper (dear: the place is rich)
+    - A private room: 1 gold and 3 silver (dear: the place is rich)
+    - A night's stabling for a horse: 14 copper (dear: the place is rich)
+    - A hot bath: 7 copper (dear: the place is rich)
+    Travel:
+    - A riding horse: 89 gold (dear: the place is rich)
+    - A mule: 13 gold (dear: the place is rich)
+    - A cart: 25 gold (dear: the place is rich)
+    - A day's passage by boat: 4 silver (dear: the place is rich)
+    Arms and gear:
+    - A dagger: 3 gold and 1 silver (dear: the place is rich)
+    - A sword: 24 gold (dear: the place is rich)
+    - A bow: 31 gold (dear: the place is rich)
+    - A shield: 15 gold and 5 silver (dear: the place is rich)
+    - A shirt of mail: 78 gold (dear: the place is rich)
+    - Fifty feet of rope: 1 gold and 3 silver (dear: the place is rich)
+    - A lantern: 4 gold and 7 silver (dear: the place is rich)
+    - A bundle of firewood: 5 copper (dear: the place is rich)
+    Services:
+    - A visit from a healer: 1 gold and 4 silver (dear: the place is rich)
+    - A letter written by a scribe: 3 silver (dear: the place is rich)
+    - A guide for a day: 1 gold and 7 silver (dear: the place is rich)
+    - A messenger to the next town: 1 gold and 2 silver (dear: the place is rich)
+    - A lawyer for one case: 8 gold (dear: the place is rich)
+    - A hired hand for a day: 4 silver and 5 copper (dear: the great houses take every pair of hands)
+    - A hired sword for a day: 5 gold (dear: the place is rich)
+    Made here:
+    - A tailored coat: 11 gold and 5 silver (dear: the place is rich)
+  Market days:         Every day, from first light until dusk; the big market is on the second day of the week
+  Where:               In the main square
+  Sold most:           Fine cloth and luxuries; fish and goods from upriver
+  Great fair:          A great fair is held once a year, in autumn
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Garments: the guild fixes the width, the weight and the price; they send them to the landings upriver whenever there is enough to load.
+    - Jewelry: rich households buy the first choice; the dealers count on the river towns downstream to take it.
+    - Leather: the washing and dressing keep a whole lane busy; carters haul it by road to the villages round about.
+    - Cloth: the rinsing is done in the river, downstream of the drinking water; loaded carts take the road to a city several days off every few days.
+    - Clay: it is measured by the basket, and the baskets are inspected; the road to the nearest market town carries the greater part.
+    Buys:
+    - Wine: the carriers on the road from the nearest market town charge dearly.
+    - Arms: they come by boat from the river towns downstream.
+    - Ropes: carts bring them by road from the villages round about.
+    Passes through:
+    - Silk: porters unload it from a city several days off and load it again for the landings upriver.
+    Trade note:
+    - Weights and quality are checked by the people of the Quiet Anvil, who fine without hurry and without mercy.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Golden bean pancakes
+      With dill and lentil; sold from stalls until the lamps go out.
+    - Narvbourne carrot ember-baked parcels
+      Nothing but onion, mint and patience; every family swears its own way is the right one.
+    - Salt fish stew from the bread oven
+      The secret, they say, is the mint and the carrot; a supper for the days when there is no time to cook.
+    - Narvbourne potted paste of perch
+      Flavoured with mint, finished with onion; children learn to make it before they learn their letters.
+    - Stuffed pigeon roast
+      Served with sage and mint on the side; no table goes without it during the Night of Names.
+    - Golden watercress tart
+      Made with carrot and a little bean; a wedding in a fine family is not complete without it.
+    What people drink:
+    - White wine
+      Dry and pale, cooled in the well when possible; drunk late, when the day's work is over; none is made here, and every cask has paid a carrier.
+      A bottle costs 3 silver and 5 copper.
+    - Red wine
+      Rough when young, kinder after a year; kept by for visitors; it is brought in from outside and priced to match.
+      A bottle costs 3 silver and 5 copper.
+    - Mulled wine
+      Warmed with peel and whatever spice can be found; poured when a bargain is struck; it comes from elsewhere, so it is not cheap.
+      A bottle costs 3 silver and 5 copper.
+    Taverns and inns:
+    - The Green Roof (inn)
+      House speciality: Black tea. Strong, sweetened by those who can.
+      Ferrymen waiting for someone to call from the far bank.
+      A meal here: 9 copper.
+    - The Sign of the Ram (inn)
+      House speciality: Carp soup. Lentil and plenty of watercress go into it.
+      Merchant families at tables booked a week ahead.
+      A meal here: 9 copper.
+    - The Den of the Anvil (tavern)
+      House speciality: Garlic pie wrapped in leaves. Nothing but sage, split pea and patience.
+      Servants of great houses, repeating what they overheard.
+      A meal here: 9 copper.
+    At table:
+    - Salt is never passed from hand to hand, only set down.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -233,84 +456,172 @@ Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guar
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
 
 NOTABLE PLACES:
-The Cold Nail, an armorer's forge, deserves a mention. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. The smith's grandfather once forged a bell for a hall that never paid, and kept it; it still rings under the rafters when the wind is right.
+An armorer's forge goes by the name of The Cold Nail. An anvil with a crack down the middle stands in the corner, still used for the one task nobody else would trust it with. The anvil is said to have been carried here on the back of a mule that died the moment it was set down; a second, smaller anvil stands beside it as a memorial.
 
-The Careful Seal is a bank. A tall clock ticks loudly in the hall, and customers say it is set five minutes slow so that no one feels rushed. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
+The Silver Vault is a bank. Coins are counted aloud in a dull voice, and everyone in the room is expected to count along silently. A legendary debt of one feather was repaid with interest in the form of a very large bird, which is still in the cellar.
 
-Visitors will hear of The Nine Herbs, an herbalist's shop. The windows are covered in paper cut into small stars, so the light falls in speckles on the floor. A patient once left a sealed letter 'to be opened when I am forgotten,' and it sits unopened in a drawer.
+The Nine Herbs is a name worth knowing: an herbalist's shop. Every patient is asked to name three things that make them laugh, and the keeper writes the answers on a slate. A cure for hiccups was invented here by accident when a jar of pickled onions fell on a sleeper, and it is still prescribed, with a laugh.
 
-An inn goes by the name of The Weary Wagon. The beams are hung with dried herbs and old keys, and guests are asked to add one of their own. It is said that the house once sheltered a stranger who left a seed in the garden, and the tree that grew from it bears fruit no one can name.
+The Green Roof is an inn, and worth a visit. The stairs are so steep that a rope has been strung from the top for guests to hold, and it is polished by hands. Someone once left a trunk as pledge for a night's lodging and never returned; it has been opened twice and found empty, yet it weighs more each year.
 
-Then there is The Wandering Cauldron, a mage's shop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+A mage's shop is called The Blue Prism. A tall mirror shows the room slightly differently from how it is: the chairs are always better arranged. A banished spirit of mischief is told to still hide in the house and to move one spoon a night out of resentment.
 
-The Cathedral of the Patient Rain deserves a mention. Hymns are sung without instruments, and a dropped note is greeted with a gentle laugh rather than a frown. A choir that once quarrelled so badly it split in two now sings the same hymn from opposite ends of the hall, and the echo between them is considered holy.
+Then there is the Cathedral of the Gentle Veil. The fire in the small brazier is fed with olive wood only, and the ash is given out in pinches on the first morning of spring. In a dry year the faithful prayed for a week without rest, and the first drops fell in the very hour the youngest of them fell asleep.
 
 PEOPLE:
-Gerrin Halbrek, 64, is the constitutional king of Narvbourne. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to find somebody who left without saying why. He comes from the Halbrek family, of noble stock, and shares a home with his husband and three daughters.
+Rikena Kilgate has seen 42 winters, and stands at the head of Narvbourne as a regent. She would like nothing better than to teach what she knows to somebody willing to listen. She is the head of the Kilgate family, of noble stock, and has her sister at home. People say that she bites her thumbnail and then hides the hand.
 
-Vanrel Varravin, a woman in her early sixties, is the garrison general, in charge of keeping order in Narvbourne. Her people, the Varravin family, are of noble stock. At home she has her father. She checks every door handle twice on the way home. She would give a great deal to get through a whole season without drawing a blade.
+Kolvar Pardovan enforces the peace of Narvbourne as a garrison governor. He has lived 47 years. He means to be given the post he has always wanted. He is the sort who keeps a cudgel polished like a treasure and has hardly ever used it. He keeps his home with an 18-year-old daughter. The Pardovan family are craftsfolk.
 
-Kendric Adlerin leads the worship at the Cathedral of the Patient Rain as a prelate, and is 55 years old. The first thing you notice is that he chews a sprig of mint and points with it. He was born into the Adlerin family, common folk, and lives with a 29-year-old daughter and a granddaughter. He is determined to finish a work of devotion that others abandoned.
+Emric Prubrand has charge of the worship at the Cathedral of the Gentle Veil as a canon, and is 56 years old. He asks the gods for rain in a dry week and for dry weather in a wet one, and so is always heard. He wants to pay the full wage to everyone who works for him, on time, every time. He leads the Prubrand family, people of little means, and lives with a 20-year-old daughter.
 
-At 61, Merrin Gerrane is the armorer of The Cold Nail. She comes from the Gerrane family, craftsfolk. She came here alone and has no family in the settlement. She is someone who names a price and then looks away, as if it were embarrassing. She wants to make peace with a neighbour before it is too late.
+It is worth asking after Kobrisa Cressand, a woman in her early sixties, who is in charge of The Cold Nail as a plate smith. She lives with her husband and three children, as part of the Cressand family, craftsfolk. She is looking for a way to get one honest stranger to come back a second time. There is one thing to know: she predicts the first frost by the onion skins, and is wrong, loudly.
 
-Malric Sernmar runs The Careful Seal as a banker. He is a man in his late forties. Those who meet him notice that he speaks of himself in the third person when annoyed. His people, the Sernmar family, are merchants. At home he has his mother. What he wants most is to see the business grow beyond a single house.
+Jovena Hulmond, 45, looks after The Silver Vault as a banker. It is said of her that she speaks of every item as if it were an old friend about to leave. The Hulmond family, craftsfolk, is her own, and she has a 21-year-old son under her roof. She longs to forgive a customer's debt without telling anyone.
 
-Herrin Casvane, 34, is in charge of The Nine Herbs as a herbalist. She washes her hands between the sentences of bad news. She hopes to keep what she has built from falling into the wrong hands. She was born into the Casvane family, people of little means, and lives with her father.
+Jadrek Verrund, aged 32, runs The Nine Herbs as a herbalist. He dreams of the day he can find the cause of the rash that has passed through the whole house. He comes of the Verrund family, craftsfolk, and shares his table with his wife and a 10-year-old son. It is hard to miss that he keeps a straight face through the funniest tales and laughs alone later.
 
-Aurelo Calvern, a man in his late thirties, is the innkeeper of The Weary Wagon. The first thing you notice is that he knows the price of everything and the use of very little. He comes from the Calvern family, merchants, and shares a home with his wife and a 17-year-old daughter. He would give a great deal to close one deal that nobody else could match.
+Zelvenne Fradar is a woman in her early thirties, and manages The Green Roof as a landlady. Those who meet her notice that she drinks a glass of cold water in a single gulp and sighs like a sage. She lives in hope of being able to get a straight answer from somebody who always evades. Her people, the Fradar family, are craftsfolk. At home she has a 3-year-old daughter.
 
-Liora Tarnmoor runs The Wandering Cauldron as a mage, and is 69 years old. She is someone who opens the door before anyone has knocked. She is determined to write down everything she has seen. Her people, the Tarnmoor family, are merchants. At home she has her brother.
+Among those who matter here is Yavrek Oskarin, 31, who spends his days at The Blue Prism as a dealer in arcane reagents. He was born into the Oskarin family, merchants. He lost his home to a fire and lodges alone in a single room. Everyone who deals with him learns that he never hurries, whatever is on fire. He has made up his mind to have the whole street join in a song without being asked.
+
+Orlek Tarravin holds no office in Narvbourne, though as a minstrel he is often asked for advice. He is a man in his mid-forties. He was born into the Tarravin family, people of little means, and lives with his father. He hopes to stop being afraid of one particular road. One learns quickly that he never plays against friends, only against strangers.
+
+Here lives Corisa Lislan, 64, who holds no rank in Narvbourne, but as a painter is heeded all the same. What she wants most is to remember every neighbour's name and the names of their animals. She belongs to the Lislan family, craftsfolk, and keeps a household with her mother. She is someone who has a belt so wide that she hangs half a household on it.
+
+At 45, Lormund Farravel has no official say in Narvbourne, but as a fixer his word carries. He is determined to grind a full sack of flour with his own mill wheel. He is, above all, someone who keeps the oldest tool in the shop on a shelf, never used, always dusted. He comes from the Farravel family, people of little means, and shares a home with his wife and a 28-year-old daughter.
+
+Quentar Berravel, a man in his early fifties, holds no title in Narvbourne, but as an old beggar is the one people listen to. The first thing you notice is that he always arrives slightly out of breath, as if the journey had been longer than it was. Sooner or later, he intends to taste the wine of the year in which the best harvest was gathered. He shares a roof with his mother: the Berravel family, people of little means.
+
+Nardin Lomberik (45) has no office in Narvbourne, yet as a younger son of a great house is the one people turn to. He is the head of the Lomberik family, of noble stock, and has his mother at home. More than anything, he wants to settle, once and for all, the argument that split the street. Nobody doubts that he forgets what he came for the instant he enters the room.
+
+Kessa Fenmere has seen 37 winters, and wears no title in Narvbourne, yet as a scholar without a chair speaks for many. People say that she rubs the nose of every horse as if greeting an old acquaintance. She keeps her home with her husband. The Fenmere family are people of little means. She would give a great deal to let somebody else take the credit and be content.
+
+Gadmir Yorrimar holds no office in Narvbourne, though as a street preacher he is often asked for advice. He has lived 44 years. He would like nothing better than to build a dovecote that the doves actually move into. He leads the Yorrimar family, common folk, and lives with his wife and a 6-year-old daughter. He is the sort who never repeats a prayer twice in the same words, on principle.
+
+Sedrik Cressand holds no rank in Narvbourne, but as a moneychanger is heeded all the same, and is 56 years old. He keeps to the shady side of every lane, even in winter. He means to clear the last of a very old credit. He is the husband of Kobrisa Cressand, who heads the Cressand family.
+
+It is worth asking after Sendra Quindun, a woman in her late thirties, who has no official say in Narvbourne, but as a public scribe her word carries. The Quindun family, common folk, is her own, and she has her wife, her father and a 1-year-old daughter under her roof. There is one thing to know: she chews a clove after every meal and offers one to everybody. She wants to make one truly excellent thing before the end.
+
+Delora Cerdar, 57, holds no title in Narvbourne, but as a foreign trader is the one people listen to. She comes of the Cerdar family, merchants, and shares her table with her wife and three daughters. She is looking for a way to find a use for the oddments at the back of the shop. It is said of her that she keeps a bowl of sweets on the counter and counts them at night.
 
 FACTIONS:
-The Red Book is a religious order, led by Kendric Adlerin, a prelate. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue. The Red Book supplied The Quiet Wall on credit through a hard winter. The Red Book and The Silver Chisel need each other to get anything past those who say no.
+The Quiet Lamp is a religious order. Its head is Emric Prubrand, a canon. Its opinion is asked for more often than it is ignored. Its declared aim is to hold a vigil that lasts the whole night of the winter feast. The Copper Moon and The Quiet Lamp trade favours in an account that neither keeps entirely clean. The Quiet Lamp promised the road would be safe for the carts of The Grey Shawls, and The Grey Shawls still claims the price of what was lost.
 
-Vanrel Varravin, a garrison general, leads The Quiet Wall, a circle of the guard. For now it is working to stop the thefts that began this season. It carries some weight in the settlement. The Quiet Wall pays The Silver Chisel a share every year and calls it a gift.
+Nardin Lomberik, a younger son of a great house, leads The Memory of the Crown, a party of the old dynasty's loyalists. These days it is busy trying to defend the borders as they were drawn in the days of the old line. It has its share of a say here. The Heavy Pockets promised The Memory of the Crown a share of any inheritance it receives, and a will has just been read.
 
-The Silver Chisel, a guild of craftsfolk, is headed by Merrin Gerrane, an armorer. It wants to recover the tools that were seized for an old debt. It is listened to in most of the streets. The Faithful Sceptre and The Silver Chisel once faced the same threat and still keep the date.
+The Midnight Pot is a gambling ring run by Lormund Farravel, a fixer. It cannot be left out, though it does not take the lead. Its aim is to help the families of players who gambled away their rent. The members of The Midnight Pot and The Quiet Anvil have intermarried so often that few of them could say which they belong to.
 
-The White Coin is a company of merchants, led by Malric Sernmar, a banker. It is neither the loudest voice nor the quietest. Its declared aim is to see one of its own named to the body that rules the market.
+The Tenders of the Old Roots is an order of healers and herbalists. At its head is Jadrek Verrund, a herbalist. Little is decided here without hearing it. It hopes to persuade the priests that healing and prayer may go hand in hand. The Tenders of the Old Roots and Kobrisa Cressand both want the old hall by the square for their own meetings.
 
-Herrin Casvane, a herbalist, leads The Faithful Sceptre, a party of the court. For now it is working to take over the collection of the realm's taxes in one province. Among its people are Gerrin Halbrek and Liora Tarnmoor. It is heard now and then, and seldom obeyed.
+Corisa Lislan, a painter, is the head of The Tuneful Rabble, a circle of artists and musicians. Its ranks include Orlek Tarravin. What it wants is to give the old and the sick a concert they cannot reach themselves. It is hard to carry a point against it.
 
-Some ties between neighbours are common knowledge. Aurelo Calvern still crosses the street to avoid Vanrel Varravin, after twenty years. The quarrel of Gerrin Halbrek and Herrin Casvane began as a joke at a wedding and no longer has a name. Liora Tarnmoor and Malric Sernmar were partners once, and how it ended is not discussed. Malric Sernmar was blamed for a fire that Vanrel Varravin could have prevented.
+The Copper Moon, a circle of alchemists, is headed by Yavrek Oskarin, a dealer in arcane reagents. It is small, but it is not ignored. Its members include Kessa Fenmere. It makes no secret of wanting to teach the common people which herbs are safe and which are deadly. The Grey Fan drove The Copper Moon out of the hall they once shared, in a year of famine. The Grey Shawls supplied The Copper Moon on credit through a hard winter. The Copper Moon and The Silver Fountain keep a burial plot in common, and the members of each tend the graves of the other.
+
+The Quiet Anvil is a guild of craftsfolk, led by Kobrisa Cressand, a plate smith. Few fear it, and a few rely on it. It wants to break the habit of paying journeymen in goods and not coin. Sedrik Cressand is the only outsider with a seat at the meetings of The Quiet Anvil.
+
+The Heavy Pockets answers to Gadmir Yorrimar, a street preacher. It is a league of debtors. For now it is working to trace the real owner of the house that buys up every seized property. Few outside its own walls give it a thought. It can count on Quentar Berravel and Sedrik Cressand.
+
+The Grey Shawls, a circle of widows, takes its lead from Sendra Quindun, a public scribe. It numbers Quentar Berravel, Kessa Fenmere and Orlek Tarravin among its people. It is among the smallest voices here. It has set itself to win the pension that the lord promised to the widows of the lord's soldiers.
+
+The head of The Grey Fan, a party of the court, is Rikena Kilgate, a regent. Everyone here has to reckon with it sooner or later. Sedrik Cressand is one of its people. Its people are working to find the lost will of the old sovereign.
+
+Delora Cerdar, a foreign trader, speaks for The Silver Fountain, a league of burghers. It intends to pay the city's soldiers from the burghers' own purse and win a say over them. It counts for little in the streets.
+
+Some ties between neighbours are common knowledge. Lormund Farravel and Nardin Lomberik keep orchards on either side of a hedge and compete for the first ripe fruit of the year. Gadmir Yorrimar and Quentar Berravel grew up on neighbouring streets and still settle their affairs over the same table. Jovena Hulmond and Kessa Fenmere both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Nardin Lomberik and Rikena Kilgate dance the same dance at every feast and leave before the music ends. Sendra Quindun hid Zelvenne Fradar's family during a night of riot, and the door of Zelvenne Fradar's house has been open to Sendra Quindun ever since. Gadmir Yorrimar and Orlek Tarravin trade insulting verses at every wedding, to the delight of the guests. Kessa Fenmere carries out Jadrek Verrund's orders before they are fully given.
+
+FESTIVALS AND CUSTOMS:
+The Innkeepers' Race (summer): The innkeepers and cooks of Narvbourne run through the streets balancing a full tray with a jug and a boiled egg. Whoever arrives first with everything intact wins the right to hang the year's sign above their door. Kessa Fenmere (scholar without a chair) opens it and keeps order. This year one of the racers is a notorious cheat, and the crowd is already muttering.
+
+The Day of Petitions (autumn): The ruler of Narvbourne sits in the great hall from morning to night, and any subject who writes down a request may bring it to be read aloud. The odd, the small and the heartfelt are answered the same day, and the rest are promised a reply before the year ends. The ruler of Narvbourne, Rikena Kilgate (regent), presides over it.
+
+The Cutting of the Reeds (autumn): The people of Narvbourne wade into the marsh in a line and cut the reeds for the year's roofs and baskets. The tallest reed is kept for a flute, and at dusk a piper plays the first tune on it for the gathered families. Corisa Lislan (painter) is the one who gives the signal to begin.
+
+The Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. It opens with a ceremony of The Grey Shawls.
+
+Customs:
+- The first customer of the day is never haggled with and is given a small gift with the purchase. People say a stall that sends its first buyer away empty-handed will not do well.
+- In the city each district has a colour, and people wear a thread of it on a sleeve when they go out of their own streets. A person without a colour is treated with suspicion, and one with too many with envy.
+- Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say "enough to keep the house warm".
 
 RUMOURS:
-1. Every week a candle is lit at the Cathedral of the Patient Rain for a person nobody in the congregation has ever heard of, and never by the same hand.
-2. A bent nail from The Cold Nail is driven into the door of three houses here, and nobody will say who put it there.
-3. The actors say last night's play had a scene nobody wrote, and the audience wept.
-4. Strange lights move among the old storehouses after midnight, and the dogs do not bark.
-5. Whoever was last arrested here was let go the same night, and the watch will not say why.
+1. Pilgrims say the bells at the Cathedral of the Gentle Veil ring a note too low on certain days, and that on those days the offerings are very rich.
+2. Strange symbols in red chalk have appeared on a dozen doors, and the households with the marks have quietly begun to pack.
+3. Litigants say the judge has begun to dismiss cases at the first hearing, and that every dismissed case concerns the same landowner.
+4. Emric Prubrand has taken to going home the long way, and comes back with a smile that he does not explain.
+5. Kolvar Pardovan was seen three evenings this month at the back door of a house that is not his own.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.
-2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
-3. A playwright smuggles a dangerous truth into performances as an unscripted scene: an accusation against a powerful local. The powerful want it stopped and have sent men to find the author. Hide the playwright, or help to silence the play.
-4. The Grey Fox, led by Aurelo Calvern, wants to take the protection money of the market stalls, and it goes about it by selling silence to the people it has seen. The storehouses are where it keeps and moves its goods. If anybody comes too close the goods vanish; if the neighbours talk, they pay.
-5. Vanrel Varravin let the prisoner go, and the reason is bound up with what she wants most: to get through a whole season without drawing a blade. The charge would have exposed the wrong person, or a matter better left closed. If it is reopened, not everybody will stand by her.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+1. A donor pays for the low note: a man whose daughter was lost on such a day and who wishes to be reminded. The donation is huge. The temple's officers have started to compete over who will ring the bells on those days. Remember the donor, or inquire after the daughter.
+2. The marks are the work of a rent-collector's boy, who was told to mark the houses where the occupants are behind on their dues. The households guess and are afraid of eviction. The collector means only to push for payment, and a joint petition could soften him.
+3. The judge is being blackmailed over an old youthful indiscretion. He is a decent man in a hard position, and he hates what he is doing. If the blackmailer is identified and stopped, the judge will make amends.
+4. Emric Prubrand is seeing Rikena Kilgate, and both want it private for reasons of their own. A leak would cost one of them more than gossip: whoever learns it holds something precious to both.
+5. Kolvar Pardovan and Orlek Tarravin have a pact that neither admits, because each would lose by being seen with the other. Follow Kolvar Pardovan and you find Orlek Tarravin; threaten one and the other will appear to defend him.
 
 SECRETS:
-- Gerrin Halbrek (constitutional king): Owes a favour to somebody who will one day come to collect.
-- Vanrel Varravin (garrison general): Knows who was behind an old case and has told nobody.
-- Kendric Adlerin (prelate): Keeps a private vow that contradicts a public one.
-- Merrin Gerrane (armorer): Gambles more than she admits and loses more than she gambles.
-- Malric Sernmar (banker): Is terrified of deep water.
-- Herrin Casvane (herbalist): Uses a remedy that is untested and has told nobody.
-- Aurelo Calvern (innkeeper): Holds a debt that could ruin somebody respected.
-- Liora Tarnmoor (mage): Sells small favours to anyone who asks.
+- Rikena Kilgate (regent): Quietly thinks the neighbouring leader is the better ruler, and has been quietly copying the neighbour's laws.
+- Kolvar Pardovan (garrison governor): Once let a thief go for the price of a good meal and has seen the thief since.
+- Emric Prubrand (canon): Has a gift of healing that is not officially allowed, and uses it in the night.
+- Kobrisa Cressand (plate smith): Left a gate open on purpose one night so that a prisoner could be rescued, and told nobody who helped.
+- Jovena Hulmond (banker): Has two households under two names across a river, and the ferryman keeps count.
+- Jadrek Verrund (herbalist): Has the notes of a banned physician and uses them, with the pages renumbered.
+- Zelvenne Fradar (landlady): Leaves a different false trail every time she travels, in case somebody is following.
+- Yavrek Oskarin (dealer in arcane reagents): Found a door in a hillside, opened it once, and has kept it closed with a boulder since.
+- Orlek Tarravin (minstrel): Claims to be broke before a patron who would otherwise raise the rent.
+- Corisa Lislan (painter): Asked for a hand in marriage and was refused, and has been telling people it was the other way round.
+- Lormund Farravel (fixer): Gave away a treasured thing out of spite and has secretly tried to buy it back ever since.
+- Quentar Berravel (old beggar): Pretends to have been a great traveller and keeps a lock of foreign hair as proof.
+- Nardin Lomberik (younger son of a great house): Has a map with a place circled in red that he has been avoiding all his life.
+- Kessa Fenmere (scholar without a chair): Has a stranger's address, and a letter to deliver, and has not found the courage.
+- Gadmir Yorrimar (street preacher): Has lost the sense of any presence in the sanctuary, and goes on as before.
+- Sedrik Cressand (moneychanger): Has bought up the debts of the customers who owe him for goods, to keep them close.
+- Sendra Quindun (public scribe): Keeps two ledgers of the same business, and the honest one is buried in a flour sack.
+- Delora Cerdar (foreign trader): Opens a window every night at the stroke of three for something that has never quite come in.
 
 FACTIONS AT WORK:
-- The Red Book: works by refusing the rites to those who defy the order. Influence 4 of 5.
-- The Quiet Wall: works by training the young men of the settlement for nothing. Influence 3 of 5.
-- The Silver Chisel: works by slipping a coin to whoever checks the weights and measures. Influence 4 of 5.
-- The White Coin: works by buying a rival's debts and holding them. Influence 3 of 5.
-- The Grey Fox (hidden: a band of criminals), led by Aurelo Calvern with Liora Tarnmoor. It wants to take the protection money of the market stalls. It works by selling silence to the people it has seen. Influence 5 of 5.
-- The Faithful Sceptre: works by keeping the sovereign amused and well informed. Influence 2 of 5.
+- The Quiet Lamp: works by holding vigils that end with a collection. Influence 3 of 5.
+- The Memory of the Crown: works by sending a coded song through the streets before any important day. Influence 3 of 5.
+- The Midnight Pot: works by hiding the tables behind a card game that looks innocent. Influence 3 of 5.
+- The Tenders of the Old Roots: works by giving a free cure to anyone who cannot pay. Influence 4 of 5.
+- The Tuneful Rabble: works by quarrelling in public about taste and making peace in the tavern. Influence 4 of 5.
+- The Grey Toll (hidden: a ring of smugglers), led by Zelvenne Fradar with Kolvar Pardovan. It wants to settle a quarrel over a lost shipment before it turns to blows. It works by sewing small goods into the hems of coats. Influence 2 of 5.
+- The Copper Moon: works by hiding the dangerous experiments in a cellar with a very heavy door. Influence 2 of 5.
+- The Quiet Dagger (hidden: a band of criminals), led by Jovena Hulmond. It wants to learn the habits of the richest house in the settlement. It works by hiding stolen goods in the property of people who owe it. Influence 4 of 5.
+- The Quiet Anvil: works by mocking shoddy goods in public until their makers leave. Influence 2 of 5.
+- The Heavy Pockets: works by swearing newcomers to silence and to the common cause. Influence 1 of 5.
+- The Grey Shawls: works by remembering the name and day of every husband lost. Influence 1 of 5.
+- The Grey Fan: works by whispering to the sovereign at the moment that matters most. Influence 5 of 5.
+- The Silver Fountain: works by making a show of thrift in public and of splendour at home. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Alliance: The Grey Fox and The White Coin have a rival in common, and a common rival makes quick friends.
-- Debt: Merrin Gerrane lent Kendric Adlerin a horse and a cart on the worst day of the year, and the favour has not been settled.
-- Alliance: The Faithful Sceptre and The Grey Fox sit at the same table whenever something is to be shared out.
-- Blackmail: Gerrin Halbrek kept the note that Aurelo Calvern wrote in anger and brings it out when a vote is close.
+- Old grudge: The Quiet Lamp won the charter that The Grey Toll had paid to obtain.
+- Old grudge: The founders of The Quiet Dagger and The Tenders of the Old Roots fell out, and the quarrel has outlived them.
+- Debt: The Silver Fountain owes The Tuneful Rabble the grain of a bad harvest, to be repaid in kind.
+- Alliance: The Grey Shawls and The Tenders of the Old Roots drill their recruits on the same field, and on feast days the recruits form a single team.
+- Debt: The Heavy Pockets sent a healer who cured Kessa Fenmere, and the fee is still unpaid.
+- Loyalty: Yavrek Oskarin still lights a candle on the day Zelvenne Fradar's mother died.
+- Loyalty: Delora Cerdar has been on Jovena Hulmond's side for many years and cannot imagine taking another.
+- Love: Emric Prubrand keeps Rikena Kilgate's lamp full of oil all winter without being asked.
+- Alliance: Kolvar Pardovan sold Orlek Tarravin a tool at cost price, and Orlek Tarravin has sent him a steady stream of customers.
+- Shared secret: Corisa Lislan and Jadrek Verrund swore never to speak of the night of the storm.
+- Shared secret: Corisa Lislan and Sendra Quindun agreed on a lie once, and it has held for years.
+- Old grudge: The Quiet Lamp took the seat that The Quiet Dagger had held by custom at the yearly assembly.
+- Shared secret: Gadmir Yorrimar and Jadrek Verrund took the load of an abandoned cart and split it equally.
+- Old grudge: The Tuneful Rabble turned the patron of The Midnight Pot against it in a single supper.
+
+FESTIVAL HOOKS:
+- The Cutting of the Reeds: This year something has been moving in the reeds at night, and it does not seem to be an animal.
+- The Night of Names: This year one name on the list was added by someone who wants a living person to be taken for dead.
+
+LEGEND TRUTHS:
+- The Cold Nail: The truth would shame the ancestors of Rikena Kilgate, who did what the legend blames on somebody else, and the family has quietly paid for several silences.
+- The Silver Vault: It is half true: something of the sort did happen, but it was told first about another place, and travellers fitted it to the Silver Vault long ago.
+- The Nine Herbs: Within the Copper Moon the gravediggers know that the grave in the story was dug twice, and which of the two is empty.
+- The Green Roof: A descendant of the one at the heart of the story lives in Narvbourne without knowing it, and a letter that will change that is already on the road.
+- The Blue Prism: What the legend leaves out is kept in a chest beneath the Blue Prism by the Grey Toll, who will pay well to see that nobody ever looks.
+- Cathedral of the Gentle Veil: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+
+TRADE SECRETS:
+- Behind the honest stalls, the real hand on the trade is that of the Quiet Dagger.
 
 ==========================================================================================

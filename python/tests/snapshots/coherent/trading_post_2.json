@@ -2,7 +2,6 @@
   "settlement_type": "trading_post",
   "name": "Packmart",
   "seed": 2,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": "Near water and maritime trade"
@@ -92,177 +91,209 @@
         "es": "El Cuervo Callado"
       },
       "trait": {
-        "en": "Charges depend on the length of the message and on whether it is good news; bad news costs a little more.",
-        "es": "El precio depende de la longitud del mensaje y de si es buena noticia; las malas cuestan un poco más."
+        "en": "A faded map of imaginary lands hangs on the wall, drawn in idle moments by whoever works here.",
+        "es": "En la pared hay un mapa desvaído de tierras imaginarias, dibujado en ratos libres por quien trabaja aquí."
       },
       "story": {
-        "en": "A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.",
-        "es": "Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella."
+        "en": "A will that contradicted itself on every line was framed here, and visitors are invited to find the legal way out.",
+        "es": "Aquí se enmarcó un testamento que se contradecía en cada línea, y se invita a los visitantes a encontrar la salida legal."
       }
     },
     {
       "kind": "Alchemist",
       "group": "shop",
       "name": {
-        "en": "The Curious Mirror",
-        "es": "El Espejo Curioso"
+        "en": "The Curious Comet",
+        "es": "El Cometa Curioso"
       },
       "trait": {
-        "en": "A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate.",
-        "es": "En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra."
+        "en": "Shadows in the corners do not quite match the objects that cast them, and one of them waves.",
+        "es": "Las sombras de los rincones no coinciden del todo con los objetos que las proyectan, y una de ellas saluda."
       },
       "story": {
-        "en": "The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.",
-        "es": "La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas."
+        "en": "The oldest spell on record here is a recipe for a soufflé, which is thought to have gone wrong in an interesting way.",
+        "es": "El conjuro más antiguo que se conserva aquí es una receta de suflé, que se cree que salió mal de una manera interesante."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "radmar-merbrek",
-        "name": "Radmar Merbrek",
+        "id": "gerrin-elmoor",
+        "name": "Gerrin Elmoor",
         "gender": "m",
-        "age": 58,
-        "family": "family-merbrek",
+        "age": 65,
+        "family": "family-elmoor",
         "profession": {
-          "en": "spokesperson of the commune",
-          "es": "portavoz de la comuna"
+          "en": "moderator of the commune",
+          "es": "moderador de la comuna"
         },
         "role": "informal_leader",
         "trait": {
-          "en": "rubs the same brass button whenever the talk turns awkward",
-          "es": "frota siempre el mismo botón de latón cuando la conversación se pone incómoda"
+          "en": "never turns his back on an open door",
+          "es": "no da nunca la espalda a una puerta abierta"
         },
         "motivation": {
-          "en": "stop being afraid of one particular road",
-          "es": "dejar de temer a un camino concreto"
+          "en": "master a game of knucklebones",
+          "es": "dominar el juego de las tabas"
         },
         "secret": {
-          "en": "gave a false name on arriving and has used it ever since",
-          "es": "dio un nombre falso al llegar y lo ha usado desde entonces"
+          "en": "took on a partner who does not exist, so as to have somebody to blame for every loss",
+          "es": "se inventó un socio que no existe para tener a quién culpar de cada pérdida"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "branko-nordrake",
-        "name": "Branko Nordrake",
+        "id": "lalvan-lanbrek",
+        "name": "Lalvan Lanbrek",
         "gender": "m",
-        "age": 66,
-        "family": "family-nordrake",
+        "age": 52,
+        "family": "family-lanbrek",
         "profession": {
-          "en": "priest",
-          "es": "sacerdote"
+          "en": "cantor",
+          "es": "cantor"
         },
         "role": "worship",
         "trait": {
-          "en": "kneels easily, to the young and to the old as readily as in prayer",
-          "es": "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración"
+          "en": "prays facing a different direction each day of the week, and will not explain why",
+          "es": "reza mirando a una dirección distinta cada día de la semana, y no explica por qué"
         },
         "motivation": {
-          "en": "leave behind the memory of one good deed",
-          "es": "dejar el recuerdo de una buena obra"
+          "en": "make up with a friend after a bitter argument over nothing",
+          "es": "reconciliarse con un amigo tras una amarga discusión por nada"
         },
         "secret": {
-          "en": "cannot remember how he got the scar everyone asks about",
-          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+          "en": "once guided a fugitive over the pass and was paid in a jewel that has been cursed since",
+          "es": "guió una vez a un fugitivo por el paso y le pagaron con una joya que está maldita desde entonces"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "halvira-merbrek",
-        "name": "Halvira Merbrek",
+        "id": "nadrine-olvald",
+        "name": "Nadrine Olvald",
         "gender": "f",
-        "age": 63,
-        "family": "family-merbrek",
+        "age": 59,
+        "family": "family-olvald",
         "profession": {
-          "en": "scribe",
-          "es": "escriba"
+          "en": "clerk",
+          "es": "escribana"
         },
         "role": "keeper",
         "trait": {
-          "en": "refuses the first cup that is offered and always accepts the second",
-          "es": "rechaza la primera taza que le ofrecen y acepta siempre la segunda"
+          "en": "leaves the last candle lit for \"whoever is out late\"",
+          "es": "deja encendida la última vela «para quien ande fuera tarde»"
         },
         "motivation": {
-          "en": "hear one honest opinion about her work",
-          "es": "oír, por una vez, una opinión sincera sobre su trabajo"
+          "en": "gather the old people's sayings before they are lost",
+          "es": "recoger los dichos de los mayores antes de que se pierdan"
         },
         "secret": {
-          "en": "talks to a dead friend when alone",
-          "es": "habla a solas con un amigo muerto"
+          "en": "sells fairy gold at the fair, and each year the coins are a little less golden",
+          "es": "vende oro de hadas en la feria, y cada año las monedas son un poco menos doradas"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "ilvane-nordrake",
-        "name": "Ilvane Nordrake",
+        "id": "atrel-aldermir",
+        "name": "Atrel Aldermir",
         "gender": "f",
-        "age": 71,
-        "family": "family-nordrake",
+        "age": 39,
+        "family": "family-aldermir",
         "profession": {
-          "en": "alchemist",
-          "es": "alquimista"
+          "en": "natural philosopher",
+          "es": "filósofa natural"
         },
         "role": "keeper",
         "trait": {
-          "en": "sniffs every cup before drinking and then drains it",
-          "es": "huele cada taza antes de beber y luego se la toma entera"
+          "en": "treats every headache with a cold cloth and a long story",
+          "es": "trata cada dolor de cabeza con un paño frío y una larga historia"
         },
         "motivation": {
-          "en": "pay off an old debt before the winter",
-          "es": "saldar una vieja deuda antes del invierno"
+          "en": "meet the stranger who has been sending kind words",
+          "es": "conocer al forastero que viene enviando palabras amables"
         },
         "secret": {
-          "en": "takes a long walk each month to a place she tells nobody about",
-          "es": "una vez al mes hace una larga caminata a un lugar que no cuenta a nadie"
+          "en": "keeps a ring of keys to houses that are not her, left with her by people who then moved away",
+          "es": "guarda un manojo de llaves de casas que no son suyas, que le dejaron personas que luego se marcharon"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "ralvik-mirmont",
+        "name": "Ralvik Mirmont",
+        "gender": "m",
+        "age": 38,
+        "family": "family-mirmont",
+        "profession": {
+          "en": "painter",
+          "es": "pintor"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "cannot stomach the smell of tallow, and yet burns it",
+          "es": "no aguanta el olor del sebo y aun así lo quema"
+        },
+        "motivation": {
+          "en": "nurse back to life a tree that was struck by lightning",
+          "es": "cuidar hasta que reviva un árbol alcanzado por un rayo"
+        },
+        "secret": {
+          "en": "once drew an exact copy of the coat of arms of a house that has never forgiven him",
+          "es": "dibujó una vez un escudo de armas exacto de una casa que nunca lo ha perdonado"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-merbrek",
-        "surname": "Merbrek",
-        "standing": "common",
-        "head": "radmar-merbrek",
+        "id": "family-elmoor",
+        "surname": "Elmoor",
+        "standing": "poor",
+        "head": "gerrin-elmoor",
         "members": [
           {
-            "name": "Radmar Merbrek",
+            "name": "Gerrin Elmoor",
             "gender": "m",
-            "age": 58,
+            "age": 65,
             "kinship": "head",
-            "person": "radmar-merbrek"
+            "person": "gerrin-elmoor"
           },
           {
-            "name": "Halvira Merbrek",
+            "name": "Alenne Elmoor",
             "gender": "f",
-            "age": 63,
+            "age": 59,
             "kinship": "spouse",
-            "person": "halvira-merbrek"
-          },
-          {
-            "name": "Sarnia Merbrek",
-            "gender": "f",
-            "age": 36,
-            "kinship": "child",
             "person": null
-          },
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-lanbrek",
+        "surname": "Lanbrek",
+        "standing": "common",
+        "head": "lalvan-lanbrek",
+        "members": [
           {
-            "name": "Quilla Merbrek",
-            "gender": "f",
-            "age": 30,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Hilmar Merbrek",
+            "name": "Lalvan Lanbrek",
             "gender": "m",
-            "age": 18,
+            "age": 52,
+            "kinship": "head",
+            "person": "lalvan-lanbrek"
+          },
+          {
+            "name": "Kalsarine Lanbrek",
+            "gender": "f",
+            "age": 24,
             "kinship": "child",
             "person": null
           }
@@ -274,24 +305,92 @@
         }
       },
       {
-        "id": "family-nordrake",
-        "surname": "Nordrake",
+        "id": "family-olvald",
+        "surname": "Olvald",
         "standing": "common",
-        "head": "branko-nordrake",
+        "head": "nadrine-olvald",
         "members": [
           {
-            "name": "Branko Nordrake",
-            "gender": "m",
-            "age": 66,
+            "name": "Nadrine Olvald",
+            "gender": "f",
+            "age": 59,
             "kinship": "head",
-            "person": "branko-nordrake"
+            "person": "nadrine-olvald"
           },
           {
-            "name": "Ilvane Nordrake",
-            "gender": "f",
-            "age": 71,
+            "name": "Valdric Olvald",
+            "gender": "m",
+            "age": 55,
             "kinship": "spouse",
-            "person": "ilvane-nordrake"
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-aldermir",
+        "surname": "Aldermir",
+        "standing": "common",
+        "head": "atrel-aldermir",
+        "members": [
+          {
+            "name": "Atrel Aldermir",
+            "gender": "f",
+            "age": 39,
+            "kinship": "head",
+            "person": "atrel-aldermir"
+          },
+          {
+            "name": "Calder Aldermir",
+            "gender": "m",
+            "age": 38,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Selvard Aldermir",
+            "gender": "m",
+            "age": 17,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Radmar Aldermir",
+            "gender": "m",
+            "age": 5,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-mirmont",
+        "surname": "Mirmont",
+        "standing": "common",
+        "head": "ralvik-mirmont",
+        "members": [
+          {
+            "name": "Ralvik Mirmont",
+            "gender": "m",
+            "age": 38,
+            "kinship": "head",
+            "person": "ralvik-mirmont"
+          },
+          {
+            "name": "Fressa Mirmont",
+            "gender": "f",
+            "age": 43,
+            "kinship": "spouse",
+            "person": null
           }
         ],
         "district": null,
@@ -303,131 +402,1203 @@
     ],
     "factions": [
       {
-        "id": "faction-faithful-quill",
-        "kind": "scholars",
+        "id": "faction-orphans-table",
+        "kind": "charity",
         "name": {
-          "en": "The Faithful Quill",
-          "es": "La Pluma Fiel"
+          "en": "The Orphans' Table",
+          "es": "La Mesa de los Huérfanos"
         },
-        "leader": "ilvane-nordrake",
-        "members": [
-          "halvira-merbrek"
-        ],
+        "leader": "lalvan-lanbrek",
+        "members": [],
         "goal": {
-          "en": "open a school for the children of the poor",
-          "es": "abrir una escuela para los hijos de los pobres"
+          "en": "mend and give out the clothes of the dead to those in need",
+          "es": "remendar y repartir la ropa de los difuntos entre los necesitados"
         },
         "method": {
-          "en": "quarrelling in public about trifles to hide what matters",
-          "es": "disputando en público por nimiedades para ocultar lo importante"
+          "en": "sending two brothers to every house where sickness is reported",
+          "es": "enviando a dos hermanos a cada casa donde se avisa de una enfermedad"
+        },
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-fair-copy-society",
+        "kind": "letterwriters",
+        "name": {
+          "en": "The Fair Copy Society",
+          "es": "La Sociedad de la Copia en Limpio"
+        },
+        "leader": "nadrine-olvald",
+        "members": [],
+        "goal": {
+          "en": "teach the children of the lane to read the signs of the street",
+          "es": "enseñar a los niños de la calle a leer los letreros del lugar"
+        },
+        "method": {
+          "en": "reading the old texts to learn how an ancient scribe would phrase it",
+          "es": "leyendo textos antiguos para saber cómo lo diría un escriba de antaño"
         },
         "influence": 1,
         "public": true
       },
       {
-        "id": "faction-steady-yoke",
+        "id": "faction-faithful-mule",
         "kind": "caravaneers",
         "name": {
-          "en": "The Steady Yoke",
-          "es": "El Yugo Firme"
+          "en": "The Faithful Mule",
+          "es": "La Mula Fiel"
         },
-        "leader": "branko-nordrake",
+        "leader": "atrel-aldermir",
         "members": [
-          "radmar-merbrek",
-          "halvira-merbrek"
+          "ralvik-mirmont"
         ],
         "goal": {
-          "en": "agree one rate for carrying goods and make every driver keep it",
-          "es": "acordar una tarifa única de transporte y hacer que todos la respeten"
+          "en": "be paid fairly for the last three shipments",
+          "es": "cobrar lo justo por los tres últimos envíos"
         },
         "method": {
-          "en": "paying a share to whoever guides it through the hills",
-          "es": "pagando una parte a quien la guía por las colinas"
+          "en": "leaving crates in the care of local friends for later",
+          "es": "dejando cajas al cuidado de amigos locales para más adelante"
         },
         "influence": 1,
         "public": true
+      },
+      {
+        "id": "faction-honest-peddlers",
+        "kind": "spies",
+        "name": {
+          "en": "The Honest Peddlers",
+          "es": "Los Buhoneros Honrados"
+        },
+        "leader": "gerrin-elmoor",
+        "members": [
+          "ralvik-mirmont"
+        ],
+        "goal": {
+          "en": "keep each cell of the ring apart so one capture cannot ruin all",
+          "es": "mantener cada célula de la red separada para que una captura no lo arruine todo"
+        },
+        "method": {
+          "en": "hiring a scribe who cannot read the language of the letters",
+          "es": "contratando a un escriba que no sabe leer el idioma de las cartas"
+        },
+        "influence": 1,
+        "public": false
       }
     ],
     "relations": [
       {
-        "source": "faction-faithful-quill",
+        "source": "faction-honest-peddlers",
         "source_type": "faction",
-        "target": "faction-steady-yoke",
+        "target": "faction-orphans-table",
         "target_type": "faction",
-        "kind": "alliance",
+        "kind": "debt",
         "reason": {
-          "en": "The Faithful Quill and The Steady Yoke have agreed not to meddle in each other's business, and the agreement has held.",
-          "es": "La Pluma Fiel y El Yugo Firme han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene."
+          "en": "The Orphans' Table supplied The Honest Peddlers on credit through a hard winter.",
+          "es": "La Mesa de los Huérfanos abasteció a crédito a los Buhoneros Honrados durante un invierno duro."
         },
         "known": false
       },
       {
-        "source": "branko-nordrake",
-        "source_type": "person",
-        "target": "radmar-merbrek",
-        "target_type": "person",
-        "kind": "rivalry",
+        "source": "faction-fair-copy-society",
+        "source_type": "faction",
+        "target": "faction-faithful-mule",
+        "target_type": "faction",
+        "kind": "old_grudge",
         "reason": {
-          "en": "Branko Nordrake thinks Radmar Merbrek should have left the settlement long ago, and the feeling is mutual.",
-          "es": "Branko Nordrake cree que Radmar Merbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+          "en": "The Fair Copy Society lost a lawsuit against The Faithful Mule that its members still call a theft.",
+          "es": "La Sociedad de la Copia en Limpio perdió un pleito contra La Mula Fiel que sus miembros aún llaman robo."
         },
         "known": true
       },
       {
-        "source": "halvira-merbrek",
+        "source": "ralvik-mirmont",
         "source_type": "person",
-        "target": "ilvane-nordrake",
+        "target": "atrel-aldermir",
         "target_type": "person",
         "kind": "debt",
         "reason": {
-          "en": "Halvira Merbrek owes Ilvane Nordrake a debt of honour for a lie that she once told on her behalf.",
-          "es": "Halvira Merbrek está en deuda de honor con Ilvane Nordrake por una mentira que ella dijo una vez en su favor."
+          "en": "Atrel Aldermir vouched for Ralvik Mirmont when he arrived with nothing, and mentions it now and then.",
+          "es": "Atrel Aldermir respondió por Ralvik Mirmont cuando llegó sin nada, y se lo recuerda de vez en cuando."
         },
         "known": true
+      },
+      {
+        "source": "lalvan-lanbrek",
+        "source_type": "person",
+        "target": "nadrine-olvald",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Lalvan Lanbrek has a witness who saw Nadrine Olvald burn a neighbour's hayrick.",
+          "es": "Lalvan Lanbrek tiene un testigo que vio a Nadrine Olvald quemar el pajar de un vecino."
+        },
+        "known": false
+      },
+      {
+        "source": "atrel-aldermir",
+        "source_type": "person",
+        "target": "gerrin-elmoor",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Gerrin Elmoor let Atrel Aldermir face the magistrate without company.",
+          "es": "Gerrin Elmoor dejó que Atrel Aldermir compareciera ante el magistrado sin compañía."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-fair-copy-society",
+        "source_type": "faction",
+        "target": "faction-honest-peddlers",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "Each founding day, The Fair Copy Society sends a loaf to The Honest Peddlers and The Honest Peddlers sends a cheese to The Fair Copy Society.",
+          "es": "Cada año, en el día de su fundación, La Sociedad de la Copia en Limpio envía una hogaza a los Buhoneros Honrados y Los Buhoneros Honrados envían un queso a la Sociedad de la Copia en Limpio."
+        },
+        "known": false
+      },
+      {
+        "source": "gerrin-elmoor",
+        "source_type": "person",
+        "target": "lalvan-lanbrek",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Gerrin Elmoor reports Lalvan Lanbrek to the watch whenever the lantern at Lalvan Lanbrek's door is unlit.",
+          "es": "Gerrin Elmoor avisa a la guardia cada vez que el farol de la puerta de Lalvan Lanbrek está apagado."
+        },
+        "known": true
+      },
+      {
+        "source": "gerrin-elmoor",
+        "source_type": "person",
+        "target": "nadrine-olvald",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Gerrin Elmoor knows what Nadrine Olvald said of those who rule at a supper heavy with wine.",
+          "es": "Gerrin Elmoor sabe lo que Nadrine Olvald dijo de quienes mandan en una cena regada de vino."
+        },
+        "known": false
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "boats_blessing",
+      "name": {
+        "en": "The Blessing of the Boats",
+        "es": "La Bendición de las Barcas"
+      },
+      "season": "spring",
+      "text": {
+        "en": "Every boat of Packmart is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.",
+        "es": "Todas las barcas de Packmart se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada."
+      },
+      "leader": {
+        "en": "Lalvan Lanbrek (cantor)",
+        "es": "Lalvan Lanbrek (cantor)"
+      },
+      "leader_kind": "person",
+      "leader_id": "lalvan-lanbrek"
+    },
+    {
+      "key": "bread_share",
+      "name": {
+        "en": "The Sharing of Bread",
+        "es": "El Reparto del Pan"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The bakers of Packmart work through the night, and at dawn the whole batch is set out in baskets at the crossroads. Anyone may take a loaf, no questions asked, and those who can pay leave a coin in the jar for those who cannot.",
+        "es": "Los panaderos de Packmart trabajan toda la noche, y al amanecer toda la hornada se pone en cestas en la encrucijada. Cualquiera puede coger una hogaza sin que se le pregunte nada, y quien puede pagar deja una moneda en la jarra para quien no puede."
+      },
+      "leader": {
+        "en": "The Orphans' Table",
+        "es": "La Mesa de los Huérfanos"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-orphans-table",
+      "hook": {
+        "en": "This year flour is dear this year and the bakers may bake fewer loaves than the crowd expects.",
+        "es": "Este año la harina está cara este año y los panaderos puede que hagan menos hogazas de las que espera la gente."
+      },
+      "hook_secret": false
+    }
+  ],
+  "customs": [
+    {
+      "key": "caravan_water_cup",
+      "text": {
+        "en": "A cup of water is left on the doorstep of the hall of The Faithful Mule for every caravan that is expected, and the cup is not touched until the caravan has come. A cup found dry means a caravan has been lost.",
+        "es": "Se deja una taza de agua en el umbral de la sede de la Mula Fiel por cada caravana que se espera, y nadie la toca hasta que llega. Una taza que se encuentra seca significa que se ha perdido una caravana."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "betrayal",
+        "brothers",
+        "warm_stone",
+        "hospitality_law",
+        "beggars_pitch",
+        "children_prank"
+      ],
+      "text": {
+        "en": "It was at the Quiet Raven that three brothers from beyond the hills sold a secret of Packmart to its enemies for a purse of silver. Within the month the damage was done, and the secret could not be taken back. A flat stone by the threshold of the Quiet Raven is warm in all weathers. Children are told not to sit on it, and they sit on it. Out of it came a law of Packmart: from then on a visitor must be given bread before being asked a name.",
+        "es": "Fue en el Cuervo Callado donde tres hermanos de más allá de las colinas vendieron un secreto de Packmart a sus enemigos por una bolsa de plata. En menos de un mes el daño estaba hecho, y el secreto ya no se pudo recuperar. Una piedra plana junto al umbral del Cuervo Callado está caliente con cualquier tiempo. A los niños se les dice que no se sienten en ella, y se sientan. De aquello salió una ley de Packmart: desde entonces a todo visitante se le da pan antes de preguntarle el nombre."
+      },
+      "saying": {
+        "en": "Beggars reckon the step of the Quiet Raven the best pitch in Packmart, and say the story is worth a coin an evening.",
+        "es": "Los mendigos tienen el escalón del Cuervo Callado por el mejor sitio de Packmart, y aseguran que la historia vale una moneda cada tarde."
+      },
+      "truth": {
+        "en": "It began as a prank by three children, who are now among the oldest people in Packmart and have never admitted it.",
+        "es": "Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Packmart y nunca lo han reconocido."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "vanished_feast",
+        "surveyor",
+        "dark_stain",
+        "everyone_forgave",
+        "dare",
+        "sealed_cellar"
+      ],
+      "text": {
+        "en": "A great feast was held at the Curious Comet in honour of a surveyor with a chain and a bad temper. By the end of the night the guest of honour was gone, and so was every spoon. A dark stain on the floorboards of the Curious Comet comes back every time it is scraped away, and it is always the same shape. In time everybody forgave everybody, except the dead, who were asked to wait.",
+        "es": "Se dio un gran banquete en el Cometa Curioso en honor de un agrimensor con una cadena y mal genio. Al terminar la noche el invitado de honor se había ido, y también todas las cucharas. Una mancha oscura en las tablas del suelo del Cometa Curioso vuelve cada vez que se raspa, y siempre tiene la misma forma. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen."
+      },
+      "saying": {
+        "en": "Children dare each other to touch the door of the Curious Comet at dusk, and the bravest wait until the first star is out.",
+        "es": "Los niños se retan a tocar la puerta del Cometa Curioso al anochecer, y los más valientes esperan a que salga la primera estrella."
+      },
+      "truth": {
+        "en": "There really is something under the Curious Comet: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.",
+        "es": "De verdad hay algo bajo el Cometa Curioso: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the sea is at the door",
+          "es": "precio bajo: el mar está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 15,
+        "shown": {
+          "en": "15 copper",
+          "es": "15 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 400,
+        "shown": {
+          "en": "4 gold",
+          "es": "4 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: trade is the business of the place",
+          "es": "precio bajo: el comercio es el negocio del lugar"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 8,
+        "shown": {
+          "en": "8 copper",
+          "es": "8 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: there are stables and horse-dealers",
+          "es": "precio bajo: hay cuadras y tratantes de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 4200,
+        "shown": {
+          "en": "42 gold",
+          "es": "42 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 850,
+        "shown": {
+          "en": "8 gold and 5 silver",
+          "es": "8 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1200,
+        "shown": {
+          "en": "12 gold",
+          "es": "12 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 16,
+        "shown": {
+          "en": "16 copper",
+          "es": "16 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 140,
+        "shown": {
+          "en": "1 gold and 4 silver",
+          "es": "1 moneda de oro y 4 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1100,
+        "shown": {
+          "en": "11 gold",
+          "es": "11 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1450,
+        "shown": {
+          "en": "14 gold and 5 silver",
+          "es": "14 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 700,
+        "shown": {
+          "en": "7 gold",
+          "es": "7 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3600,
+        "shown": {
+          "en": "36 gold",
+          "es": "36 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 80,
+        "shown": {
+          "en": "8 silver",
+          "es": "8 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 220,
+        "shown": {
+          "en": "2 gold and 2 silver",
+          "es": "2 monedas de oro y 2 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 copper",
+          "es": "12 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: travellers keep the guides busy",
+          "es": "precio bajo: los viajeros mantienen ocupados a los guías"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: the roads meet here",
+          "es": "precio bajo: aquí se cruzan los caminos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 220,
+        "shown": {
+          "en": "2 gold and 2 silver",
+          "es": "2 monedas de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 19,
+        "shown": {
+          "en": "19 copper",
+          "es": "19 monedas de cobre"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 250,
+        "shown": {
+          "en": "2 gold and 5 silver",
+          "es": "2 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_trade",
+        "group": "local",
+        "name": {
+          "en": "a day's room in a warehouse",
+          "es": "un día de sitio en un almacén"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 copper",
+          "es": "17 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_coast",
+        "group": "local",
+        "name": {
+          "en": "a sack of salt",
+          "es": "un saco de sal"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the fifth day of every week",
+        "es": "El quinto día de cada semana"
+      },
+      "where": {
+        "en": "in the yard beside the road",
+        "es": "en el patio junto al camino"
+      },
+      "sells": {
+        "en": "goods from far away; fish and salt",
+        "es": "mercancías de lejos; pescado y sal"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in spring",
+        "es": "Una vez al año, en primavera, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Salt",
+        "name": {
+          "en": "salt",
+          "es": "sal"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Salt: every load is checked for rubble hidden underneath; loaded carts take the road to the far towns along the highway every few days.",
+          "es": "Sal: cada carga se revisa por si lleva escombro debajo; cada pocos días salen carros cargados por el camino a los pueblos lejanos de la calzada."
+        }
+      },
+      {
+        "good": "Cloth",
+        "name": {
+          "en": "cloth",
+          "es": "paño"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a port two days away",
+              "es": "un puerto a dos días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Cloth: the merchants put out the raw stuff and collect the finished work; the road to a port two days away carries the greater part.",
+          "es": "Paño: los mercaderes reparten la materia y recogen la labor hecha; por el camino a un puerto a dos días de viaje se va la mayor parte."
+        }
+      },
+      {
+        "good": "Leather",
+        "name": {
+          "en": "leather",
+          "es": "cuero"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the fishing harbours along the shore",
+              "es": "los puertos pesqueros de la costa"
+            }
+          }
+        ],
+        "route": "sea",
+        "text": {
+          "en": "Leather: apprentices learn the first year on what nobody will buy; coasting ships make the run to the fishing harbours along the shore when the wind allows.",
+          "es": "Cuero: los aprendices pasan el primer año con lo que nadie va a comprar; los barcos de cabotaje hacen la travesía a los puertos pesqueros de la costa cuando el viento deja."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Incense: without the trade with a city several days off there would be none.",
+          "es": "Incienso: sin el trato con una ciudad a varios días de viaje no habría existencias."
+        }
+      },
+      {
+        "good": "Tar",
+        "name": {
+          "en": "tar",
+          "es": "brea"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Tar: the carriers on the road from the villages round about charge dearly.",
+          "es": "Brea: los porteadores del camino de las aldeas de los alrededores cobran caro el viaje."
+        }
+      }
+    ],
+    "through": [
+      {
+        "good": "Tea",
+        "name": {
+          "en": "tea",
+          "es": "té"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Tea: brokers buy it from the nearest market town and sell it on to the far towns along the highway without ever unpacking it.",
+          "es": "Té: los corredores lo compran de la villa de mercado más cercana y lo revenden a los pueblos lejanos de la calzada sin llegar a desembalarlo."
+        },
+        "sources": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "A handshake before two witnesses binds a sale here.",
+          "es": "Aquí un apretón de manos ante dos testigos cierra una venta."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Smoked cod skewers",
+          "es": "Brochetas ahumadas de bacalao"
+        },
+        "text": {
+          "en": "Made with seaweed and a little dill; a breakfast that lasts until midday.",
+          "es": "Se hacen con algas y algo de eneldo; un desayuno que aguanta hasta el mediodía."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Golden barley cake",
+          "es": "Bizcocho dorado de cebada"
+        },
+        "text": {
+          "en": "Simply made, with nothing to hide behind; no table goes without it during the Sharing of Bread.",
+          "es": "Se hace sin más, sin nada que disimule; no falta en ninguna mesa durante «El Reparto del Pan»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Sour seabird egg salad",
+          "es": "Ensalada agria de huevos de gaviota"
+        },
+        "text": {
+          "en": "Nothing but cabbage, rosemary and patience; day labourers buy it on credit until pay day.",
+          "es": "No lleva más que col, romero y paciencia; los jornaleros la compran fiado hasta el día de cobro."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Small beer",
+          "es": "Cerveza floja"
+        },
+        "text": {
+          "en": "Weak enough for children and safer than the well; kept by for visitors.",
+          "es": "Tan floja que la beben los niños, y más segura que el pozo; se guarda para las visitas."
+        },
+        "price": {
+          "en": "A mug costs 4 copper.",
+          "es": "La jarra cuesta 4 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Black tea",
+          "es": "Té negro"
+        },
+        "text": {
+          "en": "Strong, sweetened by those who can; the usual drink with any meal.",
+          "es": "Fuerte, y endulzado por quien puede; es lo que se bebe con cualquier comida."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Oak under the Toad",
+          "es": "El Roble bajo el Sapo"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Twice-cooked eel soup",
+          "es": "Sopa recocida de anguila"
+        },
+        "text": {
+          "en": "Flavoured with rosemary, finished with fennel.",
+          "es": "Se prepara con romero y se remata con hinojo."
+        },
+        "crowd": {
+          "en": "Card players who take their time over every cup.",
+          "es": "Jugadores de cartas que estiran cada vaso."
+        },
+        "price": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Whoever pours for others must not pour their own cup.",
+        "es": "Quien sirve a los demás no puede llenarse su propia copa."
+      },
+      {
+        "en": "Strangers are offered the seat nearest the door, so they can leave when they like.",
+        "es": "A los forasteros se les ofrece el asiento junto a la puerta, para que se vayan cuando quieran."
       }
     ]
   },
   "details": null,
   "lore": {
-    "en": "Trading Post: Packmart\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Unusual shipping methods\n\nThis medium trading post serves as a meeting place for travelers, and new faces turn up almost every day.\nThe settlement is dirty and run down, and its people are open and celebrate the arrival of visitors.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Two races - 60/40\n- Population Density: Balanced\n- Leadership: Anarcho-syndicalist commune\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Leatherworker, Tavern, Tailor, Potter, Blacksmith, Scribe, Herbalist, Mason, Alchemist, Healer, Cooper\nServices: Moneylender, Stables\nWorship: Temple\n\nNOTABLE PLACES:\nVisitors will hear of The Quiet Raven, a scribe's office. Charges depend on the length of the message and on whether it is good news; bad news costs a little more. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.\n\nAn alchemist's workshop goes by the name of The Curious Mirror. A brass instrument with too many dials ticks on a shelf, and its readings are written daily on a slate. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.\n\nPEOPLE:\nRadmar Merbrek, 58, holds no title in Packmart, but as a spokesperson of the commune is the one people listen to. Those who meet him notice that he rubs the same brass button whenever the talk turns awkward. He hopes to stop being afraid of one particular road. He comes from the Merbrek family, common folk, and shares a home with his wife and three children.\n\nBranko Nordrake, an elderly man, leads the worship of Packmart as a priest. His people, the Nordrake family, are common folk. At home he has his wife. He kneels easily, to the young and to the old as readily as in prayer. He would give a great deal to leave behind the memory of one good deed.\n\nHalvira Merbrek is the scribe of The Quiet Raven, and is 63 years old. The first thing you notice is that she refuses the first cup that is offered and always accepts the second. She is the wife of Radmar Merbrek, who heads the Merbrek family. She is determined to hear one honest opinion about her work.\n\nAt 71, Ilvane Nordrake runs The Curious Mirror as an alchemist. She is the wife of Branko Nordrake, who heads the Nordrake family. She is someone who sniffs every cup before drinking and then drains it. She wants to pay off an old debt before the winter.\n\nFACTIONS:\nThe Faithful Quill is a circle of scholars, led by Ilvane Nordrake, an alchemist. Its weight in the settlement is slight. Its declared aim is to open a school for the children of the poor. Halvira Merbrek is one of its people.\n\nBranko Nordrake, a priest, leads The Steady Yoke, a league of caravan hands. For now it is working to agree one rate for carrying goods and make every driver keep it. It counts Radmar Merbrek and Halvira Merbrek among its members. Few outside its own walls give it a thought.\n\nSome ties between neighbours are common knowledge. Branko Nordrake thinks Radmar Merbrek should have left the settlement long ago, and the feeling is mutual. Halvira Merbrek owes Ilvane Nordrake a debt of honour for a lie that she once told on her behalf.\n\nRUMOURS:\n1. Folk say the elders have drawn lots to decide who must leave, to ease the hunger.\n2. Whoever walks alone after dark says someone whistles a few steps behind, and the whistling stops when they turn.\n3. Members of The Steady Yoke are seen at The Quiet Raven every evening, whatever the weather.",
-    "es": "Puesto comercial: Packmart\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Métodos de envío atípicos\n\nEste puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y casi a diario llegan caras nuevas.\nEl asentamiento está sucio y en mal estado, y sus habitantes son abiertos y celebran la llegada de visitantes.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Dos razas - 60/40\n- Densidad de población: Equilibrada\n- Liderazgo: Comuna anarcosindicalista\n- Fuerzas del orden: Ninguna\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: torre del mago, artesano del cuero, taberna, sastre, alfarero, herrero, escriba, herborista, cantero, alquimista, curandero, tonelero\nServicios: prestamista, establos\nLugares de culto: templo\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar del Cuervo Callado, un despacho de escriba. El precio depende de la longitud del mensaje y de si es buena noticia; las malas cuestan un poco más. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.\n\nUn taller de alquimista lleva el nombre del Espejo Curioso. En un estante tictaquea un instrumento de latón con demasiados diales, y sus lecturas se anotan cada día en una pizarra. La casa la fundó un estudiante que suspendió un examen en otro sitio y se propuso demostrar que los examinadores se equivocaban; los examinadores aún escriben cartas.\n\nGENTE:\nRadmar Merbrek, de 58 años, no tiene cargo en Packmart, pero, como portavoz de la comuna, es a quien todos escuchan. Quien lo conoce nota que frota siempre el mismo botón de latón cuando la conversación se pone incómoda. Aspira a dejar de temer a un camino concreto. Es de la familia Merbrek, gente corriente, y comparte casa con su esposa y tres hijos.\n\nBranko Nordrake, un hombre ya mayor, dirige el culto de Packmart como sacerdote. Los Nordrake, su familia, son gente corriente. En su casa tiene a su esposa. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Daría lo que fuera por dejar el recuerdo de una buena obra.\n\nHalvira Merbrek tiene 63 años y es la escriba del Cuervo Callado. Lo primero que se nota es que rechaza la primera taza que le ofrecen y acepta siempre la segunda. Es la esposa de Radmar Merbrek, cabeza de la familia Merbrek. Se ha propuesto oír, por una vez, una opinión sincera sobre su trabajo.\n\nA los 71 años, Ilvane Nordrake lleva El Espejo Curioso como alquimista. Es la esposa de Branko Nordrake, cabeza de la familia Nordrake. Es alguien que huele cada taza antes de beber y luego se la toma entera. Quiere saldar una vieja deuda antes del invierno.\n\nFACCIONES:\nLa Pluma Fiel es un círculo de estudiosos que dirige Ilvane Nordrake, alquimista. Su peso en el lugar es escaso. Su objetivo declarado es abrir una escuela para los hijos de los pobres. Entre los suyos está Halvira Merbrek.\n\nBranko Nordrake, sacerdote, dirige El Yugo Firme, una hermandad de caravaneros. Por ahora trabaja para acordar una tarifa única de transporte y hacer que todos la respeten. Cuenta con Radmar Merbrek y Halvira Merbrek entre sus miembros. Pocos fuera de sus puertas piensan en ella.\n\nHay lazos entre vecinos que todo el mundo conoce. Branko Nordrake cree que Radmar Merbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Halvira Merbrek está en deuda de honor con Ilvane Nordrake por una mentira que ella dijo una vez en su favor.\n\nRUMORES:\n1. Se dice que los ancianos han echado suertes para decidir quién tiene que marcharse y aliviar el hambre.\n2. Quien camina solo de noche dice que alguien silba unos pasos por detrás, y que el silbido se corta en cuanto se vuelve.\n3. Cada tarde se ve a miembros del Yugo Firme en El Cuervo Callado, haga el tiempo que haga."
+    "en": "Trading Post: Packmart\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Unusual shipping methods\n\nThis medium trading post serves as a meeting place for travelers, and strangers arrive nearly every day.\nThe settlement is grimy and in bad repair, and its people are frank and rejoice when visitors arrive.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Two races - 60/40\n- Population Density: Balanced\n- Leadership: Anarcho-syndicalist commune\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Leatherworker, Tavern, Tailor, Potter, Blacksmith, Scribe, Herbalist, Mason, Alchemist, Healer, Cooper\nServices: Moneylender, Stables\nWorship: Temple\n\nNOTABLE PLACES:\nHere is The Quiet Raven, a scribe's office. A faded map of imaginary lands hangs on the wall, drawn in idle moments by whoever works here. A will that contradicted itself on every line was framed here, and visitors are invited to find the legal way out.\n\nThe Curious Comet is a name worth knowing: an alchemist's workshop. Shadows in the corners do not quite match the objects that cast them, and one of them waves. The oldest spell on record here is a recipe for a soufflé, which is thought to have gone wrong in an interesting way.\n\nPEOPLE:\nGerrin Elmoor holds no title in Packmart, but as a moderator of the commune is the one people listen to. He is an elderly man. He belongs to the Elmoor family, people of little means, and keeps a household with his wife. He is looking for a way to master a game of knucklebones. Those who meet him notice that he never turns his back on an open door.\n\nLalvan Lanbrek is a man in his early fifties, and is a cantor who leads the worship of Packmart. He keeps his home with a 24-year-old daughter. The Lanbrek family are common folk. People say that he prays facing a different direction each day of the week, and will not explain why. He hopes to make up with a friend after a bitter argument over nothing.\n\nNadrine Olvald, 59, keeps The Quiet Raven as a clerk. She would like nothing better than to gather the old people's sayings before they are lost. It is hard to miss that she leaves the last candle lit for \"whoever is out late\". She is the head of the Olvald family, common folk, and has her husband at home.\n\nAtrel Aldermir has seen 39 winters, and manages The Curious Comet as a natural philosopher. She is determined to meet the stranger who has been sending kind words. She is one of the Aldermir family, common folk. She lives with her husband and two sons. She is the sort who treats every headache with a cold cloth and a long story.\n\nHere lives Ralvik Mirmont, 38, who holds no rank in Packmart, but as a painter is heeded all the same. There is one thing to know: he cannot stomach the smell of tallow, and yet burns it. The Mirmont family, common folk, is his own, and he has his wife under his roof. He wants to nurse back to life a tree that was struck by lightning.\n\nFACTIONS:\nLalvan Lanbrek, a cantor, leads The Orphans' Table, a religious charity. It hopes to mend and give out the clothes of the dead to those in need. Few fear it, and a few rely on it.\n\nThe Fair Copy Society is a fellowship of public scribes run by Nadrine Olvald, a clerk. Its aim is to teach the children of the lane to read the signs of the street. Few have heard of it, and fewer take it seriously. The Fair Copy Society lost a lawsuit against The Faithful Mule that its members still call a theft.\n\nThe Faithful Mule answers to Atrel Aldermir, a natural philosopher. It is a league of caravan hands. It counts for little in the streets. It has Ralvik Mirmont among its own. Its declared aim is to be paid fairly for the last three shipments.\n\nSome ties between neighbours are common knowledge. Atrel Aldermir vouched for Ralvik Mirmont when he arrived with nothing, and mentions it now and then. Gerrin Elmoor let Atrel Aldermir face the magistrate without company. Gerrin Elmoor reports Lalvan Lanbrek to the watch whenever the lantern at Lalvan Lanbrek's door is unlit.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Packmart is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Lalvan Lanbrek (cantor) opens it and keeps order.\n\nThe Sharing of Bread (autumn): The bakers of Packmart work through the night, and at dawn the whole batch is set out in baskets at the crossroads. Anyone may take a loaf, no questions asked, and those who can pay leave a coin in the jar for those who cannot. It falls to The Orphans' Table to see that nothing is missing. This year flour is dear this year and the bakers may bake fewer loaves than the crowd expects.\n\nCustoms:\n- A cup of water is left on the doorstep of the hall of The Faithful Mule for every caravan that is expected, and the cup is not touched until the caravan has come. A cup found dry means a caravan has been lost.\n\nRUMOURS:\n1. The poorest families have begun to receive bread from a door that is never opened, and the baker says he did not bake it.\n2. They say the few who should keep order are afraid of one family, and that the family quietly runs everything.\n3. A strongbox was delivered to The Quiet Raven at night, with the seal of The Fair Copy Society filed off.",
+    "es": "Puesto comercial: Packmart\n\nUBICACIÓN: Costa - Cerca del agua y del comercio marítimo\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Métodos de envío atípicos\n\nEste puesto comercial, de tamaño mediano, sirve de punto de encuentro a los viajeros, y casi cada día se ven forasteros.\nEl asentamiento está mugriento y descuidado, y sus habitantes son francos y se alegran con la llegada de visitantes.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Dos razas - 60/40\n- Densidad de población: Equilibrada\n- Liderazgo: Comuna anarcosindicalista\n- Fuerzas del orden: Ninguna\n- Delincuencia: Media\n- Riqueza de la población: Empobrecida\n\nESTABLECIMIENTOS:\nTiendas: torre del mago, artesano del cuero, taberna, sastre, alfarero, herrero, escriba, herborista, cantero, alquimista, curandero, tonelero\nServicios: prestamista, establos\nLugares de culto: templo\n\nLUGARES DESTACADOS:\nAquí está El Cuervo Callado, un despacho de escriba. En la pared hay un mapa desvaído de tierras imaginarias, dibujado en ratos libres por quien trabaja aquí. Aquí se enmarcó un testamento que se contradecía en cada línea, y se invita a los visitantes a encontrar la salida legal.\n\nEl Cometa Curioso es un nombre que conviene conocer: un taller de alquimista. Las sombras de los rincones no coinciden del todo con los objetos que las proyectan, y una de ellas saluda. El conjuro más antiguo que se conserva aquí es una receta de suflé, que se cree que salió mal de una manera interesante.\n\nGENTE:\nGerrin Elmoor no tiene cargo en Packmart, pero, como moderador de la comuna, es a quien todos escuchan. Es un hombre ya mayor. Pertenece a la familia Elmoor, gente de pocos recursos, y mantiene casa con su esposa. Busca la manera de dominar el juego de las tabas. Quien lo conoce nota que no da nunca la espalda a una puerta abierta.\n\nLalvan Lanbrek es un hombre de cincuenta y pocos, y es cantor y dirige el culto de Packmart. Su hogar lo comparte con una hija de 24 años. Los Lanbrek son gente corriente. Dicen que reza mirando a una dirección distinta cada día de la semana, y no explica por qué. Aspira a reconciliarse con un amigo tras una amarga discusión por nada.\n\nNadrine Olvald, de 59 años, mantiene El Cuervo Callado como escribana. Nada le gustaría más que recoger los dichos de los mayores antes de que se pierdan. Es difícil no darse cuenta de que deja encendida la última vela «para quien ande fuera tarde». Es cabeza de la familia Olvald, gente corriente, y tiene a su esposo en casa.\n\nAtrel Aldermir ha visto pasar 39 inviernos y administra El Cometa Curioso como filósofa natural. Se ha propuesto conocer al forastero que viene enviando palabras amables. Es de los Aldermir, gente corriente. Vive con su esposo y dos hijos. Es esa clase de persona que trata cada dolor de cabeza con un paño frío y una larga historia.\n\nAquí vive Ralvik Mirmont, de 38 años, que no tiene rango en Packmart, pero, como pintor, se le hace caso igualmente. Hay algo que conviene saber: no aguanta el olor del sebo y aun así lo quema. La familia Mirmont, gente corriente, es la suya, y bajo su techo tiene a su esposa. Quiere cuidar hasta que reviva un árbol alcanzado por un rayo.\n\nFACCIONES:\nLalvan Lanbrek, cantor, dirige La Mesa de los Huérfanos, una hermandad de caridad. Espera remendar y repartir la ropa de los difuntos entre los necesitados. Pocos la temen, y unos cuantos cuentan con ella.\n\nLa Sociedad de la Copia en Limpio es una cofradía de escribanos públicos que lleva Nadrine Olvald, escribana. Su meta es enseñar a los niños de la calle a leer los letreros del lugar. Pocos han oído hablar de ella, y menos aún la toman en serio. La Sociedad de la Copia en Limpio perdió un pleito contra La Mula Fiel que sus miembros aún llaman robo.\n\nLa Mula Fiel responde ante Atrel Aldermir, filósofa natural. Es una hermandad de caravaneros. Cuenta poco en las calles. Tiene entre los suyos a Ralvik Mirmont. Su objetivo declarado es cobrar lo justo por los tres últimos envíos.\n\nHay lazos entre vecinos que todo el mundo conoce. Atrel Aldermir respondió por Ralvik Mirmont cuando llegó sin nada, y se lo recuerda de vez en cuando. Gerrin Elmoor dejó que Atrel Aldermir compareciera ante el magistrado sin compañía. Gerrin Elmoor avisa a la guardia cada vez que el farol de la puerta de Lalvan Lanbrek está apagado.\n\nFIESTAS Y COSTUMBRES:\nLa Bendición de las Barcas (primavera): Todas las barcas de Packmart se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada. Lalvan Lanbrek (cantor) abre los actos y vela por el orden.\n\nEl Reparto del Pan (otoño): Los panaderos de Packmart trabajan toda la noche, y al amanecer toda la hornada se pone en cestas en la encrucijada. Cualquiera puede coger una hogaza sin que se le pregunte nada, y quien puede pagar deja una moneda en la jarra para quien no puede. La Mesa de los Huérfanos se encarga de que no falte nada. Este año la harina está cara este año y los panaderos puede que hagan menos hogazas de las que espera la gente.\n\nCostumbres:\n- Se deja una taza de agua en el umbral de la sede de la Mula Fiel por cada caravana que se espera, y nadie la toca hasta que llega. Una taza que se encuentra seca significa que se ha perdido una caravana.\n\nRUMORES:\n1. Las familias más pobres han empezado a recibir pan por una puerta que nunca se abre, y el panadero dice que él no lo hizo.\n2. Dicen que los pocos que deberían mantener el orden temen a una sola familia, y que esa familia lo gobierna todo sin hacer ruido.\n3. Entregaron de noche en El Cuervo Callado un cofre fuerte, con el sello de la Sociedad de la Copia en Limpio limado."
   },
   "hooks": [
     {
       "key": "wealth_poor",
       "rumour": {
-        "en": "Folk say the elders have drawn lots to decide who must leave, to ease the hunger.",
-        "es": "Se dice que los ancianos han echado suertes para decidir quién tiene que marcharse y aliviar el hambre."
+        "en": "The poorest families have begun to receive bread from a door that is never opened, and the baker says he did not bake it.",
+        "es": "Las familias más pobres han empezado a recibir pan por una puerta que nunca se abre, y el panadero dice que él no lo hizo."
       },
       "truth": {
-        "en": "There was no lot: a loud faction rigged it to be rid of those who criticise it. Every name drawn belongs to one family that wanted to speak at the next gathering. Expose the fraud and the faction turns on whoever exposed it; look away and the place loses the last voices that speak plainly.",
-        "es": "No hubo sorteo: una facción ruidosa lo amañó para librarse de quienes la critican. Todos los nombres sacados son de una familia que quería hablar en la próxima asamblea. Si se denuncia el fraude, la facción irá contra el denunciante; si se mira a otro lado, el lugar pierde las últimas voces que hablan claro."
+        "en": "A neighbour with a bad conscience bakes at night and leaves it, and he hides it because his wealth came from a dishonest deal that ruined several of the people he feeds. He is working off his guilt in secret. Exposure would end the gifts.",
+        "es": "Un vecino con mala conciencia hornea de noche y lo deja, y lo oculta porque su riqueza viene de un trato deshonesto que arruinó a varias de las personas a las que da de comer. Salda su culpa en secreto. Si lo descubren, acabarán los regalos."
       },
       "sources": [
         "wealth"
       ]
     },
     {
-      "key": "whistler",
+      "key": "law_weak",
       "rumour": {
-        "en": "Whoever walks alone after dark says someone whistles a few steps behind, and the whistling stops when they turn.",
-        "es": "Quien camina solo de noche dice que alguien silba unos pasos por detrás, y que el silbido se corta en cuanto se vuelve."
+        "en": "They say the few who should keep order are afraid of one family, and that the family quietly runs everything.",
+        "es": "Dicen que los pocos que deberían mantener el orden temen a una sola familia, y que esa familia lo gobierna todo sin hacer ruido."
       },
       "truth": {
-        "en": "A deserter is hiding nearby and whistles to keep his courage up. He is terrified, not dangerous, and he knows of a plot to ambush someone important that he is too afraid to report. Hand him in and he may hang; hear him out and the victim can be warned, but the plotters will come looking for him.",
-        "es": "Un desertor se esconde por aquí cerca y silba para darse ánimos. Está aterrado, no es peligroso, y conoce un plan para tender una emboscada a alguien importante que no se atreve a denunciar. Si lo entregan quizá lo ahorquen; si lo escuchan, se puede avisar a la víctima, pero los conspiradores irán a buscarlo."
+        "en": "The family holds the peace because the one person who ever stood up to it is alive and locked in a back room. Free her and the family loses its hold, and its anger will fall on her rescuers; leave her and the abuses go on.",
+        "es": "La familia manda porque la única persona que se le enfrentó vive, encerrada en una habitación del fondo. Si se la libera, la familia pierde su dominio y su ira recaerá sobre los libertadores; si se la deja, los abusos continúan."
       },
-      "sources": []
+      "sources": [
+        "law_enforcement"
+      ]
     },
     {
-      "key": "society_438d4061",
+      "key": "society_8efc537a",
       "rumour": {
-        "en": "Members of The Steady Yoke are seen at The Quiet Raven every evening, whatever the weather.",
-        "es": "Cada tarde se ve a miembros del Yugo Firme en El Cuervo Callado, haga el tiempo que haga."
+        "en": "A strongbox was delivered to The Quiet Raven at night, with the seal of The Fair Copy Society filed off.",
+        "es": "Entregaron de noche en El Cuervo Callado un cofre fuerte, con el sello de la Sociedad de la Copia en Limpio limado."
       },
       "truth": {
-        "en": "Halvira Merbrek belongs to The Steady Yoke and runs The Quiet Raven, and the evening meetings serve its aim: to agree one rate for carrying goods and make every driver keep it. The place is a convenient front. If it closes or changes hands, The Steady Yoke must find another, and its rivals would be glad.",
-        "es": "Halvira Merbrek pertenece al Yugo Firme y lleva El Cuervo Callado, y las reuniones de la tarde sirven a su fin: acordar una tarifa única de transporte y hacer que todos la respeten. El local es una tapadera cómoda. Si cierra o cambia de manos, El Yugo Firme tendrá que buscar otro, y sus rivales se alegrarían."
+        "en": "The box belongs to The Fair Copy Society, which wants to teach the children of the lane to read the signs of the street and needs a safe place. Nadrine Olvald holds the key. If the box is stolen, The Fair Copy Society will not be able to report the theft without admitting what was in it.",
+        "es": "El cofre es de la Sociedad de la Copia en Limpio, que quiere enseñar a los niños de la calle a leer los letreros del lugar y necesita un lugar seguro. Nadrine Olvald guarda la llave. Si lo roban, La Sociedad de la Copia en Limpio no podrá denunciarlo sin admitir lo que contenía."
       },
       "sources": [
         "society"

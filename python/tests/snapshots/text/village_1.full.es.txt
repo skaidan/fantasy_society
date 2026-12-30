@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Pueblo
   Semilla:                   1
-  Contenido:                 1
   Ubicación:                 Desierto - Tierras áridas
   Tamaño:                    Grande
   Antigüedad:                Reciente
@@ -50,45 +49,165 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - La Ramita Abierta (Curandero)
-      Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no.
-      La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba.
-    - La Yegua Polvorienta (Establo)
-      Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca.
-      El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+      Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella.
+      Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
+    - La Herradura Paciente (Establo)
+      Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados.
+      Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Kalvira Kolvane, anciana de linaje (mujer, 78 años): gobierna
-      da de comer a todo animal callejero y le pone un nombre larguísimo; quiere ver su nombre grabado en algo que dure
-    - Madrin Quarrel, guardián del altar (hombre, 40 años): dirige el culto
-      habla bajo y espera que se le oiga desde el fondo; quiere ofrecer, una sola vez, un banquete como Dios manda
-    - Jovena Quarrel, curandera (mujer, 45 años): lleva un lugar
+    - Felisenne Jedmond, matriarca (mujer, 62 años): gobierna
+      duerme en una habitación distinta cada noche de la semana, «por el bien de la casa»; quiere recibir las gracias por una decisión tomada a regañadientes
+    - Fenna Selbrek, custodia del altar (mujer, 33 años): dirige el culto
+      vela la primera noche de cada estación y lo niega; quiere cuidar un bancal de hierbas que huela a todo el verano
+    - Jorlin Yenkamp, componedor de huesos (hombre, 35 años): lleva un lugar
       La Ramita Abierta
-      se come una cebolla como si fuera una manzana, delante de todos; quiere demostrar que un viejo rival estaba equivocado
-    - Cedrin Kolvane, encargado de las cuadras (hombre, 62 años): lleva un lugar
-      La Yegua Polvorienta
-      nunca dice que no, solo «a ese precio, no»; quiere plantar algo que tarde veinte años en dar fruto
+      hace sitio en el banco a cualquiera, y luego se queja del apretujón; quiere descubrir el secreto de un componedor de huesos guardado durante generaciones
+    - Sildan Isenvald, tratante de caballos (hombre, 34 años): lleva un lugar
+      La Herradura Paciente
+      quita el polvo al género con una pluma y a los clientes con una sonrisa; quiere recibir de un forastero una moneda que siempre vuelve al bolsillo
+    - Orlan Hellbrek, rico mercader (hombre, 59 años): líder informal
+      nunca viaja sin un puñado de tierra de su tierra en una bolsita; quiere reunir valor para pedir lo que merece
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Kolvane (corriente)
-        Kalvira Kolvane, 78: cabeza de familia
-        Cedrin Kolvane, 62: hijo
-    - Quarrel (corriente)
-        Madrin Quarrel, 40: cabeza de familia
-        Jovena Quarrel, 45: esposa
-        Lurina Quarrel, 2: hija
+    - Jedmond (corriente)
+        Felisenne Jedmond, 62: cabeza de familia
+        Ubrik Jedmond, 41: hijo
+        Verran Jedmond, 14: nieto
+    - Selbrek (corriente)
+        Fenna Selbrek, 33: cabeza de familia
+        Ermina Selbrek, 39: esposa
+        Arvel Selbrek, 1: hijo
+    - Yenkamp (corriente)
+        Jorlin Yenkamp, 35: cabeza de familia
+        Mekar Yenkamp, 61: padre
+    - Isenvald (pobre)
+        Sildan Isenvald, 34: cabeza de familia
+        Salvine Isenvald, 36: esposa
+        Borlus Isenvald, 56: padre
+        Kordek Isenvald, 1: hijo
+    - Hellbrek (corriente)
+        Orlan Hellbrek, 59: cabeza de familia
+        Zander Hellbrek, 51: hermano
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - La Torre Gris (casa noble; influencia 2 de 5): dirige Kalvira Kolvane
-      Miembros: Cedrin Kolvane
-      Objetivo: mantener el mando dentro de la familia
+    - El Compás Dorado (círculo de estudiosos; influencia 1 de 5): dirige Jorlin Yenkamp
+      Objetivo: evitar que se venda el lugar donde trabaja
+    - La Campana Blanca (orden religiosa; influencia 1 de 5): dirige Fenna Selbrek
+      Objetivo: atraer peregrinos al santuario con la promesa de una curación
+    - El Buey Plateado (liga de campesinos; influencia 2 de 5): dirige Orlan Hellbrek
+      Miembros: Felisenne Jedmond, Sildan Isenvald
+      Objetivo: dar a cada pareja joven una parcela propia que labrar
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Lealtad: Jovena Quarrel > La Torre Gris
-    - Deuda: Kalvira Kolvane > Jovena Quarrel
+    - Deuda: El Compás Dorado > La Campana Blanca
+    - Rivalidad: El Compás Dorado - El Buey Plateado
+    - Rivalidad: El Compás Dorado - Fenna Selbrek
+    - Lealtad: Sildan Isenvald > Orlan Hellbrek
+    - Alianza: Jorlin Yenkamp - Orlan Hellbrek
+    - Viejo rencor: El Buey Plateado - La Campana Blanca
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (2):
+    - El Día del Agua Dulce (verano)
+      Antes del calor del día se abre el pozo principal de Cindercot, y todas las jarras del lugar se llenan gratis por amor a la Abuela Ceniza. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol.
+      Se espera que asista Felisenne Jedmond (matriarca), que gobierna Cindercot.
+    - El Día de las Lámparas Perdidas (otoño)
+      Se deja encendida una lámpara a la boca del pozo por cada minero que no ha vuelto a subir. Las familias se sientan junto a ellas en silencio durante una hora, y luego todo Cindercot comparte la cena, con un sitio vacío puesto por cada uno de los perdidos.
+      Ese día la gente sigue lo que dispone Fenna Selbrek (custodia del altar).
+
+  Costumbres (1):
+    - A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - La Ramita Abierta
+      El año de la gran cosecha sorprendieron a tres hermanos de más allá de las colinas robando una calabaza del campo detrás de la Ramita Abierta. Quienes los sorprendieron habían ido todos a robar esa misma calabaza. Una mancha oscura en las tablas del suelo de la Ramita Abierta vuelve cada vez que se raspa, y siempre tiene la misma forma. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen.
+      Hoy se dice: En Cindercot cada cual cuenta la historia con un final distinto, y a los visitantes se les pide que elijan el que más les guste.
+    - La Herradura Paciente
+      Se derrumbó una galería cerca de Cindercot. Bajaron nueve mineros y subieron diez, y un desertor de un ejército lejano los contó a la puerta de la Herradura Paciente sin llegar a saber nunca cuál sobraba. En el muro de la Herradura Paciente hay una ventana de vidrio verde, fundido con arena del desierto. A través de ella, las dunas parecen siempre estar en otro lugar. La familia de Felisenne Jedmond conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación.
+      Hoy se dice: «Más callado que la Herradura Paciente a medianoche» se aplica a quien trama algo.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+    Comida y bebida:
+    - Una hogaza de pan: 2 monedas de cobre
+    - Una cesta de pescado fresco: 7 monedas de cobre (precio alto: el agua está lejos)
+    - Una comida sencilla: 7 monedas de cobre (precio alto: la comida escasea)
+    - Una buena comida: 3 monedas de plata
+    - Una jarra de cerveza: 5 monedas de cobre (precio alto: la cebada escasea)
+    - Una botella de vino: 2 monedas de plata
+    - Una botella de vino fino: 5 monedas de oro y 5 de plata
+    - Un odre de agua limpia: 3 monedas de cobre (precio alto: en el desierto el agua es vida)
+    Alojamiento:
+    - Una cama en la sala común: 7 monedas de cobre (precio bajo: la gente es pobre)
+    - Una habitación privada: 3 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Una noche de cuadra para un caballo: 7 monedas de cobre (precio bajo: hay cuadras y tratantes de caballos)
+    - Un baño caliente: 5 monedas de cobre
+    Viaje:
+    - Un caballo de montar: 43 monedas de oro (precio bajo: aquí se crían y venden caballos)
+    - Una mula: 4 monedas de oro y 6 de plata (precio bajo: las minas usan muchas mulas)
+    - Un carro: 16 monedas de oro
+    Armas y equipo:
+    - Una daga: 1 moneda de oro y 6 de plata (precio bajo: el hierro está cerca)
+    - Una espada: 11 monedas de oro y 5 de plata (precio bajo: el hierro está cerca)
+    - Un arco: 22 monedas de oro
+    - Un escudo: 11 monedas de oro
+    - Una cota de malla: 39 monedas de oro (precio bajo: el hierro está cerca)
+    - Quince metros de cuerda: 9 monedas de plata
+    - Una linterna: 2 monedas de oro y 4 de plata (precio bajo: la gente es pobre)
+    - Un haz de leña: 5 monedas de cobre (precio alto: los árboles escasean)
+    Servicios:
+    - La visita de un curandero: 5 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+    - Una carta escrita por un escriba: 11 monedas de cobre (precio bajo: los escribas son muchos)
+    - Un guía por un día: 1 moneda de oro y 2 de plata
+    - Un mensajero hasta el pueblo vecino: 4 monedas de plata y 5 de cobre (precio bajo: la gente es pobre)
+    - Un abogado para un caso: 2 monedas de oro (precio bajo: es un lugar pequeño y con poca demanda)
+    - Un jornalero por un día: 2 monedas de plata
+    - Un mercenario por un día: 2 monedas de oro y 6 de plata (precio bajo: la gente es pobre)
+    Hecho aquí:
+    - Un saco de mineral: 7 monedas de plata (precio bajo: se hace aquí)
+  Días de mercado:           El tercer día de cada semana
+  Dónde:                     En la plaza del pueblo
+  Lo que más se vende:       Mineral, hierro y herramientas; agua, dátiles y mercancías de caravana
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Mineral: los fundidores guardan sus mezclas como una deuda de familia; lo mandan a los pueblos de los oasis en cuanto hay para una carga.
+    - Hierro: baja de las galerías de valle arriba; por el camino a los caravasares se va la mayor parte.
+    - Carbón: una vieja concesión dice quién puede excavar y dónde; sale por el camino rumbo a la villa de mercado más cercana.
+    Compra:
+    - Fruta: llega por el camino de una ciudad a varios días de viaje y en pocos días no queda.
+    - Cuerdas: los carros las traen por el camino de una ciudad a varios días de viaje.
+    Apunte comercial:
+    - Los préstamos para la compra de temporada suelen salir de la Campana Blanca.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Compota espesa de naranja amarga
+      Lleva ciruelas y cerezas a manos llenas; un desayuno que aguanta hasta el mediodía.
+    - Pierna de carnero a la sartén
+      Se hace con aceitunas y algo de salvia; se vende en las puertas las mañanas frías, recién hecha.
+    - Queso de cabra al estilo de Cindercot
+      Se sirve con cebolla y aceite de oliva aparte; no falta en ninguna mesa durante «El Día del Agua Dulce».
+    - Potaje meloso de pencas de cactus
+      Dicen que el secreto está en añadir comino y romero; se hace con lo que queda al acabar el día.
+    Qué se bebe:
+    - Aguamiel
+      Agua con miel, un lujo para niños y enfermos; se guarda para las visitas.
+    - Infusión de hierbabuena
+      Se sirve desde lo alto para que haga espuma; se comparte de una sola jarra en la mesa.
+    En la mesa:
+    - La sal nunca se pasa de mano en mano, solo se deja sobre la mesa.
+    - Durante «El Día de las Lámparas Perdidas» se deja un sitio en la mesa para quien no pudo venir.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -104,9 +223,9 @@ UBICACIÓN: Desierto - Tierras áridas
 ANTIGÜEDAD: Reciente
 ESPECIALIDAD: Minería - Extracción de minerales
 
-Este pueblo, de tamaño grande, vive sobre todo de la minería y de la extracción de minerales.
-La comunidad es diversa y reúne orígenes muy variados. Las casas quedan algo separadas entre sí.
-La mayoría vive en la miseria. Sus gentes son neutrales y toleran a los forasteros.
+Este pueblo, de tamaño grande, depende sobre todo de la explotación minera y del mineral.
+La comunidad es diversa, con gentes de orígenes muy distintos. Las casas quedan algo separadas entre sí.
+La mayoría pasa verdaderas penurias. Sus gentes no toman partido y admiten a los forasteros.
 
 COMUNIDAD:
 - Afluencia de visitantes: Moderada - Algunos viajeros
@@ -122,45 +241,74 @@ Servicios: establo
 Lugares de culto: altar
 
 LUGARES DESTACADOS:
-La Ramita Abierta es una casa de curandero. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba.
+Una casa de curandero lleva el nombre de la Ramita Abierta. Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.
 
-Cualquier visitante oirá hablar de la Yegua Polvorienta, un establo. Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.
+Entre los lugares que conviene conocer está La Herradura Paciente, un establo. Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados. Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.
 
 GENTE:
-Kalvira Kolvane, de 78 años, es la anciana de linaje de Cindercot. Quien la conoce nota que da de comer a todo animal callejero y le pone un nombre larguísimo. Aspira a ver su nombre grabado en algo que dure. Es de la familia Kolvane, gente corriente, y comparte casa con un hijo de 62 años.
+Felisenne Jedmond, con 62 años, ejerce el gobierno de Cindercot como matriarca. Tarde o temprano pretende recibir las gracias por una decisión tomada a regañadientes. Es difícil no darse cuenta de que duerme en una habitación distinta cada noche de la semana, «por el bien de la casa». Nació en la familia Jedmond, gente corriente, y vive con un hijo de 41 años y un nieto.
 
-Madrin Quarrel, un hombre de cuarenta y pocos, dirige el culto de Cindercot como guardián del altar. Los Quarrel, su familia, son gente corriente. En su casa tiene a su esposa y una hija de 2 años. Habla bajo y espera que se le oiga desde el fondo. Daría lo que fuera por ofrecer, una sola vez, un banquete como Dios manda.
+Conviene preguntar por Fenna Selbrek, una mujer de treinta y pocos, que atiende a los fieles de Cindercot como custodia del altar. Pertenece a la familia Selbrek, gente corriente, y mantiene casa con su esposa y un hijo de 1 año. Nada le gustaría más que cuidar un bancal de hierbas que huela a todo el verano. De ella se dice que vela la primera noche de cada estación y lo niega.
 
-Jovena Quarrel tiene 45 años y es la curandera de la Ramita Abierta. Lo primero que se nota es que se come una cebolla como si fuera una manzana, delante de todos. Es la esposa de Madrin Quarrel, cabeza de la familia Quarrel. Se ha propuesto demostrar que un viejo rival estaba equivocado.
+Jorlin Yenkamp (35) administra La Ramita Abierta como componedor de huesos. Es alguien que hace sitio en el banco a cualquiera, y luego se queja del apretujón. Anhela descubrir el secreto de un componedor de huesos guardado durante generaciones. Comparte techo con su padre: la familia Yenkamp, gente corriente.
 
-A los 62 años, Cedrin Kolvane lleva La Yegua Polvorienta como encargado de las cuadras. Es el hijo de Kalvira Kolvane, cabeza de la familia Kolvane. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.
+Sildan Isenvald tiene 34 años y pasa sus días en La Herradura Paciente como tratante de caballos. Aspira a recibir de un forastero una moneda que siempre vuelve al bolsillo. Vive con su esposa, su padre y un hijo de 1 año, dentro de la familia Isenvald, gente de pocos recursos. Hay algo que conviene saber: quita el polvo al género con una pluma y a los clientes con una sonrisa.
+
+Orlan Hellbrek es un hombre de cincuenta y tantos, y no tiene mando oficial en Cindercot, pero, como rico mercader, su palabra pesa. Quien lo conoce nota que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Encabeza a la familia Hellbrek, gente corriente, y vive con su hermano. Sueña con el día en que pueda reunir valor para pedir lo que merece.
 
 FACCIONES:
-La Torre Gris es una casa noble que dirige Kalvira Kolvane, anciana de linaje. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es mantener el mando dentro de la familia. Entre los suyos está Cedrin Kolvane. Jovena Quarrel ha rechazado todas las ofertas de los rivales de la Torre Gris.
+El Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.
 
-Hay lazos entre vecinos que todo el mundo conoce. Jovena Quarrel pagó el entierro de alguien querido para Kalvira Kolvane, y ella lleva años devolviéndolo.
+La Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato.
+
+El Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, rico mercader. Pocos lo temen, y unos cuantos cuentan con él. Su propósito declarado es dar a cada pareja joven una parcela propia que labrar. Puede contar con Felisenne Jedmond y Sildan Isenvald.
+
+Hay lazos entre vecinos que todo el mundo conoce. Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas. Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp.
+
+FIESTAS Y COSTUMBRES:
+El Día del Agua Dulce (verano): Antes del calor del día se abre el pozo principal de Cindercot, y todas las jarras del lugar se llenan gratis por amor a la Abuela Ceniza. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol. Se espera que asista Felisenne Jedmond (matriarca), que gobierna Cindercot.
+
+El Día de las Lámparas Perdidas (otoño): Se deja encendida una lámpara a la boca del pozo por cada minero que no ha vuelto a subir. Las familias se sientan junto a ellas en silencio durante una hora, y luego todo Cindercot comparte la cena, con un sitio vacío puesto por cada uno de los perdidos. Ese día la gente sigue lo que dispone Fenna Selbrek (custodia del altar).
+
+Costumbres:
+- A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado.
 
 RUMORES:
-1. Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después.
-2. Tres noches seguidas sonó la campana nocturna de la Ramita Abierta y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.
-3. La Torre Gris ha aireado las salas viejas y colgado los estandartes, y nadie sabe para quién.
+1. Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello.
+2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.
+3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Es una aprendiza fugada que roba solo para rescatar el contrato de su hermano pequeño, en manos de un maestro cruel. Lo devolvería todo a cambio de que se cancele esa deuda. El maestro ha oído hablar de ella y paga a alguien para atraparla, sin hacer preguntas.
-2. Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa.
-3. La Torre Gris, que dirige Kalvira Kolvane, quiere mantener el mando dentro de la familia. Actúa enviando regalos a cada boda y a cada entierro. Se espera a un invitado de rango, y La Torre Gris quiere impresionarlo por lo que desea. Si la visita sale mal, la casa perderá algo más que el prestigio.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+1. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.
+2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.
+3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
 
 SECRETOS:
-- Kalvira Kolvane (anciana de linaje): Cambió en silencio una decisión después de anunciarla.
-- Madrin Quarrel (guardián del altar): Lleva una segunda contabilidad que no coincide con nada.
-- Jovena Quarrel (curandera): Paga en silencio los estudios de un desconocido con talento.
-- Cedrin Kolvane (encargado de las cuadras): Guarda un amuleto tan viejo que se deshace, y cree en él.
+- Felisenne Jedmond (matriarca): Se ha atribuido el trabajo de un rival al que ahora se culpa de fracasar.
+- Fenna Selbrek (custodia del altar): Sabe el verdadero nombre de un espíritu del arroyo y lo usa para pequeños favores.
+- Jorlin Yenkamp (componedor de huesos): Prometió algo a un desconocido moribundo y no lo ha cumplido.
+- Sildan Isenvald (tratante de caballos): Recompra objetos por una fracción del precio a quien lo necesita y los vende con beneficio.
+- Orlan Hellbrek (rico mercader): Compra bienes robados y los vende al vecino de la víctima.
 
 FACCIONES EN ACCIÓN:
-- La Torre Gris: actúa enviando regalos a cada boda y a cada entierro. Influencia 2 de 5.
+- El Compás Dorado: actúa midiéndolo todo y fiándose solo de sus propias medidas. Influencia 1 de 5.
+- La Campana Blanca: actúa velando por las costumbres funerarias que le dan ingresos y respeto. Influencia 1 de 5.
+- El Buey Plateado: actúa intercambiando recetas, remedios y rumores en cada reunión. Influencia 2 de 5.
 
 RELACIONES SECRETAS:
-- Lealtad: Madrin Quarrel cree que Kalvira Kolvane es la única persona que ve lo que necesita el lugar.
-- Chantaje: Cedrin Kolvane callará el desliz de Madrin Quarrel mientras él vote como se le pide.
+- Rivalidad: El Compás Dorado pidió al tribunal que apartara a Felisenne Jedmond de su cargo, y el tribunal se negó.
+- Chantaje: Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague.
+- Secreto compartido: Una boda se canceló en el último momento, y solo Fenna Selbrek y Jorlin Yenkamp saben por qué.
+
+GANCHOS DE LAS FIESTAS:
+- El Día del Agua Dulce: Este año el pozo se ha vuelto un poco salobre, y sus guardianes lo ocultan.
+- El Día de las Lámparas Perdidas: Este año se dice que el último derrumbe no fue un accidente y una viuda piensa decirlo en voz alta.
+
+VERDAD DE LAS LEYENDAS:
+- La Ramita Abierta: Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Ramita Abierta empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
+- La Herradura Paciente: Las familias de Felisenne Jedmond y Sildan Isenvald cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto a la Herradura Paciente depende de qué versión se crea.
+
+LO QUE NO CUENTA EL COMERCIO:
+- Mucho entra de noche y no pasa por ningún libro.
 
 ==========================================================================================

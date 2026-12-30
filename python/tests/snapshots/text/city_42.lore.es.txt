@@ -8,13 +8,13 @@ ESPECIALIDAD: Centro militar - Guarnición estratégica
 
 Esta gran ciudad se divide en 4 distritos diferenciados:
 
-El Barrio popular, de población numerosa, es ante todo un lugar de viviendas, donde se vive sin sobresaltos.
+El Barrio popular, de población numerosa, vive al ritmo diario de la casa y la calle.
 
-El Distrito mercantil se gana la vida comprando y vendiendo, sin enriquecerse; tiene una población mediana.
+El Distrito mercantil lo mide todo dos veces, una para el comprador y otra para el vendedor; tiene una población mediana.
 
-El Centro administrativo, de población mediana, vive de la administración y los asuntos oficiales, con sueldo fijo.
+El Centro administrativo, de población mediana, tiene un impreso para cada petición y un escribiente para cada impreso.
 
-El Barrio de los templos es un próspero lugar de culto; su población es pequeña.
+El Barrio de los templos mantiene finas sus túnicas y llenos sus cofres; su población es pequeña.
 
 COMUNIDAD:
 - Afluencia de visitantes: Muy alta - Destino de primer orden
@@ -34,78 +34,131 @@ Servicios: guías, establos, herrero, gremio de magos, alquiler de guardias, mae
 Lugares de culto: catedral, gran templo, altares, santuarios, lugares sagrados
 
 LUGARES DESTACADOS:
-El Tintero Paciente es un despacho de escriba. Todas las superficies están cubiertas de hojas sujetas con piedras, y quien lleva el despacho encuentra cualquiera sin levantar la vista. Un desconocido pagó para que se sellara y guardara una página en blanco, y pidió que solo se entregara a quien supiera decir qué ponía en ella.
+Un despacho de escriba se llama El Tintero Paciente. Quien lleva el despacho escribe con la mano izquierda teñida de azul hasta la muñeca y se niega a explicar por qué. Una persona famosa por sus versos alquiló el escritorio una hora y dejó un borrador que se vendió por el alquiler de un año.
 
-Cualquier visitante oirá hablar del Sauce Firme, una herboristería. Los pacientes esperan en un banco grabado con los nombres de los males que la casa ha curado, y algunos están tachados. Un médico itinerante que se burlaba de las hierbas se quedó una semana, se fue con la tos curada, y desde entonces escribe cartas de disculpa.
+Cualquier visitante oirá hablar del Sauce Firme, una herboristería. Sobre las cabezas crujen manojos de flores secas, y toda la casa huele a verano incluso el día más frío. Cada primavera la casa prepara un tonel de té amargo para quien haya tenido un mal invierno, y la fila para beberlo da la vuelta a la esquina.
 
-Un taller de tejedor lleva el nombre del Huso Cuidadoso. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+Entre los lugares que conviene conocer está El Huso Cuidadoso, un taller de tejedor. Un cartel pintado a mano junto a la puerta anuncia lo que quien trabaja está dispuesto a hacer, y otro más tenue debajo enumera lo que rechaza. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.
 
-Otro nombre conocido es La Polilla Curiosa, un gremio de magos. Las preguntas se responden con otra pregunta, y quien dirige la casa lleva la cuenta de cuántas fueron realmente útiles. Una enemistad con otra casa del oficio terminó cuando ambas descubrieron que escribían en secreto el mismo libro.
+No hay que dejar de ver El Espejo Callado, un gremio de magos. Se pide a los clientes que apaguen su propia suerte antes de entrar, dando la vuelta a los bolsillos. Se dice que quien dirigía la casa cambió una vez su nombre por un favor, y ahora responde a lo primero que le gritan.
 
-El Templo de la Puerta Fiel merece una mención. Un viejo tapiz cubre un muro, tan desvaído que los fieles cuentan tres versiones distintas de lo que representa. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice.
+Cualquier visitante oirá hablar del Templo de la Linterna Olvidada. El mantel del altar se lava a mano cada semana, y el agua se vierte en las raíces de un peral. Alguien anónimo dejó un gran cofre de libros con una nota que decía solo «para quienes preguntan», y quien oficia añade un volumen cada año.
 
 GENTE:
-Lucenne Talbrek, de 36 años, forma parte de quienes gobiernan Fernminster como oligarca. Quien la conoce nota que suelta refranes que nadie ha oído antes y jura que son antiguos. Aspira a plantar algo que tarde veinte años en dar fruto. Es de la familia Talbrek, mercaderes. Vive sola desde que enviudó. Su casa está en el Centro administrativo.
+Carvel Yensel cuenta entre quienes gobiernan Fernminster como patricio. Es un hombre ya mayor. Ha decidido llenar un carro entero con el trabajo honrado de un solo día. Pertenece a la familia Yensel, de sangre noble, y mantiene casa en el Distrito mercantil con una hija de 40 años y un nieto. Es alguien que habla del cargo como si fuera la carga de otra persona.
 
-Fabrel Ulbrek, una mujer de cuarenta y pocos, se sienta entre quienes gobiernan Fernminster como oligarca. Los Ulbrek, su familia, son mercaderes. En su casa tiene a un hijo de 1 año. Sale a pasear al amanecer sin compañía y finge que es un secreto. Daría lo que fuera por mantener la paz un año más.
+Bastelle Varkamp, con 44 años, forma parte de quienes gobiernan Fernminster como patricia. Busca la manera de oír cómo anida un pájaro cantor bajo el alero de la casa. Es esa clase de persona que rompe un largo silencio con la única pregunta que nadie esperaba. La familia Varkamp, de sangre noble, es la suya, y bajo su techo tiene a su hermano.
 
-Sabrel Arbrek tiene 47 años y comparte el gobierno de Fernminster como oligarca. Lo primero que se nota es que firma con un garabato que lleva más tiempo que la propia decisión. Nació en la familia Arbrek, mercaderes, y vive en el Distrito mercantil con dos hijas. Se ha propuesto ver cuadrar las cuentas, aunque solo sea una vez, para todos.
+Mirana Cerness tiene 39 años y tiene un puesto entre quienes gobiernan Fernminster como magnate. Lo primero que se nota es que huele cada flor como si pudiera ser otra. Aspira a averiguar qué hace todo el día cierto forastero. Lleva el nombre de la familia Cerness, de sangre noble. Aprecia el silencio y se lo dice a quien le ofrece compañía. Su casa está en el Barrio popular.
 
-A los 43 años, Aurelo Bevmoor es el mariscal de la guardia, a cargo del orden en Fernminster. Es de la familia Bevmoor, gente corriente, y comparte casa con su esposa. Es alguien que se come una cebolla como si fuera una manzana, delante de todos. Quiere ver su nombre grabado en algo que dure.
+Vivrenne Goldrik (60) vela por el orden de Fernminster como mariscal de la guardia. Comparte techo con su madre: la familia Goldrik, gente corriente. Se ha propuesto encontrar la mejor vista desde lo alto del muro y reservársela. De ella se dice que compra una baratija en cada lugar que atraviesa y nunca ha conservado ninguna.
 
-Calder Embrel dirige el culto del Templo de la Puerta Fiel como sacerdote principal. Es un hombre de cincuenta y pocos. Quien lo conoce nota que huele cada taza antes de beber y luego se la toma entera. Los Embrel, su familia, son gente de oficio. En su casa en el Distrito mercantil tiene a un hijo de 36 años. Lo que más desea es aprender a leer en una lengua que no es la suya.
+Gavrina Gorsel, una mujer ya mayor, es la tesorera del Templo de la Linterna Olvidada, donde dirige el culto. Dicen que se arrodilla ante el visitante más humilde y saluda con un cabeceo al más ilustre. Viene de la familia Gorsel, gente corriente, y comparte su mesa en el Barrio de los templos con su esposa, su madre y un hijo de 10 años. Vive con la esperanza de poder recuperar a un fiel que dejó de venir.
 
-Pelira Ostmar, de 47 años, es la escriba del Tintero Paciente. Deja una moneda en cada alféizar por el que pasa. Aspira a obtener perdón por algo sin tener que decir qué fue. Nació en la familia Ostmar, gente de oficio, y vive con una hija de 24 años.
+Ennelle Prugarn, de 59 años, tiene a su cargo El Tintero Paciente como escriba. Tiene la intención de ver romper una norma por una buena razón y sin castigo. Es de los Prugarn, gente corriente. Vive con su esposo. Es, sobre todo, alguien que rodea una piedra del camino antes que pasar por encima.
 
-Dalmar Bolverin, un hombre de cuarenta y tantos, lleva El Sauce Firme como herbolario. Lo primero que se nota es que se lava las manos entre frase y frase cuando da malas noticias. Es de la familia Bolverin, gente de oficio, y comparte casa en el Barrio de los templos con su esposa. Daría lo que fuera por dejar el recuerdo de una buena obra.
+Conviene preguntar por Leona Gorsel, una mujer ya mayor, que administra El Sauce Firme como herbolaria. Nadie duda de que da un caramelo a cada paciente y luego se olvida de tomar uno. Sueña con el día en que pueda ganar una votación importante por un solo voto. Es la esposa de Gavrina Gorsel, cabeza de la familia Gorsel.
 
-Ulrica Roslane tiene 42 años y está al frente del Huso Cuidadoso como tejedora. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Se ha propuesto encontrar a quien merezca tomar el relevo. Los Roslane, su familia, son gente corriente. En su casa tiene a su esposa, su padre y un hijo de 22 años.
+Stavira Ivokell ha visto pasar 33 inviernos y es batanera y lleva El Huso Cuidadoso. Vive con su padre, dentro de la familia Ivokell, gente corriente. Quien trata con ella aprende pronto que está a malas con todos los gansos en varias leguas. Tarde o temprano pretende levantar algo que le sobreviva.
 
-A los 52 años, Lorcan Quarrel es el maestro del gremio de magos de la Polilla Curiosa. Nació en la familia Quarrel, mercaderes, y vive en el Distrito mercantil con su esposa y tres hijas. Quien lo conoce nota que viste un abrigo demasiado grueso para la estación. Quiere enseñar lo que sabe a alguien que quiera escuchar.
+Aquí vive Dalmar Talkell, de 45 años, que lleva El Espejo Callado como archivero de los magos. Es de los Talkell, gente de oficio. Tiene tantos animales que nadie más soportaría vivir en esa casa. Su casa está en el Distrito mercantil. Más que nada, quiere hallar un apodo que haya sobrevivido a quien lo recibió. Es difícil no darse cuenta de que reúne piedras con forma de animal y las dispone en el huerto.
+
+A los 42 años, Soraya Pruric no tiene rango en Fernminster, pero, como médica, se le hace caso igualmente. Daría lo que fuera por construir un bote pequeño que nunca se haya probado en el agua. Los Pruric, su familia, son mercaderes. En su casa tiene a su hermano. Hay algo que conviene saber: olvida a qué venía en el instante en que entra en la sala.
+
+Entre quienes cuentan aquí está Jusenne Dunmar, de 34 años, que no tiene cargo en Fernminster, pero, como vástaga de una casa antigua, es a quien todos escuchan. Lo que más desea es llenar la sala del olor de las castañas asadas. Quien la conoce nota que se asombra de algo nuevo cada día y se recupera deprisa. Es cabeza de la familia Dunmar, de sangre noble, y tiene a su hermano en casa en el Barrio de los templos.
+
+Casmero Pruric no tiene mando oficial en Fernminster, pero, como comerciante extranjero, su palabra pesa. Tiene 40 años. Bebe infusión de ortiga al alba y se burla de quienes prefieren dormir. Anhela aprender a decir que no a un mal trato sin sermón. Es el hermano de Soraya Pruric, cabeza de la familia Pruric.
+
+Folina Halbrek es una mujer de unos cuarenta y cinco, y no ejerce cargo oficial en Fernminster, aunque, como maestra artesana, a menudo le piden consejo. Lleva el nombre de la familia Halbrek, gente de oficio. Nunca se casó y vive sola. Su casa está en el Barrio popular. Nada le gustaría más que aprender el nombre de cada ave de la orilla. Enseguida se aprende que no tiene reloj, y nunca llega tarde ni temprano, solo cuando el día lo pide.
+
+Selvard Edmoor no lleva título en Fernminster, pero, como carretero, habla en nombre de muchos. Es un hombre de cuarenta y tantos. Es alguien que enciende una vela por cualquier mala noticia, por pequeña que sea. Nació en la familia Edmoor, gente corriente. Se peleó con toda la casa y se marchó con un solo hatillo. Quiere comprobar si una ventana soleada calienta de verdad la casa.
 
 FACCIONES:
-El Portón Negro es un círculo de la guardia que dirige Aurelo Bevmoor, mariscal de la guardia. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es recuperar la paga que se recortó el año pasado. El Portón Negro y La Estrella Callada han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene. El Portón Negro pagó la formación de Pelira Ostmar, y desde entonces le pide cosas.
+Al frente del Escudo Firme, un círculo de la guardia, está Vivrenne Goldrik, mariscal de la guardia. Por ahora trabaja para que el lugar vuelva a fiarse de la guardia. Pocos se atreven a plantarle cara. La Parentela del Sur pidió prestado el estandarte del Escudo Firme para una procesión, y la tela se perdió.
 
-Calder Embrel, sacerdote principal, dirige La Estrella Callada, una orden religiosa. Por ahora trabaja para recuperar un libro que se perdió en la generación pasada. Todo el mundo tiene que contar con ella tarde o temprano.
+Las Sombras Danzantes responden ante Stavira Ivokell, batanera. Son un círculo de artistas y músicos. Pesan lo bastante para inclinar una decisión reñida. Los suyos trabajan para tallar de nuevo los santos de la puerta del templo. El Yunque Paciente debe a las Sombras Danzantes un barril de aceite para lámparas cada temporada por un viejo favor.
 
-Al frente de la Llave Gris, una compañía de mercaderes, está Fabrel Ulbrek, oligarca. Entre los suyos están Ulrica Roslane y Sabrel Arbrek. Quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Se la escucha en casi todas las calles. La Llave Gris acusa al Adoquín Plateado de hacer trampas y El Adoquín Plateado acusa a la Llave Gris de mentir; las dos partes tienen algo de razón.
+Gavrina Gorsel, tesorera, es quien encabeza La Puerta Vieja, una orden religiosa. Quiere enseñar a los niños sus primeras letras con el libro sagrado. Tiene más peso aquí que nadie. La Puerta Vieja y Los Buscadores de la Piedra unieron fuerzas para ganar un contrato demasiado grande para cualquiera de los dos grupos, y nunca han dicho quién aportó más.
 
-El Adoquín Plateado es una liga de burgueses que dirige Dalmar Bolverin, herbolario. No es la voz más fuerte ni la más débil. Su objetivo declarado es reunir una colecta para las familias arruinadas por el último incendio. Cuenta con Pelira Ostmar y Lorcan Quarrel entre sus miembros.
+El Libro Plateado es una compañía de mercaderes, y su líder es Soraya Pruric, médica. Es una de las voces que cuentan. Espera asumir el patronazgo del hospicio y de los pobres que lo llenan. La Clave Blanca ofreció al Libro Plateado voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado. El Libro Plateado vendió a los Buscadores de la Piedra toda su producción de un año y solo ha entregado la mitad.
 
-Hay lazos entre vecinos que todo el mundo conoce. Lorcan Quarrel está en deuda de honor con Ulrica Roslane por una mentira que ella dijo una vez en su favor.
+Los Buscadores de la Piedra son un círculo de alquimistas que lleva Dalmar Talkell, archivero de los magos. Lo que buscan es bendecir cada nueva tanda de elixir en la quietud de la madrugada. Se los escucha en casi todas las calles. Cuentan a Ennelle Prugarn entre los suyos. Los Buscadores de la Piedra han hecho de Casmero Pruric su voz ante quienes mandan.
+
+Leona Gorsel, herbolaria, dirige El Yunque Paciente, un gremio de gente de oficio. Puede contar con Folina Halbrek. Pretende recuperar las herramientas embargadas por una vieja deuda. Tiene algo de influencia, lo bastante para hacerse notar.
+
+La Parentela del Sur es un consejo de residentes extranjeros. A su cabeza está Casmero Pruric, comerciante extranjero. Estos días se afana en fundar una casa donde los viajeros de la patria siempre encuentren acogida. Entre sus filas se cuenta Jusenne Dunmar. No es un gran poder, pero tampoco es nada.
+
+La Clave Blanca, una liga de burgueses, sigue la guía de Bastelle Varkamp, patricia. Entre sus miembros están Folina Halbrek y Carvel Yensel. Cuenta poco en las calles. A las claras, intenta mantener a los constructores del señor fuera del barrio viejo.
+
+Hay lazos entre vecinos que todo el mundo conoce. Ennelle Prugarn prometió a Carvel Yensel el primer cordero de cada primavera durante tres años, y la tercera primavera está al caer. Dalmar Talkell enseñó a Selvard Edmoor las reglas de un juego difícil, y lo juegan cada día de fiesta. Casmero Pruric y Mirana Cerness se enemistaron por un libro prestado que nunca volvió.
+
+FIESTAS Y COSTUMBRES:
+El Día de las Peticiones (primavera): Quien gobierna Fernminster se sienta en la sala grande de la mañana a la noche, y cualquier súbdito que ponga por escrito una petición puede llevarla para que se lea en voz alta. Las raras, las pequeñas y las sentidas se responden el mismo día, y las demás reciben la promesa de una respuesta antes de que acabe el año.
+
+El Día de los Aprendices (verano): Durante un día los aprendices de Fernminster dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices. El Yunque Paciente se encarga de que no falte nada.
+
+La Noche de las Máscaras (otoño): Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio. Al frente de los actos están Las Sombras Danzantes.
+
+El Día de la Primera Seta (otoño): Tras las primeras lluvias del otoño todos van al bosque con cestas y un cuchillo. Los recolectores se reúnen al anochecer para enseñar sus hallazgos a la sanadora más vieja, que dice cuáles comer, cuáles secar y cuáles tirar al río. Este año la sanadora que conocía las seguras ya no está, y este año el riesgo de un envenenamiento es real.
+
+Costumbres:
+- Los vecinos se saludan con «Pan y sal», y se responde «Y un sitio junto al fuego». Un saludo que no se contesta por entero se toma como un desaire.
+- A los niños no se les cuenta en voz alta delante de forasteros. Si un visitante pregunta cuántos son, los padres responden «los justos para mantener caliente la casa».
 
 RUMORES:
-1. Cuatro personas han encargado en una semana la misma carta en El Tintero Paciente, cada una dirigida a alguien distinto.
-2. Tres noches seguidas sonó la campana nocturna del Sauce Firme y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.
-3. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
-4. Las pesas del mercado cambiaron de la noche a la mañana, y el inspector no vio nada.
-5. A quien detuvieron la última vez lo soltaron esa misma noche, y la guardia no quiere decir por qué.
+1. Los viajeros que cruzan el bosque cuentan que se encuentran con una mujer que no vende nada y solo pide noticias del camino, y que siempre está justo donde el sendero se bifurca.
+2. Alguien deja pequeñas monedas en un cuenco en El Sauce Firme, y el cuenco amanece vacío aunque nadie admite haberlas cogido.
+3. Dicen que un plan para erigir un monumento nuevo ha dividido a las familias principales, y que el escultor ha recibido amenazas.
+4. Ennelle Prugarn cede el paso a Carvel Yensel en todos los senderos estrechos, incluso los días en que Carvel Yensel no lleva razón.
+5. Dalmar Talkell ha dejado de comprar ropa nueva y lleva a todas partes el mismo abrigo remendado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. La carta reclama una herencia de un señor que nunca existió, y un estafador la vende a cambio de una tasa a los ilusos. Las primeras víctimas ya han vendido sus bienes para pagar la tasa. Cabe detener al estafador, o quedarse con una parte de lo pagado.
-2. Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa.
-3. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
-4. La Llave Gris, que dirige Fabrel Ulbrek, quiere ver a uno de los suyos en el cuerpo que manda en el mercado. Actúa repartiendo beneficios con quien se compromete por un año. El inspector cobra de la Llave Gris, cuyos beneficios dependen de ello. Si se prueba el fraude, La Llave Gris sacrificará al inspector; si no, el próximo cambio será mayor.
-5. Aurelo Bevmoor soltó al detenido, y el motivo tiene que ver con lo que más desea: ver su nombre grabado en algo que dure. La acusación habría dejado al descubierto a la persona equivocada, o un asunto mejor cerrado. Si se reabre el caso, no todos respaldarán a Aurelo Bevmoor.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+1. Es una antigua mensajera que perdió su empleo y ahora vende información a quien paga, recogiendo noticias del camino a cambio de consejos sobre la mejor ruta. Es astuta y amable y ha empezado a llamar la atención de una banda de forajidos que cree que es espía.
+2. Una niña que no puede pagar un tratamiento coge las monedas para comprar medicina para su hermano, y cree que el cuenco es una ofrenda dejada para los pobres. Está pensado para pagar a la curandera. La curandera lo ve y no dice nada. Un amigo discreto podría ayudar a la niña.
+3. La disputa es sobre a quién debe honrar el monumento, y el escultor solo quiere que lo dejen trabajar. Las amenazas vienen de un exaltado y están vacías. El escultor agradecería una escolta y un comité neutral que decida. Los fondos son amplios.
+4. La cortesía es la costumbre de deber. Ennelle Prugarn prometió a Carvel Yensel el primer cordero de cada primavera durante tres años, y la tercera primavera está al caer. Carvel Yensel ha dejado de darse cuenta, y por eso Ennelle Prugarn ha empezado a resentirla. Una pequeña humillación pública de Carvel Yensel sacaría lo que Ennelle Prugarn lleva guardado.
+5. Todo lo que Dalmar Talkell puede ahorrar va a parar a Folina Halbrek. Dalmar Talkell vendió a Folina Halbrek una vaca que resultó estéril, y debe devolver el precio. El abrigo se ha vuelto una prueba que nadie cuestiona: quien lo ve siente lástima y no pregunta. Si ven a Dalmar Talkell comprando tela, la gente preguntará de dónde sale el dinero.
 
 SECRETOS:
-- Lucenne Talbrek (oligarca): Se sabe de memoria el mapa de un lugar que nadie ha encontrado.
-- Fabrel Ulbrek (oligarca): Fue otra persona en otro lugar y dejó esa vida atrás.
-- Sabrel Arbrek (oligarca): Habla a solas con un amigo muerto.
-- Aurelo Bevmoor (mariscal de la guardia): Paga en silencio los estudios de un desconocido con talento.
-- Calder Embrel (sacerdote principal): Mintió una vez a los fieles por su propio bien.
-- Pelira Ostmar (escriba): Vende pequeños favores a quien se los pide.
-- Dalmar Bolverin (herbolario): No cree en la causa por la que todos lo conocen.
-- Ulrica Roslane (tejedora): Guarda un amuleto tan viejo que se deshace, y cree en él.
-- Lorcan Quarrel (maestro del gremio de magos): Huyó una vez de algo y deja que los demás lo llamen valor.
+- Carvel Yensel (patricio): Vende el mismo caballo, teñido de otro color cada vez, a cada forastero que pasa.
+- Bastelle Varkamp (patricia): Tiene dos aprendices ambiciosos y ha dicho a cada uno que el otro no tiene tanto talento.
+- Mirana Cerness (magnate): Fue elegida como solución intermedia, y los dos bandos que la eligieron creen que el otro será descartado.
+- Vivrenne Goldrik (mariscal de la guardia): Ha prometido a un ladrón con una enfermedad mortal cuidar de su perro, y le da las sobras de la sala de guardia.
+- Gavrina Gorsel (tesorera): Tiene un libro herético tras el altar y lo lee a la luz de una vela.
+- Ennelle Prugarn (escriba): Paga una cuota regular a un desconocido que nunca ha explicado para qué es.
+- Leona Gorsel (herbolaria): Tiene un entendimiento privado con la gente del otro lado de la frontera que no llega a ser traición.
+- Stavira Ivokell (batanera): Tiene un halcón ajeno escondido en un desván y lo alimenta a diario.
+- Dalmar Talkell (archivero de los magos): Hace el tonto en las reuniones del consejo para que los demás se descuiden, y no se le escapa nada.
+- Soraya Pruric (médica): Nunca ha visto por dentro un cuerpo vivo y improvisa en cada operación.
+- Jusenne Dunmar (vástaga de una casa antigua): Viaja dos veces al año a un lugar que nadie halla en el mapa, y regresa con otro abrigo.
+- Casmero Pruric (comerciante extranjero): Hace de intermediario entre dos personas que nunca se verían en público.
+- Folina Halbrek (maestra artesana): Fue otra persona en otro lugar, una bufona que enojó a alguien poderoso.
+- Selvard Edmoor (carretero): Muestra buena cara a quienes sufrirían si supieran lo que dice a sus espaldas.
 
 FACCIONES EN ACCIÓN:
-- El Portón Negro: actúa recorriendo las mismas calles a horas distintas. Influencia 4 de 5.
-- La Estrella Callada: actúa negando los ritos a quienes desafían a la orden. Influencia 5 de 5.
-- La Llave Gris: actúa repartiendo beneficios con quien se compromete por un año. Influencia 4 de 5.
-- El Adoquín Plateado: actúa organizando por su cuenta las rondas de vecinos. Influencia 3 de 5.
+- El Escudo Firme: actúa haciendo una detención de vez en cuando para demostrar que aún puede. Influencia 4 de 5.
+- Las Sombras Danzantes: actúan haciendo máscaras y disfraces para cada día de fiesta. Influencia 3 de 5.
+- La Puerta Vieja: actúa encendiendo velas, previo pago, en cada altar de la fe. Influencia 5 de 5.
+- El Libro Plateado: actúa adquiriendo la parte de un socio en un mal año. Influencia 3 de 5.
+- Los Buscadores de la Piedra: actúan reuniéndose solo en noches sin luna cuando los vecinos duermen. Influencia 4 de 5.
+- El Yunque Paciente: actúa haciendo jurar a cada socio sobre las herramientas del oficio. Influencia 2 de 5.
+- La Parentela del Sur: actúa ofreciéndose a comprar las mercancías que los del lugar no logran vender. Influencia 2 de 5.
+- La Clave Blanca: actúa costeando un reloj o una estatua con su nombre. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Chantaje: Dalmar Bolverin sabe lo que hizo Sabrel Arbrek una noche de hace años y se lo recuerda cada vez que necesita un favor.
-- Chantaje: Calder Embrel guardó la nota que Aurelo Bevmoor escribió con rabia y la saca a relucir cuando una votación anda reñida.
-- Chantaje: Fabrel Ulbrek pagaría muy caro por una carta de su puño y letra que Lucenne Talbrek guarda bajo llave.
+- Viejo rencor: Soraya Pruric dejó que Mirana Cerness compareciera ante el magistrado sin compañía.
+- Alianza: Leona Gorsel salió en defensa de Selvard Edmoor cuando nadie más lo hacía, y él ha devuelto el favor más de una vez.
+- Deuda: Vivrenne Goldrik pagó al curandero que compuso la pierna de Gavrina Gorsel, y la cuenta sigue abierta.
+- Rivalidad: Jusenne Dunmar habló contra Bastelle Varkamp en una reunión importante, y ella tiene anotada la fecha.
+- Amor: Folina Halbrek pidió la mano de Stavira Ivokell a su familia y se la negaron, y vuelve a pedirla cada año.
+- Viejo rencor: Las Sombras Danzantes y La Puerta Vieja se pelearon por un rebaño perdido que nunca apareció.
+- Rivalidad: Selvard Edmoor y Vivrenne Goldrik afirman cada cual haber abierto el viejo sendero hacia el pasto de altura.
+- Secreto compartido: Leona Gorsel sabe lo que sabe Soraya Pruric, y al revés, y se saludan con mucha educación.
+- Deuda: Dalmar Talkell vendió a Folina Halbrek una vaca que resultó estéril, y debe devolver el precio.
+
+VERDAD DE LAS LEYENDAS:
+- El Tintero Paciente: Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Fernminster y nunca lo han reconocido.
+- El Sauce Firme: Los miembros de la Clave Blanca lo inventaron el invierno en que necesitaban nuevos reclutas, y los primeros reclutas fueron quienes aseguraron haberlo visto.
+- El Huso Cuidadoso: Quien ejerce la justicia en Fernminster guarda un expediente cerrado sobre el asunto y se ha negado dos veces a dejar que alguien lo lea.
+- El Espejo Callado: El cuento entero es un invento. El abuelo de Folina Halbrek lo ideó para subir el precio del Espejo Callado cuando se vendió, y la familia nunca lo ha desmentido.
+- Templo de la Linterna Olvidada: En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Fernminster.
