@@ -54,7 +54,7 @@ tags: [settlement, capital]
 - **Forma de gobierno:** teocracia
 - **Provincia:** Lal'raz Parish
 - **Cultura:** Aj'Snaga
-- **Religión:** Lal'raz Faith (Organized, Syncretism)
+- **Religión:** Lal'raz Faith (organizada, sincretismo)
 - **Deidad:** Kassesh, The White Transcendent
 - **Bioma:** bosque caducifolio templado
 - **Vecinos:** Blesia (recelo)

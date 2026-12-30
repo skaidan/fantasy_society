@@ -52,10 +52,10 @@ tags: [settlement, capital]
 
 - **Grupo del burgo:** capital
 - **Estado:** Blesian Empire
-- **Forma de gobierno:** monarquía (Empire)
+- **Forma de gobierno:** monarquía (imperio)
 - **Provincia:** Condica County
 - **Cultura:** Romian
-- **Religión:** Romian Beliefs (Folk, Shamanism)
+- **Religión:** Romian Beliefs (popular, chamanismo)
 - **Deidad:** Lepidus, The Teal Antelope
 - **Bioma:** selva templada
 - **Vecinos:** Flubuz (buenas relaciones); Shas'nek (recelo); Rhaesh Mahrisi (guerra); Runjord (rivalidad); Vicia (recelo)

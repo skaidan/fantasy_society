@@ -220,6 +220,7 @@ describe('readWorld: the .map save', () => {
           format: undefined,
           hasGeometry: undefined,
           warnings: undefined,
+          notices: undefined,
           burgs: world.burgs.map((b) => ({
             ...b,
             link: undefined,
@@ -502,6 +503,7 @@ const LIVE = process.env.FANTASY_CITY_AZGAAR_DIR;
           format: undefined,
           hasGeometry: undefined,
           warnings: undefined,
+          notices: undefined,
           burgs: w.burgs.map((x) => ({
             ...x,
             link: undefined,
@@ -609,5 +611,35 @@ describe('readWorld: village maps of small burgs', () => {
     expect(fort.link.exact).toBe(false);
     expect(fort.link.reason).toMatch(/no watabou preview in Azgaar: a city map by its population/);
     expect(fort.link.url).toBeDefined();
+  });
+});
+
+describe('notices', () => {
+  it('gives each warning a code, its values and the same English text', () => {
+    for (const name of ['world-full.json', 'world-minimal.json', 'world.map']) {
+      const world = readWorld(read(name));
+      expect(world.notices.map((entry) => entry.text)).toEqual(world.warnings);
+    }
+  });
+
+  it('names the version and the missing cell data', () => {
+    const full = readWorld(read('world-full.json'));
+    expect(full.notices).toEqual([
+      expect.objectContaining({
+        code: 'version',
+        params: { version: full.version, tested: TESTED_AZGAAR_VERSION },
+      }),
+    ]);
+    const codes = (name: string) => readWorld(read(name)).notices.map((entry) => entry.code);
+    expect(codes('world-minimal.json')).toContain('minimalNoCells');
+    expect(codes('world.map')).toContain('approximateCells');
+  });
+  it('counts the burgs left out', () => {
+    const burgs: unknown[] = [0];
+    for (let i = 1; i <= MAX_BURGS + 5; i++) burgs.push({ i, name: `B${i}`, population: 1 });
+    const text = JSON.stringify({ info: { version: '1.162.0', seed: '1' }, pack: { burgs } });
+    expect(readWorld(text).notices).toContainEqual(
+      expect.objectContaining({ code: 'burgsLeftOut', params: { limit: MAX_BURGS, skipped: 5 } })
+    );
   });
 });

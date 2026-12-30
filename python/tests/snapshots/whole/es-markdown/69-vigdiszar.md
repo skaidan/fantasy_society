@@ -45,12 +45,12 @@ tags: [settlement, villa]
 
 ## MUNDO
 
-- **Grupo del burgo:** town
+- **Grupo del burgo:** villa
 - **Estado:** Vician Theocracy
 - **Forma de gobierno:** teocracia
 - **Provincia:** Vigdiszar Parish
 - **Cultura:** Durinn
-- **Religión:** Colonese Religion (Organized, Deism)
+- **Religión:** Colonese Religion (organizada, deísmo)
 - **Deidad:** Flavia, The Pure
 - **Bioma:** bosque caducifolio templado
 - **Vecinos:** Blesia (recelo); Runjord (recelo)

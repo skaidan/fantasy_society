@@ -45,12 +45,12 @@ tags: [settlement, villa]
 
 ## MUNDO
 
-- **Grupo del burgo:** town
+- **Grupo del burgo:** villa
 - **Estado:** Blesian Empire
-- **Forma de gobierno:** monarquía (Empire)
+- **Forma de gobierno:** monarquía (imperio)
 - **Provincia:** Osshishass County
 - **Cultura:** Aj'Snaga
-- **Religión:** Serpents Spirits (Folk, Animism)
+- **Religión:** Serpents Spirits (popular, animismo)
 - **Bioma:** bosque caducifolio templado
 - **Vecinos:** Flubuz (buenas relaciones); Shas'nek (recelo); Rhaesh Mahrisi (guerra); Runjord (rivalidad); Vicia (recelo)
 - **Poblaciones cercanas:** Lal'raz (capital, Shas'nek; a 110 km al sureste, por camino); Ad Ostia (capital, Blesia; a 312 km al sureste); Castrum Decimum (fuerte, Vicia; a 406 km al sureste); Vigdiszar (villa, Vicia; a 558 km al sureste); Hamon's Tor (aldea, Launland; a 716 km al suroeste)

@@ -16,7 +16,7 @@ from .export_markdown import escape, front_matter, markdown_body
 from .i18n import Language, upper_first
 from .report import Report
 from .world_info import ProfileWorld
-from .world_lore import form_name, nearby_where, relations_clauses
+from .world_lore import form_name, nearby_where, relations_clauses, title_name
 
 INDEX_STEM = "index"
 EXTENSION = {"html": "html", "markdown": "md", "json": "json"}
@@ -155,9 +155,9 @@ def state_lines(group: StateGroup, language: Language) -> tuple[str, str]:
     if w.state.form:
         form = form_name(w.state.form, language)
         if w.state.form_name and w.state.form_name.lower() != w.state.form.lower():
-            form += f" ({w.state.form_name})"
+            form += f" ({title_name(w.state.form_name, language)})"
     elif w.state.form_name:
-        form = w.state.form_name
+        form = title_name(w.state.form_name, language)
     return form, relations_clauses(w, language)
 
 

@@ -36,12 +36,12 @@ MAPA
 
 MUNDO
 ------------------------------------------------------------------------------------------
-    Grupo del burgo: trading_post
+    Grupo del burgo: puesto comercial
     Estado: Principality of Thornland
-    Forma de gobierno: monarquía (Principality)
+    Forma de gobierno: monarquía (principado)
     Provincia: Edredia County
     Cultura: Angshire
-    Religión: Angshire Spirits (Folk, Animism)
+    Religión: Angshire Spirits (popular, animismo)
     Bioma: selva templada
     Vecinos: Runjord (buenas relaciones)
 

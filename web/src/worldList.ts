@@ -1,5 +1,6 @@
 /** The burgs of a loaded world as the page lists them: by state, filtered by a search. No DOM. */
 
+import { groupWord } from './i18n';
 import type { World, WorldBurg } from './lib';
 
 /** Burgs of no state ("neutral lands") are listed under this id. */
@@ -53,7 +54,7 @@ export function fold(text: string): string {
 export interface BurgFilter {
   /** Only the burgs of this state (`NO_STATE`: those with none); `undefined`: every state. */
   stateId?: number;
-  /** Words that must all be in the name, the group or the state's name (an id also matches). */
+  /** Words that must all be in the name, the group (in either language) or the state's name (an id also matches). */
   query?: string;
 }
 
@@ -63,7 +64,8 @@ export function filterBurgs(burgs: BurgItem[], filter: BurgFilter): BurgItem[] {
     .filter((word) => word !== '');
   return burgs.filter((burg) => {
     if (filter.stateId !== undefined && burg.stateId !== filter.stateId) return false;
-    const haystack = fold(`${burg.name} ${burg.group} ${burg.stateName ?? ''}`);
+    const group = `${burg.group} ${groupWord('en', burg.group)} ${groupWord('es', burg.group)}`;
+    const haystack = fold(`${burg.name} ${group} ${burg.stateName ?? ''}`);
     return words.every((word) => haystack.includes(word) || String(burg.id) === word);
   });
 }

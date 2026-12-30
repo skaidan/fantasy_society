@@ -1,5 +1,7 @@
 /** The page's own words, in the two languages of the lore. */
 
+import type { WorldNotice, WorldNoticeCode } from './lib';
+
 export type Lang = 'en' | 'es';
 
 export const LANGS: readonly Lang[] = ['en', 'es'];
@@ -100,6 +102,17 @@ const EN = {
   worldPreparing: 'Preparing the burgs: {done} of {total}...',
   worldLoaded: '{name}: {burgs} burgs in {states} states.',
   worldNotes: 'Notes on the file',
+  noticeVersion:
+    'The file is from Azgaar {version}; this page was checked against {tested}, so some fields may differ.',
+  noticeMapNoCells:
+    'This .map file has no cell data: no religion, biome, river or province of the burgs.',
+  noticeMinimalNoCells:
+    'The Minimal JSON has no cell data: no religion, biome, province, river, height or temperature of the burgs, and no exact watabou links for them. Export the Full JSON to get them.',
+  noticeApproximateCells:
+    "A .map does not store the cells next to the burgs: their height, temperature and coast come from the map's grid, and the watabou link of a port or a village is approximate (the sea side and the water come from the grid too). The Full JSON has them exact.",
+  noticeNoGridPoints:
+    'This .map keeps no grid points: no height, temperature or coast of the burgs, and no watabou link for a port or a village. The Full JSON has them.',
+  noticeBurgsLeftOut: 'Only the first {limit} burgs were read; {skipped} were left out.',
   worldNotAzgaar:
     "This is not an Azgaar world export. Choose the .map save or the JSON export of Azgaar's Fantasy Map Generator.",
   worldTooBig: 'The file is too large: the limit is 64 MiB, also after unpacking.',
@@ -252,6 +265,17 @@ const ES: Record<MessageKey, string> = {
   worldPreparing: 'Preparando los burgos: {done} de {total}...',
   worldLoaded: '{name}: {burgs} burgos en {states} estados.',
   worldNotes: 'Avisos sobre el archivo',
+  noticeVersion:
+    'El archivo es de Azgaar {version}; esta página se ha comprobado con la versión {tested}, así que algunos datos pueden variar.',
+  noticeMapNoCells:
+    'Este archivo .map no tiene datos de las celdas: faltan la religión, el bioma, el río y la provincia de los burgos.',
+  noticeMinimalNoCells:
+    'El Minimal JSON no tiene datos de las celdas: faltan la religión, el bioma, la provincia, el río, la altura y la temperatura de los burgos, y sus enlaces exactos a watabou. Exporta el Full JSON para tenerlos.',
+  noticeApproximateCells:
+    'Un .map no guarda las celdas vecinas de los burgos: su altura, temperatura y costa salen de la rejilla del mapa, y el enlace a watabou de un puerto o una aldea es aproximado (el lado del mar y el agua también salen de la rejilla). El Full JSON los tiene exactos.',
+  noticeNoGridPoints:
+    'Este .map no guarda los puntos de la rejilla: faltan la altura, la temperatura y la costa de los burgos, y los puertos y las aldeas no tienen enlace a watabou. El Full JSON sí los tiene.',
+  noticeBurgsLeftOut: 'Solo se han leído los primeros {limit} burgos; {skipped} quedaron fuera.',
   worldNotAzgaar:
     'Esto no es una exportación de un mundo de Azgaar. Elige el guardado .map o la exportación JSON del Fantasy Map Generator de Azgaar.',
   worldTooBig: 'El archivo es demasiado grande: el límite es 64 MiB, también al descomprimirlo.',
@@ -312,6 +336,49 @@ export const MESSAGES: Record<Lang, Record<MessageKey, string>> = { en: EN, es: 
 /** A page label in a language; `{name}` style placeholders are filled from `values`. */
 export function t(lang: Lang, key: MessageKey, values: Record<string, string> = {}): string {
   return MESSAGES[lang][key].replace(/\{(\w+)\}/g, (match, name: string) => values[name] ?? match);
+}
+
+const NOTICE_KEYS: Record<WorldNoticeCode, MessageKey> = {
+  version: 'noticeVersion',
+  mapNoCells: 'noticeMapNoCells',
+  minimalNoCells: 'noticeMinimalNoCells',
+  approximateCells: 'noticeApproximateCells',
+  noGridPoints: 'noticeNoGridPoints',
+  burgsLeftOut: 'noticeBurgsLeftOut',
+};
+
+/** A warning of the world reader in the page language; a code the page does not know keeps its text. */
+export function noticeText(lang: Lang, notice: WorldNotice): string {
+  if (!Object.prototype.hasOwnProperty.call(NOTICE_KEYS, notice.code)) return notice.text;
+  const values = Object.fromEntries(
+    Object.entries(notice.params).map(([name, value]) => [name, String(value)])
+  );
+  return t(lang, NOTICE_KEYS[notice.code], values);
+}
+
+/** The groups of burgs that Azgaar has by default, in the two languages. */
+const GROUP_WORDS: Record<string, [string, string]> = {
+  capital: ['capital', 'capital'],
+  city: ['city', 'ciudad'],
+  town: ['town', 'villa'],
+  fort: ['fort', 'fuerte'],
+  monastery: ['monastery', 'monasterio'],
+  caravanserai: ['caravanserai', 'caravasar'],
+  trading_post: ['trading post', 'puesto comercial'],
+  village: ['village', 'aldea'],
+  hamlet: ['hamlet', 'caserío'],
+};
+
+/** A burg group in the page language; a group the user made keeps its name. */
+export function groupWord(lang: Lang, group: string): string {
+  const key = group
+    .trim()
+    .toLowerCase()
+    .replace(/[\s-]+/g, '_');
+  const pair = Object.prototype.hasOwnProperty.call(GROUP_WORDS, key)
+    ? GROUP_WORDS[key]
+    : undefined;
+  return pair === undefined ? group : pair[lang === 'en' ? 0 : 1];
 }
 
 /** Building types of the map, in the two languages. */

@@ -36,7 +36,7 @@ MAP
 
 WORLD
 ------------------------------------------------------------------------------------------
-    Burg group: trading_post
+    Burg group: trading post
     State: Principality of Thornland
     Form of government: monarchy (Principality)
     Province: Edredia County

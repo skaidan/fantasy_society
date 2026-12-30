@@ -39,6 +39,33 @@ FORM_ES = {
     "Monarchy": "monarquía", "Republic": "república", "Union": "unión",
     "Theocracy": "teocracia", "Anarchy": "anarquía",
 }  # fmt: skip
+# Azgaar's default titles of a state and its words for a religion; one the user wrote stays as it is
+TITLE_ES = {
+    "Duchy": "ducado", "Grand Duchy": "gran ducado", "Principality": "principado",
+    "Kingdom": "reino", "Empire": "imperio", "Marches": "marcas", "Dominion": "dominio",
+    "Protectorate": "protectorado", "Tsardom": "zarato", "Khaganate": "kanato",
+    "Shogunate": "sogunato", "Caliphate": "califato", "Emirate": "emirato",
+    "Despotate": "despotado", "Ulus": "ulus", "Horde": "horda", "Satrapy": "satrapía",
+    "Beylik": "beylicato", "Republic": "república", "Federation": "federación",
+    "Trade Company": "compañía comercial", "Most Serene Republic": "serenísima república",
+    "Oligarchy": "oligarquía", "Tetrarchy": "tetrarquía", "Triumvirate": "triunvirato",
+    "Diarchy": "diarquía", "Junta": "junta", "Free City": "ciudad libre", "City-state": "ciudad-estado",
+    "Union": "unión", "League": "liga", "Confederation": "confederación",
+    "United Kingdom": "reino unido", "United Republic": "república unida",
+    "United Provinces": "provincias unidas", "Commonwealth": "mancomunidad",
+    "Heptarchy": "heptarquía", "Theocracy": "teocracia", "Brotherhood": "hermandad",
+    "Thearchy": "tearquía", "See": "sede", "Holy State": "estado sagrado",
+    "Free Territory": "territorio libre", "Council": "consejo", "Commune": "comuna",
+    "Community": "comunidad",
+}  # fmt: skip
+RELIGION_ES = {
+    "Folk": "popular", "Organized": "organizada", "Cult": "culto", "Heresy": "herejía",
+    "Shamanism": "chamanismo", "Animism": "animismo", "Polytheism": "politeísmo",
+    "Ancestor Worship": "culto a los antepasados", "Nature Worship": "culto a la naturaleza",
+    "Totemism": "totemismo", "Monotheism": "monoteísmo", "Dualism": "dualismo",
+    "Pantheism": "panteísmo", "Non-theism": "no teísmo", "Dark Cult": "culto oscuro",
+    "Sect": "secta", "Syncretism": "sincretismo", "Deism": "deísmo", "Henotheism": "henoteísmo",
+}  # fmt: skip
 # What the burg's state is to a neighbour (Azgaar's diplomacy), in the report
 RELATION_EN = {
     "Ally": "ally", "Friendly": "friendly", "Neutral": "neutral", "Suspicion": "suspicion",
@@ -98,6 +125,18 @@ def biome_name(world: ProfileWorld, language: Language) -> str | None:
 
 def form_name(form: str, language: Language) -> str:
     return form.lower() if language is Language.EN else FORM_ES.get(form, form.lower())
+
+
+def title_name(title: str, language: Language) -> str:
+    """The title of a state (``Kingdom``); English keeps the file's word."""
+    return title if language is Language.EN else TITLE_ES.get(title, title)
+
+
+def religion_word(word: str, language: Language) -> str:
+    """The type or form of a religion, however its capitals are written."""
+    if language is Language.EN:
+        return word
+    return next((es for en, es in RELIGION_ES.items() if en.lower() == word.lower()), word)
 
 
 def _state_sentence(s: Settlement, w: ProfileWorld, language: Language) -> str:
@@ -263,22 +302,23 @@ def world_report_section(s: Settlement, language: Language) -> Section | None:
     en = language is Language.EN
     rows: list[tuple[str, str]] = []
     if w.group:
-        rows.append((label["group"], w.group))
+        rows.append((label["group"], group_word(w.group, language)))
     if w.state is not None:
         rows.append((label["state"], w.state.full_name or w.state.name))
         form = w.state.form
         if form and w.state.form_name and w.state.form_name.lower() != form.lower():
-            rows.append((label["form"], f"{form_name(form, language)} ({w.state.form_name})"))
+            title = title_name(w.state.form_name, language)
+            rows.append((label["form"], f"{form_name(form, language)} ({title})"))
         elif form or w.state.form_name:
-            rows.append(
-                (label["form"], form_name(form, language) if form else w.state.form_name or "")
-            )
+            alone = title_name(w.state.form_name or "", language)
+            rows.append((label["form"], form_name(form, language) if form else alone))
     if w.province is not None:
         rows.append((label["province"], w.province.full_name or w.province.name))
     if w.culture is not None:
         rows.append((label["culture"], w.culture))
     if w.religion is not None:
-        kind = ", ".join(x for x in (w.religion.type, w.religion.form) if x)
+        words = (religion_word(x, language) for x in (w.religion.type, w.religion.form) if x)
+        kind = ", ".join(dict.fromkeys(words))
         rows.append((label["religion"], f"{w.religion.name} ({kind})" if kind else w.religion.name))
         if w.religion.deity:
             rows.append((label["deity"], w.religion.deity))
