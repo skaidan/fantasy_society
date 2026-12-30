@@ -360,7 +360,7 @@ export function noticeText(lang: Lang, notice: WorldNotice): string {
 const GROUP_WORDS: Record<string, [string, string]> = {
   capital: ['capital', 'capital'],
   city: ['city', 'ciudad'],
-  town: ['town', 'pueblo'],
+  town: ['town', 'villa'],
   fort: ['fort', 'fuerte'],
   monastery: ['monastery', 'monasterio'],
   caravanserai: ['caravanserai', 'caravasar'],

@@ -58,7 +58,7 @@ describe('burg groups', () => {
     expect(groups.map((group) => groupWord('es', group))).toEqual([
       'capital',
       'ciudad',
-      'pueblo',
+      'villa',
       'fuerte',
       'monasterio',
       'caravasar',
