@@ -9,7 +9,6 @@ FACTIONS: dict[str, list[Text]] = {}
 HIDDEN: dict[str, list[Text]] = {}
 
 FACTIONS["forbidden"] = block(
-    17,
     """
 A bookbinder says that <f> orders a dozen blank volumes every season and never asks for a title on the spine. || Un encuadernador cuenta que <f> <f:encarga|encargan> una docena de volúmenes en blanco cada temporada y nunca pide título en el lomo. || The blank books are for copies, and the copies are of works that were burnt in the last purge. The bookbinder is paid more for his silence than for his craft. A fire in his workshop would destroy the work of years, and he is beginning to wonder who would profit. || Los libros en blanco son para copias, y las copias son de obras que se quemaron en la última purga. Al encuadernador le pagan más por su silencio que por su oficio. Un incendio en su taller destruiría el trabajo de años, y empieza a preguntarse quién saldría ganando.
 The lamp in the reading room of <f> burns at noon, with the shutters closed, and nobody knows what the readers see by its light. || La lámpara de la sala de lectura <f_de> arde a mediodía con las contraventanas cerradas, y nadie sabe qué ven los lectores a su luz. || They read a book that must not be seen in daylight, because the ink fades in sunlight, and it is the only copy. The circle is afraid of losing it and cannot afford to lose a night's reading. A mender of parchment would be worth a fortune to them. || Leen un libro que no debe verse a la luz del día, porque la tinta se borra con el sol, y es el único ejemplar. El círculo teme perderlo y no puede permitirse perder una noche de lectura. Un restaurador de pergaminos valdría una fortuna para ellos.
@@ -21,7 +20,6 @@ The secretary of <f> traded a golden pin for a chest of old papers, and went hom
 )
 
 HIDDEN["forbidden"] = block(
-    17,
     """
 A library servant was found asleep over a ledger, and the entry under his thumb was a list of titles that nobody had borrowed. || Encontraron a un criado de biblioteca dormido sobre un registro, y la anotación bajo su pulgar era una lista de títulos que nadie había pedido. || It lends books that the library does not own, through a servant who copies the titles into the ledger as cover. The titles are in a code that only the readers know. A visitor who asked for one by name would be tested before being served. || <f:Presta|Prestan> libros que la biblioteca no posee, mediante un criado que apunta los títulos en el registro como tapadera. Los títulos están en clave y solo los lectores la conocen. A un visitante que pidiera uno por su nombre lo pondrían a prueba antes de atenderlo.
 A scribe was seen copying a page backwards, with a mirror, and when the ink was dry he ate the original. || Vieron a un escribano copiar una página al revés, con un espejo, y cuando se secó la tinta se comió el original. || The scribe is a trusted member who destroys every source after copying it, so that the only trace is the copy, and the copy is hidden. He has become strange from the work. The circle worries about him, and might accept a physician's help. || El escribano es un miembro de confianza que destruye cada fuente tras copiarla, de modo que el único rastro es la copia, y la copia está oculta. El trabajo lo ha vuelto extraño. El círculo se preocupa por él y quizá aceptara la ayuda de un médico.
@@ -31,7 +29,6 @@ A merchant of paper complained that someone buys his worst, thinnest sheets in g
 )
 
 FACTIONS["monster_hunters"] = block(
-    17,
     """
 <f> nailed the skull of something large and long-toothed above the inn door, and no one at the inn can say what it was. || <f> <f:clavó|clavaron> sobre la puerta de la posada el cráneo de algo grande y de dientes largos, y nadie en la posada sabe decir qué era. || The skull is not that of the beast they were paid to kill, and the company has not told the villagers. The real beast is still out there, and has begun to learn the traps. A surviving witness could say what the real beast looked like. || El cráneo no es el de la bestia que les pagaron por matar, y la compañía no se lo ha dicho a los aldeanos. La verdadera bestia sigue ahí fuera y ha empezado a aprender las trampas. Un testigo superviviente podría describir cómo era la verdadera bestia.
 The hunters of <f> paid for their wine with a bag of teeth, and the innkeeper has hidden the bag in the cellar. || Los cazadores <f_de> pagaron el vino con una bolsa de dientes, y el posadero ha escondido la bolsa en el sótano. || The teeth belong to a creature that the company has killed, and they are worth more than the wine. The innkeeper does not know it and a collector does. A buyer who offered a fair price would cheat both sides at once. || Los dientes son de una criatura que la compañía ha matado, y valen más que el vino. El posadero no lo sabe y un coleccionista sí. Un comprador que ofreciera un precio justo engañaría a las dos partes a la vez.
@@ -43,7 +40,6 @@ A boy came to the lodging of <f> carrying a rusty sword, and swore that he had k
 )
 
 FACTIONS["wardens"] = block(
-    17,
     """
 A lamp has been lit at every bend of the road, and the wardens of <f> say they will tend them all winter, whatever it costs. || Han encendido una lámpara en cada recodo del camino, y los guardacaminos <f_de> dicen que las cuidarán todo el invierno, cueste lo que cueste. || A coach was lost on the road last year, with a nobleman in it, and his family has paid for the lamps in secret. The wardens say nothing, out of loyalty. If the family stops paying, the lamps will go out by midwinter. || Un coche se perdió en el camino el año pasado, con un noble dentro, y su familia ha pagado las lámparas en secreto. Los guardacaminos callan por lealtad. Si la familia deja de pagar, las lámparas se apagarán a mediados de invierno.
 A warden of <f> was seen carrying a young woman on his back through the snow, and she had no shoes. || Se vio a un guardacaminos <f_de> cargando a una joven a la espalda por la nieve, y ella no llevaba zapatos. || She is a runaway servant from a harsh household and he found her half-frozen. The warden has hidden her in the post, and the household has sent men to ask questions. His company must decide whether to give her up or defend her. A friend with a spare room could end the argument. || Es una criada fugada de una casa dura, y él la encontró medio helada. El guardacaminos la ha escondido en el puesto, y la casa de la que huyó ha enviado hombres a preguntar. Su compañía debe decidir si la entrega o la defiende. Un amigo con un cuarto libre podría zanjar la discusión.
@@ -55,7 +51,6 @@ Every post of <f> was hung with black cloth this morning, and the wardens will s
 )
 
 FACTIONS["carters"] = block(
-    17,
     """
 Every cart of <f> left the settlement an hour early today, and all of them came back empty. || Todas las carretas <f_de> salieron del lugar una hora antes hoy, y todas volvieron vacías. || The fellowship has called a stoppage to force the merchants to raise the rate, and the carts went out to hide the stoppage from the buyers. The grain in the barns will spoil in a week. A merchant who offered a higher rate in secret would break the fellowship. || La cofradía ha convocado un paro para obligar a los mercaderes a subir la tarifa, y las carretas salieron para ocultar el paro a los compradores. El grano de los graneros se estropeará en una semana. Un mercader que ofreciera en secreto una tarifa más alta rompería la cofradía.
 A carter of <f> lost a wheel on the main road and was rescued by a stranger in a fine cloak, who refused any payment. || Un carretero <f_de> perdió una rueda en el camino real y lo auxilió un forastero con una buena capa, que rechazó cualquier pago. || The stranger is an agent of a large house that wants to buy up the fellowship's debts and then its carts. The carter does not know it, and his gratitude is the first coin. A watchful elder would see the stranger again soon. || El forastero es un agente de una gran casa que quiere comprar las deudas de la cofradía y después sus carretas. El carretero no lo sabe, y su gratitud es la primera moneda. Un anciano atento volvería a ver pronto al forastero.
@@ -67,7 +62,6 @@ The last cart of <f> every evening goes home by a different road, and the carter
 )
 
 FACTIONS["brewers"] = block(
-    17,
     """
 The ovens of <f> were lit at midnight on the feast day, and every loaf that came out was shaped like a small hand. || Los hornos <f_de> se encendieron a medianoche el día de la fiesta, y todas las hogazas que salieron tenían forma de manita. || It is a custom of the guild that is repeated only for a death: a master baker has died, and the guild has not yet announced it. The shape is a farewell to the dead and an offer to the widow. The widow's apprentice is claiming the oven. || Es una costumbre del gremio que solo se repite por una muerte: ha muerto un maestro panadero y el gremio aún no lo ha anunciado. La forma es una despedida al muerto y una oferta a la viuda. El aprendiz de la viuda reclama el horno.
 A cask of beer bearing the mark of <f> exploded in a cellar, and the innkeeper swears the beer was sour. || Un barril de cerveza con la marca <f_de> reventó en una bodega, y el posadero jura que la cerveza estaba agria. || It was not the beer: the cooper used green wood, and the guild covered it up to avoid a lawsuit. The innkeeper is out of pocket and angry. If the cooper is named, the guild loses a master. || No fue la cerveza: el tonelero usó madera verde, y el gremio lo encubrió para evitar un pleito. El posadero está en pérdidas y furioso. Si se nombra al tonelero, el gremio pierde a un maestro.
@@ -79,7 +73,6 @@ The mash tun of <f> was found empty this morning and the brewers were seen laugh
 )
 
 FACTIONS["widows"] = block(
-    17,
     """
 <f> met this week in the house of the oldest of them, and the parlour curtains were drawn at noon. || <f> <f:se reunió|se reunieron> esta semana en casa de la más anciana, y las cortinas de la sala estaban corridas a mediodía. || The oldest widow is dying, and has asked the circle to witness her will. The will is large and is in dispute with a nephew. The circle will be asked to swear to what it hears. A lawyer who could be trusted would be a welcome guest. || La viuda más anciana se está muriendo y ha pedido al círculo que sea testigo de su testamento. El testamento es grande y está en disputa con un sobrino. Al círculo le pedirán que jure lo que oiga. Un abogado de confianza sería un invitado bienvenido.
 A young widow in a black veil was seen at the tavern, laughing with a stranger, and the women of <f> turned their backs. || Se vio a una joven viuda con velo negro riendo en la taberna con un forastero, y las mujeres <f_de> le volvieron la espalda. || The stranger is her late husband's brother, who has come to take away the house, and she is laughing to hide her fear. The circle has judged her too fast. If somebody explained, the circle would side with her at once. || El forastero es el hermano de su difunto marido, que ha venido a llevarse la casa, y ella ríe para ocultar el miedo. El círculo la ha juzgado demasiado deprisa. Si alguien se lo explicara, el círculo se pondría de su lado en seguida.
@@ -91,7 +84,6 @@ All the members of <f> wore a sprig of rosemary on the anniversary of the great 
 )
 
 FACTIONS["duellists"] = block(
-    17,
     """
 Two pupils of <f> were seen on the practice floor at midnight, and one of them walked home with a bandaged arm. || Se vio a dos alumnos <f_de> en la sala de prácticas a medianoche, y uno volvió a casa con el brazo vendado. || They fought with real blades against the rules, for the sake of a girl who has not noticed either. The masters have not heard of it. A pupil who told them would be called a traitor by half the school. || Lucharon con filo de verdad contra las normas, por una chica que no se ha fijado en ninguno de los dos. Los maestros no se han enterado. Al alumno que se lo contara, la mitad de la escuela lo llamaría traidor.
 A glove was left on the doorstep of <f> in the morning, and the master took it in and put it on the mantel without a word. || A primera hora dejaron un guante en el umbral <f_de>, y el maestro lo recogió y lo puso sobre la repisa sin decir palabra. || It is a challenge from a rival school in the next town, and the master is too old to answer it. His best pupil is willing, and is not yet ready. Whoever trains the pupil in a month will have the school's gratitude. || Es un desafío de una escuela rival de la población vecina, y el maestro es demasiado viejo para responder. Su mejor alumno está dispuesto y aún no está preparado. Quien entrene al alumno en un mes tendrá el agradecimiento de la escuela.
@@ -103,7 +95,6 @@ Wagers on the pupils of <f> are being taken at the inn, and the odds are changin
 )
 
 FACTIONS["troupe"] = block(
-    17,
     """
 The cart of <f> rolled into the settlement with a new coat of paint, and the actors were seen arguing in whispers behind it. || La carreta <f_de> entró en el lugar con una mano de pintura nueva, y vieron a los actores discutir en voz baja tras ella. || The paint covers a name: the troupe borrowed the cart from another company that has since gone looking for it. The actors are afraid of a visit from the owners. A letter of safe-conduct from a notable would calm them. || La pintura tapa un nombre: la compañía tomó prestada la carreta de otra compañía que desde entonces la anda buscando. Los actores temen la visita de los dueños. Una carta de salvoconducto de algún notable los tranquilizaría.
 The leading lady of <f> fainted on the stage in the middle of the third act, and the audience clapped. || La primera actriz <f_de> se desmayó en el escenario en mitad del tercer acto, y el público aplaudió. || She is ill, and nobody has told her that. The company is afraid to stop playing and cannot afford a physician. The applause is real, and may make things worse. A healer who attended her discreetly would be welcomed. || Está enferma, y nadie se lo ha dicho. La compañía teme dejar de actuar y no puede pagar a un médico. El aplauso es sincero y puede empeorar las cosas. Un sanador que la atendiera con discreción sería bien recibido.

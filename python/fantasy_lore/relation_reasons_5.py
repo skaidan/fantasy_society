@@ -2,7 +2,7 @@
 
 One reason a line, English and Spanish apart by `` || ``, in a block that starts with the header
 ``[kind pair]`` of its list; ``#`` lines name a theme and are skipped. ``relation_reasons``
-appends each block to the version-1 list with ``added_pairs(5, ...)``, so every index of
+appends each block to the version-1 list with ``pairs(...)``, so every index of
 versions 1 to 4 stays where it was. The slots and the gender marks are those described in
 ``relation_reasons``; ``tests/test_relation_reasons_more.py`` holds every line to the rules.
 """

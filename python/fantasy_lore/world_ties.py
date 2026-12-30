@@ -24,7 +24,6 @@ import re
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
 
-from .content import visible
 from .dice import derived_rng
 from .faction_agreement import grammar, said
 from .i18n import Language, LocalizedText, euphony_es, using_towns, with_article_es
@@ -548,7 +547,7 @@ def _side(
 
 def _usable(wordings: Sequence[Wording], a: Town, b: Town) -> list[Wording]:
     both = bool(_state(a) and _state(b))
-    return [w for w in visible(wordings) if both or not w.states]
+    return [w for w in wordings if both or not w.states]
 
 
 def pair_ties(lo: Town, hi: Town, allowed: int) -> tuple[list[Tie], list[Tie]]:

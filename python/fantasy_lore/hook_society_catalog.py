@@ -2,7 +2,6 @@
 
 import dataclasses
 
-from .content import added, counted, since
 from .hook_society import (
     SECRET_ONLY,
     SocietyTemplate,
@@ -60,19 +59,16 @@ NAMED_SECRET = {"blackmail": "target"}
 
 
 def _variants(texts, framed: bool = False, start: int = 0) -> tuple[Variant, ...]:
-    """The variants of a list of texts; each keeps the content version of its text. A framed
-    text takes the frame that counting gives it among the frames of the version that added it
+    """The variants of a list of texts. A framed text takes the frame that counting gives it
     (``start`` is the place of the first text in its list, so that a list cut in pieces still
     walks the frames one by one)."""
     out = []
     for i, text in enumerate(texts):
         r_en, r_es, t_en, t_es = text
-        version = since(text)
         if framed:
-            frame_en, frame_es = counted(FRAMES, start + i, version)
+            frame_en, frame_es = FRAMES[(start + i) % len(FRAMES)]
             t_en, t_es = f"{frame_en} {t_en}", f"{frame_es} {t_es}"
-        variant = say(r_en, r_es, t_en, t_es)
-        out.append(dataclasses.replace(variant, since=version) if version > 1 else variant)
+        out.append(say(r_en, r_es, t_en, t_es))
     return tuple(out)
 
 
@@ -80,13 +76,10 @@ def _more(template: SocietyTemplate, texts, label: str, framed: bool = False):
     """New templates (content version 4) for the texts of version 4 that no old template took:
     ``texts`` in pieces of at most four, each a template like ``template`` with its own key."""
     return [
-        added(
-            4,
-            dataclasses.replace(
-                template,
-                key=f"{template.key}_{label}{n}",
-                variants=_variants(chunk, framed=framed),
-            ),
+        dataclasses.replace(
+            template,
+            key=f"{template.key}_{label}{n}",
+            variants=_variants(chunk, framed=framed),
         )
         for n, chunk in enumerate(pieces(list(texts)), 1)
     ]
@@ -101,15 +94,12 @@ def _newest(public: bool) -> list[SocietyTemplate]:
         start = 0
         for n, chunk in enumerate(pieces(list(texts), 3), 1):
             out.append(
-                added(
-                    17,
-                    SocietyTemplate(
-                        f"fac_{label}_n{n}",
-                        ("faction", kind, public),
-                        _variants(chunk, framed=True, start=start),
-                        faction_finder(kind, public),
-                        FACTION_TOPICS.get(kind, ()),
-                    ),
+                SocietyTemplate(
+                    f"fac_{label}_n{n}",
+                    ("faction", kind, public),
+                    _variants(chunk, framed=True, start=start),
+                    faction_finder(kind, public),
+                    FACTION_TOPICS.get(kind, ()),
                 )
             )
             start += len(chunk)

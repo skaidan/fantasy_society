@@ -11,7 +11,6 @@ afterwards, never move them.
 """
 
 from . import tables
-from .content import visible
 from .dice import derived_rng
 from .models import Entry, Settlement, SettlementType
 from .world_info import ProfileWorld
@@ -64,7 +63,7 @@ def world_settlement_type(world: ProfileWorld | None) -> SettlementType | None:
 
 def _entry(table: list, label: str) -> Entry | None:
     """The entry of a dice table with this label (``None`` when the table has none)."""
-    for _, row in visible(table):
+    for _, row in table:
         while isinstance(row, tuple):
             row = row[0]
         if row.label == label:
@@ -170,9 +169,7 @@ def world_government(kind: SettlementType, world: ProfileWorld, seed: int | None
         if name == EMPIRE:
             label = "Empire"
         else:
-            label = derived_rng(seed or 0, "world-government").choice(
-                visible(MONARCHY_CAPITAL_DICE)
-            )
+            label = derived_rng(seed or 0, "world-government").choice(MONARCHY_CAPITAL_DICE)
     elif form == "Republic" and name in OLIGARCHIC:
         label = "Oligarchy" if kind is T.CITY else "Council of Houses"
     return _entry(_LEADERSHIP_TABLES[kind], label)

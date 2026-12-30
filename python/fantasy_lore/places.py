@@ -8,11 +8,11 @@ written from the stored data and draws nothing.
 
 import re
 
-from .content import FRAMED_FROM, added, current, framed, visible
 from .dice import derived_rng
 from .district_lore import ROLLED, district_paragraphs
 from .i18n import Language, LocalizedText, district_name, upper_first, with_article_es
 from .models import District, NotablePlace, Settlement, SettlementType
+from .pickers import framed
 from .places_names import NAMES
 from .places_text import STORIES, TRAITS
 
@@ -191,16 +191,16 @@ def choose_places(settlement: Settlement) -> list[NotablePlace]:
     used_words: set[str] = set()
     for group, kind in picked:
         family = family_of(kind)
-        pool = [(i, _name_pair(kind, i)[0]) for i in range(len(visible(NAMES[family])))]
+        pool = [(i, _name_pair(kind, i)[0]) for i in range(len(NAMES[family]))]
         # no repeated name, and if possible no word shared with a name already chosen
         fresh = [(i, n) for i, n in pool if n not in taken]
         free = [i for i, n in fresh if not _words(n) & used_words] or [i for i, _ in fresh]
         name_en, name_es = _name_pair(kind, rng.choice(free))
         taken.add(name_en)
         used_words |= _words(name_en)
-        traits = visible(TRAITS[family])
+        traits = TRAITS[family]
         trait_en, trait_es = traits[rng.randrange(len(traits))]
-        stories = visible(STORIES[family])
+        stories = STORIES[family]
         story_en, story_es = stories[rng.randrange(len(stories))]
         places.append(
             NotablePlace(
@@ -220,14 +220,14 @@ OPENING_EN = [
     "{A_kind} goes by the name of {name}.",
     "Then there is {name}, {a_kind}.",
     "{name}, {a_kind}, deserves a mention.",
-    added(9, "Here is {name}, {a_kind}."),
-    added(9, "{A_kind} is called {name}."),
-    added(9, "Another place worth knowing is {name}, {a_kind}."),
-    added(9, "Not to be missed is {name}, {a_kind}."),
-    added(9, "{name} is {a_kind}, and worth a visit."),
-    added(9, "Among the places to know is {name}, {a_kind}."),
-    added(9, "{name} is a name worth knowing: {a_kind}."),
-    added(9, "Nor should {name}, {a_kind}, be forgotten."),
+    "Here is {name}, {a_kind}.",
+    "{A_kind} is called {name}.",
+    "Another place worth knowing is {name}, {a_kind}.",
+    "Not to be missed is {name}, {a_kind}.",
+    "{name} is {a_kind}, and worth a visit.",
+    "Among the places to know is {name}, {a_kind}.",
+    "{name} is a name worth knowing: {a_kind}.",
+    "Nor should {name}, {a_kind}, be forgotten.",
 ]
 OPENING_ES = [
     "{name} es {a_kind}.",
@@ -235,14 +235,14 @@ OPENING_ES = [
     "{A_kind} lleva el nombre de {name}.",
     "Otro nombre conocido es {name}, {a_kind}.",
     "{name}, {a_kind}, merece una mención.",
-    added(9, "Aquí está {name}, {a_kind}."),
-    added(9, "{A_kind} se llama {name}."),
-    added(9, "Otro lugar que conviene conocer es {name}, {a_kind}."),
-    added(9, "No hay que dejar de ver {name}, {a_kind}."),
-    added(9, "{name} es {a_kind}, y merece una visita."),
-    added(9, "Entre los lugares que conviene conocer está {name}, {a_kind}."),
-    added(9, "{name} es un nombre que conviene conocer: {a_kind}."),
-    added(9, "Tampoco hay que olvidar {name}, {a_kind}."),
+    "Aquí está {name}, {a_kind}.",
+    "{A_kind} se llama {name}.",
+    "Otro lugar que conviene conocer es {name}, {a_kind}.",
+    "No hay que dejar de ver {name}, {a_kind}.",
+    "{name} es {a_kind}, y merece una visita.",
+    "Entre los lugares que conviene conocer está {name}, {a_kind}.",
+    "{name} es un nombre que conviene conocer: {a_kind}.",
+    "Tampoco hay que olvidar {name}, {a_kind}.",
 ]
 # Entries whose name already says what they are ("Shrine of ..."): the opening does not repeat it
 NAMED_OPENING_EN = [
@@ -251,14 +251,14 @@ NAMED_OPENING_EN = [
     "The {name} is a place the faithful know well.",
     "Then there is the {name}.",
     "The {name} deserves a mention.",
-    added(9, "The {name} is where the faithful go."),
-    added(9, "Worshippers know the {name}."),
-    added(9, "Another place of worship is the {name}."),
-    added(9, "The {name} is worth a visit."),
-    added(9, "Prayers are offered at the {name}."),
-    added(9, "The {name} is a holy place."),
-    added(9, "Nor is the {name} to be forgotten."),
-    added(9, "The faithful gather at the {name}."),
+    "The {name} is where the faithful go.",
+    "Worshippers know the {name}.",
+    "Another place of worship is the {name}.",
+    "The {name} is worth a visit.",
+    "Prayers are offered at the {name}.",
+    "The {name} is a holy place.",
+    "Nor is the {name} to be forgotten.",
+    "The faithful gather at the {name}.",
 ]
 NAMED_OPENING_ES = [
     "{El} {name} es un lugar de culto.",
@@ -266,14 +266,14 @@ NAMED_OPENING_ES = [
     "{El} {name} es un lugar que los fieles conocen bien.",
     "Otro lugar conocido es {el} {name}.",
     "{El} {name} merece una mención.",
-    added(9, "{El} {name} es adonde acuden los fieles."),
-    added(9, "Los fieles conocen {el} {name}."),
-    added(9, "Otro lugar de culto es {el} {name}."),
-    added(9, "{El} {name} merece una visita."),
-    added(9, "En {el} {name} se elevan oraciones."),
-    added(9, "{El} {name} es un lugar sagrado."),
-    added(9, "Tampoco hay que olvidar {el} {name}."),
-    added(9, "Los fieles se reúnen en {el} {name}."),
+    "{El} {name} es adonde acuden los fieles.",
+    "Los fieles conocen {el} {name}.",
+    "Otro lugar de culto es {el} {name}.",
+    "{El} {name} merece una visita.",
+    "En {el} {name} se elevan oraciones.",
+    "{El} {name} es un lugar sagrado.",
+    "Tampoco hay que olvidar {el} {name}.",
+    "Los fieles se reúnen en {el} {name}.",
 ]
 FEMININE_PREFIXES = ("Catedral", "Capilla")
 # "Then there is ..." cannot open the section
@@ -331,24 +331,24 @@ WHERE_EN = [
     "It lies in {d}.",
     "{D} is where it stands.",
     "It is in {d}.",
-    added(9, "It is found in {d}."),
-    added(9, "Its place is in {d}."),
-    added(9, "It can be found in {d}."),
-    added(9, "It is to be found in {d}."),
-    added(9, "It is set in {d}."),
-    added(9, "{D} is where it is."),
+    "It is found in {d}.",
+    "Its place is in {d}.",
+    "It can be found in {d}.",
+    "It is to be found in {d}.",
+    "It is set in {d}.",
+    "{D} is where it is.",
 ]
 WHERE_ES = [
     "Está en {d}.",
     "Se encuentra en {d}.",
     "Se alza en {d}.",
     "Queda en {d}.",
-    added(9, "Se halla en {d}."),
-    added(9, "Su sitio está en {d}."),
-    added(9, "Se puede encontrar en {d}."),
-    added(9, "Puede verse en {d}."),
-    added(9, "Se levanta en {d}."),
-    added(9, "{D} es donde está."),
+    "Se halla en {d}.",
+    "Su sitio está en {d}.",
+    "Se puede encontrar en {d}.",
+    "Puede verse en {d}.",
+    "Se levanta en {d}.",
+    "{D} es donde está.",
 ]
 
 
@@ -419,13 +419,11 @@ def place_paragraphs(
     if not places:
         return []
     key = key or places[0].name.en  # with no settlement given, its first place tells it apart
-    if current() < FRAMED_FROM:
-        start = FIRST_OPENINGS[sum(map(ord, places[0].name.en)) % len(FIRST_OPENINGS)]
-    else:  # the first opening is the first of the settlement's order that may begin the section
-        frames, slot = _opening_frames(places[0], language)
-        start = 0
-        while framed(frames, start, f"{key}/{slot}") in NOT_FIRST:
-            start += 1
+    # the first opening is the first of the settlement's order that may begin the section
+    frames, slot = _opening_frames(places[0], language)
+    start = 0
+    while framed(frames, start, f"{key}/{slot}") in NOT_FIRST:
+        start += 1
     return [place_paragraph(p, start + i, language, districts, key) for i, p in enumerate(places)]
 
 
@@ -435,52 +433,52 @@ STAND_EN = [
     "Here stands {P}.",
     "{P} is found here.",
     "You will find {P} here.",
-    added(9, "{P} is here."),
-    added(9, "{P} sits here."),
-    added(9, "In this district stands {P}."),
-    added(9, "{P} can be found here."),
-    added(9, "Here you will come upon {P}."),
-    added(9, "Here is where {P} stands."),
-    added(9, "Here one finds {P}."),
-    added(9, "The district holds {P}."),
+    "{P} is here.",
+    "{P} sits here.",
+    "In this district stands {P}.",
+    "{P} can be found here.",
+    "Here you will come upon {P}.",
+    "Here is where {P} stands.",
+    "Here one finds {P}.",
+    "The district holds {P}.",
 ]
 ALSO_EN = [
     "{P} also stands here.",
     "In the same district stands {P}.",
     "{P} is here too.",
-    added(9, "Close by stands {P}."),
-    added(9, "{P} is also found here."),
-    added(9, "Here as well is {P}."),
-    added(9, "The same district holds {P} as well."),
-    added(9, "Not far off is {P}."),
-    added(9, "Another place here is {P}."),
-    added(9, "You will also find {P} here."),
+    "Close by stands {P}.",
+    "{P} is also found here.",
+    "Here as well is {P}.",
+    "The same district holds {P} as well.",
+    "Not far off is {P}.",
+    "Another place here is {P}.",
+    "You will also find {P} here.",
 ]
 STAND_ES = [
     "{P} se alza aquí.",
     "Aquí se encuentra {P}.",
     "Aquí está {P}.",
     "En este distrito se encuentra {P}.",
-    added(9, "{P} está aquí."),
-    added(9, "{P} queda aquí."),
-    added(9, "En este distrito se alza {P}."),
-    added(9, "{P} se halla aquí."),
-    added(9, "Aquí puede verse {P}."),
-    added(9, "Aquí es donde está {P}."),
-    added(9, "Aquí se halla {P}."),
-    added(9, "El distrito acoge {P}."),
+    "{P} está aquí.",
+    "{P} queda aquí.",
+    "En este distrito se alza {P}.",
+    "{P} se halla aquí.",
+    "Aquí puede verse {P}.",
+    "Aquí es donde está {P}.",
+    "Aquí se halla {P}.",
+    "El distrito acoge {P}.",
 ]
 ALSO_ES = [
     "También se alza aquí {P}.",
     "En el mismo distrito está {P}.",
     "Aquí está también {P}.",
-    added(9, "Cerca se alza {P}."),
-    added(9, "{P} se halla también aquí."),
-    added(9, "También aquí está {P}."),
-    added(9, "El mismo distrito acoge también {P}."),
-    added(9, "No lejos de allí está {P}."),
-    added(9, "Otro sitio de este distrito es {P}."),
-    added(9, "Aquí también encontrarás {P}."),
+    "Cerca se alza {P}.",
+    "{P} se halla también aquí.",
+    "También aquí está {P}.",
+    "El mismo distrito acoge también {P}.",
+    "No lejos de allí está {P}.",
+    "Otro sitio de este distrito es {P}.",
+    "Aquí también encontrarás {P}.",
 ]
 
 

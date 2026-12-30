@@ -5,7 +5,7 @@ import random
 from collections.abc import Sequence
 from typing import Any
 
-from .content import top, visible
+from .pickers import top
 
 
 def seed_from_text(text: str) -> int:
@@ -45,7 +45,7 @@ class DiceRoller:
 
     def sample(self, pool: Sequence[Any], count: int) -> list[Any]:
         """``count`` different options of ``pool`` (at most what the content version may use)."""
-        options = visible(pool)
+        options = pool
         return self.rng.sample(options, min(count, len(options)))
 
     def roll_on(self, table: list[tuple[int, Any]], modifier: int = 0) -> Any:
@@ -59,7 +59,7 @@ class DiceRoller:
 
     def select_from_table(self, table: list[tuple[int, Any]], roll: int) -> Any:
         """Select from a lookup table based on roll result"""
-        rows = visible(table)
+        rows = table
         for threshold, value in sorted(rows, key=lambda x: x[0]):
             if roll <= threshold:
                 return value

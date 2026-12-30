@@ -17,11 +17,9 @@ remain and neighbours do not take the same shape.
 
 import hashlib
 import re
-from collections.abc import Sequence
 from dataclasses import dataclass
 
 from .city_profile import DISTRICT_TYPES
-from .content import added, current, since, visible
 from .district_lore_10 import MODERATE_10
 from .district_lore_12 import MORE_12
 from .i18n import Language, district_name
@@ -545,11 +543,11 @@ EMPTY_ES = [
     "{name} está vacío: {desc} sin un solo habitante.",
 ]
 
-# Content version 10 tells no wealth for a district of moderate wealth (see ``district_lore_10``)
+# A district of moderate wealth is told no wealth: it has its own sentences (``district_lore_10``)
 for _flavour, _pairs in MODERATE_10.items():
-    BODIES[_flavour, "Moderate"] += [added(10, pair) for pair in _pairs]
+    BODIES[_flavour, "Moderate"] = list(_pairs)
 
-# Content version 12 adds sentences to every rich and poor pool and to the moderate ones of version 10
+# More sentences for every pool
 for _key, _pairs in MORE_12.items():
     BODIES[_key] += _pairs
 
@@ -587,19 +585,9 @@ def flavour_of(district: District) -> str:
     return "mixed"
 
 
-def variants_of(key: tuple[str, str]) -> Sequence[tuple[str, str]]:
-    """The sentences of a flavour and wealth that the content version may draw; from version 10
-    a district of moderate wealth uses only the sentences that say nothing of its means."""
-    variants = visible(BODIES[key])
-    if key[1] == "Moderate" and current() >= 10:
-        return [v for v in variants if since(v) >= 10]
-    return variants
-
-
 def tells_wealth(wealth: str) -> bool:
-    """Whether the text names a wealth: always before content version 10, then only when it is
-    rich or poor."""
-    return wealth != "Moderate" or current() < 10
+    """Whether the text names a wealth: only when it is rich or poor."""
+    return wealth != "Moderate"
 
 
 def _wealth(district: District) -> str:
@@ -607,11 +595,8 @@ def _wealth(district: District) -> str:
 
 
 def _start(names: str, key: tuple[str, str], size: int) -> int:
-    """Where the sentences of a flavour and wealth start in this settlement: the first one before
-    content version 12 (so the first district of a kind always read the same sentence), and from
-    then on a stable hash of the district names, so the new sentences are read too."""
-    if current() < 12:
-        return 0
+    """Where the sentences of a flavour and wealth start in this settlement: a stable hash of the
+    district names."""
     digest = hashlib.sha256(f"{names}/{key[0]}/{key[1]}".encode()).digest()
     return int.from_bytes(digest[:8], "big") % size
 
@@ -649,7 +634,7 @@ def plan_districts(districts: list[District]) -> list[Plan]:
         empty = district.inhabitants == 0
         key = (flavour_of(district), _wealth(district))
         taken = used.setdefault(key, set())
-        variants = variants_of(key)
+        variants = BODIES[key]
         body = 0
         if not empty:
             start = _start(names, key, len(variants)) + len(taken)
@@ -663,7 +648,7 @@ def plan_districts(districts: list[District]) -> list[Plan]:
                 body=body,
                 app=i % 2,
                 tail=i % 3,
-                opening=i % len(visible(EMPTY_EN)),
+                opening=i % len(EMPTY_EN),
                 repeat=seen.get(district.name, 0),
                 empty=empty,
             )
@@ -771,11 +756,11 @@ def district_paragraph(district: District, plan: Plan, language: Language) -> st
     en = language is Language.EN
     start, mid, plural = _names(district, plan, language)
     if plan.empty:
-        template = visible(EMPTY_EN if en else EMPTY_ES)[plan.opening]
+        template = (EMPTY_EN if en else EMPTY_ES)[plan.opening]
         return template.format(name=start, mid=mid, desc=_empty_description(district, language))
     app, tail = _size_phrases(district, language, plan)
     tail = _agree(tail, plural)
-    pair = variants_of((flavour_of(district), _wealth(district)))[plan.body]
+    pair = BODIES[(flavour_of(district), _wealth(district))][plan.body]
     template = _agree(pair[0 if en else 1], plural)
     return template.format(name=start, app=app, tail=tail)
 

@@ -25,7 +25,6 @@ class Line:
     avoid: tuple[str, ...]
     en: str
     es: str
-    since: int = 1  # a later version appends with ``content.added``
 
 
 def _lines(block: str) -> tuple[Line, ...]:
@@ -430,7 +429,6 @@ _PLACES = """
 class Spot:
     line: Line
     route: str
-    since: int = 1
 
 
 PLACES = tuple(

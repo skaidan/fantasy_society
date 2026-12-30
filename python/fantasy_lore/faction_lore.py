@@ -12,11 +12,11 @@ by counting (the position of the faction, its influence), so neighbours do not r
 from collections import Counter
 from collections.abc import Sequence
 
-from .content import added, framed, framed_order, settlement_key, using_content
-from .faction_agreement import AGREEMENT_FROM_16, GRAMMARS, grammar, plural, said
+from .faction_agreement import GRAMMARS, grammar, plural, said
 from .faction_goals_10 import PHRASES_10
 from .i18n import Language, a_en, join_en, join_es
 from .models import Faction, Person, Relation, Settlement
+from .pickers import framed, framed_order, settlement_key
 from .report import Item, Items, Section
 from .society import agree
 from .world_info import using_towns_of
@@ -69,29 +69,29 @@ OPENINGS_EN = [
     "<name> is <kind>, led by <leader>, <aprof>.",
     "<leader>, <aprof>, leads <name>, <kind>.",
     "<name>, <kind>, is headed by <leader>, <aprof>.",
-    added(9, "<name> is <kind>. At its head is <leader>, <aprof>."),
-    added(9, "<leader>, <aprof>, is the head of <name>, <kind>."),
-    added(9, "<name>, <kind>, takes its lead from <leader>, <aprof>."),
-    added(9, "<name> is <kind>. Its head is <leader>, <aprof>."),
-    added(9, "<name> is <kind> run by <leader>, <aprof>."),
-    added(9, "<leader>, <aprof>, speaks for <name>, <kind>."),
-    added(9, "<name> is <kind>, and its leader is <leader>, <aprof>."),
-    added(9, "The head of <name>, <kind>, is <leader>, <aprof>."),
-    added(9, "<name> answers to <leader>, <aprof>. It is <kind>."),
+    "<name> is <kind>. At its head is <leader>, <aprof>.",
+    "<leader>, <aprof>, is the head of <name>, <kind>.",
+    "<name>, <kind>, takes its lead from <leader>, <aprof>.",
+    "<name> is <kind>. Its head is <leader>, <aprof>.",
+    "<name> is <kind> run by <leader>, <aprof>.",
+    "<leader>, <aprof>, speaks for <name>, <kind>.",
+    "<name> is <kind>, and its leader is <leader>, <aprof>.",
+    "The head of <name>, <kind>, is <leader>, <aprof>.",
+    "<name> answers to <leader>, <aprof>. It is <kind>.",
 ]
 OPENINGS_ES = [
     "<name> es <kind> que dirige <leader>, <prof>.",
     "<leader>, <prof>, dirige <name>, <kind>.",
     "Al frente de <name>, <kind>, está <leader>, <prof>.",
-    added(9, "<name> es <kind>. A su cabeza está <leader>, <prof>."),
-    added(9, "<leader>, <prof>, es quien encabeza <name>, <kind>."),
-    added(9, "<name>, <kind>, sigue la guía de <leader>, <prof>."),
-    added(9, "<name> es <kind>. Su responsable es <leader>, <prof>."),
-    added(9, "<name> es <kind> que lleva <leader>, <prof>."),
-    added(9, "<leader>, <prof>, habla en nombre de <name>, <kind>."),
-    added(9, "<name> es <kind>, y su líder es <leader>, <prof>."),
-    added(9, "La cabeza de <name>, <kind>, es <leader>, <prof>."),
-    added(9, "<name> responde ante <leader>, <prof>. Es <kind>."),
+    "<name> es <kind>. A su cabeza está <leader>, <prof>.",
+    "<leader>, <prof>, es quien encabeza <name>, <kind>.",
+    "<name>, <kind>, sigue la guía de <leader>, <prof>.",
+    "<name> es <kind>. Su responsable es <leader>, <prof>.",
+    "<name> es <kind> que lleva <leader>, <prof>.",
+    "<leader>, <prof>, habla en nombre de <name>, <kind>.",
+    "<name> es <kind>, y su líder es <leader>, <prof>.",
+    "La cabeza de <name>, <kind>, es <leader>, <prof>.",
+    "<name> responde ante <leader>, <prof>. Es <kind>.",
 ]
 STRENGTH_EN = {
     1: [
@@ -99,53 +99,53 @@ STRENGTH_EN = {
         "Its weight in the settlement is slight.",
         "Few outside its own walls give it a thought.",
         "It is among the smallest voices here.",
-        added(9, "It barely makes itself felt here."),
-        added(9, "Its voice is faint, and few turn to hear it."),
-        added(9, "Few have heard of it, and fewer take it seriously."),
-        added(9, "It counts for little in the streets."),
-        added(9, "It is easy to overlook."),
+        "It barely makes itself felt here.",
+        "Its voice is faint, and few turn to hear it.",
+        "Few have heard of it, and fewer take it seriously.",
+        "It counts for little in the streets.",
+        "It is easy to overlook.",
     ],
     2: [
         "It has little weight, though some listen to it.",
         "It is small, but it is not ignored.",
         "It is heard now and then, and seldom obeyed.",
         "Few fear it, and a few rely on it.",
-        added(9, "It has a little influence, enough to be noticed."),
-        added(9, "Some listen when it speaks, though most do not."),
-        added(9, "It is no great power, but it is not nothing."),
-        added(9, "A few doors open to it, and a few stay shut."),
-        added(9, "It makes itself heard in a small way."),
+        "It has a little influence, enough to be noticed.",
+        "Some listen when it speaks, though most do not.",
+        "It is no great power, but it is not nothing.",
+        "A few doors open to it, and a few stay shut.",
+        "It makes itself heard in a small way.",
     ],
     3: [
         "It carries some weight in the settlement.",
         "Anyone who wants to be heard here takes its opinion into account.",
         "It is neither the loudest voice nor the quietest.",
         "It has enough weight to tip a close decision.",
-        added(9, "It is one of the voices that count."),
-        added(9, "Its opinion is asked for more often than it is ignored."),
-        added(9, "It has its share of a say here."),
-        added(9, "It cannot be left out, though it does not take the lead."),
-        added(9, "It matters here without ruling here."),
+        "It is one of the voices that count.",
+        "Its opinion is asked for more often than it is ignored.",
+        "It has its share of a say here.",
+        "It cannot be left out, though it does not take the lead.",
+        "It matters here without ruling here.",
     ],
     4: [
         "Little is decided here without hearing it.",
         "It is one of the strongest voices in the settlement.",
         "It is listened to in most of the streets.",
         "Few dare to cross it openly.",
-        added(9, "Many wait to learn what it thinks before they act."),
-        added(9, "Its word reaches well beyond its own door."),
-        added(9, "It is hard to carry a point against it."),
-        added(9, "It is a force to be reckoned with in the settlement."),
+        "Many wait to learn what it thinks before they act.",
+        "Its word reaches well beyond its own door.",
+        "It is hard to carry a point against it.",
+        "It is a force to be reckoned with in the settlement.",
     ],
     5: [
         "Nothing of weight is decided here against its will.",
         "At present no voice in the settlement is louder than its own.",
         "Everyone here has to reckon with it sooner or later.",
         "It has the last word on most things that matter.",
-        added(9, "Little moves here without its leave."),
-        added(9, "Its word is close to law here."),
-        added(9, "Others here bend to it, or look for ways around its power."),
-        added(9, "It holds more sway here than anyone else."),
+        "Little moves here without its leave.",
+        "Its word is close to law here.",
+        "Others here bend to it, or look for ways around its power.",
+        "It holds more sway here than anyone else.",
     ],
 }
 STRENGTH_ES = {
@@ -154,128 +154,128 @@ STRENGTH_ES = {
         "Su peso en el lugar es escaso.",
         "Pocos fuera de sus puertas piensan en {él|ella}.",
         "Es una de las voces más pequeñas del lugar.",
-        added(9, "Apenas se hace notar en el lugar."),
-        added(9, "Su voz es débil, y pocos se vuelven a oírla."),
-        added(9, "Pocos han oído hablar de {él|ella}, y menos aún {lo|la} toman en serio."),
-        added(9, "Cuenta poco en las calles."),
-        added(9, "Es fácil no reparar en {él|ella}."),
+        "Apenas se hace notar en el lugar.",
+        "Su voz es débil, y pocos se vuelven a oírla.",
+        "Pocos han oído hablar de {él|ella}, y menos aún {lo|la} toman en serio.",
+        "Cuenta poco en las calles.",
+        "Es fácil no reparar en {él|ella}.",
     ],
     2: [
         "Tiene poco peso, aunque hay quien le hace caso.",
         "Es {pequeño|pequeña}, pero no pasa {inadvertido|inadvertida}.",
         "Se {le|la} oye de vez en cuando y pocas veces se {le|la} obedece.",
         "Pocos {lo|la} temen, y unos cuantos cuentan con {él|ella}.",
-        added(9, "Tiene algo de influencia, lo bastante para hacerse notar."),
-        added(9, "Algunos escuchan cuando habla, aunque la mayoría no."),
-        added(9, "No es un gran poder, pero tampoco es nada."),
-        added(9, "Se le abren algunas puertas, y otras siguen cerradas."),
-        added(9, "Se hace oír, aunque sin alzar mucho la voz."),
+        "Tiene algo de influencia, lo bastante para hacerse notar.",
+        "Algunos escuchan cuando habla, aunque la mayoría no.",
+        "No es un gran poder, pero tampoco es nada.",
+        "Se le abren algunas puertas, y otras siguen cerradas.",
+        "Se hace oír, aunque sin alzar mucho la voz.",
     ],
     3: [
         "Tiene su peso en el lugar.",
         "Quien quiere hacerse oír aquí suele tener en cuenta su opinión.",
         "No es la voz más fuerte ni la más débil.",
         "Pesa lo bastante para inclinar una decisión reñida.",
-        added(9, "Es una de las voces que cuentan."),
-        added(9, "Se pide su opinión más a menudo de lo que se la ignora."),
-        added(9, "Tiene su parte de voz en el lugar."),
-        added(9, "No se le puede dejar fuera, aunque no lleve la voz cantante."),
-        added(9, "Importa en el lugar sin llegar a mandar."),
+        "Es una de las voces que cuentan.",
+        "Se pide su opinión más a menudo de lo que se la ignora.",
+        "Tiene su parte de voz en el lugar.",
+        "No se le puede dejar fuera, aunque no lleve la voz cantante.",
+        "Importa en el lugar sin llegar a mandar.",
     ],
     4: [
         "Aquí se decide poco sin escuchar su opinión.",
         "Es una de las voces más fuertes del lugar.",
         "Se {le|la} escucha en casi todas las calles.",
         "Pocos se atreven a plantarle cara.",
-        added(9, "Muchos esperan a saber qué opina antes de actuar."),
-        added(9, "Su palabra llega bastante más lejos que su puerta."),
-        added(9, "Es difícil sacar adelante algo en su contra."),
-        added(9, "Es una fuerza con la que hay que contar en el lugar."),
+        "Muchos esperan a saber qué opina antes de actuar.",
+        "Su palabra llega bastante más lejos que su puerta.",
+        "Es difícil sacar adelante algo en su contra.",
+        "Es una fuerza con la que hay que contar en el lugar.",
     ],
     5: [
         "Nada importante se decide aquí contra su voluntad.",
         "Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya.",
         "Todo el mundo tiene que contar con {él|ella} tarde o temprano.",
         "Tiene la última palabra en casi todo lo que importa.",
-        added(9, "Aquí poco se mueve sin su permiso."),
-        added(9, "Su palabra es casi ley aquí."),
-        added(9, "Los demás se pliegan a su voluntad o buscan cómo rodear su poder."),
-        added(9, "Tiene más peso aquí que nadie."),
+        "Aquí poco se mueve sin su permiso.",
+        "Su palabra es casi ley aquí.",
+        "Los demás se pliegan a su voluntad o buscan cómo rodear su poder.",
+        "Tiene más peso aquí que nadie.",
     ],
 }
 GOAL_EN = [
     "It wants to <goal>.",
     "Its declared aim is to <goal>.",
     "For now it is working to <goal>.",
-    added(9, "Its aim is to <goal>."),
-    added(9, "It has set itself to <goal>."),
-    added(9, "Its people are working to <goal>."),
-    added(9, "What it wants is to <goal>."),
-    added(9, "It intends to <goal>."),
-    added(9, "Its stated purpose is to <goal>."),
-    added(9, "It hopes to <goal>."),
-    added(9, "It makes no secret of wanting to <goal>."),
-    added(9, "In the open, it is trying to <goal>."),
-    added(9, "These days it is busy trying to <goal>."),
+    "Its aim is to <goal>.",
+    "It has set itself to <goal>.",
+    "Its people are working to <goal>.",
+    "What it wants is to <goal>.",
+    "It intends to <goal>.",
+    "Its stated purpose is to <goal>.",
+    "It hopes to <goal>.",
+    "It makes no secret of wanting to <goal>.",
+    "In the open, it is trying to <goal>.",
+    "These days it is busy trying to <goal>.",
 ]
 GOAL_ES = [
     "Quiere <goal>.",
     "Su objetivo declarado es <goal>.",
     "Por ahora trabaja para <goal>.",
-    added(9, "Su meta es <goal>."),
-    added(9, "Se ha propuesto <goal>."),
-    added(9, "Los suyos trabajan para <goal>."),
-    added(9, "Lo que busca es <goal>."),
-    added(9, "Pretende <goal>."),
-    added(9, "Su propósito declarado es <goal>."),
-    added(9, "Espera <goal>."),
-    added(9, "No oculta que quiere <goal>."),
-    added(9, "A las claras, intenta <goal>."),
-    added(9, "Estos días se afana en <goal>."),
+    "Su meta es <goal>.",
+    "Se ha propuesto <goal>.",
+    "Los suyos trabajan para <goal>.",
+    "Lo que busca es <goal>.",
+    "Pretende <goal>.",
+    "Su propósito declarado es <goal>.",
+    "Espera <goal>.",
+    "No oculta que quiere <goal>.",
+    "A las claras, intenta <goal>.",
+    "Estos días se afana en <goal>.",
 ]
 MEMBERS_EN = [
     "Among its people are <list>.",
     "It counts <list> among its members.",
-    added(9, "Its ranks include <list>."),
-    added(9, "Its members include <list>."),
-    added(9, "<list> are among its members."),
-    added(9, "Also in its ranks are <list>."),
-    added(9, "It can count on <list>."),
-    added(9, "It has <list> among its own."),
-    added(9, "It numbers <list> among its people."),
+    "Its ranks include <list>.",
+    "Its members include <list>.",
+    "<list> are among its members.",
+    "Also in its ranks are <list>.",
+    "It can count on <list>.",
+    "It has <list> among its own.",
+    "It numbers <list> among its people.",
 ]
 MEMBERS_ONE_EN = [
     "<list> is one of its people.",
     "It counts <list> among its members.",
-    added(9, "Its ranks include <list>."),
-    added(9, "Its members include <list>."),
-    added(9, "<list> is among its members."),
-    added(9, "Also in its ranks is <list>."),
-    added(9, "It can count on <list>."),
-    added(9, "It has <list> among its own."),
-    added(9, "It numbers <list> among its people."),
+    "Its ranks include <list>.",
+    "Its members include <list>.",
+    "<list> is among its members.",
+    "Also in its ranks is <list>.",
+    "It can count on <list>.",
+    "It has <list> among its own.",
+    "It numbers <list> among its people.",
 ]
 MEMBERS_ES = [
     "Entre los suyos están <list>.",
     "Cuenta con <list> entre sus miembros.",
-    added(9, "Entre sus filas se cuentan <list>."),
-    added(9, "Entre sus miembros están <list>."),
-    added(9, "<list> están entre sus miembros."),
-    added(9, "También figuran en sus filas <list>."),
-    added(9, "Puede contar con <list>."),
-    added(9, "Tiene entre los suyos a <list>."),
-    added(9, "Cuenta a <list> entre los suyos."),
+    "Entre sus filas se cuentan <list>.",
+    "Entre sus miembros están <list>.",
+    "<list> están entre sus miembros.",
+    "También figuran en sus filas <list>.",
+    "Puede contar con <list>.",
+    "Tiene entre los suyos a <list>.",
+    "Cuenta a <list> entre los suyos.",
 ]
 MEMBERS_ONE_ES = [
     "Entre los suyos está <list>.",
     "Cuenta con <list> entre sus miembros.",
-    added(9, "Entre sus filas se cuenta <list>."),
-    added(9, "Entre sus miembros está <list>."),
-    added(9, "<list> está entre sus miembros."),
-    added(9, "También figura en sus filas <list>."),
-    added(9, "Puede contar con <list>."),
-    added(9, "Tiene entre los suyos a <list>."),
-    added(9, "Cuenta a <list> entre los suyos."),
+    "Entre sus filas se cuenta <list>.",
+    "Entre sus miembros está <list>.",
+    "<list> está entre sus miembros.",
+    "También figura en sus filas <list>.",
+    "Puede contar con <list>.",
+    "Tiene entre los suyos a <list>.",
+    "Cuenta a <list> entre los suyos.",
 ]
 # the order of the parts, so that neighbours differ in shape
 ORDERS = [
@@ -283,8 +283,8 @@ ORDERS = [
     ("goal", "members", "strength"),
     ("members", "goal", "strength"),
     ("goal", "strength", "members"),
-    added(9, ("strength", "members", "goal")),
-    added(9, ("members", "strength", "goal")),
+    ("strength", "members", "goal"),
+    ("members", "strength", "goal"),
 ]
 
 
@@ -365,7 +365,7 @@ def faction_paragraph(
     def agreed_es(template: str) -> str:
         """A Spanish text read for the name of the faction: its verbs and pronouns agree with it
         (the opening from content version 15, the rest of the paragraph from version 16)."""
-        with using_content(s.content), using_towns_of(s):
+        with using_towns_of(s):
             return said(template, {"f": grammar(faction.name.es)})
 
     def fill(template: str) -> str:
@@ -461,26 +461,22 @@ def factions_section(s: Settlement, language: Language) -> str:
 # -- the game master -----------------------------------------------------------------------------
 
 
-def _agrees(s: Settlement, faction: Faction, one: str, many: str) -> str:
-    """A Spanish verb of the lines of the game master: plural for a plural name, from version 15.
-    The lines are written long after the settlement was made, so the version is its own."""
-    return many if s.content >= 15 and plural(faction.name.es) else one
+def _agrees(faction: Faction, one: str, many: str) -> str:
+    """A Spanish verb of the lines of the game master: plural for a plural name."""
+    return many if plural(faction.name.es) else one
 
 
-def _acts(s: Settlement, faction: Faction) -> str:
-    return _agrees(s, faction, "actúa", "actúan")
+def _acts(faction: Faction) -> str:
+    return _agrees(faction, "actúa", "actúan")
 
 
-def _wants(s: Settlement, faction: Faction) -> str:
-    return _agrees(s, faction, "Quiere", "Quieren")
+def _wants(faction: Faction) -> str:
+    return _agrees(faction, "Quiere", "Quieren")
 
 
-def _named(s: Settlement, faction: Faction, old: str, forms: tuple[str, str, str, str]) -> str:
+def _named(faction: Faction, forms: tuple[str, str, str, str]) -> str:
     """A Spanish word of the lines of the game master that agrees with the name of the faction in
-    gender and number (``forms``: "oculto", "oculta", "ocultos", "ocultas"), from version 16;
-    before, ``old`` is used, which read every hidden faction as feminine."""
-    if s.content < AGREEMENT_FROM_16:
-        return old
+    gender and number (``forms``: "oculto", "oculta", "ocultos", "ocultas")."""
     return forms[GRAMMARS.index(grammar(faction.name.es))]
 
 
@@ -497,7 +493,7 @@ def factions_master(s: Settlement, language: Language) -> str:
         if f.public:
             line = (
                 f"- {f.name.get(language)}: "
-                + (f"works by {method}" if en else f"{_acts(s, f)} {method}")
+                + (f"works by {method}" if en else f"{_acts(f)} {method}")
                 + "."
                 + (f" Influence {f.influence} of 5." if en else f" Influencia {f.influence} de 5.")
             )
@@ -515,10 +511,10 @@ def factions_master(s: Settlement, language: Language) -> str:
                     f" Influence {f.influence} of 5."
                 )
             else:
-                hidden = _named(s, f, "oculta", ("oculto", "oculta", "ocultos", "ocultas"))
-                led = _named(s, f, "dirigida", ("dirigido", "dirigida", "dirigidos", "dirigidas"))
+                hidden = _named(f, ("oculto", "oculta", "ocultos", "ocultas"))
+                led = _named(f, ("dirigido", "dirigida", "dirigidos", "dirigidas"))
                 line = (
-                    f"- {f.name.es} ({hidden}: {kind}), {led} por {leader}{with_}. {_wants(s, f)} {goal}. {_acts(s, f).capitalize()} {method}."
+                    f"- {f.name.es} ({hidden}: {kind}), {led} por {leader}{with_}. {_wants(f)} {goal}. {_acts(f).capitalize()} {method}."
                     f" Influencia {f.influence} de 5."
                 )
         lines.append(line)

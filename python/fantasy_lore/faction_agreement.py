@@ -44,10 +44,6 @@ from collections.abc import Mapping
 
 from . import agreement_texts_15 as texts
 from . import agreement_texts_16 as texts16
-from .content import current
-
-AGREEMENT_FROM = 15
-AGREEMENT_FROM_16 = 16
 
 # "ms", "fs", "mp", "fp": gender and number, in the order of the four forms of a mark
 GRAMMARS = ("ms", "fs", "mp", "fp")
@@ -154,13 +150,10 @@ FRAMES_15 = _table(texts.FRAMES_15)
 
 
 def corrected(text: str) -> str:
-    """The Spanish ``text`` with its agreement marks, from content version 15 (else as it is).
-
-    From version 16 a text that version 15 gives may be corrected again (``AGREEMENT_16``)."""
-    if current() < AGREEMENT_FROM:
-        return text
+    """The Spanish ``text`` with its agreement marks. A text corrected by ``AGREEMENT_15`` may be
+    corrected again (``AGREEMENT_16``)."""
     text = _corrected_15(text)
-    return AGREEMENT_16.get(text, text) if current() >= AGREEMENT_FROM_16 else text
+    return AGREEMENT_16.get(text, text)
 
 
 def _corrected_15(text: str) -> str:
@@ -175,7 +168,7 @@ def _corrected_15(text: str) -> str:
 
 
 def said(text: str, grammars: Mapping[str, str]) -> str:
-    """A Spanish text of an option, corrected for the version in use and read for the factions."""
+    """A Spanish text of an option, corrected and read for the factions."""
     return agreed(corrected(text), grammars)
 
 

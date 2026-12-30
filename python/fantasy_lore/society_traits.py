@@ -11,7 +11,7 @@ The options after the lists of version 1 (``society_traits_2``) were added in co
 
 from . import society_traits_2 as more
 from . import society_traits_3 as more3
-from .content import added_pairs
+from .lore_blocks import pairs
 
 TRAITS: list[tuple[str, str]] = [
     (
@@ -376,7 +376,7 @@ ROLE_TRAITS: dict[str, list[tuple[str, str]]] = {
 }
 
 # Content version 2 (append only: nothing above this line may change)
-TRAITS += added_pairs(2, more.GENERAL)
+TRAITS += pairs(more.GENERAL)
 for _tag, _block in (
     ("ruler", more.RULER),
     ("guard", more.GUARD),
@@ -385,10 +385,10 @@ for _tag, _block in (
     ("healer", more.HEALER),
     ("soldier", more.SOLDIER),
 ):
-    ROLE_TRAITS[_tag] += added_pairs(2, _block)
+    ROLE_TRAITS[_tag] += pairs(_block)
 
 # Content version 3 (append only: nothing above this line may change)
-TRAITS += added_pairs(3, more3.GENERAL)
+TRAITS += pairs(more3.GENERAL)
 for _tag, _block in (
     ("ruler", more3.RULER),
     ("guard", more3.GUARD),
@@ -397,4 +397,4 @@ for _tag, _block in (
     ("healer", more3.HEALER),
     ("soldier", more3.SOLDIER),
 ):
-    ROLE_TRAITS[_tag] += added_pairs(3, _block)
+    ROLE_TRAITS[_tag] += pairs(_block)

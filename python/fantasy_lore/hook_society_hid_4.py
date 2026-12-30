@@ -10,7 +10,6 @@ from .hook_society_blocks import Text, block
 HIDDEN: dict[str, list[Text]] = {}
 
 HIDDEN["criminal"] = block(
-    4,
     """
 Three doors in the poorest lane were painted black overnight, and nobody saw who did it. || Tres puertas del callejón más pobre amanecieron pintadas de negro, y nadie vio quién lo hizo. || It marks houses under its protection, or under its threat, and the neighbours cannot tell which. Painting the doors again in another colour would confuse the band for a week. || Marca las casas que están bajo su protección, o bajo su amenaza, y los vecinos no saben cuál de las dos. Quien vuelva a pintar las puertas de otro color confundirá a la banda durante una semana.
 A grocer found a small bag of coins in the flour barrel, with no note. || Un tendero encontró una bolsita de monedas en el barril de harina, sin nota alguna. || It is payment in advance for a favour that will be asked later. The grocer is already part of its network and does not know it. If the coins are spent, the favour is owed. || Es un pago por adelantado de un favor que se pedirá más tarde. El tendero ya forma parte de su red y no lo sabe. Si gasta las monedas, el favor queda debido.

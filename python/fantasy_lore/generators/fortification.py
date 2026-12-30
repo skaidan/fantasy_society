@@ -1,6 +1,5 @@
 """Generate a Fortification settlement."""
 
-from ..content import visible
 from ..i18n import Language, join_en, join_es, lower_first, translate
 from ..models import Entry, FortificationDetails, SettlementType
 from ..prose_en import (
@@ -124,7 +123,7 @@ class FortificationGenerator(SettlementGenerator):
     def _places(self) -> None:
         """Fortification Features"""
         # Military facilities
-        self.details.military_features = list(visible(FORTIFICATION_MILITARY_FEATURES))
+        self.details.military_features = list(FORTIFICATION_MILITARY_FEATURES)
 
         # Support facilities
         self.details.support_features = self.roller.sample(
@@ -138,7 +137,7 @@ class FortificationGenerator(SettlementGenerator):
         self.settlement.shops = self.roller.sample(FORTIFICATION_SHOPS, self.roller.roll(3))
 
         # Worship
-        self.settlement.worship_places = list(visible(FORTIFICATION_WORSHIP_PLACES))
+        self.settlement.worship_places = list(FORTIFICATION_WORSHIP_PLACES)
 
     def _lore(self, language: Language) -> str:
         """The narrative in English or Spanish; its sections are told in prose, not as lists"""

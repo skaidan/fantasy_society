@@ -77,7 +77,6 @@ SURNAMES: tuple[str, ...] = (
 # their own, and ``pool_for`` gives the pool a version sees: the tuples above (version 1, never
 # changed) and, from version 14 on, these after them. Each name here is at least two letters away
 # from every other given name and surname, old or new (a test checks it).
-NAMES_FROM = 14
 
 FEMININE_14: tuple[str, ...] = (
     "Abrelle", "Abrisse", "Aldrine", "Ambrina", "Ardessa", "Ardeva", "Arlisa", "Atrenne", "Banella",
@@ -176,12 +175,6 @@ SURNAMES_14: tuple[str, ...] = (
     "Yenmark", "Yennor", "Yensel", "Yorgate", "Zandorn", "Zandovik", "Zanvard", "Zelvanik",
     "Zilberg", "Zildar", "Zillag", "Zilvard", "Zordell", "Zormier", "Zorvandel",
 )  # fmt: skip
-
-
-def pool_for(old: tuple[str, ...], new: tuple[str, ...], version: int) -> tuple[str, ...]:
-    """The names that content ``version`` may draw from: ``old`` (version 1) and, from version
-    14, ``new`` after it. Below 14 it is ``old`` itself, so every earlier draw is as it was."""
-    return old if version < NAMES_FROM else old + new
 
 
 # Substrings a name must never contain: coarse or ridiculous in Spanish or English

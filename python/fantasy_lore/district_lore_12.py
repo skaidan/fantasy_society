@@ -10,7 +10,7 @@ of ``district_lore`` as options of version 12, so versions 1 to 11 draw exactly 
 One block a pool: ``[flavour Rich]``, ``[flavour Poor]`` or ``[flavour moderate10]``.
 """
 
-from .content import added_pairs
+from .lore_blocks import pairs
 
 TEXT = """
 [noble Rich]
@@ -315,7 +315,7 @@ def _blocks() -> dict[tuple[str, str], list[tuple[str, str]]]:
         head, _, body = chunk.partition("]")
         flavour, _, wealth = head.partition(" ")
         key = (flavour, "Moderate" if wealth == "moderate10" else wealth)
-        found[key] = added_pairs(12, body)
+        found[key] = pairs(body)
     return found
 
 

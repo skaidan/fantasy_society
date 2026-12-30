@@ -17,8 +17,6 @@ from pathlib import Path
 
 from .city_profile import CityProfile, ProfileError, parse_city_profile, read_city_profile
 from .cli import main
-from .content import ContentVersionError, check_content, latest
-from .content_labels import LABELS
 from .enclave import EnclaveGenerator
 from .export import settlement_tree
 from .i18n import Language
@@ -38,36 +36,18 @@ class RenderError(ValueError):
     """The profile or the options were refused; the message is the command line's."""
 
 
-def content_versions() -> str:
-    """The content versions the page offers, as JSON: the latest number and, for each version
-    from 1 to the latest, what it added in English and in Spanish (``content_labels``)."""
-    return json.dumps(
-        {
-            "latest": latest(),
-            "versions": [
-                {"version": number, "en": LABELS[number][0], "es": LABELS[number][1]}
-                for number in range(1, latest() + 1)
-            ],
-        },
-        ensure_ascii=False,
-    )
-
-
 def render(
     profile_json: str,
     fmt: str,
     lang: str,
     players: bool = False,
     coherent: bool = False,
-    content: int | str | None = None,
 ) -> str:
     """The settlement of a city profile, formatted like ``fantasy-lore generate --profile -``.
 
     ``fmt`` is one of the CLI formats (``html``, ``markdown``, ``json`` ...) and ``lang`` is
     ``en``, ``es`` or ``both``. The text ends with a newline, as the command's output does.
-    ``players``, ``coherent`` and ``content`` are the command's ``--players``, ``--coherent`` and
-    ``--content`` (``None``: the latest version); a version that does not exist is refused with
-    the command's message.
+    ``players`` and ``coherent`` are the command's ``--players`` and ``--coherent``.
     Raises ``RenderError`` with the command's error message when it fails.
     """
     argv = ["generate", "--profile", "-", "--format", fmt, "--lang", lang]
@@ -75,8 +55,6 @@ def render(
         argv.append("--players")
     if coherent:
         argv.append("--coherent")
-    if content is not None:
-        argv += ["--content", str(content)]
     stdin = io.TextIOWrapper(io.BytesIO(profile_json.encode("utf-8")), encoding="utf-8")
     stdout = io.StringIO()
     stderr = io.StringIO()
@@ -114,7 +92,6 @@ def export_files(
     lang: str,
     players: bool = False,
     coherent: bool = False,
-    content: int | str | None = None,
 ) -> str:
     """The files of ``fantasy-lore generate --profile - --format obsidian|foundry --output DIR``,
     as JSON ``{relative path: text}`` (what ``export.settlement_tree`` gives, which the command
@@ -126,14 +103,9 @@ def export_files(
     languages = _languages(lang)
     try:
         profile = read_city_profile(profile_json, "the profile")
-        number = check_content(None if content is None else int(content))
-        settlement = EnclaveGenerator().generate_settlement(
-            profile=profile, coherent=coherent, content=number
-        )
-    except (ProfileError, ContentVersionError) as exc:
-        raise RenderError(
-            f"invalid city profile: {exc}" if isinstance(exc, ProfileError) else str(exc)
-        ) from exc
+        settlement = EnclaveGenerator().generate_settlement(profile=profile, coherent=coherent)
+    except ProfileError as exc:
+        raise RenderError(f"invalid city profile: {exc}") from exc
     return _files_json(settlement_tree(settlement, fmt, languages, players=players))
 
 
@@ -198,7 +170,6 @@ def render_world(
     lang: str,
     players: bool = False,
     coherent: bool = False,
-    content: int | str | None = None,
     state: str | None = None,
 ) -> str:
     """The page of one burg of the loaded world, as ``fantasy-lore world`` writes it.
@@ -225,9 +196,8 @@ def render_world(
             state=state,
             players=players,
             coherent=coherent,
-            content=None if content is None else int(content),
         )
-    except (RunError, ContentVersionError) as exc:
+    except RunError as exc:
         raise RenderError(str(exc)) from exc
 
 
@@ -237,7 +207,6 @@ def export_world_files(
     lang: str,
     players: bool = False,
     coherent: bool = False,
-    content: int | str | None = None,
     state: str | None = None,
 ) -> str:
     """The notes of one burg of the loaded world, as JSON ``{relative path: text}``.
@@ -259,9 +228,8 @@ def export_world_files(
             language=languages[0],
             state=state,
             coherent=coherent,
-            content=None if content is None else int(content),
         )
-    except (RunError, ContentVersionError) as exc:
+    except RunError as exc:
         raise RenderError(str(exc)) from exc
     return _files_json(settlement_tree(settlement, fmt, languages, players=players))
 
@@ -288,7 +256,6 @@ def start_world_export(
     lang: str,
     players: bool = False,
     coherent: bool = False,
-    content: int | str | None = None,
     state: str | None = None,
 ) -> None:
     """Begin the export of the loaded world, as ``fantasy-lore world DIR --format F`` does.
@@ -315,10 +282,9 @@ def start_world_export(
             state=state,
             players=players,
             coherent=coherent,
-            content=None if content is None else int(content),
             say=lambda line: job.messages.append(line) if line.startswith("Error:") else None,
         )
-    except (RunError, ContentVersionError) as exc:
+    except RunError as exc:
         raise RenderError(str(exc)) from exc
     _job = job
 

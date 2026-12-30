@@ -15,7 +15,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 
-from .content import PROFESSIONS_FROM, added, stable_pick, visible
+from .pickers import stable_pick
 from .society_roles import KEEPERS, LAW, LEADERSHIP, WORSHIP, Prof, p, p2
 
 
@@ -23,11 +23,11 @@ def alternative(today: Prof, alts: Sequence[Prof], key: str) -> Prof:
     """The profession of a person: ``today`` (the one of every older version) or, from content
     version 11, one of ``alts``, by a stable hash of ``key`` (the settlement, the slot and the
     person). Older versions see no alternative, so they always get ``today``."""
-    return stable_pick([today, *visible(alts)], key)
+    return stable_pick([today, *alts], key)
 
 
 def _new(*profs: Prof) -> tuple[Prof, ...]:
-    return tuple(added(PROFESSIONS_FROM, x) for x in profs)
+    return tuple(x for x in profs)
 
 
 # -- keepers of the shops, services and places of notable places --------------------------------

@@ -16,8 +16,8 @@ labels, ``BUILDING_NAMES``, the words of ``name_meaning`` and ``world_lore.facti
 
 from __future__ import annotations
 
-from .content import added, stable_pick, visible
 from .i18n import Language
+from .pickers import stable_pick
 
 TEXT = """
 [world_lore:_state_sentence:1]
@@ -332,7 +332,7 @@ def _load() -> dict[str, list[tuple[str, str]]]:
         pairs = []
         for number, line in enumerate(lines[1:]):
             en, es = (part.strip() for part in line.removeprefix("= ").split(" || "))
-            pairs.append((en, es) if number == 0 else added(12, (en, es)))
+            pairs.append((en, es) if number == 0 else (en, es))
         options[slot] = pairs
     return options
 
@@ -342,7 +342,7 @@ OPTIONS = _load()
 
 def say(slot: str, key: str, language: Language, **fields: object) -> str:
     """The wording of ``slot`` for the settlement ``key`` in ``language``, its slots filled."""
-    options = visible(OPTIONS[slot])
+    options = OPTIONS[slot]
     pair = stable_pick(options, f"{key}/{slot}")
     return pair[0 if language is Language.EN else 1].format(**fields)
 

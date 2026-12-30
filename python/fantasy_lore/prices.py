@@ -15,11 +15,11 @@ from dataclasses import dataclass, field
 
 from . import coins as cn
 from .coins import currency_of, nice, rate_line, show_both
-from .content import stable_pick
 from .festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
 from .i18n import Language, LocalizedText, district_name, upper_first
 from .map_rules import lacks
 from .models import Currency, District, Market, Price, Prices, Settlement, SettlementType
+from .pickers import stable_pick
 from .price_items import (
     DEFAULT_SELLS,
     GROUP_NAMES,
@@ -34,8 +34,6 @@ from .price_items import (
 )
 from .report import Fields, Items, Section
 from .report import Item as ReportItem
-
-FROM = 20  # the first content version with prices and market days
 
 HEADING = {Language.EN: "PRICES AND MARKET", Language.ES: "PRECIOS Y MERCADO"}
 LABELS = {

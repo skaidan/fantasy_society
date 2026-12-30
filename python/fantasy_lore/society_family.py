@@ -9,7 +9,6 @@ import random
 from dataclasses import dataclass
 
 from . import district_lore
-from .content import added, current, visible
 from .i18n import LocalizedText
 from .map_rules import noble_denied
 from .models import District, FamilyMember, Settlement
@@ -20,7 +19,6 @@ from .society_names import (
     MASCULINE_14,
     SURNAMES,
     SURNAMES_14,
-    pool_for,
 )
 
 MAX_MEMBERS = 6
@@ -70,9 +68,7 @@ class NamePool:
         self.full: set[str] = set()
 
     def _pick(self, kind: str, pool: tuple[str, ...], more: tuple[str, ...]) -> str:
-        # ``pool`` is the names of version 1 and ``more`` those of version 14, which a settlement
-        # of an earlier version does not see (``society_names.pool_for``)
-        source = visible(pool_for(pool, more, current()))
+        source = pool + more
         fresh = [n for n in source if n not in self.used[kind]]
         if not fresh:
             self.used[kind].clear()
@@ -108,7 +104,7 @@ ALONE_REASONS: list[tuple[int, str, LocalizedText]] = [
 # Content version 7: more reasons, so that a head who lives alone is not explained the same way in
 # every settlement. A reason that speaks of a spouse or children asks for an age of 34 or more.
 ALONE_REASONS += [
-    added(7, reason)
+    reason
     for reason in [
         (18, "any", LocalizedText("moved out of a crowded house as soon as {he|she} could", "se fue de una casa abarrotada en cuanto pudo")),
         (20, "any", LocalizedText("lives alone because {he|she} snores like a bellows and knows it", "vive {solo|sola} porque ronca como un fuelle y lo sabe")),
@@ -142,7 +138,7 @@ def alone_reason(age: int, worship: bool, rng: random.Random) -> LocalizedText:
     """A reason for living alone that reads naturally at this age (gender marks unresolved)."""
     options = [
         r
-        for min_age, kind, r in visible(ALONE_REASONS)
+        for min_age, kind, r in ALONE_REASONS
         if age >= min_age and kind in ("any", "worship" if worship else "any")
     ]
     return rng.choice(options)

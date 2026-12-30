@@ -4,7 +4,7 @@ The same kind of list as ``society_wants_2``: one option a line, English and Spa
 `` || ``, an infinitive phrase read after "wants to", with ``{he|she}`` marks for the gender of
 the person; nothing about the family or the place, nothing that reads or writes, and the words
 that other code reads keep their markers (``relation_render.FORBIDDEN``). ``society_wants``
-appends them with ``added_pairs(3, ...)``; ``tests/test_society_more.py`` holds them to the rules.
+appends them with ``pairs(...)``; ``tests/test_society_more.py`` holds them to the rules.
 """
 
 WANTS = """

@@ -8,7 +8,7 @@ and the humbler jobs, each in both genders and both languages. Everything draws 
 
 import random
 
-from .content import PROFESSIONS_FROM, added, stable_pick, visible
+from .pickers import stable_pick
 from .society_roles import Prof, p, p2
 
 LABOURER = p2("labourer", "labourer", "peón", "peona")
@@ -30,11 +30,11 @@ WorkPool = list[tuple[Prof, int]]
 
 def _w(prof: Prof, weight: int) -> tuple[Prof, int]:
     """A job of the pools that content version 11 added, with its weight."""
-    return added(PROFESSIONS_FROM, (prof, weight))
+    return (prof, weight)
 
 
 def _c(prof: Prof) -> Prof:
-    return added(PROFESSIONS_FROM, prof)
+    return prof
 
 
 # Work of the place, by the label of the location
@@ -325,35 +325,35 @@ _MORE_COMMON: WorkPool = [
 
 def pool_for(standing: str, location: str, specialty: str) -> WorkPool:
     """The jobs a household of ``standing`` has, with their weights."""
-    local = visible(BY_LOCATION.get(location, [(FARMER, 4)]))
+    local = BY_LOCATION.get(location, [(FARMER, 4)])
     special = BY_SPECIALTY.get(specialty)
-    extra = visible(_MORE_SPECIALTY.get(specialty, []))
+    extra = _MORE_SPECIALTY.get(specialty, [])
     if standing == "noble":
-        return [(LANDOWNER, 1), *visible(_MORE_NOBLE)]
+        return [(LANDOWNER, 1), *_MORE_NOBLE]
     if standing == "merchant":
-        return [(MERCHANT, 6), (PEDDLER, 2), (GRAIN_DEALER, 2), *visible(_MORE_MERCHANT)]
+        return [(MERCHANT, 6), (PEDDLER, 2), (GRAIN_DEALER, 2), *_MORE_MERCHANT]
     if standing == "craft":
         bonus = 3 if specialty == "Crafting" else 1
-        crafts: WorkPool = [(c, bonus) for c in visible(CRAFTS)]
+        crafts: WorkPool = [(c, bonus) for c in CRAFTS]
         return crafts + [(special, 2), *extra] if special is not None else crafts
     if standing == "poor":
         return (
             [(LABOURER, 5), (FARM_HAND, 5), (SERVANT, 3), (FORAGER, 2)]
             + [(w, 1) for w, _ in local]
-            + list(visible(_MORE_POOR))
+            + list(_MORE_POOR)
         )
     pool: WorkPool = [(FARMER, 6), (CARTER, 1)] + [(w, n) for w, n in local]
     if special is not None:
         pool.append((special, 6))
         pool += extra
-    return pool + list(visible(_MORE_COMMON))
+    return pool + list(_MORE_COMMON)
 
 
 def youth_job(job: Prof, key: str) -> Prof:
     """The job of a young person: ``job`` (drawn with the dice of every version) or, from content
     version 11, in half of the cases one of the more jobs of the young, by a stable hash of
     ``key``; an older version has none to choose and keeps ``job``."""
-    more = visible(_MORE_YOUTH)
+    more = _MORE_YOUTH
     if not more:
         return job
     return stable_pick([job] * len(more) + list(more), key)

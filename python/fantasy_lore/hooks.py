@@ -12,7 +12,6 @@ lore without that section (``lore_text(..., players=True)``).
 
 import hashlib
 
-from .content import since, visible
 from .dice import derived_rng
 from .faction_lore import master_blocks
 from .festivals import HOOKS_NOTE, festivals_master
@@ -33,11 +32,7 @@ from .society_lore import secrets_section
 from .trade import SECRET_NOTE, trade_master
 from .world_sheet_lore import NOTES_NOTE, world_notes_block
 
-# Every template of an older version comes before the ones a later version adds (a stable sort, so
-# the order inside a version is the order of the modules): what a version sees is a prefix
-CATALOG: tuple[HookTemplate, ...] = tuple(
-    sorted((*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY), key=since)
-)
+CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
 
 # Hooks per settlement
 HOOK_COUNT = {
@@ -92,9 +87,7 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
     """
     rng = derived_rng(settlement.seed or 0, "hooks")
     available: list[tuple[HookTemplate, list[str]]] = []
-    for template in sorted(
-        visible(CATALOG), key=lambda t: _order(settlement.settlement_type, t.key)
-    ):
+    for template in sorted(CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)):
         sources = template.matched_sources(settlement)
         if sources is not None:
             available.append((template, sources))
@@ -152,7 +145,7 @@ def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list
 
     found = []
     for template in sorted(
-        visible(SOCIETY_CATALOG), key=lambda t: _order(settlement.settlement_type, t.key)
+        SOCIETY_CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)
     ):
         if settlement.settlement_type not in template.types or set(template.topics) & topics:
             continue

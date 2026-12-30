@@ -1,8 +1,8 @@
 """Generate a City settlement with districts."""
 
-from ..content import settlement_key
 from ..i18n import Language
 from ..models import CityDetails, District, Entry, SettlementType
+from ..pickers import settlement_key
 from ..places import districts_with_places
 from ..tables import (
     CITY_AGE,

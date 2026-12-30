@@ -9,7 +9,6 @@ ROLES: dict[str, list[Text]] = {}
 JOINS: dict[str, list[Text]] = {}
 
 ROLES["ruler"] = block(
-    4,
     """
 A room of <a>'s house has been closed to the household, and the servants were told to forget it was ever there. || Han cerrado a la servidumbre una habitación de la casa de <a>, y les han dicho que olviden que existió. || The room holds what <a> needs to carry out a plan: papers, a map, a few things that would be misread. The door is the least of the precautions. A servant who found another way in would learn the whole of it. || En la habitación está lo que <a> necesita para llevar a cabo un plan: papeles, un mapa, algunas cosas que se malinterpretarían. La puerta es la menor de las precauciones. Un criado que encontrara otro modo de entrar se enteraría de todo.
 <a> has been seen at dawn walking the edge of the settlement, counting something under {his|her} breath. || Han visto a <a> al amanecer recorrer el límite del lugar, contando algo en voz baja. || <a> is counting paces for a plan to reach a private aim, which needs land that is not yet {his|hers}. The paces are accurate. A neighbour who learns what the figures mean will have a price to ask. || <a> cuenta pasos para un plan que busca lograr un propósito privado, y que necesita tierra que aún no es suya. Los pasos están bien contados. El vecino que sepa qué significan las cifras podrá pedir un precio.
@@ -25,7 +24,6 @@ Everybody says <a> has chosen a successor, though nobody knows whom. || Todos di
 )
 
 ROLES["councillor"] = block(
-    4,
     """
 <a> has stopped sitting beside an old ally at the council table. || <a> ha dejado de sentarse junto a un viejo aliado en la mesa del consejo. || The ally has not changed, but the votes ahead have: <a> has plans that nobody knows of, and the ally stands in the way. The change of seat is a signal to a third party. Whoever picks up the signal can choose a side. || El aliado no ha cambiado, pero sí las votaciones que vienen: <a> persigue un fin propio, y el aliado se interpone. El cambio de asiento es una señal para un tercero. Quien capte la señal podrá elegir bando.
 <a> proposed a trivial rule at the last meeting, and the others voted it down with unusual anger. || <a> propuso una norma menor en la última reunión, y los demás la rechazaron con una ira inusual. || The rule was a test: <a> is working to an end of {his|her} own and needed to know who would vote against anything proposed by {him|her}. The anger was the answer. The list of the angry is now in <a>'s pocket. || La norma era una prueba: <a> tiene planes que nadie conoce y necesitaba saber quién votaría en contra de cualquier propuesta suya. La ira fue la respuesta. La lista de los furiosos está ya en el bolsillo de <a>.
@@ -41,7 +39,6 @@ A wagon of provisions was left at <a>'s door by somebody who would not say whose
 )
 
 ROLES["informal_leader"] = block(
-    4,
     """
 When a dispute starts, children run to fetch <a> before anybody with a title. || Cuando empieza una disputa, los niños corren a buscar a <a> antes que a nadie con un título. || The children are right: <a> settles things better than the officials do, and has a quiet way of making each side think it won. <a> is pursuing a goal of {his|her} own, and the goodwill of the street is the means. An official who envies this would try to take it. || Los niños tienen razón: <a> resuelve las cosas mejor que los cargos oficiales, y tiene un modo discreto de hacer que cada parte crea haber ganado. <a> tiene una agenda propia, y la buena voluntad de la calle es el medio. Un cargo oficial que lo envidie intentará quitárselo.
 <a> is always the first to arrive at a funeral and the last to leave, and the families expect it. || <a> es siempre el primero en llegar a un entierro y el último en irse, y las familias lo esperan. || It is a habit of respect that has become a kind of power: every family owes <a> a quiet thank-you. <a> has plans that nobody knows of and is gathering the thanks as other people gather coins. The day it is called in will be a surprise. || Es una costumbre de respeto que se ha convertido en una forma de poder: cada familia debe a <a> un agradecimiento callado. <a> persigue un fin propio y recoge esos agradecimientos como otros recogen monedas. El día que los reclame será una sorpresa.
@@ -57,7 +54,6 @@ People bring <a> their quarrels in a basket of fruit, and the bigger the quarrel
 )
 
 ROLES["law"] = block(
-    4,
     """
 The watch has begun to knock before it enters a house, and nobody knows who gave the order. || La ronda ha empezado a llamar antes de entrar en una casa, y nadie sabe quién dio la orden. || <a> gave it, quietly, because {he|she} has an agenda of {his|her} own and a feared watch cannot. Some like the change; others think it a sign of weakness. A criminal who has noticed will use the extra moment. || Lo ordenó <a> en voz baja, porque tiene un propósito privado y una ronda temida no puede. A unos les gusta el cambio; otros lo ven como una debilidad. Un delincuente que lo haya notado aprovechará ese instante.
 <a> was seen putting a stranger on the road at night with a bag of provisions. || Vieron a <a> poner a un forastero en el camino de noche con una bolsa de provisiones. || The stranger was wanted elsewhere for something that <a> thinks unjust, and <a> is pursuing a goal of {his|her} own, so the law bends. If the stranger is caught, <a> will have to explain. A pursuer asking at the road will learn the truth. || Reclamaban al forastero en otra parte por algo que <a> juzga injusto, y <a> tiene una agenda propia, de modo que la ley se dobla. Si lo atrapan, <a> tendrá que dar explicaciones. Un perseguidor que pregunte en el camino sabrá la verdad.
@@ -73,7 +69,6 @@ The watch's logbook has a page torn out, and the clerk is nervous. || Al libro d
 )
 
 ROLES["officer"] = block(
-    4,
     """
 <a> has asked for leave three times and been refused three times, and goes out at night anyway. || <a> ha pedido permiso tres veces y se lo han negado tres veces, y aun así sale de noche. || <a> goes to meet a person who could help {him|her} to reach a private aim, and cannot be seen doing it. The missed nights are noticed. A sergeant who covers for <a> would make a friend; one who reports it, an enemy. || <a> va a ver a alguien que podría ayudar{lo|la} a lograr un propósito privado, y no pueden verlo. Se notan las noches que falta. Un sargento que lo encubra se ganará un amigo; uno que lo denuncie, un enemigo.
 The sergeant says <a> never sleeps, and the soldiers have begun to fear it. || El sargento dice que <a> nunca duerme, y los soldados han empezado a temerlo. || <a> sleeps little because {he|she} has plans that nobody knows of and is working at it every night. The soldiers' fear is a useful by-product. A soldier who found out what the work is would be in <a>'s confidence. || <a> duerme poco porque persigue un fin propio y trabaja en ello cada noche. El miedo de los soldados es un subproducto útil. Un soldado que averiguara en qué consiste el trabajo entraría en la confianza de <a>.
@@ -89,7 +84,6 @@ A box of arrows has gone missing, and <a> has not reported it. || Ha desaparecid
 )
 
 ROLES["worship"] = block(
-    4,
     """
 The offerings are heavier this season, and <a> spends them before they can be counted. || Las ofrendas son más cuantiosas esta temporada, y <a> las gasta antes de que puedan contarse. || <a> is working to an end of {his|her} own and has found that faith is easier to fund than to explain. The accounts are clean for now, because nothing is written. An auditor from outside the faith would find a lot of beneficial things and no receipts. || <a> tiene planes que nadie conoce y ha descubierto que la fe es más fácil de financiar que de explicar. Las cuentas están limpias por ahora, porque no se escribe nada. Un inspector ajeno a la fe encontraría muchas cosas buenas y ningún recibo.
 <a> has begun to preach in the open air, where the old walls cannot echo it. || <a> ha empezado a predicar al aire libre, donde los viejos muros no pueden hacer eco. || The echo carried a murmur of dissent, and <a> has a private aim. In the open the dissent is quieter but the crowd is larger. The dissenters have begun to gather at the edge. || El eco llevaba un murmullo de discrepancia, y <a> trabaja con un fin propio. Al aire libre la discrepancia suena más baja, pero la multitud es mayor. Los discrepantes han empezado a reunirse en el borde.
@@ -105,7 +99,6 @@ Visitors say <a> hears confessions more willingly from strangers than from neigh
 )
 
 ROLES["keeper"] = block(
-    4,
     """
 <a> has put up a new sign over <p>, and nobody knows who painted it. || <a> ha colgado un rótulo nuevo sobre <p>, y nadie sabe quién lo pintó. || The painter was a person of the quarter who owes <a> a favour, and the sign carries a secret mark that a few customers understand. <a> is working to an end of {his|her} own and the mark brings those customers. A rival has noticed and is looking for the key. || Lo pintó alguien del barrio que debe un favor a <a>, y el rótulo lleva una marca secreta que algunos clientes entienden. <a> tiene planes que nadie conoce y la marca atrae a esos clientes. Un rival lo ha notado y busca la clave.
 The prices at <p> have not changed in years, and <a> will not say how that is possible. || Los precios de <p> no han cambiado en años, y <a> no quiere decir cómo es posible. || A silent supplier sells to <a> below cost, in return for a place to hide something. <a> has a private aim and cannot afford to question. A day when the supplier stops would be a bad one for <p>. || Un proveedor callado vende a <a> por debajo del coste, a cambio de un sitio donde esconder algo. <a> trabaja con un fin propio y no puede permitirse preguntar. El día que el proveedor deje de venir será malo para <p>.
@@ -122,7 +115,6 @@ The oldest customer of <p> has not come in for a month, and <a> does not speak o
 
 # a leads <f>, b is the ruler; no bond between them is stored
 JOINS["leader_and_ruler"] = block(
-    4,
     """
 Messengers of <f> stop at <b>'s door at the hour when nobody is there to receive them. || Los mensajeros <f_de> llaman a la puerta de <b> a la hora en que nadie está para recibirlos. || The hour is chosen on purpose: <a>, who leads <f>, wants a message delivered but not an answer, because the aim is to <goal>. <b> reads every one and acts on none. A messenger who is stopped at the door would reveal what is being sent. || La hora está elegida a propósito: <a>, que dirige <f>, quiere que el mensaje llegue pero no una respuesta, porque el fin es <goal>. <b> lee todos y no obra con ninguno. Un mensajero detenido en la puerta revelaría lo que se envía.
 <b> was seen at the meeting place of <f>, and the street says it was a mistake. || Vieron a <b> en el lugar donde se reúne <f>, y la calle dice que fue un error. || It was no mistake: <b> was invited by <a> to hear the aim of <f>, which is to <goal>, and went to find out whether to fear it. The rumour of an error was started by <b>'s household. A second visit would be a decision. || No fue un error: <a> invitó a <b> a oír el fin de <f>, que es <goal>, y <b> fue a ver si debía temerlo. El rumor del error lo difundió la casa de <b>. Una segunda visita sería una decisión.
@@ -139,7 +131,6 @@ A letter from <f> to <b> was read aloud in the wrong house. || Una carta de <f> 
 
 # a runs the notable place <p> and belongs to <f> (or leads it); b leads <f>
 JOINS["member_place"] = block(
-    4,
     """
 The back room of <p> has been taken for the first night of every month, and nobody knows by whom. || La trastienda de <p> está reservada la primera noche de cada mes, y nadie sabe por quién. || By <f>: <a> lends the room to its meetings, which serve its aim to <goal>. The monthly night is the only one in which <p> is closed before dusk. A watcher with patience would see the faces. || Por <f>: <a> presta la sala a sus reuniones, que sirven a su propósito: <goal>. La noche mensual es la única en que <p> cierra antes del anochecer. Un vigilante con paciencia vería las caras.
 <p> has begun to serve a dish that nobody ordered, and members of <f> always eat it. || <p> ha empezado a servir un plato que nadie ha pedido, y los miembros <f_de> siempre lo comen. || The dish is a password: <a> serves it only to members, and it tells <a> who is attending. <f> does it to <goal> without asking for names. Anyone who orders the dish will be watched. || El plato es una contraseña: <a> lo sirve solo a los miembros, y así sabe quién asiste. <f> lo hace para <goal> sin pedir nombres. Quien pida el plato será vigilado.
@@ -156,7 +147,6 @@ A stranger asked at <p> for <a> by name and was told to wait for <f>. || Un fora
 
 # a and b belong to two different families and have a known relation that is not hostile
 JOINS["two_families"] = block(
-    4,
     """
 The <fam_a> and <fam_b> households have begun to buy their bread together, from the same oven. || Las casas de los <fam_a> y los <fam_b> han empezado a comprar el pan juntas, en el mismo horno. || It is a small thing that says something big: the tie between <a> and <b> has spread to the households, and the baker has seen it. If the baker is paid to say who eats what, the families lose their privacy. || Es algo pequeño que dice algo grande: el vínculo entre <a> y <b> se ha extendido a las casas, y el panadero lo ha visto. Si se le paga para que diga quién come qué, las familias perderán su intimidad.
 A <fam_a> and a <fam_b> were seen dancing at a wedding of neither family, as if it had been rehearsed. || Vieron bailar a un <fam_a> y a un <fam_b> en una boda de ninguna de las dos familias, como si lo hubieran ensayado. || The dancers were <a> and <b>, and it had been rehearsed: they use a feast to be seen together without a word being said. <reason> A song of the right sort would make them say what they usually keep quiet. || Quienes bailaban eran <a> y <b>, y sí lo habían ensayado: aprovechan una fiesta para dejarse ver ((juntos|juntas)) sin decir una palabra. <reason> Una canción adecuada haría que dijeran lo que suelen callar.

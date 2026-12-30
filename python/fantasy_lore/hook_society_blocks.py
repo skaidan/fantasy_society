@@ -8,13 +8,11 @@ blocks of ``hook_society_rel_4``, ``hook_society_roles_4``, ``hook_society_fac_4
 ``hook_society_hid_4``; ``tests/test_society_rumours_4.py`` holds every line to the rules.
 """
 
-from .content import added
-
 Text = tuple[str, str, str, str]
 
 
-def block(version: int, text: str) -> list[Text]:
-    """The variants of a block, each marked as added in ``version``."""
+def block(text: str) -> list[Text]:
+    """The variants of a block."""
     found = []
     for number, line in enumerate(text.splitlines(), 1):
         line = line.strip()
@@ -23,7 +21,7 @@ def block(version: int, text: str) -> list[Text]:
         parts = [part.strip() for part in line.split(" || ")]
         if len(parts) != 4 or not all(parts):
             raise ValueError(f"line {number} is not four texts apart by ' || ': {line[:60]!r}")
-        found.append(added(version, (parts[0], parts[1], parts[2], parts[3])))
+        found.append((parts[0], parts[1], parts[2], parts[3]))
     return found
 
 

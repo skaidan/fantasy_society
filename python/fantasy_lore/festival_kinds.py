@@ -39,8 +39,6 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from .content import added
-
 SEASONS = ("spring", "summer", "autumn", "winter")
 
 # What an environment can say about a settlement (see ``festivals.environment``)
@@ -78,7 +76,6 @@ class FestivalKind:
     text: tuple[str, str]
     hook: tuple[str, str]
     hook_secret: bool
-    since: int = 1
 
     @property
     def theme(self) -> str:
@@ -93,7 +90,6 @@ class CustomKind:
     need: tuple[tuple[str, ...], ...]
     avoid: tuple[str, ...]
     text: tuple[str, str]
-    since: int = 1
 
 
 def _check_token(token: str, where: str) -> str:
@@ -133,8 +129,8 @@ def _pair(parts: list[str], i: int) -> tuple[str, str]:
     return (parts[i].strip(), parts[i + 1].strip())
 
 
-def parse_festivals(version: int, block: str) -> list[FestivalKind]:
-    """The festival kinds of a block of lines, each marked as added in ``version``."""
+def parse_festivals(block: str) -> list[FestivalKind]:
+    """The festival kinds of a block of lines."""
     found = []
     for number, line in enumerate(block.splitlines(), 1):
         line = line.strip()
@@ -170,12 +166,12 @@ def parse_festivals(version: int, block: str) -> list[FestivalKind]:
             hook=(hook_en[2:].strip(), hook_es[2:].strip()),
             hook_secret=secret,
         )
-        found.append(added(version, kind))
+        found.append(kind)
     return found
 
 
-def parse_customs(version: int, block: str) -> list[CustomKind]:
-    """The custom kinds of a block of lines, each marked as added in ``version``."""
+def parse_customs(block: str) -> list[CustomKind]:
+    """The custom kinds of a block of lines."""
     found = []
     for number, line in enumerate(block.splitlines(), 1):
         line = line.strip()
@@ -195,5 +191,5 @@ def parse_customs(version: int, block: str) -> list[CustomKind]:
             avoid=_tokens(avoid, where),
             text=_pair(parts, 0),
         )
-        found.append(added(version, kind))
+        found.append(kind)
     return found

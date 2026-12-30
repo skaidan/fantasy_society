@@ -9,7 +9,6 @@ FACTIONS: dict[str, list[Text]] = {}
 HIDDEN: dict[str, list[Text]] = {}
 
 FACTIONS["pilgrims"] = block(
-    17,
     """
 A pilgrim with blistered feet knocked at the door of <f> at midnight, and the hosts sat up with him till dawn. || Un peregrino con los pies llagados llamó a medianoche a la puerta <f_de>, y los anfitriones velaron con él hasta el alba. || He walks the holy road in the name of a dying man, and he carries the man's last coins to the shrine. The hosts have promised him a guide for the last stage. The road is longer than he can walk, and he does not know it. || Recorre el camino santo en nombre de un moribundo y lleva sus últimas monedas al santuario. Los anfitriones le han prometido un guía para el último tramo. El camino es más largo de lo que puede andar, y no lo sabe.
 <f> has swept and aired every room, though no pilgrim is expected before the feast, and nobody explains why. || <f> <f:ha|han> barrido y aireado todas las habitaciones, aunque no se espera a ningún peregrino antes de la fiesta, y nadie explica por qué. || A high priest travelling in plain clothes is rumoured to be coming, and the hosts want him to find the house perfect. They are not sure whether he is a saint or an inspector. An innkeeper who was careless about a bill would be remembered by him. || Corre el rumor de que viene un sumo sacerdote con ropa corriente, y los anfitriones quieren que encuentre la casa perfecta. No saben si es un santo o un inspector. Un posadero descuidado con una cuenta sería recordado por él.
@@ -21,7 +20,6 @@ The relic that <f> shows on the feast day was seen to weep, and the crowd fell o
 )
 
 FACTIONS["ratcatchers"] = block(
-    17,
     """
 The ratcatchers of <f> walked down the main street with a cart piled high with tails, and the crowd cheered. || Los cazarratas <f_de> bajaron por la calle principal con una carreta llena de colas, y la multitud los vitoreó. || The count is false: half the tails belong to squirrels and weasels, and the league claims the council's bounty on all of them. The council clerk has noticed and has said nothing, since he takes a share. A true count by an honest man would end the practice. || La cuenta es falsa: la mitad de las colas son de ardillas y comadrejas, y la liga reclama la recompensa del consejo por todas. El escribiente del consejo se ha dado cuenta y no ha dicho nada, porque se lleva una parte. Un recuento verdadero hecho por un hombre honrado pondría fin a la práctica.
 A dog of <f> was found dead in the street, and the ratcatchers say it was poisoned by the very bait they use. || Encontraron muerto en la calle a un perro <f_de>, y los cazarratas dicen que lo envenenó el mismo cebo que usan. || Somebody laid the bait on purpose, and the dog was the best ratter of the league. The league suspects a rival who wants the granary contract. The poison is rare, and the person who sold it will remember the buyer. || Alguien colocó el cebo adrede, y el perro era el mejor cazador de la liga. La liga sospecha de un rival que quiere el contrato de los graneros. El veneno es raro, y quien lo vendió recordará al comprador.
@@ -33,7 +31,6 @@ The ratcatchers of <f> went down into the old cellars of the well-house with lan
 )
 
 FACTIONS["gravediggers"] = block(
-    17,
     """
 A grave dug by <f> was found open at dawn with nobody in it, and the gravediggers say they dug it for a man still alive. || Encontraron abierta al alba una tumba cavada por <f>, sin nadie dentro, y los sepultureros dicen que la cavaron para un hombre aún vivo. || An old man asked for his grave to be ready, and paid in advance, because he fears what his sons would do. He means to die among his own people and not in the family house. The sons will come to take him, and the diggers will not hand him over. || Un viejo pidió que su tumba estuviera lista y pagó por adelantado, porque teme lo que harían sus hijos. Quiere morir entre los suyos y no en la casa familiar. Los hijos vendrán a llevárselo, y los sepultureros no lo entregarán.
 Spades of <f> were seen leaning against the wall of the temple at midnight, and one of them was wet with fresh clay. || Vieron palas <f_de> apoyadas en el muro del templo a medianoche, y una de ellas estaba húmeda de arcilla fresca. || A grave was moved by night: the body of a notable was taken out and buried elsewhere because his family quarrelled over the plot. The diggers have taken a fee from both parties and told neither. If it is discovered, the temple will refuse them for a year. || Se cambió una tumba de noche: sacaron el cuerpo de un notable y lo enterraron en otro sitio porque su familia discutía por la parcela. Los sepultureros cobraron a las dos partes y no se lo dijeron a ninguna. Si se descubre, el templo los rechazará durante un año.
@@ -45,7 +42,6 @@ A boy playing in the burial ground found a ring in a mound of fresh earth, and s
 )
 
 HIDDEN["gravediggers"] = block(
-    17,
     """
 A coffin that was carried in with six bearers was carried out of the burial ground by two, and nobody remarked on it. || Un ataúd que entró con seis porteadores salió del cementerio con dos, y nadie lo comentó. || It uses coffins to move goods that must not be seen, and the weight of the box is in the gold. The temple has never opened a coffin in living memory. A bearer who was bribed to open one would find a fortune, and a very angry brotherhood. || <f:Usa|Usan> ataúdes para mover mercancía que no debe verse, y el peso de la caja está en el oro. El templo no ha abierto un ataúd en la memoria de los vivos. Un porteador al que sobornaran para abrir uno encontraría una fortuna y una hermandad muy enfadada.
 A lantern burns every night in the old family vault, though the family is extinct and the key was lost. || Una linterna arde cada noche en el viejo panteón familiar, aunque la familia se extinguió y la llave se perdió. || The vault is its meeting room, and the lantern is the signal that all is well. The key was never lost: it is in the pocket of the sexton, who belongs to the circle. If the lantern goes out, the members stay away. || El panteón es su sala de reuniones, y la linterna es la señal de que todo va bien. La llave nunca se perdió: está en el bolsillo del sacristán, que pertenece al círculo. Si la linterna se apaga, los miembros no acuden.
@@ -55,7 +51,6 @@ The gravedigger's boy asks every mourner the name of their dead, and writes it o
 )
 
 FACTIONS["alchemists"] = block(
-    17,
     """
 A column of green smoke rose from the workshop of <f> and the neighbours ran for buckets, and then for the door. || Una columna de humo verde salió del taller <f_de>, y los vecinos corrieron a por cubos, y luego hacia la puerta. || An experiment went wrong, and the smoke is harmless but smells of rotten eggs for three days. The circle's patron has been told that the work is proceeding well. If the patron comes to see it, the circle will be exposed. || Un experimento salió mal, y el humo es inofensivo pero huele a huevos podridos durante tres días. Al mecenas del círculo le han dicho que el trabajo avanza bien. Si el mecenas viene a verlo, el círculo quedará al descubierto.
 A pot of <f> was left on the windowsill and the cat that licked it turned a very pale blue. || Dejaron un puchero <f_de> en el alféizar y el gato que lo lamió se volvió de un azul muy pálido. || The pot held a dye that is meant to be a cure, and the cat is fine. The circle, afraid of a lawsuit, has bought the cat from its owner at a ridiculous price. The cat would be worth studying, and the owner has sold it too cheaply. || El puchero contenía un tinte que debía ser una cura, y el gato está bien. El círculo, temeroso de un pleito, ha comprado el gato a su dueño a un precio ridículo. El gato merecería ser estudiado, y el dueño lo ha vendido demasiado barato.
@@ -67,7 +62,6 @@ Windows of the workshop of <f> were boarded up from inside, and strange tapping 
 )
 
 FACTIONS["youth_gang"] = block(
-    17,
     """
 Children of <f> were seen outside the baker's at dawn, helping to carry trays, and the baker paid them in rolls. || Se vio a los chicos <f_de> a las puertas de la panadería al alba, ayudando a llevar bandejas, y el panadero les pagó con panecillos. || The gang is trying honest work for a week, because its leader lost a bet. They are good at it, and the baker would take them on. A merchant who offered a steady task would split them between boredom and a decent living. || La pandilla prueba el trabajo honrado durante una semana, porque su jefe perdió una apuesta. Se les da bien, y el panadero los contrataría. Un comerciante que ofreciera una tarea fija los dividiría entre el aburrimiento y una vida decente.
 A bag of buttons was found nailed to a post in the lane of <f>, with a note that said "mine". || Encontraron una bolsa de botones clavada a un poste en el callejón <f_de>, con una nota que decía "mía". || It is a claim: a rival gang has taken over a piece of the lane, and the children are afraid to cross it. The bag is a first warning. The lane belongs to nobody, and the grown-ups have not noticed that a war has started. || Es una reclamación: una pandilla rival se ha apropiado de un trozo del callejón, y los chicos temen cruzarlo. La bolsa es un primer aviso. El callejón no es de nadie, y los mayores no se han dado cuenta de que ha empezado una guerra.
@@ -79,7 +73,6 @@ A boy of <f> was seen selling a very good knife for a very low price, and then b
 )
 
 HIDDEN["youth_gang"] = block(
-    17,
     """
 A purse that was stolen in the morning was found on its owner's table in the evening, with one coin missing and a drawing of a cat. || Una bolsa robada por la mañana apareció por la tarde en la mesa de su dueño, con una moneda de menos y un dibujo de un gato. || It signs its jobs with a cat, and takes one coin from every purse as a fee, which it calls a tax. The owner is a merchant who has decided to say nothing. If the signature were taught to the watch, the children would change it. || <f:Firma|Firman> sus trabajos con un gato y <f:se queda|se quedan> con una moneda de cada bolsa como cuota, que <f:llama|llaman> impuesto. El dueño es un comerciante que ha decidido callar. Si se enseñara la firma a la ronda, los chicos la cambiarían.
 Every window on one side of the lane has been left unlatched at night for a fortnight, and no burglar has used it. || Todas las ventanas de un lado del callejón llevan una quincena sin cerrojo por la noche, y ningún ladrón las ha usado. || The children learn their craft by practising on houses that are not robbed, and the latches are a lesson. The owners leave the windows open because a child stole a coin once and left a better coin. Whoever put a bell on a latch would stop the lesson. || Los chicos aprenden el oficio practicando en casas que no se roban, y los cerrojos son una lección. Los dueños dejan las ventanas abiertas porque una vez un chico robó una moneda y dejó otra mejor. Quien pusiera un cascabel en un cerrojo detendría la lección.
@@ -89,7 +82,6 @@ A trail of chalk stars leads across the roofs from the dyers' lane to the cooper
 )
 
 FACTIONS["debtors"] = block(
-    17,
     """
 Every member of <f> wore a small grey ribbon to the temple yesterday, and the creditors in the front pews turned pale. || Todos los miembros <f_de> llevaron ayer una cinta gris al templo, y los acreedores de los primeros bancos palidecieron. || The ribbons mean a strike: nobody in the league will pay a debt until the interest is cut. The league has enough members to be dangerous. A lender who quietly accepted new terms would break the league, and be hated. || Las cintas significan una huelga: nadie de la liga pagará una deuda hasta que se recorte el interés. La liga tiene miembros suficientes para ser peligrosa. Un prestamista que aceptara en silencio nuevas condiciones rompería la liga, y sería odiado.
 A farmer of <f> was seen carrying his plough on his own back through the village, and every door was open as he passed. || Se vio a un granjero <f_de> cargando su arado a la espalda por el pueblo, y todas las puertas estaban abiertas a su paso. || The plough is being seized for debt, and he took it away before the bailiffs came. The league is hiding it, and the bailiffs are looking. A farmer without a plough cannot plant, and the creditor loses the very thing he wants. || Van a embargar el arado por deudas, y se lo llevó antes de que llegaran los alguaciles. La liga lo esconde y los alguaciles lo buscan. Un granjero sin arado no puede sembrar, y el acreedor pierde lo mismo que quiere.

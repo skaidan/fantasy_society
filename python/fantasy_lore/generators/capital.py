@@ -1,6 +1,5 @@
 """Generate a Capital settlement."""
 
-from ..content import visible
 from ..i18n import Language
 from ..models import CapitalDetails, Entry, SettlementType
 from ..tables import (
@@ -77,19 +76,19 @@ class CapitalGenerator(SettlementGenerator):
     def _places(self) -> None:
         """Capital Structures"""
         # Government buildings
-        self.details.government_buildings = list(visible(CAPITAL_GOVERNMENT_BUILDINGS))
+        self.details.government_buildings = list(CAPITAL_GOVERNMENT_BUILDINGS)
 
         # Major landmarks
         self.details.landmarks = self.roller.sample(CAPITAL_LANDMARKS, 8)
 
         # Extensive shops
-        self.settlement.shops = list(visible(CAPITAL_SHOPS))
+        self.settlement.shops = list(CAPITAL_SHOPS)
 
         # Major services
-        self.settlement.services = list(visible(CAPITAL_SERVICES))
+        self.settlement.services = list(CAPITAL_SERVICES)
 
         # Major worship
-        self.settlement.worship_places = list(visible(CAPITAL_WORSHIP_PLACES))
+        self.settlement.worship_places = list(CAPITAL_WORSHIP_PLACES)
 
     header_fields = (
         "location",

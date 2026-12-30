@@ -6,7 +6,6 @@ from dataclasses import asdict
 from typing import Any
 
 from .city_profile import CityProfile
-from .content import using_content
 from .dice import DiceRoller
 from .generators import GENERATORS
 from .hooks import lore_text
@@ -24,9 +23,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     ``details`` is the type-specific section (``null`` for types without one). Every other
     field is canonical English data: identifiers for code, not text meant to be read.
 
-    ``hooks`` carry each rumour with its truth; ``players`` leaves the truths out. ``content`` is
-    the content version the settlement was made with (see ``content``); it comes right after
-    ``seed``.
+    ``hooks`` carry each rumour with its truth; ``players`` leaves the truths out.
     """
     data = asdict(settlement)
     if players:
@@ -105,8 +102,7 @@ def _tidy_ties(data: dict[str, Any]) -> None:
 
 
 def _tidy_traditions(data: dict[str, Any], players: bool) -> None:
-    """The festivals and customs exist only from content version 18: older versions have neither
-    key. A festival without a hook has none of its hook fields; the players' copy leaves out the
+    """A festival without a hook has none of its hook fields; the players' copy leaves out the
     hooks that reveal a secret."""
     for key in ("festivals", "customs"):
         if not data[key]:
@@ -121,7 +117,7 @@ def _tidy_traditions(data: dict[str, Any], players: bool) -> None:
 
 
 def _tidy_legends(data: dict[str, Any], players: bool) -> None:
-    """The legends exist only from content version 19: older versions have no key. A legend that
+    """A legend that
     wanders says where else it is told, the others have no ``also``; the players' copy leaves
     out the truth and the skeleton (its last piece says what the truth is)."""
     if not data["legends"]:
@@ -136,7 +132,7 @@ def _tidy_legends(data: dict[str, Any], players: bool) -> None:
 
 
 def _tidy_prices(data: dict[str, Any]) -> None:
-    """The prices exist only from content version 20: older versions have no key. A price that is
+    """A price that is
     about usual has no reason and no mood; a market with nothing to say of a field leaves it out."""
     if data["prices"] is None:
         del data["prices"]
@@ -154,7 +150,7 @@ def _tidy_prices(data: dict[str, Any]) -> None:
 
 
 def _tidy_trade(data: dict[str, Any], players: bool) -> None:
-    """The trade exists only from content version 21: older versions have no key. A partner that
+    """A partner that
     is not a burg has no id, only what passes through has sources, a road nobody knows is left
     out and the players' copy has no secret note."""
     trade = data["trade"]
@@ -177,7 +173,7 @@ def _tidy_trade(data: dict[str, Any], players: bool) -> None:
 
 
 def _tidy_food(data: dict[str, Any]) -> None:
-    """The food exists only from content version 22: older versions have no key. A tavern that is
+    """A tavern that is
     not a notable place has no ``place``; a price or a district nobody says is left out."""
     food = data["food"]
     if food is None:
@@ -262,7 +258,6 @@ class EnclaveGenerator:
         profile: CityProfile | None = None,
         census: bool = False,
         coherent: bool = False,
-        content: int | None = None,
     ) -> Settlement:
         """Generate a settlement of given type.
 
@@ -273,26 +268,9 @@ class EnclaveGenerator:
         ``coherent`` applies the optional coherence rules (see ``coherence``): the same rolls,
         then the fields that contradict each other are fixed. The map still wins.
 
-        ``content`` is the content version (see ``content``): the options of the pools that the
-        settlement may draw from. ``None`` is the latest; an older one gives the settlement that
-        the same seed gave then, byte for byte. A version that does not exist raises
-        ``ContentVersionError`` (a ``ValueError``). The settlement records it in ``content``.
-
         ``census`` adds every inhabitant of a village, in households, to its society; it raises
         ``CensusError`` (a ``ValueError``) for any other type and above 1,000 inhabitants.
         """
-        with using_content(content):
-            return self._generate(settlement_type, name, seed, profile, census, coherent)
-
-    def _generate(
-        self,
-        settlement_type: SettlementType | None,
-        name: str | None,
-        seed: int | None,
-        profile: CityProfile | None,
-        census: bool,
-        coherent: bool,
-    ) -> Settlement:
         if profile is not None:
             name = name or profile.name
             seed = profile.seed if seed is None else seed
@@ -326,7 +304,6 @@ class EnclaveGenerator:
         seed: int | None = None,
         census: bool = False,
         coherent: bool = False,
-        content: int | None = None,
     ) -> list[Settlement]:
         """Generate multiple settlements.
 
@@ -340,7 +317,6 @@ class EnclaveGenerator:
                 seed=None if seed is None else seed + i,
                 census=census,
                 coherent=coherent,
-                content=content,
             )
             for i in range(count)
         ]

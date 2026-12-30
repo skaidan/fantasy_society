@@ -6,9 +6,9 @@ given (it is never translated) and the renderers escape it. A part the world doe
 left out of the sentence. See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
-from .content import settlement_key
 from .i18n import Language, join_en, join_es, upper_first
 from .models import NotablePlace, Settlement
+from .pickers import settlement_key
 from .report import Fields, Section
 from .world_info import ProfileWorld, WorldNearby
 from .world_more import say, world_key

@@ -15,16 +15,14 @@ import dataclasses
 from collections.abc import Callable
 from random import Random
 
-from .content import added
 from .hook_types import Cond, HookTemplate, Variant, hook
 from .models import Settlement, SettlementType
 
-VERSION = 4
 SEPARATOR = " || "
 
 
-def parse_block(block: str, version: int = VERSION) -> dict[str, list[Variant]]:
-    """The variants of a block of text, by template key, each marked as added in ``version``."""
+def parse_block(block: str) -> dict[str, list[Variant]]:
+    """The variants of a block of text, by template key."""
     found: dict[str, list[Variant]] = {}
     key = ""
     for number, line in enumerate(block.splitlines(), 1):
@@ -38,7 +36,7 @@ def parse_block(block: str, version: int = VERSION) -> dict[str, list[Variant]]:
         parts = [part.strip() for part in line.split(SEPARATOR)]
         if not key or len(parts) != 4 or not all(parts):
             raise ValueError(f"line {number} is not 'rumour EN || ES || truth EN || ES': {line!r}")
-        found[key].append(added(version, Variant((parts[0], parts[1]), (parts[2], parts[3]))))
+        found[key].append(Variant((parts[0], parts[1]), (parts[2], parts[3])))
     return found
 
 
@@ -84,7 +82,7 @@ class Growth:
             place_family=place_family,
             families=families,
         )
-        return added(VERSION, template)
+        return template
 
     def finish(self) -> None:
         """Every key of the block was used."""

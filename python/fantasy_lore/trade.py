@@ -12,7 +12,6 @@ import random
 from dataclasses import dataclass
 
 from . import trade_texts as tx
-from .content import current, visible
 from .dice import derived_rng
 from .festivals import environment
 from .i18n import (
@@ -33,8 +32,6 @@ from .report import Item, Items, Section
 from .trade_goods import GoodName, good_name
 from .world_economy import WorldFlow
 from .world_info import WorldNearby, WorldTrade
-
-FROM = 21  # the first content version with trade goods
 
 HEADING = {Language.EN: "TRADE", Language.ES: "COMERCIO"}
 LABELS = {
@@ -192,7 +189,7 @@ class _Writer:
 
     def pick(self, pool: tuple[tx.Line, ...], extra: tuple[str, ...] = ()) -> tx.Line:
         """A line that fits and was not said yet; a line of the place counts three times."""
-        found = [x for x in visible(pool) if self.fits(x, extra)]
+        found = [x for x in pool if self.fits(x, extra)]
         fresh = [x for x in found if x not in self.used] or found
         line = self.rng.choices(fresh, [3 if x.need else 1 for x in fresh])[0]
         self.used.add(line)
@@ -323,7 +320,7 @@ class _Partners:
                 big = 2.0 if n.group in ("capital", "city") else 1.0
                 self.weights.append(weight.get(n.by or "", 1.0) * big)
         else:
-            for spot in visible(tx.PLACES):
+            for spot in tx.PLACES:
                 if w.fits(spot.line):
                     name = LocalizedText(spot.line.en, spot.line.es)
                     route, _, way = spot.route.partition(" ")
@@ -675,7 +672,6 @@ def _notes(w: _Writer) -> list[TradeNote]:
 
 def build_trade(s: Settlement) -> Trade:
     """The trade of a finished settlement, after its prices (version 21 and later)."""
-    assert current() >= FROM
     w = _Writer(s)
     sells, buys, through = _from_map(w) if _has_economy(s) else _from_place(w)
     return Trade(

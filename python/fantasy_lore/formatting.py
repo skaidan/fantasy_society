@@ -112,7 +112,6 @@ def _basic_section(v: _View) -> Section:
             v.fields(
                 ("Type", _type_name(s, v.language)),
                 ("Seed", s.seed),
-                ("Content", s.content),
                 ("Location", v.e(s.location, "location")),
                 ("Size", v.e(s.size, "size")),
                 ("Age", v.e(s.age, "age")),
@@ -197,8 +196,8 @@ def _districts_section(v: _View) -> Section | None:
         name = district_name(district, v.language)
         population = translate(district.population, v.language, "district_population")
         character = translate(district.character, v.language, "district_character")
-        if v.s.content >= 10 and district.character == "Moderate":
-            # from content version 10 a wealth is told only when it is rich or poor
+        if district.character == "Moderate":
+            # a wealth is told only when it is rich or poor
             entries.append(
                 Item(
                     f"{name}: {population}"

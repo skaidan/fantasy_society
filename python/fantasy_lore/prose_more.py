@@ -17,7 +17,7 @@ from __future__ import annotations
 from collections.abc import Mapping
 
 from . import prose_en, prose_es
-from .content import PROSE_FROM, current, settlement_key, stable_pick
+from .pickers import settlement_key, stable_pick
 
 _BLOCKS = """
 [TRADING_POST_VISITORS]
@@ -386,8 +386,6 @@ def phrase(
     the table: every label of a table uses the same position, whatever the list it is in.
     """
     old = table[label]
-    if current() < PROSE_FROM:
-        return old
     name, spanish = _TABLES[id(table)]
     more = (MORE_ES if spanish else MORE_EN).get(name, {}).get(label, ())
     if not more:

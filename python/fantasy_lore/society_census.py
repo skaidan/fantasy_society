@@ -10,10 +10,10 @@ from its size (``POPULATION_RANGES``), or the sum of the inhabitants of the dist
 from dataclasses import dataclass
 
 from .city_profile import CityProfile
-from .content import settlement_key
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .models import Household, Resident, Settlement, SettlementType
+from .pickers import settlement_key
 from .society_family import (
     KIN_ORDER,
     MAX_MEMBERS,

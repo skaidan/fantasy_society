@@ -8,31 +8,26 @@ from typing import ClassVar
 from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
-from ..content import current, settlement_key
 from ..dice import DiceRoller
 from ..faction_lore import factions_section
-from ..festivals import FROM as FESTIVALS_FROM
 from ..festivals import build_traditions, festivals_section
-from ..food import FROM as FOOD_FROM
 from ..food import build_food
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
-from ..legends import FROM as LEGENDS_FROM
 from ..legends import build_legends
 from ..map_lore import map_paragraph
 from ..map_places import keep_households_at_home, place_in_districts
 from ..map_plans import place_buildings
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
+from ..pickers import settlement_key
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
-from ..prices import FROM as PRICES_FROM
 from ..prices import build_prices
 from ..profile_rules import apply_profile
 from ..society import build_society
 from ..society_census import build_census
 from ..society_factions import add_factions
 from ..society_lore import people_section
-from ..trade import FROM as TRADE_FROM
 from ..trade import build_trade
 from ..world_info import world_towns
 from ..world_lore import add_faith, world_paragraph
@@ -102,7 +97,6 @@ class SettlementGenerator(ABC):
             settlement_type=self.settlement_type,
             name=name or "",
             seed=self.roller.seed,
-            content=current(),
         )
 
         self._basic_info()
@@ -138,22 +132,12 @@ class SettlementGenerator(ABC):
         # The census only adds to the society: it reads the final people and draws on its own
         if census:
             self.settlement.society.census = build_census(self.settlement)
-        # From content version 18 the festivals and customs read the final society and places
         # and draw on a stream of their own
-        if self.settlement.content >= FESTIVALS_FROM:
-            self.settlement.festivals, self.settlement.customs = build_traditions(self.settlement)
-        # From content version 19 every notable place has a legend, chosen by its slot alone
-        if self.settlement.content >= LEGENDS_FROM:
-            self.settlement.legends = build_legends(self.settlement)
-        # From content version 20 the prices and the market days read the finished settlement
-        if self.settlement.content >= PRICES_FROM:
-            self.settlement.prices = build_prices(self.settlement)
-        # From content version 21 the trade goods read the finished settlement and its prices
-        if self.settlement.content >= TRADE_FROM:
-            self.settlement.trade = build_trade(self.settlement)
-        # From content version 22 the food reads the trade, the prices and the finished places
-        if self.settlement.content >= FOOD_FROM:
-            self.settlement.food = build_food(self.settlement)
+        self.settlement.festivals, self.settlement.customs = build_traditions(self.settlement)
+        self.settlement.legends = build_legends(self.settlement)
+        self.settlement.prices = build_prices(self.settlement)
+        self.settlement.trade = build_trade(self.settlement)
+        self.settlement.food = build_food(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
