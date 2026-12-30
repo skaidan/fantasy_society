@@ -349,3 +349,13 @@ def test_content_twenty_two_food_goldens(stype, seed, language):
             lines += [f"  {d}" for d in item.details]
     suffix = "" if language is EN else ".es"
     check_golden(GOLDEN_DIR / f"{stype.value}_{seed}{suffix}.txt", "\n".join(lines) + "\n")
+
+
+def test_spanish_keeps_the_article_of_a_town_name_in_a_dish():
+    seen = False
+    for seed in range(1, 80):
+        s = SYSTEM.generate_settlement(T.VILLAGE, seed=seed, name="El Paso")
+        text = settlement_full(s, ES)
+        assert "del Paso" not in text, seed
+        seen = seen or "al estilo de El Paso" in text
+    assert seen
