@@ -58,19 +58,19 @@ def _the_version_is_restored():
 
 
 def test_the_latest_version_is_twenty_and_version_one_is_still_the_first_release():
-    assert content.CONTENT_VERSION == 21
+    assert content.CONTENT_VERSION == 22
     settlement = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3)
-    assert settlement.content == 21
-    assert settlement_to_dict(settlement)["content"] == 21
+    assert settlement.content == 22
+    assert settlement_to_dict(settlement)["content"] == 22
     old = EnclaveGenerator().generate_settlement(SettlementType.CITY, seed=3, content=1)
     assert old.content == 1 and settlement_to_dict(old)["content"] == 1
 
 
-@pytest.mark.parametrize("bad", [0, -1, 22, 99])
+@pytest.mark.parametrize("bad", [0, -1, 23, 99])
 def test_a_version_that_does_not_exist_is_an_error_with_a_clear_message(bad):
     with pytest.raises(content.ContentVersionError, match=f"content version {bad} does not exist"):
         EnclaveGenerator().generate_settlement(SettlementType.VILLAGE, seed=1, content=bad)
-    with pytest.raises(ValueError, match="choose a number from 1 to 21"):
+    with pytest.raises(ValueError, match="choose a number from 1 to 22"):
         EnclaveGenerator().generate_multiple(2, seed=1, content=bad)
 
 
@@ -87,7 +87,7 @@ def test_the_default_is_the_latest_and_a_block_chooses_a_version():
         with content.using_content(None):  # no change
             assert content.current() == 1
     assert content.current() == content.latest()
-    with pytest.raises(content.ContentVersionError), content.using_content(22):
+    with pytest.raises(content.ContentVersionError), content.using_content(23):
         pass
 
 
@@ -183,7 +183,7 @@ def test_cli_content_option(capsys):
 
 
 @pytest.mark.parametrize("command", [["generate"], ["world", str(WHOLE), "-o", "unused"]])
-@pytest.mark.parametrize("bad", ["0", "22", "-3", "one", "1.5"])
+@pytest.mark.parametrize("bad", ["0", "23", "-3", "one", "1.5"])
 def test_cli_rejects_a_version_that_does_not_exist(capsys, command, bad):
     assert main([*command, "--content", bad]) == 2
     error = capsys.readouterr().err
@@ -200,7 +200,7 @@ def test_cli_world_accepts_content(tmp_path, capsys):
 
 def test_run_world_rejects_a_version_that_does_not_exist(tmp_path):
     with pytest.raises(content.ContentVersionError):
-        run_world(WHOLE, tmp_path / "w", content=22, say=lambda _line: None)
+        run_world(WHOLE, tmp_path / "w", content=23, say=lambda _line: None)
     assert not (tmp_path / "w").exists()
 
 

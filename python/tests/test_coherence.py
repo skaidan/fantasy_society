@@ -55,6 +55,7 @@ DERIVED = {
     "legends",
     "prices",
     "trade",
+    "food",
 }
 
 

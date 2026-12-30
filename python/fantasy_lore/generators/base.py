@@ -13,6 +13,8 @@ from ..dice import DiceRoller
 from ..faction_lore import factions_section
 from ..festivals import FROM as FESTIVALS_FROM
 from ..festivals import build_traditions, festivals_section
+from ..food import FROM as FOOD_FROM
+from ..food import build_food
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
 from ..legends import FROM as LEGENDS_FROM
@@ -149,6 +151,9 @@ class SettlementGenerator(ABC):
         # From content version 21 the trade goods read the finished settlement and its prices
         if self.settlement.content >= TRADE_FROM:
             self.settlement.trade = build_trade(self.settlement)
+        # From content version 22 the food reads the trade, the prices and the finished places
+        if self.settlement.content >= FOOD_FROM:
+            self.settlement.food = build_food(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 
