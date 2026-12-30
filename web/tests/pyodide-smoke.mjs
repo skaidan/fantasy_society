@@ -26,7 +26,7 @@ const python =
   process.env.PYTHON ?? (spawnSync('python3', ['--version']).status === 0 ? 'python3' : 'python');
 const profile = readFileSync(join(root, 'data', 'city_profiles', 'underhill.json'), 'utf-8');
 
-function cli(format, lang, players, coherent = false, input = profile, content = undefined) {
+function cli(format, lang, players, coherent = false, input = profile) {
   const args = [
     '-m',
     'fantasy_lore',
@@ -40,7 +40,6 @@ function cli(format, lang, players, coherent = false, input = profile, content =
   ];
   if (players) args.push('--players');
   if (coherent) args.push('--coherent');
-  if (content !== undefined) args.push('--content', String(content));
   const run = spawnSync(python, args, {
     cwd: join(root, 'python'),
     input,
@@ -105,55 +104,6 @@ for (const [format, lang] of [
   if (!same) failures++;
 }
 
-// the content version: the bridge gives what `--content N` gives (version 1, one in the middle, the latest)
-const listed = JSON.parse(bridge.content_versions());
-const latest = listed.latest;
-const listOk =
-  latest >= 16 &&
-  listed.versions.length === latest &&
-  listed.versions.every((v, i) => v.version === i + 1 && v.en && v.es);
-console.log(`${listOk ? 'ok  ' : 'FAIL'} the versions listed are 1 to ${latest}, with labels`);
-if (!listOk) failures++;
-for (const content of [1, Math.ceil(latest / 2), latest]) {
-  for (const [format, lang, players] of [
-    ['html', 'en', false],
-    ['markdown', 'es', true],
-    ['json', 'en', false],
-  ]) {
-    const got = bridge.render(profile, format, lang, players, false, content);
-    const want = cli(format, lang, players, false, profile, content);
-    const same = got === want && (format !== 'json' || got.includes(`"content": ${content}`));
-    console.log(
-      `${same ? 'ok  ' : 'FAIL'} content ${content} ${format} ${lang}${players ? ' players' : ''}`
-    );
-    if (!same) failures++;
-  }
-}
-// no content is the latest
-{
-  const same = bridge.render(profile, 'json', 'en', false, false) === cli('json', 'en', false);
-  console.log(`${same ? 'ok  ' : 'FAIL'} no content is the latest (${latest})`);
-  if (!same) failures++;
-}
-// a version that does not exist: the command line's message
-for (const bad of [0, latest + 1]) {
-  let refused = '';
-  try {
-    bridge.render(profile, 'json', 'en', false, false, bad);
-  } catch (error) {
-    refused = String(error.message).trim().split('\n').pop();
-  }
-  let want = '';
-  try {
-    cli('json', 'en', false, false, profile, bad);
-  } catch (error) {
-    want = error.stderr.trim().split('\n').pop().split('error: ').pop();
-  }
-  const ok = refused.endsWith(want) && /does not exist: choose a number from 1 to/.test(want);
-  console.log(`${ok ? 'ok  ' : 'FAIL'} content ${bad} is refused like the command line`);
-  if (!ok) failures++;
-}
-
 // an Azgaar world: the page of one burg is the file `fantasy-lore world` writes for it
 // (the profiles are the ones `fantasy-city world --profiles` wrote for the small fixture world)
 const WORLD_DIR = join(root, 'python', 'tests', 'data', 'whole');
@@ -169,14 +119,13 @@ console.log(`${loaded === 8 ? 'ok  ' : 'FAIL'} the world has ${loaded} burgs loa
 if (loaded !== 8) failures++;
 
 /** The files `fantasy-lore world` writes, by burg id. */
-function cliWorld(format, lang, { players = false, coherent = false, content, state } = {}) {
+function cliWorld(format, lang, { players = false, coherent = false, state } = {}) {
   const out = mkdtempSync(join(tmpdir(), 'fantasy-world-'));
   try {
     const args = ['-m', 'fantasy_lore', 'world', WORLD_DIR, '--output', join(out, 'run')];
     args.push('--format', format, '--lang', lang);
     if (players) args.push('--players');
     if (coherent) args.push('--coherent');
-    if (content !== undefined) args.push('--content', String(content));
     if (state !== undefined) args.push('--state', state);
     const run = spawnSync(python, args, {
       cwd: join(root, 'python'),
@@ -204,7 +153,7 @@ for (const [format, lang, options] of [
   ['markdown', 'es', {}],
   ['markdown', 'en', { coherent: true }],
   ['json', 'en', {}],
-  ['json', 'es', { content: 1 }],
+  ['json', 'es', {}],
   ['html', 'en', { state: 'Launland' }],
 ]) {
   const pages = cliWorld(format, lang, options);
@@ -215,7 +164,6 @@ for (const [format, lang, options] of [
       lang,
       options.players ?? false,
       options.coherent ?? false,
-      options.content,
       options.state
     );
     const same = got === pages[id] && got.length > 500;
@@ -244,7 +192,7 @@ for (const [id, state, pattern] of [
 ]) {
   let message = '';
   try {
-    bridge.render_world(id, 'html', 'en', false, false, undefined, state);
+    bridge.render_world(id, 'html', 'en', false, false, state);
   } catch (error) {
     message = String(error.message);
   }

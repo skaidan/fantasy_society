@@ -330,9 +330,9 @@ def _load() -> dict[str, list[tuple[str, str]]]:
             continue
         slot = lines[0].strip()[1:-1]
         pairs = []
-        for number, line in enumerate(lines[1:]):
+        for line in lines[1:]:
             en, es = (part.strip() for part in line.removeprefix("= ").split(" || "))
-            pairs.append((en, es) if number == 0 else (en, es))
+            pairs.append((en, es))
         options[slot] = pairs
     return options
 

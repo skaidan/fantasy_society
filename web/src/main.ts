@@ -1,7 +1,6 @@
 /** The page: choose a map, generate, read the settlement next to its map. */
 
 import { DEFAULT_POPULATION, DEFAULT_SEED, SAMPLES } from './config';
-import { contentArgument, contentChoices, type ContentVersions } from './contentVersion';
 import { errorMessage, nameSlug, type World } from './lib';
 import { errorText } from './errorText';
 import { groupWord, LANGS, noticeText, t, type Lang, type MessageKey } from './i18n';
@@ -66,7 +65,6 @@ const els = {
   lang: byId<HTMLSelectElement>('lang'),
   players: byId<HTMLInputElement>('players'),
   coherent: byId<HTMLInputElement>('coherent'),
-  content: byId<HTMLSelectElement>('content'),
   modes: document.querySelectorAll<HTMLInputElement>('input[name="mode"]'),
   citySource: byId<HTMLElement>('city-source'),
   worldSource: byId<HTMLElement>('world-source'),
@@ -145,10 +143,6 @@ let shown: CityDrawing | undefined;
 let lastRun:
   { name: string; population: number; seed?: number; group?: string; extra?: string[] } | undefined;
 let renderer: Renderer | undefined;
-/** The content versions Python knows, once it has started. */
-let versions: ContentVersions | undefined;
-/** The lore version a link asked for, until the versions are known. */
-let pendingContent: string | undefined;
 /** Bumped by every action so a slow one cannot overwrite a newer one. */
 let ticket = 0;
 
@@ -294,7 +288,6 @@ function applyLanguage(): void {
     node.setAttribute('aria-label', label);
     node.setAttribute('title', label);
   }
-  fillContent();
   fillWorldPicker();
   for (const [node, text] of lines) node.textContent = text(current);
   showWorldNotes();
@@ -302,27 +295,6 @@ function applyLanguage(): void {
   sayBurgMap(burgMapLine);
   if (worldRun !== undefined && mode === 'world') showWorldLink();
   updateSummary();
-}
-
-/** The versions in the control, in the page language; the choice stays when the list is rebuilt. */
-function fillContent(): void {
-  // a lore version from a link waits here until Python has said which versions exist
-  const chosen = pendingContent ?? els.content.value;
-  const latest = versions?.latest;
-  const choices =
-    versions === undefined
-      ? [{ value: 'latest', text: t(lang(), 'contentLatest', { n: '...' }) }]
-      : contentChoices(lang(), versions, t(lang(), 'contentLatest', { n: String(latest) }));
-  els.content.replaceChildren(
-    ...choices.map((choice) => {
-      const option = document.createElement('option');
-      option.value = choice.value;
-      option.textContent = choice.text;
-      return option;
-    })
-  );
-  els.content.value = choices.some((c) => c.value === chosen) ? chosen : 'latest';
-  if (versions !== undefined) pendingContent = undefined;
 }
 
 function fillSamples(): void {
@@ -537,20 +509,12 @@ function previewMap(quiet = false): void {
   }
 }
 
-/** Python is ready: keep it and offer the content versions it knows. */
-function adopt(loaded: Renderer): void {
-  renderer = loaded;
-  versions = loaded.contentVersions();
-  fillContent();
-}
-
 async function ensureRenderer(): Promise<Renderer> {
   if (renderer !== undefined) return renderer;
   say('loadingPython');
   try {
-    const loaded = await loadRenderer();
-    adopt(loaded);
-    return loaded;
+    renderer = await loadRenderer();
+    return renderer;
   } catch (error) {
     throw new Error(`Could not start Python: ${errorMessage(error)}`);
   }
@@ -564,8 +528,7 @@ function render(format: Format): string {
     format,
     lang(),
     els.players.checked,
-    els.coherent.checked,
-    contentArgument(els.content.value, versions?.latest ?? 1)
+    els.coherent.checked
   );
 }
 
@@ -656,7 +619,6 @@ function downloadStem(): string {
 /** The files of an Obsidian vault or a Foundry journal for what the page shows, as a zip. */
 function treeZip(format: TreeFormat): Uint8Array<ArrayBuffer> {
   if (renderer === undefined) throw new Error('nothing generated yet');
-  const content = contentArgument(els.content.value, versions?.latest ?? 1);
   if (mode === 'world') {
     if (worldRun === undefined) throw new Error('nothing generated yet');
     const state = els.worldScope.checked ? chosenState() : undefined;
@@ -667,7 +629,6 @@ function treeZip(format: TreeFormat): Uint8Array<ArrayBuffer> {
         lang(),
         els.players.checked,
         els.coherent.checked,
-        content,
         state?.name
       )
     );
@@ -679,8 +640,7 @@ function treeZip(format: TreeFormat): Uint8Array<ArrayBuffer> {
       format,
       lang(),
       els.players.checked,
-      els.coherent.checked,
-      content
+      els.coherent.checked
     )
   );
 }
@@ -891,7 +851,6 @@ async function downloadWholeWorld(format: TreeFormat): Promise<void> {
         lang: lang(),
         players: els.players.checked,
         coherent: els.coherent.checked,
-        content: contentArgument(els.content.value, versions?.latest ?? 1),
         state: state?.name,
       },
       {
@@ -1221,7 +1180,6 @@ function renderWorld(format: Format): string {
     lang(),
     els.players.checked,
     els.coherent.checked,
-    contentArgument(els.content.value, versions?.latest ?? 1),
     state?.name
   );
 }
@@ -1332,8 +1290,6 @@ function currentSettings(): ShareSettings {
   const out: ShareSettings = { lang: lang() };
   if (els.players.checked) out.players = true;
   if (els.coherent.checked) out.coherent = true;
-  const lore = pendingContent ?? els.content.value;
-  if (/^\d+$/.test(lore)) out.lore = Number(lore);
   if (mode === 'world') {
     out.mode = 'world';
     const burg = chosenBurgId();
@@ -1433,7 +1389,6 @@ function applySettings(settings: ShareSettings): void {
   if (settings.lang !== undefined) els.lang.value = settings.lang;
   els.players.checked = settings.players === true;
   els.coherent.checked = settings.coherent === true;
-  if (settings.lore !== undefined) pendingContent = String(settings.lore);
   applyLanguage();
 }
 
@@ -1546,7 +1501,6 @@ function start(): void {
   els.lang.addEventListener('change', refresh);
   els.players.addEventListener('change', refresh);
   els.coherent.addEventListener('change', refresh);
-  els.content.addEventListener('change', refresh);
   // before the first report, the map follows the numbers of the form (the cards show them)
   for (const input of [els.name, els.population, els.seed]) {
     input.addEventListener('change', () => {
@@ -1572,9 +1526,6 @@ function start(): void {
     if (file === undefined) return;
     void (mode === 'world' ? dropOnWorld(file) : readFile(file));
   });
-
-  // the list of versions comes from Python: start it now, Generate waits for the same promise
-  loadRenderer().then(adopt, () => undefined);
 
   // the link and the kept choice: write them once the page has read them
   els.form.addEventListener('input', syncShare);

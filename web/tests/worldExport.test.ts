@@ -79,7 +79,7 @@ describe('exportWholeWorld', () => {
     expect(result.zip.count).toBe(6);
     const read = unzipSync(result.zip.finish());
     expect(new TextDecoder().decode(read['Town 3/Town 3.md'])).toBe('# Ñ 3\n');
-    expect(world.calls[0]).toBe('start obsidian,en,false,false,,');
+    expect(world.calls[0]).toBe('start obsidian,en,false,false,');
     expect(world.calls).not.toContain('cancel');
   });
 

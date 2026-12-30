@@ -26,13 +26,12 @@ export interface WorldStep {
 
 /** The Python side of a whole-world export (a fake in the tests). */
 export interface WorldExportEngine {
-  /** Begin; throws with the command's message (a state with no burg, a content version...). */
+  /** Begin; throws with the command's message (a state with no burg, an unknown format...). */
   start(
     format: string,
     lang: string,
     players: boolean,
     coherent: boolean,
-    content: number | undefined,
     state: string | undefined
   ): void;
   /** Take up to `count` steps. */
@@ -46,7 +45,6 @@ export interface WorldExportOptions {
   lang: string;
   players: boolean;
   coherent: boolean;
-  content?: number;
   /** The command's `--state`; `undefined` is the whole world. */
   state?: string;
 }
@@ -79,14 +77,7 @@ export async function exportWholeWorld(
   options: WorldExportOptions,
   hooks: WorldExportHooks
 ): Promise<WorldExportResult> {
-  engine.start(
-    options.format,
-    options.lang,
-    options.players,
-    options.coherent,
-    options.content,
-    options.state
-  );
+  engine.start(options.format, options.lang, options.players, options.coherent, options.state);
   const zip = new ZipBuilder();
   const messages: string[] = [];
   try {

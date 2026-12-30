@@ -1,6 +1,5 @@
 /** Python in the page: Pyodide runs the `fantasy_lore` package, which is read from a zip. */
 
-import { parseContentVersions, type ContentVersions } from './contentVersion';
 import { errorMessage } from './lib';
 import type { WorldExportEngine, WorldStep } from './worldExport';
 import { PACKAGE_DIR, PACKAGE_ZIP, PYODIDE_BASE_URL } from './config';
@@ -11,7 +10,6 @@ interface PyodideApi {
   runPython(code: string): unknown;
   pyimport(name: string): {
     render(...args: unknown[]): string;
-    content_versions(): string;
     load_world(filesJson: string): number;
     set_world_profile(name: string, profileJson: string): void;
     render_world(...args: unknown[]): string;
@@ -34,12 +32,8 @@ export interface Renderer {
     format: string,
     lang: string,
     players: boolean,
-    coherent: boolean,
-    /** `--content N`; `undefined` is the command's default, the latest version. */
-    content?: number
+    coherent: boolean
   ): string;
-  /** The content versions and what each added (`fantasy_lore.web.content_versions`). */
-  contentVersions(): ContentVersions;
   /** Keep the profile files of a world (`fantasy_lore.web.load_world`); how many were read. */
   loadWorld(filesJson: string): number;
   /** Replace the profile of one burg of the loaded world (`fantasy_lore.web.set_world_profile`). */
@@ -54,7 +48,6 @@ export interface Renderer {
     lang: string,
     players: boolean,
     coherent: boolean,
-    content?: number,
     state?: string
   ): string;
   /**
@@ -66,8 +59,7 @@ export interface Renderer {
     format: TreeFormat,
     lang: string,
     players: boolean,
-    coherent: boolean,
-    content?: number
+    coherent: boolean
   ): Record<string, string>;
   /**
    * The notes of a burg of the loaded world as one settlement (`export_world_files`): its ties
@@ -79,7 +71,6 @@ export interface Renderer {
     lang: string,
     players: boolean,
     coherent: boolean,
-    content?: number,
     state?: string
   ): Record<string, string>;
   /**
@@ -132,22 +123,19 @@ async function start(): Promise<Renderer> {
   );
   const bridge = pyodide.pyimport('fantasy_lore.web');
   return {
-    render: (profileJson, format, lang, players, coherent, content) =>
-      bridge.render(profileJson, format, lang, players, coherent, content),
-    contentVersions: () => parseContentVersions(bridge.content_versions()),
+    render: (profileJson, format, lang, players, coherent) =>
+      bridge.render(profileJson, format, lang, players, coherent),
     loadWorld: (filesJson) => bridge.load_world(filesJson),
     setWorldProfile: (name, profileJson) => bridge.set_world_profile(name, profileJson),
-    renderWorld: (burgId, format, lang, players, coherent, content, state) =>
-      bridge.render_world(burgId, format, lang, players, coherent, content, state),
-    exportFiles: (profileJson, format, lang, players, coherent, content) =>
-      parseFiles(bridge.export_files(profileJson, format, lang, players, coherent, content)),
-    exportWorldFiles: (burgId, format, lang, players, coherent, content, state) =>
-      parseFiles(
-        bridge.export_world_files(burgId, format, lang, players, coherent, content, state)
-      ),
+    renderWorld: (burgId, format, lang, players, coherent, state) =>
+      bridge.render_world(burgId, format, lang, players, coherent, state),
+    exportFiles: (profileJson, format, lang, players, coherent) =>
+      parseFiles(bridge.export_files(profileJson, format, lang, players, coherent)),
+    exportWorldFiles: (burgId, format, lang, players, coherent, state) =>
+      parseFiles(bridge.export_world_files(burgId, format, lang, players, coherent, state)),
     worldExport: {
-      start: (format, lang, players, coherent, content, state) =>
-        bridge.start_world_export(format, lang, players, coherent, content, state),
+      start: (format, lang, players, coherent, state) =>
+        bridge.start_world_export(format, lang, players, coherent, state),
       step: (count) => JSON.parse(bridge.step_world_export(count)) as WorldStep,
       cancel: () => bridge.cancel_world_export(),
     },

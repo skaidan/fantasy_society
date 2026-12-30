@@ -19,8 +19,6 @@ export interface ShareSettings {
   name?: string;
   population?: number;
   seed?: number;
-  /** A lore version from 1; the latest is the default and is not written. */
-  lore?: number;
   lang?: Lang;
   players?: boolean;
   coherent?: boolean;
@@ -124,11 +122,6 @@ export function decodeSettings(hash: string, context: ShareContext): ShareSettin
         if (number !== undefined) out.seed = number;
         break;
       }
-      case 'lore': {
-        const number = /^\d{1,4}$/.test(value) ? positive(value) : undefined;
-        if (number !== undefined) out.lore = number;
-        break;
-      }
       case 'lang':
         if (value === 'en' || value === 'es') out.lang = value;
         break;
@@ -181,7 +174,6 @@ export function encodeSettings(settings: ShareSettings): string {
   if (settings.seed !== undefined) pairs.push(['seed', String(settings.seed)]);
   if (settings.name !== undefined) pairs.push(['name', settings.name]);
   if (settings.population !== undefined) pairs.push(['pop', String(settings.population)]);
-  if (settings.lore !== undefined) pairs.push(['lore', String(settings.lore)]);
   if (settings.lang !== undefined) pairs.push(['lang', settings.lang]);
   if (settings.players === true) pairs.push(['players', '1']);
   if (settings.coherent === true) pairs.push(['coherent', '1']);
