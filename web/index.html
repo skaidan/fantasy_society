@@ -13,7 +13,7 @@
     -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src 'self' about:; object-src 'none'; base-uri 'none'; form-action 'none'"
     />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
@@ -40,6 +40,11 @@
           data-i18n="placeholderMap"
         ></div>
         <p id="map-help" class="sr-only" data-i18n="mapHelp"></p>
+
+        <div id="map-view" class="map-view" role="group" data-i18n-label="mapViewLabel" hidden>
+          <button id="view-world" type="button" data-i18n="viewWorld"></button>
+          <button id="view-city" type="button" data-i18n="viewCity"></button>
+        </div>
 
         <svg class="compass" viewBox="-20 -28 40 48" role="img" data-i18n-label="compass">
           <circle class="compass-ring" cx="0" cy="0" r="17" />
@@ -308,7 +313,7 @@
               ></button>
             </div>
             <p class="hint" data-i18n="printHint"></p>
-            <p id="world-link-row" class="world-link" hidden>
+            <div id="world-link-row" class="world-link" hidden>
               <a
                 id="world-map-link"
                 class="button quiet"
@@ -316,7 +321,18 @@
                 rel="noopener noreferrer"
               ></a>
               <span id="world-link-note" class="hint"></span>
-            </p>
+              <div class="field burg-map">
+                <label for="burg-map-file" data-i18n="burgMapFile"></label>
+                <input
+                  id="burg-map-file"
+                  type="file"
+                  accept=".json,application/json"
+                  aria-describedby="burg-map-hint"
+                />
+                <span id="burg-map-hint" class="hint" data-i18n="burgMapHint"></span>
+                <p id="burg-map-status" class="hint" role="status"></p>
+              </div>
+            </div>
           </header>
           <div class="report-body">
             <div class="loading">
