@@ -22,7 +22,7 @@ Every pull request adds its line here.
 ### Web page
 
 - Fixed: in world mode, Generate did nothing after the page was reopened (the hidden city fields were empty and the browser refused the form); they are now disabled in world mode (#103)
-- World mode shows the world map (Azgaar's own drawing of a `.map`, only as an image; the burgs as dots for a JSON export), with the chosen burg marked and click to choose; a burg's watabou JSON can be loaded beside its link, drawing its city map and lore with the world still loaded (#?)
+- World mode shows the world map (Azgaar's own drawing of a `.map`, only as an image; the burgs as dots for a JSON export), with the chosen burg marked and click to choose; a burg's watabou JSON can be loaded beside its link, drawing its city map and lore with the world still loaded (#108)
 
 ### Keeping up with watabou and Azgaar (phase 26)
 
