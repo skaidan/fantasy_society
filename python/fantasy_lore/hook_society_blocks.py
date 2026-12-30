@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about the society, written as blocks of text lines.
+"""Rumours about the society, written as blocks of text lines.
 
 A block is one variant a line: the rumour in English, the rumour in Spanish, the truth in English
 and the truth in Spanish, apart by `` || `` (for a faction, the truth is the stake that follows the

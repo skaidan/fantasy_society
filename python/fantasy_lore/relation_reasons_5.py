@@ -1,9 +1,8 @@
-"""The relation reasons of content version 5: 32 more for each list of ``relation_reasons``.
+"""More relation reasons: 32 for each list of ``relation_reasons``.
 
 One reason a line, English and Spanish apart by `` || ``, in a block that starts with the header
 ``[kind pair]`` of its list; ``#`` lines name a theme and are skipped. ``relation_reasons``
-appends each block to the version-1 list with ``pairs(...)``, so every index of
-versions 1 to 4 stays where it was. The slots and the gender marks are those described in
+appends each block to its first list. The slots and the gender marks are those described in
 ``relation_reasons``; ``tests/test_relation_reasons_more.py`` holds every line to the rules.
 """
 

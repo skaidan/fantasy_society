@@ -67,7 +67,7 @@ class Variant:
 
 
 def usable_variants(variants: tuple[Variant, ...], settlement: Settlement) -> tuple[Variant, ...]:
-    """The variants of the content version in use that say nothing the map of the settlement
+    """The variants that say nothing the map of the settlement
     denies (a market, gates)."""
     return tuple(v for v in variants if allowed(settlement, v.rumour[0], v.truth[0]))
 

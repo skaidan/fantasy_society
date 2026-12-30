@@ -1,4 +1,4 @@
-"""Custom kinds of content version 18, third block: the customs of the faith and of the public
+"""Custom kinds, third block: the customs of the faith and of the public
 factions that a settlement may have, and the superstitions about a notable place of it. Read
 ``festival_kinds`` for the format; the Spanish texts carry the marks of ``faction_agreement`` with
 the slot ``f``, the faction of the custom."""

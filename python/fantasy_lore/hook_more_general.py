@@ -1,4 +1,4 @@
-"""The general rumours of content version 4: more variants for every template, and new templates.
+"""The general rumours: more variants for every template, and new templates.
 
 Every line of ``TEXT`` is one variant, rumour and truth in English and in Spanish (see
 ``hook_growth``). A general rumour holds anywhere: it says nothing of a building, a trade, the

@@ -1297,9 +1297,8 @@ PRIVATE: dict[str, frozenset[int]] = {
     "court": frozenset({2, 4}),
 }
 
-# Content version 6: 50 more goals and 50 more methods for every kind, after every earlier one so
-# that no index of versions 1 to 5 moves; the new goals that only a hidden faction may have join
-# ``PRIVATE`` under their own indexes.
+# 50 more goals and 50 more methods for every kind, after the first ones; the new goals that only
+# a hidden faction may have join ``PRIVATE`` under their own indexes.
 for _kind in KINDS:
     _private = set(PRIVATE.get(_kind, frozenset()))
     for _is_private, _theme, _en, _es in GOAL_BLOCKS[_kind]:
@@ -1309,8 +1308,7 @@ for _kind in KINDS:
     PRIVATE[_kind] = frozenset(_private)
     METHODS[_kind] += [method for method in METHOD_BLOCKS[_kind]]
 
-# Content version 10: sixteen more kinds of faction. Every option of a new kind is of version 10,
-# so an older version has none of them (and ``society_factions`` never draws the kind there).
+# Sixteen more kinds of faction
 NEW_KINDS = tuple(GOALS_10)
 for _kind in NEW_KINDS:
     _private = set()

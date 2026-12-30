@@ -1,4 +1,4 @@
-"""Rumours of content version 17 about the last group of factions of version 10.
+"""Rumours about the last group of the other factions.
 
 See ``hook_society_new_a`` for the format and the rules of the marks.
 """

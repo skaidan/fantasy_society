@@ -109,7 +109,7 @@ class Spec:
     heir: bool = False
     forbid_trait: tuple[str, ...] = ()
     forbid_secret: tuple[str, ...] = ()
-    alts: tuple[Prof, ...] = ()  # other professions of the slot, from content version 11
+    alts: tuple[Prof, ...] = ()  # other professions of the slot
     slot: str = ""  # what tells this slot from another (the key of the stable pick)
 
 

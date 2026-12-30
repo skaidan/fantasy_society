@@ -1,4 +1,4 @@
-"""Eating and drinking (content version 22): the choice, the words and the section.
+"""Eating and drinking: the choice, the words and the section.
 
 What a settlement eats and drinks comes from what it can get: its land and water (the biome, the
 coast and the temperature of an Azgaar world), the goods it makes and buys (``trade``), its
@@ -714,7 +714,7 @@ def _customs(c: _Cook, taken: str) -> list[LocalizedText]:
 
 
 def build_food(s: Settlement) -> Food:
-    """The food of a finished settlement, after its prices and trade (version 22 and later)."""
+    """The food of a finished settlement, after its prices and trade."""
     c = _Cook(s)
     dishes = _dishes(c)
     drinks = _drinks(c)

@@ -1,4 +1,4 @@
-"""Spanish agreement with the name of a faction (content versions 15 and 16).
+"""Spanish agreement with the name of a faction.
 
 A faction has a Spanish gender and number, as a person has a gender, and they come from its
 name: the article that opens it ("El Libro Gris" is masculine singular, "La Puerta Roja"
@@ -9,19 +9,16 @@ feminine noun that takes ``El`` before a stressed a ("El Arca de Hierro") is fem
 is not stored: it is read from the name, so a faction written by hand has one too and the data and
 the JSON of the settlement are exactly what they were.
 
-Versions 14 and earlier read every faction as masculine and singular, and their texts stay as they
-were written. From version 15 a text that names a faction, or that says something about it, is
-read through ``AGREEMENT_15`` (``agreement_texts_15``): the text as it was written is the key and
-the value is the same text with the words that depend on the faction marked. The tables hold no
-new option; no list changes length or order, so no draw moves.
+A text that names a faction, or that says something about it, is read through ``AGREEMENT_15``
+(``agreement_texts_15``): the text as it was written is the key and the value is the same text
+with the words that depend on the faction marked. The tables hold no option of their own.
 
-Version 16 finishes the faction paragraph and the lines of the game master. Every sentence of them
-whose subject or referent is the faction agrees with its name too, not with the kind: the strengths
-("Tienen su peso en el lugar"), the goals ("No ocultan que quieren ..."), the members ("Cuentan con
-...") and the pronouns ("Es fácil no reparar en ellas"), and the lines of a hidden faction ("Los
-Hermanos de la Mano Vacía (ocultos: ...), dirigidos por ..."). ``AGREEMENT_16`` (``agreement_texts_16``)
-maps the text that version 15 gives to the marked text of version 16; a sentence that names the kind
-("una liga de cazarratas") keeps the kind's own agreement within that phrase.
+Every sentence of the faction paragraph and of the lines of the game master whose subject or
+referent is the faction agrees with its name too, not with the kind: the strengths ("Tienen su
+peso en el lugar"), the goals ("No ocultan que quieren ..."), the members ("Cuentan con ...") and
+the pronouns ("Es fácil no reparar en ellas"), and the lines of a hidden faction ("Los Hermanos de
+la Mano Vacía (ocultos: ...), dirigidos por ..."). ``AGREEMENT_16`` (``agreement_texts_16``) maps
+those texts to their marked text; a sentence that names the kind ("una liga de cazarratas") keeps
 
 The marks of a Spanish text::
 
@@ -113,7 +110,7 @@ def original(marked: str) -> str:
 
 
 def _chain(*blocks: str) -> dict[str, str]:
-    """The lines ``text => marked text`` of ``agreement_texts_16`` by the text that version 15 gives."""
+    """The lines ``text => marked text`` of ``agreement_texts_16`` by their unmarked text."""
     table: dict[str, str] = {}
     for block in blocks:
         for line in block.splitlines():
@@ -143,7 +140,7 @@ AGREEMENT_15 = _table(
     texts.METHODS_15,
     texts.OPENINGS_15,
 )
-# The sentences of the faction paragraph that follow its opening, from version 16
+# The sentences of the faction paragraph that follow its opening
 AGREEMENT_16 = _chain(texts16.STRENGTHS_16, texts16.GOALS_16, texts16.MEMBERS_16)
 # The frames that open the truth about a faction: a truth is a frame, then a text of AGREEMENT_15
 FRAMES_15 = _table(texts.FRAMES_15)

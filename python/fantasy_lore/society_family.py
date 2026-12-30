@@ -101,7 +101,7 @@ ALONE_REASONS: list[tuple[int, str, LocalizedText]] = [
     (24, "worship", LocalizedText("lives alone by choice, as {his|her} vocation asks", "vive {solo|sola} por decisión propia, como pide su vocación")),
 ]  # fmt: skip
 
-# Content version 7: more reasons, so that a head who lives alone is not explained the same way in
+# More reasons, so that a head who lives alone is not explained the same way in
 # every settlement. A reason that speaks of a spouse or children asks for an age of 34 or more.
 ALONE_REASONS += [
     reason

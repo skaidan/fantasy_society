@@ -29,7 +29,7 @@ WorkPool = list[tuple[Prof, int]]
 
 
 def _w(prof: Prof, weight: int) -> tuple[Prof, int]:
-    """A job of the pools that content version 11 added, with its weight."""
+    """A job of the pools of more work, with its weight."""
     return (prof, weight)
 
 
@@ -112,7 +112,7 @@ CRAFTS: tuple[Prof, ...] = (
 
 YOUTH: tuple[Prof, ...] = (APPRENTICE, SERVANT, HERDER, FARM_HAND)
 
-# More jobs for the young (content version 11): see ``youth_job``
+# More jobs for the young: see ``youth_job``
 _MORE_YOUTH: tuple[Prof, ...] = tuple(
     _c(x)
     for x in (
@@ -128,7 +128,7 @@ _MORE_YOUTH: tuple[Prof, ...] = tuple(
     )
 )
 
-# Content version 11 appends jobs to the pools of the work of the place (the same location only:
+# More jobs for the pools of the work of the place (the same location only:
 # no coast job in a village that is not on the coast)
 _MORE_LOCATION: dict[str, WorkPool] = {
     "Coast": [
@@ -239,7 +239,7 @@ _MORE_SPECIALTY: dict[str, WorkPool] = {
     ],
 }
 
-# More crafts, trades and humble jobs (content version 11)
+# More crafts, trades and humble jobs
 _MORE_CRAFTS: tuple[Prof, ...] = tuple(
     _c(x)
     for x in (
@@ -350,9 +350,8 @@ def pool_for(standing: str, location: str, specialty: str) -> WorkPool:
 
 
 def youth_job(job: Prof, key: str) -> Prof:
-    """The job of a young person: ``job`` (drawn with the dice of every version) or, from content
-    version 11, in half of the cases one of the more jobs of the young, by a stable hash of
-    ``key``; an older version has none to choose and keeps ``job``."""
+    """The job of a young person: ``job`` (as drawn) or, in half of the cases, one of the more jobs
+    of the young, by a stable hash of ``key``."""
     more = _MORE_YOUTH
     if not more:
         return job

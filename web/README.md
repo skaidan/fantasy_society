@@ -51,7 +51,7 @@ Fantasy Map Generator instead of a city map:
    such as city or village, state, or an id; accents and case ignored) narrow it. The list shows
    at most 400 burgs at a time. The check box "Only this state's world" is the command's
    `--state`: the ties and the nearby burgs then stay inside the state.
-3. Press "Generate the lore". The language, players' copy, coherent and lore version options
+3. Press "Generate the lore". The language, players' copy, and coherent options
    work as for a city. The map pane shows the world map (see "The world map"), and beside the
    lore a link opens the burg's map on watabou in a new tab (a city link for a city, a village
    link for a village, none for a fort). Nothing is fetched from watabou or Azgaar.
@@ -154,7 +154,7 @@ only when it matters:
 | `url` | the watabou URL, when it was entered and the parser accepts it |
 | `burg`, `state` | a world: the burg's id and the name of the state its list is narrowed to |
 
-Example: `#sample=moonlight&seed=77&lore=18&lang=es&players=1`.
+Example: `#sample=moonlight&seed=77&lang=es&players=1`.
 
 Opening a link restores the form. A link to a bundled map (`sample=`) also generates the same
 settlement at once. A link without `sample` (the map was a file or a URL) fills the form and says
@@ -164,8 +164,6 @@ Values are parsed strictly (whole numbers only, `lang` and the flags exactly, a 
 `parseWatabouUrl` accepts it, a text at most 80 characters with no control character); an unknown
 key, a repeated key or an invalid value is ignored and the default stays. A value only sets a form
 field, never markup: no code of the page writes HTML from it (a test reads the sources for that).
-A lore version waits until Python has said which versions exist, and falls back to the latest if
-there is none such.
 
 The hash is replaced as the form changes (`history.replaceState`: the history is not filled).
 "Copy link" uses the Clipboard API; if the browser refuses, the link is shown in a field, selected,

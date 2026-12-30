@@ -1,4 +1,4 @@
-"""The lines of the trade section (content version 21).
+"""The lines of the trade section.
 
 A line is ``conditions || English || Spanish``. The conditions are words separated by spaces that
 must all hold (``a,b``: one of them; ``!a``: it must not hold); they are the tags of the place

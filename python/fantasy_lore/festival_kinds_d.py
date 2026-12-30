@@ -1,4 +1,4 @@
-"""Festival kinds of content version 18, fourth block: the festivals that belong to one public
+"""Festival kinds, fourth block: the festivals that belong to one public
 faction (healers, midwives, carters, gamblers, exiles...) or to one kind of place (a forge, a
 tower, an inn, a fort). Read ``festival_kinds`` for the format."""
 

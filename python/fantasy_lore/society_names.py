@@ -72,11 +72,9 @@ SURNAMES: tuple[str, ...] = (
     "Calmar", "Dunvik", "Estrake", "Fallmoor", "Gerrane", "Hartbrek", "Ivanmar",
 )  # fmt: skip
 
-# Content version 14: many more names, so that the people of a settlement repeat less. A name is a
-# plain string and cannot carry ``added(...)``, so the names of version 14 are three tuples of
-# their own, and ``pool_for`` gives the pool a version sees: the tuples above (version 1, never
-# changed) and, from version 14 on, these after them. Each name here is at least two letters away
-# from every other given name and surname, old or new (a test checks it).
+# Many more names, so that the people of a settlement repeat less; ``pool_for`` gives them after
+# the tuples above. Each name here is at least two letters away from every other given name and
+# surname (a test checks it).
 
 FEMININE_14: tuple[str, ...] = (
     "Abrelle", "Abrisse", "Aldrine", "Ambrina", "Ardessa", "Ardeva", "Arlisa", "Atrenne", "Banella",

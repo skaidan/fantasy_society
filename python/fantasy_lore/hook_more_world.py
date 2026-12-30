@@ -1,4 +1,4 @@
-"""The rumours about the place and the world, of content version 4: more variants and new templates.
+"""The rumours about the place and the world: more variants and new templates.
 
 Every line of ``TEXT`` is one variant, rumour and truth in English and in Spanish (see
 ``hook_growth``). Whatever a text names (a mine, an inn, the sea, a place of worship) is

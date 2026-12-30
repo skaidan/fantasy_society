@@ -1,4 +1,4 @@
-"""Trade goods (content version 21): what a settlement makes and sells, buys and moves on.
+"""Trade goods: what a settlement makes and sells, buys and moves on.
 
 In an Azgaar world with an economy the map says it: the burg's goods, the flows of its market and
 what is dear and cheap there. Without one, the partners are the burgs near it, by the routes that
@@ -671,7 +671,7 @@ def _notes(w: _Writer) -> list[TradeNote]:
 
 
 def build_trade(s: Settlement) -> Trade:
-    """The trade of a finished settlement, after its prices (version 21 and later)."""
+    """The trade of a finished settlement, after its prices."""
     w = _Writer(s)
     sells, buys, through = _from_map(w) if _has_economy(s) else _from_place(w)
     return Trade(

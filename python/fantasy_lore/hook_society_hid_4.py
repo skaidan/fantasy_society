@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about a hidden band of criminals (see ``hook_society_blocks``).
+"""Rumours about a hidden band of criminals (see ``hook_society_blocks``).
 
 As in ``hook_society_factions.HIDDEN`` the rumour names neither the band nor its leader, and the
 truth is the frame of ``FRAMES`` (which names them) followed by the stake, in which the band is

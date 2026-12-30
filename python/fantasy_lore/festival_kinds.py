@@ -1,11 +1,9 @@
-"""The catalogue of festivals and customs (content version 18): what a kind is and how it is read.
+"""The catalogue of festivals and customs: what a kind is and how it is read.
 
 A *festival kind* is a yearly festival that a settlement may keep; a *custom kind* is a small
 everyday custom (a greeting, a taboo, a way of settling a quarrel). Both pools live in text
 blocks, one kind a line, so that each one is easy to read and to check (the blocks are in
-``festival_kinds_a`` to ``_d`` and ``custom_kinds_a`` to ``_c``). Every kind is added in
-version 18; a later version appends its own kinds after these, marked with its number, and
-``festivals.build_traditions`` reads only the kinds that the settlement's version may use.
+``festival_kinds_a`` to ``_d`` and ``custom_kinds_a`` to ``_c``).
 
 A festival line is ``key ## seasons ## need ## avoid ## lead ## flags ## texts``; a custom line is
 ``key ## need ## avoid ## texts``. The fields:
@@ -64,7 +62,7 @@ _TOKEN = re.compile(r"^(?:[a-z_]+|(?:fac|role|place):[a-z_]+)$")
 
 @dataclass(frozen=True)
 class FestivalKind:
-    """One festival of the catalogue (``since`` is the content version that added it)."""
+    """One festival of the catalogue."""
 
     key: str
     seasons: tuple[str, ...]

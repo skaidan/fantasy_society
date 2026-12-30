@@ -1,6 +1,6 @@
-"""Festivals and customs (content version 18): the choice, the words and the sections.
+"""Festivals and customs: the choice, the words and the sections.
 
-From version 18 every settlement keeps two to four festivals a year and one to three local
+Every settlement keeps two to four festivals a year and one to three local
 customs. The kinds are in ``festival_kinds_*`` and ``custom_kinds_*`` (see ``festival_kinds``);
 this module reads what the finished settlement is (``environment``), keeps the kinds that fit it,
 chooses among them and writes the sections of the lore, the full report and the game master.
@@ -450,7 +450,7 @@ def _weight(need: tuple[tuple[str, ...], ...]) -> int:
 
 
 def build_traditions(s: Settlement) -> tuple[list[Festival], list[Custom]]:
-    """The festivals and customs of a finished settlement (version 18 and later).
+    """The festivals and customs of a finished settlement.
 
     Own stream, ``derived_rng(seed, "festivals")``; nothing is drawn before the society, the
     rumours and the places are final, and no other stream is touched.

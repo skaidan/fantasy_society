@@ -1,4 +1,4 @@
-"""The traits of content version 3: what you notice when you meet somebody (see ``society_traits``).
+"""More traits: what you notice when you meet somebody (see ``society_traits``).
 
 The same kind of list as ``society_traits_2``: one option a line, English and Spanish apart by
 `` || ``, a verb phrase in the third person read after the name, with ``{he|she}`` marks for the

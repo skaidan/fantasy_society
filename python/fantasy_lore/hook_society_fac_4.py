@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about the public factions (see ``hook_society_blocks``).
+"""Rumours about the public factions (see ``hook_society_blocks``).
 
 The third and fourth texts of a line are the stake: the truth of the hook is a frame of
 ``hook_society_factions.FRAMES`` (the leader, the goal and the method that are stored) followed by

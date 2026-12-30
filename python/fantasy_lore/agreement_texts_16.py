@@ -1,17 +1,12 @@
-"""The Spanish texts of the faction paragraph corrected from content version 16.
+"""The Spanish texts of the faction paragraph after its opening, marked to agree with the faction.
 
-Version 15 made the opening of the paragraph, and the goals, methods, reasons, rumours and ties,
-agree with the name of the faction. The sentences after the opening still kept the verbs and the
-pronouns of a masculine singular faction ("Los Guardas de Stern ... Espera mantener oculto ...",
-"La Chusma Melodiosa ... Tiene su peso", "Es fácil no reparar en él"). From version 16 each of
-them agrees with the name too.
+The opening of the paragraph, and the goals, methods, reasons, rumours and ties, are marked in
+``agreement_texts_15``. The sentences after the opening need more: their verbs and pronouns agree
+with the name too ("Los Guardas de Stern ... Esperan mantener oculto ...").
 
-A line is ``text => marked text``. The text is what version 15 gives (the option as it was written,
-or its marked text of ``agreement_texts_15``), the marked text is read with the marks of
-``faction_agreement``. The text of a strength keeps the ``{masculine|feminine}`` marks of its
-kind, which are read for the kind in versions up to 15; the marked text has none, because from
-version 16 the faction is read by its name. A marked text says the same as the text: no list
-changes length or order, so no draw moves.
+A line is ``text => marked text``. The text is the option as it was written, or its marked text of
+``agreement_texts_15``; the marked text is read with the marks of ``faction_agreement``. A marked
+text says the same as the text: no list changes length or order.
 
 One line a text; ``#`` lines and blank lines are skipped.
 """

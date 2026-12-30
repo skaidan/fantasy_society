@@ -47,7 +47,7 @@ KIND_PHRASE = {
         "court": "un partido de la corte",
     },
 }  # fmt: skip
-# Content version 10: the phrase of each new kind
+# The phrase of each of the other kinds
 for _kind, (_en, _es) in PHRASES_10.items():
     KIND_PHRASE[Language.EN][_kind] = _en
     KIND_PHRASE[Language.ES][_kind] = _es
@@ -323,7 +323,7 @@ def _least_used(
 ) -> str:
     """The phrase told least so far (the first from ``start`` on among equals), noted as used.
 
-    From content version 9 the phrases are walked in the order of the settlement and the slot."""
+    The phrases are walked in the order of the settlement and the slot."""
     phrases = framed_order(phrases, key)
     n = len(phrases)
     order = [phrases[(start + k) % n] for k in range(n)]
@@ -363,8 +363,7 @@ def faction_paragraph(
     }
 
     def agreed_es(template: str) -> str:
-        """A Spanish text read for the name of the faction: its verbs and pronouns agree with it
-        (the opening from content version 15, the rest of the paragraph from version 16)."""
+        """A Spanish text read for the name of the faction: its verbs and pronouns agree with it."""
         with using_towns_of(s):
             return said(template, {"f": grammar(faction.name.es)})
 
@@ -382,7 +381,7 @@ def faction_paragraph(
     members = [people[m].name for m in faction.members]
     strength = _least_used(strengths, index + level, used, f"{key}/factions.strength.{level}")
     told = {
-        # up to version 15 the strength agrees with the kind ("{él|ella}"), from 16 with the name
+        # the strength agrees with the name, or with the kind where it says so ("{él|ella}")
         "strength": agree(strength if en else agreed_es(strength), _gender(faction)),
         "goal": fill(framed(goals, index + 1, f"{key}/factions.goal")),
         "members": "",

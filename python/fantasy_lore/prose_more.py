@@ -1,11 +1,10 @@
-"""More phrases for the labels of the tables of the generators (content version 11).
+"""More phrases for the labels of the tables of the generators.
 
-Every label of a table of ``prose_en`` / ``prose_es`` has its old phrase and, from content
-version 11, two more that say the same thing in other words (the same dice result, the same slot
+Every label of a table of ``prose_en`` / ``prose_es`` has its first phrase and two more that say
 of the sentence, the same grammar). Which of the three a settlement uses is a stable hash of the
 settlement and of the name of the table, so it is the same for every label of a table in one
 settlement (the Spanish fortification texts rely on it to name a shop that is also a service
-once) and no random stream is used. Before version 11 only the old phrase is used.
+once) and no random stream is used.
 
 One block a table: ``[NAME]`` (the name of the table without ``_EN``/``_ES``), then one line a
 phrase, ``Label | English || Español``; a table that exists in one language only (the Spanish
@@ -381,8 +380,7 @@ def phrase(
 ) -> str:
     """The phrase of ``label`` in ``table``, one of the tables of ``prose_en`` or ``prose_es``.
 
-    Before content version 11 it is ``table[label]``. From then on it is the old phrase or one of
-    the two more, by a stable hash of the settlement (or an explicit ``key``) and of the name of
+    It is the phrase of the table or one of the two more, by a stable hash
     the table: every label of a table uses the same position, whatever the list it is in.
     """
     old = table[label]

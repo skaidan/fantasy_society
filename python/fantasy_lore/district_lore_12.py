@@ -1,11 +1,11 @@
-"""More sentences for the districts, content version 12.
+"""More sentences for the districts.
 
 Every pair of a flavour and a wealth that the text names (rich and poor) and every pool of the
-districts of moderate wealth of version 10 gets new sentences, in the same forms as
+districts of moderate wealth gets new sentences, in the same forms as
 ``district_lore.BODIES`` (``{name}``, ``{app}``, ``{tail}`` and the ``[is|are]`` marks) and with
 the English and the Spanish on one line, ``English || Español``. A sentence of a moderate district
 never names its means; a rich or poor one says it in other words. They are appended to the pools
-of ``district_lore`` as options of version 12, so versions 1 to 11 draw exactly what they drew.
+of ``district_lore``.
 
 One block a pool: ``[flavour Rich]``, ``[flavour Poor]`` or ``[flavour moderate10]``.
 """

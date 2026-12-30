@@ -1,6 +1,6 @@
-"""Prices and market days (content version 20): the choice, the words and the section.
+"""Prices and market days: the choice, the words and the section.
 
-From version 20 every settlement has a price list (about thirty things in six groups), the money
+Every settlement has a price list (about thirty things in six groups), the money
 it counts in and the days its market is held. Nothing is drawn: a price is the base price of the
 thing times the factors of the place, every factor a fact of the settlement or, in an Azgaar world,
 of the map (``docs/PRICES_AND_MARKETS.md`` lists which variable moves which price and by how much).
@@ -396,7 +396,7 @@ def _fix_order(copper: dict[str, int]) -> None:
 
 
 def build_prices(s: Settlement) -> Prices:
-    """The prices and the market of a finished settlement (version 20 and later)."""
+    """The prices and the market of a finished settlement."""
     p = place_of(s)
     currency = currency_of(s)
     items = [i for i in ITEMS if not i.needs or p.tags & set(i.needs)]
@@ -449,7 +449,7 @@ MOONS = (
     ("at the full moon", "con la luna llena"),
     ("on the first day of the month", "el primer día del mes"),
 )
-# The festivals of version 18 that are also a great fair, in order of priority
+# The festivals that are also a great fair, in order of priority
 FAIR_FESTIVALS = (
     "market_great", "caravan_return", "shearing_fair", "flock_drive", "harvest_last_sheaf",
     "fish_run", "guild_patron", "open_workshops", "true_measures", "horse_race", "ore_first",

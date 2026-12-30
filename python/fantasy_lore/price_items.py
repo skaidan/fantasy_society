@@ -1,4 +1,4 @@
-"""The things that have a price (content version 20): what each costs in copper pieces and why
+"""The things that have a price: what each costs in copper pieces and why
 it can be cheap or dear in a place.
 
 An item is ``key ## group ## base ## class ## flags ## English ## Spanish`` and its reasons. The

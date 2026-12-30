@@ -1,4 +1,4 @@
-"""The text of the sixteen new kinds of faction of content version 10 (read by
+"""The text of sixteen more kinds of faction (read by
 ``faction_goals_10``): phrase, names, goals and methods of each kind, in English and Spanish."""
 
 TEXT = """

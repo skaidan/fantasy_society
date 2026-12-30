@@ -520,7 +520,7 @@ def _fill(
     }
     # the marks of gender first, then the names: a name of the user's is never read as a mark
     if not en:
-        # From content version 15 the words that depend on a faction agree with its name
+        # The words that depend on a faction agree with its name
         text = said(
             text,
             {

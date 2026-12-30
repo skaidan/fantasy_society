@@ -1447,8 +1447,7 @@ STORIES["intrigue"] = [
     ),
 ]
 
-# Content version 8 appends many more traits and stories to every family, after the version-1
-# lists, so that the index of each older text stays what it was
+# Many more traits and stories for every family, after the first lists
 for _family, _block in TRAITS_8.items():
     TRAITS[_family] += pairs(_block)
 for _family, _block in STORIES_8.items():

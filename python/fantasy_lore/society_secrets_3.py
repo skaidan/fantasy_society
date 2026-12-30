@@ -1,4 +1,4 @@
-"""The secrets of content version 3: what somebody hides, for the game master only.
+"""More secrets: what somebody hides, for the game master only.
 
 The same kind of list as ``society_secrets_2``: one option a line, English and Spanish apart by
 `` || ``, a verb phrase in the third person read after the name and the trade of the person, with

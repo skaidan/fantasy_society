@@ -241,10 +241,9 @@ def master_section(
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
-    festivals, from content version 18), ``legend_truths`` (what is really behind the local
-    legends, from content version 19), ``trade_secrets`` (who moves what out of sight, from
-    content version 21) and ``world_notes`` (what the world's author wrote, with
-    its own heading); empty without any."""
+    festivals), ``legend_truths`` (what is really behind the local legends), ``trade_secrets`` (who
+    moves what out of sight) and ``world_notes`` (what the world's author wrote, with its own
+    heading); empty without any."""
     extras = (secrets, world_notes, festival_hooks, legend_truths, trade_secrets)
     if not hooks and not any(extras):
         return ""

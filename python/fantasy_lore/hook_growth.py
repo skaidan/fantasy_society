@@ -1,4 +1,4 @@
-"""How the rumour catalogue grows: the variants and templates of content version 4.
+"""How the rumour catalogue grows: more variants and templates, written as blocks.
 
 The texts are written one variant a line, in a block per catalogue module::
 
@@ -6,9 +6,8 @@ The texts are written one variant a line, in a block per catalogue module::
     rumour in English || rumour in Spanish || truth in English || truth in Spanish
 
 A block line that follows the key of a template that exists adds a variant to it; the key of a
-template that does not exist yet is made with ``Growth.new``, which wraps the whole template in
-``added(version, ...)``. Nothing of an earlier version is edited: a variant is appended after the
-old ones, and ``visible`` hides it from a settlement of an earlier content version.
+template that does not exist yet is made with ``Growth.new``. A variant is appended after the
+ones the template already has.
 """
 
 import dataclasses
@@ -70,7 +69,7 @@ class Growth:
         place_family: str = "",
         families: tuple[str, ...] = (),
     ) -> HookTemplate:
-        """A new template of version 4 with the variants the block holds for ``key``."""
+        """A new template with the variants the block holds for ``key``."""
         template = hook(
             key,
             types,

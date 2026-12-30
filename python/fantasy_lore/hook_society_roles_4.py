@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about the people of the key roles and the joins (see
+"""Rumours about the people of the key roles and the joins (see
 ``hook_society_blocks``). ``<motive>`` is what the person wants (an infinitive phrase, read after
 "wants to" or "quiere"), ``<p>`` the place of a keeper and ``<f>`` a faction in a join.
 """

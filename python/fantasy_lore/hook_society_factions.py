@@ -17,7 +17,7 @@ FRAMES = (
         "<a> leads <f> with a single aim: to <goal>. It works by <method>.",
         "<a> dirige <f> con un solo objetivo: <goal>. Actúa <method>.",
     ),
-    # content version 4: more ways to open the truth, for the texts of version 4 only
+    # more ways to open the truth, for the texts of the blocks
     (
         "<a> runs <f>, whose aim is to <goal>. Its way of going about it is <method>.",
         "<a> dirige <f>, cuyo objetivo es <goal>. Lo intenta <method>.",

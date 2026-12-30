@@ -1,11 +1,11 @@
-"""More wordings for the sentences of the world and of the map (content version 12).
+"""More wordings for the sentences of the world and of the map.
 
-Every sentence slot of ``world_lore``, ``map_lore`` and ``world_sheet_lore`` has its old wording
-and, from content version 12, two more that say the same thing in other words (same placeholders,
+Every sentence slot of ``world_lore``, ``map_lore`` and ``world_sheet_lore`` has its first wording
+and two more that say the same thing in other words (same placeholders,
 same grammar of the slot, the English and the Spanish on one line so that both stay on the same
 position). Which of the three a settlement uses is a stable hash of the settlement (or of the
 burg of its world) and of the ID of the slot, so it is the same in both languages and no random
-stream is used. Before version 12 only the old wording is used, byte for byte.
+stream is used.
 
 One block a slot: ``[module:CONSTANT_OR_FUNCTION:n]``, then ``= old English || old Spanish`` and
 the two new lines ``English || Español``. A fragment (no capital, no final stop) stays a fragment:

@@ -1,9 +1,8 @@
-"""More wordings, secrets and colours for the ties between towns, content version 13.
+"""More wordings, secrets and colours for the ties between towns.
 
-Twelve new wordings for each of the 17 kinds, new secrets for the kinds that can have one and
-ten new colours for each mood. They use the helpers and the marks of ``world_ties_text`` (read
-its docstring) and are appended to its tables as options of version 13, so a world of an older
-content version draws from the lists it always had.
+Twelve wordings for each of the 17 kinds, secrets for the kinds that can have one and ten colours
+for each mood. They use the helpers and the marks of ``world_ties_text`` (read its docstring) and
+are appended to its tables.
 """
 
 from .world_ties_text import Wording, one_way, same, sides

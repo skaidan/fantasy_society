@@ -1,4 +1,4 @@
-"""Legend pieces of content version 19, first block: the origins (what happened) and the actors (who
+"""Legend pieces, first block: the origins (what happened) and the actors (who
 did it). Read ``legend_pieces`` for the format and ``docs/LOCAL_LEGENDS.md`` for the design."""
 
 ORIGINS = """

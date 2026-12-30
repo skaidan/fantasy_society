@@ -509,7 +509,7 @@ def add_factions(s: Settlement) -> None:
         goals = [g for g in goals if allowed(s, g[1])]
         goal = rng.choice(goals)
         method = rng.choice([m for m in METHODS[d.kind] if allowed(s, m[0])])
-        # From content version 15 a goal or a method agrees with the name of its faction
+        # A goal or a method agrees with the name of its faction
         own = {"f": grammar(es)}
         goal_es, method_es = said(goal[2], own), said(method[1], own)
         factions.append(
@@ -532,8 +532,8 @@ def add_factions(s: Settlement) -> None:
 
 
 def _spread_influence(factions: list[Faction], infos: dict[str, _Info], crime: int) -> None:
-    """At most one faction has influence 5 and two share any other level above the lowest (from
-    content version 10, one faction in five in a settlement with more than ten).
+    """At most one faction has influence 5 and two share any other level above the lowest (one
+    faction in five in a settlement with more than ten).
 
     Those that do not fit go down a level. The faction of the ruler keeps its place before the
     rest, then the criminals where crime is at its highest, then the order of the list.
@@ -544,7 +544,7 @@ def _spread_influence(factions: list[Faction], infos: dict[str, _Info], crime: i
             return 0
         return 1 if f.kind == "criminal" and crime == 4 else 2
 
-    # from version 10 a large settlement lets more factions share a level (one in five)
+    # a large settlement lets more factions share a level (one in five)
     share = max(2, -(-len(factions) // 5))
     for level in range(5, 1, -1):
         here = sorted((f for f in factions if f.influence == level), key=rank)

@@ -6,8 +6,7 @@ Neither says anything about the place or the settlement, nor about the family, s
 and any secret go with any trait. ``{a|b}`` marks a word that depends on the gender of the
 person (masculine first).
 
-The options after the lists of version 1 were added in content version 2 (``society_wants_2``,
-``society_secrets_2``) and content version 3 (``society_wants_3``, ``society_secrets_3``).
+``society_wants_2`` and ``_3`` and ``society_secrets_2`` and ``_3`` hold more options.
 """
 
 from . import society_secrets_2, society_secrets_3
@@ -481,7 +480,7 @@ ROLE_SECRETS: dict[str, list[tuple[str, str]]] = {
     ],
 }
 
-# Content version 2 (append only: nothing above this line may change)
+# More options
 MOTIVATIONS += pairs(more.WANTS)
 for _tag, _block in (
     ("ruler", more.RULER),
@@ -503,7 +502,7 @@ for _tag, _block in (
 ):
     ROLE_SECRETS[_tag] += pairs(_block)
 
-# Content version 3 (append only: nothing above this line may change)
+# More options
 MOTIVATIONS += pairs(more3.WANTS)
 for _tag, _block in (
     ("ruler", more3.RULER),

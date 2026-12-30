@@ -1,4 +1,4 @@
-"""The pieces of the dishes (content version 22): ingredients, bases, ways of cooking and the
+"""The pieces of the dishes: ingredients, bases, ways of cooking and the
 lines that say what is in a dish and who eats it.
 
 A dish is a base (stew, pie, flatbread), a main ingredient and, sometimes, a way of cooking or the

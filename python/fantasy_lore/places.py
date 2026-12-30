@@ -278,8 +278,7 @@ NAMED_OPENING_ES = [
 FEMININE_PREFIXES = ("Catedral", "Capilla")
 # "Then there is ..." cannot open the section
 FIRST_OPENINGS = (0, 1, 2, 4)
-# From content version 9 the order of the openings is the settlement's own, so the rule is on the
-# frame itself: these are never the first of the section
+# The order of the openings is the settlement's own, so the rule is on the frame itself
 NOT_FIRST = frozenset(
     {
         "Then there is {name}, {a_kind}.",

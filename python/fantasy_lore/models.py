@@ -341,7 +341,7 @@ class Tie:
 
 @dataclass
 class Festival:
-    """A yearly festival of the settlement (content version 18 and later).
+    """A yearly festival of the settlement.
 
     ``key`` is the catalogue entry it was made from; ``season`` is ``spring``, ``summer``,
     ``autumn`` or ``winter`` (a calendar of months is not part of the world the lore reads).
@@ -364,7 +364,7 @@ class Festival:
 
 @dataclass
 class Custom:
-    """A small local custom: a greeting, a taboo, a way of settling quarrels (content version 18)."""
+    """A small local custom: a greeting, a taboo, a way of settling quarrels."""
 
     key: str
     text: LocalizedText
@@ -372,7 +372,7 @@ class Custom:
 
 @dataclass
 class Legend:
-    """The local legend of one notable place (content version 19 and later).
+    """The local legend of one notable place.
 
     ``place`` is the index into ``Settlement.notable_places``. ``skeleton`` is the keys of the six
     pieces it was built from (origin, actor, object, outcome, saying, truth: see ``legends``).
@@ -391,7 +391,7 @@ class Legend:
 
 @dataclass
 class Coin:
-    """One coin of the local money (content version 20 and later).
+    """One coin of the local money.
 
     ``kind`` is ``gold``, ``silver`` or ``copper``; ``copper`` is what it is worth in copper
     (100, 10, 1). ``name`` and ``plural`` are the words after a number ("crown", "crowns");
@@ -444,7 +444,7 @@ class Market:
 
 @dataclass
 class Prices:
-    """The prices and the market of a settlement (content version 20 and later)."""
+    """The prices and the market of a settlement."""
 
     currency: Currency
     items: list[Price]
@@ -485,7 +485,7 @@ class TradeNote:
 
 @dataclass
 class Trade:
-    """What a settlement makes, buys and sells (content version 21 and later)."""
+    """What a settlement makes, buys and sells."""
 
     sells: list[TradeGood]
     buys: list[TradeGood]
@@ -528,7 +528,7 @@ class Eatery:
 
 @dataclass
 class Food:
-    """What a settlement eats and drinks (content version 22 and later); ``more`` counts the
+    """What a settlement eats and drinks; ``more`` counts the
     taverns and inns that are not listed."""
 
     dishes: list[Dish]
@@ -600,20 +600,20 @@ class Settlement:
     # Ties with neighbouring settlements: only a whole-world run adds them (see ``world_ties``)
     ties: list[Tie] = field(default_factory=list)
 
-    # Yearly festivals and everyday customs: only content version 18 and later make them
+    # Yearly festivals and everyday customs
     festivals: list[Festival] = field(default_factory=list)
     customs: list[Custom] = field(default_factory=list)
 
-    # A local legend for each notable place: only content version 19 and later make them
+    # A local legend for each notable place
     legends: list[Legend] = field(default_factory=list)
 
-    # What things cost and when the market is held: only content version 20 and later make it
+    # What things cost and when the market is held
     prices: Prices | None = None
 
-    # What it makes, buys and sells: only content version 21 and later make it
+    # What it makes, buys and sells
     trade: Trade | None = None
 
-    # What it eats and drinks: only content version 22 and later make it
+    # What it eats and drinks
     food: Food | None = None
 
     # Type-specific section (None for trading posts and villas)

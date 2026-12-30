@@ -555,8 +555,8 @@ def world_steps(
     say: Callable[[str], None],
 ) -> Iterator[Step]:
     """The run of ``export_world`` in steps, one per town and pass and one for the index: the
-    files of each step go to ``sink`` and ``result`` is filled as it goes. The content version and
-    the state are checked when this is called, the rest as the steps are taken, so a page can take
+    files of each step go to ``sink`` and ``result`` is filled as it goes. The
+    state is checked when this is called, the rest as the steps are taken, so a page can take
     a few steps at a time and stay alive between them."""
     chosen = [e for e in entries if state is None or in_state(e, state)]
     if state is not None and not chosen:

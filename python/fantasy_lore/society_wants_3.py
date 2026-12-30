@@ -1,4 +1,4 @@
-"""The wants of content version 3: what somebody wants now (see ``society_wants``).
+"""More wants: what somebody wants now (see ``society_wants``).
 
 The same kind of list as ``society_wants_2``: one option a line, English and Spanish apart by
 `` || ``, an infinitive phrase read after "wants to", with ``{he|she}`` marks for the gender of

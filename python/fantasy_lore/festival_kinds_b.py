@@ -1,4 +1,4 @@
-"""Festival kinds of content version 18, second block: the festivals of the land and the water, which
+"""Festival kinds, second block: the festivals of the land and the water, which
 fit a terrain, a climate or a way of living (coast, river, forest, mountain, desert, tundra...).
 Read ``festival_kinds`` for the format."""
 

@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about the relations between two people (see ``hook_society_blocks``).
+"""Rumours about the relations between two people (see ``hook_society_blocks``).
 
 One block for each (kind, known) of ``hook_society_people.RELATIONS``. For a secret relation the
 rumour names only ``<a>`` and the truth names ``<b>``; ``<reason>`` is the stored reason, a whole

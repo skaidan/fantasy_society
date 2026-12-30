@@ -1,7 +1,7 @@
-"""The texts that content version 8 adds to the traits and stories of the notable places.
+"""More traits and stories of the notable places.
 
 One block of lines a family and a pool, ``English || Spanish`` each, in the form that
-``content.added_pairs`` reads; ``places_text`` appends them after the version-1 lists.
+``lore_blocks.pairs`` reads; ``places_text`` appends them after its own lists.
 """
 
 TRAITS_8: dict[str, str] = {}

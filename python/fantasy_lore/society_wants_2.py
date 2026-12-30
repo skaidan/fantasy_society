@@ -1,6 +1,6 @@
-"""The wants of content version 2: what somebody wants now (see ``society_wants``).
+"""More wants: what somebody wants now (see ``society_wants``).
 
-One option a line, English and Spanish apart by `` || ``, written like those of version 1: an
+One option a line, English and Spanish apart by `` || ``, written like those of the first list: an
 infinitive phrase read after "wants to" ("wants to master one difficult technique before the year
 is out"), with ``{he|she}`` marks for the gender of the person. They say nothing about the family
 or the place, nothing that reads or writes (a person may be one who never learned to), and the

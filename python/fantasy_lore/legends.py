@@ -1,6 +1,6 @@
-"""Local legends (content version 19): the choice, the words and the sections.
+"""Local legends: the choice, the words and the sections.
 
-From version 19 every notable place of a settlement has a legend: what happened there, what people
+Every notable place of a settlement has a legend: what happened there, what people
 say about it now and, for the game master, what is really so. A legend is a *skeleton* of six
 independent pieces (origin, actor, object, outcome, saying, truth) written as bilingual templates
 with conditions (``legend_pieces``, ``legend_pieces_a`` to ``_c``); this module reads what the

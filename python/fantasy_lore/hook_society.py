@@ -278,7 +278,7 @@ def neutral_key(key: str) -> str:
 
 def render(c: Ctx, template: SocietyTemplate, variant: Variant, subject: Subject) -> Hook:
     ga, gb, gf = genders(c, subject)
-    # From content version 15 the Spanish words that depend on a faction agree with its name
+    # The Spanish words that depend on a faction agree with its name
     grammars = {
         tag: grammar(c.factions[fid].name.es)
         for tag, fid in zip("fg", subject.factions, strict=False)

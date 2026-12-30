@@ -1,4 +1,4 @@
-"""Rumours of content version 17 about the first factions of version 10 (see ``hook_society_new``).
+"""Rumours about the first of the other factions (see ``hook_society_new``).
 
 Same format as ``hook_society_fac_4``: the rumour in English and in Spanish, then the stake, apart
 by `` || ``; the truth is a frame of ``hook_society_factions.FRAMES`` followed by the stake. A

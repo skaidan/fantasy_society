@@ -31,7 +31,7 @@ FACTION_TOPICS = {
     "guard": ("law_enforcement",),
     "noble": ("leadership",),
     "popular": ("wealth",),
-    # content version 17: the kinds that version 10 added
+    # the thirty-six other kinds
     "smugglers": ("crime_rate",),
     "gamblers": ("crime_rate",),
     "youth_gang": ("crime_rate",),
@@ -73,7 +73,7 @@ def _variants(texts, framed: bool = False, start: int = 0) -> tuple[Variant, ...
 
 
 def _more(template: SocietyTemplate, texts, label: str, framed: bool = False):
-    """New templates (content version 4) for the texts of version 4 that no old template took:
+    """New templates for the texts that no template took:
     ``texts`` in pieces of at most four, each a template like ``template`` with its own key."""
     return [
         dataclasses.replace(
@@ -86,7 +86,7 @@ def _more(template: SocietyTemplate, texts, label: str, framed: bool = False):
 
 
 def _newest(public: bool) -> list[SocietyTemplate]:
-    """The templates of content version 17: the rumours of the kinds that version 10 added. Each
+    """The rumours of the other kinds of faction (``hook_society_new``). Each
     kind has its texts in pieces of at most three, each a template of its own."""
     out = []
     for kind, texts in (FACTIONS_17 if public else HIDDEN_17).items():
@@ -108,7 +108,7 @@ def _newest(public: bool) -> list[SocietyTemplate]:
 
 def _build() -> tuple[SocietyTemplate, ...]:
     out: list[SocietyTemplate] = []
-    later: list[SocietyTemplate] = []  # version 4 templates go after every older one
+    later: list[SocietyTemplate] = []  # the templates of the blocks go after the others
     for (kind, known), texts in RELATIONS.items():
         named = "source" if known else NAMED_SECRET.get(kind, "source")
         key = f"rel_{kind}_{'known' if known else 'secret'}"

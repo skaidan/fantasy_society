@@ -6,7 +6,7 @@ age, family, wealth, the place or the settlement, so any trait goes with any per
 and secret. ``{a|b}`` marks a word that depends on the gender of the person (masculine first):
 the English pronouns and the few Spanish words that need to agree.
 
-The options after the lists of version 1 (``society_traits_2``) were added in content version 2.
+``society_traits_2`` and ``_3`` hold more options.
 """
 
 from . import society_traits_2 as more
@@ -375,7 +375,7 @@ ROLE_TRAITS: dict[str, list[tuple[str, str]]] = {
     ],
 }
 
-# Content version 2 (append only: nothing above this line may change)
+# More options
 TRAITS += pairs(more.GENERAL)
 for _tag, _block in (
     ("ruler", more.RULER),
@@ -387,7 +387,7 @@ for _tag, _block in (
 ):
     ROLE_TRAITS[_tag] += pairs(_block)
 
-# Content version 3 (append only: nothing above this line may change)
+# More options
 TRAITS += pairs(more3.GENERAL)
 for _tag, _block in (
     ("ruler", more3.RULER),

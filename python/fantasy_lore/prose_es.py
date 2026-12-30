@@ -100,7 +100,7 @@ def adversity_phrase(adversity: str, settlement: object | None = None) -> str:
     match = re.fullmatch(r"(.*?)(?: - .*)? \((.*)\)", adversity)
     assert match is not None, adversity
     kind, severity = match.groups()
-    if settlement is None:  # the old phrases, whatever the content version
+    if settlement is None:  # the first phrases
         phrase = VILLAGE_ADVERSITY_KINDS_ES[kind]
         return f"{phrase} de gravedad {VILLAGE_ADVERSITY_SEVERITY_ES[severity]}"
     from .prose_more import phrase as more  # here: prose_more reads this module

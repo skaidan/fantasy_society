@@ -636,7 +636,7 @@ REASONS["shared_secret", "pp"] = [
     ),
 ]
 
-# Content version 5: more reasons, after every earlier one so that no index of versions 1 to 4 moves
+# More reasons, after the first ones
 for _key, _block in BLOCKS.items():
     REASONS[_key] += pairs(_block)
 

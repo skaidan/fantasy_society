@@ -44,17 +44,12 @@ class DiceRoller:
         return max(1, total + modifier)
 
     def sample(self, pool: Sequence[Any], count: int) -> list[Any]:
-        """``count`` different options of ``pool`` (at most what the content version may use)."""
+        """``count`` different options of ``pool``."""
         options = pool
         return self.rng.sample(options, min(count, len(options)))
 
     def roll_on(self, table: list[tuple[int, Any]], modifier: int = 0) -> Any:
-        """Roll the die of a table (its top roll, for the content version in use) and read it.
-
-        The die is as large as the options the version may use: a later version that appends a
-        row with a higher top roll rolls a larger die, and an earlier one rolls the same die as
-        before the row existed.
-        """
+        """Roll the die of a table (its top roll) and read it."""
         return self.select_from_table(table, self.roll(top(table), modifier))
 
     def select_from_table(self, table: list[tuple[int, Any]], roll: int) -> Any:

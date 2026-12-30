@@ -1,4 +1,4 @@
-"""The pieces of a local legend (content version 19): what a piece is and how a block of lines is read.
+"""The pieces of a local legend: what a piece is and how a block of lines is read.
 
 A legend is a skeleton of six independent pieces, each a bilingual template with conditions
 (``docs/LOCAL_LEGENDS.md`` tells the design). The six tables are in ``legend_pieces_a`` to ``_c``,
@@ -54,7 +54,7 @@ _TOKEN = re.compile(
 
 @dataclass(frozen=True)
 class Piece:
-    """One piece of a table (``since`` is the content version that added it)."""
+    """One piece of a table."""
 
     key: str
     need: tuple[tuple[str, ...], ...]

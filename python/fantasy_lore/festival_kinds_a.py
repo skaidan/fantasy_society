@@ -1,4 +1,4 @@
-"""Festival kinds of content version 18, first block: the festivals of the turning year, which most
+"""Festival kinds, first block: the festivals of the turning year, which most
 settlements can keep, and the ones of faith and memory. Read ``festival_kinds`` for the format."""
 
 BLOCK = """

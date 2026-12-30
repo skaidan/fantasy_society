@@ -60,7 +60,7 @@ def render_reason(
 ) -> LocalizedText:
     """The reason ``index`` of (``kind``, ``pair``) told of two actors, gender and all."""
     en, es = REASONS[kind, pair][index]
-    # From content version 15 the words that depend on a faction agree with its name
+    # The words that depend on a faction agree with its name
     grammars = {
         slot: grammar(actor.name.es)
         for slot, actor in (("a", source), ("b", target))

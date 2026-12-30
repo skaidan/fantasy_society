@@ -1,4 +1,4 @@
-"""The texts of the thirty-six kinds of faction of content version 10, read from ``faction_texts_10``.
+"""The texts of the other kinds of faction, read from ``faction_texts_10``.
 
 The text is in blocks that start with a header: ``[kind]`` for the goals (``theme | English ||
 Spanish``, a ``!`` before the theme marks a goal that only a hidden faction has), ``[kind
