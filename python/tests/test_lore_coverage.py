@@ -27,11 +27,11 @@ from fantasy_lore import (
     society_lore,
 )
 from fantasy_lore import places as places_module
-from fantasy_lore.content import settlement_key
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
 from fantasy_lore.map_lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
+from fantasy_lore.pickers import settlement_key
 
 T = SettlementType
 
