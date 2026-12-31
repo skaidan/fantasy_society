@@ -330,7 +330,7 @@ TABLÓN DE ANUNCIOS
     - Con reserva: un encargo discreto
       Hacen falta manos a la Lanzadera Blanca. Trabajo que empieza en el portillo al oscurecer. No quebranta ninguna ley escrita. Los interesados, al puesto de la esquina, el del toldo a rayas.
       Firma: La Lanzadera Blanca · Recompensa: 1 moneda de oro y 4 de plata
-    - Urgente: la verdad de un cuento
+    - Se ruega un favor: la verdad de un cuento
       Ruego un momento de atención. A quienes lo repiten: «Han pedido a alguien imparcial que juzgue entre Elbren Brismar y Jadrek Marlane, y ya se ha excusado tres veces». Traigan pruebas o cállense. Se agradecerá toda fuente.
       Firma: Kirsel Falgard, herrera · Recompensa: 5 monedas de plata y 5 de cobre · Condiciones: Sin contárselo a nadie.
 
@@ -440,6 +440,6 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Con reserva: un encargo discreto: Parte de lo que se averigüe irá derecho a la Lanzadera Blanca, con un solo fin: prohibir a los socios enseñar el oficio a quien no pertenezca al gremio.
-- Urgente: la verdad de un cuento: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Se ruega un favor: la verdad de un cuento: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 
 ==========================================================================================

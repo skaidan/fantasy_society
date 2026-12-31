@@ -329,7 +329,7 @@ tags: [settlement, village]
 - Pending matter: a few days' work
   - Read and say nothing. Somebody patient is wanted to watch a door near the threshing floor and write down who goes in. Answer under this same nail.
   - Posted by: Unsigned · Reward: 1 tower and 2 bridges
-- In confidence: the talk of the town
+- A favour asked: the talk of the town
   - For the records of Hamon's Tor. Money for whoever can tell me more than this: "A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key". Exaggerations will be noted as such.
   - Posted by: Tavric Corrimar, watch commander · Reward: 5 bridges · Terms: Tell no one.
 - Now hiring: guide into the wild
@@ -451,7 +451,7 @@ WHAT REALLY HAPPENED:
 BEHIND THE NOTICES:
 
 - Pending matter: a few days' work: The errand serves a plan of the Patient Raven to smuggle in a load of untaxed wine before the roads are watched, carried out by renting out hiding places by the night.
-- In confidence: the talk of the town: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
+- A favour asked: the talk of the town: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
 
 ## Nearby towns in this world
 

@@ -385,7 +385,7 @@ tags: [settlement, fortification]
 
 - Where: On the temple door
 
-- In confidence: what people are saying
+- A favour asked: what people are saying
   - Offer of work. To those who repeat it: "The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known". Bring proof or hold your tongues. Enquiries at the loft above the net store. Posted with the leave of the temple.
   - Posted by: Zandrine Unvarel · Reward: 9 candles · Terms: Tell no one.
 - Reward offered for a raider of yards
@@ -520,7 +520,7 @@ WHO IS BOUGHT:
 
 BEHIND THE NOTICES:
 
-- In confidence: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
+- A favour asked: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
 - A request: a matter between friends: The errand serves a plan of the Birthing Stool Sisters to resist the physicians who want every birth under their own orders, carried out by guiding frightened young women quietly to a safe room.
 
 ## Nearby towns in this world

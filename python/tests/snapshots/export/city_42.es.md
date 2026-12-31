@@ -517,7 +517,7 @@ tags: [settlement, city]
   - Firma: Carvel Yensel, patricio · Condiciones: Cuando gusten.
 - Particular: un perro perdido
   - Para que se sepa. Un perro con una pata blanca no ha venido a cenar. Le gusta el queso. Vengan después del trabajo.
-  - Firma: Gavrina Gorsel, tesorera · Recompensa: un par de calcetines de punto
+  - Firma: Gavrina Gorsel, tesorera · Recompensa: un queso entero
 - ¿Alguien sabe algo? Un cuchicheo incómodo
   - En interés del saber. Se oyó en la encina torcida y ya está en todas partes: «Dicen que un plan para erigir un monumento nuevo ha dividido a las familias principales, y que el escultor ha recibido amenazas». Se piden relatos de primera mano. Las exageraciones se anotarán como tales.
   - Firma: Ennelle Prugarn, escriba · Recompensa: 5 monedas de plata · Condiciones: A ser posible, esta misma noche.

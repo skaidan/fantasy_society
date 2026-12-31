@@ -179,7 +179,7 @@ bounty crime || Alive if possible: {subject} || A ser posible con vida: {subject
 request - || Help sought: {subject} || Se pide ayuda: {subject}
 request news || Has anyone news? {Subject} || ¿Alguien sabe algo? {Subject}
 request - || A request: {subject} || Ruego: {subject}
-request - || Wanted: {subject} || Se necesita: {subject}
+request !news || Wanted: {subject} || Se necesita: {subject}
 request - || Seeking {subject} || En busca de {subject}
 request - || Urgent: {subject} || Urgente: {subject}
 request - || In confidence: {subject} || Con reserva: {subject}
@@ -529,6 +529,6 @@ IN_KIND = """
 * - || a round of cheese || un queso entero
 * - || a pair of hand-knit socks || un par de calcetines de punto
 * - || a jar of preserves || un tarro de conserva
-* - || three marbles and a whistle || tres canicas y un silbato
+* child || three marbles and a whistle || tres canicas y un silbato
 * - || eternal gratitude || gratitud eterna
 """

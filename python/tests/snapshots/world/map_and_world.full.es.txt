@@ -540,13 +540,13 @@ TABLÓN DE ANUNCIOS
     - Se contrata: guardia de noche para un almacén
       Oigan esto antes de beber. Las cerraduras han fallado dos veces. Se necesita quien vele de noche y duerma solo de día. El Reposo de Abajo cuenta el resto.
       Firma: El Reposo de Abajo · Recompensa: 4 torres y 2 puentes · Condiciones: La mitad ahora y la mitad después.
-    - Con reserva: unos días de trabajo
+    - Urgente: unos días de trabajo
       Por acuerdo del Telar Fiel: Un cofre pequeño tiene que cambiar de manos cerca de la fuente sin agua sin que nadie arme ruido. Pregunten por El Telar Fiel.
       Firma: El Telar Fiel · Recompensa: 3 torres y 7 puentes · Condiciones: Antes de que sea tarde.
     - RECOMPENSA: un saqueador de corrales
       Puesto en día de mercado. Las trampas no han podido con una nutria ladrona. Se busca a alguien más listo que una trampa. Se paga al terminar.
       Firma: Vivrenne Venbrek · Recompensa: 2 torres
-    - Urgente: un cuchicheo incómodo
+    - Con reserva: un cuchicheo incómodo
       Sin firma. Corre la voz: «Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.
       Firma: Sin firma · Recompensa: 6 puentes y 5 ladrillos · Condiciones: Sin contárselo a nadie.
     - Asunto pendiente: colmenillas para la cocina
@@ -757,7 +757,7 @@ QUIÉN ESTÁ COMPRADO:
 - Vumarra Valvard debe un favor a una de las grandes familias y nunca falla en su contra.
 
 LO QUE HAY TRAS LOS ANUNCIOS:
-- Con reserva: unos días de trabajo: El dinero sale del Telar Fiel. Lo que se busca es que el sello del gremio valga como garantía de calidad en todas las ferias, y a quien acepte no se lo dirán.
-- Urgente: un cuchicheo incómodo: Lee antes la verdad del rumor 4: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Urgente: unos días de trabajo: El dinero sale del Telar Fiel. Lo que se busca es que el sello del gremio valga como garantía de calidad en todas las ferias, y a quien acepte no se lo dirán.
+- Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 4: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 
 ==========================================================================================

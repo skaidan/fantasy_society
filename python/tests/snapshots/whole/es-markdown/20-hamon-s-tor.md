@@ -329,7 +329,7 @@ tags: [settlement, village]
 - Asunto pendiente: unos días de trabajo
   - Lean y callen. Hace falta alguien con paciencia que vigile una puerta cerca de la era y apunte quién entra. Respondan en este mismo clavo.
   - Firma: Sin firma · Recompensa: 1 torre y 2 puentes
-- Con reserva: la comidilla del lugar
+- Se ruega un favor: la comidilla del lugar
   - Para la crónica de Hamon's Tor. Hay dinero para quien sepa contar algo más que esto: «Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave». Las exageraciones se anotarán como tales.
   - Firma: Tavric Corrimar, comandante de la ronda · Recompensa: 5 puentes · Condiciones: Sin contárselo a nadie.
 - Se contrata: guía para salir al monte
@@ -451,7 +451,7 @@ LO QUE PASÓ DE VERDAD:
 LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Asunto pendiente: unos días de trabajo: El encargo sirve a un plan del Cuervo Paciente para introducir una carga de vino sin gravar antes de que vigilen los caminos, que se lleva a cabo alquilando escondites por noches.
-- Con reserva: la comidilla del lugar: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.
+- Se ruega un favor: la comidilla del lugar: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.
 
 ## Poblaciones cercanas de este mundo
 

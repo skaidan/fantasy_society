@@ -452,7 +452,7 @@ tags: [settlement, villa]
 
 - Dónde: Junto a la puerta de la Espuela Plateada de Tobiel
 
-- Urgente: un cuchicheo incómodo
+- Con reserva: un cuchicheo incómodo
   - Sin firma. Corre la voz: «Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.
   - Firma: Sin firma · Recompensa: 4 monedas de plata y 5 de cobre · Condiciones: Sin contárselo a nadie.
 - Para ya: orden en «La Fiesta del Viejo Tamsin»
@@ -646,5 +646,5 @@ LO QUE PASÓ DE VERDAD:
 
 LO QUE HAY TRAS LOS ANUNCIOS:
 
-- Urgente: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Se necesita: unos días de trabajo: Quien lo haga ayuda a los Copistas Verdaderos a impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe, y el bando contrario no lo olvidará.

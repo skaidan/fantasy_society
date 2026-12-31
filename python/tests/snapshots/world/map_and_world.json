@@ -4170,8 +4170,8 @@
         "category": "request",
         "voice": "faction",
         "title": {
-          "en": "In confidence: a few days' work",
-          "es": "Con reserva: unos días de trabajo"
+          "en": "Urgent: a few days' work",
+          "es": "Urgente: unos días de trabajo"
         },
         "text": {
           "en": "By agreement of the Faithful Loom: A small chest must change hands near the dry fountain without anyone making a fuss. Ask for the Faithful Loom.",
@@ -4227,8 +4227,8 @@
         "category": "request",
         "voice": "anon",
         "title": {
-          "en": "Urgent: an awkward whisper",
-          "es": "Urgente: un cuchicheo incómodo"
+          "en": "In confidence: an awkward whisper",
+          "es": "Con reserva: un cuchicheo incómodo"
         },
         "text": {
           "en": "No name given. Word goes round: \"A well-known gambler paid every debt in one night and has not been seen since\". Someone with open ears is wanted to get to the bottom of it. Answer under this same nail.",

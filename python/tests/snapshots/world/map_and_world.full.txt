@@ -540,13 +540,13 @@ NOTICE BOARD
     - Now hiring: night guard for a store
       Hear this before you drink. Locks have failed twice. A watchman is wanted who sleeps only by day. The Rest Below will tell the rest.
       Posted by: The Rest Below · Reward: 4 towers and 2 bridges · Terms: Half now, half after.
-    - In confidence: a few days' work
+    - Urgent: a few days' work
       By agreement of the Faithful Loom: A small chest must change hands near the dry fountain without anyone making a fuss. Ask for the Faithful Loom.
       Posted by: The Faithful Loom · Reward: 3 towers and 7 bridges · Terms: Before it is too late.
     - REWARD: a raider of yards
       Posted on market day. Traps have failed against a thieving otter. Someone cleverer than a trap is sought. Payment on completion.
       Posted by: Vivrenne Venbrek · Reward: 2 towers
-    - Urgent: an awkward whisper
+    - In confidence: an awkward whisper
       No name given. Word goes round: "A well-known gambler paid every debt in one night and has not been seen since". Someone with open ears is wanted to get to the bottom of it. Answer under this same nail.
       Posted by: Unsigned · Reward: 6 bridges and 5 bricks · Terms: Tell no one.
     - Pending matter: grey morels for the kitchen
@@ -757,7 +757,7 @@ WHO IS BOUGHT:
 - Vumarra Valvard owes a debt to one of the great families and never rules against it.
 
 BEHIND THE NOTICES:
-- In confidence: a few days' work: The money comes from the Faithful Loom. The aim is to have the guild's stamp accepted as proof of quality at every fair, and whoever takes the work will not be told.
-- Urgent: an awkward whisper: Read the truth of rumour 4 first: the poster has a stake in it and will buy silence as readily as news.
+- Urgent: a few days' work: The money comes from the Faithful Loom. The aim is to have the guild's stamp accepted as proof of quality at every fair, and whoever takes the work will not be told.
+- In confidence: an awkward whisper: Read the truth of rumour 4 first: the poster has a stake in it and will buy silence as readily as news.
 
 ==========================================================================================

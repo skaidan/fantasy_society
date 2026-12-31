@@ -454,7 +454,7 @@ tags: [settlement, villa]
 
 - Where: By the door of Tobiel's Silver Spur
 
-- Urgent: an awkward whisper
+- In confidence: an awkward whisper
   - No name given. Word goes round: "A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper". Someone with open ears is wanted to get to the bottom of it. Answer under this same nail.
   - Posted by: Unsigned · Reward: 4 silver and 5 copper · Terms: Tell no one.
 - Starting soon: order at the Feast of Old Tamsin
@@ -648,7 +648,7 @@ WHAT REALLY HAPPENED:
 
 BEHIND THE NOTICES:
 
-- Urgent: an awkward whisper: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
+- In confidence: an awkward whisper: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
 - Wanted: a few days' work: Whoever does this helps the True Copyists to stop the priests from selling pardons that the old teaching forbids, and will be remembered by the other side.
 
 # Underhill (español)
@@ -1097,7 +1097,7 @@ BEHIND THE NOTICES:
 
 - Dónde: Junto a la puerta de la Espuela Plateada de Tobiel
 
-- Urgente: un cuchicheo incómodo
+- Con reserva: un cuchicheo incómodo
   - Sin firma. Corre la voz: «Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.
   - Firma: Sin firma · Recompensa: 4 monedas de plata y 5 de cobre · Condiciones: Sin contárselo a nadie.
 - Para ya: orden en «La Fiesta del Viejo Tamsin»
@@ -1291,5 +1291,5 @@ LO QUE PASÓ DE VERDAD:
 
 LO QUE HAY TRAS LOS ANUNCIOS:
 
-- Urgente: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Se necesita: unos días de trabajo: Quien lo haga ayuda a los Copistas Verdaderos a impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe, y el bando contrario no lo olvidará.

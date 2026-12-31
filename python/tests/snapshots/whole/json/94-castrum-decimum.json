@@ -2261,8 +2261,8 @@
         "category": "request",
         "voice": "merchant",
         "title": {
-          "en": "In confidence: what people are saying",
-          "es": "Con reserva: lo que anda diciendo la gente"
+          "en": "A favour asked: what people are saying",
+          "es": "Se ruega un favor: lo que anda diciendo la gente"
         },
         "text": {
           "en": "Offer of work. To those who repeat it: \"The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known\". Bring proof or hold your tongues. Enquiries at the loft above the net store.",

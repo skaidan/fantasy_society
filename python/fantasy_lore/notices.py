@@ -526,7 +526,7 @@ class _Writer:
         return found
 
     def reward(
-        self, pay: str, poster: Poster, info: Mapping[str, str]
+        self, pay: str, poster: Poster, info: Mapping[str, str], voice: str
     ) -> tuple[int, LocalizedText]:
         if pay == "none":
             return 0, LocalizedText()
@@ -534,7 +534,7 @@ class _Writer:
         if pay == "kind" or (
             poster.standing == "poor" and pay in ("errand", "small") and self.rng.random() < 0.4
         ):
-            return 0, self.pair(np.IN_KIND)
+            return 0, self.pair(np.IN_KIND, frozenset({"child"} if voice == "child" else ()))
         if pay == "fine":
             fine = int(info.get("fine", "0"))
             base = max(fine, self.wage * 20 if not fine else 3 * self.wage)
@@ -615,7 +615,7 @@ class _Writer:
             parts = (opening.text(language), body[i], closing.text(language))
             written.append((read(head), " ".join(read(part) for part in parts)))
 
-        amount, shown = self.reward(pay, poster, info)
+        amount, shown = self.reward(pay, poster, info, voice)
         deadline = LocalizedText()
         chance = DEADLINE_CHANCE / 3 if category == "odd" else DEADLINE_CHANCE
         if self.rng.random() < chance:

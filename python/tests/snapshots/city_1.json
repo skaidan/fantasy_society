@@ -3670,8 +3670,8 @@
         "category": "request",
         "voice": "merchant",
         "title": {
-          "en": "Has anyone news? An awkward whisper",
-          "es": "¿Alguien sabe algo? Un cuchicheo incómodo"
+          "en": "Help sought: an awkward whisper",
+          "es": "Se pide ayuda: un cuchicheo incómodo"
         },
         "text": {
           "en": "Read once, I will not repeat it. I will not sleep until I know the truth of this: \"The counting-house has been burning a lamp all night for a week, and a clerk has been seen carrying out a heavy sack at dawn\". Apply to Kaspar Cerness, early.",

@@ -421,7 +421,7 @@ tags: [settlement, villa]
 - In confidence: an unusual task
   - Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. The right one knows where. Posted with the leave of the temple.
   - Posted by: Unsigned · Reward: 1 lamp and 5 candles · Terms: Before it is too late.
-- Wanted: the truth of a tale
+- A request: the truth of a tale
   - Research in progress. About this talk: "They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway". Whoever can prove it true or false will be paid. Exaggerations will be noted as such. Posted with the leave of the temple.
   - Posted by: Lavenne Tirdorn, warden · Reward: 1 lamp · Terms: Before the first of the month.
 - Bounty posted: robbers on the road
@@ -564,7 +564,7 @@ WHAT REALLY HAPPENED:
 BEHIND THE NOTICES:
 
 - In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.
-- Wanted: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
+- A request: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
 - Bounty posted: robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.
 
 ## Nearby towns in this world

@@ -421,7 +421,7 @@ tags: [settlement, villa]
 - Con reserva: una tarea poco corriente
   - Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien debe saberlo sabe dónde. Colgado con licencia del templo.
   - Firma: Sin firma · Recompensa: 1 lámpara y 5 velas · Condiciones: Antes de que sea tarde.
-- Se necesita: la verdad de un cuento
+- Ruego: la verdad de un cuento
   - Estudio en curso. Sobre estas voces: «Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos». Se paga a quien demuestre que son ciertas o falsas. Las exageraciones se anotarán como tales. Colgado con licencia del templo.
   - Firma: Lavenne Tirdorn, custodia · Recompensa: 1 lámpara · Condiciones: Antes del día primero.
 - Cartel de recompensa: salteadores del camino
@@ -564,7 +564,7 @@ LO QUE PASÓ DE VERDAD:
 LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.
-- Se necesita: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
+- Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
 - Cartel de recompensa: salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
 
 ## Poblaciones cercanas de este mundo

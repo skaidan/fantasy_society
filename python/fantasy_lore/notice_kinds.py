@@ -122,7 +122,7 @@ T A wagon master wants drivers who can mend a wheel by moonlight. || Un jefe de 
 
 = pest job neighbour,tavern,merchant small -
 S vermin to be cleared || plaga que limpiar
-T Something with teeth lives under the floor and it has company. Bring your own courage. || Bajo el suelo vive algo con dientes, y no está solo. El valor lo pone cada cual.
+T Something with teeth lives under the floor and it has company. Bring your own courage. || Bajo el suelo vive algo con dientes, y no está solo. El arrojo lo trae cada cual.
 T {animal} in the loft, and the family will not go up. A firm hand wanted. || Hay {animal} en el desván y la familia no se atreve a subir. Se busca mano firme.
 
 = dive job merchant,neighbour job water|coast|river

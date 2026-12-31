@@ -385,7 +385,7 @@ tags: [settlement, fortification]
 
 - Dónde: En la puerta del templo
 
-- Con reserva: lo que anda diciendo la gente
+- Se ruega un favor: lo que anda diciendo la gente
   - Oferta de trabajo. A quienes lo repiten: «Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa». Traigan pruebas o cállense. Razón en el altillo de las redes. Colgado con licencia del templo.
   - Firma: Zandrine Unvarel · Recompensa: 9 velas · Condiciones: Sin contárselo a nadie.
 - Se ofrece recompensa por un saqueador de corrales
@@ -520,7 +520,7 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE HAY TRAS LOS ANUNCIOS:
 
-- Con reserva: lo que anda diciendo la gente: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Se ruega un favor: lo que anda diciendo la gente: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Ruego: un asunto entre amigos: El encargo sirve a un plan de las Hermanas de la Silla de Parir para resistir a los médicos que quieren todos los partos bajo sus órdenes, que se lleva a cabo guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura.
 
 ## Poblaciones cercanas de este mundo
