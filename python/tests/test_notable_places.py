@@ -74,6 +74,7 @@ def test_no_other_field_depends_on_the_places(stype, monkeypatch):
             "laws",
             "history",
             "notices",
+            "around",
         )
     ]
     for name in fields:

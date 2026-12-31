@@ -2263,6 +2263,10 @@
         "deadline": {
           "en": "By next market day.",
           "es": "Para el próximo día de mercado."
+        },
+        "place": {
+          "en": "The Pool at the Bend",
+          "es": "La Poza del Recodo"
         }
       },
       {
@@ -2325,6 +2329,137 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "eel_pool",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Pool at the Bend",
+        "es": "La Poza del Recodo"
+      },
+      "where": {
+        "en": "An hour north-west",
+        "es": "A una hora al noroeste"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that a snapping turtle like a cartwheel has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando una tortuga mordedora como una rueda de carro."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "NW",
+      "hours": 1,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"Hunters take note: what lurks in the water\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua»."
+      },
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "siege_works",
+      "category": "battlefield",
+      "level": "safe",
+      "name": {
+        "en": "The Earthworks of the White Hand",
+        "es": "La Trinchera de la Mano Blanca"
+      },
+      "where": {
+        "en": "Half a day south, by the old road",
+        "es": "A media jornada al sur, por el camino viejo"
+      },
+      "what": {
+        "en": "Grassed banks and ditches facing the town, left by someone who waited outside it.",
+        "es": "Taludes y zanjas cubiertos de hierba que miran a la población, obra de quien esperó fuera."
+      },
+      "danger": {
+        "en": "Nothing but twisted ankles in old ditches.",
+        "es": "Nada más que tobillos torcidos en las zanjas."
+      },
+      "direction": "S",
+      "hours": 5,
+      "tie": "history",
+      "tie_text": {
+        "en": "It is the ground of the fighting that the town still tells of (last year).",
+        "es": "Es el terreno de los combates que el pueblo todavía recuerda (el año pasado)."
+      }
+    },
+    {
+      "key": "dog_quarry",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Claypit of the Lame Man",
+        "es": "El Barrero del Cojo"
+      },
+      "where": {
+        "en": "An hour south-west",
+        "es": "A una hora al suroeste"
+      },
+      "what": {
+        "en": "An old clay pit where strays have gone wild and hunt together.",
+        "es": "Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "SW",
+      "hours": 1
+    },
+    {
+      "key": "spring_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "Nerval's Spring",
+        "es": "La Fuente de Nerval"
+      },
+      "where": {
+        "en": "Half a day west, following the river",
+        "es": "A media jornada al oeste, siguiendo el río"
+      },
+      "what": {
+        "en": "A clear spring with ribbons tied above it by people asking for children or rain.",
+        "es": "Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia."
+      },
+      "danger": {
+        "en": "Only the walk.",
+        "es": "Solo la caminata."
+      },
+      "direction": "W",
+      "hours": 4
+    },
+    {
+      "key": "old_hall",
+      "category": "ruin",
+      "level": "safe",
+      "name": {
+        "en": "The Hall of the Three Sisters",
+        "es": "La Casona de las Tres Hermanas"
+      },
+      "where": {
+        "en": "Two hours east",
+        "es": "A dos horas al este"
+      },
+      "what": {
+        "en": "The walls of a great house with no roof, where shepherds keep their lambs. Someone has been digging by the north corner.",
+        "es": "Los muros de una casa grande sin tejado donde los pastores guardan corderos. Alguien ha estado cavando en la esquina norte."
+      },
+      "danger": {
+        "en": "Safe by day; watch where you put your feet.",
+        "es": "Seguro de día; cuidado con dónde se pisa."
+      },
+      "direction": "E",
+      "hours": 2
+    }
+  ],
   "details": {
     "fortification_type": {
       "label": "Castle",

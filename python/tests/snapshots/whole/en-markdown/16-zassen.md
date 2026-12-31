@@ -450,6 +450,33 @@ tags: [settlement, villa]
   - The council has resolved as follows. Benric Kolvane has not appeared to answer a charge (piracy or wrecking). Whoever brings him in unharmed will be paid. Signed and sealed.
   - Posted by: Orsela Bolverin, magnate · Reward: 7 towers · Terms: No hurry, but not next year either.
 
+## AROUND THE TOWN
+
+- The Shrine of the Two Keys
+  - Two hours south-west, through the woods.
+  - A niche with a worn figure, fresh flowers and a cup that travellers fill. On the last day of the month the path is swept. The clergy of the town look after it and lead a procession out once a year.
+  - Danger: safe. Pilgrims are left alone there by old custom.
+- The Deep of the White Hand
+  - Three hours north, through the woods.
+  - A bell is heard under the water before bad weather. They say the old story of the Patient Spindle began here.
+  - Danger: be wary. It is easy to lose half a day without noticing.
+- The Den of the Black Tide
+  - Half a day west, through the woods.
+  - A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.
+  - Danger: be wary. It runs from a crowd and not from one person.
+- The Kiln at the Boundary Stone
+  - Half a day south, through the woods.
+  - A cold kiln big enough to sleep in, with ash that is not quite old. Someone has been digging by the north corner.
+  - Danger: safe. Safe by day; watch where you put your feet.
+- The Hut of the Three Sisters
+  - Two hours north-east, through the woods.
+  - A turf-roofed hut with snares drying by the door and no questions asked. A thread tied across the path tells whether someone came.
+  - Danger: safe. Friendly enough to those who saw nothing.
+- The Falls of the Black Firs
+  - Half a day south-east, through the woods.
+  - A fall loud enough to drown talk, with a dry ledge behind it. Lovers and tax dodgers both know the way.
+  - Danger: safe. Nothing worse than a turned ankle.
+
 ## NARRATIVE (LORE)
 
 Villa: Zassen
@@ -536,7 +563,7 @@ RUMOURS:\
 2\. Strangers from Runjord have been asking too many questions about who keeps the roads.\
 3\. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 
 1\. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.\
 2\. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.\
@@ -585,6 +612,11 @@ BEHIND THE NOTICES:
 - Help sought: a new face: Whoever does this helps the Steady Pantry to have the saint of the house honoured on the saint's day, and will be remembered by the other side.
 - For your amusement: a day of prayer: It is exactly what it says, and the writer will talk for hours about anything else in town.
 - A word about Benric Kolvane: Whoever is wanted knows something about a person in power, and dead would suit that person better.
+
+WHAT IS REALLY OUT THERE:
+
+- The Deep of the White Hand: Bad air from the ground makes people see what they fear.
+- The Den of the Black Tide: It is old and nearly blind; it can be driven off with noise and fire.
 
 ## Nearby towns in this world
 

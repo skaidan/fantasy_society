@@ -249,6 +249,25 @@ NOTICE BOARD
       A small matter, or so I hope. To be sold: a child's tin drum. Little used, reason for selling not to be discussed. Thank you, truly.
       Posted by: Ilvarra Fanmond
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Hamlet of the White Hand
+      Three hours south-east, by the old road.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was. They say the old story of the Proud Spindle began here.
+      Danger: be wary. Squatters take badly to visitors.
+    - The Wallow of the Night Watch
+      Two hours north, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Den of the Black Firs
+      Two hours south-west, through the woods.
+      A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.
+      Danger: be wary. It runs from a crowd and not from one person.
+    - The Hut Without a Name
+      Two hours north-west, through the woods.
+      A turf-roofed hut with snares drying by the door and no questions asked. A thread tied across the path tells whether someone came.
+      Danger: safe. Friendly enough to those who saw nothing.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -7
@@ -317,7 +336,7 @@ RUMOURS:
 2. A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price.
 3. Berkina Isenvald was seen sharing a bench with a person of whom she claims to have no opinion.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there):
 1. The sprigs are cut from a particular tree on private land, and the landholder has begun to find a tree stripped. The reason is not known. A simple request to the landholder would allow the custom to continue lawfully.
 2. The jars hold the same plain herbal broth, and she knows it, but it does little harm and she gives the poor some free. What she is hiding is a stolen formula for a true medicine that she cannot make. The apothecary it was stolen from is two days behind.
 3. The person is Tandrelle Isensel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. Berkina Isenvald and Tandrelle Isensel watched a duel that officially never took place. If they ever disagree openly, the secret will leak through the gap.
@@ -341,5 +360,9 @@ LEGEND TRUTHS:
 
 BEHIND THE NOTICES:
 - A favour asked: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
+
+WHAT IS REALLY OUT THERE:
+- The Hamlet of the White Hand: The locked part was opened from inside not long ago.
+- The Wallow of the Night Watch: It is old and nearly blind; it can be driven off with noise and fire.
 
 ==========================================================================================

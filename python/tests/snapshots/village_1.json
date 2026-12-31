@@ -2027,6 +2027,137 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of the Seven",
+        "es": "La Ermita de los Siete"
+      },
+      "where": {
+        "en": "An hour north-west, by the old road",
+        "es": "A una hora al noroeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "NW",
+      "hours": 1,
+      "tie": "faith",
+      "tie_text": {
+        "en": "The clergy of the town look after it and lead a procession out once a year.",
+        "es": "Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año."
+      }
+    },
+    {
+      "key": "mine",
+      "category": "work",
+      "level": "wary",
+      "name": {
+        "en": "The Mine of the Crooked Stick",
+        "es": "La Mina del Palo Torcido"
+      },
+      "where": {
+        "en": "Half a day south, by the old road",
+        "es": "A media jornada al sur, por el camino viejo"
+      },
+      "what": {
+        "en": "Timbered mouths, spoil heaps and a winch, worked by daylight only.",
+        "es": "Bocas entibadas, escombreras y un torno que solo trabaja con luz."
+      },
+      "danger": {
+        "en": "Falls of rock and bad air in the lower galleries.",
+        "es": "Desprendimientos y aire malo en las galerías bajas."
+      },
+      "direction": "S",
+      "hours": 5,
+      "tie": "trade",
+      "tie_text": {
+        "en": "This is where the town's trade in ore begins.",
+        "es": "De aquí sale el género con el que comercia el pueblo: mineral."
+      }
+    },
+    {
+      "key": "viper_stones",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Stones of the Lame Man",
+        "es": "El Pedregal del Cojo"
+      },
+      "where": {
+        "en": "Three hours north-east, over the sands",
+        "es": "A tres horas al nordeste, cruzando las arenas"
+      },
+      "what": {
+        "en": "Flat stones that hold the warmth, and what comes to lie on them. A goat bell lies in the mud at the entrance.",
+        "es": "Piedras planas que guardan el calor, y lo que viene a tumbarse encima. En el barro de la entrada hay un cencerro."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "NE",
+      "hours": 3,
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "oasis_cairn",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "Nerval's Cairn",
+        "es": "El Mojón de Nerval"
+      },
+      "where": {
+        "en": "Half a day west, over the sands",
+        "es": "A media jornada al oeste, cruzando las arenas"
+      },
+      "what": {
+        "en": "A heap of stones where each passer adds one and leaves a mouthful of water.",
+        "es": "Un montón de piedras al que cada viajero añade una y deja un trago de agua."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "W",
+      "hours": 4
+    },
+    {
+      "key": "hyena_gully",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Gully of the Widow",
+        "es": "El Barranco de la Viuda"
+      },
+      "where": {
+        "en": "Two hours south-east, over the sands",
+        "es": "A dos horas al sudeste, cruzando las arenas"
+      },
+      "what": {
+        "en": "A dry gully that stinks of old meat; laughter carries from it at night. No bird sings within a bowshot.",
+        "es": "Un barranco seco que apesta a carne vieja; de noche se oyen risas. No canta un pájaro a un tiro de arco."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "SE",
+      "hours": 2
+    }
+  ],
   "details": {
     "adversities": [],
     "adversities_count": 0

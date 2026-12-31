@@ -65,7 +65,7 @@ RUMORES:
 2. Un clavo torcido del Crisol Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
 3. Han pedido a alguien imparcial que juzgue entre Elbren Brismar y Jadrek Marlane, y ya se ha excusado tres veces.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. El herrero salda una gran deuda cumpliendo un contrato que crece cada vez que termina una pieza, y no puede permitirse parar. Su acreedor añade cláusulas a propósito. Un abogado que leyera el contrato descubriría la trampa y lo ayudaría a salir.
 2. Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa.
 3. El juez sabe de ambos algo que lo resolvería, y no puede decirlo sin arruinar a quien perdiera. Elbren Brismar y Jadrek Marlane lo intuyen y aprietan más. Si se presiona al juez, el secreto llegará a la calle antes que el veredicto.
@@ -103,3 +103,6 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Con reserva: un encargo discreto: Parte de lo que se averigüe irá derecho a la Lanzadera Blanca, con un solo fin: prohibir a los socios enseñar el oficio a quien no pertenezca al gremio.
 - Se ruega un favor: la verdad de un cuento: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Guarida del Olmo Solo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.

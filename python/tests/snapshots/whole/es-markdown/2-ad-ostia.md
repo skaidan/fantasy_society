@@ -645,6 +645,33 @@ tags: [settlement, capital]
   - A cualquiera de esta calle o de la de al lado. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Soy Yurena Derivant; ya saben dónde encontrarme.
   - Firma: Yurena Derivant · Recompensa: cama y mesa durante un mes · Condiciones: Cuando gusten.
 
+## ALREDEDORES
+
+- El Santuario de Isarn
+  - A una jornada al norte, por el camino viejo.
+  - Un recinto cercado y siempre barrido donde una lámpara no se deja apagar. Dicen que la vieja historia de la Lanzadera Firme empezó aquí.
+  - Peligro: seguro. Ninguno, mientras no se coja nada.
+- El Claro de los Sauces
+  - A dos horas al noroeste, a través del bosque.
+  - Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Una tabla de muescas dice a quién le toca. De aquí sale el género con el que comercia el pueblo: madera.
+  - Peligro: seguro. A los capataces no les gustan los mirones.
+- La Cueva de los Cuervos
+  - A dos horas al este, a través del bosque.
+  - Una cueva seca con zarpazos en la roca más altos que una persona. Los pastores cuentan el rebaño dos veces después de pasar.
+  - Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+- El Campo de Extramuros
+  - A media jornada al sur, por el camino viejo.
+  - Un terreno donde el arado todavía saca hebillas y puntas de flecha.
+  - Peligro: precaución. Allí escarban rapiñadores que no quieren ser vistos.
+- La Encina de San Nadie
+  - A dos horas al nordeste.
+  - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Los carreteros silban al pasar.
+  - Peligro: precaución. La gente vuelve temblando y sin saber explicar por qué.
+- El Árbol del Peregrino
+  - A tres horas al suroeste, a través del bosque.
+  - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
+  - Peligro: seguro. Nada peor que un tobillo torcido.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia
@@ -778,7 +805,7 @@ RUMORES:\
 4\. Miembros de la Página Siguiente se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado.\
 5\. Dicen que tres familias siguen los consejos de Calvise Gunmark sobre cuándo sembrar, casarse o vender.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.\
 2\. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.\
@@ -856,6 +883,10 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Urgente: una tarea poco corriente: El dinero sale de los Hijos de la Casa de Malta. Lo que se busca es acordar los días en que no se puede elaborar cerveza durante una sequía, y a quien acepte no se lo dirán.
 - Unas palabras sobre unos versos: Las primeras letras de los versos colgados este mes forman un lugar de reunión y una noche.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- La Cueva de los Cuervos: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
 
 ## Poblaciones cercanas de este mundo
 

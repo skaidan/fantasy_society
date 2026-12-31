@@ -372,10 +372,29 @@ tags: [settlement, village]
   - Firma: Halsa Kendmoor, vidriadora · Recompensa: 9 puentes y 5 ladrillos
 - SE BUSCA: una guarida que limpiar
   - Quien quiera quedar bien con La Torre Plateada que siga leyendo. Gran recompensa por acabar con un jabalí enorme. Más vale no preguntar por los que lo intentaron antes. Se valora la discreción.
-  - Firma: La Torre Plateada · Recompensa: 76 torres · Condiciones: Pasados diez días, la suma se reduce a la mitad.
+  - Firma: La Torre Plateada · Recompensa: 76 torres · Condiciones: Pasados diez días, la suma se reduce a la mitad. · Lleva a: La Cueva de las Dos Llaves
 - Sobre un día de rogativas
   - Hijos de esta casa de oración: Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Pregunten en la capilla o donde esté Joro Kendmoor.
   - Firma: Joro Kendmoor, diácono
+
+## ALREDEDORES
+
+- La Cueva de las Dos Llaves
+  - A dos horas al suroeste, a través del bosque.
+  - Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un jabalí enorme. Hasta aquí lleva el anuncio «SE BUSCA: una guarida que limpiar».
+  - Peligro: precaución. Lo que vive allí defiende a sus crías.
+- La Pesquera de los Helechos
+  - A dos horas al sudeste, por la orilla del mar.
+  - Estacas, azudes y secaderos, con un cobertizo para los aparejos. Los días de descanso queda para los perros. De aquí sale el género con el que comercia el pueblo: pescado.
+  - Peligro: seguro. A los capataces no les gustan los mirones.
+- El Revolcadero de Dorvan
+  - A media jornada al norte, a través del bosque.
+  - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Hay pelo y plumas enganchados en las ramas de alrededor.
+  - Peligro: precaución. Huye de un grupo, no de una persona sola.
+- El Hondón de la Marea Negra
+  - A media jornada al oeste, por la orilla del mar.
+  - Se oye una campana bajo el agua antes del mal tiempo. A los niños se les prohíbe ir, y van.
+  - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
 ## MODIFICADORES
 
@@ -457,7 +476,7 @@ RUMORES:\
 2\. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\
 3\. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.\
 2\. Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada.\
@@ -500,6 +519,11 @@ LO QUE PASÓ DE VERDAD:
 LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Urgente: unos días de trabajo: El encargo sirve a un plan del Cepillo Paciente para costear una vela que arda todo el invierno por cada socio fallecido, que se lleva a cabo ordenando a los socios comprar solo entre sí.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- La Cueva de las Dos Llaves: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+- El Hondón de la Marea Negra: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
 
 ## Poblaciones cercanas de este mundo
 

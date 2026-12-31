@@ -14,6 +14,7 @@ from typing import TYPE_CHECKING, Any
 
 from ._validate import boolean_of, integer_of, object_of, text_of
 from .i18n import using_towns
+from .world_around import AroundError, WorldPlace, parse_around
 from .world_economy import (
     EconomyError,
     WorldGood,
@@ -176,6 +177,8 @@ class ProfileWorld:
     # The current year of the map and the events of its Chronicle that touch the burg
     calendar: WorldCalendar | None = None
     history: tuple[WorldEvent, ...] = ()
+    # The markers and battles within a day's travel of the burg, nearest first
+    around: tuple[WorldPlace, ...] = ()
 
 
 class WorldError(ValueError):
@@ -288,7 +291,7 @@ def parse_world(value: Any) -> ProfileWorld:
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
         "id", "nearby", "currency", "people", "features", "temperature", "economy",
-        "goods", "market", "trade", "calendar", "history",
+        "goods", "market", "trade", "calendar", "history", "around",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -367,6 +370,10 @@ def parse_world(value: Any) -> ProfileWorld:
         history = parse_history(root["history"]) if "history" in root else ()
     except HistoryError as error:
         raise WorldError(str(error)) from None
+    try:
+        around = parse_around(root["around"]) if "around" in root else ()
+    except AroundError as error:
+        raise WorldError(str(error)) from None
     people = None
     if "people" in root:
         people = integer_of(WorldError, root["people"], "world.people")
@@ -410,4 +417,5 @@ def parse_world(value: Any) -> ProfileWorld:
         trade=trade,
         calendar=calendar,
         history=history,
+        around=around,
     )

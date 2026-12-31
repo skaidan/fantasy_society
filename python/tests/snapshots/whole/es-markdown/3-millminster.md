@@ -658,6 +658,37 @@ tags: [settlement, capital]
   - A cualquiera de esta calle o de la de al lado. A quienes lo repiten: «Se dice que el mago ha dejado de vender amuletos, y que la gente ha empezado a sospechar que algo ha salido mal». Traigan pruebas o cállense. Vengan después del trabajo.
   - Firma: Gundar Velmoor, cabeza de una familia antigua · Recompensa: 1 torre y 3 puentes · Condiciones: Antes de que sea tarde.
 
+## ALREDEDORES
+
+- El Santuario del Haya Hueca
+  - A dos horas al norte, por el camino viejo.
+  - Un recinto cercado y siempre barrido donde una lámpara no se deja apagar. Está consagrado a Swein, The Wise, y los fieles del pueblo peregrinan hasta allí en las fiestas.
+  - Peligro: seguro. Solo la caminata.
+- El Arrecife de las Dos Llaves
+  - A una hora al este, por la orilla del mar.
+  - Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería. Hay pelo y plumas enganchados en las ramas de alrededor.
+  - Peligro: mortal. Las lanzas solas no lo detienen.
+- La Cabaña de la Ronda
+  - A una jornada al nordeste, siguiendo el río.
+  - Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas.
+  - Peligro: seguro. Amables con quien no ha visto nada.
+- La Aldea de la Mano Blanca
+  - A tres horas al oeste, siguiendo el río.
+  - Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo.
+  - Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+- La Cascada de las Ánimas
+  - A dos horas al suroeste, siguiendo el río.
+  - Un salto de agua que ahoga las voces, con una repisa seca detrás.
+  - Peligro: seguro. Tranquilo; de esos sitios donde se cierran tratos.
+- La Horca de San Nadie
+  - A una hora al noroeste, por la orilla del mar.
+  - Un armazón en un alto pelado, a la vista del camino, y los cuervos que aguardan allí.
+  - Peligro: seguro. Ninguno, salvo el olor y la compañía de quienes van a mirar.
+- La Salina de la Viuda
+  - A dos horas al sur, siguiendo el río.
+  - Balsas cuadradas que blanquean al sol, rastrilladas por familias por turnos. Una tabla de muescas dice a quién le toca.
+  - Peligro: seguro. Los golpes corrientes del oficio.
+
 ## RELATO (LORE)
 
 Capital: Millminster
@@ -793,7 +824,7 @@ RUMORES:\
 4\. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.\
 5\. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.\
 2\. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.\
@@ -868,6 +899,11 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Anuncio breve: disculpas en público: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
 - Se ruega un favor: la verdad de un cuento: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Arrecife de las Dos Llaves: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+- La Aldea de la Mano Blanca: La parte cerrada se abrió desde dentro no hace mucho.
 
 ## Poblaciones cercanas de este mundo
 

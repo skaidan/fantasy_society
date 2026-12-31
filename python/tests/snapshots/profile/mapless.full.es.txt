@@ -328,7 +328,7 @@ TABLÓN DE ANUNCIOS
     - Dónde: En la pared del cuerpo de guardia
     - Aviso a cazadores: lo que acecha en el agua
       El consejo ha acordado lo siguiente. Redes rotas, un perro desaparecido y un tiburón a la vista cerca de la punta del espigón. Se presta la barca. Las reclamaciones falsas se castigarán.
-      Firma: Ilvarra Silmont, corregidora · Recompensa: 18 monedas de oro y 5 de plata
+      Firma: Ilvarra Silmont, corregidora · Recompensa: 18 monedas de oro y 5 de plata · Lleva a: La Poza de las Gaviotas
     - Un intermediario: léase
       Hacen falta manos a la Orden de la Alacena Vacía. Las conversaciones con gente de Bervinham se han atascado. Se busca a alguien que ningún bando conozca para llevar propuestas. Abstenerse los de la casa.
       Firma: La Orden de la Alacena Vacía · Recompensa: 9 monedas de plata · Condiciones: Antes de que sea tarde.
@@ -341,6 +341,29 @@ TABLÓN DE ANUNCIOS
     - Por cierto: un tónico prodigioso
       Con letra cuidada y disimulada. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Respondan en este mismo clavo.
       Firma: Sin firma
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Poza de las Gaviotas
+      A dos horas al noroeste, más allá de los últimos campos.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un tiburón. Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua».
+      Peligro: precaución. Huye de un grupo, no de una persona sola.
+    - El Campo de la Marea Negra
+      A una hora al suroeste.
+      Un terreno donde el arado todavía saca hebillas y puntas de flecha. La hierba crece más espesa en largas líneas rectas. Es el terreno de los combates que el pueblo todavía recuerda (hace 12 años).
+      Peligro: precaución. Hay puntas oxidadas a ras de hierba.
+    - La Fuente de la Sal Amarga
+      A media jornada al nordeste, más allá de los últimos campos.
+      Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. El templo lo reclama, pero la gente del campo llegó antes.
+      Peligro: seguro. Ninguno, mientras no se coja nada.
+    - La Pesquera de los Siete
+      A media jornada al oeste, por la orilla del mar.
+      Estacas, azudes y secaderos, con un cobertizo para los aparejos.
+      Peligro: seguro. A los capataces no les gustan los mirones.
+    - El Horno del Mojón
+      A tres horas al norte, más allá de los últimos campos.
+      Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja.
+      Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -418,7 +441,7 @@ RUMORES:
 2. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.
 3. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.
 2. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.
 3. El reordenamiento fue obra de Brenna Ilmarek y Ulmero Edelkell, y ha molestado a otras familias que perdieron sus asientos. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. A los molestos les alegraría tener un motivo para hacer público el reparto.
@@ -462,5 +485,8 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Aviso a cazadores: lo que acecha en el agua: Alguien le da de comer para que nadie se acerque a lo que hay enterrado allí.
 - Atención: una historia que corre: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Poza de las Gaviotas: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
 
 ==========================================================================================

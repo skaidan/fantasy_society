@@ -545,7 +545,7 @@ NOTICE BOARD
       Posted by: The Faithful Loom · Reward: 3 towers and 7 bridges · Terms: Before it is too late.
     - REWARD: a raider of yards
       Posted on market day. Traps have failed against a thieving otter. Someone cleverer than a trap is sought. Payment on completion.
-      Posted by: Vivrenne Venbrek · Reward: 2 towers
+      Posted by: Vivrenne Venbrek · Reward: 2 towers · Leads to: The Den of the Ferryman
     - In confidence: an awkward whisper
       No name given. Word goes round: "A well-known gambler paid every debt in one night and has not been seen since". Someone with open ears is wanted to get to the bottom of it. Answer under this same nail.
       Posted by: Unsigned · Reward: 6 bridges and 5 bricks · Terms: Tell no one.
@@ -555,6 +555,33 @@ NOTICE BOARD
     - Small ad: a player for a game
       PLEASE READ. We are one short for the game. Grown people may come if they accept the rules. Ask for Tavric Kestrin, but not at supper time.
       Posted by: Tavric Kestrin · Reward: a week of suppers · Terms: Or never mind.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Den of the Ferryman
+      Two hours west, through the woods.
+      A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young. Fur and feathers catch on the branches round it. This is where the notice "REWARD: a raider of yards" leads.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - The Wreck at the Bend
+      An hour east, along the shore.
+      A hull on its side above the tide line, its hold still shut by swollen planks. They say the old story of the Curious Moth began here.
+      Danger: be wary. A wall comes down every winter, and not always an empty corner.
+    - The Cove of the Pilgrim
+      Half a day north-east, along the shore.
+      A shingle cove scattered with split shells the size of shields; something very broad moves under the weed.
+      Danger: deadly. Spears alone will not stop it.
+    - The Mill of the Hollow Beech
+      Three hours south-east.
+      A mill that grinds nothing and has a man always at the upper window.
+      Danger: be wary. A knife in the ribs, if you arrive unannounced with the watch behind you.
+    - The Oak Outside the Walls
+      Half a day north.
+      A lone tree with one low limb, worn smooth; dogs will not pass under it.
+      Danger: be wary. It is easy to lose half a day without noticing.
+    - The Field of the Fallen Banner
+      A full day south-west, along the shore.
+      Ground where the plough still turns up buckles and arrowheads.
+      Danger: be wary. Scavengers dig there and do not like to be seen.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -695,7 +722,7 @@ RUMOURS:
 4. A well-known gambler paid every debt in one night and has not been seen since.
 5. The Old Star sends a brother out each night with a lantern to a certain crossroads.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 1. The floor slopes by an inch and the coins roll out. A lame beggar waits in the lane and collects them. The beggar has done so for years, and the visitors are too pleased with the story to correct it. A little tilt-board would fix the story and the floor.
 2. A rival rider painted them as a marker, so allies on the road would recognise the horse and stop the traveller. The traveller is carrying something that rival wants. Wash off the paint and change the route, or lay a trap.
 3. There is no poison: a child with a grievance spread the story. But the bakers, who were friends once, have grown quarrelsome, and their guild has taken sides. A shared occasion, a festival loaf, might bring them back together if somebody arranges it.
@@ -759,5 +786,9 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - Urgent: a few days' work: The money comes from the Faithful Loom. The aim is to have the guild's stamp accepted as proof of quality at every fair, and whoever takes the work will not be told.
 - In confidence: an awkward whisper: Read the truth of rumour 4 first: the poster has a stake in it and will buy silence as readily as news.
+
+WHAT IS REALLY OUT THERE:
+- The Den of the Ferryman: There are young in there, and someone in town would pay well for one alive.
+- The Oak Outside the Walls: Bad air from the ground makes people see what they fear.
 
 ==========================================================================================

@@ -59,6 +59,7 @@ DERIVED = {
     "laws",
     "history",
     "notices",
+    "around",
 }
 
 

@@ -4478,6 +4478,10 @@
         "reward_text": {
           "en": "27 gold",
           "es": "27 monedas de oro"
+        },
+        "place": {
+          "en": "The Reef of the Lost Anchor",
+          "es": "El Arrecife del Ancla Perdida"
         }
       },
       {
@@ -4568,6 +4572,183 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "drowned_reef",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Reef of the Lost Anchor",
+        "es": "El Arrecife del Ancla Perdida"
+      },
+      "where": {
+        "en": "An hour north-west",
+        "es": "A una hora al noroeste"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that a shark has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un tiburón."
+      },
+      "danger": {
+        "en": "It has killed grown people, and more than once.",
+        "es": "Ha matado a gente adulta, y más de una vez."
+      },
+      "direction": "NW",
+      "hours": 1,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"REWARD: what lurks in the water\" leads.",
+        "es": "Hasta aquí lleva el anuncio «RECOMPENSA: lo que acecha en el agua»."
+      }
+    },
+    {
+      "key": "siege_works",
+      "category": "battlefield",
+      "level": "safe",
+      "name": {
+        "en": "The Earthworks of the White Hand",
+        "es": "La Trinchera de la Mano Blanca"
+      },
+      "where": {
+        "en": "Half a day south, by the old road",
+        "es": "A media jornada al sur, por el camino viejo"
+      },
+      "what": {
+        "en": "Grassed banks and ditches facing the town, left by someone who waited outside it.",
+        "es": "Taludes y zanjas cubiertos de hierba que miran a la población, obra de quien esperó fuera."
+      },
+      "danger": {
+        "en": "Nothing but twisted ankles in old ditches.",
+        "es": "Nada más que tobillos torcidos en las zanjas."
+      },
+      "direction": "S",
+      "hours": 5,
+      "tie": "history",
+      "tie_text": {
+        "en": "It is the ground of the fighting that the town still tells of (43 years ago).",
+        "es": "Es el terreno de los combates que el pueblo todavía recuerda (hace 43 años)."
+      }
+    },
+    {
+      "key": "old_soldier",
+      "category": "hermit",
+      "level": "safe",
+      "name": {
+        "en": "The Lodge of the Lame Man",
+        "es": "El Refugio del Cojo"
+      },
+      "where": {
+        "en": "An hour south-west",
+        "es": "A una hora al suroeste"
+      },
+      "what": {
+        "en": "A veteran keeps bees here and a sharpened pike behind the door.",
+        "es": "Un veterano cría aquí abejas y guarda una pica afilada tras la puerta."
+      },
+      "danger": {
+        "en": "The dog barks more than it bites.",
+        "es": "El perro ladra más que muerde."
+      },
+      "direction": "SW",
+      "hours": 1
+    },
+    {
+      "key": "sea_chapel",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "Nerval's Oratory",
+        "es": "El Oratorio de Nerval"
+      },
+      "where": {
+        "en": "Half a day west, along the shore",
+        "es": "A media jornada al oeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A little house of prayer on the headland, hung with models of boats that came home.",
+        "es": "Una casita de rezo en el cabo, llena de barcos en miniatura de quienes volvieron."
+      },
+      "danger": {
+        "en": "Only the walk.",
+        "es": "Solo la caminata."
+      },
+      "direction": "W",
+      "hours": 4
+    },
+    {
+      "key": "crab_cove",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Cove of the Three Sisters",
+        "es": "La Cala de las Tres Hermanas"
+      },
+      "where": {
+        "en": "Two hours east, along the shore",
+        "es": "A dos horas al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "A shingle cove scattered with split shells the size of shields; something very broad moves under the weed. No bird sings within a bowshot.",
+        "es": "Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas. No canta un pájaro a un tiro de arco."
+      },
+      "danger": {
+        "en": "Those who went to finish it came back fewer.",
+        "es": "Los que fueron a acabar con ello volvieron menos."
+      },
+      "direction": "E",
+      "hours": 2,
+      "secret": {
+        "en": "Nothing lives there now: a family keeps the tracks fresh to guard what they hid.",
+        "es": "Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió."
+      }
+    },
+    {
+      "key": "faith_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Sanctuary of the Black Tide",
+        "es": "El Santuario de la Marea Negra"
+      },
+      "where": {
+        "en": "Half a day north, by the old road",
+        "es": "A media jornada al norte, por el camino viejo"
+      },
+      "what": {
+        "en": "A walled precinct kept swept, where a lamp is never let go out.",
+        "es": "Un recinto cercado y siempre barrido donde una lámpara no se deja apagar."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "N",
+      "hours": 4
+    },
+    {
+      "key": "tide_path",
+      "category": "crossing",
+      "level": "wary",
+      "name": {
+        "en": "The Strand of the Seven",
+        "es": "El Arenal de los Siete"
+      },
+      "where": {
+        "en": "Two hours north-east, along the shore",
+        "es": "A dos horas al nordeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A short way across the sand that the sea shuts twice a day.",
+        "es": "Un atajo por la arena que el mar cierra dos veces al día."
+      },
+      "danger": {
+        "en": "Carts are lost there every year.",
+        "es": "Todos los años se pierde allí algún carro."
+      },
+      "direction": "NE",
+      "hours": 2
+    }
+  ],
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

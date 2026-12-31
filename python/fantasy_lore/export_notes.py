@@ -11,6 +11,8 @@ copy cannot leak them.
 from collections import Counter
 from dataclasses import dataclass, replace
 
+from .around import HEADING as AROUND_HEADING
+from .around import detail_lines
 from .district_lore import KIND_EN, KIND_ES, flavour_of
 from .faction_lore import FULL_HEADING as FACTION_HEADING
 from .faction_lore import (
@@ -65,6 +67,7 @@ LABELS = {
         "districts": "Districts", "character": "Character", "population": "Population",
         "buildings": "Buildings", "present": "Present in", "inhabitants": "inhabitants",
         "legend": "Legend", "legend_truth": "The truth of the legend",
+        "out_there": "What is really out there",
     },
     Language.ES: {
         "glance": "De un vistazo", "people": "Gente", "factions": "Facciones", "places": "Lugares destacados",
@@ -79,6 +82,7 @@ LABELS = {
         "districts": "Distritos", "character": "Carácter", "population": "Población",
         "buildings": "Edificios", "present": "Presente en", "inhabitants": "habitantes",
         "legend": "Leyenda", "legend_truth": "La verdad de la leyenda",
+        "out_there": "Lo que hay allí de verdad",
     },
 }  # fmt: skip
 
@@ -167,6 +171,10 @@ def faction_key(faction: Faction) -> str:
 
 def place_key(index: int) -> str:
     return f"place:{index}"
+
+
+def around_key(index: int) -> str:
+    return f"around:{index}"
 
 
 def district_key(index: int) -> str:
@@ -401,6 +409,22 @@ def _place_note(s: Settlement, index: int, language: Language, players: bool) ->
     )
 
 
+def _around_note(s: Settlement, index: int, language: Language, players: bool) -> Note:
+    """One place around the town: where it lies, what is there and its danger; the secret is for
+    the game master, and a players' copy has no note of the map's author."""
+    place = s.around[index]
+    if players:
+        place = replace(place, note="")
+    lines = tuple(text_line(line, bullet=False) for line in detail_lines(place, language))
+    blocks = [Block("", lines)]
+    if not players and place.secret.get(language):
+        secret = text_line(place.secret.get(language), bullet=False)
+        blocks.append(Block(LABELS[language]["out_there"], (secret,), True))
+    return Note(
+        around_key(index), PLACE, place.name.get(language), tuple(blocks), ("place", "around")
+    )
+
+
 # The building types of a city profile that map_lore has no noun for
 MORE_NOUNS = {
     "common_house": Noun(
@@ -501,6 +525,13 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
         if section.title == NOTICES_HEADING[language]:
             blocks.append(_notices_block(s, language))
             continue
+        if section.title == AROUND_HEADING[language]:
+            links = tuple(
+                text_line(Ref(around_key(i)), f", {p.where.get(language)}")
+                for i, p in enumerate(s.around)
+            )
+            blocks.append(Block(section.title, links))
+            continue
         if section.title in own:
             continue
         lines: list[Line] = []
@@ -562,6 +593,11 @@ def _notices_block(s: Settlement, language: Language) -> Block:
             name = n.signed.get(language)
             head, _, rest = signed.partition(name)
             parts = (head, Ref(key, name), rest)
+        leads = n.place.get(language)
+        if leads:
+            index = next(i for i, p in enumerate(s.around) if p.name.get(language) == leads)
+            last = str(parts[-1])
+            parts = (*parts[:-1], last.removesuffix(leads), Ref(around_key(index), leads))
         sub = (text_line(text_of(n, language)), Line(parts))
         lines.append(Line((n.title.get(language),), True, sub))
     return Block(NOTICES_HEADING[language], tuple(lines))
@@ -633,6 +669,7 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
     notes += [_faction_note(s, f, i, language, known, used) for i, f in enumerate(public)]
     notes += [_faction_note(s, f, 0, language, known, used) for f in hidden]
     notes += [_place_note(s, i, language, players) for i in range(len(s.notable_places))]
+    notes += [_around_note(s, i, language, players) for i in range(len(s.around))]
     back = _fact(lab["settlement"], Ref("settlement"))
     notes = [notes[0]] + [
         replace(n, blocks=(replace(n.blocks[0], lines=(back, *n.blocks[0].lines)), *n.blocks[1:]))
@@ -660,4 +697,5 @@ def note_heads(
         *((person_key(p), PERSON, p.name) for p in s.society.people),
         *((faction_key(f), FACTION, f.name.get(language)) for f in (*public, *hidden)),
         *((place_key(i), PLACE, p.name.get(language)) for i, p in enumerate(s.notable_places)),
+        *((around_key(i), PLACE, p.name.get(language)) for i, p in enumerate(s.around)),
     )

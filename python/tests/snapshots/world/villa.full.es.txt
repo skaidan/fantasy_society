@@ -364,10 +364,33 @@ TABLÓN DE ANUNCIOS
       Firma: El Reposo del Pozo
     - Precio por la bestia de la fuente sin agua
       Para que se sepa. Que no salgan los niños. Un perro rabioso ronda la fuente sin agua y ha perdido el miedo. Gracias de verdad. Colgado con licencia del templo.
-      Firma: Calrek Danovik · Recompensa: 26 lámparas · Condiciones: En un mes, ni un día más.
+      Firma: Calrek Danovik · Recompensa: 26 lámparas · Condiciones: En un mes, ni un día más. · Lleva a: La Cueva de los Cuervos
     - Con reserva: una tarea poco corriente
       Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien sepa algo sabrá dónde encontrarme. Colgado con licencia del templo.
       Firma: Sin firma · Recompensa: 1 lámpara y 5 velas · Condiciones: Antes de que sea tarde.
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Cueva de los Cuervos
+      A media jornada al suroeste, a través del bosque.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un perro rabioso. Hasta aquí lleva el anuncio «Precio por la bestia de la fuente sin agua».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Arboleda de Extramuros
+      A una hora al sur, a través del bosque.
+      Un corro de troncos viejos donde no entra un hacha y la voz se baja sola. El último día del mes alguien barre el sendero.
+      Peligro: seguro. Ninguno, mientras no se coja nada.
+    - El Claro del Haya Hueca
+      A media jornada al este, a través del bosque.
+      Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros.
+      Peligro: seguro. Los golpes corrientes del oficio.
+    - El Túmulo del Cojo
+      A dos horas al norte, a través del bosque.
+      Un montículo verde y alargado con una puerta de piedra medio hundida en la hierba. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados.
+      Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+    - El Revolcadero de las Ánimas
+      A media jornada al sudeste, a través del bosque.
+      Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. No canta un pájaro a un tiro de arco.
+      Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -447,7 +470,7 @@ RUMORES:
 2. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.
 3. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.
 3. Derric Zordell dirige El Cincel Blanco con un solo objetivo: recuperar la simpatía de la gente tras un escándalo de mala obra. Actúa subiendo de categoría a sus favoritos antes de que lo merezcan. El forastero es un agente de un gremio de otra población, en busca de un socio o de una víctima. El Cincel Blanco debe decidir antes de la próxima feria, y una mala respuesta le abriría las puertas.
@@ -495,5 +518,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
 - Se ofrece trabajo: manos antes de «El Día de los Libros Abiertos»: Falta parte del dinero de la fiesta, y quien lleva las cuentas confía en que la ayuda no sepa contar.
 - Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Cueva de los Cuervos: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
+- El Túmulo del Cojo: Se guarda grano comprado barato a la espera de un mes de hambre.
 
 ==========================================================================================

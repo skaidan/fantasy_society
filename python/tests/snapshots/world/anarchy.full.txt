@@ -640,7 +640,7 @@ NOTICE BOARD
       Posted by: Anessa Melmarch
     - A price on a den to be cleared
       Proclaimed at the four corners and here set down. An old bear has its den beyond the hollow beech and two travellers have not come home. Only serious hunters. False claims will be punished.
-      Posted by: Rolan Julberg, steward of the cooperative · Reward: 63 towers · Terms: Ask before the gates close.
+      Posted by: Rolan Julberg, steward of the cooperative · Reward: 63 towers · Terms: Ask before the gates close. · Leads to: Isarn's Claypit
     - Starting soon: a strong swimmer
       Posted on market day. A walking staff with a bone handle went into the water near the alley of the tanners. A diver is wanted before the mud takes it. Enquiries at the bench outside the temple.
       Posted by: Tavric Roslane · Reward: 1 tower and 6 bridges
@@ -656,6 +656,33 @@ NOTICE BOARD
     - Help sought: a daughter who did not come home
       You may laugh, but read to the end. Has anyone seen a daughter of this house? Gone nine nights, known by a burn on the back of the hand. I am Nardin Branmarch; you know where to find me.
       Posted by: Nardin Branmarch · Reward: 3 towers and 1 bridge · Terms: Before it is too late.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - Isarn's Claypit
+      A full day north, by the old road.
+      Fresh tracks and dragged fleeces show that an old bear has been lying up here. This is where the notice "A price on a den to be cleared" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Falls of the Gulls
+      Half a day north-east, following the river.
+      A fall loud enough to drown talk, with a dry ledge behind it. Lovers and tax dodgers both know the way. They say the old story of the Steady Shuttle began here.
+      Danger: safe. Quiet; the sort of place where bargains are struck.
+    - The Cottage of Crows
+      Three hours west, through the woods.
+      A low house hung with bunches of roots, whose owner trades cures for flour.
+      Danger: safe. The dog barks more than it bites.
+    - The Field Outside the Walls
+      Half a day south, by the old road.
+      Ground where the plough still turns up buckles and arrowheads.
+      Danger: be wary. Scavengers dig there and do not like to be seen.
+    - The Oak of Saint Nobody
+      Two hours east.
+      A lone tree with one low limb, worn smooth; dogs will not pass under it. Carters whistle while they pass.
+      Danger: be wary. People come back shaken and unable to say why.
+    - The Tree of the Pilgrim
+      Three hours south-west, through the woods.
+      A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
+      Danger: safe. Nothing worse than a turned ankle.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -798,7 +825,7 @@ RUMOURS:
 4. Rolan Julberg has stopped sitting beside an old ally at the council table.
 5. Offers have come to Lurina Fanmond from elsewhere, and Lurina Fanmond keeps refusing them for Lavrissa Talkell's sake.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 1. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.
 2. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.
 3. The coins are payments from a debtor to a creditor through the offering-plate, a way of paying without meeting. The two men are estranged brothers who cannot speak. The offering box is their post. A kind hand could bring them together.
@@ -874,5 +901,8 @@ BEHIND THE NOTICES:
 - A lost dog: read this: It is exactly what it says, and the writer will talk for hours about anything else in town.
 - Who will take it? Porters on the quay: The work is a cover: what is wanted is a pair of strangers who can be blamed.
 - Urgent: an unusual task: The money comes from the Poor Parish of the Pavement. The aim is to secure a patch of ground on which to grow beans and cabbages, and whoever takes the work will not be told.
+
+WHAT IS REALLY OUT THERE:
+- Isarn's Claypit: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
 
 ==========================================================================================

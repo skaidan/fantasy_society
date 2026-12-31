@@ -376,7 +376,7 @@ tags: [settlement, villa]
 
 - Hunters take note: what lurks in the water
   - The council has resolved as follows. Nets torn, a dog gone, and a shark seen near the end of the breakwater. Boat provided. False claims will be punished.
-  - Posted by: Ilvarra Silmont, reeve · Reward: 18 gold and 5 silver
+  - Posted by: Ilvarra Silmont, reeve · Reward: 18 gold and 5 silver · Leads to: The Pool of the Gulls
 - A go-between: read this
   - Hands are wanted by the Bare Cupboard Order. A talk with people from Bervinham has stalled. Someone neither side knows is wanted to carry offers. Members are not to apply.
   - Posted by: The Bare Cupboard Order · Reward: 9 silver · Terms: Before it is too late.
@@ -389,6 +389,29 @@ tags: [settlement, villa]
 - By the way: a wondrous tonic
   - Written in a careful, disguised hand. Learn to sleep soundly in three lessons. The first is free and very dull. Answer under this same nail.
   - Posted by: Unsigned
+
+## AROUND THE TOWN
+
+- The Pool of the Gulls
+  - Two hours north-west, past the last fields.
+  - Fresh tracks and dragged fleeces show that a shark has been lying up here. This is where the notice "Hunters take note: what lurks in the water" leads.
+  - Danger: be wary. It runs from a crowd and not from one person.
+- The Field of the Black Tide
+  - An hour south-west.
+  - Ground where the plough still turns up buckles and arrowheads. The grass grows thicker in long straight lines. It is the ground of the fighting that the town still tells of (12 years ago).
+  - Danger: be wary. Rusted points lie just under the turf.
+- The Spring of Bitter Salt
+  - Half a day north-east, past the last fields.
+  - A clear spring with ribbons tied above it by people asking for children or rain. The temple claims it, and the country folk were there first.
+  - Danger: safe. None, so long as nothing is taken.
+- The Fishery of the Seven
+  - Half a day west, along the shore.
+  - Stakes, weirs and drying racks, with a shed where the gear is kept.
+  - Danger: safe. Foremen dislike idle visitors.
+- The Kiln at the Boundary Stone
+  - Three hours north, past the last fields.
+  - A cold kiln big enough to sleep in, with ash that is not quite old.
+  - Danger: safe. Safe by day; watch where you put your feet.
 
 ## NARRATIVE (LORE)
 
@@ -468,7 +491,7 @@ RUMOURS:\
 2\. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\
 3\. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 
 1\. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.\
 2\. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.\
@@ -521,6 +544,10 @@ BEHIND THE NOTICES:
 
 - Hunters take note: what lurks in the water: Somebody feeds it, to keep strangers away from what is buried there.
 - Attend: a story going round: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
+
+WHAT IS REALLY OUT THERE:
+
+- The Pool of the Gulls: The beast is real, but the last two it is blamed for were killed by a person.
 
 # Ad Traiectum (español)
 
@@ -890,7 +917,7 @@ BEHIND THE NOTICES:
 
 - Aviso a cazadores: lo que acecha en el agua
   - El consejo ha acordado lo siguiente. Redes rotas, un perro desaparecido y un tiburón a la vista cerca de la punta del espigón. Se presta la barca. Las reclamaciones falsas se castigarán.
-  - Firma: Ilvarra Silmont, corregidora · Recompensa: 18 monedas de oro y 5 de plata
+  - Firma: Ilvarra Silmont, corregidora · Recompensa: 18 monedas de oro y 5 de plata · Lleva a: La Poza de las Gaviotas
 - Un intermediario: léase
   - Hacen falta manos a la Orden de la Alacena Vacía. Las conversaciones con gente de Bervinham se han atascado. Se busca a alguien que ningún bando conozca para llevar propuestas. Abstenerse los de la casa.
   - Firma: La Orden de la Alacena Vacía · Recompensa: 9 monedas de plata · Condiciones: Antes de que sea tarde.
@@ -903,6 +930,29 @@ BEHIND THE NOTICES:
 - Por cierto: un tónico prodigioso
   - Con letra cuidada y disimulada. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Respondan en este mismo clavo.
   - Firma: Sin firma
+
+## ALREDEDORES
+
+- La Poza de las Gaviotas
+  - A dos horas al noroeste, más allá de los últimos campos.
+  - Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un tiburón. Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua».
+  - Peligro: precaución. Huye de un grupo, no de una persona sola.
+- El Campo de la Marea Negra
+  - A una hora al suroeste.
+  - Un terreno donde el arado todavía saca hebillas y puntas de flecha. La hierba crece más espesa en largas líneas rectas. Es el terreno de los combates que el pueblo todavía recuerda (hace 12 años).
+  - Peligro: precaución. Hay puntas oxidadas a ras de hierba.
+- La Fuente de la Sal Amarga
+  - A media jornada al nordeste, más allá de los últimos campos.
+  - Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. El templo lo reclama, pero la gente del campo llegó antes.
+  - Peligro: seguro. Ninguno, mientras no se coja nada.
+- La Pesquera de los Siete
+  - A media jornada al oeste, por la orilla del mar.
+  - Estacas, azudes y secaderos, con un cobertizo para los aparejos.
+  - Peligro: seguro. A los capataces no les gustan los mirones.
+- El Horno del Mojón
+  - A tres horas al norte, más allá de los últimos campos.
+  - Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja.
+  - Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
 
 ## RELATO (LORE)
 
@@ -982,7 +1032,7 @@ RUMORES:\
 2\. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\
 3\. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.\
 2\. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.\
@@ -1035,3 +1085,7 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Aviso a cazadores: lo que acecha en el agua: Alguien le da de comer para que nadie se acerque a lo que hay enterrado allí.
 - Atención: una historia que corre: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- La Poza de las Gaviotas: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.

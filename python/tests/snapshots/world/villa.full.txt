@@ -364,10 +364,33 @@ NOTICE BOARD
       Posted by: The Well's Rest
     - A price on the beast of the dry fountain
       Just so you know. Keep the children in. A rabid dog prowls by the dry fountain and has grown bold. Thank you, truly. Posted with the leave of the temple.
-      Posted by: Calrek Danovik · Reward: 26 lamps · Terms: Within a month, not a day more.
+      Posted by: Calrek Danovik · Reward: 26 lamps · Terms: Within a month, not a day more. · Leads to: The Cave of Crows
     - In confidence: an unusual task
       Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. Whoever knows something will know where to find me. Posted with the leave of the temple.
       Posted by: Unsigned · Reward: 1 lamp and 5 candles · Terms: Before it is too late.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Cave of Crows
+      Half a day south-west, through the woods.
+      Fresh tracks and dragged fleeces show that a rabid dog has been lying up here. This is where the notice "A price on the beast of the dry fountain" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Grove Outside the Walls
+      An hour south, through the woods.
+      A ring of old trunks where no axe is taken and voices drop by themselves. On the last day of the month the path is swept.
+      Danger: safe. None, so long as nothing is taken.
+    - The Clearing of the Hollow Beech
+      Half a day east, through the woods.
+      Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.
+      Danger: safe. The usual knocks of honest work.
+    - The Barrow of the Lame Man
+      Two hours north, through the woods.
+      A long green mound with a stone door half sunk in the turf. Stone robbers have taken the good blocks and left the carved ones.
+      Danger: be wary. A wall comes down every winter, and not always an empty corner.
+    - The Wallow of Small Mercies
+      Half a day south-east, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company. No bird sings within a bowshot.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -447,7 +470,7 @@ RUMOURS:
 2. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.
 3. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
 2. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.
 3. Derric Zordell leads The White Chisel with a single aim: to win the goodwill of the townsfolk after a scandal of bad work. It works by raising its favourites to the top rank before they have earned it. The stranger is an agent of a guild from another town, looking for a partner or a victim. The White Chisel must decide before the next fair, and the wrong answer opens its doors.
@@ -495,5 +518,9 @@ BEHIND THE NOTICES:
 - A request: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
 - Work offered: hands before the Day of Open Ledgers: Part of the money for the feast is gone, and whoever keeps the accounts hopes the helpers will not count.
 - In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.
+
+WHAT IS REALLY OUT THERE:
+- The Cave of Crows: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
+- The Barrow of the Lame Man: It is stored with grain bought cheap and waiting for a hungry month.
 
 ==========================================================================================

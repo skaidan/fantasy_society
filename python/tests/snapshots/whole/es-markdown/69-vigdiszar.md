@@ -428,6 +428,29 @@ tags: [settlement, villa]
   - Condiciones claras y sin regateos. Hay gente armada junto al callejón de los curtidores que se queda con todo lo que pasa. Una bolsa por cada uno que caiga. Se paga al terminar. Colgado con licencia del templo.
   - Firma: Kalvira Yarrin, rastreadora · Recompensa: 82 lámparas · Condiciones: Antes de que haya más daño.
 
+## ALREDEDORES
+
+- La Ermita de los Carboneros
+  - A media jornada al suroeste, a través del bosque.
+  - Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. Nadie de la zona se lleva una moneda dejada allí. Está consagrado a Flavia, The Pure, y los fieles del pueblo peregrinan hasta allí en las fiestas.
+  - Peligro: seguro. Ninguno, mientras no se coja nada.
+- La Cueva de la Última Vela
+  - A dos horas al noroeste, a través del bosque.
+  - Una cueva seca con zarpazos en la roca más altos que una persona. No canta un pájaro a un tiro de arco.
+  - Peligro: precaución. Lo que vive allí defiende a sus crías.
+- El Claro del Haya Hueca
+  - A media jornada al este, a través del bosque.
+  - Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros.
+  - Peligro: seguro. Los golpes corrientes del oficio.
+- El Túmulo de las Tres Hermanas
+  - A dos horas al norte, a través del bosque.
+  - Un montículo verde y alargado con una puerta de piedra medio hundida en la hierba. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados.
+  - Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+- El Revolcadero de las Ánimas
+  - A media jornada al sudeste, a través del bosque.
+  - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Los pastores cuentan el rebaño dos veces después de pasar.
+  - Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+
 ## RELATO (LORE)
 
 Villa: Vigdiszar
@@ -508,7 +531,7 @@ RUMORES:\
 2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
 3\. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.\
 2\. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.\
@@ -566,6 +589,11 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.
 - Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
 - Cartel de recompensa: salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- La Cueva de la Última Vela: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
+- El Túmulo de las Tres Hermanas: Una escalera tras la chimenea caída baja mucho más de lo que subió nunca el edificio.
 
 ## Poblaciones cercanas de este mundo
 

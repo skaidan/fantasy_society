@@ -407,12 +407,30 @@ body:not([data-state='start']) .layout {
   stroke-width: 1;
 }
 
-.burg-dot.tone-0 { fill: var(--tone-0); }
-.burg-dot.tone-1 { fill: var(--tone-1); }
-.burg-dot.tone-2 { fill: var(--tone-2); }
-.burg-dot.tone-3 { fill: var(--tone-3); }
-.burg-dot.tone-4 { fill: var(--tone-4); }
-.burg-dot.tone-5 { fill: var(--tone-5); }
+.burg-dot.tone-0 {
+  fill: var(--tone-0);
+}
+.burg-dot.tone-1 {
+  fill: var(--tone-1);
+}
+.burg-dot.tone-2 {
+  fill: var(--tone-2);
+}
+.burg-dot.tone-3 {
+  fill: var(--tone-3);
+}
+.burg-dot.tone-4 {
+  fill: var(--tone-4);
+}
+.burg-dot.tone-5 {
+  fill: var(--tone-5);
+}
+
+.around-dot {
+  fill: var(--sheet);
+  stroke: var(--madder);
+  stroke-width: 2.5;
+}
 
 .chosen-ring {
   fill: none;

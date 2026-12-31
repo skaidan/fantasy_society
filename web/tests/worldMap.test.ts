@@ -1,7 +1,7 @@
 import { burgMap, looksLikeCityExport, replaceProfile } from '../src/burgMap';
 import { mapSvgOf } from '../src/lib';
 import { loadWorldBytes } from '../src/worldFile';
-import { burgDots, imageSvg, mapSize, nearestBurg } from '../src/worldMap';
+import { burgDots, imageSvg, mapSize, nearestBurg, placeDots } from '../src/worldMap';
 import type { World, WorldBurg } from '../src/lib';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -145,5 +145,22 @@ describe('the city map of a burg', () => {
   it('tells a city export from an Azgaar one', () => {
     expect(looksLikeCityExport(text)).toBe(true);
     expect(looksLikeCityExport('{"info":{},"pack":{}}')).toBe(false);
+  });
+});
+
+describe('placeDots', () => {
+  it('marks the markers within a day of the burg, and nothing for a burg that is not there', () => {
+    const w = {
+      ...world([burg(1, 0, 0, { cell: 1 })]),
+      settings: { distance: { unit: 'km', scale: 1 } } as World['settings'],
+      markers: [
+        { id: 0, type: 'ruins', name: 'Near', cell: 2, x: 10, y: 0 },
+        { id: 1, type: 'ruins', name: 'Far', cell: 3, x: 500, y: 0 },
+      ],
+      events: [],
+      routes: [],
+    };
+    expect(placeDots(w, 1)).toEqual([{ x: 10, y: 0, name: 'Near' }]);
+    expect(placeDots(w, 9)).toEqual([]);
   });
 });

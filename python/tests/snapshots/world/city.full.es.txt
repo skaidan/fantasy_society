@@ -515,6 +515,37 @@ TABLÓN DE ANUNCIOS
       A cualquiera de esta calle o de la de al lado. A quienes lo repiten: «Los conductores dicen que la misma carreta pintada de rojo sale del Poste Polvoriento el primer día de cada mes desde hace un año, siempre vacía, y nunca vuelve». Traigan pruebas o cállense. Vengan después del trabajo.
       Firma: Talvine Ostrand, tapicera · Recompensa: 7 puentes · Condiciones: Antes de que sea tarde.
 
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Santuario de los Carboneros
+      A dos horas al norte, por el camino viejo.
+      Un recinto cercado y siempre barrido donde una lámpara no se deja apagar. Está consagrado a Swein, The Wise, y los fieles del pueblo peregrinan hasta allí en las fiestas.
+      Peligro: seguro. Solo la caminata.
+    - El Arrecife de San Nadie
+      A una hora al este, por la orilla del mar.
+      Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería. Hay pelo y plumas enganchados en las ramas de alrededor.
+      Peligro: mortal. Las lanzas solas no lo detienen.
+    - La Cabaña de la Sal Amarga
+      A una jornada al nordeste, siguiendo el río.
+      Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas.
+      Peligro: seguro. Amables con quien no ha visto nada.
+    - La Aldea de la Última Vela
+      A tres horas al oeste, siguiendo el río.
+      Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo.
+      Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+    - La Cascada de los Abetos Negros
+      A dos horas al suroeste, siguiendo el río.
+      Un salto de agua que ahoga las voces, con una repisa seca detrás.
+      Peligro: seguro. Tranquilo; de esos sitios donde se cierran tratos.
+    - La Horca de las Dos Llaves
+      A una hora al noroeste, por la orilla del mar.
+      Un armazón en un alto pelado, a la vista del camino, y los cuervos que aguardan allí.
+      Peligro: seguro. Ninguno, salvo el olor y la compañía de quienes van a mirar.
+    - La Salina de la Viuda
+      A dos horas al sur, siguiendo el río.
+      Balsas cuadradas que blanquean al sol, rastrilladas por familias por turnos. Una tabla de muescas dice a quién le toca.
+      Peligro: seguro. Los golpes corrientes del oficio.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Millminster
@@ -636,7 +667,7 @@ RUMORES:
 4. Los Clavos de Plata han dejado de pagar cierta cuota, y Enora Kerrmoor lo ha dejado pasar.
 5. Calrek Siltor y Melchor Hulmond han plantado la misma hilera de flores a los dos lados de la valla que separa sus patios.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Cada carreta es una distinta, repintada. Llevan un solo pasajero escondido bajo las tablas: deudores a los que saca de contrabando una mujer que odia a los acreedores. Pide solo un poco por el pasaje. Cabe unirse a ella, o decírselo a los acreedores.
 2. El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre.
 3. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.
@@ -689,5 +720,9 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Encargo: alguien que vele a un enfermo: El trabajo es una tapadera: lo que se quiere son dos forasteros a quienes echar la culpa.
 - Se ruega un favor: la verdad de un cuento: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Arrecife de San Nadie: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+- La Aldea de la Última Vela: La parte cerrada se abrió desde dentro no hace mucho.
 
 ==========================================================================================

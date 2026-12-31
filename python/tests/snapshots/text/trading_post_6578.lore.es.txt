@@ -61,7 +61,7 @@ RUMORES:
 2. Entre las ofrendas que se dejan en La Vela Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 3. Una mula de la Mula Blanca volvió sola, aún cargada, con el arnés cortado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. El ladrón era un antiguo empleado, despedido injustamente, que se llevó lo que se le debía y nada más. El dueño del carro se había negado a pagarle. Es un robo pero también una deuda, y un arreglo justo lo zanjaría. Al cochero no le importa.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 3. Bajo Kirsel Falgard, La Mula Blanca persigue un fin: formar a los conductores jóvenes antes de que pierdan un carro. Para ello actúa llevando una lista de posaderos honrados del camino. Hubo una pelea junto al camino por una carga robada, y el superviviente se esconde. La Mula Blanca quiere encontrarlo antes que los ladrones. La carga sigue en la mula y pertenece a alguien importante.
@@ -91,3 +91,6 @@ VERDAD DE LAS LEYENDAS:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Se ruega un favor: la verdad de un cuento: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Con reserva: un encargo discreto: Parte de lo que se averigüe irá derecho a la Moneda y la Plegaria, con un solo fin: superar a una caridad rival en los donativos de los peregrinos.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Túmulo del Peregrino: Allí sigue la escritura de los últimos dueños, que inquietaría a una buena familia del lugar.

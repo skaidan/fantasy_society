@@ -522,6 +522,33 @@ tags: [settlement, city]
   - En interés del saber. Se oyó en la encina torcida y ya está en todas partes: «Dicen que un plan para erigir un monumento nuevo ha dividido a las familias principales, y que el escultor ha recibido amenazas». Se piden relatos de primera mano. Las exageraciones se anotarán como tales.
   - Firma: Ennelle Prugarn, escriba · Recompensa: 5 monedas de plata · Condiciones: A ser posible, esta misma noche.
 
+## ALREDEDORES
+
+- La Aldea de la Mano Blanca
+  - A tres horas al sudeste, por el camino viejo.
+  - Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo. Dicen que la vieja historia del Tintero Paciente empezó aquí.
+  - Peligro: precaución. Quien se ha instalado allí no recibe bien las visitas.
+- El Revolcadero de la Ronda
+  - A dos horas al norte, a través del bosque.
+  - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas.
+  - Peligro: precaución. Lo que vive allí defiende a sus crías.
+- La Guarida de los Abetos Negros
+  - A dos horas al suroeste, a través del bosque.
+  - Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría.
+  - Peligro: precaución. Huye de un grupo, no de una persona sola.
+- La Celda de la Última Vela
+  - A dos horas al noroeste, a través del bosque.
+  - Una choza contra una roca donde alguien vive de lo que le dejan en la puerta. Las visitas dejan las armas en un poste junto a la senda.
+  - Peligro: seguro. Ninguno, aunque los consejos pueden escocer.
+- El Claro del Pendón Caído
+  - A dos horas al oeste, a través del bosque.
+  - Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros.
+  - Peligro: seguro. Los golpes corrientes del oficio.
+- La Cascada de los Helechos
+  - A tres horas al nordeste, por el camino viejo.
+  - Un salto de agua que ahoga las voces, con una repisa seca detrás.
+  - Peligro: seguro. Nada peor que un tobillo torcido.
+
 ## RELATO (LORE)
 
 Ciudad: Fernminster
@@ -640,7 +667,7 @@ RUMORES:\
 4\. Ennelle Prugarn cede el paso a Carvel Yensel en todos los senderos estrechos, incluso los días en que Carvel Yensel no lleva razón.\
 5\. Dalmar Talkell ha dejado de comprar ropa nueva y lleva a todas partes el mismo abrigo remendado.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Es una antigua mensajera que perdió su empleo y ahora vende información a quien paga, recogiendo noticias del camino a cambio de consejos sobre la mejor ruta. Es astuta y amable y ha empezado a llamar la atención de una banda de forajidos que cree que es espía.\
 2\. Una niña que no puede pagar un tratamiento coge las monedas para comprar medicina para su hermano, y cree que el cuenco es una ofrenda dejada para los pobres. Está pensado para pagar a la curandera. La curandera lo ve y no dice nada. Un amigo discreto podría ayudar a la niña.\
@@ -706,3 +733,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Aviso: una queja: La queja esconde algo mucho peor en la casa de al lado, que quien escribe conoce y no se atreve a nombrar.
 - Particular: un perro perdido: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
 - ¿Alguien sabe algo? Un cuchicheo incómodo: Quien lo cuelga se cree una versión falsa del rumor 3 y actuará conforme a ella si nadie le lleva la verdad.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Revolcadero de la Ronda: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
+- La Guarida de los Abetos Negros: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.

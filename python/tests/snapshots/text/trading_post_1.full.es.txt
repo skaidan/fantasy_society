@@ -313,10 +313,33 @@ TABLÓN DE ANUNCIOS
       Firma: La Rosa Negra
     - Se ofrece recompensa por un saqueador de corrales
       Para que se sepa. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Soy Tolmar Nidmere; ya saben dónde encontrarme.
-      Firma: Tolmar Nidmere · Recompensa: 2 monedas de oro y 7 de plata · Condiciones: Se exigen pruebas antes de pagar.
+      Firma: Tolmar Nidmere · Recompensa: 2 monedas de oro y 7 de plata · Condiciones: Se exigen pruebas antes de pagar. · Lleva a: El Barrero de la Última Vela
     - Aviso: la comidilla del lugar
       Para la crónica de Amberstand. Habrán oído lo que se cuenta: «Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía». Se paga por hechos, no por más habladurías. Se agradecerá toda fuente.
       Firma: Amrik Darberg · Recompensa: 9 monedas de plata y 5 de cobre
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Barrero de la Última Vela
+      A media jornada al sur.
+      Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos. Hasta aquí lleva el anuncio «Se ofrece recompensa por un saqueador de corrales».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - El Santuario del Mediodía
+      A una jornada al oeste.
+      Un recinto cercado y siempre barrido donde una lámpara no se deja apagar. Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+    - El Molino de Halvar
+      A media jornada al norte.
+      Un molino que no muele nada y siempre tiene a alguien en la ventana alta. Un hilo tendido en el sendero avisa de si ha pasado alguien.
+      Peligro: precaución. Una navaja en las costillas para quien llegue sin avisar y con la guardia detrás.
+    - El Barranco sin Nombre
+      A media jornada al nordeste, cruzando las arenas.
+      Un barranco seco que apesta a carne vieja; de noche se oyen risas. Los pastores cuentan el rebaño dos veces después de pasar.
+      Peligro: precaución. Huye de un grupo, no de una persona sola.
+    - La Venta de los Cuervos
+      A dos horas al sudeste, cruzando las arenas.
+      Una venta cerrada de cuya chimenea sale humo algunas noches.
+      Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -389,7 +412,7 @@ RUMORES:
 2. Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave.
 3. Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es cierto, y Savrin Colgarn lo sabe: lleva años encauzando las decisiones de Delric Coldun, y a Delric Coldun le conviene que sea así. Si Savrin Colgarn se marchara o cambiase de bando, Delric Coldun se quedaría sin rumbo, y hay quien espera ese día.
@@ -434,5 +457,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Empieza pronto: guía para salir al monte: La paga existe, pero a los dos últimos que hicieron el trabajo no se la dieron, y siguen rondando por aquí.
 - Una cara nueva: léase: Detrás está la mano del Saco Perdido: la intención es sembrar una pista falsa que lleve a la ronda hasta un carretero inocente, y este encargo es un paso para lograrlo.
 - Aviso: la comidilla del lugar: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Barrero de la Última Vela: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 
 ==========================================================================================

@@ -334,6 +334,25 @@ NOTICE BOARD
       I beg a moment of your attention. To those who repeat it: "Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times". Bring proof or hold your tongues. All sources will be thanked.
       Posted by: Kirsel Falgard, smith · Reward: 5 silver and 5 copper · Terms: Tell no one.
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Shrine of the Ninth Milestone
+      An hour south.
+      A niche with a worn figure, fresh flowers and a cup that travellers fill. On the last day of the month the path is swept. They say the old story of the Red Crucible began here.
+      Danger: safe. None, so long as nothing is taken.
+    - The Sanctuary Outside the Walls
+      An hour south-east.
+      A walled precinct kept swept, where a lamp is never let go out. The clergy of the town look after it and lead a procession out once a year.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - The Den of the Lonely Elm
+      Two hours south-west, across the open fields.
+      A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - The Hamlet of the Night Watch
+      An hour west, across the open fields.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Stone robbers have taken the good blocks and left the carved ones.
+      Danger: be wary. The floors are rotten over deep cellars.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Hayburg - Freshly raised small fortified post
@@ -403,7 +422,7 @@ RUMOURS:
 2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.
 3. Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 1. The smith is working off a large debt by fulfilling a contract that grows each time he completes a piece, and he cannot afford to stop. His creditor is deliberately adding clauses. A lawyer who read the contract would find the trap and help him out.
 2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
 3. The judge knows something about both that would settle it, and cannot say it without ruining the one who would lose. Elbren Brismar and Jadrek Marlane sense it and press harder. If the judge is pushed, the secret will reach the street before the verdict does.
@@ -441,5 +460,8 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - In confidence: a discreet errand: Part of what is learned goes straight to the White Shuttle, for one purpose: to forbid any member to teach the craft to someone outside the guild.
 - A favour asked: the truth of a tale: Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.
+
+WHAT IS REALLY OUT THERE:
+- The Den of the Lonely Elm: It is old and nearly blind; it can be driven off with noise and fire.
 
 ==========================================================================================

@@ -545,7 +545,7 @@ TABLÓN DE ANUNCIOS
       Firma: El Telar Fiel · Recompensa: 3 torres y 7 puentes · Condiciones: Antes de que sea tarde.
     - RECOMPENSA: un saqueador de corrales
       Puesto en día de mercado. Las trampas no han podido con una nutria ladrona. Se busca a alguien más listo que una trampa. Se paga al terminar.
-      Firma: Vivrenne Venbrek · Recompensa: 2 torres
+      Firma: Vivrenne Venbrek · Recompensa: 2 torres · Lleva a: La Guarida del Barquero
     - Con reserva: un cuchicheo incómodo
       Sin firma. Corre la voz: «Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.
       Firma: Sin firma · Recompensa: 6 puentes y 5 ladrillos · Condiciones: Sin contárselo a nadie.
@@ -555,6 +555,33 @@ TABLÓN DE ANUNCIOS
     - Anuncio breve: alguien para jugar
       LEAN, POR FAVOR. Nos falta uno para el juego. Las personas mayores pueden venir si aceptan las reglas. Pregunten por Tavric Kestrin, pero no a la hora de cenar.
       Firma: Tavric Kestrin · Recompensa: una semana de cenas · Condiciones: O déjenlo, da igual.
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Guarida del Barquero
+      A dos horas al oeste, a través del bosque.
+      Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría. Hay pelo y plumas enganchados en las ramas de alrededor. Hasta aquí lleva el anuncio «RECOMPENSA: un saqueador de corrales».
+      Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+    - El Pecio del Recodo
+      A una hora al este, por la orilla del mar.
+      Un casco tumbado por encima de la marea, con la bodega todavía cerrada por tablas hinchadas. Dicen que la vieja historia de la Polilla Curiosa empezó aquí.
+      Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+    - La Cala del Peregrino
+      A media jornada al nordeste, por la orilla del mar.
+      Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas.
+      Peligro: mortal. Las lanzas solas no lo detienen.
+    - El Molino del Haya Hueca
+      A tres horas al sudeste.
+      Un molino que no muele nada y siempre tiene a alguien en la ventana alta.
+      Peligro: precaución. Una navaja en las costillas para quien llegue sin avisar y con la guardia detrás.
+    - La Encina de Extramuros
+      A media jornada al norte.
+      Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo.
+      Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+    - El Campo del Pendón Caído
+      A una jornada al suroeste, por la orilla del mar.
+      Un terreno donde el arado todavía saca hebillas y puntas de flecha.
+      Peligro: precaución. Allí escarban rapiñadores que no quieren ser vistos.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -695,7 +722,7 @@ RUMORES:
 4. Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver.
 5. La Estrella Vieja envía cada noche a un hermano con una linterna a cierto cruce de caminos.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. El suelo tiene una pendiente de una pulgada y las monedas ruedan hacia fuera. Un mendigo cojo espera en el callejón y las recoge. Lo hace desde hace años, y los visitantes están demasiado contentos con la historia para corregirla. Una pequeña tabla inclinada arreglaría la historia y el suelo.
 2. Un jinete rival los pintó como marca, para que sus amigos del camino reconocieran el caballo y detuvieran al viajero. El viajero lleva algo que el rival quiere. Cabe quitar la pintura y cambiar la ruta, o tender una trampa.
 3. No hay veneno: lo inventó un niño con una queja. Pero los panaderos, que fueron amigos, se han vuelto pendencieros, y su gremio ha tomado partido. Una ocasión compartida, una hogaza de fiesta, podría reconciliarlos si alguien lo organiza.
@@ -759,5 +786,9 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Urgente: unos días de trabajo: El dinero sale del Telar Fiel. Lo que se busca es que el sello del gremio valga como garantía de calidad en todas las ferias, y a quien acepte no se lo dirán.
 - Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 4: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Guarida del Barquero: Dentro hay crías, y alguien en el pueblo pagaría bien por una viva.
+- La Encina de Extramuros: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
 
 ==========================================================================================

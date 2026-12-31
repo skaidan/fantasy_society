@@ -2507,6 +2507,10 @@
         "deadline": {
           "en": "Before the first of the month.",
           "es": "Antes del día primero."
+        },
+        "place": {
+          "en": "The Cave of the Silent Child",
+          "es": "La Cueva del Niño Callado"
         }
       },
       {
@@ -2604,6 +2608,114 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "bear_cave",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Cave of the Silent Child",
+        "es": "La Cueva del Niño Callado"
+      },
+      "where": {
+        "en": "Two hours south-west, through the woods",
+        "es": "A dos horas al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A dry cave with claw marks higher than a man on the doorposts of rock. Shepherds count their flocks twice after passing.",
+        "es": "Una cueva seca con zarpazos en la roca más altos que una persona. Los pastores cuentan el rebaño dos veces después de pasar."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "SW",
+      "hours": 2,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"Hunters take note: a raider of yards\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Aviso a cazadores: un saqueador de corrales»."
+      },
+      "secret": {
+        "en": "Under the bedding of bones lies a courier's satchel, still sealed.",
+        "es": "Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada."
+      }
+    },
+    {
+      "key": "woodcamp",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Clearing of the Black Firs",
+        "es": "El Claro de los Abetos Negros"
+      },
+      "where": {
+        "en": "Two hours south-east, through the woods",
+        "es": "A dos horas al sudeste, a través del bosque"
+      },
+      "what": {
+        "en": "Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.",
+        "es": "Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros."
+      },
+      "danger": {
+        "en": "Foremen dislike idle visitors.",
+        "es": "A los capataces no les gustan los mirones."
+      },
+      "direction": "SE",
+      "hours": 2,
+      "tie": "trade",
+      "tie_text": {
+        "en": "This is where the town's trade in wood begins.",
+        "es": "De aquí sale el género con el que comercia el pueblo: madera."
+      }
+    },
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of the Widow",
+        "es": "El Revolcadero de la Viuda"
+      },
+      "where": {
+        "en": "Half a day north, through the woods",
+        "es": "A media jornada al norte, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company. Fur and feathers catch on the branches round it.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Hay pelo y plumas enganchados en las ramas de alrededor."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "N",
+      "hours": 4
+    },
+    {
+      "key": "empty_inn",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Inn of the Charcoal Burners",
+        "es": "La Venta de los Carboneros"
+      },
+      "where": {
+        "en": "Two hours west",
+        "es": "A dos horas al oeste"
+      },
+      "what": {
+        "en": "A closed roadside house with smoke from the chimney on some nights.",
+        "es": "Una venta cerrada de cuya chimenea sale humo algunas noches."
+      },
+      "danger": {
+        "en": "People come back shaken and unable to say why.",
+        "es": "La gente vuelve temblando y sin saber explicar por qué."
+      },
+      "direction": "W",
+      "hours": 2
+    }
+  ],
   "details": null,
   "lore": {
     "en": "Trading Post: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Established\nSPECIALTY: Unusual shipping methods\n\nThis huge trading post serves as a meeting place for travelers, and it is always full of people coming and going.\nThe settlement is tidy and plainly decorated, and its people are outgoing and cheer the arrival of visitors.\n\nDeepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Balanced\n- Leadership: Elected leader\n- Law Enforcement: Small guard\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Alchemist, Tavern, Cooper, Carpenter, Leatherworker, Weaver, Mason, Bank, Artist, Potter, Armor Smith, Scribe, Herbalist, Blacksmith\nServices: Stables, Caravan Master, Inn\nWorship: Cult Location\n\nNOTABLE PLACES:\nA mage's tower is called The Silver Prism. A soft chime sounds in the walls each time a door opens, and the pitch depends on who has entered. The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.\n\nA weaver's workshop goes by the name of The Steady Shuttle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nArdeva Calderin, a woman in her early forties, is the chief magistrate who rules Deepdean. She has made up her mind to find a dress or coat in the very colour of the dawn. Those who meet her notice that she rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look. She belongs to the Calderin family, common folk, and keeps a household with her wife and three daughters.\n\nZavira Cellarin watches over the order of Deepdean as a guard lieutenant, and is 28 years old. She comes of the Cellarin family, common folk, and shares her table with her husband and two children. She would give a great deal to restore the good name of somebody blamed unjustly. The first thing you notice is that she looks at a stranger's boots before looking at the face.\n\nAmong those who matter here is Torben Nelbrake, 63, who looks after the worship of Deepdean as a master of rites. He is someone who carries a small bowl for collecting rain and offers it to the sick. He is one of the Nelbrake family, common folk. He lives with his sister. He hopes to mend the old altar cloth with the same pattern.\n\nRavissa Calderin has charge of The Silver Prism as an astronomer. She has lived 37 years. She dreams of the day she can be rid of a nightmare that comes every year. She is the wife of Ardeva Calderin, who heads the Calderin family. People say that she chews a sprig of mint and points with it.\n\nHarlan Dremond has seen 60 winters, and answers for The Steady Shuttle as a weaver. His people, the Dremond family, are common folk. At home he has his mother. Nobody doubts that he listens with the whole body, leaning forward and nodding too much. He wants to be forgiven for something without having to say what it was.\n\nAt 57, Quenara Casvane holds no office in Deepdean, though as a wealthy merchant she is often asked for advice. She longs to refuse an offer that insults the goods and have it respected. There is one thing to know: she can name the origin of any cloth, spice or timber with a sniff. She comes from the Casvane family, common folk, and shares a home with her husband.\n\nVorkia Alverand, 33, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that she shifts her weight from foot to foot when told good news. She shares a roof with her husband and a 10-year-old daughter: the Alverand family, common folk. More than anything, she wants to be caught in a thunderstorm on a hilltop and laugh about it.\n\nIt is worth asking after Dalmin Gritor, an elderly man, who holds no title in Deepdean, but as an old huntsman is the one people listen to. He cooks too much and presses the rest on whoever is near. Sooner or later, he intends to find the source of the strange noise in the walls. The Gritor family, common folk, is his own, and he has his wife, his father and a 38-year-old son under his roof.\n\nFACTIONS:\nThe Steady Ledger is a company of merchants, and its leader is Harlan Dremond, a weaver. It makes no secret of wanting to have the tolls lowered for its own caravans. Some listen when it speaks, though most do not. The founders of The Quiet Candle and The Steady Ledger quarrelled over a bell, and it was never hung. The Steady Ledger sells below cost whatever Ravissa Calderin sells, and has done so for a year.\n\nThe Quiet Candle is a religious order of Angshire Spirits. At its head is Torben Nelbrake, a master of rites. It hopes to win a garden where the herbs for the sick can be grown. Few fear it, and a few rely on it.\n\nSome ties between neighbours are common knowledge. Torben Nelbrake knocked down the lean-to that Quenara Casvane had built against a shared wall. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Deepdean is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. It opens with a ceremony of The Quiet Candle. This year a storm is brewing out at sea, and the launch may have to be put off.\n\nThe Day of the Wheel (summer): The carters of Deepdean bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. Torben Nelbrake (master of rites) opens it and keeps order.\n\nCustoms:\n- Nobody whistles on the shore, in a boat or on a quay, for fear of calling up the wind. A person who forgets scratches the mast three times and spits over the side.\n- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.\n\nRUMOURS:\n1. The herbalists and the cooks of the place have all been invited to a feast in Runjord, and they will not say why.\n2. Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.\n3. Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.",

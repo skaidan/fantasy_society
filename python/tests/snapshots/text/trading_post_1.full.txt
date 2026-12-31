@@ -313,10 +313,33 @@ NOTICE BOARD
       Posted by: The Black Rose
     - Reward offered for a raider of yards
       Just so you know. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. I am Tolmar Nidmere; you know where to find me.
-      Posted by: Tolmar Nidmere · Reward: 2 gold and 7 silver · Terms: Proof required before payment.
+      Posted by: Tolmar Nidmere · Reward: 2 gold and 7 silver · Terms: Proof required before payment. · Leads to: The Claypit of the Last Candle
     - Notice: the talk of the town
       For the records of Amberstand. You will have heard what people say: "A traveller says the healer cured her by singing, and that she cannot remember the tune". Paid for facts, not for more talk. All sources will be thanked.
       Posted by: Amrik Darberg · Reward: 9 silver and 5 copper
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Claypit of the Last Candle
+      Half a day south.
+      An old clay pit where strays have gone wild and hunt together. This is where the notice "Reward offered for a raider of yards" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Sanctuary of Noon
+      A full day west.
+      A walled precinct kept swept, where a lamp is never let go out. The clergy of the town look after it and lead a procession out once a year.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - Halvar's Mill
+      Half a day north.
+      A mill that grinds nothing and has a man always at the upper window. A thread tied across the path tells whether someone came.
+      Danger: be wary. A knife in the ribs, if you arrive unannounced with the watch behind you.
+    - The Gully Without a Name
+      Half a day north-east, over the sands.
+      A dry gully that stinks of old meat; laughter carries from it at night. Shepherds count their flocks twice after passing.
+      Danger: be wary. It runs from a crowd and not from one person.
+    - The Inn of Crows
+      Two hours south-east, over the sands.
+      A closed roadside house with smoke from the chimney on some nights.
+      Danger: be wary. It is easy to lose half a day without noticing.
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -389,7 +412,7 @@ RUMOURS:
 2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.
 3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
 2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 3. It is true, and Savrin Colgarn knows it: he has steered Delric Coldun's decisions for years and Delric Coldun prefers it so. If Savrin Colgarn leaves or changes sides, Delric Coldun will be lost, and several people are waiting for that day.
@@ -434,5 +457,8 @@ BEHIND THE NOTICES:
 - Starting soon: guide into the wild: The pay is real but the last two who took the work were never paid, and they are still waiting nearby.
 - A new face: read this: Behind it is the Lost Sack, with a plan to plant a false trail that leads the watch to an innocent carter; this errand is one step towards it.
 - Notice: the talk of the town: This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.
+
+WHAT IS REALLY OUT THERE:
+- The Claypit of the Last Candle: It is old and nearly blind; it can be driven off with noise and fire.
 
 ==========================================================================================

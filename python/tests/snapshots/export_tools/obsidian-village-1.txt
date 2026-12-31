@@ -233,6 +233,14 @@ Where: On a plank nailed by the well
   - You may laugh, but read to the end. Money for whoever can tell me more than this: "They say a child gang has been working the lanes for a season, and the clever ones have their own seal". Ask for Sildan Isenvald.
   - Posted by: [[Sildan Isenvald|Sildan Isenvald, horse trader]] · Reward: 4 silver and 5 copper
 
+## AROUND THE TOWN
+
+- [[The Shrine of the Seven]], An hour north-west, by the old road
+- [[The Mine of the Crooked Stick]], Half a day south, by the old road
+- [[The Stones of the Lame Man]], Three hours north-east, over the sands
+- [[Nerval's Cairn]], Half a day west, over the sands
+- [[The Gully of the Widow]], Two hours south-east, over the sands
+
 ## MODIFIERS
 
 - density: -5
@@ -325,7 +333,7 @@ RUMOURS:\
 
 ## For the game master
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices)
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there)
 
 1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
@@ -376,6 +384,10 @@ WHAT REALLY HAPPENED:
 BEHIND THE NOTICES:
 
 - Help sought: the truth of a tale: The poster believes a false version of rumour 1 and will act on it unless someone brings the truth.
+
+WHAT IS REALLY OUT THERE:
+
+- The Stones of the Lame Man: It is old and nearly blind; it can be driven off with noise and fire.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -696,6 +708,63 @@ Buys back items at a fraction of the price from people in need, and sells them a
 ### Secret bonds
 
 - Blackmail: [[Jorlin Yenkamp]]. Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.
+=== en/Places/Nerval's Cairn.md
+---
+name: "Nerval's Cairn"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, around]
+aliases: []
+---
+
+# Nerval's Cairn
+
+- Settlement: [[Cindercot]]
+
+Half a day west, over the sands.
+
+A heap of stones where each passer adds one and leaves a mouthful of water.
+
+Danger: safe. Pilgrims are left alone there by old custom.
+=== en/Places/The Gully of the Widow.md
+---
+name: "The Gully of the Widow"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, around]
+aliases: []
+---
+
+# The Gully of the Widow
+
+- Settlement: [[Cindercot]]
+
+Two hours south-east, over the sands.
+
+A dry gully that stinks of old meat; laughter carries from it at night. No bird sings within a bowshot.
+
+Danger: be wary. It runs from a crowd and not from one person.
+=== en/Places/The Mine of the Crooked Stick.md
+---
+name: "The Mine of the Crooked Stick"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, around]
+aliases: []
+---
+
+# The Mine of the Crooked Stick
+
+- Settlement: [[Cindercot]]
+
+Half a day south, by the old road.
+
+Timbered mouths, spoil heaps and a winch, worked by daylight only. This is where the town's trade in ore begins.
+
+Danger: be wary. Falls of rock and bad air in the lower galleries.
 === en/Places/The Open Sprig.md
 ---
 name: "The Open Sprig"
@@ -764,6 +833,50 @@ Told today: 'As quiet as the Patient Horseshoe at midnight' is what people say o
 ### The truth of the legend
 
 The families of Felisenne Jedmond and Sildan Isenvald each tell the legend with themselves as the heroes, because the right to the plot beside the Patient Horseshoe depends on which version is believed.
+=== en/Places/The Shrine of the Seven.md
+---
+name: "The Shrine of the Seven"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, around]
+aliases: []
+---
+
+# The Shrine of the Seven
+
+- Settlement: [[Cindercot]]
+
+An hour north-west, by the old road.
+
+A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first. The clergy of the town look after it and lead a procession out once a year.
+
+Danger: safe. None, so long as nothing is taken.
+=== en/Places/The Stones of the Lame Man.md
+---
+name: "The Stones of the Lame Man"
+type: "place"
+seed: 1
+language: "en"
+tags: [place, around]
+aliases: []
+---
+
+# The Stones of the Lame Man
+
+- Settlement: [[Cindercot]]
+
+Three hours north-east, over the sands.
+
+Flat stones that hold the warmth, and what comes to lie on them. A goat bell lies in the mud at the entrance.
+
+Danger: be wary. It hunts at dusk; by noon the place is quiet.
+
+## For the game master
+
+### What is really out there
+
+It is old and nearly blind; it can be driven off with noise and fire.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -999,6 +1112,14 @@ Dónde: En una tabla clavada junto al pozo
   - Pueden reírse, pero lean hasta el final. Hay dinero para quien sepa contar algo más que esto: «Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello». Pregunten por Sildan Isenvald.
   - Firma: [[Sildan Isenvald|Sildan Isenvald, tratante de caballos]] · Recompensa: 4 monedas de plata y 5 de cobre
 
+## ALREDEDORES
+
+- [[La Ermita de los Siete]], A una hora al noroeste, por el camino viejo
+- [[La Mina del Palo Torcido]], A media jornada al sur, por el camino viejo
+- [[El Pedregal del Cojo]], A tres horas al nordeste, cruzando las arenas
+- [[El Mojón de Nerval]], A media jornada al oeste, cruzando las arenas
+- [[El Barranco de la Viuda]], A dos horas al sudeste, cruzando las arenas
+
 ## MODIFICADORES
 
 - densidad de población: -5
@@ -1091,7 +1212,7 @@ RUMORES:\
 
 ## Para el máster
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios)
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera)
 
 1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
@@ -1142,6 +1263,10 @@ LO QUE PASÓ DE VERDAD:
 LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Se pide ayuda: la verdad de un cuento: Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Pedregal del Cojo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"
@@ -1462,6 +1587,88 @@ Recompra objetos por una fracción del precio a quien lo necesita y los vende co
 ### Vínculos secretos
 
 - Chantaje: [[Jorlin Yenkamp]]. Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague.
+=== es/Lugares/El Barranco de la Viuda.md
+---
+name: "El Barranco de la Viuda"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, around]
+aliases: []
+---
+
+# El Barranco de la Viuda
+
+- Asentamiento: [[Cindercot]]
+
+A dos horas al sudeste, cruzando las arenas.
+
+Un barranco seco que apesta a carne vieja; de noche se oyen risas. No canta un pájaro a un tiro de arco.
+
+Peligro: precaución. Huye de un grupo, no de una persona sola.
+=== es/Lugares/El Mojón de Nerval.md
+---
+name: "El Mojón de Nerval"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, around]
+aliases: []
+---
+
+# El Mojón de Nerval
+
+- Asentamiento: [[Cindercot]]
+
+A media jornada al oeste, cruzando las arenas.
+
+Un montón de piedras al que cada viajero añade una y deja un trago de agua.
+
+Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+=== es/Lugares/El Pedregal del Cojo.md
+---
+name: "El Pedregal del Cojo"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, around]
+aliases: []
+---
+
+# El Pedregal del Cojo
+
+- Asentamiento: [[Cindercot]]
+
+A tres horas al nordeste, cruzando las arenas.
+
+Piedras planas que guardan el calor, y lo que viene a tumbarse encima. En el barro de la entrada hay un cencerro.
+
+Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+
+## Para el máster
+
+### Lo que hay allí de verdad
+
+Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+=== es/Lugares/La Ermita de los Siete.md
+---
+name: "La Ermita de los Siete"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, around]
+aliases: []
+---
+
+# La Ermita de los Siete
+
+- Asentamiento: [[Cindercot]]
+
+A una hora al noroeste, por el camino viejo.
+
+Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes. Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.
+
+Peligro: seguro. Ninguno, mientras no se coja nada.
 === es/Lugares/La Herradura Paciente.md
 ---
 name: "La Herradura Paciente"
@@ -1496,6 +1703,25 @@ Hoy se dice: «Más callado que la Herradura Paciente a medianoche» se aplica a
 ### La verdad de la leyenda
 
 Las familias de Felisenne Jedmond y Sildan Isenvald cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto a la Herradura Paciente depende de qué versión se crea.
+=== es/Lugares/La Mina del Palo Torcido.md
+---
+name: "La Mina del Palo Torcido"
+type: "place"
+seed: 1
+language: "es"
+tags: [place, around]
+aliases: []
+---
+
+# La Mina del Palo Torcido
+
+- Asentamiento: [[Cindercot]]
+
+A media jornada al sur, por el camino viejo.
+
+Bocas entibadas, escombreras y un torno que solo trabaja con luz. De aquí sale el género con el que comercia el pueblo: mineral.
+
+Peligro: precaución. Desprendimientos y aire malo en las galerías bajas.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"

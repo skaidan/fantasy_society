@@ -677,6 +677,41 @@ tags: [settlement, capital]
   - Read once, I will not repeat it. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake. Posted with the leave of the temple.
   - Posted by: Ralvik Edelmarch · Terms: Or never mind.
 
+## AROUND THE TOWN
+
+- The Field of the Pilgrim
+  - Two hours east.
+  - Ground where the plough still turns up buckles and arrowheads. The grass grows thicker in long straight lines. It is the ground of the fighting that the town still tells of (117 years ago).
+  - Danger: be wary. Scavengers dig there and do not like to be seen.
+- The Shrine of the Black Tide
+  - Two hours south-east, through the woods.
+  - A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first. It is held sacred to Kassesh, The White Transcendent, and the faithful of the town walk out to it on feast days.
+  - Danger: safe. None, so long as nothing is taken.
+- The Cove of the Lost Anchor
+  - Two hours north, along the shore.
+  - A shingle cove scattered with split shells the size of shields; something very broad moves under the weed.
+  - Danger: deadly. Spears alone will not stop it.
+- The Cave Among the Ferns
+  - Half a day south, through the woods.
+  - A dry cave with claw marks higher than a man on the doorposts of rock. Shepherds count their flocks twice after passing.
+  - Danger: be wary. Whatever lives there defends its young.
+- The Oak Outside the Walls
+  - An hour south-west, by the old road.
+  - A lone tree with one low limb, worn smooth; dogs will not pass under it.
+  - Danger: be wary. It is easy to lose half a day without noticing.
+- The Deep of the Magpie
+  - A full day west, along the shore.
+  - A bell is heard under the water before bad weather. Carters whistle while they pass.
+  - Danger: be wary. People come back shaken and unable to say why.
+- The Tree of the Three Sisters
+  - An hour north-east.
+  - A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
+  - Danger: safe. Nothing worse than a turned ankle.
+- The Barrow of the Hollow Beech
+  - Half a day north-west, through the woods.
+  - A long green mound with a stone door half sunk in the turf. Someone has been digging by the north corner.
+  - Danger: be wary. A wall comes down every winter, and not always an empty corner.
+
 ## NARRATIVE (LORE)
 
 Capital: Lal'raz
@@ -812,7 +847,7 @@ RUMOURS:\
 4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
 5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
 2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
@@ -895,6 +930,10 @@ BEHIND THE NOTICES:
 - A few days' work: read this: Whoever does this helps the Long Ladder to replace the old custom of judging by favour with written rules, and will be remembered by the other side.
 - Guide into the wild, good pay: The job was offered to someone of the place first, who refused and will say why for a drink.
 - A price on robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.
+
+WHAT IS REALLY OUT THERE:
+
+- The Barrow of the Hollow Beech: It is stored with grain bought cheap and waiting for a hungry month.
 
 ## Nearby towns in this world
 

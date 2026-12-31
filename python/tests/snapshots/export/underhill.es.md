@@ -466,10 +466,33 @@ tags: [settlement, villa]
   - Firma: Sin firma
 - Aviso a cazadores: lo que acecha en el agua
   - A cualquiera de esta calle o de la de al lado. Redes rotas, un perro desaparecido y un lobo marino a la vista cerca del viejo atracadero. Se presta la barca. Gracias de verdad.
-  - Firma: Belorra Urdmoor, abogada · Recompensa: 24 monedas de oro
+  - Firma: Belorra Urdmoor, abogada · Recompensa: 24 monedas de oro · Lleva a: La Cala de la Marea Negra
 - ¿Quién puede ayudar? Un intermediario
   - De parte de los Carreteros del Largo Acarreo: Se busca persona con tacto que entregue un regalo en Nyrbay y cuente cómo lo reciben. Se valora la discreción.
   - Firma: Los Carreteros del Largo Acarreo · Recompensa: 2 monedas de oro y 5 de plata
+
+## ALREDEDORES
+
+- La Cala de la Marea Negra
+  - A dos horas al oeste, por la orilla del mar.
+  - Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un lobo marino. Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua».
+  - Peligro: mortal. Los que fueron a acabar con ello volvieron menos.
+- La Bóveda del Ancla Perdida
+  - A una hora al este, por la orilla del mar.
+  - Arcos labrados que el agua tapa y destapa según la estación. Dicen que la vieja historia de la Herradura Polvorienta empezó aquí.
+  - Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+- El Arrecife del Palo Torcido
+  - A media jornada al nordeste, por la orilla del mar.
+  - Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería.
+  - Peligro: mortal. Ha matado a gente adulta, y más de una vez.
+- El Pozo del Mediodía
+  - A tres horas al sudeste.
+  - Un pozo tapado con tablas desde el que alguien llama por el nombre cuando anochece.
+  - Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+- La Encina de Extramuros
+  - A media jornada al norte.
+  - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo.
+  - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
 ## RELATO (LORE)
 
@@ -588,7 +611,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -648,3 +671,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Se necesita: unos días de trabajo: Quien lo haga ayuda a los Copistas Verdaderos a impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe, y el bando contrario no lo olvidará.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Pozo del Mediodía: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
+- La Encina de Extramuros: Los muertos guardan la tumba de una criatura que alguien pretende trasladar.

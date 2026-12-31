@@ -570,6 +570,33 @@ TABLÓN DE ANUNCIOS
       Puesto en día de mercado. Hay tabiques que derribar y un cuarto tapiado que nadie recuerda. Se buscan peones. Traigan referencias o un buen apretón de manos.
       Firma: Zelvenne Fradar, dueña de la posada · Recompensa: 6 monedas de oro
 
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Santuario del Recodo
+      A dos horas al oeste.
+      Un recinto cercado y siempre barrido donde una lámpara no se deja apagar. El templo lo reclama, pero la gente del campo llegó antes. Dicen que la vieja historia del Tejado Verde empezó aquí.
+      Peligro: seguro. Ninguno, mientras no se coja nada.
+    - La Ermita del Barquero
+      A una hora al sudeste.
+      Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+    - La Poza del Hilo Rojo
+      A dos horas al sur.
+      Una poza negra y lenta de la que los sedales salen cortados a mordiscos. No canta un pájaro a un tiro de arco.
+      Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+    - La Pesquera Partida
+      A media jornada al suroeste, siguiendo el río.
+      Estacas, azudes y secaderos, con un cobertizo para los aparejos. Una tabla de muescas dice a quién le toca.
+      Peligro: seguro. Los golpes corrientes del oficio.
+    - La Casona de los Sauces
+      A una hora al noroeste.
+      Los muros de una casa grande sin tejado donde los pastores guardan corderos.
+      Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
+    - La Torre de la Rueda Partida
+      A tres horas al norte, por el camino viejo.
+      Una torre vaciada por un fuego antiguo; la escalera sube a ninguna parte y baja hasta una trampilla cerrada.
+      Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne
@@ -699,7 +726,7 @@ RUMORES:
 4. A Emric Prubrand se le ve volver a casa por el camino largo, con una sonrisa que no explica.
 5. Han visto a Kolvar Pardovan entrar tres tardes este mes por la puerta trasera de una casa que no es la suya.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Un donante paga la nota grave: un hombre cuya hija se perdió un día así y que desea que se la recuerden. La donación es enorme. Los encargados del templo han empezado a competir por quién tocará las campanas esos días. Cabe recordar al donante, o preguntar por la hija.
 2. Las marcas son obra del chico de un cobrador de alquileres, al que mandaron señalar las casas cuyos ocupantes se han retrasado. Los hogares lo adivinan y temen el desahucio. El cobrador solo pretende apretar para que paguen, y una petición conjunta podría ablandarlo.
 3. Al juez lo chantajean por una vieja indiscreción de juventud. Es un hombre decente en una posición difícil, y detesta lo que hace. Si se identifica y se detiene al chantajista, el juez enmendará lo hecho.
@@ -779,5 +806,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Ruego: una cara nueva: Quien lo haga ayuda a la Memoria de la Corona a defender las fronteras tal como se trazaron en tiempos de la vieja estirpe, y el bando contrario no lo olvidará.
 - Anuncio breve: un hallazgo: El objeto se le quitó a un muerto, y quien lo reclame tendrá que explicar de qué lo conoce.
 - Maestro con paciencia: se paga bien: Es más peligroso de lo que dice, y quien contrata sabe lo del último accidente.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Poza del Hilo Rojo: Dentro hay crías, y alguien en el pueblo pagaría bien por una viva.
+- La Torre de la Rueda Partida: Allí sigue la escritura de los últimos dueños, que inquietaría a una buena familia del lugar.
 
 ==========================================================================================

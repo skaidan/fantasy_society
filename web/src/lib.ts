@@ -24,6 +24,7 @@ export {
   worldBlock,
   worldProfiles,
 } from '../../typescript/src';
+export { aroundSpots } from '../../typescript/src/azgaar/around';
 export { mapSvgOf } from '../../typescript/src/azgaar/read';
 // two helpers the library keeps to itself: the page reads them by their file
 export { isRecord, ringArea } from '../../typescript/src/utils/shape';

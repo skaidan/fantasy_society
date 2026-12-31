@@ -363,6 +363,29 @@ NOTICE BOARD
       Listen well, for the guard is tired of repeating it. The watch is short of boots to fill. Sober applicants of either sex may present themselves. Do not take the law into your own hands.
       Posted by: Torolf Tannor, gate captain · Reward: 2 gold and 1 silver · Terms: No drink until the work is done.
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Spring Outside the Walls
+      Two hours west.
+      A clear spring with ribbons tied above it by people asking for children or rain. The temple claims it, and the country folk were there first. They say the old story of the Dusty Compass began here.
+      Danger: safe. None, so long as nothing is taken.
+    - The Sanctuary at the Valley Head
+      An hour south-east.
+      A walled precinct kept swept, where a lamp is never let go out. The clergy of the town look after it and lead a procession out once a year.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - The Claypit of the Pilgrim
+      Two hours south, by the old road.
+      An old clay pit where strays have gone wild and hunt together.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - The Hamlet at the Boundary Stone
+      An hour south-west, by the old road.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Stone robbers have taken the good blocks and left the carved ones.
+      Danger: be wary. The floors are rotten over deep cellars.
+    - The Quarry of the Red Thread
+      An hour north-west.
+      Steps of cut stone and a few blocks nobody came to haul away.
+      Danger: safe. Foremen dislike idle visitors.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -447,7 +470,7 @@ RUMOURS:
 2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 3. Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there):
 1. The father is alive, with a broken leg, sheltered in a cave, and the client left the guide to die and walked on with the fee. A search party would find the father and shame the client. The client's name is known.
 2. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
 3. The stranger was wanted elsewhere for something that Torolf Tannor thinks unjust, and Torolf Tannor is pursuing a goal of his own, so the law bends. If the stranger is caught, Torolf Tannor will have to explain. A pursuer asking at the road will learn the truth.
@@ -489,5 +512,8 @@ WHAT REALLY HAPPENED:
 
 BEHIND THE NOTICES:
 - Help sought: a few days' work: The money comes from the Red Candlestick. The aim is to win the right to live in the cottage at the end of the garden, and whoever takes the work will not be told.
+
+WHAT IS REALLY OUT THERE:
+- The Hamlet at the Boundary Stone: It is stored with grain bought cheap and waiting for a hungry month.
 
 ==========================================================================================

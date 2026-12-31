@@ -128,6 +128,7 @@ def test_foundry_json_ids_and_links(case, language):
         + len(public_factions(s))
         + len(s.notable_places)
         + len(s.districts)
+        + len(s.around)
         + 1
     )
     hidden = len(s.society.factions) - len(public_factions(s))

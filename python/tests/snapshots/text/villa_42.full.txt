@@ -338,6 +338,29 @@ NOTICE BOARD
       To the right person. Restores hair, courage and lost appetite. One flask per household, no refunds. Burn after reading, if you can reach it.
       Posted by: Unsigned
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Hamlet of the Broken Wheel
+      Three hours south-east, by the old road.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was. They say the old story of the White Herb began here.
+      Danger: be wary. Squatters take badly to visitors.
+    - The Wallow at the Boundary Stone
+      Two hours north, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Den of the Black Firs
+      Two hours south-west, through the woods.
+      A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.
+      Danger: be wary. It runs from a crowd and not from one person.
+    - The Hut of the Seven
+      Two hours north-west, through the woods.
+      A turf-roofed hut with snares drying by the door and no questions asked. A thread tied across the path tells whether someone came.
+      Danger: safe. Friendly enough to those who saw nothing.
+    - Old Amrik's Tree
+      A full day east, through the woods.
+      A tree so wide that the whole of a wedding party has sheltered under it.
+      Danger: safe. Nothing worse than a turned ankle.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Heddinholt
@@ -414,7 +437,7 @@ RUMOURS:
 2. A man called Wat has been seen in two places at once, and both Hobs have each said they have never heard of the other.
 3. Dervisa Kasmoor sent three novices away without a word of explanation.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 1. The charm is a harmless trinket, and the rain is a leak in the roof that has not been found. But the customer has begun to harass the shop, and the neighbours think the charm cursed. A friendly roofer would end the matter, and a refund would ease the customer's mind.
 2. One is the genuine Hob and the other a fugitive who took his name from a death notice and uses it to hide. The genuine Hob is a recluse who has not heard. If they meet, the fugitive will have to deal with him, one way or another.
 3. The novices were not at fault: they had begun to see that Dervisa Kasmoor pursues an aim of her own in ways the faith does not approve. Dervisa Kasmoor sent them away to protect them, and will not say so. Find them and they may speak.
@@ -454,5 +477,9 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - Help sought: a few days' work: It is a test: new hands are being tried out for the Dusk Diggers, where the next thing on the list is to make sure that no child is buried without someone to weep.
 - Has anyone news? An awkward whisper: The poster believes a false version of rumour 2 and will act on it unless someone brings the truth.
+
+WHAT IS REALLY OUT THERE:
+- The Wallow at the Boundary Stone: There are young in there, and someone in town would pay well for one alive.
+- The Den of the Black Firs: The beast is real, but the last two it is blamed for were killed by a person.
 
 ==========================================================================================

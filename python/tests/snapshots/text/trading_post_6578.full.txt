@@ -309,10 +309,29 @@ NOTICE BOARD
       Posted by: The Penny and the Prayer · Reward: 1 gold and 4 silver
     - A raider of yards
       Our house is in trouble. Traps have failed against a one-eared stray dog. Someone cleverer than a trap is sought. We will not forget it.
-      Posted by: Osvel Lenbrake, keeper of the cult site · Reward: 2 gold and 2 silver
+      Posted by: Osvel Lenbrake, keeper of the cult site · Reward: 2 gold and 2 silver · Leads to: The Claypit of the North Wind
     - Of no great weight: some verses
       Read and say nothing. "Go lightly, you who read this board: / the moon is free, the bread is not." Whoever knows something will know where to find me.
       Posted by: Unsigned
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Claypit of the North Wind
+      Two hours west.
+      An old clay pit where strays have gone wild and hunt together. Shepherds count their flocks twice after passing. This is where the notice "A raider of yards" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Field of the Long Frost
+      A full day south-west, by the old road.
+      Humps under the ice in marching order. Carters whistle while they pass. They say the old story of the Humble Candle began here.
+      Danger: be wary. It is easy to lose half a day without noticing.
+    - The Barrow of the Pilgrim
+      Two hours south-east, by the old road.
+      A long green mound with a stone door half sunk in the turf.
+      Danger: be wary. A wall comes down every winter, and not always an empty corner.
+    - The Hall at the Boundary Stone
+      An hour south, by the old road.
+      The walls of a great house with no roof, where shepherds keep their lambs. Stone robbers have taken the good blocks and left the carved ones.
+      Danger: safe. Loose stones are the only danger.
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -386,7 +405,7 @@ RUMOURS:
 2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.
 3. A mule of The White Mule came back alone, still laden, with the harness cut.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there):
 1. The thief was a former employee, sacked unfairly, who took what he was owed and no more. The cart's owner had refused to pay him. It is a robbery but also a debt, and a fair settlement would make it right. The driver does not mind.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. Under Kirsel Falgard, The White Mule exists for one thing: to train the younger drivers before they lose a wagon. It works by keeping a list of honest innkeepers along the road. There was a fight by the roadside over a stolen cargo, and the survivor is hiding. The White Mule wants the survivor found before the thieves do. The cargo is still on the mule and belongs to somebody important.
@@ -416,5 +435,8 @@ LEGEND TRUTHS:
 BEHIND THE NOTICES:
 - A favour asked: the truth of a tale: Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.
 - In confidence: a discreet errand: Part of what is learned goes straight to the Penny and the Prayer, for one purpose: to outbid a rival charity for the gifts of the pilgrims.
+
+WHAT IS REALLY OUT THERE:
+- The Barrow of the Pilgrim: The last owners' deed is still there, and it would unsettle a good family in town.
 
 ==========================================================================================

@@ -249,6 +249,25 @@ A state that the map no longer has is left out of the names; an event with no na
 one that starts after the current year too. When more than 12 touch the burg, those still going on
 stay, then the newest. A province or a burg is named by no event other than by `cell`.
 
+## The places around (`world.around`)
+
+At most 10 markers of the map and battles of its Chronicle within a day's travel of the burg
+(48 km, about 30 miles), nearest first (a tie goes by name). The reader measures in the map's
+distance unit (`km`, `mi`, `lg`, `vr`, `nmi`, `nlg`) and says nothing without a unit and a scale it
+knows.
+
+| Field | From |
+|---|---|
+| `type` | the marker's type (`ruins`, `volcanoes`...; `party` is left out), or `battle` |
+| `name` | the marker's or the battle's name; a place with no name is left out |
+| `note` | the first sentence of the marker's note as text, at most 200 characters |
+| `year`, `war` | of a battle: its year and the name of the war it is part of (`parent`) |
+| `direction`, `distance`, `unit` | from the burg's point to the place's |
+| `by` | `road`, `trail` or `sea` when a route passes through the place's cell |
+
+A marker or battle on the burg's own cell is in the town: the sheet tells it. See
+[AROUND.md](AROUND.md) for the section the lore writes.
+
 ## The nearest burgs (`world.nearby`)
 
 `world.nearby` lists up to 5 burgs, nearest first: `{id, name, group?, state?, direction, distance?,

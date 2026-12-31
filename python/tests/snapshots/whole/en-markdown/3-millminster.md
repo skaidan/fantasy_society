@@ -658,6 +658,37 @@ tags: [settlement, capital]
   - To anyone on this street or the next. To those who repeat it: "It is said that the mage has stopped selling charms, and that people have begun to suspect something has gone wrong". Bring proof or hold your tongues. Come after work.
   - Posted by: Gundar Velmoor, head of an old family · Reward: 1 tower and 3 bridges · Terms: Before it is too late.
 
+## AROUND THE TOWN
+
+- The Sanctuary of the Hollow Beech
+  - Two hours north, by the old road.
+  - A walled precinct kept swept, where a lamp is never let go out. It is held sacred to Swein, The Wise, and the faithful of the town walk out to it on feast days.
+  - Danger: safe. Only the walk.
+- The Reef of the Two Keys
+  - An hour east, along the shore.
+  - A reef that shows only at low water, with more masts around it than it has any right to. Fur and feathers catch on the branches round it.
+  - Danger: deadly. Spears alone will not stop it.
+- The Hut of the Night Watch
+  - A full day north-east, following the river.
+  - A turf-roofed hut with snares drying by the door and no questions asked.
+  - Danger: safe. Friendly enough to those who saw nothing.
+- The Hamlet of the White Hand
+  - Three hours west, following the river.
+  - Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was.
+  - Danger: be wary. A wall comes down every winter, and not always an empty corner.
+- The Falls of Small Mercies
+  - Two hours south-west, following the river.
+  - A fall loud enough to drown talk, with a dry ledge behind it.
+  - Danger: safe. Quiet; the sort of place where bargains are struck.
+- The Gallows of Saint Nobody
+  - An hour north-west, along the shore.
+  - A frame on a bare rise where the road can see it, and the crows that wait there.
+  - Danger: safe. None but the smell and the company of those who come to look.
+- The Saltpans of the Widow
+  - Two hours south, following the river.
+  - Shallow squares that whiten in the sun, raked by families in turn. A tally board shows whose turn it is.
+  - Danger: safe. The usual knocks of honest work.
+
 ## NARRATIVE (LORE)
 
 Capital: Millminster
@@ -793,7 +824,7 @@ RUMOURS:\
 4\. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.\
 5\. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 
 1\. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.\
 2\. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.\
@@ -868,6 +899,11 @@ BEHIND THE NOTICES:
 
 - Small ad: a public apology: It is exactly what it says, and the writer will talk for hours about anything else in town.
 - A favour asked: the truth of a tale: This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.
+
+WHAT IS REALLY OUT THERE:
+
+- The Reef of the Two Keys: It is old and nearly blind; it can be driven off with noise and fire.
+- The Hamlet of the White Hand: The locked part was opened from inside not long ago.
 
 ## Nearby towns in this world
 

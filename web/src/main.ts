@@ -42,7 +42,15 @@ import {
   type BurgItem,
   type StateItem,
 } from './worldList';
-import { burgDots, imageSvg, mapSize, nearestBurg, type BurgDot, type MapSize } from './worldMap';
+import {
+  burgDots,
+  imageSvg,
+  mapSize,
+  nearestBurg,
+  placeDots,
+  type BurgDot,
+  type MapSize,
+} from './worldMap';
 
 function byId<T extends HTMLElement>(id: string): T {
   const node = document.getElementById(id);
@@ -916,7 +924,10 @@ function showWorldPane(): void {
         ...(world.image === undefined ? {} : { image: world.image }),
         ...(dot === undefined || item === undefined
           ? {}
-          : { marker: { x: dot.x, y: dot.y, name: item.name } }),
+          : {
+              marker: { x: dot.x, y: dot.y, name: item.name },
+              places: placeDots(world.world, dot.id),
+            }),
       },
       lang()
     );

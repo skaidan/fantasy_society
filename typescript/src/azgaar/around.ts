@@ -96,11 +96,19 @@ function battleCandidates(world: World): Candidate[] {
   });
 }
 
+/** A place around a burg and its point on the map. */
+export interface AroundSpot {
+  x: number;
+  y: number;
+  place: CityProfileAround;
+}
+
 /**
- * The at most ten places within a day's travel of the burg, nearest first (a tie goes by name).
- * What stands on the burg's own cell is in the town, not around it (the sheet tells it).
+ * The at most ten places within a day's travel of the burg, nearest first (a tie goes by name),
+ * each with its point, so a map can mark it. What stands on the burg's own cell is in the town,
+ * not around it (the sheet tells it).
  */
-export function aroundOf(world: World, burg: WorldBurg): CityProfileAround[] {
+export function aroundSpots(world: World, burg: WorldBurg): AroundSpot[] {
   const { distance } = world.settings;
   const unit = cleanText(distance?.unit);
   if (distance === undefined || unit === undefined) return [];
@@ -123,12 +131,18 @@ export function aroundOf(world: World, burg: WorldBurg): CityProfileAround[] {
     .slice(0, MAX_AROUND)
     .map(({ place, length }) => {
       const by = place.cell === undefined ? undefined : routeAt(world, place.cell);
-      return {
+      const entry = {
         ...place.entry,
         direction: compassDirection(burg, place),
         distance: Math.max(0.1, Math.round(length * 10) / 10),
         unit,
         ...(by !== undefined && { by }),
       };
+      return { x: place.x, y: place.y, place: entry };
     });
+}
+
+/** The `world.around` of a profile: the places of `aroundSpots` without their points. */
+export function aroundOf(world: World, burg: WorldBurg): CityProfileAround[] {
+  return aroundSpots(world, burg).map(({ place }) => place);
 }

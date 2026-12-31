@@ -4391,6 +4391,10 @@
         "truth": {
           "en": "There is no animal at the yard at night: a hungry neighbour makes the tracks with a carved foot.",
           "es": "Al corral no entra ningún animal: las huellas las hace con una pata tallada alguien del vecindario que pasa hambre."
+        },
+        "place": {
+          "en": "The Claypit of the Broken Wheel",
+          "es": "El Barrero de la Rueda Partida"
         }
       },
       {
@@ -4423,6 +4427,159 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "dog_quarry",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Claypit of the Broken Wheel",
+        "es": "El Barrero de la Rueda Partida"
+      },
+      "where": {
+        "en": "Three hours south-east, by the old road",
+        "es": "A tres horas al sudeste, por el camino viejo"
+      },
+      "what": {
+        "en": "An old clay pit where strays have gone wild and hunt together. Shepherds count their flocks twice after passing.",
+        "es": "Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos. Los pastores cuentan el rebaño dos veces después de pasar."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "SE",
+      "hours": 3,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"WANTED: a raider of yards\" leads.",
+        "es": "Hasta aquí lleva el anuncio «SE BUSCA: un saqueador de corrales»."
+      }
+    },
+    {
+      "key": "drowned_reef",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Reef of the Lost Anchor",
+        "es": "El Arrecife del Ancla Perdida"
+      },
+      "where": {
+        "en": "Three hours north-east, by the old road",
+        "es": "A tres horas al nordeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A reef that shows only at low water, with more masts around it than it has any right to. No bird sings within a bowshot.",
+        "es": "Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería. No canta un pájaro a un tiro de arco."
+      },
+      "danger": {
+        "en": "Spears alone will not stop it.",
+        "es": "Las lanzas solas no lo detienen."
+      },
+      "direction": "NE",
+      "hours": 3
+    },
+    {
+      "key": "fog_hollow",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Hollow of the Black Tide",
+        "es": "La Hondonada de la Marea Negra"
+      },
+      "where": {
+        "en": "Two hours north, along the shore",
+        "es": "A dos horas al norte, por la orilla del mar"
+      },
+      "what": {
+        "en": "A dip where the mist stays past noon and sounds come from the wrong side. Carters whistle while they pass.",
+        "es": "Una vaguada donde la niebla aguanta hasta pasado el mediodía y los ruidos llegan por el lado que no es. Los carreteros silban al pasar."
+      },
+      "danger": {
+        "en": "Those who sleep there dream the same dream for a week.",
+        "es": "Quien duerme allí sueña lo mismo toda la semana."
+      },
+      "direction": "N",
+      "hours": 2
+    },
+    {
+      "key": "crying_well",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Well of the Seven",
+        "es": "El Pozo de los Siete"
+      },
+      "where": {
+        "en": "Three hours south-west, by the old road",
+        "es": "A tres horas al suroeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A boarded well from which somebody calls by name after dark. Children are told not to go, and go.",
+        "es": "Un pozo tapado con tablas desde el que alguien llama por el nombre cuando anochece. A los niños se les prohíbe ir, y van."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "SW",
+      "hours": 3,
+      "secret": {
+        "en": "The voices are two living people who want the place left alone.",
+        "es": "Las voces son dos personas vivas que quieren que nadie se acerque."
+      }
+    },
+    {
+      "key": "smugglers_cave",
+      "category": "hideout",
+      "level": "wary",
+      "name": {
+        "en": "The Grotto of the Three Sisters",
+        "es": "La Gruta de las Tres Hermanas"
+      },
+      "where": {
+        "en": "Three hours east, along the shore",
+        "es": "A tres horas al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "A cave with a dry floor, hooks in the roof and the rings of barrels in the dust.",
+        "es": "Una cueva de suelo seco con ganchos en el techo y cercos de toneles en el polvo."
+      },
+      "danger": {
+        "en": "A knife in the ribs, if you arrive unannounced with the watch behind you.",
+        "es": "Una navaja en las costillas para quien llegue sin avisar y con la guardia detrás."
+      },
+      "direction": "E",
+      "hours": 3
+    },
+    {
+      "key": "thieves_mill",
+      "category": "hideout",
+      "level": "wary",
+      "name": {
+        "en": "The Mill of the Red Thread",
+        "es": "El Molino del Hilo Rojo"
+      },
+      "where": {
+        "en": "Half a day south, by the old road",
+        "es": "A media jornada al sur, por el camino viejo"
+      },
+      "what": {
+        "en": "A mill that grinds nothing and has a man always at the upper window.",
+        "es": "Un molino que no muele nada y siempre tiene a alguien en la ventana alta."
+      },
+      "danger": {
+        "en": "Strangers are followed home.",
+        "es": "A los forasteros se les sigue hasta casa."
+      },
+      "direction": "S",
+      "hours": 5,
+      "secret": {
+        "en": "What they move is medicine, and half the town depends on it.",
+        "es": "Lo que mueven son remedios, y medio pueblo depende de ello."
+      }
+    }
+  ],
   "details": {
     "regions_influenced": 4,
     "government_buildings": [

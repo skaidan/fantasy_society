@@ -336,6 +336,29 @@ tags: [settlement, village]
   - Estudio en curso. Tres días de ida y vuelta con un forastero que carga demasiados instrumentos. Con mis respetos.
   - Firma: Cedrin Fantor, herrador · Recompensa: 1 torre y 3 puentes · Condiciones: En un mes, ni un día más.
 
+## ALREDEDORES
+
+- La Ermita de los Cuervos
+  - A media jornada al sur, a través del bosque.
+  - Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes. Está consagrado a Offa, The Friendly, y los fieles del pueblo peregrinan hasta allí en las fiestas.
+  - Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+- La Hondonada de los Helechos
+  - A tres horas al este, por la orilla del mar.
+  - Una vaguada donde la niebla aguanta hasta pasado el mediodía y los ruidos llegan por el lado que no es. Dicen que la vieja historia de la Herradura Silenciosa empezó aquí.
+  - Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+- El Revolcadero de los Carboneros
+  - A media jornada al suroeste, a través del bosque.
+  - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas.
+  - Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+- El Claro del Niño Callado
+  - A tres horas al norte, a través del bosque.
+  - Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros.
+  - Peligro: seguro. A los capataces no les gustan los mirones.
+- El Árbol de San Nadie
+  - A una hora al nordeste, a través del bosque.
+  - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
+  - Peligro: seguro. Nada peor que un tobillo torcido.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13
@@ -408,7 +431,7 @@ RUMORES:\
 2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
 3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
 2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
@@ -452,6 +475,10 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Asunto pendiente: unos días de trabajo: El encargo sirve a un plan del Cuervo Paciente para introducir una carga de vino sin gravar antes de que vigilen los caminos, que se lleva a cabo alquilando escondites por noches.
 - Se ruega un favor: la comidilla del lugar: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- La Hondonada de los Helechos: Los muertos guardan la tumba de una criatura que alguien pretende trasladar.
 
 ## Poblaciones cercanas de este mundo
 

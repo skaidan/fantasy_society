@@ -372,10 +372,29 @@ tags: [settlement, village]
   - Posted by: Halsa Kendmoor, glazer · Reward: 9 bridges and 5 bricks
 - WANTED: a den to be cleared
   - Those who wish to be remembered well by the Silver Tower should read on. A great reward for the end of a great boar. Those who went before are not to be asked about. Discretion is valued.
-  - Posted by: The Silver Tower · Reward: 76 towers · Terms: The sum falls by half after ten days.
+  - Posted by: The Silver Tower · Reward: 76 towers · Terms: The sum falls by half after ten days. · Leads to: The Cave of the Two Keys
 - Concerning a day of prayer
   - Children of this house of prayer: All are asked to come and pray for good weather. Those who prayed for rain last time are asked to agree first. Ask in the side chapel, or wherever Joro Kendmoor may be.
   - Posted by: Joro Kendmoor, deacon
+
+## AROUND THE TOWN
+
+- The Cave of the Two Keys
+  - Two hours south-west, through the woods.
+  - Fresh tracks and dragged fleeces show that a great boar has been lying up here. This is where the notice "WANTED: a den to be cleared" leads.
+  - Danger: be wary. Whatever lives there defends its young.
+- The Fishery Among the Ferns
+  - Two hours south-east, along the shore.
+  - Stakes, weirs and drying racks, with a shed where the gear is kept. On rest days it is left to the dogs. This is where the town's trade in fish begins.
+  - Danger: safe. Foremen dislike idle visitors.
+- Dorvan's Wallow
+  - Half a day north, through the woods.
+  - A churned hollow of mud and broken saplings; the big boar that made it does not like company. Fur and feathers catch on the branches round it.
+  - Danger: be wary. It runs from a crowd and not from one person.
+- The Deep of the Black Tide
+  - Half a day west, along the shore.
+  - A bell is heard under the water before bad weather. Children are told not to go, and go.
+  - Danger: be wary. Those who sleep there dream the same dream for a week.
 
 ## MODIFIERS
 
@@ -457,7 +476,7 @@ RUMOURS:\
 2\. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\
 3\. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there):
 
 1\. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.\
 2\. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.\
@@ -500,6 +519,11 @@ WHAT REALLY HAPPENED:
 BEHIND THE NOTICES:
 
 - Urgent: a few days' work: The errand serves a plan of the Patient Plane to pay for a candle to burn all winter for every member who died, carried out by ordering members to buy only from one another.
+
+WHAT IS REALLY OUT THERE:
+
+- The Cave of the Two Keys: It is old and nearly blind; it can be driven off with noise and fire.
+- The Deep of the Black Tide: Bad air from the ground makes people see what they fear.
 
 ## Nearby towns in this world
 

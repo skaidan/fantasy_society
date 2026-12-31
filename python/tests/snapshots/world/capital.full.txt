@@ -598,7 +598,7 @@ NOTICE BOARD
       Posted by: Lorna Besmarch, canon · Reward: 1 throne and 2 sceptres
     - Danger! A den to be cleared
       On behalf of the Grey Mirror: A great reward for the end of an old bear. Those who went before are not to be asked about. Nobody who helps the Grey Mirror goes unpaid. Posted with the leave of the temple.
-      Posted by: The Grey Mirror · Reward: 30 thrones
+      Posted by: The Grey Mirror · Reward: 30 thrones · Leads to: The Wallow of the Pilgrim
     - Hands wanted: woodcutters
       Posted on market day. A fallen giant lies across the track and someone must saw it up. Payment on completion. Posted with the leave of the temple.
       Posted by: Quenara Pruholt, sexton · Reward: a pair of hand-knit socks
@@ -608,6 +608,41 @@ NOTICE BOARD
     - Small ad: a wondrous tonic
       Business, not charity. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake. Posted with the leave of the temple.
       Posted by: Kesara Edelmarch · Terms: Or never mind.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Wallow of the Pilgrim
+      Two hours east, through the woods.
+      Fresh tracks and dragged fleeces show that an old bear has been lying up here. This is where the notice "Danger! A den to be cleared" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Earthworks of the Black Tide
+      Two hours south-east, through the woods.
+      Grassed banks and ditches facing the town, left by someone who waited outside it. The grass grows thicker in long straight lines. It is the ground of the fighting that the town still tells of (117 years ago).
+      Danger: safe. Nothing but twisted ankles in old ditches.
+    - The Den Outside the Walls
+      Two hours north-east, through the woods.
+      A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - The Vault of the Two Keys
+      Three hours south-west, along the shore.
+      Carved arches that the water covers and uncovers with the season.
+      Danger: be wary. A wall comes down every winter, and not always an empty corner.
+    - The Tower of the Hollow Beech
+      Two hours south.
+      A tower burnt hollow long ago; the stair goes up to nothing and down to a locked hatch.
+      Danger: be wary. The floors are rotten over deep cellars.
+    - The Hut of the Three Sisters
+      A full day north-west, through the woods.
+      A turf-roofed hut with snares drying by the door and no questions asked. A thread tied across the path tells whether someone came.
+      Danger: safe. Friendly enough to those who saw nothing.
+    - The Hollow Among the Ferns
+      Three hours west, along the shore.
+      A dip where the mist stays past noon and sounds come from the wrong side. A knot of rowan has been nailed there, then nailed again.
+      Danger: be wary. People come back shaken and unable to say why.
+    - Old Korvan's Spring
+      Two hours north, through the woods.
+      A clear spring with ribbons tied above it by people asking for children or rain. On the last day of the month the path is swept.
+      Danger: safe. None, so long as nothing is taken.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -742,7 +777,7 @@ RUMOURS:
 4. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.
 5. Lorna Besmarch sent three novices away without a word of explanation.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.
 2. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.
 3. They are assessors for a new levy that has not yet been announced, and they have been ordered not to speak. A friendly bribe could persuade one of them to hint at the sum. The levy is high, and a quiet arrangement among the households might lower the count.
@@ -816,5 +851,9 @@ BEHIND THE NOTICES:
 - A few days' work: read this: Whoever does this helps the Long Ladder to replace the old custom of judging by favour with written rules, and will be remembered by the other side.
 - Someone to sit with the sick, good pay: The job was offered to someone of the place first, who refused and will say why for a drink.
 - Danger! A den to be cleared: The travellers were not killed by any animal: they were robbed, and the story of the den keeps people off that path.
+
+WHAT IS REALLY OUT THERE:
+- The Wallow of the Pilgrim: It is old and nearly blind; it can be driven off with noise and fire.
+- The Vault of the Two Keys: It is stored with grain bought cheap and waiting for a hungry month.
 
 ==========================================================================================

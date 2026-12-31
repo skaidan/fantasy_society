@@ -493,6 +493,37 @@ TABLÓN DE ANUNCIOS
       Léase una vez, que no se repite. No habrá descanso en esta casa hasta saber qué hay de cierto en esto: «La casa de cuentas ha tenido una lámpara encendida toda la noche durante una semana, y a un escribiente lo han visto sacar un saco pesado al alba». Preguntar por Kaspar Cerness, temprano.
       Firma: Kaspar Cerness, patricio · Recompensa: 8 monedas de plata y 5 de cobre · Condiciones: Antes de que sea tarde.
 
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Santuario de la Rueda Partida
+      A media jornada al sur.
+      Un recinto cercado y siempre barrido donde una lámpara no se deja apagar. Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.
+      Peligro: seguro. Ninguno, mientras no se coja nada.
+    - La Venta de las Dos Llaves
+      A media jornada al oeste, por el camino viejo.
+      Una venta cerrada de cuya chimenea sale humo algunas noches. Alguien clavó allí una rama de serbal, y otra vez encima. Dicen que la vieja historia del Casco Seguro empezó aquí.
+      Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+    - El Barrero de la Última Vela
+      A una hora al norte.
+      Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos. No canta un pájaro a un tiro de arco.
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Aldea de la Urraca
+      A una hora al nordeste, por el camino viejo.
+      Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Alguien ha estado cavando en la esquina norte.
+      Peligro: precaución. Los suelos están podridos sobre sótanos hondos.
+    - La Encina de las Tres Hermanas
+      A dos horas al suroeste.
+      Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. A los niños se les prohíbe ir, y van.
+      Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
+    - La Ermita del Niño Callado
+      A tres horas al noroeste.
+      Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. Nadie de la zona se lleva una moneda dejada allí.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+    - La Celda del Peregrino
+      A dos horas al este, por el camino viejo.
+      Una choza contra una roca donde alguien vive de lo que le dejan en la puerta. Las visitas dejan las armas en un poste junto a la senda.
+      Peligro: seguro. El perro ladra más que muerde.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Midcourt
@@ -614,7 +645,7 @@ RUMORES:
 4. Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio.
 5. La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Su viuda falsifica su firma para mantener la casa, y la casa lo ha permitido en silencio por compasión. La cuenta está casi vacía. Un escribiente nuevo que no lo sabe ha empezado a preguntar. Cabe arreglarlo con discreción, o regularizarlo.
 2. Vio algo en el último viaje, un pequeño grupo de hombres armados acampados donde no pasa ningún camino, y no quiere llevar a nadie cerca de ellos otra vez. Los hombres son desterrados que se esconden de un señor. No pretenden hacer daño, pero lo harían a un testigo.
 3. El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre.
@@ -681,5 +712,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - ¿Quién se anima? Recado para Wernham: Es más peligroso de lo que dice, y quien contrata sabe lo del último accidente.
 - Atención: una deuda por cobrar: El pagaré es falso, y la única falta del deudor es tener una casa que el acreedor codicia.
 - Se pide ayuda: un cuchicheo incómodo: Esto va del rumor 3: quien paga quiere enterarse antes que nadie, y no es neutral.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Barrero de la Última Vela: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
+- La Aldea de la Urraca: Una escalera tras la chimenea caída baja mucho más de lo que subió nunca el edificio.
 
 ==========================================================================================

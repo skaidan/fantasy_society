@@ -283,6 +283,29 @@ NOTICE BOARD
       You may laugh, but read to the end. Money for whoever can tell me more than this: "They say a child gang has been working the lanes for a season, and the clever ones have their own seal". Ask for Sildan Isenvald.
       Posted by: Sildan Isenvald, horse trader · Reward: 4 silver and 5 copper
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Shrine of the Seven
+      An hour north-west, by the old road.
+      A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first. The clergy of the town look after it and lead a procession out once a year.
+      Danger: safe. None, so long as nothing is taken.
+    - The Mine of the Crooked Stick
+      Half a day south, by the old road.
+      Timbered mouths, spoil heaps and a winch, worked by daylight only. This is where the town's trade in ore begins.
+      Danger: be wary. Falls of rock and bad air in the lower galleries.
+    - The Stones of the Lame Man
+      Three hours north-east, over the sands.
+      Flat stones that hold the warmth, and what comes to lie on them. A goat bell lies in the mud at the entrance.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - Nerval's Cairn
+      Half a day west, over the sands.
+      A heap of stones where each passer adds one and leaves a mouthful of water.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - The Gully of the Widow
+      Two hours south-east, over the sands.
+      A dry gully that stinks of old meat; laughter carries from it at night. No bird sings within a bowshot.
+      Danger: be wary. It runs from a crowd and not from one person.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -5
@@ -352,7 +375,7 @@ RUMOURS:
 2. Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.
 3. The White Bell has begun to feed the hungry at its door and asks nothing in return.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.
 3. Under Fenna Selbrek, The White Bell exists for one thing: to bring pilgrims to the shrine with a promise of healing. It works by guarding the burial customs that bring it fees and respect. Not yet. It is building a debt of gratitude that it will call in when it needs the street. A rival temple will try to do better, and the poor will go where the bread is best.
@@ -393,5 +416,8 @@ WHAT REALLY HAPPENED:
 
 BEHIND THE NOTICES:
 - Help sought: the truth of a tale: The poster believes a false version of rumour 1 and will act on it unless someone brings the truth.
+
+WHAT IS REALLY OUT THERE:
+- The Stones of the Lame Man: It is old and nearly blind; it can be driven off with noise and fire.
 
 ==========================================================================================

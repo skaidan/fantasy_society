@@ -4220,6 +4220,10 @@
         "reward_text": {
           "en": "2 towers",
           "es": "2 torres"
+        },
+        "place": {
+          "en": "The Den of the Ferryman",
+          "es": "La Guarida del Barquero"
         }
       },
       {
@@ -4310,6 +4314,164 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "wolf_den",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Den of the Ferryman",
+        "es": "La Guarida del Barquero"
+      },
+      "where": {
+        "en": "Two hours west, through the woods",
+        "es": "A dos horas al oeste, a través del bosque"
+      },
+      "what": {
+        "en": "A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young. Fur and feathers catch on the branches round it.",
+        "es": "Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría. Hay pelo y plumas enganchados en las ramas de alrededor."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "W",
+      "hours": 2,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"REWARD: a raider of yards\" leads.",
+        "es": "Hasta aquí lleva el anuncio «RECOMPENSA: un saqueador de corrales»."
+      },
+      "secret": {
+        "en": "There are young in there, and someone in town would pay well for one alive.",
+        "es": "Dentro hay crías, y alguien en el pueblo pagaría bien por una viva."
+      }
+    },
+    {
+      "key": "wrecked_ship",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Wreck at the Bend",
+        "es": "El Pecio del Recodo"
+      },
+      "where": {
+        "en": "An hour east, along the shore",
+        "es": "A una hora al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "A hull on its side above the tide line, its hold still shut by swollen planks.",
+        "es": "Un casco tumbado por encima de la marea, con la bodega todavía cerrada por tablas hinchadas."
+      },
+      "danger": {
+        "en": "A wall comes down every winter, and not always an empty corner.",
+        "es": "Cada invierno cae un muro, y no siempre en un rincón vacío."
+      },
+      "direction": "E",
+      "hours": 1,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Curious Moth began here.",
+        "es": "Dicen que la vieja historia de la Polilla Curiosa empezó aquí."
+      }
+    },
+    {
+      "key": "crab_cove",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Cove of the Pilgrim",
+        "es": "La Cala del Peregrino"
+      },
+      "where": {
+        "en": "Half a day north-east, along the shore",
+        "es": "A media jornada al nordeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A shingle cove scattered with split shells the size of shields; something very broad moves under the weed.",
+        "es": "Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas."
+      },
+      "danger": {
+        "en": "Spears alone will not stop it.",
+        "es": "Las lanzas solas no lo detienen."
+      },
+      "direction": "NE",
+      "hours": 4
+    },
+    {
+      "key": "thieves_mill",
+      "category": "hideout",
+      "level": "wary",
+      "name": {
+        "en": "The Mill of the Hollow Beech",
+        "es": "El Molino del Haya Hueca"
+      },
+      "where": {
+        "en": "Three hours south-east",
+        "es": "A tres horas al sudeste"
+      },
+      "what": {
+        "en": "A mill that grinds nothing and has a man always at the upper window.",
+        "es": "Un molino que no muele nada y siempre tiene a alguien en la ventana alta."
+      },
+      "danger": {
+        "en": "A knife in the ribs, if you arrive unannounced with the watch behind you.",
+        "es": "Una navaja en las costillas para quien llegue sin avisar y con la guardia detrás."
+      },
+      "direction": "SE",
+      "hours": 3
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak Outside the Walls",
+        "es": "La Encina de Extramuros"
+      },
+      "where": {
+        "en": "Half a day north",
+        "es": "A media jornada al norte"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "N",
+      "hours": 4,
+      "secret": {
+        "en": "Bad air from the ground makes people see what they fear.",
+        "es": "Un aire malsano que sale de la tierra hace ver a cada uno lo que teme."
+      }
+    },
+    {
+      "key": "old_field",
+      "category": "battlefield",
+      "level": "wary",
+      "name": {
+        "en": "The Field of the Fallen Banner",
+        "es": "El Campo del Pendón Caído"
+      },
+      "where": {
+        "en": "A full day south-west, along the shore",
+        "es": "A una jornada al suroeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "Ground where the plough still turns up buckles and arrowheads.",
+        "es": "Un terreno donde el arado todavía saca hebillas y puntas de flecha."
+      },
+      "danger": {
+        "en": "Scavengers dig there and do not like to be seen.",
+        "es": "Allí escarban rapiñadores que no quieren ser vistos."
+      },
+      "direction": "SW",
+      "hours": 7
+    }
+  ],
   "details": {
     "landmarks": [
       "Market Hall",

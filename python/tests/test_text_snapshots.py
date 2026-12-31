@@ -71,6 +71,7 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("food", None)  # eating and drinking (content 22): their own tests
     data.pop("laws", None)  # laws and punishments: their own tests
     data.pop("notices", None)  # the notice board: its own tests
+    data.pop("around", None)  # the places around: their own tests
     data.pop("coherent", None)  # the coherence option (phase 8) is off here: no change in the data
     details = data.pop("details", None)
     if details is not None:

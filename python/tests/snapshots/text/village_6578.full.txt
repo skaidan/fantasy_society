@@ -318,10 +318,29 @@ NOTICE BOARD
       Posted by: The Steady Plough · Reward: 9 silver and 5 copper
     - A raider of yards
       Our house is in trouble. Traps have failed against a one-eared stray dog. Someone cleverer than a trap is sought. We will not forget it.
-      Posted by: Calder Ivosel · Reward: 1 gold and 4 silver
+      Posted by: Calder Ivosel · Reward: 1 gold and 4 silver · Leads to: The Claypit Beyond the Threshing Floor
     - Of no great weight: some verses
       Read and say nothing. "Go lightly, you who read this board: / the moon is free, the bread is not." Whoever knows something will know where to find me.
       Posted by: Unsigned
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Claypit Beyond the Threshing Floor
+      Two hours west.
+      An old clay pit where strays have gone wild and hunt together. A goat bell lies in the mud at the entrance. This is where the notice "A raider of yards" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Ring at the Valley Head
+      A full day south-west, past the last fields.
+      Standing stones, one fallen, with offerings left in the hollow of the middle one. The temple claims it, and the country folk were there first. They say the old story of the Sharp Thread began here.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - The Spring of the Pilgrim
+      Two hours south-east, past the last fields.
+      A clear spring with ribbons tied above it by people asking for children or rain.
+      Danger: safe. Only the walk.
+    - The Hamlet at the Boundary Stone
+      An hour south, past the last fields.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Stone robbers have taken the good blocks and left the carved ones.
+      Danger: be wary. The floors are rotten over deep cellars.
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -395,7 +414,7 @@ RUMOURS:
 2. The healer has been seen burying jars at night, far from any garden.
 3. When the wall between the lands of Jevran Versel and Kovela Dalmerin fell down, each rebuilt a half and left a gap.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 1. The fairness is enforced by a stern arbiter who has forbidden favouritism, and the people resent it. He is stubborn and incorruptible and has made enemies. A faction wants him removed and would pay handsomely to be rid of him.
 2. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
 3. Each is waiting for the other to close the gap first. Kovela Dalmerin laughed when Jevran Versel forgot the words of a song at a feast, and the laughter spread. The gap is now a path, and the path is used by people who should not be using it. Close it for them and both houses will say you have chosen a side.
@@ -434,5 +453,8 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - A favour asked: the truth of a tale: Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.
 - In confidence: a discreet errand: Part of what is learned goes straight to the Steady Plough, for one purpose: to have the old law on straying cattle obeyed again.
+
+WHAT IS REALLY OUT THERE:
+- The Claypit Beyond the Threshing Floor: It is old and nearly blind; it can be driven off with noise and fire.
 
 ==========================================================================================

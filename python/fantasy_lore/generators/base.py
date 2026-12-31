@@ -5,6 +5,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import ClassVar
 
+from ..around import build_around
 from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
@@ -147,6 +148,7 @@ class SettlementGenerator(ABC):
         self.settlement.laws = build_laws(self.settlement)
         self.settlement.history = build_history(self.settlement)
         self.settlement.notices = build_notices(self.settlement)
+        self.settlement.around = build_around(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

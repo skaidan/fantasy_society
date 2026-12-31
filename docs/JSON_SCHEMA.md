@@ -455,6 +455,16 @@ Each item has `key` (its kind), `category` (`job`, `bounty`, `request` or `odd`)
 `route` (the neighbour it is about), `seal` (a theocracy's) and, for the game master only, `truth`
 and `tie` (`hook` or `faction`). Texts are `{"en", "es"}`. See [NOTICE_BOARD.md](NOTICE_BOARD.md).
 
+### Around the town
+
+`around` is a list of 4 to 8 places within a day's travel. Each has `key` (its kind, or a marker
+type), `category`, `level` (`safe`, `wary` or `deadly`), `name`, `where`, `what`, `danger` (texts
+are `{"en", "es"}`) and `direction`, and, only when they apply, `hours` of walking (an invented
+place), `distance`, `unit` and `marker` (a place of the map), `tie` (`notice`, `legend`, `history`,
+`faith` or `trade`) with `tie_text`, `note` (the map author's) and `secret`. The players' copy has
+no `note` and no `secret`. A notice may carry `place`, the name of the place it leads to. The
+`world.around` of a profile is read but not repeated in `world`. See [AROUND.md](AROUND.md).
+
 ### People at a glance
 
 Every entry of `society.people`, of the `members` of each family and of each household of the census

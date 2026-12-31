@@ -3664,6 +3664,182 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "faith_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Sanctuary of the Charcoal Burners",
+        "es": "El Santuario de los Carboneros"
+      },
+      "where": {
+        "en": "Two hours north, by the old road",
+        "es": "A dos horas al norte, por el camino viejo"
+      },
+      "what": {
+        "en": "A walled precinct kept swept, where a lamp is never let go out.",
+        "es": "Un recinto cercado y siempre barrido donde una lámpara no se deja apagar."
+      },
+      "danger": {
+        "en": "Only the walk.",
+        "es": "Solo la caminata."
+      },
+      "direction": "N",
+      "hours": 2,
+      "tie": "faith",
+      "tie_text": {
+        "en": "It is held sacred to Swein, The Wise, and the faithful of the town walk out to it on feast days.",
+        "es": "Está consagrado a Swein, The Wise, y los fieles del pueblo peregrinan hasta allí en las fiestas."
+      }
+    },
+    {
+      "key": "drowned_reef",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Reef of Saint Nobody",
+        "es": "El Arrecife de San Nadie"
+      },
+      "where": {
+        "en": "An hour east, along the shore",
+        "es": "A una hora al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "A reef that shows only at low water, with more masts around it than it has any right to. Fur and feathers catch on the branches round it.",
+        "es": "Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería. Hay pelo y plumas enganchados en las ramas de alrededor."
+      },
+      "danger": {
+        "en": "Spears alone will not stop it.",
+        "es": "Las lanzas solas no lo detienen."
+      },
+      "direction": "E",
+      "hours": 1,
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "poachers_hut",
+      "category": "hideout",
+      "level": "safe",
+      "name": {
+        "en": "The Hut of Bitter Salt",
+        "es": "La Cabaña de la Sal Amarga"
+      },
+      "where": {
+        "en": "A full day north-east, following the river",
+        "es": "A una jornada al nordeste, siguiendo el río"
+      },
+      "what": {
+        "en": "A turf-roofed hut with snares drying by the door and no questions asked.",
+        "es": "Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas."
+      },
+      "danger": {
+        "en": "Friendly enough to those who saw nothing.",
+        "es": "Amables con quien no ha visto nada."
+      },
+      "direction": "NE",
+      "hours": 7
+    },
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet of the Last Candle",
+        "es": "La Aldea de la Última Vela"
+      },
+      "where": {
+        "en": "Three hours west, following the river",
+        "es": "A tres horas al oeste, siguiendo el río"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo."
+      },
+      "danger": {
+        "en": "A wall comes down every winter, and not always an empty corner.",
+        "es": "Cada invierno cae un muro, y no siempre en un rincón vacío."
+      },
+      "direction": "W",
+      "hours": 3,
+      "secret": {
+        "en": "The locked part was opened from inside not long ago.",
+        "es": "La parte cerrada se abrió desde dentro no hace mucho."
+      }
+    },
+    {
+      "key": "waterfall",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Falls of the Black Firs",
+        "es": "La Cascada de los Abetos Negros"
+      },
+      "where": {
+        "en": "Two hours south-west, following the river",
+        "es": "A dos horas al suroeste, siguiendo el río"
+      },
+      "what": {
+        "en": "A fall loud enough to drown talk, with a dry ledge behind it.",
+        "es": "Un salto de agua que ahoga las voces, con una repisa seca detrás."
+      },
+      "danger": {
+        "en": "Quiet; the sort of place where bargains are struck.",
+        "es": "Tranquilo; de esos sitios donde se cierran tratos."
+      },
+      "direction": "SW",
+      "hours": 2
+    },
+    {
+      "key": "gallows",
+      "category": "gallows",
+      "level": "safe",
+      "name": {
+        "en": "The Gallows of the Two Keys",
+        "es": "La Horca de las Dos Llaves"
+      },
+      "where": {
+        "en": "An hour north-west, along the shore",
+        "es": "A una hora al noroeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A frame on a bare rise where the road can see it, and the crows that wait there.",
+        "es": "Un armazón en un alto pelado, a la vista del camino, y los cuervos que aguardan allí."
+      },
+      "danger": {
+        "en": "None but the smell and the company of those who come to look.",
+        "es": "Ninguno, salvo el olor y la compañía de quienes van a mirar."
+      },
+      "direction": "NW",
+      "hours": 1
+    },
+    {
+      "key": "salt_pans",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Saltpans of the Widow",
+        "es": "La Salina de la Viuda"
+      },
+      "where": {
+        "en": "Two hours south, following the river",
+        "es": "A dos horas al sur, siguiendo el río"
+      },
+      "what": {
+        "en": "Shallow squares that whiten in the sun, raked by families in turn. A tally board shows whose turn it is.",
+        "es": "Balsas cuadradas que blanquean al sol, rastrilladas por familias por turnos. Una tabla de muescas dice a quién le toca."
+      },
+      "danger": {
+        "en": "The usual knocks of honest work.",
+        "es": "Los golpes corrientes del oficio."
+      },
+      "direction": "S",
+      "hours": 2
+    }
+  ],
   "details": {
     "landmarks": [
       "Gates",
