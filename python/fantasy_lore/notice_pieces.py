@@ -68,7 +68,7 @@ tavern - || Good appetite, and a good errand too. || Buen provecho, y de paso un
 tavern - || Hear this before you drink. || Oigan esto antes de beber.
 anon - || No name given. || Sin firma.
 anon - || Do not ask who writes this. || No pregunten quién escribe.
-anon - || Found pinned here at dawn. || Apareció clavado al amanecer.
+anon - || Nobody admits to having put this about. || Nadie reconoce haberlo hecho correr.
 anon - || Read and say nothing. || Lean y callen.
 anon - || Written in a careful, disguised hand. || Con letra cuidada y disimulada.
 anon - || To the right person. || A la persona adecuada.
@@ -137,7 +137,7 @@ anon - || You will be found. || Ya les encontraremos.
 anon - || Answer under this same nail. || Respondan en este mismo clavo.
 anon - || Ask no further here. || Aquí no se pregunta más.
 anon - || Burn after reading, if you can reach it. || Quémese después de leer, quien alcance.
-anon - || The right one knows where. || Quien debe saberlo sabe dónde.
+anon - || Whoever knows something will know where to find me. || Quien sepa algo sabrá dónde encontrarme.
 scholar - || {poster} receives callers at {apply}. || {poster} recibe en {apply}.
 scholar - || All sources will be thanked. || Se agradecerá toda fuente.
 scholar - || Write or call on {poster}. || Escriban o visiten a {poster}.
@@ -164,7 +164,7 @@ job - || {Subject}, good pay || {Subject}: se paga bien
 job - || Now hiring: {subject} || Se contrata: {subject}
 job - || Who will take it? {Subject} || ¿Quién se anima? {Subject}
 job - || Errand: {subject} || Encargo: {subject}
-job - || Starting soon: {subject} || Para ya: {subject}
+job - || Starting soon: {subject} || Empieza pronto: {subject}
 job - || Apply within: {subject} || Razón dentro: {subject}
 bounty - || WANTED: {subject} || SE BUSCA: {subject}
 bounty - || REWARD: {subject} || RECOMPENSA: {subject}

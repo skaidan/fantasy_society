@@ -419,7 +419,7 @@ tags: [settlement, villa]
   - Pregunten dentro, sobrios a ser posible. Alguien olvidó un bastón con puño de hueso y no ha preguntado. Se guarda un mes. Entren por la puerta de atrás. Colgado con licencia del templo.
   - Firma: El Reposo del Pozo
 - Con reserva: una tarea poco corriente
-  - Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien debe saberlo sabe dónde. Colgado con licencia del templo.
+  - Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien sepa algo sabrá dónde encontrarme. Colgado con licencia del templo.
   - Firma: Sin firma · Recompensa: 1 lámpara y 5 velas · Condiciones: Antes de que sea tarde.
 - Ruego: la verdad de un cuento
   - Estudio en curso. Sobre estas voces: «Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos». Se paga a quien demuestre que son ciertas o falsas. Las exageraciones se anotarán como tales. Colgado con licencia del templo.

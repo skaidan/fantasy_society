@@ -367,7 +367,7 @@ tags: [settlement, village]
 - Urgente: unos días de trabajo
   - Por acuerdo del Cepillo Paciente: Trabajo que empieza en el embarcadero podrido al oscurecer. No quebranta ninguna ley escrita. Nadie que ayude al Cepillo Paciente se queda sin cobrar.
   - Firma: El Cepillo Paciente · Recompensa: 1 torre y 8 puentes · Condiciones: Mientras quede esperanza.
-- Para ya: escolta hasta Zassen
+- Empieza pronto: escolta hasta Zassen
   - Negocio, que no caridad. Alguien con más equipaje que valor tiene que llegar a Zassen a campo través. Se busca compañía, a ser posible armada. Preguntar por Halsa Kendmoor, temprano.
   - Firma: Halsa Kendmoor, vidriadora · Recompensa: 9 puentes y 5 ladrillos
 - SE BUSCA: una guarida que limpiar

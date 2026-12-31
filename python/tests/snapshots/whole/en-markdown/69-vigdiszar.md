@@ -419,7 +419,7 @@ tags: [settlement, villa]
   - Ask inside, sober if you can. Somebody left a walking staff with a bone handle behind and has not asked. It will be kept one month. Come by the back door. Posted with the leave of the temple.
   - Posted by: The Well's Rest
 - In confidence: an unusual task
-  - Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. The right one knows where. Posted with the leave of the temple.
+  - Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. Whoever knows something will know where to find me. Posted with the leave of the temple.
   - Posted by: Unsigned · Reward: 1 lamp and 5 candles · Terms: Before it is too late.
 - A request: the truth of a tale
   - Research in progress. About this talk: "They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway". Whoever can prove it true or false will be paid. Exaggerations will be noted as such. Posted with the leave of the temple.

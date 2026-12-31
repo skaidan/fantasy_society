@@ -455,7 +455,7 @@ tags: [settlement, villa]
 - Con reserva: un cuchicheo incómodo
   - Sin firma. Corre la voz: «Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.
   - Firma: Sin firma · Recompensa: 4 monedas de plata y 5 de cobre · Condiciones: Sin contárselo a nadie.
-- Para ya: orden en «La Fiesta del Viejo Tamsin»
+- Empieza pronto: orden en «La Fiesta del Viejo Tamsin»
   - Atiendan, amigos del Pozo Gris y forasteros por igual. Se necesitan cabezas frías que estén por allí durante «La Fiesta del Viejo Tamsin» y corten las riñas antes de que vuelen los bancos. Los interesados, a la última puerta antes de los campos.
   - Firma: El Pozo Gris · Recompensa: 6 monedas de plata y 5 de cobre · Condiciones: La oferta vale mientras este papel siga en el clavo.
 - Se necesita: unos días de trabajo
