@@ -133,8 +133,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "high cheekbones and a level gaze, elbow patches in a different colour, a notch missing from one ear",
-            "es": "pómulos altos y mirada firme, coderas de otro color, una muesca en una oreja"
+            "en": "high cheekbones and a level gaze, a russet tunic with a neat hem, a notch missing from one ear",
+            "es": "pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, una muesca en una oreja"
           },
           "voice": {
             "en": "clicks the tongue when disagreeing",
@@ -257,8 +257,8 @@
             "es": "hombros forjados en el yunque, un cinturón de cuerda con tres nudos, una piedra de la suerte en un cordel"
           },
           "voice": {
-            "en": "booms as if across a field: “I never forget a face.”",
-            "es": "retumba como si llamara desde la otra punta de un campo: «Nunca olvido una cara.»"
+            "en": "booms as if across a field: “Is that so?”",
+            "es": "retumba como si llamara desde la otra punta de un campo: «¡No me digas!»"
           },
           "habit": {
             "en": "yawns at the worst moment",
@@ -297,8 +297,8 @@
             "es": "manos anchas y pies bien plantados, un chaleco largo con botones de madera, un mendrugo envuelto en un paño"
           },
           "voice": {
-            "en": "talks fast and cheerful like a market seller: “One thing at a time.”",
-            "es": "parlotea alegre y deprisa como en un puesto de mercado: «Cada cosa a su tiempo.»"
+            "en": "talks fast and cheerful like a market seller: “You did not hear it from me.”",
+            "es": "parlotea alegre y deprisa como en un puesto de mercado: «De mi boca no ha salido.»"
           },
           "habit": {
             "en": "cleans under the nails with a splinter",
@@ -377,8 +377,8 @@
             "es": "pelo negro azabache partido por la mitad, una pesada cadena de cargo, una muela que falta y se nota al reír"
           },
           "voice": {
-            "en": "repeats the last words of whoever is talking: “Are you hungry?”",
-            "es": "repite las últimas palabras de quien habla: «¿Vienes con hambre?»"
+            "en": "repeats the last words of whoever is talking: “Come on, out with it.”",
+            "es": "repite las últimas palabras de quien habla: «Venga, suéltalo ya.»"
           },
           "habit": {
             "en": "straightens whatever is crooked nearby",
@@ -402,8 +402,8 @@
             "person": "merrin-holdorn",
             "glance": {
               "look": {
-                "en": "high cheekbones and a level gaze, elbow patches in a different colour, a notch missing from one ear",
-                "es": "pómulos altos y mirada firme, coderas de otro color, una muesca en una oreja"
+                "en": "high cheekbones and a level gaze, a russet tunic with a neat hem, a notch missing from one ear",
+                "es": "pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, una muesca en una oreja"
               },
               "voice": {
                 "en": "clicks the tongue when disagreeing",
@@ -461,12 +461,12 @@
                 "es": "estatura baja y hombros cuadrados, calzas atadas bajo la rodilla con cordel, la yema de un dedo que falta"
               },
               "voice": {
-                "en": "quotes proverbs at every turn: “Is that so?”",
-                "es": "suelta un refrán a cada paso: «¿Ah, sí?»"
+                "en": "quotes proverbs at every turn",
+                "es": "suelta un refrán a cada paso"
               },
               "habit": {
-                "en": "picks at a spot",
-                "es": "se rasca un grano"
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
               }
             }
           }
@@ -520,8 +520,8 @@
                 "es": "contesta a una pregunta con otra"
               },
               "habit": {
-                "en": "shades their eyes even indoors",
-                "es": "se hace visera con la mano hasta bajo techo"
+                "en": "keeps a kettle on and keeps refilling cups",
+                "es": "tiene siempre el cazo al fuego y rellena las tazas"
               }
             }
           }
@@ -550,8 +550,8 @@
                 "es": "hombros forjados en el yunque, un cinturón de cuerda con tres nudos, una piedra de la suerte en un cordel"
               },
               "voice": {
-                "en": "booms as if across a field: “I never forget a face.”",
-                "es": "retumba como si llamara desde la otra punta de un campo: «Nunca olvido una cara.»"
+                "en": "booms as if across a field: “Is that so?”",
+                "es": "retumba como si llamara desde la otra punta de un campo: «¡No me digas!»"
               },
               "habit": {
                 "en": "yawns at the worst moment",
@@ -571,12 +571,12 @@
                 "es": "andares lentos y seguros de quien pasa el día en pie, una capita prendida con un alfiler de hueso, un aro de llaves viejas"
               },
               "voice": {
-                "en": "sounds hoarse, as after a long night: “You look like you could use a meal.”",
-                "es": "suena ronca, como tras una noche larga: «Tienes cara de necesitar un plato caliente.»"
+                "en": "sounds hoarse, as after a long night",
+                "es": "suena ronca, como tras una noche larga"
               },
               "habit": {
-                "en": "points with the chin, never a finger",
-                "es": "señala con la barbilla, nunca con el dedo"
+                "en": "scratches a dog that may not be theirs",
+                "es": "rasca a un perro que quizá no sea suyo"
               }
             }
           },
@@ -626,8 +626,8 @@
                 "es": "manos anchas y pies bien plantados, un chaleco largo con botones de madera, un mendrugo envuelto en un paño"
               },
               "voice": {
-                "en": "talks fast and cheerful like a market seller: “One thing at a time.”",
-                "es": "parlotea alegre y deprisa como en un puesto de mercado: «Cada cosa a su tiempo.»"
+                "en": "talks fast and cheerful like a market seller: “You did not hear it from me.”",
+                "es": "parlotea alegre y deprisa como en un puesto de mercado: «De mi boca no ha salido.»"
               },
               "habit": {
                 "en": "cleans under the nails with a splinter",
@@ -651,8 +651,8 @@
                 "es": "se ríe por la nariz"
               },
               "habit": {
-                "en": "mends something small while chatting",
-                "es": "remienda alguna cosilla mientras charla"
+                "en": "scrapes mud off a boot with a stick",
+                "es": "se quita el barro de la bota con un palo"
               }
             }
           },
@@ -668,12 +668,12 @@
                 "es": "estatura alta y espalda algo encorvada, unos zuecos que anuncian cada paso, una ramita verde tras la oreja"
               },
               "voice": {
-                "en": "speaks only when the others have finished: “I had a feeling about you.”",
-                "es": "solo habla cuando los demás han terminado: «Ya me olía yo algo contigo.»"
+                "en": "speaks only when the others have finished",
+                "es": "solo habla cuando los demás han terminado"
               },
               "habit": {
-                "en": "rubs the back of the neck",
-                "es": "se frota la nuca"
+                "en": "picks a splinter out of the table",
+                "es": "arranca una astilla de la mesa"
               }
             }
           }
@@ -727,8 +727,8 @@
                 "es": "habla sin dejar de sonreír"
               },
               "habit": {
-                "en": "never sits, even when asked",
-                "es": "no se sienta ni aunque se lo pidan"
+                "en": "rearranges their collar",
+                "es": "se recoloca el cuello de la ropa"
               }
             }
           }
@@ -757,8 +757,8 @@
                 "es": "pelo negro azabache partido por la mitad, una pesada cadena de cargo, una muela que falta y se nota al reír"
               },
               "voice": {
-                "en": "repeats the last words of whoever is talking: “Are you hungry?”",
-                "es": "repite las últimas palabras de quien habla: «¿Vienes con hambre?»"
+                "en": "repeats the last words of whoever is talking: “Come on, out with it.”",
+                "es": "repite las últimas palabras de quien habla: «Venga, suéltalo ya.»"
               },
               "habit": {
                 "en": "straightens whatever is crooked nearby",
@@ -774,16 +774,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a thick braid over one shoulder, a grey smock with deep pockets, a silver snuffbox",
-                "es": "una trenza gruesa sobre un hombro, un blusón gris de bolsillos hondos, una tabaquera de plata"
+                "en": "a thick braid over one shoulder, rings on most fingers, a silver snuffbox",
+                "es": "una trenza gruesa sobre un hombro, anillos en casi todos los dedos, una tabaquera de plata"
               },
               "voice": {
                 "en": "chooses old-fashioned words",
                 "es": "escoge palabras anticuadas"
               },
               "habit": {
-                "en": "twists a strand of hair",
-                "es": "enrosca un mechón de pelo"
+                "en": "sharpens a knife that is already sharp",
+                "es": "afila un cuchillo que ya corta"
               }
             }
           },
@@ -795,16 +795,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a mop of hair nobody can comb, a bright knitted waistcoat, a jar with something alive in it",
-                "es": "una mata de pelo que no hay quien peine, un chaleco de punto de colores, un tarro con algo vivo dentro"
+                "en": "a mop of hair nobody can comb, sleeves that swallow both hands, a jar with something alive in it",
+                "es": "una mata de pelo que no hay quien peine, mangas que le tapan las manos, un tarro con algo vivo dentro"
               },
               "voice": {
                 "en": "copies grown-up phrases, slightly wrong",
                 "es": "copia frases de mayores, un poco mal"
               },
               "habit": {
-                "en": "counts steps aloud",
-                "es": "cuenta los pasos en voz alta"
+                "en": "draws on any dusty surface",
+                "es": "dibuja en cualquier superficie con polvo"
               }
             }
           },
@@ -816,8 +816,8 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a dimpled chin, a gown handed down three times, a strawberry mark on one heel",
-                "es": "un hoyuelo en la barbilla, un faldón heredado tres veces, una mancha de fresa en un talón"
+                "en": "a dimpled chin, a bib sewn with a lucky sign, a strawberry mark on one heel",
+                "es": "un hoyuelo en la barbilla, un babero con un signo de la suerte cosido, una mancha de fresa en un talón"
               },
               "voice": {
                 "en": "hiccups and looks surprised",

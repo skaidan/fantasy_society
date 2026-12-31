@@ -134,16 +134,16 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a single white lock in dark hair, trousers tied below the knee with cord, a clay pipe, rarely lit",
-            "es": "un mechón blanco en el pelo oscuro, calzas atadas bajo la rodilla con cordel, una pipa de barro que casi nunca enciende"
+            "en": "loose hair held by two combs, a tunic dyed a stubborn blue, a lucky stone on a string",
+            "es": "melena suelta sujeta con dos peinetas, una túnica de un azul tozudo, una piedra de la suerte en un cordel"
           },
           "voice": {
-            "en": "trails off and starts again",
-            "es": "deja la frase a medias y vuelve a empezar"
+            "en": "speaks to adults as if to children",
+            "es": "habla a los mayores como a niños"
           },
           "habit": {
-            "en": "hums the same three notes",
-            "es": "tararea siempre las mismas tres notas"
+            "en": "chews on a twig",
+            "es": "mordisquea un palito"
           }
         }
       },
@@ -178,8 +178,8 @@
             "es": "postura cuadrada de soldado, una faja tejida con los colores de la familia, un aro de llaves viejas"
           },
           "voice": {
-            "en": "speaks in a flat, even tone",
-            "es": "habla en un tono llano, sin subir ni bajar"
+            "en": "clears the throat before anything important",
+            "es": "carraspea antes de decir algo importante"
           },
           "habit": {
             "en": "ties and unties a bit of string",
@@ -214,8 +214,8 @@
         "place": 1,
         "glance": {
           "look": {
-            "en": "tall and a little stooped, sleeves rolled to the elbow, a burn shiny on the back of one hand",
-            "es": "estatura alta y espalda algo encorvada, las mangas remangadas hasta el codo, una quemadura brillante en el dorso de una mano"
+            "en": "tall and a little stooped, a patched brown cloak, a burn shiny on the back of one hand",
+            "es": "estatura alta y espalda algo encorvada, una capa parda remendada, una quemadura brillante en el dorso de una mano"
           },
           "voice": {
             "en": "blesses people halfway through a sentence",
@@ -258,8 +258,8 @@
             "es": "ojos oscuros y hundidos, un chaleco largo con botones de madera, una navajita de tallar"
           },
           "voice": {
-            "en": "speaks as if giving orders: “I had a feeling about you.”",
-            "es": "habla como quien da órdenes: «Ya me olía yo algo contigo.»"
+            "en": "calls everyone friend: “Come back tomorrow.”",
+            "es": "llama amigo a todo el mundo: «Vuelve mañana.»"
           },
           "habit": {
             "en": "polishes a ring on one sleeve",
@@ -283,16 +283,16 @@
             "person": "berkina-isenvald",
             "glance": {
               "look": {
-                "en": "a single white lock in dark hair, trousers tied below the knee with cord, a clay pipe, rarely lit",
-                "es": "un mechón blanco en el pelo oscuro, calzas atadas bajo la rodilla con cordel, una pipa de barro que casi nunca enciende"
+                "en": "loose hair held by two combs, a tunic dyed a stubborn blue, a lucky stone on a string",
+                "es": "melena suelta sujeta con dos peinetas, una túnica de un azul tozudo, una piedra de la suerte en un cordel"
               },
               "voice": {
-                "en": "trails off and starts again",
-                "es": "deja la frase a medias y vuelve a empezar"
+                "en": "speaks to adults as if to children",
+                "es": "habla a los mayores como a niños"
               },
               "habit": {
-                "en": "hums the same three notes",
-                "es": "tararea siempre las mismas tres notas"
+                "en": "chews on a twig",
+                "es": "mordisquea un palito"
               }
             }
           }
@@ -321,8 +321,8 @@
                 "es": "postura cuadrada de soldado, una faja tejida con los colores de la familia, un aro de llaves viejas"
               },
               "voice": {
-                "en": "speaks in a flat, even tone",
-                "es": "habla en un tono llano, sin subir ni bajar"
+                "en": "clears the throat before anything important",
+                "es": "carraspea antes de decir algo importante"
               },
               "habit": {
                 "en": "ties and unties a bit of string",
@@ -342,8 +342,8 @@
                 "es": "ojos oscuros y hundidos, un chaleco largo con botones de madera, una navajita de tallar"
               },
               "voice": {
-                "en": "speaks as if giving orders: “I had a feeling about you.”",
-                "es": "habla como quien da órdenes: «Ya me olía yo algo contigo.»"
+                "en": "calls everyone friend: “Come back tomorrow.”",
+                "es": "llama amigo a todo el mundo: «Vuelve mañana.»"
               },
               "habit": {
                 "en": "polishes a ring on one sleeve",
@@ -372,8 +372,8 @@
             "person": "senna-fanmond",
             "glance": {
               "look": {
-                "en": "tall and a little stooped, sleeves rolled to the elbow, a burn shiny on the back of one hand",
-                "es": "estatura alta y espalda algo encorvada, las mangas remangadas hasta el codo, una quemadura brillante en el dorso de una mano"
+                "en": "tall and a little stooped, a patched brown cloak, a burn shiny on the back of one hand",
+                "es": "estatura alta y espalda algo encorvada, una capa parda remendada, una quemadura brillante en el dorso de una mano"
               },
               "voice": {
                 "en": "blesses people halfway through a sentence",
@@ -393,16 +393,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "hair tied up in a faded rag, a belt hung with small pouches, a missing fingertip",
-                "es": "pelo recogido en un trapo desteñido, un cinto del que cuelgan bolsitas, la yema de un dedo que falta"
+                "en": "hair tied up in a faded rag, sleeves rolled to the elbow, a missing fingertip",
+                "es": "pelo recogido en un trapo desteñido, las mangas remangadas hasta el codo, la yema de un dedo que falta"
               },
               "voice": {
-                "en": "sighs before every answer: “Say that again, slower.”",
-                "es": "suspira antes de cada respuesta: «Repite eso, más despacio.»"
+                "en": "speaks through a smile",
+                "es": "habla sin dejar de sonreír"
               },
               "habit": {
-                "en": "bites the lower lip before disagreeing",
-                "es": "se muerde el labio antes de disentir"
+                "en": "stirs a pot that does not need it",
+                "es": "remueve un guiso que no lo necesita"
               }
             }
           }

@@ -103,14 +103,14 @@ PEOPLE
     - Kaspar Cerness, patrician (man, 65 years): sits on the council
       Merchant District
       never refers to a rival by name, only by the colour of the cloak; wants to bring home an ally who is worth three armies
-      Look: a web of deep wrinkles, a fine embroidered collar, perfectly clean, trimmed nails
+      Look: a web of deep wrinkles, soft shoes that have never seen mud, perfectly clean, trimmed nails
       Voice: repeats the last words of whoever is talking
       Habit: counts the people in the room twice
     - Odrisa Rovane, magnate (woman, 53 years): sits on the council
       Merchant District
       counts the chairs in a room before a meeting and again after it; wants to offer a feast that reconciles all the factions at one table
-      Look: the slow, sure walk of someone on their feet all day, a tightly laced bodice over plain linen, a ring of old keys
-      Voice: chooses old-fashioned words: “Don't quote me on it.”
+      Look: the slow, sure walk of someone on their feet all day, a fresh flower in the buttonhole, a small knife for whittling
+      Voice: chooses old-fashioned words: “Strangers always ask that.”
       Habit: corrects other people's grammar
     - Jevran Yenkamp, oligarch (man, 43 years): sits on the council
       Slums
@@ -122,7 +122,7 @@ PEOPLE
       Administrative Center
       asks visitors what they would change and takes no heed of it, nor does anything either; wants to be remembered for one thing that did not need a war
       Look: long in the arms and legs, a leather jerkin polished by wear, a folded letter gone soft with handling
-      Voice: pronounces every syllable with care: “We have our own ways here.”
+      Voice: pronounces every syllable with care: “I was just about to close.”
       Habit: swallows hard before saying a date
     - Lovrek Quivenar, captain of the city guard (man, 47 years): keeps order
       Military Quarter
@@ -133,25 +133,25 @@ PEOPLE
     - Prisenne Yarrin, keeper of the shrine (woman, 38 years): leads worship
       The Shrine of the Forgotten Stone; Slums
       walks barefoot in the sanctuary and in the mud with the same dignity; wants to carry a blessing to the furthest farm and back before dark
-      Look: hair wound up and pinned with a wooden stick, a belt hung with small pouches, a chipped front tooth
+      Look: hair wound up and pinned with a wooden stick, sleeves rolled to the elbow, a chipped front tooth
       Voice: mutters asides to nobody: “Not today, friend. Ask me after the rain.”
       Habit: cleans under the nails with a splinter
     - Mirana Yennor, horse trader (woman, 41 years): runs a place
       The Sure Hoof; Merchant District
       cannot pass a mirror without straightening her collar; wants to win the trust of the hardest client around
-      Look: round cheeks and a solemn mouth, a russet tunic with a neat hem, a sprig of something green behind one ear
+      Look: round cheeks and a solemn mouth, a tightly laced bodice over plain linen, a silver snuffbox
       Voice: swallows the ends of words
       Habit: ties and unties a bit of string
     - Cadrik Perlund, copyist (man, 33 years): runs a place
       The Careful Candle; Market Square
       is quick to anger and quicker to repent; wants to skim a flat stone across the water more than ten times
-      Look: many small braids ending in beads, black oversleeves to spare the cuffs, a water skin on a strap
+      Look: many small braids ending in beads, black oversleeves to spare the cuffs, a sprig of something green behind one ear
       Voice: counts off points one by one
       Habit: starts at a knock
     - Bastelle Gorsel, tinsmith (woman, 41 years): runs a place
       The Steady Plane; Military Quarter
       says a good hedge is the best neighbour and acts accordingly; wants to find a vein of good stone in the quarry that everyone thought was empty
-      Look: tall and a little stooped, a fresh flower in the buttonhole, one eye greener than the other
+      Look: tall and a little stooped, trousers tied below the knee with cord, one eye greener than the other
       Voice: has a high, bright voice
       Habit: counts coins while talking
     - Yorric Faldorn, banker (man, 47 years): runs a place
@@ -163,7 +163,7 @@ PEOPLE
     - Fenvard Norvelin, younger son of a great house (man, 47 years): informal leader
       Market Square
       rubs his knees whenever rain is coming, and is a better guide than the sky; wants to return to the place where he was happiest and find it unchanged
-      Look: wiry and quick, a patched brown cloak, a wine-coloured birthmark on the neck
+      Look: wiry and quick, a tunic dyed a stubborn blue, a wine-coloured birthmark on the neck
       Voice: trails off and starts again
       Habit: taps a foot without noticing
     - Oleva Ingmoor, disgraced priest (woman, 54 years): informal leader
@@ -175,7 +175,7 @@ PEOPLE
     - Lalvan Edmoor, physician (man, 63 years): informal leader
       Merchant District
       boils everything, including the spoons, the cups and the argument; wants to surprise somebody with exactly what they wanted
-      Look: two days of stubble, a linen apron with old brown stains, a fan of painted silk
+      Look: two days of stubble, a muffler even at midday, a cane with an ivory head
       Voice: has a polished, schooled accent
       Habit: dozes off and wakes mid-argument
     - Lavenne Quivenar, carter (woman, 52 years): informal leader
@@ -187,8 +187,8 @@ PEOPLE
     - Halolf Tanvald, advocate (man, 32 years): informal leader
       Merchant District
       always arrives slightly out of breath, as if the journey had been longer than it was; wants to follow a white hare through the early morning mist
-      Look: jet-black hair parted in the middle, a shirt the colour of old cream, a burn shiny on the back of one hand
-      Voice: speaks through a smile: “My mother would have known.”
+      Look: coppery hair that catches the light, a shirt the colour of old cream, a burn shiny on the back of one hand
+      Voice: speaks through a smile: “Say that again, slower.”
       Habit: straightens whatever is crooked nearby
 
 FAMILIES
@@ -196,112 +196,72 @@ FAMILIES
     - Cerness (craft) - Merchant District
         Kaspar Cerness, 65: head of the family
         Esmerel Cerness, 71: wife
-            Look: lips pressed thin with concentration, a knitted shawl even at midday, a heel of bread wrapped in a cloth
-            Voice: calls everyone friend: “When you're my age, you'll see.”
-            Habit: leans on whatever will hold
+            lips pressed thin with concentration, a knitted shawl even at midday, a ring of old keys; calls everyone friend; folds a scrap of paper into ever smaller squares
     - Rovane (merchant) - Merchant District
         Odrisa Rovane, 53: head of the family
         Kovela Rovane, 62: sister
-            Look: short and square-shouldered, sturdy boots caked with mud, a silver snuffbox
-            Voice: speaks in a flat, even tone: “I only say what I saw.”
-            Habit: rubs the back of the neck
+            short and square-shouldered, rings on most fingers, a fan of painted silk; speaks in a flat, even tone; tugs one earlobe while thinking
     - Yenkamp (craft) - Slums
         Jevran Yenkamp, 43: head of the family
         Mavrik Yenkamp, 69: father
-            Look: watery, kindly eyes, a waistcoat with one button missing, a walking stick with a carved knob
-            Voice: rolls every r like a cart wheel: “Three coppers says you're wrong.”
-            Habit: rearranges their collar
+            watery, kindly eyes, a belt hung with small pouches, a water skin on a strap; rolls every r like a cart wheel; offers food before answering
     - Sollan (craft) - Administrative Center
         Ulmira Sollan, 58: head of the family
         Kolvar Sollan, 14: son
-            Look: straight hair tied back with a cord, clothes that are clean and very carefully mended, a bulging canvas satchel
-            Voice: has a soft lisp
-            Habit: turns a cup a quarter turn at a time
+            straight hair tied back with a cord, clothes that are clean and very carefully mended, a lucky stone on a string; has a soft lisp; scribbles sums on the nearest wall
     - Quivenar (common) - Military Quarter
         Lovrek Quivenar, 47: head of the family
         Lavenne Quivenar, 52: wife
         Viktor Quivenar, 64: father
-            Look: broad hands and a steady stance, elbow patches in a different colour, a small knife for whittling
-            Voice: talks out of one side of the mouth: “Is that so?”
-            Habit: hums the same three notes
+            broad hands and a steady stance, a short cape fastened with a bone pin, a heel of bread wrapped in a cloth; talks out of one side of the mouth; scratches a dog that may not be theirs
         Rendisa Quivenar, 12: daughter
-            Look: all elbows and knees, still growing, a woven sash in family colours, a nose that was broken once
-            Voice: holds your eye and does not let go
-            Habit: mends something small while chatting
+            all elbows and knees, still growing, a woven sash in family colours, a nose that was broken once; holds your eye and does not let go; rearranges their collar
     - Yarrin (poor) - Slums
         Prisenne Yarrin, 38: head of the family
         Casmero Yarrin, 35: husband
-            Look: narrow-shouldered and light on the feet, bare or rag-wrapped feet, a missing back tooth that shows when laughing
-            Voice: speaks only when the others have finished
-            Habit: cracks nuts in one fist
+            narrow-shouldered and light on the feet, bare or rag-wrapped feet, a missing back tooth that shows when laughing; speaks only when the others have finished; saves string ends and bent nails
         Brisel Yarrin, 65: mother
-            Look: small and bent, but spry, trousers tied below the knee with cord, a clay pipe, rarely lit
-            Voice: clicks the tongue when disagreeing
-            Habit: bites the lower lip before disagreeing
+            small and bent, but spry, a dark cloth bound round one wrist, a clay pipe, rarely lit; clicks the tongue when disagreeing; mends something small while chatting
         Alenne Yarrin, 13: daughter
-            Look: hair tied up in a faded rag, a coat two sizes too big, a mole beside the nose
-            Voice: has a voice that still cracks: “Who sent you?”
-            Habit: peels an apple in one long strip
+            hair tied up in a faded rag, a coat two sizes too big, a mole beside the nose; has a voice that still cracks; rolls a pebble between finger and thumb
     - Yennor (craft) - Merchant District
         Mirana Yennor, 41: head of the family
         Ilmus Yennor, 42: husband
-            Look: coppery hair that catches the light, a shirt buttoned to the chin, an old, faded tattoo on the wrist
-            Voice: speaks in a rhythm, like a work song
-            Habit: rocks from heel to toe
+            unruly curls that escape every tie, a velvet coat with silver clasps, an old, faded tattoo on the wrist; speaks in a rhythm, like a work song; scrapes mud off a boot with a stick
     - Perlund (craft) - Market Square
         Cadrik Perlund, 33: head of the family
         Tirsa Perlund, 36: wife
-            Look: loose hair held by two combs, a long vest with wooden toggles, a thin white line across the chin
-            Voice: booms as if across a field: “Come back tomorrow.”
-            Habit: stirs a pot that does not need it
+            loose hair held by two combs, a long vest with wooden toggles, a thin white line across the chin; booms as if across a field; rubs the back of the neck
         Ilmar Perlund, 1: son
-            Look: a dimpled chin, wrapped in a patched blanket, a smell of warm milk
-            Voice: coos at lamps and faces
-            Habit: sucks a thumb
+            a dimpled chin, wrapped in a patched blanket, a smell of warm milk; coos at lamps and faces; sucks a thumb
     - Gorsel (common) - Military Quarter
         Bastelle Gorsel, 41: head of the family
         Nirdan Gorsel, 48: brother
-            Look: the slow, sure walk of someone on their feet all day, a dark cloth bound round one wrist, a burn shiny on the back of one hand
-            Voice: understates everything: “One thing at a time.”
-            Habit: shells beans while listening
+            the slow, sure walk of someone on their feet all day, a patched brown cloak, a burn shiny on the back of one hand; understates everything; sweeps the same patch of floor again
     - Faldorn (merchant) - Noble Quarter
         Yorric Faldorn, 47: head of the family
         Borlus Faldorn, 15: son
-            Look: long in the arms and legs, a rope belt knotted three times, a lucky stone on a string
-            Voice: whistles faintly on every s
-            Habit: sorts seeds by colour
+            long in the arms and legs, a striped neckcloth, a bulging canvas satchel; whistles faintly on every s; sorts seeds by colour
         Halbren Faldorn, 1: son
-            Look: round, very red cheeks, a bib sewn with a lucky sign, a crust to gum
-            Voice: babbles at anyone who looks
-            Habit: follows lamps with the eyes
+            round, very red cheeks, a bib sewn with a lucky sign, a crust to gum; babbles at anyone who looks; follows lamps with the eyes
     - Norvelin (merchant) - Market Square
         Fenvard Norvelin, 47: head of the family
         Silvane Norvelin, 46: sister
-            Look: short and square-shouldered, soft shoes that have never seen mud, a ring of old keys
-            Voice: drawls, certain of being heard out: “Fair is fair.”
-            Habit: checks their reflection in any polished thing
+            short and square-shouldered, a fine embroidered collar, a walking stick with a carved knob; drawls, certain of being heard out; stirs a pot that does not need it
     - Ingmoor (poor) - Slums
         Oleva Ingmoor, 54: head of the family
         Parlon Ingmoor, 23: son
-            Look: upright as a post, a felt cap twisted out of shape, a bundle of kindling picked up on the way
-            Voice: sighs before every answer: “That will cost you.”
-            Habit: polishes a ring on one sleeve
+            upright as a post, clogs that announce every step, a bundle of kindling picked up on the way; sighs before every answer; drums fingers on any surface
         Yselda Ingmoor, 0: granddaughter
-            Look: plump little legs that never stop, a shawl tied across a relative's chest, a rattle made from a dried gourd
-            Voice: grizzles quietly
-            Habit: falls asleep mid-conversation
+            plump little legs that never stop, a shawl tied across a relative's chest, a rattle made from a dried gourd; grizzles quietly; falls asleep mid-conversation
     - Edmoor (craft) - Merchant District
         Lalvan Edmoor, 63: head of the family
         Nisarel Edmoor, 60: wife
-            Look: a long, thoughtful face, a velvet coat with silver clasps, a cane with an ivory head
-            Voice: has a gravelly, patient voice: “You did not hear it from me.”
-            Habit: sharpens a knife that is already sharp
+            a long, thoughtful face, a shirt buttoned to the chin, a cane with an ivory head; has a gravelly, patient voice; smooths a creased cloth flat
     - Tanvald (craft) - Merchant District
         Halolf Tanvald, 32: head of the family
         Jorvik Tanvald, 58: father
-            Look: a long moustache waxed at the tips, rings on most fingers, a silver snuffbox
-            Voice: rushes and runs out of breath
-            Habit: writes everything down
+            a long moustache waxed at the tips, a russet tunic with a neat hem, a silver snuffbox; rushes and runs out of breath; pats every pocket, looking for something
 
 FACTIONS
 ------------------------------------------------------------------------------------------

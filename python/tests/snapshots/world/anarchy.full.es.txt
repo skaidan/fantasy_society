@@ -145,7 +145,7 @@ GENTE
       Manía: hace rodar una china entre los dedos
     - Rolan Julberg, gestor de la cooperativa (hombre, 41 años): forma parte del consejo
       se toma una broma tan en serio que acaba en riña; quiere visitar un lugar que solo es un nombre en una canción antigua
-      Aspecto: nariz afilada y barbilla en punta, ropa limpia y zurcida con mucho cuidado, un tatuaje viejo y desvaído en la muñeca
+      Aspecto: nariz afilada y barbilla en punta, una casaca de terciopelo con broches de plata, una muela que falta y se nota al reír
       Voz: se ríe por la nariz
       Manía: empalma cabos sin mirar
     - Zyrena Branmarch, tesorera de la cooperativa (mujer, 50 años): forma parte del consejo
@@ -155,7 +155,7 @@ GENTE
       Manía: da vueltas a un anillo al oír ciertos nombres
     - Vilmara Aldermir, general de la guarnición (mujer, 41 años): mantiene el orden
       observa las suelas de los zapatos de quien pasa y sabe por dónde ha andado; quiere pasar una noche entera sin una sola alarma
-      Aspecto: mejillas redondas y boca solemne, un jubón de cuero bruñido por el uso, una porra pulida por el uso
+      Aspecto: mejillas redondas y boca solemne, ropa limpia y zurcida con mucho cuidado, una porra pulida por el uso
       Voz: pide el nombre antes que nada
       Manía: repite la pregunta para ganar tiempo
     - Milvana Ivodun, deana (mujer, 32 años): dirige el culto
@@ -167,52 +167,52 @@ GENTE
       El Cucharón Cálido
       sopesa cada moneda en la palma antes de guardarla; quiere tener un cliente que pague siempre completo, en moneda y a tiempo
       Aspecto: un bigote largo encerado en las puntas, coderas de otro color, un odre en bandolera
-      Voz: habla por un lado de la boca: «La marea no espera a nadie.»
+      Voz: habla por un lado de la boca: «Eso ya se verá.»
       Manía: estruja una gorra entre las manos
     - Brandel Hallmar, guantero (hombre, 37 años): lleva un lugar
       La Lanzadera Firme
       hace el mismo juego de palabras a toda cara nueva y lo disfruta más cada vez; quiere ser parada favorita en el camino de todo viajero
-      Aspecto: ojos oscuros y hundidos, un cinturón de cuerda con tres nudos, las uñas mordidas
+      Aspecto: ojos oscuros y hundidos, una capita prendida con un alfiler de hueso, una nariz partida tiempo atrás
       Voz: pregunta dos veces para asegurarse de la respuesta
       Manía: tiene siempre el cazo al fuego y rellena las tazas
     - Lurina Fanmond, vinatera (mujer, 55 años): lleva un lugar
       La Lechuza Borracha
       cuida una tetera abollada con más esmero que cualquier objeto de valor; quiere ganarse la confianza del cliente más duro de la región
-      Aspecto: melena suelta sujeta con dos peinetas, un capote encerado tieso de sal, una muela que falta y se nota al reír
+      Aspecto: melena suelta sujeta con dos peinetas, un capote encerado tieso de sal, un tatuaje viejo y desvaído en la muñeca
       Voz: deja la frase a medias y vuelve a empezar
       Manía: se muerde el labio antes de disentir
     - Hundel Calvald, tratante de caballos (hombre, 37 años): lleva un lugar
       El Casco Polvoriento
       sabe anunciar la lluvia por cómo se tumba el ganado, y pocas veces le creen; quiere probar todas las clases de queso que da la región
-      Aspecto: porte tieso como una estaca, un gorro de fieltro deformado, un diente delantero mellado
+      Aspecto: porte tieso como una estaca, un gabán que a las claras fue de otra persona, un diente delantero mellado
       Voz: repite las últimas palabras de quien habla
       Manía: saca brillo a un anillo con la manga
     - Tavo Isensel, herrador (hombre, 35 años): lleva un lugar
       El Crisol Paciente
       cree que un sueño contado antes del desayuno se cumple, y lo cuenta después; quiere exponer el género tan bien que la gente compre lo que solo venía a mirar
       Aspecto: una barba espesa cortada en recto, las mangas remangadas hasta el codo, una pipa de barro que casi nunca enciende
-      Voz: solo habla cuando los demás han terminado: «Esto no sale de mi boca.»
+      Voz: solo habla cuando los demás han terminado: «Esto antes no era así.»
       Manía: casca nueces con el puño
     - Dessa Ivolund, custodia de los altares (mujer, 39 años): lleva un lugar
       El Altar de la Linterna Suave
       enseña los cantos antiguos solo a quien lo pide tres veces; quiere encontrar una ganga tan buena que le dé desconfianza
       Aspecto: estatura alta y espalda algo encorvada, un peto abollado y bien engrasado, un libro de ritos con las esquinas dobladas
-      Voz: masculla apartes para nadie: «Siéntate, siéntate. Puede esperar.»
+      Voz: masculla apartes para nadie: «Siéntate, siéntate, que no corre prisa.»
       Manía: garabatea cuentas en la pared más cercana
     - Bartol Velberg, viejo mendigo (hombre, 61 años): líder informal
       lleva una pulsera de cordel anudado y cuenta los nudos cuando le entran los nervios; quiere aprender a juzgar el tiempo tan bien como un pastor
       Aspecto: una calva reluciente como un cazo, una túnica de un azul tozudo, nudillos agrietados y rojos
-      Voz: retumba como si llamara desde la otra punta de un campo: «Que no salga de aquí.»
+      Voz: retumba como si llamara desde la otra punta de un campo: «Cada cosa a su tiempo.»
       Manía: enrosca un mechón de pelo
     - Pralda Cergate, juglaresa (mujer, 58 años): líder informal
       se esconde bajo la mesa cuando alguien viene a cobrar, y lo hace bien; quiere ver cómo dos vecinos tercos acaban compartiendo un pozo
       Aspecto: andares de piernas abiertas y balanceo, pies descalzos o envueltos en trapos, una navajita de tallar
-      Voz: habla a los mayores como a niños: «Ya me olía yo algo contigo.»
+      Voz: habla a los mayores como a niños: «A mí no se me olvida una cara.»
       Manía: cuenta dos veces cuánta gente hay en la sala
     - Lavrissa Talkell, vástaga de una casa antigua (mujer, 39 años): líder informal
       suspira al final de cada relato, como si fuera el último; quiere llevar al banquete un plato sorpresa que deje callada a la mesa
-      Aspecto: un mechón blanco en el pelo oscuro, un cuello bordado muy fino, una nariz partida tiempo atrás
-      Voz: murmura con calidez y sin prisa: «Seguro que llegamos a un arreglo.»
+      Aspecto: un mechón blanco en el pelo oscuro, calzado blando que nunca ha pisado barro, una fina línea blanca en la barbilla
+      Voz: murmura con calidez y sin prisa: «La marea no espera a nadie.»
       Manía: mira detrás de la cortina
     - Quenara Roslane, escribana pública (mujer, 47 años): líder informal
       tiene un cuenco de nueces en la mesa y las parte ante cada dificultad; quiere reparar una injuria de un pasado lejano
@@ -221,12 +221,12 @@ GENTE
       Manía: se frota la nuca
     - Ibrella Urkamp, sacerdotisa caída en desgracia (mujer, 60 años): líder informal
       se frota las palmas antes de tocar nada nuevo; quiere traer de vuelta a un creyente alejado, no con argumentos sino con acogida
-      Aspecto: pelo recogido en un trapo desteñido, una estola bordada con signos sagrados, una quemadura brillante en el dorso de una mano
+      Aspecto: pelo recogido en un trapo desteñido, una vestidura sencilla deshilachada en el bajo, una quemadura brillante en el dorso de una mano
       Voz: habla despacio, sopesando cada palabra
       Manía: guarda cabos de cuerda y clavos torcidos
     - Valdric Tarnovik, maestro artesano (hombre, 58 años): líder informal
       se rasca detrás de una oreja antes de decir una cifra; quiere pasar una temporada entera sin resfriarse
-      Aspecto: el pelo rapado casi al cero, botas recias con costras de barro, un lunar junto a la nariz
+      Aspecto: el pelo rapado casi al cero, una faja tejida con los colores de la familia, un lunar junto a la nariz
       Voz: apenas levanta la voz por encima de un susurro
       Manía: mete los pulgares en el cinto
     - Ilmus Melmarch, comerciante extranjero (hombre, 54 años): líder informal
@@ -236,27 +236,27 @@ GENTE
       Manía: esconde una mano en la manga
     - Zolena Beslund, herbolaria (mujer, 66 años): líder informal
       se levanta con la primera luz y se acuesta con la última, y lo llama descansar; quiere dejar una reserva de ungüentos para quien venga detrás
-      Aspecto: un caminar cuidadoso que carga sobre una cadera, un sombrero de ala ancha echado hacia atrás, un aro de llaves viejas
+      Aspecto: un caminar cuidadoso que carga sobre una cadera, un blusón gris de bolsillos hondos, un aro de llaves viejas
       Voz: habla a gritos, por lo mal que oye
       Manía: se quita el barro de la bota con un palo
     - Qualden Hallmar, cambista (hombre, 66 años): líder informal
       habla a la mercancía mientras la envuelven, para desearle buen viaje; quiere conseguir un sitio en la mejor esquina de la calle
-      Aspecto: una trenza gruesa sobre un hombro, un chaleco largo con botones de madera, una tabaquera de plata
+      Aspecto: una trenza gruesa sobre un hombro, una camisa color de nata vieja, una tabaquera de plata
       Voz: canta el final de las frases
       Manía: se sobresalta cuando llaman
     - Bervard Corbel, viejo veterano (hombre, 61 años): líder informal
       dobla la capa con esquinas tan exactas que parece trazada a regla; quiere poner una mesa tan hermosa que los invitados duden en sentarse
-      Aspecto: pelo blanco y fino como vilano, una capa parda remendada, una piedra de la suerte en un cordel
-      Voz: tiene un tono gangoso que llega lejos: «¿Ah, sí?»
+      Aspecto: pelo blanco y fino como vilano, un pañuelo verde que no se quita con ningún tiempo, una piedra de la suerte en un cordel
+      Voz: tiene un tono gangoso que llega lejos: «Aquí hacemos las cosas a nuestra manera.»
       Manía: guarda un cajón con llave y se apoya en él
     - Yvanne Edeldar, intermediaria (mujer, 35 años): líder informal
       lustra el mismo par de botas cada mañana y se pone otro; quiere hacer un regalo que valga más que su jornal
-      Aspecto: complexión enjuta y nervuda, un paño oscuro atado a una muñeca, una pequeña cicatriz que parte una ceja
+      Aspecto: complexión enjuta y nervuda, una capa parda remendada, una pequeña cicatriz que parte una ceja
       Voz: nunca llama a nadie por su nombre
       Manía: entorna los postigos mientras charla
     - Dorvan Pelvarik, hijo menor de una gran casa (hombre, 27 años): líder informal
       apila monedas, tazas o guijarros en torres ordenadas mientras habla; quiere regalar algo valioso sin que nadie lo pida
-      Aspecto: pelo cobrizo que atrapa la luz, un blusón gris de bolsillos hondos, la yema de un dedo que falta
+      Aspecto: pelo cobrizo que atrapa la luz, un cuello bordado muy fino, la yema de un dedo que falta
       Voz: tiene un acento pulido, de estudios
       Manía: mira por la ventana siempre a la misma hora
     - Ardeva Farravel, cabeza de una familia antigua (mujer, 52 años): líder informal
@@ -273,213 +273,131 @@ FAMILIAS
     - Julberg (mercantil)
         Rolan Julberg, 41: cabeza de familia
         Haldrisa Julberg, 40: esposa
-            Aspecto: manos anchas y pies bien plantados, una camisa color de nata vieja, uñas limpísimas y bien cortadas
-            Voz: suspira antes de cada respuesta
-            Manía: va girando el vaso un cuarto de vuelta cada vez
+            manos anchas y pies bien plantados, un corbatín a rayas, un leve olor a leña; suspira antes de cada respuesta; pregunta la hora y no escucha la respuesta
         Enora Julberg, 21: hija
-            Aspecto: pelo untado en aceite y peinado a la moda, una casaca de terciopelo con broches de plata, un mendrugo envuelto en un paño
-            Voz: tiene una voz seca, como de papel
-            Manía: pela una manzana en una sola tira
+            pelo untado en aceite y peinado a la moda, un paño oscuro atado a una muñeca, un morral de lona a reventar; tiene una voz seca, como de papel; se recoloca el cuello de la ropa
         Kordelle Julberg, 15: hija
-            Aspecto: muchas trencitas rematadas con cuentas, un sayo rojizo de bajo bien rematado, un ojo más verde que el otro
-            Voz: arrastra las palabras, con la certeza de que le escucharán
-            Manía: corrige la gramática ajena
+            pelo pajizo que cae sobre los ojos, un sayo rojizo de bajo bien rematado, uñas limpísimas y bien cortadas; arrastra las palabras, con la certeza de que le escucharán; se hace visera con la mano hasta bajo techo
         Talvine Julberg, 4: hija
-            Aspecto: dos trencitas muy apretadas, barro hasta las espinillas, una peonza
-            Voz: chilla más de lo necesario
-            Manía: se esconde tras los muebles y asoma
+            dos trencitas muy apretadas, un cuello de vestir que a las claras le pica, una peonza; chilla más de lo necesario; dibuja en cualquier superficie con polvo
     - Branmarch (artesana)
         Zyrena Branmarch, 50: cabeza de familia
         Nardin Branmarch, 48: esposo
-            Aspecto: barba de dos días, un corbatín a rayas, un morral de lona a reventar
-            Voz: habla clavando la mirada sin soltarla
-            Manía: se abrocha y desabrocha un puño
+            barba de dos días, un cinturón de cuerda con tres nudos, un mendrugo envuelto en un paño; habla clavando la mirada sin soltarla; bosteza en el peor momento
         Ilsavane Branmarch, 27: hija
-            Aspecto: brazos y piernas largos, una faja tejida con los colores de la familia, una carta doblada y gastada de tanto manoseo
-            Voz: grita como contra el vendaval: «Te apuesto tres cobres a que no.»
-            Manía: se cruje los nudillos uno a uno
+            brazos y piernas largos, un jubón de cuero bruñido por el uso, una carta doblada y gastada de tanto manoseo; grita como contra el vendaval; corrige la gramática ajena
         Doranna Branmarch, 22: hija
-            Aspecto: andares lentos y seguros de quien pasa el día en pie, calzas atadas bajo la rodilla con cordel, una ramita verde tras la oreja
-            Voz: suena ronca, como tras una noche larga
-            Manía: mastica menta todo el día
+            andares lentos y seguros de quien pasa el día en pie, botas recias con costras de barro, una ramita verde tras la oreja; suena ronca, como tras una noche larga; alinea objetos pequeños
     - Aldermir (corriente)
         Vilmara Aldermir, 41: cabeza de familia
         Viktor Aldermir, 36: esposo
-            Aspecto: orejas algo salidas, unos zuecos que anuncian cada paso, un bastón de puño tallado
-            Voz: parlotea alegre y deprisa como en un puesto de mercado: «Justo iba a cerrar.»
-            Manía: arrima la mano a la oreja
+            orejas algo salidas, unos zuecos que anuncian cada paso, un bastón de puño tallado; parlotea alegre y deprisa como en un puesto de mercado; alisa un paño arrugado
     - Ivodun (corriente)
         Milvana Ivodun, 32: cabeza de familia
         Aldren Ivodun, 35: esposo
-            Aspecto: labios apretados de concentración, un gabán que a las claras fue de otra persona, un leve olor a leña
-            Voz: habla al suelo más que a quien escucha
-            Manía: se sopla las manos
+            labios apretados de concentración, calzas atadas bajo la rodilla con cordel, un ojo más verde que el otro; habla al suelo más que a quien escucha; ofrece algo de comer antes de contestar
         Orvard Ivodun, 59: padre
-            Aspecto: pecas de la frente a la mandíbula, un pañuelo verde que no se quita con ningún tiempo, una fina línea blanca en la barbilla
-            Voz: habla con compás, como en una canción de faena
-            Manía: se balancea de talón a punta
+            pecas de la frente a la mandíbula, un gorro de fieltro deformado, las uñas mordidas; habla con compás, como en una canción de faena; dibuja mapas en las gotas derramadas
         Vandin Ivodun, 14: hijo
-            Aspecto: pelo castaño mal cortado por mano propia, una capita prendida con un alfiler de hueso, un antojo de color vino en el cuello
-            Voz: tiene una voz que aún se le quiebra: «A mí nadie me cuenta nada.»
-            Manía: hace y deshace nudos en un cordel
+            pelo castaño mal cortado por mano propia, un sombrero de ala ancha echado hacia atrás, un antojo de color vino en el cuello; tiene una voz que aún se le quiebra; se tira del lóbulo al pensar
     - Roslane (artesana)
         Tadeo Roslane, 53: cabeza de familia
         Quenara Roslane, 47: esposa
         Melvina Roslane, 25: hija
-            Aspecto: hombros estrechos y paso ligero, un capote encerado tieso de sal, una muela que falta y se nota al reír
-            Voz: cecea suavemente: «Los forasteros siempre preguntan lo mismo.»
-            Manía: escupe con pulcritud a un lado antes de prometer
+            hombros estrechos y paso ligero, un chaleco largo con botones de madera, una muela que falta y se nota al reír; cecea suavemente; arranca una astilla de la mesa
         Tavric Roslane, 18: hijo
-            Aspecto: estatura baja y hombros cuadrados, un paño oscuro atado a una muñeca, un leve olor a leña
-            Voz: carraspea antes de decir algo importante
-            Manía: tararea siempre las mismas tres notas
+            estatura baja y hombros cuadrados, las mangas remangadas hasta el codo, un leve olor a leña; carraspea antes de decir algo importante; se palpa todos los bolsillos buscando algo
     - Hallmar (mercantil)
         Brandel Hallmar, 37: cabeza de familia
         Qualden Hallmar, 66: padre
     - Fanmond (corriente)
         Lurina Fanmond, 55: cabeza de familia
         Mattis Fanmond, 50: esposo
-            Aspecto: andares lentos y seguros de quien pasa el día en pie, ropa limpia y zurcida con mucho cuidado, un mendrugo envuelto en un paño
-            Voz: chasquea la lengua cuando no está de acuerdo
-            Manía: toca madera a la primera mala palabra
+            andares lentos y seguros de quien pasa el día en pie, un capote encerado tieso de sal, un mendrugo envuelto en un paño; chasquea la lengua cuando no está de acuerdo; zapatea sin darse cuenta
     - Calvald (artesana)
         Hundel Calvald, 37: cabeza de familia
         Yestra Calvald, 43: esposa
-            Aspecto: pelo pajizo que cae sobre los ojos, un jubón de cuero bruñido por el uso, un ojo más verde que el otro
-            Voz: se embala y se queda sin aliento: «Aquí tenemos nuestras maneras.»
-            Manía: señala con la barbilla, nunca con el dedo
+            muchas trencitas rematadas con cuentas, ropa limpia y zurcida con mucho cuidado, un ojo más verde que el otro; se embala y se queda sin aliento; se sacude migas que no existen
         Ilmara Calvald, 63: madre
-            Aspecto: ojos acuosos y bondadosos, un mantón de punto aun a mediodía, un morral de lona a reventar
-            Voz: habla sin dejar de sonreír: «Nunca olvido una cara.»
-            Manía: ofrece algo de comer antes de contestar
+            ojos acuosos y bondadosos, un mantón de punto aun a mediodía, un morral de lona a reventar; habla sin dejar de sonreír; endereza todo lo que esté torcido
         Idelsa Calvald, 18: hija
-            Aspecto: andares de piernas abiertas y balanceo, un corbatín a rayas, un odre en bandolera
-            Voz: habla a golpes, con frases cortadas: «Repite eso, más despacio.»
-            Manía: se recoloca el cuello de la ropa
+            andares de piernas abiertas y balanceo, un sayo rojizo de bajo bien rematado, un odre en bandolera; habla a golpes, con frases cortadas; se cruje los nudillos uno a uno
     - Isensel (artesana)
         Tavo Isensel, 35: cabeza de familia
         Kirsel Isensel, 34: esposa
-            Aspecto: complexión enjuta y nervuda, una flor fresca en el ojal, una carta doblada y gastada de tanto manoseo
-            Voz: escoge palabras anticuadas
-            Manía: escruta el cielo para adivinar el tiempo
+            complexión enjuta y nervuda, un paño oscuro atado a una muñeca, una carta doblada y gastada de tanto manoseo; escoge palabras anticuadas; toca el marco de cada puerta al pasar
         Yavrek Isensel, 4: hijo
-            Aspecto: piernas largas de potrillo, un cinturón recortado de uno de mayor, un muñeco de trapo manco
-            Voz: dice que no es justo
-            Manía: se columpia en las puertas
+            piernas largas de potrillo, un cinturón recortado de uno de mayor, un muñeco de trapo manco; dice que no es justo; pide que le dejen sujetar lo que llevas
     - Ivolund (corriente)
         Dessa Ivolund, 39: cabeza de familia
         vive sola porque ronca como un fuelle y lo sabe
     - Velberg (pobre)
         Bartol Velberg, 61: cabeza de familia
         Nisarel Velberg, 60: esposa
-            Aspecto: una red de arrugas hondas, un delantal hecho de un saco, nudillos hinchados por los años
-            Voz: tiene un hilo de voz tembloroso
-            Manía: toca el marco de cada puerta al pasar
+            una red de arrugas hondas, un delantal hecho de un saco, nudillos hinchados por los años; tiene un hilo de voz tembloroso; separa semillas por colores
         Kalvira Velberg, 43: hija
-            Aspecto: hombros estrechos y paso ligero, un abrigo dos tallas más grande, un hatillo de leña recogida por el camino
-            Voz: pronuncia cada sílaba con esmero
-            Manía: alinea objetos pequeños
+            hombros estrechos y paso ligero, un abrigo dos tallas más grande, un hatillo de leña recogida por el camino; pronuncia cada sílaba con esmero; coloca en fila la sal, el cuchillo y el vaso
         Lorvin Velberg, 33: hijo
-            Aspecto: una ceja siempre levantada, un delantal hecho de un saco, un bastón de puño tallado
-            Voz: habla como quien da órdenes
-            Manía: se palpa todos los bolsillos buscando algo
+            una ceja siempre levantada, un delantal hecho de un saco, un bastón de puño tallado; habla como quien da órdenes; mastica menta todo el día
     - Cergate (pobre)
         Pralda Cergate, 58: cabeza de familia
         Lormund Cergate, 25: hijo
-            Aspecto: rizos rebeldes que escapan a cualquier atadura, pies descalzos o envueltos en trapos, un diente delantero mellado
-            Voz: interrumpe y luego pide perdón
-            Manía: se sacude migas que no existen
+            rizos rebeldes que escapan a cualquier atadura, pies descalzos o envueltos en trapos, un diente delantero mellado; interrumpe y luego pide perdón; remienda alguna cosilla mientras charla
         Armine Cergate, 2: nieta
-            Aspecto: pestañas larguísimas, un capillo de punto, una mancha de fresa en un talón
-            Voz: gorjea como un arroyo
-            Manía: agarra todo lo que brilla
+            pestañas larguísimas, un capillo de punto, una mancha de fresa en un talón; gorjea como un arroyo; agarra todo lo que brilla
     - Talkell (noble)
         Lavrissa Talkell, 39: cabeza de familia
         vive sola, y el trabajo le ocupa todo el tiempo
     - Urkamp (pobre)
         Ibrella Urkamp, 60: cabeza de familia
         Ilmar Urkamp, 58: esposo
-            Aspecto: un rostro alargado y pensativo, un pañuelo verde que no se quita con ningún tiempo, un lunar junto a la nariz
-            Voz: enumera sus razones una por una
-            Manía: endereza todo lo que esté torcido
+            un rostro alargado y pensativo, botas recias con costras de barro, un lunar junto a la nariz; enumera sus razones una por una; rasca a un perro que quizá no sea suyo
     - Tarnovik (artesana)
         Valdric Tarnovik, 58: cabeza de familia
         Caldra Tarnovik, 55: esposa
-            Aspecto: manos anchas y pies bien plantados, un chaleco al que le falta un botón, un tatuaje viejo y desvaído en la muñeca
-            Voz: tiene una voz grave que sorprende
-            Manía: se apoya en lo primero que aguante
+            manos anchas y pies bien plantados, una túnica de un azul tozudo, un tatuaje viejo y desvaído en la muñeca; tiene una voz grave que sorprende; se apoya en lo primero que aguante
         Ingvar Tarnovik, 38: hijo
-            Aspecto: pómulos altos y mirada firme, unos zuecos que anuncian cada paso, una nariz partida tiempo atrás
-            Voz: tartamudea un poco cuando le aprietan
-            Manía: dibuja mapas en las gotas derramadas
+            pómulos altos y mirada firme, un gorro de fieltro deformado, una nariz partida tiempo atrás; tartamudea un poco cuando le aprietan; guiña un ojo para rematar
         Oleva Tarnovik, 38: hija
-            Aspecto: una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un aro de llaves viejas
-            Voz: suelta un refrán a cada paso
-            Manía: se tira del lóbulo al pensar
+            una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un aro de llaves viejas; suelta un refrán a cada paso; se balancea de talón a punta
         Adrel Tarnovik, 22: hija
-            Aspecto: estatura baja y hombros cuadrados, coderas de otro color, una navajita de tallar
-            Voz: contesta a una pregunta con otra
-            Manía: separa semillas por colores
+            estatura baja y hombros cuadrados, un corbatín a rayas, una navajita de tallar; contesta a una pregunta con otra; lanza una llave al aire y la recoge
     - Melmarch (mercantil)
         Ilmus Melmarch, 54: cabeza de familia
         Anessa Melmarch, 50: esposa
-            Aspecto: ojos gris pálido que apenas parpadean, calzado blando que nunca ha pisado barro, una tabaquera de plata
-            Voz: se come el final de las palabras: «Mi madre lo habría sabido.»
-            Manía: pregunta la hora y no escucha la respuesta
+            ojos gris pálido que apenas parpadean, una casaca de terciopelo con broches de plata, una tabaquera de plata; se come el final de las palabras; se abrocha y desabrocha un puño
         Felisenne Melmarch, 26: hija
-            Aspecto: pelo negro azabache partido por la mitad, una faja tejida con los colores de la familia, una piedra de la suerte en un cordel
-            Voz: habla en un tono llano, sin subir ni bajar
-            Manía: se hace visera con la mano hasta bajo techo
+            pelo negro azabache partido por la mitad, un sombrero de ala ancha echado hacia atrás, una piedra de la suerte en un cordel; habla en un tono llano, sin subir ni bajar; toca madera a la primera mala palabra
         Torolf Melmarch, 24: hijo
-            Aspecto: estatura alta y espalda algo encorvada, una casaca de terciopelo con broches de plata, una fina línea blanca en la barbilla
-            Voz: le quita importancia a todo
-            Manía: guiña un ojo para rematar
+            estatura alta y espalda algo encorvada, un cuello bordado muy fino, una fina línea blanca en la barbilla; le quita importancia a todo; arrima la mano a la oreja
         Mordal Melmarch, 21: hijo
-            Aspecto: una barba recortada y perfumada, un cuello bordado muy fino, una pipa de barro que casi nunca enciende
-            Voz: silba un poco en cada ese
-            Manía: desgrana judías mientras escucha
+            una barba recortada y perfumada, anillos en casi todos los dedos, una pipa de barro que casi nunca enciende; silba un poco en cada ese; quita pelusas de la ropa ajena
     - Beslund (corriente)
         Zolena Beslund, 66: cabeza de familia
         Derric Beslund, 62: esposo
-            Aspecto: una trenza de plata enroscada en la cabeza, una bufanda aun a mediodía, nudillos hinchados por los años
-            Voz: lo exagera todo: «Pues eso depende.»
-            Manía: da una cabezada y despierta discutiendo
+            una trenza de plata enroscada en la cabeza, una bufanda aun a mediodía, nudillos hinchados por los años; lo exagera todo; va girando el vaso un cuarto de vuelta cada vez
     - Corbel (corriente)
         Bervard Corbel, 61: cabeza de familia
         Liora Corbel, 26: hija
-            Aspecto: mejillas redondas y boca solemne, una túnica de un azul tozudo, una ramita verde tras la oreja
-            Voz: antepone un «bueno, a ver» a cada idea
-            Manía: no se sienta ni aunque se lo pidan
+            mejillas redondas y boca solemne, una faja tejida con los colores de la familia, una ramita verde tras la oreja; antepone un «bueno, a ver» a cada idea; señala con la barbilla, nunca con el dedo
     - Edeldar (pobre)
         Yvanne Edeldar, 35: cabeza de familia
         Kalmero Edeldar, 32: esposo
-            Aspecto: brazos y piernas largos, un cinturón de cuerda con tres nudos, una quemadura brillante en el dorso de una mano
-            Voz: habla la jerga cerrada de las callejas
-            Manía: arranca una astilla de la mesa
+            brazos y piernas largos, un cinturón de cuerda con tres nudos, una quemadura brillante en el dorso de una mano; habla la jerga cerrada de las callejas; se sopla las manos
         Arlo Edeldar, 2: hijo
-            Aspecto: una cabecita calva y brillante, fajas de lino viejo, un mordedor de madera
-            Voz: mira en silencio
-            Manía: sigue las lámparas con la mirada
+            una cabecita calva y brillante, fajas de lino viejo, un mordedor de madera; mira en silencio; sigue las lámparas con la mirada
     - Pelvarik (noble)
         Dorvan Pelvarik, 27: cabeza de familia
         Ulrena Pelvarik, 22: esposa
-            Aspecto: pelo lacio atado atrás con un cordel, una pesada cadena de cargo, una pequeña cicatriz que parte una ceja
-            Voz: deja las frases sin terminar ante quien tiene por menos
-            Manía: olfatea cada bebida antes de probarla
+            pelo lacio atado atrás con un cordel, una pesada cadena de cargo, una pequeña cicatriz que parte una ceja; deja las frases sin terminar ante quien tiene por menos; dobla un papelito en cuadros cada vez más pequeños
         Kolben Pelvarik, 5: hijo
-            Aspecto: un hueco donde hubo un diente de leche, un chaleco de punto de colores, un tarro con algo vivo dentro
-            Voz: canturrea una retahíla
-            Manía: tira de la ropa a los mayores
+            un hueco donde hubo un diente de leche, mangas que le tapan las manos, un tarro con algo vivo dentro; canturrea una retahíla; se columpia en las puertas
         Renvar Pelvarik, 0: hijo
-            Aspecto: puños diminutos siempre cerrados, un mantón atado al pecho de un pariente, un currusco para las encías
-            Voz: suelta grititos de alegría
-            Manía: se destapa a patadas
+            puños diminutos siempre cerrados, un mantón atado al pecho de un pariente, un currusco para las encías; suelta grititos de alegría; se destapa a patadas
     - Farravel (mercantil)
         Ardeva Farravel, 52: cabeza de familia
         Korvan Farravel, 55: esposo
-            Aspecto: una calva reluciente como un cazo, las mangas remangadas hasta el codo, la yema de un dedo que falta
-            Voz: tiene una voz rasposa y paciente: «Tienes cara de necesitar un plato caliente.»
-            Manía: alisa un paño arrugado
+            una calva reluciente como un cazo, un cinto del que cuelgan bolsitas, la yema de un dedo que falta; tiene una voz rasposa y paciente; tararea siempre las mismas tres notas
 
 FACCIONES
 ------------------------------------------------------------------------------------------

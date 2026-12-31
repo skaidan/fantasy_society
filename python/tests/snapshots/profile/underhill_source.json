@@ -484,12 +484,12 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a sharp nose and a pointed chin, a fresh flower in the buttonhole, a small scar through one eyebrow",
-            "es": "nariz afilada y barbilla en punta, una flor fresca en el ojal, una pequeña cicatriz que parte una ceja"
+            "en": "a sharp nose and a pointed chin, a dark cloth bound round one wrist, a small scar through one eyebrow",
+            "es": "nariz afilada y barbilla en punta, un paño oscuro atado a una muñeca, una pequeña cicatriz que parte una ceja"
           },
           "voice": {
-            "en": "has a dry, papery voice: “My mother would have known.”",
-            "es": "tiene una voz seca, como de papel: «Mi madre lo habría sabido.»"
+            "en": "has a dry, papery voice: “Say that again, slower.”",
+            "es": "tiene una voz seca, como de papel: «A ver, repítelo más despacio.»"
           },
           "habit": {
             "en": "spits tidily to one side before a promise",
@@ -528,8 +528,8 @@
             "es": "entradas muy marcadas, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca"
           },
           "voice": {
-            "en": "speaks to adults as if to children: “Come back tomorrow.”",
-            "es": "habla a los mayores como a niños: «Vuelve mañana.»"
+            "en": "speaks to adults as if to children: “I never forget a face.”",
+            "es": "habla a los mayores como a niños: «A mí no se me olvida una cara.»"
           },
           "habit": {
             "en": "leans on whatever will hold",
@@ -568,8 +568,8 @@
             "es": "pelo cobrizo que atrapa la luz, un corbatín a rayas, una quemadura brillante en el dorso de una mano"
           },
           "voice": {
-            "en": "talks fast and cheerful like a market seller: “Don't quote me on it.”",
-            "es": "parlotea alegre y deprisa como en un puesto de mercado: «Que no salga de aquí.»"
+            "en": "talks fast and cheerful like a market seller: “Strangers always ask that.”",
+            "es": "parlotea alegre y deprisa como en un puesto de mercado: «Los forasteros siempre preguntan lo mismo.»"
           },
           "habit": {
             "en": "closes the shutters while chatting",
@@ -724,8 +724,8 @@
         "place": 1,
         "glance": {
           "look": {
-            "en": "a bald crown shining like a kettle, a long vest with wooden toggles, perfectly clean, trimmed nails",
-            "es": "una calva reluciente como un cazo, un chaleco largo con botones de madera, uñas limpísimas y bien cortadas"
+            "en": "a bald crown shining like a kettle, a shirt the colour of old cream, perfectly clean, trimmed nails",
+            "es": "una calva reluciente como un cazo, una camisa color de nata vieja, uñas limpísimas y bien cortadas"
           },
           "voice": {
             "en": "drops the voice to share the smallest thing",
@@ -764,8 +764,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "one eyebrow forever raised, a broad-brimmed hat pushed back, one eye greener than the other",
-            "es": "una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, un ojo más verde que el otro"
+            "en": "one eyebrow forever raised, rings on most fingers, one eye greener than the other",
+            "es": "una ceja siempre levantada, anillos en casi todos los dedos, un ojo más verde que el otro"
           },
           "voice": {
             "en": "sighs before every answer: “The tide waits for nobody.”",
@@ -884,8 +884,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a rolling, wide-legged walk, a russet tunic with a neat hem, a mole beside the nose",
-            "es": "andares de piernas abiertas y balanceo, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz"
+            "en": "a rolling, wide-legged walk, trousers tied below the knee with cord, a mole beside the nose",
+            "es": "andares de piernas abiertas y balanceo, calzas atadas bajo la rodilla con cordel, un lunar junto a la nariz"
           },
           "voice": {
             "en": "ends half their questions with a laugh",
@@ -968,12 +968,12 @@
             "person": "visella-cergate",
             "glance": {
               "look": {
-                "en": "a sharp nose and a pointed chin, a fresh flower in the buttonhole, a small scar through one eyebrow",
-                "es": "nariz afilada y barbilla en punta, una flor fresca en el ojal, una pequeña cicatriz que parte una ceja"
+                "en": "a sharp nose and a pointed chin, a dark cloth bound round one wrist, a small scar through one eyebrow",
+                "es": "nariz afilada y barbilla en punta, un paño oscuro atado a una muñeca, una pequeña cicatriz que parte una ceja"
               },
               "voice": {
-                "en": "has a dry, papery voice: “My mother would have known.”",
-                "es": "tiene una voz seca, como de papel: «Mi madre lo habría sabido.»"
+                "en": "has a dry, papery voice: “Say that again, slower.”",
+                "es": "tiene una voz seca, como de papel: «A ver, repítelo más despacio.»"
               },
               "habit": {
                 "en": "spits tidily to one side before a promise",
@@ -1006,8 +1006,8 @@
                 "es": "entradas muy marcadas, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca"
               },
               "voice": {
-                "en": "speaks to adults as if to children: “Come back tomorrow.”",
-                "es": "habla a los mayores como a niños: «Vuelve mañana.»"
+                "en": "speaks to adults as if to children: “I never forget a face.”",
+                "es": "habla a los mayores como a niños: «A mí no se me olvida una cara.»"
               },
               "habit": {
                 "en": "leans on whatever will hold",
@@ -1027,8 +1027,8 @@
                 "es": "pelo cobrizo que atrapa la luz, un corbatín a rayas, una quemadura brillante en el dorso de una mano"
               },
               "voice": {
-                "en": "talks fast and cheerful like a market seller: “Don't quote me on it.”",
-                "es": "parlotea alegre y deprisa como en un puesto de mercado: «Que no salga de aquí.»"
+                "en": "talks fast and cheerful like a market seller: “Strangers always ask that.”",
+                "es": "parlotea alegre y deprisa como en un puesto de mercado: «Los forasteros siempre preguntan lo mismo.»"
               },
               "habit": {
                 "en": "closes the shutters while chatting",
@@ -1078,16 +1078,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a thick braid over one shoulder, a patched brown cloak, a lucky stone on a string",
-                "es": "una trenza gruesa sobre un hombro, una capa parda remendada, una piedra de la suerte en un cordel"
+                "en": "a thick braid over one shoulder, sleeves rolled to the elbow, a lucky stone on a string",
+                "es": "una trenza gruesa sobre un hombro, las mangas remangadas hasta el codo, una piedra de la suerte en un cordel"
               },
               "voice": {
                 "en": "asks twice to be sure of the answer",
                 "es": "pregunta dos veces para asegurarse de la respuesta"
               },
               "habit": {
-                "en": "cracks each knuckle in turn",
-                "es": "se cruje los nudillos uno a uno"
+                "en": "splices rope ends without looking",
+                "es": "empalma cabos sin mirar"
               }
             }
           }
@@ -1133,16 +1133,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "lips pressed thin with concentration, sleeves rolled to the elbow, a wine-coloured birthmark on the neck",
-                "es": "labios apretados de concentración, las mangas remangadas hasta el codo, un antojo de color vino en el cuello"
+                "en": "lips pressed thin with concentration, a belt hung with small pouches, a wine-coloured birthmark on the neck",
+                "es": "labios apretados de concentración, un cinto del que cuelgan bolsitas, un antojo de color vino en el cuello"
               },
               "voice": {
-                "en": "has a nasal, carrying tone: “Say that again, slower.”",
-                "es": "tiene un tono gangoso que llega lejos: «Repite eso, más despacio.»"
+                "en": "has a nasal, carrying tone",
+                "es": "tiene un tono gangoso que llega lejos"
               },
               "habit": {
-                "en": "winks to close a point",
-                "es": "guiña un ojo para rematar"
+                "en": "writes everything down",
+                "es": "lo apunta todo"
               }
             }
           }
@@ -1167,8 +1167,8 @@
             "person": "isolf-drerin",
             "glance": {
               "look": {
-                "en": "a bald crown shining like a kettle, a long vest with wooden toggles, perfectly clean, trimmed nails",
-                "es": "una calva reluciente como un cazo, un chaleco largo con botones de madera, uñas limpísimas y bien cortadas"
+                "en": "a bald crown shining like a kettle, a shirt the colour of old cream, perfectly clean, trimmed nails",
+                "es": "una calva reluciente como un cazo, una camisa color de nata vieja, uñas limpísimas y bien cortadas"
               },
               "voice": {
                 "en": "drops the voice to share the smallest thing",
@@ -1188,16 +1188,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "long in the arms and legs, a rope belt knotted three times, a nose that was broken once",
-                "es": "brazos y piernas largos, un cinturón de cuerda con tres nudos, una nariz partida tiempo atrás"
+                "en": "long in the arms and legs, a tightly laced bodice over plain linen, a nose that was broken once",
+                "es": "brazos y piernas largos, un corpiño muy ceñido sobre lino sencillo, una nariz partida tiempo atrás"
               },
               "voice": {
-                "en": "says “well, now” before every thought: “Nothing happens here, you know.”",
-                "es": "antepone un «bueno, a ver» a cada idea: «Aquí nunca pasa nada, ya sabes.»"
+                "en": "says “well, now” before every thought",
+                "es": "antepone un «bueno, a ver» a cada idea"
               },
               "habit": {
-                "en": "checks their reflection in any polished thing",
-                "es": "se mira en cualquier cosa que brille"
+                "en": "straightens whatever is crooked nearby",
+                "es": "endereza todo lo que esté torcido"
               }
             }
           }
@@ -1222,8 +1222,8 @@
             "person": "caldra-indrovel",
             "glance": {
               "look": {
-                "en": "one eyebrow forever raised, a broad-brimmed hat pushed back, one eye greener than the other",
-                "es": "una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, un ojo más verde que el otro"
+                "en": "one eyebrow forever raised, rings on most fingers, one eye greener than the other",
+                "es": "una ceja siempre levantada, anillos en casi todos los dedos, un ojo más verde que el otro"
               },
               "voice": {
                 "en": "sighs before every answer: “The tide waits for nobody.”",
@@ -1243,16 +1243,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "many small braids ending in beads, a felt cap twisted out of shape, a heel of bread wrapped in a cloth",
-                "es": "muchas trencitas rematadas con cuentas, un gorro de fieltro deformado, un mendrugo envuelto en un paño"
+                "en": "hair wound up and pinned with a wooden stick, a fresh flower in the buttonhole, a small knife for whittling",
+                "es": "un moño sujeto con un palillo de madera, una flor fresca en el ojal, una navajita de tallar"
               },
               "voice": {
                 "en": "shouts as if into a gale",
                 "es": "grita como contra el vendaval"
               },
               "habit": {
-                "en": "shades their eyes even indoors",
-                "es": "se hace visera con la mano hasta bajo techo"
+                "en": "remembers birthdays aloud",
+                "es": "recuerda cumpleaños en voz alta"
               }
             }
           }
@@ -1298,16 +1298,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "short and square-shouldered, a tightly laced bodice over plain linen, bitten nails",
-                "es": "estatura baja y hombros cuadrados, un corpiño muy ceñido sobre lino sencillo, las uñas mordidas"
+                "en": "short and square-shouldered, a felt cap twisted out of shape, bitten nails",
+                "es": "estatura baja y hombros cuadrados, un gorro de fieltro deformado, las uñas mordidas"
               },
               "voice": {
                 "en": "has a high, bright voice",
                 "es": "tiene una voz aguda y clara"
               },
               "habit": {
-                "en": "corrects other people's grammar",
-                "es": "corrige la gramática ajena"
+                "en": "rolls a pebble between finger and thumb",
+                "es": "hace rodar una china entre los dedos"
               }
             }
           }
@@ -1353,16 +1353,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "the slow, sure walk of someone on their feet all day, trousers tied below the knee with cord, chapped, reddened knuckles",
-                "es": "andares lentos y seguros de quien pasa el día en pie, calzas atadas bajo la rodilla con cordel, nudillos agrietados y rojos"
+                "en": "the slow, sure walk of someone on their feet all day, clogs that announce every step, chapped, reddened knuckles",
+                "es": "andares lentos y seguros de quien pasa el día en pie, unos zuecos que anuncian cada paso, nudillos agrietados y rojos"
               },
               "voice": {
-                "en": "booms as if across a field: “You did not hear it from me.”",
-                "es": "retumba como si llamara desde la otra punta de un campo: «Esto no sale de mi boca.»"
+                "en": "booms as if across a field",
+                "es": "retumba como si llamara desde la otra punta de un campo"
               },
               "habit": {
-                "en": "smells of mint from chewing it all day",
-                "es": "mastica menta todo el día"
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
               }
             }
           },
@@ -1378,12 +1378,12 @@
                 "es": "un rostro alargado y pensativo, ropa limpia y zurcida con mucho cuidado, una pipa de barro que casi nunca enciende"
               },
               "voice": {
-                "en": "talks in the thick slang of the back lanes: “Well, that depends.”",
-                "es": "habla la jerga cerrada de las callejas: «Pues eso depende.»"
+                "en": "talks in the thick slang of the back lanes",
+                "es": "habla la jerga cerrada de las callejas"
               },
               "habit": {
-                "en": "blows on their hands",
-                "es": "se sopla las manos"
+                "en": "bites the lower lip before disagreeing",
+                "es": "se muerde el labio antes de disentir"
               }
             }
           },
@@ -1403,8 +1403,8 @@
                 "es": "se ríe por la nariz"
               },
               "habit": {
-                "en": "scratches a dog that may not be theirs",
-                "es": "rasca a un perro que quizá no sea suyo"
+                "en": "lines up the salt, the knife and the cup",
+                "es": "coloca en fila la sal, el cuchillo y el vaso"
               }
             }
           }
@@ -1429,8 +1429,8 @@
             "person": "tolvard-zilvard",
             "glance": {
               "look": {
-                "en": "a rolling, wide-legged walk, a russet tunic with a neat hem, a mole beside the nose",
-                "es": "andares de piernas abiertas y balanceo, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz"
+                "en": "a rolling, wide-legged walk, trousers tied below the knee with cord, a mole beside the nose",
+                "es": "andares de piernas abiertas y balanceo, calzas atadas bajo la rodilla con cordel, un lunar junto a la nariz"
               },
               "voice": {
                 "en": "ends half their questions with a laugh",
@@ -1450,16 +1450,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "small and bent, but spry, a fine embroidered collar, knuckles swollen with age",
-                "es": "cuerpo menudo y encorvado, aunque ágil, un cuello bordado muy fino, nudillos hinchados por los años"
+                "en": "small and bent, but spry, soft shoes that have never seen mud, knuckles swollen with age",
+                "es": "cuerpo menudo y encorvado, aunque ágil, calzado blando que nunca ha pisado barro, nudillos hinchados por los años"
               },
               "voice": {
-                "en": "speaks loudly, being hard of hearing: “Who sent you?”",
-                "es": "habla a gritos, por lo mal que oye: «¿Quién te manda?»"
+                "en": "speaks loudly, being hard of hearing",
+                "es": "habla a gritos, por lo mal que oye"
               },
               "habit": {
-                "en": "offers food before answering",
-                "es": "ofrece algo de comer antes de contestar"
+                "en": "buttons and unbuttons a cuff",
+                "es": "se abrocha y desabrocha un puño"
               }
             }
           }

@@ -85,6 +85,7 @@ def _tidy_glances(data: dict[str, Any], players: bool) -> None:
             del person["glance"]
         elif id(glance) not in done:
             done.add(id(glance))
+            glance.pop("tone")
             plain = glance.pop("plain")
             if players and (plain["en"] or plain["es"]):
                 glance["habit"] = plain

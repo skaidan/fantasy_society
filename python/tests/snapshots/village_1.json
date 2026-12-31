@@ -142,16 +142,16 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a web of deep wrinkles, a green scarf worn in all weathers, knuckles swollen with age",
-            "es": "una red de arrugas hondas, un pañuelo verde que no se quita con ningún tiempo, nudillos hinchados por los años"
+            "en": "a web of deep wrinkles, a velvet coat with silver clasps, perfectly clean, trimmed nails",
+            "es": "una red de arrugas hondas, una casaca de terciopelo con broches de plata, uñas limpísimas y bien cortadas"
           },
           "voice": {
-            "en": "has a dry, papery voice: “That will cost you.”",
-            "es": "tiene una voz seca, como de papel: «Eso te va a costar.»"
+            "en": "speaks in a warm, unhurried murmur: “My mother would have known.”",
+            "es": "murmura con calidez y sin prisa: «Eso lo habría sabido mi madre.»"
           },
           "habit": {
-            "en": "asks the time and ignores the answer",
-            "es": "pregunta la hora y no escucha la respuesta"
+            "en": "cups an ear toward the speaker",
+            "es": "arrima la mano a la oreja"
           }
         }
       },
@@ -182,8 +182,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a headcloth wound against the sun, a rope belt knotted three times, an old blade scar along the forearm",
-            "es": "un paño enrollado contra el sol, un cinturón de cuerda con tres nudos, un viejo tajo cicatrizado en el antebrazo"
+            "en": "a headcloth wound against the sun, a long vest with wooden toggles, an old blade scar along the forearm",
+            "es": "un paño enrollado contra el sol, un chaleco largo con botones de madera, un viejo tajo cicatrizado en el antebrazo"
           },
           "voice": {
             "en": "calls everyone friend: “Move along, nothing to see.”",
@@ -331,16 +331,16 @@
             "person": "felisenne-jedmond",
             "glance": {
               "look": {
-                "en": "a web of deep wrinkles, a green scarf worn in all weathers, knuckles swollen with age",
-                "es": "una red de arrugas hondas, un pañuelo verde que no se quita con ningún tiempo, nudillos hinchados por los años"
+                "en": "a web of deep wrinkles, a velvet coat with silver clasps, perfectly clean, trimmed nails",
+                "es": "una red de arrugas hondas, una casaca de terciopelo con broches de plata, uñas limpísimas y bien cortadas"
               },
               "voice": {
-                "en": "has a dry, papery voice: “That will cost you.”",
-                "es": "tiene una voz seca, como de papel: «Eso te va a costar.»"
+                "en": "speaks in a warm, unhurried murmur: “My mother would have known.”",
+                "es": "murmura con calidez y sin prisa: «Eso lo habría sabido mi madre.»"
               },
               "habit": {
-                "en": "asks the time and ignores the answer",
-                "es": "pregunta la hora y no escucha la respuesta"
+                "en": "cups an ear toward the speaker",
+                "es": "arrima la mano a la oreja"
               }
             }
           },
@@ -352,16 +352,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "two days of stubble, sturdy boots caked with mud, a bulging canvas satchel",
-                "es": "barba de dos días, botas recias con costras de barro, un morral de lona a reventar"
+                "en": "two days of stubble, a green scarf worn in all weathers, a bulging canvas satchel",
+                "es": "barba de dos días, un pañuelo verde que no se quita con ningún tiempo, un morral de lona a reventar"
               },
               "voice": {
-                "en": "clicks the tongue when disagreeing: “Three coppers says you're wrong.”",
-                "es": "chasquea la lengua cuando no está de acuerdo: «Te apuesto tres cobres a que no.»"
+                "en": "clicks the tongue when disagreeing",
+                "es": "chasquea la lengua cuando no está de acuerdo"
               },
               "habit": {
-                "en": "scrapes mud off a boot with a stick",
-                "es": "se quita el barro de la bota con un palo"
+                "en": "smooths a creased cloth flat",
+                "es": "alisa un paño arrugado"
               }
             }
           },
@@ -377,12 +377,12 @@
                 "es": "pelo cobrizo que atrapa la luz, un cinto del que cuelgan bolsitas, un ojo más verde que el otro"
               },
               "voice": {
-                "en": "trails off and starts again: “One thing at a time.”",
-                "es": "deja la frase a medias y vuelve a empezar: «Cada cosa a su tiempo.»"
+                "en": "trails off and starts again",
+                "es": "deja la frase a medias y vuelve a empezar"
               },
               "habit": {
-                "en": "remembers birthdays aloud",
-                "es": "recuerda cumpleaños en voz alta"
+                "en": "bites the lower lip before disagreeing",
+                "es": "se muerde el labio antes de disentir"
               }
             }
           }
@@ -407,8 +407,8 @@
             "person": "fenna-selbrek",
             "glance": {
               "look": {
-                "en": "a headcloth wound against the sun, a rope belt knotted three times, an old blade scar along the forearm",
-                "es": "un paño enrollado contra el sol, un cinturón de cuerda con tres nudos, un viejo tajo cicatrizado en el antebrazo"
+                "en": "a headcloth wound against the sun, a long vest with wooden toggles, an old blade scar along the forearm",
+                "es": "un paño enrollado contra el sol, un chaleco largo con botones de madera, un viejo tajo cicatrizado en el antebrazo"
               },
               "voice": {
                 "en": "calls everyone friend: “Move along, nothing to see.”",
@@ -436,8 +436,8 @@
                 "es": "habla como quien da órdenes"
               },
               "habit": {
-                "en": "shells beans while listening",
-                "es": "desgrana judías mientras escucha"
+                "en": "pats every pocket, looking for something",
+                "es": "se palpa todos los bolsillos buscando algo"
               }
             }
           },
@@ -512,8 +512,8 @@
                 "es": "habla en un tono llano, sin subir ni bajar"
               },
               "habit": {
-                "en": "points with the chin, never a finger",
-                "es": "señala con la barbilla, nunca con el dedo"
+                "en": "smells of mint from chewing it all day",
+                "es": "mastica menta todo el día"
               }
             }
           }
@@ -567,8 +567,8 @@
                 "es": "habla con compás, como en una canción de faena"
               },
               "habit": {
-                "en": "counts coins while talking",
-                "es": "cuenta monedas mientras habla"
+                "en": "scrapes mud off a boot with a stick",
+                "es": "se quita el barro de la bota con un palo"
               }
             }
           },
@@ -580,16 +580,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "hair tied up in a faded rag, a coat that was clearly someone else's, bitten nails",
-                "es": "pelo recogido en un trapo desteñido, un gabán que a las claras fue de otra persona, las uñas mordidas"
+                "en": "hair tied up in a faded rag, clogs that announce every step, bitten nails",
+                "es": "pelo recogido en un trapo desteñido, unos zuecos que anuncian cada paso, las uñas mordidas"
               },
               "voice": {
                 "en": "rushes and runs out of breath",
                 "es": "se embala y se queda sin aliento"
               },
               "habit": {
-                "en": "saves string ends and bent nails",
-                "es": "guarda cabos de cuerda y clavos torcidos"
+                "en": "fans themselves with anything flat",
+                "es": "se abanica con cualquier cosa plana"
               }
             }
           },
@@ -656,16 +656,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "broad hands and a steady stance, a short cape fastened with a bone pin, a woven palm fan",
-                "es": "manos anchas y pies bien plantados, una capita prendida con un alfiler de hueso, un soplillo de palma"
+                "en": "broad hands and a steady stance, elbow patches in a different colour, a woven palm fan",
+                "es": "manos anchas y pies bien plantados, coderas de otro color, un soplillo de palma"
               },
               "voice": {
                 "en": "speaks to adults as if to children",
                 "es": "habla a los mayores como a niños"
               },
               "habit": {
-                "en": "corrects other people's grammar",
-                "es": "corrige la gramática ajena"
+                "en": "scratches a dog that may not be theirs",
+                "es": "rasca a un perro que quizá no sea suyo"
               }
             }
           }

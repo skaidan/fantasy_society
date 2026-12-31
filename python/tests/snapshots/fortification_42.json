@@ -177,8 +177,8 @@
             "es": "pelo pajizo que cae sobre los ojos, una faja tejida con los colores de la familia, una piedra de la suerte en un cordel"
           },
           "voice": {
-            "en": "clicks the tongue when disagreeing: “That will cost you.”",
-            "es": "chasquea la lengua cuando no está de acuerdo: «Eso te va a costar.»"
+            "en": "clicks the tongue when disagreeing: “My mother would have known.”",
+            "es": "chasquea la lengua cuando no está de acuerdo: «Eso lo habría sabido mi madre.»"
           },
           "habit": {
             "en": "closes the shutters while chatting",
@@ -217,8 +217,8 @@
             "es": "pómulos altos y mirada firme, un blusón gris de bolsillos hondos, una carta doblada y gastada de tanto manoseo"
           },
           "voice": {
-            "en": "speaks in a rhythm, like a work song: “Wipe your feet, please.”",
-            "es": "habla con compás, como en una canción de faena: «Límpiate los pies, por favor.»"
+            "en": "speaks in a rhythm, like a work song: “Don't quote me on it.”",
+            "es": "habla con compás, como en una canción de faena: «Que no salga de aquí.»"
           },
           "habit": {
             "en": "wrings a cap between both hands",
@@ -257,8 +257,8 @@
             "es": "complexión enjuta y nervuda, una sobreveste con el blasón medio borrado, un ojo más verde que el otro"
           },
           "voice": {
-            "en": "asks twice to be sure of the answer: “Are you hungry?”",
-            "es": "pregunta dos veces para asegurarse de la respuesta: «¿Vienes con hambre?»"
+            "en": "asks twice to be sure of the answer: “Come on, out with it.”",
+            "es": "pregunta dos veces para asegurarse de la respuesta: «Venga, suéltalo ya.»"
           },
           "habit": {
             "en": "arranges small objects in a row",
@@ -378,7 +378,7 @@
           },
           "voice": {
             "en": "swallows the ends of words: “Peace on your road.”",
-            "es": "se come el final de las palabras: «Paz en tu camino.»"
+            "es": "se come el final de las palabras: «Ve en paz.»"
           },
           "habit": {
             "en": "repeats the question to gain time",
@@ -471,8 +471,8 @@
                 "es": "apenas levanta la voz por encima de un susurro"
               },
               "habit": {
-                "en": "counts coins while talking",
-                "es": "cuenta monedas mientras habla"
+                "en": "lines up the salt, the knife and the cup",
+                "es": "coloca en fila la sal, el cuchillo y el vaso"
               }
             }
           },
@@ -492,8 +492,8 @@
                 "es": "le quita importancia a todo"
               },
               "habit": {
-                "en": "sweeps the same patch of floor again",
-                "es": "vuelve a barrer el mismo trozo de suelo"
+                "en": "sucks on a dried fruit stone",
+                "es": "chupa un hueso de fruta seca"
               }
             }
           },
@@ -505,16 +505,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a snub nose full of freckles, a bright knitted waistcoat, a jar with something alive in it",
-                "es": "una nariz chata llena de pecas, un chaleco de punto de colores, un tarro con algo vivo dentro"
+                "en": "a snub nose full of freckles, a bright knitted waistcoat, a wooden whistle",
+                "es": "una nariz chata llena de pecas, un chaleco de punto de colores, un pito de madera"
               },
               "voice": {
                 "en": "hides and talks from behind a leg",
                 "es": "habla escondido tras las piernas de alguien"
               },
               "habit": {
-                "en": "spins until dizzy",
-                "es": "da vueltas hasta marearse"
+                "en": "draws on any dusty surface",
+                "es": "dibuja en cualquier superficie con polvo"
               }
             }
           },
@@ -564,8 +564,8 @@
                 "es": "pelo pajizo que cae sobre los ojos, una faja tejida con los colores de la familia, una piedra de la suerte en un cordel"
               },
               "voice": {
-                "en": "clicks the tongue when disagreeing: “That will cost you.”",
-                "es": "chasquea la lengua cuando no está de acuerdo: «Eso te va a costar.»"
+                "en": "clicks the tongue when disagreeing: “My mother would have known.”",
+                "es": "chasquea la lengua cuando no está de acuerdo: «Eso lo habría sabido mi madre.»"
               },
               "habit": {
                 "en": "closes the shutters while chatting",
@@ -585,8 +585,8 @@
                 "es": "pómulos altos y mirada firme, un blusón gris de bolsillos hondos, una carta doblada y gastada de tanto manoseo"
               },
               "voice": {
-                "en": "speaks in a rhythm, like a work song: “Wipe your feet, please.”",
-                "es": "habla con compás, como en una canción de faena: «Límpiate los pies, por favor.»"
+                "en": "speaks in a rhythm, like a work song: “Don't quote me on it.”",
+                "es": "habla con compás, como en una canción de faena: «Que no salga de aquí.»"
               },
               "habit": {
                 "en": "wrings a cap between both hands",
@@ -610,8 +610,8 @@
                 "es": "tiene una voz grave que sorprende"
               },
               "habit": {
-                "en": "mends something small while chatting",
-                "es": "remienda alguna cosilla mientras charla"
+                "en": "never sits, even when asked",
+                "es": "no se sienta ni aunque se lo pidan"
               }
             }
           },
@@ -631,8 +631,8 @@
                 "es": "baja la voz para contar cualquier nimiedad"
               },
               "habit": {
-                "en": "ties and unties a bit of string",
-                "es": "hace y deshace nudos en un cordel"
+                "en": "knocks on wood at any bad word",
+                "es": "toca madera a la primera mala palabra"
               }
             }
           }
@@ -661,8 +661,8 @@
                 "es": "complexión enjuta y nervuda, una sobreveste con el blasón medio borrado, un ojo más verde que el otro"
               },
               "voice": {
-                "en": "asks twice to be sure of the answer: “Are you hungry?”",
-                "es": "pregunta dos veces para asegurarse de la respuesta: «¿Vienes con hambre?»"
+                "en": "asks twice to be sure of the answer: “Come on, out with it.”",
+                "es": "pregunta dos veces para asegurarse de la respuesta: «Venga, suéltalo ya.»"
               },
               "habit": {
                 "en": "arranges small objects in a row",
@@ -707,8 +707,8 @@
                 "es": "habla al suelo más que a quien escucha"
               },
               "habit": {
-                "en": "squints at the sky to judge the weather",
-                "es": "escruta el cielo para adivinar el tiempo"
+                "en": "shades their eyes even indoors",
+                "es": "se hace visera con la mano hasta bajo techo"
               }
             }
           },
@@ -724,12 +724,12 @@
                 "es": "pelo castaño mal cortado por mano propia, un gorro de fieltro deformado, una nariz partida tiempo atrás"
               },
               "voice": {
-                "en": "talks in short, clipped bursts: “Keep your voice down.”",
-                "es": "habla a golpes, con frases cortadas: «Baja la voz.»"
+                "en": "talks in short, clipped bursts",
+                "es": "habla a golpes, con frases cortadas"
               },
               "habit": {
-                "en": "rocks from heel to toe",
-                "es": "se balancea de talón a punta"
+                "en": "ties and unties a bit of string",
+                "es": "hace y deshace nudos en un cordel"
               }
             }
           },
@@ -804,8 +804,8 @@
                 "es": "masculla apartes para nadie"
               },
               "habit": {
-                "en": "sucks on a dried fruit stone",
-                "es": "chupa un hueso de fruta seca"
+                "en": "pulls up a stool for every visitor",
+                "es": "acerca un taburete a cada visita"
               }
             }
           }
@@ -835,7 +835,7 @@
               },
               "voice": {
                 "en": "swallows the ends of words: “Peace on your road.”",
-                "es": "se come el final de las palabras: «Paz en tu camino.»"
+                "es": "se come el final de las palabras: «Ve en paz.»"
               },
               "habit": {
                 "en": "repeats the question to gain time",
@@ -855,12 +855,12 @@
                 "es": "una trenza gruesa sobre un hombro, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino"
               },
               "voice": {
-                "en": "has a dry, papery voice: “I was just about to close.”",
-                "es": "tiene una voz seca, como de papel: «Justo iba a cerrar.»"
+                "en": "has a dry, papery voice",
+                "es": "tiene una voz seca, como de papel"
               },
               "habit": {
-                "en": "twists a strand of hair",
-                "es": "enrosca un mechón de pelo"
+                "en": "buttons and unbuttons a cuff",
+                "es": "se abrocha y desabrocha un puño"
               }
             }
           },
@@ -876,12 +876,12 @@
                 "es": "pelo lacio atado atrás con un cordel, un sombrero de ala ancha echado hacia atrás, la yema de un dedo que falta"
               },
               "voice": {
-                "en": "pauses long before answering: “Spare a coin and I'll spare the story.”",
-                "es": "calla un buen rato antes de contestar: «Dame una moneda y te ahorro el cuento.»"
+                "en": "pauses long before answering",
+                "es": "calla un buen rato antes de contestar"
               },
               "habit": {
-                "en": "kicks a stone while talking",
-                "es": "da patadas a una piedra mientras habla"
+                "en": "rubs the back of the neck",
+                "es": "se frota la nuca"
               }
             }
           }
@@ -931,12 +931,12 @@
                 "es": "hombros estrechos y paso ligero, una capa parda remendada, un antojo de color vino en el cuello"
               },
               "voice": {
-                "en": "says “well, now” before every thought: “Nothing happens here, you know.”",
-                "es": "antepone un «bueno, a ver» a cada idea: «Aquí nunca pasa nada, ya sabes.»"
+                "en": "says “well, now” before every thought",
+                "es": "antepone un «bueno, a ver» a cada idea"
               },
               "habit": {
-                "en": "shades their eyes even indoors",
-                "es": "se hace visera con la mano hasta bajo techo"
+                "en": "stirs a pot that does not need it",
+                "es": "remueve un guiso que no lo necesita"
               }
             }
           },
@@ -956,8 +956,8 @@
                 "es": "suena ronco, como tras una noche larga"
               },
               "habit": {
-                "en": "rubs the back of the neck",
-                "es": "se frota la nuca"
+                "en": "scribbles sums on the nearest wall",
+                "es": "garabatea cuentas en la pared más cercana"
               }
             }
           },
@@ -977,8 +977,8 @@
                 "es": "solo habla cuando los demás han terminado"
               },
               "habit": {
-                "en": "pulls up a stool for every visitor",
-                "es": "acerca un taburete a cada visita"
+                "en": "asks the time and ignores the answer",
+                "es": "pregunta la hora y no escucha la respuesta"
               }
             }
           }

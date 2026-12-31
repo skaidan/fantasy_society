@@ -107,9 +107,9 @@ tags: [settlement, fortification]
 
 - Lenvira Ferrovik, comandante independiente (mujer, 45 años): gobierna
   - gesticula con una pipa apagada que nadie ha visto fumar; quiere perder el peso de una costumbre pesada
-  - Aspecto: melena suelta sujeta con dos peinetas, una sobreveste con el blasón medio borrado, las uñas mordidas
-  - Voz: interrumpe y luego pide perdón
-  - Manía: pela una manzana en una sola tira
+  - Aspecto: pelo untado en aceite y peinado a la moda, una sobreveste con el blasón medio borrado, un ojo más verde que el otro
+  - Voz: habla como quien da órdenes
+  - Manía: hace y deshace nudos en un cordel
 - Dervon Drerin, oficial de puertas (hombre, 26 años): oficial a las órdenes del mando
   - saluda a todos con un mote que se ha inventado y que nunca explica; quiere rechazar un soborno y que se sepa
   - Aspecto: el pelo rapado casi al cero, un peto abollado y bien engrasado, una porra pulida por el uso
@@ -123,8 +123,8 @@ tags: [settlement, fortification]
 - Sarnela Drerin, arnesera (mujer, 46 años): lleva un lugar
   - El Cepillo Paciente
   - asegura no haber perdido nunca a un cliente, solo haberlo extraviado; quiere vaciar los estantes de todo lo comprado con prisas
-  - Aspecto: pelo castaño mal cortado por mano propia, un delantal con las herramientas en fila, la yema de un dedo que falta
-  - Voz: deja la frase a medias y vuelve a empezar: «Siéntate, siéntate. Puede esperar.»
+  - Aspecto: sienes color hierro, un delantal con las herramientas en fila, la yema de un dedo que falta
+  - Voz: deja la frase a medias y vuelve a empezar: «Siéntate, siéntate, que no corre prisa.»
   - Manía: separa semillas por colores
 - Hobrin Jovander, guardián del santuario (hombre, 45 años): lleva un lugar
   - El Santuario de la Lluvia Fiel
@@ -139,7 +139,7 @@ tags: [settlement, fortification]
   - Manía: dobla un papelito en cuadros cada vez más pequeños
 - Dukira Grenkell, maestra artesana (mujer, 56 años): líder informal
   - pone los ojos en blanco ante cosas que a los demás ni les llaman la atención; quiere cerrar un trato con un apretón de manos que nunca se rompa
-  - Aspecto: sienes color hierro, un blusón gris de bolsillos hondos, un lunar junto a la nariz
+  - Aspecto: melena suelta sujeta con dos peinetas, un blusón gris de bolsillos hondos, un lunar junto a la nariz
   - Voz: contesta a una pregunta con otra
   - Manía: remueve un guiso que no lo necesita
 - Yavrek Unvarel, pintor (hombre, 50 años): líder informal
@@ -153,42 +153,30 @@ tags: [settlement, fortification]
 - Ferrovik (artesana)
   - Lenvira Ferrovik, 45: cabeza de familia
   - Carine Ferrovik, 6: hija
-    - Aspecto: ojos enormes y curiosos, mangas que le tapan las manos, una peonza
-    - Voz: habla sin respirar
-    - Manía: se columpia en las puertas
+    - ojos enormes y curiosos, mangas que le tapan las manos, una peonza; habla sin respirar; se columpia en las puertas
 - Drerin (corriente)
   - Dervon Drerin, 26: cabeza de familia
   - Sarnela Drerin, 46: madre
 - Verdolan (corriente)
   - Ibarr Verdolan, 40: cabeza de familia
   - Leona Verdolan, 22: hija
-    - Aspecto: ojos gris pálido que apenas parpadean, un cinturón de cuerda con tres nudos, un bastón de puño tallado
-    - Voz: nunca llama a nadie por su nombre
-    - Manía: rasca a un perro que quizá no sea suyo
+    - ojos gris pálido que apenas parpadean, un cinturón de cuerda con tres nudos, un bastón de puño tallado; nunca llama a nadie por su nombre; zapatea sin darse cuenta
 - Jovander (corriente)
   - Hobrin Jovander, 45: cabeza de familia
   - Uvera Jovander, 48: esposa
-    - Aspecto: pelo pajizo que cae sobre los ojos, unos zuecos que anuncian cada paso, un diente delantero mellado
-    - Voz: lo cuenta todo como un largo cuento
-    - Manía: tararea siempre las mismas tres notas
+    - pelo pajizo que cae sobre los ojos, unos zuecos que anuncian cada paso, un diente delantero mellado; lo cuenta todo como un largo cuento; mete los pulgares en el cinto
 - Firdun (corriente)
   - Calvor Firdun, 61: cabeza de familia
   - Hanela Firdun, 65: esposa
-    - Aspecto: nariz afilada y barbilla en punta, ropa limpia y zurcida con mucho cuidado, una navajita de tallar
-    - Voz: habla como quien da órdenes
-    - Manía: no se sienta ni aunque se lo pidan
+    - nariz afilada y barbilla en punta, ropa limpia y zurcida con mucho cuidado, una navajita de tallar; llama amigo a todo el mundo; dibuja mapas en las gotas derramadas
 - Grenkell (artesana)
   - Dukira Grenkell, 56: cabeza de familia
   - Pondrine Grenkell, 34: hija
-    - Aspecto: labios apretados de concentración, una camisa color de nata vieja, un mendrugo envuelto en un paño
-    - Voz: grita como contra el vendaval
-    - Manía: va girando el vaso un cuarto de vuelta cada vez
+    - labios apretados de concentración, una camisa color de nata vieja, un mendrugo envuelto en un paño; grita como contra el vendaval; no se sienta ni aunque se lo pidan
 - Unvarel (artesana)
   - Yavrek Unvarel, 50: cabeza de familia
   - Zandrine Unvarel, 30: hija
-    - Aspecto: pecas de la frente a la mandíbula, un corpiño muy ceñido sobre lino sencillo, una ramita verde tras la oreja
-    - Voz: tiene una voz rasposa y paciente
-    - Manía: se cruje los nudillos uno a uno
+    - pecas de la frente a la mandíbula, un corpiño muy ceñido sobre lino sencillo, una ramita verde tras la oreja; tiene una voz rasposa y paciente; remienda alguna cosilla mientras charla
 
 ## FACCIONES
 

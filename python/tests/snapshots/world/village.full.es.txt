@@ -84,7 +84,7 @@ GENTE
     - Tavric Corrimar, comandante de la ronda (hombre, 51 años): mantiene el orden
       corta una vara en cada cruce de caminos y nunca la usa; quiere atrapar al ladrón que ha burlado a tres patrullas
       Aspecto: una sonrisa torcida y fácil, una faja tejida con los colores de la familia, un viejo tajo cicatrizado en el antebrazo
-      Voz: habla con compás, como en una canción de faena: «Eso te va a costar.»
+      Voz: habla con compás, como en una canción de faena: «Eso lo habría sabido mi madre.»
       Manía: arranca una astilla de la mesa
     - Ontara Prugren, mayordoma (mujer, 71 años): dirige el culto
       sostiene la mirada un instante de más y luego sonríe como si nada; quiere encontrar el mejor sitio para el columpio y ser la primera en usarlo
@@ -95,7 +95,7 @@ GENTE
       El Cucharón Generoso
       guarda un taburete para el único cliente que siempre va de pie; quiere dar con el comprador de una cosa muy rara que lleva años en el estante
       Aspecto: pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado
-      Voz: se embala y se queda sin aliento: «Límpiate los pies, por favor.»
+      Voz: se embala y se queda sin aliento: «Que no salga de aquí.»
       Manía: echa papelitos al fuego
     - Cedrin Fantor, herrador (hombre, 39 años): lleva un lugar
       La Herradura Silenciosa
@@ -110,9 +110,7 @@ FAMILIAS
         Brandel Prugren, 69: cabeza de familia
         Ontara Prugren, 71: esposa
         Ilmara Prugren, 40: hija
-            Aspecto: el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, las uñas mordidas
-            Voz: interrumpe y luego pide perdón
-            Manía: ofrece algo de comer antes de contestar
+            el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, una fina línea blanca en la barbilla; interrumpe y luego pide perdón; trenza briznas de paja
     - Corrimar (artesana)
         Tavric Corrimar, 51: cabeza de familia
         cuidó de sus padres hasta el final y desde entonces conserva su casa
@@ -120,13 +118,9 @@ FAMILIAS
         Gundela Fantor, 34: cabeza de familia
         Cedrin Fantor, 39: esposo
         Enrel Fantor, 56: padre
-            Aspecto: sienes color hierro, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír
-            Voz: repite las últimas palabras de quien habla: «Tienes cara de necesitar un plato caliente.»
-            Manía: tiene siempre el cazo al fuego y rellena las tazas
+            sienes color hierro, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír; repite las últimas palabras de quien habla; corrige la gramática ajena
         Ermina Fantor, 13: hija
-            Aspecto: melena suelta sujeta con dos peinetas, un cinturón de cuerda con tres nudos, una navajita de tallar
-            Voz: jura por cosas pequeñas e inofensivas
-            Manía: se hace visera con la mano hasta bajo techo
+            melena suelta sujeta con dos peinetas, un cinturón de cuerda con tres nudos, una navajita de tallar; jura por cosas pequeñas e inofensivas; dibuja mapas en las gotas derramadas
 
 FIESTAS Y COSTUMBRES
 ------------------------------------------------------------------------------------------

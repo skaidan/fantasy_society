@@ -64,6 +64,7 @@ class Piece:
     avoid: tuple[str, ...]
     en: str
     es: str
+    takes: frozenset[str] = frozenset()  # what a piece of a look occupies
 
     def fits(self, tags: frozenset[str]) -> bool:
         return all(any(t in tags for t in group) for group in self.need) and not any(
@@ -80,8 +81,11 @@ def pieces(name: str) -> tuple[Piece, ...]:
         head = head.strip()
         en, es = body.split(" || ")
         tokens = [t.strip() for t in head.split(",") if t.strip()]
+        takes = frozenset(t[1:] for t in tokens if t.startswith("@"))
+        tokens = [t for t in tokens if not t.startswith("@")]
         need = tuple(tuple(t.split("|")) for t in tokens if not t.startswith("!"))
-        found.append(Piece(need, tuple(t[1:] for t in tokens if t.startswith("!")), en, es))
+        avoid = tuple(t[1:] for t in tokens if t.startswith("!"))
+        found.append(Piece(need, avoid, en, es, takes))
     return tuple(found)
 
 
@@ -138,9 +142,15 @@ def person_tags(who: Who, climate: set[str]) -> frozenset[str]:
         tags.add("mid")
     if who.standing == "noble":
         tags.add("noble")
-    if who.standing in RICH_STANDING or (who.standing != "poor" and who.district == "Rich"):
+    # rulers and nobles are of means whatever their district; nobody is both rich and poor
+    ruler = who.role == "ruler"
+    if (
+        ruler
+        or who.standing in RICH_STANDING
+        or (who.standing != "poor" and who.district == "Rich")
+    ):
         tags.add("rich")
-    if who.standing == "poor":
+    elif who.standing == "poor":
         tags.add("poor")
     if age >= 12:
         if who.role:
@@ -191,10 +201,14 @@ class _Giver:
             slots = [(body,), ("CLOTHES",), (extra,)]
         pools = [self.pool(names, tags) for names in slots]
         for attempt in range(2 * TRIES):
-            # if the least used pieces only make looks already given, any piece that fits will do
-            chosen = [
-                self.pick(rng, pool) if attempt < TRIES else rng.choice(pool) for pool in pools
-            ]
+            chosen: list[Piece] = []
+            taken: set[str] = set()
+            for pool in pools:
+                free = [p for p in pool if not p.takes & taken]
+                # if the least used pieces only make looks already given, any that fits will do
+                piece = self.pick(rng, free) if attempt < TRIES else rng.choice(free)
+                chosen.append(piece)
+                taken |= piece.takes
             made = _text(chosen, g, ", ")
             if made.en not in self.used:
                 break
@@ -223,12 +237,10 @@ class _Giver:
     def say(
         self, rng: random.Random, voice: LocalizedText, tags: frozenset[str], g: str
     ) -> LocalizedText:
-        group = "child" if "child" in tags else ""
-        pool = [
-            p
-            for p in pieces("SAYINGS")
-            if p.fits(tags) and any("child" in n for n in p.need) == bool(group)
-        ]
+        """``voice`` with a sample line nobody else says; as it is when none is left."""
+        pool = [p for p in self.pool(("SAYINGS",), tags) if not self.used[p.en]]
+        if not pool:
+            return voice
         line = _text([self.pick(rng, pool)], g)
         self.used[line.en] += 1
         out = {}
@@ -237,7 +249,7 @@ class _Giver:
             out[language] = f"{voice.get(language)}: {opening}{line.get(language)}{closing}"
         return LocalizedText(out[Language.EN], out[Language.ES])
 
-    def glance(self, who: Who, hides: bool) -> Glance:
+    def glance(self, who: Who, *, key: bool = False, hides: bool = False) -> Glance:
         rng = derived_rng(self.seed, f"glance:{who.key}")
         tags = person_tags(who, self.climate)
         g = who.gender
@@ -245,7 +257,8 @@ class _Giver:
         look = self.look(rng, group, tags, g)
         tails = "VOICE_TAILS"
         voice = self.phrase(rng, (f"{group}VOICE",), tails, tags, g)
-        if "baby" not in tags and rng.random() < SAYING_CHANCE:
+        tone = voice
+        if key and rng.random() < SAYING_CHANCE:
             voice = self.say(rng, voice, tags, g)
         habit = self.phrase(rng, (f"{group}HABIT",), "HABIT_TAILS", tags, g)
         plain = LocalizedText()
@@ -255,7 +268,7 @@ class _Giver:
                 plain = habit
                 habit = _text([rng.choice(fresh)], g)
                 self.used[habit.en] += 1
-        return Glance(look, voice, habit, plain)
+        return Glance(look, voice, habit, tone, plain)
 
 
 def add_glances(s: Settlement) -> None:
@@ -281,7 +294,9 @@ def add_glances(s: Settlement) -> None:
             person.profession.en,
             district_character(person.district),
         )
-        person.glance = by_person[person.id] = giver.glance(who, hides=bool(person.secret))
+        person.glance = by_person[person.id] = giver.glance(
+            who, key=True, hides=bool(person.secret)
+        )
     by_name: dict[tuple[str, str], Glance] = {}
     for family in society.families:
         for m in family.members:
@@ -295,7 +310,7 @@ def add_glances(s: Settlement) -> None:
                     family.standing,
                     district=district_character(family.district),
                 )
-                m.glance = giver.glance(who, hides=False)
+                m.glance = giver.glance(who)
             by_name[family.id, m.name] = m.glance
     for household in society.census:
         for r in household.members:
@@ -309,17 +324,28 @@ def add_glances(s: Settlement) -> None:
                     occupation=r.occupation.en,
                     district=district_character(household.district),
                 )
-                found = giver.glance(who, hides=False)
+                found = giver.glance(who)
             r.glance = found
 
 
+def _habit(glance: Glance, players: bool) -> LocalizedText:
+    return glance.plain if players and glance.plain else glance.habit
+
+
 def glance_lines(glance: Glance | None, language: Language, *, players: bool) -> tuple[str, ...]:
-    """The three labelled lines of a person, as every format writes them."""
+    """The three labelled lines of a key character."""
     if glance is None:
         return ()
-    habit = glance.plain if players and glance.plain else glance.habit
-    texts = (glance.look, glance.voice, habit)
+    texts = (glance.look, glance.voice, _habit(glance, players))
     return tuple(
         f"{label}: {text.get(language)}"
         for label, text in zip(LABELS[language], texts, strict=True)
     )
+
+
+def glance_line(glance: Glance | None, language: Language, *, players: bool) -> tuple[str, ...]:
+    """The one line of a family member or a resident: look; voice; habit, with no sample line."""
+    if glance is None:
+        return ()
+    texts = (glance.look, glance.tone, _habit(glance, players))
+    return ("; ".join(text.get(language) for text in texts),)

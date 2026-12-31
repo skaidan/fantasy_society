@@ -66,7 +66,7 @@ GENTE
       Manía: toca el marco de cada puerta al pasar
     - Atrel Ivosel, guardiana de las viejas costumbres (mujer, 77 años): forma parte del consejo
       pone a prueba a cada nuevo ayudante con una pregunta sin respuesta; quiere ser generosa sin que nadie lo sepa
-      Aspecto: porte tieso como una estaca, un hábito con capucha que huele a incienso, la yema de un dedo que falta
+      Aspecto: porte tieso como una estaca, un hábito con capucha que huele a incienso, un lunar junto a la nariz
       Voz: habla sin dejar de sonreír
       Manía: mira detrás de la cortina
     - Ivonne Perberg, anciana (mujer, 63 años): forma parte del consejo
@@ -86,7 +86,7 @@ GENTE
       Manía: recuerda cumpleaños en voz alta
     - Karsa Ilmarek, diaconisa (mujer, 43 años): dirige el culto
       responde a cada petición con «veremos qué dicen los dioses» y lo dice; quiere ayunar una temporada sin que la alaben por ello
-      Aspecto: estatura alta y espalda algo encorvada, una casaca de terciopelo con broches de plata, un odre en bandolera
+      Aspecto: estatura alta y espalda algo encorvada, un cuello bordado muy fino, un odre en bandolera
       Voz: solo habla cuando los demás han terminado
       Manía: bosteza en el peor momento
     - Jevran Versel, pastelero (hombre, 28 años): lleva un lugar
@@ -98,8 +98,8 @@ GENTE
     - Zerella Fradorn, maestra de obras (mujer, 27 años): lleva un lugar
       El Hilo Afilado
       bebe un vaso de agua fría de un trago y suspira como una sabia; quiere ser perdonada por un viejo amigo por algo que nunca fue culpa suya
-      Aspecto: andares lentos y seguros de quien pasa el día en pie, una capita prendida con un alfiler de hueso, un lunar junto a la nariz
-      Voz: deja la frase a medias y vuelve a empezar: «Ya me olía yo algo contigo.»
+      Aspecto: andares lentos y seguros de quien pasa el día en pie, una capita prendida con un alfiler de hueso, una quemadura brillante en el dorso de una mano
+      Voz: deja la frase a medias y vuelve a empezar: «Según y cómo.»
       Manía: entorna los postigos mientras charla
 
 FAMILIAS
@@ -107,76 +107,48 @@ FAMILIAS
     - Tessimar (artesana)
         Gorlen Tessimar, 72: cabeza de familia
         Evrin Tessimar, 75: esposo
-            Aspecto: estatura baja y hombros cuadrados, una camisa abrochada hasta la barbilla, una carta doblada y gastada de tanto manoseo
-            Voz: habla a gritos, por lo mal que oye
-            Manía: alinea objetos pequeños
+            estatura baja y hombros cuadrados, una camisa abrochada hasta la barbilla, una carta doblada y gastada de tanto manoseo; habla a gritos, por lo mal que oye; dibuja mapas en las gotas derramadas
         Serafel Tessimar, 49: hija
-            Aspecto: hombros estrechos y paso ligero, ropa limpia y zurcida con mucho cuidado, un bastón de puño tallado
-            Voz: antepone un «bueno, a ver» a cada idea
-            Manía: guiña un ojo para rematar
+            hombros estrechos y paso ligero, ropa limpia y zurcida con mucho cuidado, un bastón de puño tallado; antepone un «bueno, a ver» a cada idea; se hace visera con la mano hasta bajo techo
         Ruvan Tessimar, 7: hijo
-            Aspecto: un hueco donde hubo un diente de leche, un babi con un bolsillo roto, una pelota de cuerda y plumas
-            Voz: habla muy en serio de cosas pequeñas
-            Manía: se esconde tras los muebles y asoma
+            un hueco donde hubo un diente de leche, un babi con un bolsillo roto, una pelota de cuerda y plumas; habla muy en serio de cosas pequeñas; persigue gallinas
         Adrel Tessimar, 3: hija
-            Aspecto: las rodillas con postillas, barro hasta las espinillas, un pito de madera
-            Voz: contesta con una sola palabra: «¡Yo no fui!»
-            Manía: salta a la pata coja
+            las rodillas con postillas, mangas que le tapan las manos, un pito de madera; contesta con una sola palabra; salta a la pata coja
     - Ivosel (corriente)
         Atrel Ivosel, 77: cabeza de familia
         Calder Ivosel, 80: hermano
-            Aspecto: pelo lacio atado atrás con un cordel, una bufanda aun a mediodía, una piedra de la suerte en un cordel
-            Voz: habla a los mayores como a niños: «Esto no sale de mi boca.»
-            Manía: escupe con pulcritud a un lado antes de prometer
+            pelo lacio atado atrás con un cordel, una bufanda aun a mediodía, una piedra de la suerte en un cordel; habla a los mayores como a niños; mordisquea un palito
     - Perberg (corriente)
         Ivonne Perberg, 63: cabeza de familia
         Darrek Perberg, 68: esposo
-            Aspecto: ojos acuosos y bondadosos, un chaleco largo con botones de madera, una pequeña cicatriz que parte una ceja
-            Voz: baja la voz para contar cualquier nimiedad
-            Manía: da una cabezada y despierta discutiendo
+            ojos acuosos y bondadosos, un chaleco largo con botones de madera, una pequeña cicatriz que parte una ceja; baja la voz para contar cualquier nimiedad; no se sienta ni aunque se lo pidan
     - Irrimar (corriente)
         Hedra Irrimar, 75: cabeza de familia
         es la última de su linaje aquí y mantiene abierta la vieja casa
     - Dalmerin (corriente)
         Kovela Dalmerin, 77: cabeza de familia
         Sirvus Dalmerin, 72: esposo
-            Aspecto: pelo negro azabache partido por la mitad, las mangas remangadas hasta el codo, una fina línea blanca en la barbilla
-            Voz: habla por un lado de la boca
-            Manía: da migas al primer gato que pasa
+            pelo negro azabache partido por la mitad, las mangas remangadas hasta el codo, una fina línea blanca en la barbilla; habla por un lado de la boca; chupa un hueso de fruta seca
         Celdra Dalmerin, 50: hija
-            Aspecto: brazos y piernas largos, coderas de otro color, un morral de lona a reventar
-            Voz: suelta un refrán a cada paso
-            Manía: desgrana judías mientras escucha
+            brazos y piernas largos, un corbatín a rayas, un morral de lona a reventar; suelta un refrán a cada paso; arrima la mano a la oreja
         Parlon Dalmerin, 39: hijo
-            Aspecto: orejas algo salidas, un chaleco al que le falta un botón, un aro de llaves viejas
-            Voz: apenas levanta la voz por encima de un susurro: «Cuidado con el escalón. Todos tropiezan.»
-            Manía: dobla un papelito en cuadros cada vez más pequeños
+            orejas algo salidas, un chaleco al que le falta un botón, un aro de llaves viejas; apenas levanta la voz por encima de un susurro; lo apunta todo
         Aldon Dalmerin, 37: hijo
-            Aspecto: rizos rebeldes que escapan a cualquier atadura, un jubón de cuero bruñido por el uso, una muela que falta y se nota al reír
-            Voz: habla despacio, sopesando cada palabra
-            Manía: tamborilea con los dedos donde sea
+            rizos rebeldes que escapan a cualquier atadura, un jubón de cuero bruñido por el uso, una muela que falta y se nota al reír; habla despacio, sopesando cada palabra; casca nueces con el puño
     - Ilmarek (noble)
         Karsa Ilmarek, 43: cabeza de familia
         Jaspen Ilmarek, 21: hijo
-            Aspecto: entradas muy marcadas, calzas atadas bajo la rodilla con cordel, un abanico de seda pintada
-            Voz: tiene un acento pulido, de estudios: «Yo solo digo lo que vi.»
-            Manía: garabatea cuentas en la pared más cercana
+            entradas muy marcadas, una túnica de un azul tozudo, un abanico de seda pintada; tiene un acento pulido, de estudios; ofrece algo de comer antes de contestar
     - Versel (artesana)
         Jevran Versel, 28: cabeza de familia
         Emelin Versel, 26: esposa
-            Aspecto: manos anchas y pies bien plantados, un cinturón de cuerda con tres nudos, una navajita de tallar
-            Voz: repite las últimas palabras de quien habla
-            Manía: endereza todo lo que esté torcido
+            manos anchas y pies bien plantados, un cinturón de cuerda con tres nudos, una navajita de tallar; repite las últimas palabras de quien habla; garabatea cuentas en la pared más cercana
         Mondrin Versel, 10: hijo
-            Aspecto: poca talla para su edad y mucha velocidad, mangas que le tapan las manos, un muñeco de trapo manco
-            Voz: habla escondido tras las piernas de alguien
-            Manía: persigue gallinas
+            poca talla para su edad y mucha velocidad, barro hasta las espinillas, un muñeco de trapo manco; habla escondido tras las piernas de alguien; se esconde tras los muebles y asoma
     - Fradorn (artesana)
         Zerella Fradorn, 27: cabeza de familia
         Jadira Fradorn, 1: hija
-            Aspecto: un hoyuelo en la barbilla, una manta remendada que todo lo envuelve, un hilo rojo en una muñeca
-            Voz: balbucea a quien le mire
-            Manía: tira cosas para verlas caer
+            un hoyuelo en la barbilla, una manta remendada que todo lo envuelve, un hilo rojo en una muñeca; balbucea a quien le mire; tira cosas para verlas caer
 
 FACCIONES
 ------------------------------------------------------------------------------------------

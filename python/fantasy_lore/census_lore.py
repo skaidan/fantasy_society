@@ -8,7 +8,7 @@ from collections import Counter
 from functools import cache
 
 from . import society_prof_more, society_roles, society_work
-from .glance import glance_lines
+from .glance import glance_line
 from .i18n import Language, district_name
 from .models import Settlement
 from .report import Fields, Item, Items, Section
@@ -161,7 +161,7 @@ def census_report_section(
             kin = word[m.kinship][1 if m.gender == "f" else 0]
             work = m.occupation.get(language)
             line = f"{m.name}, {m.age}: {kin}" + (f", {work}" if work else "")
-            members.append(Item(line, glance_lines(m.glance, language, players=players)))
+            members.append(Item(line, glance_line(m.glance, language, players=players)))
         households.append(
             Item(
                 f"{h.surname} ({STANDING_NAME[language][h.standing]}){where}",

@@ -6,296 +6,298 @@ list that must all hold (``a|b``: either; ``!a``: not ``a``; ``-``: none) out of
 ``naval nomadic highland river hunting lake`` (the culture's way of life, ``naval`` also by the
 sea), a role (``role_law``...) or a trade (``smith``...). Pieces for ``baby`` or ``child`` are only
 drawn for those; every other piece is only for people of 12 or more. ``{masculine|feminine}``
-marks agree with the person.
+marks agree with the person. A piece of a look also says, with ``@``, what it occupies (``@head``,
+``@torso``...): no two pieces of one look occupy the same. Worn or poor things are ``!rich`` and
+fine ones ``rich``.
 """
 
 # ruff: noqa: E501
 
 BUILD = """
-- ## wiry and quick || complexión enjuta y nervuda
-- ## tall and a little stooped || estatura alta y espalda algo encorvada
-- ## short and square-shouldered || estatura baja y hombros cuadrados
-- ## long in the arms and legs || brazos y piernas largos
-- ## upright as a post || porte tieso como una estaca
-- ## narrow-shouldered and light on the feet || hombros estrechos y paso ligero
-- ## broad hands and a steady stance || manos anchas y pies bien plantados
-grown ## the slow, sure walk of someone on their feet all day || andares lentos y seguros de quien pasa el día en pie
-old ## small and bent, but spry || cuerpo menudo y encorvado, aunque ágil
-old ## a careful walk that favours one hip || un caminar cuidadoso que carga sobre una cadera
-youth ## all elbows and knees, still growing || puro codo y rodilla, todavía creciendo
-smith|miner ## a smith's heavy forearms || antebrazos de herrería
-smith ## shoulders built at the anvil || hombros forjados en el yunque
-miner ## a back bent from low tunnels || espalda doblada por las galerías bajas
-sailor|naval ## a rolling, wide-legged walk || andares de piernas abiertas y balanceo
-farmer ## a sunburnt neck and a ploughing stride || nuca quemada y zancada de arado
-guard ## a soldier's squared stance || postura cuadrada de soldado
-performer ## a dancer's easy balance || el equilibrio suelto de quien baila
-scholar ## shoulders rounded over many pages || hombros vencidos sobre muchas páginas
-highland ## sturdy calves from steep paths || pantorrillas recias de subir cuestas
-nomadic ## bowed legs from long days in the saddle || piernas arqueadas de tantos días de silla
+@stature ## wiry and quick || complexión enjuta y nervuda
+@stature ## tall and a little stooped || estatura alta y espalda algo encorvada
+@stature ## short and square-shouldered || estatura baja y hombros cuadrados
+@arms,@legs,@stature ## long in the arms and legs || brazos y piernas largos
+@stature ## upright as a post || porte tieso como una estaca
+@stature ## narrow-shouldered and light on the feet || hombros estrechos y paso ligero
+@hands ## broad hands and a steady stance || manos anchas y pies bien plantados
+grown,@stature ## the slow, sure walk of someone on their feet all day || andares lentos y seguros de quien pasa el día en pie
+old,@stature ## small and bent, but spry || cuerpo menudo y encorvado, aunque ágil
+old,@stature ## a careful walk that favours one hip || un caminar cuidadoso que carga sobre una cadera
+youth,@arms,@legs,@stature ## all elbows and knees, still growing || puro codo y rodilla, todavía creciendo
+smith|miner,@arms ## a smith's heavy forearms || antebrazos de herrería
+smith,@stature ## shoulders built at the anvil || hombros forjados en el yunque
+miner,@stature ## a back bent from low tunnels || espalda doblada por las galerías bajas
+sailor|naval,@stature ## a rolling, wide-legged walk || andares de piernas abiertas y balanceo
+farmer,@neck,@stature ## a sunburnt neck and a ploughing stride || nuca quemada y zancada de arado
+guard,@stature ## a soldier's squared stance || postura cuadrada de soldado
+performer,@stature ## a dancer's easy balance || el equilibrio suelto de quien baila
+scholar,@stature ## shoulders rounded over many pages || hombros vencidos sobre muchas páginas
+highland,@legs,@stature ## sturdy calves from steep paths || pantorrillas recias de subir cuestas
+nomadic,@legs,@stature ## bowed legs from long days in the saddle || piernas arqueadas de tantos días de silla
 """
 
 FACE = """
-- ## a long, thoughtful face || un rostro alargado y pensativo
-- ## bright, restless eyes || ojos vivos e inquietos
-- ## heavy brows that almost meet || cejas espesas que casi se juntan
-- ## a crooked, ready smile || una sonrisa torcida y fácil
-- ## a sharp nose and a pointed chin || nariz afilada y barbilla en punta
-- ## freckles from brow to jaw || pecas de la frente a la mandíbula
-- ## pale grey eyes that rarely blink || ojos gris pálido que apenas parpadean
-- ## round cheeks and a solemn mouth || mejillas redondas y boca solemne
-- ## high cheekbones and a level gaze || pómulos altos y mirada firme
-- ## dark, deep-set eyes || ojos oscuros y hundidos
-- ## a gap between the front teeth || un hueco entre los dientes delanteros
-- ## ears that stick out a little || orejas algo salidas
-- ## one eyebrow forever raised || una ceja siempre levantada
-- ## lips pressed thin with concentration || labios apretados de concentración
-old ## a web of deep wrinkles || una red de arrugas hondas
-old ## watery, kindly eyes || ojos acuosos y bondadosos
-youth ## a face still spotted and smooth || cara lampiña y con granos
-m,grown ## a thick beard cut square || una barba espesa cortada en recto
-m,grown ## a long moustache waxed at the tips || un bigote largo encerado en las puntas
-m,old ## a white beard down to the chest || una barba blanca hasta el pecho
-m,grown ## two days of stubble || barba de dos días
-m,grown,rich ## a neatly trimmed, scented beard || una barba recortada y perfumada
-cold ## cheeks reddened by the wind || mejillas enrojecidas por el viento
-hot ## eyes narrowed against the sun || ojos entornados contra el sol
-sailor ## crow's feet from squinting at the water || patas de gallo de mirar el agua
+@cheeks ## a long, thoughtful face || un rostro alargado y pensativo
+@eyes ## bright, restless eyes || ojos vivos e inquietos
+@brow ## heavy brows that almost meet || cejas espesas que casi se juntan
+@mouth ## a crooked, ready smile || una sonrisa torcida y fácil
+@chin,@nose ## a sharp nose and a pointed chin || nariz afilada y barbilla en punta
+@cheeks,@chin ## freckles from brow to jaw || pecas de la frente a la mandíbula
+@eyes ## pale grey eyes that rarely blink || ojos gris pálido que apenas parpadean
+@cheeks,@mouth ## round cheeks and a solemn mouth || mejillas redondas y boca solemne
+@cheeks ## high cheekbones and a level gaze || pómulos altos y mirada firme
+@eyes ## dark, deep-set eyes || ojos oscuros y hundidos
+@mouth ## a gap between the front teeth || un hueco entre los dientes delanteros
+@ears ## ears that stick out a little || orejas algo salidas
+@brow ## one eyebrow forever raised || una ceja siempre levantada
+@mouth ## lips pressed thin with concentration || labios apretados de concentración
+old,@cheeks ## a web of deep wrinkles || una red de arrugas hondas
+old,@eyes ## watery, kindly eyes || ojos acuosos y bondadosos
+youth,@cheeks ## a face still spotted and smooth || cara lampiña y con granos
+m,grown,@chin ## a thick beard cut square || una barba espesa cortada en recto
+m,grown,@chin ## a long moustache waxed at the tips || un bigote largo encerado en las puntas
+m,old,@chin ## a white beard down to the chest || una barba blanca hasta el pecho
+m,grown,@chin ## two days of stubble || barba de dos días
+m,grown,rich,@chin ## a neatly trimmed, scented beard || una barba recortada y perfumada
+cold,@cheeks ## cheeks reddened by the wind || mejillas enrojecidas por el viento
+hot,@eyes ## eyes narrowed against the sun || ojos entornados contra el sol
+sailor,@eyes ## crow's feet from squinting at the water || patas de gallo de mirar el agua
 """
 
 HAIR = """
-- ## a thick braid over one shoulder || una trenza gruesa sobre un hombro
-- ## hair cropped close to the skull || el pelo rapado casi al cero
-- ## unruly curls that escape every tie || rizos rebeldes que escapan a cualquier atadura
-- ## straight hair tied back with a cord || pelo lacio atado atrás con un cordel
-- ## coppery hair that catches the light || pelo cobrizo que atrapa la luz
-- ## jet-black hair parted in the middle || pelo negro azabache partido por la mitad
-- ## sandy hair that falls over the eyes || pelo pajizo que cae sobre los ojos
-- ## hair wound up and pinned with a wooden stick || un moño sujeto con un palillo de madera
-- ## many small braids ending in beads || muchas trencitas rematadas con cuentas
-- ## chestnut hair badly cut by their own hand || pelo castaño mal cortado por mano propia
-- ## a single white lock in dark hair || un mechón blanco en el pelo oscuro
-mid ## hair going to iron at the temples || sienes color hierro
-old ## thin white hair like thistledown || pelo blanco y fino como vilano
-old ## a silver plait coiled round the head || una trenza de plata enroscada en la cabeza
-m,mid ## a bald crown shining like a kettle || una calva reluciente como un cazo
-m,grown ## a high, retreating hairline || entradas muy marcadas
-f ## loose hair held by two combs || melena suelta sujeta con dos peinetas
-rich ## hair oiled and dressed in the latest fashion || pelo untado en aceite y peinado a la moda
-poor ## hair tied up in a faded rag || pelo recogido en un trapo desteñido
-smith|baker ## hair singed short over the brow || el flequillo chamuscado
-hot ## a headcloth wound against the sun || un paño enrollado contra el sol
-cold ## hair tucked under a knitted cap || el pelo metido bajo un gorro de punto
+@hair ## a thick braid over one shoulder || una trenza gruesa sobre un hombro
+@hair ## hair cropped close to the skull || el pelo rapado casi al cero
+@hair ## unruly curls that escape every tie || rizos rebeldes que escapan a cualquier atadura
+@hair ## straight hair tied back with a cord || pelo lacio atado atrás con un cordel
+@hair ## coppery hair that catches the light || pelo cobrizo que atrapa la luz
+@hair ## jet-black hair parted in the middle || pelo negro azabache partido por la mitad
+@eyes,@hair ## sandy hair that falls over the eyes || pelo pajizo que cae sobre los ojos
+@hair ## hair wound up and pinned with a wooden stick || un moño sujeto con un palillo de madera
+@hair ## many small braids ending in beads || muchas trencitas rematadas con cuentas
+!rich,@hair ## chestnut hair badly cut by their own hand || pelo castaño mal cortado por mano propia
+@hair ## a single white lock in dark hair || un mechón blanco en el pelo oscuro
+mid,@hair ## hair going to iron at the temples || sienes color hierro
+old,@hair ## thin white hair like thistledown || pelo blanco y fino como vilano
+old,@hair ## a silver plait coiled round the head || una trenza de plata enroscada en la cabeza
+m,mid,@hair,@head ## a bald crown shining like a kettle || una calva reluciente como un cazo
+m,grown,@hair ## a high, retreating hairline || entradas muy marcadas
+f,@hair ## loose hair held by two combs || melena suelta sujeta con dos peinetas
+rich,@hair ## hair oiled and dressed in the latest fashion || pelo untado en aceite y peinado a la moda
+poor,!rich,@hair,@head ## hair tied up in a faded rag || pelo recogido en un trapo desteñido
+smith|baker,@hair ## hair singed short over the brow || el flequillo chamuscado
+hot,@head ## a headcloth wound against the sun || un paño enrollado contra el sol
+cold,@hair,@head ## hair tucked under a knitted cap || el pelo metido bajo un gorro de punto
 """
 
 CLOTHES = """
-- ## a shirt the colour of old cream || una camisa color de nata vieja
-- ## a long vest with wooden toggles || un chaleco largo con botones de madera
-- ## a rope belt knotted three times || un cinturón de cuerda con tres nudos
-- ## a short cape fastened with a bone pin || una capita prendida con un alfiler de hueso
-- ## elbow patches in a different colour || coderas de otro color
-- ## a striped neckcloth || un corbatín a rayas
-- ## a russet tunic with a neat hem || un sayo rojizo de bajo bien rematado
-- ## clogs that announce every step || unos zuecos que anuncian cada paso
-- ## a felt cap twisted out of shape || un gorro de fieltro deformado
-- ## a coat that was clearly someone else's || un gabán que a las claras fue de otra persona
-f ## a tightly laced bodice over plain linen || un corpiño muy ceñido sobre lino sencillo
-- ## trousers tied below the knee with cord || calzas atadas bajo la rodilla con cordel
-- ## a fresh flower in the buttonhole || una flor fresca en el ojal
-- ## a dark cloth bound round one wrist || un paño oscuro atado a una muñeca
-- ## a patched brown cloak || una capa parda remendada
-- ## sleeves rolled to the elbow || las mangas remangadas hasta el codo
-- ## a belt hung with small pouches || un cinto del que cuelgan bolsitas
-- ## a shirt buttoned to the chin || una camisa abrochada hasta la barbilla
-- ## a green scarf worn in all weathers || un pañuelo verde que no se quita con ningún tiempo
-- ## sturdy boots caked with mud || botas recias con costras de barro
-- ## a waistcoat with one button missing || un chaleco al que le falta un botón
-- ## a tunic dyed a stubborn blue || una túnica de un azul tozudo
-- ## a woven sash in family colours || una faja tejida con los colores de la familia
-- ## a broad-brimmed hat pushed back || un sombrero de ala ancha echado hacia atrás
-- ## a grey smock with deep pockets || un blusón gris de bolsillos hondos
-- ## a leather jerkin polished by wear || un jubón de cuero bruñido por el uso
-- ## clothes that are clean and very carefully mended || ropa limpia y zurcida con mucho cuidado
-rich ## rings on most fingers || anillos en casi todos los dedos
-rich ## a velvet coat with silver clasps || una casaca de terciopelo con broches de plata
-rich ## a fine embroidered collar || un cuello bordado muy fino
-rich ## soft shoes that have never seen mud || calzado blando que nunca ha pisado barro
-noble|role_ruler ## a heavy chain of office || una pesada cadena de cargo
-poor ## a coat two sizes too big || un abrigo dos tallas más grande
-poor ## bare or rag-wrapped feet || pies descalzos o envueltos en trapos
-poor ## a sack sewn into an apron || un delantal hecho de un saco
-priest ## a plain vestment frayed at the hem || una vestidura sencilla deshilachada en el bajo
-priest ## a stole stitched with holy signs || una estola bordada con signos sagrados
-priest|mage ## a hooded robe smelling of incense || un hábito con capucha que huele a incienso
-smith ## a scorched leather apron || un mandil de cuero chamuscado
-baker ## an apron white with flour || un delantal blanco de harina
-healer ## a linen apron with old brown stains || un delantal de lino con viejas manchas pardas
-guard ## a dented breastplate, carefully oiled || un peto abollado y bien engrasado
-guard ## a tabard with the arms half faded || una sobreveste con el blasón medio borrado
-guard,role_law ## a badge pinned where everyone can see it || una placa prendida bien a la vista
-scholar ## black oversleeves to spare the cuffs || manguitos negros para proteger los puños
-sailor|naval ## a salt-stiffened oilskin || un capote encerado tieso de sal
-farmer ## a straw hat frayed at the edge || un sombrero de paja deshilachado
-trader ## a travelling coat full of inner pockets || un gabán de viaje lleno de bolsillos interiores
-innkeep ## a damp cloth thrown over one shoulder || un paño húmedo al hombro
-craft ## an apron with tools in a row || un delantal con las herramientas en fila
-miner ## knee pads of thick hide || rodilleras de piel gruesa
-hunter|hunting ## a deerskin vest laced at the sides || un chaleco de gamuza atado a los lados
-performer ## a motley cape sewn from festival scraps || una capa de retales de fiestas
-nomadic ## layers of striped felt || capas de fieltro a rayas
-highland ## a thick plaid thrown over one shoulder || una manta de lana gruesa cruzada al hombro
-river|lake ## tall wading boots || botas altas de vadear
-cold ## a fur collar turned up to the ears || un cuello de piel subido hasta las orejas
-cold ## a sheepskin coat || una zamarra de borrego
-cold,rich ## a cloak lined with marten fur || una capa forrada de piel de marta
-cold ## fingerless wool mittens || mitones de lana
-f,cold ## two shawls, one over the other || dos toquillas, una sobre otra
-hot ## a loose robe of pale linen || una túnica holgada de lino claro
-hot ## open sandals and a sun veil || sandalias abiertas y un velo contra el sol
-f,old ## a knitted shawl even at midday || un mantón de punto aun a mediodía
-m,old ## a muffler even at midday || una bufanda aun a mediodía
+@torso ## a shirt the colour of old cream || una camisa color de nata vieja
+!rich,@torso ## a long vest with wooden toggles || un chaleco largo con botones de madera
+!rich,@waist ## a rope belt knotted three times || un cinturón de cuerda con tres nudos
+@torso ## a short cape fastened with a bone pin || una capita prendida con un alfiler de hueso
+!rich,@arms,@torso ## elbow patches in a different colour || coderas de otro color
+@neck ## a striped neckcloth || un corbatín a rayas
+@torso ## a russet tunic with a neat hem || un sayo rojizo de bajo bien rematado
+!rich,@feet ## clogs that announce every step || unos zuecos que anuncian cada paso
+!rich,@head,@torso ## a felt cap twisted out of shape || un gorro de fieltro deformado
+!rich,@torso ## a coat that was clearly someone else's || un gabán que a las claras fue de otra persona
+f,@torso ## a tightly laced bodice over plain linen || un corpiño muy ceñido sobre lino sencillo
+@waist ## trousers tied below the knee with cord || calzas atadas bajo la rodilla con cordel
+@torso ## a fresh flower in the buttonhole || una flor fresca en el ojal
+@wrist ## a dark cloth bound round one wrist || un paño oscuro atado a una muñeca
+!rich,@torso ## a patched brown cloak || una capa parda remendada
+!rich,@arms,@torso ## sleeves rolled to the elbow || las mangas remangadas hasta el codo
+@waist ## a belt hung with small pouches || un cinto del que cuelgan bolsitas
+@neck,@torso ## a shirt buttoned to the chin || una camisa abrochada hasta la barbilla
+@neck ## a green scarf worn in all weathers || un pañuelo verde que no se quita con ningún tiempo
+!rich,@feet ## sturdy boots caked with mud || botas recias con costras de barro
+!rich,@torso ## a waistcoat with one button missing || un chaleco al que le falta un botón
+@torso ## a tunic dyed a stubborn blue || una túnica de un azul tozudo
+@waist ## a woven sash in family colours || una faja tejida con los colores de la familia
+@head ## a broad-brimmed hat pushed back || un sombrero de ala ancha echado hacia atrás
+!rich,@torso ## a grey smock with deep pockets || un blusón gris de bolsillos hondos
+!rich,@torso ## a leather jerkin polished by wear || un jubón de cuero bruñido por el uso
+!rich,@torso ## clothes that are clean and very carefully mended || ropa limpia y zurcida con mucho cuidado
+rich,@hands ## rings on most fingers || anillos en casi todos los dedos
+rich,@torso ## a velvet coat with silver clasps || una casaca de terciopelo con broches de plata
+rich,@neck ## a fine embroidered collar || un cuello bordado muy fino
+rich,@feet ## soft shoes that have never seen mud || calzado blando que nunca ha pisado barro
+noble|role_ruler,@torso ## a heavy chain of office || una pesada cadena de cargo
+poor,!rich,@torso ## a coat two sizes too big || un abrigo dos tallas más grande
+poor,!rich,@feet ## bare or rag-wrapped feet || pies descalzos o envueltos en trapos
+poor,!rich,@torso ## a sack sewn into an apron || un delantal hecho de un saco
+priest,!rich,@torso ## a plain vestment frayed at the hem || una vestidura sencilla deshilachada en el bajo
+priest,@torso ## a stole stitched with holy signs || una estola bordada con signos sagrados
+priest|mage,@head,@skin,@torso ## a hooded robe smelling of incense || un hábito con capucha que huele a incienso
+smith,@torso ## a scorched leather apron || un mandil de cuero chamuscado
+baker,@torso ## an apron white with flour || un delantal blanco de harina
+healer,!rich,@torso ## a linen apron with old brown stains || un delantal de lino con viejas manchas pardas
+guard,@torso ## a dented breastplate, carefully oiled || un peto abollado y bien engrasado
+guard,@torso ## a tabard with the arms half faded || una sobreveste con el blasón medio borrado
+guard,role_law,@torso ## a badge pinned where everyone can see it || una placa prendida bien a la vista
+scholar,@torso ## black oversleeves to spare the cuffs || manguitos negros para proteger los puños
+sailor|naval,@torso ## a salt-stiffened oilskin || un capote encerado tieso de sal
+farmer,!rich,@head ## a straw hat frayed at the edge || un sombrero de paja deshilachado
+trader,@torso ## a travelling coat full of inner pockets || un gabán de viaje lleno de bolsillos interiores
+innkeep,!rich,@torso ## a damp cloth thrown over one shoulder || un paño húmedo al hombro
+craft,@torso ## an apron with tools in a row || un delantal con las herramientas en fila
+miner,@legs ## knee pads of thick hide || rodilleras de piel gruesa
+hunter|hunting,@torso ## a deerskin vest laced at the sides || un chaleco de gamuza atado a los lados
+performer,@torso ## a motley cape sewn from festival scraps || una capa de retales de fiestas
+nomadic,@torso ## layers of striped felt || capas de fieltro a rayas
+highland,@neck,@torso ## a thick plaid thrown over one shoulder || una manta de lana gruesa cruzada al hombro
+river|lake,@feet ## tall wading boots || botas altas de vadear
+cold,@ears,@neck ## a fur collar turned up to the ears || un cuello de piel subido hasta las orejas
+cold,@torso ## a sheepskin coat || una zamarra de borrego
+cold,rich,@torso ## a cloak lined with marten fur || una capa forrada de piel de marta
+cold,!rich,@hands ## fingerless wool mittens || mitones de lana
+f,cold,!rich,@torso ## two shawls, one over the other || dos toquillas, una sobre otra
+hot,@torso ## a loose robe of pale linen || una túnica holgada de lino claro
+hot,@feet,@head ## open sandals and a sun veil || sandalias abiertas y un velo contra el sol
+f,old,@torso ## a knitted shawl even at midday || un mantón de punto aun a mediodía
+m,old,@neck ## a muffler even at midday || una bufanda aun a mediodía
 """
 
 MARK = """
-- ## a small scar through one eyebrow || una pequeña cicatriz que parte una ceja
-- ## a chipped front tooth || un diente delantero mellado
-- ## a mole beside the nose || un lunar junto a la nariz
-- ## a burn shiny on the back of one hand || una quemadura brillante en el dorso de una mano
-- ## a missing fingertip || la yema de un dedo que falta
-- ## a nose that was broken once || una nariz partida tiempo atrás
-- ## a wine-coloured birthmark on the neck || un antojo de color vino en el cuello
-- ## bitten nails || las uñas mordidas
-- ## a thin white line across the chin || una fina línea blanca en la barbilla
-- ## one eye greener than the other || un ojo más verde que el otro
-- ## a faint smell of woodsmoke || un leve olor a leña
-grown ## a missing back tooth that shows when laughing || una muela que falta y se nota al reír
-grown ## an old, faded tattoo on the wrist || un tatuaje viejo y desvaído en la muñeca
-old ## knuckles swollen with age || nudillos hinchados por los años
-scholar ## ink stains up to the second knuckle || manchas de tinta hasta el segundo nudillo
-smith ## spark burns scattered up both arms || quemaduras de chispas por los brazos
-baker ## dough under the fingernails || masa bajo las uñas
-guard ## an old blade scar along the forearm || un viejo tajo cicatrizado en el antebrazo
-guard,grown ## a notch missing from one ear || una muesca en una oreja
-farmer ## cracked, earth-lined hands || manos agrietadas con tierra en las grietas
-sailor ## rope burns across both palms || quemaduras de soga en las palmas
-healer ## fingers stained yellow by herbs || dedos teñidos de amarillo por las hierbas
-craft ## dye or glue that never quite washes off || restos de tinte o cola que no salen nunca
-mage ## a silvery burn shaped like a leaf || una quemadura plateada con forma de hoja
-hunter|hunting ## claw scratches on one shoulder || arañazos de garra en un hombro
-poor ## chapped, reddened knuckles || nudillos agrietados y rojos
-rich ## perfectly clean, trimmed nails || uñas limpísimas y bien cortadas
-cold ## a nose nipped by old frostbite || la nariz marcada por una antigua congelación
+@brow ## a small scar through one eyebrow || una pequeña cicatriz que parte una ceja
+@mouth ## a chipped front tooth || un diente delantero mellado
+@nose ## a mole beside the nose || un lunar junto a la nariz
+@hands,@skin ## a burn shiny on the back of one hand || una quemadura brillante en el dorso de una mano
+@hands ## a missing fingertip || la yema de un dedo que falta
+@nose ## a nose that was broken once || una nariz partida tiempo atrás
+@neck,@skin ## a wine-coloured birthmark on the neck || un antojo de color vino en el cuello
+!rich,@hands ## bitten nails || las uñas mordidas
+@chin ## a thin white line across the chin || una fina línea blanca en la barbilla
+@eyes ## one eye greener than the other || un ojo más verde que el otro
+@skin ## a faint smell of woodsmoke || un leve olor a leña
+grown,@mouth ## a missing back tooth that shows when laughing || una muela que falta y se nota al reír
+grown,@skin,@wrist ## an old, faded tattoo on the wrist || un tatuaje viejo y desvaído en la muñeca
+old,@hands ## knuckles swollen with age || nudillos hinchados por los años
+scholar,@hands ## ink stains up to the second knuckle || manchas de tinta hasta el segundo nudillo
+smith,@arms,@skin ## spark burns scattered up both arms || quemaduras de chispas por los brazos
+baker,@hands ## dough under the fingernails || masa bajo las uñas
+guard,@arms ## an old blade scar along the forearm || un viejo tajo cicatrizado en el antebrazo
+guard,grown,@ears ## a notch missing from one ear || una muesca en una oreja
+farmer,!rich,@hands ## cracked, earth-lined hands || manos agrietadas con tierra en las grietas
+sailor,@hands,@skin ## rope burns across both palms || quemaduras de soga en las palmas
+healer,@hands ## fingers stained yellow by herbs || dedos teñidos de amarillo por las hierbas
+craft,!rich,@hands ## dye or glue that never quite washes off || restos de tinte o cola que no salen nunca
+mage,@skin ## a silvery burn shaped like a leaf || una quemadura plateada con forma de hoja
+hunter|hunting,@skin ## claw scratches on one shoulder || arañazos de garra en un hombro
+poor,!rich,@hands ## chapped, reddened knuckles || nudillos agrietados y rojos
+rich,@hands ## perfectly clean, trimmed nails || uñas limpísimas y bien cortadas
+cold,@nose ## a nose nipped by old frostbite || la nariz marcada por una antigua congelación
 """
 
 CARRIED = """
-- ## a heel of bread wrapped in a cloth || un mendrugo envuelto en un paño
-- ## a ring of old keys || un aro de llaves viejas
-- ## a small knife for whittling || una navajita de tallar
-- ## a clay pipe, rarely lit || una pipa de barro que casi nunca enciende
-- ## a bulging canvas satchel || un morral de lona a reventar
-- ## a lucky stone on a string || una piedra de la suerte en un cordel
-- ## a walking stick with a carved knob || un bastón de puño tallado
-- ## a water skin on a strap || un odre en bandolera
-- ## a folded letter gone soft with handling || una carta doblada y gastada de tanto manoseo
-- ## a sprig of something green behind one ear || una ramita verde tras la oreja
-rich ## a silver snuffbox || una tabaquera de plata
-rich ## a fan of painted silk || un abanico de seda pintada
-rich,old ## a cane with an ivory head || un bastón con puño de marfil
-poor ## a bundle of kindling picked up on the way || un hatillo de leña recogida por el camino
-priest ## a string of prayer beads || un rosario de cuentas
-priest ## a dog-eared book of rites || un libro de ritos con las esquinas dobladas
-smith ## a small hammer thrust through the belt || un martillo pequeño metido en el cinto
-baker ## a wooden peel || una pala de horno
-healer ## a pouch of dried roots || una bolsa de raíces secas
-guard ## a whistle on a leather cord || un silbato en un cordón de cuero
-guard ## a cudgel worn smooth || una porra pulida por el uso
-scholar ## a bundle of papers tied with tape || un legajo atado con cinta
-scholar ## two quills behind the ear || dos plumas tras la oreja
-trader ## a folding balance for coins || una balanza plegable para monedas
-trader|role_ruler ## a seal on a short chain || un sello colgado de una cadenilla
-farmer ## a pruning hook || una podadera
-sailor ## a net needle and a hank of twine || una aguja de red y un ovillo de bramante
-innkeep ## a chalk stub for tallying debts || un cabo de tiza para apuntar deudas
-mage ## a crystal lens on a ribbon || una lente de cristal en una cinta
-craft ## a knotted measuring cord || un cordel de medir con nudos
-miner ## a candle stub in a tin holder || un cabo de vela en una palmatoria de hojalata
-hunter|hunting ## a coil of snare wire || un rollo de alambre para lazos
-performer ## a tin flute || una flauta de hojalata
-nomadic ## a saddle blanket rolled on the back || una manta de montura enrollada a la espalda
-cold ## a flask of something warming || una petaca de algo que calienta
-hot ## a woven palm fan || un soplillo de palma
+!rich,@carried ## a heel of bread wrapped in a cloth || un mendrugo envuelto en un paño
+@carried ## a ring of old keys || un aro de llaves viejas
+@carried ## a small knife for whittling || una navajita de tallar
+@carried ## a clay pipe, rarely lit || una pipa de barro que casi nunca enciende
+@carried ## a bulging canvas satchel || un morral de lona a reventar
+@carried ## a lucky stone on a string || una piedra de la suerte en un cordel
+@carried ## a walking stick with a carved knob || un bastón de puño tallado
+@carried ## a water skin on a strap || un odre en bandolera
+@carried ## a folded letter gone soft with handling || una carta doblada y gastada de tanto manoseo
+@carried,@ears ## a sprig of something green behind one ear || una ramita verde tras la oreja
+rich,@carried ## a silver snuffbox || una tabaquera de plata
+rich,@carried ## a fan of painted silk || un abanico de seda pintada
+rich,old,@carried ## a cane with an ivory head || un bastón con puño de marfil
+poor,!rich,@carried ## a bundle of kindling picked up on the way || un hatillo de leña recogida por el camino
+priest,@carried ## a string of prayer beads || un rosario de cuentas
+priest,@carried ## a dog-eared book of rites || un libro de ritos con las esquinas dobladas
+smith,@carried ## a small hammer thrust through the belt || un martillo pequeño metido en el cinto
+baker,@carried ## a wooden peel || una pala de horno
+healer,@carried ## a pouch of dried roots || una bolsa de raíces secas
+guard,@carried ## a whistle on a leather cord || un silbato en un cordón de cuero
+guard,@carried ## a cudgel worn smooth || una porra pulida por el uso
+scholar,@carried ## a bundle of papers tied with tape || un legajo atado con cinta
+scholar,@carried,@ears ## two quills behind the ear || dos plumas tras la oreja
+trader,@carried ## a folding balance for coins || una balanza plegable para monedas
+trader|role_ruler,@carried ## a seal on a short chain || un sello colgado de una cadenilla
+farmer,@carried ## a pruning hook || una podadera
+sailor,@carried ## a net needle and a hank of twine || una aguja de red y un ovillo de bramante
+innkeep,@carried ## a chalk stub for tallying debts || un cabo de tiza para apuntar deudas
+mage,@carried ## a crystal lens on a ribbon || una lente de cristal en una cinta
+craft,@carried ## a knotted measuring cord || un cordel de medir con nudos
+miner,@carried ## a candle stub in a tin holder || un cabo de vela en una palmatoria de hojalata
+hunter|hunting,@carried ## a coil of snare wire || un rollo de alambre para lazos
+performer,@carried ## a tin flute || una flauta de hojalata
+nomadic,@carried ## a saddle blanket rolled on the back || una manta de montura enrollada a la espalda
+cold,@carried ## a flask of something warming || una petaca de algo que calienta
+hot,@carried ## a woven palm fan || un soplillo de palma
 """
 
 CHILD_BODY = """
-child ## small for their age and very fast || poca talla para su edad y mucha velocidad
-child ## long coltish legs || piernas largas de potrillo
-child ## a gap where a milk tooth was || un hueco donde hubo un diente de leche
-child ## ears like two jug handles || orejas como asas de jarra
-child ## a mop of hair nobody can comb || una mata de pelo que no hay quien peine
-child ## two tight little braids || dos trencitas muy apretadas
-child ## a snub nose full of freckles || una nariz chata llena de pecas
-child ## enormous, curious eyes || ojos enormes y curiosos
-child ## scabbed knees || las rodillas con postillas
-child ## a solemn little face || una carita muy seria
+child,@stature ## small for their age and very fast || poca talla para su edad y mucha velocidad
+child,@legs,@stature ## long coltish legs || piernas largas de potrillo
+child,@mouth ## a gap where a milk tooth was || un hueco donde hubo un diente de leche
+child,@ears ## ears like two jug handles || orejas como asas de jarra
+child,@hair ## a mop of hair nobody can comb || una mata de pelo que no hay quien peine
+child,@hair ## two tight little braids || dos trencitas muy apretadas
+child,@cheeks,@nose ## a snub nose full of freckles || una nariz chata llena de pecas
+child,@eyes ## enormous, curious eyes || ojos enormes y curiosos
+child,@legs ## scabbed knees || las rodillas con postillas
+child,@cheeks ## a solemn little face || una carita muy seria
 """
 
 CHILD_CLOTHES = """
-child ## a hand-me-down shirt to the knees || una camisa heredada que llega a las rodillas
-child ## a smock with a torn pocket || un babi con un bolsillo roto
-child ## shoes stuffed with rag to fit || zapatos rellenos de trapo para que ajusten
-child ## a bright knitted waistcoat || un chaleco de punto de colores
-child ## a belt cut down from a grown-up's || un cinturón recortado de uno de mayor
-child ## sleeves that swallow both hands || mangas que le tapan las manos
-child ## mud up to the shins || barro hasta las espinillas
-child,cold ## a hood with a fur trim || una capucha ribeteada de piel
-child,cold ## mittens on a string || manoplas colgadas de un cordón
-child,hot ## a little straw hat || un sombrerito de paja
-child,rich ## a collar that itches, plainly || un cuello de vestir que a las claras le pica
+child,!rich,@legs,@torso ## a hand-me-down shirt to the knees || una camisa heredada que llega a las rodillas
+child,!rich,@torso ## a smock with a torn pocket || un babi con un bolsillo roto
+child,!rich,@feet ## shoes stuffed with rag to fit || zapatos rellenos de trapo para que ajusten
+child,@torso ## a bright knitted waistcoat || un chaleco de punto de colores
+child,!rich,@waist ## a belt cut down from a grown-up's || un cinturón recortado de uno de mayor
+child,@hands,@torso ## sleeves that swallow both hands || mangas que le tapan las manos
+child,!rich,@legs ## mud up to the shins || barro hasta las espinillas
+child,cold,@head ## a hood with a fur trim || una capucha ribeteada de piel
+child,cold,@hands ## mittens on a string || manoplas colgadas de un cordón
+child,hot,@head ## a little straw hat || un sombrerito de paja
+child,rich,@neck ## a collar that itches, plainly || un cuello de vestir que a las claras le pica
 """
 
 CHILD_CARRIED = """
-child ## a stick that is certainly a sword || un palo que sin duda es una espada
-child ## a pocket full of pebbles || un bolsillo lleno de chinas
-child ## a rag doll missing an arm || un muñeco de trapo manco
-child ## a wooden whistle || un pito de madera
-child ## a jar with something alive in it || un tarro con algo vivo dentro
-child ## a half-eaten apple || una manzana a medio comer
-child ## a ball of string and feathers || una pelota de cuerda y plumas
-child ## a sooty smudge on the nose || un tiznón en la nariz
-child ## a plaster of leaves on one elbow || un emplasto de hojas en un codo
-child ## a spinning top || una peonza
+child,@carried ## a stick that is certainly a sword || un palo que sin duda es una espada
+child,@carried ## a pocket full of pebbles || un bolsillo lleno de chinas
+child,@carried ## a rag doll missing an arm || un muñeco de trapo manco
+child,@carried ## a wooden whistle || un pito de madera
+child,@carried ## a jar with something alive in it || un tarro con algo vivo dentro
+child,@carried ## a half-eaten apple || una manzana a medio comer
+child,@carried ## a ball of string and feathers || una pelota de cuerda y plumas
+child,@carried,@nose ## a sooty smudge on the nose || un tiznón en la nariz
+child,@carried ## a plaster of leaves on one elbow || un emplasto de hojas en un codo
+child,@carried ## a spinning top || una peonza
 """
 
 BABY_BODY = """
-baby ## a tuft of fine hair || una pelusilla en la coronilla
-baby ## round, very red cheeks || mofletes redondos y muy rojos
-baby ## a bald, shining head || una cabecita calva y brillante
-baby ## wide dark eyes || ojos oscuros muy abiertos
-baby ## tiny fists, always clenched || puños diminutos siempre cerrados
-baby ## a dimpled chin || un hoyuelo en la barbilla
-baby ## long lashes || pestañas larguísimas
-baby ## plump little legs that never stop || piernecitas rollizas que no paran
+baby,@hair ## a tuft of fine hair || una pelusilla en la coronilla
+baby,@cheeks ## round, very red cheeks || mofletes redondos y muy rojos
+baby,@hair,@head ## a bald, shining head || una cabecita calva y brillante
+baby,@eyes ## wide dark eyes || ojos oscuros muy abiertos
+baby,@hands ## tiny fists, always clenched || puños diminutos siempre cerrados
+baby,@chin ## a dimpled chin || un hoyuelo en la barbilla
+baby,@eyes ## long lashes || pestañas larguísimas
+baby,@legs,@stature ## plump little legs that never stop || piernecitas rollizas que no paran
 """
 
 BABY_CLOTHES = """
-baby ## wrapped in a patched blanket || una manta remendada que todo lo envuelve
-baby ## a knitted bonnet || un capillo de punto
-baby ## swaddling bands of old linen || fajas de lino viejo
-baby ## a shawl tied across a relative's chest || un mantón atado al pecho de un pariente
-baby ## a gown handed down three times || un faldón heredado tres veces
-baby ## a bib sewn with a lucky sign || un babero con un signo de la suerte cosido
-baby,cold ## a lambskin lining the basket || una piel de cordero en el cesto
-baby,hot ## a gauze against the flies || una gasa contra las moscas
+baby,!rich,@torso ## wrapped in a patched blanket || una manta remendada que todo lo envuelve
+baby,@head ## a knitted bonnet || un capillo de punto
+baby,!rich,@torso ## swaddling bands of old linen || fajas de lino viejo
+baby,@torso ## a shawl tied across a relative's chest || un mantón atado al pecho de un pariente
+baby,!rich,@torso ## a gown handed down three times || un faldón heredado tres veces
+baby,@torso ## a bib sewn with a lucky sign || un babero con un signo de la suerte cosido
+baby,cold,@torso ## a lambskin lining the basket || una piel de cordero en el cesto
+baby,hot,@torso ## a gauze against the flies || una gasa contra las moscas
 """
 
 BABY_CARRIED = """
-baby ## a red thread round one wrist || un hilo rojo en una muñeca
-baby ## a wooden teething ring || un mordedor de madera
-baby ## a little charm pinned to the clothes || un amuleto prendido en la ropa
-baby ## a strawberry mark on one heel || una mancha de fresa en un talón
-baby ## a smell of warm milk || olor a leche tibia
-baby ## a rattle made from a dried gourd || un sonajero de calabaza seca
-baby ## a crust to gum || un currusco para las encías
+baby,@wrist ## a red thread round one wrist || un hilo rojo en una muñeca
+baby,@carried,@mouth ## a wooden teething ring || un mordedor de madera
+baby,@carried ## a little charm pinned to the clothes || un amuleto prendido en la ropa
+baby,@feet,@skin ## a strawberry mark on one heel || una mancha de fresa en un talón
+baby,@skin ## a smell of warm milk || olor a leche tibia
+baby,@carried ## a rattle made from a dried gourd || un sonajero de calabaza seca
+baby,@carried,@mouth ## a crust to gum || un currusco para las encías
 """
 
 VOICE = """
@@ -433,54 +435,54 @@ VOICE_TAILS = """
 - ## and asks what was just said || y pregunta qué acaban de decir
 """
 
-# Sample lines, said by one person in three
+# Sample lines, said by one key character in three
 SAYINGS = """
-- ## Sit, sit. It can wait. || Siéntate, siéntate. Puede esperar.
+- ## Sit, sit. It can wait. || Siéntate, siéntate, que no corre prisa.
 - ## I only say what I saw. || Yo solo digo lo que vi.
 - ## Not today, friend. Ask me after the rain. || Hoy no. Pregúntame cuando escampe.
 - ## Who sent you? || ¿Quién te manda?
-- ## Mind the step. Everyone trips on it. || Cuidado con el escalón. Todos tropiezan.
-- ## You look like you could use a meal. || Tienes cara de necesitar un plato caliente.
-- ## That will cost you. || Eso te va a costar.
-- ## My mother would have known. || Mi madre lo habría sabido.
-- ## Say that again, slower. || Repite eso, más despacio.
-- ## Nothing happens here, you know. || Aquí nunca pasa nada, ya sabes.
+- ## Mind the step. Everyone trips on it. || Ojo con el escalón, que ahí tropieza todo el mundo.
+- ## You look like you could use a meal. || Tienes cara de no haber comido caliente en días.
+- ## That will cost you. || Eso no te va a salir gratis.
+- ## My mother would have known. || Eso lo habría sabido mi madre.
+- ## Say that again, slower. || A ver, repítelo más despacio.
+- ## Nothing happens here, you know. || Aquí nunca pasa nada, ya ves.
 - ## Keep your voice down. || Baja la voz.
-- ## I had a feeling about you. || Ya me olía yo algo contigo.
+- ## I had a feeling about you. || Ya me daba a mí en la nariz que traías algo.
 - ## Come back tomorrow. || Vuelve mañana.
-- ## Well, that depends. || Pues eso depende.
-- ## I never forget a face. || Nunca olvido una cara.
-- ## Wipe your feet, please. || Límpiate los pies, por favor.
-- ## Is that so? || ¿Ah, sí?
+- ## Well, that depends. || Según y cómo.
+- ## I never forget a face. || A mí no se me olvida una cara.
+- ## Wipe your feet, please. || Límpiate las botas antes de entrar.
+- ## Is that so? || ¡No me digas!
 - ## Don't quote me on it. || Que no salga de aquí.
-- ## We have our own ways here. || Aquí tenemos nuestras maneras.
+- ## We have our own ways here. || Aquí hacemos las cosas a nuestra manera.
 - ## Strangers always ask that. || Los forasteros siempre preguntan lo mismo.
 - ## One thing at a time. || Cada cosa a su tiempo.
-- ## I was just about to close. || Justo iba a cerrar.
-- ## You did not hear it from me. || Esto no sale de mi boca.
-- ## Fair is fair. || Lo justo es lo justo.
-- ## Are you hungry? || ¿Vienes con hambre?
-- ## Three coppers says you're wrong. || Te apuesto tres cobres a que no.
-rich ## I am sure we can come to an arrangement. || Seguro que llegamos a un arreglo.
-poor ## Spare a coin and I'll spare the story. || Dame una moneda y te ahorro el cuento.
+- ## I was just about to close. || Estaba a punto de cerrar.
+- ## You did not hear it from me. || De mi boca no ha salido.
+- ## Fair is fair. || Las cosas, como son.
+- ## Are you hungry? || ¿Traes hambre?
+- ## Three coppers says you're wrong. || Me juego tres cobres a que te equivocas.
+- ## Mind your purse around here. || Aquí, la bolsa bien atada.
+- ## It was not like this before. || Esto antes no era así.
+- ## Come on, out with it. || Venga, suéltalo ya.
+- ## We'll see about that. || Eso ya se verá.
+rich ## I am sure we can come to an arrangement. || Seguro que nos entendemos.
+poor ## Spare a coin and I'll spare the story. || Suelta una moneda y te ahorro el cuento.
 old ## When you're my age, you'll see. || Cuando tengas mis años, ya verás.
 youth ## Nobody tells me anything. || A mí nadie me cuenta nada.
-priest ## Peace on your road. || Paz en tu camino.
+priest ## Peace on your road. || Ve en paz.
 guard ## Move along, nothing to see. || Circulando, que aquí no hay nada que ver.
 innkeep ## The first cup is on the house. || A la primera invita la casa.
-trader ## For you, a special price. || Para ti, un precio especial.
-smith ## Hold that, and don't drop it. || Sujeta esto y no lo sueltes.
-healer ## Show me where it hurts. || A ver dónde duele.
+trader ## For you, a special price. || A ti te hago precio.
+smith ## Hold that, and don't drop it. || Aguanta esto y que no se te caiga.
+healer ## Show me where it hurts. || A ver, ¿dónde te duele?
 scholar ## Strictly speaking, no. || En rigor, no.
 farmer ## Rain by nightfall, mark me. || Antes de la noche llueve, ya lo verás.
 sailor|naval ## The tide waits for nobody. || La marea no espera a nadie.
 craft ## Done properly or not done at all. || O se hace bien o no se hace.
 cold ## Shut the door, the heat's getting out. || Cierra, que se escapa el calor.
-hot ## Too hot to argue. || Hace demasiado calor para discutir.
-child ## I know a secret but I'm not telling. || Sé un secreto y no lo cuento.
-child ## Are you a real adventurer? || ¿Eres un aventurero de verdad?
-child ## It wasn't me. || ¡Yo no fui!
-child ## Watch what I can do! || ¡Mira lo que sé hacer!
+hot ## Too hot to argue. || Con este calor no se puede ni discutir.
 """
 
 HABIT = """

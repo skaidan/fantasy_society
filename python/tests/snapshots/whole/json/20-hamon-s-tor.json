@@ -190,8 +190,8 @@
             "es": "una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un viejo tajo cicatrizado en el antebrazo"
           },
           "voice": {
-            "en": "overstates everything: “That will cost you.”",
-            "es": "lo exagera todo: «Eso te va a costar.»"
+            "en": "overstates everything: “My mother would have known.”",
+            "es": "lo exagera todo: «Eso lo habría sabido mi madre.»"
           },
           "habit": {
             "en": "picks a splinter out of the table",
@@ -270,8 +270,8 @@
             "es": "pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado"
           },
           "voice": {
-            "en": "pauses long before answering: “Wipe your feet, please.”",
-            "es": "calla un buen rato antes de contestar: «Límpiate los pies, por favor.»"
+            "en": "pauses long before answering: “Don't quote me on it.”",
+            "es": "calla un buen rato antes de contestar: «Que no salga de aquí.»"
           },
           "habit": {
             "en": "burns small scraps of paper in the fire",
@@ -377,16 +377,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "hair cropped close to the skull, a shirt buttoned to the chin, bitten nails",
-                "es": "el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, las uñas mordidas"
+                "en": "hair cropped close to the skull, a shirt buttoned to the chin, a thin white line across the chin",
+                "es": "el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, una fina línea blanca en la barbilla"
               },
               "voice": {
                 "en": "calls everyone friend",
                 "es": "llama amigo a todo el mundo"
               },
               "habit": {
-                "en": "folds a scrap of paper into ever smaller squares",
-                "es": "dobla un papelito en cuadros cada vez más pequeños"
+                "en": "cups an ear toward the speaker",
+                "es": "arrima la mano a la oreja"
               }
             }
           }
@@ -415,8 +415,8 @@
                 "es": "una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un viejo tajo cicatrizado en el antebrazo"
               },
               "voice": {
-                "en": "overstates everything: “That will cost you.”",
-                "es": "lo exagera todo: «Eso te va a costar.»"
+                "en": "overstates everything: “My mother would have known.”",
+                "es": "lo exagera todo: «Eso lo habría sabido mi madre.»"
               },
               "habit": {
                 "en": "picks a splinter out of the table",
@@ -449,8 +449,8 @@
                 "es": "pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado"
               },
               "voice": {
-                "en": "pauses long before answering: “Wipe your feet, please.”",
-                "es": "calla un buen rato antes de contestar: «Límpiate los pies, por favor.»"
+                "en": "pauses long before answering: “Don't quote me on it.”",
+                "es": "calla un buen rato antes de contestar: «Que no salga de aquí.»"
               },
               "habit": {
                 "en": "burns small scraps of paper in the fire",
@@ -491,12 +491,12 @@
                 "es": "sienes color hierro, una faja tejida con los colores de la familia, una muela que falta y se nota al reír"
               },
               "voice": {
-                "en": "repeats the last words of whoever is talking: “You look like you could use a meal.”",
-                "es": "repite las últimas palabras de quien habla: «Tienes cara de necesitar un plato caliente.»"
+                "en": "repeats the last words of whoever is talking",
+                "es": "repite las últimas palabras de quien habla"
               },
               "habit": {
-                "en": "splices rope ends without looking",
-                "es": "empalma cabos sin mirar"
+                "en": "chews on a twig",
+                "es": "mordisquea un palito"
               }
             }
           },
@@ -516,8 +516,8 @@
                 "es": "habla al suelo más que a quien escucha"
               },
               "habit": {
-                "en": "rocks from heel to toe",
-                "es": "se balancea de talón a punta"
+                "en": "sucks on a dried fruit stone",
+                "es": "chupa un hueso de fruta seca"
               }
             }
           }

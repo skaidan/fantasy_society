@@ -158,19 +158,19 @@ tags: [settlement, capital]
 
 - Enora Kerrmoor, reina constitucional (mujer, 31 años): gobierna
   - barre el umbral dos veces al día, haga el tiempo que haga; quiere cruzarse con un viajero fantasmal en el camino y ser cortés
-  - Aspecto: un mechón blanco en el pelo oscuro, una casaca de terciopelo con broches de plata, una nariz partida tiempo atrás
+  - Aspecto: melena suelta sujeta con dos peinetas, calzado blando que nunca ha pisado barro, la yema de un dedo que falta
   - Voz: tiene un acento pulido, de estudios
   - Manía: se sopla las manos
 - Dervon Quillmar, comandante de la guardia urbana (hombre, 58 años): mantiene el orden
   - deja cada juego cuando va ganando y cada discusión cuando va perdiendo; quiere pasar un día entero sin que nadie lo moleste
   - Aspecto: barba de dos días, las mangas remangadas hasta el codo, una muesca en una oreja
-  - Voz: jura por cosas pequeñas e inofensivas: «Te apuesto tres cobres a que no.»
+  - Voz: jura por cosas pequeñas e inofensivas: «Eso ya se verá.»
   - Manía: guarda un cajón con llave y se apoya en él
 - Korvan Lundmar, prelado (hombre, 69 años): dirige el culto
   - La Catedral de la Lluvia Fiel
   - se come la manzana con el corazón y todo, y advierte a otros que no lo hagan; quiere encontrar una hora tranquila cada día para rezar, por ocupado que esté
   - Aspecto: andares lentos y seguros de quien pasa el día en pie, un jubón de cuero bruñido por el uso, una navajita de tallar
-  - Voz: se embala y se queda sin aliento: «Lo justo es lo justo.»
+  - Voz: se embala y se queda sin aliento: «Aquí, la bolsa bien atada.»
   - Manía: se frota la nuca
 - Ubrik Juldrake, ladrillero (hombre, 59 años): lleva un lugar
   - El Cincel Fino
@@ -187,7 +187,7 @@ tags: [settlement, capital]
 - Mondrin Velmoor, cambista (hombre, 47 años): lleva un lugar
   - El Cofre Paciente
   - vende todo con una anécdota que no puede ser cierta; quiere ver toda la calle engalanada con cintas para una boda
-  - Aspecto: brazos y piernas largos, un gabán de viaje lleno de bolsillos interiores, un antojo de color vino en el cuello
+  - Aspecto: brazos y piernas largos, un gabán de viaje lleno de bolsillos interiores, una nariz partida tiempo atrás
   - Voz: todo lo dice en precios y tratos
   - Manía: remueve un guiso que no lo necesita
 - Ulmon Danovik, pagador de la compañía (hombre, 43 años): lleva un lugar
@@ -210,31 +210,31 @@ tags: [settlement, capital]
 - Garvard Yarkoven, escribano público (hombre, 49 años): líder informal
   - sale al alba «para ganarle al calor» y llega pasado mediodía, de mal humor; quiere acampar una noche junto a las ruinas que todos evitan
   - Aspecto: piernas arqueadas de tantos días de silla, un gorro de fieltro deformado, un odre en bandolera
-  - Voz: repite las últimas palabras de quien habla: «Pues eso depende.»
+  - Voz: repite las últimas palabras de quien habla: «Límpiate las botas antes de entrar.»
   - Manía: se hace visera con la mano hasta bajo techo
 - Dunric Zanvard, capitán de mercenarios (hombre, 55 años): líder informal
   - se quita los guanteletes solo para comer y para dar la mano; quiere probar el vino del año de mejor cosecha
-  - Aspecto: pelo cobrizo que atrapa la luz, un chaleco al que le falta un botón, un ojo más verde que el otro
+  - Aspecto: pelo negro azabache partido por la mitad, un chaleco al que le falta un botón, un ojo más verde que el otro
   - Voz: primero ladra y luego se ablanda
   - Manía: tiene siempre el cazo al fuego y rellena las tazas
 - Salvine Denholt, vieja mendiga (mujer, 71 años): líder informal
   - dice «ya te lo dije» con voz dulce, que es peor; quiere remendar una red tan bien que los peces se rindan
-  - Aspecto: manos anchas y pies bien plantados, capas de fieltro a rayas, la yema de un dedo que falta
-  - Voz: suspira antes de cada respuesta: «Dame una moneda y te ahorro el cuento.»
+  - Aspecto: manos anchas y pies bien plantados, capas de fieltro a rayas, un lunar junto a la nariz
+  - Voz: suspira antes de cada respuesta: «Suelta una moneda y te ahorro el cuento.»
   - Manía: guarda cabos de cuerda y clavos torcidos
 - Gaudrena Tellmar, rica mercader (mujer, 59 años): líder informal
   - ha cerrado la tienda un día para asistir a la boda de un cliente; quiere encontrar un perfume que huela exactamente a un verano que ya no está
-  - Aspecto: estatura alta y espalda algo encorvada, coderas de otro color, una pipa de barro que casi nunca enciende
-  - Voz: habla por un lado de la boca: «Seguro que llegamos a un arreglo.»
+  - Aspecto: estatura alta y espalda algo encorvada, un corpiño muy ceñido sobre lino sencillo, una piedra de la suerte en un cordel
+  - Voz: habla por un lado de la boca: «Seguro que nos entendemos.»
   - Manía: se recoloca el cuello de la ropa
 - Kalmero Dremond, cambista (hombre, 61 años): líder informal
   - bebe cualquier vino siempre que le llamen «una cosita del valle»; quiere saltar el arroyo que nadie ha saltado nunca
-  - Aspecto: un caminar cuidadoso que carga sobre una cadera, calzado blando que nunca ha pisado barro, una tabaquera de plata
-  - Voz: tiene una voz seca, como de papel: «¿Ah, sí?»
+  - Aspecto: un caminar cuidadoso que carga sobre una cadera, un cuello bordado muy fino, una tabaquera de plata
+  - Voz: tiene una voz seca, como de papel: «Aquí hacemos las cosas a nuestra manera.»
   - Manía: ofrece algo de comer antes de contestar
 - Ferran Colgarn, carretero (hombre, 45 años): líder informal
   - tiene un gran oído para una melodía desafinada y mal oído para una mentira; quiere cantar afinado una vez, delante de la gente
-  - Aspecto: pelo castaño mal cortado por mano propia, una faja tejida con los colores de la familia, una muela que falta y se nota al reír
+  - Aspecto: un mechón blanco en el pelo oscuro, una faja tejida con los colores de la familia, una muela que falta y se nota al reír
   - Voz: saluda largamente antes de ir al grano
   - Manía: toca madera a la primera mala palabra
 - Kolben Dalmoor, herbolario (hombre, 67 años): líder informal
@@ -254,7 +254,7 @@ tags: [settlement, capital]
   - Manía: alinea objetos pequeños
 - Arlisa Fosmere, trampera (mujer, 53 años): líder informal
   - nunca mira atrás al irse de un lugar, «porque estropea la partida»; quiere ver pasar una helada dura sin perder ni una plantita
-  - Aspecto: complexión enjuta y nervuda, calzas atadas bajo la rodilla con cordel, arañazos de garra en un hombro
+  - Aspecto: complexión enjuta y nervuda, una flor fresca en el ojal, arañazos de garra en un hombro
   - Voz: habla al suelo más que a quien escucha
   - Manía: vigila de reojo dónde andan las bestias
 
@@ -263,156 +263,98 @@ tags: [settlement, capital]
 - Kerrmoor (noble)
   - Enora Kerrmoor, 31: cabeza de familia
   - Jorlin Kerrmoor, 36: esposo
-    - Aspecto: estatura baja y hombros cuadrados, botas recias con costras de barro, un diente delantero mellado
-    - Voz: arrastra las palabras, con la certeza de que le escucharán
-    - Manía: va girando el vaso un cuarto de vuelta cada vez
+    - estatura baja y hombros cuadrados, anillos en casi todos los dedos, un diente delantero mellado; arrastra las palabras, con la certeza de que le escucharán; zapatea sin darse cuenta
   - Atrenne Kerrmoor, 13: hija
-    - Aspecto: melena suelta sujeta con dos peinetas, un cuello bordado muy fino, una piedra de la suerte en un cordel
-    - Voz: baja la voz para contar cualquier nimiedad
-    - Manía: se mira en cualquier cosa que brille
+    - pelo untado en aceite y peinado a la moda, una pesada cadena de cargo, una carta doblada y gastada de tanto manoseo; baja la voz para contar cualquier nimiedad; manda traer vino antes de tratar nada
   - Orlek Kerrmoor, 5: hijo
-    - Aspecto: un hueco donde hubo un diente de leche, un chaleco de punto de colores, un tarro con algo vivo dentro
-    - Voz: habla escondido tras las piernas de alguien
-    - Manía: se columpia en las puertas
+    - un hueco donde hubo un diente de leche, mangas que le tapan las manos, un tarro con algo vivo dentro; habla escondido tras las piernas de alguien; da vueltas hasta marearse
 - Quillmar (corriente)
   - Dervon Quillmar, 58: cabeza de familia
   - Alenne Quillmar, 27: hija
-    - Aspecto: porte tieso como una estaca, unos zuecos que anuncian cada paso, una carta doblada y gastada de tanto manoseo
-    - Voz: remata con una risa la mitad de sus preguntas
-    - Manía: se palpa todos los bolsillos buscando algo
+    - porte tieso como una estaca, un sayo rojizo de bajo bien rematado, una pipa de barro que casi nunca enciende; remata con una risa la mitad de sus preguntas; se balancea de talón a punta
 - Lundmar (artesana)
   - Korvan Lundmar, 69: cabeza de familia
   - Marvela Lundmar, 66: esposa
-    - Aspecto: muchas trencitas rematadas con cuentas, un sayo rojizo de bajo bien rematado, nudillos hinchados por los años
-    - Voz: suena ronca, como tras una noche larga
-    - Manía: se balancea de talón a punta
+    - muchas trencitas rematadas con cuentas, coderas de otro color, nudillos hinchados por los años; suena ronca, como tras una noche larga; empalma cabos sin mirar
   - Belaro Lundmar, 86: padre
-    - Aspecto: un rostro alargado y pensativo, un gabán que a las claras fue de otra persona, un mendrugo envuelto en un paño
-    - Voz: tiene un hilo de voz tembloroso: «La marea no espera a nadie.»
-    - Manía: se soba una rodilla tiesa
+    - un rostro alargado y pensativo, un gabán que a las claras fue de otra persona, un mendrugo envuelto en un paño; tiene un hilo de voz tembloroso; se cruje los nudillos uno a uno
   - Sarnia Lundmar, 34: hija
-    - Aspecto: pelo lacio atado atrás con un cordel, un sombrero de ala ancha echado hacia atrás, una ramita verde tras la oreja
-    - Voz: pronuncia cada sílaba con esmero
-    - Manía: lanza una llave al aire y la recoge
+    - pelo cobrizo que atrapa la luz, un sombrero de ala ancha echado hacia atrás, una ramita verde tras la oreja; pronuncia cada sílaba con esmero; estruja una gorra entre las manos
 - Juldrake (artesana)
   - Ubrik Juldrake, 59: cabeza de familia
   - Morvina Juldrake, 29: hija
-    - Aspecto: una trenza gruesa sobre un hombro, una camisa color de nata vieja, las uñas mordidas
-    - Voz: apenas levanta la voz por encima de un susurro
-    - Manía: mordisquea un palito
+    - una trenza gruesa sobre un hombro, una camisa color de nata vieja, las uñas mordidas; apenas levanta la voz por encima de un susurro; arrima la mano a la oreja
 - Drerund (artesana)
   - Calrek Drerund, 29: cabeza de familia
   - Dessa Drerund, 34: esposa
-    - Aspecto: hombros estrechos y paso ligero, un corpiño muy ceñido sobre lino sencillo, un aro de llaves viejas
-    - Voz: carraspea antes de decir algo importante
-    - Manía: trenza briznas de paja
+    - hombros estrechos y paso ligero, unos zuecos que anuncian cada paso, un aro de llaves viejas; carraspea antes de decir algo importante; señala con la barbilla, nunca con el dedo
 - Velmoor (mercantil)
   - Mondrin Velmoor, 47: cabeza de familia
   - Gundar Velmoor, 65: padre
 - Danovik (corriente)
   - Ulmon Danovik, 43: cabeza de familia
   - Soraya Danovik, 27: hija
-    - Aspecto: ojos gris pálido que apenas parpadean, una flor fresca en el ojal, una quemadura brillante en el dorso de una mano
-    - Voz: habla tanto con las manos como con la boca: «Mi madre lo habría sabido.»
-    - Manía: da migas al primer gato que pasa
+    - ojos gris pálido que apenas parpadean, una camisa abrochada hasta la barbilla, una fina línea blanca en la barbilla; habla tanto con las manos como con la boca; mordisquea un palito
 - Lorenik (pobre)
   - Korvella Lorenik, 35: cabeza de familia
   - Vardon Lorenik, 52: padre
-    - Aspecto: una calva reluciente como un cazo, ropa limpia y zurcida con mucho cuidado, un hatillo de leña recogida por el camino
-    - Voz: enumera sus razones una por una
-    - Manía: toca el marco de cada puerta al pasar
+    - una calva reluciente como un cazo, un blusón gris de bolsillos hondos, un hatillo de leña recogida por el camino; enumera sus razones una por una; toca el marco de cada puerta al pasar
 - Pruness (artesana)
   - Durbal Pruness, 35: cabeza de familia
   - Adrel Pruness, 33: esposa
-    - Aspecto: andares de piernas abiertas y balanceo, un blusón gris de bolsillos hondos, una fina línea blanca en la barbilla
-    - Voz: retumba como si llamara desde la otra punta de un campo
-    - Manía: escruta el cielo para adivinar el tiempo
+    - andares de piernas abiertas y balanceo, ropa limpia y zurcida con mucho cuidado, un antojo de color vino en el cuello; retumba como si llamara desde la otra punta de un campo; quita pelusas de la ropa ajena
   - Lekard Pruness, 17: hijo
-    - Aspecto: puro codo y rodilla, todavía creciendo, un cinturón de cuerda con tres nudos, una ramita verde tras la oreja
-    - Voz: parlotea alegre y deprisa como en un puesto de mercado
-    - Manía: se tira del lóbulo al pensar
+    - puro codo y rodilla, todavía creciendo, calzas atadas bajo la rodilla con cordel, una ramita verde tras la oreja; parlotea alegre y deprisa como en un puesto de mercado; bosteza en el peor momento
   - Calvise Pruness, 9: hija
-    - Aspecto: una carita muy seria, una camisa heredada que llega a las rodillas, una manzana a medio comer
-    - Voz: cuenta historias largas y enredadas
-    - Manía: sigue a los forasteros a tres pasos
+    - una carita muy seria, una camisa heredada que llega a las rodillas, una manzana a medio comer; cuenta historias largas y enredadas; se columpia en las puertas
   - Radmar Pruness, 0: hijo
-    - Aspecto: un hoyuelo en la barbilla, un babero con un signo de la suerte cosido, olor a leche tibia
-    - Voz: gorjea como un arroyo
-    - Manía: se destapa a patadas
+    - un hoyuelo en la barbilla, un babero con un signo de la suerte cosido, olor a leche tibia; gorjea como un arroyo; se destapa a patadas
 - Yarkoven (artesana)
   - Garvard Yarkoven, 49: cabeza de familia
   - Yurena Yarkoven, 49: esposa
-    - Aspecto: andares lentos y seguros de quien pasa el día en pie, una camisa abrochada hasta la barbilla, un morral de lona a reventar
-    - Voz: se come el final de las palabras: «Siéntate, siéntate. Puede esperar.»
-    - Manía: se abrocha y desabrocha un puño
+    - andares lentos y seguros de quien pasa el día en pie, un cinturón de cuerda con tres nudos, un morral de lona a reventar; se come el final de las palabras; hace y deshace nudos en un cordel
   - Dracen Yarkoven, 19: hijo
-    - Aspecto: mejillas redondas y boca solemne, un pañuelo verde que no se quita con ningún tiempo, una carta doblada y gastada de tanto manoseo
-    - Voz: escoge palabras anticuadas: «Cada cosa a su tiempo.»
-    - Manía: vuelve a barrer el mismo trozo de suelo
+    - mejillas redondas y boca solemne, botas recias con costras de barro, una carta doblada y gastada de tanto manoseo; escoge palabras anticuadas; tamborilea con los dedos donde sea
   - Stavira Yarkoven, 14: hija
-    - Aspecto: cara lampiña y con granos, un chaleco largo con botones de madera, un lunar junto a la nariz
-    - Voz: tiene una voz que aún se le quiebra
-    - Manía: enrosca un mechón de pelo
+    - cara lampiña y con granos, un pañuelo verde que no se quita con ningún tiempo, una quemadura brillante en el dorso de una mano; tiene una voz que aún se le quiebra; dibuja mapas en las gotas derramadas
   - Zelvana Yarkoven, 12: hija
-    - Aspecto: rizos rebeldes que escapan a cualquier atadura, botas recias con costras de barro, un aro de llaves viejas
-    - Voz: habla clavando la mirada sin soltarla
-    - Manía: tararea siempre las mismas tres notas
+    - rizos rebeldes que escapan a cualquier atadura, un chaleco largo con botones de madera, un aro de llaves viejas; habla clavando la mirada sin soltarla; casca nueces con el puño
 - Zanvard (corriente)
   - Dunric Zanvard, 55: cabeza de familia
   - Qualden Zanvard, 76: padre
-    - Aspecto: labios apretados de concentración, coderas de otro color, un diente delantero mellado
-    - Voz: habla como quien da órdenes: «Los forasteros siempre preguntan lo mismo.»
-    - Manía: garabatea cuentas en la pared más cercana
+    - labios apretados de concentración, coderas de otro color, un lunar junto a la nariz; habla como quien da órdenes; pela una manzana en una sola tira
 - Denholt (pobre)
   - Salvine Denholt, 71: cabeza de familia
   - Lyndra Denholt, 30: hija
-    - Aspecto: pecas de la frente a la mandíbula, pies descalzos o envueltos en trapos, una manta de montura enrollada a la espalda
-    - Voz: habla a golpes, con frases cortadas: «Justo iba a cerrar.»
-    - Manía: rasca a un perro que quizá no sea suyo
+    - pecas de la frente a la mandíbula, pies descalzos o envueltos en trapos, una manta de montura enrollada a la espalda; habla a golpes, con frases cortadas; endereza todo lo que esté torcido
 - Tellmar (mercantil)
   - Gaudrena Tellmar, 59: cabeza de familia
   - Kesmar Tellmar, 61: esposo
-    - Aspecto: ojos acuosos y bondadosos, anillos en casi todos los dedos, un bastón con puño de marfil
-    - Voz: habla a gritos, por lo mal que oye
-    - Manía: hace rodar una china entre los dedos
+    - ojos acuosos y bondadosos, una casaca de terciopelo con broches de plata, un bastón con puño de marfil; habla a gritos, por lo mal que oye; se mira en cualquier cosa que brille
 - Dremond (mercantil)
   - Kalmero Dremond, 61: cabeza de familia
   - Cenara Dremond, 59: esposa
-    - Aspecto: estatura baja y hombros cuadrados, un capote encerado tieso de sal, un abanico de seda pintada
-    - Voz: lo cuenta todo como un largo cuento
-    - Manía: manda traer vino antes de tratar nada
+    - estatura baja y hombros cuadrados, un capote encerado tieso de sal, un abanico de seda pintada; lo cuenta todo como un largo cuento; mastica menta todo el día
   - Hasdrik Dremond, 33: hijo
-    - Aspecto: pelo negro azabache partido por la mitad, un gabán que a las claras fue de otra persona, uñas limpísimas y bien cortadas
-    - Voz: grita como contra el vendaval
-    - Manía: acerca un taburete a cada visita
+    - pelo lacio atado atrás con un cordel, un paño oscuro atado a una muñeca, uñas limpísimas y bien cortadas; grita como contra el vendaval; dobla un papelito en cuadros cada vez más pequeños
 - Colgarn (corriente)
   - Ferran Colgarn, 45: cabeza de familia
   - Kobrisa Colgarn, 75: madre
-    - Aspecto: un moño sujeto con un palillo de madera, un mantón de punto aun a mediodía, un bastón de puño tallado
-    - Voz: murmura con calidez y sin prisa: «Cuando tengas mis años, ya verás.»
-    - Manía: separa semillas por colores
+    - pelo castaño mal cortado por mano propia, un mantón de punto aun a mediodía, un bastón de puño tallado; murmura con calidez y sin prisa; da migas al primer gato que pasa
 - Dalmoor (corriente)
   - Kolben Dalmoor, 67: cabeza de familia
   - Rikena Dalmoor, 86: madre
-    - Aspecto: una red de arrugas hondas, un chaleco al que le falta un botón, un odre en bandolera
-    - Voz: suelta un refrán a cada paso
-    - Manía: se cruje los nudillos uno a uno
+    - una red de arrugas hondas, un chaleco al que le falta un botón, un odre en bandolera; suelta un refrán a cada paso; separa semillas por colores
 - Fanmond (corriente)
   - Isdor Fanmond, 62: cabeza de familia
   - Tristel Fanmond, 88: padre
-    - Aspecto: pelo blanco y fino como vilano, un jubón de cuero bruñido por el uso, una pipa de barro que casi nunca enciende
-    - Voz: habla en un tono llano, sin subir ni bajar: «Vuelve mañana.»
-    - Manía: arranca una astilla de la mesa
+    - un moño sujeto con un palillo de madera, un jubón de cuero bruñido por el uso, una pipa de barro que casi nunca enciende; habla en un tono llano, sin subir ni bajar; alisa un paño arrugado
 - Fosmere (corriente)
   - Arlisa Fosmere, 53: cabeza de familia
   - Garsenne Fosmere, 29: hija
-    - Aspecto: orejas algo salidas, una camisa abrochada hasta la barbilla, un tatuaje viejo y desvaído en la muñeca
-    - Voz: le quita importancia a todo
-    - Manía: casca nueces con el puño
+    - orejas algo salidas, una camisa abrochada hasta la barbilla, un tatuaje viejo y desvaído en la muñeca; le quita importancia a todo; afila un cuchillo que ya corta
   - Rurik Fosmere, 4: nieto
-    - Aspecto: piernas largas de potrillo, un babi con un bolsillo roto, una peonza
-    - Voz: pregunta por qué a todo: «¿Eres un aventurero de verdad?»
-    - Manía: saca la lengua al concentrarse
+    - piernas largas de potrillo, un babi con un bolsillo roto, una peonza; pregunta por qué a todo; tira de la ropa a los mayores
 
 ## FACCIONES
 

@@ -169,12 +169,12 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "the slow, sure walk of someone on their feet all day, a shirt the colour of old cream, a walking stick with a carved knob",
-            "es": "andares lentos y seguros de quien pasa el día en pie, una camisa color de nata vieja, un bastón de puño tallado"
+            "en": "the slow, sure walk of someone on their feet all day, a shirt the colour of old cream, a sprig of something green behind one ear",
+            "es": "andares lentos y seguros de quien pasa el día en pie, una camisa color de nata vieja, una ramita verde tras la oreja"
           },
           "voice": {
-            "en": "sounds hoarse, as after a long night",
-            "es": "suena ronca, como tras una noche larga"
+            "en": "sings the ends of sentences",
+            "es": "canta el final de las frases"
           },
           "habit": {
             "en": "checks behind the curtain",
@@ -213,8 +213,8 @@
             "es": "una ceja siempre levantada, un corpiño muy ceñido sobre lino sencillo, una muesca en una oreja"
           },
           "voice": {
-            "en": "trails off and starts again: “One thing at a time.”",
-            "es": "deja la frase a medias y vuelve a empezar: «Cada cosa a su tiempo.»"
+            "en": "trails off and starts again: “Fair is fair.”",
+            "es": "deja la frase a medias y vuelve a empezar: «Las cosas, como son.»"
           },
           "habit": {
             "en": "keeps a kettle on and keeps refilling cups",
@@ -249,12 +249,12 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "sandy hair that falls over the eyes, a coat that was clearly someone else's, perfectly clean, trimmed nails",
-            "es": "pelo pajizo que cae sobre los ojos, un gabán que a las claras fue de otra persona, uñas limpísimas y bien cortadas"
+            "en": "sandy hair that falls over the eyes, a dark cloth bound round one wrist, perfectly clean, trimmed nails",
+            "es": "pelo pajizo que cae sobre los ojos, un paño oscuro atado a una muñeca, uñas limpísimas y bien cortadas"
           },
           "voice": {
-            "en": "barks first and softens after: “Keep your voice down.”",
-            "es": "primero ladra y luego se ablanda: «Baja la voz.»"
+            "en": "barks first and softens after: “Come back tomorrow.”",
+            "es": "primero ladra y luego se ablanda: «Vuelve mañana.»"
           },
           "habit": {
             "en": "hums the same three notes",
@@ -289,8 +289,8 @@
         "place": 0,
         "glance": {
           "look": {
-            "en": "a thick beard cut square, a velvet coat with silver clasps, a missing back tooth that shows when laughing",
-            "es": "una barba espesa cortada en recto, una casaca de terciopelo con broches de plata, una muela que falta y se nota al reír"
+            "en": "a thick beard cut square, soft shoes that have never seen mud, a missing back tooth that shows when laughing",
+            "es": "una barba espesa cortada en recto, calzado blando que nunca ha pisado barro, una muela que falta y se nota al reír"
           },
           "voice": {
             "en": "speaks slowly, weighing each word",
@@ -329,8 +329,8 @@
         "place": 1,
         "glance": {
           "look": {
-            "en": "hair oiled and dressed in the latest fashion, a rope belt knotted three times, a wine-coloured birthmark on the neck",
-            "es": "pelo untado en aceite y peinado a la moda, un cinturón de cuerda con tres nudos, un antojo de color vino en el cuello"
+            "en": "hair oiled and dressed in the latest fashion, a striped neckcloth, a nose that was broken once",
+            "es": "pelo untado en aceite y peinado a la moda, un corbatín a rayas, una nariz partida tiempo atrás"
           },
           "voice": {
             "en": "repeats the last words of whoever is talking",
@@ -369,12 +369,12 @@
         "place": 2,
         "glance": {
           "look": {
-            "en": "unruly curls that escape every tie, a fresh flower in the buttonhole, one eye greener than the other",
-            "es": "rizos rebeldes que escapan a cualquier atadura, una flor fresca en el ojal, un ojo más verde que el otro"
+            "en": "unruly curls that escape every tie, trousers tied below the knee with cord, one eye greener than the other",
+            "es": "rizos rebeldes que escapan a cualquier atadura, calzas atadas bajo la rodilla con cordel, un ojo más verde que el otro"
           },
           "voice": {
-            "en": "understates everything: “Say that again, slower.”",
-            "es": "le quita importancia a todo: «Repite eso, más despacio.»"
+            "en": "understates everything: “Keep your voice down.”",
+            "es": "le quita importancia a todo: «Baja la voz.»"
           },
           "habit": {
             "en": "leans on whatever will hold",
@@ -489,12 +489,12 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a crooked, ready smile, elbow patches in a different colour, a faint smell of woodsmoke",
-            "es": "una sonrisa torcida y fácil, coderas de otro color, un leve olor a leña"
+            "en": "a crooked, ready smile, a short cape fastened with a bone pin, an old, faded tattoo on the wrist",
+            "es": "una sonrisa torcida y fácil, una capita prendida con un alfiler de hueso, un tatuaje viejo y desvaído en la muñeca"
           },
           "voice": {
-            "en": "talks in short, clipped bursts: “I never forget a face.”",
-            "es": "habla a golpes, con frases cortadas: «Nunca olvido una cara.»"
+            "en": "talks in short, clipped bursts: “Is that so?”",
+            "es": "habla a golpes, con frases cortadas: «¡No me digas!»"
           },
           "habit": {
             "en": "scribbles sums on the nearest wall",
@@ -518,12 +518,12 @@
             "person": "ivrisa-danovik",
             "glance": {
               "look": {
-                "en": "the slow, sure walk of someone on their feet all day, a shirt the colour of old cream, a walking stick with a carved knob",
-                "es": "andares lentos y seguros de quien pasa el día en pie, una camisa color de nata vieja, un bastón de puño tallado"
+                "en": "the slow, sure walk of someone on their feet all day, a shirt the colour of old cream, a sprig of something green behind one ear",
+                "es": "andares lentos y seguros de quien pasa el día en pie, una camisa color de nata vieja, una ramita verde tras la oreja"
               },
               "voice": {
-                "en": "sounds hoarse, as after a long night",
-                "es": "suena ronca, como tras una noche larga"
+                "en": "sings the ends of sentences",
+                "es": "canta el final de las frases"
               },
               "habit": {
                 "en": "checks behind the curtain",
@@ -539,16 +539,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "two days of stubble, clothes that are clean and very carefully mended, a thin white line across the chin",
-                "es": "barba de dos días, ropa limpia y zurcida con mucho cuidado, una fina línea blanca en la barbilla"
+                "en": "two days of stubble, clothes that are clean and very carefully mended, a wine-coloured birthmark on the neck",
+                "es": "barba de dos días, ropa limpia y zurcida con mucho cuidado, un antojo de color vino en el cuello"
               },
               "voice": {
-                "en": "speaks to adults as if to children: “Is that so?”",
-                "es": "habla a los mayores como a niños: «¿Ah, sí?»"
+                "en": "speaks to adults as if to children",
+                "es": "habla a los mayores como a niños"
               },
               "habit": {
-                "en": "cracks each knuckle in turn",
-                "es": "se cruje los nudillos uno a uno"
+                "en": "peels an apple in one long strip",
+                "es": "pela una manzana en una sola tira"
               }
             }
           },
@@ -568,8 +568,8 @@
                 "es": "murmura con calidez y sin prisa"
               },
               "habit": {
-                "en": "sharpens a knife that is already sharp",
-                "es": "afila un cuchillo que ya corta"
+                "en": "cleans under the nails with a splinter",
+                "es": "se limpia las uñas con una astilla"
               }
             }
           }
@@ -598,8 +598,8 @@
                 "es": "una ceja siempre levantada, un corpiño muy ceñido sobre lino sencillo, una muesca en una oreja"
               },
               "voice": {
-                "en": "trails off and starts again: “One thing at a time.”",
-                "es": "deja la frase a medias y vuelve a empezar: «Cada cosa a su tiempo.»"
+                "en": "trails off and starts again: “Fair is fair.”",
+                "es": "deja la frase a medias y vuelve a empezar: «Las cosas, como son.»"
               },
               "habit": {
                 "en": "keeps a kettle on and keeps refilling cups",
@@ -615,12 +615,12 @@
             "person": "derric-zordell",
             "glance": {
               "look": {
-                "en": "unruly curls that escape every tie, a fresh flower in the buttonhole, one eye greener than the other",
-                "es": "rizos rebeldes que escapan a cualquier atadura, una flor fresca en el ojal, un ojo más verde que el otro"
+                "en": "unruly curls that escape every tie, trousers tied below the knee with cord, one eye greener than the other",
+                "es": "rizos rebeldes que escapan a cualquier atadura, calzas atadas bajo la rodilla con cordel, un ojo más verde que el otro"
               },
               "voice": {
-                "en": "understates everything: “Say that again, slower.”",
-                "es": "le quita importancia a todo: «Repite eso, más despacio.»"
+                "en": "understates everything: “Keep your voice down.”",
+                "es": "le quita importancia a todo: «Baja la voz.»"
               },
               "habit": {
                 "en": "leans on whatever will hold",
@@ -636,16 +636,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a thick braid over one shoulder, a russet tunic with a neat hem, bitten nails",
-                "es": "una trenza gruesa sobre un hombro, un sayo rojizo de bajo bien rematado, las uñas mordidas"
+                "en": "a thick braid over one shoulder, a russet tunic with a neat hem, a faint smell of woodsmoke",
+                "es": "una trenza gruesa sobre un hombro, un sayo rojizo de bajo bien rematado, un leve olor a leña"
               },
               "voice": {
                 "en": "ends half their questions with a laugh",
                 "es": "remata con una risa la mitad de sus preguntas"
               },
               "habit": {
-                "en": "drums fingers on any surface",
-                "es": "tamborilea con los dedos donde sea"
+                "en": "kicks a stone while talking",
+                "es": "da patadas a una piedra mientras habla"
               }
             }
           },
@@ -661,12 +661,12 @@
                 "es": "ojos enormes y curiosos, una camisa heredada que llega a las rodillas, una manzana a medio comer"
               },
               "voice": {
-                "en": "copies grown-up phrases, slightly wrong: “Are you a real adventurer?”",
-                "es": "copia frases de mayores, un poco mal: «¿Eres un aventurero de verdad?»"
+                "en": "copies grown-up phrases, slightly wrong",
+                "es": "copia frases de mayores, un poco mal"
               },
               "habit": {
-                "en": "follows strangers at three paces",
-                "es": "sigue a los forasteros a tres pasos"
+                "en": "chews the end of a sleeve",
+                "es": "chupa el puño de la manga"
               }
             }
           },
@@ -686,8 +686,8 @@
                 "es": "chilla más de lo necesario"
               },
               "habit": {
-                "en": "draws on any dusty surface",
-                "es": "dibuja en cualquier superficie con polvo"
+                "en": "counts steps aloud",
+                "es": "cuenta los pasos en voz alta"
               }
             }
           }
@@ -712,12 +712,12 @@
             "person": "lavenne-tirdorn",
             "glance": {
               "look": {
-                "en": "sandy hair that falls over the eyes, a coat that was clearly someone else's, perfectly clean, trimmed nails",
-                "es": "pelo pajizo que cae sobre los ojos, un gabán que a las claras fue de otra persona, uñas limpísimas y bien cortadas"
+                "en": "sandy hair that falls over the eyes, a dark cloth bound round one wrist, perfectly clean, trimmed nails",
+                "es": "pelo pajizo que cae sobre los ojos, un paño oscuro atado a una muñeca, uñas limpísimas y bien cortadas"
               },
               "voice": {
-                "en": "barks first and softens after: “Keep your voice down.”",
-                "es": "primero ladra y luego se ablanda: «Baja la voz.»"
+                "en": "barks first and softens after: “Come back tomorrow.”",
+                "es": "primero ladra y luego se ablanda: «Vuelve mañana.»"
               },
               "habit": {
                 "en": "hums the same three notes",
@@ -733,8 +733,8 @@
             "person": "corbin-tirdorn",
             "glance": {
               "look": {
-                "en": "a thick beard cut square, a velvet coat with silver clasps, a missing back tooth that shows when laughing",
-                "es": "una barba espesa cortada en recto, una casaca de terciopelo con broches de plata, una muela que falta y se nota al reír"
+                "en": "a thick beard cut square, soft shoes that have never seen mud, a missing back tooth that shows when laughing",
+                "es": "una barba espesa cortada en recto, calzado blando que nunca ha pisado barro, una muela que falta y se nota al reír"
               },
               "voice": {
                 "en": "speaks slowly, weighing each word",
@@ -767,8 +767,8 @@
             "person": "kalvira-yarrin",
             "glance": {
               "look": {
-                "en": "hair oiled and dressed in the latest fashion, a rope belt knotted three times, a wine-coloured birthmark on the neck",
-                "es": "pelo untado en aceite y peinado a la moda, un cinturón de cuerda con tres nudos, un antojo de color vino en el cuello"
+                "en": "hair oiled and dressed in the latest fashion, a striped neckcloth, a nose that was broken once",
+                "es": "pelo untado en aceite y peinado a la moda, un corbatín a rayas, una nariz partida tiempo atrás"
               },
               "voice": {
                 "en": "repeats the last words of whoever is talking",
@@ -788,16 +788,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "long in the arms and legs, a patched brown cloak, an old, faded tattoo on the wrist",
-                "es": "brazos y piernas largos, una capa parda remendada, un tatuaje viejo y desvaído en la muñeca"
+                "en": "long in the arms and legs, a tunic dyed a stubborn blue, a missing fingertip",
+                "es": "brazos y piernas largos, una túnica de un azul tozudo, la yema de un dedo que falta"
               },
               "voice": {
                 "en": "drawls, certain of being heard out",
                 "es": "arrastra las palabras, con la certeza de que le escucharán"
               },
               "habit": {
-                "en": "rocks from heel to toe",
-                "es": "se balancea de talón a punta"
+                "en": "sends for wine before any business",
+                "es": "manda traer vino antes de tratar nada"
               }
             }
           }
@@ -843,16 +843,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a sharp nose and a pointed chin, sturdy boots caked with mud, a missing fingertip",
-                "es": "nariz afilada y barbilla en punta, botas recias con costras de barro, la yema de un dedo que falta"
+                "en": "a sharp nose and a pointed chin, a green scarf worn in all weathers, bitten nails",
+                "es": "nariz afilada y barbilla en punta, un pañuelo verde que no se quita con ningún tiempo, las uñas mordidas"
               },
               "voice": {
-                "en": "tells everything as a long story: “Mind the step. Everyone trips on it.”",
-                "es": "lo cuenta todo como un largo cuento: «Cuidado con el escalón. Todos tropiezan.»"
+                "en": "tells everything as a long story",
+                "es": "lo cuenta todo como un largo cuento"
               },
               "habit": {
-                "en": "mends something small while chatting",
-                "es": "remienda alguna cosilla mientras charla"
+                "en": "cracks each knuckle in turn",
+                "es": "se cruje los nudillos uno a uno"
               }
             }
           }
@@ -906,8 +906,8 @@
                 "es": "tiene una voz rasposa y paciente"
               },
               "habit": {
-                "en": "sweeps the same patch of floor again",
-                "es": "vuelve a barrer el mismo trozo de suelo"
+                "en": "picks lint from the listener's clothes",
+                "es": "quita pelusas de la ropa ajena"
               }
             }
           }
@@ -932,12 +932,12 @@
             "person": "mirana-gorkell",
             "glance": {
               "look": {
-                "en": "a crooked, ready smile, elbow patches in a different colour, a faint smell of woodsmoke",
-                "es": "una sonrisa torcida y fácil, coderas de otro color, un leve olor a leña"
+                "en": "a crooked, ready smile, a short cape fastened with a bone pin, an old, faded tattoo on the wrist",
+                "es": "una sonrisa torcida y fácil, una capita prendida con un alfiler de hueso, un tatuaje viejo y desvaído en la muñeca"
               },
               "voice": {
-                "en": "talks in short, clipped bursts: “I never forget a face.”",
-                "es": "habla a golpes, con frases cortadas: «Nunca olvido una cara.»"
+                "en": "talks in short, clipped bursts: “Is that so?”",
+                "es": "habla a golpes, con frases cortadas: «¡No me digas!»"
               },
               "habit": {
                 "en": "scribbles sums on the nearest wall",
@@ -953,16 +953,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "dark, deep-set eyes, a dark cloth bound round one wrist, chapped, reddened knuckles",
-                "es": "ojos oscuros y hundidos, un paño oscuro atado a una muñeca, nudillos agrietados y rojos"
+                "en": "dark, deep-set eyes, a fresh flower in the buttonhole, chapped, reddened knuckles",
+                "es": "ojos oscuros y hundidos, una flor fresca en el ojal, nudillos agrietados y rojos"
               },
               "voice": {
                 "en": "talks in the thick slang of the back lanes",
                 "es": "habla la jerga cerrada de las callejas"
               },
               "habit": {
-                "en": "cracks nuts in one fist",
-                "es": "casca nueces con el puño"
+                "en": "tosses a key and catches it",
+                "es": "lanza una llave al aire y la recoge"
               }
             }
           },
@@ -974,16 +974,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "freckles from brow to jaw, a shirt buttoned to the chin, a water skin on a strap",
-                "es": "pecas de la frente a la mandíbula, una camisa abrochada hasta la barbilla, un odre en bandolera"
+                "en": "freckles from brow to jaw, a belt hung with small pouches, a walking stick with a carved knob",
+                "es": "pecas de la frente a la mandíbula, un cinto del que cuelgan bolsitas, un bastón de puño tallado"
               },
               "voice": {
                 "en": "mumbles and shrugs",
                 "es": "farfulla y se encoge de hombros"
               },
               "habit": {
-                "en": "sniffs every drink before tasting it",
-                "es": "olfatea cada bebida antes de probarla"
+                "en": "bites the lower lip before disagreeing",
+                "es": "se muerde el labio antes de disentir"
               }
             }
           },
@@ -1003,8 +1003,8 @@
                 "es": "habla escondido tras las piernas de alguien"
               },
               "habit": {
-                "en": "chases hens",
-                "es": "persigue gallinas"
+                "en": "draws on any dusty surface",
+                "es": "dibuja en cualquier superficie con polvo"
               }
             }
           }

@@ -143,14 +143,14 @@ GENTE
     - Lekard Lenbrake, regente (hombre, 53 años): gobierna
       Iron Court
       deja correr el silencio hasta que la otra parte lo llena con algo útil; quiere tener junto al fuego una silla en la que nadie más pueda sentarse
-      Aspecto: andares de piernas abiertas y balanceo, un capote encerado tieso de sal, una ramita verde tras la oreja
-      Voz: carraspea antes de decir algo importante: «Ya me olía yo algo contigo.»
+      Aspecto: andares de piernas abiertas y balanceo, un capote encerado tieso de sal, una tabaquera de plata
+      Voz: carraspea antes de decir algo importante: «Según y cómo.»
       Manía: esconde una mano en la manga
     - Vumarra Valvard, mariscal de la guardia (mujer, 41 años): mantiene el orden
       North Docks
       saluda al borracho de la calleja por su nombre y al vecino más devoto por su mote; quiere deshacer una pelea callejera con una broma
       Aspecto: un hueco entre los dientes delanteros, una capa parda remendada, una fina línea blanca en la barbilla
-      Voz: pide el nombre antes que nada: «Pues eso depende.»
+      Voz: pide el nombre antes que nada: «Límpiate las botas antes de entrar.»
       Manía: tararea siempre las mismas tres notas
     - Delric Skelmar, deán (hombre, 48 años): dirige el culto
       Wine Shade
@@ -173,14 +173,14 @@ GENTE
     - Jesmer Drerund, maestro del gremio de magos (hombre, 65 años): lleva un lugar
       La Polilla Curiosa; Green Mire
       se vuelve hacia una campana lejana y se queda así hasta que cesa; quiere librarse de un apodo viejo que se pega como la brea
-      Aspecto: pelo negro azabache partido por la mitad, un corbatín a rayas, una quemadura plateada con forma de hoja
+      Aspecto: pelo cobrizo que atrapa la luz, un sayo rojizo de bajo bien rematado, una quemadura plateada con forma de hoja
       Voz: empieza con un «en mis tiempos»
       Manía: se seca las palmas en la ropa una y otra vez
     - Amris Rusmoor, tratante de caballos (mujer, 50 años): lleva un lugar
       La Mula Orgullosa; Low Pass
       deja los postigos entornados por la noche, «para los que llegan tarde»; quiere estar al fondo de la sala y oír cada palabra del narrador
       Aspecto: porte tieso como una estaca, un cinturón de cuerda con tres nudos, un mendrugo envuelto en un paño
-      Voz: se come el final de las palabras: «Mi madre lo habría sabido.»
+      Voz: se come el final de las palabras: «A ver, repítelo más despacio.»
       Manía: mira detrás de la cortina
     - Grevan Pruvard, guardián del altar (hombre, 58 años): lleva un lugar
       El Altar de la Lluvia Luminosa; Blue Bank
@@ -197,19 +197,19 @@ GENTE
     - Tavaro Kerkamp, hijo menor de una gran casa (hombre, 44 años): líder informal
       Iron Court
       lleva un diente de ajo al cuello contra las pesadillas; quiere encontrar un verso nuevo para una canción que todos conocen
-      Aspecto: estatura alta y espalda algo encorvada, anillos en casi todos los dedos, una pipa de barro que casi nunca enciende
+      Aspecto: estatura alta y espalda algo encorvada, una casaca de terciopelo con broches de plata, una pipa de barro que casi nunca enciende
       Voz: tiene una voz rasposa y paciente
       Manía: insiste demasiado en que todo va bien
     - Lemar Beldorn, abogado (hombre, 48 años): líder informal
       North Docks
       cuida de todo animal sin dueño, porque alguien hizo lo mismo una vez; quiere hacer frente a la persona a la que lleva años evitando
       Aspecto: barba de dos días, una camisa abrochada hasta la barbilla, un diente delantero mellado
-      Voz: habla como quien da órdenes: «Que no salga de aquí.»
+      Voz: habla como quien da órdenes: «Los forasteros siempre preguntan lo mismo.»
       Manía: se ríe demasiado de preguntas inocentes
     - Davor Hargarn, sacerdote caído en desgracia (hombre, 57 años): líder informal
       Cherry Fair
       afila el mismo cuchillo cada tarde, hasta preocupar; quiere encontrar las palabras justas para una despedida que no las tiene
-      Aspecto: una calva reluciente como un cazo, una faja tejida con los colores de la familia, nudillos agrietados y rojos
+      Aspecto: una calva reluciente como un cazo, una túnica de un azul tozudo, nudillos agrietados y rojos
       Voz: murmura con calidez y sin prisa: «Yo solo digo lo que vi.»
       Manía: se muerde el labio antes de disentir
     - Ludvik Kestrin, cambista (hombre, 40 años): líder informal
@@ -221,7 +221,7 @@ GENTE
     - Derric Dalmoor, viejo cazador (hombre, 68 años): líder informal
       Low Pass
       se hace amigo de cualquiera que se ría de sus bromas, y lo conserva toda la vida; quiere ser recordado por un único acto de bondad espontánea
-      Aspecto: sienes color hierro, una bufanda aun a mediodía, una carta doblada y gastada de tanto manoseo
+      Aspecto: sienes color hierro, una bufanda aun a mediodía, una ramita verde tras la oreja
       Voz: habla a gritos, por lo mal que oye: «Cuando tengas mis años, ya verás.»
       Manía: separa semillas por colores
     - Bernek Oskarin, carretero (hombre, 34 años): líder informal
@@ -236,152 +236,92 @@ FAMILIAS
     - Lenbrake (noble) - Iron Court
         Lekard Lenbrake, 53: cabeza de familia
         Ibarr Lenbrake, 22: hijo
-            Aspecto: manos anchas y pies bien plantados, botas recias con costras de barro, un aro de llaves viejas
-            Voz: arrastra las palabras, con la certeza de que le escucharán
-            Manía: se apoya en lo primero que aguante
+            manos anchas y pies bien plantados, un cinto del que cuelgan bolsitas, un aro de llaves viejas; arrastra las palabras, con la certeza de que le escucharán; manda traer vino antes de tratar nada
     - Valvard (corriente) - North Docks
         Vumarra Valvard, 41: cabeza de familia
         Qualden Valvard, 36: esposo
-            Aspecto: pecas de la frente a la mandíbula, un cinto del que cuelgan bolsitas, un morral de lona a reventar
-            Voz: habla tanto con las manos como con la boca
-            Manía: bosteza en el peor momento
+            pecas de la frente a la mandíbula, botas recias con costras de barro, un bastón de puño tallado; habla tanto con las manos como con la boca; remienda alguna cosilla mientras charla
         Heldrine Valvard, 20: hija
-            Aspecto: orejas algo salidas, una camisa color de nata vieja, un bastón de puño tallado
-            Voz: jura por cosas pequeñas e inofensivas
-            Manía: zapatea sin darse cuenta
+            orejas algo salidas, una camisa color de nata vieja, una carta doblada y gastada de tanto manoseo; jura por cosas pequeñas e inofensivas; se hace visera con la mano hasta bajo techo
         Bertan Valvard, 9: hijo
-            Aspecto: las rodillas con postillas, un cinturón recortado de uno de mayor, un emplasto de hojas en un codo
-            Voz: se lía con las palabras largas
-            Manía: pide que le dejen sujetar lo que llevas
+            las rodillas con postillas, un cinturón recortado de uno de mayor, un emplasto de hojas en un codo; se lía con las palabras largas; se columpia en las puertas
         Dorvan Valvard, 9: hijo
-            Aspecto: una carita muy seria, un babi con un bolsillo roto, un pito de madera
-            Voz: contesta con una sola palabra
-            Manía: persigue gallinas
+            una carita muy seria, un babi con un bolsillo roto, un pito de madera; contesta con una sola palabra; dibuja en cualquier superficie con polvo
     - Skelmar (corriente) - Wine Shade
         Delric Skelmar, 48: cabeza de familia
         Rolfina Skelmar, 45: hermana
-            Aspecto: rizos rebeldes que escapan a cualquier atadura, un blusón gris de bolsillos hondos, un bastón de puño tallado
-            Voz: cecea suavemente
-            Manía: recuerda cumpleaños en voz alta
+            rizos rebeldes que escapan a cualquier atadura, un blusón gris de bolsillos hondos, un morral de lona a reventar; cecea suavemente; mastica menta todo el día
     - Beldorn (artesana) - North Docks
         Berit Beldorn, 54: cabeza de familia
         Lemar Beldorn, 48: esposo
     - Griberg (artesana) - Low Pass
         Fenna Griberg, 49: cabeza de familia
         Isolf Griberg, 47: esposo
-            Aspecto: ojos vivos e inquietos, un sayo rojizo de bajo bien rematado, una nariz partida tiempo atrás
-            Voz: enumera sus razones una por una
-            Manía: casca nueces con el puño
+            ojos vivos e inquietos, un corbatín a rayas, la yema de un dedo que falta; enumera sus razones una por una; enrosca un mechón de pelo
     - Drerund (mercantil) - Green Mire
         Jesmer Drerund, 65: cabeza de familia
         Yvanne Drerund, 86: madre
-            Aspecto: pelo cobrizo que atrapa la luz, un gorro de fieltro deformado, un bastón con puño de marfil
-            Voz: habla con compás, como en una canción de faena
-            Manía: chupa un hueso de fruta seca
+            pelo negro azabache partido por la mitad, un corpiño muy ceñido sobre lino sencillo, un bastón con puño de marfil; habla con compás, como en una canción de faena; toca madera a la primera mala palabra
     - Rusmoor (pobre) - Low Pass
         Amris Rusmoor, 50: cabeza de familia
         Orston Rusmoor, 44: esposo
-            Aspecto: pelo recogido en un trapo desteñido, unos zuecos que anuncian cada paso, un leve olor a leña
-            Voz: chasquea la lengua cuando no está de acuerdo
-            Manía: se limpia las uñas con una astilla
+            pelo recogido en un trapo desteñido, una capita prendida con un alfiler de hueso, un leve olor a leña; chasquea la lengua cuando no está de acuerdo; tiene siempre el cazo al fuego y rellena las tazas
         Halmund Rusmoor, 18: hijo
-            Aspecto: entradas muy marcadas, pies descalzos o envueltos en trapos, una muela que falta y se nota al reír
-            Voz: retumba como si llamara desde la otra punta de un campo: «Cada cosa a su tiempo.»
-            Manía: guarda cabos de cuerda y clavos torcidos
+            entradas muy marcadas, pies descalzos o envueltos en trapos, una muela que falta y se nota al reír; retumba como si llamara desde la otra punta de un campo; pela una manzana en una sola tira
         Durbal Rusmoor, 18: hijo
-            Aspecto: pómulos altos y mirada firme, un abrigo dos tallas más grande, un antojo de color vino en el cuello
-            Voz: apenas levanta la voz por encima de un susurro
-            Manía: se sacude migas que no existen
+            pómulos altos y mirada firme, un abrigo dos tallas más grande, un antojo de color vino en el cuello; apenas levanta la voz por encima de un susurro; bosteza en el peor momento
         Lurina Rusmoor, 8: hija
-            Aspecto: ojos enormes y curiosos, un chaleco de punto de colores, una manzana a medio comer
-            Voz: se le escapa la risa a media palabra: «¡Yo no fui!»
-            Manía: salta a la pata coja
+            ojos enormes y curiosos, un chaleco de punto de colores, una manzana a medio comer; se le escapa la risa a media palabra; recoge cosas del suelo
     - Pruvard (corriente) - Blue Bank
         Grevan Pruvard, 58: cabeza de familia
         Merrin Pruvard, 61: esposa
-            Aspecto: una red de arrugas hondas, un corpiño muy ceñido sobre lino sencillo, una piedra de la suerte en un cordel
-            Voz: llama amigo a todo el mundo: «Te apuesto tres cobres a que no.»
-            Manía: acerca un taburete a cada visita
+            una red de arrugas hondas, un gorro de fieltro deformado, un bastón de puño tallado; llama amigo a todo el mundo; lo apunta todo
         Mirelda Pruvard, 32: hija
-            Aspecto: pelo castaño mal cortado por mano propia, las mangas remangadas hasta el codo, un odre en bandolera
-            Voz: repite las últimas palabras de quien habla
-            Manía: señala con la barbilla, nunca con el dedo
+            pelo castaño mal cortado por mano propia, las mangas remangadas hasta el codo, un odre en bandolera; repite las últimas palabras de quien habla; se recoloca el cuello de la ropa
         Rilda Pruvard, 28: hija
-            Aspecto: estatura baja y hombros cuadrados, un chaleco largo con botones de madera, una carta doblada y gastada de tanto manoseo
-            Voz: habla por un lado de la boca
-            Manía: lanza una llave al aire y la recoge
+            estatura baja y hombros cuadrados, un chaleco largo con botones de madera, una carta doblada y gastada de tanto manoseo; habla por un lado de la boca; se palpa todos los bolsillos buscando algo
     - Venbrek (mercantil) - Cherry Fair
         Lormund Venbrek, 45: cabeza de familia
         Vivrenne Venbrek, 18: hija
-            Aspecto: un mechón blanco en el pelo oscuro, un cuello bordado muy fino, una tabaquera de plata
-            Voz: contesta a una pregunta con otra: «Vuelve mañana.»
-            Manía: mordisquea un palito
+            un mechón blanco en el pelo oscuro, un cuello bordado muy fino, una ramita verde tras la oreja; contesta a una pregunta con otra; va girando el vaso un cuarto de vuelta cada vez
     - Kerkamp (noble) - Iron Court
         Tavaro Kerkamp, 44: cabeza de familia
         Fressa Kerkamp, 19: hija
-            Aspecto: el pelo rapado casi al cero, una pesada cadena de cargo, un mendrugo envuelto en un paño
-            Voz: habla al suelo más que a quien escucha: «Esto no sale de mi boca.»
-            Manía: toca el marco de cada puerta al pasar
+            el pelo rapado casi al cero, una pesada cadena de cargo, un aro de llaves viejas; habla al suelo más que a quien escucha; dobla un papelito en cuadros cada vez más pequeños
         Tavo Kerkamp, 1: hijo
-            Aspecto: una pelusilla en la coronilla, un mantón atado al pecho de un pariente, un sonajero de calabaza seca
-            Voz: gorjea como un arroyo
-            Manía: tira del pelo con una fuerza asombrosa
+            una pelusilla en la coronilla, un mantón atado al pecho de un pariente, un sonajero de calabaza seca; gorjea como un arroyo; tira del pelo con una fuerza asombrosa
     - Hargarn (pobre) - Cherry Fair
         Davor Hargarn, 57: cabeza de familia
         Kesara Hargarn, 56: esposa
-            Aspecto: labios apretados de concentración, un delantal hecho de un saco, las uñas mordidas
-            Voz: canta el final de las frases: «Justo iba a cerrar.»
-            Manía: se recoloca el cuello de la ropa
+            labios apretados de concentración, un delantal hecho de un saco, las uñas mordidas; canta el final de las frases; vuelve a barrer el mismo trozo de suelo
         Dessira Hargarn, 19: hija
-            Aspecto: brazos y piernas largos, una capita prendida con un alfiler de hueso, una ramita verde tras la oreja
-            Voz: parlotea alegre y deprisa como en un puesto de mercado
-            Manía: se balancea de talón a punta
+            brazos y piernas largos, unos zuecos que anuncian cada paso, una piedra de la suerte en un cordel; parlotea alegre y deprisa como en un puesto de mercado; casca nueces con el puño
         Olrik Hargarn, 17: hijo
-            Aspecto: una trenza gruesa sobre un hombro, un chaleco al que le falta un botón, la yema de un dedo que falta
-            Voz: habla la jerga cerrada de las callejas
-            Manía: tiene siempre el cazo al fuego y rellena las tazas
+            una trenza gruesa sobre un hombro, un chaleco al que le falta un botón, una nariz partida tiempo atrás; habla la jerga cerrada de las callejas; desgrana judías mientras escucha
     - Kestrin (mercantil) - Deep Docks
         Ludvik Kestrin, 40: cabeza de familia
         Ingrel Kestrin, 39: esposa
-            Aspecto: pelo lacio atado atrás con un cordel, una túnica de un azul tozudo, un aro de llaves viejas
-            Voz: solo habla cuando los demás han terminado
-            Manía: remienda alguna cosilla mientras charla
+            pelo lacio atado atrás con un cordel, una faja tejida con los colores de la familia, una navajita de tallar; solo habla cuando los demás han terminado; se mira en cualquier cosa que brille
         Lovrek Kestrin, 12: hijo
-            Aspecto: cara lampiña y con granos, ropa limpia y zurcida con mucho cuidado, una quemadura brillante en el dorso de una mano
-            Voz: lo cuenta todo como un largo cuento
-            Manía: rasca a un perro que quizá no sea suyo
+            cara lampiña y con granos, anillos en casi todos los dedos, un lunar junto a la nariz; lo cuenta todo como un largo cuento; trenza briznas de paja
         Tavric Kestrin, 11: hijo
-            Aspecto: orejas como asas de jarra, mangas que le tapan las manos, una pelota de cuerda y plumas
-            Voz: solo asiente hasta que coge confianza
-            Manía: se columpia en las puertas
+            orejas como asas de jarra, mangas que le tapan las manos, una pelota de cuerda y plumas; solo asiente hasta que coge confianza; pide que le dejen sujetar lo que llevas
         Gorella Kestrin, 2: hija
-            Aspecto: un hoyuelo en la barbilla, una manta remendada que todo lo envuelve, olor a leche tibia
-            Voz: lloriquea bajito
-            Manía: intenta comerse los botones
+            un hoyuelo en la barbilla, un capillo de punto, olor a leche tibia; lloriquea bajito; intenta comerse los botones
     - Dalmoor (corriente) - Low Pass
         Derric Dalmoor, 68: cabeza de familia
         Delora Dalmoor, 62: esposa
-            Aspecto: pelo blanco y fino como vilano, un mantón de punto aun a mediodía, una navajita de tallar
-            Voz: habla sin dejar de sonreír
-            Manía: se soba una rodilla tiesa
+            pelo blanco y fino como vilano, un mantón de punto aun a mediodía, un mendrugo envuelto en un paño; habla sin dejar de sonreír; escupe con pulcritud a un lado antes de prometer
         Elvane Dalmoor, 32: hija
-            Aspecto: mejillas redondas y boca solemne, un paño oscuro atado a una muñeca, un lunar junto a la nariz
-            Voz: habla despacio, sopesando cada palabra
-            Manía: escruta el cielo para adivinar el tiempo
+            mejillas redondas y boca solemne, un paño oscuro atado a una muñeca, una quemadura brillante en el dorso de una mano; habla despacio, sopesando cada palabra; guiña un ojo para rematar
         Gadrissa Dalmoor, 20: hija
-            Aspecto: una sonrisa torcida y fácil, calzas atadas bajo la rodilla con cordel, un ojo más verde que el otro
-            Voz: tiene una voz grave que sorprende
-            Manía: toca madera a la primera mala palabra
+            una sonrisa torcida y fácil, un sombrero de ala ancha echado hacia atrás, un ojo más verde que el otro; tiene una voz grave que sorprende; coloca en fila la sal, el cuchillo y el vaso
         Dukira Dalmoor, 17: hija
-            Aspecto: un moño sujeto con un palillo de madera, un sombrero de ala ancha echado hacia atrás, una pipa de barro que casi nunca enciende
-            Voz: farfulla y se encoge de hombros
-            Manía: mastica menta todo el día
+            un moño sujeto con un palillo de madera, ropa limpia y zurcida con mucho cuidado, una pipa de barro que casi nunca enciende; farfulla y se encoge de hombros; se quita el barro de la bota con un palo
     - Oskarin (pobre) - West Underhill
         Bernek Oskarin, 34: cabeza de familia
         Peldrina Oskarin, 42: hermana
-            Aspecto: una ceja siempre levantada, un delantal hecho de un saco, un tatuaje viejo y desvaído en la muñeca
-            Voz: habla a los mayores como a niños: «Los forasteros siempre preguntan lo mismo.»
-            Manía: pregunta la hora y no escucha la respuesta
+            una ceja siempre levantada, calzas atadas bajo la rodilla con cordel, un tatuaje viejo y desvaído en la muñeca; habla a los mayores como a niños; se sacude migas que no existen
 
 FACCIONES
 ------------------------------------------------------------------------------------------

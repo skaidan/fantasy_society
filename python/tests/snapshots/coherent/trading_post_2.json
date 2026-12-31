@@ -185,8 +185,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a long moustache waxed at the tips, a shirt the colour of old cream, a mole beside the nose",
-            "es": "un bigote largo encerado en las puntas, una camisa color de nata vieja, un lunar junto a la nariz"
+            "en": "a long moustache waxed at the tips, a shirt the colour of old cream, a chipped front tooth",
+            "es": "un bigote largo encerado en las puntas, una camisa color de nata vieja, un diente delantero mellado"
           },
           "voice": {
             "en": "barely raises the voice above a whisper",
@@ -225,12 +225,12 @@
         "place": 0,
         "glance": {
           "look": {
-            "en": "ears that stick out a little, elbow patches in a different colour, two quills behind the ear",
-            "es": "orejas algo salidas, coderas de otro color, dos plumas tras la oreja"
+            "en": "ears that stick out a little, elbow patches in a different colour, a bundle of papers tied with tape",
+            "es": "orejas algo salidas, coderas de otro color, un legajo atado con cinta"
           },
           "voice": {
-            "en": "stammers a little when pressed: “Mind the step. Everyone trips on it.”",
-            "es": "tartamudea un poco cuando le aprietan: «Cuidado con el escalón. Todos tropiezan.»"
+            "en": "stammers a little when pressed: “You look like you could use a meal.”",
+            "es": "tartamudea un poco cuando le aprietan: «Tienes cara de no haber comido caliente en días.»"
           },
           "habit": {
             "en": "twists a strand of hair",
@@ -363,8 +363,8 @@
                 "es": "cecea suavemente"
               },
               "habit": {
-                "en": "scribbles sums on the nearest wall",
-                "es": "garabatea cuentas en la pared más cercana"
+                "en": "pulls up a stool for every visitor",
+                "es": "acerca un taburete a cada visita"
               }
             }
           }
@@ -389,8 +389,8 @@
             "person": "lalvan-lanbrek",
             "glance": {
               "look": {
-                "en": "a long moustache waxed at the tips, a shirt the colour of old cream, a mole beside the nose",
-                "es": "un bigote largo encerado en las puntas, una camisa color de nata vieja, un lunar junto a la nariz"
+                "en": "a long moustache waxed at the tips, a shirt the colour of old cream, a chipped front tooth",
+                "es": "un bigote largo encerado en las puntas, una camisa color de nata vieja, un diente delantero mellado"
               },
               "voice": {
                 "en": "barely raises the voice above a whisper",
@@ -418,8 +418,8 @@
                 "es": "habla clavando la mirada sin soltarla"
               },
               "habit": {
-                "en": "sweeps the same patch of floor again",
-                "es": "vuelve a barrer el mismo trozo de suelo"
+                "en": "rolls a pebble between finger and thumb",
+                "es": "hace rodar una china entre los dedos"
               }
             }
           }
@@ -444,12 +444,12 @@
             "person": "nadrine-olvald",
             "glance": {
               "look": {
-                "en": "ears that stick out a little, elbow patches in a different colour, two quills behind the ear",
-                "es": "orejas algo salidas, coderas de otro color, dos plumas tras la oreja"
+                "en": "ears that stick out a little, elbow patches in a different colour, a bundle of papers tied with tape",
+                "es": "orejas algo salidas, coderas de otro color, un legajo atado con cinta"
               },
               "voice": {
-                "en": "stammers a little when pressed: “Mind the step. Everyone trips on it.”",
-                "es": "tartamudea un poco cuando le aprietan: «Cuidado con el escalón. Todos tropiezan.»"
+                "en": "stammers a little when pressed: “You look like you could use a meal.”",
+                "es": "tartamudea un poco cuando le aprietan: «Tienes cara de no haber comido caliente en días.»"
               },
               "habit": {
                 "en": "twists a strand of hair",
@@ -469,12 +469,12 @@
                 "es": "barba de dos días, un sayo rojizo de bajo bien rematado, un odre en bandolera"
               },
               "voice": {
-                "en": "talks in short, clipped bursts: “My mother would have known.”",
-                "es": "habla a golpes, con frases cortadas: «Mi madre lo habría sabido.»"
+                "en": "talks in short, clipped bursts",
+                "es": "habla a golpes, con frases cortadas"
               },
               "habit": {
-                "en": "scrapes mud off a boot with a stick",
-                "es": "se quita el barro de la bota con un palo"
+                "en": "picks a splinter out of the table",
+                "es": "arranca una astilla de la mesa"
               }
             }
           }
@@ -524,12 +524,12 @@
                 "es": "muchas trencitas rematadas con cuentas, un gorro de fieltro deformado, una nariz partida tiempo atrás"
               },
               "voice": {
-                "en": "overstates everything: “Strangers always ask that.”",
-                "es": "lo exagera todo: «Los forasteros siempre preguntan lo mismo.»"
+                "en": "overstates everything",
+                "es": "lo exagera todo"
               },
               "habit": {
-                "en": "draws little maps in spilled drink",
-                "es": "dibuja mapas en las gotas derramadas"
+                "en": "drums fingers on any surface",
+                "es": "tamborilea con los dedos donde sea"
               }
             }
           },
@@ -549,8 +549,8 @@
                 "es": "habla como quien da órdenes"
               },
               "habit": {
-                "en": "taps a foot without noticing",
-                "es": "zapatea sin darse cuenta"
+                "en": "yawns at the worst moment",
+                "es": "bosteza en el peor momento"
               }
             }
           },
@@ -566,12 +566,12 @@
                 "es": "dos trencitas muy apretadas, un cinturón recortado de uno de mayor, un muñeco de trapo manco"
               },
               "voice": {
-                "en": "answers in one word: “Watch what I can do!”",
-                "es": "contesta con una sola palabra: «¡Mira lo que sé hacer!»"
+                "en": "answers in one word",
+                "es": "contesta con una sola palabra"
               },
               "habit": {
-                "en": "chases hens",
-                "es": "persigue gallinas"
+                "en": "hops on one foot",
+                "es": "salta a la pata coja"
               }
             }
           }
@@ -621,12 +621,12 @@
                 "es": "ojos oscuros y hundidos, un paño oscuro atado a una muñeca, una piedra de la suerte en un cordel"
               },
               "voice": {
-                "en": "says “well, now” before every thought: “Well, that depends.”",
-                "es": "antepone un «bueno, a ver» a cada idea: «Pues eso depende.»"
+                "en": "says “well, now” before every thought",
+                "es": "antepone un «bueno, a ver» a cada idea"
               },
               "habit": {
-                "en": "cleans under the nails with a splinter",
-                "es": "se limpia las uñas con una astilla"
+                "en": "buttons and unbuttons a cuff",
+                "es": "se abrocha y desabrocha un puño"
               }
             }
           }

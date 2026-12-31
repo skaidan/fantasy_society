@@ -158,19 +158,19 @@ tags: [settlement, capital]
 
 - Enora Kerrmoor, constitutional queen (woman, 31 years): rules
   - sweeps the doorstep twice a day, whatever the weather; wants to meet a ghostly traveller on the road and be polite
-  - Look: a single white lock in dark hair, a velvet coat with silver clasps, a nose that was broken once
+  - Look: loose hair held by two combs, soft shoes that have never seen mud, a missing fingertip
   - Voice: has a polished, schooled accent
   - Habit: blows on their hands
 - Dervon Quillmar, commander of the city watch (man, 58 years): keeps order
   - leaves every game when ahead, and every argument when behind; wants to spend one whole day without anyone bothering him
   - Look: two days of stubble, sleeves rolled to the elbow, a notch missing from one ear
-  - Voice: swears by small, harmless things: “Three coppers says you're wrong.”
+  - Voice: swears by small, harmless things: “We'll see about that.”
   - Habit: keeps one drawer locked and leans against it
 - Korvan Lundmar, prelate (man, 69 years): leads worship
   - The Cathedral of the Faithful Rain
   - eats an apple core and all, and warns others against doing the same; wants to find a quiet hour in every day for prayer, however busy
   - Look: the slow, sure walk of someone on their feet all day, a leather jerkin polished by wear, a small knife for whittling
-  - Voice: rushes and runs out of breath: “Fair is fair.”
+  - Voice: rushes and runs out of breath: “Mind your purse around here.”
   - Habit: rubs the back of the neck
 - Ubrik Juldrake, brick maker (man, 59 years): runs a place
   - The Fine Chisel
@@ -187,7 +187,7 @@ tags: [settlement, capital]
 - Mondrin Velmoor, money changer (man, 47 years): runs a place
   - The Patient Chest
   - sells everything with an anecdote that cannot be true; wants to see the whole street hung with ribbons for a wedding
-  - Look: long in the arms and legs, a travelling coat full of inner pockets, a wine-coloured birthmark on the neck
+  - Look: long in the arms and legs, a travelling coat full of inner pockets, a nose that was broken once
   - Voice: talks in prices and bargains
   - Habit: stirs a pot that does not need it
 - Ulmon Danovik, paymaster of the company (man, 43 years): runs a place
@@ -210,31 +210,31 @@ tags: [settlement, capital]
 - Garvard Yarkoven, public scribe (man, 49 years): informal leader
   - sets off at dawn "to beat the heat" and arrives after noon, cross; wants to camp for a night beside the ruins everyone avoids
   - Look: bowed legs from long days in the saddle, a felt cap twisted out of shape, a water skin on a strap
-  - Voice: repeats the last words of whoever is talking: “Well, that depends.”
+  - Voice: repeats the last words of whoever is talking: “Wipe your feet, please.”
   - Habit: shades their eyes even indoors
 - Dunric Zanvard, sellsword captain (man, 55 years): informal leader
   - takes off the gauntlets only to eat and to give a hand; wants to taste the wine of the year in which the best harvest was gathered
-  - Look: coppery hair that catches the light, a waistcoat with one button missing, one eye greener than the other
+  - Look: jet-black hair parted in the middle, a waistcoat with one button missing, one eye greener than the other
   - Voice: barks first and softens after
   - Habit: keeps a kettle on and keeps refilling cups
 - Salvine Denholt, old beggar (woman, 71 years): informal leader
   - says "I told you so" in a sweet voice, which is worse; wants to mend a net so well that the fish give up
-  - Look: broad hands and a steady stance, layers of striped felt, a missing fingertip
+  - Look: broad hands and a steady stance, layers of striped felt, a mole beside the nose
   - Voice: sighs before every answer: “Spare a coin and I'll spare the story.”
   - Habit: saves string ends and bent nails
 - Gaudrena Tellmar, wealthy merchant (woman, 59 years): informal leader
   - has been known to close a shop for a day to attend a customer's wedding; wants to find a perfume that smells exactly like a vanished summer
-  - Look: tall and a little stooped, elbow patches in a different colour, a clay pipe, rarely lit
+  - Look: tall and a little stooped, a tightly laced bodice over plain linen, a lucky stone on a string
   - Voice: talks out of one side of the mouth: “I am sure we can come to an arrangement.”
   - Habit: rearranges their collar
 - Kalmero Dremond, moneychanger (man, 61 years): informal leader
   - will drink any wine as long as it is called "a little thing from the valley"; wants to jump the stream that nobody has ever jumped
-  - Look: a careful walk that favours one hip, soft shoes that have never seen mud, a silver snuffbox
-  - Voice: has a dry, papery voice: “Is that so?”
+  - Look: a careful walk that favours one hip, a fine embroidered collar, a silver snuffbox
+  - Voice: has a dry, papery voice: “We have our own ways here.”
   - Habit: offers food before answering
 - Ferran Colgarn, carter (man, 45 years): informal leader
   - has a great ear for a tune that is off and a dull one for a lie; wants to sing in tune once, in front of people
-  - Look: chestnut hair badly cut by their own hand, a woven sash in family colours, a missing back tooth that shows when laughing
+  - Look: a single white lock in dark hair, a woven sash in family colours, a missing back tooth that shows when laughing
   - Voice: greets at length before getting to the point
   - Habit: knocks on wood at any bad word
 - Kolben Dalmoor, herbalist (man, 67 years): informal leader
@@ -254,7 +254,7 @@ tags: [settlement, capital]
   - Habit: arranges small objects in a row
 - Arlisa Fosmere, trapper (woman, 53 years): informal leader
   - never looks back at a place being left, "for it spoils the leaving"; wants to see a hard frost pass without losing a single seedling
-  - Look: wiry and quick, trousers tied below the knee with cord, claw scratches on one shoulder
+  - Look: wiry and quick, a fresh flower in the buttonhole, claw scratches on one shoulder
   - Voice: talks to the floor rather than the listener
   - Habit: keeps glancing at where the animals are
 
@@ -263,156 +263,98 @@ tags: [settlement, capital]
 - Kerrmoor (noble)
   - Enora Kerrmoor, 31: head of the family
   - Jorlin Kerrmoor, 36: husband
-    - Look: short and square-shouldered, sturdy boots caked with mud, a chipped front tooth
-    - Voice: drawls, certain of being heard out
-    - Habit: turns a cup a quarter turn at a time
+    - short and square-shouldered, rings on most fingers, a chipped front tooth; drawls, certain of being heard out; taps a foot without noticing
   - Atrenne Kerrmoor, 13: daughter
-    - Look: loose hair held by two combs, a fine embroidered collar, a lucky stone on a string
-    - Voice: drops the voice to share the smallest thing
-    - Habit: checks their reflection in any polished thing
+    - hair oiled and dressed in the latest fashion, a heavy chain of office, a folded letter gone soft with handling; drops the voice to share the smallest thing; sends for wine before any business
   - Orlek Kerrmoor, 5: son
-    - Look: a gap where a milk tooth was, a bright knitted waistcoat, a jar with something alive in it
-    - Voice: hides and talks from behind a leg
-    - Habit: swings on doors
+    - a gap where a milk tooth was, sleeves that swallow both hands, a jar with something alive in it; hides and talks from behind a leg; spins until dizzy
 - Quillmar (common)
   - Dervon Quillmar, 58: head of the family
   - Alenne Quillmar, 27: daughter
-    - Look: upright as a post, clogs that announce every step, a folded letter gone soft with handling
-    - Voice: ends half their questions with a laugh
-    - Habit: pats every pocket, looking for something
+    - upright as a post, a russet tunic with a neat hem, a clay pipe, rarely lit; ends half their questions with a laugh; rocks from heel to toe
 - Lundmar (craft)
   - Korvan Lundmar, 69: head of the family
   - Marvela Lundmar, 66: wife
-    - Look: many small braids ending in beads, a russet tunic with a neat hem, knuckles swollen with age
-    - Voice: sounds hoarse, as after a long night
-    - Habit: rocks from heel to toe
+    - many small braids ending in beads, elbow patches in a different colour, knuckles swollen with age; sounds hoarse, as after a long night; splices rope ends without looking
   - Belaro Lundmar, 86: father
-    - Look: a long, thoughtful face, a coat that was clearly someone else's, a heel of bread wrapped in a cloth
-    - Voice: has a thin, quavering voice: “The tide waits for nobody.”
-    - Habit: massages a stiff knee
+    - a long, thoughtful face, a coat that was clearly someone else's, a heel of bread wrapped in a cloth; has a thin, quavering voice; cracks each knuckle in turn
   - Sarnia Lundmar, 34: daughter
-    - Look: straight hair tied back with a cord, a broad-brimmed hat pushed back, a sprig of something green behind one ear
-    - Voice: pronounces every syllable with care
-    - Habit: tosses a key and catches it
+    - coppery hair that catches the light, a broad-brimmed hat pushed back, a sprig of something green behind one ear; pronounces every syllable with care; wrings a cap between both hands
 - Juldrake (craft)
   - Ubrik Juldrake, 59: head of the family
   - Morvina Juldrake, 29: daughter
-    - Look: a thick braid over one shoulder, a shirt the colour of old cream, bitten nails
-    - Voice: barely raises the voice above a whisper
-    - Habit: chews on a twig
+    - a thick braid over one shoulder, a shirt the colour of old cream, bitten nails; barely raises the voice above a whisper; cups an ear toward the speaker
 - Drerund (craft)
   - Calrek Drerund, 29: head of the family
   - Dessa Drerund, 34: wife
-    - Look: narrow-shouldered and light on the feet, a tightly laced bodice over plain linen, a ring of old keys
-    - Voice: clears the throat before anything important
-    - Habit: braids grass or straw
+    - narrow-shouldered and light on the feet, clogs that announce every step, a ring of old keys; clears the throat before anything important; points with the chin, never a finger
 - Velmoor (merchant)
   - Mondrin Velmoor, 47: head of the family
   - Gundar Velmoor, 65: father
 - Danovik (common)
   - Ulmon Danovik, 43: head of the family
   - Soraya Danovik, 27: daughter
-    - Look: pale grey eyes that rarely blink, a fresh flower in the buttonhole, a burn shiny on the back of one hand
-    - Voice: talks as much with the hands as the mouth: “My mother would have known.”
-    - Habit: feeds crumbs to whatever cat is near
+    - pale grey eyes that rarely blink, a shirt buttoned to the chin, a thin white line across the chin; talks as much with the hands as the mouth; chews on a twig
 - Lorenik (poor)
   - Korvella Lorenik, 35: head of the family
   - Vardon Lorenik, 52: father
-    - Look: a bald crown shining like a kettle, clothes that are clean and very carefully mended, a bundle of kindling picked up on the way
-    - Voice: counts off points one by one
-    - Habit: touches a doorframe in passing
+    - a bald crown shining like a kettle, a grey smock with deep pockets, a bundle of kindling picked up on the way; counts off points one by one; touches a doorframe in passing
 - Pruness (craft)
   - Durbal Pruness, 35: head of the family
   - Adrel Pruness, 33: wife
-    - Look: a rolling, wide-legged walk, a grey smock with deep pockets, a thin white line across the chin
-    - Voice: booms as if across a field
-    - Habit: squints at the sky to judge the weather
+    - a rolling, wide-legged walk, clothes that are clean and very carefully mended, a wine-coloured birthmark on the neck; booms as if across a field; picks lint from the listener's clothes
   - Lekard Pruness, 17: son
-    - Look: all elbows and knees, still growing, a rope belt knotted three times, a sprig of something green behind one ear
-    - Voice: talks fast and cheerful like a market seller
-    - Habit: tugs one earlobe while thinking
+    - all elbows and knees, still growing, trousers tied below the knee with cord, a sprig of something green behind one ear; talks fast and cheerful like a market seller; yawns at the worst moment
   - Calvise Pruness, 9: daughter
-    - Look: a solemn little face, a hand-me-down shirt to the knees, a half-eaten apple
-    - Voice: tells long, tangled stories
-    - Habit: follows strangers at three paces
+    - a solemn little face, a hand-me-down shirt to the knees, a half-eaten apple; tells long, tangled stories; swings on doors
   - Radmar Pruness, 0: son
-    - Look: a dimpled chin, a bib sewn with a lucky sign, a smell of warm milk
-    - Voice: gurgles like a brook
-    - Habit: kicks off every cover
+    - a dimpled chin, a bib sewn with a lucky sign, a smell of warm milk; gurgles like a brook; kicks off every cover
 - Yarkoven (craft)
   - Garvard Yarkoven, 49: head of the family
   - Yurena Yarkoven, 49: wife
-    - Look: the slow, sure walk of someone on their feet all day, a shirt buttoned to the chin, a bulging canvas satchel
-    - Voice: swallows the ends of words: “Sit, sit. It can wait.”
-    - Habit: buttons and unbuttons a cuff
+    - the slow, sure walk of someone on their feet all day, a rope belt knotted three times, a bulging canvas satchel; swallows the ends of words; ties and unties a bit of string
   - Dracen Yarkoven, 19: son
-    - Look: round cheeks and a solemn mouth, a green scarf worn in all weathers, a folded letter gone soft with handling
-    - Voice: chooses old-fashioned words: “One thing at a time.”
-    - Habit: sweeps the same patch of floor again
+    - round cheeks and a solemn mouth, sturdy boots caked with mud, a folded letter gone soft with handling; chooses old-fashioned words; drums fingers on any surface
   - Stavira Yarkoven, 14: daughter
-    - Look: a face still spotted and smooth, a long vest with wooden toggles, a mole beside the nose
-    - Voice: has a voice that still cracks
-    - Habit: twists a strand of hair
+    - a face still spotted and smooth, a green scarf worn in all weathers, a burn shiny on the back of one hand; has a voice that still cracks; draws little maps in spilled drink
   - Zelvana Yarkoven, 12: daughter
-    - Look: unruly curls that escape every tie, sturdy boots caked with mud, a ring of old keys
-    - Voice: holds your eye and does not let go
-    - Habit: hums the same three notes
+    - unruly curls that escape every tie, a long vest with wooden toggles, a ring of old keys; holds your eye and does not let go; cracks nuts in one fist
 - Zanvard (common)
   - Dunric Zanvard, 55: head of the family
   - Qualden Zanvard, 76: father
-    - Look: lips pressed thin with concentration, elbow patches in a different colour, a chipped front tooth
-    - Voice: speaks as if giving orders: “Strangers always ask that.”
-    - Habit: scribbles sums on the nearest wall
+    - lips pressed thin with concentration, elbow patches in a different colour, a mole beside the nose; speaks as if giving orders; peels an apple in one long strip
 - Denholt (poor)
   - Salvine Denholt, 71: head of the family
   - Lyndra Denholt, 30: daughter
-    - Look: freckles from brow to jaw, bare or rag-wrapped feet, a saddle blanket rolled on the back
-    - Voice: talks in short, clipped bursts: “I was just about to close.”
-    - Habit: scratches a dog that may not be theirs
+    - freckles from brow to jaw, bare or rag-wrapped feet, a saddle blanket rolled on the back; talks in short, clipped bursts; straightens whatever is crooked nearby
 - Tellmar (merchant)
   - Gaudrena Tellmar, 59: head of the family
   - Kesmar Tellmar, 61: husband
-    - Look: watery, kindly eyes, rings on most fingers, a cane with an ivory head
-    - Voice: speaks loudly, being hard of hearing
-    - Habit: rolls a pebble between finger and thumb
+    - watery, kindly eyes, a velvet coat with silver clasps, a cane with an ivory head; speaks loudly, being hard of hearing; checks their reflection in any polished thing
 - Dremond (merchant)
   - Kalmero Dremond, 61: head of the family
   - Cenara Dremond, 59: wife
-    - Look: short and square-shouldered, a salt-stiffened oilskin, a fan of painted silk
-    - Voice: tells everything as a long story
-    - Habit: sends for wine before any business
+    - short and square-shouldered, a salt-stiffened oilskin, a fan of painted silk; tells everything as a long story; smells of mint from chewing it all day
   - Hasdrik Dremond, 33: son
-    - Look: jet-black hair parted in the middle, a coat that was clearly someone else's, perfectly clean, trimmed nails
-    - Voice: shouts as if into a gale
-    - Habit: pulls up a stool for every visitor
+    - straight hair tied back with a cord, a dark cloth bound round one wrist, perfectly clean, trimmed nails; shouts as if into a gale; folds a scrap of paper into ever smaller squares
 - Colgarn (common)
   - Ferran Colgarn, 45: head of the family
   - Kobrisa Colgarn, 75: mother
-    - Look: hair wound up and pinned with a wooden stick, a knitted shawl even at midday, a walking stick with a carved knob
-    - Voice: speaks in a warm, unhurried murmur: “When you're my age, you'll see.”
-    - Habit: sorts seeds by colour
+    - chestnut hair badly cut by their own hand, a knitted shawl even at midday, a walking stick with a carved knob; speaks in a warm, unhurried murmur; feeds crumbs to whatever cat is near
 - Dalmoor (common)
   - Kolben Dalmoor, 67: head of the family
   - Rikena Dalmoor, 86: mother
-    - Look: a web of deep wrinkles, a waistcoat with one button missing, a water skin on a strap
-    - Voice: quotes proverbs at every turn
-    - Habit: cracks each knuckle in turn
+    - a web of deep wrinkles, a waistcoat with one button missing, a water skin on a strap; quotes proverbs at every turn; sorts seeds by colour
 - Fanmond (common)
   - Isdor Fanmond, 62: head of the family
   - Tristel Fanmond, 88: father
-    - Look: thin white hair like thistledown, a leather jerkin polished by wear, a clay pipe, rarely lit
-    - Voice: speaks in a flat, even tone: “Come back tomorrow.”
-    - Habit: picks a splinter out of the table
+    - hair wound up and pinned with a wooden stick, a leather jerkin polished by wear, a clay pipe, rarely lit; speaks in a flat, even tone; smooths a creased cloth flat
 - Fosmere (common)
   - Arlisa Fosmere, 53: head of the family
   - Garsenne Fosmere, 29: daughter
-    - Look: ears that stick out a little, a shirt buttoned to the chin, an old, faded tattoo on the wrist
-    - Voice: understates everything
-    - Habit: cracks nuts in one fist
+    - ears that stick out a little, a shirt buttoned to the chin, an old, faded tattoo on the wrist; understates everything; sharpens a knife that is already sharp
   - Rurik Fosmere, 4: grandson
-    - Look: long coltish legs, a smock with a torn pocket, a spinning top
-    - Voice: asks why after everything: “Are you a real adventurer?”
-    - Habit: sticks out their tongue while concentrating
+    - long coltish legs, a smock with a torn pocket, a spinning top; asks why after everything; tugs at grown-ups' clothes
 
 ## FACTIONS
 

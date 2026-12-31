@@ -120,12 +120,12 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Alenne Gortor, regent (woman, 39 years): rules
       is kindest to the stranger who looks most out of place; wants to make peace with a neighbour before it is too late
-      Look: straight hair tied back with a cord, a velvet coat with silver clasps, a burn shiny on the back of one hand
+      Look: straight hair tied back with a cord, a fine embroidered collar, a mole beside the nose
       Voice: talks out of one side of the mouth
       Habit: closes the shutters while chatting
     - Burnisa Abrimar, garrison governor (woman, 40 years): keeps order
       counts the sheep twice at dusk and a third time in the dark; wants to beat a cheat at her own game
-      Look: hair going to iron at the temples, a leather jerkin polished by wear, a ring of old keys
+      Look: hair going to iron at the temples, a velvet coat with silver clasps, a small knife for whittling
       Voice: swears by small, harmless things
       Habit: brushes off invisible crumbs
     - Osvel Talgarn, archdeacon (man, 31 years): leads worship
@@ -137,7 +137,7 @@ PEOPLE
     - Kordek Bellrake, farrier (man, 42 years): runs a place
       The Black Crucible
       takes the same walk after supper every night and nods at the same trees; wants to sell the slow stock to somebody who really needs it
-      Look: a long moustache waxed at the tips, a dark cloth bound round one wrist, a wine-coloured birthmark on the neck
+      Look: a long moustache waxed at the tips, a dark cloth bound round one wrist, a nose that was broken once
       Voice: whistles faintly on every s
       Habit: cannot keep their hands still when asked where they were
     - Savrin Colgarn, clerk (man, 31 years): runs a place
@@ -150,7 +150,7 @@ PEOPLE
       The Steady Plane
       throws in something small for free and then mentions it for a week; wants to have enough stock for the feast and nothing left after
       Look: round cheeks and a solemn mouth, a felt cap twisted out of shape, a heel of bread wrapped in a cloth
-      Voice: has a dry, papery voice: “We have our own ways here.”
+      Voice: has a dry, papery voice: “I was just about to close.”
       Habit: checks behind the curtain
     - Zelvenne Gridren, natural philosopher (woman, 36 years): runs a place
       The Quiet Compass
@@ -161,28 +161,28 @@ PEOPLE
     - Rendisa Isensel, hosteler (woman, 33 years): runs a place
       The Two Doors
       opens every tale with "I was not there, but"; wants to see the face in the water change when she smiles
-      Look: a sharp nose and a pointed chin, a grey smock with deep pockets, a nose that was broken once
+      Look: a sharp nose and a pointed chin, a leather jerkin polished by wear, a wine-coloured birthmark on the neck
       Voice: laughs through the nose
       Habit: lines up the salt, the knife and the cup
     - Quenara Hulkamp, wealthy merchant (woman, 63 years): informal leader
       says a good hedge is the best neighbour and acts accordingly; wants to see the sun rise from a ridge above the clouds
-      Look: the slow, sure walk of someone on their feet all day, clogs that announce every step, a folding balance for coins
+      Look: the slow, sure walk of someone on their feet all day, a russet tunic with a neat hem, a folding balance for coins
       Voice: speaks in a flat, even tone
       Habit: lowers the voice when footsteps pass
     - Yorric Falgard, scion of an old house (man, 45 years): informal leader
       wears a scarf in every season and pulls it over the chin when spoken to; wants to prove that a rumour about him was never true
-      Look: long in the arms and legs, clothes that are clean and very carefully mended, a small scar through one eyebrow
-      Voice: talks as much with the hands as the mouth: “My mother would have known.”
+      Look: long in the arms and legs, rings on most fingers, a small scar through one eyebrow
+      Voice: talks as much with the hands as the mouth: “Say that again, slower.”
       Habit: scrapes mud off a boot with a stick
     - Telvira Sondrel, physician (woman, 65 years): informal leader
       pats the patient's shoulder twice at the end and never a third time; wants to find the root that eases a pain nothing else does
       Look: narrow-shouldered and light on the feet, a shirt the colour of old cream, a fan of painted silk
-      Voice: speaks slowly, weighing each word: “I never forget a face.”
+      Voice: speaks slowly, weighing each word: “Is that so?”
       Habit: scribbles sums on the nearest wall
     - Jovena Yenkamp, herbalist (woman, 65 years): informal leader
       nurses a grudge for decades and then cannot recall its cause; wants to make a hedge maze that nobody can solve
       Look: a silver plait coiled round the head, a short cape fastened with a bone pin, a missing back tooth that shows when laughing
-      Voice: rolls every r like a cart wheel: “Keep your voice down.”
+      Voice: rolls every r like a cart wheel: “I had a feeling about you.”
       Habit: braids grass or straw
     - Fenna Fantor, fixer (woman, 52 years): informal leader
       laughs when asked the price of anything and then names it; wants to master a game of knucklebones
@@ -196,12 +196,12 @@ PEOPLE
       Habit: laughs a little too long at harmless questions
     - Stavira Vorlane, younger daughter of a great house (woman, 28 years): informal leader
       wears a coat far too warm for the season; wants to build a cairn on a summit that has none
-      Look: hair cropped close to the skull, a fresh flower in the buttonhole, a missing fingertip
+      Look: a thick braid over one shoulder, a belt hung with small pouches, a missing fingertip
       Voice: calls everyone friend
       Habit: cracks each knuckle in turn
     - Selvard Darsel, head of an old family (man, 48 years): informal leader
       shakes out a cloth before using it, always three times; wants to play a game of quoits with a stranger and make a friend
-      Look: jet-black hair parted in the middle, a russet tunic with a neat hem, a silver snuffbox
+      Look: jet-black hair parted in the middle, trousers tied below the knee with cord, a silver snuffbox
       Voice: has a nasal, carrying tone: “The tide waits for nobody.”
       Habit: tugs one earlobe while thinking
     - Banella Kervald, trapper (woman, 36 years): informal leader
@@ -211,17 +211,17 @@ PEOPLE
       Habit: rolls a pebble between finger and thumb
     - Yarina Tavbrake, advocate (woman, 37 years): informal leader
       carves little game pieces from any scrap of wood; wants to learn how to see in the dark as the owls do
-      Look: hair oiled and dressed in the latest fashion, rings on most fingers, perfectly clean, trimmed nails
+      Look: hair oiled and dressed in the latest fashion, soft shoes that have never seen mud, perfectly clean, trimmed nails
       Voice: trails off and starts again
       Habit: cups an ear toward the speaker
     - Isolf Oakhalvane, minstrel (man, 45 years): informal leader
       always insists on paying and is always short of coin; wants to find the right moment to say what has to be said
       Look: short and square-shouldered, sleeves rolled to the elbow, a bulging canvas satchel
-      Voice: chooses old-fashioned words: “Say that again, slower.”
+      Voice: chooses old-fashioned words: “Keep your voice down.”
       Habit: wipes both palms on their clothes again and again
     - Lodrine Varravin, scholar without a chair (woman, 32 years): informal leader
       walks a visitor to the edge of the valley and waves until out of sight; wants to hear one honest opinion about her work
-      Look: upright as a post, a waistcoat with one button missing, bitten nails
+      Look: upright as a post, a tunic dyed a stubborn blue, bitten nails
       Voice: barely raises the voice above a whisper
       Habit: wrings a cap between both hands
 
@@ -230,160 +230,104 @@ FAMILIES
     - Gortor (noble)
         Alenne Gortor, 39: head of the family
         Halolf Gortor, 35: husband
-            Look: broad hands and a steady stance, a broad-brimmed hat pushed back, a mole beside the nose
-            Voice: stammers a little when pressed: “You look like you could use a meal.”
-            Habit: sends for wine before any business
+            broad hands and a steady stance, a broad-brimmed hat pushed back, a thin white line across the chin; stammers a little when pressed; buttons and unbuttons a cuff
         Visella Gortor, 7: daughter
-            Look: scabbed knees, mud up to the shins, a sooty smudge on the nose
-            Voice: hides and talks from behind a leg
-            Habit: sticks out their tongue while concentrating
+            scabbed knees, a collar that itches, plainly, a sooty smudge on the nose; hides and talks from behind a leg; swings on doors
         Faren Gortor, 2: son
-            Look: long lashes, a bib sewn with a lucky sign, a rattle made from a dried gourd
-            Voice: babbles at anyone who looks
-            Habit: drools on whoever is holding them
+            long lashes, a bib sewn with a lucky sign, a rattle made from a dried gourd; babbles at anyone who looks; drools on whoever is holding them
         Tilde Gortor, 1: daughter
-            Look: a bald, shining head, swaddling bands of old linen, a smell of warm milk
-            Voice: squeals at dogs
-            Habit: clings to one finger
+            a bald, shining head, a shawl tied across a relative's chest, a smell of warm milk; squeals at dogs; clings to one finger
     - Abrimar (noble)
         Burnisa Abrimar, 40: head of the family
         Gorvan Abrimar, 61: father
-            Look: a web of deep wrinkles, sturdy boots caked with mud, knuckles swollen with age
-            Voice: has a gravelly, patient voice
-            Habit: drums fingers on any surface
+            a web of deep wrinkles, a woven sash in family colours, knuckles swollen with age; has a gravelly, patient voice; sends for wine before any business
     - Talgarn (craft)
         Osvel Talgarn, 31: head of the family
         lost his home to a fire and lodges alone in a single room
     - Bellrake (craft)
         Kordek Bellrake, 42: head of the family
         Calvor Bellrake, 20: son
-            Look: a single white lock in dark hair, a woven sash in family colours, one eye greener than the other
-            Voice: speaks in a rhythm, like a work song
-            Habit: peels an apple in one long strip
+            a single white lock in dark hair, clothes that are clean and very carefully mended, one eye greener than the other; speaks in a rhythm, like a work song; sharpens a knife that is already sharp
     - Colgarn (craft)
         Savrin Colgarn, 31: head of the family
         is all that is left of a household the fever took
     - Yarrund (craft)
         Pralda Yarrund, 36: head of the family
         Cordald Yarrund, 33: husband
-            Look: unruly curls that escape every tie, a patched brown cloak, a thin white line across the chin
-            Voice: counts off points one by one: “Who sent you?”
-            Habit: splices rope ends without looking
+            unruly curls that escape every tie, a fresh flower in the buttonhole, a burn shiny on the back of one hand; counts off points one by one; picks a splinter out of the table
         Caldra Yarrund, 63: mother
-            Look: wiry and quick, a coat that was clearly someone else's, a chipped front tooth
-            Voice: shouts as if into a gale
-            Habit: squints at the sky to judge the weather
+            wiry and quick, clogs that announce every step, a chipped front tooth; shouts as if into a gale; pulls up a stool for every visitor
         Alvira Yarrund, 13: daughter
-            Look: lips pressed thin with concentration, elbow patches in a different colour, a small knife for whittling
-            Voice: booms as if across a field
-            Habit: writes everything down
+            lips pressed thin with concentration, elbow patches in a different colour, a ring of old keys; booms as if across a field; picks at a spot
     - Gridren (craft)
         Zelvenne Gridren, 36: head of the family
         Ismin Gridren, 36: husband
-            Look: a crooked, ready smile, a belt hung with small pouches, a faint smell of woodsmoke
-            Voice: sounds hoarse, as after a long night: “Not today, friend. Ask me after the rain.”
-            Habit: corrects other people's grammar
+            a crooked, ready smile, a shirt buttoned to the chin, a faint smell of woodsmoke; sounds hoarse, as after a long night; polishes a ring on one sleeve
     - Isensel (common)
         Rendisa Isensel, 33: head of the family
         Orvard Isensel, 31: husband
-            Look: tall and a little stooped, a tunic dyed a stubborn blue, a walking stick with a carved knob
-            Voice: interrupts, then apologises for it
-            Habit: sweeps the same patch of floor again
+            tall and a little stooped, a grey smock with deep pockets, a walking stick with a carved knob; interrupts, then apologises for it; cleans under the nails with a splinter
     - Hulkamp (merchant)
         Quenara Hulkamp, 63: head of the family
         Borik Hulkamp, 64: husband
-            Look: watery, kindly eyes, soft shoes that have never seen mud, a cane with an ivory head
-            Voice: speaks through a smile
-            Habit: checks their reflection in any polished thing
+            watery, kindly eyes, a muffler even at midday, a cane with an ivory head; speaks through a smile; sniffs every drink before tasting it
         Odolf Hulkamp, 26: son
-            Look: tall and a little stooped, a green scarf worn in all weathers, perfectly clean, trimmed nails
-            Voice: speaks in a warm, unhurried murmur: “Fair is fair.”
-            Habit: hooks both thumbs in the belt
+            tall and a little stooped, a green scarf worn in all weathers, perfectly clean, trimmed nails; speaks in a warm, unhurried murmur; straightens whatever is crooked nearby
         Yavrek Hulkamp, 25: son
-            Look: a rolling, wide-legged walk, trousers tied below the knee with cord, a missing back tooth that shows when laughing
-            Voice: drawls, certain of being heard out
-            Habit: feeds crumbs to whatever cat is near
+            a rolling, wide-legged walk, a russet tunic with a neat hem, a missing back tooth that shows when laughing; drawls, certain of being heard out; splices rope ends without looking
     - Falgard (noble)
         Yorric Falgard, 45: head of the family
         Vaskia Falgard, 25: daughter
-            Look: short and square-shouldered, a fine embroidered collar, a missing fingertip
-            Voice: pronounces every syllable with care
-            Habit: tosses a key and catches it
+            short and square-shouldered, a heavy chain of office, a missing fingertip; pronounces every syllable with care; checks their reflection in any polished thing
         Cadrik Falgard, 0: son
-            Look: a tuft of fine hair, a knitted bonnet, a red thread round one wrist
-            Voice: crows with delight
-            Habit: follows lamps with the eyes
+            a tuft of fine hair, a knitted bonnet, a red thread round one wrist; crows with delight; follows lamps with the eyes
     - Sondrel (merchant)
         Telvira Sondrel, 65: head of the family
         Ravard Sondrel, 47: son
-            Look: a bald crown shining like a kettle, a shirt buttoned to the chin, a small scar through one eyebrow
-            Voice: clicks the tongue when disagreeing
-            Habit: shades their eyes even indoors
+            a bald crown shining like a kettle, rings on most fingers, a small scar through one eyebrow; clicks the tongue when disagreeing; sucks on a dried fruit stone
         Lindrava Sondrel, 13: granddaughter
-            Look: sandy hair that falls over the eyes, a velvet coat with silver clasps, a lucky stone on a string
-            Voice: speaks only when the others have finished
-            Habit: chews on a twig
+            sandy hair that falls over the eyes, soft shoes that have never seen mud, a lucky stone on a string; speaks only when the others have finished; rearranges their collar
     - Yenkamp (common)
         Jovena Yenkamp, 65: head of the family
         has never married and lives alone
     - Fantor (common)
         Fenna Fantor, 52: head of the family
         Hundel Fantor, 80: father
-            Look: small and bent, but spry, a muffler even at midday, a clay pipe, rarely lit
-            Voice: quotes proverbs at every turn
-            Habit: yawns at the worst moment
+            small and bent, but spry, a coat that was clearly someone else's, a clay pipe, rarely lit; quotes proverbs at every turn; yawns at the worst moment
     - Lankell (poor)
         Hilmar Lankell, 37: head of the family
         Petra Lankell, 42: wife
-            Look: pale grey eyes that rarely blink, a coat two sizes too big, chapped, reddened knuckles
-            Voice: tells everything as a long story
-            Habit: counts coins while talking
+            pale grey eyes that rarely blink, a coat two sizes too big, chapped, reddened knuckles; tells everything as a long story; pats every pocket, looking for something
     - Vorlane (noble)
         Stavira Vorlane, 28: head of the family
         is the last of her line here and keeps the old house open
     - Darsel (merchant)
         Selvard Darsel, 48: head of the family
         Elsarine Darsel, 54: wife
-            Look: chestnut hair badly cut by their own hand, a tightly laced bodice over plain linen, a folded letter gone soft with handling
-            Voice: clears the throat before anything important
-            Habit: scratches a dog that may not be theirs
+            many small braids ending in beads, trousers tied below the knee with cord, a folded letter gone soft with handling; clears the throat before anything important; bites the lower lip before disagreeing
         Lisenne Darsel, 11: daughter
-            Look: a snub nose full of freckles, a collar that itches, plainly, a ball of string and feathers
-            Voice: talks without drawing breath: “Are you a real adventurer?”
-            Habit: collects things off the ground
+            a snub nose full of freckles, sleeves that swallow both hands, a ball of string and feathers; talks without drawing breath; hops on one foot
     - Kervald (common)
         Banella Kervald, 36: head of the family
         Kolvar Kervald, 35: husband
-            Look: many small braids ending in beads, a russet tunic with a neat hem, a clay pipe, rarely lit
-            Voice: talks fast and cheerful like a market seller
-            Habit: remembers birthdays aloud
+            chestnut hair badly cut by their own hand, a patched brown cloak, a clay pipe, rarely lit; talks fast and cheerful like a market seller; keeps a kettle on and keeps refilling cups
     - Tavbrake (merchant)
         Yarina Tavbrake, 37: head of the family
         likes the quiet and says so to anyone who offers company
     - Oakhalvane (common)
         Isolf Oakhalvane, 45: head of the family
         Isaura Oakhalvane, 50: wife
-            Look: the slow, sure walk of someone on their feet all day, a dark cloth bound round one wrist, bitten nails
-            Voice: has a soft lisp: “Come back tomorrow.”
-            Habit: cracks nuts in one fist
+            the slow, sure walk of someone on their feet all day, sturdy boots caked with mud, bitten nails; has a soft lisp; corrects other people's grammar
         Norvane Oakhalvane, 21: daughter
-            Look: ears that stick out a little, a shirt the colour of old cream, a ring of old keys
-            Voice: talks in short, clipped bursts
-            Habit: picks a splinter out of the table
+            ears that stick out a little, a waistcoat with one button missing, a ring of old keys; talks in short, clipped bursts; taps a foot without noticing
         Casmero Oakhalvane, 14: son
-            Look: a face still spotted and smooth, trousers tied below the knee with cord, a thin white line across the chin
-            Voice: mumbles and shrugs
-            Habit: rocks from heel to toe
+            a face still spotted and smooth, a fresh flower in the buttonhole, a thin white line across the chin; mumbles and shrugs; rocks from heel to toe
         Tolvard Oakhalvane, 14: son
-            Look: a thick braid over one shoulder, a patched brown cloak, a wine-coloured birthmark on the neck
-            Voice: has a voice that still cracks
-            Habit: buttons and unbuttons a cuff
+            hair cropped close to the skull, a patched brown cloak, a wine-coloured birthmark on the neck; has a voice that still cracks; blows on their hands
     - Varravin (common)
         Lodrine Varravin, 32: head of the family
         Marvela Varravin, 54: mother
-            Look: upright as a post, clothes that are clean and very carefully mended, a mole beside the nose
-            Voice: has a deep voice that surprises people
-            Habit: sharpens a knife that is already sharp
+            upright as a post, clothes that are clean and very carefully mended, a mole beside the nose; has a deep voice that surprises people; cracks nuts in one fist
 
 FACTIONS
 ------------------------------------------------------------------------------------------

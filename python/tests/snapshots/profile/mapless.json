@@ -164,16 +164,16 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a thick braid over one shoulder, a heavy chain of office, a sprig of something green behind one ear",
-            "es": "una trenza gruesa sobre un hombro, una pesada cadena de cargo, una ramita verde tras la oreja"
+            "en": "a thick braid over one shoulder, a heavy chain of office, a fan of painted silk",
+            "es": "una trenza gruesa sobre un hombro, una pesada cadena de cargo, un abanico de seda pintada"
           },
           "voice": {
-            "en": "asks twice to be sure of the answer: “That will cost you.”",
-            "es": "pregunta dos veces para asegurarse de la respuesta: «Eso te va a costar.»"
+            "en": "mutters asides to nobody: “Say that again, slower.”",
+            "es": "masculla apartes para nadie: «A ver, repítelo más despacio.»"
           },
           "habit": {
-            "en": "yawns at the worst moment",
-            "es": "bosteza en el peor momento"
+            "en": "winks to close a point",
+            "es": "guiña un ojo para rematar"
           }
         }
       },
@@ -248,8 +248,8 @@
             "es": "un caminar cuidadoso que carga sobre una cadera, un chaleco de gamuza atado a los lados, una fina línea blanca en la barbilla"
           },
           "voice": {
-            "en": "speaks only when the others have finished: “Don't quote me on it.”",
-            "es": "solo habla cuando los demás han terminado: «Que no salga de aquí.»"
+            "en": "speaks only when the others have finished: “Strangers always ask that.”",
+            "es": "solo habla cuando los demás han terminado: «Los forasteros siempre preguntan lo mismo.»"
           },
           "habit": {
             "en": "changes the subject by offering a drink",
@@ -404,8 +404,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "hair cropped close to the skull, trousers tied below the knee with cord, a folding balance for coins",
-            "es": "el pelo rapado casi al cero, calzas atadas bajo la rodilla con cordel, una balanza plegable para monedas"
+            "en": "hair cropped close to the skull, a belt hung with small pouches, a folding balance for coins",
+            "es": "el pelo rapado casi al cero, un cinto del que cuelgan bolsitas, una balanza plegable para monedas"
           },
           "voice": {
             "en": "speaks slowly, weighing each word: “Not today, friend. Ask me after the rain.”",
@@ -448,8 +448,8 @@
             "es": "pelo lacio atado atrás con un cordel, un capote encerado tieso de sal, un aro de llaves viejas"
           },
           "voice": {
-            "en": "booms as if across a field: “Fair is fair.”",
-            "es": "retumba como si llamara desde la otra punta de un campo: «Lo justo es lo justo.»"
+            "en": "booms as if across a field: “Three coppers says you're wrong.”",
+            "es": "retumba como si llamara desde la otra punta de un campo: «Me juego tres cobres a que te equivocas.»"
           },
           "habit": {
             "en": "rearranges their collar",
@@ -473,16 +473,16 @@
             "person": "ilvarra-silmont",
             "glance": {
               "look": {
-                "en": "a thick braid over one shoulder, a heavy chain of office, a sprig of something green behind one ear",
-                "es": "una trenza gruesa sobre un hombro, una pesada cadena de cargo, una ramita verde tras la oreja"
+                "en": "a thick braid over one shoulder, a heavy chain of office, a fan of painted silk",
+                "es": "una trenza gruesa sobre un hombro, una pesada cadena de cargo, un abanico de seda pintada"
               },
               "voice": {
-                "en": "asks twice to be sure of the answer: “That will cost you.”",
-                "es": "pregunta dos veces para asegurarse de la respuesta: «Eso te va a costar.»"
+                "en": "mutters asides to nobody: “Say that again, slower.”",
+                "es": "masculla apartes para nadie: «A ver, repítelo más despacio.»"
               },
               "habit": {
-                "en": "yawns at the worst moment",
-                "es": "bosteza en el peor momento"
+                "en": "winks to close a point",
+                "es": "guiña un ojo para rematar"
               }
             }
           },
@@ -502,8 +502,8 @@
                 "es": "contesta a una pregunta con otra"
               },
               "habit": {
-                "en": "cracks each knuckle in turn",
-                "es": "se cruje los nudillos uno a uno"
+                "en": "hooks both thumbs in the belt",
+                "es": "mete los pulgares en el cinto"
               }
             }
           }
@@ -587,8 +587,8 @@
                 "es": "un caminar cuidadoso que carga sobre una cadera, un chaleco de gamuza atado a los lados, una fina línea blanca en la barbilla"
               },
               "voice": {
-                "en": "speaks only when the others have finished: “Don't quote me on it.”",
-                "es": "solo habla cuando los demás han terminado: «Que no salga de aquí.»"
+                "en": "speaks only when the others have finished: “Strangers always ask that.”",
+                "es": "solo habla cuando los demás han terminado: «Los forasteros siempre preguntan lo mismo.»"
               },
               "habit": {
                 "en": "changes the subject by offering a drink",
@@ -612,8 +612,8 @@
                 "es": "pronuncia cada sílaba con esmero"
               },
               "habit": {
-                "en": "smells of mint from chewing it all day",
-                "es": "mastica menta todo el día"
+                "en": "blows on their hands",
+                "es": "se sopla las manos"
               }
             }
           },
@@ -633,8 +633,8 @@
                 "es": "se come el final de las palabras"
               },
               "habit": {
-                "en": "rocks from heel to toe",
-                "es": "se balancea de talón a punta"
+                "en": "saves string ends and bent nails",
+                "es": "guarda cabos de cuerda y clavos torcidos"
               }
             }
           }
@@ -688,8 +688,8 @@
                 "es": "silba un poco en cada ese"
               },
               "habit": {
-                "en": "bites the lower lip before disagreeing",
-                "es": "se muerde el labio antes de disentir"
+                "en": "smells of mint from chewing it all day",
+                "es": "mastica menta todo el día"
               }
             }
           },
@@ -701,16 +701,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "high cheekbones and a level gaze, a russet tunic with a neat hem, a walking stick with a carved knob",
-                "es": "pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, un bastón de puño tallado"
+                "en": "high cheekbones and a level gaze, a russet tunic with a neat hem, a water skin on a strap",
+                "es": "pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, un odre en bandolera"
               },
               "voice": {
-                "en": "speaks in a flat, even tone: “Well, that depends.”",
-                "es": "habla en un tono llano, sin subir ni bajar: «Pues eso depende.»"
+                "en": "speaks in a flat, even tone",
+                "es": "habla en un tono llano, sin subir ni bajar"
               },
               "habit": {
-                "en": "arranges small objects in a row",
-                "es": "alinea objetos pequeños"
+                "en": "hums the same three notes",
+                "es": "tararea siempre las mismas tres notas"
               }
             }
           }
@@ -756,16 +756,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "long in the arms and legs, a coat that was clearly someone else's, a water skin on a strap",
-                "es": "brazos y piernas largos, un gabán que a las claras fue de otra persona, un odre en bandolera"
+                "en": "long in the arms and legs, a coat that was clearly someone else's, a walking stick with a carved knob",
+                "es": "brazos y piernas largos, un gabán que a las claras fue de otra persona, un bastón de puño tallado"
               },
               "voice": {
-                "en": "swears by small, harmless things: “Nothing happens here, you know.”",
-                "es": "jura por cosas pequeñas e inofensivas: «Aquí nunca pasa nada, ya sabes.»"
+                "en": "swears by small, harmless things",
+                "es": "jura por cosas pequeñas e inofensivas"
               },
               "habit": {
-                "en": "shades their eyes even indoors",
-                "es": "se hace visera con la mano hasta bajo techo"
+                "en": "chews on a twig",
+                "es": "mordisquea un palito"
               }
             }
           }
@@ -790,8 +790,8 @@
             "person": "quentar-hendrake",
             "glance": {
               "look": {
-                "en": "hair cropped close to the skull, trousers tied below the knee with cord, a folding balance for coins",
-                "es": "el pelo rapado casi al cero, calzas atadas bajo la rodilla con cordel, una balanza plegable para monedas"
+                "en": "hair cropped close to the skull, a belt hung with small pouches, a folding balance for coins",
+                "es": "el pelo rapado casi al cero, un cinto del que cuelgan bolsitas, una balanza plegable para monedas"
               },
               "voice": {
                 "en": "speaks slowly, weighing each word: “Not today, friend. Ask me after the rain.”",
@@ -811,16 +811,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "hair oiled and dressed in the latest fashion, a velvet coat with silver clasps, a silver snuffbox",
-                "es": "pelo untado en aceite y peinado a la moda, una casaca de terciopelo con broches de plata, una tabaquera de plata"
+                "en": "hair oiled and dressed in the latest fashion, a velvet coat with silver clasps, a folded letter gone soft with handling",
+                "es": "pelo untado en aceite y peinado a la moda, una casaca de terciopelo con broches de plata, una carta doblada y gastada de tanto manoseo"
               },
               "voice": {
-                "en": "has a high, bright voice: “I am sure we can come to an arrangement.”",
-                "es": "tiene una voz aguda y clara: «Seguro que llegamos a un arreglo.»"
+                "en": "has a high, bright voice",
+                "es": "tiene una voz aguda y clara"
               },
               "habit": {
-                "en": "sends for wine before any business",
-                "es": "manda traer vino antes de tratar nada"
+                "en": "writes everything down",
+                "es": "lo apunta todo"
               }
             }
           },
@@ -870,8 +870,8 @@
                 "es": "pelo lacio atado atrás con un cordel, un capote encerado tieso de sal, un aro de llaves viejas"
               },
               "voice": {
-                "en": "booms as if across a field: “Fair is fair.”",
-                "es": "retumba como si llamara desde la otra punta de un campo: «Lo justo es lo justo.»"
+                "en": "booms as if across a field: “Three coppers says you're wrong.”",
+                "es": "retumba como si llamara desde la otra punta de un campo: «Me juego tres cobres a que te equivocas.»"
               },
               "habit": {
                 "en": "rearranges their collar",
@@ -891,12 +891,12 @@
                 "es": "labios apretados de concentración, un corbatín a rayas, una pequeña cicatriz que parte una ceja"
               },
               "voice": {
-                "en": "understates everything: “I never forget a face.”",
-                "es": "le quita importancia a todo: «Nunca olvido una cara.»"
+                "en": "understates everything",
+                "es": "le quita importancia a todo"
               },
               "habit": {
-                "en": "tugs one earlobe while thinking",
-                "es": "se tira del lóbulo al pensar"
+                "en": "folds a scrap of paper into ever smaller squares",
+                "es": "dobla un papelito en cuadros cada vez más pequeños"
               }
             }
           },
@@ -916,8 +916,8 @@
                 "es": "llama amigo a todo el mundo"
               },
               "habit": {
-                "en": "braids grass or straw",
-                "es": "trenza briznas de paja"
+                "en": "pulls up a stool for every visitor",
+                "es": "acerca un taburete a cada visita"
               }
             }
           }

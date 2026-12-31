@@ -152,8 +152,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a gap between the front teeth, elbow patches in a different colour, an old, faded tattoo on the wrist",
-            "es": "un hueco entre los dientes delanteros, coderas de otro color, un tatuaje viejo y desvaído en la muñeca"
+            "en": "a gap between the front teeth, a russet tunic with a neat hem, an old, faded tattoo on the wrist",
+            "es": "un hueco entre los dientes delanteros, un sayo rojizo de bajo bien rematado, un tatuaje viejo y desvaído en la muñeca"
           },
           "voice": {
             "en": "laughs through the nose",
@@ -277,7 +277,7 @@
           },
           "voice": {
             "en": "has a soft lisp: “Too hot to argue.”",
-            "es": "cecea suavemente: «Hace demasiado calor para discutir.»"
+            "es": "cecea suavemente: «Con este calor no se puede ni discutir.»"
           },
           "habit": {
             "en": "remembers birthdays aloud",
@@ -352,8 +352,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "sandy hair that falls over the eyes, a long vest with wooden toggles, a missing back tooth that shows when laughing",
-            "es": "pelo pajizo que cae sobre los ojos, un chaleco largo con botones de madera, una muela que falta y se nota al reír"
+            "en": "sandy hair that falls over the eyes, a short cape fastened with a bone pin, a missing back tooth that shows when laughing",
+            "es": "pelo pajizo que cae sobre los ojos, una capita prendida con un alfiler de hueso, una muela que falta y se nota al reír"
           },
           "voice": {
             "en": "swears by small, harmless things",
@@ -392,8 +392,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "coppery hair that catches the light, soft shoes that have never seen mud, a fan of painted silk",
-            "es": "pelo cobrizo que atrapa la luz, calzado blando que nunca ha pisado barro, un abanico de seda pintada"
+            "en": "coppery hair that catches the light, a heavy chain of office, a fan of painted silk",
+            "es": "pelo cobrizo que atrapa la luz, una pesada cadena de cargo, un abanico de seda pintada"
           },
           "voice": {
             "en": "speaks loudly, being hard of hearing",
@@ -421,8 +421,8 @@
             "person": "merrin-holdorn",
             "glance": {
               "look": {
-                "en": "a gap between the front teeth, elbow patches in a different colour, an old, faded tattoo on the wrist",
-                "es": "un hueco entre los dientes delanteros, coderas de otro color, un tatuaje viejo y desvaído en la muñeca"
+                "en": "a gap between the front teeth, a russet tunic with a neat hem, an old, faded tattoo on the wrist",
+                "es": "un hueco entre los dientes delanteros, un sayo rojizo de bajo bien rematado, un tatuaje viejo y desvaído en la muñeca"
               },
               "voice": {
                 "en": "laughs through the nose",
@@ -484,8 +484,8 @@
                 "es": "lo cuenta todo como un largo cuento"
               },
               "habit": {
-                "en": "spits tidily to one side before a promise",
-                "es": "escupe con pulcritud a un lado antes de prometer"
+                "en": "leans on whatever will hold",
+                "es": "se apoya en lo primero que aguante"
               }
             }
           }
@@ -549,7 +549,7 @@
               },
               "voice": {
                 "en": "has a soft lisp: “Too hot to argue.”",
-                "es": "cecea suavemente: «Hace demasiado calor para discutir.»"
+                "es": "cecea suavemente: «Con este calor no se puede ni discutir.»"
               },
               "habit": {
                 "en": "remembers birthdays aloud",
@@ -573,8 +573,8 @@
                 "es": "solo habla cuando los demás han terminado"
               },
               "habit": {
-                "en": "fans themselves with anything flat",
-                "es": "se abanica con cualquier cosa plana"
+                "en": "picks lint from the listener's clothes",
+                "es": "quita pelusas de la ropa ajena"
               }
             }
           },
@@ -586,16 +586,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "thin white hair like thistledown, a rope belt knotted three times, a ring of old keys",
-                "es": "pelo blanco y fino como vilano, un cinturón de cuerda con tres nudos, un aro de llaves viejas"
+                "en": "thin white hair like thistledown, a long vest with wooden toggles, a ring of old keys",
+                "es": "pelo blanco y fino como vilano, un chaleco largo con botones de madera, un aro de llaves viejas"
               },
               "voice": {
-                "en": "rushes and runs out of breath: “Strangers always ask that.”",
-                "es": "se embala y se queda sin aliento: «Los forasteros siempre preguntan lo mismo.»"
+                "en": "rushes and runs out of breath",
+                "es": "se embala y se queda sin aliento"
               },
               "habit": {
-                "en": "sharpens a knife that is already sharp",
-                "es": "afila un cuchillo que ya corta"
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
               }
             }
           },
@@ -670,8 +670,8 @@
                 "es": "le quita importancia a todo"
               },
               "habit": {
-                "en": "cleans under the nails with a splinter",
-                "es": "se limpia las uñas con una astilla"
+                "en": "shells beans while listening",
+                "es": "desgrana judías mientras escucha"
               }
             }
           }
@@ -696,8 +696,8 @@
             "person": "savrin-colgarn",
             "glance": {
               "look": {
-                "en": "sandy hair that falls over the eyes, a long vest with wooden toggles, a missing back tooth that shows when laughing",
-                "es": "pelo pajizo que cae sobre los ojos, un chaleco largo con botones de madera, una muela que falta y se nota al reír"
+                "en": "sandy hair that falls over the eyes, a short cape fastened with a bone pin, a missing back tooth that shows when laughing",
+                "es": "pelo pajizo que cae sobre los ojos, una capita prendida con un alfiler de hueso, una muela que falta y se nota al reír"
               },
               "voice": {
                 "en": "swears by small, harmless things",
@@ -730,8 +730,8 @@
             "person": "ilmara-darberg",
             "glance": {
               "look": {
-                "en": "coppery hair that catches the light, soft shoes that have never seen mud, a fan of painted silk",
-                "es": "pelo cobrizo que atrapa la luz, calzado blando que nunca ha pisado barro, un abanico de seda pintada"
+                "en": "coppery hair that catches the light, a heavy chain of office, a fan of painted silk",
+                "es": "pelo cobrizo que atrapa la luz, una pesada cadena de cargo, un abanico de seda pintada"
               },
               "voice": {
                 "en": "speaks loudly, being hard of hearing",
@@ -759,8 +759,8 @@
                 "es": "lo exagera todo"
               },
               "habit": {
-                "en": "scratches a dog that may not be theirs",
-                "es": "rasca a un perro que quizá no sea suyo"
+                "en": "checks their reflection in any polished thing",
+                "es": "se mira en cualquier cosa que brille"
               }
             }
           }

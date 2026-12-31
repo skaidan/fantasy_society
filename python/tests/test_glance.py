@@ -152,5 +152,65 @@ def test_spanish_agrees_with_the_person() -> None:
 def test_report_labels(capital) -> None:
     for language, label in ((Language.EN, "Look: "), (Language.ES, "Aspecto: ")):
         text = settlement_full(capital, language)
-        everybody = len(_glances(capital))
-        assert text.count(label) == everybody
+        assert text.count(label) == len(capital.society.people)
+        others = [m for f in capital.society.families for m in f.members if not m.person]
+        for m in others:
+            glance = m.glance
+            line = "; ".join(t.get(language) for t in (glance.look, glance.tone, glance.habit))
+            assert line in text
+
+
+def test_one_line_and_no_sample_for_who_is_not_a_key_character(village) -> None:
+    keys = {id(p.glance) for p in village.society.people}
+    for glance in _glances(village):
+        if id(glance) not in keys:
+            assert glance.voice == glance.tone
+
+
+def test_no_look_occupies_the_same_twice(village, capital) -> None:
+    blocks = "BUILD FACE HAIR CLOTHES MARK CARRIED CHILD_BODY CHILD_CLOTHES CHILD_CARRIED"
+    blocks += " BABY_BODY BABY_CLOTHES BABY_CARRIED"
+    takes = {}
+    for name in blocks.split():
+        for piece in gl.pieces(name):
+            assert piece.takes, piece.en
+            takes[piece.en] = piece.takes
+    towns = [village, capital, *(_make(SettlementType.CITY, seed) for seed in range(8))]
+    for s in towns:
+        for glance in _glances(s):
+            rest, found = glance.look.en, []
+            while rest:
+                part = max((en for en in takes if rest.startswith(en)), key=len)
+                found.append(takes[part])
+                rest = rest[len(part) :].removeprefix(", ")
+            assert len(found) == 3
+            assert sum(map(len, found)) == len(frozenset().union(*found)), glance.look.en
+
+
+WORN = (
+    "patch", "mended", "caked", "rag", "sack", "frayed at the hem", "straw hat frayed", "button missing",
+    "someone else", "too big", "rope belt", "clogs", "wooden toggles", "fingerless", "out of shape",
+    "polished by wear", "kindling", "different colour", "handed down", "hand-me-down", "old stains",
+    "badly cut", "heel of bread", "chapped", "cracked, earth",
+)  # fmt: skip
+FINE = ("velvet", "marten", "silver snuffbox", "painted silk", "ivory", "rings on most")
+
+
+def test_rulers_and_nobles_wear_nothing_worn() -> None:
+    seen = 0
+    for stype in SettlementType:
+        for seed in range(8):
+            s = _make(stype, seed)
+            standing = {f.id: f.standing for f in s.society.families}
+            for p in s.society.people:
+                if p.role == "ruler" or standing[p.family] == "noble":
+                    seen += 1
+                    assert not any(w in p.glance.look.en for w in WORN), p.glance.look.en
+                if standing[p.family] == "poor" and p.role != "ruler":
+                    assert not any(w in p.glance.look.en for w in FINE), p.glance.look.en
+    assert seen > 40
+
+
+def test_no_sample_line_is_said_twice(capital) -> None:
+    said = [g.voice.en.split("“")[1] for g in _glances(capital) if "“" in g.voice.en]
+    assert said and len(set(said)) == len(said)

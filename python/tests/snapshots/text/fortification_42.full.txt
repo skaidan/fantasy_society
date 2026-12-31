@@ -79,17 +79,17 @@ PEOPLE
     - Perric Veltor, siege engineer (man, 58 years): sits on the council
       gives each of his opinions a firm price, "worth two coppers" or "worth nothing"; wants to have an honest adviser, and learn to listen to that adviser
       Look: sandy hair that falls over the eyes, a woven sash in family colours, a lucky stone on a string
-      Voice: clicks the tongue when disagreeing: “That will cost you.”
+      Voice: clicks the tongue when disagreeing: “My mother would have known.”
       Habit: closes the shutters while chatting
     - Ulvus Veltor, siege engineer (man, 62 years): sits on the council
       steps over cracks in the floor and shadows alike; wants to earn the trust of the neighbours across the border
       Look: high cheekbones and a level gaze, a grey smock with deep pockets, a folded letter gone soft with handling
-      Voice: speaks in a rhythm, like a work song: “Wipe your feet, please.”
+      Voice: speaks in a rhythm, like a work song: “Don't quote me on it.”
       Habit: wrings a cap between both hands
     - Keldan Grenness, lieutenant (man, 43 years): officer under the command
       wears out the left boot far faster than the right and cannot say why; wants to leave a basket of food on a doorstep and slip away
       Look: wiry and quick, a tabard with the arms half faded, one eye greener than the other
-      Voice: asks twice to be sure of the answer: “Are you hungry?”
+      Voice: asks twice to be sure of the answer: “Come on, out with it.”
       Habit: arranges small objects in a row
     - Nisarel Grenness, bell ringer (woman, 49 years): leads worship
       answers every question with a story that ends up being about something else; wants to keep a garden alive through one bad year
@@ -119,77 +119,47 @@ FAMILIES
     - Brannel (craft)
         Gadrissa Brannel, 53: head of the family
         Tonella Brannel, 51: wife
-            Look: loose hair held by two combs, elbow patches in a different colour, an old, faded tattoo on the wrist
-            Voice: barely raises the voice above a whisper
-            Habit: counts coins while talking
+            loose hair held by two combs, elbow patches in a different colour, an old, faded tattoo on the wrist; barely raises the voice above a whisper; lines up the salt, the knife and the cup
         Varnel Brannel, 22: son
-            Look: hair wound up and pinned with a wooden stick, a russet tunic with a neat hem, a bulging canvas satchel
-            Voice: understates everything
-            Habit: sweeps the same patch of floor again
+            hair wound up and pinned with a wooden stick, a russet tunic with a neat hem, a bulging canvas satchel; understates everything; sucks on a dried fruit stone
         Davor Brannel, 4: son
-            Look: a snub nose full of freckles, a bright knitted waistcoat, a jar with something alive in it
-            Voice: hides and talks from behind a leg
-            Habit: spins until dizzy
+            a snub nose full of freckles, a bright knitted waistcoat, a wooden whistle; hides and talks from behind a leg; draws on any dusty surface
         Vundek Brannel, 2: son
-            Look: tiny fists, always clenched, a shawl tied across a relative's chest, a smell of warm milk
-            Voice: grizzles quietly
-            Habit: pulls hair with surprising strength
+            tiny fists, always clenched, a shawl tied across a relative's chest, a smell of warm milk; grizzles quietly; pulls hair with surprising strength
     - Veltor (craft)
         Perric Veltor, 58: head of the family
         Ulvus Veltor, 62: husband
         Quenna Veltor, 22: daughter
-            Look: bright, restless eyes, a fresh flower in the buttonhole, a mole beside the nose
-            Voice: has a deep voice that surprises people
-            Habit: mends something small while chatting
+            bright, restless eyes, a fresh flower in the buttonhole, a mole beside the nose; has a deep voice that surprises people; never sits, even when asked
         Ilvarra Veltor, 12: daughter
-            Look: all elbows and knees, still growing, a coat that was clearly someone else's, a heel of bread wrapped in a cloth
-            Voice: drops the voice to share the smallest thing
-            Habit: ties and unties a bit of string
+            all elbows and knees, still growing, a coat that was clearly someone else's, a heel of bread wrapped in a cloth; drops the voice to share the smallest thing; knocks on wood at any bad word
     - Grenness (common)
         Keldan Grenness, 43: head of the family
         Nisarel Grenness, 49: wife
         Borik Grenness, 27: son
-            Look: a high, retreating hairline, a long vest with wooden toggles, a water skin on a strap
-            Voice: talks to the floor rather than the listener
-            Habit: squints at the sky to judge the weather
+            a high, retreating hairline, a long vest with wooden toggles, a water skin on a strap; talks to the floor rather than the listener; shades their eyes even indoors
         Hobrin Grenness, 25: son
-            Look: chestnut hair badly cut by their own hand, a felt cap twisted out of shape, a nose that was broken once
-            Voice: talks in short, clipped bursts: “Keep your voice down.”
-            Habit: rocks from heel to toe
+            chestnut hair badly cut by their own hand, a felt cap twisted out of shape, a nose that was broken once; talks in short, clipped bursts; ties and unties a bit of string
         Kelmira Grenness, 7: daughter
-            Look: a mop of hair nobody can comb, shoes stuffed with rag to fit, a stick that is certainly a sword
-            Voice: sing-songs a counting rhyme
-            Habit: chases hens
+            a mop of hair nobody can comb, shoes stuffed with rag to fit, a stick that is certainly a sword; sing-songs a counting rhyme; chases hens
     - Rangard (common)
         Naldo Rangard, 53: head of the family
         Palvin Rangard, 55: husband
-            Look: a long, thoughtful face, sturdy boots caked with mud, a sprig of something green behind one ear
-            Voice: mutters asides to nobody
-            Habit: sucks on a dried fruit stone
+            a long, thoughtful face, sturdy boots caked with mud, a sprig of something green behind one ear; mutters asides to nobody; pulls up a stool for every visitor
     - Karravin (poor)
         Vivrenne Karravin, 30: head of the family
         Mirkal Karravin, 34: husband
-            Look: a thick braid over one shoulder, bare or rag-wrapped feet, a bundle of kindling picked up on the way
-            Voice: has a dry, papery voice: “I was just about to close.”
-            Habit: twists a strand of hair
+            a thick braid over one shoulder, bare or rag-wrapped feet, a bundle of kindling picked up on the way; has a dry, papery voice; buttons and unbuttons a cuff
         Nessa Karravin, 12: daughter
-            Look: straight hair tied back with a cord, a broad-brimmed hat pushed back, a missing fingertip
-            Voice: pauses long before answering: “Spare a coin and I'll spare the story.”
-            Habit: kicks a stone while talking
+            straight hair tied back with a cord, a broad-brimmed hat pushed back, a missing fingertip; pauses long before answering; rubs the back of the neck
     - Abrimar (craft)
         Vardon Abrimar, 39: head of the family
         Rendisa Abrimar, 45: wife
-            Look: narrow-shouldered and light on the feet, a patched brown cloak, a wine-coloured birthmark on the neck
-            Voice: says “well, now” before every thought: “Nothing happens here, you know.”
-            Habit: shades their eyes even indoors
+            narrow-shouldered and light on the feet, a patched brown cloak, a wine-coloured birthmark on the neck; says “well, now” before every thought; stirs a pot that does not need it
         Tarald Abrimar, 63: father
-            Look: ears that stick out a little, a muffler even at midday, knuckles swollen with age
-            Voice: sounds hoarse, as after a long night
-            Habit: rubs the back of the neck
+            ears that stick out a little, a muffler even at midday, knuckles swollen with age; sounds hoarse, as after a long night; scribbles sums on the nearest wall
         Norla Abrimar, 16: daughter
-            Look: one eyebrow forever raised, a green scarf worn in all weathers, a ring of old keys
-            Voice: speaks only when the others have finished
-            Habit: pulls up a stool for every visitor
+            one eyebrow forever raised, a green scarf worn in all weathers, a ring of old keys; speaks only when the others have finished; asks the time and ignores the answer
 
 FACTIONS
 ------------------------------------------------------------------------------------------

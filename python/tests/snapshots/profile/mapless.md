@@ -89,9 +89,9 @@ tags: [settlement, villa]
 
 - Ilvarra Silmont, reeve (woman, 41 years): rules
   - catches the eye of the one person in a room who is trying not to be noticed; wants to make the lantern that wins the evening of lights
-  - Look: a thick braid over one shoulder, a heavy chain of office, a sprig of something green behind one ear
-  - Voice: asks twice to be sure of the answer: “That will cost you.”
-  - Habit: yawns at the worst moment
+  - Look: a thick braid over one shoulder, a heavy chain of office, a fan of painted silk
+  - Voice: mutters asides to nobody: “Say that again, slower.”
+  - Habit: winks to close a point
 - Ulmero Edelkell, militia captain (man, 39 years): keeps order
   - prefers to talk a quarrel out and hates to be thanked for it; wants to spend a whole day on foot with no thought of arriving
   - Look: a rolling, wide-legged walk, elbow patches in a different colour, a cudgel worn smooth
@@ -101,7 +101,7 @@ tags: [settlement, villa]
   - The Forgotten Hand
   - does not set a hat on a bed or a loaf upside down; wants to be believed by somebody who has not believed anything for years
   - Look: a careful walk that favours one hip, a deerskin vest laced at the sides, a thin white line across the chin
-  - Voice: speaks only when the others have finished: “Don't quote me on it.”
+  - Voice: speaks only when the others have finished: “Strangers always ask that.”
   - Habit: changes the subject by offering a drink
 - Brivane Fradorn, nailsmith (woman, 55 years): runs a place
   - The Stubborn Spark
@@ -122,13 +122,13 @@ tags: [settlement, villa]
   - Habit: picks a splinter out of the table
 - Quentar Hendrake, wealthy merchant (man, 41 years): informal leader
   - saves every nail, scrap and offcut "for later", and never finds a later; wants to have enough stock for the feast and nothing left after
-  - Look: hair cropped close to the skull, trousers tied below the knee with cord, a folding balance for coins
+  - Look: hair cropped close to the skull, a belt hung with small pouches, a folding balance for coins
   - Voice: speaks slowly, weighing each word: “Not today, friend. Ask me after the rain.”
   - Habit: closes the shutters while chatting
 - Carine Marskoven, sellsword captain (woman, 42 years): informal leader
   - eats last and eats fast; wants to lose the weight of a heavy habit
   - Look: straight hair tied back with a cord, a salt-stiffened oilskin, a ring of old keys
-  - Voice: booms as if across a field: “Fair is fair.”
+  - Voice: booms as if across a field: “Three coppers says you're wrong.”
   - Habit: rearranges their collar
 
 ## FAMILIES
@@ -136,58 +136,38 @@ tags: [settlement, villa]
 - Silmont (craft)
   - Ilvarra Silmont, 41: head of the family
   - Ambrina Silmont, 23: daughter
-    - Look: a gap between the front teeth, a woven sash in family colours, an old, faded tattoo on the wrist
-    - Voice: answers a question with a question
-    - Habit: cracks each knuckle in turn
+    - a gap between the front teeth, a woven sash in family colours, an old, faded tattoo on the wrist; answers a question with a question; hooks both thumbs in the belt
 - Edelkell (common)
   - Ulmero Edelkell, 39: head of the family
   - Lanrin Edelkell, 55: father
 - Ilmarek (poor)
   - Brenna Ilmarek, 73: head of the family
   - Kelmira Ilmarek, 51: daughter
-    - Look: freckles from brow to jaw, a rope belt knotted three times, a mole beside the nose
-    - Voice: pronounces every syllable with care
-    - Habit: smells of mint from chewing it all day
+    - freckles from brow to jaw, a rope belt knotted three times, a mole beside the nose; pronounces every syllable with care; blows on their hands
   - Kamrisa Ilmarek, 32: granddaughter
-    - Look: the slow, sure walk of someone on their feet all day, a green scarf worn in all weathers, chapped, reddened knuckles
-    - Voice: swallows the ends of words
-    - Habit: rocks from heel to toe
+    - the slow, sure walk of someone on their feet all day, a green scarf worn in all weathers, chapped, reddened knuckles; swallows the ends of words; saves string ends and bent nails
 - Fradorn (craft)
   - Brivane Fradorn, 55: head of the family
   - Berkina Fradorn, 24: daughter
-    - Look: a single white lock in dark hair, a long vest with wooden toggles, a missing fingertip
-    - Voice: whistles faintly on every s
-    - Habit: bites the lower lip before disagreeing
+    - a single white lock in dark hair, a long vest with wooden toggles, a missing fingertip; whistles faintly on every s; smells of mint from chewing it all day
   - Pralda Fradorn, 21: daughter
-    - Look: high cheekbones and a level gaze, a russet tunic with a neat hem, a walking stick with a carved knob
-    - Voice: speaks in a flat, even tone: “Well, that depends.”
-    - Habit: arranges small objects in a row
+    - high cheekbones and a level gaze, a russet tunic with a neat hem, a water skin on a strap; speaks in a flat, even tone; hums the same three notes
 - Tarnmoor (craft)
   - Ulmira Tarnmoor, 53: head of the family
   - Yuvella Tarnmoor, 57: wife
-    - Look: long in the arms and legs, a coat that was clearly someone else's, a water skin on a strap
-    - Voice: swears by small, harmless things: “Nothing happens here, you know.”
-    - Habit: shades their eyes even indoors
+    - long in the arms and legs, a coat that was clearly someone else's, a walking stick with a carved knob; swears by small, harmless things; chews on a twig
 - Hendrake (merchant)
   - Quentar Hendrake, 41: head of the family
   - Lenvira Hendrake, 43: wife
-    - Look: hair oiled and dressed in the latest fashion, a velvet coat with silver clasps, a silver snuffbox
-    - Voice: has a high, bright voice: “I am sure we can come to an arrangement.”
-    - Habit: sends for wine before any business
+    - hair oiled and dressed in the latest fashion, a velvet coat with silver clasps, a folded letter gone soft with handling; has a high, bright voice; writes everything down
   - Lander Hendrake, 1: son
-    - Look: a bald, shining head, a bib sewn with a lucky sign, a strawberry mark on one heel
-    - Voice: bellows when put down
-    - Habit: throws things to watch them fall
+    - a bald, shining head, a bib sewn with a lucky sign, a strawberry mark on one heel; bellows when put down; throws things to watch them fall
 - Marskoven (poor)
   - Carine Marskoven, 42: head of the family
   - Mekar Marskoven, 44: husband
-    - Look: lips pressed thin with concentration, a striped neckcloth, a small scar through one eyebrow
-    - Voice: understates everything: “I never forget a face.”
-    - Habit: tugs one earlobe while thinking
+    - lips pressed thin with concentration, a striped neckcloth, a small scar through one eyebrow; understates everything; folds a scrap of paper into ever smaller squares
   - Tadeo Marskoven, 24: son
-    - Look: a long, thoughtful face, bare or rag-wrapped feet, a bundle of kindling picked up on the way
-    - Voice: calls everyone friend
-    - Habit: braids grass or straw
+    - a long, thoughtful face, bare or rag-wrapped feet, a bundle of kindling picked up on the way; calls everyone friend; pulls up a stool for every visitor
 
 ## FACTIONS
 
@@ -598,9 +578,9 @@ WHO IS BOUGHT:
 
 - Ilvarra Silmont, corregidora (mujer, 41 años): gobierna
   - se cruza con la mirada de la única persona de la sala que intenta no ser vista; quiere hacer el farol que gane la noche de las luces
-  - Aspecto: una trenza gruesa sobre un hombro, una pesada cadena de cargo, una ramita verde tras la oreja
-  - Voz: pregunta dos veces para asegurarse de la respuesta: «Eso te va a costar.»
-  - Manía: bosteza en el peor momento
+  - Aspecto: una trenza gruesa sobre un hombro, una pesada cadena de cargo, un abanico de seda pintada
+  - Voz: masculla apartes para nadie: «A ver, repítelo más despacio.»
+  - Manía: guiña un ojo para rematar
 - Ulmero Edelkell, capitán de la milicia (hombre, 39 años): mantiene el orden
   - prefiere zanjar una pelea hablando y odia que se lo agradezcan; quiere pasar un día entero caminando sin pensar en llegar
   - Aspecto: andares de piernas abiertas y balanceo, coderas de otro color, una porra pulida por el uso
@@ -610,7 +590,7 @@ WHO IS BOUGHT:
   - La Mano Olvidada
   - no pone un sombrero sobre una cama ni una hogaza boca abajo; quiere ser creída por alguien que lleva años sin creer en nada
   - Aspecto: un caminar cuidadoso que carga sobre una cadera, un chaleco de gamuza atado a los lados, una fina línea blanca en la barbilla
-  - Voz: solo habla cuando los demás han terminado: «Que no salga de aquí.»
+  - Voz: solo habla cuando los demás han terminado: «Los forasteros siempre preguntan lo mismo.»
   - Manía: cambia de tema ofreciendo un trago
 - Brivane Fradorn, clavera (mujer, 55 años): lleva un lugar
   - La Chispa Terca
@@ -631,13 +611,13 @@ WHO IS BOUGHT:
   - Manía: arranca una astilla de la mesa
 - Quentar Hendrake, rico mercader (hombre, 41 años): líder informal
   - guarda cada clavo, retal y recorte «para luego», y nunca llega el luego; quiere tener existencias para la fiesta y que no sobre nada después
-  - Aspecto: el pelo rapado casi al cero, calzas atadas bajo la rodilla con cordel, una balanza plegable para monedas
+  - Aspecto: el pelo rapado casi al cero, un cinto del que cuelgan bolsitas, una balanza plegable para monedas
   - Voz: habla despacio, sopesando cada palabra: «Hoy no. Pregúntame cuando escampe.»
   - Manía: entorna los postigos mientras charla
 - Carine Marskoven, capitana de mercenarios (mujer, 42 años): líder informal
   - come la última y come deprisa; quiere perder el peso de una costumbre pesada
   - Aspecto: pelo lacio atado atrás con un cordel, un capote encerado tieso de sal, un aro de llaves viejas
-  - Voz: retumba como si llamara desde la otra punta de un campo: «Lo justo es lo justo.»
+  - Voz: retumba como si llamara desde la otra punta de un campo: «Me juego tres cobres a que te equivocas.»
   - Manía: se recoloca el cuello de la ropa
 
 ## FAMILIAS
@@ -645,58 +625,38 @@ WHO IS BOUGHT:
 - Silmont (artesana)
   - Ilvarra Silmont, 41: cabeza de familia
   - Ambrina Silmont, 23: hija
-    - Aspecto: un hueco entre los dientes delanteros, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca
-    - Voz: contesta a una pregunta con otra
-    - Manía: se cruje los nudillos uno a uno
+    - un hueco entre los dientes delanteros, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca; contesta a una pregunta con otra; mete los pulgares en el cinto
 - Edelkell (corriente)
   - Ulmero Edelkell, 39: cabeza de familia
   - Lanrin Edelkell, 55: padre
 - Ilmarek (pobre)
   - Brenna Ilmarek, 73: cabeza de familia
   - Kelmira Ilmarek, 51: hija
-    - Aspecto: pecas de la frente a la mandíbula, un cinturón de cuerda con tres nudos, un lunar junto a la nariz
-    - Voz: pronuncia cada sílaba con esmero
-    - Manía: mastica menta todo el día
+    - pecas de la frente a la mandíbula, un cinturón de cuerda con tres nudos, un lunar junto a la nariz; pronuncia cada sílaba con esmero; se sopla las manos
   - Kamrisa Ilmarek, 32: nieta
-    - Aspecto: andares lentos y seguros de quien pasa el día en pie, un pañuelo verde que no se quita con ningún tiempo, nudillos agrietados y rojos
-    - Voz: se come el final de las palabras
-    - Manía: se balancea de talón a punta
+    - andares lentos y seguros de quien pasa el día en pie, un pañuelo verde que no se quita con ningún tiempo, nudillos agrietados y rojos; se come el final de las palabras; guarda cabos de cuerda y clavos torcidos
 - Fradorn (artesana)
   - Brivane Fradorn, 55: cabeza de familia
   - Berkina Fradorn, 24: hija
-    - Aspecto: un mechón blanco en el pelo oscuro, un chaleco largo con botones de madera, la yema de un dedo que falta
-    - Voz: silba un poco en cada ese
-    - Manía: se muerde el labio antes de disentir
+    - un mechón blanco en el pelo oscuro, un chaleco largo con botones de madera, la yema de un dedo que falta; silba un poco en cada ese; mastica menta todo el día
   - Pralda Fradorn, 21: hija
-    - Aspecto: pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, un bastón de puño tallado
-    - Voz: habla en un tono llano, sin subir ni bajar: «Pues eso depende.»
-    - Manía: alinea objetos pequeños
+    - pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, un odre en bandolera; habla en un tono llano, sin subir ni bajar; tararea siempre las mismas tres notas
 - Tarnmoor (artesana)
   - Ulmira Tarnmoor, 53: cabeza de familia
   - Yuvella Tarnmoor, 57: esposa
-    - Aspecto: brazos y piernas largos, un gabán que a las claras fue de otra persona, un odre en bandolera
-    - Voz: jura por cosas pequeñas e inofensivas: «Aquí nunca pasa nada, ya sabes.»
-    - Manía: se hace visera con la mano hasta bajo techo
+    - brazos y piernas largos, un gabán que a las claras fue de otra persona, un bastón de puño tallado; jura por cosas pequeñas e inofensivas; mordisquea un palito
 - Hendrake (mercantil)
   - Quentar Hendrake, 41: cabeza de familia
   - Lenvira Hendrake, 43: esposa
-    - Aspecto: pelo untado en aceite y peinado a la moda, una casaca de terciopelo con broches de plata, una tabaquera de plata
-    - Voz: tiene una voz aguda y clara: «Seguro que llegamos a un arreglo.»
-    - Manía: manda traer vino antes de tratar nada
+    - pelo untado en aceite y peinado a la moda, una casaca de terciopelo con broches de plata, una carta doblada y gastada de tanto manoseo; tiene una voz aguda y clara; lo apunta todo
   - Lander Hendrake, 1: hijo
-    - Aspecto: una cabecita calva y brillante, un babero con un signo de la suerte cosido, una mancha de fresa en un talón
-    - Voz: berrea en cuanto le sueltan
-    - Manía: tira cosas para verlas caer
+    - una cabecita calva y brillante, un babero con un signo de la suerte cosido, una mancha de fresa en un talón; berrea en cuanto le sueltan; tira cosas para verlas caer
 - Marskoven (pobre)
   - Carine Marskoven, 42: cabeza de familia
   - Mekar Marskoven, 44: esposo
-    - Aspecto: labios apretados de concentración, un corbatín a rayas, una pequeña cicatriz que parte una ceja
-    - Voz: le quita importancia a todo: «Nunca olvido una cara.»
-    - Manía: se tira del lóbulo al pensar
+    - labios apretados de concentración, un corbatín a rayas, una pequeña cicatriz que parte una ceja; le quita importancia a todo; dobla un papelito en cuadros cada vez más pequeños
   - Tadeo Marskoven, 24: hijo
-    - Aspecto: un rostro alargado y pensativo, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino
-    - Voz: llama amigo a todo el mundo
-    - Manía: trenza briznas de paja
+    - un rostro alargado y pensativo, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino; llama amigo a todo el mundo; acerca un taburete a cada visita
 
 ## FACCIONES
 

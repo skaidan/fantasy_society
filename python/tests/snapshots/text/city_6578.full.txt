@@ -103,8 +103,8 @@ PEOPLE
     - Kirsel Lanbrek, consul (woman, 68 years): rules
       Administrative Center
       has a chair in the room that nobody else may sit in; wants to see the sunflowers all turn to face the morning
-      Look: many small braids ending in beads, a velvet coat with silver clasps, bitten nails
-      Voice: stammers a little when pressed: “Come back tomorrow.”
+      Look: many small braids ending in beads, a fine embroidered collar, one eye greener than the other
+      Voice: stammers a little when pressed: “Well, that depends.”
       Habit: knocks on wood at any bad word
     - Asmira Ivosel, ward captain (woman, 50 years): keeps order
       Craftsman District
@@ -115,7 +115,7 @@ PEOPLE
     - Drumil Armoor, keeper of the shrine (man, 55 years): leads worship
       The Shrine of the Open Candle; Administrative Center
       sits very long in silence, and nobody dares ask if he sleeps; wants to lead a procession in which everybody walks in step, for once
-      Look: a thick beard cut square, a fine embroidered collar, a ring of old keys
+      Look: a thick beard cut square, soft shoes that have never seen mud, a small knife for whittling
       Voice: speaks in a flat, even tone: “I am sure we can come to an arrangement.”
       Habit: brushes off invisible crumbs
     - Calder Ivosel, archivist (man, 53 years): runs a place
@@ -139,8 +139,8 @@ PEOPLE
     - Eldric Colvane, bishop (man, 49 years): runs a place
       The Cathedral of the Gentle Harvest; Craftsman District
       walks round the altar in the opposite direction on feast days, "for variety"; wants to see the great comet that the old almanacs promised
-      Look: the slow, sure walk of someone on their feet all day, a green scarf worn in all weathers, a small knife for whittling
-      Voice: pauses long before answering: “Fair is fair.”
+      Look: the slow, sure walk of someone on their feet all day, a green scarf worn in all weathers, a ring of old keys
+      Voice: pauses long before answering: “Mind your purse around here.”
       Habit: twists a strand of hair
     - Edrina Tavbrake, minstrel (woman, 55 years): informal leader
       Temple Quarter
@@ -151,13 +151,13 @@ PEOPLE
     - Leofric Horsand, painter (man, 61 years): informal leader
       Temple Quarter
       flinches at the sound of a dropped tray, even when it is far away; wants to understand a single proverb of a foreign people fully
-      Look: long in the arms and legs, a striped neckcloth, a heel of bread wrapped in a cloth
+      Look: long in the arms and legs, a russet tunic with a neat hem, a heel of bread wrapped in a cloth
       Voice: overstates everything
       Habit: straightens whatever is crooked nearby
     - Gadrissa Firdun, fixer (woman, 49 years): informal leader
       Craftsman District
       crosses her arms and then, noticing, folds them behind the back instead; wants to see a rare beast that is said to live far from any road
-      Look: lips pressed thin with concentration, a sack sewn into an apron, a thin white line across the chin
+      Look: lips pressed thin with concentration, a sack sewn into an apron, a wine-coloured birthmark on the neck
       Voice: booms as if across a field
       Habit: arranges small objects in a row
     - Qualden Firdun, old beggar (man, 49 years): informal leader
@@ -169,7 +169,7 @@ PEOPLE
     - Telvira Granmere, younger daughter of a great house (woman, 31 years): informal leader
       Merchant District
       keeps three pairs of spectacles and wears none of them; wants to hear every bell for ten miles ring at once
-      Look: freckles from brow to jaw, rings on most fingers, perfectly clean, trimmed nails
+      Look: freckles from brow to jaw, a velvet coat with silver clasps, perfectly clean, trimmed nails
       Voice: never finishes a sentence for an inferior: “Who sent you?”
       Habit: buttons and unbuttons a cuff
     - Hunilde Quinness, scholar without a chair (woman, 30 years): informal leader
@@ -184,96 +184,62 @@ FAMILIES
     - Lanbrek (merchant) - Administrative Center
         Kirsel Lanbrek, 68: head of the family
         Ulmar Lanbrek, 74: brother
-            Look: a careful walk that favours one hip, soft shoes that have never seen mud, a silver snuffbox
-            Voice: rushes and runs out of breath: “Don't quote me on it.”
-            Habit: cracks nuts in one fist
+            a careful walk that favours one hip, a muffler even at midday, a silver snuffbox; rushes and runs out of breath; peels an apple in one long strip
     - Ivosel (craft) - Craftsman District
         Asmira Ivosel, 50: head of the family
         Calder Ivosel, 53: brother
     - Armoor (common) - Administrative Center
         Drumil Armoor, 55: head of the family
         Karlek Armoor, 18: son
-            Look: a crooked, ready smile, a rope belt knotted three times, a burn shiny on the back of one hand
-            Voice: quotes proverbs at every turn: “Keep your voice down.”
-            Habit: shells beans while listening
+            a crooked, ready smile, a short cape fastened with a bone pin, a mole beside the nose; quotes proverbs at every turn; tugs one earlobe while thinking
         Orvard Armoor, 2: son
-            Look: wide dark eyes, a bib sewn with a lucky sign, a little charm pinned to the clothes
-            Voice: coos at lamps and faces
-            Habit: tries to eat buttons
+            wide dark eyes, a bib sewn with a lucky sign, a little charm pinned to the clothes; coos at lamps and faces; tries to eat buttons
     - Faldorn (craft) - Merchant District
         Lavenne Faldorn, 51: head of the family
         Kelmira Faldorn, 25: daughter
-            Look: a long, thoughtful face, a russet tunic with a neat hem, a missing back tooth that shows when laughing
-            Voice: speaks in a rhythm, like a work song
-            Habit: tugs one earlobe while thinking
+            a long, thoughtful face, a tightly laced bodice over plain linen, a missing back tooth that shows when laughing; speaks in a rhythm, like a work song; remembers birthdays aloud
     - Zelvanik (craft) - Craftsman District
         Sabrel Zelvanik, 53: head of the family
         Garvon Zelvanik, 57: husband
-            Look: hair going to iron at the temples, a broad-brimmed hat pushed back, an old, faded tattoo on the wrist
-            Voice: has a gravelly, patient voice: “Is that so?”
-            Habit: yawns at the worst moment
+            hair going to iron at the temples, a broad-brimmed hat pushed back, an old, faded tattoo on the wrist; has a gravelly, patient voice; picks a splinter out of the table
         Jusenne Zelvanik, 33: daughter
-            Look: pale grey eyes that rarely blink, sturdy boots caked with mud, a sprig of something green behind one ear
-            Voice: talks to the floor rather than the listener
-            Habit: keeps a kettle on and keeps refilling cups
+            pale grey eyes that rarely blink, a waistcoat with one button missing, a sprig of something green behind one ear; talks to the floor rather than the listener; cracks nuts in one fist
         Isendra Zelvanik, 23: daughter
-            Look: dark, deep-set eyes, a felt cap twisted out of shape, a small scar through one eyebrow
-            Voice: clicks the tongue when disagreeing
-            Habit: rolls a pebble between finger and thumb
+            dark, deep-set eyes, a striped neckcloth, a small scar through one eyebrow; clicks the tongue when disagreeing; winks to close a point
         Ilsavane Zelvanik, 11: daughter
-            Look: a snub nose full of freckles, mud up to the shins, a half-eaten apple
-            Voice: sing-songs a counting rhyme
-            Habit: spins until dizzy
+            a snub nose full of freckles, mud up to the shins, a jar with something alive in it; sing-songs a counting rhyme; follows strangers at three paces
     - Colvane (common) - Craftsman District
         Eldric Colvane, 49: head of the family
         lives alone since a partner of many years walked out one spring
     - Tavbrake (common) - Temple Quarter
         Edrina Tavbrake, 55: head of the family
         Faren Tavbrake, 80: father
-            Look: small and bent, but spry, a muffler even at midday, a lucky stone on a string
-            Voice: begins with “in my day”
-            Habit: dozes off and wakes mid-argument
+            small and bent, but spry, a woven sash in family colours, a lucky stone on a string; begins with “in my day”; sharpens a knife that is already sharp
     - Horsand (common) - Temple Quarter
         Leofric Horsand, 61: head of the family
         Kolvar Horsand, 27: son
-            Look: sandy hair that falls over the eyes, a patched brown cloak, a nose that was broken once
-            Voice: speaks only when the others have finished: “I never forget a face.”
-            Habit: counts coins while talking
+            sandy hair that falls over the eyes, a felt cap twisted out of shape, a nose that was broken once; speaks only when the others have finished; offers food before answering
         Nubar Horsand, 0: grandson
-            Look: tiny fists, always clenched, wrapped in a patched blanket, a smell of warm milk
-            Voice: squeals at dogs
-            Habit: grabs at anything shiny
+            tiny fists, always clenched, wrapped in a patched blanket, a smell of warm milk; squeals at dogs; grabs at anything shiny
     - Firdun (poor) - Craftsman District
         Gadrissa Firdun, 49: head of the family
         Qualden Firdun, 49: husband
     - Granmere (noble) - Merchant District
         Telvira Granmere, 31: head of the family
         Celdor Granmere, 31: husband
-            Look: narrow-shouldered and light on the feet, a belt hung with small pouches, a folded letter gone soft with handling
-            Voice: drawls, certain of being heard out
-            Habit: ties and unties a bit of string
+            narrow-shouldered and light on the feet, rings on most fingers, a folded letter gone soft with handling; drawls, certain of being heard out; shades their eyes even indoors
         Vivrenne Granmere, 13: daughter
-            Look: one eyebrow forever raised, a waistcoat with one button missing, a mole beside the nose
-            Voice: has a dry, papery voice: “One thing at a time.”
-            Habit: sweeps the same patch of floor again
+            one eyebrow forever raised, a heavy chain of office, a burn shiny on the back of one hand; has a dry, papery voice; rubs the back of the neck
         Alenne Granmere, 1: daughter
-            Look: a dimpled chin, swaddling bands of old linen, a wooden teething ring
-            Voice: crows with delight
-            Habit: clings to one finger
+            a dimpled chin, a knitted bonnet, a wooden teething ring; crows with delight; clings to one finger
     - Quinness (common) - Craftsman District
         Hunilde Quinness, 30: head of the family
         Dracen Quinness, 35: husband
-            Look: hair wound up and pinned with a wooden stick, clothes that are clean and very carefully mended, a bulging canvas satchel
-            Voice: clears the throat before anything important
-            Habit: pulls up a stool for every visitor
+            hair wound up and pinned with a wooden stick, clothes that are clean and very carefully mended, a bulging canvas satchel; clears the throat before anything important; cleans under the nails with a splinter
         Odolf Quinness, 12: son
-            Look: all elbows and knees, still growing, a shirt buttoned to the chin, one eye greener than the other
-            Voice: rolls every r like a cart wheel
-            Habit: picks at a spot
+            all elbows and knees, still growing, a shirt buttoned to the chin, a thin white line across the chin; rolls every r like a cart wheel; shells beans while listening
         Nerivo Quinness, 3: son
-            Look: a solemn little face, a bright knitted waistcoat, a jar with something alive in it
-            Voice: giggles in the middle of words: “Are you a real adventurer?”
-            Habit: chews the end of a sleeve
+            a solemn little face, a bright knitted waistcoat, a half-eaten apple; giggles in the middle of words; collects things off the ground
 
 FACTIONS
 ------------------------------------------------------------------------------------------

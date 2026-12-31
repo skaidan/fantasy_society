@@ -99,7 +99,7 @@ tags: [settlement, village]
 - Tavric Corrimar, watch commander (man, 51 years): keeps order
   - cuts a stick at every crossroads and never uses it; wants to catch the thief who has outwitted three patrols
   - Look: a crooked, ready smile, a grey smock with deep pockets, an old blade scar along the forearm
-  - Voice: overstates everything: “That will cost you.”
+  - Voice: overstates everything: “My mother would have known.”
   - Habit: picks a splinter out of the table
 - Ontara Prugren, steward (woman, 71 years): leads worship
   - holds a stare a moment too long, then smiles as if nothing had happened; wants to find the best spot for the swing and be first on it
@@ -110,7 +110,7 @@ tags: [settlement, village]
   - The Generous Ladle
   - keeps a stool for the one customer who is always on her feet; wants to find the buyer for a very odd thing that has sat on the shelf for years
   - Look: high cheekbones and a level gaze, a fresh flower in the buttonhole, a walking stick with a carved knob
-  - Voice: pauses long before answering: “Wipe your feet, please.”
+  - Voice: pauses long before answering: “Don't quote me on it.”
   - Habit: burns small scraps of paper in the fire
 - Cedrin Fantor, farrier (man, 39 years): runs a place
   - The Silent Horseshoe
@@ -125,9 +125,7 @@ tags: [settlement, village]
   - Brandel Prugren, 69: head of the family
   - Ontara Prugren, 71: wife
   - Ilmara Prugren, 40: daughter
-    - Look: hair cropped close to the skull, a shirt buttoned to the chin, bitten nails
-    - Voice: calls everyone friend
-    - Habit: folds a scrap of paper into ever smaller squares
+    - hair cropped close to the skull, a shirt buttoned to the chin, a thin white line across the chin; calls everyone friend; cups an ear toward the speaker
 - Corrimar (craft)
   - Tavric Corrimar, 51: head of the family
   - nursed his parents to the end and has kept their house since
@@ -135,13 +133,9 @@ tags: [settlement, village]
   - Gundela Fantor, 34: head of the family
   - Cedrin Fantor, 39: husband
   - Enrel Fantor, 56: father
-    - Look: hair going to iron at the temples, a woven sash in family colours, a missing back tooth that shows when laughing
-    - Voice: repeats the last words of whoever is talking: “You look like you could use a meal.”
-    - Habit: splices rope ends without looking
+    - hair going to iron at the temples, a woven sash in family colours, a missing back tooth that shows when laughing; repeats the last words of whoever is talking; chews on a twig
   - Ermina Fantor, 13: daughter
-    - Look: loose hair held by two combs, a rope belt knotted three times, a small knife for whittling
-    - Voice: talks to the floor rather than the listener
-    - Habit: rocks from heel to toe
+    - loose hair held by two combs, a rope belt knotted three times, a small knife for whittling; talks to the floor rather than the listener; sucks on a dried fruit stone
 
 ## TIES WITH OTHER TOWNS
 

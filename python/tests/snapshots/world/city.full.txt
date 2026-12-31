@@ -125,37 +125,37 @@ PEOPLE
     - Enora Kerrmoor, queen (woman, 31 years): rules
       Administrative Center
       sweeps the doorstep twice a day, whatever the weather; wants to meet a ghostly traveller on the road and be polite
-      Look: a single white lock in dark hair, a velvet coat with silver clasps, a nose that was broken once
+      Look: loose hair held by two combs, a fine embroidered collar, a missing fingertip
       Voice: drawls, certain of being heard out
       Habit: arranges small objects in a row
     - Jusenne Gorsel, marshal of the guard (woman, 52 years): keeps order
       Administrative Center
       does not run, even when running is clearly called for; wants to face the thing that has frightened her since the dark of childhood
-      Look: a soldier's squared stance, elbow patches in a different colour, an old blade scar along the forearm
+      Look: a soldier's squared stance, elbow patches in a different colour, a notch missing from one ear
       Voice: barks first and softens after
       Habit: looks at hands before faces
     - Lovrek Drerin, master of rites (man, 30 years): leads worship
       Common District
       teaches the old chants only to those who ask three times; wants to see the shrine at the crossroads honoured again
-      Look: chestnut hair badly cut by their own hand, a waistcoat with one button missing, a heel of bread wrapped in a cloth
+      Look: a single white lock in dark hair, a waistcoat with one button missing, a heel of bread wrapped in a cloth
       Voice: speaks in the cadence of prayer
       Habit: corrects other people's grammar
     - Marvus Tornmoor, farrier (man, 51 years): runs a place
       The Stubborn Flame; Merchant District
       treats a regular customer as a friend and an occasional one as a mystery; wants to win the trust of the hardest client around
       Look: a smith's heavy forearms, a dark cloth bound round one wrist, a small hammer thrust through the belt
-      Voice: stammers a little when pressed: “Come back tomorrow.”
+      Voice: stammers a little when pressed: “Well, that depends.”
       Habit: folds a scrap of paper into ever smaller squares
     - Talvine Ostrand, tapestry weaver (woman, 66 years): runs a place
       The Patient Spindle; Slums
       hangs a lucky horseshoe, a lucky ribbon and a lucky onion over the door; wants to find the buyer for a very odd thing that has sat on the shelf for years
-      Look: coppery hair that catches the light, a striped neckcloth, perfectly clean, trimmed nails
+      Look: straight hair tied back with a cord, a russet tunic with a neat hem, perfectly clean, trimmed nails
       Voice: sings the ends of sentences: “I am sure we can come to an arrangement.”
       Habit: buttons and unbuttons a cuff
     - Prisenne Ivovale, lorekeeper of the mages (woman, 67 years): runs a place
       The Blue Mirror; Administrative Center
       dances in the street at the smallest excuse, alone if need be; wants to be first to cut the hay in a dry spring
-      Look: small and bent, but spry, a fine embroidered collar, knuckles swollen with age
+      Look: small and bent, but spry, a heavy chain of office, knuckles swollen with age
       Voice: speaks in a rhythm, like a work song
       Habit: polishes a ring on one sleeve
     - Lindrava Hellbrek, guide (woman, 40 years): runs a place
@@ -167,14 +167,14 @@ PEOPLE
     - Belaro Ostrand, keeper of the shrine (man, 69 years): runs a place
       The Shrine of the Three Candles; Slums
       arranges the cups by size and glares at anyone who disturbs them; wants to weave a blanket thick enough to turn back a blizzard
-      Look: unruly curls that escape every tie, a broad-brimmed hat pushed back, a mole beside the nose
-      Voice: mutters asides to nobody: “When you're my age, you'll see.”
+      Look: unruly curls that escape every tie, rings on most fingers, a mole beside the nose
+      Voice: mutters asides to nobody: “We'll see about that.”
       Habit: mends something small while chatting
     - Bervard Quarrel, painter (man, 54 years): informal leader
       Harbor
       flinches at the sound of a dropped tray, even when it is far away; wants to put an end to a feud that older people than he began
       Look: a rolling, wide-legged walk, a tunic dyed a stubborn blue, a folded letter gone soft with handling
-      Voice: has a high, bright voice: “Well, that depends.”
+      Voice: has a high, bright voice: “I never forget a face.”
       Habit: sucks on a dried fruit stone
     - Orvard Edelmarch, public scribe (man, 49 years): informal leader
       Merchant District
@@ -185,32 +185,32 @@ PEOPLE
     - Nolsia Ostrand, sellsword captain (woman, 43 years): informal leader
       Slums
       raises a fist rather than waving, and is sometimes misread; wants to make a soldier of somebody who has never held a blade
-      Look: freckles from brow to jaw, a green scarf worn in all weathers, a missing back tooth that shows when laughing
+      Look: freckles from brow to jaw, a broad-brimmed hat pushed back, a missing back tooth that shows when laughing
       Voice: speaks to adults as if to children
       Habit: bites the lower lip before disagreeing
     - Calrek Siltor, old beggar (man, 66 years): informal leader
       Harbor
       works best at night, by lantern, and complains of it by day; wants to take on an apprentice who is better than he was
-      Look: upright as a post, trousers tied below the knee with cord, a lucky stone on a string
+      Look: upright as a post, a fresh flower in the buttonhole, a lucky stone on a string
       Voice: rushes and runs out of breath
       Habit: squints at the sky to judge the weather
     - Melchor Hulmond, wealthy merchant (man, 39 years): informal leader
       Administrative Center
       talks to the goods as they are wrapped, to wish them a good journey; wants to lay out a garden in the shape of a spiral
-      Look: hair oiled and dressed in the latest fashion, rings on most fingers, one eye greener than the other
+      Look: hair oiled and dressed in the latest fashion, soft shoes that have never seen mud, one eye greener than the other
       Voice: speaks as if giving orders
       Habit: stirs a pot that does not need it
     - Quilla Tornmoor, moneychanger (woman, 50 years): informal leader
       Merchant District
       chooses the dish with the best name rather than the best smell; wants to sell everything and keep nothing, for a change
-      Look: one eyebrow forever raised, a fresh flower in the buttonhole, a walking stick with a carved knob
+      Look: one eyebrow forever raised, a patched brown cloak, a walking stick with a carved knob
       Voice: talks in short, clipped bursts
       Habit: rubs the back of the neck
     - Halolf Rostand, carter (man, 33 years): informal leader
       Merchant District
       cannot walk past running water without trailing a hand in it; wants to return a lost purse without anyone noticing it was lost
-      Look: long in the arms and legs, a belt hung with small pouches, a small scar through one eyebrow
-      Voice: counts off points one by one: “Wipe your feet, please.”
+      Look: long in the arms and legs, a shirt buttoned to the chin, a small scar through one eyebrow
+      Voice: counts off points one by one: “Don't quote me on it.”
       Habit: keeps a kettle on and keeps refilling cups
 
 FAMILIES
@@ -218,45 +218,27 @@ FAMILIES
     - Kerrmoor (noble) - Administrative Center
         Enora Kerrmoor, 31: head of the family
         Jorlin Kerrmoor, 36: husband
-            Look: tall and a little stooped, sleeves rolled to the elbow, a chipped front tooth
-            Voice: has a polished, schooled accent
-            Habit: turns a cup a quarter turn at a time
+            tall and a little stooped, a belt hung with small pouches, a chipped front tooth; has a polished, schooled accent; tosses a key and catches it
         Atrenne Kerrmoor, 13: daughter
-            Look: loose hair held by two combs, soft shoes that have never seen mud, a bulging canvas satchel
-            Voice: tells everything as a long story
-            Habit: checks their reflection in any polished thing
+            hair wound up and pinned with a wooden stick, a velvet coat with silver clasps, a bulging canvas satchel; tells everything as a long story; sends for wine before any business
         Orlek Kerrmoor, 5: son
-            Look: a gap where a milk tooth was, a bright knitted waistcoat, a jar with something alive in it
-            Voice: hides and talks from behind a leg
-            Habit: swings on doors
+            a gap where a milk tooth was, sleeves that swallow both hands, a jar with something alive in it; hides and talks from behind a leg; spins until dizzy
     - Gorsel (common) - Administrative Center
         Jusenne Gorsel, 52: head of the family
         Abrisse Gorsel, 33: daughter
-            Look: hair cropped close to the skull, a patched brown cloak, a faint smell of woodsmoke
-            Voice: asks twice to be sure of the answer: “Is that so?”
-            Habit: points with the chin, never a finger
+            hair cropped close to the skull, trousers tied below the knee with cord, a faint smell of woodsmoke; asks twice to be sure of the answer; drums fingers on any surface
         Tavo Gorsel, 25: son
-            Look: a high, retreating hairline, a rope belt knotted three times, a small knife for whittling
-            Voice: quotes proverbs at every turn
-            Habit: knocks on wood at any bad word
+            a high, retreating hairline, a rope belt knotted three times, a small knife for whittling; quotes proverbs at every turn; rearranges their collar
     - Drerin (common) - Common District
         Lovrek Drerin, 30: head of the family
         Bastelle Drerin, 27: wife
-            Look: the slow, sure walk of someone on their feet all day, a short cape fastened with a bone pin, bitten nails
-            Voice: rolls every r like a cart wheel: “Keep your voice down.”
-            Habit: spits tidily to one side before a promise
+            the slow, sure walk of someone on their feet all day, a short cape fastened with a bone pin, bitten nails; rolls every r like a cart wheel; counts coins while talking
         Ulmero Drerin, 9: son
-            Look: enormous, curious eyes, a hand-me-down shirt to the knees, a plaster of leaves on one elbow
-            Voice: says it is not fair: “It wasn't me.”
-            Habit: sticks out their tongue while concentrating
+            enormous, curious eyes, a hand-me-down shirt to the knees, a plaster of leaves on one elbow; says it is not fair; chews the end of a sleeve
         Lekard Drerin, 8: son
-            Look: a mop of hair nobody can comb, a smock with a torn pocket, a pocket full of pebbles
-            Voice: pipes up louder than needed
-            Habit: collects things off the ground
+            a mop of hair nobody can comb, a smock with a torn pocket, a pocket full of pebbles; pipes up louder than needed; hides behind furniture and peeks
         Jesmer Drerin, 8: son
-            Look: long coltish legs, mud up to the shins, a wooden whistle
-            Voice: only nods until trust is won
-            Habit: draws on any dusty surface
+            long coltish legs, a belt cut down from a grown-up's, a wooden whistle; only nods until trust is won; picks at a loose tooth
     - Tornmoor (craft) - Merchant District
         Marvus Tornmoor, 51: head of the family
         Quilla Tornmoor, 50: wife
@@ -265,55 +247,37 @@ FAMILIES
         Belaro Ostrand, 69: husband
         Nolsia Ostrand, 43: daughter
         Delvan Ostrand, 28: son
-            Look: a thick braid over one shoulder, sturdy boots caked with mud, a wine-coloured birthmark on the neck
-            Voice: shouts as if into a gale: “I never forget a face.”
-            Habit: pulls up a stool for every visitor
+            a thick braid over one shoulder, a green scarf worn in all weathers, a nose that was broken once; shouts as if into a gale; smooths a creased cloth flat
     - Ivovale (noble) - Administrative Center
         Prisenne Ivovale, 67: head of the family
         Mattis Ivovale, 77: brother
-            Look: hair going to iron at the temples, a muffler even at midday, a thin white line across the chin
-            Voice: holds your eye and does not let go: “That will cost you.”
-            Habit: draws little maps in spilled drink
+            hair going to iron at the temples, a muffler even at midday, a thin white line across the chin; holds your eye and does not let go; writes everything down
     - Hellbrek (craft) - Merchant District
         Lindrava Hellbrek, 40: head of the family
         Varlus Hellbrek, 18: son
-            Look: hair wound up and pinned with a wooden stick, a shirt buttoned to the chin, a clay pipe, rarely lit
-            Voice: sounds hoarse, as after a long night: “One thing at a time.”
-            Habit: leans on whatever will hold
+            many small braids ending in beads, sturdy boots caked with mud, a clay pipe, rarely lit; sounds hoarse, as after a long night; chews on a twig
     - Quarrel (common) - Harbor
         Bervard Quarrel, 54: head of the family
         Rolan Quarrel, 21: son
-            Look: broad hands and a steady stance, a shirt the colour of old cream, a missing fingertip
-            Voice: calls everyone friend
-            Habit: sharpens a knife that is already sharp
+            broad hands and a steady stance, a shirt the colour of old cream, a wine-coloured birthmark on the neck; calls everyone friend; draws little maps in spilled drink
     - Edelmarch (craft) - Merchant District
         Orvard Edelmarch, 49: head of the family
         Lesbet Edelmarch, 73: mother
-            Look: ears that stick out a little, a leather jerkin polished by wear, a burn shiny on the back of one hand
-            Voice: talks out of one side of the mouth: “My mother would have known.”
-            Habit: touches a doorframe in passing
+            ears that stick out a little, a leather jerkin polished by wear, a burn shiny on the back of one hand; talks out of one side of the mouth; scratches a dog that may not be theirs
     - Siltor (poor) - Harbor
         Calrek Siltor, 66: head of the family
         Sabrel Siltor, 19: daughter
-            Look: wiry and quick, clothes that are clean and very carefully mended, chapped, reddened knuckles
-            Voice: interrupts, then apologises for it: “We have our own ways here.”
-            Habit: saves string ends and bent nails
+            wiry and quick, a grey smock with deep pockets, chapped, reddened knuckles; interrupts, then apologises for it; leans on whatever will hold
         Perrine Siltor, 1: granddaughter
-            Look: round, very red cheeks, swaddling bands of old linen, a wooden teething ring
-            Voice: gurgles like a brook
-            Habit: clings to one finger
+            round, very red cheeks, swaddling bands of old linen, a wooden teething ring; gurgles like a brook; clings to one finger
     - Hulmond (merchant) - Administrative Center
         Melchor Hulmond, 39: head of the family
         Kasdor Hulmond, 66: father
-            Look: round cheeks and a solemn mouth, a russet tunic with a neat hem, perfectly clean, trimmed nails
-            Voice: swallows the ends of words: “Three coppers says you're wrong.”
-            Habit: ties and unties a bit of string
+            round cheeks and a solemn mouth, a striped neckcloth, perfectly clean, trimmed nails; swallows the ends of words; hums the same three notes
     - Rostand (common) - Merchant District
         Halolf Rostand, 33: head of the family
         Irena Rostand, 36: sister
-            Look: straight hair tied back with a cord, a tightly laced bodice over plain linen, a missing back tooth that shows when laughing
-            Voice: has a soft lisp
-            Habit: peels an apple in one long strip
+            coppery hair that catches the light, a tightly laced bodice over plain linen, a missing back tooth that shows when laughing; has a soft lisp; touches a doorframe in passing
 
 FACTIONS
 ------------------------------------------------------------------------------------------

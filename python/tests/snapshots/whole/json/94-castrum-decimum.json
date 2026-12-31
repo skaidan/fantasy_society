@@ -142,16 +142,16 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "loose hair held by two combs, a tabard with the arms half faded, bitten nails",
-            "es": "melena suelta sujeta con dos peinetas, una sobreveste con el blasón medio borrado, las uñas mordidas"
+            "en": "hair oiled and dressed in the latest fashion, a tabard with the arms half faded, one eye greener than the other",
+            "es": "pelo untado en aceite y peinado a la moda, una sobreveste con el blasón medio borrado, un ojo más verde que el otro"
           },
           "voice": {
-            "en": "interrupts, then apologises for it",
-            "es": "interrumpe y luego pide perdón"
+            "en": "speaks as if giving orders",
+            "es": "habla como quien da órdenes"
           },
           "habit": {
-            "en": "peels an apple in one long strip",
-            "es": "pela una manzana en una sola tira"
+            "en": "ties and unties a bit of string",
+            "es": "hace y deshace nudos en un cordel"
           }
         }
       },
@@ -262,12 +262,12 @@
         "place": 0,
         "glance": {
           "look": {
-            "en": "chestnut hair badly cut by their own hand, an apron with tools in a row, a missing fingertip",
-            "es": "pelo castaño mal cortado por mano propia, un delantal con las herramientas en fila, la yema de un dedo que falta"
+            "en": "hair going to iron at the temples, an apron with tools in a row, a missing fingertip",
+            "es": "sienes color hierro, un delantal con las herramientas en fila, la yema de un dedo que falta"
           },
           "voice": {
             "en": "trails off and starts again: “Sit, sit. It can wait.”",
-            "es": "deja la frase a medias y vuelve a empezar: «Siéntate, siéntate. Puede esperar.»"
+            "es": "deja la frase a medias y vuelve a empezar: «Siéntate, siéntate, que no corre prisa.»"
           },
           "habit": {
             "en": "sorts seeds by colour",
@@ -382,8 +382,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "hair going to iron at the temples, a grey smock with deep pockets, a mole beside the nose",
-            "es": "sienes color hierro, un blusón gris de bolsillos hondos, un lunar junto a la nariz"
+            "en": "loose hair held by two combs, a grey smock with deep pockets, a mole beside the nose",
+            "es": "melena suelta sujeta con dos peinetas, un blusón gris de bolsillos hondos, un lunar junto a la nariz"
           },
           "voice": {
             "en": "answers a question with a question",
@@ -451,16 +451,16 @@
             "person": "lenvira-ferrovik",
             "glance": {
               "look": {
-                "en": "loose hair held by two combs, a tabard with the arms half faded, bitten nails",
-                "es": "melena suelta sujeta con dos peinetas, una sobreveste con el blasón medio borrado, las uñas mordidas"
+                "en": "hair oiled and dressed in the latest fashion, a tabard with the arms half faded, one eye greener than the other",
+                "es": "pelo untado en aceite y peinado a la moda, una sobreveste con el blasón medio borrado, un ojo más verde que el otro"
               },
               "voice": {
-                "en": "interrupts, then apologises for it",
-                "es": "interrumpe y luego pide perdón"
+                "en": "speaks as if giving orders",
+                "es": "habla como quien da órdenes"
               },
               "habit": {
-                "en": "peels an apple in one long strip",
-                "es": "pela una manzana en una sola tira"
+                "en": "ties and unties a bit of string",
+                "es": "hace y deshace nudos en un cordel"
               }
             }
           },
@@ -527,12 +527,12 @@
             "person": "sarnela-drerin",
             "glance": {
               "look": {
-                "en": "chestnut hair badly cut by their own hand, an apron with tools in a row, a missing fingertip",
-                "es": "pelo castaño mal cortado por mano propia, un delantal con las herramientas en fila, la yema de un dedo que falta"
+                "en": "hair going to iron at the temples, an apron with tools in a row, a missing fingertip",
+                "es": "sienes color hierro, un delantal con las herramientas en fila, la yema de un dedo que falta"
               },
               "voice": {
                 "en": "trails off and starts again: “Sit, sit. It can wait.”",
-                "es": "deja la frase a medias y vuelve a empezar: «Siéntate, siéntate. Puede esperar.»"
+                "es": "deja la frase a medias y vuelve a empezar: «Siéntate, siéntate, que no corre prisa.»"
               },
               "habit": {
                 "en": "sorts seeds by colour",
@@ -590,8 +590,8 @@
                 "es": "nunca llama a nadie por su nombre"
               },
               "habit": {
-                "en": "scratches a dog that may not be theirs",
-                "es": "rasca a un perro que quizá no sea suyo"
+                "en": "taps a foot without noticing",
+                "es": "zapatea sin darse cuenta"
               }
             }
           }
@@ -645,8 +645,8 @@
                 "es": "lo cuenta todo como un largo cuento"
               },
               "habit": {
-                "en": "hums the same three notes",
-                "es": "tararea siempre las mismas tres notas"
+                "en": "hooks both thumbs in the belt",
+                "es": "mete los pulgares en el cinto"
               }
             }
           }
@@ -696,12 +696,12 @@
                 "es": "nariz afilada y barbilla en punta, ropa limpia y zurcida con mucho cuidado, una navajita de tallar"
               },
               "voice": {
-                "en": "speaks as if giving orders",
-                "es": "habla como quien da órdenes"
+                "en": "calls everyone friend",
+                "es": "llama amigo a todo el mundo"
               },
               "habit": {
-                "en": "never sits, even when asked",
-                "es": "no se sienta ni aunque se lo pidan"
+                "en": "draws little maps in spilled drink",
+                "es": "dibuja mapas en las gotas derramadas"
               }
             }
           }
@@ -726,8 +726,8 @@
             "person": "dukira-grenkell",
             "glance": {
               "look": {
-                "en": "hair going to iron at the temples, a grey smock with deep pockets, a mole beside the nose",
-                "es": "sienes color hierro, un blusón gris de bolsillos hondos, un lunar junto a la nariz"
+                "en": "loose hair held by two combs, a grey smock with deep pockets, a mole beside the nose",
+                "es": "melena suelta sujeta con dos peinetas, un blusón gris de bolsillos hondos, un lunar junto a la nariz"
               },
               "voice": {
                 "en": "answers a question with a question",
@@ -755,8 +755,8 @@
                 "es": "grita como contra el vendaval"
               },
               "habit": {
-                "en": "turns a cup a quarter turn at a time",
-                "es": "va girando el vaso un cuarto de vuelta cada vez"
+                "en": "never sits, even when asked",
+                "es": "no se sienta ni aunque se lo pidan"
               }
             }
           }
@@ -810,8 +810,8 @@
                 "es": "tiene una voz rasposa y paciente"
               },
               "habit": {
-                "en": "cracks each knuckle in turn",
-                "es": "se cruje los nudillos uno a uno"
+                "en": "mends something small while chatting",
+                "es": "remienda alguna cosilla mientras charla"
               }
             }
           }

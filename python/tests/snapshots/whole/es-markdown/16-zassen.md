@@ -100,17 +100,17 @@ tags: [settlement, villa]
 
 - Irsenne Bolverin, oligarca (mujer, 42 años): forma parte del consejo
   - tiene una silla de madera corriente en la mejor sala, «para recordar cómo empezó todo»; quiere ir donde se acaban los caminos, y un poco más allá
-  - Aspecto: mejillas enrojecidas por el viento, una camisa abrochada hasta la barbilla, uñas limpísimas y bien cortadas
+  - Aspecto: mejillas enrojecidas por el viento, una túnica de un azul tozudo, uñas limpísimas y bien cortadas
   - Voz: arrastra cada erre como una rueda de carro
   - Manía: mira por la ventana siempre a la misma hora
 - Orsela Bolverin, magnate (mujer, 40 años): forma parte del consejo
   - guarda una piedrecita que «sabe cuándo va a llover» y la consulta con solemnidad; quiere tener fama de que su palabra vale más que un contrato
-  - Aspecto: el pelo rapado casi al cero, calzado blando que nunca ha pisado barro, un tatuaje viejo y desvaído en la muñeca
-  - Voz: escoge palabras anticuadas: «Los forasteros siempre preguntan lo mismo.»
+  - Aspecto: el pelo rapado casi al cero, un capote encerado tieso de sal, un tatuaje viejo y desvaído en la muñeca
+  - Voz: escoge palabras anticuadas: «Estaba a punto de cerrar.»
   - Manía: alinea objetos pequeños
 - Sorrel Verdell, patricia (mujer, 50 años): forma parte del consejo
   - reserva la mejor habitación para unas visitas que nunca llegan; quiere recorrer todo el lugar una tarde sin que nadie la reconozca
-  - Aspecto: pelo untado en aceite y peinado a la moda, un capote encerado tieso de sal, una tabaquera de plata
+  - Aspecto: pelo untado en aceite y peinado a la moda, calzado blando que nunca ha pisado barro, un abanico de seda pintada
   - Voz: se embala y se queda sin aliento: «Yo solo digo lo que vi.»
   - Manía: echa papelitos al fuego
 - Basko Zildar, capitán de la guardia (hombre, 42 años): mantiene el orden
@@ -133,12 +133,12 @@ tags: [settlement, villa]
 - Fiora Gunmark, afiladora (mujer, 66 años): lleva un lugar
   - El Huso Paciente
   - marca con tiza cada viga que aprueba; quiere ser parada favorita en el camino de todo viajero
-  - Aspecto: piernas arqueadas de tantos días de silla, una zamarra de borrego, un abanico de seda pintada
+  - Aspecto: piernas arqueadas de tantos días de silla, un cuello de piel subido hasta las orejas, una tabaquera de plata
   - Voz: llama amigo a todo el mundo
   - Manía: empalma cabos sin mirar
 - Evanne Zormier, predicadora callejera (mujer, 55 años): líder informal
   - toca la campana a mano y cuenta los toques entre dientes; quiere averiguar de dónde viene el eco en la cueva larga
-  - Aspecto: una sonrisa torcida y fácil, una estola bordada con signos sagrados, una nariz partida tiempo atrás
+  - Aspecto: una sonrisa torcida y fácil, una estola bordada con signos sagrados, un antojo de color vino en el cuello
   - Voz: jura por cosas pequeñas e inofensivas
   - Manía: esconde una mano en la manga
 - Norvane Isennor, vieja mendiga (mujer, 47 años): líder informal
@@ -160,78 +160,48 @@ tags: [settlement, villa]
 - Verdell (mercantil)
   - Sorrel Verdell, 50: cabeza de familia
   - Edrina Verdell, 30: hija
-    - Aspecto: porte tieso como una estaca, dos toquillas, una sobre otra, una piedra de la suerte en un cordel
-    - Voz: habla despacio, sopesando cada palabra
-    - Manía: desgrana judías mientras escucha
+    - porte tieso como una estaca, una capa forrada de piel de marta, una piedra de la suerte en un cordel; habla despacio, sopesando cada palabra; toca madera a la primera mala palabra
 - Zildar (artesana)
   - Basko Zildar, 42: cabeza de familia
   - Gorella Zildar, 48: esposa
   - Yorric Zildar, 18: hijo
-    - Aspecto: el pelo metido bajo un gorro de punto, mitones de lana, un odre en bandolera
-    - Voz: murmura con calidez y sin prisa
-    - Manía: se sopla las manos
+    - el pelo metido bajo un gorro de punto, mitones de lana, un odre en bandolera; murmura con calidez y sin prisa; se hace visera con la mano hasta bajo techo
   - Palvin Zildar, 16: hijo
-    - Aspecto: cara lampiña y con granos, un chaleco largo con botones de madera, las uñas mordidas
-    - Voz: cecea suavemente
-    - Manía: patea el suelo y se frota los brazos
+    - cara lampiña y con granos, un chaleco largo con botones de madera, las uñas mordidas; cecea suavemente; mete los pulgares en el cinto
   - Ferrisse Zildar, 13: hija
-    - Aspecto: un moño sujeto con un palillo de madera, un sayo rojizo de bajo bien rematado, una quemadura brillante en el dorso de una mano
-    - Voz: lo cuenta todo como un largo cuento: «Te apuesto tres cobres a que no.»
-    - Manía: se cruje los nudillos uno a uno
+    - un moño sujeto con un palillo de madera, un sayo rojizo de bajo bien rematado, una quemadura brillante en el dorso de una mano; lo cuenta todo como un largo cuento; ofrece algo de comer antes de contestar
 - Gerrane (corriente)
   - Senna Gerrane, 74: cabeza de familia
   - Berolf Gerrane, 72: esposo
-    - Aspecto: una calva reluciente como un cazo, capas de fieltro a rayas, una petaca de algo que calienta
-    - Voz: masculla apartes para nadie: «¿Quién te manda?»
-    - Manía: vigila de reojo dónde andan las bestias
+    - una calva reluciente como un cazo, capas de fieltro a rayas, una petaca de algo que calienta; masculla apartes para nadie; hace y deshace nudos en un cordel
   - Madrenne Gerrane, 33: hija
-    - Aspecto: pómulos altos y mirada firme, un corpiño muy ceñido sobre lino sencillo, un lunar junto a la nariz
-    - Voz: tartamudea un poco cuando le aprietan
-    - Manía: olfatea cada bebida antes de probarla
+    - pómulos altos y mirada firme, un corpiño muy ceñido sobre lino sencillo, un lunar junto a la nariz; tartamudea un poco cuando le aprietan; pregunta la hora y no escucha la respuesta
 - Gunmark (mercantil)
   - Fiora Gunmark, 66: cabeza de familia
   - Kesara Gunmark, 26: hija
-    - Aspecto: complexión enjuta y nervuda, un gorro de fieltro deformado, la yema de un dedo que falta
-    - Voz: nunca llama a nadie por su nombre
-    - Manía: se frota la nuca
+    - complexión enjuta y nervuda, una flor fresca en el ojal, la yema de un dedo que falta; nunca llama a nadie por su nombre; mastica menta todo el día
 - Zormier (corriente)
   - Evanne Zormier, 55: cabeza de familia
   - Aldmund Zormier, 49: esposo
-    - Aspecto: estatura alta y espalda algo encorvada, coderas de otro color, un antojo de color vino en el cuello
-    - Voz: habla tanto con las manos como con la boca
-    - Manía: escupe con pulcritud a un lado antes de prometer
+    - estatura alta y espalda algo encorvada, coderas de otro color, una nariz partida tiempo atrás; habla tanto con las manos como con la boca; desgrana judías mientras escucha
   - Sarvan Zormier, 71: padre
-    - Aspecto: una trenza gruesa sobre un hombro, ropa limpia y zurcida con mucho cuidado, una ramita verde tras la oreja
-    - Voz: suelta un refrán a cada paso
-    - Manía: rasca a un perro que quizá no sea suyo
+    - una trenza gruesa sobre un hombro, ropa limpia y zurcida con mucho cuidado, una ramita verde tras la oreja; suelta un refrán a cada paso; separa semillas por colores
   - Vumarra Zormier, 23: hija
-    - Aspecto: una ceja siempre levantada, un chaleco al que le falta un botón, la nariz marcada por una antigua congelación
-    - Voz: chasquea la lengua cuando no está de acuerdo
-    - Manía: toca madera a la primera mala palabra
+    - una ceja siempre levantada, un chaleco al que le falta un botón, la nariz marcada por una antigua congelación; chasquea la lengua cuando no está de acuerdo; escupe con pulcritud a un lado antes de prometer
 - Isennor (pobre)
   - Norvane Isennor, 47: cabeza de familia
   - Mirelda Isennor, 20: hija
-    - Aspecto: pelo recogido en un trapo desteñido, unos zuecos que anuncian cada paso, una pipa de barro que casi nunca enciende
-    - Voz: habla casi sin separar los labios
-    - Manía: pela una manzana en una sola tira
+    - pelo recogido en un trapo desteñido, unos zuecos que anuncian cada paso, una pipa de barro que casi nunca enciende; habla casi sin separar los labios; trenza briznas de paja
   - Nessa Isennor, 20: hija
-    - Aspecto: melena suelta sujeta con dos peinetas, las mangas remangadas hasta el codo, un bastón de puño tallado
-    - Voz: habla la jerga cerrada de las callejas
-    - Manía: saca brillo a un anillo con la manga
+    - melena suelta sujeta con dos peinetas, un cinto del que cuelgan bolsitas, un bastón de puño tallado; habla la jerga cerrada de las callejas; chupa un hueso de fruta seca
 - Melgarn (pobre)
   - Alenne Melgarn, 67: cabeza de familia
   - Jarmel Melgarn, 68: esposo
-    - Aspecto: entradas muy marcadas, un jubón de cuero bruñido por el uso, una navajita de tallar
-    - Voz: saluda largamente antes de ir al grano: «Esto no sale de mi boca.»
-    - Manía: ofrece algo de comer antes de contestar
+    - entradas muy marcadas, un jubón de cuero bruñido por el uso, una navajita de tallar; saluda largamente antes de ir al grano; mordisquea un palito
   - Sevanna Melgarn, 92: madre
-    - Aspecto: una red de arrugas hondas, un paño oscuro atado a una muñeca, nudillos agrietados y rojos
-    - Voz: antepone un «bueno, a ver» a cada idea
-    - Manía: endereza todo lo que esté torcido
+    - una red de arrugas hondas, un paño oscuro atado a una muñeca, nudillos agrietados y rojos; antepone un «bueno, a ver» a cada idea; se soba una rodilla tiesa
   - Amrik Melgarn, 31: hijo
-    - Aspecto: una barba espesa cortada en recto, un blusón gris de bolsillos hondos, un hatillo de leña recogida por el camino
-    - Voz: habla como quien da órdenes
-    - Manía: se abrocha y desabrocha un puño
+    - una barba espesa cortada en recto, un blusón gris de bolsillos hondos, un hatillo de leña recogida por el camino; habla como quien da órdenes; escruta el cielo para adivinar el tiempo
 
 ## FACCIONES
 

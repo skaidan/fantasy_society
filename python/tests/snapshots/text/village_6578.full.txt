@@ -66,7 +66,7 @@ PEOPLE
       Habit: touches a doorframe in passing
     - Atrel Ivosel, keeper of the old ways (woman, 77 years): sits on the council
       tests every new aide by asking something to which there is no answer; wants to be generous without anyone knowing
-      Look: upright as a post, a hooded robe smelling of incense, a missing fingertip
+      Look: upright as a post, a hooded robe smelling of incense, a mole beside the nose
       Voice: speaks through a smile
       Habit: checks behind the curtain
     - Ivonne Perberg, elder (woman, 63 years): sits on the council
@@ -86,7 +86,7 @@ PEOPLE
       Habit: remembers birthdays aloud
     - Karsa Ilmarek, deaconess (woman, 43 years): leads worship
       answers every request with "we shall see what the gods say" and then says it; wants to fast for a season without being praised for it
-      Look: tall and a little stooped, a velvet coat with silver clasps, a water skin on a strap
+      Look: tall and a little stooped, a fine embroidered collar, a water skin on a strap
       Voice: speaks only when the others have finished
       Habit: yawns at the worst moment
     - Jevran Versel, pastry cook (man, 28 years): runs a place
@@ -98,8 +98,8 @@ PEOPLE
     - Zerella Fradorn, master builder (woman, 27 years): runs a place
       The Sharp Thread
       drinks a glass of cold water in a single gulp and sighs like a sage; wants to be forgiven by an old friend for something that was never her fault
-      Look: the slow, sure walk of someone on their feet all day, a short cape fastened with a bone pin, a mole beside the nose
-      Voice: trails off and starts again: “I had a feeling about you.”
+      Look: the slow, sure walk of someone on their feet all day, a short cape fastened with a bone pin, a burn shiny on the back of one hand
+      Voice: trails off and starts again: “Well, that depends.”
       Habit: closes the shutters while chatting
 
 FAMILIES
@@ -107,76 +107,48 @@ FAMILIES
     - Tessimar (craft)
         Gorlen Tessimar, 72: head of the family
         Evrin Tessimar, 75: husband
-            Look: short and square-shouldered, a shirt buttoned to the chin, a folded letter gone soft with handling
-            Voice: speaks loudly, being hard of hearing
-            Habit: arranges small objects in a row
+            short and square-shouldered, a shirt buttoned to the chin, a folded letter gone soft with handling; speaks loudly, being hard of hearing; draws little maps in spilled drink
         Serafel Tessimar, 49: daughter
-            Look: narrow-shouldered and light on the feet, clothes that are clean and very carefully mended, a walking stick with a carved knob
-            Voice: says “well, now” before every thought
-            Habit: winks to close a point
+            narrow-shouldered and light on the feet, clothes that are clean and very carefully mended, a walking stick with a carved knob; says “well, now” before every thought; shades their eyes even indoors
         Ruvan Tessimar, 7: son
-            Look: a gap where a milk tooth was, a smock with a torn pocket, a ball of string and feathers
-            Voice: speaks very seriously about small things
-            Habit: hides behind furniture and peeks
+            a gap where a milk tooth was, a smock with a torn pocket, a ball of string and feathers; speaks very seriously about small things; chases hens
         Adrel Tessimar, 3: daughter
-            Look: scabbed knees, mud up to the shins, a wooden whistle
-            Voice: answers in one word: “It wasn't me.”
-            Habit: hops on one foot
+            scabbed knees, sleeves that swallow both hands, a wooden whistle; answers in one word; hops on one foot
     - Ivosel (common)
         Atrel Ivosel, 77: head of the family
         Calder Ivosel, 80: brother
-            Look: straight hair tied back with a cord, a muffler even at midday, a lucky stone on a string
-            Voice: speaks to adults as if to children: “You did not hear it from me.”
-            Habit: spits tidily to one side before a promise
+            straight hair tied back with a cord, a muffler even at midday, a lucky stone on a string; speaks to adults as if to children; chews on a twig
     - Perberg (common)
         Ivonne Perberg, 63: head of the family
         Darrek Perberg, 68: husband
-            Look: watery, kindly eyes, a long vest with wooden toggles, a small scar through one eyebrow
-            Voice: drops the voice to share the smallest thing
-            Habit: dozes off and wakes mid-argument
+            watery, kindly eyes, a long vest with wooden toggles, a small scar through one eyebrow; drops the voice to share the smallest thing; never sits, even when asked
     - Irrimar (common)
         Hedra Irrimar, 75: head of the family
         is the last of her line here and keeps the old house open
     - Dalmerin (common)
         Kovela Dalmerin, 77: head of the family
         Sirvus Dalmerin, 72: husband
-            Look: jet-black hair parted in the middle, sleeves rolled to the elbow, a thin white line across the chin
-            Voice: talks out of one side of the mouth
-            Habit: feeds crumbs to whatever cat is near
+            jet-black hair parted in the middle, sleeves rolled to the elbow, a thin white line across the chin; talks out of one side of the mouth; sucks on a dried fruit stone
         Celdra Dalmerin, 50: daughter
-            Look: long in the arms and legs, elbow patches in a different colour, a bulging canvas satchel
-            Voice: quotes proverbs at every turn
-            Habit: shells beans while listening
+            long in the arms and legs, a striped neckcloth, a bulging canvas satchel; quotes proverbs at every turn; cups an ear toward the speaker
         Parlon Dalmerin, 39: son
-            Look: ears that stick out a little, a waistcoat with one button missing, a ring of old keys
-            Voice: barely raises the voice above a whisper: “Mind the step. Everyone trips on it.”
-            Habit: folds a scrap of paper into ever smaller squares
+            ears that stick out a little, a waistcoat with one button missing, a ring of old keys; barely raises the voice above a whisper; writes everything down
         Aldon Dalmerin, 37: son
-            Look: unruly curls that escape every tie, a leather jerkin polished by wear, a missing back tooth that shows when laughing
-            Voice: speaks slowly, weighing each word
-            Habit: drums fingers on any surface
+            unruly curls that escape every tie, a leather jerkin polished by wear, a missing back tooth that shows when laughing; speaks slowly, weighing each word; cracks nuts in one fist
     - Ilmarek (noble)
         Karsa Ilmarek, 43: head of the family
         Jaspen Ilmarek, 21: son
-            Look: a high, retreating hairline, trousers tied below the knee with cord, a fan of painted silk
-            Voice: has a polished, schooled accent: “I only say what I saw.”
-            Habit: scribbles sums on the nearest wall
+            a high, retreating hairline, a tunic dyed a stubborn blue, a fan of painted silk; has a polished, schooled accent; offers food before answering
     - Versel (craft)
         Jevran Versel, 28: head of the family
         Emelin Versel, 26: wife
-            Look: broad hands and a steady stance, a rope belt knotted three times, a small knife for whittling
-            Voice: repeats the last words of whoever is talking
-            Habit: straightens whatever is crooked nearby
+            broad hands and a steady stance, a rope belt knotted three times, a small knife for whittling; repeats the last words of whoever is talking; scribbles sums on the nearest wall
         Mondrin Versel, 10: son
-            Look: small for their age and very fast, sleeves that swallow both hands, a rag doll missing an arm
-            Voice: hides and talks from behind a leg
-            Habit: chases hens
+            small for their age and very fast, mud up to the shins, a rag doll missing an arm; hides and talks from behind a leg; hides behind furniture and peeks
     - Fradorn (craft)
         Zerella Fradorn, 27: head of the family
         Jadira Fradorn, 1: daughter
-            Look: a dimpled chin, wrapped in a patched blanket, a red thread round one wrist
-            Voice: babbles at anyone who looks
-            Habit: throws things to watch them fall
+            a dimpled chin, wrapped in a patched blanket, a red thread round one wrist; babbles at anyone who looks; throws things to watch them fall
 
 FACTIONS
 ------------------------------------------------------------------------------------------

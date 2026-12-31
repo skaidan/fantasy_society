@@ -23,7 +23,7 @@ from .faction_lore import (
 )
 from .food import speciality_line
 from .formatting import settlement_report
-from .glance import glance_lines
+from .glance import glance_line, glance_lines
 from .i18n import Language, district_name, translate
 from .legends import HEADING as LEGENDS_HEADING
 from .legends import SAYS, legend_of, legend_story
@@ -247,8 +247,8 @@ def _person_note(
             continue
         word = KINSHIP_WORD[language][m.kinship][1 if m.gender == "f" else 0]
         # who has no note of their own has their look, voice and habit here
-        told = () if m.person else glance_lines(m.glance, language, players=players)
-        tail = f", {word}" + (f". {'; '.join(told)}" if told else "")
+        told = () if m.person else glance_line(m.glance, language, players=players)
+        tail = f", {word}" + (f". {told[0]}" if told else "")
         kin.append(text_line(Ref(person_key_of(m.person)) if m.person else m.name, tail))
     facts.append(
         _fact(lab["family"], f"{family.surname} ({STANDING_NAME[language][family.standing]})")

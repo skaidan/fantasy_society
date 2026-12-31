@@ -73,7 +73,7 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Merrin Holdorn, alcaidesa (mujer, 53 años): gobierna
       deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga; quiere seguir el consejo más difícil de oír
-      Aspecto: pómulos altos y mirada firme, coderas de otro color, una muesca en una oreja
+      Aspecto: pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, una muesca en una oreja
       Voz: chasquea la lengua cuando no está de acuerdo
       Manía: insiste demasiado en que todo va bien
     - Delric Coldun, alférez (hombre, 49 años): oficial a las órdenes del mando
@@ -90,13 +90,13 @@ GENTE
       El Fuelle Rojo
       hace sitio en el banco a cualquiera, y luego se queja del apretujón; quiere remover un caldero durante un día entero sin que se pegue
       Aspecto: hombros forjados en el yunque, un cinturón de cuerda con tres nudos, una piedra de la suerte en un cordel
-      Voz: retumba como si llamara desde la otra punta de un campo: «Nunca olvido una cara.»
+      Voz: retumba como si llamara desde la otra punta de un campo: «¡No me digas!»
       Manía: bosteza en el peor momento
     - Isolf Fracoll, almacenero (hombre, 38 años): lleva un lugar
       El Cajón Cuidadoso
       cierra el negocio una hora cada mediodía y duerme delante de la puerta; quiere cobrar el primer día en vez del quinto
       Aspecto: manos anchas y pies bien plantados, un chaleco largo con botones de madera, un mendrugo envuelto en un paño
-      Voz: parlotea alegre y deprisa como en un puesto de mercado: «Cada cosa a su tiempo.»
+      Voz: parlotea alegre y deprisa como en un puesto de mercado: «De mi boca no ha salido.»
       Manía: se limpia las uñas con una astilla
     - Doresse Calderin, rica mercader (mujer, 43 años): líder informal
       lleva un solo guante y pierde el otro a propósito; quiere contar las estrellas fugaces en la noche más cálida del verano
@@ -106,7 +106,7 @@ GENTE
     - Lemar Balkor, vástago de una casa antigua (hombre, 35 años): líder informal
       tararea trabajando, siempre algo desafinado, y no calla aunque se lo digan; quiere parar un carro desbocado sin hacerse daño
       Aspecto: pelo negro azabache partido por la mitad, una pesada cadena de cargo, una muela que falta y se nota al reír
-      Voz: repite las últimas palabras de quien habla: «¿Vienes con hambre?»
+      Voz: repite las últimas palabras de quien habla: «Venga, suéltalo ya.»
       Manía: endereza todo lo que esté torcido
 
 FAMILIAS
@@ -117,55 +117,35 @@ FAMILIAS
     - Coldun (corriente)
         Delric Coldun, 49: cabeza de familia
         Ermina Coldun, 17: hija
-            Aspecto: estatura baja y hombros cuadrados, calzas atadas bajo la rodilla con cordel, la yema de un dedo que falta
-            Voz: suelta un refrán a cada paso: «¿Ah, sí?»
-            Manía: se rasca un grano
+            estatura baja y hombros cuadrados, calzas atadas bajo la rodilla con cordel, la yema de un dedo que falta; suelta un refrán a cada paso; corrige la gramática ajena
     - Skarmoor (corriente)
         Halbren Skarmoor, 66: cabeza de familia
         Kalsarine Skarmoor, 65: esposa
-            Aspecto: ojos oscuros y hundidos, botas recias con costras de barro, un tatuaje viejo y desvaído en la muñeca
-            Voz: contesta a una pregunta con otra
-            Manía: se hace visera con la mano hasta bajo techo
+            ojos oscuros y hundidos, botas recias con costras de barro, un tatuaje viejo y desvaído en la muñeca; contesta a una pregunta con otra; tiene siempre el cazo al fuego y rellena las tazas
     - Dornik (artesana)
         Sildan Dornik, 51: cabeza de familia
         Salvine Dornik, 22: hija
-            Aspecto: andares lentos y seguros de quien pasa el día en pie, una capita prendida con un alfiler de hueso, un aro de llaves viejas
-            Voz: suena ronca, como tras una noche larga: «Tienes cara de necesitar un plato caliente.»
-            Manía: señala con la barbilla, nunca con el dedo
+            andares lentos y seguros de quien pasa el día en pie, una capita prendida con un alfiler de hueso, un aro de llaves viejas; suena ronca, como tras una noche larga; rasca a un perro que quizá no sea suyo
         Nolvana Dornik, 12: hija
-            Aspecto: puro codo y rodilla, todavía creciendo, un paño oscuro atado a una muñeca, un ojo más verde que el otro
-            Voz: silba un poco en cada ese
-            Manía: garabatea cuentas en la pared más cercana
+            puro codo y rodilla, todavía creciendo, un paño oscuro atado a una muñeca, un ojo más verde que el otro; silba un poco en cada ese; garabatea cuentas en la pared más cercana
     - Fracoll (corriente)
         Isolf Fracoll, 38: cabeza de familia
         Orsela Fracoll, 13: hija
-            Aspecto: cejas espesas que casi se juntan, un sombrero de ala ancha echado hacia atrás, una carta doblada y gastada de tanto manoseo
-            Voz: se ríe por la nariz
-            Manía: remienda alguna cosilla mientras charla
+            cejas espesas que casi se juntan, un sombrero de ala ancha echado hacia atrás, una carta doblada y gastada de tanto manoseo; se ríe por la nariz; se quita el barro de la bota con un palo
         Rolfina Fracoll, 12: hija
-            Aspecto: estatura alta y espalda algo encorvada, unos zuecos que anuncian cada paso, una ramita verde tras la oreja
-            Voz: solo habla cuando los demás han terminado: «Ya me olía yo algo contigo.»
-            Manía: se frota la nuca
+            estatura alta y espalda algo encorvada, unos zuecos que anuncian cada paso, una ramita verde tras la oreja; solo habla cuando los demás han terminado; arranca una astilla de la mesa
     - Calderin (mercantil)
         Doresse Calderin, 43: cabeza de familia
         Herlan Calderin, 46: esposo
-            Aspecto: un bigote largo encerado en las puntas, calzado blando que nunca ha pisado barro, un bastón de puño tallado
-            Voz: habla sin dejar de sonreír
-            Manía: no se sienta ni aunque se lo pidan
+            un bigote largo encerado en las puntas, calzado blando que nunca ha pisado barro, un bastón de puño tallado; habla sin dejar de sonreír; se recoloca el cuello de la ropa
     - Balkor (noble)
         Lemar Balkor, 35: cabeza de familia
         Furvina Balkor, 29: esposa
-            Aspecto: una trenza gruesa sobre un hombro, un blusón gris de bolsillos hondos, una tabaquera de plata
-            Voz: escoge palabras anticuadas
-            Manía: enrosca un mechón de pelo
+            una trenza gruesa sobre un hombro, anillos en casi todos los dedos, una tabaquera de plata; escoge palabras anticuadas; afila un cuchillo que ya corta
         Sarolf Balkor, 9: hijo
-            Aspecto: una mata de pelo que no hay quien peine, un chaleco de punto de colores, un tarro con algo vivo dentro
-            Voz: copia frases de mayores, un poco mal
-            Manía: cuenta los pasos en voz alta
+            una mata de pelo que no hay quien peine, mangas que le tapan las manos, un tarro con algo vivo dentro; copia frases de mayores, un poco mal; dibuja en cualquier superficie con polvo
         Vidal Balkor, 1: hijo
-            Aspecto: un hoyuelo en la barbilla, un faldón heredado tres veces, una mancha de fresa en un talón
-            Voz: hipa y se sorprende
-            Manía: tira del pelo con una fuerza asombrosa
+            un hoyuelo en la barbilla, un babero con un signo de la suerte cosido, una mancha de fresa en un talón; hipa y se sorprende; tira del pelo con una fuerza asombrosa
 
 FACCIONES
 ------------------------------------------------------------------------------------------

@@ -8,7 +8,7 @@ gender of the person (English pronouns, Spanish articles and clitics).
 """
 
 from .district_lore import ROLLED
-from .glance import glance_lines
+from .glance import glance_line, glance_lines
 from .i18n import (
     NUMBERS_EN,
     NUMBERS_ES,
@@ -728,7 +728,7 @@ def people_report_sections(
         members = tuple(
             Item(
                 f"{m.name}, {m.age}: {word[m.kinship][1 if m.gender == 'f' else 0]}",
-                () if m.person else glance_lines(m.glance, language, players=players),
+                () if m.person else glance_line(m.glance, language, players=players),
             )
             for m in f.members
         )

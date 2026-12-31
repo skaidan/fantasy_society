@@ -147,16 +147,16 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "cheeks reddened by the wind, a coat that was clearly someone else's, a faint smell of woodsmoke",
-            "es": "mejillas enrojecidas por el viento, un gabán que a las claras fue de otra persona, un leve olor a leña"
+            "en": "cheeks reddened by the wind, a fresh flower in the buttonhole, a missing back tooth that shows when laughing",
+            "es": "mejillas enrojecidas por el viento, una flor fresca en el ojal, una muela que falta y se nota al reír"
           },
           "voice": {
-            "en": "speaks through barely parted lips: “Mind the step. Everyone trips on it.”",
-            "es": "habla casi sin separar los labios: «Cuidado con el escalón. Todos tropiezan.»"
+            "en": "speaks through barely parted lips: “You look like you could use a meal.”",
+            "es": "habla casi sin separar los labios: «Tienes cara de no haber comido caliente en días.»"
           },
           "habit": {
-            "en": "blows on their hands",
-            "es": "se sopla las manos"
+            "en": "yawns at the worst moment",
+            "es": "bosteza en el peor momento"
           }
         }
       },
@@ -311,8 +311,8 @@
             "es": "un hueco entre los dientes delanteros, un corbatín a rayas, una piedra de la suerte en un cordel"
           },
           "voice": {
-            "en": "overstates everything: “Keep your voice down.”",
-            "es": "lo exagera todo: «Baja la voz.»"
+            "en": "overstates everything: “I had a feeling about you.”",
+            "es": "lo exagera todo: «Ya me daba a mí en la nariz que traías algo.»"
           },
           "habit": {
             "en": "cleans under the nails with a splinter",
@@ -347,8 +347,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "broad hands and a steady stance, a grey smock with deep pockets, a missing back tooth that shows when laughing",
-            "es": "manos anchas y pies bien plantados, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír"
+            "en": "broad hands and a steady stance, a broad-brimmed hat pushed back, a faint smell of woodsmoke",
+            "es": "manos anchas y pies bien plantados, un sombrero de ala ancha echado hacia atrás, un leve olor a leña"
           },
           "voice": {
             "en": "ends half their questions with a laugh",
@@ -376,16 +376,16 @@
             "person": "zandrine-berenik",
             "glance": {
               "look": {
-                "en": "cheeks reddened by the wind, a coat that was clearly someone else's, a faint smell of woodsmoke",
-                "es": "mejillas enrojecidas por el viento, un gabán que a las claras fue de otra persona, un leve olor a leña"
+                "en": "cheeks reddened by the wind, a fresh flower in the buttonhole, a missing back tooth that shows when laughing",
+                "es": "mejillas enrojecidas por el viento, una flor fresca en el ojal, una muela que falta y se nota al reír"
               },
               "voice": {
-                "en": "speaks through barely parted lips: “Mind the step. Everyone trips on it.”",
-                "es": "habla casi sin separar los labios: «Cuidado con el escalón. Todos tropiezan.»"
+                "en": "speaks through barely parted lips: “You look like you could use a meal.”",
+                "es": "habla casi sin separar los labios: «Tienes cara de no haber comido caliente en días.»"
               },
               "habit": {
-                "en": "blows on their hands",
-                "es": "se sopla las manos"
+                "en": "yawns at the worst moment",
+                "es": "bosteza en el peor momento"
               }
             }
           }
@@ -473,8 +473,8 @@
                 "es": "habla en un tono llano, sin subir ni bajar"
               },
               "habit": {
-                "en": "turns a cup a quarter turn at a time",
-                "es": "va girando el vaso un cuarto de vuelta cada vez"
+                "en": "winks to close a point",
+                "es": "guiña un ojo para rematar"
               }
             }
           },
@@ -507,16 +507,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "a sharp nose and a pointed chin, a fur collar turned up to the ears, bitten nails",
-                "es": "nariz afilada y barbilla en punta, un cuello de piel subido hasta las orejas, las uñas mordidas"
+                "en": "a sharp nose and a pointed chin, a fur collar turned up to the ears, a missing fingertip",
+                "es": "nariz afilada y barbilla en punta, un cuello de piel subido hasta las orejas, la yema de un dedo que falta"
               },
               "voice": {
                 "en": "barely raises the voice above a whisper",
                 "es": "apenas levanta la voz por encima de un susurro"
               },
               "habit": {
-                "en": "offers food before answering",
-                "es": "ofrece algo de comer antes de contestar"
+                "en": "wrings a cap between both hands",
+                "es": "estruja una gorra entre las manos"
               }
             }
           },
@@ -536,8 +536,8 @@
                 "es": "chilla más de lo necesario"
               },
               "habit": {
-                "en": "chases hens",
-                "es": "persigue gallinas"
+                "en": "picks at a loose tooth",
+                "es": "se menea un diente flojo"
               }
             }
           }
@@ -566,8 +566,8 @@
                 "es": "un hueco entre los dientes delanteros, un corbatín a rayas, una piedra de la suerte en un cordel"
               },
               "voice": {
-                "en": "overstates everything: “Keep your voice down.”",
-                "es": "lo exagera todo: «Baja la voz.»"
+                "en": "overstates everything: “I had a feeling about you.”",
+                "es": "lo exagera todo: «Ya me daba a mí en la nariz que traías algo.»"
               },
               "habit": {
                 "en": "cleans under the nails with a splinter",
@@ -591,8 +591,8 @@
                 "es": "murmura con calidez y sin prisa"
               },
               "habit": {
-                "en": "asks the time and ignores the answer",
-                "es": "pregunta la hora y no escucha la respuesta"
+                "en": "pats every pocket, looking for something",
+                "es": "se palpa todos los bolsillos buscando algo"
               }
             }
           }
@@ -617,8 +617,8 @@
             "person": "isvard-versel",
             "glance": {
               "look": {
-                "en": "broad hands and a steady stance, a grey smock with deep pockets, a missing back tooth that shows when laughing",
-                "es": "manos anchas y pies bien plantados, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír"
+                "en": "broad hands and a steady stance, a broad-brimmed hat pushed back, a faint smell of woodsmoke",
+                "es": "manos anchas y pies bien plantados, un sombrero de ala ancha echado hacia atrás, un leve olor a leña"
               },
               "voice": {
                 "en": "ends half their questions with a laugh",
@@ -646,8 +646,8 @@
                 "es": "se come el final de las palabras"
               },
               "habit": {
-                "en": "sorts seeds by colour",
-                "es": "separa semillas por colores"
+                "en": "rearranges their collar",
+                "es": "se recoloca el cuello de la ropa"
               }
             }
           }

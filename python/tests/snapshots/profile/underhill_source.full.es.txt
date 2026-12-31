@@ -105,20 +105,20 @@ GENTE
     - Visella Cergate, representante del gremio (mujer, 39 años): forma parte del consejo
       Green Mire
       no soporta el silencio y lo llena con el pie que marca el compás; quiere encontrar el sitio perfecto para una velada de estrellas y fiambre
-      Aspecto: nariz afilada y barbilla en punta, una flor fresca en el ojal, una pequeña cicatriz que parte una ceja
-      Voz: tiene una voz seca, como de papel: «Mi madre lo habría sabido.»
+      Aspecto: nariz afilada y barbilla en punta, un paño oscuro atado a una muñeca, una pequeña cicatriz que parte una ceja
+      Voz: tiene una voz seca, como de papel: «A ver, repítelo más despacio.»
       Manía: escupe con pulcritud a un lado antes de prometer
     - Nodrik Yenmark, concejal (hombre, 35 años): forma parte del consejo
       Low Pass
       guarda un tarro de clavos para reparaciones que todavía no se han roto; quiere hallar un administrador de fiar y dejarle los asuntos del día a día
       Aspecto: entradas muy marcadas, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca
-      Voz: habla a los mayores como a niños: «Vuelve mañana.»
+      Voz: habla a los mayores como a niños: «A mí no se me olvida una cara.»
       Manía: se apoya en lo primero que aguante
     - Lasara Yenmark, representante del gremio (mujer, 37 años): forma parte del consejo
       Low Pass
       habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí; quiere mantener la paz un año más
       Aspecto: pelo cobrizo que atrapa la luz, un corbatín a rayas, una quemadura brillante en el dorso de una mano
-      Voz: parlotea alegre y deprisa como en un puesto de mercado: «Que no salga de aquí.»
+      Voz: parlotea alegre y deprisa como en un puesto de mercado: «Los forasteros siempre preguntan lo mismo.»
       Manía: entorna los postigos mientras charla
     - Moldrina Nelmont, capitana de la guardia (mujer, 31 años): mantiene el orden
       The Forge
@@ -141,13 +141,13 @@ GENTE
     - Isolf Drerin, jefe de cuadras (hombre, 59 años): lleva un lugar
       La Herradura Polvorienta; Green Mire
       tamborilea sobre cualquier cosa hueca, incluida la barriga de un extraño; quiere vender algo a quien juró no comprarle nunca
-      Aspecto: una calva reluciente como un cazo, un chaleco largo con botones de madera, uñas limpísimas y bien cortadas
+      Aspecto: una calva reluciente como un cazo, una camisa color de nata vieja, uñas limpísimas y bien cortadas
       Voz: baja la voz para contar cualquier nimiedad
       Manía: se palpa todos los bolsillos buscando algo
     - Caldra Indrovel, hija menor de una gran casa (mujer, 43 años): líder informal
       Deep Docks
       silba para ahuyentar la oscuridad en cualquier camino después del ocaso; quiere cortar una pila de leña que dure el invierno más largo
-      Aspecto: una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, un ojo más verde que el otro
+      Aspecto: una ceja siempre levantada, anillos en casi todos los dedos, un ojo más verde que el otro
       Voz: suspira antes de cada respuesta: «La marea no espera a nadie.»
       Manía: escruta el cielo para adivinar el tiempo
     - Belorra Urdmoor, abogada (mujer, 54 años): líder informal
@@ -165,7 +165,7 @@ GENTE
     - Tolvard Zilvard, cambista (hombre, 64 años): líder informal
       North Docks
       lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere sostener la última nota hasta que la sala se calle
-      Aspecto: andares de piernas abiertas y balanceo, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz
+      Aspecto: andares de piernas abiertas y balanceo, calzas atadas bajo la rodilla con cordel, un lunar junto a la nariz
       Voz: remata con una risa la mitad de sus preguntas
       Manía: hace y deshace nudos en un cordel
 
@@ -183,53 +183,35 @@ FAMILIAS
     - Barsovan (corriente) - West Underhill
         Berit Barsovan, 52: cabeza de familia
         Korvan Barsovan, 46: esposo
-            Aspecto: una trenza gruesa sobre un hombro, una capa parda remendada, una piedra de la suerte en un cordel
-            Voz: pregunta dos veces para asegurarse de la respuesta
-            Manía: se cruje los nudillos uno a uno
+            una trenza gruesa sobre un hombro, las mangas remangadas hasta el codo, una piedra de la suerte en un cordel; pregunta dos veces para asegurarse de la respuesta; empalma cabos sin mirar
     - Grenness (artesana) - Low Pass
         Fenna Grenness, 49: cabeza de familia
         Ilmus Grenness, 47: esposo
-            Aspecto: labios apretados de concentración, las mangas remangadas hasta el codo, un antojo de color vino en el cuello
-            Voz: tiene un tono gangoso que llega lejos: «Repite eso, más despacio.»
-            Manía: guiña un ojo para rematar
+            labios apretados de concentración, un cinto del que cuelgan bolsitas, un antojo de color vino en el cuello; tiene un tono gangoso que llega lejos; lo apunta todo
     - Drerin (corriente) - Green Mire
         Isolf Drerin, 59: cabeza de familia
         Yvanne Drerin, 80: madre
-            Aspecto: brazos y piernas largos, un cinturón de cuerda con tres nudos, una nariz partida tiempo atrás
-            Voz: antepone un «bueno, a ver» a cada idea: «Aquí nunca pasa nada, ya sabes.»
-            Manía: se mira en cualquier cosa que brille
+            brazos y piernas largos, un corpiño muy ceñido sobre lino sencillo, una nariz partida tiempo atrás; antepone un «bueno, a ver» a cada idea; endereza todo lo que esté torcido
     - Indrovel (noble) - Deep Docks
         Caldra Indrovel, 43: cabeza de familia
         Helmer Indrovel, 44: esposo
-            Aspecto: muchas trencitas rematadas con cuentas, un gorro de fieltro deformado, un mendrugo envuelto en un paño
-            Voz: grita como contra el vendaval
-            Manía: se hace visera con la mano hasta bajo techo
+            un moño sujeto con un palillo de madera, una flor fresca en el ojal, una navajita de tallar; grita como contra el vendaval; recuerda cumpleaños en voz alta
     - Urdmoor (artesana) - Cherry Fair
         Belorra Urdmoor, 54: cabeza de familia
         Cenara Urdmoor, 20: hija
-            Aspecto: estatura baja y hombros cuadrados, un corpiño muy ceñido sobre lino sencillo, las uñas mordidas
-            Voz: tiene una voz aguda y clara
-            Manía: corrige la gramática ajena
+            estatura baja y hombros cuadrados, un gorro de fieltro deformado, las uñas mordidas; tiene una voz aguda y clara; hace rodar una china entre los dedos
     - Hammerin (pobre) - Noon Docks
         Imbar Hammerin, 57: cabeza de familia
         Stelva Hammerin, 53: esposa
-            Aspecto: andares lentos y seguros de quien pasa el día en pie, calzas atadas bajo la rodilla con cordel, nudillos agrietados y rojos
-            Voz: retumba como si llamara desde la otra punta de un campo: «Esto no sale de mi boca.»
-            Manía: mastica menta todo el día
+            andares lentos y seguros de quien pasa el día en pie, unos zuecos que anuncian cada paso, nudillos agrietados y rojos; retumba como si llamara desde la otra punta de un campo; corrige la gramática ajena
         Ostrina Hammerin, 78: madre
-            Aspecto: un rostro alargado y pensativo, ropa limpia y zurcida con mucho cuidado, una pipa de barro que casi nunca enciende
-            Voz: habla la jerga cerrada de las callejas: «Pues eso depende.»
-            Manía: se sopla las manos
+            un rostro alargado y pensativo, ropa limpia y zurcida con mucho cuidado, una pipa de barro que casi nunca enciende; habla la jerga cerrada de las callejas; se muerde el labio antes de disentir
         Ferran Hammerin, 15: hijo
-            Aspecto: puro codo y rodilla, todavía creciendo, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino
-            Voz: se ríe por la nariz
-            Manía: rasca a un perro que quizá no sea suyo
+            puro codo y rodilla, todavía creciendo, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino; se ríe por la nariz; coloca en fila la sal, el cuchillo y el vaso
     - Zilvard (mercantil) - North Docks
         Tolvard Zilvard, 64: cabeza de familia
         Odolf Zilvard, 66: esposo
-            Aspecto: cuerpo menudo y encorvado, aunque ágil, un cuello bordado muy fino, nudillos hinchados por los años
-            Voz: habla a gritos, por lo mal que oye: «¿Quién te manda?»
-            Manía: ofrece algo de comer antes de contestar
+            cuerpo menudo y encorvado, aunque ágil, calzado blando que nunca ha pisado barro, nudillos hinchados por los años; habla a gritos, por lo mal que oye; se abrocha y desabrocha un puño
 
 FACCIONES
 ------------------------------------------------------------------------------------------

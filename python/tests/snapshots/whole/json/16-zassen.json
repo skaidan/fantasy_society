@@ -167,8 +167,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "cheeks reddened by the wind, a shirt buttoned to the chin, perfectly clean, trimmed nails",
-            "es": "mejillas enrojecidas por el viento, una camisa abrochada hasta la barbilla, uñas limpísimas y bien cortadas"
+            "en": "cheeks reddened by the wind, a tunic dyed a stubborn blue, perfectly clean, trimmed nails",
+            "es": "mejillas enrojecidas por el viento, una túnica de un azul tozudo, uñas limpísimas y bien cortadas"
           },
           "voice": {
             "en": "rolls every r like a cart wheel",
@@ -207,12 +207,12 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "hair cropped close to the skull, soft shoes that have never seen mud, an old, faded tattoo on the wrist",
-            "es": "el pelo rapado casi al cero, calzado blando que nunca ha pisado barro, un tatuaje viejo y desvaído en la muñeca"
+            "en": "hair cropped close to the skull, a salt-stiffened oilskin, an old, faded tattoo on the wrist",
+            "es": "el pelo rapado casi al cero, un capote encerado tieso de sal, un tatuaje viejo y desvaído en la muñeca"
           },
           "voice": {
-            "en": "chooses old-fashioned words: “Strangers always ask that.”",
-            "es": "escoge palabras anticuadas: «Los forasteros siempre preguntan lo mismo.»"
+            "en": "chooses old-fashioned words: “I was just about to close.”",
+            "es": "escoge palabras anticuadas: «Estaba a punto de cerrar.»"
           },
           "habit": {
             "en": "arranges small objects in a row",
@@ -247,8 +247,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "hair oiled and dressed in the latest fashion, a salt-stiffened oilskin, a silver snuffbox",
-            "es": "pelo untado en aceite y peinado a la moda, un capote encerado tieso de sal, una tabaquera de plata"
+            "en": "hair oiled and dressed in the latest fashion, soft shoes that have never seen mud, a fan of painted silk",
+            "es": "pelo untado en aceite y peinado a la moda, calzado blando que nunca ha pisado barro, un abanico de seda pintada"
           },
           "voice": {
             "en": "rushes and runs out of breath: “I only say what I saw.”",
@@ -407,8 +407,8 @@
         "place": 1,
         "glance": {
           "look": {
-            "en": "bowed legs from long days in the saddle, a sheepskin coat, a fan of painted silk",
-            "es": "piernas arqueadas de tantos días de silla, una zamarra de borrego, un abanico de seda pintada"
+            "en": "bowed legs from long days in the saddle, a fur collar turned up to the ears, a silver snuffbox",
+            "es": "piernas arqueadas de tantos días de silla, un cuello de piel subido hasta las orejas, una tabaquera de plata"
           },
           "voice": {
             "en": "calls everyone friend",
@@ -447,8 +447,8 @@
         "place": null,
         "glance": {
           "look": {
-            "en": "a crooked, ready smile, a stole stitched with holy signs, a nose that was broken once",
-            "es": "una sonrisa torcida y fácil, una estola bordada con signos sagrados, una nariz partida tiempo atrás"
+            "en": "a crooked, ready smile, a stole stitched with holy signs, a wine-coloured birthmark on the neck",
+            "es": "una sonrisa torcida y fácil, una estola bordada con signos sagrados, un antojo de color vino en el cuello"
           },
           "voice": {
             "en": "swears by small, harmless things",
@@ -556,8 +556,8 @@
             "person": "irsenne-bolverin",
             "glance": {
               "look": {
-                "en": "cheeks reddened by the wind, a shirt buttoned to the chin, perfectly clean, trimmed nails",
-                "es": "mejillas enrojecidas por el viento, una camisa abrochada hasta la barbilla, uñas limpísimas y bien cortadas"
+                "en": "cheeks reddened by the wind, a tunic dyed a stubborn blue, perfectly clean, trimmed nails",
+                "es": "mejillas enrojecidas por el viento, una túnica de un azul tozudo, uñas limpísimas y bien cortadas"
               },
               "voice": {
                 "en": "rolls every r like a cart wheel",
@@ -577,12 +577,12 @@
             "person": "orsela-bolverin",
             "glance": {
               "look": {
-                "en": "hair cropped close to the skull, soft shoes that have never seen mud, an old, faded tattoo on the wrist",
-                "es": "el pelo rapado casi al cero, calzado blando que nunca ha pisado barro, un tatuaje viejo y desvaído en la muñeca"
+                "en": "hair cropped close to the skull, a salt-stiffened oilskin, an old, faded tattoo on the wrist",
+                "es": "el pelo rapado casi al cero, un capote encerado tieso de sal, un tatuaje viejo y desvaído en la muñeca"
               },
               "voice": {
-                "en": "chooses old-fashioned words: “Strangers always ask that.”",
-                "es": "escoge palabras anticuadas: «Los forasteros siempre preguntan lo mismo.»"
+                "en": "chooses old-fashioned words: “I was just about to close.”",
+                "es": "escoge palabras anticuadas: «Estaba a punto de cerrar.»"
               },
               "habit": {
                 "en": "arranges small objects in a row",
@@ -611,8 +611,8 @@
             "person": "sorrel-verdell",
             "glance": {
               "look": {
-                "en": "hair oiled and dressed in the latest fashion, a salt-stiffened oilskin, a silver snuffbox",
-                "es": "pelo untado en aceite y peinado a la moda, un capote encerado tieso de sal, una tabaquera de plata"
+                "en": "hair oiled and dressed in the latest fashion, soft shoes that have never seen mud, a fan of painted silk",
+                "es": "pelo untado en aceite y peinado a la moda, calzado blando que nunca ha pisado barro, un abanico de seda pintada"
               },
               "voice": {
                 "en": "rushes and runs out of breath: “I only say what I saw.”",
@@ -632,16 +632,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "upright as a post, two shawls, one over the other, a lucky stone on a string",
-                "es": "porte tieso como una estaca, dos toquillas, una sobre otra, una piedra de la suerte en un cordel"
+                "en": "upright as a post, a cloak lined with marten fur, a lucky stone on a string",
+                "es": "porte tieso como una estaca, una capa forrada de piel de marta, una piedra de la suerte en un cordel"
               },
               "voice": {
                 "en": "speaks slowly, weighing each word",
                 "es": "habla despacio, sopesando cada palabra"
               },
               "habit": {
-                "en": "shells beans while listening",
-                "es": "desgrana judías mientras escucha"
+                "en": "knocks on wood at any bad word",
+                "es": "toca madera a la primera mala palabra"
               }
             }
           }
@@ -716,8 +716,8 @@
                 "es": "murmura con calidez y sin prisa"
               },
               "habit": {
-                "en": "blows on their hands",
-                "es": "se sopla las manos"
+                "en": "shades their eyes even indoors",
+                "es": "se hace visera con la mano hasta bajo techo"
               }
             }
           },
@@ -737,8 +737,8 @@
                 "es": "cecea suavemente"
               },
               "habit": {
-                "en": "stamps and rubs both arms",
-                "es": "patea el suelo y se frota los brazos"
+                "en": "hooks both thumbs in the belt",
+                "es": "mete los pulgares en el cinto"
               }
             }
           },
@@ -754,12 +754,12 @@
                 "es": "un moño sujeto con un palillo de madera, un sayo rojizo de bajo bien rematado, una quemadura brillante en el dorso de una mano"
               },
               "voice": {
-                "en": "tells everything as a long story: “Three coppers says you're wrong.”",
-                "es": "lo cuenta todo como un largo cuento: «Te apuesto tres cobres a que no.»"
+                "en": "tells everything as a long story",
+                "es": "lo cuenta todo como un largo cuento"
               },
               "habit": {
-                "en": "cracks each knuckle in turn",
-                "es": "se cruje los nudillos uno a uno"
+                "en": "offers food before answering",
+                "es": "ofrece algo de comer antes de contestar"
               }
             }
           }
@@ -809,12 +809,12 @@
                 "es": "una calva reluciente como un cazo, capas de fieltro a rayas, una petaca de algo que calienta"
               },
               "voice": {
-                "en": "mutters asides to nobody: “Who sent you?”",
-                "es": "masculla apartes para nadie: «¿Quién te manda?»"
+                "en": "mutters asides to nobody",
+                "es": "masculla apartes para nadie"
               },
               "habit": {
-                "en": "keeps glancing at where the animals are",
-                "es": "vigila de reojo dónde andan las bestias"
+                "en": "ties and unties a bit of string",
+                "es": "hace y deshace nudos en un cordel"
               }
             }
           },
@@ -834,8 +834,8 @@
                 "es": "tartamudea un poco cuando le aprietan"
               },
               "habit": {
-                "en": "sniffs every drink before tasting it",
-                "es": "olfatea cada bebida antes de probarla"
+                "en": "asks the time and ignores the answer",
+                "es": "pregunta la hora y no escucha la respuesta"
               }
             }
           }
@@ -860,8 +860,8 @@
             "person": "fiora-gunmark",
             "glance": {
               "look": {
-                "en": "bowed legs from long days in the saddle, a sheepskin coat, a fan of painted silk",
-                "es": "piernas arqueadas de tantos días de silla, una zamarra de borrego, un abanico de seda pintada"
+                "en": "bowed legs from long days in the saddle, a fur collar turned up to the ears, a silver snuffbox",
+                "es": "piernas arqueadas de tantos días de silla, un cuello de piel subido hasta las orejas, una tabaquera de plata"
               },
               "voice": {
                 "en": "calls everyone friend",
@@ -881,16 +881,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "wiry and quick, a felt cap twisted out of shape, a missing fingertip",
-                "es": "complexión enjuta y nervuda, un gorro de fieltro deformado, la yema de un dedo que falta"
+                "en": "wiry and quick, a fresh flower in the buttonhole, a missing fingertip",
+                "es": "complexión enjuta y nervuda, una flor fresca en el ojal, la yema de un dedo que falta"
               },
               "voice": {
                 "en": "never calls anyone by name",
                 "es": "nunca llama a nadie por su nombre"
               },
               "habit": {
-                "en": "rubs the back of the neck",
-                "es": "se frota la nuca"
+                "en": "smells of mint from chewing it all day",
+                "es": "mastica menta todo el día"
               }
             }
           }
@@ -915,8 +915,8 @@
             "person": "evanne-zormier",
             "glance": {
               "look": {
-                "en": "a crooked, ready smile, a stole stitched with holy signs, a nose that was broken once",
-                "es": "una sonrisa torcida y fácil, una estola bordada con signos sagrados, una nariz partida tiempo atrás"
+                "en": "a crooked, ready smile, a stole stitched with holy signs, a wine-coloured birthmark on the neck",
+                "es": "una sonrisa torcida y fácil, una estola bordada con signos sagrados, un antojo de color vino en el cuello"
               },
               "voice": {
                 "en": "swears by small, harmless things",
@@ -936,16 +936,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "tall and a little stooped, elbow patches in a different colour, a wine-coloured birthmark on the neck",
-                "es": "estatura alta y espalda algo encorvada, coderas de otro color, un antojo de color vino en el cuello"
+                "en": "tall and a little stooped, elbow patches in a different colour, a nose that was broken once",
+                "es": "estatura alta y espalda algo encorvada, coderas de otro color, una nariz partida tiempo atrás"
               },
               "voice": {
                 "en": "talks as much with the hands as the mouth",
                 "es": "habla tanto con las manos como con la boca"
               },
               "habit": {
-                "en": "spits tidily to one side before a promise",
-                "es": "escupe con pulcritud a un lado antes de prometer"
+                "en": "shells beans while listening",
+                "es": "desgrana judías mientras escucha"
               }
             }
           },
@@ -965,8 +965,8 @@
                 "es": "suelta un refrán a cada paso"
               },
               "habit": {
-                "en": "scratches a dog that may not be theirs",
-                "es": "rasca a un perro que quizá no sea suyo"
+                "en": "sorts seeds by colour",
+                "es": "separa semillas por colores"
               }
             }
           },
@@ -986,8 +986,8 @@
                 "es": "chasquea la lengua cuando no está de acuerdo"
               },
               "habit": {
-                "en": "knocks on wood at any bad word",
-                "es": "toca madera a la primera mala palabra"
+                "en": "spits tidily to one side before a promise",
+                "es": "escupe con pulcritud a un lado antes de prometer"
               }
             }
           }
@@ -1041,8 +1041,8 @@
                 "es": "habla casi sin separar los labios"
               },
               "habit": {
-                "en": "peels an apple in one long strip",
-                "es": "pela una manzana en una sola tira"
+                "en": "braids grass or straw",
+                "es": "trenza briznas de paja"
               }
             }
           },
@@ -1054,16 +1054,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "loose hair held by two combs, sleeves rolled to the elbow, a walking stick with a carved knob",
-                "es": "melena suelta sujeta con dos peinetas, las mangas remangadas hasta el codo, un bastón de puño tallado"
+                "en": "loose hair held by two combs, a belt hung with small pouches, a walking stick with a carved knob",
+                "es": "melena suelta sujeta con dos peinetas, un cinto del que cuelgan bolsitas, un bastón de puño tallado"
               },
               "voice": {
                 "en": "talks in the thick slang of the back lanes",
                 "es": "habla la jerga cerrada de las callejas"
               },
               "habit": {
-                "en": "polishes a ring on one sleeve",
-                "es": "saca brillo a un anillo con la manga"
+                "en": "sucks on a dried fruit stone",
+                "es": "chupa un hueso de fruta seca"
               }
             }
           }
@@ -1113,12 +1113,12 @@
                 "es": "entradas muy marcadas, un jubón de cuero bruñido por el uso, una navajita de tallar"
               },
               "voice": {
-                "en": "greets at length before getting to the point: “You did not hear it from me.”",
-                "es": "saluda largamente antes de ir al grano: «Esto no sale de mi boca.»"
+                "en": "greets at length before getting to the point",
+                "es": "saluda largamente antes de ir al grano"
               },
               "habit": {
-                "en": "offers food before answering",
-                "es": "ofrece algo de comer antes de contestar"
+                "en": "chews on a twig",
+                "es": "mordisquea un palito"
               }
             }
           },
@@ -1138,8 +1138,8 @@
                 "es": "antepone un «bueno, a ver» a cada idea"
               },
               "habit": {
-                "en": "straightens whatever is crooked nearby",
-                "es": "endereza todo lo que esté torcido"
+                "en": "massages a stiff knee",
+                "es": "se soba una rodilla tiesa"
               }
             }
           },
@@ -1159,8 +1159,8 @@
                 "es": "habla como quien da órdenes"
               },
               "habit": {
-                "en": "buttons and unbuttons a cuff",
-                "es": "se abrocha y desabrocha un puño"
+                "en": "squints at the sky to judge the weather",
+                "es": "escruta el cielo para adivinar el tiempo"
               }
             }
           }

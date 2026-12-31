@@ -60,13 +60,13 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Gadrissa Brannel, lady of the manor (woman, 69 years): rules
       mends every tear with a thread of a different colour, on purpose; wants to pay off the cost of the last building project
-      Look: thin white hair like thistledown, a fine embroidered collar, a thin white line across the chin
+      Look: thin white hair like thistledown, soft shoes that have never seen mud, one eye greener than the other
       Voice: has a deep voice that surprises people: “When you're my age, you'll see.”
       Habit: keeps one drawer locked and leans against it
     - Perric Veltor, guard lieutenant (man, 43 years): keeps order
       talks to the beans, the onions and the one rose, in that order of seriousness; wants to find a bench in the shade of a tree he planted
       Look: hair wound up and pinned with a wooden stick, a tabard with the arms half faded, a sprig of something green behind one ear
-      Voice: speaks in a rhythm, like a work song: “That will cost you.”
+      Voice: speaks in a rhythm, like a work song: “My mother would have known.”
       Habit: closes the shutters while chatting
     - Dervisa Kasmoor, hermit (woman, 40 years): leads worship
       The Shrine of the Open Star
@@ -83,13 +83,13 @@ PEOPLE
     - Larkin Denholt, natural philosopher (man, 52 years): runs a place
       The Quiet Lantern
       takes great pride in a walking stick that has never held his weight; wants to keep a garden alive through one bad year
-      Look: wiry and quick, a rope belt knotted three times, an old, faded tattoo on the wrist
+      Look: wiry and quick, a striped neckcloth, an old, faded tattoo on the wrist
       Voice: has a dry, papery voice
       Habit: scratches a dog that may not be theirs
     - Rafelle Perberg, master craftsman (woman, 49 years): informal leader
       speaks in proverbs when worried and in riddles when happy; wants to see a long-standing wrong finally put right in public
       Look: broad hands and a steady stance, sturdy boots caked with mud, a heel of bread wrapped in a cloth
-      Voice: speaks in a warm, unhurried murmur: “Keep your voice down.”
+      Voice: speaks in a warm, unhurried murmur: “Come back tomorrow.”
       Habit: picks lint from the listener's clothes
     - Corbin Selmoor, herbalist (man, 46 years): informal leader
       makes tea with the leaves of the plant that caused the trouble; wants to cut the pain of a hard day by a single kind word
@@ -102,65 +102,41 @@ FAMILIES
     - Brannel (merchant)
         Gadrissa Brannel, 69: head of the family
         Tonella Brannel, 67: wife
-            Look: a silver plait coiled round the head, a russet tunic with a neat hem, knuckles swollen with age
-            Voice: has a soft lisp
-            Habit: counts coins while talking
+            a silver plait coiled round the head, a tightly laced bodice over plain linen, perfectly clean, trimmed nails; has a soft lisp; massages a stiff knee
         Furvina Brannel, 45: daughter
-            Look: a sharp nose and a pointed chin, sleeves rolled to the elbow, a silver snuffbox
-            Voice: never calls anyone by name
-            Habit: winks to close a point
+            a sharp nose and a pointed chin, a woven sash in family colours, a silver snuffbox; never calls anyone by name; shades their eyes even indoors
         Varnel Brannel, 36: son
-            Look: chestnut hair badly cut by their own hand, a coat that was clearly someone else's, a folded letter gone soft with handling
-            Voice: has a polished, schooled accent
-            Habit: cleans under the nails with a splinter
+            many small braids ending in beads, a dark cloth bound round one wrist, a folded letter gone soft with handling; has a polished, schooled accent; rocks from heel to toe
         Davor Brannel, 2: son
-            Look: a dimpled chin, swaddling bands of old linen, a strawberry mark on one heel
-            Voice: stares in silence
-            Habit: clings to one finger
+            a dimpled chin, a shawl tied across a relative's chest, a strawberry mark on one heel; stares in silence; clings to one finger
     - Veltor (common)
         Perric Veltor, 43: head of the family
         Ulvus Veltor, 47: husband
-            Look: the slow, sure walk of someone on their feet all day, a dark cloth bound round one wrist, a burn shiny on the back of one hand
-            Voice: sings the ends of sentences
-            Habit: peels an apple in one long strip
+            the slow, sure walk of someone on their feet all day, trousers tied below the knee with cord, a burn shiny on the back of one hand; sings the ends of sentences; lines up the salt, the knife and the cup
         Varlus Veltor, 25: son
-            Look: upright as a post, a belt hung with small pouches, a missing fingertip
-            Voice: interrupts, then apologises for it
-            Habit: straightens whatever is crooked nearby
+            upright as a post, a patched brown cloak, a missing fingertip; interrupts, then apologises for it; folds a scrap of paper into ever smaller squares
         Quenna Veltor, 6: daughter
-            Look: ears like two jug handles, a hand-me-down shirt to the knees, a jar with something alive in it
-            Voice: answers in one word
-            Habit: draws on any dusty surface
+            ears like two jug handles, a hand-me-down shirt to the knees, a jar with something alive in it; answers in one word; counts steps aloud
     - Kasmoor (common)
         Dervisa Kasmoor, 40: head of the family
         Velmar Kasmoor, 42: brother
-            Look: jet-black hair parted in the middle, a broad-brimmed hat pushed back, a water skin on a strap
-            Voice: has a gravelly, patient voice
-            Habit: keeps a kettle on and keeps refilling cups
+            jet-black hair parted in the middle, a broad-brimmed hat pushed back, a water skin on a strap; has a gravelly, patient voice; cleans under the nails with a splinter
     - Bramvik (craft)
         Derana Bramvik, 56: head of the family
         Kendric Bramvik, 77: father
-            Look: a careful walk that favours one hip, a leather jerkin polished by wear, a walking stick with a carved knob
-            Voice: speaks loudly, being hard of hearing
-            Habit: stirs a pot that does not need it
+            a careful walk that favours one hip, a waistcoat with one button missing, a walking stick with a carved knob; speaks loudly, being hard of hearing; asks the time and ignores the answer
     - Denholt (noble)
         Larkin Denholt, 52: head of the family
         Nessa Denholt, 53: wife
-            Look: short and square-shouldered, a heavy chain of office, a fan of painted silk
-            Voice: has a high, bright voice: “Say that again, slower.”
-            Habit: touches a doorframe in passing
+            short and square-shouldered, a heavy chain of office, a fan of painted silk; has a high, bright voice; turns a cup a quarter turn at a time
     - Perberg (craft)
         Rafelle Perberg, 49: head of the family
         Osvel Perberg, 46: husband
-            Look: narrow-shouldered and light on the feet, a striped neckcloth, a mole beside the nose
-            Voice: chooses old-fashioned words: “Strangers always ask that.”
-            Habit: smooths a creased cloth flat
+            narrow-shouldered and light on the feet, a russet tunic with a neat hem, a mole beside the nose; chooses old-fashioned words; ties and unties a bit of string
     - Selmoor (common)
         Corbin Selmoor, 46: head of the family
         Caldra Selmoor, 48: wife
-            Look: a long, thoughtful face, elbow patches in a different colour, a small scar through one eyebrow
-            Voice: pauses long before answering: “I never forget a face.”
-            Habit: drums fingers on any surface
+            a long, thoughtful face, a rope belt knotted three times, a small scar through one eyebrow; pauses long before answering; chews on a twig
 
 FACTIONS
 ------------------------------------------------------------------------------------------

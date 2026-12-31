@@ -190,8 +190,8 @@
             "es": "una sonrisa torcida y fácil, una faja tejida con los colores de la familia, un viejo tajo cicatrizado en el antebrazo"
           },
           "voice": {
-            "en": "speaks in a rhythm, like a work song: “That will cost you.”",
-            "es": "habla con compás, como en una canción de faena: «Eso te va a costar.»"
+            "en": "speaks in a rhythm, like a work song: “My mother would have known.”",
+            "es": "habla con compás, como en una canción de faena: «Eso lo habría sabido mi madre.»"
           },
           "habit": {
             "en": "picks a splinter out of the table",
@@ -270,8 +270,8 @@
             "es": "pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado"
           },
           "voice": {
-            "en": "rushes and runs out of breath: “Wipe your feet, please.”",
-            "es": "se embala y se queda sin aliento: «Límpiate los pies, por favor.»"
+            "en": "rushes and runs out of breath: “Don't quote me on it.”",
+            "es": "se embala y se queda sin aliento: «Que no salga de aquí.»"
           },
           "habit": {
             "en": "burns small scraps of paper in the fire",
@@ -377,16 +377,16 @@
             "person": null,
             "glance": {
               "look": {
-                "en": "hair cropped close to the skull, a shirt buttoned to the chin, bitten nails",
-                "es": "el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, las uñas mordidas"
+                "en": "hair cropped close to the skull, a shirt buttoned to the chin, a thin white line across the chin",
+                "es": "el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, una fina línea blanca en la barbilla"
               },
               "voice": {
                 "en": "interrupts, then apologises for it",
                 "es": "interrumpe y luego pide perdón"
               },
               "habit": {
-                "en": "offers food before answering",
-                "es": "ofrece algo de comer antes de contestar"
+                "en": "braids grass or straw",
+                "es": "trenza briznas de paja"
               }
             }
           }
@@ -415,8 +415,8 @@
                 "es": "una sonrisa torcida y fácil, una faja tejida con los colores de la familia, un viejo tajo cicatrizado en el antebrazo"
               },
               "voice": {
-                "en": "speaks in a rhythm, like a work song: “That will cost you.”",
-                "es": "habla con compás, como en una canción de faena: «Eso te va a costar.»"
+                "en": "speaks in a rhythm, like a work song: “My mother would have known.”",
+                "es": "habla con compás, como en una canción de faena: «Eso lo habría sabido mi madre.»"
               },
               "habit": {
                 "en": "picks a splinter out of the table",
@@ -449,8 +449,8 @@
                 "es": "pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado"
               },
               "voice": {
-                "en": "rushes and runs out of breath: “Wipe your feet, please.”",
-                "es": "se embala y se queda sin aliento: «Límpiate los pies, por favor.»"
+                "en": "rushes and runs out of breath: “Don't quote me on it.”",
+                "es": "se embala y se queda sin aliento: «Que no salga de aquí.»"
               },
               "habit": {
                 "en": "burns small scraps of paper in the fire",
@@ -491,12 +491,12 @@
                 "es": "sienes color hierro, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír"
               },
               "voice": {
-                "en": "repeats the last words of whoever is talking: “You look like you could use a meal.”",
-                "es": "repite las últimas palabras de quien habla: «Tienes cara de necesitar un plato caliente.»"
+                "en": "repeats the last words of whoever is talking",
+                "es": "repite las últimas palabras de quien habla"
               },
               "habit": {
-                "en": "keeps a kettle on and keeps refilling cups",
-                "es": "tiene siempre el cazo al fuego y rellena las tazas"
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
               }
             }
           },
@@ -516,8 +516,8 @@
                 "es": "jura por cosas pequeñas e inofensivas"
               },
               "habit": {
-                "en": "shades their eyes even indoors",
-                "es": "se hace visera con la mano hasta bajo techo"
+                "en": "draws little maps in spilled drink",
+                "es": "dibuja mapas en las gotas derramadas"
               }
             }
           }

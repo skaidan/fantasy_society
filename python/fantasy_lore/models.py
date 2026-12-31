@@ -167,11 +167,13 @@ class NotablePlace:
 @dataclass
 class Glance:
     """What a game master needs to play somebody on the spot (see ``glance``). ``plain`` is a
-    harmless habit for the players' copy when ``habit`` betrays a secret, else empty."""
+    harmless habit for the players' copy when ``habit`` betrays a secret, else empty. ``tone`` is
+    ``voice`` without its sample line (only key characters have one)."""
 
     look: LocalizedText
     voice: LocalizedText
     habit: LocalizedText
+    tone: LocalizedText
     plain: LocalizedText = field(default_factory=LocalizedText)
 
 
