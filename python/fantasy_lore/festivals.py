@@ -1,6 +1,6 @@
-"""Festivals and customs (content version 18): the choice, the words and the sections.
+"""Festivals and customs: the choice, the words and the sections.
 
-From version 18 every settlement keeps two to four festivals a year and one to three local
+Every settlement keeps two to four festivals a year and one to three local
 customs. The kinds are in ``festival_kinds_*`` and ``custom_kinds_*`` (see ``festival_kinds``);
 this module reads what the finished settlement is (``environment``), keeps the kinds that fit it,
 chooses among them and writes the sections of the lore, the full report and the game master.
@@ -26,19 +26,19 @@ from . import (
     festival_kinds_c,
     festival_kinds_d,
 )
-from .content import added_pairs, framed, settlement_key, stable_pick, using_content, visible
 from .dice import derived_rng
 from .faction_agreement import agreed, grammar
 from .festival_kinds import SEASONS, CustomKind, FestivalKind, parse_customs, parse_festivals
 from .hook_notable import place_slots
 from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, with_article_es
+from .lore_blocks import pairs
 from .models import Custom, Faction, Festival, NotablePlace, Person, Settlement, SettlementType
+from .pickers import framed, settlement_key, stable_pick
 from .places import family_of
 from .report import Item, Items, Section
 from .world_info import using_towns_of
 
 _SLOT = re.compile(r"<([a-z_]+)>")
-FROM = 18  # the first content version that has festivals and customs
 
 HEADING = {Language.EN: "FESTIVALS AND CUSTOMS", Language.ES: "FIESTAS Y COSTUMBRES"}
 FESTIVALS_LABEL = {Language.EN: "Festivals", Language.ES: "Fiestas"}
@@ -72,21 +72,20 @@ HAMLET_CUSTOMS = (1, 1)
 HOOK_CHANCE = 0.6  # the share of festivals that carry a hook
 
 FESTIVALS: list[FestivalKind] = [
-    *parse_festivals(FROM, festival_kinds_a.BLOCK),
-    *parse_festivals(FROM, festival_kinds_b.BLOCK),
-    *parse_festivals(FROM, festival_kinds_c.BLOCK),
-    *parse_festivals(FROM, festival_kinds_d.BLOCK),
+    *parse_festivals(festival_kinds_a.BLOCK),
+    *parse_festivals(festival_kinds_b.BLOCK),
+    *parse_festivals(festival_kinds_c.BLOCK),
+    *parse_festivals(festival_kinds_d.BLOCK),
 ]
 CUSTOMS: list[CustomKind] = [
-    *parse_customs(FROM, custom_kinds_a.BLOCK),
-    *parse_customs(FROM, custom_kinds_b.BLOCK),
-    *parse_customs(FROM, custom_kinds_c.BLOCK),
+    *parse_customs(custom_kinds_a.BLOCK),
+    *parse_customs(custom_kinds_b.BLOCK),
+    *parse_customs(custom_kinds_c.BLOCK),
 ]
 
 # The patrons that a festival may name when the world gives no deity: English || Spanish (the
 # Spanish name with its article, in lower case)
-PATRONS = added_pairs(
-    FROM,
+PATRONS = pairs(
     """
 Old Tamsin || el Viejo Tamsin
 the Lady of Low Tides || la Dama de las Mareas Bajas
@@ -321,7 +320,7 @@ def slots_for(
     en = language is Language.EN
     key = f"{settlement_key(s)}/{kind.key}"
     slots = {"town": s.name}
-    patrons = visible(PATRONS)
+    patrons = PATRONS
     if getattr(kind, "holy", False) and env.deity:
         patron = (env.deity, env.deity)
         de = f"de {env.deity}"
@@ -373,8 +372,7 @@ def _faction_grammars(
 
 # -- who leads a festival ------------------------------------------------------------------------
 
-LEAD_PERSON = added_pairs(
-    FROM,
+LEAD_PERSON = pairs(
     """
 <who> leads the day. || Preside <who>.
 It is led by <who>. || Corre a cargo de <who>.
@@ -384,8 +382,7 @@ The people follow the lead of <who> on that day. || Ese día la gente sigue lo q
 <who> is the one who gives the signal to begin. || Quien da la señal de comienzo es <who>.
 """,
 )
-LEAD_FACTION = added_pairs(
-    FROM,
+LEAD_FACTION = pairs(
     """
 It is organised by <fac>. || Corre a cargo <fac_de>.
 The running of it is in the hands of <fac>. || Al frente de los actos <f:está|están> <fac>.
@@ -395,8 +392,7 @@ It opens with a ceremony of <fac>. || <fac> <f:abre|abren> los actos con su cere
 The order of the day is set by <fac>. || <fac> <f:fija|fijan> el orden de la jornada.
 """,
 )
-LEAD_RULER = added_pairs(
-    FROM,
+LEAD_RULER = pairs(
     """
 <who>, who rules <town>, opens it in person. || <who>, que gobierna <town>, <n:lo|la|los|las> abre en persona.
 The ruler of <town>, <who>, presides over it. || Preside quien gobierna <town>, <who>.
@@ -454,7 +450,7 @@ def _weight(need: tuple[tuple[str, ...], ...]) -> int:
 
 
 def build_traditions(s: Settlement) -> tuple[list[Festival], list[Custom]]:
-    """The festivals and customs of a finished settlement (version 18 and later).
+    """The festivals and customs of a finished settlement.
 
     Own stream, ``derived_rng(seed, "festivals")``; nothing is drawn before the society, the
     rumours and the places are final, and no other stream is touched.
@@ -462,7 +458,7 @@ def build_traditions(s: Settlement) -> tuple[list[Festival], list[Custom]]:
     rng = derived_rng(s.seed if s.seed is not None else 0, "festivals")
     env = environment(s)
     key = settlement_key(s)
-    kinds = [k for k in visible(FESTIVALS) if fits(k.need, k.avoid, env)]
+    kinds = [k for k in FESTIVALS if fits(k.need, k.avoid, env)]
     festivals: list[Festival] = []
     themes: set[str] = set()
     seasons: list[str] = []
@@ -480,7 +476,7 @@ def build_traditions(s: Settlement) -> tuple[list[Festival], list[Custom]]:
         festivals.append(_festival(s, env, kind, season, has_hook, taken, key))
     festivals.sort(key=lambda f: SEASONS.index(f.season))
     customs: list[Custom] = []
-    left = [k for k in visible(CUSTOMS) if fits(k.need, k.avoid, env)]
+    left = [k for k in CUSTOMS if fits(k.need, k.avoid, env)]
     for _ in range(_count(s, rng, CUSTOM_COUNT, HAMLET_CUSTOMS)):
         if not left:
             break
@@ -577,7 +573,7 @@ def festival_paragraph(
 ) -> str:
     """One festival as a paragraph: its name and season, what happens, who leads it and, when the
     hook is public (or ``secret``), what may go wrong."""
-    with using_content(s.content), using_towns_of(s):
+    with using_towns_of(s):
         season = SEASON_NAME[language][f.season]
         parts = [f"{f.name.get(language)} ({season}): {f.text.get(language)}"]
         lead = _leader_sentence(s, f, index, language)
@@ -604,7 +600,7 @@ def festivals_report_section(s: Settlement, language: Language) -> Section | Non
     reveals a secret is not here: it is in the game master's part)."""
     if not s.festivals and not s.customs:
         return None
-    with using_content(s.content), using_towns_of(s):
+    with using_towns_of(s):
         blocks = []
         if s.festivals:
             items = []

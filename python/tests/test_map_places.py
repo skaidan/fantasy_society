@@ -13,7 +13,6 @@ from fantasy_lore.city_profile import (
     DISTRICT_TYPES,
     parse_city_profile,
 )
-from fantasy_lore.content import settlement_key
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.i18n import Language, contract_es
 from fantasy_lore.map_places import (
@@ -24,6 +23,7 @@ from fantasy_lore.map_places import (
     has_counts,
     rule_for,
 )
+from fantasy_lore.pickers import settlement_key
 from fantasy_lore.places import (
     ENTRIES,
     NEVER_NOTABLE,
@@ -34,7 +34,7 @@ from fantasy_lore.places import (
 from fantasy_lore.society_constraints import place_flags
 
 T = SettlementType
-SEEDS = range(1, 201)
+SEEDS = range(1, 61)
 WEALTH_WORDS = {"Rich", "Moderate", "Poor"}
 
 

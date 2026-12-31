@@ -14,7 +14,6 @@ aliases: []
 
 - Type: VILLAGE
 - Seed: 1
-- Content: 22
 - Location: Desert - Arid lands
 - Size: Large
 - Age: Recent
@@ -296,8 +295,8 @@ FESTIVAL HOOKS:
 
 LEGEND TRUTHS:
 
-- The Open Sprig: A descendant of the one at the heart of the story lives in Cindercot without knowing it, and a letter that will change that is already on the road.
-- The Patient Horseshoe: Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Felisenne Jedmond has already been to see them.
+- The Open Sprig: Something real remains of it, and it is small. Whoever spends a full week at the Open Sprig starts to lose little things: keys first, then names, then the way home.
+- The Patient Horseshoe: The families of Felisenne Jedmond and Sildan Isenvald each tell the legend with themselves as the heroes, because the right to the plot beside the Patient Horseshoe depends on which version is believed.
 
 TRADE SECRETS:
 
@@ -607,15 +606,15 @@ Some say the pestle was carved from a tree struck by lightning, and that it mash
 
 ## Legend
 
-Something had been taking sheep from the pens beyond Cindercot. Three pilgrims on their way somewhere else went out with a spear and a lantern and came back to the Open Sprig at dawn with the tail of the thing, and would say no more. A single herb grows in a crack by the step of the Open Sprig and has never been seen anywhere else. The healers will not say what it cures. Every child born that year was given the same name, and Cindercot still has so many people called by it that they are told apart by their trades.
+In the year of the great harvest three brothers from beyond the hills got caught stealing one pumpkin from the field behind the Open Sprig. The people who caught them had all come to steal the very same pumpkin. A dark stain on the floorboards of the Open Sprig comes back every time it is scraped away, and it is always the same shape. In time everybody forgave everybody, except the dead, who were asked to wait.
 
-Told today: A bride who passes the Open Sprig on her wedding day must carry a handful of grain, and the groom must not look behind him.
+Told today: Everyone in Cindercot tells the story with a different ending, and visitors are asked to pick the one they like best.
 
 ## For the game master
 
 ### The truth of the legend
 
-A descendant of the one at the heart of the story lives in Cindercot without knowing it, and a letter that will change that is already on the road.
+Something real remains of it, and it is small. Whoever spends a full week at the Open Sprig starts to lose little things: keys first, then names, then the way home.
 === en/Places/The Patient Horseshoe.md
 ---
 name: "The Patient Horseshoe"
@@ -641,15 +640,15 @@ A stable cat is said to have lived through nine ostlers and expects the tenth to
 
 ## Legend
 
-A sickness came to Cindercot in a year of late frost, and the first house to fall ill stood next to the Patient Horseshoe. Three brothers from beyond the hills alone walked in and out of the sick houses and never caught it. A sheaf of the first harvest hangs from the rafters of the Patient Horseshoe and is replaced every year, but the old one is never seen again. A small memorial was set up near the Patient Horseshoe, and it is kept clean by people who could not say why.
+A gallery fell in near Cindercot. Nine miners went down and ten came up, and a deserter from a faraway army counted them at the door of the Patient Horseshoe and never knew which one was the extra. A window of green glass, fused from desert sand, is set in the wall of the Patient Horseshoe. Through it the dunes always look as though they stood somewhere else. The family of Felisenne Jedmond kept what was saved, and still shows it at weddings to anyone who asks politely.
 
-Told today: Sweethearts tie a ribbon to the railing beside the Patient Horseshoe, and a knot made there is thought to hold longer than any promise.
+Told today: 'As quiet as the Patient Horseshoe at midnight' is what people say of anyone who is up to something.
 
 ## For the game master
 
 ### The truth of the legend
 
-Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Felisenne Jedmond has already been to see them.
+The families of Felisenne Jedmond and Sildan Isenvald each tell the legend with themselves as the heroes, because the right to the plot beside the Patient Horseshoe depends on which version is believed.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -666,7 +665,6 @@ aliases: []
 
 - Tipo: Pueblo
 - Semilla: 1
-- Contenido: 22
 - Ubicación: Desierto - Tierras áridas
 - Tamaño: Grande
 - Antigüedad: Reciente
@@ -948,8 +946,8 @@ GANCHOS DE LAS FIESTAS:
 
 VERDAD DE LAS LEYENDAS:
 
-- La Ramita Abierta: Un descendiente de quien está en el centro de la historia vive en Cindercot sin saberlo, y una carta que lo cambiará ya está en camino.
-- La Herradura Paciente: Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Felisenne Jedmond ya ha ido a verlo.
+- La Ramita Abierta: Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Ramita Abierta empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
+- La Herradura Paciente: Las familias de Felisenne Jedmond y Sildan Isenvald cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto a la Herradura Paciente depende de qué versión se crea.
 
 LO QUE NO CUENTA EL COMERCIO:
 
@@ -1259,15 +1257,15 @@ Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera 
 
 ## Leyenda
 
-Una enfermedad llegó a Cindercot en un año de helada tardía, y la primera casa en enfermar estaba junto a la Herradura Paciente. Tres hermanos de más allá de las colinas fueron los únicos en entrar y salir de las casas apestadas sin contagiarse. Una gavilla de la primera cosecha cuelga de las vigas de la Herradura Paciente y se cambia todos los años, pero la antigua no vuelve a aparecer. Se levantó un pequeño monumento cerca de la Herradura Paciente, y lo mantienen limpio personas que no sabrían decir por qué.
+Se derrumbó una galería cerca de Cindercot. Bajaron nueve mineros y subieron diez, y un desertor de un ejército lejano los contó a la puerta de la Herradura Paciente sin llegar a saber nunca cuál sobraba. En el muro de la Herradura Paciente hay una ventana de vidrio verde, fundido con arena del desierto. A través de ella, las dunas parecen siempre estar en otro lugar. La familia de Felisenne Jedmond conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación.
 
-Hoy se dice: Los enamorados atan una cinta a la barandilla junto a la Herradura Paciente, y se cree que un nudo hecho allí aguanta más que cualquier promesa.
+Hoy se dice: «Más callado que la Herradura Paciente a medianoche» se aplica a quien trama algo.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Felisenne Jedmond ya ha ido a verlo.
+Las familias de Felisenne Jedmond y Sildan Isenvald cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto a la Herradura Paciente depende de qué versión se crea.
 === es/Lugares/La Ramita Abierta.md
 ---
 name: "La Ramita Abierta"
@@ -1293,12 +1291,12 @@ Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un ra
 
 ## Leyenda
 
-Algo se llevaba las ovejas de los corrales a las afueras de Cindercot. Tres peregrinos que iban de camino a otra parte salieron con una lanza y un farol, y volvieron a la Ramita Abierta al amanecer con la cola de la cosa, y no quisieron decir más. Una sola hierba crece en una grieta junto al escalón de la Ramita Abierta y nunca se ha visto en ningún otro lugar. Los curanderos no dicen para qué sirve. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Cindercot hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
+El año de la gran cosecha sorprendieron a tres hermanos de más allá de las colinas robando una calabaza del campo detrás de la Ramita Abierta. Quienes los sorprendieron habían ido todos a robar esa misma calabaza. Una mancha oscura en las tablas del suelo de la Ramita Abierta vuelve cada vez que se raspa, y siempre tiene la misma forma. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen.
 
-Hoy se dice: La novia que pasa ante la Ramita Abierta el día de su boda debe llevar un puñado de grano, y el novio no debe mirar atrás.
+Hoy se dice: En Cindercot cada cual cuenta la historia con un final distinto, y a los visitantes se les pide que elijan el que más les guste.
 
 ## Para el máster
 
 ### La verdad de la leyenda
 
-Un descendiente de quien está en el centro de la historia vive en Cindercot sin saberlo, y una carta que lo cambiará ya está en camino.
+Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Ramita Abierta empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.

@@ -1,4 +1,4 @@
-"""Rumours of content version 17 about the first factions of version 10 (see ``hook_society_new``).
+"""Rumours about the first of the other factions (see ``hook_society_new``).
 
 Same format as ``hook_society_fac_4``: the rumour in English and in Spanish, then the stake, apart
 by `` || ``; the truth is a frame of ``hook_society_factions.FRAMES`` followed by the stake. A
@@ -13,7 +13,6 @@ FACTIONS: dict[str, list[Text]] = {}
 HIDDEN: dict[str, list[Text]] = {}
 
 HIDDEN["smugglers"] = block(
-    17,
     """
 Three casks of good wine turned up in a cellar that has stood empty since autumn, and the owner swears he never stored them. || Aparecieron tres toneles de buen vino en una bodega vacía desde el otoño, y el dueño jura que él no los guardó. || It uses empty cellars as a pause between the road and the buyer, and the casks were left behind when a cart was stopped on the way. Whoever claims the wine before the carters come back will be asked, very politely, where the rest of it is. || <f:Usa|Usan> bodegas vacías como parada entre el camino y el comprador, y los toneles quedaron atrás cuando detuvieron un carro por el camino. A quien reclame el vino antes de que vuelvan los carreteros le preguntarán, con mucha cortesía, dónde está el resto.
 Every lantern on the old drovers' road goes out at the same hour on moonless nights, and nobody admits to putting them out. || Todos los faroles del viejo camino de los vaqueros se apagan a la misma hora en las noches sin luna, y nadie admite haberlos apagado. || It signals with the lanterns: dark means the road is clear, lit means a patrol is near. The lamplighter is paid by the cask and has never seen the face of the one who pays him. Whoever lights the lanterns on a moonless night will stop a whole shipment, and make a dangerous enemy. || <f:Avisa|Avisan> con los faroles: a oscuras, el camino está libre; encendidos, hay una ronda cerca. Al farolero le pagan por barril y nunca ha visto la cara de quien le paga. Quien encienda los faroles una noche sin luna detendrá un cargamento entero y se ganará un enemigo peligroso.
@@ -25,7 +24,6 @@ A knot of three red threads is tied round a post at the edge of town, and somebo
 )
 
 FACTIONS["mercenaries"] = block(
-    17,
     """
 Sellswords of <f> pay for everything in advance and tip the innkeepers, which is not what sellswords do. || Los mercenarios <f_de> pagan todo por adelantado y dan propina a los posaderos, que no es lo que suelen hacer los mercenarios. || The company has just been paid by somebody, and is spending before the contract can be questioned. The patron will want the swords sharp the day he calls them. Whoever finds the patron before the money runs out can offer more. || La compañía acaba de cobrar de alguien y gasta antes de que se pueda poner en duda el contrato. El patrono querrá las espadas afiladas el día que las llame. Quien dé con él antes de que se acabe el dinero podrá ofrecer más.
 A captain of <f> nailed a notice to the door of the lodging house: no contract with anyone who has not paid the last one. || Un capitán <f_de> clavó un aviso en la puerta del alojamiento: no se acepta contrato de quien no haya pagado el anterior. || A local lord still owes the company a season of wages, and has been told so in public. The notice shames him without naming him. If he pays, the company marches off content; if he cannot, it may collect from his tenants. || Un señor del lugar aún debe a la compañía una temporada de soldada, y se lo han dicho en público. El aviso lo avergüenza sin nombrarlo. Si paga, la compañía se marcha contenta; si no puede, quizá se cobre con sus arrendatarios.
@@ -37,7 +35,6 @@ The banner of <f> has been sent to a dyer with strict orders: change the colour,
 )
 
 HIDDEN["cult"] = block(
-    17,
     """
 Candles of black wax were found stuck to a doorstep at dawn, burnt down to the same finger's breadth. || Al amanecer aparecieron velas de cera negra pegadas a un umbral, consumidas hasta la misma altura de un dedo. || It leaves a candle at the door of the one it wants to approach, and the height of the stub is the number of days the person has to answer. The household has told nobody and has begun to lock up early. A visitor who snuffs out the candle will be taken for an enemy, and one who lights another will be welcomed. || <f:Deja|Dejan> una vela en la puerta de quien quiere abordar, y la altura del cabo es el número de días que esa persona tiene para responder. La casa no se lo ha dicho a nadie y ha empezado a cerrar temprano. Quien apague la vela pasará por enemigo; quien encienda otra será bien recibido.
 A grave-robber's lantern was seen in the old burial ground, but the graves are untouched and a bunch of fresh flowers lies on each. || Vieron la linterna de un saqueador de tumbas en el viejo cementerio, pero las tumbas están intactas y sobre cada una hay un ramo de flores frescas. || It does not rob the dead; it asks them questions, in a rite that needs a lock of hair from each grave. The flowers are left as payment. Anyone who brings a lock from a particular grave can ask something of the circle in return. || <f:No roba|No roban> a los muertos: les <f:hace|hacen> preguntas, en un rito que necesita un mechón de pelo de cada tumba. Las flores son el pago. Quien traiga un mechón de una tumba concreta podrá pedir algo a cambio al círculo.
@@ -49,7 +46,6 @@ On the first night of each month a single window shows a violet light, and every
 )
 
 FACTIONS["rival_house"] = block(
-    17,
     """
 Servants of <f> were seen measuring the old coat of arms above the lord's hall with a knotted cord. || Se vio a criados <f_de> midiendo con una cuerda anudada el viejo escudo de armas sobre el salón del señor. || The house claims that the arms were carved on land that was once its own, and is gathering proof for a lawsuit. The measuring was a provocation as much as a survey. The ruling line would pay to learn which documents the house has, and which it lacks. || La casa sostiene que el escudo se talló en tierras que fueron suyas, y reúne pruebas para un pleito. La medición fue tanto una provocación como un levantamiento. El linaje gobernante pagaría por saber qué documentos tiene la casa y cuáles le faltan.
 <f> sent a gift of two white horses to the ruler's wedding, and the ruler's household sent them back at once. || <f> <f:envió|enviaron> dos caballos blancos como regalo a la boda del gobernante, y la casa de este los devolvió de inmediato. || The horses carried the badge of the house on the saddle cloths, which is an old insult as well as a gift. Both sides have kept it quiet because the wedding must not be spoiled. Whoever keeps the horses will be the guest of whichever side proves more generous. || Los caballos llevaban el emblema de la casa en las mantas de la silla, lo cual es un insulto antiguo además de un regalo. Ambas partes lo han callado para no estropear la boda. Quien se quede con los caballos será el huésped del bando que se muestre más generoso.
@@ -61,7 +57,6 @@ A cousin of <f> was seen dancing with the ruler's daughter at the harvest feast,
 )
 
 FACTIONS["artists"] = block(
-    17,
     """
 Somebody painted a mural of <f> in the dark, and by morning the whole lane was arguing about whose faces are on it. || Alguien pintó a oscuras un mural <f_de> y por la mañana todo el callejón discutía de quiénes son las caras. || The painter hid a portrait of a local patron among the dancers, and the patron is not flattered. The circle did not order it and cannot cover it without a scandal. If the patron buys the wall, the painter will be paid; if he does not, the painter will be hurt. || El pintor escondió entre los bailarines un retrato de un mecenas local, y el mecenas no se siente halagado. El círculo no lo encargó y no puede taparlo sin escándalo. Si el mecenas compra el muro, el pintor cobrará; si no, saldrá perjudicado.
 The fiddler of <f> broke a string in the middle of a wedding and played on with three, and nobody noticed until he bowed. || El violinista <f_de> rompió una cuerda en plena boda y siguió tocando con tres, y nadie lo notó hasta que saludó. || He is the best of the circle, but he has lost the feeling in two fingers of his left hand and tells no one. He wants one more great commission before it shows. A healer who treated him quietly would earn his gratitude and his silence. || Es el mejor del círculo, pero ha perdido la sensibilidad en dos dedos de la mano izquierda y no se lo dice a nadie. Quiere un último gran encargo antes de que se note. Un sanador que lo tratara con discreción ganaría su gratitud y su silencio.
@@ -73,7 +68,6 @@ The finest instrument of <f> is missing from its case, and the circle is playing
 )
 
 FACTIONS["beggars"] = block(
-    17,
     """
 Beggars of <f> were seen sharing a roast fowl in a doorway, which no one has seen them do before. || Se vio a mendigos <f_de> compartiendo un ave asada en un portal, cosa que nadie les había visto hacer. || A rich penitent paid for a feast and asked only that the beggars keep quiet about where it came from. The penitent is atoning for a wrong that the brotherhood knows. Whoever learns the wrong can use the penitent, or help to put it right. || Un penitente rico pagó un festín y pidió solo que los mendigos callaran de dónde venía. El penitente expía una falta que la hermandad conoce. Quien averigüe la falta podrá servirse del penitente o ayudarle a repararla.
 Every bowl of <f> was turned upside down on the temple steps this morning, and nobody asked for alms. || Todos los cuencos <f_de> amanecieron boca abajo en las escaleras del templo, y nadie pidió limosna. || It is a protest: the temple cut the bread it gives out, and the brotherhood will not beg until the loaf is restored. The silence embarrasses the priests more than shouting would. A noble who gave publicly would win the beggars, and the priests' anger. || Es una protesta: el templo recortó el pan que reparte y la hermandad no mendigará hasta que se restituya la hogaza. El silencio abochorna a los sacerdotes más que los gritos. Un noble que diera en público ganaría a los mendigos, y la ira de los sacerdotes.
@@ -85,7 +79,6 @@ At dusk the beggars of <f> gather their bowls in a sack, and one of them walks o
 )
 
 HIDDEN["beggars"] = block(
-    17,
     """
 A woman who begs at the same corner every day was seen handing a letter to a well-dressed stranger, who bowed to her. || Vieron a una mujer que pide cada día en la misma esquina entregar una carta a un forastero bien vestido, que le hizo una reverencia. || Beggars are its eyes, and the woman is the keeper of what they see. The stranger buys news, and pays in coin or in favours. Whoever tells the woman something false will see it travel across the town in a week. || Los mendigos son sus ojos, y la mujer guarda lo que ven. El forastero compra noticias y paga en monedas o en favores. A quien cuente una falsedad a la mujer se la verá recorrer el lugar en una semana.
 A blind beggar was seen reading the faces of the crowd at the festival, and he turned his head when someone laughed. || Vieron a un mendigo ciego leyendo los rostros de la multitud en la fiesta, y volvió la cabeza cuando alguien rio. || He is no more blind than the others: it is a trade, and it lets him listen openly. It pays him to keep a list of who spends freely and who has been hiding money. A pickpocket who learned the list would work with precision. || No está más ciego que los demás: es un oficio, y le permite escuchar a la vista de todos. Le conviene llevar la cuenta de quién gasta con soltura y quién ha ocultado dinero. Un ladrón que conociera la lista trabajaría con precisión.
@@ -95,7 +88,6 @@ A new beggar sits at the foot of the best stairs in town, and the old one who sa
 )
 
 HIDDEN["heretics"] = block(
-    17,
     """
 A page of an old prayer book was found in a baker's loaf, and the baker says he never touches paper. || Encontraron una página de un viejo devocionario dentro de una hogaza, y el panadero dice que nunca toca papel. || It passes pages from hand to hand in bread and in boots, because a book is easy to seize and a page is not. The page has a line crossed out and another written beside it in a trembling hand. Whoever collects the pages could rebuild the whole book, and the book is dangerous. || <f:Hace|Hacen> circular las páginas de mano en mano, en el pan y en las botas, porque un libro es fácil de confiscar y una página no. La página tiene una línea tachada y otra escrita al lado con mano temblorosa. Quien reúna las páginas podrá reconstruir el libro entero, y el libro es peligroso.
 At the end of the sermon three people in the third row murmured a word that is not in the liturgy, and the priest pretended not to hear. || Al final del sermón tres personas de la tercera fila murmuraron una palabra que no está en la liturgia, y el sacerdote fingió no oírlas. || The word is the password of the group, and the priest knows it: he used to be one of them. He keeps silent because his own doubts have not gone, and he is afraid of being denounced if he speaks. A friend who asked him gently might win him over. || La palabra es la contraseña del grupo, y el sacerdote la conoce: él era uno de ellos. Calla porque sus propias dudas no se han ido y teme que lo denuncien si habla. Un amigo que se lo preguntara con suavidad podría ganárselo.

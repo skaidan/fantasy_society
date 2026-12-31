@@ -1,4 +1,4 @@
-"""The goods of trade (content version 21): Azgaar's default catalogue in English and Spanish.
+"""The goods of trade: Azgaar's default catalogue in English and Spanish.
 
 The names on the left are the ones of the catalogue of the Fantasy Map Generator
 (``src/data/goods.ts``); a world profile carries them as they are. The Spanish name is the noun a

@@ -1,4 +1,4 @@
-"""Rumours of content version 17 about the last group of factions of version 10.
+"""Rumours about the last group of the other factions.
 
 See ``hook_society_new_a`` for the format and the rules of the marks.
 """
@@ -9,7 +9,6 @@ FACTIONS: dict[str, list[Text]] = {}
 HIDDEN: dict[str, list[Text]] = {}
 
 FACTIONS["loyalists"] = block(
-    17,
     """
 Somebody toasted an empty chair at the table of <f>, and the whole room stood up and drank in silence. || Alguien brindó por una silla vacía en la mesa <f_de>, y toda la sala se puso en pie y bebió en silencio. || The chair is kept for the heir of the old line, who is said to be alive and abroad. The party has had a letter from him and is not sure that it is his. A man who could confirm the handwriting would be treated like a prince. || La silla se guarda para el heredero del viejo linaje, de quien se dice que vive en el extranjero. El partido ha recibido una carta suya y no está seguro de que sea auténtica. Un hombre que pudiera confirmar la letra sería tratado como un príncipe.
 A faded banner was seen drying on a washing line in the lane of <f>, and it was gone before the watch arrived. || Vieron secarse un estandarte descolorido en un tendedero del callejón <f_de>, y desapareció antes de que llegara la ronda. || The banner is that of the old dynasty and it is forbidden to display it. A washerwoman was told to clean it for a feast, and she hung it without thinking. The party is furious with her and afraid for her. A neighbour who warned the watch would be a hero or an informer. || El estandarte es el de la antigua dinastía y está prohibido mostrarlo. A una lavandera le encargaron limpiarlo para una fiesta, y lo colgó sin pensar. El partido está furioso con ella y teme por ella. Un vecino que avisara a la ronda sería un héroe o un delator.
@@ -21,7 +20,6 @@ The party of <f> has been seen paying for a new roof on a very old house on the 
 )
 
 HIDDEN["loyalists"] = block(
-    17,
     """
 A coin of the old reign was found in the collection plate on the feast day, and the sexton said he had never seen it. || Encontraron una moneda del antiguo reinado en el plato de la colecta el día de la fiesta, y el sacristán dijo que nunca la había visto. || It marks its members with a coin, and the plate is a way of counting heads. The sexton is a member and has lied to hide his own coin. The coin is worth little, and it is worth a hanging if the new rulers find it. || <f:Marca|Marcan> a sus miembros con una moneda, y el plato es un modo de contar cabezas. El sacristán es miembro y mintió para esconder su propia moneda. La moneda vale poco, y vale una horca si la encuentran los nuevos gobernantes.
 A portrait in the house of a noble family has been turned to face the wall, and nobody will say who is in it. || Un retrato en la casa de una familia noble ha sido vuelto hacia la pared, y nadie quiere decir quién aparece en él. || The portrait is of the last king, and the family hid it when the new line came. Its members are loyal and hold meetings behind the portrait. The new rulers have heard about the picture and are looking for it. || El retrato es del último rey, y la familia lo escondió cuando llegó el nuevo linaje. Sus miembros son leales y se reúnen tras el retrato. Los nuevos gobernantes han oído hablar del cuadro y lo buscan.
@@ -31,7 +29,6 @@ Three old men at the tavern fell silent when the tax collector came in, and one 
 )
 
 FACTIONS["followers"] = block(
-    17,
     """
 Followers of <f> were seen walking barefoot in the frost with their sandals tied round their necks, singing softly. || Se vio a los seguidores <f_de> caminar descalzos sobre la escarcha con las sandalias colgadas al cuello, cantando en voz baja. || The prophet has declared a fast of shoes until the spring, and the weakest of them are falling sick. The prophet himself wears boots in private. A doctor who treated the sick for free would meet the prophet's anger and the followers' love. || El profeta ha declarado un ayuno de calzado hasta la primavera, y los más débiles enferman. El propio profeta lleva botas en privado. Un médico que atendiera gratis a los enfermos se ganaría la ira del profeta y el cariño de los seguidores.
 A man in the crowd shouted that the prophet of <f> was a fraud, and the crowd did not move, and the prophet smiled. || Un hombre entre la multitud gritó que el profeta <f_de> era un fraude, y la multitud no se movió, y el profeta sonrió. || The shouter was paid by the prophet to do it, and the smile is the signal that the follow-up is ready. The prophet knows that being attacked makes believers. Anyone who answered the shouter with reasons would deepen the faith. || Al que gritó le pagó el propio profeta, y la sonrisa es la señal de que el seguimiento está preparado. El profeta sabe que los ataques crean creyentes. Quien respondiera al gritón con razones profundizaría la fe.
@@ -43,7 +40,6 @@ A pilgrim from another land arrived at the field of <f> and asked, in a strange 
 )
 
 HIDDEN["followers"] = block(
-    17,
     """
 A white cloth is tied to the branch of the oldest oak at the edge of town every dawn, and by evening it is gone. || Un paño blanco se ata cada alba a la rama del roble más viejo a las afueras, y al anochecer ha desaparecido. || The cloth tells its members where to meet: tied high, in the hollow; low, in the barn. The prophet speaks only to those who know the place. The temple suspects a gathering and has asked the woodcutters to watch the oak. || El paño dice a sus miembros dónde reunirse: atado alto, en la hondonada; bajo, en el granero. El profeta solo habla a quienes conocen el lugar. El templo sospecha una reunión y ha pedido a los leñadores que vigilen el roble.
 A farmer who used to beat his dogs has begun to feed them from his own plate and says a voice told him to. || Un granjero que solía pegar a sus perros ha empezado a darles de comer de su plato y dice que una voz se lo ordenó. || He heard the prophet speak in a field at dawn, and has not told his wife. Many have been changed by the sermons and are keeping quiet. The change is real and the prophet does not need to be a fraud. Anyone who followed the farmer to the field would find the sermon. || Oyó hablar al profeta en un campo al amanecer y no se lo ha dicho a su mujer. Muchos han cambiado con los sermones y lo callan. El cambio es real y el profeta no necesita ser un fraude. Quien siguiera al granjero hasta el campo encontraría el sermón.
@@ -53,7 +49,6 @@ Small clay figures of a man with open hands have appeared in the corners of seve
 )
 
 HIDDEN["relic_dealers"] = block(
-    17,
     """
 A shrine in the next valley reports a bone missing from its reliquary, and a priest of the settlement was heard laughing in the street. || Un santuario del valle vecino da cuenta de un hueso desaparecido de su relicario, y oyeron reír a un sacerdote del lugar en la calle. || The bone is in a hidden room in the settlement, waiting for a buyer. The priest knows and laughs from nerves. It never sells a relic in the place where it was stolen, and a sale is being arranged three towns away. A messenger who intercepted the buyer would be a hero. || El hueso está en una habitación oculta del lugar, a la espera de un comprador. El sacerdote lo sabe y ríe de nervios. <f:No vende|No venden> nunca una reliquia donde la robaron, y se prepara una venta a tres poblaciones de aquí. Un mensajero que interceptara al comprador sería un héroe.
 A pilgrim came back from the shrine crying that the saint's finger he kissed was made of wax. || Un peregrino volvió del santuario llorando porque el dedo del santo que besó era de cera. || It sold the real finger and left a copy, and the shrine's keepers do not know. The pilgrim is the only man to have noticed. If he is silenced, the fraud lasts for years; if he is heard, the keepers will be ruined. || <f:Vendió|Vendieron> el dedo verdadero y dejó una copia, y los guardianes del santuario no lo saben. El peregrino es el único que se ha dado cuenta. Si lo acallan, el fraude durará años; si lo escuchan, los guardianes se arruinarán.
@@ -65,7 +60,6 @@ An old monk passing through said a prayer over a chest in the inn cellar and the
 )
 
 FACTIONS["knights"] = block(
-    17,
     """
 Three dented shields were hung over the door of the inn by <f>, and the innkeeper was told to keep them there. || <f> <f:colgó|colgaron> tres escudos abollados sobre la puerta de la posada, y le dijeron al posadero que los dejara allí. || The shields are a notice that the lodge is looking for a patron: each dent is a deed. The innkeeper is ordered to let them be seen by any nobleman who passes. If a lord of rank came to look, the lodge would put on its best armour. || Los escudos son un anuncio de que la logia busca patrón: cada abolladura es una hazaña. Al posadero le ordenan que los deje ver a cualquier noble que pase. Si un señor de rango acudiera a verlos, la logia se pondría la mejor armadura.
 A knight of <f> was seen weeping in the stable over a lame horse, and the grooms stood well back. || Se vio a un caballero <f_de> llorando en el establo junto a un caballo cojo, y los mozos se mantuvieron a distancia. || The horse is the lodge's last war horse, and the cost of a new one is more than a year's income. The knight will be unhorsed in the next tourney unless a friend lends him a mount. A lender would have a knight in his debt. || El caballo es el último caballo de guerra de la logia, y el precio de uno nuevo supera los ingresos de un año. El caballero perderá su montura en el próximo torneo a menos que un amigo le preste una. Un prestamista tendría a un caballero en deuda.
@@ -77,7 +71,6 @@ An aged knight of <f> was seen teaching a boy to hold a sword, and the boy's mot
 )
 
 FACTIONS["midwives"] = block(
-    17,
     """
 A lantern hung at the door of <f> all night, and in the morning three women came out carrying a very small bundle. || Una linterna colgó toda la noche de la puerta <f_de>, y por la mañana salieron tres mujeres llevando un bulto muy pequeño. || The bundle is a stillborn child, and the midwives have taken it for burial because the temple will not do it without a fee. The mother is a pauper. The midwives pay for such burials out of their own purse, and they are now short of funds. || El bulto es un niño nacido muerto, y las parteras se lo han llevado para enterrarlo porque el templo no lo hace sin cuota. La madre es una indigente. Las parteras pagan de su bolsillo estos entierros, y ahora andan escasas de fondos.
 A rich man's carriage stopped at the door of <f> at midnight, and a midwife went out with her bag and was not seen again until noon. || El coche de un hombre rico se detuvo a medianoche en la puerta <f_de>, y una partera salió con su bolsa y no volvió hasta mediodía. || She attended a birth in a house where nobody is supposed to be pregnant, and she has been paid to keep silent. The child is hidden in the country. The circle does not like the secret, but does not break it. A servant of the house might tell the truth for a favour. || Atendió un parto en una casa donde nadie debía estar embarazada y le pagaron por callar. El niño está oculto en el campo. Al círculo no le gusta el secreto, pero no lo rompe. Un criado de la casa podría decir la verdad a cambio de un favor.
@@ -89,7 +82,6 @@ The door of <f> was found daubed with red paint, and the neighbours washed it of
 )
 
 FACTIONS["watchmen"] = block(
-    17,
     """
 Every lantern of the watch was carried back to the lodge of <f> at midnight, and the street was dark for an hour. || Todos los faroles de la ronda fueron devueltos a la sede <f_de> a medianoche, y la calle estuvo a oscuras una hora. || The watchmen are on a quiet strike, because their pay is three weeks late. The council has not noticed, and a thief has. A purse from a generous citizen would end the strike and earn the watch's lasting gratitude. || Los vigilantes hacen una huelga silenciosa, porque llevan tres semanas sin cobrar. El consejo no se ha dado cuenta, y un ladrón sí. Una bolsa de un ciudadano generoso acabaría con la huelga y ganaría el agradecimiento duradero de la ronda.
 A watchman of <f> was seen leaving a loaf and a coin at the door of a house in the poorest lane, and he knocked and ran. || Se vio a un vigilante <f_de> dejar una hogaza y una moneda en la puerta de una casa del callejón más pobre; llamó y salió corriendo. || The house belongs to the widow of a man who died on duty, and the watchmen look after their own. The council's pension is a year late. The watchman's superior knows and says nothing, because he does the same. || La casa es de la viuda de un hombre que murió de servicio, y los vigilantes cuidan de los suyos. La pensión del consejo lleva un año de retraso. El superior del vigilante lo sabe y calla, porque hace lo mismo.
@@ -101,7 +93,6 @@ The sergeant of <f> was seen having supper with the leader of the local thieves,
 )
 
 FACTIONS["letterwriters"] = block(
-    17,
     """
 A scribe of <f> was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind. || Se vio a un escribano <f_de> en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego. || The client is a man who wishes to send a letter that nobody must be able to read, and the scribe writes it in a hand that cannot be copied. The man's enemies would pay for the scribe's name. The scribe has refused a bribe and is afraid. || El cliente es un hombre que desea enviar una carta que nadie pueda leer, y el escribano la escribe con una letra que no se puede copiar. Los enemigos del hombre pagarían por el nombre del escribano. El escribano ha rechazado un soborno y tiene miedo.
 A line of poor people waited in the rain outside <f> to have letters written for the harvest feast, and the scribes worked until dawn. || Una fila de gente pobre esperó bajo la lluvia a la puerta <f_de> para que les escribieran cartas para la fiesta de la cosecha, y los escribanos trabajaron hasta el alba. || The scribes cut their price to a quarter, which angered the guild that fixes the rate. The guild sent a warning, and the scribes tore it up. If the rest of the trade took the guild's side, the poor would have nobody to write for them. || Los escribanos redujeron su precio a la cuarta parte, lo cual enfureció al gremio que fija la tarifa. El gremio envió un aviso, y los escribanos lo rompieron. Si el resto del oficio se pusiera del lado del gremio, los pobres se quedarían sin nadie que les escribiera.

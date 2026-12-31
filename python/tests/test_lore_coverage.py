@@ -27,11 +27,11 @@ from fantasy_lore import (
     society_lore,
 )
 from fantasy_lore import places as places_module
-from fantasy_lore.content import settlement_key
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
 from fantasy_lore.map_lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
+from fantasy_lore.pickers import settlement_key
 
 T = SettlementType
 
@@ -48,8 +48,6 @@ EXCLUDED = {
     "prices": "told by their own section of the report (prices and market days), not by the lore",
     "trade": "told by its own section of the report (trade), not by the lore",
     "food": "told by its own section of the report (eating and drinking), not by the lore",
-    "content": "the version of the lore that made the settlement: a row of the full report, "
-    "not a fact of the world",
 }
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language
@@ -123,7 +121,7 @@ LIST_CONTEXT = {
 
 
 def _more_phrases(table, label: str, lang: Language) -> tuple[str, ...]:
-    """The phrases that content version 11 adds to a label of one of the tables of the prose."""
+    """The phrases that ``prose_more`` adds to a label of one of the tables of the prose."""
     found = prose_more._TABLES.get(id(table))
     if found is None:  # a table that only has its old phrases (city, capital, villa)
         return ()
@@ -237,7 +235,7 @@ def _districts_missing(districts, places, text: str, lang: Language) -> list[str
                 missing.append(f"{d.name}: type")
             continue
         # the paragraph is one of the sentences written for its type and wealth
-        pairs = district_lore.variants_of((flavour, wealth))
+        pairs = district_lore.BODIES[(flavour, wealth)]
         if not any(district_lore.matches(p[0 if en else 1], paragraph) for p in pairs):
             missing.append(f"{d.name}: type and wealth")
         if d.inhabitants is not None:

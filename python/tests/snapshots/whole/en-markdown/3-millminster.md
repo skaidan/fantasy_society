@@ -16,7 +16,6 @@ tags: [settlement, capital]
 
 - **Type:** CAPITAL
 - **Seed:** 1234567890003
-- **Content:** 1
 - **Location:** River Crossing
 - **Size:** Huge
 - **Age:** Established
@@ -137,113 +136,363 @@ tags: [settlement, capital]
 ## NOTABLE PLACES
 
 - The Fine Chisel (Potter)
-  - A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
-  - The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+  - A water barrel stands by the door and a rag soaked in oil hangs from a nail, and the smell of both is the shop's signature.
+  - A very old tool, handed on and mended so often that nothing of the original remains, is said to be the same tool all the same.
 - The Seven Mugs (Tavern)
-  - The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate.
-  - A quarrel over a stew once ended with both sides sharing the pot, and the recipe has not changed since.
-- The Silver Coin (Banking Houses)
-  - A scale stands at the counter, and visitors are weighed in coin only after they have been weighed up in the eye.
-  - A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
-- The Stern Lantern (Guard Companies)
-  - Each hired hand carries a small wooden token with a number, and the recruiter knows every token by weight.
-  - A duel between two members was settled here by letting each guard the other's door for a night, and the habit of swapping posts remains.
-- The Grey Moth (Thieves Den)
-  - A single candle burns in the window of a room otherwise kept dark, and visitors are expected to ask no questions about it.
-  - A map pinned to the back wall is said to show the places where every secret of the house is hidden, though half of it is deliberately wrong.
-- Cathedral of the Forgotten Seed (Grand Cathedral)
-  - An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows.
-  - The first stone was laid by a builder who had lost everything, and the faithful say each new wall she raised held up the one before it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.
+  - The only window is round and glassless, closed at night by a shutter cut in the shape of a moon.
+  - Decades ago two customers wagered a barrel on which of them would die first, and the bet is still unsettled because neither will give in.
+- The Patient Chest (Banking Houses)
+  - Nobody raises their voice, and the loudest sound is the scratching of pens.
+  - A coin that always lands on its edge is displayed in a glass case, and its owner is said to have been remarkably cautious.
+- The Watchful Banner (Guard Companies)
+  - A plain sign hangs over the counter: 'we guard what we are told to guard, and nothing else'.
+  - A strange story is told of a hired hand who answered a knock at the door at midnight and has never said who was there.
+- The Quiet Whisper (Thieves Den)
+  - Customers are asked to leave their hats, and the hats are returned exchanged, which the hosts regard as a courtesy.
+  - A thief who tried to rob the place found every drawer already open and every valuable already gone, and left in some confusion.
+- Cathedral of the Faithful Rain (Grand Cathedral)
+  - An old woodcut of the patron's life is pinned up, and the corners of it are blackened by the thumbs of countless readers.
+  - A lamp lit for a traveller who never returned burns still, and the oil is paid for by anonymous gifts left on the sill. Its keepers follow Faith of the God of Time, in which Swein, The Wise is honoured.
 
 ## PEOPLE
 
-- Lemar Skarmoor, constitutional king (man, 38 years): rules
-  - receives petitioners standing, so that nobody lingers; wants to travel somewhere nobody knows his name
-- Olrina Oakhalvane, commander of the city watch (woman, 53 years): keeps order
-  - can recite the weather of every day of the past year if asked; wants to meet somebody who has read every book she owns
-- Amelin Skelmar, prelate (woman, 46 years): leads worship
-  - The Cathedral of the Forgotten Seed
-  - speaks softly and expects to be heard at the back; wants to be heard by somebody who does not believe
-- Ilmar Sundrake, potter (man, 58 years): runs a place
+- Enora Kerrmoor, constitutional queen (woman, 31 years): rules
+  - sweeps the doorstep twice a day, whatever the weather; wants to meet a ghostly traveller on the road and be polite
+- Dervon Quillmar, commander of the city watch (man, 58 years): keeps order
+  - leaves every game when ahead, and every argument when behind; wants to spend one whole day without anyone bothering him
+- Korvan Lundmar, prelate (man, 69 years): leads worship
+  - The Cathedral of the Faithful Rain
+  - eats an apple core and all, and warns others against doing the same; wants to find a quiet hour in every day for prayer, however busy
+- Ubrik Juldrake, brick maker (man, 59 years): runs a place
   - The Fine Chisel
-  - keeps a tiny bell tied to a boot so that nobody is ever startled; wants to prove an old rival wrong
-- Ronan Redbrake, tavern keeper (man, 31 years): runs a place
+  - carries a pouch of dried lavender and sniffs it before every difficult meeting; wants to make a sale to somebody who came in only to shelter from the rain
+- Calrek Drerund, alehouse keeper (man, 29 years): runs a place
   - The Seven Mugs
-  - never finishes a sentence that is about the future; wants to win the trust of the hardest client around
-- Ulrica Darbrek, banker (woman, 35 years): runs a place
-  - The Silver Coin
-  - has a laugh that can be heard from very far away; wants to see the business grow beyond a single house
-- Hedra Carvane, company captain (woman, 48 years): runs a place
-  - The Stern Lantern
-  - talks with one hand always resting near the belt; wants to catch the one who always slips away
-- Odmar Hartbrek, den keeper (man, 37 years): runs a place
-  - The Grey Moth
-  - refuses the first cup that is offered and always accepts the second; wants to win back the trust of somebody he let down
+  - hums a different tune for each trade, and mixes them when tired; wants to tell a bully's neighbours what he has been doing
+- Mondrin Velmoor, money changer (man, 47 years): runs a place
+  - The Patient Chest
+  - sells everything with an anecdote that cannot be true; wants to see the whole street hung with ribbons for a wedding
+- Ulmon Danovik, paymaster of the company (man, 43 years): runs a place
+  - The Watchful Banner
+  - studies the soles of the shoes of whoever passes and knows where they have been; wants to calm a drunk without a blow and see him home
+- Korvella Lorenik, master thief (woman, 35 years): runs a place
+  - The Quiet Whisper
+  - weighs every coin on a tiny scale carried for that purpose; wants to find the place a traveller once described, exactly as described
+- Durbal Pruness, painter (man, 35 years): informal leader
+  - cuts his own hair and shows the result with defiance; wants to get back the use of a hand that was hurt long ago
+- Garvard Yarkoven, public scribe (man, 49 years): informal leader
+  - sets off at dawn "to beat the heat" and arrives after noon, cross; wants to camp for a night beside the ruins everyone avoids
+- Dunric Zanvard, sellsword captain (man, 55 years): informal leader
+  - takes off the gauntlets only to eat and to give a hand; wants to taste the wine of the year in which the best harvest was gathered
+- Salvine Denholt, old beggar (woman, 71 years): informal leader
+  - says "I told you so" in a sweet voice, which is worse; wants to mend a net so well that the fish give up
+- Gaudrena Tellmar, wealthy merchant (woman, 59 years): informal leader
+  - has been known to close a shop for a day to attend a customer's wedding; wants to find a perfume that smells exactly like a vanished summer
+- Kalmero Dremond, moneychanger (man, 61 years): informal leader
+  - will drink any wine as long as it is called "a little thing from the valley"; wants to jump the stream that nobody has ever jumped
+- Ferran Colgarn, carter (man, 45 years): informal leader
+  - has a great ear for a tune that is off and a dull one for a lie; wants to sing in tune once, in front of people
+- Kolben Dalmoor, herbalist (man, 67 years): informal leader
+  - goes about with a dog at his heel that nobody has ever heard bark; wants to find a bonesetter's secret that has been kept for generations
+- Isdor Fanmond, scholar without a chair (man, 62 years): informal leader
+  - wears a different hat for each mood and has been seen with four in an afternoon; wants to learn what became of somebody he once travelled with
+- Gundar Velmoor, head of an old family (man, 65 years): informal leader
+  - sings the chorus a beat late, deliberately, to be noticed; wants to fill the attic with something other than mice
+- Arlisa Fosmere, trapper (woman, 53 years): informal leader
+  - never looks back at a place being left, "for it spoils the leaving"; wants to see a hard frost pass without losing a single seedling
 
 ## FAMILIES
 
-- Skarmoor (noble)
-  - Lemar Skarmoor, 38: head of the family
-  - Keldan Skarmoor, 37: husband
-- Oakhalvane (common)
-  - Olrina Oakhalvane, 53: head of the family
-  - Lavenne Oakhalvane, 54: wife
-  - Otmar Oakhalvane, 36: son
-  - Tristel Oakhalvane, 33: son
-  - Elvane Oakhalvane, 16: daughter
-- Skelmar (common)
-  - Amelin Skelmar, 46: head of the family
-  - Nilda Skelmar, 43: wife
-  - Talvine Skelmar, 64: mother
-  - Naldo Skelmar, 18: son
-- Sundrake (craft)
-  - Ilmar Sundrake, 58: head of the family
-  - Esmera Sundrake, 26: daughter
-- Redbrake (craft)
-  - Ronan Redbrake, 31: head of the family
-  - Ferran Redbrake, 1: son
-- Darbrek (merchant)
-  - Ulrica Darbrek, 35: head of the family
-  - lives alone, and the work takes all her time
-- Carvane (poor)
-  - Hedra Carvane, 48: head of the family
-  - Merrin Carvane, 69: mother
-- Hartbrek (poor)
-  - Odmar Hartbrek, 37: head of the family
-  - Danessa Hartbrek, 36: wife
+- Kerrmoor (noble)
+  - Enora Kerrmoor, 31: head of the family
+  - Jorlin Kerrmoor, 36: husband
+  - Atrenne Kerrmoor, 13: daughter
+  - Orlek Kerrmoor, 5: son
+- Quillmar (common)
+  - Dervon Quillmar, 58: head of the family
+  - Alenne Quillmar, 27: daughter
+- Lundmar (craft)
+  - Korvan Lundmar, 69: head of the family
+  - Marvela Lundmar, 66: wife
+  - Belaro Lundmar, 86: father
+  - Sarnia Lundmar, 34: daughter
+- Juldrake (craft)
+  - Ubrik Juldrake, 59: head of the family
+  - Morvina Juldrake, 29: daughter
+- Drerund (craft)
+  - Calrek Drerund, 29: head of the family
+  - Dessa Drerund, 34: wife
+- Velmoor (merchant)
+  - Mondrin Velmoor, 47: head of the family
+  - Gundar Velmoor, 65: father
+- Danovik (common)
+  - Ulmon Danovik, 43: head of the family
+  - Soraya Danovik, 27: daughter
+- Lorenik (poor)
+  - Korvella Lorenik, 35: head of the family
+  - Vardon Lorenik, 52: father
+- Pruness (craft)
+  - Durbal Pruness, 35: head of the family
+  - Adrel Pruness, 33: wife
+  - Lekard Pruness, 17: son
+  - Calvise Pruness, 9: daughter
+  - Radmar Pruness, 0: son
+- Yarkoven (craft)
+  - Garvard Yarkoven, 49: head of the family
+  - Yurena Yarkoven, 49: wife
+  - Dracen Yarkoven, 19: son
+  - Stavira Yarkoven, 14: daughter
+  - Zelvana Yarkoven, 12: daughter
+- Zanvard (common)
+  - Dunric Zanvard, 55: head of the family
+  - Qualden Zanvard, 76: father
+- Denholt (poor)
+  - Salvine Denholt, 71: head of the family
+  - Lyndra Denholt, 30: daughter
+- Tellmar (merchant)
+  - Gaudrena Tellmar, 59: head of the family
+  - Kesmar Tellmar, 61: husband
+- Dremond (merchant)
+  - Kalmero Dremond, 61: head of the family
+  - Cenara Dremond, 59: wife
+  - Hasdrik Dremond, 33: son
+- Colgarn (common)
+  - Ferran Colgarn, 45: head of the family
+  - Kobrisa Colgarn, 75: mother
+- Dalmoor (common)
+  - Kolben Dalmoor, 67: head of the family
+  - Rikena Dalmoor, 86: mother
+- Fanmond (common)
+  - Isdor Fanmond, 62: head of the family
+  - Tristel Fanmond, 88: father
+- Fosmere (common)
+  - Arlisa Fosmere, 53: head of the family
+  - Garsenne Fosmere, 29: daughter
+  - Rurik Fosmere, 4: grandson
 
 ## FACTIONS
 
-- The Faithful Bell (religious order; influence 4 of 5): led by Amelin Skelmar
-  - Aim: collect the tithes that are three years overdue
-- The Red Plane (guild of craftsfolk; influence 4 of 5): led by Ronan Redbrake
-  - Members: Ilmar Sundrake
-  - Aim: pass a rule that only members may take on apprentices
-- The Green Hound (circle of the guard; influence 3 of 5): led by Hedra Carvane
-  - Aim: catch whoever has been breaking the locks of the stores
-- The White Coin (company of merchants; influence 3 of 5): led by Ulrica Darbrek
-  - Members: Ilmar Sundrake
-  - Aim: buy the warehouses that stand empty
-- The Silver Swan (party of the court; influence 5 of 5): led by Lemar Skarmoor
-  - Members: Odmar Hartbrek
-  - Aim: be granted the lands of a family that has fallen from favour
+- The Quiet Bell (religious order; influence 4 of 5): led by Korvan Lundmar
+  - Aim: win over the young people who skip the services
+- The Open Bowls (brotherhood of beggars; influence 3 of 5): led by Salvine Denholt
+  - Aim: open a small stall where the lame can sell cheap trinkets
+- The Beacon Riders (company of road wardens; influence 4 of 5): led by Ferran Colgarn
+  - Members: Dunric Zanvard
+  - Aim: learn who tells the robbers when a rich cart is coming
+- The Thin Quill Company (fellowship of public scribes; influence 3 of 5): led by Garvard Yarkoven
+  - Aim: write the petitions of the small farmers who seek a fair rent
+- The Doorstep Midwives (circle of midwives and wise women; influence 3 of 5): led by Gundar Velmoor
+  - Aim: keep the secrets of every family whose children the circle has delivered
+- The Copper Moon (circle of alchemists; influence 2 of 5): led by Isdor Fanmond
+  - Aim: move the workshop far from neighbours who complain about the smoke
+- The Green Scale (company of merchants; influence 2 of 5): led by Mondrin Velmoor
+  - Members: Kalmero Dremond
+  - Aim: take on the patronage of the almshouse and the poor who fill it
+- The Cellar and Attic Company (league of ratcatchers; influence 2 of 5): led by Kolben Dalmoor
+  - Aim: set a standard for the traps so that no cat is hurt
+- The Black Curtain (party of the court; influence 5 of 5): led by Enora Kerrmoor
+  - Members: Ubrik Juldrake, Kalmero Dremond, Durbal Pruness
+  - Aim: see a marriage made that ties two great families together
+- The Hole Makers of the Quiet Hour (brotherhood of gravediggers; influence 1 of 5): led by Ulmon Danovik
+  - Members: Dunric Zanvard
+  - Aim: learn who is buried in the unmarked grave beyond the hedge
 
 ## KNOWN BONDS
 
-- Alliance: The Faithful Bell - The Silver Swan
-- Debt: The Red Plane \> The White Coin
-- Loyalty: Ilmar Sundrake \> The Faithful Bell
-- Old grudge: Odmar Hartbrek - Olrina Oakhalvane
-- Loyalty: Lemar Skarmoor \> Ulrica Darbrek
-- Debt: The Red Plane \> The Silver Swan
-- Debt: Hedra Carvane \> Odmar Hartbrek
+- Debt: The Black Curtain \> The Quiet Bell
+- Rivalry: The Doorstep Midwives - The Hole Makers of the Quiet Hour
+- Debt: Kolben Dalmoor \> Mondrin Velmoor
+- Old grudge: Durbal Pruness - Korvan Lundmar
+- Loyalty: Isdor Fanmond \> Garvard Yarkoven
+- Debt: Calrek Drerund \> The Black Curtain
+- Alliance: The Thin Quill Company - Korvella Lorenik
+- Loyalty: Ferran Colgarn \> Ubrik Juldrake
+- Debt: Dunric Zanvard \> Dervon Quillmar
+- Debt: The Beacon Riders \> The Green Scale
+- Loyalty: Durbal Pruness \> Dunric Zanvard
 
 ## TIES WITH OTHER TOWNS
 
-- Odmar Hartbrek learned as an adult that Herrin Colvane of Lal'raz is a half-sister, and they have been in touch ever since.
-- Hedra Carvane has a cousin in Zassen: Tirsa Brenmoor. The two have not met in years, but they send word at every festival.
-- Ulrica Darbrek learned the trade from Ronan Fenvik, who now lives in Hamon's Tor, and has not forgotten a word of it.
-- Odmar Hartbrek was raised under the same roof as Marsia Keldrake of Hamon's Tor, and the two call each other brother or sister, though no blood joins them.
+- Mirkal Corbel of Lal'raz was the first to write to Durbal Pruness when the secret came out, and waited a season for the answer.
+- Isdor Fanmond has a cousin in Zassen: Fiora Gunmark. The two have not met in years, but they send word at every festival.
+- Garvard Yarkoven writes to Brandel Prugren in Hamon's Tor at the turn of every season, and the answers are never late.
+  - For the game master: What the letters say about the weather is a code for something else: a harvest, a rumour, a tax to come.
+- The hymns of Millminster and Hamon's Tor share a tune, and Korvan Lundmar and Ontara Prugren each blame the other for borrowing it.
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (4)
+
+- The Day of True Measures (spring)
+  - All the scales, weights and measures of Millminster are carried to the main square and checked against the standard by an official. Those found false are broken in public, and the honest ones receive a ribbon to hang on the stall.
+  - The running of it is in the hands of The Green Scale.
+- The Day of Open Doors (spring)
+  - For one day no door in Millminster is locked, and any neighbour may walk in, sit down and be given a cup of whatever the house has. Quarrels are meant to be mended across the threshold, and a gift of salt is left on every sill.
+- The Day of the Apprentices (summer)
+  - For one day the apprentices of Millminster give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+  - This year a master has refused to lend his tools, and the apprentices are in a sulk.
+- The Day of Petitions (autumn)
+  - The ruler of Millminster sits in the great hall from morning to night, and any subject who writes down a request may bring it to be read aloud. The odd, the small and the heartfelt are answered the same day, and the rest are promised a reply before the year ends.
+  - Enora Kerrmoor (constitutional queen) is expected to attend as ruler of Millminster.
+  - This year so many petitions have been left over from last year that the court may not get through them.
+
+### Customs (3)
+
+- At court, the depth of a bow tells a person's rank, and the people of Millminster bow to each other in the street to the same measure. A stranger who bows too low is thought to be selling something.
+- The doorkeeper of The Patient Chest rings every coin that is brought to it on a bell-stone, and the sound is said to tell its history. A coin that rings flat is returned with a polite regret.
+- Members of The Copper Moon never leave a furnace unattended and never answer a knock while one burns, so that a visitor is left waiting on the step. Neighbours have learned to take the hint and come back.
+
+## LOCAL LEGENDS
+
+- The Fine Chisel
+  - On a wager, the first lord of Millminster promised to spend a whole night in the Fine Chisel with a single candle. By morning the candle was still burning and the door was barred from inside, but whoever had stayed left no trace. A dark stain on the floorboards of the Fine Chisel comes back every time it is scraped away, and it is always the same shape. A fair was founded to mark the day, and it is now the best attended in the district, though its merchants no longer remember what it marks.
+  - Told today: Everyone hurries past the Fine Chisel after dark, and everyone says it is only because they are cold.
+- The Seven Mugs
+  - Before leaving for good, a stranger in a grey cloak buried something heavy close to the Seven Mugs and told nobody where. All that is known is that it took two people to carry, and that it was not gold. There is a table at the Seven Mugs that is never booked and rarely sat at. When a stranger takes it, the whole room falls quiet and the cook sends out the best bread. Out of it came a law of Millminster: from then on a visitor must be given bread before being asked a name.
+  - Told today: On the anniversary a pinch of salt is left on the threshold of the Seven Mugs, and if it is gone by morning the year will be a good one.
+- The Patient Chest
+  - A child of Millminster slipped away from the Patient Chest one evening and was found three days later, unharmed and silent. It had last been seen with a hermit who came down from the hills once a year. After every storm silver scales are found on the sill of the Patient Chest, and they belong to no fish that the fishermen know. It was settled with silver and a handshake, and the silver was spent so fast that few remember who paid it.
+  - Told today: The bench by the Patient Chest is kept for the one who is not there, and anyone who sits on it is politely asked to move.
+- The Watchful Banner
+  - A baby was left on the step of the Watchful Banner in a basket lined with fine cloth. An ancestor of Enora Kerrmoor who ruled in those days took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. A horn hangs on a hook by the door of the Watchful Banner. It has been blown only twice, and both times something other than what it announced came. Nothing has been built on the land beside the Watchful Banner since, and the weeds there grow in a ring.
+  - Told today: Children ask each other 'What stands still and always knows who has passed?', and the only right answer is the name of the Watchful Banner.
+- The Quiet Whisper
+  - It was at the Quiet Whisper that a surveyor with a chain and a bad temper sold a secret of Millminster to its enemies for a purse of silver. Within the month the damage was done, and the secret could not be taken back. The little footbridge near the Quiet Whisper has one plank that sounds different from the rest, and nobody has ever dared to replace it. The lane where it happened was renamed three times, and each new name came closer to the thing everyone refused to say.
+  - Told today: Mothers sing a lullaby that mentions the Quiet Whisper and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+- Cathedral of the Faithful Rain
+  - In a war with the neighbours, a brotherhood that nobody names aloud held the Cathedral of the Faithful Rain against raiders for three days and three nights. A single coin minted in no known town is nailed to the beam above the entrance of the Cathedral of the Faithful Rain. Thieves have tried; the coin has stayed. In the end the blame was laid on a goat, which was in no position to deny it.
+  - Told today: 'As quiet as the Cathedral of the Faithful Rain at midnight' is what people say of anyone who is up to something.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 tower = 10 bridges = 100 bricks
+
+### Food and drink
+
+- A loaf of bread: 3 bricks (dear: the place is rich)
+- A basket of fresh fish: 6 bricks
+- A plain meal: 8 bricks (dear: the place is rich)
+- A good meal: 7 bridges (dear: the place is rich)
+- A mug of ale: 6 bricks (dear: the place is rich)
+- A bottle of wine: 3 bridges (dear: the place is rich)
+- A bottle of fine wine: 7 towers and 5 bridges (dear: the place is rich)
+- A waterskin of clean water: 2 bricks
+
+### Lodging
+
+- A bed in the common room: 2 bridges and 5 bricks (dear: the place is rich)
+- A private room: 1 tower and 3 bridges (dear: the place is rich)
+- A night's stabling for a horse: 14 bricks (dear: the place is rich)
+- A hot bath: 7 bricks (dear: the place is rich)
+
+### Travel
+
+- A riding horse: 110 towers (dear: the place is rich)
+- A mule: 12 towers (dear: the place is rich)
+- A cart: 23 towers (dear: the place is rich)
+- A day's passage by boat: 3 bridges (dear: the place is rich)
+
+### Arms and gear
+
+- A dagger: 2 towers and 6 bridges (dear: the place is rich)
+- A sword: 14 towers
+- A bow: 19 towers
+- A shield: 9 towers and 5 bridges
+- A shirt of mail: 66 towers (dear: the place is rich)
+- Fifty feet of rope: 1 tower and 1 bridge
+- A lantern: 4 towers (dear: the place is rich)
+- A bundle of firewood: 4 bricks
+
+### Services
+
+- A visit from a healer: 1 tower and 4 bridges (dear: the place is rich)
+- A letter written by a scribe: 3 bridges (dear: the place is rich)
+- A guide for a day: 1 tower and 4 bridges (dear: the place is rich)
+- A messenger to the next town: 1 tower and 3 bridges (dear: the place is rich)
+- A lawyer for one case: 8 towers (dear: the place is rich)
+- A hired hand for a day: 4 bridges and 5 bricks (dear: the great houses take every pair of hands)
+- A hired sword for a day: 4 towers and 2 bridges (dear: the place is rich)
+
+### Made here
+
+- A tailored coat: 10 towers and 5 bridges (dear: the place is rich)
+- A load of timber: 1 tower and 5 bridges (dear: the place is rich)
+
+- **Market days:** Every day, from first light until dusk; the big market is on the first day of the week
+- **Where:** In the main square
+- **Sold most:** Fine cloth and luxuries; fish and salt
+- **Great fair:** A great fair is held every year with The Day of True Measures (spring)
+
+## TRADE
+
+### Makes and sells
+
+- Garments: the guild fixes the width, the weight and the price; the best lots are saved for Castrum Decimum.
+- Wood: it is stacked to season for a year before anyone buys; the surplus goes to Hamon's Tor.
+- Jewelry: a small box of it is worth a season's wages; traders pay for it in advance and take it to Lal'raz.
+- Leather: the rinsing is done in the river, downstream of the drinking water; the dealers count on Zassen to take it.
+- Honey: the temple takes a measure of it before anyone sells; buyers from Ad Ostia come for it.
+
+### Buys
+
+- Wine: what the place uses is mostly from Zassen.
+- Arms: a snowed or flooded trail from Hamon's Tor means doing without.
+- Grain: people pay whatever is asked for it, grumbling about Lal'raz.
+- Hemp: dealers from Castrum Decimum bring it and leave with full purses.
+- Stone: the storekeepers order it from Ad Ostia.
+
+### Trade note
+
+- The trade is in the hands of the Green Scale: nothing large is bought without their knowing.
+- Nothing is bought or sold on the holy day, and the rule is kept.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Marinated goat cheese
+  - Nothing but seaweed, dill and patience; the boat crews take it with them when they put out.
+- Marinated cow's milk cheese
+  - Made with mushroom and a little rosemary; eaten from one shared dish on the ground.
+- Spiced blackberry pudding
+  - Served with honey and apple on the side; every family swears its own way is the right one.
+- Kentian marinated mussel spread
+  - With carrot and nettle; nobody here grows tired of it, or admits to it.
+- Thick lamb stew
+  - Flavoured with hill herbs, finished with juniper; sold from trestles while the Day of Petitions lasts.
+- Kentian toasted partridge pie
+  - Mutton fat and plenty of onion go into it; merchants close their largest deals over it.
+
+### What people drink
+
+- Mead
+  - Honey left to work through the winter; drunk late, when the day's work is over.
+- Barley water
+  - Cool, plain and kind to a sore head; what people order without looking at the board.
+- Black tea
+  - Strong, sweetened by those who can; kept by for visitors.
+- Spiced root beer
+  - Fizzy, peppery and barely alcoholic; the usual drink with any meal.
+  - A mug costs 6 bricks.
+
+### Taverns and inns
+
+- The Seven Mugs (tavern)
+  - House speciality: Sardine croquettes cooked in the embers. The secret, they say, is the mutton fat and the watercress.
+  - Servants of great houses, repeating what they overheard.
+  - A meal here: 8 bricks.
+- The Porch of the Merry Acorn (inn)
+  - House speciality: Birch sap wine. Tapped in early spring, clear and faintly sweet.
+  - Scribes and clerks who speak in low voices.
+  - A meal here: 8 bricks.
+- The Pine at the House (inn)
+  - House speciality: Kentian spiced mushroom ragout. Nothing but coarse salt, split pea and patience.
+  - A quiet, mixed lot who mind their own business.
+  - A meal here: 8 bricks.
+
+### At table
+
+- The Kentian will not eat the first catch of spring, which is returned to the water.
 
 ## NARRATIVE (LORE)
 
@@ -264,9 +513,9 @@ Royal Palace, Parliament, Treasury, Courts of Law, Archives, Ministry Buildings
 MAJOR LANDMARKS:\
 Central Temple, Harbor Complex, Grand Palace, Museum, Great Library, Monument District, Gates, Theater
 
-Millminster is the capital of the Kingdom of Launland. It lies in Millminster County, and the country around it is temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Faith of the God of Time, which honours Swein, The Wise. Launland is a rival of Rhaesh Titi and suzerain over Jimarhaesh and Oxshire. The nearest places are Hamon's Tor (336 km to the east, by a trail), Zassen (1,050 km to the east) and Lal'raz (1,122 km to the east). Its coat of arms is blazoned purpure, a billet argent. The name Millminster means "mill city".
+Millminster serves as the capital of the Kingdom of Launland. It is found in Millminster County, and the lands about it are temperate deciduous forest. Its people are of the Kentian culture, and the faith here is Faith of the God of Time, which reveres Swein, The Wise. Launland is vying with Rhaesh Titi and suzerain over Jimarhaesh and Oxshire. The closest places are Hamon's Tor (336 km to the east, by a trail), Zassen (1,050 km to the east) and Lal'raz (1,122 km to the east). Its coat of arms is blazoned purpure, a billet argent. The name Millminster translates as "mill city".
 
-A wall rings Millminster. No map of its streets and buildings exists, so they are left to the storyteller.
+A wall girdles Millminster. There is no map of its streets and buildings, so the storyteller shapes them.
 
 COMMUNITY:
 
@@ -284,87 +533,168 @@ Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guar
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
 
 NOTABLE PLACES:\
-The Fine Chisel, a pottery, deserves a mention. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+The Fine Chisel is a name worth knowing: a pottery. A water barrel stands by the door and a rag soaked in oil hangs from a nail, and the smell of both is the shop's signature. A very old tool, handed on and mended so often that nothing of the original remains, is said to be the same tool all the same.
 
-The Seven Mugs is a tavern. The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate. A quarrel over a stew once ended with both sides sharing the pot, and the recipe has not changed since.
+A tavern is called The Seven Mugs. The only window is round and glassless, closed at night by a shutter cut in the shape of a moon. Decades ago two customers wagered a barrel on which of them would die first, and the bet is still unsettled because neither will give in.
 
-Visitors will hear of The Silver Coin, a banking house. A scale stands at the counter, and visitors are weighed in coin only after they have been weighed up in the eye. A debtor once repaid a loan with a rare book rather than coin, and the book has remained in the vault, unread, ever since.
+Another place worth knowing is The Patient Chest, a banking house. Nobody raises their voice, and the loudest sound is the scratching of pens. A coin that always lands on its edge is displayed in a glass case, and its owner is said to have been remarkably cautious.
 
-A guard company goes by the name of The Stern Lantern. Each hired hand carries a small wooden token with a number, and the recruiter knows every token by weight. A duel between two members was settled here by letting each guard the other's door for a night, and the habit of swapping posts remains.
+A guard company goes by the name of The Watchful Banner. A plain sign hangs over the counter: 'we guard what we are told to guard, and nothing else'. A strange story is told of a hired hand who answered a knock at the door at midnight and has never said who was there.
 
-Then there is The Grey Moth, a thieves' den. A single candle burns in the window of a room otherwise kept dark, and visitors are expected to ask no questions about it. A map pinned to the back wall is said to show the places where every secret of the house is hidden, though half of it is deliberately wrong.
+The Quiet Whisper is a thieves' den, and worth a visit. Customers are asked to leave their hats, and the hats are returned exchanged, which the hosts regard as a courtesy. A thief who tried to rob the place found every drawer already open and every valuable already gone, and left in some confusion.
 
-The Cathedral of the Forgotten Seed deserves a mention. An old tapestry covers one wall, so faded that the faithful tell three different versions of what it shows. The first stone was laid by a builder who had lost everything, and the faithful say each new wall she raised held up the one before it. Its keepers follow Faith of the God of Time, which honours Swein, The Wise.
+The Cathedral of the Faithful Rain is a holy place. An old woodcut of the patron's life is pinned up, and the corners of it are blackened by the thumbs of countless readers. A lamp lit for a traveller who never returned burns still, and the oil is paid for by anonymous gifts left on the sill. Its keepers follow Faith of the God of Time, in which Swein, The Wise is honoured.
 
 PEOPLE:\
-Lemar Skarmoor, 38, is the constitutional king of Millminster. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to travel somewhere nobody knows his name. He comes from the Skarmoor family, of noble stock, and shares a home with his husband.
+Enora Kerrmoor holds the rule of Millminster as a constitutional queen, and is 31 years old. Those who meet her notice that she sweeps the doorstep twice a day, whatever the weather. She means to meet a ghostly traveller on the road and be polite. She was born into the Kerrmoor family, of noble stock, and lives with her husband and two children.
 
-Olrina Oakhalvane, a woman in her early fifties, is the commander of the city watch, in charge of keeping order in Millminster. Her people, the Oakhalvane family, are common folk. At home she has her wife and three children. She can recite the weather of every day of the past year if asked. She would give a great deal to meet somebody who has read every book she owns.
+Among those who matter here is Dervon Quillmar, 58, who keeps the peace in Millminster as a commander of the city watch. He belongs to the Quillmar family, common folk, and keeps a household with a 27-year-old daughter. He wants to spend one whole day without anyone bothering him. Everyone who deals with him learns that he leaves every game when ahead, and every argument when behind.
 
-Amelin Skelmar leads the worship at the Cathedral of the Forgotten Seed as a prelate, and is 46 years old. The first thing you notice is that she speaks softly and expects to be heard at the back. She was born into the Skelmar family, common folk, and lives with her wife, her mother and an 18-year-old son. She is determined to be heard by somebody who does not believe.
+At 69, Korvan Lundmar is a prelate at the Cathedral of the Faithful Rain, and leads the worship there. His people, the Lundmar family, are craftsfolk. At home he has his wife, his father and a 34-year-old daughter. It is hard to miss that he eats an apple core and all, and warns others against doing the same. Sooner or later, he intends to find a quiet hour in every day for prayer, however busy.
 
-At 58, Ilmar Sundrake is the potter of The Fine Chisel. He comes from the Sundrake family, craftsfolk, and shares a home with a 26-year-old daughter. He is someone who keeps a tiny bell tied to a boot so that nobody is ever startled. He wants to prove an old rival wrong.
+Ubrik Juldrake has seen 59 winters, and is a brick maker and runs The Fine Chisel. He would like nothing better than to make a sale to somebody who came in only to shelter from the rain. Nobody doubts that he carries a pouch of dried lavender and sniffs it before every difficult meeting. He comes from the Juldrake family, craftsfolk, and shares a home with a 29-year-old daughter.
 
-Ronan Redbrake runs The Seven Mugs as a tavern keeper. He is a man in his early thirties. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Redbrake family, are craftsfolk. At home he has a 1-year-old son. What he wants most is to win the trust of the hardest client around.
+Calrek Drerund, aged 29, is the alehouse keeper of The Seven Mugs. He longs to tell a bully's neighbours what he has been doing. He comes of the Drerund family, craftsfolk, and shares his table with his wife. People say that he hums a different tune for each trade, and mixes them when tired.
 
-Ulrica Darbrek, 35, is in charge of The Silver Coin as a banker. She has a laugh that can be heard from very far away. She hopes to see the business grow beyond a single house. She was born into the Darbrek family, merchants. She lives alone, and the work takes all her time.
+Mondrin Velmoor, a man in his late forties, runs The Patient Chest as a money changer. There is one thing to know: he sells everything with an anecdote that cannot be true. He has made up his mind to see the whole street hung with ribbons for a wedding. He is the head of the Velmoor family, merchants, and has his father at home.
 
-Hedra Carvane, a woman in her late forties, is the company captain of The Stern Lantern. The first thing you notice is that she talks with one hand always resting near the belt. She comes from the Carvane family, people of little means, and shares a home with her mother. She would give a great deal to catch the one who always slips away.
+Here lives Ulmon Danovik, 43, who manages The Watchful Banner as a paymaster of the company. The Danovik family, common folk, is his own, and he has a 27-year-old daughter under his roof. He is, above all, someone who studies the soles of the shoes of whoever passes and knows where they have been. He is determined to calm a drunk without a blow and see him home.
 
-Odmar Hartbrek runs The Grey Moth as a den keeper, and is 37 years old. He is someone who refuses the first cup that is offered and always accepts the second. He is determined to win back the trust of somebody he let down. His people, the Hartbrek family, are people of little means. At home he has his wife.
+Korvella Lorenik is a woman in her mid-thirties, and has charge of The Quiet Whisper as a master thief. It is said of her that she weighs every coin on a tiny scale carried for that purpose. She keeps her home with her father. The Lorenik family are people of little means. She hopes to find the place a traveller once described, exactly as described.
+
+Durbal Pruness, 35, holds no office in Millminster, though as a painter he is often asked for advice. He would give a great deal to get back the use of a hand that was hurt long ago. He is the sort who cuts his own hair and shows the result with defiance. He leads the Pruness family, craftsfolk, and lives with his wife and three children.
+
+Garvard Yarkoven has no official say in Millminster, but as a public scribe his word carries. He has lived 49 years. One learns quickly that he sets off at dawn "to beat the heat" and arrives after noon, cross. He lives in hope of being able to camp for a night beside the ruins everyone avoids. He is one of the Yarkoven family, craftsfolk. He lives with his wife and three children.
+
+It is worth asking after Dunric Zanvard, a man in his mid-fifties, who has no office in Millminster, yet as a sellsword captain is the one people turn to. He lives with his father, as part of the Zanvard family, common folk. He is looking for a way to taste the wine of the year in which the best harvest was gathered. He takes off the gauntlets only to eat and to give a hand.
+
+Salvine Denholt wears no title in Millminster, yet as an old beggar speaks for many. She is an elderly woman. She shares a roof with a 30-year-old daughter: the Denholt family, people of little means. The first thing you notice is that she says "I told you so" in a sweet voice, which is worse. More than anything, she wants to mend a net so well that the fish give up.
+
+Gaudrena Tellmar (59) holds no title in Millminster, but as a wealthy merchant is the one people listen to. What she wants most is to find a perfume that smells exactly like a vanished summer. She is someone who has been known to close a shop for a day to attend a customer's wedding. She was born into the Tellmar family, merchants, and lives with her husband.
+
+Kalmero Dremond holds no rank in Millminster, but as a moneychanger is heeded all the same, and is 61 years old. He dreams of the day he can jump the stream that nobody has ever jumped. He belongs to the Dremond family, merchants, and keeps a household with his wife and a 33-year-old son. Those who meet him notice that he will drink any wine as long as it is called "a little thing from the valley".
+
+Among those who matter here is Ferran Colgarn, 45, who holds no office in Millminster, though as a carter he is often asked for advice. Everyone who deals with him learns that he has a great ear for a tune that is off and a dull one for a lie. He means to sing in tune once, in front of people. His people, the Colgarn family, are common folk. At home he has his mother.
+
+At 67, Kolben Dalmoor has no official say in Millminster, but as a herbalist his word carries. He comes from the Dalmoor family, common folk, and shares a home with his mother. It is hard to miss that he goes about with a dog at his heel that nobody has ever heard bark. He wants to find a bonesetter's secret that has been kept for generations.
+
+Isdor Fanmond has seen 62 winters, and has no office in Millminster, yet as a scholar without a chair is the one people turn to. Nobody doubts that he wears a different hat for each mood and has been seen with four in an afternoon. He comes of the Fanmond family, common folk, and shares his table with his father. Sooner or later, he intends to learn what became of somebody he once travelled with.
+
+Gundar Velmoor, aged 65, wears no title in Millminster, yet as a head of an old family speaks for many. He would like nothing better than to fill the attic with something other than mice. People say that he sings the chorus a beat late, deliberately, to be noticed. He is the father of Mondrin Velmoor, who heads the Velmoor family.
+
+Arlisa Fosmere, a woman in her early fifties, holds no title in Millminster, but as a trapper is the one people listen to. There is one thing to know: she never looks back at a place being left, "for it spoils the leaving". She longs to see a hard frost pass without losing a single seedling. The Fosmere family, common folk, is her own, and she has a 29-year-old daughter and a grandson under her roof.
 
 FACTIONS:\
-The Faithful Bell is a religious order of Faith of the God of Time, led by Amelin Skelmar, a prelate. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue. The Faithful Bell and The Silver Swan sit at the same table whenever something is to be shared out. Ilmar Sundrake has turned down every offer from the rivals of The Faithful Bell.
+The head of The Quiet Bell, a religious order of Faith of the God of Time, is Korvan Lundmar, a prelate. It is one of the strongest voices in the settlement. In the open, it is trying to win over the young people who skip the services. The Quiet Bell paid the fine that would have broken The Black Curtain up, and holds its charter as surety.
 
-Ronan Redbrake, a tavern keeper, leads The Red Plane, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Ilmar Sundrake among its members. It is one of the strongest voices in the settlement. The Red Plane signed a paper for The White Coin that it now wishes it had read. The Silver Swan covered the funeral costs of those The Red Plane lost in a bad year and has not yet asked for repayment.
+The Open Bowls is a brotherhood of beggars, led by Salvine Denholt, an old beggar. It is one of the voices that count. It intends to open a small stall where the lame can sell cheap trinkets.
 
-The Green Hound, a circle of the guard, is headed by Hedra Carvane, a company captain. It wants to catch whoever has been breaking the locks of the stores. Anyone who wants to be heard here takes its opinion into account.
+The Beacon Riders is a company of road wardens. Its head is Ferran Colgarn, a carter. It hopes to learn who tells the robbers when a rich cart is coming. Its word reaches well beyond its own door. Its members include Dunric Zanvard. The Beacon Riders holds its meeting place on terms that The Green Scale set.
 
-The White Coin is a company of merchants, led by Ulrica Darbrek, a banker. It is neither the loudest voice nor the quietest. Its declared aim is to buy the warehouses that stand empty. It counts Ilmar Sundrake among its members.
+Garvard Yarkoven, a public scribe, leads The Thin Quill Company, a fellowship of public scribes. It has set itself to write the petitions of the small farmers who seek a fair rent. It carries some weight in the settlement. Korvella Lorenik was married in the hall of The Thin Quill Company and defends the place whenever it is slighted.
 
-Lemar Skarmoor, a constitutional king, leads The Silver Swan, a party of the court. For now it is working to be granted the lands of a family that has fallen from favour. Odmar Hartbrek is one of its people. At present no voice in the settlement is louder than its own.
+Gundar Velmoor, a head of an old family, is the head of The Doorstep Midwives, a circle of midwives and wise women. It has its share of a say here. It makes no secret of wanting to keep the secrets of every family whose children the circle has delivered. The Doorstep Midwives and The Hole Makers of the Quiet Hour disagree over which of the two groups an old charter was written for.
 
-Some ties between neighbours are common knowledge. Odmar Hartbrek and Olrina Oakhalvane fell out over a borrowed book that never came back. Lemar Skarmoor carries out Ulrica Darbrek's orders before they are fully given. Hedra Carvane owes Odmar Hartbrek a large sum from a venture that went wrong, and both pretend it is small.
+Isdor Fanmond, a scholar without a chair, speaks for The Copper Moon, a circle of alchemists. It makes itself heard in a small way. Its stated purpose is to move the workshop far from neighbours who complain about the smoke.
+
+The Green Scale is a company of merchants. At its head is Mondrin Velmoor, a money changer. These days it is busy trying to take on the patronage of the almshouse and the poor who fill it. Few fear it, and a few rely on it. Kalmero Dremond is one of its people.
+
+The Cellar and Attic Company, a league of ratcatchers, takes its lead from Kolben Dalmoor, a herbalist. What it wants is to set a standard for the traps so that no cat is hurt. It is no great power, but it is not nothing.
+
+The Black Curtain, a party of the court, is headed by Enora Kerrmoor, a constitutional queen. It can count on Ubrik Juldrake, Kalmero Dremond and Durbal Pruness. For now it is working to see a marriage made that ties two great families together. It has the last word on most things that matter. Calrek Drerund owes The Black Curtain the price of a horse that carried him out of danger.
+
+The Hole Makers of the Quiet Hour answers to Ulmon Danovik, a paymaster of the company. It is a brotherhood of gravediggers. Its voice is faint, and few turn to hear it. It numbers Dunric Zanvard among its people. Its declared aim is to learn who is buried in the unmarked grave beyond the hedge.
+
+Some ties between neighbours are common knowledge. Kolben Dalmoor borrowed the cost of a wedding feast from Mondrin Velmoor and pays it back a coin at a time. Korvan Lundmar never returned the visit that Durbal Pruness made when Korvan Lundmar's house burned. Garvard Yarkoven trusts Isdor Fanmond with the key to the strongbox, and Isdor Fanmond has never given cause for regret. Ferran Colgarn has worked beside Ubrik Juldrake for twenty years and never taken a day off without asking leave. Dunric Zanvard owes Dervon Quillmar for the labour of rebuilding a garden wall that the cart of Dunric Zanvard knocked down. Durbal Pruness took a beating meant for Dunric Zanvard and asked for nothing in return.
+
+FESTIVALS AND CUSTOMS:\
+The Day of True Measures (spring): All the scales, weights and measures of Millminster are carried to the main square and checked against the standard by an official. Those found false are broken in public, and the honest ones receive a ribbon to hang on the stall. The running of it is in the hands of The Green Scale.
+
+The Day of Open Doors (spring): For one day no door in Millminster is locked, and any neighbour may walk in, sit down and be given a cup of whatever the house has. Quarrels are meant to be mended across the threshold, and a gift of salt is left on every sill.
+
+The Day of the Apprentices (summer): For one day the apprentices of Millminster give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+The Day of Petitions (autumn): The ruler of Millminster sits in the great hall from morning to night, and any subject who writes down a request may bring it to be read aloud. The odd, the small and the heartfelt are answered the same day, and the rest are promised a reply before the year ends. Enora Kerrmoor (constitutional queen) is expected to attend as ruler of Millminster. This year so many petitions have been left over from last year that the court may not get through them.
+
+Customs:
+
+- At court, the depth of a bow tells a person's rank, and the people of Millminster bow to each other in the street to the same measure. A stranger who bows too low is thought to be selling something.
+- The doorkeeper of The Patient Chest rings every coin that is brought to it on a bell-stone, and the sound is said to tell its history. A coin that rings flat is returned with a polite regret.
+- Members of The Copper Moon never leave a furnace unattended and never answer a knock while one burns, so that a visitor is left waiting on the step. Neighbours have learned to take the hint and come back.
 
 RUMOURS:\
-1\. Clerks say the treasury's count is right to the last coin, and that is exactly what worries them.\
-2\. Every week a candle is lit at the Cathedral of the Forgotten Seed for a person nobody in the congregation has ever heard of, and never by the same hand.\
-3\. The coins that are spent at The Seven Mugs these days were struck by no mint of the region, and they keep turning up in other hands.\
-4\. More people than usual leave the rites of The Faithful Bell in tears, and nobody says what was preached.\
-5\. People watch the Carvane and Hartbrek households: when one has a guest, the other knows within the hour.
+1\. It is said that the mage has stopped selling charms, and that people have begun to suspect something has gone wrong.\
+2\. Every week a candle is lit at the Cathedral of the Faithful Rain for a person nobody in the congregation has ever heard of, and never by the same hand.\
+3\. A customer at The Patient Chest paid in full a debt that was thought lost, and was thanked by an official in front of everyone, and then fled.\
+4\. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.\
+5\. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
 
-1\. A forger balances the books every night with coin borrowed from a banking house that now owns the debt. Any audit would reveal it. The forger wants out and will name the bankers if protected.\
+1\. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.\
 2\. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.\
-3\. A band of smugglers brings foreign coin over the border and spends it in small amounts, in the tavern and elsewhere, before it can be traced. A merchant who was paid with it wants the band found. Follow the coins to their source, or sell the band the name of the merchant.\
-4\. Amelin Skelmar leads The Faithful Bell with a single aim: to collect the tithes that are three years overdue. It works by fasting in public until its demands are heard. A new sermon is moving the congregation toward what The Faithful Bell wants. It is sincere and dangerous; whoever answers it with scorn will lose the people, and whoever with reason may win them.\
-5\. Each family keeps a servant who reports to the other, and each believes it is the only one that listens. The tie between Hedra Carvane and Odmar Hartbrek is known to all, but not what each asks of the other in private. Use the servants to carry a message, or turn them to carry a lie.
+3\. The customer had been paid to do it by a rival of the debtor, who wanted the debtor's creditor humiliated. The payment was a trap: the money was marked and traced to a theft. The house is now quietly being investigated. Find the rival, or tip off the debtor.\
+4\. Korvan Lundmar leads The Quiet Bell with a single aim: to win over the young people who skip the services. It works by refusing to bless a marriage until old quarrels are mended. At the crossroads a debt of the order is paid to someone who may not be named. The lantern is the signal for that someone to approach. Take the lantern and you receive what was meant for another.\
+5\. The Thin Quill Company, led by Garvard Yarkoven, wants to write the petitions of the small farmers who seek a fair rent, and it goes about it by bringing a stool, a desk and a spare quill to the great fair. The client is a man who wishes to send a letter that nobody must be able to read, and the scribe writes it in a hand that cannot be copied. The man's enemies would pay for the scribe's name. The scribe has refused a bribe and is afraid.
 
 SECRETS:
 
-- Lemar Skarmoor (constitutional king): Talks to a dead friend when alone.
-- Olrina Oakhalvane (commander of the city watch): Keeps the key to a house that is not her own.
-- Amelin Skelmar (prelate): Gave a blessing she did not mean.
-- Ilmar Sundrake (potter): Owes a debt of honour to people who no longer remember it.
-- Ronan Redbrake (tavern keeper): Keeps a lock of hair in a locket and says it is a charm.
-- Ulrica Darbrek (banker): Is slowly going deaf and reads lips to hide it.
-- Hedra Carvane (company captain): Has a spare set of keys that is on no record.
-- Odmar Hartbrek (den keeper): Once ran away from something and lets others call it courage.
+- Enora Kerrmoor (constitutional queen): Dismissed a popular officer for reasons that only a private grudge explains.
+- Dervon Quillmar (commander of the city watch): Cheats at a game of skill played for a small prize each year, and wins.
+- Korvan Lundmar (prelate): Knows the recipe for a dye, a poison or a bread — and which of the three is a secret.
+- Ubrik Juldrake (brick maker): Sells to a particular customer at a price that does not even cover the cost, for reasons he will not say.
+- Calrek Drerund (alehouse keeper): Has a slow illness that is spreading from the left hand, and has begun to write with the right.
+- Mondrin Velmoor (money changer): Is writing a book about everybody here and trusts nobody to read it.
+- Ulmon Danovik (paymaster of the company): Covers every mirror in the house on the anniversary of an event he does not name.
+- Korvella Lorenik (master thief): Carries a slow illness and plans to hide it until the harvest is in.
+- Durbal Pruness (painter): Keeps in the attic a wooden horse that belonged to somebody who has since become notorious.
+- Garvard Yarkoven (public scribe): Copies the work of a famous maker and signs it, and has started to believe it.
+- Dunric Zanvard (sellsword captain): Has agreed to a duel for a friend's honour, and is hoping that the other party will fail to arrive.
+- Salvine Denholt (old beggar): Is the one who anonymously reports the faults of a certain official, and the official is a friend.
+- Gaudrena Tellmar (wealthy merchant): Gives short weight on a Friday, when the buyers are in a hurry.
+- Kalmero Dremond (moneychanger): Buys cheap from desperate sellers who do not realise that the buyer has a standing order for ten times the price.
+- Ferran Colgarn (carter): Has an agreement with a bandit leader not to be robbed, in return for an unnamed favour.
+- Kolben Dalmoor (herbalist): Has brewed a draught that makes people sleep for three days and has been using it to ease troubles, not cure them.
+- Isdor Fanmond (scholar without a chair): Keeps a bone from a holy place that was never meant to leave it.
+- Gundar Velmoor (head of an old family): Buys fish from a poacher and sells it as the catch of a licensed boat.
+- Arlisa Fosmere (trapper): Swore never to set foot in a certain house again, and has to walk a long way round to avoid it.
 
 FACTIONS AT WORK:
 
-- The Faithful Bell: works by fasting in public until its demands are heard. Influence 4 of 5.
-- The Red Plane: works by shaming rule-breakers in front of the whole market. Influence 4 of 5.
-- The Green Hound: works by training the young men of the settlement for nothing. Influence 3 of 5.
-- The White Coin: works by lending small sums that nobody can repay in time. Influence 3 of 5.
-- The Silver Swan: works by keeping the sovereign amused and well informed. Influence 5 of 5.
+- The Quiet Bell: works by refusing to bless a marriage until old quarrels are mended. Influence 4 of 5.
+- The Open Bowls: works by sending the youngest to run errands for the shopkeepers. Influence 3 of 5.
+- The Beacon Riders: works by escorting the slow carts in a column. Influence 4 of 5.
+- The Fifth Ace (hidden: a gambling ring), led by Calrek Drerund with Korvella Lorenik. It wants to find work for those who were left with nothing by the dice. It works by making every loser promise silence over a cup of wine. Influence 4 of 5.
+- The Thin Quill Company: works by bringing a stool, a desk and a spare quill to the great fair. Influence 3 of 5.
+- The Doorstep Midwives: works by passing the craft from mother to daughter and from aunt to niece. Influence 3 of 5.
+- The Copper Moon: works by trading rare powders with travellers passing through for the oddest things. Influence 2 of 5.
+- The Green Scale: works by underselling the others until they give in. Influence 2 of 5.
+- The Cellar and Attic Company: works by sealing the old holes with stone and mortar. Influence 2 of 5.
+- The Black Curtain: works by whispering to the sovereign at the moment that matters most. Influence 5 of 5.
+- The Hole Makers of the Quiet Hour: works by smoothing the earth over a new grave with the flat of the spade. Influence 1 of 5.
 
 SECRET RELATIONS:
 
-- Debt: The Silver Swan supplied The Green Hound on credit through a hard winter.
-- Blackmail: Amelin Skelmar knows who Hedra Carvane really is, and she pays to keep it that way.
-- Blackmail: Olrina Oakhalvane would pay dearly for a letter in her own hand that Ronan Redbrake keeps locked away.
+- Alliance: The Cellar and Attic Company and The Open Bowls trade favours in an account that neither keeps entirely clean.
+- Debt: The Thin Quill Company sold The Beacon Riders the whole of its year's output and has delivered only half.
+- Debt: The Copper Moon owes The Fifth Ace a cask of lamp oil each season for a favour from long ago.
+- Rivalry: The Fifth Ace and The Green Scale compete to make the greatest gift to the temple each year.
+- Rivalry: Gaudrena Tellmar and Salvine Denholt excel at the same craft, and each says the other copies.
+- Old grudge: Kalmero Dremond sold Enora Kerrmoor a sick ox and never apologised.
+- Alliance: Arlisa Fosmere and Ulmon Danovik walked three days to recover a stolen cart and came home with the cart and a lasting respect.
+- Rivalry: Durbal Pruness and Gundar Velmoor each claim to have first cleared the old path to the high pasture.
+- Alliance: The Copper Moon and The Green Scale keep a joint chest to pay for a feast that both claim as their own.
+- Alliance: The Doorstep Midwives and The Fifth Ace keep each other's goods dry and safe when the roads are bad.
+- Rivalry: Arlisa Fosmere and Kolben Dalmoor keep orchards on either side of a hedge and compete for the first ripe fruit of the year.
+
+LEGEND TRUTHS:
+
+- The Fine Chisel: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
+- The Seven Mugs: An old oath of the Green Scale binds its members to guard the Seven Mugs every year on the night it happened, and none of them can say what from.
+- The Patient Chest: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Millminster.
+- The Watchful Banner: Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Kolben Dalmoor has already been to see them.
+- The Quiet Whisper: The ruler of Millminster encourages the tale because it keeps people away from the Quiet Whisper after dark, which suits a private arrangement.
+- Cathedral of the Faithful Rain: Within the Copper Moon the gravediggers know that the grave in the story was dug twice, and which of the two is empty.
 
 ## Nearby towns in this world
 
@@ -373,3 +703,11 @@ SECRET RELATIONS:
 - [Lal'raz](1-lal-raz.md) (1,122 km to the east)
 - [Ad Ostia](2-ad-ostia.md) (1,227 km to the east)
 - [Castrum Decimum](94-castrum-decimum.md) (1,266 km to the east)
+
+## Trade partners in this world
+
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Hamon's Tor](20-hamon-s-tor.md)
+- [Lal'raz](1-lal-raz.md)
+- [Zassen](16-zassen.md)
+- [Ad Ostia](2-ad-ostia.md)

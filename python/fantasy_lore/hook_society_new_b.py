@@ -1,4 +1,4 @@
-"""Rumours of content version 17 about the second group of factions of version 10.
+"""Rumours about the second group of the other factions.
 
 See ``hook_society_new_a`` for the format and the rules of the marks.
 """
@@ -9,7 +9,6 @@ FACTIONS: dict[str, list[Text]] = {}
 HIDDEN: dict[str, list[Text]] = {}
 
 FACTIONS["healers"] = block(
-    17,
     """
 The garden of <f> was trampled in the night, and the herbs that grew best were the ones pulled up by the roots. || Pisotearon de noche el huerto <f_de>, y las hierbas que mejor crecían fueron las arrancadas de raíz. || Somebody wanted a particular herb, the kind that stops a bleeding, and took the whole plant so nobody could trace the cuttings. The healers can say who needed it, but have sworn not to. Whoever returns the stolen roots may be told the name in confidence. || Alguien quería una hierba concreta, de las que cortan una hemorragia, y se llevó la planta entera para que nadie pudiera seguir los esquejes. Los sanadores pueden decir quién la necesitaba, pero han jurado no hacerlo. A quien devuelva las raíces robadas quizá le digan el nombre en confianza.
 A patient of <f> walked out of the sickroom on her own legs, and the whole street came to stare. || Una paciente <f_de> salió del cuarto de los enfermos por su propio pie, y toda la calle acudió a mirar. || She had been given up by the priests and by the physician, and the cure was a bitter infusion that the order will not name. The order does not know whether it was the remedy or luck. A rich invalid will soon ask for the same tea, and a failure would cost the order its name. || Los sacerdotes y el médico la habían dado por perdida, y la cura fue una infusión amarga que la orden no quiere nombrar. La orden no sabe si fue el remedio o la suerte. Un enfermo rico pedirá pronto el mismo té, y un fracaso le costaría el nombre.
@@ -21,7 +20,6 @@ Wagons of dried herbs left <f> in the middle of the night and nobody could say w
 )
 
 FACTIONS["gamblers"] = block(
-    17,
     """
 The dice of <f> were thrown into the river last night, and today there is a new set on every table. || Anoche echaron al río los dados <f_de>, y hoy hay un juego nuevo en cada mesa. || An honest player proved that the old dice were loaded, and the ring changed them in a hurry to save its name. The honest player has a long memory and a short temper. The ring would pay to learn how much he knows and whom he has told. || Un jugador honrado demostró que los dados viejos estaban cargados, y el círculo los cambió de prisa para salvar su nombre. El jugador honrado tiene buena memoria y mal genio. El círculo pagaría por saber cuánto sabe y a quién se lo ha contado.
 A young heir lost his horse, his boots and his father's seal ring at a table of <f>, and went home in his shirt. || Un joven heredero perdió su caballo, sus botas y el sello de su padre en una mesa <f_de>, y volvió a casa en camisa. || The ring let him lose on purpose, because it wants his father's goodwill and an opening at the great house. The seal ring was never meant to be kept: it is a hostage. His father will pay a high price to learn who arranged the game. || El círculo lo dejó perder a propósito, porque quiere la simpatía de su padre y una entrada en la casa grande. El sello nunca estuvo pensado para quedarse: es un rehén. Su padre pagará un alto precio por saber quién organizó la partida.
@@ -33,7 +31,6 @@ Every Friday night the winner at the table of <f> leaves by the front door and t
 )
 
 HIDDEN["gamblers"] = block(
-    17,
     """
 A farmer who has never gambled in his life was seen leaving the cellar of an inn at dawn, pale and shaking. || Vieron a un granjero que no ha jugado nunca salir al alba del sótano de una posada, pálido y temblando. || It plays in the cellar after the inn has closed, and the farmer lost the harvest in a single throw. He has not told his wife, and the ring has offered to defer the debt for a service. The service has not been named yet, which is the cruel part. || <f:Juega|Juegan> en el sótano cuando la posada cierra, y el granjero perdió la cosecha de una sola tirada. No se lo ha dicho a su mujer, y el círculo le ha ofrecido aplazar la deuda a cambio de un servicio. El servicio aún no tiene nombre, y esa es la parte cruel.
 An innkeeper's barrel of beer was found to hold nothing but dice, and she says it was delivered that way. || Encontraron un barril de cerveza de una posadera lleno solo de dados, y ella dice que llegó así. || The dice are its stock: it sells loaded sets to other tables across the region, and the barrel was mislabelled. The innkeeper is not in on it, but she is about to be dragged in. A warning would save her. || Los dados son su mercancía: vende juegos cargados a otras mesas de la región, y el barril llevaba una etiqueta equivocada. La posadera no está en el asunto, pero está a punto de verse arrastrada. Un aviso la salvaría.
@@ -43,7 +40,6 @@ The old miller laughed aloud in the middle of a sermon, and when asked said that
 )
 
 FACTIONS["moneylenders"] = block(
-    17,
     """
 A scale of <f> was dropped from a window onto the street, and the weights inside rolled away. || Tiraron desde una ventana una balanza <f_de> a la calle, y las pesas rodaron lejos. || One of the weights was false, a little lighter than the mark, and the neighbours saw it fall out. The house will say it was planted. A child picked up the false weight and has not decided whether to give it back. || Una de las pesas era falsa, un poco más ligera que la marca, y los vecinos la vieron caer. La casa dirá que se la colocaron. Un niño recogió la pesa falsa y aún no ha decidido si devolverla.
 Every debtor of <f> was visited this week by a clerk who counted his furniture and wrote it all down. || Un escribiente visitó esta semana a todos los deudores <f_de>, contó sus muebles y lo apuntó todo. || The house is selling its book of debts as a block to a larger house. The buyer wants to know what the debts are worth, not who the debtors are. If the debtors learn, they may organise or flee. A friend of a debtor could win time. || La casa vende su libro de deudas en bloque a otra casa mayor. El comprador quiere saber cuánto valen las deudas, no quiénes son los deudores. Si los deudores se enteran, podrían organizarse o huir. Un amigo de algún deudor podría ganar tiempo.
@@ -55,7 +51,6 @@ A farmer wept in the street after leaving <f>, and when asked said he would pay 
 )
 
 FACTIONS["charity"] = block(
-    17,
     """
 <f> rang its small bell at the wrong hour, and a crowd of strangers came to the door expecting soup. || <f> <f:tocó|tocaron> su campanilla a deshora, y una multitud de desconocidos acudió a la puerta esperando sopa. || A donor sent a great sum with a request that the poor be fed that day, and the brotherhood did not have time to cook. The strangers are poor, not pretenders, and the pots are empty. A baker who gave bread that evening would be blessed for a month. || Un donante envió una gran suma con la petición de dar de comer a los pobres ese día, y la hermandad no tuvo tiempo de cocinar. Los desconocidos son pobres, no embusteros, y las ollas están vacías. Un panadero que diera pan esa tarde sería bendecido durante un mes.
 A sister of <f> was seen leaving a rich man's house with her basket full, and later with it empty. || Se vio a una hermana <f_de> salir de la casa de un hombre rico con la cesta llena, y más tarde con ella vacía. || The rich man gives in secret, because he fears what his peers would say about the gift. The brotherhood has promised not to name him. A rival of the rich man would pay to know where his generosity goes. || El hombre rico da en secreto, porque teme lo que dirían sus iguales del regalo. La hermandad ha prometido no nombrarlo. Un rival del hombre rico pagaría por saber adónde va su generosidad.
@@ -67,7 +62,6 @@ A child with a bandaged hand ran from the door of <f> shouting that the sisters 
 )
 
 FACTIONS["reformers"] = block(
-    17,
     """
 A sheet of paper with the seal of <f> was pasted to the door of every guildhall overnight, and the guildmasters tore them all down by dawn. || Pegaron de noche una hoja con el sello <f_de> en la puerta de cada sede de gremio, y los maestres las arrancaron todas antes del alba. || The sheet lists the names of those who hold two public offices and whom the party accuses of taking double pay. The accusation is true in most cases and false in two. The reformers know it and are afraid to correct it. Anyone named wrongly will pay to be cleared. || La hoja enumera los nombres de quienes ocupan dos cargos públicos y a quienes el partido acusa de cobrar doble. La acusación es cierta en la mayoría de los casos y falsa en dos. Los reformistas lo saben y temen corregirla. Quien figure por error pagará por que lo exculpen.
 Members of <f> stood at the door of the council hall and read the names of the councillors who had voted, one by one. || Miembros <f_de> se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado. || The reformers hope that shame will make the councillors vote openly. Instead, three of them now vote through a proxy and the practice has spread. A clerk of the council could show how the proxies are paid. || Los reformistas esperan que la vergüenza haga votar a los consejeros abiertamente. Pero tres de ellos votan ahora por poder y la costumbre se ha extendido. Un escribiente del consejo podría mostrar cómo se paga a los apoderados.
@@ -79,7 +73,6 @@ An old clerk walked out of the tax office this morning and joined <f> on the ste
 )
 
 FACTIONS["foreigners"] = block(
-    17,
     """
 Lanterns of a strange shape were hung in the lodging house of <f> for a feast nobody in the settlement understands. || Colgaron faroles de forma extraña en la casa de huéspedes <f_de> para una fiesta que nadie del lugar entiende. || It is the night when the dead are remembered in the homeland, and the lanterns are set afloat on water in the old country. Here there is only a stone trough. The council fears a rite and the guests fear to explain. A neighbour who brought a plain candle would be welcome. || Es la noche en que en la tierra natal se recuerda a los muertos, y los faroles se echan a flotar en el agua del país antiguo. Aquí solo hay un abrevadero de piedra. El consejo teme un rito y los huéspedes temen explicarlo. Un vecino que trajera una vela sencilla sería bien recibido.
 A shopkeeper has painted over the sign that <f> hung in his window, and now there is a pile of ashes on his doorstep. || Un tendero ha pintado encima del letrero que <f> <f:colgó|colgaron> en su ventana, y ahora hay un montón de ceniza en su umbral. || The sign said that foreign guests were welcome, and the shopkeeper's neighbours took it as an insult. The ashes are a warning from them. The council has not yet been asked to intervene, and the shopkeeper does not want it to be. || El letrero decía que los huéspedes extranjeros eran bien recibidos, y los vecinos del tendero lo tomaron como un insulto. La ceniza es un aviso de ellos. Aún no han pedido al consejo que intervenga, y el tendero no quiere que lo haga.
@@ -91,7 +84,6 @@ A midwife of the old quarter was called by <f> to a birth, and the family offere
 )
 
 FACTIONS["hunters"] = block(
-    17,
     """
 Hunters of <f> came back from the hills with a deer and no arrows left, and with nothing to say about where they had been. || Los cazadores <f_de> volvieron de las colinas con un ciervo y sin flechas, y sin nada que decir de dónde habían estado. || They hunted on the land of a local lord, who has a gamekeeper that does not forget. The arrows were lost in flight from his men. The lord will ask for the price of a deer, or for something else. || Cazaron en tierras de un señor del lugar, cuyo guarda no olvida. Perdieron las flechas huyendo de sus hombres. El señor pedirá el precio de un ciervo, o alguna otra cosa.
 A bundle of wolf pelts was left at the door of <f> with a handful of silver and no note. || Dejaron un fardo de pieles de lobo en la puerta <f_de> con un puñado de plata y sin nota. || A farmer is paying for the wolves that took his sheep and does not want his name known, because the beasts are his neighbour's pets. The league wants to know whether the pelts were taken from tame ones. A trapper who asked quietly would find a dispute worth settling. || Un granjero paga por los lobos que se llevaron sus ovejas y no quiere que se sepa su nombre, porque las bestias son las mascotas de su vecino. La liga quiere saber si las pieles son de animales mansos. Un trampero que preguntara con discreción encontraría una disputa que merece arreglo.
@@ -103,7 +95,6 @@ The league of <f> has put up a notice in the inn offering silver for any live fo
 )
 
 HIDDEN["spies"] = block(
-    17,
     """
 A stranger who says he is a wool buyer has been asking how many soldiers drink in the inn, and he buys no wool. || Un forastero que dice ser comprador de lana pregunta cuántos soldados beben en la posada, y no compra lana. || He is counting for a distant court, and his reports go out in the lining of a boot. The innkeeper has begun to feed him wrong numbers out of habit. If he learns he is being fooled he will move on, and another will come in his place. || Cuenta para una corte lejana, y sus informes salen en el forro de una bota. La posadera ha empezado a darle números falsos por costumbre. Si descubre que lo engañan, se irá y vendrá otro en su lugar.
 A map was found in the lining of a dead pedlar's coat, drawn in a hand that no one here recognises, with every well marked. || Hallaron un mapa en el forro del abrigo de un buhonero muerto, dibujado con una letra que nadie reconoce, con cada pozo señalado. || The pedlar was its surveyor, and his death was an accident. The map would let an army know where to find water, and the court that wanted it has not yet been told that it is lost. A courier who found it would be pursued. || El buhonero era su topógrafo, y su muerte fue un accidente. El mapa permitiría a un ejército saber dónde hay agua, y la corte que lo quería aún no sabe que se ha perdido. Un mensajero que lo encontrara sería perseguido.

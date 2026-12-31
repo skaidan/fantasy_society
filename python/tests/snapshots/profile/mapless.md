@@ -14,7 +14,6 @@ tags: [settlement, villa]
 
 - **Type:** VILLA
 - **Seed:** 1234567890013
-- **Content:** 1
 - **Location:** Coast
 - **Size:** Medium
 - **Age:** Recent
@@ -77,64 +76,218 @@ tags: [settlement, villa]
 ## NOTABLE PLACES
 
 - The Stubborn Spark (Blacksmith)
-  - A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.
-  - The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.
+  - The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door.
+  - Two swords forged here for people who share a birthday are said to cut only when held together, and those two have never been seen apart.
 - The Seven Herbs (Healer)
-  - A cot always stands ready by the stove, made up with fresh linen that has never been used.
-  - The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.
-- The Gentle Door (Sacred Site)
-  - A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
-  - Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+  - A low hum comes from the back room, where something is always being ground in a mortar.
+  - Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.
+- The Forgotten Hand (Sacred Site)
+  - Everything near it is covered in a fine moss the colour of old copper, even the stones that have been moved.
+  - It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.
 
 ## PEOPLE
 
-- Arlen Cellarin, mayor (woman, 35 years): rules
-  - arrives last, leaves first and still seems to have heard everything; wants to see the accounts balance, just once, for everybody
-- Jaspen Galbrake, militia captain (man, 49 years): keeps order
-  - checks every door handle twice on the way home; wants to go a whole year without owing a favour to anyone
-- Lavenne Embrel, keeper of the sacred site (woman, 73 years): leads worship
-  - The Gentle Door
-  - leaves one chair empty at every table and will not say for whom; wants to bring back one of the faithful who stopped coming
-- Harlan Dunbrek, smith (man, 47 years): runs a place
+- Ilvarra Silmont, reeve (woman, 41 years): rules
+  - catches the eye of the one person in a room who is trying not to be noticed; wants to make the lantern that wins the evening of lights
+- Ulmero Edelkell, militia captain (man, 39 years): keeps order
+  - prefers to talk a quarrel out and hates to be thanked for it; wants to spend a whole day on foot with no thought of arriving
+- Brenna Ilmarek, pilgrim guide (woman, 73 years): leads worship
+  - The Forgotten Hand
+  - does not set a hat on a bed or a loaf upside down; wants to be believed by somebody who has not believed anything for years
+- Brivane Fradorn, nailsmith (woman, 55 years): runs a place
   - The Stubborn Spark
-  - leaves a coin on every windowsill he passes; wants to win the trust of the hardest client around
-- Ilmar Pellmoor, healer (man, 29 years): runs a place
+  - never throws away a bent nail, a scrap of leather or a broken wheel; wants to find out why the old oak never loses its leaves in autumn
+- Ulmira Tarnmoor, infirmarian (woman, 53 years): runs a place
   - The Seven Herbs
-  - carries a little notebook and shows it to nobody; wants to own a really good horse
+  - prefers an honest groan to a false cure; wants to keep a patient's secret and be trusted with another
+- Lanrin Edelkell, old campaigner (man, 55 years): informal leader
+  - dislikes a feather bed, a soft chair and a long speech; wants to make a soldier of somebody who has never held a blade
+- Quentar Hendrake, wealthy merchant (man, 41 years): informal leader
+  - saves every nail, scrap and offcut "for later", and never finds a later; wants to have enough stock for the feast and nothing left after
+- Carine Marskoven, sellsword captain (woman, 42 years): informal leader
+  - eats last and eats fast; wants to lose the weight of a heavy habit
 
 ## FAMILIES
 
-- Cellarin (craft)
-  - Arlen Cellarin, 35: head of the family
-  - Ralvik Cellarin, 31: husband
-  - Rolan Cellarin, 12: son
-  - Eldric Cellarin, 12: son
-  - Emric Cellarin, 2: son
-- Galbrake (craft)
-  - Jaspen Galbrake, 49: head of the family
-  - Corisa Galbrake, 52: wife
-- Embrel (common)
-  - Lavenne Embrel, 73: head of the family
-  - Helmer Embrel, 77: husband
-  - Melvina Embrel, 91: mother
-  - Valdra Embrel, 56: daughter
-- Dunbrek (craft)
-  - Harlan Dunbrek, 47: head of the family
-  - Zander Dunbrek, 53: husband
-- Pellmoor (common)
-  - Ilmar Pellmoor, 29: head of the family
-  - Carvel Pellmoor, 57: father
+- Silmont (craft)
+  - Ilvarra Silmont, 41: head of the family
+  - Ambrina Silmont, 23: daughter
+- Edelkell (common)
+  - Ulmero Edelkell, 39: head of the family
+  - Lanrin Edelkell, 55: father
+- Ilmarek (poor)
+  - Brenna Ilmarek, 73: head of the family
+  - Kelmira Ilmarek, 51: daughter
+  - Kamrisa Ilmarek, 32: granddaughter
+- Fradorn (craft)
+  - Brivane Fradorn, 55: head of the family
+  - Berkina Fradorn, 24: daughter
+  - Pralda Fradorn, 21: daughter
+- Tarnmoor (craft)
+  - Ulmira Tarnmoor, 53: head of the family
+  - Yuvella Tarnmoor, 57: wife
+- Hendrake (merchant)
+  - Quentar Hendrake, 41: head of the family
+  - Lenvira Hendrake, 43: wife
+  - Lander Hendrake, 1: son
+- Marskoven (poor)
+  - Carine Marskoven, 42: head of the family
+  - Mekar Marskoven, 44: husband
+  - Tadeo Marskoven, 24: son
 
 ## FACTIONS
 
-- The Faithful Candle (religious order; influence 2 of 5): led by Lavenne Embrel
-  - Aim: settle a feud between two families before the next feast
+- The Grey Shield (circle of the guard; influence 2 of 5): led by Ulmero Edelkell
+  - Aim: take the families of the jailed under its protection until the trial
+- The Bare Cupboard Order (league of debtors; influence 3 of 5): led by Carine Marskoven
+  - Members: Ulmira Tarnmoor, Lanrin Edelkell
+  - Aim: hire a good advocate to speak for the poorest debtors before the court
+- The Friends of the Forgotten Dead (brotherhood of gravediggers; influence 1 of 5): led by Quentar Hendrake
+  - Members: Ulmira Tarnmoor, Lanrin Edelkell
+  - Aim: win the plain thanks of the people for work that nobody wants
 
 ## KNOWN BONDS
 
-- Debt: Ilmar Pellmoor \> Jaspen Galbrake
-- Loyalty: Arlen Cellarin \> Harlan Dunbrek
-- Rivalry: Arlen Cellarin - Ilmar Pellmoor
+- Debt: Brenna Ilmarek \> Ulmero Edelkell
+- Loyalty: Brivane Fradorn \> The Grey Shield
+- Rivalry: The Grey Shield - Ulmira Tarnmoor
+- Debt: Lanrin Edelkell \> Ilvarra Silmont
+- Old grudge: Carine Marskoven - Quentar Hendrake
+- Debt: The Friends of the Forgotten Dead \> The Bare Cupboard Order
+- Rivalry: Brivane Fradorn - Carine Marskoven
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (3)
+
+- The Day of the Apprentices (summer)
+  - For one day the apprentices of Ad Traiectum give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+  - This year a master has refused to lend his tools, and the apprentices are in a sulk.
+- The Feast of Master Awl (autumn)
+  - The faithful of Ad Traiectum gather in the great hall of the temple for a long procession of banners and incense in honour of Master Awl. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.
+  - Brenna Ilmarek (pilgrim guide) is the one who gives the signal to begin.
+- The Jubilee of Debtors (winter)
+  - The league of debtors marches to the market cross with a long list and a drum, and the lenders of Ad Traiectum are asked to cancel the oldest debt on it. Those who agree are given a garland, and the others must hear their names read loudly.
+  - On the day, the last word belongs to the members of The Bare Cupboard Order.
+  - This year a lender has sworn to refuse, and the crowd has sworn to wait outside his door.
+
+### Customs (2)
+
+- Anyone cured at The Seven Herbs leaves a plant for its garden when they are well, and the beds are said to have more varieties than all the books. The healers know every plant by the name of its giver.
+- Whenever a child is born, a young tree is planted at the edge of Ad Traiectum, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.
+
+## LOCAL LEGENDS
+
+- The Stubborn Spark
+  - One spring the water rose until it lapped at the door of the Stubborn Spark, and people blamed a stranger in a grey cloak, who had been seen on the bank the night before. Hundreds of horseshoes are nailed to the wall of the Stubborn Spark, and every one of them is from a right front hoof. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+  - Told today: A bride who passes the Stubborn Spark on her wedding day must carry a handful of grain, and the groom must not look behind him.
+- The Seven Herbs
+  - Two young people from feuding families used to meet in secret at the Seven Herbs, until the night a band of travelling players found them. What followed is never told in full. A tall mirror hangs inside the Seven Herbs and shows the room as it was on a night long ago. It has been covered with a cloth ever since. Whoever ruled Ad Traiectum then forbade the tale to be sung in the market, and that is why it is sung there so often.
+  - Told today: The night watch calls the hour twice as it passes the Seven Herbs, once for the hour and once for the story.
+- The Forgotten Hand
+  - A child of Ad Traiectum slipped away from the Forgotten Hand one evening and was found three days later, unharmed and silent. It had last been seen with a sea serpent as long as a barge. A crooked tree grows beside the Forgotten Hand and loses its leaves in the height of summer. The last time it flowered, they say, someone left Ad Traiectum and never came back. The family of Ulmira Tarnmoor kept what was saved, and still shows it at weddings to anyone who asks politely.
+  - Told today: 'As quiet as the Forgotten Hand at midnight' is what people say of anyone who is up to something.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 gold = 10 silver = 100 copper
+
+### Food and drink
+
+- A loaf of bread: 1 copper (cheap: the fields are close)
+- A basket of fresh fish: 4 copper (cheap: the sea is at the door)
+- A plain meal: 4 copper (cheap: the farms are close)
+- A good meal: 3 silver
+- A mug of ale: 3 copper (cheap: barley grows close by)
+- A bottle of wine: 19 copper
+- A bottle of fine wine: 5 gold and 5 silver
+- A waterskin of clean water: 2 copper
+
+### Lodging
+
+- A bed in the common room: 9 copper
+- A private room: 4 silver and 5 copper
+- A night's stabling for a horse: 7 copper (cheap: there are stables and horse-dealers)
+- A hot bath: 5 copper
+
+### Travel
+
+- A riding horse: 48 gold (cheap: horses are bred and sold here)
+- A mule: 9 gold and 5 silver (dear: few mules are bred near the sea)
+- A cart: 13 gold and 5 silver
+- A day's passage by boat: 2 silver
+
+### Arms and gear
+
+- A dagger: 1 gold and 9 silver
+- A sword: 14 gold
+- A bow: 19 gold
+- A shield: 9 gold and 5 silver
+- A shirt of mail: 47 gold
+- Fifty feet of rope: 1 gold
+- A lantern: 2 gold and 8 silver
+- A bundle of firewood: 4 copper
+
+### Services
+
+- A visit from a healer: 6 silver and 5 copper (cheap: healers are many)
+- A letter written by a scribe: 13 copper (cheap: scribes are many)
+- A guide for a day: 1 gold and 2 silver (dear: crime makes travel dangerous)
+- A messenger to the next town: 6 silver (dear: crime makes travel dangerous)
+- A lawyer for one case: 2 gold and 6 silver
+- A hired hand for a day: 14 copper (cheap: farm hands are many)
+- A hired sword for a day: 4 gold and 7 silver (dear: few fighters live here)
+
+### Made here
+
+- A sack of grain: 4 silver (cheap: it is made here)
+- A sack of salt: 3 silver and 5 copper (cheap: it is made here)
+
+- **Market days:** No fixed market: traders sell from carts and doorsteps whenever they pass through
+- **Great fair:** A great fair is held once a year, in autumn
+
+## TRADE
+
+### Makes and sells
+
+- Grain: middlemen gather it from the country and grade it behind the walls of their stores; it waits on the quay for the next ship from the fishing harbours along the shore.
+- Salt: it is measured by the basket, and the baskets are inspected; the road to a port two days away carries the greater part.
+
+### Buys
+
+- Stone: people pay whatever is asked for it, grumbling about the villages round about.
+- Wood: what the place uses is mostly from the farming towns of the lowlands.
+- Hemp: it comes up the road from the nearest market town and is gone within days.
+
+### Trade note
+
+- Nothing is bought or sold on the holy day, and the rule is kept.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Braised oxtail hotpot
+  - The secret, they say, is the pumpkin and the lentil; eaten in the fields at harvest time.
+- Sweet-and-sour seaweed salad
+  - Flavoured with split pea, finished with mustard seed; eaten standing up, between one job and the next.
+- Stuffed maize griddle cakes
+  - Nothing but pumpkin, parsnip and patience; saved up for, and eaten during the Feast of Master Awl.
+- Ad Traiectum mussel pie
+  - Made with chickpea and a little butter; cheap and filling, the food of the poor quarter.
+
+### What people drink
+
+- Small beer
+  - Weak enough for children and safer than the well; carried to the fields in clay jugs.
+  - A mug costs 3 copper.
+- Mead
+  - Honey left to work through the winter; kept by for visitors.
+
+### At table
+
+- No one drinks before the first toast during the Jubilee of Debtors.
+- Stale bread is never thrown away, and wasting it brings bad luck.
 
 ## NARRATIVE (LORE)
 
@@ -146,7 +299,7 @@ SPECIALTY: Agriculture - Community farming
 
 This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
-No wall encloses the settlement. It has no market, merchant house or workshop. Beyond that, it has no guardhouse, administrative building or noble estate.
+No wall closes the place in. It has no market, merchant house or workshop. As for the rest, it has no guardhouse, administrative building or noble estate.
 
 COMMUNITY:
 
@@ -165,56 +318,99 @@ Services: none\
 Worship: Sacred Site
 
 NOTABLE PLACES:\
-Visitors will hear of The Stubborn Spark, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.
+Not to be missed is The Stubborn Spark, a smithy. The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door. Two swords forged here for people who share a birthday are said to cut only when held together, and those two have never been seen apart.
 
-A healer's house goes by the name of The Seven Herbs. A cot always stands ready by the stove, made up with fresh linen that has never been used. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.
+A healer's house is called The Seven Herbs. A low hum comes from the back room, where something is always being ground in a mortar. Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.
 
-Then there is The Gentle Door, a sacred site. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.
+Then there is The Forgotten Hand, a sacred site. Everything near it is covered in a fine moss the colour of old copper, even the stones that have been moved. It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.
 
 PEOPLE:\
-Arlen Cellarin, 35, is the mayor of Ad Traiectum. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to see the accounts balance, just once, for everybody. She comes from the Cellarin family, craftsfolk, and shares a home with her husband and three sons.
+Ilvarra Silmont (41) stands at the head of Ad Traiectum as a reeve. She lives in hope of being able to make the lantern that wins the evening of lights. She is the head of the Silmont family, craftsfolk, and has a 23-year-old daughter at home. Those who meet her notice that she catches the eye of the one person in a room who is trying not to be noticed.
 
-Jaspen Galbrake, a man in his late forties, is the militia captain, in charge of keeping order in Ad Traiectum. His people, the Galbrake family, are craftsfolk. At home he has his wife. He checks every door handle twice on the way home. He would give a great deal to go a whole year without owing a favour to anyone.
+Ulmero Edelkell, aged 39, is the militia captain, who sees that the rules of Ad Traiectum are kept. He comes from the Edelkell family, common folk, and shares a home with his father. He would give a great deal to spend a whole day on foot with no thought of arriving. People say that he prefers to talk a quarrel out and hates to be thanked for it.
 
-Lavenne Embrel leads the worship at The Gentle Door, and is 73 years old. The first thing you notice is that she leaves one chair empty at every table and will not say for whom. She was born into the Embrel family, common folk, and lives with her husband, her mother and a 56-year-old daughter. She is determined to bring back one of the faithful who stopped coming.
+Brenna Ilmarek, an elderly woman, keeps The Forgotten Hand and leads the prayers there. She keeps her home with a 51-year-old daughter and a granddaughter. The Ilmarek family are people of little means. She is someone who does not set a hat on a bed or a loaf upside down. She has made up her mind to be believed by somebody who has not believed anything for years.
 
-At 47, Harlan Dunbrek is the smith of The Stubborn Spark. He comes from the Dunbrek family, craftsfolk, and shares a home with his husband. He is someone who leaves a coin on every windowsill he passes. He wants to win the trust of the hardest client around.
+Brivane Fradorn works as a nailsmith at The Stubborn Spark, and is 55 years old. She is the sort who never throws away a bent nail, a scrap of leather or a broken wheel. More than anything, she wants to find out why the old oak never loses its leaves in autumn. She leads the Fradorn family, craftsfolk, and lives with two daughters.
 
-Ilmar Pellmoor runs The Seven Herbs as a healer. He is a young man. Those who meet him notice that he carries a little notebook and shows it to nobody. His people, the Pellmoor family, are common folk. At home he has his father. What he wants most is to own a really good horse.
+Ulmira Tarnmoor has seen 53 winters, and has charge of The Seven Herbs as an infirmarian. She hopes to keep a patient's secret and be trusted with another. The first thing you notice is that she prefers an honest groan to a false cure. She belongs to the Tarnmoor family, craftsfolk, and keeps a household with her wife.
+
+At 55, Lanrin Edelkell wears no title in Ad Traiectum, yet as an old campaigner speaks for many. What he wants most is to make a soldier of somebody who has never held a blade. He is the father of Ulmero Edelkell, who heads the Edelkell family. One learns quickly that he dislikes a feather bed, a soft chair and a long speech.
+
+It is worth asking after Quentar Hendrake, a man in his early forties, who has no official say in Ad Traiectum, but as a wealthy merchant his word carries. His people, the Hendrake family, are merchants. At home he has his wife and a 1-year-old son. There is one thing to know: he saves every nail, scrap and offcut "for later", and never finds a later. He would like nothing better than to have enough stock for the feast and nothing left after.
+
+Among those who matter here is Carine Marskoven, 42, who holds no title in Ad Traiectum, but as a sellsword captain is the one people listen to. It is hard to miss that she eats last and eats fast. She comes of the Marskoven family, people of little means, and shares her table with her husband and a 24-year-old son. She means to lose the weight of a heavy habit.
 
 FACTIONS:\
-The Faithful Candle is a religious order, led by Lavenne Embrel, a keeper of the sacred site. It is heard now and then, and seldom obeyed. Its declared aim is to settle a feud between two families before the next feast.
+The Grey Shield, a circle of the guard, takes its lead from Ulmero Edelkell, a militia captain. Its people are working to take the families of the jailed under its protection until the trial. Some listen when it speaks, though most do not. The Grey Shield sheltered the family of Brivane Fradorn through a hard winter, and Brivane Fradorn speaks of The Grey Shield as family. The Grey Shield and Ulmira Tarnmoor each claim the same bequest, left for the good of the place.
 
-Some ties between neighbours are common knowledge. Jaspen Galbrake vouched for Ilmar Pellmoor when he arrived with nothing, and mentions it now and then. Arlen Cellarin carries out Harlan Dunbrek's orders before they are fully given. The quarrel of Arlen Cellarin and Ilmar Pellmoor began as a joke at a wedding and no longer has a name.
+Carine Marskoven, a sellsword captain, leads The Bare Cupboard Order, a league of debtors. It can count on Ulmira Tarnmoor and Lanrin Edelkell. Its opinion is asked for more often than it is ignored. It wants to hire a good advocate to speak for the poorest debtors before the court. The Friends of the Forgotten Dead has not yet paid The Bare Cupboard Order for the tools lent to rebuild after the fire.
+
+Quentar Hendrake, a wealthy merchant, speaks for The Friends of the Forgotten Dead, a brotherhood of gravediggers. It barely makes itself felt here. It has Ulmira Tarnmoor and Lanrin Edelkell among its own. Its aim is to win the plain thanks of the people for work that nobody wants.
+
+Some ties between neighbours are common knowledge. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. Lanrin Edelkell borrowed the cost of a wedding feast from Ilvarra Silmont and pays it back a coin at a time. Quentar Hendrake sold Carine Marskoven a sick ox and never apologised. Brivane Fradorn and Carine Marskoven compete every year to lay the best table at the same feast.
+
+FESTIVALS AND CUSTOMS:\
+The Day of the Apprentices (summer): For one day the apprentices of Ad Traiectum give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+The Feast of Master Awl (autumn): The faithful of Ad Traiectum gather in the great hall of the temple for a long procession of banners and incense in honour of Master Awl. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Brenna Ilmarek (pilgrim guide) is the one who gives the signal to begin.
+
+The Jubilee of Debtors (winter): The league of debtors marches to the market cross with a long list and a drum, and the lenders of Ad Traiectum are asked to cancel the oldest debt on it. Those who agree are given a garland, and the others must hear their names read loudly. On the day, the last word belongs to the members of The Bare Cupboard Order. This year a lender has sworn to refuse, and the crowd has sworn to wait outside his door.
+
+Customs:
+
+- Anyone cured at The Seven Herbs leaves a plant for its garden when they are well, and the beds are said to have more varieties than all the books. The healers know every plant by the name of its giver.
+- Whenever a child is born, a young tree is planted at the edge of Ad Traiectum, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.
 
 RUMOURS:\
-1\. Someone has ordered the same piece of work three times at The Stubborn Spark under three different names, and has refused every delivery.\
-2\. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.\
-3\. Those who go to The Seven Herbs say Ilmar Pellmoor has started closing early, and gives no reason.
+1\. A customer returned a tool to The Stubborn Spark saying it was cursed, and since then three more have come back with the same complaint.\
+2\. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\
+3\. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
 
-1\. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.\
-2\. She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.\
-3\. Ilmar Pellmoor closes early to spend the evenings on what he most wants, which is to own a really good horse. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.
+1\. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.\
+2\. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.\
+3\. The rearranging was Brenna Ilmarek's and Ulmero Edelkell's work, and it has annoyed others who lost their seats. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. The annoyed would be glad of a reason to make the seating public.
 
 SECRETS:
 
-- Arlen Cellarin (mayor): Keeps a list of those who would gladly see her gone.
-- Jaspen Galbrake (militia captain): Is not from here and has changed his accent to hide it.
-- Lavenne Embrel (keeper of the sacred site): Owes a debt of honour to people who no longer remember it.
-- Harlan Dunbrek (smith): Found a sum of money years ago and kept it.
-- Ilmar Pellmoor (healer): Treats somebody in secret by night.
+- Ilvarra Silmont (reeve): Buried a lock of her own hair at a crossroads, to bind a promise that now chafes.
+- Ulmero Edelkell (militia captain): Once gave a made-up surname at a border post and has kept to it on every crossing since.
+- Brenna Ilmarek (pilgrim guide): Was refused by an order of her own faith and joined another without telling.
+- Brivane Fradorn (nailsmith): Is learning another trade in secret in order to leave this one.
+- Ulmira Tarnmoor (infirmarian): Has kept a neighbour's last request from the neighbour's loved ones because it would shame them.
+- Lanrin Edelkell (old campaigner): Saved a life once and never told anyone because of what it cost.
+- Quentar Hendrake (wealthy merchant): Sells a trusted brand of salt that is mostly sand, and keeps the real maker in poverty.
+- Carine Marskoven (sellsword captain): Dozed on guard once and the camp was raided, and has never said who was truly on duty.
 
 FACTIONS AT WORK:
 
-- The Faithful Candle: works by giving alms to the poor and keeping count of them. Influence 2 of 5.
-- The White Shadow (hidden: a band of criminals), led by Ilmar Pellmoor with Harlan Dunbrek. It wants to find out who has been informing on its shipments. It works by burying its goods in places that look innocent. Influence 5 of 5.
+- The Grey Shield: works by lighting the torches early and putting them out late. Influence 2 of 5.
+- The Old Fox (hidden: a band of criminals), led by Brivane Fradorn. It wants to dig a tunnel between two cellars so cargo can move unseen. It works by using a trusted old trade as a place to hand over messages. Influence 5 of 5.
+- The Bare Cupboard Order: works by drawing up a long list of the lender's own unpaid favours. Influence 3 of 5.
+- The Friends of the Forgotten Dead: works by taking the money for the dig before the family cries. Influence 1 of 5.
 
 SECRET RELATIONS:
 
-- Alliance: The Faithful Candle and The White Shadow need each other to get anything past those who say no.
-- Old grudge: Lavenne Embrel refused to join The White Shadow when asked, and was shamed for it.
+- Alliance: The Friends of the Forgotten Dead and The Grey Shield are named in the same generous will, and share its bequest equally.
+- Alliance: The Bare Cupboard Order and The Old Fox pooled their grain in a bad harvest, and nobody remembers who gave more.
+- Debt: Ilvarra Silmont paid off the creditors of Ulmira Tarnmoor, who now owes the money to Ilvarra Silmont alone.
+- Debt: The Grey Shield signed over the profits of its yearly feast to The Old Fox for three years.
+
+FESTIVAL HOOKS:
+
+- The Feast of Master Awl: This year a relic carried in the procession is a copy, and the keeper dreads an inspection.
+
+LEGEND TRUTHS:
+
+- The Stubborn Spark: Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Quentar Hendrake has already been to see them.
+- The Seven Herbs: A descendant of the one at the heart of the story lives in Ad Traiectum without knowing it, and a letter that will change that is already on the road.
+- The Forgotten Hand: A sea serpent as long as a barge had nothing to do with it. The deed was done by members of the Old Fox, who let the blame fall elsewhere and have kept quiet ever since.
+
+TRADE SECRETS:
+
+- Behind the honest stalls, the real hand on the trade is that of the Old Fox.
 
 # Ad Traiectum (español)
 
@@ -222,7 +418,6 @@ SECRET RELATIONS:
 
 - **Tipo:** Villa
 - **Semilla:** 1234567890013
-- **Contenido:** 1
 - **Ubicación:** Costa
 - **Tamaño:** Mediano
 - **Antigüedad:** Reciente
@@ -285,64 +480,218 @@ SECRET RELATIONS:
 ## LUGARES DESTACADOS
 
 - La Chispa Terca (Herrero)
-  - Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca.
-  - La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
+  - El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta.
+  - Se dice que dos espadas forjadas aquí para dos personas que cumplen años el mismo día solo cortan si se sostienen juntas, y esas dos personas nunca se han visto separadas.
 - Las Siete Hierbas (Curandero)
-  - Junto a la estufa siempre hay un catre preparado, con ropa blanca limpia que nunca ha sido usada.
-  - La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
-- La Puerta Suave (Lugar sagrado)
-  - Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones.
-  - Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+  - De la trastienda sale un zumbido grave, donde siempre se está moliendo algo en un mortero.
+  - En la bodega se guardan dos botes de ungüento sellados, y la tapa dice: ábrase solo si falla el otro.
+- La Mano Olvidada (Lugar sagrado)
+  - Todo a su alrededor está cubierto de un fino musgo del color del cobre viejo, incluso las piedras que han cambiado de sitio.
+  - Se dice que el santuario se levantó donde quien andaba perdido encontró agua tras tres días, y que siempre se deja allí una copa en señal de gratitud.
 
 ## GENTE
 
-- Arlen Cellarin, alcaldesa (mujer, 35 años): gobierna
-  - llega la última, se va la primera y aun así parece haberse enterado de todo; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
-- Jaspen Galbrake, capitán de la milicia (hombre, 49 años): mantiene el orden
-  - comprueba dos veces el pomo de cada puerta de camino a casa; quiere pasar un año entero sin deber un favor a nadie
-- Lavenne Embrel, guardiana del lugar sagrado (mujer, 73 años): dirige el culto
-  - La Puerta Suave
-  - deja siempre una silla vacía en la mesa y no dice para quién; quiere recuperar a un fiel que dejó de venir
-- Harlan Dunbrek, herrero (hombre, 47 años): lleva un lugar
+- Ilvarra Silmont, corregidora (mujer, 41 años): gobierna
+  - se cruza con la mirada de la única persona de la sala que intenta no ser vista; quiere hacer el farol que gane la noche de las luces
+- Ulmero Edelkell, capitán de la milicia (hombre, 39 años): mantiene el orden
+  - prefiere zanjar una pelea hablando y odia que se lo agradezcan; quiere pasar un día entero caminando sin pensar en llegar
+- Brenna Ilmarek, guía de peregrinos (mujer, 73 años): dirige el culto
+  - La Mano Olvidada
+  - no pone un sombrero sobre una cama ni una hogaza boca abajo; quiere ser creída por alguien que lleva años sin creer en nada
+- Brivane Fradorn, clavera (mujer, 55 años): lleva un lugar
   - La Chispa Terca
-  - deja una moneda en cada alféizar por el que pasa; quiere ganarse la confianza del cliente más duro de la región
-- Ilmar Pellmoor, curandero (hombre, 29 años): lleva un lugar
+  - nunca tira un clavo torcido, un retal de cuero ni una rueda rota; quiere descubrir por qué el viejo roble no pierde las hojas en otoño
+- Ulmira Tarnmoor, enfermera (mujer, 53 años): lleva un lugar
   - Las Siete Hierbas
-  - lleva una libretita encima y no se la enseña a nadie; quiere tener un caballo de los buenos
+  - prefiere un gemido honesto a una falsa cura; quiere guardar el secreto de un paciente y que le confíen otro
+- Lanrin Edelkell, viejo veterano (hombre, 55 años): líder informal
+  - le desagradan el colchón de plumas, la silla blanda y el discurso largo; quiere hacer soldado a alguien que nunca ha sostenido una espada
+- Quentar Hendrake, rico mercader (hombre, 41 años): líder informal
+  - guarda cada clavo, retal y recorte «para luego», y nunca llega el luego; quiere tener existencias para la fiesta y que no sobre nada después
+- Carine Marskoven, capitana de mercenarios (mujer, 42 años): líder informal
+  - come la última y come deprisa; quiere perder el peso de una costumbre pesada
 
 ## FAMILIAS
 
-- Cellarin (artesana)
-  - Arlen Cellarin, 35: cabeza de familia
-  - Ralvik Cellarin, 31: esposo
-  - Rolan Cellarin, 12: hijo
-  - Eldric Cellarin, 12: hijo
-  - Emric Cellarin, 2: hijo
-- Galbrake (artesana)
-  - Jaspen Galbrake, 49: cabeza de familia
-  - Corisa Galbrake, 52: esposa
-- Embrel (corriente)
-  - Lavenne Embrel, 73: cabeza de familia
-  - Helmer Embrel, 77: esposo
-  - Melvina Embrel, 91: madre
-  - Valdra Embrel, 56: hija
-- Dunbrek (artesana)
-  - Harlan Dunbrek, 47: cabeza de familia
-  - Zander Dunbrek, 53: esposo
-- Pellmoor (corriente)
-  - Ilmar Pellmoor, 29: cabeza de familia
-  - Carvel Pellmoor, 57: padre
+- Silmont (artesana)
+  - Ilvarra Silmont, 41: cabeza de familia
+  - Ambrina Silmont, 23: hija
+- Edelkell (corriente)
+  - Ulmero Edelkell, 39: cabeza de familia
+  - Lanrin Edelkell, 55: padre
+- Ilmarek (pobre)
+  - Brenna Ilmarek, 73: cabeza de familia
+  - Kelmira Ilmarek, 51: hija
+  - Kamrisa Ilmarek, 32: nieta
+- Fradorn (artesana)
+  - Brivane Fradorn, 55: cabeza de familia
+  - Berkina Fradorn, 24: hija
+  - Pralda Fradorn, 21: hija
+- Tarnmoor (artesana)
+  - Ulmira Tarnmoor, 53: cabeza de familia
+  - Yuvella Tarnmoor, 57: esposa
+- Hendrake (mercantil)
+  - Quentar Hendrake, 41: cabeza de familia
+  - Lenvira Hendrake, 43: esposa
+  - Lander Hendrake, 1: hijo
+- Marskoven (pobre)
+  - Carine Marskoven, 42: cabeza de familia
+  - Mekar Marskoven, 44: esposo
+  - Tadeo Marskoven, 24: hijo
 
 ## FACCIONES
 
-- La Vela Fiel (orden religiosa; influencia 2 de 5): dirige Lavenne Embrel
-  - Objetivo: poner fin a una enemistad entre dos familias antes de la próxima fiesta
+- El Escudo Gris (círculo de la guardia; influencia 2 de 5): dirige Ulmero Edelkell
+  - Objetivo: poner bajo su protección a las familias de los presos hasta el juicio
+- La Orden de la Alacena Vacía (liga de deudores; influencia 3 de 5): dirige Carine Marskoven
+  - Miembros: Ulmira Tarnmoor, Lanrin Edelkell
+  - Objetivo: contratar a un buen abogado que hable por los deudores más pobres ante el tribunal
+- Los Amigos de los Muertos Olvidados (hermandad de sepultureros; influencia 1 de 5): dirige Quentar Hendrake
+  - Miembros: Ulmira Tarnmoor, Lanrin Edelkell
+  - Objetivo: ganarse el sencillo agradecimiento de la gente por un trabajo que nadie quiere
 
 ## VÍNCULOS CONOCIDOS
 
-- Deuda: Ilmar Pellmoor \> Jaspen Galbrake
-- Lealtad: Arlen Cellarin \> Harlan Dunbrek
-- Rivalidad: Arlen Cellarin - Ilmar Pellmoor
+- Deuda: Brenna Ilmarek \> Ulmero Edelkell
+- Lealtad: Brivane Fradorn \> El Escudo Gris
+- Rivalidad: El Escudo Gris - Ulmira Tarnmoor
+- Deuda: Lanrin Edelkell \> Ilvarra Silmont
+- Viejo rencor: Carine Marskoven - Quentar Hendrake
+- Deuda: Los Amigos de los Muertos Olvidados \> La Orden de la Alacena Vacía
+- Rivalidad: Brivane Fradorn - Carine Marskoven
+
+## FIESTAS Y COSTUMBRES
+
+### Fiestas (3)
+
+- El Día de los Aprendices (verano)
+  - Durante un día los aprendices de Ad Traiectum dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices.
+  - Este año un maestro se ha negado a prestar sus herramientas y los aprendices están enfurruñados.
+- La Fiesta del Maestro Lezna (otoño)
+  - Los fieles de Ad Traiectum se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Maestro Lezna. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado.
+  - Quien da la señal de comienzo es Brenna Ilmarek (guía de peregrinos).
+- El Jubileo de los Deudores (invierno)
+  - La liga de deudores marcha hasta la cruz del mercado con una larga lista y un tambor, y se pide a los prestamistas de Ad Traiectum que cancelen la deuda más antigua. A los que aceptan se les da una guirnalda, y a los demás les toca oír sus nombres a voz en grito.
+  - Ese día manda La Orden de la Alacena Vacía.
+  - Este año un prestamista ha jurado negarse y la multitud ha jurado esperar a su puerta.
+
+### Costumbres (2)
+
+- Quien se cura en Las Siete Hierbas deja una planta para su huerto cuando se pone bien, y se dice que los bancales tienen más variedades que todos los libros. Los sanadores conocen cada planta por el nombre de quien la dio.
+- Cuando nace un niño se planta un árbol joven en el borde de Ad Traiectum, y cada cumpleaños se lleva al niño a verlo. De un árbol que se seca no se habla delante de la familia.
+
+## LEYENDAS LOCALES
+
+- La Chispa Terca
+  - Una primavera el agua subió hasta lamer la puerta de la Chispa Terca, y la gente culpó a un forastero con capa gris, a quien habían visto en la orilla la noche anterior. Cientos de herraduras están clavadas en el muro de la Chispa Terca, y todas son del casco delantero derecho. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos.
+  - Hoy se dice: La novia que pasa ante la Chispa Terca el día de su boda debe llevar un puñado de grano, y el novio no debe mirar atrás.
+- Las Siete Hierbas
+  - Dos jóvenes de familias enemistadas se veían a escondidas en las Siete Hierbas, hasta la noche en que un grupo de cómicos ambulantes los descubrió. Lo que vino después nunca se cuenta entero. Un espejo alto cuelga dentro de las Siete Hierbas y muestra la sala tal como era una noche lejana. Desde entonces lo cubre un paño. Quien gobernaba Ad Traiectum entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo.
+  - Hoy se dice: La ronda de noche canta la hora dos veces al pasar ante las Siete Hierbas, una por la hora y otra por la historia.
+- La Mano Olvidada
+  - Un niño de Ad Traiectum se escapó de la Mano Olvidada una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con una serpiente marina larga como una barcaza. Junto a la Mano Olvidada crece un árbol torcido que pierde las hojas en pleno verano. La última vez que floreció, dicen, alguien se fue de Ad Traiectum y no volvió. La familia de Ulmira Tarnmoor conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación.
+  - Hoy se dice: «Más callado que la Mano Olvidada a medianoche» se aplica a quien trama algo.
+
+## PRECIOS Y MERCADO
+
+- **Monedas:** 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+
+### Comida y bebida
+
+- Una hogaza de pan: 1 moneda de cobre (precio bajo: los campos están cerca)
+- Una cesta de pescado fresco: 4 monedas de cobre (precio bajo: el mar está a la puerta)
+- Una comida sencilla: 4 monedas de cobre (precio bajo: las granjas están cerca)
+- Una buena comida: 3 monedas de plata
+- Una jarra de cerveza: 3 monedas de cobre (precio bajo: la cebada crece cerca)
+- Una botella de vino: 19 monedas de cobre
+- Una botella de vino fino: 5 monedas de oro y 5 de plata
+- Un odre de agua limpia: 2 monedas de cobre
+
+### Alojamiento
+
+- Una cama en la sala común: 9 monedas de cobre
+- Una habitación privada: 4 monedas de plata y 5 de cobre
+- Una noche de cuadra para un caballo: 7 monedas de cobre (precio bajo: hay cuadras y tratantes de caballos)
+- Un baño caliente: 5 monedas de cobre
+
+### Viaje
+
+- Un caballo de montar: 48 monedas de oro (precio bajo: aquí se crían y venden caballos)
+- Una mula: 9 monedas de oro y 5 de plata (precio alto: cerca del mar se crían pocas mulas)
+- Un carro: 13 monedas de oro y 5 de plata
+- Un día de pasaje en barco: 2 monedas de plata
+
+### Armas y equipo
+
+- Una daga: 1 moneda de oro y 9 de plata
+- Una espada: 14 monedas de oro
+- Un arco: 19 monedas de oro
+- Un escudo: 9 monedas de oro y 5 de plata
+- Una cota de malla: 47 monedas de oro
+- Quince metros de cuerda: 1 moneda de oro
+- Una linterna: 2 monedas de oro y 8 de plata
+- Un haz de leña: 4 monedas de cobre
+
+### Servicios
+
+- La visita de un curandero: 6 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+- Una carta escrita por un escriba: 13 monedas de cobre (precio bajo: los escribas son muchos)
+- Un guía por un día: 1 moneda de oro y 2 de plata (precio alto: el crimen hace peligrosos los viajes)
+- Un mensajero hasta el pueblo vecino: 6 monedas de plata (precio alto: el crimen hace peligrosos los viajes)
+- Un abogado para un caso: 2 monedas de oro y 6 de plata
+- Un jornalero por un día: 14 monedas de cobre (precio bajo: los jornaleros son muchos)
+- Un mercenario por un día: 4 monedas de oro y 7 de plata (precio alto: aquí viven pocos guerreros)
+
+### Hecho aquí
+
+- Un saco de grano: 4 monedas de plata (precio bajo: se hace aquí)
+- Un saco de sal: 3 monedas de plata y 5 de cobre (precio bajo: se hace aquí)
+
+- **Días de mercado:** No hay mercado fijo: los mercaderes venden desde sus carros y a pie de puerta cuando pasan
+- **Gran feria:** Una vez al año, en otoño, se celebra una gran feria
+
+## COMERCIO
+
+### Hace y vende
+
+- Grano: los intermediarios lo juntan en el campo y lo clasifican en sus almacenes; espera en el muelle el siguiente barco de los puertos pesqueros de la costa.
+- Sal: se mide por espuertas, y las espuertas se inspeccionan; por el camino a un puerto a dos días de viaje se va la mayor parte.
+
+### Compra
+
+- Piedra: se paga lo que pidan, refunfuñando contra las aldeas de los alrededores.
+- Madera: casi todo lo que se gasta aquí viene de los pueblos labradores del llano.
+- Cáñamo: llega por el camino de la villa de mercado más cercana y en pocos días no queda.
+
+### Apunte comercial
+
+- En el día sagrado no se compra ni se vende, y la norma se cumple.
+
+## COMER Y BEBER
+
+### Qué se come
+
+- Puchero guisado de rabo de buey
+  - Dicen que el secreto está en añadir calabaza y lentejas; se come en el campo en tiempo de siega.
+- Ensalada agridulce de algas
+  - Se prepara con guisantes secos y se remata con mostaza en grano; se come de pie, entre una faena y la siguiente.
+- Tortas fritas rellenas de maíz
+  - No llevan más que calabaza, chirivías y paciencia; se ahorra para poder comerlas en «La Fiesta del Maestro Lezna».
+- Empanada de mejillones al estilo de Ad Traiectum
+  - Se hace con garbanzos y algo de mantequilla; cuesta poco y llena mucho: es comida de barrio pobre.
+
+### Qué se bebe
+
+- Cerveza floja
+  - Tan floja que la beben los niños, y más segura que el pozo; se lleva al campo en cántaros de barro.
+  - La jarra cuesta 3 monedas de cobre.
+- Hidromiel
+  - Miel que ha fermentado todo el invierno; se guarda para las visitas.
+
+### En la mesa
+
+- Durante «El Jubileo de los Deudores» nadie bebe antes del primer brindis.
+- El pan duro no se tira nunca, y desperdiciarlo trae mala suerte.
 
 ## RELATO (LORE)
 
@@ -354,7 +703,7 @@ ESPECIALIDAD: Agricultura - Cultivo comunitario
 
 Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
-Ninguna muralla cierra el recinto. No cuenta con mercado, casa mercantil ni taller. Por lo demás, no cuenta con puesto de guardia, edificio administrativo ni casa señorial.
+Ninguna muralla ciñe el lugar. No cuenta con mercado, casa mercantil ni taller. En cuanto al resto, no cuenta con puesto de guardia, edificio administrativo ni casa señorial.
 
 COMUNIDAD:
 
@@ -373,53 +722,96 @@ Servicios: ninguno\
 Lugares de culto: lugar sagrado
 
 LUGARES DESTACADOS:\
-Cualquier visitante oirá hablar de la Chispa Terca, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.
+No hay que dejar de ver La Chispa Terca, una herrería. El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta. Se dice que dos espadas forjadas aquí para dos personas que cumplen años el mismo día solo cortan si se sostienen juntas, y esas dos personas nunca se han visto separadas.
 
-Una casa de curandero lleva el nombre de las Siete Hierbas. Junto a la estufa siempre hay un catre preparado, con ropa blanca limpia que nunca ha sido usada. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.
+Una casa de curandero se llama Las Siete Hierbas. De la trastienda sale un zumbido grave, donde siempre se está moliendo algo en un mortero. En la bodega se guardan dos botes de ungüento sellados, y la tapa dice: ábrase solo si falla el otro.
 
-Otro nombre conocido es La Puerta Suave, un lugar sagrado. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.
+Otro nombre conocido es La Mano Olvidada, un lugar sagrado. Todo a su alrededor está cubierto de un fino musgo del color del cobre viejo, incluso las piedras que han cambiado de sitio. Se dice que el santuario se levantó donde quien andaba perdido encontró agua tras tres días, y que siempre se deja allí una copa en señal de gratitud.
 
 GENTE:\
-Arlen Cellarin, de 35 años, es la alcaldesa de Ad Traiectum. Quien la conoce nota que llega la última, se va la primera y aun así parece haberse enterado de todo. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Cellarin, gente de oficio, y comparte casa con su esposo y tres hijos.
+Ilvarra Silmont (41) está al frente de Ad Traiectum como corregidora. Vive con la esperanza de poder hacer el farol que gane la noche de las luces. Es cabeza de la familia Silmont, gente de oficio, y tiene a una hija de 23 años en casa. Quien la conoce nota que se cruza con la mirada de la única persona de la sala que intenta no ser vista.
 
-Jaspen Galbrake, un hombre de cuarenta y tantos, es el capitán de la milicia, a cargo del orden en Ad Traiectum. Los Galbrake, su familia, son gente de oficio. En su casa tiene a su esposa. Comprueba dos veces el pomo de cada puerta de camino a casa. Daría lo que fuera por pasar un año entero sin deber un favor a nadie.
+Ulmero Edelkell, con 39 años, es el capitán de la milicia, que vela por que se cumplan las normas de Ad Traiectum. Es de la familia Edelkell, gente corriente, y comparte casa con su padre. Daría lo que fuera por pasar un día entero caminando sin pensar en llegar. Dicen que prefiere zanjar una pelea hablando y odia que se lo agradezcan.
 
-Lavenne Embrel tiene 73 años y dirige el culto de la Puerta Suave. Lo primero que se nota es que deja siempre una silla vacía en la mesa y no dice para quién. Nació en la familia Embrel, gente corriente, y vive con su esposo, su madre y una hija de 56 años. Se ha propuesto recuperar a un fiel que dejó de venir.
+Brenna Ilmarek, una mujer ya mayor, cuida La Mano Olvidada y dirige allí las oraciones. Su hogar lo comparte con una hija de 51 años y una nieta. Los Ilmarek son gente de pocos recursos. Es alguien que no pone un sombrero sobre una cama ni una hogaza boca abajo. Ha decidido ser creída por alguien que lleva años sin creer en nada.
 
-A los 47 años, Harlan Dunbrek es el herrero de la Chispa Terca. Es de la familia Dunbrek, gente de oficio, y comparte casa con su esposo. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ganarse la confianza del cliente más duro de la región.
+Brivane Fradorn tiene 55 años y trabaja como clavera en La Chispa Terca. Es esa clase de persona que nunca tira un clavo torcido, un retal de cuero ni una rueda rota. Más que nada, quiere descubrir por qué el viejo roble no pierde las hojas en otoño. Encabeza a la familia Fradorn, gente de oficio, y vive con dos hijas.
 
-Ilmar Pellmoor lleva Las Siete Hierbas como curandero. Es un hombre joven. Quien lo conoce nota que lleva una libretita encima y no se la enseña a nadie. Los Pellmoor, su familia, son gente corriente. En su casa tiene a su padre. Lo que más desea es tener un caballo de los buenos.
+Ulmira Tarnmoor ha visto pasar 53 inviernos y tiene a su cargo Las Siete Hierbas como enfermera. Aspira a guardar el secreto de un paciente y que le confíen otro. Lo primero que se nota es que prefiere un gemido honesto a una falsa cura. Pertenece a la familia Tarnmoor, gente de oficio, y mantiene casa con su esposa.
+
+A los 55 años, Lanrin Edelkell no lleva título en Ad Traiectum, pero, como viejo veterano, habla en nombre de muchos. Lo que más desea es hacer soldado a alguien que nunca ha sostenido una espada. Es el padre de Ulmero Edelkell, cabeza de la familia Edelkell. Enseguida se aprende que le desagradan el colchón de plumas, la silla blanda y el discurso largo.
+
+Conviene preguntar por Quentar Hendrake, un hombre de cuarenta y pocos, que no tiene mando oficial en Ad Traiectum, pero, como rico mercader, su palabra pesa. Los Hendrake, su familia, son mercaderes. En su casa tiene a su esposa y un hijo de 1 año. Hay algo que conviene saber: guarda cada clavo, retal y recorte «para luego», y nunca llega el luego. Nada le gustaría más que tener existencias para la fiesta y que no sobre nada después.
+
+Entre quienes cuentan aquí está Carine Marskoven, de 42 años, que no tiene cargo en Ad Traiectum, pero, como capitana de mercenarios, es a quien todos escuchan. Es difícil no darse cuenta de que come la última y come deprisa. Viene de la familia Marskoven, gente de pocos recursos, y comparte su mesa con su esposo y un hijo de 24 años. Tiene la intención de perder el peso de una costumbre pesada.
 
 FACCIONES:\
-La Vela Fiel es una orden religiosa que dirige Lavenne Embrel, guardiana del lugar sagrado. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.
+El Escudo Gris, un círculo de la guardia, sigue la guía de Ulmero Edelkell, capitán de la milicia. Los suyos trabajan para poner bajo su protección a las familias de los presos hasta el juicio. Algunos escuchan cuando habla, aunque la mayoría no. El Escudo Gris dio cobijo a la familia de Brivane Fradorn durante un invierno duro, y Brivane Fradorn habla del Escudo Gris como de su propia familia. El Escudo Gris y Ulmira Tarnmoor reclaman el mismo legado, dejado «para el bien del lugar».
 
-Hay lazos entre vecinos que todo el mundo conoce. Jaspen Galbrake respondió por Ilmar Pellmoor cuando llegó sin nada, y se lo recuerda de vez en cuando. Arlen Cellarin cumple las órdenes de Harlan Dunbrek antes de que acaben de darse. La pelea entre Arlen Cellarin e Ilmar Pellmoor empezó como una broma en una boda y ya no tiene nombre.
+Carine Marskoven, capitana de mercenarios, dirige La Orden de la Alacena Vacía, una liga de deudores. Puede contar con Ulmira Tarnmoor y Lanrin Edelkell. Se pide su opinión más a menudo de lo que se la ignora. Quiere contratar a un buen abogado que hable por los deudores más pobres ante el tribunal. Los Amigos de los Muertos Olvidados aún no han pagado a la Orden de la Alacena Vacía las herramientas que les prestó para reconstruir tras el incendio.
+
+Quentar Hendrake, rico mercader, habla en nombre de los Amigos de los Muertos Olvidados, una hermandad de sepultureros. Apenas se hacen notar en el lugar. Tienen entre los suyos a Ulmira Tarnmoor y Lanrin Edelkell. Su meta es ganarse el sencillo agradecimiento de la gente por un trabajo que nadie quiere.
+
+Hay lazos entre vecinos que todo el mundo conoce. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. Lanrin Edelkell pidió prestado a Ilvarra Silmont el coste de un banquete de bodas y lo devuelve moneda a moneda. Quentar Hendrake vendió un buey enfermo a Carine Marskoven y nunca pidió perdón. Cada año Brivane Fradorn y Carine Marskoven compiten por poner la mejor mesa en la misma fiesta.
+
+FIESTAS Y COSTUMBRES:\
+El Día de los Aprendices (verano): Durante un día los aprendices de Ad Traiectum dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices. Este año un maestro se ha negado a prestar sus herramientas y los aprendices están enfurruñados.
+
+La Fiesta del Maestro Lezna (otoño): Los fieles de Ad Traiectum se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Maestro Lezna. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. Quien da la señal de comienzo es Brenna Ilmarek (guía de peregrinos).
+
+El Jubileo de los Deudores (invierno): La liga de deudores marcha hasta la cruz del mercado con una larga lista y un tambor, y se pide a los prestamistas de Ad Traiectum que cancelen la deuda más antigua. A los que aceptan se les da una guirnalda, y a los demás les toca oír sus nombres a voz en grito. Ese día manda La Orden de la Alacena Vacía. Este año un prestamista ha jurado negarse y la multitud ha jurado esperar a su puerta.
+
+Costumbres:
+
+- Quien se cura en Las Siete Hierbas deja una planta para su huerto cuando se pone bien, y se dice que los bancales tienen más variedades que todos los libros. Los sanadores conocen cada planta por el nombre de quien la dio.
+- Cuando nace un niño se planta un árbol joven en el borde de Ad Traiectum, y cada cumpleaños se lleva al niño a verlo. De un árbol que se seca no se habla delante de la familia.
 
 RUMORES:\
-1\. Alguien ha encargado tres veces la misma pieza en La Chispa Terca con tres nombres distintos, y ha rechazado todas las entregas.\
-2\. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie.\
-3\. Quienes frecuentan Las Siete Hierbas dicen que Ilmar Pellmoor ha empezado a cerrar temprano, sin dar motivo.
+1\. Un cliente devolvió una herramienta en La Chispa Terca diciendo que estaba maldita, y desde entonces han vuelto tres más con la misma queja.\
+2\. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\
+3\. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
 
-1\. El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno.\
-2\. Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo.\
-3\. Ilmar Pellmoor cierra temprano para dedicar las tardes a lo que más desea, que es tener un caballo de los buenos. El negocio pierde clientela y un rival se ha dado cuenta. Quien encuentre a alguien que atienda por las tardes, o recupere la clientela, contará con su gratitud.
+1\. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.\
+2\. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.\
+3\. El reordenamiento fue obra de Brenna Ilmarek y Ulmero Edelkell, y ha molestado a otras familias que perdieron sus asientos. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. A los molestos les alegraría tener un motivo para hacer público el reparto.
 
 SECRETOS:
 
-- Arlen Cellarin (alcaldesa): Guarda una lista de quienes verían con gusto su caída.
-- Jaspen Galbrake (capitán de la milicia): No es de aquí y ha cambiado de acento para disimularlo.
-- Lavenne Embrel (guardiana del lugar sagrado): Tiene una deuda de honor con gente que ya ni la recuerda.
-- Harlan Dunbrek (herrero): Encontró una suma de dinero hace años y se la quedó.
-- Ilmar Pellmoor (curandero): Atiende en secreto, de noche, a alguien que no puede dar la cara.
+- Ilvarra Silmont (corregidora): Enterró un mechón de su propio pelo en una encrucijada, para sellar una promesa que ahora le pesa.
+- Ulmero Edelkell (capitán de la milicia): Dio un apellido inventado en un puesto fronterizo una vez y se ha ceñido a él en cada cruce desde entonces.
+- Brenna Ilmarek (guía de peregrinos): Fue rechazada por una orden de su propia fe y entró en otra sin decirlo.
+- Brivane Fradorn (clavera): Aprende otro oficio en secreto para dejar el actual.
+- Ulmira Tarnmoor (enfermera): Ha ocultado a los allegados de un vecino su última petición porque los avergonzaría.
+- Lanrin Edelkell (viejo veterano): Salvó una vida una vez y nunca lo ha contado por lo que costó.
+- Quentar Hendrake (rico mercader): Vende una marca de sal de confianza que es en gran parte arena, y mantiene en la pobreza al verdadero fabricante.
+- Carine Marskoven (capitana de mercenarios): Se adormeció de guardia una vez y asaltaron el campamento, y nunca ha dicho quién estaba de verdad de turno.
 
 FACCIONES EN ACCIÓN:
 
-- La Vela Fiel: actúa dando limosna a los pobres y llevando la cuenta. Influencia 2 de 5.
-- La Sombra Blanca (oculta: una banda criminal), dirigida por Ilmar Pellmoor con Harlan Dunbrek. Quiere descubrir quién ha estado delatando sus cargamentos. Actúa enterrando sus cosas en lugares de aspecto inocente. Influencia 5 de 5.
+- El Escudo Gris: actúa encendiendo las antorchas pronto y apagándolas tarde. Influencia 2 de 5.
+- El Zorro Viejo (oculto: una banda criminal), dirigido por Brivane Fradorn. Quiere cavar un túnel entre dos sótanos para mover mercancía sin ser visto. Actúa usando un viejo oficio de confianza para pasar mensajes. Influencia 5 de 5.
+- La Orden de la Alacena Vacía: actúa redactando una larga lista de los favores sin pagar del propio prestamista. Influencia 3 de 5.
+- Los Amigos de los Muertos Olvidados: actúan cobrando el trabajo de cavar antes de que la familia llore. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
 
-- Alianza: La Vela Fiel y La Sombra Blanca se necesitan para sacar adelante algo frente a quienes dicen que no.
-- Viejo rencor: Lavenne Embrel se negó a unirse a la Sombra Blanca cuando se lo pidieron, y lo avergonzaron por ello.
+- Alianza: Los Amigos de los Muertos Olvidados y El Escudo Gris figuran a la vez en el testamento de una persona generosa y se reparten a partes iguales lo que dejó.
+- Alianza: La Orden de la Alacena Vacía y El Zorro Viejo juntaron su grano en una mala cosecha, y ya nadie recuerda quién puso más.
+- Deuda: Ilvarra Silmont pagó a los acreedores de Ulmira Tarnmoor, que ahora solo debe dinero a Ilvarra Silmont.
+- Deuda: El Escudo Gris cedió al Zorro Viejo los beneficios de su fiesta anual durante tres años.
+
+GANCHOS DE LAS FIESTAS:
+
+- La Fiesta del Maestro Lezna: Este año una reliquia de la procesión es una copia y el guardián teme una inspección.
+
+VERDAD DE LAS LEYENDAS:
+
+- La Chispa Terca: Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Quentar Hendrake ya ha ido a verlo.
+- Las Siete Hierbas: Un descendiente de quien está en el centro de la historia vive en Ad Traiectum sin saberlo, y una carta que lo cambiará ya está en camino.
+- La Mano Olvidada: Una serpiente marina larga como una barcaza no tuvo nada que ver. Lo hicieron miembros del Zorro Viejo, que dejaron que la culpa cayera en otros y desde entonces guardan silencio.
+
+LO QUE NO CUENTA EL COMERCIO:
+
+- Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Viejo.

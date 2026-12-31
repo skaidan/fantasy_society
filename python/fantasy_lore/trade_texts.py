@@ -1,4 +1,4 @@
-"""The lines of the trade section (content version 21).
+"""The lines of the trade section.
 
 A line is ``conditions || English || Spanish``. The conditions are words separated by spaces that
 must all hold (``a,b``: one of them; ``!a``: it must not hold); they are the tags of the place
@@ -25,7 +25,6 @@ class Line:
     avoid: tuple[str, ...]
     en: str
     es: str
-    since: int = 1  # a later version appends with ``content.added``
 
 
 def _lines(block: str) -> tuple[Line, ...]:
@@ -430,7 +429,6 @@ _PLACES = """
 class Spot:
     line: Line
     route: str
-    since: int = 1
 
 
 PLACES = tuple(

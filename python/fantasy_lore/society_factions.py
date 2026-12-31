@@ -19,10 +19,9 @@ import re
 from dataclasses import dataclass
 
 from . import tables
-from .content import current, visible
 from .dice import derived_rng
 from .faction_agreement import grammar, said
-from .faction_goals import ALL_KINDS, GOALS, KINDS, METHODS, NEW_KINDS, public_goals
+from .faction_goals import ALL_KINDS, GOALS, METHODS, NEW_KINDS, public_goals
 from .faction_names import NAMES
 from .i18n import LocalizedText
 from .map_rules import NOBLE_FACTIONS, allowed, lacks, noble_denied
@@ -38,15 +37,6 @@ T = SettlementType
 
 # Number of factions per type (the least and the most)
 COUNTS: dict[SettlementType, tuple[int, int]] = {
-    T.VILLAGE: (0, 1),
-    T.TRADING_POST: (1, 2),
-    T.FORTIFICATION: (1, 2),
-    T.VILLA: (2, 3),
-    T.CITY: (3, 4),
-    T.CAPITAL: (5, 6),
-}
-# Content version 10: about twice as many factions
-COUNTS_10: dict[SettlementType, tuple[int, int]] = {
     T.VILLAGE: (1, 3),
     T.TRADING_POST: (2, 4),
     T.FORTIFICATION: (2, 4),
@@ -170,7 +160,7 @@ def eligible(kind: str, s: Settlement) -> bool:
     if kind == "popular":
         return _wealth_tier(s) <= 1 or s.attitude.label in HOSTILE
     if kind in NEW_KINDS:
-        return current() >= 10 and eligible_10(
+        return eligible_10(
             kind,
             s,
             stock,
@@ -379,17 +369,12 @@ class _Draft:
 
 
 def _choose_kinds(s: Settlement, rng: random.Random, infos: dict[str, _Info]) -> list[_Draft]:
-    newest = current() >= 10
-    low, high = (COUNTS_10 if newest else COUNTS)[s.settlement_type]
+    low, high = COUNTS[s.settlement_type]
     if not infos:
         return []
     count = rng.randint(low, high)
     level = crime_level(s)
-    kinds = [
-        k
-        for k in (ALL_KINDS if newest else KINDS)
-        if eligible(k, s) and any(fit(k, i, s) for i in infos.values())
-    ]
+    kinds = [k for k in ALL_KINDS if eligible(k, s) and any(fit(k, i, s) for i in infos.values())]
     weights = {
         k: (
             CRIME_WEIGHT[level]
@@ -496,7 +481,7 @@ def _influence(d: _Draft, s: Settlement, info: _Info, rng: random.Random) -> int
 def _name_of(kind: str, used: set[str], place_names: set[str], rng: random.Random):
     pool = [
         (en, es)
-        for en, es in visible(NAMES[kind])
+        for en, es in NAMES[kind]
         if en not in used and en.lower() not in place_names and es.lower() not in place_names
     ]
     return rng.choice(pool)
@@ -520,11 +505,11 @@ def add_factions(s: Settlement) -> None:
     for d in drafts:
         en, es = _name_of(d.kind, used, place_names, rng)
         used.add(en)
-        goals = public_goals(d.kind) if d.public else visible(GOALS[d.kind])
+        goals = public_goals(d.kind) if d.public else GOALS[d.kind]
         goals = [g for g in goals if allowed(s, g[1])]
         goal = rng.choice(goals)
-        method = rng.choice([m for m in visible(METHODS[d.kind]) if allowed(s, m[0])])
-        # From content version 15 a goal or a method agrees with the name of its faction
+        method = rng.choice([m for m in METHODS[d.kind] if allowed(s, m[0])])
+        # A goal or a method agrees with the name of its faction
         own = {"f": grammar(es)}
         goal_es, method_es = said(goal[2], own), said(method[1], own)
         factions.append(
@@ -547,8 +532,8 @@ def add_factions(s: Settlement) -> None:
 
 
 def _spread_influence(factions: list[Faction], infos: dict[str, _Info], crime: int) -> None:
-    """At most one faction has influence 5 and two share any other level above the lowest (from
-    content version 10, one faction in five in a settlement with more than ten).
+    """At most one faction has influence 5 and two share any other level above the lowest (one
+    faction in five in a settlement with more than ten).
 
     Those that do not fit go down a level. The faction of the ruler keeps its place before the
     rest, then the criminals where crime is at its highest, then the order of the list.
@@ -559,8 +544,8 @@ def _spread_influence(factions: list[Faction], infos: dict[str, _Info], crime: i
             return 0
         return 1 if f.kind == "criminal" and crime == 4 else 2
 
-    # from version 10 a large settlement lets more factions share a level (one in five)
-    share = max(2, -(-len(factions) // 5)) if current() >= 10 else 2
+    # a large settlement lets more factions share a level (one in five)
+    share = max(2, -(-len(factions) // 5))
     for level in range(5, 1, -1):
         here = sorted((f for f in factions if f.influence == level), key=rank)
         for f in here[(share // 2 if share > 2 else 1) if level == 5 else share :]:

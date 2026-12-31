@@ -1,4 +1,4 @@
-"""Eating and drinking (content version 22): the choice, the words and the section.
+"""Eating and drinking: the choice, the words and the section.
 
 What a settlement eats and drinks comes from what it can get: its land and water (the biome, the
 coast and the temperature of an Azgaar world), the goods it makes and buys (``trade``), its
@@ -18,7 +18,6 @@ from typing import TypeVar
 from . import food_lines as fl
 from . import food_pieces as fp
 from .coins import nice, show_both
-from .content import current, visible
 from .dice import derived_rng
 from .i18n import Language, LocalizedText, town_es, upper_first, with_article_es
 from .models import (
@@ -35,8 +34,6 @@ from .places import family_of, place_ref
 from .prices import CRIME, WEALTH, price_tags
 from .report import Item, Items, Section
 from .trade import _the_district
-
-FROM = 22  # the first content version with food and drink
 
 HEADING = {Language.EN: "EATING AND DRINKING", Language.ES: "COMER Y BEBER"}
 LABELS = {
@@ -138,9 +135,7 @@ class _Cook:
         self.flags = {
             x for x, on in (("rich", self.rich), ("poor", self.poor), ("crime", crime)) if on
         }
-        self.ingredients = [
-            i for i in visible(fp.INGREDIENTS) if self.has(i.need, i.avoid, i.goods)
-        ]
+        self.ingredients = [i for i in fp.INGREDIENTS if self.has(i.need, i.avoid, i.goods)]
         self.used: set[str] = set()  # the keys of ingredients, bases, drinks and lines said
         self.names: set[str] = set()
         self.sweets = 0  # one sweet thing on the table is enough, two in a big town
@@ -237,7 +232,7 @@ def _method(c: _Cook, base: fp.Base, main: fp.Ingredient) -> fp.Method | None:
     if c.rng.random() > NAME_METHOD:
         return None
     found = []
-    for m in visible(fp.METHODS):
+    for m in fp.METHODS:
         if base.group not in m.groups or main.key in fp.METHOD_SKIPS.get(m.key, ()):
             continue
         if base.sweet and m.key not in SWEET_METHODS:
@@ -322,13 +317,13 @@ def _plate(c: _Cook, kind: str, forced: list[fp.Ingredient] | None = None) -> _P
         usable = [
             (i, w)
             for i, w in zip(main_pool, weights, strict=True)
-            if w and any(fp.takes(b, i) for b in visible(fp.BASES))
+            if w and any(fp.takes(b, i) for b in fp.BASES)
         ]
         for _ in range(8):
             if not usable:
                 break
             main = c.draw([i for i, _ in usable], [w for _, w in usable])
-            bases = [b for b in visible(fp.BASES) if fp.takes(b, main)]
+            bases = [b for b in fp.BASES if fp.takes(b, main)]
             if c.sweets >= c.most_sweets:
                 bases = [b for b in bases if not _is_sweet(b, main)]
             if not bases:
@@ -384,7 +379,7 @@ def _contents(c: _Cook, plate: _Plate) -> LocalizedText:
             a=LocalizedText(only.en, only.es),
         )
     a, b = (LocalizedText(x.en, x.es) for x in sides)
-    pool = visible(fp.CONTENTS)
+    pool = fp.CONTENTS
     if not all(x.cat in ("herb", "spice", "fat") for x in sides):  # beans do not season
         pool = tuple(x for x in pool if not x.en.startswith("Seasoned"))
     line = c.line(pool)
@@ -433,10 +428,10 @@ def _dishes(c: _Cook) -> list[Dish]:
             continue
         contents = _contents(c, plate)
         if festival is not None:
-            when = _say(c.line(visible(fp.FESTIVE)), plate.base, f=_feast_name(festival.name))
+            when = _say(c.line(fp.FESTIVE), plate.base, f=_feast_name(festival.name))
         else:
             pool = {"staple": fp.STAPLE, "rich": fp.RICH, "poor": fp.POOR}[kind]
-            when = _say(c.line(visible(pool)), plate.base)
+            when = _say(c.line(pool), plate.base)
         found.append(Dish(plate.name, _sentence(contents, when), kind))
     return found
 
@@ -456,10 +451,10 @@ def _drink_weight(c: _Cook, d: fl.Drink) -> float:
 
 
 def _served(c: _Cook, d: fl.Drink) -> DrinkServed:
-    when = c.line(visible(fl.DRINK_WHEN))
+    when = c.line(fl.DRINK_WHEN)
     parts = [LocalizedText(d.what_en, d.what_es), LocalizedText(when.en, when.es)]
     if not c.grows(d.need, d.avoid) and not set(d.goods) & c.made:
-        imported = c.line(visible(fl.IMPORTED))
+        imported = c.line(fl.IMPORTED)
         parts.append(LocalizedText(imported.en, imported.es))
     text = _sentence(*parts)
     price = LocalizedText()
@@ -476,7 +471,7 @@ def _served(c: _Cook, d: fl.Drink) -> DrinkServed:
 
 
 def _drink_pool(c: _Cook) -> list[fl.Drink]:
-    return [d for d in visible(fl.DRINKS) if c.has(d.need, d.avoid, d.goods)]
+    return [d for d in fl.DRINKS if c.has(d.need, d.avoid, d.goods)]
 
 
 def _drinks(c: _Cook) -> list[DrinkServed]:
@@ -503,13 +498,13 @@ def _drinks(c: _Cook) -> list[DrinkServed]:
 def _tavern_name(c: _Cook, kind: str) -> LocalizedText:
     # a name that says what the house is goes only to a house of that kind
     other_kind = ("Posada", " Inn") if kind == "tavern" else ("Taberna", " Tap")
-    patterns = [p for p in visible(fl.PATTERNS) if not any(w in " ".join(p) for w in other_kind)]
+    patterns = [p for p in fl.PATTERNS if not any(w in " ".join(p) for w in other_kind)]
     en_pattern, es_pattern = c.draw(patterns)
-    noun, other = c.rng.sample(visible(fl.NOUNS), 2)
-    adj = c.draw(visible(fl.ADJECTIVES))
-    house = c.draw(visible(fl.HOUSES))
-    owner = c.draw(visible(fl.OWNERS))
-    number = c.draw(visible(fl.NUMBERS))
+    noun, other = c.rng.sample(fl.NOUNS, 2)
+    adj = c.draw(fl.ADJECTIVES)
+    house = c.draw(fl.HOUSES)
+    owner = c.draw(fl.OWNERS)
+    number = c.draw(fl.NUMBERS)
     (n_en, n_es, gender, ns_en, ns_es) = noun
     fem, m_fem, h_fem = gender == "f", other[2] == "f", house[2] == "f"
     a_es = adj[2] if fem else adj[1]
@@ -647,7 +642,7 @@ def _taverns(c: _Cook) -> tuple[list[Eatery], int]:
         # the district says who can pay; with none, the wealth of the whole place does
         money = frozenset({"Rich": ("rich",), "Poor": ("poor",), "": c.flags}.get(wealth, ()))
         tags = c.tags - {"rich", "poor"} | (money - {"crime"}) | (c.flags & {"crime"})
-        pool = [x for x in visible(fl.CROWD) if not x.need or tags & set(x.need)]
+        pool = [x for x in fl.CROWD if not x.need or tags & set(x.need)]
         fresh = [x for x in pool if x.en not in c.used] or pool
         crowd = c.draw(fresh, [3 if x.need else 1 for x in fresh])
         c.used.add(crowd.en)
@@ -699,11 +694,7 @@ def _customs(c: _Cook, taken: str) -> list[LocalizedText]:
         words["f"] = _feast_name(c.draw(s.festivals).name)
     if any(i.cat == "grain" for i in c.ingredients):
         tags.add("grain")
-    pool = [
-        x
-        for x in visible(fl.CUSTOMS)
-        if set(x.need) <= tags and ("{x}" not in x.en or "x" in words)
-    ]
+    pool = [x for x in fl.CUSTOMS if set(x.need) <= tags and ("{x}" not in x.en or "x" in words)]
     found: list[LocalizedText] = []
     for _ in range(c.draw((0, 1, 2), (1, 2, 2))):
         if not pool:
@@ -723,8 +714,7 @@ def _customs(c: _Cook, taken: str) -> list[LocalizedText]:
 
 
 def build_food(s: Settlement) -> Food:
-    """The food of a finished settlement, after its prices and trade (version 22 and later)."""
-    assert current() >= FROM
+    """The food of a finished settlement, after its prices and trade."""
     c = _Cook(s)
     dishes = _dishes(c)
     drinks = _drinks(c)

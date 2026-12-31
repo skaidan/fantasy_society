@@ -1,4 +1,4 @@
-# Local legends (content version 19)
+# Local legends
 
 Every notable place of a settlement has a local legend: what happened there, what people say about
 it now and, for the game master only, what is really so. This page is for contributors. It says how
@@ -92,7 +92,7 @@ skeletons = origins x actors x objects x outcomes x sayings x truths
 
 |  | Origins | Actors | Objects | Outcomes | Sayings | Truths | Skeletons |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Content version 19, this release | 56 | 33 | 60 | 30 | 45 | 35 | 5,239,080,000 |
+| This release | 56 | 33 | 60 | 30 | 45 | 35 | 5,239,080,000 |
 | Minimum of the design (full volume) | 50 | 30 | 60 | 30 | 40 | 25 | 2,700,000,000 |
 
 The count of the first line is computed by a test (`test_the_number_of_combinations_is_computed_from_the_tables`)
@@ -219,14 +219,11 @@ number straight after the place, and no "se dice" in a saying (it follows "Hoy s
   players' copy keeps `place`, `text`, `saying` and `also` only. See [JSON_SCHEMA.md](JSON_SCHEMA.md).
 * The Obsidian vault and the Foundry journal tell the legend and the saying in the note of the place,
   and the truth in a secret block of it.
-* Content versions 1 to 18 have no legends: the key is absent and the text does not change.
 
 ## Adding pieces
 
 1. Write the lines in `legend_pieces_a.py` to `_c.py` (or a new block, `_d`, and add it to the
-   table in `legends.py`). Append them; never edit or remove a piece of a released version. Every
-   piece of a version is marked with it (`parse_pieces(FROM, ...)`), and a later version appends its
-   own pieces and raises `CONTENT_VERSION`.
+   table in `legends.py`). The lore has no versions: add, edit or remove pieces directly.
 2. Write original text, in English and in Spanish, as a whole sentence that reads well after any
    other piece of the table. Check the Spanish with the four grammars (`ms`, `fs`, `mp`, `fp`):
    the tests do, and a failing mark says which piece.
@@ -234,8 +231,7 @@ number straight after the place, and no "se dice" in a saying (it follows "Hoy s
    forge needs `place:smith`; a piece that names `<fac>`, `<hid>`, `<ruler>` or `<deity>` must need
    `pubfac`, `hidfac`, `role:ruler` or `deity` (a test checks it).
 4. Run the tests. The count, the repetition tests and the goldens (`UPDATE_SNAPSHOTS=1` rewrites
-   `python/tests/snapshots/content19`) tell what moved.
+   `python/tests/snapshots`) tell what moved.
 
 Appending pieces changes which skeleton a slot gets, so a seed's legends change when a table grows.
-That is allowed until the first release; from then on a new table of pieces needs a new content
-version.
+That is fine: the lore has no versions.

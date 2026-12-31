@@ -1,6 +1,6 @@
-"""Local legends (content version 19): the choice, the words and the sections.
+"""Local legends: the choice, the words and the sections.
 
-From version 19 every notable place of a settlement has a legend: what happened there, what people
+Every notable place of a settlement has a legend: what happened there, what people
 say about it now and, for the game master, what is really so. A legend is a *skeleton* of six
 independent pieces (origin, actor, object, outcome, saying, truth) written as bilingual templates
 with conditions (``legend_pieces``, ``legend_pieces_a`` to ``_c``); this module reads what the
@@ -25,7 +25,6 @@ from functools import lru_cache
 
 from . import legend_pieces_a, legend_pieces_b, legend_pieces_c
 from . import legend_space as space
-from .content import settlement_key, stable_pick, using_content, visible
 from .dice import derived_rng
 from .faction_agreement import agreed, grammar
 from .festivals import Environment, environment
@@ -41,11 +40,11 @@ from .i18n import (
 )
 from .legend_pieces import TABLES, Piece, parse_pieces
 from .models import Legend, NotablePlace, Settlement
+from .pickers import settlement_key, stable_pick
 from .places import family_of
 from .report import Item, Items, Section
 from .world_info import using_towns_of
 
-FROM = 19  # the first content version that has legends
 PLACE_SLOTS = 6  # the most notable places of a settlement (a capital): slots of a burg
 WANDER_SHARE = 0.03  # at most this share of the burgs of a world tell a wandering legend
 
@@ -61,12 +60,12 @@ ALSO = {
     Language.ES: "También la cuentan en {name}.",
 }
 
-ORIGINS: list[Piece] = parse_pieces(FROM, "origin", legend_pieces_a.ORIGINS)
-ACTORS: list[Piece] = parse_pieces(FROM, "actor", legend_pieces_a.ACTORS)
-OBJECTS: list[Piece] = parse_pieces(FROM, "object", legend_pieces_b.OBJECTS)
-OUTCOMES: list[Piece] = parse_pieces(FROM, "outcome", legend_pieces_b.OUTCOMES)
-SAYINGS: list[Piece] = parse_pieces(FROM, "saying", legend_pieces_c.SAYINGS)
-TRUTHS: list[Piece] = parse_pieces(FROM, "truth", legend_pieces_c.TRUTHS)
+ORIGINS: list[Piece] = parse_pieces("origin", legend_pieces_a.ORIGINS)
+ACTORS: list[Piece] = parse_pieces("actor", legend_pieces_a.ACTORS)
+OBJECTS: list[Piece] = parse_pieces("object", legend_pieces_b.OBJECTS)
+OUTCOMES: list[Piece] = parse_pieces("outcome", legend_pieces_b.OUTCOMES)
+SAYINGS: list[Piece] = parse_pieces("saying", legend_pieces_c.SAYINGS)
+TRUTHS: list[Piece] = parse_pieces("truth", legend_pieces_c.TRUTHS)
 POOLS: tuple[list[Piece], ...] = (ORIGINS, ACTORS, OBJECTS, OUTCOMES, SAYINGS, TRUTHS)
 
 # What the full volume of the design holds (``docs/LOCAL_LEGENDS.md``)
@@ -102,20 +101,13 @@ def world_key(burgs: Sequence[tuple[int, int]]) -> str:
 # -- the pools -----------------------------------------------------------------------------------
 
 
-def pools(version: int) -> tuple[Sequence[Piece], ...]:
-    """The pieces each table holds for a content version, in the order of ``TABLES``."""
-    return tuple(visible(pool, version) for pool in POOLS)
+def sizes() -> tuple[int, ...]:
+    return tuple(len(pool) for pool in POOLS)
 
 
-def sizes(version: int) -> tuple[int, ...]:
-    return tuple(len(pool) for pool in pools(version))
-
-
-def combinations(version: int | None = None) -> int:
+def combinations() -> int:
     """How many skeletons the tables hold (before conditions and before names)."""
-    from .content import current  # noqa: PLC0415
-
-    return space.total(sizes(current() if version is None else version))
+    return space.total(sizes())
 
 
 # -- what a place is -----------------------------------------------------------------------------
@@ -184,12 +176,11 @@ def _crosses(piece: Piece) -> bool:
 
 
 @lru_cache(maxsize=512)
-def static_fits(tokens: frozenset[str], version: int) -> tuple[tuple[bool | None, ...], ...]:
+def static_fits(tokens: frozenset[str]) -> tuple[tuple[bool | None, ...], ...]:
     """For each table and each piece, whether it fits ``tokens``: ``None`` for a piece that reads
     the other pieces (it is judged once the skeleton is known)."""
     return tuple(
-        tuple(None if _crosses(piece) else fits(piece, tokens) for piece in pool)
-        for pool in pools(version)
+        tuple(None if _crosses(piece) else fits(piece, tokens) for piece in pool) for pool in POOLS
     )
 
 
@@ -204,15 +195,14 @@ def violations(chosen: Sequence[Piece], tokens: frozenset[str]) -> int:
 PROBES = 48  # the draws of a lane before it is read from the start
 
 
-def _seed(key: str, version: int) -> int:
-    return int.from_bytes(hashlib.sha256(f"legend:{key}:{version}".encode()).digest()[:8], "big")
+def _seed(key: str) -> int:
+    return int.from_bytes(hashlib.sha256(f"legend:{key}".encode()).digest()[:8], "big")
 
 
 def choose(
     key: str,
     slot: int,
     tokens: frozenset[str],
-    version: int,
     used: frozenset[tuple[int, int]] = frozenset(),
 ) -> tuple[int, ...]:
     """The positions of the six pieces of the legend of ``slot`` in the world ``key``.
@@ -224,15 +214,15 @@ def choose(
     legends of the same settlement already use: a piece used again counts as one that does not
     fit, so the legends of one place seldom share a piece (they never share a skeleton).
     """
-    lengths = pools(version)
+    lengths = POOLS
     shape = tuple(len(p) for p in lengths)
-    seed = _seed(key, version)
+    seed = _seed(key)
     count = space.lane_size(slot, space.total(shape))
     if count < 1:
         raise ValueError("the tables are too small for the number of slots")
     rng = derived_rng(seed, f"slot:{slot}")
 
-    static = static_fits(tokens, version)
+    static = static_fits(tokens)
 
     def badness(digits: Sequence[int], stop: bool = False) -> int:
         """Pieces that do not fit or are used again (``stop``: give up at the first one)."""
@@ -284,17 +274,16 @@ def slot_of(s: Settlement, index: int) -> tuple[str, int]:
 
 
 def build_legends(s: Settlement) -> list[Legend]:
-    """The legends of a finished settlement (version 19 and later), one for each notable place."""
-    with using_content(s.content), using_towns_of(s):
+    """The legends of a finished settlement, one for each notable place."""
+    with using_towns_of(s):
         base = base_of(s)
         legends = []
         used: set[tuple[int, int]] = set()
-        tables = pools(s.content)
         for index, place in enumerate(s.notable_places):
             key, slot = slot_of(s, index)
-            digits = choose(key, slot, place_tokens(base, place), s.content, frozenset(used))
+            digits = choose(key, slot, place_tokens(base, place), frozenset(used))
             used.update(enumerate(digits))
-            chosen = [tables[i][d] for i, d in enumerate(digits)]
+            chosen = [POOLS[i][d] for i, d in enumerate(digits)]
             legends.append(write_legend(s, base, index, chosen))
         return legends
 
@@ -342,10 +331,9 @@ def wander(s: Settlement, sources: Sequence[tuple[str, Sequence[Sequence[str]]]]
     place, which then says where else it is told. ``None`` when nothing fits."""
     if not s.legends:
         return None
-    with using_content(s.content), using_towns_of(s):
+    with using_towns_of(s):
         base = base_of(s)
-        tables = pools(s.content)
-        by_key = [{p.key: p for p in pool} for pool in tables]
+        by_key = [{p.key: p for p in pool} for pool in POOLS]
         mine = {tuple(legend.skeleton) for legend in s.legends}
         for name, skeletons in sources:
             for skeleton in skeletons:
@@ -520,8 +508,7 @@ def legends_master(s: Settlement, language: Language) -> str:
     return f"{TRUTH_HEADING[language]}:\n" + "\n".join(lines)
 
 
-def skeleton_pieces(skeleton: Sequence[str], version: int) -> list[Piece]:
-    """The pieces of a skeleton of keys (an error for a key the version does not hold)."""
-    tables = pools(version)
-    by_key = [{p.key: p for p in pool} for pool in tables]
+def skeleton_pieces(skeleton: Sequence[str]) -> list[Piece]:
+    """The pieces of a skeleton of keys (an error for a key no table holds)."""
+    by_key = [{p.key: p for p in pool} for pool in POOLS]
     return [by_key[i][k] for i, k in enumerate(skeleton)]

@@ -1,4 +1,4 @@
-"""Festival kinds of content version 18, third block: the festivals of a trade, of the faith, of the
+"""Festival kinds, third block: the festivals of a trade, of the faith, of the
 soldiers and of the learned, kept where the specialty or a public faction of that kind is found.
 Read ``festival_kinds`` for the format."""
 

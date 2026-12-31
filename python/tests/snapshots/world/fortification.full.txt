@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                FORTIFICATION
   Seed:                1234567890094
-  Content:             1
   Location:            Coastal Defense
   Size:                Medium
   Age:                 Recent
@@ -81,57 +80,177 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Patient Plane (Leatherworker)
-      The maker works with the door open and talks to the work as if it could answer.
-      The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+      The maker will not take a commission without first being told who it is for and what they are like.
+      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
     - Shrine of the Faithful Rain (Shrine)
-      Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.
-      It was nearly torn down once, and the workmen who came to do it left without a word and refused their wages. Its keepers follow Colonese Religion, which honours Flavia, The Pure.
+      A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass.
+      On a night of falling stars, the stone is said to have hummed a note so low that the people felt it in their teeth; the note is still talked of. Those who keep it follow Colonese Religion, in which Flavia, The Pure is honoured.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Halvira Irrimar, independent commander (woman, 50 years): rules
-      calls every room a position; wants to keep the peace for one more year
-    - Alvar Caldrake, garrison officer (man, 48 years): officer under the command
-      always gets the day of the month wrong, and nobody has dared to correct it; wants to see every one of his people home alive
-    - Tadeo Aspendrake, chaplain (man, 54 years): leads worship
-      is never seen without ink on a finger; wants to build something that will outlast him
-    - Isaura Lenbrake, leatherworker (woman, 47 years): runs a place
+    - Lenvira Ferrovik, independent commander (woman, 45 years): rules
+      gestures with an unlit pipe that nobody has ever seen smoked; wants to lose the weight of a heavy habit
+    - Dervon Drerin, gate officer (man, 26 years): officer under the command
+      greets everyone by a nickname he invented and never explains; wants to refuse a bribe and have it known
+    - Ibarr Verdolan, bell ringer (man, 40 years): leads worship
+      never accepts a gift without giving something small in return; wants to hear the confession of the person who most needs to speak and has not
+    - Sarnela Drerin, harness maker (woman, 46 years): runs a place
       The Patient Plane
-      carries a little notebook and shows it to nobody; wants to see the business grow beyond a single house
-    - Quillan Lenbrake, keeper of the shrine (man, 42 years): runs a place
+      claims never to have lost a customer, only misplaced them; wants to rid the shelves of everything bought in a hurry
+    - Hobrin Jovander, keeper of the shrine (man, 45 years): runs a place
       The Shrine of the Faithful Rain
-      writes with the left hand and eats with the right, and is proud of it; wants to have the last word with an old friend
+      asks "why" so often that even the answers grow tired; wants to make a single piece of cloth that outlives him
+    - Calvor Firdun, trapper (man, 61 years): informal leader
+      marks trees with a notch on the side that faces home; wants to make good a harm that was done by accident
+    - Dukira Grenkell, master craftsman (woman, 56 years): informal leader
+      rolls her eyes at things nobody else finds worth a glance; wants to shake hands on a bargain that is never broken
+    - Yavrek Unvarel, painter (man, 50 years): informal leader
+      takes a long time to be amused and a longer time to stop; wants to find a new verse for a song everyone knows
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Irrimar (common)
-        Halvira Irrimar, 50: head of the family
-        Orrin Irrimar, 78: father
-    - Caldrake (common)
-        Alvar Caldrake, 48: head of the family
-        Amrik Caldrake, 40: brother
-    - Aspendrake (common)
-        Tadeo Aspendrake, 54: head of the family
-        Rolan Aspendrake, 33: son
-    - Lenbrake (common)
-        Isaura Lenbrake, 47: head of the family
-        Quillan Lenbrake, 42: husband
-        Amris Lenbrake, 22: daughter
+    - Ferrovik (craft)
+        Lenvira Ferrovik, 45: head of the family
+        Carine Ferrovik, 6: daughter
+    - Drerin (common)
+        Dervon Drerin, 26: head of the family
+        Sarnela Drerin, 46: mother
+    - Verdolan (common)
+        Ibarr Verdolan, 40: head of the family
+        Leona Verdolan, 22: daughter
+    - Jovander (common)
+        Hobrin Jovander, 45: head of the family
+        Uvera Jovander, 48: wife
+    - Firdun (common)
+        Calvor Firdun, 61: head of the family
+        Hanela Firdun, 65: wife
+    - Grenkell (craft)
+        Dukira Grenkell, 56: head of the family
+        Pondrine Grenkell, 34: daughter
+    - Unvarel (craft)
+        Yavrek Unvarel, 50: head of the family
+        Zandrine Unvarel, 30: daughter
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Green Shield (circle of the guard; influence 2 of 5): led by Alvar Caldrake
-      Aim: get a proper barracks built at the edge of the settlement
-    - The Grey Boot (brotherhood of veterans; influence 3 of 5): led by Halvira Irrimar
-      Members: Isaura Lenbrake
-      Aim: have the oldest soldiers excused from the night watch
+    - The Birthing Stool Sisters (circle of midwives and wise women; influence 3 of 5): led by Ibarr Verdolan
+      Aim: resist the physicians who want every birth under their own orders
+    - The Candle and Ring Society (circle of widows; influence 3 of 5): led by Sarnela Drerin
+      Members: Calvor Firdun, Yavrek Unvarel
+      Aim: teach the girls a trade so that they never depend on a husband
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Loyalty: Isaura Lenbrake > Halvira Irrimar
-    - Rivalry: Alvar Caldrake - Quillan Lenbrake
-    - Old grudge: Quillan Lenbrake - Tadeo Aspendrake
-    - Loyalty: Isaura Lenbrake > Alvar Caldrake
+    - Love: Dukira Grenkell - Ibarr Verdolan
+    - Alliance: The Birthing Stool Sisters - Calvor Firdun
+    - Debt: Hobrin Jovander > Sarnela Drerin
+    - Loyalty: Lenvira Ferrovik > Hobrin Jovander
+    - Alliance: The Birthing Stool Sisters - The Candle and Ring Society
+    - Loyalty: Dukira Grenkell > Lenvira Ferrovik
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Feast of New Names (spring)
+      Every child born since the last feast is brought to the square to be named, and the midwives tell each family a little of the night their baby arrived. Each child is given a ring of braided thread and a spoonful of honey.
+      The running of it is in the hands of The Birthing Stool Sisters.
+    - The Remembrance of the Fallen (autumn)
+      The veterans of Castrum Decimum march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them.
+      Dervon Drerin (gate officer) leads the day.
+
+  Customs (2):
+    - When a child is born inside the walls, the password of the watch takes its name for a week. The soldiers on duty grumble and then grow fond of it.
+    - Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Patient Plane
+      Two young people from feuding families used to meet in secret at the Patient Plane, until the night a company of hired swords found them. What followed is never told in full. An anchor too big for any ship that sails from here lies half sunk in the ground beside the Patient Plane, and the children climb on it. A small memorial was set up near the Patient Plane, and it is kept clean by people who could not say why.
+      Told today: The story is told to strangers on their first evening in Castrum Decimum, so that nobody can say afterwards that they were not warned.
+    - Shrine of the Faithful Rain
+      A child of Castrum Decimum slipped away from the Shrine of the Faithful Rain one evening and was found three days later, unharmed and silent. It had last been seen with a sea serpent as long as a barge. The altar stone of the Shrine of the Faithful Rain has a hollow worn into it by fingers, and the hollow is deeper than the stone is thick. Whoever ruled Castrum Decimum then forbade the tale to be sung in the market, and that is why it is sung there so often.
+      Told today: The widows of Castrum Decimum bring flowers to the Shrine of the Faithful Rain on the night it happened, and nobody asks them whose.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 lamp = 10 candles = 100 wicks
+    Food and drink:
+    - A loaf of bread: 2 wicks
+    - A basket of fresh fish: 4 wicks (cheap: the sea is at the door)
+    - A plain meal: 6 wicks
+    - A good meal: 2 candles and 5 wicks
+    - A mug of ale: 4 wicks
+    - A bottle of wine: 19 wicks
+    - A bottle of fine wine: 5 lamps and 5 candles
+    - A waterskin of clean water: 1 wick (cheap: water is everywhere)
+    Lodging:
+    - A bed in the common room: 9 wicks
+    - A private room: 4 candles and 5 wicks
+    - A night's stabling for a horse: 9 wicks
+    - A hot bath: 3 wicks (cheap: water is plentiful)
+    Travel:
+    - A riding horse: 66 lamps
+    - A mule: 9 lamps and 5 candles (dear: few mules are bred near the sea)
+    - A cart: 13 lamps
+    - A day's passage by boat: 17 wicks (cheap: the people are poor)
+    Arms and gear:
+    - A dagger: 1 lamp and 4 candles (cheap: smiths and soldiers are many)
+    - A sword: 10 lamps and 5 candles (cheap: smiths and soldiers are many)
+    - A bow: 13 lamps and 5 candles (cheap: the woods are close)
+    - A shield: 7 lamps (cheap: smiths and soldiers are many)
+    - A shirt of mail: 34 lamps (cheap: smiths and soldiers are many)
+    - Fifty feet of rope: 1 lamp
+    - A lantern: 2 lamps and 8 candles
+    - A bundle of firewood: 3 wicks (cheap: the forest is at the door)
+    Services:
+    - A visit from a healer: 6 candles and 5 wicks (cheap: healers are many)
+    - A letter written by a scribe: 2 candles and 5 wicks (dear: few can write here)
+    - A guide for a day: 8 candles and 5 wicks (cheap: the people are poor)
+    - A messenger to the next town: 4 candles and 5 wicks (cheap: the people are poor)
+    - A lawyer for one case: 2 lamps and 5 candles
+    - A hired hand for a day: 19 wicks
+    - A hired sword for a day: 1 lamp and 8 candles (cheap: soldiers are many)
+    Made here:
+    - A bundle of arrows: 6 candles and 5 wicks (cheap: it is made here)
+    - A load of timber: 9 candles
+  Market days:         On the first day of every week
+  Where:               In the main yard
+  Sold most:           Arms, mail and horses; fish and salt
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Arms: the garrison is the first and worst-paying customer; loaded carts take the road to a port two days away every few days.
+    - Wood: the woods around supply it, a stand at a time; the surplus goes to a city several days off.
+    Buys:
+    - Grain: a snowed or flooded trail from the clearings deeper in the woods means doing without.
+    - Wine: it comes up the road from the nearest market town and is gone within days.
+    Trade note:
+    - Selling arms to strangers is forbidden without a written permit.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Braised seaweed broth
+      Served with split pea and rosemary on the side; eaten at noon by those who work outdoors.
+    - Parsnip roast in a salt crust
+      With samphire and onion; no table goes without it during the Remembrance of the Fallen.
+    - Romian salt pork dumplings
+      Made with onion and a little nettle; nobody boasts of them, and many would miss them.
+    What people drink:
+    - Red wine
+      Rough when young, kinder after a year; what people order without looking at the board; it is brought in from outside and priced to match.
+      A bottle costs 19 wicks.
+    - Spiced root beer
+      Fizzy, peppery and barely alcoholic; the usual drink with any meal.
+      A mug costs 4 wicks.
+    Taverns and inns:
+    - The Shepherd's Boot (tavern)
+      House speciality: Castrum Decimum walnut sweetmeats. Nothing but bilberry, hazelnut and patience.
+      Soldiers who have no other place to go off duty.
+      A meal here: 6 wicks.
+    At table:
+    - A knife pointed across the table is taken as a challenge.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -139,76 +258,104 @@ Fortification: Castrum Decimum - Newly constructed well-established fortificatio
 
 LOCATION: Coastal Defense
 
-This newly constructed tower serves as a secure detention facility. Its huge garrison of 960 soldiers maintains order and security under autonomous command. Life inside is that of a disciplined military community. Its everyday work is the defense of resources.
+This newly constructed tower serves as a secure detention facility. Its huge garrison of 960 soldiers maintains order and security under self-rule. Life inside is that of a disciplined military community. Its daily business is guarding resources.
 
 STRUCTURAL STATUS:
-The fortification is maintained in fair condition. Currently, morale is exceptional among the stationed forces.
+The fortification is in reasonable repair. Currently, spirits are remarkably high among the stationed forces.
 
 TACTICAL POSITION:
-Relations with its neighbors are openly hostile. Access is highly restricted: hardly anyone is let in.
+It is openly at odds with its neighbors. Entry is tightly restricted: almost no one is admitted.
 
 ORDER & RESOURCES:
-Crime is low and well controlled. Supplies are basic, with little to spare.
+There is little crime, and it is well controlled. Supplies are basic, with little to spare.
 
-Castrum Decimum belongs to the Vician Theocracy. It lies in Humile Forum Parish, and the country around it is temperate rainforest. Its people are of the Romian culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. Vicia is wary of Blesia and Runjord.
+Castrum Decimum belongs to the Vician Theocracy. It is found in Humile Forum Parish, and the country around it is temperate rainforest. The folk here are of the Romian culture, and worship here is that of Colonese Religion, which reveres Flavia, The Pure. In its dealings with its neighbours, Vicia is distrustful of Blesia and Runjord.
 
-It has no walls. No map of its streets and buildings exists, so they are left to the storyteller.
+It lacks walls. Its streets and buildings have no map, so they are left to the storyteller.
 
 MILITARY INFRASTRUCTURE:
 Key facilities include the barracks, the armory, the training grounds, the watchtowers and the stables for defensive operations.
 
 SERVICES & AMENITIES:
-The garrison relies on its blacksmith, quartermaster, healer, armorer and tavern for essential needs. Trade within the fortification is handled by its leatherworker. For spiritual comfort there is a chapel and a shrine.
+The garrison relies on its blacksmith, quartermaster, healer, armorer and tavern for essential needs. Trade within the fortification is handled by its leatherworker. For spiritual comfort there is an oratory and a sanctuary.
 
 NOTABLE PLACES:
-A leatherworker's workshop goes by the name of The Patient Plane. The maker works with the door open and talks to the work as if it could answer. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+Here is The Patient Plane, a leatherworker's workshop. The maker will not take a commission without first being told who it is for and what they are like. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
 
-Then there is the Shrine of the Faithful Rain. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. It was nearly torn down once, and the workmen who came to do it left without a word and refused their wages. Its keepers follow Colonese Religion, which honours Flavia, The Pure.
+The faithful gather at the Shrine of the Faithful Rain. A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass. On a night of falling stars, the stone is said to have hummed a note so low that the people felt it in their teeth; the note is still talked of. Those who keep it follow Colonese Religion, in which Flavia, The Pure is honoured.
 
 PEOPLE:
-Halvira Irrimar, 50, is the independent commander of Castrum Decimum. Those who meet her notice that she calls every room a position. She hopes to keep the peace for one more year. She comes from the Irrimar family, common folk, and shares a home with her father.
+Lenvira Ferrovik, aged 45, is the independent commander who rules Castrum Decimum. She is looking for a way to lose the weight of a heavy habit. The Ferrovik family, craftsfolk, is her own, and she has a 6-year-old daughter under her roof. She gestures with an unlit pipe that nobody has ever seen smoked.
 
-Alvar Caldrake, a man in his late forties, serves as a garrison officer and answers to those who command Castrum Decimum. His people, the Caldrake family, are common folk. At home he has his brother. He always gets the day of the month wrong, and nobody has dared to correct it. He would give a great deal to see every one of his people home alive.
+Dervon Drerin, a young man, serves as a gate officer and answers to those who command Castrum Decimum. He keeps his home with his mother. The Drerin family are common folk. People say that he greets everyone by a nickname he invented and never explains. He is determined to refuse a bribe and have it known.
 
-Tadeo Aspendrake leads the worship of Castrum Decimum as a chaplain, and is 54 years old. The first thing you notice is that he is never seen without ink on a finger. He was born into the Aspendrake family, common folk, and lives with a 33-year-old son. He is determined to build something that will outlast him.
+Ibarr Verdolan has seen 40 winters, and guides the worship of Castrum Decimum as a bell ringer. Everyone who deals with him learns that he never accepts a gift without giving something small in return. He comes from the Verdolan family, common folk, and shares a home with a 22-year-old daughter. He would give a great deal to hear the confession of the person who most needs to speak and has not.
 
-At 47, Isaura Lenbrake is the leatherworker of The Patient Plane. She comes from the Lenbrake family, common folk, and shares a home with her husband and a 22-year-old daughter. She is someone who carries a little notebook and shows it to nobody. She wants to see the business grow beyond a single house.
+Sarnela Drerin keeps The Patient Plane as a harness maker. She has lived 46 years. The first thing you notice is that she claims never to have lost a customer, only misplaced them. She has made up her mind to rid the shelves of everything bought in a hurry. She is the mother of Dervon Drerin, who heads the Drerin family.
 
-Quillan Lenbrake looks after the Shrine of the Faithful Rain. He is a man in his early forties. Those who meet him notice that he writes with the left hand and eats with the right, and is proud of it. He is the husband of Isaura Lenbrake, who heads the Lenbrake family. What he wants most is to have the last word with an old friend.
+It is worth asking after Hobrin Jovander, a man in his mid-forties, who watches over the Shrine of the Faithful Rain. He lives in hope of being able to make a single piece of cloth that outlives him. He is the sort who asks "why" so often that even the answers grow tired. He is one of the Jovander family, common folk. He lives with his wife.
+
+Here lives Calvor Firdun, 61, who holds no rank in Castrum Decimum, but as a trapper is heeded all the same. Sooner or later, he intends to make good a harm that was done by accident. He belongs to the Firdun family, common folk, and keeps a household with his wife. Those who meet him notice that he marks trees with a notch on the side that faces home.
+
+Dukira Grenkell holds no title in Castrum Decimum, but as a master craftsman is the one people listen to, and is 56 years old. It is hard to miss that she rolls her eyes at things nobody else finds worth a glance. Her people, the Grenkell family, are craftsfolk. At home she has a 34-year-old daughter. What she wants most is to shake hands on a bargain that is never broken.
+
+Yavrek Unvarel has no official say in Castrum Decimum, but as a painter his word carries. He is a man in his early fifties. He shares a roof with a 30-year-old daughter: the Unvarel family, craftsfolk. He dreams of the day he can find a new verse for a song everyone knows. There is one thing to know: he takes a long time to be amused and a longer time to stop.
 
 FACTIONS:
-The Green Shield is a circle of the guard, led by Alvar Caldrake, a garrison officer. It is heard now and then, and seldom obeyed. Its declared aim is to get a proper barracks built at the edge of the settlement.
+The Birthing Stool Sisters is a circle of midwives and wise women run by Ibarr Verdolan, a bell ringer. It has set itself to resist the physicians who want every birth under their own orders. It is one of the voices that count. Calvor Firdun has been a friend of The Birthing Stool Sisters since before it had a name. The Birthing Stool Sisters and The Candle and Ring Society speak well of each other to strangers, and the strangers have noticed.
 
-Halvira Irrimar, an independent commander, leads The Grey Boot, a brotherhood of veterans. For now it is working to have the oldest soldiers excused from the night watch. It counts Isaura Lenbrake among its members. It carries some weight in the settlement.
+The Candle and Ring Society, a circle of widows, is headed by Sarnela Drerin, a harness maker. Calvor Firdun and Yavrek Unvarel are among its members. It has its share of a say here. In the open, it is trying to teach the girls a trade so that they never depend on a husband.
 
-Some ties between neighbours are common knowledge. Isaura Lenbrake has been on Halvira Irrimar's side for many years and cannot imagine taking another. Quillan Lenbrake spoke against Alvar Caldrake at an important meeting, and he has the date written down. Quillan Lenbrake still crosses the street to avoid Tadeo Aspendrake, after twenty years. Isaura Lenbrake carries out Alvar Caldrake's orders before they are fully given.
+Some ties between neighbours are common knowledge. There were wedding promises for Dukira Grenkell and for Ibarr Verdolan with other people, and both were broken. Hobrin Jovander owes Sarnela Drerin for the labour of rebuilding a garden wall that the cart of Hobrin Jovander knocked down. Hobrin Jovander hired Lenvira Ferrovik on the day she arrived, and Lenvira Ferrovik has never looked for work elsewhere. Dukira Grenkell has carried Lenvira Ferrovik's banner in three processions.
+
+FESTIVALS AND CUSTOMS:
+The Feast of New Names (spring): Every child born since the last feast is brought to the square to be named, and the midwives tell each family a little of the night their baby arrived. Each child is given a ring of braided thread and a spoonful of honey. The running of it is in the hands of The Birthing Stool Sisters.
+
+The Remembrance of the Fallen (autumn): The veterans of Castrum Decimum march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them. Dervon Drerin (gate officer) leads the day.
+
+Customs:
+- When a child is born inside the walls, the password of the watch takes its name for a week. The soldiers on duty grumble and then grow fond of it.
+- Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.
 
 OVERVIEW:
 This tower represents an important military installation, maintaining difficult circumstances.
 
 RUMOURS:
-1. The healer has been seen burying jars at night, far from any garden.
-2. The garrison sings at every drill, and it is said nobody has asked for leave in a year.
-3. Members of The Grey Boot are seen at The Patient Plane every evening, whatever the weather.
+1. A traveller says the healer cured her by singing, and that she cannot remember the tune.
+2. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.
+3. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
-2. They are loyal to a charismatic officer who is being recalled, and they will mutiny rather than lose him. The recall is a trap, or the officer is guilty of something the soldiers do not know. Learn which before the order arrives.
-3. Isaura Lenbrake belongs to The Grey Boot and runs The Patient Plane, and the evening meetings serve its aim: to have the oldest soldiers excused from the night watch. The place is a convenient front. If it closes or changes hands, The Grey Boot must find another, and its rivals would be glad.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+1. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
+2. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.
+3. It is not a building but a tomb for somebody still living: Lenvira Ferrovik wants to settle the matter of her own memory and of what comes next. The mason has been sworn to silence and drinks more than he did.
 
 SECRETS:
-- Halvira Irrimar (independent commander): Owes a favour to somebody who will one day come to collect.
-- Alvar Caldrake (garrison officer): Is far less experienced than the rank suggests and hides it.
-- Tadeo Aspendrake (chaplain): Carries a letter that nobody has been able to deliver.
-- Isaura Lenbrake (leatherworker): Holds a debt that could ruin somebody respected.
-- Quillan Lenbrake (keeper of the shrine): Is not from here and has changed his accent to hide it.
+- Lenvira Ferrovik (independent commander): Uses a measure that is a finger short, and gives a finger more to the one who notices.
+- Dervon Drerin (gate officer): Has hidden a payroll chest that was lost in a retreat and has been spending it a coin at a time.
+- Ibarr Verdolan (bell ringer): Dreads a certain old song and leaves any room where it begins.
+- Sarnela Drerin (harness maker): Changes the labels of rotten wine and sells it in another valley, a month's ride away.
+- Hobrin Jovander (keeper of the shrine): Has a flock that is divided in two and tells each half the other is wrong.
+- Calvor Firdun (trapper): Cannot resist a wager and has bet more than once on the outcome of a horse race that was fixed.
+- Dukira Grenkell (master craftsman): Has an enemy who is also a secret admirer, and keeps feeding the quarrel to keep the admirer near.
+- Yavrek Unvarel (painter): Abandoned a companion at a river crossing and has been paying a boatman to look for the missing person.
 
 FACTIONS AT WORK:
-- The Green Shield: works by posting its own men at the doors of its friends. Influence 2 of 5.
-- The Grey Boot: works by keeping the garrison's old customs alive. Influence 3 of 5.
+- The Birthing Stool Sisters: works by guiding frightened young women quietly to a safe room. Influence 3 of 5.
+- The Lost Saint's Agents (hidden: a ring of relic dealers), led by Hobrin Jovander. It wants to secure a quiet warehouse far from the road to keep the stock safe. It works by placing a false trail in front of the temple's inquirers. Influence 1 of 5.
+- The Candle and Ring Society: works by writing a will for the widow who cannot write. Influence 3 of 5.
+- The Faithful of the Deep Well (hidden: a secret cult), led by Dukira Grenkell with Calvor Firdun. It wants to read the omens of the night sky before the turn of the season. It works by sending dreams of calm to the troubled with gifts of tea. Influence 2 of 5.
 
 SECRET RELATIONS:
-- Debt: The Green Shield signed a paper for The Grey Boot that it now wishes it had read.
-- Loyalty: Alvar Caldrake believes that Tadeo Aspendrake is the only one who sees what the settlement needs.
+- Debt: The Birthing Stool Sisters promised The Faithful of the Deep Well a favour in return for a loan, and the day to pay is near.
+- Debt: The Candle and Ring Society owes The Lost Saint's Agents a cask of lamp oil each season for a favour from long ago.
+- Shared secret: Dervon Drerin and Yavrek Unvarel watched a respected official take a bribe and said nothing.
+
+FESTIVAL HOOKS:
+- The Remembrance of the Fallen: This year a veteran has begun to say that one of the names was a deserter, and has proof.
+
+LEGEND TRUTHS:
+- The Patient Plane: The truth would shame the ancestors of Lenvira Ferrovik, who did what the legend blames on somebody else, and the family has quietly paid for several silences.
+- Shrine of the Faithful Rain: The ruler of Castrum Decimum encourages the tale because it keeps people away from the Shrine of the Faithful Rain after dark, which suits a private arrangement.
 
 ==========================================================================================

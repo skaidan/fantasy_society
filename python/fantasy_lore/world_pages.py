@@ -100,7 +100,7 @@ class Link:
     id: int
     name: str
     where: str
-    # a trade partner of the burg (content version 21), listed apart from the nearby towns
+    # a trade partner of the burg, listed apart from the nearby towns
     partner: bool = False
 
 

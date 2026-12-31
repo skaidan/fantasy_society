@@ -1,12 +1,11 @@
-"""The faction goals and methods of content version 6: 50 more of each for every kind.
+"""More faction goals and methods: 50 of each for every kind.
 
 One option a line, English and Spanish apart by `` || ``, in a block that starts with the header
 ``[kind]``; ``#`` lines name a theme and are skipped. A goal line starts with its theme and a
 bar (``money | ...``); a ``!`` before the theme (``!secrets | ...``) marks a goal that a faction
 would not say in public (spying, the ruin of a rival, a cover-up, a crime), which only a hidden
-faction has. ``faction_goals`` appends each block to the version-1 list with ``added(6, ...)``,
-so every index of versions 1 to 5 stays where it was, and the private goals of version 6 are
-added to ``PRIVATE``. ``tests/test_faction_goals_more.py`` holds every line to the rules.
+faction has. ``faction_goals`` appends each block to its first list, and the private goals of a
+block are added to ``PRIVATE``. ``tests/test_faction_goals_more.py`` holds every line to the rules.
 
 A goal is an infinitive read after "wants to" / "Quiere", "Its declared aim is to" / "Su objetivo
 declarado es" and "For now it is working to" / "Por ahora trabaja para"; a method is a gerund

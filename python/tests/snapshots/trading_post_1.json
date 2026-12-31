@@ -2,7 +2,6 @@
   "settlement_type": "trading_post",
   "name": "Amberstand",
   "seed": 1,
-  "content": 1,
   "location": {
     "label": "Desert",
     "description": "Arid, dry environment"
@@ -99,12 +98,12 @@
         "es": "La Lima Fría"
       },
       "trait": {
-        "en": "No order is taken after dusk, and the forge is banked with a prayer-like muttering.",
-        "es": "No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración."
+        "en": "Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire.",
+        "es": "Cabos de vela pegados en una repisa alumbran los rincones oscuros, porque quien forja desconfía de cualquier luz más viva que el fuego."
       },
       "story": {
-        "en": "A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.",
-        "es": "Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas."
+        "en": "A ring made here for a wedding was never collected, and it is said that whoever tries it on feels a pull toward a person they have not yet met.",
+        "es": "Un anillo hecho aquí para una boda nunca se recogió, y se dice que quien se lo pone siente una atracción hacia alguien a quien aún no conoce."
       }
     },
     {
@@ -115,234 +114,238 @@
         "es": "El Dedal Paciente"
       },
       "trait": {
-        "en": "The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain.",
-        "es": "El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar."
+        "en": "A chorus of ticking, tapping and filing is audible long before the shop comes into sight.",
+        "es": "Un coro de tictacs, golpecitos y limas se oye mucho antes de ver el taller."
       },
       "story": {
-        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
-        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+        "en": "A promise was made here to carve a gift for someone who never came back, and the gift has been remade every year in the hope.",
+        "es": "Aquí se prometió tallar un regalo para alguien que no volvió, y el regalo se rehace cada año con esa esperanza."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "renelle-lorrik",
-        "name": "Renelle Lorrik",
+        "id": "merrin-holdorn",
+        "name": "Merrin Holdorn",
         "gender": "f",
-        "age": 44,
-        "family": "family-lorrik",
+        "age": 53,
+        "family": "family-holdorn",
         "profession": {
-          "en": "lady",
-          "es": "señora"
+          "en": "countess",
+          "es": "condesa"
         },
         "role": "ruler",
         "trait": {
-          "en": "arrives last, leaves first and still seems to have heard everything",
-          "es": "llega la última, se va la primera y aun así parece haberse enterado de todo"
+          "en": "keeps a cup of cold tea on the table to prove the meeting was long",
+          "es": "deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga"
         },
         "motivation": {
-          "en": "settle a question of honour quietly",
-          "es": "zanjar en silencio una cuestión de honor"
+          "en": "take the advice that is hardest to hear",
+          "es": "seguir el consejo más difícil de oír"
         },
         "secret": {
-          "en": "cannot remember how she got the scar everyone asks about",
-          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+          "en": "has thrown a rival's allies off the committees by moving the meetings to hours that suit only herself",
+          "es": "ha apartado de los comités a los aliados de un rival cambiando las reuniones a horas que solo le convienen"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "ferran-prestmar",
-        "name": "Ferran Prestmar",
+        "id": "delric-coldun",
+        "name": "Delric Coldun",
         "gender": "m",
-        "age": 28,
-        "family": "family-prestmar",
+        "age": 51,
+        "family": "family-coldun",
         "profession": {
-          "en": "captain of the guard",
-          "es": "capitán de la guardia"
+          "en": "guard lieutenant",
+          "es": "teniente de la guardia"
         },
         "role": "law",
         "trait": {
-          "en": "eats an onion like an apple in front of everyone",
-          "es": "se come una cebolla como si fuera una manzana, delante de todos"
+          "en": "bows to a thief caught in the act and thanks him for the exercise",
+          "es": "saluda con una inclinación al ladrón sorprendido y le da las gracias por el ejercicio"
         },
         "motivation": {
-          "en": "keep a garden alive through one bad year",
-          "es": "mantener vivo un jardín durante un año malo"
+          "en": "carve one figure that looks truly alive",
+          "es": "tallar una sola figura que parezca de verdad viva"
         },
         "secret": {
-          "en": "once let go somebody who should have been brought in",
-          "es": "dejó marchar una vez a alguien al que debía detener"
+          "en": "exaggerates every illness to be visited by the sympathetic, and lives for the visits",
+          "es": "exagera cada enfermedad para que lo visiten los compasivos, y vive para esas visitas"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "jovena-prestmar",
-        "name": "Jovena Prestmar",
-        "gender": "f",
-        "age": 31,
-        "family": "family-prestmar",
+        "id": "grevan-kildun",
+        "name": "Grevan Kildun",
+        "gender": "m",
+        "age": 60,
+        "family": "family-kildun",
         "profession": {
-          "en": "keeper of the shrine",
-          "es": "guardiana del santuario"
+          "en": "warden",
+          "es": "custodio"
         },
         "role": "worship",
         "trait": {
-          "en": "pauses at the end of each prayer as if listening for an answer",
-          "es": "se detiene al final de cada oración como si esperara una respuesta"
+          "en": "paints one fingernail a different colour from the rest",
+          "es": "se pinta una uña de distinto color que las demás"
         },
         "motivation": {
-          "en": "finish a work of devotion that others abandoned",
-          "es": "terminar una obra de devoción que otros abandonaron"
+          "en": "hear one honest confession that needs no absolution",
+          "es": "oír una confesión sincera que no necesite absolución"
         },
         "secret": {
-          "en": "once took the blame for a friend and regrets it",
-          "es": "cargó una vez con la culpa de un amigo y se arrepiente"
+          "en": "has a second front door, behind a woodpile, which visitors are never told about",
+          "es": "tiene una segunda puerta tras una leñera, de la que nunca se informa a los visitantes"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "elsbet-sarnmoor",
-        "name": "Elsbet Sarnmoor",
+        "id": "furvina-nidmere",
+        "name": "Furvina Nidmere",
         "gender": "f",
-        "age": 42,
-        "family": "family-sarnmoor",
+        "age": 55,
+        "family": "family-nidmere",
         "profession": {
-          "en": "armorer",
-          "es": "armera"
+          "en": "plate smith",
+          "es": "forjadora de placas"
         },
         "role": "keeper",
         "trait": {
-          "en": "never says no, only \"not at that price\"",
-          "es": "nunca dice que no, solo «a ese precio, no»"
+          "en": "leaves the shutters half open at night, \"for the ones who come late\"",
+          "es": "deja los postigos entornados por la noche, «para los que llegan tarde»"
         },
         "motivation": {
-          "en": "plant something that takes twenty years to bear fruit",
-          "es": "plantar algo que tarde veinte años en dar fruto"
+          "en": "pickle enough cabbages to last until spring",
+          "es": "poner en salmuera coles suficientes para llegar a la primavera"
         },
         "secret": {
-          "en": "is writing a book about everybody here and trusts nobody to read it",
-          "es": "escribe un libro sobre todos los de aquí y no se fía de nadie para enseñarlo"
+          "en": "has an agreement with a bandit leader not to be robbed, in return for an unnamed favour",
+          "es": "tiene un acuerdo con un jefe de bandoleros para que no lo roben, a cambio de un favor sin nombre"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "ronan-adlerin",
-        "name": "Ronan Adlerin",
+        "id": "kovrin-baldmar",
+        "name": "Kovrin Baldmar",
         "gender": "m",
-        "age": 64,
-        "family": "family-adlerin",
+        "age": 42,
+        "family": "family-baldmar",
         "profession": {
-          "en": "mason",
-          "es": "albañil"
+          "en": "tiler",
+          "es": "solador"
         },
         "role": "keeper",
         "trait": {
-          "en": "never finishes a sentence that is about the future",
-          "es": "nunca termina una frase que hable del futuro"
+          "en": "sits down rarely, and never when there is a chair",
+          "es": "se sienta rara vez, y nunca cuando hay una silla"
         },
         "motivation": {
-          "en": "see the business grow beyond a single house",
-          "es": "ver crecer el negocio más allá de una sola casa"
+          "en": "sell the slow stock to somebody who really needs it",
+          "es": "vender el género que no se mueve a alguien que de verdad lo necesite"
         },
         "secret": {
-          "en": "has hidden a person from somebody who was looking for them",
-          "es": "ha escondido a una persona de alguien que la buscaba"
+          "en": "has made a bargain with a bandit chief: safe passage for a share of the profits",
+          "es": "ha hecho un trato con un jefe bandolero: paso seguro a cambio de una parte de los beneficios"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "savrin-colgarn",
+        "name": "Savrin Colgarn",
+        "gender": "m",
+        "age": 39,
+        "family": "family-colgarn",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rico mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "keeps a small scale and a large conscience, and uses the scale more",
+          "es": "tiene una balanza pequeña y una conciencia grande, y usa más la balanza"
+        },
+        "motivation": {
+          "en": "stock something so rare that people travel to see it",
+          "es": "tener un artículo tan raro que la gente viaje para verlo"
+        },
+        "secret": {
+          "en": "dyes his hair every month to hide an illness that turned it white in a night",
+          "es": "se tiñe el pelo cada mes para ocultar una enfermedad que lo volvió blanco en una noche"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "ilmara-darberg",
+        "name": "Ilmara Darberg",
+        "gender": "f",
+        "age": 60,
+        "family": "family-darberg",
+        "profession": {
+          "en": "scion of an old house",
+          "es": "vástaga de una casa antigua"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "clears her throat before every truth and every lie alike",
+          "es": "se aclara la garganta antes de cada verdad y de cada mentira por igual"
+        },
+        "motivation": {
+          "en": "take the old salt road at least once in a lifetime",
+          "es": "recorrer el viejo camino de la sal al menos una vez en la vida"
+        },
+        "secret": {
+          "en": "has been watching a person who has no idea of it, out of a concern that is hard to name",
+          "es": "vigila a una persona que no sospecha nada, por una preocupación difícil de nombrar"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-lorrik",
-        "surname": "Lorrik",
-        "standing": "noble",
-        "head": "renelle-lorrik",
+        "id": "family-holdorn",
+        "surname": "Holdorn",
+        "standing": "merchant",
+        "head": "merrin-holdorn",
         "members": [
           {
-            "name": "Renelle Lorrik",
+            "name": "Merrin Holdorn",
             "gender": "f",
-            "age": 44,
+            "age": 53,
             "kinship": "head",
-            "person": "renelle-lorrik"
+            "person": "merrin-holdorn"
           }
         ],
         "district": null,
         "note": {
-          "en": "came here alone and has no family in the settlement",
-          "es": "llegó sola y no tiene aquí a nadie de su sangre"
+          "en": "is the last of her line here and keeps the old house open",
+          "es": "es la última de su linaje aquí y mantiene abierta la vieja casa"
         }
       },
       {
-        "id": "family-prestmar",
-        "surname": "Prestmar",
+        "id": "family-coldun",
+        "surname": "Coldun",
         "standing": "common",
-        "head": "ferran-prestmar",
+        "head": "delric-coldun",
         "members": [
           {
-            "name": "Ferran Prestmar",
+            "name": "Delric Coldun",
             "gender": "m",
-            "age": 28,
+            "age": 51,
             "kinship": "head",
-            "person": "ferran-prestmar"
+            "person": "delric-coldun"
           },
           {
-            "name": "Jovena Prestmar",
-            "gender": "f",
-            "age": 31,
-            "kinship": "spouse",
-            "person": "jovena-prestmar"
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-sarnmoor",
-        "surname": "Sarnmoor",
-        "standing": "common",
-        "head": "elsbet-sarnmoor",
-        "members": [
-          {
-            "name": "Elsbet Sarnmoor",
-            "gender": "f",
-            "age": 42,
-            "kinship": "head",
-            "person": "elsbet-sarnmoor"
-          },
-          {
-            "name": "Kerrin Sarnmoor",
+            "name": "Felmar Coldun",
             "gender": "m",
-            "age": 42,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Talbor Sarnmoor",
-            "gender": "m",
-            "age": 20,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Asmira Sarnmoor",
-            "gender": "f",
-            "age": 18,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Rurik Sarnmoor",
-            "gender": "m",
-            "age": 14,
+            "age": 35,
             "kinship": "child",
             "person": null
           }
@@ -354,37 +357,131 @@
         }
       },
       {
-        "id": "family-adlerin",
-        "surname": "Adlerin",
+        "id": "family-kildun",
+        "surname": "Kildun",
+        "standing": "common",
+        "head": "grevan-kildun",
+        "members": [
+          {
+            "name": "Grevan Kildun",
+            "gender": "m",
+            "age": 60,
+            "kinship": "head",
+            "person": "grevan-kildun"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "has outlived everyone he ever shared a roof with",
+          "es": "ha sobrevivido a todas las personas con las que compartió techo"
+        }
+      },
+      {
+        "id": "family-nidmere",
+        "surname": "Nidmere",
         "standing": "craft",
-        "head": "ronan-adlerin",
+        "head": "furvina-nidmere",
         "members": [
           {
-            "name": "Ronan Adlerin",
-            "gender": "m",
-            "age": 64,
+            "name": "Furvina Nidmere",
+            "gender": "f",
+            "age": 55,
             "kinship": "head",
-            "person": "ronan-adlerin"
+            "person": "furvina-nidmere"
           },
           {
-            "name": "Mirana Adlerin",
-            "gender": "f",
-            "age": 68,
+            "name": "Lovrek Nidmere",
+            "gender": "m",
+            "age": 57,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Kessa Adlerin",
-            "gender": "f",
-            "age": 86,
+            "name": "Tolmar Nidmere",
+            "gender": "m",
+            "age": 79,
             "kinship": "parent",
             "person": null
           },
           {
-            "name": "Esben Adlerin",
+            "name": "Selmar Nidmere",
             "gender": "m",
-            "age": 44,
+            "age": 10,
             "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-baldmar",
+        "surname": "Baldmar",
+        "standing": "craft",
+        "head": "kovrin-baldmar",
+        "members": [
+          {
+            "name": "Kovrin Baldmar",
+            "gender": "m",
+            "age": 42,
+            "kinship": "head",
+            "person": "kovrin-baldmar"
+          },
+          {
+            "name": "Casmero Baldmar",
+            "gender": "m",
+            "age": 20,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-colgarn",
+        "surname": "Colgarn",
+        "standing": "merchant",
+        "head": "savrin-colgarn",
+        "members": [
+          {
+            "name": "Savrin Colgarn",
+            "gender": "m",
+            "age": 39,
+            "kinship": "head",
+            "person": "savrin-colgarn"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "likes the quiet and says so to anyone who offers company",
+          "es": "aprecia el silencio y se lo dice a quien le ofrece compañía"
+        }
+      },
+      {
+        "id": "family-darberg",
+        "surname": "Darberg",
+        "standing": "noble",
+        "head": "ilmara-darberg",
+        "members": [
+          {
+            "name": "Ilmara Darberg",
+            "gender": "f",
+            "age": 60,
+            "kinship": "head",
+            "person": "ilmara-darberg"
+          },
+          {
+            "name": "Amrik Darberg",
+            "gender": "m",
+            "age": 77,
+            "kinship": "parent",
             "person": null
           }
         ],
@@ -397,136 +494,1158 @@
     ],
     "factions": [
       {
-        "id": "faction-white-coin",
-        "kind": "merchants",
+        "id": "faction-old-door",
+        "kind": "temple",
         "name": {
-          "en": "The White Coin",
-          "es": "La Moneda Blanca"
+          "en": "The Old Door",
+          "es": "La Puerta Vieja"
         },
-        "leader": "ronan-adlerin",
+        "leader": "grevan-kildun",
         "members": [],
         "goal": {
-          "en": "have the tolls lowered for its own caravans",
-          "es": "lograr que bajen los peajes para sus caravanas"
+          "en": "stop the lord from taking a share of the offerings",
+          "es": "impedir que el señor se quede con una parte de las ofrendas"
         },
         "method": {
-          "en": "hiring the carters that nobody else can find",
-          "es": "contratando a los carreteros que nadie más encuentra"
+          "en": "lending the order's silver at low interest",
+          "es": "prestando la plata de la orden con poco interés"
         },
-        "influence": 4,
+        "influence": 3,
         "public": true
       },
       {
-        "id": "faction-steady-banner",
-        "kind": "noble",
+        "id": "faction-lost-sack",
+        "kind": "smugglers",
         "name": {
-          "en": "The Steady Banner",
-          "es": "El Estandarte Firme"
+          "en": "The Lost Sack",
+          "es": "El Saco Perdido"
         },
-        "leader": "renelle-lorrik",
-        "members": [],
+        "leader": "savrin-colgarn",
+        "members": [
+          "delric-coldun"
+        ],
         "goal": {
-          "en": "see an heir of the house confirmed before the year ends",
-          "es": "ver confirmado a un heredero de la casa antes de que acabe el año"
+          "en": "plant a false trail that leads the watch to an innocent carter",
+          "es": "sembrar una pista falsa que lleve a la ronda hasta un carretero inocente"
         },
         "method": {
-          "en": "threatening lawsuits that its rivals cannot afford",
-          "es": "amenazando con pleitos que sus rivales no pueden pagar"
+          "en": "keeping a different story ready for every inspector",
+          "es": "teniendo preparada una historia distinta para cada inspector"
         },
-        "influence": 5,
+        "influence": 3,
+        "public": false
+      },
+      {
+        "id": "faction-silver-fox",
+        "kind": "criminal",
+        "name": {
+          "en": "The Silver Fox",
+          "es": "El Zorro Plateado"
+        },
+        "leader": "kovrin-baldmar",
+        "members": [
+          "furvina-nidmere"
+        ],
+        "goal": {
+          "en": "persuade the watch to look away on the night of the festival",
+          "es": "convencer a la guardia de que mire hacia otro lado la noche de la fiesta"
+        },
+        "method": {
+          "en": "drawing up debts in names that cannot be traced",
+          "es": "extendiendo pagarés a nombre de personas imposibles de rastrear"
+        },
+        "influence": 2,
+        "public": false
+      },
+      {
+        "id": "faction-golden-wheel",
+        "kind": "caravaneers",
+        "name": {
+          "en": "The Golden Wheel",
+          "es": "La Rueda Dorada"
+        },
+        "leader": "merrin-holdorn",
+        "members": [
+          "furvina-nidmere"
+        ],
+        "goal": {
+          "en": "have the customs officials agree on a single list of fees",
+          "es": "lograr que los aduaneros acuerden una única lista de tasas"
+        },
+        "method": {
+          "en": "waiting at a crossroads until a better offer arrives",
+          "es": "esperando en una encrucijada hasta que llegue una oferta mejor"
+        },
+        "influence": 4,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-steady-banner",
+        "source": "faction-old-door",
         "source_type": "faction",
-        "target": "faction-white-coin",
+        "target": "faction-silver-fox",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Steady Banner signed a paper for The White Coin that it now wishes it had read.",
-          "es": "El Estandarte Firme firmó con La Moneda Blanca un papel que ahora desearía haber leído."
-        },
-        "known": true
-      },
-      {
-        "source": "ferran-prestmar",
-        "source_type": "person",
-        "target": "ronan-adlerin",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Ferran Prestmar and Ronan Adlerin have argued for years over a party wall, and neither will give an inch.",
-          "es": "Ferran Prestmar y Ronan Adlerin llevan años discutiendo por una pared medianera, y ninguno cede un palmo."
-        },
-        "known": true
-      },
-      {
-        "source": "elsbet-sarnmoor",
-        "source_type": "person",
-        "target": "faction-steady-banner",
-        "target_type": "faction",
-        "kind": "debt",
-        "reason": {
-          "en": "The Steady Banner paid for Elsbet Sarnmoor's training and has been calling on her ever since.",
-          "es": "El Estandarte Firme pagó la formación de Elsbet Sarnmoor, y desde entonces le pide cosas."
+          "en": "The Silver Fox paid the costs of the last trial of The Old Door, and the account is still not settled.",
+          "es": "El Zorro Plateado pagó las costas del último juicio de la Puerta Vieja, y la cuenta sigue sin saldarse."
         },
         "known": false
       },
       {
-        "source": "faction-white-coin",
+        "source": "faction-golden-wheel",
         "source_type": "faction",
-        "target": "renelle-lorrik",
-        "target_type": "person",
-        "kind": "old_grudge",
+        "target": "faction-lost-sack",
+        "target_type": "faction",
+        "kind": "debt",
         "reason": {
-          "en": "Renelle Lorrik deserted The White Coin in a hard year, and has never been forgiven.",
-          "es": "Renelle Lorrik abandonó a la Moneda Blanca en un año duro, y nunca se lo han perdonado."
+          "en": "The Golden Wheel offered The Lost Sack a vote at its council as the price of a loan, and the vote has never been counted.",
+          "es": "La Rueda Dorada ofreció al Saco Perdido voto en su consejo como precio de un préstamo, y ese voto nunca se ha contado."
         },
         "known": false
       },
       {
-        "source": "faction-steady-banner",
+        "source": "faction-old-door",
         "source_type": "faction",
-        "target": "jovena-prestmar",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "The Steady Banner has never forgiven Jovena Prestmar for a lawsuit that cost it a year's earnings.",
-          "es": "El Estandarte Firme no ha perdonado a Jovena Prestmar un pleito que le costó los ingresos de un año."
-        },
-        "known": true
-      },
-      {
-        "source": "elsbet-sarnmoor",
-        "source_type": "person",
-        "target": "jovena-prestmar",
+        "target": "kovrin-baldmar",
         "target_type": "person",
         "kind": "alliance",
         "reason": {
-          "en": "Elsbet Sarnmoor and Jovena Prestmar share out work that neither could carry alone, and each speaks well of the other.",
-          "es": "Elsbet Sarnmoor y Jovena Prestmar se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente."
+          "en": "The Old Door mends Kovrin Baldmar's tools without charge, and Kovrin Baldmar praises the work at every door.",
+          "es": "La Puerta Vieja arregla las herramientas de Kovrin Baldmar sin cobrar, y Kovrin Baldmar elogia ese trabajo en todas las puertas."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-old-door",
+        "source_type": "faction",
+        "target": "furvina-nidmere",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Old Door refused to admit Furvina Nidmere, who now teaches the same craft to other people.",
+          "es": "La Puerta Vieja se negó a admitir a Furvina Nidmere, que ahora enseña el mismo oficio a otras personas."
+        },
+        "known": true
+      },
+      {
+        "source": "grevan-kildun",
+        "source_type": "person",
+        "target": "ilmara-darberg",
+        "target_type": "person",
+        "kind": "love",
+        "reason": {
+          "en": "Grevan Kildun and Ilmara Darberg keep a pressed flower from the day they met.",
+          "es": "Grevan Kildun e Ilmara Darberg guardan una flor prensada del día en que se conocieron."
+        },
+        "known": true
+      },
+      {
+        "source": "merrin-holdorn",
+        "source_type": "person",
+        "target": "faction-silver-fox",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Silver Fox keeps the deeds of Merrin Holdorn's home as surety for a loan.",
+          "es": "El Zorro Plateado guarda las escrituras de la casa de Merrin Holdorn como garantía de un préstamo."
+        },
+        "known": false
+      },
+      {
+        "source": "delric-coldun",
+        "source_type": "person",
+        "target": "savrin-colgarn",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Delric Coldun and Savrin Colgarn were both passed over for the same post and agreed that it would not happen again.",
+          "es": "Cuando pasaron por alto a Delric Coldun y a Savrin Colgarn para el mismo puesto, se juraron que no volvería a ocurrir."
         },
         "known": true
       }
     ]
   },
+  "festivals": [
+    {
+      "key": "water_day",
+      "name": {
+        "en": "The Day of Sweet Water",
+        "es": "El Día del Agua Dulce"
+      },
+      "season": "summer",
+      "text": {
+        "en": "Before the heat of the day the main well of Amberstand is opened, and every cup in the place is filled free of charge for the sake of the Dust Prophet. Disputes over water rights are brought to the rim of the well and settled there before sunset.",
+        "es": "Antes del calor del día se abre el pozo principal de Amberstand, y todas las jarras del lugar se llenan gratis por amor a el Profeta del Polvo. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol."
+      },
+      "leader": {
+        "en": "Merrin Holdorn (countess)",
+        "es": "Merrin Holdorn (condesa)"
+      },
+      "leader_kind": "person",
+      "leader_id": "merrin-holdorn",
+      "hook": {
+        "en": "This year the well has gone slightly salt, and the keepers are hiding the fact.",
+        "es": "Este año el pozo se ha vuelto un poco salobre, y sus guardianes lo ocultan."
+      },
+      "hook_secret": true
+    },
+    {
+      "key": "holy_feast",
+      "name": {
+        "en": "The Feast of the Golden Sower",
+        "es": "La Fiesta del Sembrador Dorado"
+      },
+      "season": "winter",
+      "text": {
+        "en": "The faithful of Amberstand gather in the great hall of the temple for a long procession of banners and incense in honour of the Golden Sower. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.",
+        "es": "Los fieles de Amberstand se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Sembrador Dorado. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado."
+      },
+      "leader": {
+        "en": "The Old Door",
+        "es": "La Puerta Vieja"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-old-door"
+    }
+  ],
+  "customs": [
+    {
+      "key": "post_no_deal_at_night",
+      "text": {
+        "en": "No bargain is struck after sundown at the post: a night is the time for talking, not for signing. Any deal made in the dark is reviewed in the morning, and its maker is entitled to change his mind.",
+        "es": "En el puesto no se cierra ningún trato después de la puesta de sol: la noche es para hablar, no para firmar. Todo acuerdo hecho a oscuras se revisa por la mañana, y quien lo hizo tiene derecho a cambiar de idea."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "foundling",
+        "pilgrims",
+        "dark_stain",
+        "kept_heirloom",
+        "no_back_turned",
+        "half_true"
+      ],
+      "text": {
+        "en": "A baby was left on the step of the Cold File in a basket lined with fine cloth. Three pilgrims on their way somewhere else took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. A dark stain on the floorboards of the Cold File comes back every time it is scraped away, and it is always the same shape. The family of Savrin Colgarn kept what was saved, and still shows it at weddings to anyone who asks politely.",
+        "es": "Dejaron a un bebé en el escalón de la Lima Fría, en una cesta forrada de tela fina. Tres peregrinos que iban de camino a otra parte lo acogieron y lo criaron, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. Una mancha oscura en las tablas del suelo de la Lima Fría vuelve cada vez que se raspa, y siempre tiene la misma forma. La familia de Savrin Colgarn conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación."
+      },
+      "saying": {
+        "en": "Nobody turns their back on the Cold File when passing it at night, not even those who say they do not believe.",
+        "es": "Nadie da la espalda a la Lima Fría al pasar de noche, ni siquiera quienes dicen que no creen."
+      },
+      "truth": {
+        "en": "It is half true: something of the sort did happen, but it was told first about another place, and travellers fitted it to the Cold File long ago.",
+        "es": "Es verdad a medias: algo parecido ocurrió, pero se contó primero sobre otro lugar, y los viajeros lo adaptaron a la Lima Fría hace mucho."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "founding",
+        "pedlar",
+        "covered_mirror",
+        "shrugged_off",
+        "wind_sign",
+        "living_witness"
+      ],
+      "text": {
+        "en": "The first stone of the Patient Thimble was laid by a pedlar woman passing through, on a spot chosen because a spring had appeared there overnight. A tall mirror hangs inside the Patient Thimble and shows the room as it was on a night long ago. It has been covered with a cloth ever since. The matter ended with a shrug, which is how most things end here.",
+        "es": "La primera piedra del Dedal Paciente la puso una buhonera de paso, en un sitio elegido porque allí había brotado una fuente de la noche a la mañana. Un espejo alto cuelga dentro del Dedal Paciente y muestra la sala tal como era una noche lejana. Desde entonces lo cubre un paño. El asunto acabó con un encogimiento de hombros, que es como terminan aquí casi todas las cosas."
+      },
+      "saying": {
+        "en": "When the wind blows from the side where the Patient Thimble stands, the old people shut their shutters and bring the washing in, whatever the sky says.",
+        "es": "Cuando el viento sopla desde donde está el Dedal Paciente, los viejos cierran los postigos y recogen la colada, diga lo que diga el cielo."
+      },
+      "truth": {
+        "en": "The only person who saw what really happened is still alive, very old, and lives in Amberstand. They will talk to anyone who brings honey cake.",
+        "es": "La única persona que vio lo que pasó de verdad sigue viva, es muy anciana y vive en Amberstand. Hablará con cualquiera que le lleve pastel de miel."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: little grain grows in the desert",
+          "es": "precio alto: en el desierto crece poco grano"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the water is far away",
+          "es": "precio alto: el agua está lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: food is hard to come by",
+          "es": "precio alto: la comida escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: food is hard to come by",
+          "es": "precio alto: la comida escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        },
+        "why": {
+          "en": "dear: wine comes a long way",
+          "es": "precio alto: el vino viene de lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 gold and 5 silver",
+          "es": "9 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: wine comes a long way",
+          "es": "precio alto: el vino viene de lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: water is life in the desert",
+          "es": "precio alto: en el desierto el agua es vida"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 copper",
+          "es": "12 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: fodder is scarce",
+          "es": "precio alto: el forraje escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: water is scarce",
+          "es": "precio alto: el agua escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6400,
+        "shown": {
+          "en": "64 gold",
+          "es": "64 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 gold and 5 silver",
+          "es": "9 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 2400,
+        "shown": {
+          "en": "24 gold",
+          "es": "24 monedas de oro"
+        },
+        "why": {
+          "en": "dear: timber is scarce",
+          "es": "precio alto: la madera escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 220,
+        "shown": {
+          "en": "2 gold and 2 silver",
+          "es": "2 monedas de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1650,
+        "shown": {
+          "en": "16 gold and 5 silver",
+          "es": "16 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2900,
+        "shown": {
+          "en": "29 gold",
+          "es": "29 monedas de oro"
+        },
+        "why": {
+          "en": "dear: good wood is scarce",
+          "es": "precio alto: la buena madera escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1100,
+        "shown": {
+          "en": "11 gold",
+          "es": "11 monedas de oro"
+        }
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 5500,
+        "shown": {
+          "en": "55 gold",
+          "es": "55 monedas de oro"
+        }
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 330,
+        "shown": {
+          "en": "3 gold and 3 silver",
+          "es": "3 monedas de oro y 3 de plata"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: trees are scarce",
+          "es": "precio alto: los árboles escasean"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 silver",
+          "es": "9 monedas de plata"
+        }
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 18,
+        "shown": {
+          "en": "18 copper",
+          "es": "18 monedas de cobre"
+        }
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 140,
+        "shown": {
+          "en": "1 gold and 4 silver",
+          "es": "1 moneda de oro y 4 de plata"
+        },
+        "why": {
+          "en": "dear: the paths are hard to find",
+          "es": "precio alto: los caminos cuesta encontrarlos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 50,
+        "shown": {
+          "en": "5 silver",
+          "es": "5 monedas de plata"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 400,
+        "shown": {
+          "en": "4 gold",
+          "es": "4 monedas de oro"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: it is a big place and demand is high",
+          "es": "precio alto: es un lugar grande y la demanda es alta"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 320,
+        "shown": {
+          "en": "3 gold and 2 silver",
+          "es": "3 monedas de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "local_inn",
+        "group": "local",
+        "name": {
+          "en": "a barrel of ale",
+          "es": "un barril de cerveza"
+        },
+        "copper": 340,
+        "shown": {
+          "en": "3 gold and 4 silver",
+          "es": "3 monedas de oro y 4 de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the second day of every week",
+        "es": "El segundo día de cada semana"
+      },
+      "where": {
+        "en": "in the yard beside the road",
+        "es": "en el patio junto al camino"
+      },
+      "sells": {
+        "en": "goods from far away; water, dates and caravan goods",
+        "es": "mercancías de lejos; agua, dátiles y mercancías de caravana"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in spring",
+        "es": "Una vez al año, en primavera, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Beer",
+        "name": {
+          "en": "beer",
+          "es": "cerveza"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the caravan stations",
+              "es": "los caravasares"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Beer: every maker swears the neighbour's is watered down; it leaves by road to the caravan stations.",
+          "es": "Cerveza: cada elaborador jura que el vecino rebaja lo suyo con agua; sale por el camino rumbo a los caravasares."
+        }
+      },
+      {
+        "good": "Dates",
+        "name": {
+          "en": "dates",
+          "es": "dátiles"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Dates: the temple takes a measure of them before anyone sells; carters haul them by road to the far towns along the highway.",
+          "es": "Dátiles: el templo aparta una medida antes de que nadie venda; los carreteros los acarrean por el camino hasta los pueblos lejanos de la calzada."
+        }
+      },
+      {
+        "good": "Salt",
+        "name": {
+          "en": "salt",
+          "es": "sal"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the oasis towns",
+              "es": "los pueblos de los oasis"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Salt: the dust gets into the bread; mule trains carry it to the oasis towns over the trail.",
+          "es": "Sal: el polvo se mete hasta en el pan; las recuas la llevan a los pueblos de los oasis por el sendero."
+        }
+      },
+      {
+        "good": "Camels",
+        "name": {
+          "en": "camels",
+          "es": "camellos"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Camels: the herds are counted and marked each spring; they are walked to a city several days off along the road.",
+          "es": "Camellos: los rebaños se cuentan y se marcan cada primavera; hacen a pie el camino hasta una ciudad a varios días de viaje."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wine: without the trade with the nearest market town there would be none.",
+          "es": "Vino: sin el trato con la villa de mercado más cercana no habría existencias."
+        }
+      },
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the caravan stations",
+              "es": "los caravasares"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Arms: the carriers on the road from the caravan stations charge dearly.",
+          "es": "Armas: los porteadores del camino de los caravasares cobran caro el viaje."
+        }
+      }
+    ],
+    "through": [
+      {
+        "good": "Tea",
+        "name": {
+          "en": "tea",
+          "es": "té"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the far towns along the highway",
+              "es": "los pueblos lejanos de la calzada"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Tea: porters unload it from the oasis towns and load it again for the far towns along the highway.",
+          "es": "Té: los mozos lo descargan al llegar de los pueblos de los oasis y lo vuelven a cargar para los pueblos lejanos de la calzada."
+        },
+        "sources": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the oasis towns",
+              "es": "los pueblos de los oasis"
+            }
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": {
+          "en": "Behind the honest stalls, the real hand on the trade is that of the Silver Fox.",
+          "es": "Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Plateado."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "The measures used in every sale are kept in the care of the Old Door.",
+          "es": "Las medidas que se usan en cada venta las custodia la gente de la Puerta Vieja."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Date compote from the bread oven",
+          "es": "Compota de dátiles al horno de leña"
+        },
+        "text": {
+          "en": "With fig and little else; sold hot from doorways on cold mornings.",
+          "es": "Lleva higos y poco más; se vende en las puertas las mañanas frías, recién hecha."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Spiced rock lizard pie",
+          "es": "Empanada especiada de lagarto"
+        },
+        "text": {
+          "en": "Flavoured with chickpea, finished with dried red pepper; what the carters ask for when they unhitch.",
+          "es": "Se prepara con garbanzos y se remata con pimentón; es lo que piden los carreteros en cuanto desenganchan."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Amberstand braised camel ragout",
+          "es": "Estofado guisado de camello al estilo de Amberstand"
+        },
+        "text": {
+          "en": "Served with garlic and olive oil on the side; made in one big batch at the start of the week.",
+          "es": "Se sirve con ajo y aceite de oliva aparte; se hace en gran cantidad al empezar la semana."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Amberstand golden lentil casserole",
+          "es": "Cazuela dorada de lentejas al estilo de Amberstand"
+        },
+        "text": {
+          "en": "The secret, they say, is the dried red pepper and the olive oil; no table goes without it during the Day of Sweet Water.",
+          "es": "Dicen que el secreto está en añadir pimentón y aceite de oliva; no falta en ninguna mesa durante «El Día del Agua Dulce»."
+        },
+        "kind": "festival"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Honey water",
+          "es": "Aguamiel"
+        },
+        "text": {
+          "en": "Water and honey, a treat for children and the sick; shared from one jug at the table.",
+          "es": "Agua con miel, un lujo para niños y enfermos; se comparte de una sola jarra en la mesa."
+        }
+      },
+      {
+        "name": {
+          "en": "Sour milk",
+          "es": "Leche agria"
+        },
+        "text": {
+          "en": "Thick and cool, drunk with a pinch of salt; drunk late, when the day's work is over.",
+          "es": "Espesa y fresca, se bebe con una pizca de sal; se bebe tarde, acabada la jornada."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "Old Ulla's Corner",
+          "es": "El Viejo Rincón de Ulla"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "Cactus pad scramble seared on a hot slate",
+          "es": "Revuelto de pencas de cactus a la piedra"
+        },
+        "text": {
+          "en": "With thyme and cumin.",
+          "es": "Lleva tomillo y comino."
+        },
+        "crowd": {
+          "en": "A quiet, mixed lot who mind their own business.",
+          "es": "Gente variada y callada que va a lo suyo."
+        },
+        "price": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "name": {
+          "en": "The Black Rose",
+          "es": "La Rosa Negra"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Amberstand sour camel milk cheese",
+          "es": "Queso agrio de camella al estilo de Amberstand"
+        },
+        "text": {
+          "en": "Nothing but dried red pepper, rosemary and patience.",
+          "es": "No lleva más que pimentón, romero y paciencia."
+        },
+        "crowd": {
+          "en": "People who came for the shade and stayed for the cup.",
+          "es": "Gente que entró por la sombra y se quedó por el vaso."
+        },
+        "price": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "It is bad form to leave the table before the pot is empty.",
+        "es": "Está mal visto levantarse antes de que se vacíe la olla."
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people are distant, though they can be pleasant.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nThe Cold File, an armorer's forge, deserves a mention. No order is taken after dusk, and the forge is banked with a prayer-like muttering. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nThe Patient Thimble is a mason's yard. The workshop smells of shavings, wax and a faint hint of burnt toast that nobody can explain. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nRenelle Lorrik, 44, is the lady of Amberstand. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.\n\nFerran Prestmar, a young man, is the captain of the guard, in charge of keeping order in Amberstand. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.\n\nJovena Prestmar leads the worship of Amberstand as a keeper of the shrine, and is 31 years old. The first thing you notice is that she pauses at the end of each prayer as if listening for an answer. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is determined to finish a work of devotion that others abandoned.\n\nAt 42, Elsbet Sarnmoor is the armorer of The Cold File. She comes from the Sarnmoor family, common folk, and shares a home with her husband and three children. She is someone who never says no, only \"not at that price\". She wants to plant something that takes twenty years to bear fruit.\n\nRonan Adlerin runs The Patient Thimble as a mason. He is a man in his mid-sixties. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Adlerin family, are craftsfolk. At home he has his wife, his mother and a 44-year-old son. What he wants most is to see the business grow beyond a single house.\n\nFACTIONS:\nThe White Coin is a company of merchants, led by Ronan Adlerin, a mason. Little is decided here without hearing it. Its declared aim is to have the tolls lowered for its own caravans. The Steady Banner signed a paper for The White Coin that it now wishes it had read.\n\nRenelle Lorrik, a lady, leads The Steady Banner, a noble house. For now it is working to see an heir of the house confirmed before the year ends. Everyone here has to reckon with it sooner or later. The Steady Banner has never forgiven Jovena Prestmar for a lawsuit that cost it a year's earnings.\n\nSome ties between neighbours are common knowledge. Ferran Prestmar and Ronan Adlerin have argued for years over a party wall, and neither will give an inch. Elsbet Sarnmoor and Jovena Prestmar share out work that neither could carry alone, and each speaks well of the other.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.\n3. The old servants of The Steady Banner say that its lawyers have not left the study in three days.",
-    "es": "Puesto comercial: Amberstand\n\nUBICACIÓN: Desierto - Entorno árido y seco\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Hospitalidad - Posada de calidad\n\nEste puesto comercial, de tamaño grande, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está bien cuidado, y sus habitantes son distantes, aunque pueden resultar agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado\n- Densidad de población: Equilibrada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Habitual\n- Riqueza de la población: Próspera\n\nESTABLECIMIENTOS:\nTiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba\nServicios: posada, curandero, establos, mercenarios\nLugares de culto: santuario, altar\n\nLUGARES DESTACADOS:\nLa Lima Fría, un taller de armero, merece una mención. No se acepta ningún encargo tras el anochecer, y la forja se cubre de ceniza entre murmullos casi de oración. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nEl Dedal Paciente es un taller de cantería. El taller huele a virutas, cera y un ligero aroma a tostada quemada que nadie sabe explicar. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nGENTE:\nRenelle Lorrik, de 44 años, es la señora de Amberstand. Quien la conoce nota que llega la última, se va la primera y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, de sangre noble. Llegó sola y no tiene aquí a nadie de su sangre.\n\nFerran Prestmar, un hombre joven, es el capitán de la guardia, a cargo del orden en Amberstand. Los Prestmar, su familia, son gente corriente. En su casa tiene a su esposa. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nJovena Prestmar tiene 31 años y dirige el culto de Amberstand como guardiana del santuario. Lo primero que se nota es que se detiene al final de cada oración como si esperara una respuesta. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 42 años, Elsbet Sarnmoor es la armera de la Lima Fría. Es de la familia Sarnmoor, gente corriente, y comparte casa con su esposo y tres hijos. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.\n\nRonan Adlerin lleva El Dedal Paciente como albañil. Es un hombre de unos sesenta y cinco. Quien lo conoce nota que nunca termina una frase que hable del futuro. Los Adlerin, su familia, son gente de oficio. En su casa tiene a su esposa, su madre y un hijo de 44 años. Lo que más desea es ver crecer el negocio más allá de una sola casa.\n\nFACCIONES:\nLa Moneda Blanca es una compañía de mercaderes que dirige Ronan Adlerin, albañil. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que bajen los peajes para sus caravanas. El Estandarte Firme firmó con La Moneda Blanca un papel que ahora desearía haber leído.\n\nRenelle Lorrik, señora, dirige El Estandarte Firme, una casa noble. Por ahora trabaja para ver confirmado a un heredero de la casa antes de que acabe el año. Todo el mundo tiene que contar con ella tarde o temprano. El Estandarte Firme no ha perdonado a Jovena Prestmar un pleito que le costó los ingresos de un año.\n\nHay lazos entre vecinos que todo el mundo conoce. Ferran Prestmar y Ronan Adlerin llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Elsbet Sarnmoor y Jovena Prestmar se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.\n\nRUMORES:\n1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n2. Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas.\n3. Los criados viejos del Estandarte Firme dicen que sus abogados llevan tres días sin salir del despacho."
+    "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people keep their distance, though they can be kind.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nHere is The Cold File, an armorer's forge. Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire. A ring made here for a wedding was never collected, and it is said that whoever tries it on feels a pull toward a person they have not yet met.\n\nThe Patient Thimble, a mason's yard, deserves a mention. A chorus of ticking, tapping and filing is audible long before the shop comes into sight. A promise was made here to carve a gift for someone who never came back, and the gift has been remade every year in the hope.\n\nPEOPLE:\nHere lives Merrin Holdorn, 53, who holds the rule of Amberstand as a countess. Those who meet her notice that she keeps a cup of cold tea on the table to prove the meeting was long. She hopes to take the advice that is hardest to hear. She is counted among the Holdorn family, merchants. She is the last of her line here and keeps the old house open.\n\nAmong those who matter here is Delric Coldun, 51, who is the guard lieutenant, in charge of keeping order in Amberstand. He wants to carve one figure that looks truly alive. He belongs to the Coldun family, common folk, and keeps a household with a 35-year-old son. It is hard to miss that he bows to a thief caught in the act and thanks him for the exercise.\n\nAt 60, Grevan Kildun is a warden in charge of the worship of Amberstand. The Kildun family, common folk, is his own. He has outlived everyone he ever shared a roof with. He has made up his mind to hear one honest confession that needs no absolution. Nobody doubts that he paints one fingernail a different colour from the rest.\n\nFurvina Nidmere is a woman in her mid-fifties, and is the plate smith of The Cold File. She comes of the Nidmere family, craftsfolk, and shares her table with her husband, her father and a 10-year-old son. One learns quickly that she leaves the shutters half open at night, \"for the ones who come late\". She means to pickle enough cabbages to last until spring.\n\nKovrin Baldmar has seen 42 winters, and has charge of The Patient Thimble as a tiler. People say that he sits down rarely, and never when there is a chair. He lives with a 20-year-old son, as part of the Baldmar family, craftsfolk. He would like nothing better than to sell the slow stock to somebody who really needs it.\n\nSavrin Colgarn, 39, holds no office in Amberstand, though as a wealthy merchant he is often asked for advice. He is someone who keeps a small scale and a large conscience, and uses the scale more. What he wants most is to stock something so rare that people travel to see it. He belongs to the Colgarn family, merchants. He likes the quiet and says so to anyone who offers company.\n\nIlmara Darberg (60) has no office in Amberstand, yet as a scion of an old house is the one people turn to. The Darberg family, of noble stock, is her own, and she has her father under her roof. She dreams of the day she can take the old salt road at least once in a lifetime. It is said of her that she clears her throat before every truth and every lie alike.\n\nFACTIONS:\nGrevan Kildun, a warden, is the head of The Old Door, a religious order. It matters here without ruling here. Its declared aim is to stop the lord from taking a share of the offerings. The Old Door mends Kovrin Baldmar's tools without charge, and Kovrin Baldmar praises the work at every door. The Old Door refused to admit Furvina Nidmere, who now teaches the same craft to other people.\n\nThe Golden Wheel is a league of caravan hands. Its head is Merrin Holdorn, a countess. It numbers Furvina Nidmere among its people. Its people are working to have the customs officials agree on a single list of fees. It is one of the strongest voices in the settlement.\n\nSome ties between neighbours are common knowledge. Grevan Kildun and Ilmara Darberg keep a pressed flower from the day they met. Delric Coldun and Savrin Colgarn were both passed over for the same post and agreed that it would not happen again.\n\nFESTIVALS AND CUSTOMS:\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Amberstand is opened, and every cup in the place is filled free of charge for the sake of the Dust Prophet. Disputes over water rights are brought to the rim of the well and settled there before sunset. Merrin Holdorn (countess), who rules Amberstand, opens it in person.\n\nThe Feast of the Golden Sower (winter): The faithful of Amberstand gather in the great hall of the temple for a long procession of banners and incense in honour of the Golden Sower. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. It falls to The Old Door to see that nothing is missing.\n\nCustoms:\n- No bargain is struck after sundown at the post: a night is the time for talking, not for signing. Any deal made in the dark is reviewed in the morning, and its maker is entitled to change his mind.\n\nRUMOURS:\n1. A traveller says the healer cured her by singing, and that she cannot remember the tune.\n2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.\n3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.",
+    "es": "Puesto comercial: Amberstand\n\nUBICACIÓN: Desierto - Entorno árido y seco\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Hospitalidad - Posada de calidad\n\nEste puesto comercial, de tamaño grande, sirve de punto de encuentro a los viajeros, y solo lo frecuentan pequeños grupos de vez en cuando.\nEl asentamiento está bien cuidado, y sus habitantes guardan las distancias, aunque saben ser agradables.\n\nPOBLACIÓN Y GOBIERNO:\n- Demografía: Distribución amplia - 20% de la raza principal, el resto mezclado\n- Densidad de población: Equilibrada\n- Liderazgo: Gobernante hereditario\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Habitual\n- Riqueza de la población: Próspera\n\nESTABLECIMIENTOS:\nTiendas: tejedor, herrero, taberna, sastre, joyero, fabricante de armaduras, panadero, herborista, alfarero, banco, artista, artesano del cuero, cantero, carpintero, torre del mago, escriba\nServicios: posada, curandero, establos, mercenarios\nLugares de culto: santuario, altar\n\nLUGARES DESTACADOS:\nAquí está La Lima Fría, un taller de armero. Cabos de vela pegados en una repisa alumbran los rincones oscuros, porque quien forja desconfía de cualquier luz más viva que el fuego. Un anillo hecho aquí para una boda nunca se recogió, y se dice que quien se lo pone siente una atracción hacia alguien a quien aún no conoce.\n\nEl Dedal Paciente, un taller de cantería, merece una mención. Un coro de tictacs, golpecitos y limas se oye mucho antes de ver el taller. Aquí se prometió tallar un regalo para alguien que no volvió, y el regalo se rehace cada año con esa esperanza.\n\nGENTE:\nAquí vive Merrin Holdorn, de 53 años, que ejerce el gobierno de Amberstand como condesa. Quien la conoce nota que deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga. Aspira a seguir el consejo más difícil de oír. Se cuenta entre los Holdorn, mercaderes. Es la última de su linaje aquí y mantiene abierta la vieja casa.\n\nEntre quienes cuentan aquí está Delric Coldun, de 51 años, que es el teniente de la guardia, a cargo del orden en Amberstand. Quiere tallar una sola figura que parezca de verdad viva. Pertenece a la familia Coldun, gente corriente, y mantiene casa con un hijo de 35 años. Es difícil no darse cuenta de que saluda con una inclinación al ladrón sorprendido y le da las gracias por el ejercicio.\n\nA los 60 años, Grevan Kildun es custodio a cargo del culto de Amberstand. La familia Kildun, gente corriente, es la suya. Ha sobrevivido a todas las personas con las que compartió techo. Ha decidido oír una confesión sincera que no necesite absolución. Nadie duda de que se pinta una uña de distinto color que las demás.\n\nFurvina Nidmere es una mujer de unos cincuenta y cinco, y es la forjadora de placas de la Lima Fría. Viene de la familia Nidmere, gente de oficio, y comparte su mesa con su esposo, su padre y un hijo de 10 años. Enseguida se aprende que deja los postigos entornados por la noche, «para los que llegan tarde». Tiene la intención de poner en salmuera coles suficientes para llegar a la primavera.\n\nKovrin Baldmar ha visto pasar 42 inviernos y tiene a su cargo El Dedal Paciente como solador. Dicen que se sienta rara vez, y nunca cuando hay una silla. Vive con un hijo de 20 años, dentro de la familia Baldmar, gente de oficio. Nada le gustaría más que vender el género que no se mueve a alguien que de verdad lo necesite.\n\nSavrin Colgarn, de 39 años, no ejerce cargo oficial en Amberstand, aunque, como rico mercader, a menudo le piden consejo. Es alguien que tiene una balanza pequeña y una conciencia grande, y usa más la balanza. Lo que más desea es tener un artículo tan raro que la gente viaje para verlo. Pertenece a la familia Colgarn, mercaderes. Aprecia el silencio y se lo dice a quien le ofrece compañía.\n\nIlmara Darberg (60) no ocupa ningún cargo en Amberstand, pero, como vástaga de una casa antigua, es a quien todos acuden. La familia Darberg, de sangre noble, es la suya, y bajo su techo tiene a su padre. Sueña con el día en que pueda recorrer el viejo camino de la sal al menos una vez en la vida. De ella se dice que se aclara la garganta antes de cada verdad y de cada mentira por igual.\n\nFACCIONES:\nGrevan Kildun, custodio, es quien encabeza La Puerta Vieja, una orden religiosa. Importa en el lugar sin llegar a mandar. Su objetivo declarado es impedir que el señor se quede con una parte de las ofrendas. La Puerta Vieja arregla las herramientas de Kovrin Baldmar sin cobrar, y Kovrin Baldmar elogia ese trabajo en todas las puertas. La Puerta Vieja se negó a admitir a Furvina Nidmere, que ahora enseña el mismo oficio a otras personas.\n\nLa Rueda Dorada es una hermandad de caravaneros. Su responsable es Merrin Holdorn, condesa. Cuenta a Furvina Nidmere entre los suyos. Los suyos trabajan para que los aduaneros acuerden una única lista de tasas. Es una de las voces más fuertes del lugar.\n\nHay lazos entre vecinos que todo el mundo conoce. Grevan Kildun e Ilmara Darberg guardan una flor prensada del día en que se conocieron. Cuando pasaron por alto a Delric Coldun y a Savrin Colgarn para el mismo puesto, se juraron que no volvería a ocurrir.\n\nFIESTAS Y COSTUMBRES:\nEl Día del Agua Dulce (verano): Antes del calor del día se abre el pozo principal de Amberstand, y todas las jarras del lugar se llenan gratis por amor a el Profeta del Polvo. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol. Merrin Holdorn (condesa), que gobierna Amberstand, lo abre en persona.\n\nLa Fiesta del Sembrador Dorado (invierno): Los fieles de Amberstand se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Sembrador Dorado. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. La Puerta Vieja se encarga de que no falte nada.\n\nCostumbres:\n- En el puesto no se cierra ningún trato después de la puesta de sol: la noche es para hablar, no para firmar. Todo acuerdo hecho a oscuras se revisa por la mañana, y quien lo hizo tiene derecho a cambiar de idea.\n\nRUMORES:\n1. Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía.\n2. Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave.\n3. Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn."
   },
   "hooks": [
     {
       "key": "place_healer",
       "rumour": {
-        "en": "The healer has been seen burying jars at night, far from any garden.",
-        "es": "Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar."
+        "en": "A traveller says the healer cured her by singing, and that she cannot remember the tune.",
+        "es": "Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía."
       },
       "truth": {
-        "en": "The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.",
-        "es": "Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba."
+        "en": "The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.",
+        "es": "El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas."
       },
       "sources": [
         "services"
@@ -535,26 +1654,26 @@
     {
       "key": "np_smith_orders",
       "rumour": {
-        "en": "Someone has ordered the same piece of work three times at The Cold File under three different names, and has refused every delivery.",
-        "es": "Alguien ha encargado tres veces la misma pieza en La Lima Fría con tres nombres distintos, y ha rechazado todas las entregas."
+        "en": "A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.",
+        "es": "Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave."
       },
       "truth": {
-        "en": "The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.",
-        "es": "El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno."
+        "en": "The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.",
+        "es": "Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "society_76b51135",
+      "key": "society_9ee6653d",
       "rumour": {
-        "en": "The old servants of The Steady Banner say that its lawyers have not left the study in three days.",
-        "es": "Los criados viejos del Estandarte Firme dicen que sus abogados llevan tres días sin salir del despacho."
+        "en": "People say Delric Coldun never signs anything without hearing Savrin Colgarn first.",
+        "es": "Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn."
       },
       "truth": {
-        "en": "The Steady Banner, led by Renelle Lorrik, wants to see an heir of the house confirmed before the year ends, and it goes about it by threatening lawsuits that its rivals cannot afford. The lawyers are preparing a claim that would shake the settlement. If it is filed, rivals will answer in kind; if the papers disappear, the house is ruined.",
-        "es": "El Estandarte Firme, que dirige Renelle Lorrik, quiere ver confirmado a un heredero de la casa antes de que acabe el año. Actúa amenazando con pleitos que sus rivales no pueden pagar. Los abogados preparan una reclamación que sacudiría el lugar. Si se presenta, los rivales responderán igual; si los papeles desaparecen, la casa se arruina."
+        "en": "It is true, and Savrin Colgarn knows it: he has steered Delric Coldun's decisions for years and Delric Coldun prefers it so. If Savrin Colgarn leaves or changes sides, Delric Coldun will be lost, and several people are waiting for that day.",
+        "es": "Es cierto, y Savrin Colgarn lo sabe: lleva años encauzando las decisiones de Delric Coldun, y a Delric Coldun le conviene que sea así. Si Savrin Colgarn se marchara o cambiase de bando, Delric Coldun se quedaría sin rumbo, y hay quien espera ese día."
       },
       "sources": [
         "society"

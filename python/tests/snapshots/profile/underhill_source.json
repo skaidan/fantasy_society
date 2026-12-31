@@ -2,7 +2,6 @@
   "settlement_type": "villa",
   "name": "Underhill",
   "seed": 12345,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": ""
@@ -368,12 +367,12 @@
         "es": "El Mazo Cuidadoso"
       },
       "trait": {
-        "en": "Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.",
-        "es": "Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó."
+        "en": "A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning.",
+        "es": "Cada tarde se enfría en el banco una tetera olvidada, y cada mañana se trae otra nueva."
       },
       "story": {
-        "en": "A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.",
-        "es": "Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto."
+        "en": "The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.",
+        "es": "La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual."
       },
       "district": 2
     },
@@ -381,35 +380,35 @@
       "kind": "Stables",
       "group": "service",
       "name": {
-        "en": "The Faithful Bridle",
-        "es": "La Brida Fiel"
+        "en": "The Dusty Horseshoe",
+        "es": "La Herradura Polvorienta"
       },
       "trait": {
-        "en": "Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service.",
-        "es": "A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio."
+        "en": "A pair of old boots stands by the door, always polished, never claimed.",
+        "es": "Un par de botas viejas aguarda junto a la puerta, siempre lustradas y nunca reclamadas."
       },
       "story": {
-        "en": "A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.",
-        "es": "Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto."
+        "en": "A grey ghost horse is said to walk the yard on the last night of autumn, and the other horses make room.",
+        "es": "Se dice que un caballo fantasma gris recorre el patio la última noche del otoño, y los demás caballos le hacen sitio."
       },
       "district": 4,
-      "building": 1417,
-      "plan": "https://watabou.github.io/dwellings/?seed=136299276&tags=large,basement&floors=3&rooms=tavern&plan=FFFF3&w=6&h=3"
+      "building": 1733,
+      "plan": "https://watabou.github.io/dwellings/?seed=1756822013&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFFFFF3&w=7&h=6"
     },
     {
       "kind": "Shrine",
       "group": "worship",
       "name": {
-        "en": "Shrine of the Hidden Star",
-        "es": "Santuario de la Estrella Oculta"
+        "en": "Shrine of the Gentle Star",
+        "es": "Santuario de la Estrella Suave"
       },
       "trait": {
-        "en": "Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.",
-        "es": "Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz."
+        "en": "A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season.",
+        "es": "Una cuerda de hierba trenzada lo rodea, y se renueva al cambiar cada estación."
       },
       "story": {
-        "en": "It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.",
-        "es": "Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino."
+        "en": "The first offering was a single wild flower laid by someone nobody knew, who was seen to smile as if hearing a joke; ever since, only wild flowers are placed here.",
+        "es": "La primera ofrenda fue una flor silvestre dejada por una persona que nadie conocía, que sonrió como si oyera un chiste; desde entonces aquí solo se ponen flores silvestres."
       },
       "district": 0,
       "building": 133,
@@ -419,280 +418,438 @@
   "society": {
     "people": [
       {
-        "id": "brisel-kolvane",
-        "name": "Brisel Kolvane",
+        "id": "aldrine-nelmont",
+        "name": "Aldrine Nelmont",
         "gender": "f",
-        "age": 59,
-        "family": "family-kolvane",
+        "age": 55,
+        "family": "family-nelmont",
         "profession": {
           "en": "councillor",
           "es": "concejala"
         },
         "role": "councillor",
         "trait": {
-          "en": "signs with a flourish that takes longer than the decision itself",
-          "es": "firma con un garabato que lleva más tiempo que la propia decisión"
+          "en": "gives the same reply to praise and to insult: a polite nod",
+          "es": "responde igual al elogio y al insulto: con un cabeceo cortés"
         },
         "motivation": {
-          "en": "learn whom to trust among those who flatter",
-          "es": "saber de quién fiarse entre quienes lo adulan"
+          "en": "shorten the long meetings by one hour, then another",
+          "es": "acortar las reuniones largas una hora, y luego otra"
         },
         "secret": {
-          "en": "keeps the key to a house that is not her own",
-          "es": "guarda la llave de una casa que no es suya"
+          "en": "was somebody else in another place, a watchman who opened a postern to an army and has been counting the cost",
+          "es": "fue otra persona en otro lugar, una vigía que abrió un postigo a un ejército y desde entonces cuenta el precio"
         },
-        "district": 9,
+        "district": 11,
         "place": null
       },
       {
-        "id": "asmira-gerrane",
-        "name": "Asmira Gerrane",
+        "id": "visella-cergate",
+        "name": "Visella Cergate",
         "gender": "f",
-        "age": 61,
-        "family": "family-gerrane",
+        "age": 39,
+        "family": "family-cergate",
         "profession": {
-          "en": "councillor",
-          "es": "concejala"
+          "en": "guild representative",
+          "es": "representante del gremio"
         },
         "role": "councillor",
         "trait": {
-          "en": "laughs at serious things and goes quiet at jokes",
-          "es": "se ríe de lo serio y se queda en silencio ante los chistes"
+          "en": "cannot stand silence and fills it with a tapping foot",
+          "es": "no soporta el silencio y lo llena con el pie que marca el compás"
         },
         "motivation": {
-          "en": "hear one honest opinion about her work",
-          "es": "oír, por una vez, una opinión sincera sobre su trabajo"
+          "en": "find the perfect spot for an evening of stars and cold meat",
+          "es": "encontrar el sitio perfecto para una velada de estrellas y fiambre"
         },
         "secret": {
-          "en": "has memorised a map of a place nobody has found",
-          "es": "se sabe de memoria el mapa de un lugar que nadie ha encontrado"
+          "en": "owns the only good copy of a map that three people have paid for",
+          "es": "posee la única copia buena de un mapa por el que han pagado tres personas"
         },
-        "district": 3,
+        "district": 0,
         "place": null
       },
       {
-        "id": "melchor-penrake",
-        "name": "Melchor Penrake",
+        "id": "nodrik-yenmark",
+        "name": "Nodrik Yenmark",
         "gender": "m",
-        "age": 52,
-        "family": "family-penrake",
+        "age": 35,
+        "family": "family-yenmark",
         "profession": {
           "en": "councillor",
           "es": "concejal"
         },
         "role": "councillor",
         "trait": {
-          "en": "asks every petitioner to repeat the request in fewer words",
-          "es": "pide a todo el que llega que repita su ruego con menos palabras"
+          "en": "keeps a jar of nails for repairs that have not yet broken",
+          "es": "guarda un tarro de clavos para reparaciones que todavía no se han roto"
         },
         "motivation": {
-          "en": "keep what he has built from falling into the wrong hands",
-          "es": "evitar que lo que ha levantado caiga en malas manos"
+          "en": "find a trustworthy steward and leave the day-to-day work to him",
+          "es": "hallar un administrador de fiar y dejarle los asuntos del día a día"
         },
         "secret": {
-          "en": "keeps a list of those who would gladly see him gone",
-          "es": "guarda una lista de quienes verían con gusto su caída"
+          "en": "once let a dog take the blame for a broken fence that he had driven through",
+          "es": "dejó una vez que un perro cargara con la culpa de una cerca rota por la que había pasado él con el carro"
         },
         "district": 6,
         "place": null
       },
       {
-        "id": "dalmira-rendmar",
-        "name": "Dalmira Rendmar",
+        "id": "lasara-yenmark",
+        "name": "Lasara Yenmark",
         "gender": "f",
-        "age": 61,
-        "family": "family-rendmar",
+        "age": 37,
+        "family": "family-yenmark",
         "profession": {
-          "en": "councillor",
-          "es": "concejala"
+          "en": "guild representative",
+          "es": "representante del gremio"
         },
         "role": "councillor",
         "trait": {
-          "en": "receives petitioners standing, so that nobody lingers",
-          "es": "recibe de pie a quien viene a pedir, para que nadie se eternice"
+          "en": "speaks very slowly to those she does not trust and very fast to those she does",
+          "es": "habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí"
         },
         "motivation": {
-          "en": "keep a promise made to somebody who is gone",
-          "es": "cumplir una promesa hecha a alguien que ya no está"
+          "en": "keep the peace for one more year",
+          "es": "mantener la paz un año más"
         },
         "secret": {
-          "en": "once ran away from something and lets others call it courage",
-          "es": "huyó una vez de algo y deja que los demás lo llamen valor"
+          "en": "is afraid of a particular advisor and hides it by agreeing with everything she says",
+          "es": "teme a un consejero y lo disimula dándole la razón en todo"
         },
-        "district": 5,
+        "district": 6,
         "place": null
       },
       {
-        "id": "isendra-baldmar",
-        "name": "Isendra Baldmar",
+        "id": "moldrina-nelmont",
+        "name": "Moldrina Nelmont",
         "gender": "f",
-        "age": 54,
-        "family": "family-baldmar",
+        "age": 31,
+        "family": "family-nelmont",
         "profession": {
           "en": "captain of the guard",
           "es": "capitana de la guardia"
         },
         "role": "law",
         "trait": {
-          "en": "remembers every name after hearing it once and says it back far too often",
-          "es": "recuerda cada nombre tras oírlo una vez y lo repite demasiado"
+          "en": "cries easily at weddings, harvests and a well-told lie",
+          "es": "llora con facilidad en las bodas, en las cosechas y ante una mentira bien contada"
         },
         "motivation": {
-          "en": "make peace with a neighbour before it is too late",
-          "es": "hacer las paces con un vecino antes de que sea tarde"
+          "en": "find a dress or coat in the very colour of the dawn",
+          "es": "encontrar un vestido o un abrigo del color mismo del alba"
         },
         "secret": {
-          "en": "has a spare set of keys that is on no record",
-          "es": "tiene un juego de llaves de repuesto que no consta en ningún registro"
+          "en": "turned a blind eye to a feud that has since turned violent, and fears the blame",
+          "es": "hizo la vista gorda ante una enemistad que desde entonces se ha vuelto violenta, y teme que la culpen"
         },
-        "district": 6,
+        "district": 11,
         "place": null
       },
       {
-        "id": "lorvin-umbrake",
-        "name": "Lorvin Umbrake",
-        "gender": "m",
-        "age": 26,
-        "family": "family-umbrake",
+        "id": "berit-barsovan",
+        "name": "Berit Barsovan",
+        "gender": "f",
+        "age": 52,
+        "family": "family-barsovan",
         "profession": {
-          "en": "keeper of the shrine",
-          "es": "guardián del santuario"
+          "en": "warden",
+          "es": "custodia"
         },
         "role": "worship",
         "trait": {
-          "en": "carries a little notebook and shows it to nobody",
-          "es": "lleva una libretita encima y no se la enseña a nadie"
+          "en": "listens with the whole body, leaning forward and nodding too much",
+          "es": "escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado"
         },
         "motivation": {
-          "en": "finish a work of devotion that others abandoned",
-          "es": "terminar una obra de devoción que otros abandonaron"
+          "en": "repair the old altar with the original stones",
+          "es": "reparar el viejo altar con las piedras originales"
         },
         "secret": {
-          "en": "talks to a dead friend when alone",
-          "es": "habla a solas con un amigo muerto"
+          "en": "is blackmailed by somebody who is blackmailed by someone else, in a ring of three",
+          "es": "es chantajeada por alguien que a su vez es chantajeado por otro, en un círculo de tres"
         },
-        "district": 11,
+        "district": 8,
         "place": 2
       },
       {
-        "id": "isaura-umbrake",
-        "name": "Isaura Umbrake",
+        "id": "fenna-grenness",
+        "name": "Fenna Grenness",
         "gender": "f",
-        "age": 31,
-        "family": "family-umbrake",
+        "age": 49,
+        "family": "family-grenness",
         "profession": {
-          "en": "jeweler",
-          "es": "joyera"
+          "en": "goldsmith",
+          "es": "orfebre"
         },
         "role": "keeper",
         "trait": {
-          "en": "bows slightly to every low doorway",
-          "es": "hace una pequeña reverencia ante cada puerta baja"
+          "en": "changes her mind in the middle of a sentence and finishes both",
+          "es": "cambia de opinión a mitad de una frase y termina las dos"
         },
         "motivation": {
-          "en": "settle the one account that has stayed open for years",
-          "es": "cerrar la única cuenta que lleva años abierta"
+          "en": "find the right word for a friend who needs to hear it",
+          "es": "dar con la palabra justa para un amigo que necesita oírla"
         },
         "secret": {
-          "en": "has a partner whom nobody knows about",
-          "es": "tiene un socio del que nadie sabe nada"
+          "en": "sells a trusted brand of salt that is mostly sand, and keeps the real maker in poverty",
+          "es": "vende una marca de sal de confianza que es en gran parte arena, y mantiene en la pobreza al verdadero fabricante"
         },
-        "district": 11,
+        "district": 6,
         "place": 0
       },
       {
-        "id": "lorcan-tavbrake",
-        "name": "Lorcan Tavbrake",
+        "id": "isolf-drerin",
+        "name": "Isolf Drerin",
         "gender": "m",
-        "age": 41,
-        "family": "family-tavbrake",
+        "age": 59,
+        "family": "family-drerin",
         "profession": {
-          "en": "ostler",
-          "es": "encargado de las cuadras"
+          "en": "stable master",
+          "es": "jefe de cuadras"
         },
         "role": "keeper",
+        "trait": {
+          "en": "drums on any hollow thing, including a stranger's belly",
+          "es": "tamborilea sobre cualquier cosa hueca, incluida la barriga de un extraño"
+        },
+        "motivation": {
+          "en": "sell something to a person who swore never to buy from him",
+          "es": "vender algo a quien juró no comprarle nunca"
+        },
+        "secret": {
+          "en": "cast a minor curse in anger and now cannot find a way to lift it",
+          "es": "lanzó una maldición menor por ira y ahora no sabe cómo levantarla"
+        },
+        "district": 0,
+        "place": 1
+      },
+      {
+        "id": "caldra-indrovel",
+        "name": "Caldra Indrovel",
+        "gender": "f",
+        "age": 43,
+        "family": "family-indrovel",
+        "profession": {
+          "en": "younger daughter of a great house",
+          "es": "hija menor de una gran casa"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "whistles to keep the dark away on any road after sunset",
+          "es": "silba para ahuyentar la oscuridad en cualquier camino después del ocaso"
+        },
+        "motivation": {
+          "en": "cut a stack of firewood that will last through the longest winter",
+          "es": "cortar una pila de leña que dure el invierno más largo"
+        },
+        "secret": {
+          "en": "rehearses a modest refusal of an honour that has not been offered",
+          "es": "ensaya un modesto rechazo de un honor que nadie ha ofrecido"
+        },
+        "district": 10,
+        "place": null
+      },
+      {
+        "id": "belorra-urdmoor",
+        "name": "Belorra Urdmoor",
+        "gender": "f",
+        "age": 54,
+        "family": "family-urdmoor",
+        "profession": {
+          "en": "advocate",
+          "es": "abogada"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "says thank you to doors, tools and horses",
+          "es": "da las gracias a las puertas, a las herramientas y a los caballos"
+        },
+        "motivation": {
+          "en": "earn a name for one thing only, and for it to be good",
+          "es": "ganarse fama por una sola cosa, y que sea buena"
+        },
+        "secret": {
+          "en": "has been selling a common spring's water to travellers and keeping the coins",
+          "es": "vende a los viajeros el agua de un manantial comunal y se queda con las monedas"
+        },
+        "district": 5,
+        "place": null
+      },
+      {
+        "id": "imbar-hammerin",
+        "name": "Imbar Hammerin",
+        "gender": "m",
+        "age": 57,
+        "family": "family-hammerin",
+        "profession": {
+          "en": "disgraced priest",
+          "es": "sacerdote caído en desgracia"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "smells of incense and candle wax even far from any altar",
+          "es": "huele a incienso y a cera incluso lejos de cualquier altar"
+        },
+        "motivation": {
+          "en": "carry a blessing to the furthest farm and back before dark",
+          "es": "llevar una bendición a la granja más lejana y volver antes de que anochezca"
+        },
+        "secret": {
+          "en": "pays a bard to make up a miracle in a song, and has begun to believe it",
+          "es": "paga a un bardo para que invente un milagro en una canción, y ha empezado a creerlo"
+        },
+        "district": 13,
+        "place": null
+      },
+      {
+        "id": "tolvard-zilvard",
+        "name": "Tolvard Zilvard",
+        "gender": "m",
+        "age": 64,
+        "family": "family-zilvard",
+        "profession": {
+          "en": "moneychanger",
+          "es": "cambista"
+        },
+        "role": "informal_leader",
         "trait": {
           "en": "keeps the accounts in a book full of little drawn animals instead of figures",
           "es": "lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras"
         },
         "motivation": {
-          "en": "prove an old rival wrong",
-          "es": "demostrar que un viejo rival estaba equivocado"
+          "en": "hold the last tone until the room goes quiet",
+          "es": "sostener la última nota hasta que la sala se calle"
         },
         "secret": {
-          "en": "has money from a source he will not name",
-          "es": "tiene dinero de una fuente que no nombra"
+          "en": "keeps the best stock back for a favoured buyer who has not shown up for years",
+          "es": "reserva lo mejor del género para un comprador favorito que lleva años sin aparecer"
         },
-        "district": 4,
-        "place": 1
+        "district": 9,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-kolvane",
-        "surname": "Kolvane",
-        "standing": "common",
-        "head": "brisel-kolvane",
+        "id": "family-nelmont",
+        "surname": "Nelmont",
+        "standing": "craft",
+        "head": "aldrine-nelmont",
         "members": [
           {
-            "name": "Brisel Kolvane",
+            "name": "Aldrine Nelmont",
             "gender": "f",
-            "age": 59,
+            "age": 55,
             "kinship": "head",
-            "person": "brisel-kolvane"
+            "person": "aldrine-nelmont"
           },
           {
-            "name": "Finlo Kolvane",
-            "gender": "m",
-            "age": 19,
+            "name": "Moldrina Nelmont",
+            "gender": "f",
+            "age": 31,
             "kinship": "child",
-            "person": null
+            "person": "moldrina-nelmont"
           }
         ],
-        "district": 9,
+        "district": 11,
         "note": {
           "en": "",
           "es": ""
         }
       },
       {
-        "id": "family-gerrane",
-        "surname": "Gerrane",
-        "standing": "craft",
-        "head": "asmira-gerrane",
+        "id": "family-cergate",
+        "surname": "Cergate",
+        "standing": "common",
+        "head": "visella-cergate",
         "members": [
           {
-            "name": "Asmira Gerrane",
+            "name": "Visella Cergate",
             "gender": "f",
-            "age": 61,
+            "age": 39,
             "kinship": "head",
-            "person": "asmira-gerrane"
+            "person": "visella-cergate"
           }
         ],
-        "district": 3,
+        "district": 0,
         "note": {
-          "en": "has lived alone since a spouse died",
-          "es": "vive sola desde que enviudó"
+          "en": "likes the quiet and says so to anyone who offers company",
+          "es": "aprecia el silencio y se lo dice a quien le ofrece compañía"
         }
       },
       {
-        "id": "family-penrake",
-        "surname": "Penrake",
+        "id": "family-yenmark",
+        "surname": "Yenmark",
         "standing": "craft",
-        "head": "melchor-penrake",
+        "head": "nodrik-yenmark",
         "members": [
           {
-            "name": "Melchor Penrake",
+            "name": "Nodrik Yenmark",
             "gender": "m",
-            "age": 52,
+            "age": 35,
             "kinship": "head",
-            "person": "melchor-penrake"
+            "person": "nodrik-yenmark"
           },
           {
-            "name": "Anselm Penrake",
+            "name": "Lasara Yenmark",
+            "gender": "f",
+            "age": 37,
+            "kinship": "spouse",
+            "person": "lasara-yenmark"
+          }
+        ],
+        "district": 6,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-barsovan",
+        "surname": "Barsovan",
+        "standing": "common",
+        "head": "berit-barsovan",
+        "members": [
+          {
+            "name": "Berit Barsovan",
+            "gender": "f",
+            "age": 52,
+            "kinship": "head",
+            "person": "berit-barsovan"
+          },
+          {
+            "name": "Korvan Barsovan",
             "gender": "m",
-            "age": 23,
-            "kinship": "child",
+            "age": 46,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 8,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-grenness",
+        "surname": "Grenness",
+        "standing": "craft",
+        "head": "fenna-grenness",
+        "members": [
+          {
+            "name": "Fenna Grenness",
+            "gender": "f",
+            "age": 49,
+            "kinship": "head",
+            "person": "fenna-grenness"
+          },
+          {
+            "name": "Ilmus Grenness",
+            "gender": "m",
+            "age": 47,
+            "kinship": "spouse",
             "person": null
           }
         ],
@@ -703,23 +860,77 @@
         }
       },
       {
-        "id": "family-rendmar",
-        "surname": "Rendmar",
-        "standing": "merchant",
-        "head": "dalmira-rendmar",
+        "id": "family-drerin",
+        "surname": "Drerin",
+        "standing": "common",
+        "head": "isolf-drerin",
         "members": [
           {
-            "name": "Dalmira Rendmar",
-            "gender": "f",
-            "age": 61,
+            "name": "Isolf Drerin",
+            "gender": "m",
+            "age": 59,
             "kinship": "head",
-            "person": "dalmira-rendmar"
+            "person": "isolf-drerin"
           },
           {
-            "name": "Larkin Rendmar",
+            "name": "Yvanne Drerin",
+            "gender": "f",
+            "age": 80,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": 0,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-indrovel",
+        "surname": "Indrovel",
+        "standing": "noble",
+        "head": "caldra-indrovel",
+        "members": [
+          {
+            "name": "Caldra Indrovel",
+            "gender": "f",
+            "age": 43,
+            "kinship": "head",
+            "person": "caldra-indrovel"
+          },
+          {
+            "name": "Helmer Indrovel",
             "gender": "m",
-            "age": 55,
+            "age": 44,
             "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": 10,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-urdmoor",
+        "surname": "Urdmoor",
+        "standing": "craft",
+        "head": "belorra-urdmoor",
+        "members": [
+          {
+            "name": "Belorra Urdmoor",
+            "gender": "f",
+            "age": 54,
+            "kinship": "head",
+            "person": "belorra-urdmoor"
+          },
+          {
+            "name": "Cenara Urdmoor",
+            "gender": "f",
+            "age": 20,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -730,81 +941,68 @@
         }
       },
       {
-        "id": "family-baldmar",
-        "surname": "Baldmar",
-        "standing": "common",
-        "head": "isendra-baldmar",
+        "id": "family-hammerin",
+        "surname": "Hammerin",
+        "standing": "poor",
+        "head": "imbar-hammerin",
         "members": [
           {
-            "name": "Isendra Baldmar",
-            "gender": "f",
-            "age": 54,
+            "name": "Imbar Hammerin",
+            "gender": "m",
+            "age": 57,
             "kinship": "head",
-            "person": "isendra-baldmar"
+            "person": "imbar-hammerin"
           },
           {
-            "name": "Talbor Baldmar",
-            "gender": "m",
-            "age": 54,
+            "name": "Stelva Hammerin",
+            "gender": "f",
+            "age": 53,
             "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Ostrina Hammerin",
+            "gender": "f",
+            "age": 78,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Ferran Hammerin",
+            "gender": "m",
+            "age": 15,
+            "kinship": "child",
             "person": null
           }
         ],
-        "district": 6,
+        "district": 13,
         "note": {
           "en": "",
           "es": ""
         }
       },
       {
-        "id": "family-umbrake",
-        "surname": "Umbrake",
-        "standing": "common",
-        "head": "lorvin-umbrake",
+        "id": "family-zilvard",
+        "surname": "Zilvard",
+        "standing": "merchant",
+        "head": "tolvard-zilvard",
         "members": [
           {
-            "name": "Lorvin Umbrake",
+            "name": "Tolvard Zilvard",
             "gender": "m",
-            "age": 26,
+            "age": 64,
             "kinship": "head",
-            "person": "lorvin-umbrake"
+            "person": "tolvard-zilvard"
           },
           {
-            "name": "Isaura Umbrake",
-            "gender": "f",
-            "age": 31,
-            "kinship": "spouse",
-            "person": "isaura-umbrake"
-          }
-        ],
-        "district": 11,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-tavbrake",
-        "surname": "Tavbrake",
-        "standing": "common",
-        "head": "lorcan-tavbrake",
-        "members": [
-          {
-            "name": "Lorcan Tavbrake",
+            "name": "Odolf Zilvard",
             "gender": "m",
-            "age": 41,
-            "kinship": "head",
-            "person": "lorcan-tavbrake"
-          },
-          {
-            "name": "Telvira Tavbrake",
-            "gender": "f",
-            "age": 38,
+            "age": 66,
             "kinship": "spouse",
             "person": null
           }
         ],
-        "district": 4,
+        "district": 9,
         "note": {
           "en": "",
           "es": ""
@@ -813,237 +1011,1386 @@
     ],
     "factions": [
       {
-        "id": "faction-black-door",
-        "kind": "temple",
+        "id": "faction-carters-of-the-long-haul",
+        "kind": "carters",
         "name": {
-          "en": "The Black Door",
-          "es": "La Puerta Negra"
+          "en": "The Carters of the Long Haul",
+          "es": "Los Carreteros del Largo Acarreo"
         },
-        "leader": "lorvin-umbrake",
+        "leader": "isolf-drerin",
         "members": [],
         "goal": {
-          "en": "recover a book that went missing in the last generation",
-          "es": "recuperar un libro que se perdió en la generación pasada"
+          "en": "agree on who gives way when two carts meet on a narrow road",
+          "es": "acordar quién cede el paso cuando dos carretas se encuentran en un camino estrecho"
         },
         "method": {
-          "en": "blessing the work of those who are friendly to it",
-          "es": "bendiciendo el trabajo de quienes le son favorables"
-        },
-        "influence": 3,
-        "public": true
-      },
-      {
-        "id": "faction-quiet-wagon",
-        "kind": "merchants",
-        "name": {
-          "en": "The Quiet Wagon",
-          "es": "La Carreta Callada"
-        },
-        "leader": "lorcan-tavbrake",
-        "members": [
-          "isaura-umbrake",
-          "dalmira-rendmar"
-        ],
-        "goal": {
-          "en": "buy the warehouses that stand empty",
-          "es": "comprar los almacenes que están vacíos"
-        },
-        "method": {
-          "en": "spreading word that a rival's goods are spoiled",
-          "es": "difundiendo que el género de un rival está estropeado"
+          "en": "drawing lots for the first place in the train",
+          "es": "echando suertes por el primer puesto de la caravana"
         },
         "influence": 2,
         "public": true
       },
       {
-        "id": "faction-old-broom",
-        "kind": "household",
+        "id": "faction-true-copyists",
+        "kind": "heretics",
         "name": {
-          "en": "The Old Broom",
-          "es": "La Escoba Vieja"
+          "en": "The True Copyists",
+          "es": "Los Copistas Verdaderos"
         },
-        "leader": "brisel-kolvane",
+        "leader": "imbar-hammerin",
         "members": [
-          "dalmira-rendmar"
+          "berit-barsovan"
         ],
         "goal": {
-          "en": "keep a favourite steward from being dismissed",
-          "es": "evitar que despidan a un mayordomo apreciado"
+          "en": "stop the priests from selling pardons that the old teaching forbids",
+          "es": "impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe"
         },
         "method": {
-          "en": "making itself needed in a hundred small ways",
-          "es": "haciéndose imprescindible de cien pequeñas maneras"
+          "en": "arguing the old points over cups of ale",
+          "es": "discutiendo los viejos puntos con jarras de cerveza"
+        },
+        "influence": 3,
+        "public": false
+      },
+      {
+        "id": "faction-whispering-circle",
+        "kind": "cult",
+        "name": {
+          "en": "The Whispering Circle",
+          "es": "El Círculo Susurrante"
+        },
+        "leader": "visella-cergate",
+        "members": [
+          "caldra-indrovel",
+          "fenna-grenness",
+          "belorra-urdmoor",
+          "tolvard-zilvard"
+        ],
+        "goal": {
+          "en": "commission a carved idol from a craftsman who asks no questions",
+          "es": "encargar un ídolo tallado a un artesano que no haga preguntas"
+        },
+        "method": {
+          "en": "walking the old paths in the dark with covered lanterns",
+          "es": "recorriendo de noche los viejos senderos con faroles tapados"
         },
         "influence": 4,
+        "public": false
+      },
+      {
+        "id": "faction-grey-well",
+        "kind": "farmers",
+        "name": {
+          "en": "The Grey Well",
+          "es": "El Pozo Gris"
+        },
+        "leader": "nodrik-yenmark",
+        "members": [
+          "fenna-grenness",
+          "caldra-indrovel"
+        ],
+        "goal": {
+          "en": "have a stolen village bell brought home",
+          "es": "recuperar la campana del pueblo que se llevaron"
+        },
+        "method": {
+          "en": "sharing the news of every sale, good or bad, within the hour",
+          "es": "compartiendo la noticia de cada venta, buena o mala, en menos de una hora"
+        },
+        "influence": 5,
+        "public": true
+      },
+      {
+        "id": "faction-golden-key",
+        "kind": "household",
+        "name": {
+          "en": "The Golden Key",
+          "es": "La Llave Dorada"
+        },
+        "leader": "lasara-yenmark",
+        "members": [],
+        "goal": {
+          "en": "have a priest called to bless the new-born child of the house",
+          "es": "hacer venir a un sacerdote para bendecir al recién nacido de la casa"
+        },
+        "method": {
+          "en": "recording who comes and goes at what hour",
+          "es": "anotando quién entra y sale a cada hora"
+        },
+        "influence": 3,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-black-door",
+        "source": "faction-carters-of-the-long-haul",
         "source_type": "faction",
-        "target": "faction-quiet-wagon",
+        "target": "faction-golden-key",
         "target_type": "faction",
-        "kind": "old_grudge",
+        "kind": "alliance",
         "reason": {
-          "en": "The Black Door and The Quiet Wagon still dispute which of them rightly owns a banner.",
-          "es": "La Puerta Negra y La Carreta Callada aún se disputan a quién pertenece una bandera."
+          "en": "The Carters of the Long Haul and The Golden Key are named in the same generous will, and share its bequest equally.",
+          "es": "Los Carreteros del Largo Acarreo y La Llave Dorada figuran a la vez en el testamento de una persona generosa y se reparten a partes iguales lo que dejó."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-grey-well",
+        "source_type": "faction",
+        "target": "faction-true-copyists",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Grey Well and The True Copyists divide the settlement between them and call it order.",
+          "es": "El Pozo Gris y Los Copistas Verdaderos se reparten el lugar y lo llaman orden."
         },
         "known": false
       },
       {
-        "source": "faction-quiet-wagon",
+        "source": "faction-carters-of-the-long-haul",
         "source_type": "faction",
-        "target": "faction-old-broom",
+        "target": "faction-whispering-circle",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Quiet Wagon promised The Old Broom a favour in return for a loan, and the day to pay is near.",
-          "es": "La Carreta Callada prometió un favor a la Escoba Vieja a cambio de un préstamo, y se acerca la fecha de pagarlo."
-        },
-        "known": true
-      },
-      {
-        "source": "lorvin-umbrake",
-        "source_type": "person",
-        "target": "asmira-gerrane",
-        "target_type": "person",
-        "kind": "debt",
-        "reason": {
-          "en": "Lorvin Umbrake still owes Asmira Gerrane the price of a window broken years ago, and the sum has grown.",
-          "es": "Lorvin Umbrake sigue debiendo a Asmira Gerrane el precio de un cristal roto hace años, y la suma ha crecido."
-        },
-        "known": true
-      },
-      {
-        "source": "faction-black-door",
-        "source_type": "faction",
-        "target": "melchor-penrake",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "The Black Door has set itself against Melchor Penrake at every chance this year.",
-          "es": "La Puerta Negra se ha puesto en contra de Melchor Penrake a la menor ocasión este año."
-        },
-        "known": true
-      },
-      {
-        "source": "faction-quiet-wagon",
-        "source_type": "faction",
-        "target": "isendra-baldmar",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "Isendra Baldmar once saved a member of The Quiet Wagon from a fine and never charged for it.",
-          "es": "Isendra Baldmar libró de una multa a un miembro de la Carreta Callada y nunca cobró por ello."
+          "en": "The Carters of the Long Haul signed over the profits of its yearly feast to The Whispering Circle for three years.",
+          "es": "Los Carreteros del Largo Acarreo cedieron al Círculo Susurrante los beneficios de su fiesta anual durante tres años."
         },
         "known": false
       },
       {
-        "source": "isaura-umbrake",
+        "source": "belorra-urdmoor",
         "source_type": "person",
-        "target": "lorcan-tavbrake",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "A bad year brought Isaura Umbrake and Lorcan Tavbrake together, and the arrangement has outlasted it.",
-          "es": "Un mal año unió a Isaura Umbrake y a Lorcan Tavbrake, y el acuerdo ha durado más que el año."
-        },
-        "known": false
-      },
-      {
-        "source": "brisel-kolvane",
-        "source_type": "person",
-        "target": "dalmira-rendmar",
-        "target_type": "person",
-        "kind": "shared_secret",
-        "reason": {
-          "en": "Brisel Kolvane knows what Dalmira Rendmar knows, and the other way round, and they greet each other very politely.",
-          "es": "Brisel Kolvane sabe lo que sabe Dalmira Rendmar, y al revés, y se saludan con mucha educación."
-        },
-        "known": false
-      },
-      {
-        "source": "lorvin-umbrake",
-        "source_type": "person",
-        "target": "melchor-penrake",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "Lorvin Umbrake spoke up for Melchor Penrake when nobody else would, and he has returned the favour more than once.",
-          "es": "Lorvin Umbrake salió en defensa de Melchor Penrake cuando nadie más lo hacía, y él ha devuelto el favor más de una vez."
-        },
-        "known": true
-      },
-      {
-        "source": "dalmira-rendmar",
-        "source_type": "person",
-        "target": "asmira-gerrane",
+        "target": "berit-barsovan",
         "target_type": "person",
         "kind": "loyalty",
         "reason": {
-          "en": "Dalmira Rendmar has stood at Asmira Gerrane's side through two disasters, and will through the next.",
-          "es": "Dalmira Rendmar ha estado al lado de Asmira Gerrane en dos desastres, y estará en el siguiente."
+          "en": "Berit Barsovan spoke at the burial of Belorra Urdmoor's father, and Belorra Urdmoor remembers every word.",
+          "es": "Berit Barsovan habló en el entierro del padre de Belorra Urdmoor, y Belorra Urdmoor recuerda cada palabra."
+        },
+        "known": true
+      },
+      {
+        "source": "moldrina-nelmont",
+        "source_type": "person",
+        "target": "fenna-grenness",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Moldrina Nelmont promised Fenna Grenness a share of whatever the old farm fetched, and Fenna Grenness is still waiting for it.",
+          "es": "Moldrina Nelmont prometió a Fenna Grenness una parte de lo que diera la venta de la vieja granja, y Fenna Grenness sigue esperándola."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-golden-key",
+        "source_type": "faction",
+        "target": "isolf-drerin",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Isolf Drerin grew up in a household of The Golden Key and calls its members cousins.",
+          "es": "Isolf Drerin se crió en una casa de la Llave Dorada y llama primos a sus miembros."
         },
         "known": false
       },
       {
-        "source": "dalmira-rendmar",
+        "source": "visella-cergate",
         "source_type": "person",
-        "target": "lorvin-umbrake",
+        "target": "nodrik-yenmark",
         "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Visella Cergate owes Nodrik Yenmark for the labour of rebuilding a garden wall that the cart of Visella Cergate knocked down.",
+          "es": "Visella Cergate debe a Nodrik Yenmark el trabajo de reconstruir un muro de huerto que derribó el carro de Visella Cergate."
+        },
+        "known": true
+      },
+      {
+        "source": "aldrine-nelmont",
+        "source_type": "person",
+        "target": "tolvard-zilvard",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Aldrine Nelmont thinks Tolvard Zilvard should have left the settlement long ago, and the feeling is mutual.",
+          "es": "Aldrine Nelmont cree que Tolvard Zilvard debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
+        },
+        "known": true
+      },
+      {
+        "source": "imbar-hammerin",
+        "source_type": "person",
+        "target": "lasara-yenmark",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Imbar Hammerin owes Lasara Yenmark three bushels of barley, kept on a notched stick of which each holds half.",
+          "es": "Imbar Hammerin debe a Lasara Yenmark tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad."
+        },
+        "known": true
+      },
+      {
+        "source": "aldrine-nelmont",
+        "source_type": "person",
+        "target": "caldra-indrovel",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "A boundary stone was moved one night, and Aldrine Nelmont and Caldra Indrovel know who moved it.",
+          "es": "Una noche movieron un mojón, y Aldrine Nelmont y Caldra Indrovel saben quién lo hizo."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-golden-key",
+        "source_type": "faction",
+        "target": "faction-whispering-circle",
+        "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "Dalmira Rendmar and Lorvin Umbrake grew up on neighbouring streets and still settle their affairs over the same table.",
-          "es": "Dalmira Rendmar y Lorvin Umbrake se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa."
+          "en": "The Golden Key and The Whispering Circle trade favours in an account that neither keeps entirely clean.",
+          "es": "La Llave Dorada y El Círculo Susurrante se intercambian favores en una cuenta que ninguno lleva del todo limpia."
+        },
+        "known": false
+      },
+      {
+        "source": "visella-cergate",
+        "source_type": "person",
+        "target": "fenna-grenness",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Fenna Grenness paid for the cart that brought the family of Visella Cergate here, and the sum is still unsettled.",
+          "es": "Fenna Grenness pagó el carro que trajo hasta aquí a la familia de Visella Cergate, y la suma sigue sin saldarse."
+        },
+        "known": true
+      },
+      {
+        "source": "nodrik-yenmark",
+        "source_type": "person",
+        "target": "imbar-hammerin",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Nodrik Yenmark borrowed a ring from Imbar Hammerin for a wedding and never returned it.",
+          "es": "Nodrik Yenmark pidió prestado a Imbar Hammerin un anillo para una boda y nunca lo devolvió."
+        },
+        "known": false
+      },
+      {
+        "source": "berit-barsovan",
+        "source_type": "person",
+        "target": "lasara-yenmark",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Berit Barsovan and Lasara Yenmark were equals until one of them prospered, and they have not been since.",
+          "es": "Berit Barsovan y Lasara Yenmark iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten."
         },
         "known": true
       }
     ]
   },
+  "festivals": [
+    {
+      "key": "wheel_day",
+      "name": {
+        "en": "The Day of the Wheel",
+        "es": "El Día de la Rueda"
+      },
+      "season": "summer",
+      "text": {
+        "en": "The carters of Underhill bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year.",
+        "es": "Los carreteros de Underhill sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año."
+      },
+      "leader": {
+        "en": "The Carters of the Long Haul",
+        "es": "Los Carreteros del Largo Acarreo"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-carters-of-the-long-haul",
+      "hook": {
+        "en": "This year the roads are rutted and an axle may break in front of the whole crowd.",
+        "es": "Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "masks_night",
+      "name": {
+        "en": "The Night of Masks",
+        "es": "La Noche de las Máscaras"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.",
+        "es": "Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio."
+      },
+      "hook": {
+        "en": "This year a rival means to use the masks to settle a score in the dark.",
+        "es": "Este año un rival piensa aprovechar las máscaras para saldar una cuenta en la oscuridad."
+      },
+      "hook_secret": true
+    },
+    {
+      "key": "holy_feast",
+      "name": {
+        "en": "The Feast of Old Tamsin",
+        "es": "La Fiesta del Viejo Tamsin"
+      },
+      "season": "winter",
+      "text": {
+        "en": "The faithful of Underhill gather in the great hall of the temple for a long procession of banners and incense in honour of Old Tamsin. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.",
+        "es": "Los fieles de Underhill se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Viejo Tamsin. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado."
+      },
+      "leader": {
+        "en": "Berit Barsovan (warden)",
+        "es": "Berit Barsovan (custodia)"
+      },
+      "leader_kind": "person",
+      "leader_id": "berit-barsovan"
+    }
+  ],
+  "customs": [
+    {
+      "key": "children_uncounted",
+      "text": {
+        "en": "Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say \"enough to keep the house warm\".",
+        "es": "A los niños no se les cuenta en voz alta delante de forasteros. Si un visitante pregunta cuántos son, los padres responden «los justos para mantener caliente la casa»."
+      }
+    },
+    {
+      "key": "pebble_lucky",
+      "text": {
+        "en": "People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.",
+        "es": "La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "duel",
+        "pedlar",
+        "cold_corner",
+        "same_name",
+        "weather_rule",
+        "heir_unaware"
+      ],
+      "text": {
+        "en": "Two rivals settled a quarrel with swords at dawn in front of the Careful Mallet. A pedlar woman passing through watched from the doorway and alone saw how it really ended. There is a corner of the Careful Mallet that stays cold in the middle of summer, and the cats will not cross it. Every child born that year was given the same name, and Underhill still has so many people called by it that they are told apart by their trades.",
+        "es": "Dos rivales zanjaron una disputa a espada, al amanecer, delante del Mazo Cuidadoso. Una buhonera de paso lo miró desde la puerta y fue la única en ver cómo terminó de verdad. Hay un rincón en el Mazo Cuidadoso que se mantiene frío en pleno verano, y que los gatos no cruzan. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Underhill hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio."
+      },
+      "saying": {
+        "en": "If it rains on the night it all happened, Underhill will have a good year for onions, and nobody has ever asked why onions.",
+        "es": "Si llueve la noche del suceso, Underhill tendrá un buen año de cebollas, y nadie ha preguntado nunca por qué cebollas."
+      },
+      "truth": {
+        "en": "A descendant of the one at the heart of the story lives in Underhill without knowing it, and a letter that will change that is already on the road.",
+        "es": "Un descendiente de quien está en el centro de la historia vive en Underhill sin saberlo, y una carta que lo cambiará ya está en camino."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "lovers",
+        "hermit",
+        "chalk_figure",
+        "feud_wedding",
+        "quiet_proverb",
+        "sealed_cellar"
+      ],
+      "text": {
+        "en": "Two young people from feuding families used to meet in secret at the Dusty Horseshoe, until the night a hermit who came down from the hills once a year found them. What followed is never told in full. Chalk drawings appear on the wall beside the Dusty Horseshoe that nobody in Underhill admits to making, and they are always of the same tall figure. Peace was made at last by marrying two families who had never spoken, at a wedding that nobody remembers being invited to.",
+        "es": "Dos jóvenes de familias enemistadas se veían a escondidas en la Herradura Polvorienta, hasta la noche en que un ermitaño que bajaba de las colinas una vez al año los descubrió. Lo que vino después nunca se cuenta entero. En el muro junto a la Herradura Polvorienta aparecen dibujos de tiza que nadie en Underhill reconoce haber hecho, siempre de la misma figura alta. Al fin se hizo la paz casando a dos familias que nunca se habían hablado, en una boda a la que nadie recuerda haber sido invitado."
+      },
+      "saying": {
+        "en": "'As quiet as the Dusty Horseshoe at midnight' is what people say of anyone who is up to something.",
+        "es": "«Más callado que la Herradura Polvorienta a medianoche» se aplica a quien trama algo."
+      },
+      "truth": {
+        "en": "There really is something under the Dusty Horseshoe: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.",
+        "es": "De verdad hay algo bajo la Herradura Polvorienta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara."
+      }
+    },
+    {
+      "place": 2,
+      "skeleton": [
+        "lighthouse_fire",
+        "players",
+        "river_pebble",
+        "renamed_lane",
+        "lovers_ribbon",
+        "faction_cover"
+      ],
+      "text": {
+        "en": "On a foggy night a band of travelling players lit a great fire on the shore beside the Shrine of the Gentle Star. Three ships found land by its glow, and a fourth did not. A smooth stone from the water sits on the sill of the Shrine of the Gentle Star. Every spring it is found a little nearer the door, and nobody admits to moving it. The lane where it happened was renamed three times, and each new name came closer to the thing everyone refused to say.",
+        "es": "Una noche de niebla un grupo de cómicos ambulantes encendió una gran hoguera en la orilla junto al Santuario de la Estrella Suave. Tres barcos hallaron tierra por su resplandor, y un cuarto no. Una piedra lisa de la orilla descansa en el alféizar del Santuario de la Estrella Suave. Cada primavera aparece un poco más cerca de la puerta, y nadie reconoce haberla movido. La calleja donde ocurrió cambió de nombre tres veces, y cada nombre nuevo se acercaba más a lo que todos se negaban a decir."
+      },
+      "saying": {
+        "en": "Sweethearts tie a ribbon to the railing beside the Shrine of the Gentle Star, and a knot made there is thought to hold longer than any promise.",
+        "es": "Los enamorados atan una cinta a la barandilla junto al Santuario de la Estrella Suave, y se cree que un nudo hecho allí aguanta más que cualquier promesa."
+      },
+      "truth": {
+        "en": "Members of the Grey Well tell the story at every chance, so that nobody asks what they really use the Shrine of the Gentle Star for.",
+        "es": "Los miembros del Pozo Gris cuentan la historia siempre que pueden, para que nadie pregunte para qué usan en realidad el Santuario de la Estrella Suave."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the sea is at the door",
+          "es": "precio bajo: el mar está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 750,
+        "shown": {
+          "en": "7 gold and 5 silver",
+          "es": "7 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 copper",
+          "es": "17 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: room inside the walls is scarce",
+          "es": "precio alto: el sitio dentro de las murallas escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: room inside the walls is scarce",
+          "es": "precio alto: el sitio dentro de las murallas escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6100,
+        "shown": {
+          "en": "61 gold",
+          "es": "61 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 1250,
+        "shown": {
+          "en": "12 gold and 5 silver",
+          "es": "12 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: few mules are bred near the sea",
+          "es": "precio alto: cerca del mar se crían pocas mulas"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1250,
+        "shown": {
+          "en": "12 gold and 5 silver",
+          "es": "12 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the wheelwrights are many",
+          "es": "precio bajo: los carreteros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 220,
+        "shown": {
+          "en": "2 gold and 2 silver",
+          "es": "2 monedas de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1650,
+        "shown": {
+          "en": "16 gold and 5 silver",
+          "es": "16 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2300,
+        "shown": {
+          "en": "23 gold",
+          "es": "23 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1500,
+        "shown": {
+          "en": "15 gold",
+          "es": "15 monedas de oro"
+        },
+        "why": {
+          "en": "dear: there is no smith to make it",
+          "es": "precio alto: no hay herrero que lo haga"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 5500,
+        "shown": {
+          "en": "55 gold",
+          "es": "55 monedas de oro"
+        }
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 75,
+        "shown": {
+          "en": "7 silver and 5 copper",
+          "es": "7 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the ropemakers are many",
+          "es": "precio bajo: los cordeleros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        },
+        "why": {
+          "en": "cheap: the tinkers are many",
+          "es": "precio bajo: los caldereros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 110,
+        "shown": {
+          "en": "1 gold and 1 silver",
+          "es": "1 moneda de oro y 1 de plata"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 55,
+        "shown": {
+          "en": "5 silver and 5 copper",
+          "es": "5 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 270,
+        "shown": {
+          "en": "2 gold and 7 silver",
+          "es": "2 monedas de oro y 7 de plata"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 340,
+        "shown": {
+          "en": "3 gold and 4 silver",
+          "es": "3 monedas de oro y 4 de plata"
+        }
+      },
+      {
+        "key": "local_craft",
+        "group": "local",
+        "name": {
+          "en": "a well-made tool",
+          "es": "una herramienta bien hecha"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_coast",
+        "group": "local",
+        "name": {
+          "en": "a sack of salt",
+          "es": "un saco de sal"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the sixth day of every week",
+        "es": "El sexto día de cada semana"
+      },
+      "where": {
+        "en": "in the district called Iron Court",
+        "es": "en el distrito llamado Iron Court"
+      },
+      "sells": {
+        "en": "cloth, pottery and tools; fish and salt",
+        "es": "telas, cerámica y herramientas; pescado y sal"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in summer",
+        "es": "Una vez al año, en verano, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Tools",
+        "name": {
+          "en": "tools",
+          "es": "herramientas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Tools: the artisans of the district called Greyway Road make them; the road to a city several days off carries the greater part.",
+          "es": "Herramientas: los artesanos del distrito llamado Greyway Road las fabrican; por el camino a una ciudad a varios días de viaje se va la mayor parte."
+        }
+      },
+      {
+        "good": "Salt",
+        "name": {
+          "en": "salt",
+          "es": "sal"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a port two days away",
+              "es": "un puerto a dos días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Salt: the masters of the district called Greyway Road hold the rights to it; loaded carts take the road to a port two days away every few days.",
+          "es": "Sal: los maestros del distrito llamado Greyway Road tienen los derechos; cada pocos días salen carros cargados por el camino a un puerto a dos días de viaje."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wine: dealers from the nearest market town bring it and leave with full purses.",
+          "es": "Vino: los tratantes de la villa de mercado más cercana lo traen y se van con la bolsa llena."
+        }
+      },
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the fishing harbours along the shore",
+              "es": "los puertos pesqueros de la costa"
+            }
+          }
+        ],
+        "route": "sea",
+        "text": {
+          "en": "Arms: they have to be brought in from the fishing harbours along the shore.",
+          "es": "Armas: hay que traerlas de los puertos pesqueros de la costa."
+        }
+      },
+      {
+        "good": "Glass",
+        "name": {
+          "en": "glass",
+          "es": "vidrio"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Glass: it comes up the road from the villages round about and is gone within days.",
+          "es": "Vidrio: llega por el camino de las aldeas de los alrededores y en pocos días no queda."
+        }
+      },
+      {
+        "good": "Wool",
+        "name": {
+          "en": "wool",
+          "es": "lana"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a port two days away",
+              "es": "un puerto a dos días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wool: the place buys it from a port two days away.",
+          "es": "Lana: el lugar la trae de un puerto a dos días de viaje."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "The gates close at dusk, and late loads pay to sleep outside.",
+          "es": "Las puertas se cierran al anochecer, y las cargas rezagadas pagan por dormir fuera."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Thick cod dumplings",
+          "es": "Albóndigas espesas de bacalao"
+        },
+        "text": {
+          "en": "Nothing but sage, bean and patience; nobody here grows tired of them, or admits to it.",
+          "es": "No llevan más que salvia, alubias y paciencia; aquí nadie se cansa de ellas, o nadie lo confiesa."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Spiced mess of boiled lentil",
+          "es": "Hervido especiado de lentejas"
+        },
+        "text": {
+          "en": "Lard and plenty of carrot go into it; the boat crews take it with them when they put out.",
+          "es": "Lleva manteca y zanahorias a manos llenas; las tripulaciones se lo llevan al hacerse a la mar."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Thick tuna chowder",
+          "es": "Cazuela espesa de atún"
+        },
+        "text": {
+          "en": "Flavoured with carrot, finished with turnip; no table goes without it during the Day of the Wheel.",
+          "es": "Se prepara con zanahorias y se remata con nabos; no falta en ninguna mesa durante «El Día de la Rueda»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Stuffed trout pie",
+          "es": "Empanada rellena de trucha"
+        },
+        "text": {
+          "en": "Made with watercress and a little rosemary; served at the tables where nobody counts the coins.",
+          "es": "Se hace con berros y algo de romero; se sirve en las mesas donde nadie cuenta las monedas."
+        },
+        "kind": "rich"
+      },
+      {
+        "name": {
+          "en": "Egg omelette",
+          "es": "Tortilla de huevos"
+        },
+        "text": {
+          "en": "The secret, they say, is the cabbage and the seaweed; nobody boasts of it, and many would miss it.",
+          "es": "Dicen que el secreto está en añadir col y algas; nadie presume de ella y muchos la echarían de menos."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Red wine",
+          "es": "Vino tinto"
+        },
+        "text": {
+          "en": "Rough when young, kinder after a year; drunk late, when the day's work is over; none is made here, and every cask has paid a carrier.",
+          "es": "Áspero de joven, más amable al cabo de un año; se bebe tarde, acabada la jornada; aquí no se hace, y cada tonel ha pagado porte."
+        },
+        "price": {
+          "en": "A bottle costs 2 silver and 5 copper.",
+          "es": "La botella cuesta 2 monedas de plata y 5 de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Herb infusion",
+          "es": "Infusión de hierbas"
+        },
+        "text": {
+          "en": "Whatever grows nearby, steeped in boiling water; what people order without looking at the board.",
+          "es": "Lo que crezca cerca, echado en agua hirviendo; es lo que la gente pide sin mirar la pizarra."
+        }
+      },
+      {
+        "name": {
+          "en": "Brown ale",
+          "es": "Cerveza tostada"
+        },
+        "text": {
+          "en": "Malty and a little cloudy; kept by for visitors.",
+          "es": "Con sabor a malta y algo turbia; se guarda para las visitas."
+        },
+        "price": {
+          "en": "A mug costs 4 copper.",
+          "es": "La jarra cuesta 4 monedas de cobre."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Shepherd's Boar",
+          "es": "El Jabalí del Pastor"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Potted paste of carp in brine",
+          "es": "Paté de carpa en salmuera"
+        },
+        "text": {
+          "en": "With leek and bean.",
+          "es": "Lleva puerros y alubias."
+        },
+        "crowd": {
+          "en": "People with nowhere warmer to be.",
+          "es": "Gente que no tiene un sitio más caliente donde estar."
+        },
+        "price": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "district": {
+          "en": "the district called West Underhill",
+          "es": "el distrito llamado West Underhill"
+        }
+      },
+      {
+        "name": {
+          "en": "Tobiel's Silver Spur",
+          "es": "La Espuela Plateada de Tobiel"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Mulled wine",
+          "es": "Vino caliente con especias"
+        },
+        "text": {
+          "en": "Warmed with peel and whatever spice can be found.",
+          "es": "Templado con cortezas y la especia que haya."
+        },
+        "crowd": {
+          "en": "Fishers smelling of the morning catch.",
+          "es": "Pescadores que huelen a la pesca de la mañana."
+        },
+        "price": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "district": {
+          "en": "the district called Wine Shade",
+          "es": "el distrito llamado Wine Shade"
+        }
+      },
+      {
+        "name": {
+          "en": "Nuño and the Pick",
+          "es": "Nuño y el Pico"
+        },
+        "kind": "inn",
+        "speciality": {
+          "en": "White wine",
+          "es": "Vino blanco"
+        },
+        "text": {
+          "en": "Dry and pale, cooled in the well when possible.",
+          "es": "Seco y claro, refrescado en el pozo cuando se puede."
+        },
+        "crowd": {
+          "en": "Storytellers, and those who come to interrupt them.",
+          "es": "Cuentacuentos, y quienes vienen a interrumpirlos."
+        },
+        "price": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "district": {
+          "en": "the district called Noon Docks",
+          "es": "el distrito llamado Noon Docks"
+        }
+      }
+    ],
+    "more": 26,
+    "customs": [
+      {
+        "en": "Stale bread is never thrown away, and wasting it brings bad luck.",
+        "es": "El pan duro no se tira nunca, y desperdiciarlo trae mala suerte."
+      }
+    ]
+  },
   "details": null,
   "lore": {
-    "en": "Villa: Underhill\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Craft - Artisan production\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nA wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.\n\nDISTRICTS:\nGreen Mire, with 174 inhabitants, mixes homes, trade and craft, and all of it pays well. The Shrine of the Hidden Star stands here.\n\nFortress is a well-funded seat of administration; it has 5 inhabitants.\n\nIron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly. Here stands The Careful Mallet.\n\nDownkey Water has a bit of everything and money to spare; 513 people live there.\n\nWine Shade, with 667 inhabitants, mixes homes, workshops and trade without any of them standing out. The Faithful Bridle is found here.\n\nCherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.\n\nLow Pass, with 133 inhabitants, mixes homes and work, and neither pays much.\n\nGreyway Road has a little of everything; it has 485 inhabitants.\n\nWest Underhill, with 689 inhabitants, is varied and hard up.\n\nNorth Docks buys and sells for a fair return; 83 people live there.\n\nDeep Docks, with 47 inhabitants, does steady business and keeps its head above water.\n\nThe Forge works with its hands and earns a modest, steady wage; it is home to 184 people.\n\nA second district called North Docks, with 431 inhabitants, depends on trade, but there is little profit in it.\n\nNoon Docks trades hard for small returns; it has 185 inhabitants.\n\nBlue Bank, with 804 inhabitants, is neither one thing nor another, and gets by.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Diverse\n- Population Density: Dense\n- Leadership: Council\n- Law Enforcement: Professional guard\n- Crime Rate: Low\n- Wealth: Prosperous\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Weaver, Carpenter, Potter, Bank, Jeweler, Tinker, Healer, Leatherworker, Tailor, Tavern\nServices: Stables\nWorship: Shrine\n\nNOTABLE PLACES:\nA jeweler's workshop goes by the name of The Careful Mallet. Iron Court is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nThen there is The Faithful Bridle, a stable. It is in Wine Shade. Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.\n\nThe Shrine of the Hidden Star deserves a mention. It stands in Green Mire. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.\n\nPEOPLE:\nBrisel Kolvane, 59, is one of those who govern Underhill, as a councillor. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, common folk, and shares a home in North Docks with a 19-year-old son.\n\nAsmira Gerrane, a woman in her early sixties, sits among the rulers of Underhill as a councillor. Her people, the Gerrane family, are craftsfolk. She has lived alone since a spouse died. She laughs at serious things and goes quiet at jokes. She would give a great deal to hear one honest opinion about her work.\n\nMelchor Penrake shares in the government of Underhill as a councillor, and is 52 years old. The first thing you notice is that he asks every petitioner to repeat the request in fewer words. He was born into the Penrake family, craftsfolk, and lives in Low Pass with a 23-year-old son. He is determined to keep what he has built from falling into the wrong hands.\n\nAt 61, Dalmira Rendmar has a say in how Underhill is governed, as a councillor. She comes from the Rendmar family, merchants, and shares a home with her husband. She is someone who receives petitioners standing, so that nobody lingers. She wants to keep a promise made to somebody who is gone.\n\nIsendra Baldmar is the captain of the guard, in charge of keeping order in Underhill. She is a woman in her mid-fifties. Those who meet her notice that she remembers every name after hearing it once and says it back far too often. Her people, the Baldmar family, are common folk. At home in Low Pass she has her husband. What she wants most is to make peace with a neighbour before it is too late.\n\nLorvin Umbrake, 26, leads the worship at the Shrine of the Hidden Star. He carries a little notebook and shows it to nobody. He hopes to finish a work of devotion that others abandoned. He was born into the Umbrake family, common folk, and lives with his wife.\n\nIsaura Umbrake, a woman in her early thirties, is the jeweler of The Careful Mallet. The first thing you notice is that she bows slightly to every low doorway. She is the wife of Lorvin Umbrake, who heads the Umbrake family. She would give a great deal to settle the one account that has stayed open for years.\n\nLorcan Tavbrake runs The Faithful Bridle as an ostler, and is 41 years old. He is someone who keeps the accounts in a book full of little drawn animals instead of figures. He is determined to prove an old rival wrong. His people, the Tavbrake family, are common folk. At home he has his wife.\n\nFACTIONS:\nThe Black Door is a religious order, led by Lorvin Umbrake, a keeper of the shrine. It has enough weight to tip a close decision. Its declared aim is to recover a book that went missing in the last generation. The Black Door has set itself against Melchor Penrake at every chance this year.\n\nLorcan Tavbrake, an ostler, leads The Quiet Wagon, a company of merchants. For now it is working to buy the warehouses that stand empty. It counts Isaura Umbrake and Dalmira Rendmar among its members. Few fear it, and a few rely on it. The Quiet Wagon promised The Old Broom a favour in return for a loan, and the day to pay is near.\n\nThe Old Broom, a circle of retainers, is headed by Brisel Kolvane, a councillor. Dalmira Rendmar is one of its people. It wants to keep a favourite steward from being dismissed. It is listened to in most of the streets.\n\nSome ties between neighbours are common knowledge. Lorvin Umbrake still owes Asmira Gerrane the price of a window broken years ago, and the sum has grown. Lorvin Umbrake spoke up for Melchor Penrake when nobody else would, and he has returned the favour more than once. Dalmira Rendmar and Lorvin Umbrake grew up on neighbouring streets and still settle their affairs over the same table.\n\nRUMOURS:\n1. Among the offerings left at the Shrine of the Hidden Star, a folded note is found each dawn, and the offering beside it is gone.\n2. Two districts are both called \"North Docks\", and letters keep going to the wrong one.\n3. Members of The Quiet Wagon are seen at The Careful Mallet every evening, whatever the weather.",
-    "es": "Villa: Underhill\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nUna muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.\n\nDISTRITOS:\nGreen Mire, de 174 habitantes, mezcla viviendas, comercio y oficios, y todo ello rinde bien. El Santuario de la Estrella Oculta se alza aquí.\n\nFortress es una sede administrativa bien dotada; tiene 5 habitantes.\n\nIron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes. Aquí se encuentra El Mazo Cuidadoso.\n\nDownkey Water tiene de todo un poco y dinero de sobra; allí viven 513 personas.\n\nWine Shade, de 667 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. Aquí está La Brida Fiel.\n\nCherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.\n\nLow Pass, de 133 habitantes, mezcla viviendas y trabajo, y nada de ello da mucho dinero.\n\nGreyway Road tiene un poco de todo; tiene 485 habitantes.\n\nWest Underhill, de 689 habitantes, es variado y anda escaso de dinero.\n\nNorth Docks compra y vende por un beneficio razonable; allí viven 83 personas.\n\nDeep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flote.\n\nThe Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.\n\nOtro distrito llamado North Docks, de 431 habitantes, depende del comercio, que le deja poco beneficio.\n\nNoon Docks comercia con esfuerzo para ganar poco; tiene 185 habitantes.\n\nBlue Bank, de 804 habitantes, no es ni una cosa ni la otra, y va tirando.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Diversa\n- Densidad de población: Densa\n- Liderazgo: Consejo\n- Fuerzas del orden: Guardia profesional\n- Delincuencia: Baja\n- Riqueza: Próspera\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: tejedor, carpintero, alfarero, banco, joyero, calderero, curandero, artesano del cuero, sastre, taberna\nServicios: establos\nLugares de culto: santuario\n\nLUGARES DESTACADOS:\nUna joyería lleva el nombre del Mazo Cuidadoso. Se alza en Iron Court. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.\n\nOtro nombre conocido es La Brida Fiel, un establo. Queda en Wine Shade. A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.\n\nEl Santuario de la Estrella Oculta merece una mención. Está en Green Mire. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.\n\nGENTE:\nBrisel Kolvane, de 59 años, forma parte de quienes gobiernan Underhill como concejala. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, gente corriente, y comparte casa en North Docks con un hijo de 19 años.\n\nAsmira Gerrane, una mujer de sesenta y pocos, se sienta entre quienes gobiernan Underhill como concejala. Los Gerrane, su familia, son gente de oficio. Vive sola desde que enviudó. Se ríe de lo serio y se queda en silencio ante los chistes. Daría lo que fuera por oír, por una vez, una opinión sincera sobre su trabajo.\n\nMelchor Penrake tiene 52 años y comparte el gobierno de Underhill como concejal. Lo primero que se nota es que pide a todo el que llega que repita su ruego con menos palabras. Nació en la familia Penrake, gente de oficio, y vive en Low Pass con un hijo de 23 años. Se ha propuesto evitar que lo que ha levantado caiga en malas manos.\n\nA los 61 años, Dalmira Rendmar tiene voz en el gobierno de Underhill como concejala. Es de la familia Rendmar, mercaderes, y comparte casa con su esposo. Es alguien que recibe de pie a quien viene a pedir, para que nadie se eternice. Quiere cumplir una promesa hecha a alguien que ya no está.\n\nIsendra Baldmar es la capitana de la guardia, a cargo del orden en Underhill. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Los Baldmar, su familia, son gente corriente. En su casa en Low Pass tiene a su esposo. Lo que más desea es hacer las paces con un vecino antes de que sea tarde.\n\nLorvin Umbrake, de 26 años, dirige el culto del Santuario de la Estrella Oculta. Lleva una libretita encima y no se la enseña a nadie. Aspira a terminar una obra de devoción que otros abandonaron. Nació en la familia Umbrake, gente corriente, y vive con su esposa.\n\nIsaura Umbrake, una mujer de treinta y pocos, es la joyera del Mazo Cuidadoso. Lo primero que se nota es que hace una pequeña reverencia ante cada puerta baja. Es la esposa de Lorvin Umbrake, cabeza de la familia Umbrake. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.\n\nLorcan Tavbrake tiene 41 años y lleva La Brida Fiel como encargado de las cuadras. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Se ha propuesto demostrar que un viejo rival estaba equivocado. Los Tavbrake, su familia, son gente corriente. En su casa tiene a su esposa.\n\nFACCIONES:\nLa Puerta Negra es una orden religiosa que dirige Lorvin Umbrake, guardián del santuario. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada. La Puerta Negra se ha puesto en contra de Melchor Penrake a la menor ocasión este año.\n\nLorcan Tavbrake, encargado de las cuadras, dirige La Carreta Callada, una compañía de mercaderes. Por ahora trabaja para comprar los almacenes que están vacíos. Cuenta con Isaura Umbrake y Dalmira Rendmar entre sus miembros. Pocos la temen, y unos cuantos cuentan con ella. La Carreta Callada prometió un favor a la Escoba Vieja a cambio de un préstamo, y se acerca la fecha de pagarlo.\n\nAl frente de la Escoba Vieja, un círculo de allegados, está Brisel Kolvane, concejala. Entre los suyos está Dalmira Rendmar. Quiere evitar que despidan a un mayordomo apreciado. Se le escucha en casi todas las calles.\n\nHay lazos entre vecinos que todo el mundo conoce. Lorvin Umbrake sigue debiendo a Asmira Gerrane el precio de un cristal roto hace años, y la suma ha crecido. Lorvin Umbrake salió en defensa de Melchor Penrake cuando nadie más lo hacía, y él ha devuelto el favor más de una vez. Dalmira Rendmar y Lorvin Umbrake se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa.\n\nRUMORES:\n1. Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\n2. Dos distritos se llaman igual, «North Docks», y las cartas siguen llegando al equivocado.\n3. Cada tarde se ve a miembros de la Carreta Callada en El Mazo Cuidadoso, haga el tiempo que haga."
+    "en": "Villa: Underhill\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Craft - Artisan production\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nUnderhill lies behind a wall. It holds markets in most quarters, merchant houses on the busier streets and workshops on every side. Besides, it holds a good many guardhouses, a fair number of administrative buildings and quite a few noble estates.\n\nDISTRICTS:\nGreen Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well. The Shrine of the Gentle Star stands here.\n\nFortress has the best-paid scribes in the land; it has 5 inhabitants.\n\nIron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses. Here you will come upon The Careful Mallet.\n\nDownkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there.\n\nWine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing. Here stands The Dusty Horseshoe.\n\nCherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.\n\nLow Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.\n\nGreyway Road is hard to describe in a word; it has 485 inhabitants.\n\nWest Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.\n\nNorth Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.\n\nDeep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.\n\nThe Forge swaps tools and tricks of the trade over fences; it is home to 184 people.\n\nA second district called North Docks, with 431 inhabitants, marks its prices low and its debts high.\n\nNoon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.\n\nBlue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Diverse\n- Population Density: Dense\n- Leadership: Council\n- Law Enforcement: Professional guard\n- Crime Rate: Low\n- Wealth: Prosperous\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Weaver, Carpenter, Potter, Bank, Jeweler, Tinker, Healer, Leatherworker, Tailor, Tavern\nServices: Stables\nWorship: Shrine\n\nNOTABLE PLACES:\nNot to be missed is The Careful Mallet, a jeweler's workshop. Its place is in Iron Court. A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.\n\nVisitors will hear of The Dusty Horseshoe, a stable. It stands in Wine Shade. A pair of old boots stands by the door, always polished, never claimed. A grey ghost horse is said to walk the yard on the last night of autumn, and the other horses make room.\n\nThe faithful gather at the Shrine of the Gentle Star. Green Mire is where it is. A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season. The first offering was a single wild flower laid by someone nobody knew, who was seen to smile as if hearing a joke; ever since, only wild flowers are placed here.\n\nPEOPLE:\nAldrine Nelmont shares in the government of Underhill as a councillor, and is 55 years old. She wants to shorten the long meetings by one hour, then another. She comes of the Nelmont family, craftsfolk, and shares her table in The Forge with a 31-year-old daughter. It is hard to miss that she gives the same reply to praise and to insult: a polite nod.\n\nAt 39, Visella Cergate counts among the rulers of Underhill as a guild representative. She would give a great deal to find the perfect spot for an evening of stars and cold meat. It is said of her that she cannot stand silence and fills it with a tapping foot. Her people, the Cergate family, are common folk. She likes the quiet and says so to anyone who offers company.\n\nNodrik Yenmark has a say in how Underhill is governed, as a councillor. He has lived 35 years. His people, the Yenmark family, are craftsfolk. At home in Low Pass he has his wife. Sooner or later, he intends to find a trustworthy steward and leave the day-to-day work to him. The first thing you notice is that he keeps a jar of nails for repairs that have not yet broken.\n\nLasara Yenmark, aged 37, sits among the rulers of Underhill as a guild representative. She is the wife of Nodrik Yenmark, who heads the Yenmark family. One learns quickly that she speaks very slowly to those she does not trust and very fast to those she does. She is looking for a way to keep the peace for one more year.\n\nMoldrina Nelmont enforces the peace of Underhill as a captain of the guard. She is a woman in her early thirties. There is one thing to know: she cries easily at weddings, harvests and a well-told lie. She hopes to find a dress or coat in the very colour of the dawn. She is the daughter of Aldrine Nelmont, who heads the Nelmont family.\n\nIt is worth asking after Berit Barsovan, a woman in her early fifties, who watches over the Shrine of the Gentle Star and the worship held there. She lives in hope of being able to repair the old altar with the original stones. She shares a roof with her husband: the Barsovan family, common folk. Those who meet her notice that she listens with the whole body, leaning forward and nodding too much.\n\nFenna Grenness has seen 49 winters, and manages The Careful Mallet as a goldsmith. She was born into the Grenness family, craftsfolk, and lives in Low Pass with her husband. More than anything, she wants to find the right word for a friend who needs to hear it. She is the sort who changes her mind in the middle of a sentence and finishes both.\n\nIsolf Drerin, a man in his late fifties, is in charge of The Dusty Horseshoe as a stable master. He drums on any hollow thing, including a stranger's belly. He is the head of the Drerin family, common folk, and has his mother at home. He is determined to sell something to a person who swore never to buy from him.\n\nCaldra Indrovel, 43, holds no title in Underhill, but as a younger daughter of a great house is the one people listen to. She is one of the Indrovel family, of noble stock. She lives in Deep Docks with her husband. She is someone who whistles to keep the dark away on any road after sunset. What she wants most is to cut a stack of firewood that will last through the longest winter.\n\nBelorra Urdmoor is a woman in her mid-fifties, and has no office in Underhill, yet as an advocate is the one people turn to. She dreams of the day she can earn a name for one thing only, and for it to be good. The Urdmoor family, craftsfolk, is her own, and she has a 20-year-old daughter under her roof. Everyone who deals with her learns that she says thank you to doors, tools and horses.\n\nAmong those who matter here is Imbar Hammerin, 57, who has no official say in Underhill, but as a disgraced priest his word carries. He has made up his mind to carry a blessing to the furthest farm and back before dark. He is, above all, someone who smells of incense and candle wax even far from any altar. He leads the Hammerin family, people of little means, and lives in Noon Docks with his wife, his mother and a 15-year-old son.\n\nHere lives Tolvard Zilvard, 64, who wears no title in Underhill, yet as a moneychanger speaks for many. He belongs to the Zilvard family, merchants, and keeps a household with his husband. He would like nothing better than to hold the last tone until the room goes quiet. Nobody doubts that he keeps the accounts in a book full of little drawn animals instead of figures.\n\nFACTIONS:\nThe Carters of the Long Haul is a fellowship of carters, and its leader is Isolf Drerin, a stable master. Its declared aim is to agree on who gives way when two carts meet on a narrow road. It has a little influence, enough to be noticed. The Carters of the Long Haul and The Golden Key are named in the same generous will, and share its bequest equally.\n\nThe Grey Well is a league of farmers. Its head is Nodrik Yenmark, a councillor. It has the last word on most things that matter. Its stated purpose is to have a stolen village bell brought home. It can count on Fenna Grenness and Caldra Indrovel.\n\nThe Golden Key is a circle of retainers, led by Lasara Yenmark, a guild representative. Its people are working to have a priest called to bless the new-born child of the house. It is neither the loudest voice nor the quietest.\n\nSome ties between neighbours are common knowledge. Berit Barsovan spoke at the burial of Belorra Urdmoor's father, and Belorra Urdmoor remembers every word. Moldrina Nelmont promised Fenna Grenness a share of whatever the old farm fetched, and Fenna Grenness is still waiting for it. Visella Cergate owes Nodrik Yenmark for the labour of rebuilding a garden wall that the cart of Visella Cergate knocked down. Aldrine Nelmont thinks Tolvard Zilvard should have left the settlement long ago, and the feeling is mutual. Imbar Hammerin owes Lasara Yenmark three bushels of barley, kept on a notched stick of which each holds half. Fenna Grenness paid for the cart that brought the family of Visella Cergate here, and the sum is still unsettled. Berit Barsovan and Lasara Yenmark were equals until one of them prospered, and they have not been since.\n\nFESTIVALS AND CUSTOMS:\nThe Day of the Wheel (summer): The carters of Underhill bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. It is organised by The Carters of the Long Haul. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.\n\nThe Feast of Old Tamsin (winter): The faithful of Underhill gather in the great hall of the temple for a long procession of banners and incense in honour of Old Tamsin. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Berit Barsovan (warden) opens it and keeps order.\n\nCustoms:\n- Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say \"enough to keep the house warm\".\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n\nRUMOURS:\n1. They say the two districts called \"North Docks\" hold a joint festival each year, and nobody remembers which one is the original.\n2. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\n3. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.",
+    "es": "Villa: Underhill\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Consolidada\nESPECIALIDAD: Artesanía - Producción artesanal\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nUnderhill se alza tras una muralla. Dispone de mercados en casi todos los barrios, casas mercantiles en las calles más concurridas y talleres por todas partes. Además, dispone de no pocos puestos de guardia, un buen número de edificios administrativos y no pocas casas señoriales.\n\nDISTRITOS:\nGreen Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien. El Santuario de la Estrella Suave se alza aquí.\n\nFortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.\n\nIron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos. Aquí puede verse El Mazo Cuidadoso.\n\nDownkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas.\n\nWine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso. Aquí se encuentra La Herradura Polvorienta.\n\nCherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes.\n\nLow Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada.\n\nGreyway Road es difícil de describir en una palabra; tiene 485 habitantes.\n\nWest Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea.\n\nNorth Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.\n\nDeep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.\n\nThe Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes.\n\nOtro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas.\n\nNoon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes.\n\nBlue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Baja - Visitantes ocasionales\n- Demografía: Diversa\n- Densidad de población: Densa\n- Liderazgo: Consejo\n- Fuerzas del orden: Guardia profesional\n- Delincuencia: Baja\n- Riqueza: Próspera\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: tejedor, carpintero, alfarero, banco, joyero, calderero, curandero, artesano del cuero, sastre, taberna\nServicios: establos\nLugares de culto: santuario\n\nLUGARES DESTACADOS:\nNo hay que dejar de ver El Mazo Cuidadoso, una joyería. Su sitio está en Iron Court. Cada tarde se enfría en el banco una tetera olvidada, y cada mañana se trae otra nueva. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.\n\nCualquier visitante oirá hablar de la Herradura Polvorienta, un establo. Está en Wine Shade. Un par de botas viejas aguarda junto a la puerta, siempre lustradas y nunca reclamadas. Se dice que un caballo fantasma gris recorre el patio la última noche del otoño, y los demás caballos le hacen sitio.\n\nLos fieles se reúnen en el Santuario de la Estrella Suave. Green Mire es donde está. Una cuerda de hierba trenzada lo rodea, y se renueva al cambiar cada estación. La primera ofrenda fue una flor silvestre dejada por una persona que nadie conocía, que sonrió como si oyera un chiste; desde entonces aquí solo se ponen flores silvestres.\n\nGENTE:\nAldrine Nelmont tiene 55 años y comparte el gobierno de Underhill como concejala. Quiere acortar las reuniones largas una hora, y luego otra. Viene de la familia Nelmont, gente de oficio, y comparte su mesa en The Forge con una hija de 31 años. Es difícil no darse cuenta de que responde igual al elogio y al insulto: con un cabeceo cortés.\n\nA los 39 años, Visella Cergate cuenta entre quienes gobiernan Underhill como representante del gremio. Daría lo que fuera por encontrar el sitio perfecto para una velada de estrellas y fiambre. De ella se dice que no soporta el silencio y lo llena con el pie que marca el compás. Los Cergate, su familia, son gente corriente. Aprecia el silencio y se lo dice a quien le ofrece compañía.\n\nNodrik Yenmark tiene voz en el gobierno de Underhill como concejal. Tiene 35 años. Los Yenmark, su familia, son gente de oficio. En su casa en Low Pass tiene a su esposa. Tarde o temprano pretende hallar un administrador de fiar y dejarle los asuntos del día a día. Lo primero que se nota es que guarda un tarro de clavos para reparaciones que todavía no se han roto.\n\nLasara Yenmark, con 37 años, se sienta entre quienes gobiernan Underhill como representante del gremio. Es la esposa de Nodrik Yenmark, cabeza de la familia Yenmark. Enseguida se aprende que habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí. Busca la manera de mantener la paz un año más.\n\nMoldrina Nelmont hace respetar la paz de Underhill como capitana de la guardia. Es una mujer de treinta y pocos. Hay algo que conviene saber: llora con facilidad en las bodas, en las cosechas y ante una mentira bien contada. Aspira a encontrar un vestido o un abrigo del color mismo del alba. Es la hija de Aldrine Nelmont, cabeza de la familia Nelmont.\n\nConviene preguntar por Berit Barsovan, una mujer de cincuenta y pocos, que vela por el Santuario de la Estrella Suave y por el culto que allí se celebra. Vive con la esperanza de poder reparar el viejo altar con las piedras originales. Comparte techo con su esposo: la familia Barsovan, gente corriente. Quien la conoce nota que escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado.\n\nFenna Grenness ha visto pasar 49 inviernos y administra El Mazo Cuidadoso como orfebre. Nació en la familia Grenness, gente de oficio, y vive en Low Pass con su esposo. Más que nada, quiere dar con la palabra justa para un amigo que necesita oírla. Es esa clase de persona que cambia de opinión a mitad de una frase y termina las dos.\n\nIsolf Drerin, un hombre de cincuenta y tantos, está al frente de la Herradura Polvorienta como jefe de cuadras. Tamborilea sobre cualquier cosa hueca, incluida la barriga de un extraño. Es cabeza de la familia Drerin, gente corriente, y tiene a su madre en casa. Se ha propuesto vender algo a quien juró no comprarle nunca.\n\nCaldra Indrovel, de 43 años, no tiene cargo en Underhill, pero, como hija menor de una gran casa, es a quien todos escuchan. Es de los Indrovel, de sangre noble. Vive en Deep Docks con su esposo. Es alguien que silba para ahuyentar la oscuridad en cualquier camino después del ocaso. Lo que más desea es cortar una pila de leña que dure el invierno más largo.\n\nBelorra Urdmoor es una mujer de unos cincuenta y cinco, y no ocupa ningún cargo en Underhill, pero, como abogada, es a quien todos acuden. Sueña con el día en que pueda ganarse fama por una sola cosa, y que sea buena. La familia Urdmoor, gente de oficio, es la suya, y bajo su techo tiene a una hija de 20 años. Quien trata con ella aprende pronto que da las gracias a las puertas, a las herramientas y a los caballos.\n\nEntre quienes cuentan aquí está Imbar Hammerin, de 57 años, que no tiene mando oficial en Underhill, pero, como sacerdote caído en desgracia, su palabra pesa. Ha decidido llevar una bendición a la granja más lejana y volver antes de que anochezca. Es, sobre todo, alguien que huele a incienso y a cera incluso lejos de cualquier altar. Encabeza a la familia Hammerin, gente de pocos recursos, y vive en Noon Docks con su esposa, su madre y un hijo de 15 años.\n\nAquí vive Tolvard Zilvard, de 64 años, que no lleva título en Underhill, pero, como cambista, habla en nombre de muchos. Pertenece a la familia Zilvard, mercaderes, y mantiene casa con su esposo. Nada le gustaría más que sostener la última nota hasta que la sala se calle. Nadie duda de que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras.\n\nFACCIONES:\nLos Carreteros del Largo Acarreo son una cofradía de carreteros, y su líder es Isolf Drerin, jefe de cuadras. Su objetivo declarado es acordar quién cede el paso cuando dos carretas se encuentran en un camino estrecho. Tienen algo de influencia, lo bastante para hacerse notar. Los Carreteros del Largo Acarreo y La Llave Dorada figuran a la vez en el testamento de una persona generosa y se reparten a partes iguales lo que dejó.\n\nEl Pozo Gris es una liga de campesinos. Su responsable es Nodrik Yenmark, concejal. Tiene la última palabra en casi todo lo que importa. Su propósito declarado es recuperar la campana del pueblo que se llevaron. Puede contar con Fenna Grenness y Caldra Indrovel.\n\nLa Llave Dorada es un círculo de allegados que dirige Lasara Yenmark, representante del gremio. Los suyos trabajan para hacer venir a un sacerdote para bendecir al recién nacido de la casa. No es la voz más fuerte ni la más débil.\n\nHay lazos entre vecinos que todo el mundo conoce. Berit Barsovan habló en el entierro del padre de Belorra Urdmoor, y Belorra Urdmoor recuerda cada palabra. Moldrina Nelmont prometió a Fenna Grenness una parte de lo que diera la venta de la vieja granja, y Fenna Grenness sigue esperándola. Visella Cergate debe a Nodrik Yenmark el trabajo de reconstruir un muro de huerto que derribó el carro de Visella Cergate. Aldrine Nelmont cree que Tolvard Zilvard debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Imbar Hammerin debe a Lasara Yenmark tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. Fenna Grenness pagó el carro que trajo hasta aquí a la familia de Visella Cergate, y la suma sigue sin saldarse. Berit Barsovan y Lasara Yenmark iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.\n\nFIESTAS Y COSTUMBRES:\nEl Día de la Rueda (verano): Los carreteros de Underhill sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año. Corre a cargo de los Carreteros del Largo Acarreo. Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.\n\nLa Noche de las Máscaras (otoño): Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio.\n\nLa Fiesta del Viejo Tamsin (invierno): Los fieles de Underhill se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Viejo Tamsin. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. Berit Barsovan (custodia) abre los actos y vela por el orden.\n\nCostumbres:\n- A los niños no se les cuenta en voz alta delante de forasteros. Si un visitante pregunta cuántos son, los padres responden «los justos para mantener caliente la casa».\n- La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río.\n\nRUMORES:\n1. Dicen que los dos distritos llamados «North Docks» celebran juntos una fiesta cada año, y nadie recuerda cuál es el original.\n2. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\n3. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión."
   },
   "hooks": [
     {
-      "key": "np_shrine_notes",
-      "rumour": {
-        "en": "Among the offerings left at the Shrine of the Hidden Star, a folded note is found each dawn, and the offering beside it is gone.",
-        "es": "Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido."
-      },
-      "truth": {
-        "en": "The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.",
-        "es": "El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo."
-      },
-      "sources": [
-        "notable_places"
-      ]
-    },
-    {
       "key": "dist_twin",
       "rumour": {
-        "en": "Two districts are both called \"North Docks\", and letters keep going to the wrong one.",
-        "es": "Dos distritos se llaman igual, «North Docks», y las cartas siguen llegando al equivocado."
+        "en": "They say the two districts called \"North Docks\" hold a joint festival each year, and nobody remembers which one is the original.",
+        "es": "Dicen que los dos distritos llamados «North Docks» celebran juntos una fiesta cada año, y nadie recuerda cuál es el original."
       },
       "truth": {
-        "en": "A lawyer's clerk exploits the confusion: summonses delivered to the wrong district let him claim lapsed rights over houses. One family has already lost its home. Prove the mix-up and the sale is undone, but the clerk's masters will not forgive it.",
-        "es": "Un pasante de abogado se aprovecha del lío: las citaciones entregadas en el distrito equivocado le permiten reclamar derechos caducados sobre casas. Una familia ya ha perdido la suya. Si se prueba la confusión, la venta se anula, pero los patronos del pasante no lo perdonarán."
+        "en": "The festival is a recent invention by a showman who wants to bring crowds, and the \"ancient custom\" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.",
+        "es": "La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos."
       },
       "sources": [
         "districts"
       ]
     },
     {
-      "key": "society_438d4061",
+      "key": "g_odd_tax",
       "rumour": {
-        "en": "Members of The Quiet Wagon are seen at The Careful Mallet every evening, whatever the weather.",
-        "es": "Cada tarde se ve a miembros de la Carreta Callada en El Mazo Cuidadoso, haga el tiempo que haga."
+        "en": "A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.",
+        "es": "Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente."
       },
       "truth": {
-        "en": "Isaura Umbrake belongs to The Quiet Wagon and runs The Careful Mallet, and the evening meetings serve its aim: to buy the warehouses that stand empty. The place is a convenient front. If it closes or changes hands, The Quiet Wagon must find another, and its rivals would be glad.",
-        "es": "Isaura Umbrake pertenece a la Carreta Callada y lleva El Mazo Cuidadoso, y las reuniones de la tarde sirven a su fin: comprar los almacenes que están vacíos. El local es una tapadera cómoda. Si cierra o cambia de manos, La Carreta Callada tendrá que buscar otro, y sus rivales se alegrarían."
+        "en": "The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.",
+        "es": "El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto."
+      },
+      "sources": []
+    },
+    {
+      "key": "society_088262b0",
+      "rumour": {
+        "en": "Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.",
+        "es": "Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión."
+      },
+      "truth": {
+        "en": "The person is Caldra Indrovel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. A boundary stone was moved one night, and Aldrine Nelmont and Caldra Indrovel know who moved it. If they ever disagree openly, the secret will leak through the gap.",
+        "es": "Esa persona es Caldra Indrovel, y la afirmación es una mentira. Se ven para comparar lo que cada uno recuerda, y las versiones han empezado a diferir. Una noche movieron un mojón, y Aldrine Nelmont y Caldra Indrovel saben quién lo hizo. Si algún día discrepan en público, el secreto se escapará por la grieta."
       },
       "sources": [
         "society"

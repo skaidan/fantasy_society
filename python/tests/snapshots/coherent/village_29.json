@@ -2,7 +2,6 @@
   "settlement_type": "village",
   "name": "Elmley",
   "seed": 29,
-  "content": 1,
   "location": {
     "label": "Forest",
     "description": "Woodland resources"
@@ -83,12 +82,12 @@
         "es": "Altar de la Mano Suave"
       },
       "trait": {
-        "en": "Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.",
-        "es": "Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz."
+        "en": "Night after night, a faint light glows beneath the base, and the keeper puts a clay cover over it each dawn.",
+        "es": "Noche tras noche brilla una luz tenue bajo la base, y quien lo cuida la tapa con una cubierta de barro cada alba."
       },
       "story": {
-        "en": "The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.",
-        "es": "Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer."
+        "en": "A fisher swore that the stone had called their name across a wide distance, and left a net on the ground as a thank-you that is still there, unfrayed.",
+        "es": "Alguien que pescaba juró que la piedra había pronunciado su nombre desde muy lejos, y dejó una red en el suelo en señal de gratitud que sigue ahí, sin deshilacharse."
       }
     },
     {
@@ -99,91 +98,91 @@
         "es": "El Arce Alto"
       },
       "trait": {
-        "en": "A hollow trunk serves as a cupboard for candle stubs, flints and folded notes, and nobody has ever stolen from it.",
-        "es": "Un tronco hueco hace de alacena para cabos de vela, pedernales y notas dobladas, y nadie ha robado nunca de él."
+        "en": "Twigs arranged in arrows on the path point to a spot that is different each morning.",
+        "es": "Unas ramitas dispuestas en flecha sobre el sendero señalan cada mañana un sitio distinto."
       },
       "story": {
-        "en": "Each newborn in the keeper's family has a sapling planted for them, and the grove has never once refused one.",
-        "es": "Por cada recién nacido de la familia de quien cuida la arboleda se planta un retoño, y la arboleda no ha rechazado ninguno jamás."
+        "en": "The grove is said to hold a spring that tastes of the memory of whoever drinks from it.",
+        "es": "Se dice que la arboleda guarda un manantial que sabe al recuerdo de quien bebe de él."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "ilvane-sernmar",
-        "name": "Ilvane Sernmar",
+        "id": "serafel-hedmont",
+        "name": "Serafel Hedmont",
         "gender": "f",
         "age": 48,
-        "family": "family-sernmar",
+        "family": "family-hedmont",
         "profession": {
-          "en": "respected neighbour",
-          "es": "vecina respetada"
+          "en": "old smith",
+          "es": "vieja herrera"
         },
         "role": "informal_leader",
         "trait": {
-          "en": "writes every promise on the back of her hand",
-          "es": "se apunta cada promesa en el dorso de la mano"
+          "en": "keeps a tiny bell on the hem of a sleeve so that people can hear her coming",
+          "es": "lleva una campanilla en el borde de una manga para que la oigan llegar"
         },
         "motivation": {
-          "en": "have the last word with an old friend",
-          "es": "tener la última palabra con un viejo amigo"
+          "en": "get a stranger to say good morning first",
+          "es": "conseguir que un desconocido salude primero"
         },
         "secret": {
-          "en": "does not believe in the cause she is known for",
-          "es": "no cree en la causa por la que todos la conocen"
+          "en": "is a coward in the dark and sleeps with a candle burning behind the bed",
+          "es": "es cobarde en la oscuridad y duerme con una vela encendida detrás de la cama"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "enrel-talbrek",
-        "name": "Enrel Talbrek",
+        "id": "berald-isenmond",
+        "name": "Berald Isenmond",
         "gender": "m",
         "age": 59,
-        "family": "family-talbrek",
+        "family": "family-isenmond",
         "profession": {
-          "en": "keeper of the altar",
-          "es": "guardián del altar"
+          "en": "acolyte of the altar",
+          "es": "acólito del altar"
         },
         "role": "worship",
         "trait": {
-          "en": "kneels easily, to the young and to the old as readily as in prayer",
-          "es": "se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración"
+          "en": "holds the keys to the shrine on a long cord and tells no one how many there are",
+          "es": "lleva las llaves del santuario en un cordón largo y no dice cuántas son"
         },
         "motivation": {
-          "en": "answer a doubt that has outlasted every prayer",
-          "es": "responder a una duda que ha sobrevivido a todas las oraciones"
+          "en": "be heard by somebody who does not believe",
+          "es": "ser escuchado por alguien que no cree"
         },
         "secret": {
-          "en": "found a sum of money years ago and kept it",
-          "es": "encontró una suma de dinero hace años y se la quedó"
+          "en": "courts the favour of a historian in the hope of being mentioned",
+          "es": "corteja el favor de un cronista con la esperanza de que lo mencione"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "torben-sernmar",
-        "name": "Torben Sernmar",
+        "id": "carvel-hedmont",
+        "name": "Carvel Hedmont",
         "gender": "m",
         "age": 46,
-        "family": "family-sernmar",
+        "family": "family-hedmont",
         "profession": {
-          "en": "keeper of the grove",
-          "es": "guardián de la arboleda"
+          "en": "grove tender",
+          "es": "cuidador de la arboleda"
         },
         "role": "keeper",
         "trait": {
-          "en": "blesses things nobody asked to have blessed, such as boots and bread",
-          "es": "bendice cosas que nadie ha pedido, como las botas o el pan"
+          "en": "paces the room in a circle exactly twelve times before deciding",
+          "es": "recorre la habitación en círculo exactamente doce veces antes de decidir"
         },
         "motivation": {
-          "en": "write down everything he has seen",
-          "es": "poner por escrito todo lo que ha visto"
+          "en": "have a long walk to the hermit's cell, and a good talk at the end",
+          "es": "hacer el largo camino hasta la celda del ermitaño y tener buena charla al final"
         },
         "secret": {
-          "en": "keeps a lucky charm so old that it is crumbling, and believes in it",
-          "es": "guarda un amuleto tan viejo que se deshace, y cree en él"
+          "en": "has kept a vigil every night for a year and has begun to fall asleep during it, and tells nobody",
+          "es": "vela cada noche desde hace un año y ha empezado a dormirse durante la vigilia, y no se lo dice a nadie"
         },
         "district": null,
         "place": 1
@@ -191,29 +190,29 @@
     ],
     "families": [
       {
-        "id": "family-sernmar",
-        "surname": "Sernmar",
+        "id": "family-hedmont",
+        "surname": "Hedmont",
         "standing": "common",
-        "head": "ilvane-sernmar",
+        "head": "serafel-hedmont",
         "members": [
           {
-            "name": "Ilvane Sernmar",
+            "name": "Serafel Hedmont",
             "gender": "f",
             "age": 48,
             "kinship": "head",
-            "person": "ilvane-sernmar"
+            "person": "serafel-hedmont"
           },
           {
-            "name": "Torben Sernmar",
+            "name": "Carvel Hedmont",
             "gender": "m",
             "age": 46,
             "kinship": "spouse",
-            "person": "torben-sernmar"
+            "person": "carvel-hedmont"
           },
           {
-            "name": "Quenna Sernmar",
-            "gender": "f",
-            "age": 4,
+            "name": "Hedric Hedmont",
+            "gender": "m",
+            "age": 5,
             "kinship": "child",
             "person": null
           }
@@ -225,34 +224,34 @@
         }
       },
       {
-        "id": "family-talbrek",
-        "surname": "Talbrek",
+        "id": "family-isenmond",
+        "surname": "Isenmond",
         "standing": "craft",
-        "head": "enrel-talbrek",
+        "head": "berald-isenmond",
         "members": [
           {
-            "name": "Enrel Talbrek",
+            "name": "Berald Isenmond",
             "gender": "m",
             "age": 59,
             "kinship": "head",
-            "person": "enrel-talbrek"
+            "person": "berald-isenmond"
           },
           {
-            "name": "Orsela Talbrek",
+            "name": "Yedrisa Isenmond",
             "gender": "f",
             "age": 59,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Stellan Talbrek",
+            "name": "Mavrik Isenmond",
             "gender": "m",
             "age": 23,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Delmira Talbrek",
+            "name": "Ingrel Isenmond",
             "gender": "f",
             "age": 16,
             "kinship": "child",
@@ -268,23 +267,43 @@
     ],
     "factions": [
       {
-        "id": "faction-red-scythe",
-        "kind": "farmers",
+        "id": "faction-crumb-thieves",
+        "kind": "youth_gang",
         "name": {
-          "en": "The Red Scythe",
-          "es": "La Hoz Roja"
+          "en": "The Crumb Thieves",
+          "es": "Los Ladrones de Migas"
         },
-        "leader": "ilvane-sernmar",
-        "members": [
-          "torben-sernmar"
-        ],
+        "leader": "carvel-hedmont",
+        "members": [],
         "goal": {
-          "en": "hold the harvest feast on the old day, not the new one",
-          "es": "celebrar la fiesta de la cosecha en el día de siempre y no en el nuevo"
+          "en": "give the old beggar by the corner a warm coat before winter comes",
+          "es": "dar al viejo mendigo de la esquina un abrigo caliente antes de que llegue el invierno"
         },
         "method": {
-          "en": "lending seed and tools to those who join",
-          "es": "prestando semillas y aperos a quien se une"
+          "en": "taking turns to guard the hideout and the last of the bread",
+          "es": "turnándose para guardar el escondite y el último pan"
+        },
+        "influence": 2,
+        "public": false
+      },
+      {
+        "id": "faction-black-furrow",
+        "kind": "farmers",
+        "name": {
+          "en": "The Black Furrow",
+          "es": "El Surco Negro"
+        },
+        "leader": "serafel-hedmont",
+        "members": [
+          "berald-isenmond"
+        ],
+        "goal": {
+          "en": "win a better price for the cheese by selling it as one brand",
+          "es": "conseguir mejor precio por el queso vendiéndolo todos con una sola marca"
+        },
+        "method": {
+          "en": "leaving nothing written and remembering everything",
+          "es": "evitando escribir nada y recordándolo todo"
         },
         "influence": 2,
         "public": true
@@ -292,42 +311,900 @@
     ],
     "relations": [
       {
-        "source": "enrel-talbrek",
-        "source_type": "person",
-        "target": "faction-red-scythe",
+        "source": "faction-black-furrow",
+        "source_type": "faction",
+        "target": "faction-crumb-thieves",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "Enrel Talbrek promised The Red Scythe a share of the next good year and has not yet had one.",
-          "es": "Enrel Talbrek prometió a la Hoz Roja una parte del próximo buen año, y todavía no ha tenido ninguno."
-        },
-        "known": true
-      },
-      {
-        "source": "enrel-talbrek",
-        "source_type": "person",
-        "target": "torben-sernmar",
-        "target_type": "person",
-        "kind": "blackmail",
-        "reason": {
-          "en": "Enrel Talbrek will keep quiet about Torben Sernmar's lapse for as long as he votes as asked.",
-          "es": "Enrel Talbrek callará el desliz de Torben Sernmar mientras él vote como se le pide."
+          "en": "The Black Furrow owes The Crumb Thieves the interest on a loan whose original sum was forgiven long ago.",
+          "es": "El Surco Negro debe a los Ladrones de Migas los intereses de un préstamo cuyo capital se perdonó hace mucho."
         },
         "known": false
       },
       {
-        "source": "enrel-talbrek",
+        "source": "berald-isenmond",
         "source_type": "person",
-        "target": "ilvane-sernmar",
+        "target": "carvel-hedmont",
+        "target_type": "person",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "Berald Isenmond has not forgiven Carvel Hedmont for a harsh word said at a funeral.",
+          "es": "Berald Isenmond no ha perdonado a Carvel Hedmont una palabra dura dicha en un entierro."
+        },
+        "known": true
+      },
+      {
+        "source": "berald-isenmond",
+        "source_type": "person",
+        "target": "serafel-hedmont",
         "target_type": "person",
         "kind": "alliance",
         "reason": {
-          "en": "Enrel Talbrek and Ilvane Sernmar want the same things for the settlement and have learned to ask for them together.",
-          "es": "Enrel Talbrek e Ilvane Sernmar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez."
+          "en": "A bell paid for by Berald Isenmond and Serafel Hedmont hangs in the shrine, and each insists on paying half of every repair.",
+          "es": "En el santuario cuelga una campana pagada por Berald Isenmond y por Serafel Hedmont, y cada cual insiste en pagar la mitad de cada reparación."
         },
         "known": true
       }
     ]
+  },
+  "festivals": [
+    {
+      "key": "plough_first",
+      "name": {
+        "en": "The First Furrow",
+        "es": "El Primer Surco"
+      },
+      "season": "spring",
+      "text": {
+        "en": "On the first fine day of the season the oldest plough of Elmley is dragged out, decorated with green boughs, and the first furrow is cut by the family that has farmed longest. Every field is then marked with a pinch of seed, and a pot of beans is shared out at noon.",
+        "es": "El primer día bueno de la temporada se saca el arado más viejo de Elmley, se adorna con ramas verdes y la familia que más tiempo ha cultivado traza el primer surco. Luego se marca cada campo con un pellizco de simiente, y a mediodía se reparte una olla de judías."
+      },
+      "leader": {
+        "en": "The Black Furrow",
+        "es": "El Surco Negro"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-black-furrow",
+      "hook": {
+        "en": "This year the ground is still too hard to cut, and the old plough may break.",
+        "es": "Este año la tierra sigue demasiado dura para cortarla y el arado viejo puede romperse."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "masks_night",
+      "name": {
+        "en": "The Night of Masks",
+        "es": "La Noche de las Máscaras"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.",
+        "es": "Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio."
+      }
+    }
+  ],
+  "customs": [
+    {
+      "key": "first_sale",
+      "text": {
+        "en": "The first customer of the day is never haggled with and is given a small gift with the purchase. People say a stall that sends its first buyer away empty-handed will not do well.",
+        "es": "Con el primer cliente del día no se regatea y se le da un obsequio con la compra. Se dice que un puesto que despide al primer comprador con las manos vacías no prospera."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "drought",
+        "ancestor_f",
+        "cracked_bell",
+        "banned_song",
+        "knowing_cats",
+        "faction_keeps"
+      ],
+      "text": {
+        "en": "In the year the wells ran dry, a great-grandmother of Berald Isenmond still found water and handed it out from the doorway of the Altar of the Gentle Hand. The bell above the Altar of the Gentle Hand cannot be rung clean: it always gives a cracked note, whoever pulls the rope. Whoever ruled Elmley then forbade the tale to be sung in the market, and that is why it is sung there so often.",
+        "es": "El año en que se secaron los pozos, una bisabuela de Berald Isenmond aún encontraba agua y la repartía desde la puerta del Altar de la Mano Suave. La campana sobre el Altar de la Mano Suave no se deja tocar limpia: da siempre una nota quebrada, quienquiera que tire de la cuerda. Quien gobernaba Elmley entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo."
+      },
+      "saying": {
+        "en": "The cats of Elmley are said to know what really happened and to be unwilling to say it, which is no different from any other cat.",
+        "es": "Los gatos de Elmley saben lo que pasó de verdad y no quieren contarlo, igual que todos los demás gatos."
+      },
+      "truth": {
+        "en": "What the legend leaves out is kept in a chest beneath the Altar of the Gentle Hand by the Crumb Thieves, who will pay well to see that nobody ever looks.",
+        "es": "Lo que la leyenda omite lo guardan los Ladrones de Migas en un cofre bajo el Altar de la Mano Suave, y pagarán bien para que nadie lo examine nunca."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "pact",
+        "players",
+        "chalk_figure",
+        "kept_heirloom",
+        "no_true_name",
+        "unpaid_debt"
+      ],
+      "text": {
+        "en": "In a hard year a band of travelling players made a bargain with something that answered in the Tall Maple, and the harvest that followed was the heaviest anyone remembered. The price was never named, and everyone found it convenient not to ask. Chalk drawings appear on the wall beside the Tall Maple that nobody in Elmley admits to making, and they are always of the same tall figure. The family of Serafel Hedmont kept what was saved, and still shows it at weddings to anyone who asks politely.",
+        "es": "En un año duro un grupo de cómicos ambulantes cerró un trato con algo que respondió en el Arce Alto, y la cosecha que siguió fue la más abundante que nadie recordaba. El precio nunca se dijo, y a todos les convino no preguntar. En el muro junto al Arce Alto aparecen dibujos de tiza que nadie en Elmley reconoce haber hecho, siempre de la misma figura alta. La familia de Serafel Hedmont conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación."
+      },
+      "saying": {
+        "en": "After sunset it is bad luck to call the Tall Maple by its name, so people say 'the place down the lane' instead.",
+        "es": "Después de ponerse el sol da mala suerte nombrar el Arce Alto por su nombre, y se prefiere decir «el sitio de la calleja»."
+      },
+      "truth": {
+        "en": "A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Elmley.",
+        "es": "En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Elmley."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 copper",
+          "es": "1 moneda de cobre"
+        },
+        "why": {
+          "en": "cheap: the fields are close",
+          "es": "precio bajo: los campos están cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the farms are close",
+          "es": "precio bajo: las granjas están cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: barley grows close by",
+          "es": "precio bajo: la cebada crece cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 18,
+        "shown": {
+          "en": "18 copper",
+          "es": "18 monedas de cobre"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 gold and 5 silver",
+          "es": "5 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: it is a small place with little demand",
+          "es": "precio bajo: es un lugar pequeño y con poca demanda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: it is a small place with little demand",
+          "es": "precio bajo: es un lugar pequeño y con poca demanda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: it is a small place with little demand",
+          "es": "precio bajo: es un lugar pequeño y con poca demanda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: it is a small place with little demand",
+          "es": "precio bajo: es un lugar pequeño y con poca demanda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6900,
+        "shown": {
+          "en": "69 gold",
+          "es": "69 monedas de oro"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 750,
+        "shown": {
+          "en": "7 gold and 5 silver",
+          "es": "7 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1400,
+        "shown": {
+          "en": "14 gold",
+          "es": "14 monedas de oro"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 250,
+        "shown": {
+          "en": "2 gold and 5 silver",
+          "es": "2 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: there is no smith to make it",
+          "es": "precio alto: no hay herrero que la haga"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1850,
+        "shown": {
+          "en": "18 gold and 5 silver",
+          "es": "18 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: there is no smith to make it",
+          "es": "precio alto: no hay herrero que la haga"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1350,
+        "shown": {
+          "en": "13 gold and 5 silver",
+          "es": "13 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the woods are close",
+          "es": "precio bajo: el bosque está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1250,
+        "shown": {
+          "en": "12 gold and 5 silver",
+          "es": "12 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: there is no smith to make it",
+          "es": "precio alto: no hay herrero que lo haga"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 6200,
+        "shown": {
+          "en": "62 gold",
+          "es": "62 monedas de oro"
+        },
+        "why": {
+          "en": "dear: there is no smith to make it",
+          "es": "precio alto: no hay herrero que la haga"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 silver",
+          "es": "9 monedas de plata"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 280,
+        "shown": {
+          "en": "2 gold and 8 silver",
+          "es": "2 monedas de oro y 8 de plata"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 copper",
+          "es": "12 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 50,
+        "shown": {
+          "en": "5 silver",
+          "es": "5 monedas de plata"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 gold and 6 silver",
+          "es": "2 monedas de oro y 6 de plata"
+        },
+        "why": {
+          "en": "cheap: it is a small place with little demand",
+          "es": "precio bajo: es un lugar pequeño y con poca demanda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 copper",
+          "es": "12 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: farm hands are many",
+          "es": "precio bajo: los jornaleros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 400,
+        "shown": {
+          "en": "4 gold",
+          "es": "4 monedas de oro"
+        },
+        "why": {
+          "en": "dear: few fighters live here",
+          "es": "precio alto: aquí viven pocos guerreros"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_farm",
+        "group": "local",
+        "name": {
+          "en": "a sack of grain",
+          "es": "un saco de grano"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 95,
+        "shown": {
+          "en": "9 silver and 5 copper",
+          "es": "9 monedas de plata y 5 de cobre"
+        }
+      }
+    ],
+    "market": {
+      "rule": "monthly",
+      "when": {
+        "en": "A small fair once a month, on the first day of the month",
+        "es": "Una pequeña feria una vez al mes, el primer día del mes"
+      },
+      "where": {
+        "en": "in the village square",
+        "es": "en la plaza del pueblo"
+      },
+      "sells": {
+        "en": "grain, vegetables and cheese; timber and game",
+        "es": "grano, verduras y queso; madera y caza"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the farming towns of the lowlands",
+              "es": "los pueblos labradores del llano"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Grain: the farms beyond the last houses send it in every week; carters haul it by road to the farming towns of the lowlands.",
+          "es": "Grano: las granjas de más allá de las últimas casas lo mandan cada semana; los carreteros lo acarrean por el camino hasta los pueblos labradores del llano."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wood: the right to take it is leased every few years; the road to the nearest market town carries the greater part.",
+          "es": "Madera: el derecho a sacarla se arrienda cada pocos años; por el camino a la villa de mercado más cercana se va la mayor parte."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Arms: when rain closes the road from a city several days off, prices jump.",
+          "es": "Armas: cuando la lluvia corta el camino de una ciudad a varios días de viaje, los precios se disparan."
+        }
+      },
+      {
+        "good": "Cloth",
+        "name": {
+          "en": "cloth",
+          "es": "paño"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the clearings deeper in the woods",
+              "es": "los claros del interior del bosque"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Cloth: supplies arrive from the clearings deeper in the woods, never quite on time.",
+          "es": "Paño: las remesas llegan de los claros del interior del bosque, nunca del todo a tiempo."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Whoever informs on the night trade does not stay healthy long.",
+          "es": "Quien delata el trajín nocturno no conserva la salud mucho tiempo."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "A handshake before two witnesses binds a sale here.",
+          "es": "Aquí un apretón de manos ante dos testigos cierra una venta."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Beet griddle cakes cooked in the embers",
+          "es": "Tortas fritas de remolacha al rescoldo"
+        },
+        "text": {
+          "en": "Seasoned with juniper and butter; shared with the neighbours whenever there is enough.",
+          "es": "Se aderezan con enebro y mantequilla; se comparten con los vecinos cuando sobran."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Marinated egg salad",
+          "es": "Ensalada adobada de huevos"
+        },
+        "text": {
+          "en": "Nothing but nettle, split pea and patience; nobody here grows tired of it, or admits to it.",
+          "es": "No lleva más que ortigas, guisantes secos y paciencia; aquí nadie se cansa de ella, o nadie lo confiesa."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Marinated potted paste of oxtail",
+          "es": "Paté adobado de rabo de buey"
+        },
+        "text": {
+          "en": "The secret, they say, is the mint and the nettle; eaten during the Night of Masks and seldom at any other time.",
+          "es": "Dicen que el secreto está en añadir hierbabuena y ortigas; se come durante «La Noche de las Máscaras» y casi nunca fuera de esas fechas."
+        },
+        "kind": "festival"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Spiced root beer",
+          "es": "Cerveza de raíces"
+        },
+        "text": {
+          "en": "Fizzy, peppery and barely alcoholic; carried to the fields in clay jugs.",
+          "es": "Burbujeante, picante y casi sin alcohol; se lleva al campo en cántaros de barro."
+        },
+        "price": {
+          "en": "A mug costs 3 copper.",
+          "es": "La jarra cuesta 3 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Cider",
+          "es": "Sidra"
+        },
+        "text": {
+          "en": "Sour and sharp, poured from a height; kept by for visitors.",
+          "es": "Ácida y seca, escanciada desde lo alto; se guarda para las visitas."
+        },
+        "price": {
+          "en": "A mug costs 3 copper.",
+          "es": "La jarra cuesta 3 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Perry",
+          "es": "Sidra de pera"
+        },
+        "text": {
+          "en": "Sweet, still and easy to drink too fast; the usual drink with any meal.",
+          "es": "Dulce, sin burbujas y fácil de beber demasiado deprisa; es lo que se bebe con cualquier comida."
+        },
+        "price": {
+          "en": "A mug costs 3 copper.",
+          "es": "La jarra cuesta 3 monedas de cobre."
+        }
+      }
+    ],
+    "taverns": [],
+    "more": 0,
+    "customs": []
   },
   "details": {
     "adversities": [
@@ -339,47 +1216,47 @@
     "adversities_count": 4
   },
   "lore": {
-    "en": "Village: Elmley\n\nLOCATION: Forest - Woodland resources\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis tiny village lives mostly from farming, its grain and its crops.\nThe community is mostly homogeneous, split roughly 80/20. Houses are somewhat spread out.\nMost people have enough to get by. The villagers are friendly and welcoming.\n\nThe village has suffered 4 adversities: a minor plague after an outbreak of disease, a severe betrayal through treachery or theft, a severe natural disaster, such as a flood or a storm and a minor conflict born of internal strife.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: No formal leader\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Friendly - Welcoming\n\nESTABLISHMENTS:\nShops: Alchemist, Healer, Scribe\nServices: Healer\nWorship: Altar, Sacred Grove\n\nNOTABLE PLACES:\nThe Altar of the Gentle Hand is a place of worship. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. The keeper changes with every generation, chosen not by blood but by whoever is found sitting beside it one dawn.\n\nVisitors will hear of The Tall Maple, a sacred grove. A hollow trunk serves as a cupboard for candle stubs, flints and folded notes, and nobody has ever stolen from it. Each newborn in the keeper's family has a sapling planted for them, and the grove has never once refused one.\n\nPEOPLE:\nIlvane Sernmar, 48, holds no title in Elmley, but as a respected neighbour is the one people listen to. Those who meet her notice that she writes every promise on the back of her hand. She hopes to have the last word with an old friend. She comes from the Sernmar family, common folk, and shares a home with her husband and a 4-year-old daughter.\n\nEnrel Talbrek, a man in his late fifties, leads the worship at the Altar of the Gentle Hand. His people, the Talbrek family, are craftsfolk. At home he has his wife and two children. He kneels easily, to the young and to the old as readily as in prayer. He would give a great deal to answer a doubt that has outlasted every prayer.\n\nTorben Sernmar tends The Tall Maple, and is 46 years old. The first thing you notice is that he blesses things nobody asked to have blessed, such as boots and bread. He is the husband of Ilvane Sernmar, who heads the Sernmar family. He is determined to write down everything he has seen.\n\nFACTIONS:\nThe Red Scythe is a league of farmers, led by Ilvane Sernmar, a respected neighbour. It is heard now and then, and seldom obeyed. Its declared aim is to hold the harvest feast on the old day, not the new one. Torben Sernmar is one of its people. Enrel Talbrek promised The Red Scythe a share of the next good year and has not yet had one.\n\nSome ties between neighbours are common knowledge. Enrel Talbrek and Ilvane Sernmar want the same things for the settlement and have learned to ask for them together.\n\nRUMOURS:\n1. Nobody is in charge here, yet whenever a decision is needed the same quiet person happens to be in the room.\n2. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n3. Both the Talbrek and the Sernmar families sent a gift to the same feast, and everybody has an opinion about which was better.",
-    "es": "Pueblo: Elmley\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la agricultura y de sus cereales y cultivos.\nLa comunidad es mayormente homogénea, con un reparto de 80/20. Las casas quedan algo separadas entre sí.\nLa mayoría tiene lo suficiente para vivir. Sus gentes son amistosas y acogedoras.\n\nEl pueblo ha sufrido 4 adversidades: una peste a raíz de un brote de enfermedad de gravedad leve, una traición por deslealtad o robo de gravedad alta, un desastre natural, como una inundación o una tormenta, de gravedad alta y un conflicto por disputas internas de gravedad leve.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Amistosa - Acogedora\n\nESTABLECIMIENTOS:\nTiendas: alquimista, curandero, escriba\nServicios: curandero\nLugares de culto: altar, arboleda sagrada\n\nLUGARES DESTACADOS:\nEl Altar de la Mano Suave es un lugar de culto. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer.\n\nCualquier visitante oirá hablar del Arce Alto, una arboleda sagrada. Un tronco hueco hace de alacena para cabos de vela, pedernales y notas dobladas, y nadie ha robado nunca de él. Por cada recién nacido de la familia de quien cuida la arboleda se planta un retoño, y la arboleda no ha rechazado ninguno jamás.\n\nGENTE:\nIlvane Sernmar, de 48 años, no tiene cargo en Elmley, pero, como vecina respetada, es a quien todos escuchan. Quien la conoce nota que se apunta cada promesa en el dorso de la mano. Aspira a tener la última palabra con un viejo amigo. Es de la familia Sernmar, gente corriente, y comparte casa con su esposo y una hija de 4 años.\n\nEnrel Talbrek, un hombre de cincuenta y tantos, dirige el culto del Altar de la Mano Suave. Los Talbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijos. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Daría lo que fuera por responder a una duda que ha sobrevivido a todas las oraciones.\n\nTorben Sernmar tiene 46 años y cuida El Arce Alto. Lo primero que se nota es que bendice cosas que nadie ha pedido, como las botas o el pan. Es el esposo de Ilvane Sernmar, cabeza de la familia Sernmar. Se ha propuesto poner por escrito todo lo que ha visto.\n\nFACCIONES:\nLa Hoz Roja es una liga de campesinos que dirige Ilvane Sernmar, vecina respetada. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es celebrar la fiesta de la cosecha en el día de siempre y no en el nuevo. Entre los suyos está Torben Sernmar. Enrel Talbrek prometió a la Hoz Roja una parte del próximo buen año, y todavía no ha tenido ninguno.\n\nHay lazos entre vecinos que todo el mundo conoce. Enrel Talbrek e Ilvane Sernmar quieren lo mismo para el lugar y han aprendido a pedirlo a la vez.\n\nRUMORES:\n1. Aquí no manda nadie, pero cada vez que hay que decidir algo siempre está en la sala la misma persona discreta.\n2. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n3. Las familias Talbrek y Sernmar mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor."
+    "en": "Village: Elmley\n\nLOCATION: Forest - Woodland resources\nAGE: Long-lived\nSPECIALTY: Agriculture - Grain and crops\n\nThis tiny village lives mostly from farming, its grain and its crops.\nThe community is mostly homogeneous, split roughly 80/20. Homes are a little scattered.\nMost people have just enough to live on. The villagers are cheerful and glad to receive guests.\n\nThe village has suffered 4 adversities: a minor plague once disease broke out, a severe betrayal, whether by treachery or theft, a severe natural disaster, for example a flood or a tempest and a minor conflict sparked by disputes among its own people.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: No formal leader\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Average\n- Community Attitude: Friendly - Welcoming\n\nESTABLISHMENTS:\nShops: Alchemist, Healer, Scribe\nServices: Healer\nWorship: Altar, Sacred Grove\n\nNOTABLE PLACES:\nThe Altar of the Gentle Hand is a holy place. Night after night, a faint light glows beneath the base, and the keeper puts a clay cover over it each dawn. A fisher swore that the stone had called their name across a wide distance, and left a net on the ground as a thank-you that is still there, unfrayed.\n\nHere is The Tall Maple, a sacred grove. Twigs arranged in arrows on the path point to a spot that is different each morning. The grove is said to hold a spring that tastes of the memory of whoever drinks from it.\n\nPEOPLE:\nIt is worth asking after Serafel Hedmont, a woman in her late forties, who holds no office in Elmley, though as an old smith she is often asked for advice. She dreams of the day she can get a stranger to say good morning first. It is hard to miss that she keeps a tiny bell on the hem of a sleeve so that people can hear her coming. She keeps her home with her husband and a 5-year-old son. The Hedmont family are common folk.\n\nHere lives Berald Isenmond, 59, who serves at the Altar of the Gentle Hand, where he leads the worship. He shares a roof with his wife and two children: the Isenmond family, craftsfolk. He means to be heard by somebody who does not believe. He is, above all, someone who holds the keys to the shrine on a long cord and tells no one how many there are.\n\nCarvel Hedmont has The Tall Maple in his care. He is a man in his mid-forties. It is said of him that he paces the room in a circle exactly twelve times before deciding. He hopes to have a long walk to the hermit's cell, and a good talk at the end. He is the husband of Serafel Hedmont, who heads the Hedmont family.\n\nFACTIONS:\nThe Black Furrow is a league of farmers, and its leader is Serafel Hedmont, an old smith. It makes no secret of wanting to win a better price for the cheese by selling it as one brand. Also in its ranks is Berald Isenmond. Some listen when it speaks, though most do not.\n\nSome ties between neighbours are common knowledge. Berald Isenmond has not forgiven Carvel Hedmont for a harsh word said at a funeral. A bell paid for by Berald Isenmond and Serafel Hedmont hangs in the shrine, and each insists on paying half of every repair.\n\nFESTIVALS AND CUSTOMS:\nThe First Furrow (spring): On the first fine day of the season the oldest plough of Elmley is dragged out, decorated with green boughs, and the first furrow is cut by the family that has farmed longest. Every field is then marked with a pinch of seed, and a pot of beans is shared out at noon. The running of it is in the hands of The Black Furrow. This year the ground is still too hard to cut, and the old plough may break.\n\nThe Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.\n\nCustoms:\n- The first customer of the day is never haggled with and is given a small gift with the purchase. People say a stall that sends its first buyer away empty-handed will not do well.\n\nRUMOURS:\n1. Visitors to The Tall Maple say the trees lean toward one another at dusk, and that a person standing between them hears their own name.\n2. A woman says she asked the mage to find a lost ring and that he named the name of the thief, though he never touched anything.\n3. Berald Isenmond and Serafel Hedmont have stopped borrowing from anybody else, and the lenders are puzzled.",
+    "es": "Pueblo: Elmley\n\nUBICACIÓN: Bosque - Recursos forestales\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Agricultura - Cereales y cultivos\n\nEste pueblo, de tamaño diminuto, vive sobre todo de la agricultura y de sus cereales y cultivos.\nLa comunidad es mayormente homogénea, con un reparto de 80/20. Las viviendas están algo dispersas.\nLa mayoría cuenta con lo justo para vivir. Sus gentes son alegres y reciben bien a los huéspedes.\n\nEl pueblo ha sufrido 4 adversidades: una peste originada por una epidemia de gravedad leve, una traición por infidelidad o hurto de gravedad alta, un desastre natural, por ejemplo una inundación o una tormenta, de gravedad alta y un conflicto nacido de disputas entre sus propios vecinos de gravedad leve.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Sin líder formal\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Media\n- Actitud de la comunidad: Amistosa - Acogedora\n\nESTABLECIMIENTOS:\nTiendas: alquimista, curandero, escriba\nServicios: curandero\nLugares de culto: altar, arboleda sagrada\n\nLUGARES DESTACADOS:\nEl Altar de la Mano Suave es un lugar sagrado. Noche tras noche brilla una luz tenue bajo la base, y quien lo cuida la tapa con una cubierta de barro cada alba. Alguien que pescaba juró que la piedra había pronunciado su nombre desde muy lejos, y dejó una red en el suelo en señal de gratitud que sigue ahí, sin deshilacharse.\n\nAquí está El Arce Alto, una arboleda sagrada. Unas ramitas dispuestas en flecha sobre el sendero señalan cada mañana un sitio distinto. Se dice que la arboleda guarda un manantial que sabe al recuerdo de quien bebe de él.\n\nGENTE:\nConviene preguntar por Serafel Hedmont, una mujer de cuarenta y tantos, que no ejerce cargo oficial en Elmley, aunque, como vieja herrera, a menudo le piden consejo. Sueña con el día en que pueda conseguir que un desconocido salude primero. Es difícil no darse cuenta de que lleva una campanilla en el borde de una manga para que la oigan llegar. Su hogar lo comparte con su esposo y un hijo de 5 años. Los Hedmont son gente corriente.\n\nAquí vive Berald Isenmond, de 59 años, que sirve en el Altar de la Mano Suave, donde dirige el culto. Comparte techo con su esposa y dos hijos: la familia Isenmond, gente de oficio. Tiene la intención de ser escuchado por alguien que no cree. Es, sobre todo, alguien que lleva las llaves del santuario en un cordón largo y no dice cuántas son.\n\nCarvel Hedmont tiene El Arce Alto a su cuidado. Es un hombre de unos cuarenta y cinco. De él se dice que recorre la habitación en círculo exactamente doce veces antes de decidir. Aspira a hacer el largo camino hasta la celda del ermitaño y tener buena charla al final. Es el esposo de Serafel Hedmont, cabeza de la familia Hedmont.\n\nFACCIONES:\nEl Surco Negro es una liga de campesinos, y su líder es Serafel Hedmont, vieja herrera. No oculta que quiere conseguir mejor precio por el queso vendiéndolo todos con una sola marca. También figura en sus filas Berald Isenmond. Algunos escuchan cuando habla, aunque la mayoría no.\n\nHay lazos entre vecinos que todo el mundo conoce. Berald Isenmond no ha perdonado a Carvel Hedmont una palabra dura dicha en un entierro. En el santuario cuelga una campana pagada por Berald Isenmond y por Serafel Hedmont, y cada cual insiste en pagar la mitad de cada reparación.\n\nFIESTAS Y COSTUMBRES:\nEl Primer Surco (primavera): El primer día bueno de la temporada se saca el arado más viejo de Elmley, se adorna con ramas verdes y la familia que más tiempo ha cultivado traza el primer surco. Luego se marca cada campo con un pellizco de simiente, y a mediodía se reparte una olla de judías. Al frente de los actos está El Surco Negro. Este año la tierra sigue demasiado dura para cortarla y el arado viejo puede romperse.\n\nLa Noche de las Máscaras (otoño): Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio.\n\nCostumbres:\n- Con el primer cliente del día no se regatea y se le da un obsequio con la compra. Se dice que un puesto que despide al primer comprador con las manos vacías no prospera.\n\nRUMORES:\n1. Los visitantes del Arce Alto dicen que los árboles se inclinan unos hacia otros al anochecer, y que quien se queda entre ellos oye su propio nombre.\n2. Una mujer dice que pidió al mago que hallara un anillo perdido y que él dijo el nombre del ladrón, aunque no tocó nada.\n3. Berald Isenmond y Serafel Hedmont han dejado de pedir prestado a nadie más, y los prestamistas están desconcertados."
   },
   "hooks": [
     {
-      "key": "leader_none",
+      "key": "np_grove_whispers",
       "rumour": {
-        "en": "Nobody is in charge here, yet whenever a decision is needed the same quiet person happens to be in the room.",
-        "es": "Aquí no manda nadie, pero cada vez que hay que decidir algo siempre está en la sala la misma persona discreta."
+        "en": "Visitors to The Tall Maple say the trees lean toward one another at dusk, and that a person standing between them hears their own name.",
+        "es": "Los visitantes del Arce Alto dicen que los árboles se inclinan unos hacia otros al anochecer, y que quien se queda entre ellos oye su propio nombre."
       },
       "truth": {
-        "en": "The quiet one is a retired official of a distant court who steers the community without a title, as penance for an unjust decree signed long ago. Enemies are on the trail. Protect the secret, or let the community learn it and lose its trust in the quiet one.",
-        "es": "Esa persona es un antiguo cargo de una corte lejana que guía a la comunidad sin título, como penitencia por un decreto injusto firmado hace mucho. Sus enemigos le siguen la pista. Se puede proteger el secreto, o dejar que la comunidad lo descubra y pierda la confianza en esa persona."
+        "en": "A hermit hidden in the trees whispers the names of those who come, learned from the talk of the people who come. The hermit is lonely and very old, and hopes a visitor will stay and listen. Bring company, or leave the hermit in peace.",
+        "es": "Un ermitaño escondido entre los árboles susurra los nombres de quienes vienen, aprendidos de las charlas de la gente que viene. Está solo y es muy viejo. Espera que un visitante se quede a escucharlo. Cabe llevarle compañía, o dejarlo en paz."
       },
       "sources": [
-        "leadership"
+        "notable_places"
       ]
     },
     {
-      "key": "place_worship",
+      "key": "place_mage",
       "rumour": {
-        "en": "The faithful say the offering box at the place of worship is always empty on the morning after a full house.",
-        "es": "Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia."
+        "en": "A woman says she asked the mage to find a lost ring and that he named the name of the thief, though he never touched anything.",
+        "es": "Una mujer dice que pidió al mago que hallara un anillo perdido y que él dijo el nombre del ladrón, aunque no tocó nada."
       },
       "truth": {
-        "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
-        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
+        "en": "The mage has a good memory and a good eye, and remembered who had been near the woman. His guess happened to be correct. He is modest about it. But a rumour has grown that he can see thieves, and thieves are afraid of him, which pleases and troubles him.",
+        "es": "El mago tiene buena memoria y buen ojo, y recordó quién había estado cerca de la mujer. Su suposición resultó acertada. Es modesto al respecto. Pero ha crecido el rumor de que ve a los ladrones, y los ladrones le tienen miedo, lo cual lo complace y lo inquieta."
       },
       "sources": [
-        "worship_places"
+        "shops"
       ]
     },
     {
-      "key": "society_f99efa54",
+      "key": "society_97ca658f",
       "rumour": {
-        "en": "Both the Talbrek and the Sernmar families sent a gift to the same feast, and everybody has an opinion about which was better.",
-        "es": "Las familias Talbrek y Sernmar mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor."
+        "en": "Berald Isenmond and Serafel Hedmont have stopped borrowing from anybody else, and the lenders are puzzled.",
+        "es": "Berald Isenmond y Serafel Hedmont han dejado de pedir prestado a nadie más, y los prestamistas están desconcertados."
       },
       "truth": {
-        "en": "The gifts were a message between Enrel Talbrek and Ilvane Sernmar, and only they understood it. If a third party reads it right, it holds the key to both families; if it reads it wrong, it may cause a quarrel between them.",
-        "es": "Los regalos eran un mensaje entre Enrel Talbrek e Ilvane Sernmar, y nadie más lo entendió. Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo interpreta mal, puede provocar un enfrentamiento entre ellas."
+        "en": "They lend to each other for nothing, and have done so long enough that a third purse is no longer needed. The lenders want to know what the two are saving for. So do others.",
+        "es": "Se prestan el uno al otro sin cobrar, y llevan tanto tiempo haciéndolo que ya no necesitan una tercera bolsa. Los prestamistas quieren saber para qué ahorran. Y no son los únicos."
       },
       "sources": [
         "society"

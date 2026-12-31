@@ -1,33 +1,29 @@
-"""More professions for the key characters (content version 11).
+"""More professions for the key characters.
 
-Until version 10 a role had one profession (the keeper of a smithy is a smith) or two. From
-version 11 the person who holds the role may have another that fits it: the keeper of a smithy
-is a smith, a farrier, a nailsmith or a toolsmith. The old profession is still the first option;
-which one a person has is a stable hash of the settlement, the slot and the person
-(``society_roles.alternative``), so no random stream is used and the data of a seed does not move
-for the people who keep their old profession.
+The person who holds a role may have one of several professions that fit it: the keeper of a smithy
+is a smith, a farrier, a nailsmith or a toolsmith. The first one is the role's own; which one a
+person has is a stable hash of the settlement, the slot and the person (``alternative``), so no
+random stream is used.
 
-Each slot lists only the *other* professions, all marked as added in version 11 (the filter
-``visible`` hides them from older versions). Both genders, both languages.
+Each slot lists only the *other* professions, both genders, both languages.
 """
 
 from __future__ import annotations
 
 from collections.abc import Sequence
 
-from .content import PROFESSIONS_FROM, added, stable_pick, visible
+from .pickers import stable_pick
 from .society_roles import KEEPERS, LAW, LEADERSHIP, WORSHIP, Prof, p, p2
 
 
 def alternative(today: Prof, alts: Sequence[Prof], key: str) -> Prof:
-    """The profession of a person: ``today`` (the one of every older version) or, from content
-    version 11, one of ``alts``, by a stable hash of ``key`` (the settlement, the slot and the
-    person). Older versions see no alternative, so they always get ``today``."""
-    return stable_pick([today, *visible(alts)], key)
+    """The profession of a person: ``today`` (the role's own) or one of ``alts``, by a stable hash
+    of ``key`` (the settlement, the slot and the person)."""
+    return stable_pick([today, *alts], key)
 
 
 def _new(*profs: Prof) -> tuple[Prof, ...]:
-    return tuple(added(PROFESSIONS_FROM, x) for x in profs)
+    return tuple(x for x in profs)
 
 
 # -- keepers of the shops, services and places of notable places --------------------------------

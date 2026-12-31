@@ -32,7 +32,6 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any, NamedTuple
 
-from .content import check_content, using_content
 from .enclave import EnclaveGenerator
 from .export import write_tree
 from .export_foundry import _entry, _json, make_id
@@ -553,19 +552,17 @@ def world_steps(
     state: str | None = None,
     players: bool = False,
     coherent: bool = False,
-    content: int | None = None,
     say: Callable[[str], None],
 ) -> Iterator[Step]:
     """The run of ``export_world`` in steps, one per town and pass and one for the index: the
-    files of each step go to ``sink`` and ``result`` is filled as it goes. The content version and
-    the state are checked when this is called, the rest as the steps are taken, so a page can take
+    files of each step go to ``sink`` and ``result`` is filled as it goes. The
+    state is checked when this is called, the rest as the steps are taken, so a page can take
     a few steps at a time and stay alive between them."""
-    content = check_content(content)
     chosen = [e for e in entries if state is None or in_state(e, state)]
     if state is not None and not chosen:
         known = ", ".join(state_names(list(entries))) or "none"
         raise RunError(f"no burg of a state named '{state}' (the states are: {known})", 2)
-    return _steps(entries, chosen, result, sink, fmt, languages, players, coherent, content, say)
+    return _steps(entries, chosen, result, sink, fmt, languages, players, coherent, say)
 
 
 def _steps(
@@ -577,7 +574,6 @@ def _steps(
     languages: Sequence[Language],
     players: bool,
     coherent: bool,
-    content: int,
     say: Callable[[str], None],
 ) -> Iterator[Step]:
     plan = plan_of(list(entries))
@@ -596,7 +592,7 @@ def _steps(
     for number, entry in enumerate(chosen, 1):
         _progress(say, "generating", number, len(chosen))
         try:
-            settlement = generate(generator, entry, coherent, content)
+            settlement = generate(generator, entry, coherent)
             heads = {
                 lang: Heads(
                     settlement.name, settlement.seed, note_heads(settlement, lang, players=players)
@@ -620,9 +616,8 @@ def _steps(
     for number, entry in enumerate(todo, 1):
         _progress(say, "writing", number, len(todo))
         try:
-            settlement = generate(generator, entry, coherent, content)
-            with using_content(content):
-                pairs = tie_pairs(towns[entry.id], towns, plan)
+            settlement = generate(generator, entry, coherent)
+            pairs = tie_pairs(towns[entry.id], towns, plan)
             settlement.ties = [mine for mine, _ in pairs]
             for lang in languages:
                 writer = writers[lang]
@@ -654,8 +649,7 @@ def _steps(
         for lang in languages:
             writer = writers[lang]
             recs = [records[lang][i] for i in done]
-            with using_content(content):
-                index = index_notes(group_records(recs), lang, writer.layout)
+            index = index_notes(group_records(recs), lang, writer.layout)
             if isinstance(writer, ObsidianWriter):
                 writer.write(writer.index_files(index))
             else:
@@ -674,11 +668,9 @@ def export_world(
     players: bool = False,
     coherent: bool = False,
     force: bool = False,
-    content: int | None = None,
     say: Callable[[str], None] | None = None,
 ) -> Result:
     """Write the vault or the journal of a folder of profiles (or of one of its states) to ``out``."""
-    content = check_content(content)
     say = say or (lambda line: print(line, file=sys.stderr))
     entries, problems = load_entries(folder, say)
     steps = world_steps(
@@ -690,7 +682,6 @@ def export_world(
         state=state,
         players=players,
         coherent=coherent,
-        content=content,
         say=say,
     )
     prepare_output(out, force)

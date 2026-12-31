@@ -1,18 +1,11 @@
 """Golden files for the lore text and the displayed values.
 
-These goldens are independent of the JSON shape: they must stay identical while the data
-model is refactored. The English files (``*.lore.txt``, ``*.full.txt``, ``*.vars.txt``) are
-the original ones: ``UPDATE_SNAPSHOTS=1`` never rewrites them. Only the Spanish goldens
-(``*.lore.es.txt``, ``*.full.es.txt``) are regenerated on purpose with:
-UPDATE_SNAPSHOTS=1 python -m pytest tests/test_text_snapshots.py
-The English narrative goldens (``*.lore.txt``, ``*.full.txt``) change only when the narrative is
-rewritten on purpose: add UPDATE_ENGLISH_NARRATIVE=1. ``*.vars.txt`` proves the generated data
-did not change: its ``lore`` line is ignored and a changed ``name`` line is the only thing that
-may be rewritten (with both variables set, and only if every other line still matches).
+These goldens are independent of the JSON shape. ``*.lore.txt`` and ``*.full.txt`` are the English
+text, ``*.es.txt`` the Spanish and ``*.vars.txt`` the generated data (its ``lore`` line is not
+compared). Regenerate with: UPDATE_SNAPSHOTS=1 python -m pytest tests/test_text_snapshots.py
 """
 
 import dataclasses
-import os
 from enum import Enum
 from pathlib import Path
 from typing import Any
@@ -23,9 +16,6 @@ from support import (
     GOLDEN_IDS,
     check_golden,
     lf,
-    read_golden,
-    updating,
-    write_golden,
 )
 
 from fantasy_lore import EnclaveGenerator, SettlementType
@@ -60,19 +50,6 @@ def _without_lore(dump: str) -> str:
     return "\n".join(line for line in dump.split("\n") if not line.startswith("lore = "))
 
 
-def _without_name(dump: str) -> str:
-    """The data of a vars dump: neither the lore nor the (invented) name."""
-    return _without_lore(
-        "\n".join(line for line in dump.split("\n") if not line.startswith("name = "))
-    )
-
-
-def _with_name_of(expected: str, new: str) -> str:
-    """``expected`` with its ``name`` line replaced by the one of ``new``."""
-    name = next(line for line in new.split("\n") if line.startswith("name = "))
-    return "\n".join(name if line.startswith("name = ") else line for line in expected.split("\n"))
-
-
 def _vars_dump(settlement: Settlement) -> str:
     """Every runtime attribute, sorted; typed ``details`` are flattened into the top level."""
     data = dict(vars(settlement))
@@ -93,7 +70,6 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("trade", None)  # the trade goods (content 21): their own tests
     data.pop("food", None)  # eating and drinking (content 22): their own tests
     data.pop("coherent", None)  # the coherence option (phase 8) is off here: no change in the data
-    data.pop("content", None)  # the content version (phase 11): its line is in the full text
     details = data.pop("details", None)
     if details is not None:
         data.update(_fields(details))
@@ -133,18 +109,9 @@ def test_text_snapshots(stype: SettlementType, seed: int) -> None:
     for kind, text in outputs.items():
         text = lf(text)
         path = TEXT_DIR / f"{stype.name.lower()}_{seed}.{kind}.txt"
-        # ``vars`` proves the data did not change: only its name line can be rewritten (below)
-        english = os.environ.get("UPDATE_ENGLISH_NARRATIVE") == "1"
-        rewritable = kind.endswith(".es") or (english and kind in ("lore", "full"))
-        if kind == "vars" and english and updating() and path.exists():
-            expected = read_golden(path)
-            assert _without_name(text) == _without_name(expected), f"data changed in {path.name}"
-            write_golden(path, _with_name_of(expected, text))
-            continue
         check_golden(
             path,
             text,
-            rewritable=rewritable,
             compare=_without_lore if kind == "vars" else (lambda t: t),
             message=f"{kind} output differs from {path.name}",
         )

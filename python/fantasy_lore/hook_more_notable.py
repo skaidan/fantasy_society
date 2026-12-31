@@ -1,4 +1,4 @@
-"""The rumours about the notable places, of content version 4: more variants and new templates.
+"""The rumours about the notable places: more variants and new templates.
 
 Every line of ``TEXT`` is one variant, rumour and truth in English and in Spanish (see
 ``hook_growth``). A place of a family is named through the slots ``{place}``, ``{of_place}``,

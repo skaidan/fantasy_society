@@ -5,14 +5,13 @@ import re
 from pathlib import Path
 
 import pytest
-from support import SYSTEM, check_golden, generate
+from support import SYSTEM, generate
 
-from fantasy_lore import SettlementType, content
+from fantasy_lore import SettlementType
 from fantasy_lore import trade as tr
 from fantasy_lore import trade_goods as tg
 from fantasy_lore import trade_texts as tx
 from fantasy_lore.city_profile import parse_city_profile
-from fantasy_lore.content_labels import LABELS
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export_foundry import foundry_files
 from fantasy_lore.export_obsidian import obsidian_files
@@ -81,20 +80,6 @@ def every_line(trade, language: Language) -> str:
 
 
 # -- the version -----------------------------------------------------------------------------
-
-
-def test_the_version_is_at_least_twenty_one_and_has_a_label():
-    assert content.CONTENT_VERSION >= 21
-    assert LABELS[21] == ("trade goods", "mercancías y comercio")
-
-
-@pytest.mark.parametrize("stype", list(T))
-def test_content_twenty_and_below_have_no_trade(stype):
-    s = SYSTEM.generate_settlement(stype, seed=5, content=20)
-    assert s.trade is None
-    assert "trade" not in settlement_to_dict(s)
-    for language in (EN, ES):
-        assert f"\n{tr.HEADING[language]}\n" not in settlement_full(s, language)
 
 
 # -- alone ------------------------------------------------------------------------------------
@@ -413,15 +398,3 @@ def test_a_world_links_the_partner_burgs(tmp_path):
 
 
 # -- goldens ----------------------------------------------------------------------------------
-
-
-@pytest.mark.parametrize("language", [EN, ES])
-@pytest.mark.parametrize(("stype", "seed"), [(t, seed) for t in T for seed in (21003, 21017)])
-def test_content_twenty_one_trade_goldens(stype, seed, language):
-    s = SYSTEM.generate_settlement(stype, seed=seed, content=21)
-    lines = [f"{s.name} ({s.settlement_type.value}, seed {s.seed})", ""]
-    for block in tr.trade_report_section(s, language).blocks:
-        lines.append(f"{block.label}:")
-        lines += [f"- {item.text}" for item in block.items]
-    suffix = "" if language is EN else ".es"
-    check_golden(GOLDEN_DIR / f"{stype.value}_{seed}{suffix}.txt", "\n".join(lines) + "\n")

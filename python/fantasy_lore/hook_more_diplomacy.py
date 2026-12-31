@@ -1,4 +1,4 @@
-"""The rumours about the neighbours, of content version 4: more variants and new templates.
+"""The rumours about the neighbours: more variants and new templates.
 
 Every line of ``TEXT`` is one variant, rumour and truth in English and in Spanish (see
 ``hook_growth``). Each template names a neighbour through the slot ``{neighbour}`` and is offered

@@ -101,5 +101,5 @@ NAMES: dict[str, list[tuple[str, str]]] = {
     kind: adjective_names(nouns, ADJECTIVES) for kind, nouns in NOUNS.items()
 }
 
-# Content version 10: the names of the new kinds are written out whole, in both languages
+# The names of the other kinds are written out whole, in both languages
 NAMES.update(NAMES_10)

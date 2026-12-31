@@ -166,7 +166,7 @@ the story.
 
 ## Phase 13 — More of the web page
 
-- [x] Choose the content version on the page (the latest by default, version 1 for the first lore), as `--content N` does in the command line. Done: a "Lore version" select (the latest, then 1 to the latest, each with a short label from `python/fantasy_lore/content_labels.py`), sent through the bridge as `--content N`
+- [x] Choose the content version on the page. Removed later: only the latest lore is supported, so the page has no such select
 - [x] Azgaar worlds on the page: load a world export, pick a burg (or a state) and see its lore with the world around it, as `fantasy-city world` and `fantasy-lore world` do from the command line. Done: an "An Azgaar world" mode that reads the `.map`, the Full or Minimal JSON or a gzip of them in the browser, lists the burgs by state with a search, and shows the burg's page of `fantasy-lore world` (ties, nearby burgs, `--state`) through the bridge, one burg at a time, with a link to its city or village map on watabou
 
 ## Phase 14 — Export to other tools
@@ -189,7 +189,7 @@ The open items above wait on the owner or on watabou, so this phase adds new wor
 
 ## Phase 16 — Deeper lore
 
-Each item is a content version of its own, so older versions keep giving the same settlements.
+The lore has no versions: each item changes the lore that every seed reads.
 
 - [x] Prices and market days: what a meal, a bed, a horse, a sword or a healer costs here, moved by the settlement's wealth, specialty and trade, in the world's own currency when Azgaar names one; which days the market is held. Done (content version 20): about 31 things in six groups (food, lodging, travel, arms and gear, services, made here), each price the base price times the facts of the place and, in an Azgaar world, the variables of the map (the people, port, plaza, walls, citadel, temple, shanty town, routes and distance to the capital, culture type, temperature, height, the sales tax and the product of the economy), in the world's own money (Azgaar's `moneyUnit` is the gold coin; silver and copper are the coins of the state, 14 made-up families), rounded like people do, with a note on why a price is cheap or dear; market days (daily, weekly or monthly, a generic day of the week, where, what is sold most) and a great fair tied to a festival of content version 18; the design and the table of variables are in [docs/PRICES_AND_MARKETS.md](PRICES_AND_MARKETS.md)
 - [x] What the settlement makes, buys and sells: its trade goods, where they go and where they come from (in a world, the neighbouring towns and the routes between them). Done (content version 21): a section "Trade" with 2 to 5 goods sold and 2 to 5 bought, what passes through and a trade note; in an Azgaar world with an economy the goods, the partner markets, the dear and cheap goods and the sales tax of the map, else the facts of the place and the burgs or lands around it; the design is in [docs/TRADE.md](TRADE.md)
@@ -238,7 +238,7 @@ Each item is a content version of its own, so older versions keep giving the sam
 - [ ] Generation time per settlement type measured in CI, so a slow change is noticed
 - [ ] A documentation site with a gallery: one sample of every settlement type, in both languages and every format
 - [ ] A Spanish style guide (`docs/STYLE_ES.md`) and a check of every Spanish text against it (articles before faction names, agreement, accents, capitals)
-- [ ] `fantasy-lore diff`: what changes for a seed between two content versions, to review a new version quickly
+- [ ] `fantasy-lore diff`: what changes for a seed between two releases, to review a change quickly
 - [ ] A guide for adding content (a rumour, a festival, a faction kind) without breaking older versions
 - [ ] The content modules grouped by version in a subpackage, instead of 140 flat modules
 - [ ] Python 3.14 in the CI matrix; dependency updates and code scanning turned on
@@ -259,7 +259,7 @@ Each item is a content version of its own, so older versions keep giving the sam
 
 An adventure is put together from parts, so a few hundred options of each give millions of different
 adventures, every one tied to the settlement's own people, places and factions. Each part is a pool
-that grows with the content versions, as the rest of the lore does.
+that grows as the rest of the lore does.
 
 - [ ] An adventure engine: premise × who is behind it × what they want × where it happens × who asks for help × the complication × the twist × the stakes × the reward × the clock, each drawn so that it fits the settlement (a fishing village gets no court intrigue, a capital no lost sheep), with a target of at least a million distinct adventures per settlement type and a test that counts them
 - [ ] Premises, at least 40 kinds, each with its own scenes:
@@ -305,7 +305,7 @@ that grows with the content versions, as the rest of the lore does.
 
 ## Phase 24 — Your own content
 
-- [ ] Content packs: a YAML or JSON file of your own rumours, festivals, names or shops, loaded with `--pack`, kept apart from the content versions so older seeds never change
+- [ ] Content packs: a YAML or JSON file of your own rumours, festivals, names or shops, loaded with `--pack`, kept apart from the lore of the package
 - [ ] Your own tables from a CSV (names, shops, dishes), checked and loaded like a pack
 - [ ] Templates for the Markdown and HTML output, so a game master can change the layout without code
 - [ ] A translator's guide and the page's texts in a file of their own, so a new language can be added by a contributor
@@ -351,10 +351,9 @@ Things only the owner of the repository can do or decide:
 |---|---|
 | Minimum Python version | 3.10 (taken in phase 0.5) |
 | Building plans: store plan data or link to watabou | link only, with a small recipe for the places the lore names (phase 12) |
-| How to grow the lore without changing old seeds | a content version: new options only in a new version, the old ones never edited (phase 11) |
-| Keep the content versions made before the first release, or fold them into one | keep them: they cost nothing, the goldens guard each one, and version 1 stays the lore of the first code that made it |
+| How to grow the lore | change it directly and regenerate the goldens: the lore has no versions, so a seed may give other texts after a release |
+| Keep the content versions made before the first release | no: only the latest lore is supported |
 | Society generators in TypeScript: finish or remove | removed (phase 3) |
 | Break CLI / class names or keep deprecated aliases | break, no aliases (phase 2) |
 | Delete `docs/archive/` | deleted (phase 4) |
 | Society | full society in Python, new implementation (phase 5); TypeScript stays "cities only" |
-| Growing the lore without breaking old seeds | a content version in the output; old versions stay reproducible (phase 11) |

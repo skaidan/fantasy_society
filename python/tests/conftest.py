@@ -6,7 +6,7 @@ import zlib
 import pytest
 from support import SYSTEM, changed_in_cache
 
-from fantasy_lore import EnclaveGenerator, content
+from fantasy_lore import EnclaveGenerator
 
 
 @pytest.fixture(scope="session")
@@ -21,27 +21,38 @@ def _shared_settlements_stay_untouched():
     assert changed_in_cache() == [], "a test changed a settlement of the shared cache (use fresh)"
 
 
-# The goldens that were written before content version 2 stay as they are: they are the proof that
-# version 1 does not move. These modules run with content 1 (the goldens of version 2 are in
-# ``test_content_goldens.py``).
-CONTENT_ONE_MODULES = {
-    "test_census_snapshot",
-    "test_city_profile",
-    "test_export",
-    "test_snapshots",
-    "test_text_snapshots",
-    "test_world",
-    "test_world_sheet",
-}
+@pytest.fixture
+def first_wording(monkeypatch):
+    """The first of the wordings of every sentence that has several (``stable_pick``), for the
+    tests of what a sentence says."""
+    for module in ("world_more", "prose_more"):
+        monkeypatch.setattr(f"fantasy_lore.{module}.stable_pick", lambda options, key: options[0])
 
 
-@pytest.fixture(autouse=True)
-def _goldens_use_content_one(request):
-    if request.module.__name__.rpartition(".")[2] in CONTENT_ONE_MODULES:
-        with content.using_content(1):
-            yield
-    else:
-        yield
+# The modules that choose by ``pickers.settlement_key``
+CHOSEN_BY_NAME = (
+    "faction_lore",
+    "festivals",
+    "generators.base",
+    "generators.city",
+    "legends",
+    "map_lore",
+    "prices",
+    "prose_more",
+    "society",
+    "society_census",
+    "society_lore",
+    "world_lore",
+    "world_sheet_lore",
+)
+
+
+@pytest.fixture
+def choices_by_seed(monkeypatch):
+    """What is chosen by a hash of the seed and the name is chosen by the seed alone, for the
+    tests that change the name."""
+    for module in CHOSEN_BY_NAME:
+        monkeypatch.setattr(f"fantasy_lore.{module}.settlement_key", lambda s: str(s.seed))
 
 
 def _shard_of(nodeid: str, total: int) -> int:

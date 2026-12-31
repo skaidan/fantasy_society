@@ -2,7 +2,6 @@
   "settlement_type": "fortification",
   "name": "Durnwatch",
   "seed": 1,
-  "content": 1,
   "location": {
     "label": "River Crossing",
     "description": ""
@@ -80,230 +79,255 @@
         "es": "El Fuelle Rojo"
       },
       "trait": {
-        "en": "The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain.",
-        "es": "Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja."
+        "en": "A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.",
+        "es": "Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció."
       },
       "story": {
-        "en": "A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.",
-        "es": "Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas."
+        "en": "A famous duellist once sharpened both blades for a meeting the next day and returned to pay for them both, standing at the door with empty hands.",
+        "es": "Una persona célebre por sus duelos afiló ambas espadas para un encuentro al día siguiente y volvió a pagarlas, de pie ante la puerta con las manos vacías."
       }
     },
     {
       "kind": "Quartermaster",
       "group": "service",
       "name": {
-        "en": "The Patient Crate",
-        "es": "El Cajón Paciente"
+        "en": "The Careful Crate",
+        "es": "El Cajón Cuidadoso"
       },
       "trait": {
-        "en": "A brass scale and a notched ruler hang at the door, and no one is exempt from being measured.",
-        "es": "Una balanza de latón y una regla con muescas cuelgan en la puerta, y nadie se libra de ser medido."
+        "en": "Goods are signed out in a thick book, and the quartermaster reads the previous entry aloud before writing a new one.",
+        "es": "Los pertrechos se entregan contra firma en un libro grueso, y quien lleva el almacén lee en voz alta la entrada anterior antes de escribir una nueva."
       },
       "story": {
-        "en": "A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.",
-        "es": "Una vez llegó un envío con un cajón extra que nadie había pedido; se ha abierto tres veces y cada vez contenía algo distinto."
+        "en": "A vote was held to decide whether salt should be stored with the sugar, and the argument has outlived both the sugar and the salt.",
+        "es": "Se votó si la sal debía guardarse junto al azúcar, y la discusión ha sobrevivido al azúcar y a la sal."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "renelle-lorrik",
-        "name": "Renelle Lorrik",
+        "id": "merrin-holdorn",
+        "name": "Merrin Holdorn",
         "gender": "f",
-        "age": 44,
-        "family": "family-lorrik",
+        "age": 53,
+        "family": "family-holdorn",
         "profession": {
           "en": "castellan",
           "es": "alcaidesa"
         },
         "role": "ruler",
         "trait": {
-          "en": "arrives last, leaves first and still seems to have heard everything",
-          "es": "llega la última, se va la primera y aun así parece haberse enterado de todo"
+          "en": "keeps a cup of cold tea on the table to prove the meeting was long",
+          "es": "deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga"
         },
         "motivation": {
-          "en": "settle a question of honour quietly",
-          "es": "zanjar en silencio una cuestión de honor"
+          "en": "take the advice that is hardest to hear",
+          "es": "seguir el consejo más difícil de oír"
         },
         "secret": {
-          "en": "cannot remember how she got the scar everyone asks about",
-          "es": "no recuerda cómo se hizo la cicatriz por la que todos preguntan"
+          "en": "has thrown a rival's allies off the committees by moving the meetings to hours that suit only herself",
+          "es": "ha apartado de los comités a los aliados de un rival cambiando las reuniones a horas que solo le convienen"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "ferran-prestmar",
-        "name": "Ferran Prestmar",
+        "id": "delric-coldun",
+        "name": "Delric Coldun",
         "gender": "m",
-        "age": 26,
-        "family": "family-prestmar",
+        "age": 49,
+        "family": "family-coldun",
         "profession": {
-          "en": "garrison officer",
-          "es": "oficial de la guarnición"
+          "en": "ensign",
+          "es": "alférez"
         },
         "role": "officer",
         "trait": {
-          "en": "eats an onion like an apple in front of everyone",
-          "es": "se come una cebolla como si fuera una manzana, delante de todos"
+          "en": "sighs before every request, then grants it",
+          "es": "suspira antes de cada petición y luego la concede"
         },
         "motivation": {
-          "en": "keep a garden alive through one bad year",
-          "es": "mantener vivo un jardín durante un año malo"
+          "en": "find the right word for a friend who needs to hear it",
+          "es": "dar con la palabra justa para un amigo que necesita oírla"
         },
         "secret": {
-          "en": "ran from a battle once and nobody has questioned the official story",
-          "es": "huyó una vez de una batalla y nadie ha cuestionado la versión oficial"
+          "en": "once ran away from something and lets others call it courage",
+          "es": "huyó una vez de algo y deja que los demás lo llamen valor"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "alenne-zelbrek",
-        "name": "Alenne Zelbrek",
-        "gender": "f",
-        "age": 68,
-        "family": "family-zelbrek",
+        "id": "halbren-skarmoor",
+        "name": "Halbren Skarmoor",
+        "gender": "m",
+        "age": 66,
+        "family": "family-skarmoor",
         "profession": {
           "en": "chaplain",
-          "es": "capellana"
+          "es": "capellán"
         },
         "role": "worship",
         "trait": {
-          "en": "laughs at serious things and goes quiet at jokes",
-          "es": "se ríe de lo serio y se queda en silencio ante los chistes"
+          "en": "sits very long in silence, and nobody dares ask if he sleeps",
+          "es": "se queda sentado mucho tiempo en silencio, y nadie se atreve a preguntar si duerme"
         },
         "motivation": {
-          "en": "finish a task begun years ago",
-          "es": "terminar una tarea que empezó hace años"
+          "en": "hear the confession of the person who most needs to speak and has not",
+          "es": "escuchar a la persona que más necesita hablar y aún no lo ha hecho"
         },
         "secret": {
-          "en": "keeps a private vow that contradicts a public one",
-          "es": "guarda un voto privado que contradice uno público"
+          "en": "has a favourite ewe with a name and a headstone, and will not have the shepherd eat mutton",
+          "es": "tiene una oveja favorita con nombre y lápida, y no deja que el pastor coma cordero"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "jovena-prestmar",
-        "name": "Jovena Prestmar",
-        "gender": "f",
-        "age": 29,
-        "family": "family-prestmar",
+        "id": "sildan-dornik",
+        "name": "Sildan Dornik",
+        "gender": "m",
+        "age": 51,
+        "family": "family-dornik",
         "profession": {
           "en": "smith",
-          "es": "herrera"
+          "es": "herrero"
         },
         "role": "keeper",
         "trait": {
-          "en": "gives a pinch of salt with every deal, for luck",
-          "es": "regala una pizca de sal con cada trato, para dar suerte"
+          "en": "makes room on the bench for anyone, then complains of the crowding",
+          "es": "hace sitio en el banco a cualquiera, y luego se queja del apretujón"
         },
         "motivation": {
-          "en": "settle the one account that has stayed open for years",
-          "es": "cerrar la única cuenta que lleva años abierta"
+          "en": "stir a kettle for a whole day and not let it catch",
+          "es": "remover un caldero durante un día entero sin que se pegue"
         },
         "secret": {
-          "en": "keeps a second set of accounts that matches nothing",
-          "es": "lleva una segunda contabilidad que no coincide con nada"
+          "en": "has been digging, a little each night, under the floor of the house, and does not know why",
+          "es": "cava un poco cada noche bajo el suelo de la casa, y no sabe por qué"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "torben-maldrake",
-        "name": "Torben Maldrake",
+        "id": "isolf-fracoll",
+        "name": "Isolf Fracoll",
         "gender": "m",
-        "age": 29,
-        "family": "family-maldrake",
+        "age": 38,
+        "family": "family-fracoll",
         "profession": {
-          "en": "quartermaster",
-          "es": "intendente"
+          "en": "storekeeper",
+          "es": "almacenero"
         },
         "role": "keeper",
         "trait": {
-          "en": "opens the door before anyone has knocked",
-          "es": "abre la puerta antes de que nadie llame"
+          "en": "shuts the shop for an hour each noon and sleeps in front of the door",
+          "es": "cierra el negocio una hora cada mediodía y duerme delante de la puerta"
         },
         "motivation": {
-          "en": "take one long rest somewhere warm",
-          "es": "descansar una larga temporada en un lugar cálido"
+          "en": "get paid on the first day instead of the fifth",
+          "es": "cobrar el primer día en vez del quinto"
         },
         "secret": {
-          "en": "was somebody else in another place and left that life behind",
-          "es": "fue otra persona en otro lugar y dejó esa vida atrás"
+          "en": "works only when somebody is watching, and pretends otherwise",
+          "es": "solo trabaja cuando alguien lo mira, y finge lo contrario"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "doresse-calderin",
+        "name": "Doresse Calderin",
+        "gender": "f",
+        "age": 43,
+        "family": "family-calderin",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rica mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "wears one glove and loses the other on purpose",
+          "es": "lleva un solo guante y pierde el otro a propósito"
+        },
+        "motivation": {
+          "en": "count the shooting stars on the warmest night of summer",
+          "es": "contar las estrellas fugaces en la noche más cálida del verano"
+        },
+        "secret": {
+          "en": "laughs too loudly at jokes she does not understand, and has done so for years",
+          "es": "se ríe demasiado fuerte de chistes que no entiende, y lleva años haciéndolo"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "lemar-balkor",
+        "name": "Lemar Balkor",
+        "gender": "m",
+        "age": 35,
+        "family": "family-balkor",
+        "profession": {
+          "en": "scion of an old house",
+          "es": "vástago de una casa antigua"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "hums while working, always a little flat, and never stops when told",
+          "es": "tararea trabajando, siempre algo desafinado, y no calla aunque se lo digan"
+        },
+        "motivation": {
+          "en": "stop a runaway cart without being hurt",
+          "es": "parar un carro desbocado sin hacerse daño"
+        },
+        "secret": {
+          "en": "has been spreading a rumour about a friend to protect a more serious secret of that friend",
+          "es": "difunde un rumor sobre un amigo para proteger un secreto más serio de ese amigo"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-lorrik",
-        "surname": "Lorrik",
+        "id": "family-holdorn",
+        "surname": "Holdorn",
         "standing": "noble",
-        "head": "renelle-lorrik",
+        "head": "merrin-holdorn",
         "members": [
           {
-            "name": "Renelle Lorrik",
+            "name": "Merrin Holdorn",
             "gender": "f",
-            "age": 44,
+            "age": 53,
             "kinship": "head",
-            "person": "renelle-lorrik"
+            "person": "merrin-holdorn"
           }
         ],
         "district": null,
         "note": {
-          "en": "came here alone and has no family in the settlement",
-          "es": "llegó sola y no tiene aquí a nadie de su sangre"
+          "en": "is the last of her line here and keeps the old house open",
+          "es": "es la última de su linaje aquí y mantiene abierta la vieja casa"
         }
       },
       {
-        "id": "family-prestmar",
-        "surname": "Prestmar",
+        "id": "family-coldun",
+        "surname": "Coldun",
         "standing": "common",
-        "head": "ferran-prestmar",
+        "head": "delric-coldun",
         "members": [
           {
-            "name": "Ferran Prestmar",
+            "name": "Delric Coldun",
             "gender": "m",
-            "age": 26,
+            "age": 49,
             "kinship": "head",
-            "person": "ferran-prestmar"
+            "person": "delric-coldun"
           },
           {
-            "name": "Jovena Prestmar",
+            "name": "Ermina Coldun",
             "gender": "f",
-            "age": 29,
-            "kinship": "spouse",
-            "person": "jovena-prestmar"
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-zelbrek",
-        "surname": "Zelbrek",
-        "standing": "noble",
-        "head": "alenne-zelbrek",
-        "members": [
-          {
-            "name": "Alenne Zelbrek",
-            "gender": "f",
-            "age": 68,
-            "kinship": "head",
-            "person": "alenne-zelbrek"
-          },
-          {
-            "name": "Otmar Zelbrek",
-            "gender": "m",
-            "age": 70,
-            "kinship": "sibling",
+            "age": 17,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -314,29 +338,158 @@
         }
       },
       {
-        "id": "family-maldrake",
-        "surname": "Maldrake",
+        "id": "family-skarmoor",
+        "surname": "Skarmoor",
         "standing": "common",
-        "head": "torben-maldrake",
+        "head": "halbren-skarmoor",
         "members": [
           {
-            "name": "Torben Maldrake",
+            "name": "Halbren Skarmoor",
             "gender": "m",
-            "age": 29,
+            "age": 66,
             "kinship": "head",
-            "person": "torben-maldrake"
+            "person": "halbren-skarmoor"
           },
           {
-            "name": "Ilmara Maldrake",
+            "name": "Kalsarine Skarmoor",
             "gender": "f",
-            "age": 5,
+            "age": 65,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-dornik",
+        "surname": "Dornik",
+        "standing": "craft",
+        "head": "sildan-dornik",
+        "members": [
+          {
+            "name": "Sildan Dornik",
+            "gender": "m",
+            "age": 51,
+            "kinship": "head",
+            "person": "sildan-dornik"
+          },
+          {
+            "name": "Salvine Dornik",
+            "gender": "f",
+            "age": 22,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Karsa Maldrake",
+            "name": "Nolvana Dornik",
             "gender": "f",
-            "age": 3,
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-fracoll",
+        "surname": "Fracoll",
+        "standing": "common",
+        "head": "isolf-fracoll",
+        "members": [
+          {
+            "name": "Isolf Fracoll",
+            "gender": "m",
+            "age": 38,
+            "kinship": "head",
+            "person": "isolf-fracoll"
+          },
+          {
+            "name": "Orsela Fracoll",
+            "gender": "f",
+            "age": 13,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Rolfina Fracoll",
+            "gender": "f",
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-calderin",
+        "surname": "Calderin",
+        "standing": "merchant",
+        "head": "doresse-calderin",
+        "members": [
+          {
+            "name": "Doresse Calderin",
+            "gender": "f",
+            "age": 43,
+            "kinship": "head",
+            "person": "doresse-calderin"
+          },
+          {
+            "name": "Herlan Calderin",
+            "gender": "m",
+            "age": 46,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-balkor",
+        "surname": "Balkor",
+        "standing": "noble",
+        "head": "lemar-balkor",
+        "members": [
+          {
+            "name": "Lemar Balkor",
+            "gender": "m",
+            "age": 35,
+            "kinship": "head",
+            "person": "lemar-balkor"
+          },
+          {
+            "name": "Furvina Balkor",
+            "gender": "f",
+            "age": 29,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Sarolf Balkor",
+            "gender": "m",
+            "age": 9,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Vidal Balkor",
+            "gender": "m",
+            "age": 1,
             "kinship": "child",
             "person": null
           }
@@ -350,98 +503,1121 @@
     ],
     "factions": [
       {
-        "id": "faction-red-oak",
-        "kind": "noble",
+        "id": "faction-old-mask",
+        "kind": "criminal",
         "name": {
-          "en": "The Red Oak",
-          "es": "El Roble Rojo"
+          "en": "The Old Mask",
+          "es": "La Máscara Vieja"
         },
-        "leader": "renelle-lorrik",
+        "leader": "isolf-fracoll",
         "members": [
-          "alenne-zelbrek"
+          "sildan-dornik"
         ],
         "goal": {
-          "en": "arrange a marriage that brings the house a better name",
-          "es": "concertar un matrimonio que dé a la casa mejor nombre"
+          "en": "find out who is hiring a rival band, and for what",
+          "es": "averiguar quién contrata a una banda rival, y para qué"
         },
         "method": {
-          "en": "calling in favours that go back three generations",
-          "es": "cobrando favores que se remontan tres generaciones"
+          "en": "never taking more from one house than it can bear",
+          "es": "no sacando nunca a una casa más de lo que puede soportar"
         },
-        "influence": 5,
+        "influence": 3,
+        "public": false
+      },
+      {
+        "id": "faction-steady-wall",
+        "kind": "guard",
+        "name": {
+          "en": "The Steady Wall",
+          "es": "El Muro Firme"
+        },
+        "leader": "delric-coldun",
+        "members": [],
+        "goal": {
+          "en": "clear the abandoned houses where the outlaws shelter",
+          "es": "despejar las casas abandonadas donde se refugian los forajidos"
+        },
+        "method": {
+          "en": "keeping a list of who has been seen where",
+          "es": "llevando una lista de quién ha sido visto dónde"
+        },
+        "influence": 3,
         "public": true
       },
       {
-        "id": "faction-faithful-shuttle",
-        "kind": "guild",
+        "id": "faction-dusk-haulers",
+        "kind": "smugglers",
         "name": {
-          "en": "The Faithful Shuttle",
-          "es": "La Lanzadera Fiel"
+          "en": "The Dusk Haulers",
+          "es": "Los Acarreadores del Anochecer"
         },
-        "leader": "torben-maldrake",
-        "members": [
-          "jovena-prestmar"
-        ],
+        "leader": "doresse-calderin",
+        "members": [],
         "goal": {
-          "en": "pass a rule that only members may take on apprentices",
-          "es": "lograr una norma que reserve a los socios el tomar aprendices"
+          "en": "learn which of the carriers talks too much over a drink",
+          "es": "descubrir cuál de los porteadores habla demasiado cuando bebe"
         },
         "method": {
-          "en": "holding feasts that nobody in the trade can afford to miss",
-          "es": "dando banquetes a los que nadie del oficio puede faltar"
+          "en": "paying a small fee to the old women who watch the lanes",
+          "es": "pagando una pequeña cuota a las ancianas que vigilan los callejones"
         },
-        "influence": 3,
+        "influence": 2,
+        "public": false
+      },
+      {
+        "id": "faction-golden-scar",
+        "kind": "veterans",
+        "name": {
+          "en": "The Golden Scar",
+          "es": "La Cicatriz Dorada"
+        },
+        "leader": "merrin-holdorn",
+        "members": [
+          "sildan-dornik",
+          "halbren-skarmoor"
+        ],
+        "goal": {
+          "en": "build a hall for the veterans at the edge of the settlement",
+          "es": "construir una casa para los veteranos a las afueras del lugar"
+        },
+        "method": {
+          "en": "hiding the weapons of its comrades when the law comes looking",
+          "es": "escondiendo las armas de los camaradas cuando llega la ley"
+        },
+        "influence": 4,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-faithful-shuttle",
+        "source": "faction-dusk-haulers",
         "source_type": "faction",
-        "target": "faction-red-oak",
+        "target": "faction-old-mask",
+        "target_type": "faction",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Dusk Haulers and The Old Mask have stolen each other's best members so often that a few have changed sides twice.",
+          "es": "Los Acarreadores del Anochecer y La Máscara Vieja se han arrebatado a sus mejores miembros tantas veces que algunos han cambiado de bando dos veces."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-golden-scar",
+        "source_type": "faction",
+        "target": "faction-steady-wall",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Red Oak covered the funeral costs of those The Faithful Shuttle lost in a bad year and has not yet asked for repayment.",
-          "es": "El Roble Rojo pagó los entierros de los miembros de la Lanzadera Fiel muertos en un mal año y aún no ha pedido que se lo devuelvan."
-        },
-        "known": false
-      },
-      {
-        "source": "alenne-zelbrek",
-        "source_type": "person",
-        "target": "renelle-lorrik",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Alenne Zelbrek has not forgiven Renelle Lorrik for a harsh word said at a funeral.",
-          "es": "Alenne Zelbrek no ha perdonado a Renelle Lorrik una palabra dura dicha en un entierro."
+          "en": "The Steady Wall paid the costs of the last trial of The Golden Scar, and the account is still not settled.",
+          "es": "El Muro Firme pagó las costas del último juicio de la Cicatriz Dorada, y la cuenta sigue sin saldarse."
         },
         "known": true
       },
       {
-        "source": "faction-red-oak",
+        "source": "faction-steady-wall",
         "source_type": "faction",
-        "target": "ferran-prestmar",
+        "target": "isolf-fracoll",
         "target_type": "person",
-        "kind": "old_grudge",
+        "kind": "alliance",
         "reason": {
-          "en": "Ferran Prestmar deserted The Red Oak in a hard year, and has never been forgiven.",
-          "es": "Ferran Prestmar abandonó al Roble Rojo en un año duro, y nunca se lo han perdonado."
+          "en": "The Steady Wall keeps a seat of honour for Isolf Fracoll at its yearly feast, and nobody else is allowed to take it.",
+          "es": "El Muro Firme reserva a Isolf Fracoll un asiento de honor en su fiesta anual, y nadie más puede ocuparlo."
         },
         "known": true
       },
       {
-        "source": "jovena-prestmar",
-        "source_type": "person",
-        "target": "torben-maldrake",
+        "source": "faction-steady-wall",
+        "source_type": "faction",
+        "target": "sildan-dornik",
         "target_type": "person",
         "kind": "rivalry",
         "reason": {
-          "en": "The quarrel of Jovena Prestmar and Torben Maldrake began as a joke at a wedding and no longer has a name.",
-          "es": "La pelea entre Jovena Prestmar y Torben Maldrake empezó como una broma en una boda y ya no tiene nombre."
+          "en": "Sildan Dornik refuses to pay the dues that The Steady Wall says everyone in the trade must pay.",
+          "es": "Sildan Dornik se niega a pagar las cuotas que El Muro Firme dice que deben pagar todos los del oficio."
+        },
+        "known": true
+      },
+      {
+        "source": "halbren-skarmoor",
+        "source_type": "person",
+        "target": "lemar-balkor",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Halbren Skarmoor holds a note of debt signed by Lemar Balkor's late father, and threatens to call it in.",
+          "es": "Halbren Skarmoor guarda un pagaré firmado por el difunto padre de Lemar Balkor, y amenaza con cobrarlo."
         },
         "known": false
+      },
+      {
+        "source": "merrin-holdorn",
+        "source_type": "person",
+        "target": "faction-dusk-haulers",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Dusk Haulers may call on Merrin Holdorn for one day's work each month until a debt is paid.",
+          "es": "Los Acarreadores del Anochecer pueden reclamar a Merrin Holdorn un día de trabajo cada mes hasta que se pague una deuda."
+        },
+        "known": false
+      },
+      {
+        "source": "delric-coldun",
+        "source_type": "person",
+        "target": "doresse-calderin",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Delric Coldun and Doresse Calderin share out work that neither could carry alone, and each speaks well of the other.",
+          "es": "Delric Coldun y Doresse Calderin se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente."
+        },
+        "known": true
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "drowned_names",
+      "name": {
+        "en": "The Reading of the Drowned",
+        "es": "La Lectura de los Ahogados"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them.",
+        "es": "Esposas, esposos e hijos de quienes no volvieron se reúnen en la orilla al anochecer. Se leen en voz alta los nombres de los ahogados, y se empujan al agua barquitas con velas para que se alejen hasta donde pueda seguirlas la luz."
+      },
+      "leader": {
+        "en": "Halbren Skarmoor (chaplain)",
+        "es": "Halbren Skarmoor (capellán)"
+      },
+      "leader_kind": "person",
+      "leader_id": "halbren-skarmoor",
+      "hook": {
+        "en": "This year the sea has been rough for weeks and more names than usual may be added to the list.",
+        "es": "Este año el mar lleva semanas bravo y quizá se añadan más nombres de lo habitual a la lista."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "fallen_remembered",
+      "name": {
+        "en": "The Remembrance of the Fallen",
+        "es": "El Recuerdo de los Caídos"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The veterans of Durnwatch march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them.",
+        "es": "Los veteranos de Durnwatch marchan hasta el viejo muro del campo, donde hay una piedra por cada compañero perdido, y cada uno deposita una ramita de ruda sobre la suya. Luego beben en silencio por el primer nombre y permanecen de pie mientras el más joven llama a los demás."
+      },
+      "leader": {
+        "en": "The Golden Scar",
+        "es": "La Cicatriz Dorada"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-golden-scar",
+      "hook": {
+        "en": "This year a veteran has begun to say that one of the names was a deserter, and has proof.",
+        "es": "Este año un veterano ha empezado a decir que uno de los nombres fue un desertor, y tiene pruebas."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "coast_boat_names",
+      "text": {
+        "en": "Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.",
+        "es": "Las barcas nunca cambian de nombre, y una barca que ha recibido un mal nombre se quema y se sustituye en vez de repintarse. La primera palabra de un niño es, por costumbre, el nombre de la barca junto a la que nació."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "hidden_heir",
+        "first_lord",
+        "answering_voice",
+        "shrugged_off",
+        "hurry_past",
+        "small_sting"
+      ],
+      "text": {
+        "en": "In a time of troubles the heir of Durnwatch was hidden at the Red Bellows, in the keeping of the first lord of Durnwatch. Nobody has ever agreed on what became of the child. Anyone who calls out inside the Red Bellows is answered a moment later by a voice that is not their own, and which says something different. The matter ended with a shrug, which is how most things end here.",
+        "es": "En unos tiempos revueltos el heredero de Durnwatch se ocultó en el Fuelle Rojo, bajo la custodia de el primer señor de Durnwatch. Nadie se ha puesto nunca de acuerdo sobre qué fue del niño. A quien llama a voces dentro del Fuelle Rojo, le responde un momento después una voz que no es la suya y que dice algo distinto. El asunto acabó con un encogimiento de hombros, que es como terminan aquí casi todas las cosas."
+      },
+      "saying": {
+        "en": "Everyone hurries past the Red Bellows after dark, and everyone says it is only because they are cold.",
+        "es": "Todos pasan deprisa ante el Fuelle Rojo al anochecer, y todos dicen que es solo porque tienen frío."
+      },
+      "truth": {
+        "en": "Something real remains of it, and it is small. Whoever spends a full week at the Red Bellows starts to lose little things: keys first, then names, then the way home.",
+        "es": "Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en el Fuelle Rojo empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "lost_child",
+        "ferry_sisters",
+        "door_paint",
+        "agreed_silence",
+        "promises_outside",
+        "oath_of_watch"
+      ],
+      "text": {
+        "en": "A child of Durnwatch slipped away from the Careful Crate one evening and was found three days later, unharmed and silent. It had last been seen with two sisters who ran the ferry. The door of the Careful Crate has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. In the end the matter was closed with a silence everyone agreed on, and children are still hushed when they ask about it.",
+        "es": "Un niño de Durnwatch se escapó del Cajón Cuidadoso una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con dos hermanas que llevaban el transbordador. La puerta del Cajón Cuidadoso nunca ha aceptado pintura: se ampolla y se descascarilla, y cada primavera vuelve a asomar la madera vieja y gris. Al final el asunto se cerró con un silencio pactado por todos, y todavía se hace callar a los niños cuando preguntan."
+      },
+      "saying": {
+        "en": "Nobody in Durnwatch makes a promise inside the Careful Crate; they step outside first, and then they mean it.",
+        "es": "Nadie en Durnwatch hace una promesa dentro del Cajón Cuidadoso; salen primero, y entonces lo dicen en serio."
+      },
+      "truth": {
+        "en": "An old oath of the Steady Wall binds its members to guard the Careful Crate every year on the night it happened, and none of them can say what from.",
+        "es": "Un antiguo juramento del Muro Firme obliga a sus miembros a vigilar el Cajón Cuidadoso cada año la noche del suceso, y ninguno sabe decir de qué."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the river is full of fish",
+          "es": "precio bajo: el río está lleno de peces"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 750,
+        "shown": {
+          "en": "7 gold and 5 silver",
+          "es": "7 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 copper",
+          "es": "12 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 12,
+        "shown": {
+          "en": "12 copper",
+          "es": "12 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: water is plentiful",
+          "es": "precio bajo: el agua abunda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 8900,
+        "shown": {
+          "en": "89 gold",
+          "es": "89 monedas de oro"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 gold and 5 silver",
+          "es": "9 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1750,
+        "shown": {
+          "en": "17 gold and 5 silver",
+          "es": "17 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 170,
+        "shown": {
+          "en": "1 gold and 7 silver",
+          "es": "1 moneda de oro y 7 de plata"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1300,
+        "shown": {
+          "en": "13 gold",
+          "es": "13 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2400,
+        "shown": {
+          "en": "24 gold",
+          "es": "24 monedas de oro"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 850,
+        "shown": {
+          "en": "8 gold and 5 silver",
+          "es": "8 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 4300,
+        "shown": {
+          "en": "43 gold",
+          "es": "43 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 110,
+        "shown": {
+          "en": "1 gold and 1 silver",
+          "es": "1 moneda de oro y 1 de plata"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 360,
+        "shown": {
+          "en": "3 gold and 6 silver",
+          "es": "3 monedas de oro y 6 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 380,
+        "shown": {
+          "en": "3 gold and 8 silver",
+          "es": "3 monedas de oro y 8 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 gold and 6 silver",
+          "es": "2 monedas de oro y 6 de plata"
+        },
+        "why": {
+          "en": "cheap: soldiers are many",
+          "es": "precio bajo: los soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_war",
+        "group": "local",
+        "name": {
+          "en": "a bundle of arrows",
+          "es": "un haz de flechas"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the fifth day of every week",
+        "es": "El quinto día de cada semana"
+      },
+      "where": {
+        "en": "in the main yard",
+        "es": "en el patio principal"
+      },
+      "sells": {
+        "en": "arms, mail and horses; fish and goods from upriver",
+        "es": "armas, cotas de malla y caballos; pescado y mercancías de río arriba"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the landings upriver",
+              "es": "los embarcaderos de río arriba"
+            }
+          }
+        ],
+        "route": "river",
+        "text": {
+          "en": "Arms: each piece is stamped so that faults can be traced; the dealers count on the landings upriver to take them.",
+          "es": "Armas: cada pieza va marcada para saber a quién reclamar; los tratantes cuentan con los embarcaderos de río arriba para colocarlas."
+        }
+      },
+      {
+        "good": "Tack",
+        "name": {
+          "en": "tack",
+          "es": "arreos"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the river towns downstream",
+              "es": "los pueblos de río abajo"
+            }
+          }
+        ],
+        "route": "river",
+        "text": {
+          "en": "Tack: the trade is taught only inside the family; at high water the boats take it to the river towns downstream.",
+          "es": "Arreos: el oficio solo se enseña dentro de la familia; con el río crecido, las barcas los llevan a los pueblos de río abajo."
+        }
+      },
+      {
+        "good": "Fish",
+        "name": {
+          "en": "fish",
+          "es": "pescado"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Fish: it is netted in the slow water below the landing; loaded carts take the road to a city several days off every few days.",
+          "es": "Pescado: se saca con redes en el remanso, aguas abajo del embarcadero; cada pocos días salen carros cargados por el camino a una ciudad a varios días de viaje."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wine: carts bring it by road from the villages round about.",
+          "es": "Vino: los carros lo traen por el camino de las aldeas de los alrededores."
+        }
+      },
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Incense: it comes up the road from the nearest market town and is gone within days.",
+          "es": "Incienso: llega por el camino de la villa de mercado más cercana y en pocos días no queda."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Prices are settled in private by people of the Old Mask before the market opens.",
+          "es": "Los precios se pactan en privado entre gente de la Máscara Vieja antes de que abra el mercado."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "Nothing is bought or sold on the holy day, and the rule is kept.",
+          "es": "En el día sagrado no se compra ni se vende, y la norma se cumple."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Sweet-and-sour watercress broth",
+          "es": "Caldo agridulce de berros"
+        },
+        "text": {
+          "en": "Turnip and plenty of onion go into it; what most households put on the table at dusk.",
+          "es": "Lleva nabos y cebolla a manos llenas; es lo que casi todas las casas ponen a la mesa al anochecer."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Perch ember-baked parcels from the iron pan",
+          "es": "Envueltos a la ceniza de perca a la sartén"
+        },
+        "text": {
+          "en": "Made with watercress and a little dill; made in one big batch at the start of the week.",
+          "es": "Se hacen con berros y algo de eneldo; se hacen en gran cantidad al empezar la semana."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Durnwatch smoked fish soup",
+          "es": "Sopa de pescado ahumado al estilo de Durnwatch"
+        },
+        "text": {
+          "en": "Served with onion and watercress on the side; no table goes without it during the Reading of the Drowned.",
+          "es": "Se sirve con cebolla y berros aparte; no falta en ninguna mesa durante «La Lectura de los Ahogados»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Slow-cooked duck ragout",
+          "es": "Estofado meloso de pato"
+        },
+        "text": {
+          "en": "The secret, they say, is the dill and the mint; ordered days ahead by those who can pay.",
+          "es": "Dicen que el secreto está en añadir eneldo y hierbabuena; quien puede pagarlo lo encarga con días de antelación."
+        },
+        "kind": "rich"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Vinegar water",
+          "es": "Agua con vinagre"
+        },
+        "text": {
+          "en": "The drink of those who march or dig; shared from one jug at the table.",
+          "es": "La bebida de quien marcha o cava; se comparte de una sola jarra en la mesa."
+        }
+      },
+      {
+        "name": {
+          "en": "Watered wine",
+          "es": "Vino aguado"
+        },
+        "text": {
+          "en": "Cut with water so that it lasts the afternoon; drunk late, when the day's work is over; none is made here, and every cask has paid a carrier.",
+          "es": "Rebajado con agua para que dure la tarde; se bebe tarde, acabada la jornada; aquí no se hace, y cada tonel ha pagado porte."
+        },
+        "price": {
+          "en": "A bottle costs 2 silver and 5 copper.",
+          "es": "La botella cuesta 2 monedas de plata y 5 de cobre."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Hungry Goat Tap",
+          "es": "Taberna de la Cabra Hambrienta"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Durnwatch egg omelette",
+          "es": "Tortilla de huevos al estilo de Durnwatch"
+        },
+        "text": {
+          "en": "Nothing but onion, mint and patience.",
+          "es": "No lleva más que cebolla, hierbabuena y paciencia."
+        },
+        "crowd": {
+          "en": "A quiet, mixed lot who mind their own business.",
+          "es": "Gente variada y callada que va a lo suyo."
+        },
+        "price": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Whoever pours for others must not pour their own cup.",
+        "es": "Quien sirve a los demás no puede llenarse su propia copa."
+      },
+      {
+        "en": "A place is left at the table during the Reading of the Drowned for whoever could not come.",
+        "es": "Durante «La Lectura de los Ahogados» se deja un sitio en la mesa para quien no pudo venir."
       }
     ]
   },
@@ -477,47 +1653,45 @@
     ]
   },
   "lore": {
-    "en": "Fortification: Durnwatch - Newly constructed towering bastion of power\n\nLOCATION: River Crossing\n\nThis newly constructed castle maintains strict control over regional trade. Its large garrison of 270 soldiers maintains order and security under the command of a local noble. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in excellent condition, with recent repairs. Currently, morale is concerning among the stationed forces.\n\nTACTICAL POSITION:\nIt maintains neutral relations with the surrounding settlements. The flow of visitors is regulated.\n\nORDER & RESOURCES:\nSome petty crime goes on within the ranks. Its resources are abundant.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nThe Red Bellows is a smithy. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nVisitors will hear of The Patient Crate, a quartermaster's store. A brass scale and a notched ruler hang at the door, and no one is exempt from being measured. A shipment once arrived with a single extra crate nobody had ordered; it has been opened three times and always held something different.\n\nPEOPLE:\nRenelle Lorrik, 44, is the castellan of Durnwatch. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.\n\nFerran Prestmar, a young man, serves as a garrison officer and answers to those who command Durnwatch. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.\n\nAlenne Zelbrek leads the worship of Durnwatch as a chaplain, and is 68 years old. The first thing you notice is that she laughs at serious things and goes quiet at jokes. She was born into the Zelbrek family, of noble stock, and lives with her brother. She is determined to finish a task begun years ago.\n\nAt 29, Jovena Prestmar is the smith of The Red Bellows. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is someone who gives a pinch of salt with every deal, for luck. She wants to settle the one account that has stayed open for years.\n\nTorben Maldrake runs The Patient Crate as a quartermaster. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. His people, the Maldrake family, are common folk. At home he has two daughters. What he wants most is to take one long rest somewhere warm.\n\nFACTIONS:\nThe Red Oak is a noble house, led by Renelle Lorrik, a castellan. At present no voice in the settlement is louder than its own. Its declared aim is to arrange a marriage that brings the house a better name. Alenne Zelbrek is one of its people. Ferran Prestmar deserted The Red Oak in a hard year, and has never been forgiven.\n\nTorben Maldrake, a quartermaster, leads The Faithful Shuttle, a guild of craftsfolk. For now it is working to pass a rule that only members may take on apprentices. It counts Jovena Prestmar among its members. It carries some weight in the settlement.\n\nSome ties between neighbours are common knowledge. Alenne Zelbrek has not forgiven Renelle Lorrik for a harsh word said at a funeral.\n\nOVERVIEW:\nThis castle represents an important military installation, struggling with manageable circumstances.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. Someone has ordered the same piece of work three times at The Red Bellows under three different names, and has refused every delivery.\n3. Torben Maldrake, who leads The Faithful Shuttle, was seen leaving Renelle Lorrik's house by the kitchen door.",
-    "es": "Fortificación: Durnwatch - Descomunal bastión de poder de construcción reciente\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo castillo y de construcción reciente, mantiene un control estricto sobre el comercio de la región. Su guarnición, numerosa y compuesta por 270 soldados, vela por el orden y la seguridad bajo el mando de un noble local. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral de las tropas acuarteladas es preocupante.\n\nPOSICIÓN TÁCTICA:\nMantiene relaciones neutrales con los asentamientos cercanos. La afluencia de visitantes está regulada.\n\nORDEN Y RECURSOS:\nEntre las filas se cometen pequeños delitos. Sus recursos son abundantes.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el curandero, el armero, la taberna, el herrero y el intendente. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nEl Fuelle Rojo es una herrería. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nCualquier visitante oirá hablar del Cajón Paciente, un almacén de intendencia. Una balanza de latón y una regla con muescas cuelgan en la puerta, y nadie se libra de ser medido. Una vez llegó un envío con un cajón extra que nadie había pedido; se ha abierto tres veces y cada vez contenía algo distinto.\n\nGENTE:\nRenelle Lorrik, de 44 años, es la alcaidesa de Durnwatch. Quien la conoce nota que llega la última, se va la primera y aun así parece haberse enterado de todo. Aspira a zanjar en silencio una cuestión de honor. Es de la familia Lorrik, de sangre noble. Llegó sola y no tiene aquí a nadie de su sangre.\n\nFerran Prestmar, un hombre joven, sirve como oficial de la guarnición a las órdenes de quienes mandan en Durnwatch. Los Prestmar, su familia, son gente corriente. En su casa tiene a su esposa. Se come una cebolla como si fuera una manzana, delante de todos. Daría lo que fuera por mantener vivo un jardín durante un año malo.\n\nAlenne Zelbrek tiene 68 años y dirige el culto de Durnwatch como capellana. Lo primero que se nota es que se ríe de lo serio y se queda en silencio ante los chistes. Nació en la familia Zelbrek, de sangre noble, y vive con su hermano. Se ha propuesto terminar una tarea que empezó hace años.\n\nA los 29 años, Jovena Prestmar es la herrera del Fuelle Rojo. Es la esposa de Ferran Prestmar, cabeza de la familia Prestmar. Es alguien que regala una pizca de sal con cada trato, para dar suerte. Quiere cerrar la única cuenta que lleva años abierta.\n\nTorben Maldrake lleva El Cajón Paciente como intendente. Es un hombre joven. Quien lo conoce nota que abre la puerta antes de que nadie llame. Los Maldrake, su familia, son gente corriente. En su casa tiene a dos hijas. Lo que más desea es descansar una larga temporada en un lugar cálido.\n\nFACCIONES:\nEl Roble Rojo es una casa noble que dirige Renelle Lorrik, alcaidesa. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es concertar un matrimonio que dé a la casa mejor nombre. Entre los suyos está Alenne Zelbrek. Ferran Prestmar abandonó al Roble Rojo en un año duro, y nunca se lo han perdonado.\n\nTorben Maldrake, intendente, dirige La Lanzadera Fiel, un gremio de gente de oficio. Por ahora trabaja para lograr una norma que reserve a los socios el tomar aprendices. Cuenta con Jovena Prestmar entre sus miembros. Tiene su peso en el lugar.\n\nHay lazos entre vecinos que todo el mundo conoce. Alenne Zelbrek no ha perdonado a Renelle Lorrik una palabra dura dicha en un entierro.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo castillo es una instalación militar importante que lidia con circunstancias manejables.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Alguien ha encargado tres veces la misma pieza en El Fuelle Rojo con tres nombres distintos, y ha rechazado todas las entregas.\n3. Vieron a Torben Maldrake, que dirige La Lanzadera Fiel, salir de casa de Renelle Lorrik por la puerta de la cocina."
+    "en": "Fortification: Durnwatch - Newly constructed colossal bastion of might\n\nLOCATION: River Crossing\n\nThis newly constructed castle maintains strict control over regional trade. Its large garrison of 270 soldiers maintains order and security with a local noble in charge. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in superb condition, with fresh repairs. Currently, morale is troubling among the stationed forces.\n\nTACTICAL POSITION:\nIt stays neutral toward the surrounding settlements. The flow of visitors is regulated.\n\nORDER & RESOURCES:\nSome petty crime goes on within the ranks. Its resources are abundant.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its healer, armorer, tavern, blacksmith and quartermaster for essential needs. For spiritual comfort there is an oratory and a sanctuary.\n\nNOTABLE PLACES:\nThe Red Bellows is a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A famous duellist once sharpened both blades for a meeting the next day and returned to pay for them both, standing at the door with empty hands.\n\nA quartermaster's store is called The Careful Crate. Goods are signed out in a thick book, and the quartermaster reads the previous entry aloud before writing a new one. A vote was held to decide whether salt should be stored with the sugar, and the argument has outlived both the sugar and the salt.\n\nPEOPLE:\nMerrin Holdorn is the castellan who answers for Durnwatch. She has lived 53 years. She was born into the Holdorn family, of noble stock. She is the last of her line here and keeps the old house open. She is, above all, someone who keeps a cup of cold tea on the table to prove the meeting was long. Sooner or later, she intends to take the advice that is hardest to hear.\n\nDelric Coldun, a man in his late forties, is an ensign who answers to the rulers of Durnwatch. Nobody doubts that he sighs before every request, then grants it. He was born into the Coldun family, common folk, and lives with a 17-year-old daughter. He dreams of the day he can find the right word for a friend who needs to hear it.\n\nHalbren Skarmoor guides the worship of Durnwatch as a chaplain. He is an elderly man. He leads the Skarmoor family, common folk, and lives with his wife. He longs to hear the confession of the person who most needs to speak and has not. He is someone who sits very long in silence, and nobody dares ask if he sleeps.\n\nAmong those who matter here is Sildan Dornik, 51, who looks after The Red Bellows as a smith. He would like nothing better than to stir a kettle for a whole day and not let it catch. He is the head of the Dornik family, craftsfolk, and has two daughters at home. The first thing you notice is that he makes room on the bench for anyone, then complains of the crowding.\n\nIsolf Fracoll is a man in his late thirties, and runs The Careful Crate as a storekeeper. It is hard to miss that he shuts the shop for an hour each noon and sleeps in front of the door. He has made up his mind to get paid on the first day instead of the fifth. He lives with two daughters, as part of the Fracoll family, common folk.\n\nHere lives Doresse Calderin, 43, who holds no rank in Durnwatch, but as a wealthy merchant is heeded all the same. The Calderin family, merchants, is her own, and she has her husband under her roof. It is said of her that she wears one glove and loses the other on purpose. What she wants most is to count the shooting stars on the warmest night of summer.\n\nLemar Balkor has no official say in Durnwatch, but as a scion of an old house his word carries, and is 35 years old. He comes of the Balkor family, of noble stock, and shares his table with his wife and two sons. He is determined to stop a runaway cart without being hurt. People say that he hums while working, always a little flat, and never stops when told.\n\nFACTIONS:\nDelric Coldun, an ensign, leads The Steady Wall, a circle of the guard. It carries some weight in the settlement. These days it is busy trying to clear the abandoned houses where the outlaws shelter. The Steady Wall paid the costs of the last trial of The Golden Scar, and the account is still not settled. The Steady Wall keeps a seat of honour for Isolf Fracoll at its yearly feast, and nobody else is allowed to take it. Sildan Dornik refuses to pay the dues that The Steady Wall says everyone in the trade must pay.\n\nThe Golden Scar is a brotherhood of veterans. At its head is Merrin Holdorn, a castellan. It numbers Sildan Dornik and Halbren Skarmoor among its people. What it wants is to build a hall for the veterans at the edge of the settlement. It is hard to carry a point against it.\n\nSome ties between neighbours are common knowledge. Delric Coldun and Doresse Calderin share out work that neither could carry alone, and each speaks well of the other.\n\nFESTIVALS AND CUSTOMS:\nThe Reading of the Drowned (autumn): Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them. Halbren Skarmoor (chaplain) takes charge of it every year. This year the sea has been rough for weeks and more names than usual may be added to the list.\n\nThe Remembrance of the Fallen (autumn): The veterans of Durnwatch march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them. On the day, the last word belongs to the members of The Golden Scar.\n\nCustoms:\n- Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.\n\nOVERVIEW:\nThis castle represents an important military installation, struggling with manageable circumstances.\n\nRUMOURS:\n1. A group of travellers camped outside the post last week and left a pile of strange bones that the soldiers will not touch.\n2. Folk say a cart with no driver rolls by the edge of the place at the turn of each month, and the wheels leave no tracks.\n3. Merrin Holdorn was heard laughing for the first time in a year, and servants say it came from a letter.",
+    "es": "Fortificación: Durnwatch - Colosal bastión de poder de construcción reciente\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo castillo y de construcción reciente, mantiene un control estricto sobre el comercio de la región. Su guarnición, numerosa y compuesta por 270 soldados, vela por el orden y la seguridad con un noble local al frente. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación luce en perfectas condiciones, con arreglos recientes. Actualmente, la moral de las tropas acuarteladas es inquietante.\n\nPOSICIÓN TÁCTICA:\nGuarda relaciones de neutralidad con los asentamientos vecinos. La afluencia de visitantes está regulada.\n\nORDEN Y RECURSOS:\nEntre las filas se cometen pequeños delitos. Sus recursos son abundantes.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran las barracas, la sala de armas, el terreno de adiestramiento, las torres de guardia, los muros defensivos, las entradas y las cuadras, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el sanador, el fabricante de armaduras, la posada, el maestro herrero y el encargado de suministros. Para el consuelo espiritual de la tropa hay un oratorio y un altar sagrado.\n\nLUGARES DESTACADOS:\nEl Fuelle Rojo es una herrería. Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció. Una persona célebre por sus duelos afiló ambas espadas para un encuentro al día siguiente y volvió a pagarlas, de pie ante la puerta con las manos vacías.\n\nUn almacén de intendencia se llama El Cajón Cuidadoso. Los pertrechos se entregan contra firma en un libro grueso, y quien lleva el almacén lee en voz alta la entrada anterior antes de escribir una nueva. Se votó si la sal debía guardarse junto al azúcar, y la discusión ha sobrevivido al azúcar y a la sal.\n\nGENTE:\nMerrin Holdorn es la alcaidesa que responde de Durnwatch. Tiene 53 años. Nació en la familia Holdorn, de sangre noble. Es la última de su linaje aquí y mantiene abierta la vieja casa. Es, sobre todo, alguien que deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga. Tarde o temprano pretende seguir el consejo más difícil de oír.\n\nDelric Coldun, un hombre de cuarenta y tantos, es alférez y responde ante quienes gobiernan Durnwatch. Nadie duda de que suspira antes de cada petición y luego la concede. Nació en la familia Coldun, gente corriente, y vive con una hija de 17 años. Sueña con el día en que pueda dar con la palabra justa para un amigo que necesita oírla.\n\nHalbren Skarmoor guía el culto de Durnwatch como capellán. Es un hombre ya mayor. Encabeza a la familia Skarmoor, gente corriente, y vive con su esposa. Anhela escuchar a la persona que más necesita hablar y aún no lo ha hecho. Es alguien que se queda sentado mucho tiempo en silencio, y nadie se atreve a preguntar si duerme.\n\nEntre quienes cuentan aquí está Sildan Dornik, de 51 años, que se ocupa del Fuelle Rojo como herrero. Nada le gustaría más que remover un caldero durante un día entero sin que se pegue. Es cabeza de la familia Dornik, gente de oficio, y tiene a dos hijas en casa. Lo primero que se nota es que hace sitio en el banco a cualquiera, y luego se queja del apretujón.\n\nIsolf Fracoll es un hombre de treinta y tantos, y lleva El Cajón Cuidadoso como almacenero. Es difícil no darse cuenta de que cierra el negocio una hora cada mediodía y duerme delante de la puerta. Ha decidido cobrar el primer día en vez del quinto. Vive con dos hijas, dentro de la familia Fracoll, gente corriente.\n\nAquí vive Doresse Calderin, de 43 años, que no tiene rango en Durnwatch, pero, como rica mercader, se le hace caso igualmente. La familia Calderin, mercaderes, es la suya, y bajo su techo tiene a su esposo. De ella se dice que lleva un solo guante y pierde el otro a propósito. Lo que más desea es contar las estrellas fugaces en la noche más cálida del verano.\n\nLemar Balkor tiene 35 años y no tiene mando oficial en Durnwatch, pero, como vástago de una casa antigua, su palabra pesa. Viene de la familia Balkor, de sangre noble, y comparte su mesa con su esposa y dos hijos. Se ha propuesto parar un carro desbocado sin hacerse daño. Dicen que tararea trabajando, siempre algo desafinado, y no calla aunque se lo digan.\n\nFACCIONES:\nDelric Coldun, alférez, dirige El Muro Firme, un círculo de la guardia. Tiene su peso en el lugar. Estos días se afana en despejar las casas abandonadas donde se refugian los forajidos. El Muro Firme pagó las costas del último juicio de la Cicatriz Dorada, y la cuenta sigue sin saldarse. El Muro Firme reserva a Isolf Fracoll un asiento de honor en su fiesta anual, y nadie más puede ocuparlo. Sildan Dornik se niega a pagar las cuotas que El Muro Firme dice que deben pagar todos los del oficio.\n\nLa Cicatriz Dorada es una cofradía de veteranos. A su cabeza está Merrin Holdorn, alcaidesa. Cuenta a Sildan Dornik y Halbren Skarmoor entre los suyos. Lo que busca es construir una casa para los veteranos a las afueras del lugar. Es difícil sacar adelante algo en su contra.\n\nHay lazos entre vecinos que todo el mundo conoce. Delric Coldun y Doresse Calderin se reparten un trabajo que sería demasiado para una sola persona, y se elogian mutuamente.\n\nFIESTAS Y COSTUMBRES:\nLa Lectura de los Ahogados (otoño): Esposas, esposos e hijos de quienes no volvieron se reúnen en la orilla al anochecer. Se leen en voz alta los nombres de los ahogados, y se empujan al agua barquitas con velas para que se alejen hasta donde pueda seguirlas la luz. Cada año se ocupa de todo Halbren Skarmoor (capellán). Este año el mar lleva semanas bravo y quizá se añadan más nombres de lo habitual a la lista.\n\nEl Recuerdo de los Caídos (otoño): Los veteranos de Durnwatch marchan hasta el viejo muro del campo, donde hay una piedra por cada compañero perdido, y cada uno deposita una ramita de ruda sobre la suya. Luego beben en silencio por el primer nombre y permanecen de pie mientras el más joven llama a los demás. Ese día manda La Cicatriz Dorada.\n\nCostumbres:\n- Las barcas nunca cambian de nombre, y una barca que ha recibido un mal nombre se quema y se sustituye en vez de repintarse. La primera palabra de un niño es, por costumbre, el nombre de la barca junto a la que nació.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo castillo es una instalación militar importante que lidia con circunstancias manejables.\n\nRUMORES:\n1. Un grupo de viajeros acampó fuera del puesto la semana pasada y dejó un montón de huesos extraños que los soldados no quieren tocar.\n2. La gente dice que un carro sin cochero pasa por el borde del lugar al cambiar cada mes, y las ruedas no dejan huellas.\n3. Oyeron reír a Merrin Holdorn por primera vez en un año, y los criados dicen que fue por una carta."
   },
   "hooks": [
     {
-      "key": "place_worship",
+      "key": "fort_visitors",
       "rumour": {
-        "en": "The faithful say the offering box at the place of worship is always empty on the morning after a full house.",
-        "es": "Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia."
+        "en": "A group of travellers camped outside the post last week and left a pile of strange bones that the soldiers will not touch.",
+        "es": "Un grupo de viajeros acampó fuera del puesto la semana pasada y dejó un montón de huesos extraños que los soldados no quieren tocar."
       },
       "truth": {
-        "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
-        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
+        "en": "The bones are from a large beast, and the travellers were hunters who left the remains as a courtesy to the post's cook. The soldiers' superstition has made a mountain of a meal. The beast was a bear that had been terrorising a nearby holding, and the hunters deserve thanks.",
+        "es": "Los huesos son de una bestia grande, y los viajeros eran cazadores que dejaron los restos como cortesía para el cocinero del puesto. La superstición de los soldados ha convertido una comida en una montaña. La bestia era un oso que aterrorizaba una granja cercana, y los cazadores merecen agradecimiento."
       },
       "sources": [
-        "worship_places"
+        "visitor_flow"
       ]
     },
     {
-      "key": "np_smith_orders",
+      "key": "g_night_cart",
       "rumour": {
-        "en": "Someone has ordered the same piece of work three times at The Red Bellows under three different names, and has refused every delivery.",
-        "es": "Alguien ha encargado tres veces la misma pieza en El Fuelle Rojo con tres nombres distintos, y ha rechazado todas las entregas."
+        "en": "Folk say a cart with no driver rolls by the edge of the place at the turn of each month, and the wheels leave no tracks.",
+        "es": "La gente dice que un carro sin cochero pasa por el borde del lugar al cambiar cada mes, y las ruedas no dejan huellas."
       },
       "truth": {
-        "en": "The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.",
-        "es": "El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno."
+        "en": "The wheels are wrapped in felt and the driver lies flat under the canvas, so the cart looks driverless. He is a tax evader moving untaxed cargo, and the felt is a clever trick. His horse is old and the trick will fail soon. He may pay a bribe for silence.",
+        "es": "Las ruedas van envueltas en fieltro y el cochero va tumbado bajo la lona, así que el carro parece no tener conductor. Es un evasor de impuestos que mueve carga sin declarar, y el fieltro es un truco ingenioso. Su caballo es viejo y el truco fallará pronto. Quizá pague un soborno por el silencio."
       },
-      "sources": [
-        "notable_places"
-      ]
+      "sources": []
     },
     {
-      "key": "society_6ff7e847",
+      "key": "society_e30dd380",
       "rumour": {
-        "en": "Torben Maldrake, who leads The Faithful Shuttle, was seen leaving Renelle Lorrik's house by the kitchen door.",
-        "es": "Vieron a Torben Maldrake, que dirige La Lanzadera Fiel, salir de casa de Renelle Lorrik por la puerta de la cocina."
+        "en": "Merrin Holdorn was heard laughing for the first time in a year, and servants say it came from a letter.",
+        "es": "Oyeron reír a Merrin Holdorn por primera vez en un año, y los criados dicen que fue por una carta."
       },
       "truth": {
-        "en": "Torben Maldrake went to ask a favour for The Faithful Shuttle: to pass a rule that only members may take on apprentices. Renelle Lorrik said neither yes nor no, and the rumour that they are in league is the best thing that could happen to The Faithful Shuttle, so Torben Maldrake does not deny it. A denial from Renelle Lorrik would undo it.",
-        "es": "Torben Maldrake fue a pedir un favor para La Lanzadera Fiel: lograr una norma que reserve a los socios el tomar aprendices. Renelle Lorrik no dijo ni sí ni no, y el rumor de que están conchabados es lo mejor que podía pasarle a la Lanzadera Fiel, así que Torben Maldrake no lo desmiente. Un desmentido de Renelle Lorrik lo desharía."
+        "en": "The letter is good news for those who share that aim, but it is from somebody Merrin Holdorn has not forgiven. She laughed because it was too late to matter. A reply would reopen a door that Merrin Holdorn thought shut.",
+        "es": "La carta es buena noticia para quien comparta ese propósito, pero viene de alguien a quien Merrin Holdorn no ha perdonado. Se rió porque ya era tarde para que importara. Una respuesta reabriría una puerta que Merrin Holdorn creía cerrada."
       },
       "sources": [
         "society"

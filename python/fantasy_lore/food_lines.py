@@ -1,5 +1,5 @@
 """The drinks, the names of the taverns, who drinks in them and the customs at table (content
-version 22). Conditions are as in ``food_pieces``; all text is original.
+eating and drinking). Conditions are as in ``food_pieces``; all text is original.
 """
 
 from __future__ import annotations
@@ -24,7 +24,6 @@ class Drink:
     goods: tuple[str, ...]
     what_en: str
     what_es: str
-    since: int = 1
 
 
 # key | English | Spanish | family | one of these tags | none of these | goods | what it is | es

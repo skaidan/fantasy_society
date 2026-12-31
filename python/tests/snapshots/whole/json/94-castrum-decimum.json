@@ -2,7 +2,6 @@
   "settlement_type": "fortification",
   "name": "Castrum Decimum",
   "seed": 1234567890094,
-  "content": 1,
   "location": {
     "label": "Coastal Defense",
     "description": ""
@@ -89,12 +88,12 @@
         "es": "El Cepillo Paciente"
       },
       "trait": {
-        "en": "The maker works with the door open and talks to the work as if it could answer.",
-        "es": "Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder."
+        "en": "The maker will not take a commission without first being told who it is for and what they are like.",
+        "es": "Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona."
       },
       "story": {
-        "en": "The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.",
-        "es": "La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual."
+        "en": "A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.",
+        "es": "Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas."
       }
     },
     {
@@ -105,220 +104,244 @@
         "es": "Santuario de la Lluvia Fiel"
       },
       "trait": {
-        "en": "Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.",
-        "es": "Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara."
+        "en": "A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass.",
+        "es": "Cada alba se esparce un puñado de grano por el suelo, y los pájaros que lo comen no huyen al pasar la gente."
       },
       "story": {
-        "en": "It was nearly torn down once, and the workmen who came to do it left without a word and refused their wages. Its keepers follow Colonese Religion, which honours Flavia, The Pure.",
-        "es": "Estuvo a punto de derribarse una vez, y los obreros que fueron a hacerlo se marcharon sin una palabra y rechazaron su paga. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure."
+        "en": "On a night of falling stars, the stone is said to have hummed a note so low that the people felt it in their teeth; the note is still talked of. Those who keep it follow Colonese Religion, in which Flavia, The Pure is honoured.",
+        "es": "En una noche de estrellas fugaces se dice que la piedra emitió una nota tan grave que la gente la sintió en los dientes; aún se habla de esa nota. Quienes lo guardan siguen Colonese Religion, en la que se honra a Flavia, The Pure."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "halvira-irrimar",
-        "name": "Halvira Irrimar",
+        "id": "lenvira-ferrovik",
+        "name": "Lenvira Ferrovik",
         "gender": "f",
-        "age": 50,
-        "family": "family-irrimar",
+        "age": 45,
+        "family": "family-ferrovik",
         "profession": {
           "en": "independent commander",
           "es": "comandante independiente"
         },
         "role": "ruler",
         "trait": {
-          "en": "calls every room a position",
-          "es": "llama «posición» a cualquier habitación"
+          "en": "gestures with an unlit pipe that nobody has ever seen smoked",
+          "es": "gesticula con una pipa apagada que nadie ha visto fumar"
         },
         "motivation": {
-          "en": "keep the peace for one more year",
-          "es": "mantener la paz un año más"
+          "en": "lose the weight of a heavy habit",
+          "es": "perder el peso de una costumbre pesada"
         },
         "secret": {
-          "en": "owes a favour to somebody who will one day come to collect",
-          "es": "debe un favor a alguien que algún día vendrá a cobrarlo"
+          "en": "uses a measure that is a finger short, and gives a finger more to the one who notices",
+          "es": "usa una medida un dedo más corta, y da un dedo más a quien lo nota"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "alvar-caldrake",
-        "name": "Alvar Caldrake",
+        "id": "dervon-drerin",
+        "name": "Dervon Drerin",
         "gender": "m",
-        "age": 48,
-        "family": "family-caldrake",
+        "age": 26,
+        "family": "family-drerin",
         "profession": {
-          "en": "garrison officer",
-          "es": "oficial de la guarnición"
+          "en": "gate officer",
+          "es": "oficial de puertas"
         },
         "role": "officer",
         "trait": {
-          "en": "always gets the day of the month wrong, and nobody has dared to correct it",
-          "es": "se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo"
+          "en": "greets everyone by a nickname he invented and never explains",
+          "es": "saluda a todos con un mote que se ha inventado y que nunca explica"
         },
         "motivation": {
-          "en": "see every one of his people home alive",
-          "es": "ver volver con vida a todos los suyos"
+          "en": "refuse a bribe and have it known",
+          "es": "rechazar un soborno y que se sepa"
         },
         "secret": {
-          "en": "is far less experienced than the rank suggests and hides it",
-          "es": "tiene mucha menos experiencia de la que sugiere el rango y lo disimula"
+          "en": "has hidden a payroll chest that was lost in a retreat and has been spending it a coin at a time",
+          "es": "escondió un cofre de paga que se perdió en una retirada y lo gasta moneda a moneda"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "tadeo-aspendrake",
-        "name": "Tadeo Aspendrake",
+        "id": "ibarr-verdolan",
+        "name": "Ibarr Verdolan",
         "gender": "m",
-        "age": 54,
-        "family": "family-aspendrake",
+        "age": 40,
+        "family": "family-verdolan",
         "profession": {
-          "en": "chaplain",
-          "es": "capellán"
+          "en": "bell ringer",
+          "es": "campanero"
         },
         "role": "worship",
         "trait": {
-          "en": "is never seen without ink on a finger",
-          "es": "nunca se le ve sin tinta en algún dedo"
+          "en": "never accepts a gift without giving something small in return",
+          "es": "nunca acepta un regalo sin dar algo pequeño a cambio"
         },
         "motivation": {
-          "en": "build something that will outlast him",
-          "es": "levantar algo que le sobreviva"
+          "en": "hear the confession of the person who most needs to speak and has not",
+          "es": "escuchar a la persona que más necesita hablar y aún no lo ha hecho"
         },
         "secret": {
-          "en": "carries a letter that nobody has been able to deliver",
-          "es": "lleva encima una carta que nadie ha podido entregar"
+          "en": "dreads a certain old song and leaves any room where it begins",
+          "es": "teme una vieja canción y sale de cualquier sala donde empieza"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "isaura-lenbrake",
-        "name": "Isaura Lenbrake",
+        "id": "sarnela-drerin",
+        "name": "Sarnela Drerin",
         "gender": "f",
-        "age": 47,
-        "family": "family-lenbrake",
+        "age": 46,
+        "family": "family-drerin",
         "profession": {
-          "en": "leatherworker",
-          "es": "talabartera"
+          "en": "harness maker",
+          "es": "arnesera"
         },
         "role": "keeper",
         "trait": {
-          "en": "carries a little notebook and shows it to nobody",
-          "es": "lleva una libretita encima y no se la enseña a nadie"
+          "en": "claims never to have lost a customer, only misplaced them",
+          "es": "asegura no haber perdido nunca a un cliente, solo haberlo extraviado"
         },
         "motivation": {
-          "en": "see the business grow beyond a single house",
-          "es": "ver crecer el negocio más allá de una sola casa"
+          "en": "rid the shelves of everything bought in a hurry",
+          "es": "vaciar los estantes de todo lo comprado con prisas"
         },
         "secret": {
-          "en": "holds a debt that could ruin somebody respected",
-          "es": "posee una deuda capaz de arruinar a alguien respetado"
+          "en": "changes the labels of rotten wine and sells it in another valley, a month's ride away",
+          "es": "cambia las etiquetas de un vino picado y lo vende en otro valle, a un mes a caballo"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "quillan-lenbrake",
-        "name": "Quillan Lenbrake",
+        "id": "hobrin-jovander",
+        "name": "Hobrin Jovander",
         "gender": "m",
-        "age": 42,
-        "family": "family-lenbrake",
+        "age": 45,
+        "family": "family-jovander",
         "profession": {
           "en": "keeper of the shrine",
           "es": "guardián del santuario"
         },
         "role": "keeper",
         "trait": {
-          "en": "writes with the left hand and eats with the right, and is proud of it",
-          "es": "escribe con la izquierda y come con la derecha, y presume de ello"
+          "en": "asks \"why\" so often that even the answers grow tired",
+          "es": "pregunta «por qué» con tanta frecuencia que hasta las respuestas se cansan"
         },
         "motivation": {
-          "en": "have the last word with an old friend",
-          "es": "tener la última palabra con un viejo amigo"
+          "en": "make a single piece of cloth that outlives him",
+          "es": "tejer una sola pieza de tela que le sobreviva"
         },
         "secret": {
-          "en": "is not from here and has changed his accent to hide it",
-          "es": "no es de aquí y ha cambiado de acento para disimularlo"
+          "en": "has a flock that is divided in two and tells each half the other is wrong",
+          "es": "tiene una congregación dividida en dos y dice a cada mitad que la otra se equivoca"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "calvor-firdun",
+        "name": "Calvor Firdun",
+        "gender": "m",
+        "age": 61,
+        "family": "family-firdun",
+        "profession": {
+          "en": "trapper",
+          "es": "trampero"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "marks trees with a notch on the side that faces home",
+          "es": "marca los árboles con una muesca en el lado que mira a casa"
+        },
+        "motivation": {
+          "en": "make good a harm that was done by accident",
+          "es": "reparar un daño causado sin querer"
+        },
+        "secret": {
+          "en": "cannot resist a wager and has bet more than once on the outcome of a horse race that was fixed",
+          "es": "no puede resistirse a una apuesta y ha jugado más de una vez al resultado de una carrera amañada"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "dukira-grenkell",
+        "name": "Dukira Grenkell",
+        "gender": "f",
+        "age": 56,
+        "family": "family-grenkell",
+        "profession": {
+          "en": "master craftsman",
+          "es": "maestra artesana"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "rolls her eyes at things nobody else finds worth a glance",
+          "es": "pone los ojos en blanco ante cosas que a los demás ni les llaman la atención"
+        },
+        "motivation": {
+          "en": "shake hands on a bargain that is never broken",
+          "es": "cerrar un trato con un apretón de manos que nunca se rompa"
+        },
+        "secret": {
+          "en": "has an enemy who is also a secret admirer, and keeps feeding the quarrel to keep the admirer near",
+          "es": "tiene un enemigo que además es admirador secreto, y alimenta la disputa para mantenerlo cerca"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "yavrek-unvarel",
+        "name": "Yavrek Unvarel",
+        "gender": "m",
+        "age": 50,
+        "family": "family-unvarel",
+        "profession": {
+          "en": "painter",
+          "es": "pintor"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "takes a long time to be amused and a longer time to stop",
+          "es": "tarda mucho en divertirse y más en dejar de hacerlo"
+        },
+        "motivation": {
+          "en": "find a new verse for a song everyone knows",
+          "es": "encontrar un verso nuevo para una canción que todos conocen"
+        },
+        "secret": {
+          "en": "abandoned a companion at a river crossing and has been paying a boatman to look for the missing person",
+          "es": "abandonó a un compañero en un vado y paga a un barquero para que busque a esa persona"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-irrimar",
-        "surname": "Irrimar",
-        "standing": "common",
-        "head": "halvira-irrimar",
+        "id": "family-ferrovik",
+        "surname": "Ferrovik",
+        "standing": "craft",
+        "head": "lenvira-ferrovik",
         "members": [
           {
-            "name": "Halvira Irrimar",
+            "name": "Lenvira Ferrovik",
             "gender": "f",
-            "age": 50,
+            "age": 45,
             "kinship": "head",
-            "person": "halvira-irrimar"
+            "person": "lenvira-ferrovik"
           },
           {
-            "name": "Orrin Irrimar",
-            "gender": "m",
-            "age": 78,
-            "kinship": "parent",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-caldrake",
-        "surname": "Caldrake",
-        "standing": "common",
-        "head": "alvar-caldrake",
-        "members": [
-          {
-            "name": "Alvar Caldrake",
-            "gender": "m",
-            "age": 48,
-            "kinship": "head",
-            "person": "alvar-caldrake"
-          },
-          {
-            "name": "Amrik Caldrake",
-            "gender": "m",
-            "age": 40,
-            "kinship": "sibling",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-aspendrake",
-        "surname": "Aspendrake",
-        "standing": "common",
-        "head": "tadeo-aspendrake",
-        "members": [
-          {
-            "name": "Tadeo Aspendrake",
-            "gender": "m",
-            "age": 54,
-            "kinship": "head",
-            "person": "tadeo-aspendrake"
-          },
-          {
-            "name": "Rolan Aspendrake",
-            "gender": "m",
-            "age": 33,
+            "name": "Carine Ferrovik",
+            "gender": "f",
+            "age": 6,
             "kinship": "child",
             "person": null
           }
@@ -330,29 +353,157 @@
         }
       },
       {
-        "id": "family-lenbrake",
-        "surname": "Lenbrake",
+        "id": "family-drerin",
+        "surname": "Drerin",
         "standing": "common",
-        "head": "isaura-lenbrake",
+        "head": "dervon-drerin",
         "members": [
           {
-            "name": "Isaura Lenbrake",
-            "gender": "f",
-            "age": 47,
-            "kinship": "head",
-            "person": "isaura-lenbrake"
-          },
-          {
-            "name": "Quillan Lenbrake",
+            "name": "Dervon Drerin",
             "gender": "m",
-            "age": 42,
-            "kinship": "spouse",
-            "person": "quillan-lenbrake"
+            "age": 26,
+            "kinship": "head",
+            "person": "dervon-drerin"
           },
           {
-            "name": "Amris Lenbrake",
+            "name": "Sarnela Drerin",
+            "gender": "f",
+            "age": 46,
+            "kinship": "parent",
+            "person": "sarnela-drerin"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-verdolan",
+        "surname": "Verdolan",
+        "standing": "common",
+        "head": "ibarr-verdolan",
+        "members": [
+          {
+            "name": "Ibarr Verdolan",
+            "gender": "m",
+            "age": 40,
+            "kinship": "head",
+            "person": "ibarr-verdolan"
+          },
+          {
+            "name": "Leona Verdolan",
             "gender": "f",
             "age": 22,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-jovander",
+        "surname": "Jovander",
+        "standing": "common",
+        "head": "hobrin-jovander",
+        "members": [
+          {
+            "name": "Hobrin Jovander",
+            "gender": "m",
+            "age": 45,
+            "kinship": "head",
+            "person": "hobrin-jovander"
+          },
+          {
+            "name": "Uvera Jovander",
+            "gender": "f",
+            "age": 48,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-firdun",
+        "surname": "Firdun",
+        "standing": "common",
+        "head": "calvor-firdun",
+        "members": [
+          {
+            "name": "Calvor Firdun",
+            "gender": "m",
+            "age": 61,
+            "kinship": "head",
+            "person": "calvor-firdun"
+          },
+          {
+            "name": "Hanela Firdun",
+            "gender": "f",
+            "age": 65,
+            "kinship": "spouse",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-grenkell",
+        "surname": "Grenkell",
+        "standing": "craft",
+        "head": "dukira-grenkell",
+        "members": [
+          {
+            "name": "Dukira Grenkell",
+            "gender": "f",
+            "age": 56,
+            "kinship": "head",
+            "person": "dukira-grenkell"
+          },
+          {
+            "name": "Pondrine Grenkell",
+            "gender": "f",
+            "age": 34,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-unvarel",
+        "surname": "Unvarel",
+        "standing": "craft",
+        "head": "yavrek-unvarel",
+        "members": [
+          {
+            "name": "Yavrek Unvarel",
+            "gender": "m",
+            "age": 50,
+            "kinship": "head",
+            "person": "yavrek-unvarel"
+          },
+          {
+            "name": "Zandrine Unvarel",
+            "gender": "f",
+            "age": 30,
             "kinship": "child",
             "person": null
           }
@@ -366,118 +517,197 @@
     ],
     "factions": [
       {
-        "id": "faction-green-shield",
-        "kind": "guard",
+        "id": "faction-birthing-stool-sisters",
+        "kind": "midwives",
         "name": {
-          "en": "The Green Shield",
-          "es": "El Escudo Verde"
+          "en": "The Birthing Stool Sisters",
+          "es": "Las Hermanas de la Silla de Parir"
         },
-        "leader": "alvar-caldrake",
+        "leader": "ibarr-verdolan",
         "members": [],
         "goal": {
-          "en": "get a proper barracks built at the edge of the settlement",
-          "es": "conseguir que se construya un cuartel digno en las afueras"
+          "en": "resist the physicians who want every birth under their own orders",
+          "es": "resistir a los médicos que quieren todos los partos bajo sus órdenes"
         },
         "method": {
-          "en": "posting its own men at the doors of its friends",
-          "es": "apostando a los suyos a la puerta de sus amigos"
-        },
-        "influence": 2,
-        "public": true
-      },
-      {
-        "id": "faction-grey-boot",
-        "kind": "veterans",
-        "name": {
-          "en": "The Grey Boot",
-          "es": "La Bota Gris"
-        },
-        "leader": "halvira-irrimar",
-        "members": [
-          "isaura-lenbrake"
-        ],
-        "goal": {
-          "en": "have the oldest soldiers excused from the night watch",
-          "es": "lograr que los soldados más viejos queden libres de la guardia nocturna"
-        },
-        "method": {
-          "en": "keeping the garrison's old customs alive",
-          "es": "manteniendo vivas las viejas costumbres de la guarnición"
+          "en": "guiding frightened young women quietly to a safe room",
+          "es": "guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura"
         },
         "influence": 3,
         "public": true
+      },
+      {
+        "id": "faction-lost-saint-s-agents",
+        "kind": "relic_dealers",
+        "name": {
+          "en": "The Lost Saint's Agents",
+          "es": "Los Agentes del Santo Perdido"
+        },
+        "leader": "hobrin-jovander",
+        "members": [],
+        "goal": {
+          "en": "secure a quiet warehouse far from the road to keep the stock safe",
+          "es": "asegurar un almacén tranquilo lejos del camino para guardar el género a salvo"
+        },
+        "method": {
+          "en": "placing a false trail in front of the temple's inquirers",
+          "es": "dejando una pista falsa ante los indagadores del templo"
+        },
+        "influence": 1,
+        "public": false
+      },
+      {
+        "id": "faction-candle-and-ring-society",
+        "kind": "widows",
+        "name": {
+          "en": "The Candle and Ring Society",
+          "es": "La Sociedad de la Vela y el Anillo"
+        },
+        "leader": "sarnela-drerin",
+        "members": [
+          "calvor-firdun",
+          "yavrek-unvarel"
+        ],
+        "goal": {
+          "en": "teach the girls a trade so that they never depend on a husband",
+          "es": "enseñar un oficio a las muchachas para que nunca dependan de un marido"
+        },
+        "method": {
+          "en": "writing a will for the widow who cannot write",
+          "es": "redactando un testamento para la viuda que no sabe escribir"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-faithful-of-the-deep-well",
+        "kind": "cult",
+        "name": {
+          "en": "The Faithful of the Deep Well",
+          "es": "Los Fieles del Pozo Hondo"
+        },
+        "leader": "dukira-grenkell",
+        "members": [
+          "calvor-firdun"
+        ],
+        "goal": {
+          "en": "read the omens of the night sky before the turn of the season",
+          "es": "leer los presagios del cielo nocturno antes del cambio de estación"
+        },
+        "method": {
+          "en": "sending dreams of calm to the troubled with gifts of tea",
+          "es": "enviando sueños de calma a los atribulados con regalos de té"
+        },
+        "influence": 2,
+        "public": false
       }
     ],
     "relations": [
       {
-        "source": "faction-green-shield",
+        "source": "faction-birthing-stool-sisters",
         "source_type": "faction",
-        "target": "faction-grey-boot",
+        "target": "faction-faithful-of-the-deep-well",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Green Shield signed a paper for The Grey Boot that it now wishes it had read.",
-          "es": "El Escudo Verde firmó con La Bota Gris un papel que ahora desearía haber leído."
+          "en": "The Birthing Stool Sisters promised The Faithful of the Deep Well a favour in return for a loan, and the day to pay is near.",
+          "es": "Las Hermanas de la Silla de Parir prometieron un favor a los Fieles del Pozo Hondo a cambio de un préstamo, y se acerca la fecha de pagarlo."
         },
         "known": false
       },
       {
-        "source": "isaura-lenbrake",
-        "source_type": "person",
-        "target": "halvira-irrimar",
-        "target_type": "person",
-        "kind": "loyalty",
+        "source": "faction-candle-and-ring-society",
+        "source_type": "faction",
+        "target": "faction-lost-saint-s-agents",
+        "target_type": "faction",
+        "kind": "debt",
         "reason": {
-          "en": "Isaura Lenbrake has been on Halvira Irrimar's side for many years and cannot imagine taking another.",
-          "es": "Isaura Lenbrake lleva muchos años del lado de Halvira Irrimar y no concibe estar en otro."
-        },
-        "known": true
-      },
-      {
-        "source": "alvar-caldrake",
-        "source_type": "person",
-        "target": "quillan-lenbrake",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Quillan Lenbrake spoke against Alvar Caldrake at an important meeting, and he has the date written down.",
-          "es": "Quillan Lenbrake habló contra Alvar Caldrake en una reunión importante, y él tiene anotada la fecha."
-        },
-        "known": true
-      },
-      {
-        "source": "quillan-lenbrake",
-        "source_type": "person",
-        "target": "tadeo-aspendrake",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Quillan Lenbrake still crosses the street to avoid Tadeo Aspendrake, after twenty years.",
-          "es": "Quillan Lenbrake todavía cruza la calle para no encontrarse con Tadeo Aspendrake, veinte años después."
-        },
-        "known": true
-      },
-      {
-        "source": "alvar-caldrake",
-        "source_type": "person",
-        "target": "tadeo-aspendrake",
-        "target_type": "person",
-        "kind": "loyalty",
-        "reason": {
-          "en": "Alvar Caldrake believes that Tadeo Aspendrake is the only one who sees what the settlement needs.",
-          "es": "Alvar Caldrake cree que Tadeo Aspendrake es la única persona que ve lo que necesita el lugar."
+          "en": "The Candle and Ring Society owes The Lost Saint's Agents a cask of lamp oil each season for a favour from long ago.",
+          "es": "La Sociedad de la Vela y el Anillo debe a los Agentes del Santo Perdido un barril de aceite para lámparas cada temporada por un viejo favor."
         },
         "known": false
       },
       {
-        "source": "isaura-lenbrake",
+        "source": "dukira-grenkell",
         "source_type": "person",
-        "target": "alvar-caldrake",
+        "target": "ibarr-verdolan",
+        "target_type": "person",
+        "kind": "love",
+        "reason": {
+          "en": "There were wedding promises for Dukira Grenkell and for Ibarr Verdolan with other people, and both were broken.",
+          "es": "Había promesas de boda para Dukira Grenkell y para Ibarr Verdolan con otras personas, y las dos se rompieron."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-birthing-stool-sisters",
+        "source_type": "faction",
+        "target": "calvor-firdun",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Calvor Firdun has been a friend of The Birthing Stool Sisters since before it had a name.",
+          "es": "Calvor Firdun es amigo de las Hermanas de la Silla de Parir desde antes de que tuviera nombre."
+        },
+        "known": true
+      },
+      {
+        "source": "hobrin-jovander",
+        "source_type": "person",
+        "target": "sarnela-drerin",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Hobrin Jovander owes Sarnela Drerin for the labour of rebuilding a garden wall that the cart of Hobrin Jovander knocked down.",
+          "es": "Hobrin Jovander debe a Sarnela Drerin el trabajo de reconstruir un muro de huerto que derribó el carro de Hobrin Jovander."
+        },
+        "known": true
+      },
+      {
+        "source": "dervon-drerin",
+        "source_type": "person",
+        "target": "yavrek-unvarel",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Dervon Drerin and Yavrek Unvarel watched a respected official take a bribe and said nothing.",
+          "es": "Dervon Drerin y Yavrek Unvarel vieron cómo un funcionario respetado aceptaba un soborno y no dijeron nada."
+        },
+        "known": false
+      },
+      {
+        "source": "lenvira-ferrovik",
+        "source_type": "person",
+        "target": "hobrin-jovander",
         "target_type": "person",
         "kind": "loyalty",
         "reason": {
-          "en": "Isaura Lenbrake carries out Alvar Caldrake's orders before they are fully given.",
-          "es": "Isaura Lenbrake cumple las órdenes de Alvar Caldrake antes de que acaben de darse."
+          "en": "Hobrin Jovander hired Lenvira Ferrovik on the day she arrived, and Lenvira Ferrovik has never looked for work elsewhere.",
+          "es": "Hobrin Jovander contrató a Lenvira Ferrovik el día en que llegó, y Lenvira Ferrovik nunca ha buscado trabajo en otra parte."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-birthing-stool-sisters",
+        "source_type": "faction",
+        "target": "faction-candle-and-ring-society",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Birthing Stool Sisters and The Candle and Ring Society speak well of each other to strangers, and the strangers have noticed.",
+          "es": "Las Hermanas de la Silla de Parir y La Sociedad de la Vela y el Anillo se elogian ante los forasteros, y los forasteros se han dado cuenta."
+        },
+        "known": true
+      },
+      {
+        "source": "dukira-grenkell",
+        "source_type": "person",
+        "target": "lenvira-ferrovik",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Dukira Grenkell has carried Lenvira Ferrovik's banner in three processions.",
+          "es": "Dukira Grenkell ha llevado el estandarte de Lenvira Ferrovik en tres procesiones."
         },
         "known": true
       }
@@ -594,45 +824,45 @@
   },
   "ties": [
     {
-      "kind": "apprentice",
+      "kind": "letters",
       "town": "Ad Ostia",
       "town_id": 2,
       "text": {
-        "en": "Tadeo Aspendrake keeps a tool that Asmira Durvale, now of Ad Ostia, left behind on the day the apprenticeship ended.",
-        "es": "Tadeo Aspendrake conserva una herramienta que dejó Asmira Durvale, ahora en Ad Ostia, el día que acabó el aprendizaje."
+        "en": "Calvor Firdun and Tarsa Renmier of Ad Ostia sign their letters with nicknames that only the two of them understand. Since Vicia and Blesia fell out, it is spoken of only behind closed doors.",
+        "es": "Calvor Firdun y Tarsa Renmier, de Ad Ostia, firman sus cartas con apodos que solo entienden ellos dos. Desde que Vicia y Blesia se enemistaron, solo se habla de ello a puerta cerrada."
+      },
+      "secret": {
+        "en": "The letters are the only record of a promise that would shame one of the two families if it were read out.",
+        "es": "Las cartas son el único registro de una promesa que avergonzaría a una de las dos familias si se leyera en voz alta."
       },
       "people": [
-        "tadeo-aspendrake"
+        "calvor-firdun"
       ],
       "factions": []
     },
     {
-      "kind": "cousins",
+      "kind": "split_family",
       "town": "Ad Ostia",
       "town_id": 2,
       "text": {
-        "en": "Halvira Irrimar is a cousin of Edrina Elmarin of Ad Ostia: their mothers were sisters, and the two houses still send each other gifts at midwinter.",
-        "es": "Halvira Irrimar es prima de Edrina Elmarin, de Ad Ostia: sus madres eran hermanas, y las dos casas aún se mandan regalos en pleno invierno."
+        "en": "Kin of Ibarr Verdolan live in Ad Ostia: Lasara Cressand is one of them, and in these times a visit would be reported on both sides of the line.",
+        "es": "Hay parientes de Ibarr Verdolan en Ad Ostia: Lasara Cressand es una de ellas, y en estos tiempos una visita se contaría a ambos lados de la frontera."
       },
       "people": [
-        "halvira-irrimar"
+        "ibarr-verdolan"
       ],
       "factions": []
     },
     {
-      "kind": "councils",
+      "kind": "childhood",
       "town": "Deepdean",
       "town_id": 30,
       "text": {
-        "en": "Halvira Irrimar has sat across the same table as Danvel Hendrake of Deepdean more than once, and each knows what the other will not concede.",
-        "es": "Halvira Irrimar se ha sentado más de una vez a la misma mesa que Danvel Hendrake, de Deepdean, y cada uno sabe lo que el otro no cederá."
-      },
-      "secret": {
-        "en": "Each keeps a private record of what the other has conceded, for the day it is needed.",
-        "es": "Cada uno guarda un registro privado de lo que el otro ha cedido, para el día que haga falta."
+        "en": "Yavrek Unvarel grew up with Joro Kendmoor, who left for Deepdean years ago, and the two have stayed close.",
+        "es": "Yavrek Unvarel se crió con Joro Kendmoor, que se marchó a Deepdean hace años, y los dos han seguido unidos."
       },
       "people": [
-        "halvira-irrimar"
+        "yavrek-unvarel"
       ],
       "factions": []
     },
@@ -641,15 +871,889 @@
       "town": "Vigdiszar",
       "town_id": 69,
       "text": {
-        "en": "Quillan Lenbrake writes to Derrin Bramvik in Vigdiszar at the turn of every season, and the answers are never late.",
-        "es": "Quillan Lenbrake escribe a Derrin Bramvik, en Vigdiszar, al cambiar cada estación, y las respuestas nunca se retrasan."
+        "en": "Whenever a merchant goes between Castrum Decimum and Vigdiszar, a letter from Hobrin Jovander or Lavenne Tirdorn goes with them, and the merchants have learned to charge for it.",
+        "es": "Cada vez que un mercader viaja entre Castrum Decimum y Vigdiszar, lleva una carta de Hobrin Jovander o de Lavenne Tirdorn, y los mercaderes han aprendido a cobrar por ello."
       },
       "people": [
-        "quillan-lenbrake"
+        "hobrin-jovander"
       ],
       "factions": []
     }
   ],
+  "festivals": [
+    {
+      "key": "naming_feast",
+      "name": {
+        "en": "The Feast of New Names",
+        "es": "La Fiesta de los Nombres Nuevos"
+      },
+      "season": "spring",
+      "text": {
+        "en": "Every child born since the last feast is brought to the square to be named, and the midwives tell each family a little of the night their baby arrived. Each child is given a ring of braided thread and a spoonful of honey.",
+        "es": "Cada niño nacido desde la última fiesta se lleva a la plaza para recibir su nombre, y las parteras cuentan a cada familia un poco de la noche en que llegó su criatura. A cada niño se le da un anillo de hilo trenzado y una cucharada de miel."
+      },
+      "leader": {
+        "en": "The Birthing Stool Sisters",
+        "es": "Las Hermanas de la Silla de Parir"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-birthing-stool-sisters"
+    },
+    {
+      "key": "fallen_remembered",
+      "name": {
+        "en": "The Remembrance of the Fallen",
+        "es": "El Recuerdo de los Caídos"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The veterans of Castrum Decimum march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them.",
+        "es": "Los veteranos de Castrum Decimum marchan hasta el viejo muro del campo, donde hay una piedra por cada compañero perdido, y cada uno deposita una ramita de ruda sobre la suya. Luego beben en silencio por el primer nombre y permanecen de pie mientras el más joven llama a los demás."
+      },
+      "leader": {
+        "en": "Dervon Drerin (gate officer)",
+        "es": "Dervon Drerin (oficial de puertas)"
+      },
+      "leader_kind": "person",
+      "leader_id": "dervon-drerin",
+      "hook": {
+        "en": "This year a veteran has begun to say that one of the names was a deserter, and has proof.",
+        "es": "Este año un veterano ha empezado a decir que uno de los nombres fue un desertor, y tiene pruebas."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "fort_password_baby",
+      "text": {
+        "en": "When a child is born inside the walls, the password of the watch takes its name for a week. The soldiers on duty grumble and then grow fond of it.",
+        "es": "Cuando nace un niño dentro de las murallas, la contraseña de la guardia toma su nombre durante una semana. Los soldados de turno protestan y luego le cogen cariño."
+      }
+    },
+    {
+      "key": "coast_boat_names",
+      "text": {
+        "en": "Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.",
+        "es": "Las barcas nunca cambian de nombre, y una barca que ha recibido un mal nombre se quema y se sustituye en vez de repintarse. La primera palabra de un niño es, por costumbre, el nombre de la barca junto a la que nació."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "fire",
+        "old_ruler",
+        "cold_corner",
+        "shrugged_off",
+        "quiet_proverb",
+        "ruler_profits"
+      ],
+      "text": {
+        "en": "A fire began in the Patient Plane one dry night and burned until dawn. Some swear that an ancestor of Lenvira Ferrovik who ruled in those days started it, and others that the very same hands put it out; the tellers have never agreed. There is a corner of the Patient Plane that stays cold in the middle of summer, and the cats will not cross it. The matter ended with a shrug, which is how most things end here.",
+        "es": "Una noche seca empezó un incendio en el Cepillo Paciente y ardió hasta el amanecer. Unos aseguran que lo provocó un antepasado de Lenvira Ferrovik que gobernó en aquellos días, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. Hay un rincón en el Cepillo Paciente que se mantiene frío en pleno verano, y que los gatos no cruzan. El asunto acabó con un encogimiento de hombros, que es como terminan aquí casi todas las cosas."
+      },
+      "saying": {
+        "en": "'As quiet as the Patient Plane at midnight' is what people say of anyone who is up to something.",
+        "es": "«Más callado que el Cepillo Paciente a medianoche» se aplica a quien trama algo."
+      },
+      "truth": {
+        "en": "The ruler of Castrum Decimum encourages the tale because it keeps people away from the Patient Plane after dark, which suits a private arrangement.",
+        "es": "Quien gobierna Castrum Decimum fomenta el cuento porque mantiene a la gente lejos del Cepillo Paciente después del anochecer, lo que le conviene para un asunto privado."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "vision",
+        "hidden_faction",
+        "answering_voice",
+        "kept_heirloom",
+        "lovers_ribbon",
+        "children_prank"
+      ],
+      "text": {
+        "en": "At the Shrine of the Faithful Rain, a brotherhood that nobody names aloud saw a vision and told it aloud to everyone present. Half of what was said came true before the year was out. Anyone who calls out inside the Shrine of the Faithful Rain is answered a moment later by a voice that is not their own, and which says something different. The family of Hobrin Jovander kept what was saved, and still shows it at weddings to anyone who asks politely.",
+        "es": "En el Santuario de la Lluvia Fiel, una hermandad que nadie nombra en voz alta tuvo una visión y la contó en voz alta a todos los presentes. La mitad de lo dicho se cumplió antes de que acabara el año. A quien llama a voces dentro del Santuario de la Lluvia Fiel, le responde un momento después una voz que no es la suya y que dice algo distinto. La familia de Hobrin Jovander conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación."
+      },
+      "saying": {
+        "en": "Sweethearts tie a ribbon to the railing beside the Shrine of the Faithful Rain, and a knot made there is thought to hold longer than any promise.",
+        "es": "Los enamorados atan una cinta a la barandilla junto al Santuario de la Lluvia Fiel, y se cree que un nudo hecho allí aguanta más que cualquier promesa."
+      },
+      "truth": {
+        "en": "It began as a prank by three children, who are now among the oldest people in Castrum Decimum and have never admitted it.",
+        "es": "Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Castrum Decimum y nunca lo han reconocido."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "state",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "lamp",
+            "es": "lámpara"
+          },
+          "plural": {
+            "en": "lamps",
+            "es": "lámparas"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "candle",
+            "es": "vela"
+          },
+          "plural": {
+            "en": "candles",
+            "es": "velas"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "wick",
+            "es": "mecha"
+          },
+          "plural": {
+            "en": "wicks",
+            "es": "mechas"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 wicks",
+          "es": "2 mechas"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 wicks",
+          "es": "4 mechas"
+        },
+        "why": {
+          "en": "cheap: the sea is at the door",
+          "es": "precio bajo: el mar está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 wicks",
+          "es": "6 mechas"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 candles and 5 wicks",
+          "es": "2 velas y 5 mechas"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 wicks",
+          "es": "4 mechas"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 candles",
+          "es": "2 velas"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 lamps and 5 candles",
+          "es": "5 lámparas y 5 velas"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 wick",
+          "es": "1 mecha"
+        },
+        "why": {
+          "en": "cheap: water is everywhere",
+          "es": "precio bajo: el agua está por todas partes"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 wicks",
+          "es": "9 mechas"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 candles and 5 wicks",
+          "es": "4 velas y 5 mechas"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 wicks",
+          "es": "9 mechas"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 wicks",
+          "es": "3 mechas"
+        },
+        "why": {
+          "en": "cheap: water is plentiful",
+          "es": "precio bajo: el agua abunda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6700,
+        "shown": {
+          "en": "67 lamps",
+          "es": "67 lámparas"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 lamps and 5 candles",
+          "es": "9 lámparas y 5 velas"
+        },
+        "why": {
+          "en": "dear: few mules are bred near the sea",
+          "es": "precio alto: cerca del mar se crían pocas mulas"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1350,
+        "shown": {
+          "en": "13 lamps and 5 candles",
+          "es": "13 lámparas y 5 velas"
+        }
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 wicks",
+          "es": "17 mechas"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 140,
+        "shown": {
+          "en": "1 lamp and 4 candles",
+          "es": "1 lámpara y 4 velas"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1050,
+        "shown": {
+          "en": "10 lamps and 5 candles",
+          "es": "10 lámparas y 5 velas"
+        },
+        "why": {
+          "en": "cheap: the garrison keeps the smiths busy",
+          "es": "precio bajo: la guarnición mantiene ocupados a los herreros"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1400,
+        "shown": {
+          "en": "14 lamps",
+          "es": "14 lámparas"
+        },
+        "why": {
+          "en": "cheap: the woods are close",
+          "es": "precio bajo: el bosque está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 700,
+        "shown": {
+          "en": "7 lamps",
+          "es": "7 lámparas"
+        },
+        "why": {
+          "en": "cheap: the garrison keeps the smiths busy",
+          "es": "precio bajo: la guarnición mantiene ocupados a los herreros"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3500,
+        "shown": {
+          "en": "35 lamps",
+          "es": "35 lámparas"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 lamp",
+          "es": "1 lámpara"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 300,
+        "shown": {
+          "en": "3 lamps",
+          "es": "3 lámparas"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 wicks",
+          "es": "3 mechas"
+        },
+        "why": {
+          "en": "cheap: the forest is at the door",
+          "es": "precio bajo: el bosque está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 candles and 5 wicks",
+          "es": "6 velas y 5 mechas"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 candles and 5 wicks",
+          "es": "2 velas y 5 mechas"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 candles",
+          "es": "9 velas"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 candles and 5 wicks",
+          "es": "4 velas y 5 mechas"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 lamps and 6 candles",
+          "es": "2 lámparas y 6 velas"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 19,
+        "shown": {
+          "en": "19 wicks",
+          "es": "19 mechas"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 190,
+        "shown": {
+          "en": "1 lamp and 9 candles",
+          "es": "1 lámpara y 9 velas"
+        },
+        "why": {
+          "en": "cheap: the garrison has men to spare",
+          "es": "precio bajo: la guarnición tiene hombres de sobra"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_war",
+        "group": "local",
+        "name": {
+          "en": "a bundle of arrows",
+          "es": "un haz de flechas"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 candles and 5 wicks",
+          "es": "6 velas y 5 mechas"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_wood",
+        "group": "local",
+        "name": {
+          "en": "a load of timber",
+          "es": "una carga de madera"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 candles",
+          "es": "9 velas"
+        }
+      }
+    ],
+    "market": {
+      "rule": "monthly",
+      "when": {
+        "en": "A small fair once a month, on the first day of the month",
+        "es": "Una pequeña feria una vez al mes, el primer día del mes"
+      },
+      "where": {
+        "en": "in the main yard",
+        "es": "en el patio principal"
+      },
+      "sells": {
+        "en": "arms, mail and horses; fish and salt",
+        "es": "armas, cotas de malla y caballos; pescado y sal"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Deepdean",
+              "es": "Deepdean"
+            },
+            "burg": 30
+          }
+        ],
+        "text": {
+          "en": "Arms: the garrison is the first and worst-paying customer; the dealers count on Deepdean to take them.",
+          "es": "Armas: la guarnición es el primer cliente y el que peor paga; los tratantes cuentan con Deepdean para colocarlas."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Ad Ostia",
+              "es": "Ad Ostia"
+            },
+            "burg": 2
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Wood: the woods around supply it, a stand at a time; the surplus goes to Ad Ostia.",
+          "es": "Madera: los bosques de alrededor la dan, tramo a tramo; lo que sobra va a Ad Ostia."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Vigdiszar",
+              "es": "Vigdiszar"
+            },
+            "burg": 69
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Grain: a snowed or flooded trail from Vigdiszar means doing without.",
+          "es": "Grano: si el sendero de Vigdiszar se anega o se cierra, toca apañarse sin él."
+        }
+      },
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "burg",
+            "name": {
+              "en": "Lal'raz",
+              "es": "Lal'raz"
+            },
+            "burg": 1
+          }
+        ],
+        "text": {
+          "en": "Wine: dealers from Lal'raz bring it and leave with full purses.",
+          "es": "Vino: los tratantes de Lal'raz lo traen y se van con la bolsa llena."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Selling arms to strangers is forbidden without a written permit.",
+          "es": "Está prohibido vender armas a forasteros sin permiso escrito."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Braised seaweed broth",
+          "es": "Caldo guisado de algas"
+        },
+        "text": {
+          "en": "Served with split pea and rosemary on the side; eaten at noon by those who work outdoors.",
+          "es": "Se sirve con guisantes secos y romero aparte; lo come a mediodía quien trabaja al aire libre."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Parsnip roast in a salt crust",
+          "es": "Asado de chirivías a la sal"
+        },
+        "text": {
+          "en": "With samphire and onion; no table goes without it during the Remembrance of the Fallen.",
+          "es": "Lleva hinojo marino y cebolla; no falta en ninguna mesa durante «El Recuerdo de los Caídos»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Romian salt pork dumplings",
+          "es": "Albóndigas de tocino al estilo Romian"
+        },
+        "text": {
+          "en": "Made with onion and a little nettle; nobody boasts of them, and many would miss them.",
+          "es": "Se hacen con cebolla y algo de ortigas; nadie presume de ellas y muchos las echarían de menos."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Red wine",
+          "es": "Vino tinto"
+        },
+        "text": {
+          "en": "Rough when young, kinder after a year; what people order without looking at the board; it is brought in from outside and priced to match.",
+          "es": "Áspero de joven, más amable al cabo de un año; es lo que la gente pide sin mirar la pizarra; hay que traerlo de fuera, y el precio lo dice."
+        },
+        "price": {
+          "en": "A bottle costs 2 candles.",
+          "es": "La botella cuesta 2 velas."
+        }
+      },
+      {
+        "name": {
+          "en": "Spiced root beer",
+          "es": "Cerveza de raíces"
+        },
+        "text": {
+          "en": "Fizzy, peppery and barely alcoholic; the usual drink with any meal.",
+          "es": "Burbujeante, picante y casi sin alcohol; es lo que se bebe con cualquier comida."
+        },
+        "price": {
+          "en": "A mug costs 4 wicks.",
+          "es": "La jarra cuesta 4 mechas."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Shepherd's Boot",
+          "es": "La Bota del Pastor"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Castrum Decimum walnut sweetmeats",
+          "es": "Dulces de nueces al estilo de Castrum Decimum"
+        },
+        "text": {
+          "en": "Nothing but bilberry, hazelnut and patience.",
+          "es": "No llevan más que arándanos, avellanas y paciencia."
+        },
+        "crowd": {
+          "en": "Soldiers who have no other place to go off duty.",
+          "es": "Soldados que no tienen otro sitio adonde ir fuera de servicio."
+        },
+        "price": {
+          "en": "6 wicks",
+          "es": "6 mechas"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "A knife pointed across the table is taken as a challenge.",
+        "es": "Un cuchillo apuntando al otro lado de la mesa se toma como un desafío."
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",
@@ -680,19 +1784,19 @@
     ]
   },
   "lore": {
-    "en": "Fortification: Castrum Decimum - Newly constructed well-established fortification\n\nLOCATION: Coastal Defense\n\nThis newly constructed tower serves as a secure detention facility. Its huge garrison of 960 soldiers maintains order and security under autonomous command. Life inside is that of a disciplined military community. Its everyday work is the defense of resources.\n\nSTRUCTURAL STATUS:\nThe fortification is maintained in fair condition. Currently, morale is exceptional among the stationed forces.\n\nTACTICAL POSITION:\nRelations with its neighbors are openly hostile. Access is highly restricted: hardly anyone is let in.\n\nORDER & RESOURCES:\nCrime is low and well controlled. Supplies are basic, with little to spare.\n\nCastrum Decimum belongs to the Vician Theocracy. It lies in Humile Forum Parish, and the country around it is temperate rainforest. Its people are of the Romian culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. Vicia is wary of Blesia and Runjord. The nearest places are Ad Ostia (98 km to the north-west, by a trail), Vigdiszar (154 km to the south-east, by a trail) and Lal'raz (301 km to the north-west). Its coat of arms is blazoned vert, a fess doubly cotised argent.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its blacksmith, quartermaster, healer, armorer and tavern for essential needs. Trade within the fortification is handled by its leatherworker. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nA leatherworker's workshop goes by the name of The Patient Plane. The maker works with the door open and talks to the work as if it could answer. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.\n\nThen there is the Shrine of the Faithful Rain. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. It was nearly torn down once, and the workmen who came to do it left without a word and refused their wages. Its keepers follow Colonese Religion, which honours Flavia, The Pure.\n\nPEOPLE:\nHalvira Irrimar, 50, is the independent commander of Castrum Decimum. Those who meet her notice that she calls every room a position. She hopes to keep the peace for one more year. She comes from the Irrimar family, common folk, and shares a home with her father.\n\nAlvar Caldrake, a man in his late forties, serves as a garrison officer and answers to those who command Castrum Decimum. His people, the Caldrake family, are common folk. At home he has his brother. He always gets the day of the month wrong, and nobody has dared to correct it. He would give a great deal to see every one of his people home alive.\n\nTadeo Aspendrake leads the worship of Castrum Decimum as a chaplain, and is 54 years old. The first thing you notice is that he is never seen without ink on a finger. He was born into the Aspendrake family, common folk, and lives with a 33-year-old son. He is determined to build something that will outlast him.\n\nAt 47, Isaura Lenbrake is the leatherworker of The Patient Plane. She comes from the Lenbrake family, common folk, and shares a home with her husband and a 22-year-old daughter. She is someone who carries a little notebook and shows it to nobody. She wants to see the business grow beyond a single house.\n\nQuillan Lenbrake looks after the Shrine of the Faithful Rain. He is a man in his early forties. Those who meet him notice that he writes with the left hand and eats with the right, and is proud of it. He is the husband of Isaura Lenbrake, who heads the Lenbrake family. What he wants most is to have the last word with an old friend.\n\nFACTIONS:\nThe Green Shield is a circle of the guard, led by Alvar Caldrake, a garrison officer. It is heard now and then, and seldom obeyed. Its declared aim is to get a proper barracks built at the edge of the settlement.\n\nHalvira Irrimar, an independent commander, leads The Grey Boot, a brotherhood of veterans. For now it is working to have the oldest soldiers excused from the night watch. It counts Isaura Lenbrake among its members. It carries some weight in the settlement.\n\nSome ties between neighbours are common knowledge. Isaura Lenbrake has been on Halvira Irrimar's side for many years and cannot imagine taking another. Quillan Lenbrake spoke against Alvar Caldrake at an important meeting, and he has the date written down. Quillan Lenbrake still crosses the street to avoid Tadeo Aspendrake, after twenty years. Isaura Lenbrake carries out Alvar Caldrake's orders before they are fully given.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining difficult circumstances.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. The garrison sings at every drill, and it is said nobody has asked for leave in a year.\n3. Members of The Grey Boot are seen at The Patient Plane every evening, whatever the weather.",
-    "es": "Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente\n\nUBICACIÓN: Defensa costera\n\nEsta fortificación, de tipo torreón y de construcción reciente, sirve como centro de detención seguro. Su guarnición, enorme y compuesta por 960 soldados, vela por el orden y la seguridad bajo un mando autónomo. La vida en su interior es la de una comunidad militar disciplinada. Su labor diaria es la defensa de los recursos.\n\nESTADO ESTRUCTURAL:\nLa fortificación se mantiene en un estado aceptable. Actualmente, la moral de las tropas acuarteladas es excepcional.\n\nPOSICIÓN TÁCTICA:\nLas relaciones con los vecinos son abiertamente hostiles. El acceso está muy restringido: apenas se deja entrar a nadie.\n\nORDEN Y RECURSOS:\nLa delincuencia es baja y está bien controlada. Los suministros son básicos y sobra poco.\n\nCastrum Decimum pertenece al estado de Vician Theocracy. Se halla en Humile Forum Parish, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. Vicia desconfía de Blesia y Runjord. Los lugares más cercanos son Ad Ostia (a 98 km al noroeste, por un sendero), Vigdiszar (a 154 km al sureste, por un sendero) y Lal'raz (a 301 km al noroeste). Su escudo se blasona de sinople, una faja doblemente cotizada de plata.\n\nNo tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas y los establos, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el herrero, el intendente, el curandero, el armero y la taberna. El comercio dentro de la fortificación corre a cargo del artesano del cuero. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nUn taller de cuero lleva el nombre del Cepillo Paciente. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.\n\nOtro lugar conocido es el Santuario de la Lluvia Fiel. Las monedas se hunden en las grietas de la base, y las más viejas están tan gastadas que no se distingue su cara. Estuvo a punto de derribarse una vez, y los obreros que fueron a hacerlo se marcharon sin una palabra y rechazaron su paga. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure.\n\nGENTE:\nHalvira Irrimar, de 50 años, es la comandante independiente de Castrum Decimum. Quien la conoce nota que llama «posición» a cualquier habitación. Aspira a mantener la paz un año más. Es de la familia Irrimar, gente corriente, y comparte casa con su padre.\n\nAlvar Caldrake, un hombre de cuarenta y tantos, sirve como oficial de la guarnición a las órdenes de quienes mandan en Castrum Decimum. Los Caldrake, su familia, son gente corriente. En su casa tiene a su hermano. Se equivoca siempre con el día del mes, y nadie se ha atrevido a corregirlo. Daría lo que fuera por ver volver con vida a todos los suyos.\n\nTadeo Aspendrake tiene 54 años y dirige el culto de Castrum Decimum como capellán. Lo primero que se nota es que nunca se le ve sin tinta en algún dedo. Nació en la familia Aspendrake, gente corriente, y vive con un hijo de 33 años. Se ha propuesto levantar algo que le sobreviva.\n\nA los 47 años, Isaura Lenbrake es la talabartera del Cepillo Paciente. Es de la familia Lenbrake, gente corriente, y comparte casa con su esposo y una hija de 22 años. Es alguien que lleva una libretita encima y no se la enseña a nadie. Quiere ver crecer el negocio más allá de una sola casa.\n\nQuillan Lenbrake se ocupa del Santuario de la Lluvia Fiel. Es un hombre de cuarenta y pocos. Quien lo conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Es el esposo de Isaura Lenbrake, cabeza de la familia Lenbrake. Lo que más desea es tener la última palabra con un viejo amigo.\n\nFACCIONES:\nEl Escudo Verde es un círculo de la guardia que dirige Alvar Caldrake, oficial de la guarnición. Se le oye de vez en cuando y pocas veces se le obedece. Su objetivo declarado es que se construya un cuartel digno en las afueras.\n\nHalvira Irrimar, comandante independiente, dirige La Bota Gris, una cofradía de veteranos. Por ahora trabaja para que los soldados más viejos queden libres de la guardia nocturna. Cuenta con Isaura Lenbrake entre sus miembros. Tiene su peso en el lugar.\n\nHay lazos entre vecinos que todo el mundo conoce. Isaura Lenbrake lleva muchos años del lado de Halvira Irrimar y no concibe estar en otro. Quillan Lenbrake habló contra Alvar Caldrake en una reunión importante, y él tiene anotada la fecha. Quillan Lenbrake todavía cruza la calle para no encontrarse con Tadeo Aspendrake, veinte años después. Isaura Lenbrake cumple las órdenes de Alvar Caldrake antes de que acaben de darse.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias difíciles.\n\nRUMORES:\n1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n2. La guarnición canta en cada instrucción, y se dice que hace un año que nadie pide permiso.\n3. Cada tarde se ve a miembros de la Bota Gris en El Cepillo Paciente, haga el tiempo que haga."
+    "en": "Fortification: Castrum Decimum - Newly constructed well-established fortification\n\nLOCATION: Coastal Defense\n\nThis newly constructed tower serves as a secure detention facility. Its huge garrison of 960 soldiers maintains order and security under self-rule. Life inside is that of a disciplined military community. Its daily business is guarding resources.\n\nSTRUCTURAL STATUS:\nThe fortification is in reasonable repair. Currently, spirits are remarkably high among the stationed forces.\n\nTACTICAL POSITION:\nIt is openly at odds with its neighbors. Entry is tightly restricted: almost no one is admitted.\n\nORDER & RESOURCES:\nThere is little crime, and it is well controlled. Supplies are basic, with little to spare.\n\nCastrum Decimum belongs to the Vician Theocracy. It is found in Humile Forum Parish, and the country around it is temperate rainforest. The folk here are of the Romian culture, and worship here is that of Colonese Religion, which reveres Flavia, The Pure. In its dealings with its neighbours, Vicia is distrustful of Blesia and Runjord. The closest places are Ad Ostia (98 km to the north-west, by a trail), Vigdiszar (154 km to the south-east, by a trail) and Lal'raz (301 km to the north-west). Its coat of arms is blazoned vert, a fess doubly cotised argent.\n\nIt lacks walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers and the stables for defensive operations.\n\nSERVICES & AMENITIES:\nThe garrison relies on its blacksmith, quartermaster, healer, armorer and tavern for essential needs. Trade within the fortification is handled by its leatherworker. For spiritual comfort there is an oratory and a sanctuary.\n\nNOTABLE PLACES:\nHere is The Patient Plane, a leatherworker's workshop. The maker will not take a commission without first being told who it is for and what they are like. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.\n\nThe faithful gather at the Shrine of the Faithful Rain. A handful of grain is scattered on the ground each dawn, and the birds that eat it do not fly away when people pass. On a night of falling stars, the stone is said to have hummed a note so low that the people felt it in their teeth; the note is still talked of. Those who keep it follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nLenvira Ferrovik, aged 45, is the independent commander who rules Castrum Decimum. She is looking for a way to lose the weight of a heavy habit. The Ferrovik family, craftsfolk, is her own, and she has a 6-year-old daughter under her roof. She gestures with an unlit pipe that nobody has ever seen smoked.\n\nDervon Drerin, a young man, serves as a gate officer and answers to those who command Castrum Decimum. He keeps his home with his mother. The Drerin family are common folk. People say that he greets everyone by a nickname he invented and never explains. He is determined to refuse a bribe and have it known.\n\nIbarr Verdolan has seen 40 winters, and guides the worship of Castrum Decimum as a bell ringer. Everyone who deals with him learns that he never accepts a gift without giving something small in return. He comes from the Verdolan family, common folk, and shares a home with a 22-year-old daughter. He would give a great deal to hear the confession of the person who most needs to speak and has not.\n\nSarnela Drerin keeps The Patient Plane as a harness maker. She has lived 46 years. The first thing you notice is that she claims never to have lost a customer, only misplaced them. She has made up her mind to rid the shelves of everything bought in a hurry. She is the mother of Dervon Drerin, who heads the Drerin family.\n\nIt is worth asking after Hobrin Jovander, a man in his mid-forties, who watches over the Shrine of the Faithful Rain. He lives in hope of being able to make a single piece of cloth that outlives him. He is the sort who asks \"why\" so often that even the answers grow tired. He is one of the Jovander family, common folk. He lives with his wife.\n\nHere lives Calvor Firdun, 61, who holds no rank in Castrum Decimum, but as a trapper is heeded all the same. Sooner or later, he intends to make good a harm that was done by accident. He belongs to the Firdun family, common folk, and keeps a household with his wife. Those who meet him notice that he marks trees with a notch on the side that faces home.\n\nDukira Grenkell holds no title in Castrum Decimum, but as a master craftsman is the one people listen to, and is 56 years old. It is hard to miss that she rolls her eyes at things nobody else finds worth a glance. Her people, the Grenkell family, are craftsfolk. At home she has a 34-year-old daughter. What she wants most is to shake hands on a bargain that is never broken.\n\nYavrek Unvarel has no official say in Castrum Decimum, but as a painter his word carries. He is a man in his early fifties. He shares a roof with a 30-year-old daughter: the Unvarel family, craftsfolk. He dreams of the day he can find a new verse for a song everyone knows. There is one thing to know: he takes a long time to be amused and a longer time to stop.\n\nFACTIONS:\nThe Birthing Stool Sisters is a circle of midwives and wise women run by Ibarr Verdolan, a bell ringer. It has set itself to resist the physicians who want every birth under their own orders. It is one of the voices that count. Calvor Firdun has been a friend of The Birthing Stool Sisters since before it had a name. The Birthing Stool Sisters and The Candle and Ring Society speak well of each other to strangers, and the strangers have noticed.\n\nThe Candle and Ring Society, a circle of widows, is headed by Sarnela Drerin, a harness maker. Calvor Firdun and Yavrek Unvarel are among its members. It has its share of a say here. In the open, it is trying to teach the girls a trade so that they never depend on a husband.\n\nSome ties between neighbours are common knowledge. There were wedding promises for Dukira Grenkell and for Ibarr Verdolan with other people, and both were broken. Hobrin Jovander owes Sarnela Drerin for the labour of rebuilding a garden wall that the cart of Hobrin Jovander knocked down. Hobrin Jovander hired Lenvira Ferrovik on the day she arrived, and Lenvira Ferrovik has never looked for work elsewhere. Dukira Grenkell has carried Lenvira Ferrovik's banner in three processions.\n\nFESTIVALS AND CUSTOMS:\nThe Feast of New Names (spring): Every child born since the last feast is brought to the square to be named, and the midwives tell each family a little of the night their baby arrived. Each child is given a ring of braided thread and a spoonful of honey. The running of it is in the hands of The Birthing Stool Sisters.\n\nThe Remembrance of the Fallen (autumn): The veterans of Castrum Decimum march to the old field wall, where a stone stands for every comrade lost, and each lays a sprig of rue on his own. Then they drink in silence to the first name, and stand as the others are called by the youngest of them. Dervon Drerin (gate officer) leads the day.\n\nCustoms:\n- When a child is born inside the walls, the password of the watch takes its name for a week. The soldiers on duty grumble and then grow fond of it.\n- Boats are never renamed, and a boat that has been given a bad name is burnt and replaced rather than repainted. A child's first word is traditionally the name of the boat it was born next to.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining difficult circumstances.\n\nRUMOURS:\n1. A traveller says the healer cured her by singing, and that she cannot remember the tune.\n2. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\n3. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.",
+    "es": "Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente\n\nUBICACIÓN: Defensa costera\n\nEsta fortificación, de tipo torreón y de construcción reciente, sirve como centro de detención seguro. Su guarnición, enorme y compuesta por 960 soldados, vela por el orden y la seguridad con mando independiente. La vida en su interior es la de una comunidad militar disciplinada. Su trabajo de cada día es guardar los recursos.\n\nESTADO ESTRUCTURAL:\nLa fortificación está en condiciones aceptables. Actualmente, la moral de las tropas acuarteladas es sobresaliente.\n\nPOSICIÓN TÁCTICA:\nMantiene una abierta hostilidad con sus vecinos. El acceso está muy limitado: casi nadie logra entrar.\n\nORDEN Y RECURSOS:\nEl crimen es escaso y se mantiene a raya. Los suministros son básicos y sobra poco.\n\nCastrum Decimum pertenece al estado de Vician Theocracy. Se encuentra en Humile Forum Parish, y el paisaje de alrededor es de selva templada. La gente de aquí pertenece a la cultura Romian, y aquí se rinde culto a Colonese Religion, que reverencia a Flavia, The Pure. En sus tratos con los vecinos, Vicia recela de Blesia y Runjord. Los lugares más próximos son Ad Ostia (a 98 km al noroeste, por un sendero), Vigdiszar (a 154 km al sureste, por un sendero) y Lal'raz (a 301 km al noroeste). Su escudo se blasona de sinople, una faja doblemente cotizada de plata.\n\nCarece de murallas. Sus calles y edificios no tienen mapa, así que quedan en manos del narrador.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas y los establos, pensadas para las operaciones defensivas.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el forjador de hierro, el despensero, el curandero de la tropa, el maestro armero y el mesón. El comercio dentro de la fortificación corre a cargo del trabajador del cuero. Para el consuelo espiritual de la tropa hay un oratorio y un altar sagrado.\n\nLUGARES DESTACADOS:\nAquí está El Cepillo Paciente, un taller de cuero. Quien lleva el taller no acepta un encargo sin que antes le digan para quién es y cómo es esa persona. Un rival intentó una vez llevarse al aprendiz de quien lleva el taller, y el aprendiz declinó alegando que las herramientas del rival estaban mal ordenadas.\n\nLos fieles se reúnen en el Santuario de la Lluvia Fiel. Cada alba se esparce un puñado de grano por el suelo, y los pájaros que lo comen no huyen al pasar la gente. En una noche de estrellas fugaces se dice que la piedra emitió una nota tan grave que la gente la sintió en los dientes; aún se habla de esa nota. Quienes lo guardan siguen Colonese Religion, en la que se honra a Flavia, The Pure.\n\nGENTE:\nLenvira Ferrovik, con 45 años, es la comandante independiente que gobierna Castrum Decimum. Busca la manera de perder el peso de una costumbre pesada. La familia Ferrovik, gente de oficio, es la suya, y bajo su techo tiene a una hija de 6 años. Gesticula con una pipa apagada que nadie ha visto fumar.\n\nDervon Drerin, un hombre joven, sirve como oficial de puertas a las órdenes de quienes mandan en Castrum Decimum. Su hogar lo comparte con su madre. Los Drerin son gente corriente. Dicen que saluda a todos con un mote que se ha inventado y que nunca explica. Se ha propuesto rechazar un soborno y que se sepa.\n\nIbarr Verdolan ha visto pasar 40 inviernos y guía el culto de Castrum Decimum como campanero. Quien trata con él aprende pronto que nunca acepta un regalo sin dar algo pequeño a cambio. Es de la familia Verdolan, gente corriente, y comparte casa con una hija de 22 años. Daría lo que fuera por escuchar a la persona que más necesita hablar y aún no lo ha hecho.\n\nSarnela Drerin mantiene El Cepillo Paciente como arnesera. Tiene 46 años. Lo primero que se nota es que asegura no haber perdido nunca a un cliente, solo haberlo extraviado. Ha decidido vaciar los estantes de todo lo comprado con prisas. Es la madre de Dervon Drerin, cabeza de la familia Drerin.\n\nConviene preguntar por Hobrin Jovander, un hombre de unos cuarenta y cinco, que vela por el Santuario de la Lluvia Fiel. Vive con la esperanza de poder tejer una sola pieza de tela que le sobreviva. Es esa clase de persona que pregunta «por qué» con tanta frecuencia que hasta las respuestas se cansan. Es de los Jovander, gente corriente. Vive con su esposa.\n\nAquí vive Calvor Firdun, de 61 años, que no tiene rango en Castrum Decimum, pero, como trampero, se le hace caso igualmente. Tarde o temprano pretende reparar un daño causado sin querer. Pertenece a la familia Firdun, gente corriente, y mantiene casa con su esposa. Quien lo conoce nota que marca los árboles con una muesca en el lado que mira a casa.\n\nDukira Grenkell tiene 56 años y no tiene cargo en Castrum Decimum, pero, como maestra artesana, es a quien todos escuchan. Es difícil no darse cuenta de que pone los ojos en blanco ante cosas que a los demás ni les llaman la atención. Los Grenkell, su familia, son gente de oficio. En su casa tiene a una hija de 34 años. Lo que más desea es cerrar un trato con un apretón de manos que nunca se rompa.\n\nYavrek Unvarel no tiene mando oficial en Castrum Decimum, pero, como pintor, su palabra pesa. Es un hombre de cincuenta y pocos. Comparte techo con una hija de 30 años: la familia Unvarel, gente de oficio. Sueña con el día en que pueda encontrar un verso nuevo para una canción que todos conocen. Hay algo que conviene saber: tarda mucho en divertirse y más en dejar de hacerlo.\n\nFACCIONES:\nLas Hermanas de la Silla de Parir son un círculo de parteras y sabias que lleva Ibarr Verdolan, campanero. Se han propuesto resistir a los médicos que quieren todos los partos bajo sus órdenes. Son una de las voces que cuentan. Calvor Firdun es amigo de las Hermanas de la Silla de Parir desde antes de que tuviera nombre. Las Hermanas de la Silla de Parir y La Sociedad de la Vela y el Anillo se elogian ante los forasteros, y los forasteros se han dado cuenta.\n\nAl frente de la Sociedad de la Vela y el Anillo, un círculo de viudas, está Sarnela Drerin, arnesera. Calvor Firdun y Yavrek Unvarel están entre sus miembros. Tiene su parte de voz en el lugar. A las claras, intenta enseñar un oficio a las muchachas para que nunca dependan de un marido.\n\nHay lazos entre vecinos que todo el mundo conoce. Había promesas de boda para Dukira Grenkell y para Ibarr Verdolan con otras personas, y las dos se rompieron. Hobrin Jovander debe a Sarnela Drerin el trabajo de reconstruir un muro de huerto que derribó el carro de Hobrin Jovander. Hobrin Jovander contrató a Lenvira Ferrovik el día en que llegó, y Lenvira Ferrovik nunca ha buscado trabajo en otra parte. Dukira Grenkell ha llevado el estandarte de Lenvira Ferrovik en tres procesiones.\n\nFIESTAS Y COSTUMBRES:\nLa Fiesta de los Nombres Nuevos (primavera): Cada niño nacido desde la última fiesta se lleva a la plaza para recibir su nombre, y las parteras cuentan a cada familia un poco de la noche en que llegó su criatura. A cada niño se le da un anillo de hilo trenzado y una cucharada de miel. Al frente de los actos están Las Hermanas de la Silla de Parir.\n\nEl Recuerdo de los Caídos (otoño): Los veteranos de Castrum Decimum marchan hasta el viejo muro del campo, donde hay una piedra por cada compañero perdido, y cada uno deposita una ramita de ruda sobre la suya. Luego beben en silencio por el primer nombre y permanecen de pie mientras el más joven llama a los demás. Preside Dervon Drerin (oficial de puertas).\n\nCostumbres:\n- Cuando nace un niño dentro de las murallas, la contraseña de la guardia toma su nombre durante una semana. Los soldados de turno protestan y luego le cogen cariño.\n- Las barcas nunca cambian de nombre, y una barca que ha recibido un mal nombre se quema y se sustituye en vez de repintarse. La primera palabra de un niño es, por costumbre, el nombre de la barca junto a la que nació.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias difíciles.\n\nRUMORES:\n1. Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía.\n2. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.\n3. Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir."
   },
   "hooks": [
     {
       "key": "place_healer",
       "rumour": {
-        "en": "The healer has been seen burying jars at night, far from any garden.",
-        "es": "Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar."
+        "en": "A traveller says the healer cured her by singing, and that she cannot remember the tune.",
+        "es": "Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía."
       },
       "truth": {
-        "en": "The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.",
-        "es": "Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba."
+        "en": "The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.",
+        "es": "El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas."
       },
       "sources": [
         "services"
@@ -701,26 +1805,26 @@
     {
       "key": "fort_morale_high",
       "rumour": {
-        "en": "The garrison sings at every drill, and it is said nobody has asked for leave in a year.",
-        "es": "La guarnición canta en cada instrucción, y se dice que hace un año que nadie pide permiso."
+        "en": "The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.",
+        "es": "Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa."
       },
       "truth": {
-        "en": "They are loyal to a charismatic officer who is being recalled, and they will mutiny rather than lose him. The recall is a trap, or the officer is guilty of something the soldiers do not know. Learn which before the order arrives.",
-        "es": "Son leales a un oficial carismático al que van a llamar de vuelta, y se amotinarán antes de perderlo. La llamada es una trampa, o el oficial es culpable de algo que los soldados ignoran. Hay que averiguar cuál de las dos antes de que llegue la orden."
+        "en": "A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.",
+        "es": "Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla."
       },
       "sources": [
         "morale"
       ]
     },
     {
-      "key": "society_438d4061",
+      "key": "society_903e43bf",
       "rumour": {
-        "en": "Members of The Grey Boot are seen at The Patient Plane every evening, whatever the weather.",
-        "es": "Cada tarde se ve a miembros de la Bota Gris en El Cepillo Paciente, haga el tiempo que haga."
+        "en": "Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.",
+        "es": "Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir."
       },
       "truth": {
-        "en": "Isaura Lenbrake belongs to The Grey Boot and runs The Patient Plane, and the evening meetings serve its aim: to have the oldest soldiers excused from the night watch. The place is a convenient front. If it closes or changes hands, The Grey Boot must find another, and its rivals would be glad.",
-        "es": "Isaura Lenbrake pertenece a la Bota Gris y lleva El Cepillo Paciente, y las reuniones de la tarde sirven a su fin: que los soldados más viejos queden libres de la guardia nocturna. El local es una tapadera cómoda. Si cierra o cambia de manos, La Bota Gris tendrá que buscar otro, y sus rivales se alegrarían."
+        "en": "It is not a building but a tomb for somebody still living: Lenvira Ferrovik wants to settle the matter of her own memory and of what comes next. The mason has been sworn to silence and drinks more than he did.",
+        "es": "No es un edificio sino una tumba para alguien que aún vive: Lenvira Ferrovik quiere dejar arreglado el asunto de su propia memoria y de algo que desea y no dice. El cantero ha jurado callar y bebe más que antes."
       },
       "sources": [
         "society"
@@ -759,6 +1863,28 @@
         "name": "Deepdean",
         "file": "30-deepdean.json",
         "where": "552 km to the south-east"
+      }
+    ],
+    "partners": [
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "file": "30-deepdean.json"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "file": "2-ad-ostia.json"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "file": "69-vigdiszar.json"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "file": "1-lal-raz.json"
       }
     ]
   }

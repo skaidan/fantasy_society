@@ -12,7 +12,7 @@ Gris"). A person's gender shows in ``{masculine|feminine}`` for the source and
 it is known or not, and it says nothing about a trait, a motivation or a secret of its own.
 """
 
-from .content import added_pairs
+from .lore_blocks import pairs
 from .relation_reasons_5 import BLOCKS
 
 Reason = tuple[str, str]
@@ -636,9 +636,9 @@ REASONS["shared_secret", "pp"] = [
     ),
 ]
 
-# Content version 5: more reasons, after every earlier one so that no index of versions 1 to 4 moves
+# More reasons, after the first ones
 for _key, _block in BLOCKS.items():
-    REASONS[_key] += added_pairs(5, _block)
+    REASONS[_key] += pairs(_block)
 
 # The pairs that each kind can join
 PAIRS: dict[str, tuple[str, ...]] = {

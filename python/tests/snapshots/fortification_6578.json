@@ -2,7 +2,6 @@
   "settlement_type": "fortification",
   "name": "Hayburg",
   "seed": 6578,
-  "content": 1,
   "location": {
     "label": "Plains Fort",
     "description": ""
@@ -80,12 +79,12 @@
         "es": "La Lechuza Risueña"
       },
       "trait": {
-        "en": "Dice are forbidden, but there is always a game of knucklebones going in the corner.",
-        "es": "Los dados están prohibidos, pero en el rincón siempre hay una partida de tabas."
+        "en": "Every cup is topped with a sprig of mint, and an order without it is taken as an insult to the house.",
+        "es": "Cada jarra lleva una ramita de menta, y un pedido sin ella se toma como un insulto a la casa."
       },
       "story": {
-        "en": "Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.",
-        "es": "Bajo una tabla del suelo hay una bolsa que no era de nadie. Los dueños la dejan donde está y dicen que guarda la suerte de la casa."
+        "en": "The order of the seats at the long table is said to follow a seating plan drawn by the founder, and nobody has dared to rearrange it.",
+        "es": "Se dice que el orden de los asientos de la mesa larga sigue un plano dibujado por quien fundó la casa, y nadie se ha atrevido a cambiarlo."
       }
     },
     {
@@ -96,187 +95,305 @@
         "es": "El Crisol Rojo"
       },
       "trait": {
-        "en": "A row of bent nails hangs by the door, each labelled with the name of the mistake that made it.",
-        "es": "Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció."
+        "en": "A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night.",
+        "es": "Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche."
       },
       "story": {
-        "en": "A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.",
-        "es": "Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció."
+        "en": "A pair of silver spurs made here for a dispatch rider were so light that the horse was said to run without touching the ground.",
+        "es": "Un par de espuelas de plata hechas aquí para alguien que llevaba despachos eran tan ligeras que se decía que el caballo corría sin tocar el suelo."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "gerrin-halbrek",
-        "name": "Gerrin Halbrek",
-        "gender": "m",
-        "age": 53,
-        "family": "family-halbrek",
+        "id": "zandrine-berenik",
+        "name": "Zandrine Berenik",
+        "gender": "f",
+        "age": 47,
+        "family": "family-berenik",
         "profession": {
           "en": "commander",
           "es": "comandante"
         },
         "role": "ruler",
         "trait": {
-          "en": "receives petitioners standing, so that nobody lingers",
-          "es": "recibe de pie a quien viene a pedir, para que nadie se eternice"
+          "en": "walks the corridors at night to check the lamps, and nobody dares mention it",
+          "es": "recorre los pasillos de noche para revisar las lámparas, y nadie se atreve a mencionarlo"
         },
         "motivation": {
-          "en": "find somebody who left without saying why",
-          "es": "dar con alguien que se marchó sin decir por qué"
+          "en": "put up every traveller stranded on the road by a gale",
+          "es": "alojar a todo viajero que un vendaval deje varado en el camino"
         },
         "secret": {
-          "en": "owes a favour to somebody who will one day come to collect",
-          "es": "debe un favor a alguien que algún día vendrá a cobrarlo"
+          "en": "has a pot that is never empty and a promise never to ask why",
+          "es": "tiene una olla que nunca se vacía y una promesa de no preguntar por qué"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "vanrel-varravin",
-        "name": "Vanrel Varravin",
-        "gender": "f",
-        "age": 50,
-        "family": "family-varravin",
+        "id": "osvel-lenbrake",
+        "name": "Osvel Lenbrake",
+        "gender": "m",
+        "age": 45,
+        "family": "family-lenbrake",
         "profession": {
-          "en": "garrison officer",
-          "es": "oficial de la guarnición"
+          "en": "gate officer",
+          "es": "oficial de puertas"
         },
         "role": "officer",
         "trait": {
-          "en": "stands straight as a spear even at ease",
-          "es": "se mantiene recto como una lanza incluso en descanso"
+          "en": "wears the same grey every day and is proud of the mending",
+          "es": "viste siempre del mismo gris y presume de los remiendos"
         },
         "motivation": {
-          "en": "see every one of her people home alive",
-          "es": "ver volver con vida a todos los suyos"
+          "en": "be given the post he has always wanted",
+          "es": "recibir el destino que siempre ha querido"
         },
         "secret": {
-          "en": "disobeyed an order once and was right",
-          "es": "desobedeció una orden una vez y tenía razón"
+          "en": "sold the battle plan of a campaign to a foreign agent, and watched it fail as promised",
+          "es": "vendió el plan de una campaña a un agente extranjero, y lo vio fracasar como se había prometido"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "kendric-adlerin",
-        "name": "Kendric Adlerin",
+        "id": "aurelo-marlane",
+        "name": "Aurelo Marlane",
         "gender": "m",
-        "age": 55,
-        "family": "family-adlerin",
+        "age": 59,
+        "family": "family-marlane",
         "profession": {
-          "en": "chaplain",
-          "es": "capellán"
+          "en": "lay reader",
+          "es": "lector"
         },
         "role": "worship",
         "trait": {
-          "en": "chews a sprig of mint and points with it",
-          "es": "mastica una ramita de menta y señala con ella"
+          "en": "fasts for a day whenever he has been proud of something",
+          "es": "ayuna un día cada vez que se ha enorgullecido de algo"
         },
         "motivation": {
-          "en": "finish a work of devotion that others abandoned",
-          "es": "terminar una obra de devoción que otros abandonaron"
+          "en": "lead a procession in which everybody walks in step, for once",
+          "es": "guiar una procesión en la que todos caminen al mismo paso, por una vez"
         },
         "secret": {
-          "en": "keeps a private vow that contradicts a public one",
-          "es": "guarda un voto privado que contradice uno público"
+          "en": "removed a boundary stone by night, and the neighbour who lost an acre never knew",
+          "es": "movió de noche una piedra de lindero, y el vecino que perdió una parcela nunca lo supo"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "merrin-gerrane",
-        "name": "Merrin Gerrane",
-        "gender": "f",
-        "age": 63,
-        "family": "family-gerrane",
+        "id": "jadrek-marlane",
+        "name": "Jadrek Marlane",
+        "gender": "m",
+        "age": 33,
+        "family": "family-marlane",
         "profession": {
-          "en": "tavern keeper",
-          "es": "tabernera"
+          "en": "wine seller",
+          "es": "vinatero"
         },
         "role": "keeper",
         "trait": {
-          "en": "whistles through a gap in her teeth",
-          "es": "silba por un hueco entre los dientes"
+          "en": "polishes the same three goods each morning and never sells them",
+          "es": "pule cada mañana los mismos tres géneros y nunca los vende"
         },
         "motivation": {
-          "en": "win the trust of the hardest client around",
-          "es": "ganarse la confianza del cliente más duro de la región"
+          "en": "find the lost bell of the lead ewe",
+          "es": "encontrar la esquila perdida de la oveja guía"
         },
         "secret": {
-          "en": "has money from a source she will not name",
-          "es": "tiene dinero de una fuente que no nombra"
+          "en": "once built something that fell down, and has paid the victims in secret for years",
+          "es": "construyó una vez algo que se derrumbó, y lleva años pagando en secreto a las víctimas"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "garrel-vendrake",
-        "name": "Garrel Vendrake",
-        "gender": "m",
-        "age": 59,
-        "family": "family-vendrake",
+        "id": "kirsel-falgard",
+        "name": "Kirsel Falgard",
+        "gender": "f",
+        "age": 49,
+        "family": "family-falgard",
         "profession": {
           "en": "smith",
-          "es": "herrero"
+          "es": "herrera"
         },
         "role": "keeper",
         "trait": {
-          "en": "laughs a moment late, as if the joke had to travel first",
-          "es": "se ríe un instante tarde, como si el chiste tuviera que viajar primero"
+          "en": "greets a returning customer with the name of the last thing bought",
+          "es": "saluda al cliente que vuelve con el nombre de lo último que compró"
         },
         "motivation": {
-          "en": "settle the one account that has stayed open for years",
-          "es": "cerrar la única cuenta que lleva años abierta"
+          "en": "teach a clumsy cook to boil an egg without a disaster",
+          "es": "enseñar a un cocinero torpe a cocer un huevo sin desastres"
         },
         "secret": {
-          "en": "quietly overcharges whoever never checks",
-          "es": "cobra de más, sin hacer ruido, a quien nunca comprueba"
+          "en": "sells a \"lucky\" item from the same box at triple the price, and has done for years",
+          "es": "vende un objeto «de la suerte» sacado de la misma caja al triple de su precio, y lleva años haciéndolo"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "rovena-zelvanik",
+        "name": "Rovena Zelvanik",
+        "gender": "f",
+        "age": 59,
+        "family": "family-zelvanik",
+        "profession": {
+          "en": "street preacher",
+          "es": "predicadora callejera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "wears out the left boot far faster than the right and cannot say why",
+          "es": "gasta la bota izquierda mucho antes que la derecha y no sabe por qué"
+        },
+        "motivation": {
+          "en": "mend the old stairs so that they stop complaining",
+          "es": "arreglar la vieja escalera para que deje de quejarse"
+        },
+        "secret": {
+          "en": "keeps every love token ever given, however old, and burns one on each anniversary",
+          "es": "guarda todo recuerdo de amor que le han dado, por viejo que sea, y quema uno cada aniversario"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "elbren-brismar",
+        "name": "Elbren Brismar",
+        "gender": "m",
+        "age": 47,
+        "family": "family-brismar",
+        "profession": {
+          "en": "painter",
+          "es": "pintor"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "keeps a stone with a hole in it to see through, \"just in case\"",
+          "es": "guarda una piedra agujereada para mirar a través, «por si acaso»"
+        },
+        "motivation": {
+          "en": "reach the top of the cliff by the hard way, with no rope",
+          "es": "llegar a lo alto del risco por el camino difícil, sin cuerda"
+        },
+        "secret": {
+          "en": "pays a healer to say that an illness is only a passing chill, so as to keep a promise to travel",
+          "es": "paga a un curandero para que diga que una enfermedad es solo un resfriado pasajero, para poder cumplir la promesa de un viaje"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "gorella-brekmor",
+        "name": "Gorella Brekmor",
+        "gender": "f",
+        "age": 52,
+        "family": "family-brekmor",
+        "profession": {
+          "en": "trapper",
+          "es": "trampera"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "praises the goods of a rival stall so loudly that people go to look",
+          "es": "alaba tanto los géneros del puesto rival que la gente va a verlos"
+        },
+        "motivation": {
+          "en": "judge a contest of tarts without making an enemy",
+          "es": "juzgar un concurso de pasteles sin hacerse un enemigo"
+        },
+        "secret": {
+          "en": "keeps a wolf cub in the barn, fed on scraps, and tells the neighbours it is a large dog",
+          "es": "cría un lobezno en el establo, alimentado con sobras, y dice a los vecinos que es un perro grande"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-halbrek",
-        "surname": "Halbrek",
-        "standing": "craft",
-        "head": "gerrin-halbrek",
+        "id": "family-berenik",
+        "surname": "Berenik",
+        "standing": "common",
+        "head": "zandrine-berenik",
         "members": [
           {
-            "name": "Gerrin Halbrek",
-            "gender": "m",
-            "age": 53,
+            "name": "Zandrine Berenik",
+            "gender": "f",
+            "age": 47,
             "kinship": "head",
-            "person": "gerrin-halbrek"
+            "person": "zandrine-berenik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "lives alone since the children grew up and left",
+          "es": "vive sola desde que los hijos se hicieron mayores y se marcharon"
+        }
+      },
+      {
+        "id": "family-lenbrake",
+        "surname": "Lenbrake",
+        "standing": "common",
+        "head": "osvel-lenbrake",
+        "members": [
+          {
+            "name": "Osvel Lenbrake",
+            "gender": "m",
+            "age": 45,
+            "kinship": "head",
+            "person": "osvel-lenbrake"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "never had children, and the house has grown quiet around him",
+          "es": "no tuvo hijos, y la casa se ha quedado en silencio a su alrededor"
+        }
+      },
+      {
+        "id": "family-marlane",
+        "surname": "Marlane",
+        "standing": "common",
+        "head": "aurelo-marlane",
+        "members": [
+          {
+            "name": "Aurelo Marlane",
+            "gender": "m",
+            "age": 59,
+            "kinship": "head",
+            "person": "aurelo-marlane"
           },
           {
-            "name": "Belmar Halbrek",
-            "gender": "m",
-            "age": 56,
+            "name": "Dessa Marlane",
+            "gender": "f",
+            "age": 57,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Serafel Halbrek",
-            "gender": "f",
-            "age": 14,
+            "name": "Jadrek Marlane",
+            "gender": "m",
+            "age": 33,
+            "kinship": "child",
+            "person": "jadrek-marlane"
+          },
+          {
+            "name": "Kesmar Marlane",
+            "gender": "m",
+            "age": 21,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Adrel Halbrek",
-            "gender": "f",
-            "age": 7,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Maelis Halbrek",
-            "gender": "f",
-            "age": 3,
+            "name": "Enrel Marlane",
+            "gender": "m",
+            "age": 13,
             "kinship": "child",
             "person": null
           }
@@ -288,23 +405,23 @@
         }
       },
       {
-        "id": "family-varravin",
-        "surname": "Varravin",
-        "standing": "common",
-        "head": "vanrel-varravin",
+        "id": "family-falgard",
+        "surname": "Falgard",
+        "standing": "craft",
+        "head": "kirsel-falgard",
         "members": [
           {
-            "name": "Vanrel Varravin",
+            "name": "Kirsel Falgard",
             "gender": "f",
-            "age": 50,
+            "age": 49,
             "kinship": "head",
-            "person": "vanrel-varravin"
+            "person": "kirsel-falgard"
           },
           {
-            "name": "Vidal Varravin",
-            "gender": "m",
-            "age": 73,
-            "kinship": "parent",
+            "name": "Kelmira Falgard",
+            "gender": "f",
+            "age": 25,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -315,65 +432,45 @@
         }
       },
       {
-        "id": "family-adlerin",
-        "surname": "Adlerin",
-        "standing": "common",
-        "head": "kendric-adlerin",
+        "id": "family-zelvanik",
+        "surname": "Zelvanik",
+        "standing": "poor",
+        "head": "rovena-zelvanik",
         "members": [
           {
-            "name": "Kendric Adlerin",
-            "gender": "m",
-            "age": 55,
+            "name": "Rovena Zelvanik",
+            "gender": "f",
+            "age": 59,
             "kinship": "head",
-            "person": "kendric-adlerin"
+            "person": "rovena-zelvanik"
           },
           {
-            "name": "Belmira Adlerin",
+            "name": "Gadmir Zelvanik",
+            "gender": "m",
+            "age": 63,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Jadira Zelvanik",
+            "gender": "f",
+            "age": 39,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Isendra Zelvanik",
             "gender": "f",
             "age": 29,
             "kinship": "child",
             "person": null
           },
           {
-            "name": "Ermina Adlerin",
+            "name": "Idelsa Zelvanik",
             "gender": "f",
-            "age": 1,
-            "kinship": "grandchild",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-gerrane",
-        "surname": "Gerrane",
-        "standing": "craft",
-        "head": "merrin-gerrane",
-        "members": [
-          {
-            "name": "Merrin Gerrane",
-            "gender": "f",
-            "age": 63,
-            "kinship": "head",
-            "person": "merrin-gerrane"
-          },
-          {
-            "name": "Erlan Gerrane",
-            "gender": "m",
-            "age": 40,
+            "age": 17,
             "kinship": "child",
             "person": null
-          },
-          {
-            "name": "Amelin Gerrane",
-            "gender": "f",
-            "age": 14,
-            "kinship": "grandchild",
-            "person": null
           }
         ],
         "district": null,
@@ -383,29 +480,42 @@
         }
       },
       {
-        "id": "family-vendrake",
-        "surname": "Vendrake",
+        "id": "family-brismar",
+        "surname": "Brismar",
         "standing": "craft",
-        "head": "garrel-vendrake",
+        "head": "elbren-brismar",
         "members": [
           {
-            "name": "Garrel Vendrake",
+            "name": "Elbren Brismar",
             "gender": "m",
-            "age": 59,
+            "age": 47,
             "kinship": "head",
-            "person": "garrel-vendrake"
+            "person": "elbren-brismar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "sent the household away when trouble came and never called it back",
+          "es": "despidió a los suyos cuando llegaron los problemas y nunca los hizo volver"
+        }
+      },
+      {
+        "id": "family-brekmor",
+        "surname": "Brekmor",
+        "standing": "poor",
+        "head": "gorella-brekmor",
+        "members": [
+          {
+            "name": "Gorella Brekmor",
+            "gender": "f",
+            "age": 52,
+            "kinship": "head",
+            "person": "gorella-brekmor"
           },
           {
-            "name": "Mirel Vendrake",
+            "name": "Sabrel Brekmor",
             "gender": "f",
-            "age": 61,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Elsbet Vendrake",
-            "gender": "f",
-            "age": 37,
+            "age": 33,
             "kinship": "child",
             "person": null
           }
@@ -419,122 +529,1028 @@
     ],
     "factions": [
       {
-        "id": "faction-grey-mask",
-        "kind": "criminal",
+        "id": "faction-long-shots",
+        "kind": "gamblers",
         "name": {
-          "en": "The Grey Mask",
-          "es": "La Máscara Gris"
+          "en": "The Long Shots",
+          "es": "Las Apuestas Arriesgadas"
         },
-        "leader": "merrin-gerrane",
-        "members": [
-          "garrel-vendrake"
-        ],
+        "leader": "jadrek-marlane",
+        "members": [],
         "goal": {
-          "en": "get hold of a ledger that names its friends",
-          "es": "hacerse con un libro de cuentas que nombra a sus amigos"
+          "en": "settle by lot the quarrel of two players who both claim the pot",
+          "es": "zanjar por sorteo la riña de dos jugadores que reclaman el mismo bote"
         },
         "method": {
-          "en": "keeping the favour of the people nobody else helps",
-          "es": "ganándose el favor de la gente a la que nadie más ayuda"
+          "en": "borrowing a respected name to give the games a good face",
+          "es": "tomando prestado un nombre respetado para dar buena cara a las partidas"
         },
-        "influence": 4,
+        "influence": 3,
         "public": false
       },
       {
-        "id": "faction-white-pike",
-        "kind": "veterans",
+        "id": "faction-white-shuttle",
+        "kind": "guild",
         "name": {
-          "en": "The White Pike",
-          "es": "La Pica Blanca"
+          "en": "The White Shuttle",
+          "es": "La Lanzadera Blanca"
         },
-        "leader": "gerrin-halbrek",
+        "leader": "elbren-brismar",
         "members": [
-          "kendric-adlerin"
+          "kirsel-falgard"
         ],
         "goal": {
-          "en": "raise a stone for the dead of the last siege",
-          "es": "levantar una piedra por los muertos del último asedio"
+          "en": "forbid any member to teach the craft to someone outside the guild",
+          "es": "prohibir a los socios enseñar el oficio a quien no pertenezca al gremio"
         },
         "method": {
-          "en": "putting its own men on every duty that matters",
-          "es": "poniendo a los suyos en todos los servicios que importan"
+          "en": "shaming rule-breakers in front of the whole market",
+          "es": "señalando ante todo el mercado a quien rompe las normas"
         },
-        "influence": 5,
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-grey-brazier",
+        "kind": "veterans",
+        "name": {
+          "en": "The Grey Brazier",
+          "es": "El Brasero Gris"
+        },
+        "leader": "zandrine-berenik",
+        "members": [],
+        "goal": {
+          "en": "see a respected sergeant promoted at last",
+          "es": "ver por fin ascendido a un sargento respetado"
+        },
+        "method": {
+          "en": "marching the long way round so that all can see the colours",
+          "es": "desfilando por el camino largo para que todos vean los colores"
+        },
+        "influence": 4,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-grey-mask",
+        "source": "faction-grey-brazier",
         "source_type": "faction",
-        "target": "faction-white-pike",
+        "target": "faction-long-shots",
         "target_type": "faction",
         "kind": "old_grudge",
         "reason": {
-          "en": "A fire once broke out where The Grey Mask meets, and somebody from The White Pike was seen leaving.",
-          "es": "Una vez hubo un fuego donde se reúne La Máscara Gris, y vieron salir de allí a alguien de la Pica Blanca."
+          "en": "The Long Shots told the authorities where The Grey Brazier kept its stores.",
+          "es": "Las Apuestas Arriesgadas dijeron a las autoridades dónde guardaba sus provisiones El Brasero Gris."
         },
         "known": false
       },
       {
-        "source": "garrel-vendrake",
-        "source_type": "person",
-        "target": "gerrin-halbrek",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Garrel Vendrake and Gerrin Halbrek were partners once, and how it ended is not discussed.",
-          "es": "Garrel Vendrake y Gerrin Halbrek tuvieron un negocio en común, y no se habla de cómo acabó."
-        },
-        "known": true
-      },
-      {
-        "source": "kendric-adlerin",
-        "source_type": "person",
-        "target": "merrin-gerrane",
-        "target_type": "person",
-        "kind": "love",
-        "reason": {
-          "en": "Kendric Adlerin and Merrin Gerrane met again after years apart and are giving each other a second chance.",
-          "es": "Kendric Adlerin y Merrin Gerrane volvieron a encontrarse tras años de separación y se están dando una segunda oportunidad."
-        },
-        "known": true
-      },
-      {
-        "source": "faction-grey-mask",
+        "source": "faction-long-shots",
         "source_type": "faction",
-        "target": "vanrel-varravin",
-        "target_type": "person",
-        "kind": "blackmail",
+        "target": "faction-white-shuttle",
+        "target_type": "faction",
+        "kind": "debt",
         "reason": {
-          "en": "The Grey Mask holds a signed paper that Vanrel Varravin would rather nobody read.",
-          "es": "La Máscara Gris guarda un papel firmado que Vanrel Varravin preferiría que nadie leyera."
+          "en": "The Long Shots owes The White Shuttle thirty days of labour from each of its members, a debt older than anyone who leads it now.",
+          "es": "Las Apuestas Arriesgadas deben a la Lanzadera Blanca treinta días de trabajo de cada uno de sus miembros, una deuda más antigua que quienes la dirigen hoy."
         },
         "known": false
       },
       {
-        "source": "gerrin-halbrek",
+        "source": "kirsel-falgard",
         "source_type": "person",
-        "target": "vanrel-varravin",
+        "target": "osvel-lenbrake",
         "target_type": "person",
-        "kind": "loyalty",
+        "kind": "debt",
         "reason": {
-          "en": "Vanrel Varravin gave Gerrin Halbrek a first chance when nobody else would, and he repays it with loyalty.",
-          "es": "Vanrel Varravin dio una primera oportunidad a Gerrin Halbrek cuando nadie más quiso, y él se lo agradece con lealtad."
+          "en": "Kirsel Falgard owes Osvel Lenbrake a season of labour for the seed grain that kept her family fed.",
+          "es": "Kirsel Falgard debe a Osvel Lenbrake una temporada de trabajo a cambio del grano de siembra que alimentó a su familia."
         },
         "known": true
       },
       {
-        "source": "kendric-adlerin",
+        "source": "aurelo-marlane",
         "source_type": "person",
-        "target": "vanrel-varravin",
+        "target": "gorella-brekmor",
         "target_type": "person",
-        "kind": "old_grudge",
+        "kind": "shared_secret",
         "reason": {
-          "en": "Kendric Adlerin has not forgiven Vanrel Varravin for a harsh word said at a funeral.",
-          "es": "Kendric Adlerin no ha perdonado a Vanrel Varravin una palabra dura dicha en un entierro."
+          "en": "Aurelo Marlane and Gorella Brekmor lit a signal fire on the wrong night, and the consequences were hushed up.",
+          "es": "Aurelo Marlane y Gorella Brekmor encendieron una hoguera de señales la noche equivocada, y las consecuencias se silenciaron."
+        },
+        "known": false
+      },
+      {
+        "source": "elbren-brismar",
+        "source_type": "person",
+        "target": "jadrek-marlane",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Elbren Brismar says Jadrek Marlane sold a sick horse to a cousin of Elbren Brismar, and Jadrek Marlane says the horse was sound.",
+          "es": "Elbren Brismar dice que Jadrek Marlane vendió un caballo enfermo a un primo suyo, y Jadrek Marlane dice que estaba sano."
         },
         "known": true
+      },
+      {
+        "source": "rovena-zelvanik",
+        "source_type": "person",
+        "target": "zandrine-berenik",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Zandrine Berenik paid the damages of a tavern brawl that Rovena Zelvanik started, and keeps the receipt.",
+          "es": "Zandrine Berenik pagó los destrozos de una pelea de taberna que empezó Rovena Zelvanik, y conserva el recibo."
+        },
+        "known": true
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "holy_feast",
+      "name": {
+        "en": "The Feast of the Lamb of the Hills",
+        "es": "La Fiesta del Cordero de las Colinas"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The faithful of Hayburg gather in the great hall of the temple for a long procession of banners and incense in honour of the Lamb of the Hills. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.",
+        "es": "Los fieles de Hayburg se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Cordero de las Colinas. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado."
+      },
+      "leader": {
+        "en": "Aurelo Marlane (lay reader)",
+        "es": "Aurelo Marlane (lector)"
+      },
+      "leader_kind": "person",
+      "leader_id": "aurelo-marlane"
+    },
+    {
+      "key": "gate_locked",
+      "name": {
+        "en": "The Night of the Locked Gate",
+        "es": "La Noche de la Puerta Cerrada"
+      },
+      "season": "winter",
+      "text": {
+        "en": "On the longest night of the year the gate of Hayburg is shut and barred, and nobody may enter or leave until dawn. Inside the walls the garrison and the households eat together, and the watch exchanges its duties for one hour with whoever asks.",
+        "es": "En la noche más larga del año se cierra y atranca la puerta de Hayburg, y nadie puede entrar ni salir hasta el alba. Dentro de los muros la guarnición y las familias comen juntas, y la guardia intercambia sus deberes durante una hora con quien se lo pida."
+      },
+      "leader": {
+        "en": "Osvel Lenbrake (gate officer)",
+        "es": "Osvel Lenbrake (oficial de puertas)"
+      },
+      "leader_kind": "person",
+      "leader_id": "osvel-lenbrake",
+      "hook": {
+        "en": "This year a visitor is shut inside who should not be there, and the officer on duty knows it.",
+        "es": "Este año queda encerrado un visitante que no debería estar y el oficial de guardia lo sabe."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "fort_candle_post",
+      "text": {
+        "en": "The sentries on the night watch take a candle with them and let it burn down; if it goes out before the change, they must explain why. Nobody has yet blamed the wind twice.",
+        "es": "Los centinelas de la guardia nocturna se llevan una vela y la dejan consumirse; si se apaga antes del relevo, deben explicar por qué. Nadie ha culpado al viento dos veces."
+      }
+    },
+    {
+      "key": "fort_salute_oldest",
+      "text": {
+        "en": "The garrison salutes the oldest woman of Hayburg as if she were the commander, whenever she crosses the yard. She is said to have outlasted nine of them.",
+        "es": "La guarnición saluda a la mujer más anciana de Hayburg como si fuera el comandante, siempre que cruza el patio. Se dice que ha sobrevivido a nueve."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "lovers",
+        "first_lord",
+        "iron_key",
+        "hospitality_law",
+        "knock_twice",
+        "sealed_cellar"
+      ],
+      "text": {
+        "en": "Two young people from feuding families used to meet in secret at the Laughing Owl, until the night the first lord of Hayburg found them. What followed is never told in full. An iron key hangs on a nail in the Laughing Owl. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. Out of it came a law of Hayburg: from then on a visitor must be given bread before being asked a name.",
+        "es": "Dos jóvenes de familias enemistadas se veían a escondidas en la Lechuza Risueña, hasta la noche en que el primer señor de Hayburg los descubrió. Lo que vino después nunca se cuenta entero. Una llave de hierro cuelga de un clavo en la Lechuza Risueña. No abre ninguna cerradura conocida, y quien se la lleva la encuentra de nuevo en su clavo a la mañana siguiente. De aquello salió una ley de Hayburg: desde entonces a todo visitante se le da pan antes de preguntarle el nombre."
+      },
+      "saying": {
+        "en": "Visitors are told to knock twice at the door of the Laughing Owl: once for those who live there, and once for whatever else is listening.",
+        "es": "A los visitantes se les dice que llamen dos veces a la puerta de la Lechuza Risueña: una por quienes viven allí y otra por lo que escuche además."
+      },
+      "truth": {
+        "en": "There really is something under the Laughing Owl: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.",
+        "es": "De verdad hay algo bajo la Lechuza Risueña: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "vanished_feast",
+        "stranger_cloak",
+        "nameless_grave",
+        "agreed_silence",
+        "lovers_ribbon",
+        "still_going"
+      ],
+      "text": {
+        "en": "A great feast was held at the Red Crucible in honour of a stranger in a grey cloak. By the end of the night the guest of honour was gone, and so was every spoon. A small grave with no name lies at the edge of the land of the Red Crucible, and fresh flowers appear on it although nobody admits to bringing them. In the end the matter was closed with a silence everyone agreed on, and children are still hushed when they ask about it.",
+        "es": "Se dio un gran banquete en el Crisol Rojo en honor de un forastero con capa gris. Al terminar la noche el invitado de honor se había ido, y también todas las cucharas. Una tumba pequeña y sin nombre se halla en el borde de los terrenos del Crisol Rojo, y aparecen flores frescas en ella aunque nadie confiesa haberlas llevado. Al final el asunto se cerró con un silencio pactado por todos, y todavía se hace callar a los niños cuando preguntan."
+      },
+      "saying": {
+        "en": "Sweethearts tie a ribbon to the railing beside the Red Crucible, and a knot made there is thought to hold longer than any promise.",
+        "es": "Los enamorados atan una cinta a la barandilla junto al Crisol Rojo, y se cree que un nudo hecho allí aguanta más que cualquier promesa."
+      },
+      "truth": {
+        "en": "It is not over. Whatever began it still happens every few years, and Gorella Brekmor keeps a private count of the dates.",
+        "es": "No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Gorella Brekmor lleva en privado la cuenta de las fechas."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 8,
+        "shown": {
+          "en": "8 copper",
+          "es": "8 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the sea is far away",
+          "es": "precio alto: el mar está lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 copper",
+          "es": "17 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 470,
+        "shown": {
+          "en": "4 gold and 7 silver",
+          "es": "4 monedas de oro y 7 de plata"
+        },
+        "why": {
+          "en": "cheap: trade is the business of the place",
+          "es": "precio bajo: el comercio es el negocio del lugar"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 4900,
+        "shown": {
+          "en": "49 gold",
+          "es": "49 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: it is good horse country",
+          "es": "precio bajo: es buena tierra de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 700,
+        "shown": {
+          "en": "7 gold",
+          "es": "7 monedas de oro"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1000,
+        "shown": {
+          "en": "10 gold",
+          "es": "10 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: the roads are flat",
+          "es": "precio bajo: los caminos son llanos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 900,
+        "shown": {
+          "en": "9 gold",
+          "es": "9 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1650,
+        "shown": {
+          "en": "16 gold and 5 silver",
+          "es": "16 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 600,
+        "shown": {
+          "en": "6 gold",
+          "es": "6 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3000,
+        "shown": {
+          "en": "30 gold",
+          "es": "30 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 silver",
+          "es": "9 monedas de plata"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 250,
+        "shown": {
+          "en": "2 gold and 5 silver",
+          "es": "2 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: few trees grow on the plains",
+          "es": "precio alto: en la llanura crecen pocos árboles"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 silver",
+          "es": "9 monedas de plata"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 gold and 6 silver",
+          "es": "2 monedas de oro y 6 de plata"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 19,
+        "shown": {
+          "en": "19 copper",
+          "es": "19 monedas de cobre"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 200,
+        "shown": {
+          "en": "2 gold",
+          "es": "2 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: soldiers are many",
+          "es": "precio bajo: los soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_trade",
+        "group": "local",
+        "name": {
+          "en": "a day's room in a warehouse",
+          "es": "un día de sitio en un almacén"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_farm",
+        "group": "local",
+        "name": {
+          "en": "a sack of grain",
+          "es": "un saco de grano"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        }
+      }
+    ],
+    "market": {
+      "rule": "daily",
+      "when": {
+        "en": "Every day, from first light until dusk",
+        "es": "Todos los días, desde el alba hasta el anochecer"
+      },
+      "where": {
+        "en": "in the main yard",
+        "es": "en el patio principal"
+      },
+      "sells": {
+        "en": "goods from far away; arms, mail and horses",
+        "es": "mercancías de lejos; armas, cotas de malla y caballos"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Grain: the temple takes a measure of it before anyone sells; most of it ends up sold to the villages round about.",
+          "es": "Grano: el templo aparta una medida antes de que nadie venda; casi todo se acaba vendiendo a las aldeas de los alrededores."
+        }
+      },
+      {
+        "good": "Cattle",
+        "name": {
+          "en": "cattle",
+          "es": "ganado"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the farming towns of the lowlands",
+              "es": "los pueblos labradores del llano"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Cattle: the grassland all around is good for breeding; the best lots are saved for the farming towns of the lowlands.",
+          "es": "Ganado: los pastos de alrededor son buenos para la cría; las mejores partidas se reservan para los pueblos labradores del llano."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Arms: supplies arrive from a city several days off, never quite on time.",
+          "es": "Armas: las remesas llegan de una ciudad a varios días de viaje, nunca del todo a tiempo."
+        }
+      },
+      {
+        "good": "Oil",
+        "name": {
+          "en": "oil",
+          "es": "aceite"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the herding camps",
+              "es": "los campamentos de pastores"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Oil: without the trade with the herding camps there would be none.",
+          "es": "Aceite: sin el trato con los campamentos de pastores no habría existencias."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "By charter, no stranger sells retail here without the leave of the White Shuttle.",
+          "es": "Por fuero, ningún forastero vende al menudeo sin licencia de la Lanzadera Blanca."
+        }
+      },
+      {
+        "text": {
+          "en": "Nothing is bought or sold on the holy day, and the rule is kept.",
+          "es": "En el día sagrado no se compra ni se vende, y la norma se cumple."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Golden millet griddle cakes",
+          "es": "Tortas fritas doradas de mijo"
+        },
+        "text": {
+          "en": "With mustard seed and chickpea; the soldiers of the watch get them twice a week.",
+          "es": "Llevan mostaza en grano y garbanzos; la guardia las recibe dos veces por semana."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Hayburg chickpea pancakes",
+          "es": "Tortitas de garbanzos al estilo de Hayburg"
+        },
+        "text": {
+          "en": "Nothing but beet, fennel and patience; every family swears its own way is the right one.",
+          "es": "No llevan más que remolacha, hinojo y paciencia; cada familia jura que su receta es la buena."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Lamb roast in a salt crust",
+          "es": "Asado de cordero a la sal"
+        },
+        "text": {
+          "en": "Served with carrot and fennel on the side; eaten during the Feast of the Lamb of the Hills and seldom at any other time.",
+          "es": "Se sirve con zanahorias y hinojo aparte; se come durante «La Fiesta del Cordero de las Colinas» y casi nunca fuera de esas fechas."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Smoked onion pickles",
+          "es": "Encurtidos ahumados de cebolla"
+        },
+        "text": {
+          "en": "Flavoured with fennel, finished with carrot; nobody boasts of them, and many would miss them.",
+          "es": "Se preparan con hinojo y se rematan con zanahorias; nadie presume de ellos y muchos los echarían de menos."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Small beer",
+          "es": "Cerveza floja"
+        },
+        "text": {
+          "en": "Weak enough for children and safer than the well; the watch is allowed one measure a night.",
+          "es": "Tan floja que la beben los niños, y más segura que el pozo; la guardia tiene permitida una medida por noche."
+        },
+        "price": {
+          "en": "A mug costs 4 copper.",
+          "es": "La jarra cuesta 4 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Fermented mare's milk",
+          "es": "Leche de yegua fermentada"
+        },
+        "text": {
+          "en": "Sour, fizzy and offered to every guest; shared from one jug at the table.",
+          "es": "Agria, con algo de gas y ofrecida a todo invitado; se comparte de una sola jarra en la mesa."
+        }
+      },
+      {
+        "name": {
+          "en": "Honey water",
+          "es": "Aguamiel"
+        },
+        "text": {
+          "en": "Water and honey, a treat for children and the sick; the usual drink with any meal.",
+          "es": "Agua con miel, un lujo para niños y enfermos; es lo que se bebe con cualquier comida."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Laughing Owl",
+          "es": "La Lechuza Risueña"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Grain spirit",
+          "es": "Aguardiente de grano"
+        },
+        "text": {
+          "en": "Clear, fierce and measured in small cups.",
+          "es": "Claro, bravo y medido en vasos pequeños."
+        },
+        "crowd": {
+          "en": "A crowd that sings when it has had enough.",
+          "es": "Un gentío que rompe a cantar cuando ya ha bebido bastante."
+        },
+        "price": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "place": 0
+      }
+    ],
+    "more": 0,
+    "customs": [
+      {
+        "en": "A knife pointed across the table is taken as a challenge.",
+        "es": "Un cuchillo apuntando al otro lado de la mesa se toma como un desafío."
       }
     ]
   },
@@ -573,22 +1589,22 @@
     ]
   },
   "lore": {
-    "en": "Fortification: Hayburg - Newly constructed modest stronghold\n\nLOCATION: Plains Fort\n\nThis newly constructed fortress defends valuable regional resources. Its large garrison of 175 soldiers maintains order and security under the command of a military commander. Life inside is that of a disciplined military community. Its everyday work is that of a trade checkpoint.\n\nSTRUCTURAL STATUS:\nThe fortification is in excellent condition, with recent repairs. Currently, morale is acceptable among the stationed forces.\n\nTACTICAL POSITION:\nRelations with its neighbors are strained and difficult. It is open to merchants and officials, so traffic is steady.\n\nORDER & RESOURCES:\nSome petty crime goes on within the ranks. Supplies are basic, with little to spare.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the infirmary, the kitchen and the command center for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison relies on its quartermaster, tavern, healer, armorer and blacksmith for essential needs. Trade within the walls is handled by its herbalist. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nA tavern goes by the name of The Laughing Owl. Dice are forbidden, but there is always a game of knucklebones going in the corner. Under one floorboard lies a purse that belonged to nobody. The owners leave it where it is and say it keeps the luck of the house.\n\nThen there is The Red Crucible, a smithy. A row of bent nails hangs by the door, each labelled with the name of the mistake that made it. A lost key was forged anew here from a drawing made on a napkin, and the lock it opened was never found.\n\nPEOPLE:\nGerrin Halbrek, 53, is the commander of Hayburg. Those who meet him notice that he receives petitioners standing, so that nobody lingers. He hopes to find somebody who left without saying why. He comes from the Halbrek family, craftsfolk, and shares a home with his husband and three daughters.\n\nVanrel Varravin, a woman in her early fifties, serves as a garrison officer and answers to those who command Hayburg. Her people, the Varravin family, are common folk. At home she has her father. She stands straight as a spear even at ease. She would give a great deal to see every one of her people home alive.\n\nKendric Adlerin leads the worship of Hayburg as a chaplain, and is 55 years old. The first thing you notice is that he chews a sprig of mint and points with it. He was born into the Adlerin family, common folk, and lives with a 29-year-old daughter and a granddaughter. He is determined to finish a work of devotion that others abandoned.\n\nAt 63, Merrin Gerrane is the tavern keeper of The Laughing Owl. She comes from the Gerrane family, craftsfolk, and shares a home with a 40-year-old son and a granddaughter. She is someone who whistles through a gap in her teeth. She wants to win the trust of the hardest client around.\n\nGarrel Vendrake runs The Red Crucible as a smith. He is a man in his late fifties. Those who meet him notice that he laughs a moment late, as if the joke had to travel first. His people, the Vendrake family, are craftsfolk. At home he has his wife and a 37-year-old daughter. What he wants most is to settle the one account that has stayed open for years.\n\nFACTIONS:\nThe White Pike is a brotherhood of veterans, led by Gerrin Halbrek, a commander. At present no voice in the settlement is louder than its own. Its declared aim is to raise a stone for the dead of the last siege. Kendric Adlerin is one of its people.\n\nSome ties between neighbours are common knowledge. Garrel Vendrake and Gerrin Halbrek were partners once, and how it ended is not discussed. Kendric Adlerin and Merrin Gerrane met again after years apart and are giving each other a second chance. Vanrel Varravin gave Gerrin Halbrek a first chance when nobody else would, and he repays it with loyalty. Kendric Adlerin has not forgiven Vanrel Varravin for a harsh word said at a funeral.\n\nOVERVIEW:\nThis fortress represents an important military installation, maintaining manageable circumstances.\n\nRUMOURS:\n1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.\n2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.\n3. Vanrel Varravin was heard arguing behind a closed door, and was on duty the next morning as if nothing had happened.",
-    "es": "Fortificación: Hayburg - Puesto fortificado modesto de construcción reciente\n\nUBICACIÓN: Fuerte de las llanuras\n\nEsta fortificación, de tipo fortaleza y de construcción reciente, defiende valiosos recursos de la región. Su guarnición, numerosa y compuesta por 175 soldados, vela por el orden y la seguridad bajo el mando de un comandante militar. La vida en su interior es la de una comunidad militar disciplinada. Su labor diaria es la de un puesto de control comercial.\n\nESTADO ESTRUCTURAL:\nLa fortificación se halla en excelente estado, con reparaciones recientes. Actualmente, la moral de las tropas acuarteladas es aceptable.\n\nPOSICIÓN TÁCTICA:\nLas relaciones con los vecinos son tensas y difíciles. Está abierta a mercaderes y funcionarios, por lo que el tránsito es constante.\n\nORDEN Y RECURSOS:\nEntre las filas se cometen pequeños delitos. Los suministros son básicos y sobra poco.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además de la enfermería, la cocina y el centro de mando como apoyo a la guarnición.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el intendente, la taberna, el curandero, el armero y el herrero. El comercio dentro de sus muros corre a cargo del herborista. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nUna taberna lleva el nombre de la Lechuza Risueña. Los dados están prohibidos, pero en el rincón siempre hay una partida de tabas. Bajo una tabla del suelo hay una bolsa que no era de nadie. Los dueños la dejan donde está y dicen que guarda la suerte de la casa.\n\nOtro nombre conocido es El Crisol Rojo, una herrería. Junto a la puerta cuelga una hilera de clavos torcidos, cada uno con una etiqueta que nombra el error que lo torció. Aquí se forjó de nuevo una llave perdida a partir de un dibujo hecho en una servilleta, y la cerradura que abría nunca apareció.\n\nGENTE:\nGerrin Halbrek, de 53 años, es el comandante de Hayburg. Quien lo conoce nota que recibe de pie a quien viene a pedir, para que nadie se eternice. Aspira a dar con alguien que se marchó sin decir por qué. Es de la familia Halbrek, gente de oficio, y comparte casa con su esposo y tres hijas.\n\nVanrel Varravin, una mujer de cincuenta y pocos, sirve como oficial de la guarnición a las órdenes de quienes mandan en Hayburg. Los Varravin, su familia, son gente corriente. En su casa tiene a su padre. Se mantiene recto como una lanza incluso en descanso. Daría lo que fuera por ver volver con vida a todos los suyos.\n\nKendric Adlerin tiene 55 años y dirige el culto de Hayburg como capellán. Lo primero que se nota es que mastica una ramita de menta y señala con ella. Nació en la familia Adlerin, gente corriente, y vive con una hija de 29 años y una nieta. Se ha propuesto terminar una obra de devoción que otros abandonaron.\n\nA los 63 años, Merrin Gerrane es la tabernera de la Lechuza Risueña. Es de la familia Gerrane, gente de oficio, y comparte casa con un hijo de 40 años y una nieta. Es alguien que silba por un hueco entre los dientes. Quiere ganarse la confianza del cliente más duro de la región.\n\nGarrel Vendrake lleva El Crisol Rojo como herrero. Es un hombre de cincuenta y tantos. Quien lo conoce nota que se ríe un instante tarde, como si el chiste tuviera que viajar primero. Los Vendrake, su familia, son gente de oficio. En su casa tiene a su esposa y una hija de 37 años. Lo que más desea es cerrar la única cuenta que lleva años abierta.\n\nFACCIONES:\nLa Pica Blanca es una cofradía de veteranos que dirige Gerrin Halbrek, comandante. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es levantar una piedra por los muertos del último asedio. Entre los suyos está Kendric Adlerin.\n\nHay lazos entre vecinos que todo el mundo conoce. Garrel Vendrake y Gerrin Halbrek tuvieron un negocio en común, y no se habla de cómo acabó. Kendric Adlerin y Merrin Gerrane volvieron a encontrarse tras años de separación y se están dando una segunda oportunidad. Vanrel Varravin dio una primera oportunidad a Gerrin Halbrek cuando nadie más quiso, y él se lo agradece con lealtad. Kendric Adlerin no ha perdonado a Vanrel Varravin una palabra dura dicha en un entierro.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo fortaleza es una instalación militar importante que sobrelleva circunstancias manejables.\n\nRUMORES:\n1. Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia.\n2. Un clavo torcido del Crisol Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\n3. Oyeron a Vanrel Varravin discutir tras una puerta cerrada, y a la mañana siguiente estaba de servicio como si nada."
+    "en": "Fortification: Hayburg - Freshly raised small fortified post\n\nLOCATION: Plains Fort\n\nThis freshly raised fortress safeguards valuable resources of the region. Its sizable garrison of 175 soldiers maintains order and security with a military commander in charge. Life inside is that of a disciplined military community. Day to day, it works as a checkpoint for trade.\n\nSTRUCTURAL STATUS:\nThe fortification is in superb condition, with fresh repairs. Currently, morale is adequate among the stationed forces.\n\nTACTICAL POSITION:\nDealings with its neighbors are tense and awkward. It admits merchants and officials, so people come and go steadily.\n\nORDER & RESOURCES:\nA little petty crime occurs among the troops. Stores are meager, with little to spare.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the infirmary, the kitchen and the command center for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison relies on its quartermaster, tavern, healer, armorer and blacksmith for essential needs. Trade within the walls is handled by its herbalist. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nThe Laughing Owl is a name worth knowing: a tavern. Every cup is topped with a sprig of mint, and an order without it is taken as an insult to the house. The order of the seats at the long table is said to follow a seating plan drawn by the founder, and nobody has dared to rearrange it.\n\nNot to be missed is The Red Crucible, a smithy. A faint hum comes from the largest hammer when no one touches it, and the smith will not store it in the shop at night. A pair of silver spurs made here for a dispatch rider were so light that the horse was said to run without touching the ground.\n\nPEOPLE:\nZandrine Berenik is the commander who rules Hayburg, and is 47 years old. She carries the name of the Berenik family, common folk. She lives alone since the children grew up and left. It is hard to miss that she walks the corridors at night to check the lamps, and nobody dares mention it. She has made up her mind to put up every traveller stranded on the road by a gale.\n\nOsvel Lenbrake takes orders from those who command Hayburg, serving as a gate officer. He is a man in his mid-forties. People say that he wears the same grey every day and is proud of the mending. He wants to be given the post he has always wanted. His people, the Lenbrake family, are common folk. He never had children, and the house has grown quiet around him.\n\nAmong those who matter here is Aurelo Marlane, 59, who is a lay reader in charge of the worship of Hayburg. He is one of the Marlane family, common folk. He lives with his wife and three sons. Sooner or later, he intends to lead a procession in which everybody walks in step, for once. He is the sort who fasts for a day whenever he has been proud of something.\n\nAt 33, Jadrek Marlane looks after The Laughing Owl as a wine seller. More than anything, he wants to find the lost bell of the lead ewe. He polishes the same three goods each morning and never sells them. He is the son of Aurelo Marlane, who heads the Marlane family.\n\nHere lives Kirsel Falgard, 49, who is the smith of The Red Crucible. Everyone who deals with her learns that she greets a returning customer with the name of the last thing bought. She shares a roof with a 25-year-old daughter: the Falgard family, craftsfolk. She hopes to teach a clumsy cook to boil an egg without a disaster.\n\nRovena Zelvanik is a woman in her late fifties, and holds no title in Hayburg, but as a street preacher is the one people listen to. She keeps her home with her husband and three daughters. The Zelvanik family are people of little means. Those who meet her notice that she wears out the left boot far faster than the right and cannot say why. She is determined to mend the old stairs so that they stop complaining.\n\nElbren Brismar (47) wears no title in Hayburg, yet as a painter speaks for many. He belongs to the Brismar family, craftsfolk. He sent the household away when trouble came and never called it back. He is looking for a way to reach the top of the cliff by the hard way, with no rope. He is someone who keeps a stone with a hole in it to see through, \"just in case\".\n\nGorella Brekmor, aged 52, has no office in Hayburg, yet as a trapper is the one people turn to. What she wants most is to judge a contest of tarts without making an enemy. She comes of the Brekmor family, people of little means, and shares her table with a 33-year-old daughter. The first thing you notice is that she praises the goods of a rival stall so loudly that people go to look.\n\nFACTIONS:\nElbren Brismar, a painter, leads The White Shuttle, a guild of craftsfolk. It numbers Kirsel Falgard among its people. It wants to forbid any member to teach the craft to someone outside the guild. Some listen when it speaks, though most do not.\n\nThe head of The Grey Brazier, a brotherhood of veterans, is Zandrine Berenik, a commander. Its word reaches well beyond its own door. It makes no secret of wanting to see a respected sergeant promoted at last.\n\nSome ties between neighbours are common knowledge. Kirsel Falgard owes Osvel Lenbrake a season of labour for the seed grain that kept her family fed. Elbren Brismar says Jadrek Marlane sold a sick horse to a cousin of Elbren Brismar, and Jadrek Marlane says the horse was sound. Zandrine Berenik paid the damages of a tavern brawl that Rovena Zelvanik started, and keeps the receipt.\n\nFESTIVALS AND CUSTOMS:\nThe Feast of the Lamb of the Hills (autumn): The faithful of Hayburg gather in the great hall of the temple for a long procession of banners and incense in honour of the Lamb of the Hills. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Aurelo Marlane (lay reader) takes charge of it every year.\n\nThe Night of the Locked Gate (winter): On the longest night of the year the gate of Hayburg is shut and barred, and nobody may enter or leave until dawn. Inside the walls the garrison and the households eat together, and the watch exchanges its duties for one hour with whoever asks. Osvel Lenbrake (gate officer) is the one who gives the signal to begin.\n\nCustoms:\n- The sentries on the night watch take a candle with them and let it burn down; if it goes out before the change, they must explain why. Nobody has yet blamed the wind twice.\n- The garrison salutes the oldest woman of Hayburg as if she were the commander, whenever she crosses the yard. She is said to have outlasted nine of them.\n\nOVERVIEW:\nThis fortress represents an important military installation, maintaining manageable circumstances.\n\nRUMOURS:\n1. They say the forge has not gone cold in a year, and that the smith sleeps on the floor beside it.\n2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.\n3. Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times.",
+    "es": "Fortificación: Hayburg - Pequeño fuerte de reciente creación\n\nUBICACIÓN: Fuerte de las llanuras\n\nEsta fortificación, de tipo fortaleza y de reciente creación, resguarda valiosos recursos de la región. Su guarnición, considerable y compuesta por 175 soldados, vela por el orden y la seguridad con un comandante militar al frente. La vida en su interior es la de una comunidad militar disciplinada. En el día a día funciona como puesto de control comercial.\n\nESTADO ESTRUCTURAL:\nLa fortificación luce en perfectas condiciones, con arreglos recientes. Actualmente, la moral de las tropas acuarteladas es correcta.\n\nPOSICIÓN TÁCTICA:\nEl trato con los vecinos es tenso y complicado. Admite a comerciantes y funcionarios, de modo que el trasiego es constante.\n\nORDEN Y RECURSOS:\nEntre la tropa hay algunos delitos menores. Los pertrechos son escasos y casi no sobra nada.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los dormitorios de la tropa, el arsenal, los patios de instrucción, las torres de vigilancia, los muros, los portones y las caballerizas, pensadas para las operaciones defensivas, además de la sala de curas, las cocinas y el puesto de mando como apoyo a la guarnición.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el despensero, el mesón, el curandero de la tropa, el maestro armero y el forjador de hierro. El comercio dentro de sus muros corre a cargo del conocedor de hierbas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nLa Lechuza Risueña es un nombre que conviene conocer: una taberna. Cada jarra lleva una ramita de menta, y un pedido sin ella se toma como un insulto a la casa. Se dice que el orden de los asientos de la mesa larga sigue un plano dibujado por quien fundó la casa, y nadie se ha atrevido a cambiarlo.\n\nNo hay que dejar de ver El Crisol Rojo, una herrería. Del martillo mayor sale un zumbido leve cuando nadie lo toca, y quien forja no lo deja en el taller por la noche. Un par de espuelas de plata hechas aquí para alguien que llevaba despachos eran tan ligeras que se decía que el caballo corría sin tocar el suelo.\n\nGENTE:\nZandrine Berenik tiene 47 años y es la comandante que gobierna Hayburg. Lleva el nombre de la familia Berenik, gente corriente. Vive sola desde que los hijos se hicieron mayores y se marcharon. Es difícil no darse cuenta de que recorre los pasillos de noche para revisar las lámparas, y nadie se atreve a mencionarlo. Ha decidido alojar a todo viajero que un vendaval deje varado en el camino.\n\nOsvel Lenbrake recibe órdenes de quienes mandan en Hayburg y sirve como oficial de puertas. Es un hombre de unos cuarenta y cinco. Dicen que viste siempre del mismo gris y presume de los remiendos. Quiere recibir el destino que siempre ha querido. Los Lenbrake, su familia, son gente corriente. No tuvo hijos, y la casa se ha quedado en silencio a su alrededor.\n\nEntre quienes cuentan aquí está Aurelo Marlane, de 59 años, que es lector a cargo del culto de Hayburg. Es de los Marlane, gente corriente. Vive con su esposa y tres hijos. Tarde o temprano pretende guiar una procesión en la que todos caminen al mismo paso, por una vez. Es esa clase de persona que ayuna un día cada vez que se ha enorgullecido de algo.\n\nA los 33 años, Jadrek Marlane se ocupa de la Lechuza Risueña como vinatero. Más que nada, quiere encontrar la esquila perdida de la oveja guía. Pule cada mañana los mismos tres géneros y nunca los vende. Es el hijo de Aurelo Marlane, cabeza de la familia Marlane.\n\nAquí vive Kirsel Falgard, de 49 años, que es la herrera del Crisol Rojo. Quien trata con ella aprende pronto que saluda al cliente que vuelve con el nombre de lo último que compró. Comparte techo con una hija de 25 años: la familia Falgard, gente de oficio. Aspira a enseñar a un cocinero torpe a cocer un huevo sin desastres.\n\nRovena Zelvanik es una mujer de cincuenta y tantos, y no tiene cargo en Hayburg, pero, como predicadora callejera, es a quien todos escuchan. Su hogar lo comparte con su esposo y tres hijas. Los Zelvanik son gente de pocos recursos. Quien la conoce nota que gasta la bota izquierda mucho antes que la derecha y no sabe por qué. Se ha propuesto arreglar la vieja escalera para que deje de quejarse.\n\nElbren Brismar (47) no lleva título en Hayburg, pero, como pintor, habla en nombre de muchos. Pertenece a la familia Brismar, gente de oficio. Despidió a los suyos cuando llegaron los problemas y nunca los hizo volver. Busca la manera de llegar a lo alto del risco por el camino difícil, sin cuerda. Es alguien que guarda una piedra agujereada para mirar a través, «por si acaso».\n\nGorella Brekmor, con 52 años, no ocupa ningún cargo en Hayburg, pero, como trampera, es a quien todos acuden. Lo que más desea es juzgar un concurso de pasteles sin hacerse un enemigo. Viene de la familia Brekmor, gente de pocos recursos, y comparte su mesa con una hija de 33 años. Lo primero que se nota es que alaba tanto los géneros del puesto rival que la gente va a verlos.\n\nFACCIONES:\nElbren Brismar, pintor, dirige La Lanzadera Blanca, un gremio de gente de oficio. Cuenta a Kirsel Falgard entre los suyos. Quiere prohibir a los socios enseñar el oficio a quien no pertenezca al gremio. Algunos escuchan cuando habla, aunque la mayoría no.\n\nLa cabeza del Brasero Gris, una cofradía de veteranos, es Zandrine Berenik, comandante. Su palabra llega bastante más lejos que su puerta. No oculta que quiere ver por fin ascendido a un sargento respetado.\n\nHay lazos entre vecinos que todo el mundo conoce. Kirsel Falgard debe a Osvel Lenbrake una temporada de trabajo a cambio del grano de siembra que alimentó a su familia. Elbren Brismar dice que Jadrek Marlane vendió un caballo enfermo a un primo suyo, y Jadrek Marlane dice que estaba sano. Zandrine Berenik pagó los destrozos de una pelea de taberna que empezó Rovena Zelvanik, y conserva el recibo.\n\nFIESTAS Y COSTUMBRES:\nLa Fiesta del Cordero de las Colinas (otoño): Los fieles de Hayburg se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Cordero de las Colinas. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. Cada año se ocupa de todo Aurelo Marlane (lector).\n\nLa Noche de la Puerta Cerrada (invierno): En la noche más larga del año se cierra y atranca la puerta de Hayburg, y nadie puede entrar ni salir hasta el alba. Dentro de los muros la guarnición y las familias comen juntas, y la guardia intercambia sus deberes durante una hora con quien se lo pida. Quien da la señal de comienzo es Osvel Lenbrake (oficial de puertas).\n\nCostumbres:\n- Los centinelas de la guardia nocturna se llevan una vela y la dejan consumirse; si se apaga antes del relevo, deben explicar por qué. Nadie ha culpado al viento dos veces.\n- La guarnición saluda a la mujer más anciana de Hayburg como si fuera el comandante, siempre que cruza el patio. Se dice que ha sobrevivido a nueve.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo fortaleza es una instalación militar importante que sobrelleva circunstancias manejables.\n\nRUMORES:\n1. Dicen que la fragua no se ha enfriado en un año, y que el herrero duerme en el suelo a su lado.\n2. Un clavo torcido del Crisol Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.\n3. Han pedido a alguien imparcial que juzgue entre Elbren Brismar y Jadrek Marlane, y ya se ha excusado tres veces."
   },
   "hooks": [
     {
-      "key": "place_worship",
+      "key": "place_smith",
       "rumour": {
-        "en": "The faithful say the offering box at the place of worship is always empty on the morning after a full house.",
-        "es": "Los fieles dicen que el cepillo del lugar de culto está siempre vacío a la mañana siguiente de una gran asistencia."
+        "en": "They say the forge has not gone cold in a year, and that the smith sleeps on the floor beside it.",
+        "es": "Dicen que la fragua no se ha enfriado en un año, y que el herrero duerme en el suelo a su lado."
       },
       "truth": {
-        "en": "The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.",
-        "es": "Quien cuida el lugar se lleva las ofrendas para alimentar a un grupo de refugiados escondido en un sótano. Los fieles ayudarían si lo supieran, pero esa persona teme a quienes los persiguen. Cabe apoyar a quien cuida el lugar, o denunciar a los refugiados y cobrar la recompensa."
+        "en": "The smith is working off a large debt by fulfilling a contract that grows each time he completes a piece, and he cannot afford to stop. His creditor is deliberately adding clauses. A lawyer who read the contract would find the trap and help him out.",
+        "es": "El herrero salda una gran deuda cumpliendo un contrato que crece cada vez que termina una pieza, y no puede permitirse parar. Su acreedor añade cláusulas a propósito. Un abogado que leyera el contrato descubriría la trampa y lo ayudaría a salir."
       },
       "sources": [
-        "worship_places"
+        "services"
       ]
     },
     {
@@ -606,14 +1622,14 @@
       ]
     },
     {
-      "key": "society_36f9537e",
+      "key": "society_f85c31d6",
       "rumour": {
-        "en": "Vanrel Varravin was heard arguing behind a closed door, and was on duty the next morning as if nothing had happened.",
-        "es": "Oyeron a Vanrel Varravin discutir tras una puerta cerrada, y a la mañana siguiente estaba de servicio como si nada."
+        "en": "Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times.",
+        "es": "Han pedido a alguien imparcial que juzgue entre Elbren Brismar y Jadrek Marlane, y ya se ha excusado tres veces."
       },
       "truth": {
-        "en": "Vanrel Varravin argued over what she wants most, to see every one of her people home alive, and lost. The loss was bitter, and bitter officers sell their silence. Offer Vanrel Varravin a way to win and you gain a loyal soldier.",
-        "es": "Vanrel Varravin discutió por lo que más quiere, ver volver con vida a todos los suyos, y perdió. Fue una derrota amarga, y los oficiales amargados venden su silencio. Quien ofrezca a Vanrel Varravin un modo de ganar se hará con un soldado leal."
+        "en": "The judge knows something about both that would settle it, and cannot say it without ruining the one who would lose. Elbren Brismar and Jadrek Marlane sense it and press harder. If the judge is pushed, the secret will reach the street before the verdict does.",
+        "es": "El juez sabe de ambos algo que lo resolvería, y no puede decirlo sin arruinar a quien perdiera. Elbren Brismar y Jadrek Marlane lo intuyen y aprietan más. Si se presiona al juez, el secreto llegará a la calle antes que el veredicto."
       },
       "sources": [
         "society"

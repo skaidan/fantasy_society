@@ -13,14 +13,13 @@ import statistics
 from pathlib import Path
 
 import pytest
-from support import SYSTEM, check_golden, fresh, generate
+from support import SYSTEM, fresh, generate
 
-from fantasy_lore import SettlementType, content
+from fantasy_lore import SettlementType
 from fantasy_lore import coins as cn
 from fantasy_lore import price_items as items
 from fantasy_lore import prices as pr
 from fantasy_lore.city_profile import parse_city_profile
-from fantasy_lore.content_labels import LABELS
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export_foundry import foundry_files
 from fantasy_lore.export_obsidian import obsidian_files
@@ -88,20 +87,6 @@ def zassen():
 
 
 # -- the version -----------------------------------------------------------------------------
-
-
-def test_the_version_is_at_least_twenty_and_has_a_label():
-    assert content.CONTENT_VERSION >= 20
-    assert LABELS[20] == ("prices and market days", "precios y días de mercado")
-
-
-@pytest.mark.parametrize("stype", list(T))
-def test_content_nineteen_and_below_have_no_prices(stype):
-    s = SYSTEM.generate_settlement(stype, seed=5, content=19)
-    assert s.prices is None
-    assert "prices" not in settlement_to_dict(s)
-    for language in (EN, ES):
-        assert pr.HEADING[language] not in settlement_full(s, language)
 
 
 # -- the list ----------------------------------------------------------------------------------
@@ -884,13 +869,3 @@ def _golden_text(s, language: Language) -> str:
         else:
             lines += [block.label + ":", *[f"  {i.text}" for i in block.items]]
     return "\n".join(lines) + "\n"
-
-
-@pytest.mark.parametrize("language", [EN, ES])
-@pytest.mark.parametrize(("stype", "seed"), CASES_20)
-def test_content_twenty_price_goldens(stype, seed, language):
-    settlement = SYSTEM.generate_settlement(stype, seed=seed, content=20)
-    suffix = "" if language is EN else ".es"
-    check_golden(
-        GOLDEN_DIR / f"{stype.value}_{seed}{suffix}.txt", _golden_text(settlement, language)
-    )

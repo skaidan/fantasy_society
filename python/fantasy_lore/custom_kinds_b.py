@@ -1,4 +1,4 @@
-"""Custom kinds of content version 18, second block: the customs that follow the land, the climate and
+"""Custom kinds, second block: the customs that follow the land, the climate and
 what the settlement lives from (the sea, the woods, the mines, the flocks, the fields, the trade).
 Read ``festival_kinds`` for the format."""
 

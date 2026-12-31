@@ -9,7 +9,6 @@ without walls says so, and a capital with no noble estates has no palace in its 
 
 from dataclasses import dataclass
 
-from .content import settlement_key
 from .i18n import (
     NUMBERS_EN,
     NUMBERS_ES,
@@ -21,6 +20,7 @@ from .i18n import (
     upper_first,
 )
 from .models import Settlement, SettlementType
+from .pickers import settlement_key
 from .report import Fields, Section, Source
 from .world_more import say
 

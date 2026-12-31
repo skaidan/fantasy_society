@@ -2,7 +2,6 @@
   "settlement_type": "fortification",
   "name": "Skarnward",
   "seed": 42,
-  "content": 1,
   "location": {
     "label": "River Crossing",
     "description": ""
@@ -84,125 +83,125 @@
         "es": "Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja."
       },
       "story": {
-        "en": "A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.",
-        "es": "Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas."
+        "en": "A tiny horse made here for a birthday was said to neigh at midnight, and was sold on in haste to someone who lived far away.",
+        "es": "Un caballito hecho aquí para un cumpleaños se decía que relinchaba a medianoche, y se vendió deprisa a alguien que vivía lejos."
       }
     },
     {
       "kind": "Healer",
       "group": "service",
       "name": {
-        "en": "The Calm Dove",
-        "es": "La Paloma Serena"
+        "en": "The Sweet Dove",
+        "es": "La Paloma Dulce"
       },
       "trait": {
-        "en": "The keeper washes both hands in a bowl of vinegar before saying a single word.",
-        "es": "Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra."
+        "en": "An old sundial on the sill measures the hour of each dose, and the shadows are marked with tiny notches.",
+        "es": "Un viejo reloj de sol en el alféizar mide la hora de cada dosis, y las sombras están marcadas con muescas diminutas."
       },
       "story": {
-        "en": "The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.",
-        "es": "La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo."
+        "en": "A person too ill to speak left behind a drawing of a flower that the keeper has never been able to identify; it hangs in a frame on the wall.",
+        "es": "Una persona demasiado enferma para hablar dejó un dibujo de una flor que quien atiende nunca ha podido identificar, y cuelga enmarcado en la pared."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "alenne-ardane",
-        "name": "Alenne Ardane",
+        "id": "gadrissa-brannel",
+        "name": "Gadrissa Brannel",
         "gender": "f",
         "age": 53,
-        "family": "family-ardane",
+        "family": "family-brannel",
         "profession": {
-          "en": "officer",
-          "es": "oficial"
+          "en": "ensign",
+          "es": "alférez"
         },
         "role": "councillor",
         "trait": {
-          "en": "speaks of herself in the third person when annoyed",
-          "es": "habla de sí en tercera persona cuando se enfada"
+          "en": "leaves a window open on the side of the road, in case someone arrives in the night",
+          "es": "deja una ventana abierta del lado del camino, por si alguien llega de noche"
         },
         "motivation": {
-          "en": "be believed the first time",
-          "es": "lograr que le crean a la primera"
+          "en": "fill a whole cart with one honest day's work",
+          "es": "llenar un carro entero con el trabajo honrado de un solo día"
         },
         "secret": {
-          "en": "is carrying an illness and tells nobody",
-          "es": "arrastra una enfermedad y no se lo cuenta a nadie"
+          "en": "sells the same horse, dyed a new colour each time, to every stranger who comes through",
+          "es": "vende el mismo caballo, teñido de otro color cada vez, a cada forastero que pasa"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "zander-talbrek",
-        "name": "Zander Talbrek",
+        "id": "perric-veltor",
+        "name": "Perric Veltor",
         "gender": "m",
-        "age": 35,
-        "family": "family-talbrek",
+        "age": 58,
+        "family": "family-veltor",
         "profession": {
-          "en": "officer",
-          "es": "oficial"
+          "en": "siege engineer",
+          "es": "ingeniero de asedio"
         },
         "role": "councillor",
         "trait": {
-          "en": "keeps a tiny bell tied to a boot so that nobody is ever startled",
-          "es": "lleva atado a una bota un cascabel diminuto para que nadie se sobresalte"
+          "en": "gives each of his opinions a firm price, \"worth two coppers\" or \"worth nothing\"",
+          "es": "tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada»"
         },
         "motivation": {
-          "en": "train a unit that never needs to be told twice",
-          "es": "adiestrar a una unidad que no necesite que le repitan las órdenes"
+          "en": "have an honest adviser, and learn to listen to that adviser",
+          "es": "tener un consejero honrado y aprender a escucharlo"
         },
         "secret": {
-          "en": "fears being found unfit and checks every decision with a trusted stranger",
-          "es": "teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza"
+          "en": "has a feud with a former officer who is now a respected figure, and the feud is unknown to all but two",
+          "es": "mantiene una enemistad con un antiguo oficial que ahora es una figura respetada, y solo dos personas lo saben"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "roderic-radbrake",
-        "name": "Roderic Radbrake",
+        "id": "ulvus-veltor",
+        "name": "Ulvus Veltor",
         "gender": "m",
-        "age": 52,
-        "family": "family-radbrake",
+        "age": 62,
+        "family": "family-veltor",
         "profession": {
-          "en": "officer",
-          "es": "oficial"
+          "en": "siege engineer",
+          "es": "ingeniero de asedio"
         },
         "role": "councillor",
         "trait": {
-          "en": "comes out with proverbs nobody has heard before and swears they are old",
-          "es": "suelta refranes que nadie ha oído antes y jura que son antiguos"
+          "en": "steps over cracks in the floor and shadows alike",
+          "es": "salta por encima de las grietas del suelo y también de las sombras"
         },
         "motivation": {
-          "en": "find somebody who left without saying why",
-          "es": "dar con alguien que se marchó sin decir por qué"
+          "en": "earn the trust of the neighbours across the border",
+          "es": "ganarse la confianza de los vecinos del otro lado de la frontera"
         },
         "secret": {
-          "en": "has never read the old laws in full",
-          "es": "nunca ha leído las leyes antiguas enteras"
+          "en": "has been shipping bad goods and blames the carriers, who are innocent",
+          "es": "ha enviado mercancías defectuosas y culpa a los transportistas, que son inocentes"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "aldis-radbrake",
-        "name": "Aldis Radbrake",
-        "gender": "f",
-        "age": 54,
-        "family": "family-radbrake",
+        "id": "keldan-grenness",
+        "name": "Keldan Grenness",
+        "gender": "m",
+        "age": 43,
+        "family": "family-grenness",
         "profession": {
-          "en": "garrison officer",
-          "es": "oficial de la guarnición"
+          "en": "lieutenant",
+          "es": "teniente"
         },
         "role": "officer",
         "trait": {
-          "en": "will lend anything except her pen",
-          "es": "presta cualquier cosa menos la pluma"
+          "en": "wears out the left boot far faster than the right and cannot say why",
+          "es": "gasta la bota izquierda mucho antes que la derecha y no sabe por qué"
         },
         "motivation": {
-          "en": "recover something that was taken years ago",
-          "es": "recuperar algo que le quitaron hace años"
+          "en": "leave a basket of food on a doorstep and slip away",
+          "es": "dejar una cesta de comida en un umbral y marcharse sin ser visto"
         },
         "secret": {
           "en": "wrote home that all was well when it was not",
@@ -212,103 +211,150 @@
         "place": null
       },
       {
-        "id": "nadrine-malvane",
-        "name": "Nadrine Malvane",
+        "id": "nisarel-grenness",
+        "name": "Nisarel Grenness",
         "gender": "f",
-        "age": 33,
-        "family": "family-malvane",
+        "age": 49,
+        "family": "family-grenness",
         "profession": {
-          "en": "chaplain",
-          "es": "capellana"
+          "en": "bell ringer",
+          "es": "campanera"
         },
         "role": "worship",
-        "trait": {
-          "en": "has a scar across one palm and tells a different story about it each time",
-          "es": "tiene una cicatriz en la palma y cada vez cuenta una historia distinta"
-        },
-        "motivation": {
-          "en": "see two old friends reconciled",
-          "es": "ver reconciliarse a dos viejos amigos"
-        },
-        "secret": {
-          "en": "takes something small from every house she visits",
-          "es": "se lleva algo pequeño de cada casa que visita"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "leofric-talbrek",
-        "name": "Leofric Talbrek",
-        "gender": "m",
-        "age": 30,
-        "family": "family-talbrek",
-        "profession": {
-          "en": "armorer",
-          "es": "armero"
-        },
-        "role": "keeper",
-        "trait": {
-          "en": "never says no, only \"not at that price\"",
-          "es": "nunca dice que no, solo «a ese precio, no»"
-        },
-        "motivation": {
-          "en": "clear the last of a very old credit",
-          "es": "saldar el último resto de un crédito muy antiguo"
-        },
-        "secret": {
-          "en": "has memorised a map of a place nobody has found",
-          "es": "se sabe de memoria el mapa de un lugar que nadie ha encontrado"
-        },
-        "district": null,
-        "place": 0
-      },
-      {
-        "id": "talbor-malvane",
-        "name": "Talbor Malvane",
-        "gender": "m",
-        "age": 37,
-        "family": "family-malvane",
-        "profession": {
-          "en": "healer",
-          "es": "curandero"
-        },
-        "role": "keeper",
         "trait": {
           "en": "answers every question with a story that ends up being about something else",
           "es": "responde a todo con una historia que acaba hablando de otra cosa"
         },
         "motivation": {
-          "en": "get hold of a rare herb that grows far away",
-          "es": "conseguir una hierba rara que crece muy lejos"
+          "en": "keep a garden alive through one bad year",
+          "es": "mantener vivo un jardín durante un año malo"
         },
         "secret": {
-          "en": "owes a debt of honour to people who no longer remember it",
-          "es": "tiene una deuda de honor con gente que ya ni la recuerda"
+          "en": "has a friend of another faith, and visits, hooded, on the feasts of that faith",
+          "es": "tiene un amigo de otra fe, y lo visita encapuchada en las fiestas de esa fe"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "naldo-rangard",
+        "name": "Naldo Rangard",
+        "gender": "m",
+        "age": 53,
+        "family": "family-rangard",
+        "profession": {
+          "en": "mail maker",
+          "es": "fabricante de cotas de malla"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "gives a pinch of salt with every deal, for luck",
+          "es": "regala una pizca de sal con cada trato, para dar suerte"
+        },
+        "motivation": {
+          "en": "repaint the front of the shop and have people say it is a different place",
+          "es": "repintar la fachada de la tienda y que la gente diga que es otro sitio"
+        },
+        "secret": {
+          "en": "has been claiming to be the author of a song everybody sings, and the real author is a deaf old man",
+          "es": "se hace pasar por el autor de una canción que todos cantan, y el verdadero autor es un anciano sordo"
+        },
+        "district": null,
+        "place": 0
+      },
+      {
+        "id": "vivrenne-karravin",
+        "name": "Vivrenne Karravin",
+        "gender": "f",
+        "age": 30,
+        "family": "family-karravin",
+        "profession": {
+          "en": "infirmarian",
+          "es": "enfermera"
+        },
+        "role": "keeper",
+        "trait": {
+          "en": "believes most things heal better in the open air and in good company",
+          "es": "cree que casi todo se cura mejor al aire libre y en buena compañía"
+        },
+        "motivation": {
+          "en": "know the weather a full day before it comes",
+          "es": "conocer el tiempo con un día entero de antelación"
+        },
+        "secret": {
+          "en": "has a store of dangerous herbs that could harm many, and the store is not locked",
+          "es": "tiene una reserva de hierbas peligrosas que podría dañar a muchos, y la reserva no está bajo llave"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "vardon-abrimar",
+        "name": "Vardon Abrimar",
+        "gender": "m",
+        "age": 39,
+        "family": "family-abrimar",
+        "profession": {
+          "en": "physician",
+          "es": "médico"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "smells of mint, vinegar and something fainter that nobody names",
+          "es": "huele a menta, a vinagre y a algo más tenue que nadie nombra"
+        },
+        "motivation": {
+          "en": "make the finest loaf anyone has ever tasted, just once",
+          "es": "hacer el mejor pan que nadie haya probado, aunque sea una vez"
+        },
+        "secret": {
+          "en": "is the unnamed patron of a thief, who steals only from those he dislikes",
+          "es": "es el protector anónimo de un ladrón que roba solo a quienes él detesta"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-ardane",
-        "surname": "Ardane",
-        "standing": "common",
-        "head": "alenne-ardane",
+        "id": "family-brannel",
+        "surname": "Brannel",
+        "standing": "craft",
+        "head": "gadrissa-brannel",
         "members": [
           {
-            "name": "Alenne Ardane",
+            "name": "Gadrissa Brannel",
             "gender": "f",
             "age": 53,
             "kinship": "head",
-            "person": "alenne-ardane"
+            "person": "gadrissa-brannel"
           },
           {
-            "name": "Tristel Ardane",
+            "name": "Tonella Brannel",
+            "gender": "f",
+            "age": 51,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Varnel Brannel",
             "gender": "m",
-            "age": 74,
-            "kinship": "parent",
+            "age": 22,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Davor Brannel",
+            "gender": "m",
+            "age": 4,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Vundek Brannel",
+            "gender": "m",
+            "age": 2,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -319,27 +365,34 @@
         }
       },
       {
-        "id": "family-talbrek",
-        "surname": "Talbrek",
+        "id": "family-veltor",
+        "surname": "Veltor",
         "standing": "craft",
-        "head": "zander-talbrek",
+        "head": "perric-veltor",
         "members": [
           {
-            "name": "Zander Talbrek",
+            "name": "Perric Veltor",
             "gender": "m",
-            "age": 35,
+            "age": 58,
             "kinship": "head",
-            "person": "zander-talbrek"
+            "person": "perric-veltor"
           },
           {
-            "name": "Leofric Talbrek",
+            "name": "Ulvus Veltor",
             "gender": "m",
-            "age": 30,
+            "age": 62,
             "kinship": "spouse",
-            "person": "leofric-talbrek"
+            "person": "ulvus-veltor"
           },
           {
-            "name": "Atrel Talbrek",
+            "name": "Quenna Veltor",
+            "gender": "f",
+            "age": 22,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Ilvarra Veltor",
             "gender": "f",
             "age": 12,
             "kinship": "child",
@@ -353,29 +406,43 @@
         }
       },
       {
-        "id": "family-radbrake",
-        "surname": "Radbrake",
+        "id": "family-grenness",
+        "surname": "Grenness",
         "standing": "common",
-        "head": "roderic-radbrake",
+        "head": "keldan-grenness",
         "members": [
           {
-            "name": "Roderic Radbrake",
+            "name": "Keldan Grenness",
             "gender": "m",
-            "age": 52,
+            "age": 43,
             "kinship": "head",
-            "person": "roderic-radbrake"
+            "person": "keldan-grenness"
           },
           {
-            "name": "Aldis Radbrake",
+            "name": "Nisarel Grenness",
             "gender": "f",
-            "age": 54,
+            "age": 49,
             "kinship": "spouse",
-            "person": "aldis-radbrake"
+            "person": "nisarel-grenness"
           },
           {
-            "name": "Savrin Radbrake",
+            "name": "Borik Grenness",
             "gender": "m",
-            "age": 9,
+            "age": 27,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Hobrin Grenness",
+            "gender": "m",
+            "age": 25,
+            "kinship": "child",
+            "person": null
+          },
+          {
+            "name": "Kelmira Grenness",
+            "gender": "f",
+            "age": 7,
             "kinship": "child",
             "person": null
           }
@@ -387,43 +454,97 @@
         }
       },
       {
-        "id": "family-malvane",
-        "surname": "Malvane",
+        "id": "family-rangard",
+        "surname": "Rangard",
         "standing": "common",
-        "head": "nadrine-malvane",
+        "head": "naldo-rangard",
         "members": [
           {
-            "name": "Nadrine Malvane",
-            "gender": "f",
-            "age": 33,
+            "name": "Naldo Rangard",
+            "gender": "m",
+            "age": 53,
             "kinship": "head",
-            "person": "nadrine-malvane"
+            "person": "naldo-rangard"
           },
           {
-            "name": "Talbor Malvane",
+            "name": "Palvin Rangard",
             "gender": "m",
-            "age": 37,
+            "age": 55,
             "kinship": "spouse",
-            "person": "talbor-malvane"
-          },
-          {
-            "name": "Ulmar Malvane",
-            "gender": "m",
-            "age": 14,
-            "kinship": "child",
             "person": null
-          },
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-karravin",
+        "surname": "Karravin",
+        "standing": "poor",
+        "head": "vivrenne-karravin",
+        "members": [
           {
-            "name": "Gorvan Malvane",
-            "gender": "m",
-            "age": 9,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Caldra Malvane",
+            "name": "Vivrenne Karravin",
             "gender": "f",
-            "age": 3,
+            "age": 30,
+            "kinship": "head",
+            "person": "vivrenne-karravin"
+          },
+          {
+            "name": "Mirkal Karravin",
+            "gender": "m",
+            "age": 34,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Nessa Karravin",
+            "gender": "f",
+            "age": 12,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-abrimar",
+        "surname": "Abrimar",
+        "standing": "craft",
+        "head": "vardon-abrimar",
+        "members": [
+          {
+            "name": "Vardon Abrimar",
+            "gender": "m",
+            "age": 39,
+            "kinship": "head",
+            "person": "vardon-abrimar"
+          },
+          {
+            "name": "Rendisa Abrimar",
+            "gender": "f",
+            "age": 45,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Tarald Abrimar",
+            "gender": "m",
+            "age": 63,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Norla Abrimar",
+            "gender": "f",
+            "age": 16,
             "kinship": "child",
             "person": null
           }
@@ -437,136 +558,1009 @@
     ],
     "factions": [
       {
-        "id": "faction-quiet-awl",
-        "kind": "guild",
+        "id": "faction-green-wall",
+        "kind": "guard",
         "name": {
-          "en": "The Quiet Awl",
-          "es": "La Lezna Callada"
+          "en": "The Green Wall",
+          "es": "El Muro Verde"
         },
-        "leader": "leofric-talbrek",
+        "leader": "keldan-grenness",
         "members": [
-          "talbor-malvane"
+          "perric-veltor",
+          "gadrissa-brannel"
         ],
         "goal": {
-          "en": "pass a rule that only members may take on apprentices",
-          "es": "lograr una norma que reserve a los socios el tomar aprendices"
+          "en": "get new boots, cloaks and lanterns for the night watchers",
+          "es": "conseguir botas, capas y faroles nuevos para los vigilantes de noche"
         },
         "method": {
-          "en": "holding feasts that nobody in the trade can afford to miss",
-          "es": "dando banquetes a los que nadie del oficio puede faltar"
+          "en": "keeping a ledger of every complaint, true or false",
+          "es": "llevando un registro de cada queja, sea verdadera o falsa"
         },
-        "influence": 3,
+        "influence": 1,
         "public": true
       },
       {
-        "id": "faction-red-brazier",
-        "kind": "veterans",
+        "id": "faction-patchwork-pack",
+        "kind": "youth_gang",
         "name": {
-          "en": "The Red Brazier",
-          "es": "El Brasero Rojo"
+          "en": "The Patchwork Pack",
+          "es": "La Manada Remendada"
         },
-        "leader": "zander-talbrek",
+        "leader": "vivrenne-karravin",
         "members": [
-          "roderic-radbrake"
+          "naldo-rangard",
+          "perric-veltor"
         ],
         "goal": {
-          "en": "recover the chest of pay that went missing on the road",
-          "es": "recuperar el cofre de la paga que desapareció en el camino"
+          "en": "earn the respect of the neighbours who always shout at them",
+          "es": "ganarse el respeto de los vecinos que siempre les gritan"
         },
         "method": {
-          "en": "putting its own men on every duty that matters",
-          "es": "poniendo a los suyos en todos los servicios que importan"
+          "en": "testing each newcomer with a dare that is harder than it looks",
+          "es": "poniendo a prueba a cada recién llegado con un reto más difícil de lo que parece"
         },
-        "influence": 4,
+        "influence": 2,
+        "public": true
+      },
+      {
+        "id": "faction-grey-drum",
+        "kind": "veterans",
+        "name": {
+          "en": "The Grey Drum",
+          "es": "El Tambor Gris"
+        },
+        "leader": "ulvus-veltor",
+        "members": [
+          "naldo-rangard",
+          "nisarel-grenness"
+        ],
+        "goal": {
+          "en": "settle the veterans on a stretch of fallow land",
+          "es": "asentar a los veteranos en un tramo de tierra en barbecho"
+        },
+        "method": {
+          "en": "wearing its old badges in every public place",
+          "es": "luciendo sus viejas insignias en cualquier lugar público"
+        },
+        "influence": 3,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-quiet-awl",
+        "source": "faction-green-wall",
         "source_type": "faction",
-        "target": "faction-red-brazier",
+        "target": "faction-grey-drum",
         "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "The Quiet Awl lends its strength to The Red Brazier in the market, and The Red Brazier lends its name in return.",
-          "es": "La Lezna Callada presta su fuerza al Brasero Rojo en el mercado, y a cambio El Brasero Rojo le presta su nombre."
+          "en": "The Green Wall and The Grey Drum lent each other their best craftsmen for a season, and the craft of each improved.",
+          "es": "El Muro Verde y El Tambor Gris se prestaron sus mejores artesanos durante una temporada, y el oficio de cada cual mejoró."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-green-wall",
+        "source_type": "faction",
+        "target": "faction-patchwork-pack",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Patchwork Pack supplied The Green Wall on credit through a hard winter.",
+          "es": "La Manada Remendada abasteció a crédito al Muro Verde durante un invierno duro."
+        },
+        "known": true
+      },
+      {
+        "source": "gadrissa-brannel",
+        "source_type": "person",
+        "target": "perric-veltor",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Gadrissa Brannel and Perric Veltor gave the watch a false name to protect a third person.",
+          "es": "Gadrissa Brannel y Perric Veltor dieron a la guardia un nombre falso para proteger a una tercera persona."
         },
         "known": false
       },
       {
-        "source": "aldis-radbrake",
+        "source": "keldan-grenness",
         "source_type": "person",
-        "target": "talbor-malvane",
+        "target": "vivrenne-karravin",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Keldan Grenness says Vivrenne Karravin sold a sick horse to a cousin of Keldan Grenness, and Vivrenne Karravin says the horse was sound.",
+          "es": "Keldan Grenness dice que Vivrenne Karravin vendió un caballo enfermo a un primo suyo, y Vivrenne Karravin dice que estaba sano."
+        },
+        "known": true
+      },
+      {
+        "source": "naldo-rangard",
+        "source_type": "person",
+        "target": "ulvus-veltor",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Naldo Rangard and Ulvus Veltor dug something up and buried it again, and the ground was never quite the same.",
+          "es": "Naldo Rangard y Ulvus Veltor desenterraron algo y lo volvieron a enterrar, y el suelo no quedó igual."
+        },
+        "known": false
+      },
+      {
+        "source": "nisarel-grenness",
+        "source_type": "person",
+        "target": "vardon-abrimar",
         "target_type": "person",
         "kind": "alliance",
         "reason": {
-          "en": "Aldis Radbrake and Talbor Malvane were both passed over for the same post and agreed that it would not happen again.",
-          "es": "Cuando pasaron por alto a Aldis Radbrake y a Talbor Malvane para el mismo puesto, se juraron que no volvería a ocurrir."
+          "en": "Nisarel Grenness taught Vardon Abrimar's eldest to ride, and Vardon Abrimar has mended the tools of Nisarel Grenness without charge since.",
+          "es": "Nisarel Grenness enseñó a montar al hijo mayor de Vardon Abrimar, y Vardon Abrimar arregla desde entonces las herramientas de Nisarel Grenness sin cobrar."
         },
         "known": true
       },
       {
-        "source": "faction-red-brazier",
+        "source": "faction-grey-drum",
         "source_type": "faction",
-        "target": "leofric-talbrek",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Leofric Talbrek refused to join The Red Brazier when asked, and was shamed for it.",
-          "es": "Leofric Talbrek se negó a unirse al Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello."
-        },
-        "known": true
-      },
-      {
-        "source": "zander-talbrek",
-        "source_type": "person",
-        "target": "roderic-radbrake",
-        "target_type": "person",
-        "kind": "debt",
-        "reason": {
-          "en": "Zander Talbrek borrowed from Roderic Radbrake the money to start out and has not yet finished paying it back.",
-          "es": "Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo."
-        },
-        "known": true
-      },
-      {
-        "source": "nadrine-malvane",
-        "source_type": "person",
-        "target": "faction-quiet-awl",
+        "target": "faction-patchwork-pack",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "Nadrine Malvane signed a note to The Quiet Awl that falls due at the next fair.",
-          "es": "Nadrine Malvane firmó un pagaré a la Lezna Callada que vence en la próxima feria."
+          "en": "The Grey Drum promised The Patchwork Pack a favour in return for a loan, and the day to pay is near.",
+          "es": "El Tambor Gris prometió un favor a la Manada Remendada a cambio de un préstamo, y se acerca la fecha de pagarlo."
         },
         "known": true
-      },
-      {
-        "source": "faction-quiet-awl",
-        "source_type": "faction",
-        "target": "alenne-ardane",
-        "target_type": "person",
-        "kind": "alliance",
-        "reason": {
-          "en": "Alenne Ardane has been a friend of The Quiet Awl since before it had a name.",
-          "es": "Alenne Ardane es amiga de la Lezna Callada desde antes de que tuviera nombre."
-        },
-        "known": true
-      },
-      {
-        "source": "roderic-radbrake",
-        "source_type": "person",
-        "target": "talbor-malvane",
-        "target_type": "person",
-        "kind": "loyalty",
-        "reason": {
-          "en": "Roderic Radbrake has been on Talbor Malvane's side for many years and cannot imagine taking another.",
-          "es": "Roderic Radbrake lleva muchos años del lado de Talbor Malvane y no concibe estar en otro."
-        },
-        "known": false
       }
     ]
+  },
+  "festivals": [
+    {
+      "key": "boats_blessing",
+      "name": {
+        "en": "The Blessing of the Boats",
+        "es": "La Bendición de las Barcas"
+      },
+      "season": "spring",
+      "text": {
+        "en": "Every boat of Skarnward is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.",
+        "es": "Todas las barcas de Skarnward se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada."
+      },
+      "leader": {
+        "en": "Nisarel Grenness (bell ringer)",
+        "es": "Nisarel Grenness (campanera)"
+      },
+      "leader_kind": "person",
+      "leader_id": "nisarel-grenness"
+    },
+    {
+      "key": "watch_parade",
+      "name": {
+        "en": "The Parade of the Watch",
+        "es": "El Desfile de la Guardia"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The watchmen of Skarnward march through every street in their finest, with polished lanterns and their oldest rattles. At each crossing the leader reads out the year's reports, and anyone with a complaint may stand on the box and be heard.",
+        "es": "Los vigilantes de Skarnward desfilan por todas las calles con sus mejores galas, con faroles bruñidos y las carracas más viejas. En cada cruce el jefe lee los informes del año, y quien tenga una queja puede subirse a la caja y ser escuchado."
+      },
+      "leader": {
+        "en": "The Green Wall",
+        "es": "El Muro Verde"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-green-wall"
+    }
+  ],
+  "customs": [
+    {
+      "key": "fort_dice_sergeant",
+      "text": {
+        "en": "Nobody plays dice against the sergeant, by an old and unwritten rule. A recruit who does so loses his boots, and a veteran who does so is thought to be looking for trouble.",
+        "es": "Nadie juega a los dados contra el sargento, por una regla antigua y no escrita. Un recluta que lo hace pierde las botas, y a un veterano que lo hace se le supone buscando problemas."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "lovers",
+        "surveyor",
+        "sealed_urn",
+        "raised_wall",
+        "dare",
+        "small_sting"
+      ],
+      "text": {
+        "en": "Two young people from feuding families used to meet in secret at the Red Flame, until the night a surveyor with a chain and a bad temper found them. What followed is never told in full. An old voting urn is kept sealed in the Red Flame. It has never been opened, and every council swears to the next that it holds nothing of importance. Afterwards the wall was raised by three courses of stone, and the masons' marks on the third course show a crooked hand.",
+        "es": "Dos jóvenes de familias enemistadas se veían a escondidas en la Llama Roja, hasta la noche en que un agrimensor con una cadena y mal genio los descubrió. Lo que vino después nunca se cuenta entero. En la Llama Roja se guarda sellada una vieja urna de votación. Nunca se ha abierto, y cada consejo jura al siguiente que no contiene nada importante. Después se levantó el muro tres hiladas de piedra más, y las marcas de los canteros en la tercera hilada muestran una mano torcida."
+      },
+      "saying": {
+        "en": "Children dare each other to touch the door of the Red Flame at dusk, and the bravest wait until the first star is out.",
+        "es": "Los niños se retan a tocar la puerta de la Llama Roja al anochecer, y los más valientes esperan a que salga la primera estrella."
+      },
+      "truth": {
+        "en": "Something real remains of it, and it is small. Whoever spends a full week at the Red Flame starts to lose little things: keys first, then names, then the way home.",
+        "es": "Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Llama Roja empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "betrayal",
+        "pilgrims",
+        "ferry_rope",
+        "kept_lamp",
+        "wind_sign",
+        "children_prank"
+      ],
+      "text": {
+        "en": "It was at the Sweet Dove that three pilgrims on their way somewhere else sold a secret of Skarnward to its enemies for a purse of silver. Within the month the damage was done, and the secret could not be taken back. A rope worn smooth hangs from an iron ring on the bank near the Sweet Dove. It sways against the current, and nobody has ever seen a boat tied to it. A lamp has been kept lit at the Sweet Dove every night since, and whoever forgets to trim it does not forget twice.",
+        "es": "Fue en la Paloma Dulce donde tres peregrinos que iban de camino a otra parte vendieron un secreto de Skarnward a sus enemigos por una bolsa de plata. En menos de un mes el daño estaba hecho, y el secreto ya no se pudo recuperar. Una soga gastada y lisa cuelga de una argolla de hierro en la orilla cerca de la Paloma Dulce. Se mece contra la corriente, y nadie ha visto nunca un barco amarrado a ella. Desde entonces se mantiene una lámpara encendida en la Paloma Dulce todas las noches, y quien olvida despabilarla no lo olvida dos veces."
+      },
+      "saying": {
+        "en": "When the wind blows from the side where the Sweet Dove stands, the old people shut their shutters and bring the washing in, whatever the sky says.",
+        "es": "Cuando el viento sopla desde donde está la Paloma Dulce, los viejos cierran los postigos y recogen la colada, diga lo que diga el cielo."
+      },
+      "truth": {
+        "en": "It began as a prank by three children, who are now among the oldest people in Skarnward and have never admitted it.",
+        "es": "Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Skarnward y nunca lo han reconocido."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the river is full of fish",
+          "es": "precio bajo: el río está lleno de peces"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 19,
+        "shown": {
+          "en": "19 copper",
+          "es": "19 monedas de cobre"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 gold and 5 silver",
+          "es": "5 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 copper",
+          "es": "1 moneda de cobre"
+        },
+        "why": {
+          "en": "cheap: a clean river runs by",
+          "es": "precio bajo: pasa un río limpio"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: water is plentiful",
+          "es": "precio bajo: el agua abunda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6600,
+        "shown": {
+          "en": "66 gold",
+          "es": "66 monedas de oro"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 700,
+        "shown": {
+          "en": "7 gold",
+          "es": "7 monedas de oro"
+        }
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1300,
+        "shown": {
+          "en": "13 gold",
+          "es": "13 monedas de oro"
+        }
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 17,
+        "shown": {
+          "en": "17 copper",
+          "es": "17 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 140,
+        "shown": {
+          "en": "1 gold and 4 silver",
+          "es": "1 moneda de oro y 4 de plata"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1050,
+        "shown": {
+          "en": "10 gold and 5 silver",
+          "es": "10 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1900,
+        "shown": {
+          "en": "19 gold",
+          "es": "19 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 700,
+        "shown": {
+          "en": "7 gold",
+          "es": "7 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3400,
+        "shown": {
+          "en": "34 gold",
+          "es": "34 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: smiths and soldiers are many",
+          "es": "precio bajo: los herreros y soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 280,
+        "shown": {
+          "en": "2 gold and 8 silver",
+          "es": "2 monedas de oro y 8 de plata"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: few can write here",
+          "es": "precio alto: aquí pocos saben escribir"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 85,
+        "shown": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 180,
+        "shown": {
+          "en": "1 gold and 8 silver",
+          "es": "1 moneda de oro y 8 de plata"
+        },
+        "why": {
+          "en": "cheap: the courts are open to all",
+          "es": "precio bajo: los tribunales están abiertos a todos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 19,
+        "shown": {
+          "en": "19 copper",
+          "es": "19 monedas de cobre"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 180,
+        "shown": {
+          "en": "1 gold and 8 silver",
+          "es": "1 moneda de oro y 8 de plata"
+        },
+        "why": {
+          "en": "cheap: soldiers are many",
+          "es": "precio bajo: los soldados son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_war",
+        "group": "local",
+        "name": {
+          "en": "a bundle of arrows",
+          "es": "un haz de flechas"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the sixth day of every week",
+        "es": "El sexto día de cada semana"
+      },
+      "where": {
+        "en": "in the main yard",
+        "es": "en el patio principal"
+      },
+      "sells": {
+        "en": "arms, mail and horses; fish and goods from upriver",
+        "es": "armas, cotas de malla y caballos; pescado y mercancías de río arriba"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Arms",
+        "name": {
+          "en": "arms",
+          "es": "armas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the landings upriver",
+              "es": "los embarcaderos de río arriba"
+            }
+          }
+        ],
+        "route": "river",
+        "text": {
+          "en": "Arms: the garrison is the first and worst-paying customer; the boatmen carry them to the landings upriver.",
+          "es": "Armas: la guarnición es el primer cliente y el que peor paga; los barqueros las llevan a los embarcaderos de río arriba."
+        }
+      },
+      {
+        "good": "Fish",
+        "name": {
+          "en": "fish",
+          "es": "pescado"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Fish: the whole waterfront smells of it from dawn; carters haul it by road to a city several days off.",
+          "es": "Pescado: toda la orilla huele a pescado desde el alba; los carreteros lo acarrean por el camino hasta una ciudad a varios días de viaje."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the river towns downstream",
+              "es": "los pueblos de río abajo"
+            }
+          }
+        ],
+        "route": "river",
+        "text": {
+          "en": "Incense: supplies arrive from the river towns downstream, never quite on time.",
+          "es": "Incienso: las remesas llegan de los pueblos de río abajo, nunca del todo a tiempo."
+        }
+      },
+      {
+        "good": "Cheese",
+        "name": {
+          "en": "cheese",
+          "es": "queso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Cheese: the storekeepers order it from the nearest market town.",
+          "es": "Queso: los tenderos lo hacen traer de la villa de mercado más cercana."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Nothing is bought or sold on the holy day, and the rule is kept.",
+          "es": "En el día sagrado no se compra ni se vende, y la norma se cumple."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Skarnward smoked fish bake",
+          "es": "Gratinado de pescado ahumado al estilo de Skarnward"
+        },
+        "text": {
+          "en": "With coarse salt and dill; nobody here grows tired of it, or admits to it.",
+          "es": "Lleva sal gorda y eneldo; aquí nadie se cansa de él, o nadie lo confiesa."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Skarnward goose egg omelette",
+          "es": "Tortilla de huevos de ganso al estilo de Skarnward"
+        },
+        "text": {
+          "en": "Served with butter and split pea on the side; no table goes without it during the Blessing of the Boats.",
+          "es": "Se sirve con mantequilla y guisantes secos aparte; no falta en ninguna mesa durante «La Bendición de las Barcas»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Cow's milk cheese from the crock",
+          "es": "Queso de vaca de tinaja"
+        },
+        "text": {
+          "en": "Made with mint and a little split pea; cooked over a shared fire in the lanes.",
+          "es": "Se hace con hierbabuena y algo de guisantes secos; se hace en un fuego compartido en los callejones."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Vinegar water",
+          "es": "Agua con vinagre"
+        },
+        "text": {
+          "en": "The drink of those who march or dig; the watch is allowed one measure a night.",
+          "es": "La bebida de quien marcha o cava; la guardia tiene permitida una medida por noche."
+        }
+      },
+      {
+        "name": {
+          "en": "Grain spirit",
+          "es": "Aguardiente de grano"
+        },
+        "text": {
+          "en": "Clear, fierce and measured in small cups; drunk late, when the day's work is over.",
+          "es": "Claro, bravo y medido en vasos pequeños; se bebe tarde, acabada la jornada."
+        }
+      },
+      {
+        "name": {
+          "en": "Brown ale",
+          "es": "Cerveza tostada"
+        },
+        "text": {
+          "en": "Malty and a little cloudy; poured when a bargain is struck.",
+          "es": "Con sabor a malta y algo turbia; se sirve al cerrar un trato."
+        },
+        "price": {
+          "en": "A mug costs 4 copper.",
+          "es": "La jarra cuesta 4 monedas de cobre."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "Old Harl's Den",
+          "es": "La Vieja Guarida de Harl"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Slow-cooked salt fish broth",
+          "es": "Caldo meloso de pescado en salazón"
+        },
+        "text": {
+          "en": "Nothing but onion, watercress and patience.",
+          "es": "No lleva más que cebolla, berros y paciencia."
+        },
+        "crowd": {
+          "en": "Soldiers who have no other place to go off duty.",
+          "es": "Soldados que no tienen otro sitio adonde ir fuera de servicio."
+        },
+        "price": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": []
   },
   "details": {
     "fortification_type": {
@@ -600,19 +1594,19 @@
     ]
   },
   "lore": {
-    "en": "Fortification: Skarnward - Long-standing well-established fortification\n\nLOCATION: River Crossing\n\nThis long-standing tower serves as a remote outpost. Its medium-sized garrison of 67 soldiers maintains order and security under the command of a council. Life inside is that of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in poor condition, with visible damage. Currently, morale is exceptional among the stationed forces.\n\nTACTICAL POSITION:\nIt maintains neutral relations with the surrounding settlements. Access is highly restricted: hardly anyone is let in.\n\nORDER & RESOURCES:\nDiscipline is strictly enforced and crime is very rare. Supplies are basic, with little to spare.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison relies on its armorer, blacksmith, healer, quartermaster and tavern for essential needs. Trade within the walls is handled by its weaponsmith. For spiritual comfort there is a chapel and a shrine.\n\nNOTABLE PLACES:\nVisitors will hear of The Red Flame, an armorer's forge. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nA healer's house goes by the name of The Calm Dove. The keeper washes both hands in a bowl of vinegar before saying a single word. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.\n\nPEOPLE:\nAlenne Ardane, 53, is one of those who govern Skarnward, as an officer. Those who meet her notice that she speaks of herself in the third person when annoyed. She hopes to be believed the first time. She comes from the Ardane family, common folk, and shares a home with her father.\n\nZander Talbrek, a man in his mid-thirties, sits among the rulers of Skarnward as an officer. His people, the Talbrek family, are craftsfolk. At home he has his husband and a 12-year-old daughter. He keeps a tiny bell tied to a boot so that nobody is ever startled. He would give a great deal to train a unit that never needs to be told twice.\n\nRoderic Radbrake shares in the government of Skarnward as an officer, and is 52 years old. The first thing you notice is that he comes out with proverbs nobody has heard before and swears they are old. He was born into the Radbrake family, common folk, and lives with his wife and a 9-year-old son. He is determined to find somebody who left without saying why.\n\nAt 54, Aldis Radbrake serves as a garrison officer and answers to those who command Skarnward. She is the wife of Roderic Radbrake, who heads the Radbrake family. She is someone who will lend anything except her pen. She wants to recover something that was taken years ago.\n\nNadrine Malvane leads the worship of Skarnward as a chaplain. She is a woman in her early thirties. Those who meet her notice that she has a scar across one palm and tells a different story about it each time. Her people, the Malvane family, are common folk. At home she has her husband and three children. What she wants most is to see two old friends reconciled.\n\nLeofric Talbrek, 30, is the armorer of The Red Flame. He never says no, only \"not at that price\". He hopes to clear the last of a very old credit. He is the husband of Zander Talbrek, who heads the Talbrek family.\n\nTalbor Malvane, a man in his late thirties, runs The Calm Dove as a healer. The first thing you notice is that he answers every question with a story that ends up being about something else. He is the husband of Nadrine Malvane, who heads the Malvane family. He would give a great deal to get hold of a rare herb that grows far away.\n\nFACTIONS:\nThe Quiet Awl is a guild of craftsfolk, led by Leofric Talbrek, an armorer. It has enough weight to tip a close decision. Its declared aim is to pass a rule that only members may take on apprentices. Talbor Malvane is one of its people. Nadrine Malvane signed a note to The Quiet Awl that falls due at the next fair. Alenne Ardane has been a friend of The Quiet Awl since before it had a name.\n\nZander Talbrek, an officer, leads The Red Brazier, a brotherhood of veterans. For now it is working to recover the chest of pay that went missing on the road. It counts Roderic Radbrake among its members. It is one of the strongest voices in the settlement. Leofric Talbrek refused to join The Red Brazier when asked, and was shamed for it.\n\nSome ties between neighbours are common knowledge. Aldis Radbrake and Talbor Malvane were both passed over for the same post and agreed that it would not happen again. Zander Talbrek borrowed from Roderic Radbrake the money to start out and has not yet finished paying it back.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining manageable circumstances.\n\nRUMOURS:\n1. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.\n2. The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year.\n3. Before dawn Zander Talbrek was seen leaving something on Roderic Radbrake's doorstep, and was gone before anyone woke.",
-    "es": "Fortificación: Skarnward - Fortificación consolidada con una larga trayectoria\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo torreón y con una larga trayectoria, funciona como un puesto avanzado remoto. Su guarnición, de tamaño medio y compuesta por 67 soldados, vela por el orden y la seguridad bajo el mando de un consejo. La vida en su interior es la de una comunidad militar disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se encuentra en mal estado, con daños visibles. Actualmente, la moral de las tropas acuarteladas es excepcional.\n\nPOSICIÓN TÁCTICA:\nMantiene relaciones neutrales con los asentamientos cercanos. El acceso está muy restringido: apenas se deja entrar a nadie.\n\nORDEN Y RECURSOS:\nLa disciplina se hace cumplir con rigor y el delito es muy raro. Los suministros son básicos y sobra poco.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran los cuarteles, la armería, los campos de entrenamiento, las atalayas, las murallas, las puertas y los establos, pensadas para las operaciones defensivas, además del almacén de suministros como apoyo a la guarnición.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el armero, el herrero, el curandero, el intendente y la taberna. El comercio dentro de sus muros corre a cargo del forjador de armas. Para el consuelo espiritual de la tropa hay una capilla y un santuario.\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de la Llama Roja, un taller de armero. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nUna casa de curandero lleva el nombre de la Paloma Serena. Quien atiende la casa se lava las dos manos en un cuenco de vinagre antes de pronunciar una sola palabra. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.\n\nGENTE:\nAlenne Ardane, de 53 años, forma parte de quienes gobiernan Skarnward como oficial. Quien la conoce nota que habla de sí en tercera persona cuando se enfada. Aspira a lograr que le crean a la primera. Es de la familia Ardane, gente corriente, y comparte casa con su padre.\n\nZander Talbrek, un hombre de unos treinta y cinco, se sienta entre quienes gobiernan Skarnward como oficial. Los Talbrek, su familia, son gente de oficio. En su casa tiene a su esposo y una hija de 12 años. Lleva atado a una bota un cascabel diminuto para que nadie se sobresalte. Daría lo que fuera por adiestrar a una unidad que no necesite que le repitan las órdenes.\n\nRoderic Radbrake tiene 52 años y comparte el gobierno de Skarnward como oficial. Lo primero que se nota es que suelta refranes que nadie ha oído antes y jura que son antiguos. Nació en la familia Radbrake, gente corriente, y vive con su esposa y un hijo de 9 años. Se ha propuesto dar con alguien que se marchó sin decir por qué.\n\nA los 54 años, Aldis Radbrake sirve como oficial de la guarnición a las órdenes de quienes mandan en Skarnward. Es la esposa de Roderic Radbrake, cabeza de la familia Radbrake. Es alguien que presta cualquier cosa menos la pluma. Quiere recuperar algo que le quitaron hace años.\n\nNadrine Malvane dirige el culto de Skarnward como capellana. Es una mujer de treinta y pocos. Quien la conoce nota que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Los Malvane, su familia, son gente corriente. En su casa tiene a su esposo y tres hijos. Lo que más desea es ver reconciliarse a dos viejos amigos.\n\nLeofric Talbrek, de 30 años, es el armero de la Llama Roja. Nunca dice que no, solo «a ese precio, no». Aspira a saldar el último resto de un crédito muy antiguo. Es el esposo de Zander Talbrek, cabeza de la familia Talbrek.\n\nTalbor Malvane, un hombre de treinta y tantos, lleva La Paloma Serena como curandero. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Es el esposo de Nadrine Malvane, cabeza de la familia Malvane. Daría lo que fuera por conseguir una hierba rara que crece muy lejos.\n\nFACCIONES:\nLa Lezna Callada es un gremio de gente de oficio que dirige Leofric Talbrek, armero. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es lograr una norma que reserve a los socios el tomar aprendices. Entre los suyos está Talbor Malvane. Nadrine Malvane firmó un pagaré a la Lezna Callada que vence en la próxima feria. Alenne Ardane es amiga de la Lezna Callada desde antes de que tuviera nombre.\n\nZander Talbrek, oficial, dirige El Brasero Rojo, una cofradía de veteranos. Por ahora trabaja para recuperar el cofre de la paga que desapareció en el camino. Cuenta con Roderic Radbrake entre sus miembros. Es una de las voces más fuertes del lugar. Leofric Talbrek se negó a unirse al Brasero Rojo cuando se lo pidieron, y lo avergonzaron por ello.\n\nHay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Aldis Radbrake y a Talbor Malvane para el mismo puesto, se juraron que no volvería a ocurrir. Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.\n\nRUMORES:\n1. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.\n2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene.\n3. Antes del alba vieron a Zander Talbrek dejar algo ante la puerta de Roderic Radbrake y marcharse sin llamar."
+    "en": "Fortification: Skarnward - Enduring well-established fortification\n\nLOCATION: River Crossing\n\nThis enduring tower works as a distant outpost. Its mid-sized garrison of 67 soldiers maintains order and security led by a council. Daily life within follows the order of a disciplined military community. It is, in essence, a strategic garrison.\n\nSTRUCTURAL STATUS:\nThe fortification is in poor condition, with visible damage. Currently, morale is outstanding among the stationed forces.\n\nTACTICAL POSITION:\nIt keeps an even footing with the nearby settlements. Access is highly restricted: hardly anyone is let in.\n\nORDER & RESOURCES:\nDiscipline is rigidly kept and crime is extremely rare. Stores are meager, with little to spare.\n\nMILITARY INFRASTRUCTURE:\nKey facilities include the barracks, the armory, the training grounds, the watchtowers, the walls, the gates and the stables for defensive operations, supplemented by the supply store for garrison support.\n\nSERVICES & AMENITIES:\nThe garrison relies on its armorer, blacksmith, healer, quartermaster and tavern for essential needs. Trade within the walls is handled by its weaponsmith. For spiritual comfort there is an oratory and a sanctuary.\n\nNOTABLE PLACES:\nThe Red Flame, an armorer's forge, deserves a mention. The smith charges by weight for iron and by silence for repairs, giving a discount to customers who do not complain. A tiny horse made here for a birthday was said to neigh at midnight, and was sold on in haste to someone who lived far away.\n\nHere is The Sweet Dove, a healer's house. An old sundial on the sill measures the hour of each dose, and the shadows are marked with tiny notches. A person too ill to speak left behind a drawing of a flower that the keeper has never been able to identify; it hangs in a frame on the wall.\n\nPEOPLE:\nGadrissa Brannel, a woman in her early fifties, takes part in the government of Skarnward as an ensign. She belongs to the Brannel family, craftsfolk, and keeps a household with her wife and three sons. People say that she leaves a window open on the side of the road, in case someone arrives in the night. She dreams of the day she can fill a whole cart with one honest day's work.\n\nIt is worth asking after Perric Veltor, a man in his late fifties, who is one of the voices that govern Skarnward, as a siege engineer. He is, above all, someone who gives each of his opinions a firm price, \"worth two coppers\" or \"worth nothing\". What he wants most is to have an honest adviser, and learn to listen to that adviser. He keeps his home with his husband and two daughters. The Veltor family are craftsfolk.\n\nAmong those who matter here is Ulvus Veltor, 62, who helps to govern Skarnward as a siege engineer. He is the husband of Perric Veltor, who heads the Veltor family. He wants to earn the trust of the neighbours across the border. He is someone who steps over cracks in the floor and shadows alike.\n\nKeldan Grenness, 43, serves as a lieutenant and answers to those who command Skarnward. He is the sort who wears out the left boot far faster than the right and cannot say why. He comes from the Grenness family, common folk, and shares a home with his wife and three children. He is determined to leave a basket of food on a doorstep and slip away.\n\nHere lives Nisarel Grenness, 49, who is a bell ringer in charge of the worship of Skarnward. She would give a great deal to keep a garden alive through one bad year. She is the wife of Keldan Grenness, who heads the Grenness family. One learns quickly that she answers every question with a story that ends up being about something else.\n\nNaldo Rangard is in charge of The Red Flame as a mail maker. He has lived 53 years. He was born into the Rangard family, common folk, and lives with his husband. It is hard to miss that he gives a pinch of salt with every deal, for luck. Sooner or later, he intends to repaint the front of the shop and have people say it is a different place.\n\nVivrenne Karravin (30) answers for The Sweet Dove as an infirmarian. She is the head of the Karravin family, people of little means, and has her husband and a 12-year-old daughter at home. More than anything, she wants to know the weather a full day before it comes. There is one thing to know: she believes most things heal better in the open air and in good company.\n\nVardon Abrimar is a man in his late thirties, and holds no rank in Skarnward, but as a physician is heeded all the same. He has made up his mind to make the finest loaf anyone has ever tasted, just once. Those who meet him notice that he smells of mint, vinegar and something fainter that nobody names. He lives with his wife, his father and a 16-year-old daughter, as part of the Abrimar family, craftsfolk.\n\nFACTIONS:\nKeldan Grenness, a lieutenant, speaks for The Green Wall, a circle of the guard. Also in its ranks are Perric Veltor and Gadrissa Brannel. Its voice is faint, and few turn to hear it. In the open, it is trying to get new boots, cloaks and lanterns for the night watchers. The Green Wall and The Grey Drum lent each other their best craftsmen for a season, and the craft of each improved. The Patchwork Pack supplied The Green Wall on credit through a hard winter.\n\nThe Patchwork Pack is a gang of street youths, and its leader is Vivrenne Karravin, an infirmarian. Its stated purpose is to earn the respect of the neighbours who always shout at them. A few doors open to it, and a few stay shut. It has Naldo Rangard and Perric Veltor among its own. The Grey Drum promised The Patchwork Pack a favour in return for a loan, and the day to pay is near.\n\nThe Grey Drum is a brotherhood of veterans. Its head is Ulvus Veltor, a siege engineer. It intends to settle the veterans on a stretch of fallow land. It counts Naldo Rangard and Nisarel Grenness among its members. It matters here without ruling here.\n\nSome ties between neighbours are common knowledge. Keldan Grenness says Vivrenne Karravin sold a sick horse to a cousin of Keldan Grenness, and Vivrenne Karravin says the horse was sound. Nisarel Grenness taught Vardon Abrimar's eldest to ride, and Vardon Abrimar has mended the tools of Nisarel Grenness without charge since.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Skarnward is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. The people follow the lead of Nisarel Grenness (bell ringer) on that day.\n\nThe Parade of the Watch (autumn): The watchmen of Skarnward march through every street in their finest, with polished lanterns and their oldest rattles. At each crossing the leader reads out the year's reports, and anyone with a complaint may stand on the box and be heard. The order of the day is set by The Green Wall.\n\nCustoms:\n- Nobody plays dice against the sergeant, by an old and unwritten rule. A recruit who does so loses his boots, and a veteran who does so is thought to be looking for trouble.\n\nOVERVIEW:\nThis tower represents an important military installation, maintaining manageable circumstances.\n\nRUMOURS:\n1. The healer has been seen burying jars at night, far from any garden.\n2. The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year.\n3. Every message left at The Red Flame reaches The Grey Drum before it reaches the person it is for.",
+    "es": "Fortificación: Skarnward - Fortificación consolidada de larga data\n\nUBICACIÓN: Paso del río\n\nEsta fortificación, de tipo torreón y de larga data, actúa como un puesto avanzado apartado. Su guarnición, de tamaño moderado y compuesta por 67 soldados, vela por el orden y la seguridad a las órdenes de un consejo. La vida de puertas adentro es la de una comunidad militar bien disciplinada. Es, en esencia, una guarnición estratégica.\n\nESTADO ESTRUCTURAL:\nLa fortificación se encuentra en mal estado, con daños visibles. Actualmente, la moral de las tropas acuarteladas es extraordinaria.\n\nPOSICIÓN TÁCTICA:\nSe mantiene neutral frente a los asentamientos de alrededor. El acceso está muy restringido: apenas se deja entrar a nadie.\n\nORDEN Y RECURSOS:\nLa disciplina se impone con firmeza y el delito es rarísimo. Los pertrechos son escasos y casi no sobra nada.\n\nINFRAESTRUCTURA MILITAR:\nEntre sus instalaciones clave figuran las barracas, la sala de armas, el terreno de adiestramiento, las torres de guardia, los muros defensivos, las entradas y las cuadras, pensadas para las operaciones defensivas, además de los almacenes de provisiones como apoyo a la guarnición.\n\nSERVICIOS Y COMODIDADES:\nLa guarnición cubre sus necesidades básicas con el maestro armero, el forjador de hierro, el curandero de la tropa, el despensero y el mesón. El comercio dentro de sus muros corre a cargo del espadero. Para el consuelo espiritual de la tropa hay un oratorio y un altar sagrado.\n\nLUGARES DESTACADOS:\nLa Llama Roja, un taller de armero, merece una mención. Quien lleva la forja cobra el hierro por peso y las reparaciones por silencio, y hace descuento a quien no se queja. Un caballito hecho aquí para un cumpleaños se decía que relinchaba a medianoche, y se vendió deprisa a alguien que vivía lejos.\n\nAquí está La Paloma Dulce, una casa de curandero. Un viejo reloj de sol en el alféizar mide la hora de cada dosis, y las sombras están marcadas con muescas diminutas. Una persona demasiado enferma para hablar dejó un dibujo de una flor que quien atiende nunca ha podido identificar, y cuelga enmarcado en la pared.\n\nGENTE:\nGadrissa Brannel, una mujer de cincuenta y pocos, participa en el gobierno de Skarnward como alférez. Pertenece a la familia Brannel, gente de oficio, y mantiene casa con su esposa y tres hijos. Dicen que deja una ventana abierta del lado del camino, por si alguien llega de noche. Sueña con el día en que pueda llenar un carro entero con el trabajo honrado de un solo día.\n\nConviene preguntar por Perric Veltor, un hombre de cincuenta y tantos, que es una de las voces que gobiernan Skarnward como ingeniero de asedio. Es, sobre todo, alguien que tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada». Lo que más desea es tener un consejero honrado y aprender a escucharlo. Su hogar lo comparte con su esposo y dos hijas. Los Veltor son gente de oficio.\n\nEntre quienes cuentan aquí está Ulvus Veltor, de 62 años, que ayuda a gobernar Skarnward como ingeniero de asedio. Es el esposo de Perric Veltor, cabeza de la familia Veltor. Quiere ganarse la confianza de los vecinos del otro lado de la frontera. Es alguien que salta por encima de las grietas del suelo y también de las sombras.\n\nKeldan Grenness, de 43 años, sirve como teniente a las órdenes de quienes mandan en Skarnward. Es esa clase de persona que gasta la bota izquierda mucho antes que la derecha y no sabe por qué. Es de la familia Grenness, gente corriente, y comparte casa con su esposa y tres hijos. Se ha propuesto dejar una cesta de comida en un umbral y marcharse sin ser visto.\n\nAquí vive Nisarel Grenness, de 49 años, que es campanera a cargo del culto de Skarnward. Daría lo que fuera por mantener vivo un jardín durante un año malo. Es la esposa de Keldan Grenness, cabeza de la familia Grenness. Enseguida se aprende que responde a todo con una historia que acaba hablando de otra cosa.\n\nNaldo Rangard está al frente de la Llama Roja como fabricante de cotas de malla. Tiene 53 años. Nació en la familia Rangard, gente corriente, y vive con su esposo. Es difícil no darse cuenta de que regala una pizca de sal con cada trato, para dar suerte. Tarde o temprano pretende repintar la fachada de la tienda y que la gente diga que es otro sitio.\n\nVivrenne Karravin (30) responde de la Paloma Dulce como enfermera. Es cabeza de la familia Karravin, gente de pocos recursos, y tiene a su esposo y una hija de 12 años en casa. Más que nada, quiere conocer el tiempo con un día entero de antelación. Hay algo que conviene saber: cree que casi todo se cura mejor al aire libre y en buena compañía.\n\nVardon Abrimar es un hombre de treinta y tantos, y no tiene rango en Skarnward, pero, como médico, se le hace caso igualmente. Ha decidido hacer el mejor pan que nadie haya probado, aunque sea una vez. Quien lo conoce nota que huele a menta, a vinagre y a algo más tenue que nadie nombra. Vive con su esposa, su padre y una hija de 16 años, dentro de la familia Abrimar, gente de oficio.\n\nFACCIONES:\nKeldan Grenness, teniente, habla en nombre del Muro Verde, un círculo de la guardia. También figuran en sus filas Perric Veltor y Gadrissa Brannel. Su voz es débil, y pocos se vuelven a oírla. A las claras, intenta conseguir botas, capas y faroles nuevos para los vigilantes de noche. El Muro Verde y El Tambor Gris se prestaron sus mejores artesanos durante una temporada, y el oficio de cada cual mejoró. La Manada Remendada abasteció a crédito al Muro Verde durante un invierno duro.\n\nLa Manada Remendada es una pandilla de jóvenes de la calle, y su líder es Vivrenne Karravin, enfermera. Su propósito declarado es ganarse el respeto de los vecinos que siempre les gritan. Se le abren algunas puertas, y otras siguen cerradas. Tiene entre los suyos a Naldo Rangard y Perric Veltor. El Tambor Gris prometió un favor a la Manada Remendada a cambio de un préstamo, y se acerca la fecha de pagarlo.\n\nEl Tambor Gris es una cofradía de veteranos. Su responsable es Ulvus Veltor, ingeniero de asedio. Pretende asentar a los veteranos en un tramo de tierra en barbecho. Cuenta con Naldo Rangard y Nisarel Grenness entre sus miembros. Importa en el lugar sin llegar a mandar.\n\nHay lazos entre vecinos que todo el mundo conoce. Keldan Grenness dice que Vivrenne Karravin vendió un caballo enfermo a un primo suyo, y Vivrenne Karravin dice que estaba sano. Nisarel Grenness enseñó a montar al hijo mayor de Vardon Abrimar, y Vardon Abrimar arregla desde entonces las herramientas de Nisarel Grenness sin cobrar.\n\nFIESTAS Y COSTUMBRES:\nLa Bendición de las Barcas (primavera): Todas las barcas de Skarnward se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada. Ese día la gente sigue lo que dispone Nisarel Grenness (campanera).\n\nEl Desfile de la Guardia (otoño): Los vigilantes de Skarnward desfilan por todas las calles con sus mejores galas, con faroles bruñidos y las carracas más viejas. En cada cruce el jefe lee los informes del año, y quien tenga una queja puede subirse a la caja y ser escuchado. El Muro Verde fija el orden de la jornada.\n\nCostumbres:\n- Nadie juega a los dados contra el sargento, por una regla antigua y no escrita. Un recluta que lo hace pierde las botas, y a un veterano que lo hace se le supone buscando problemas.\n\nRESUMEN:\nEn resumen, esta fortificación de tipo torreón es una instalación militar importante que sobrelleva circunstancias manejables.\n\nRUMORES:\n1. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.\n2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene.\n3. Todo mensaje que se deja en La Llama Roja llega al Tambor Gris antes que a la persona a quien va dirigido."
   },
   "hooks": [
     {
-      "key": "place_tavern",
+      "key": "place_healer",
       "rumour": {
-        "en": "The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.",
-        "es": "Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa."
+        "en": "The healer has been seen burying jars at night, far from any garden.",
+        "es": "Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar."
       },
       "truth": {
-        "en": "He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.",
-        "es": "Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero."
+        "en": "The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.",
+        "es": "Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba."
       },
       "sources": [
         "services"
@@ -633,14 +1627,14 @@
       ]
     },
     {
-      "key": "society_5e1f2789",
+      "key": "society_0ff4cc8a",
       "rumour": {
-        "en": "Before dawn Zander Talbrek was seen leaving something on Roderic Radbrake's doorstep, and was gone before anyone woke.",
-        "es": "Antes del alba vieron a Zander Talbrek dejar algo ante la puerta de Roderic Radbrake y marcharse sin llamar."
+        "en": "Every message left at The Red Flame reaches The Grey Drum before it reaches the person it is for.",
+        "es": "Todo mensaje que se deja en La Llama Roja llega al Tambor Gris antes que a la persona a quien va dirigido."
       },
       "truth": {
-        "en": "It is one more small repayment, and Roderic Radbrake pretends not to notice. Zander Talbrek borrowed from Roderic Radbrake the money to start out and has not yet finished paying it back. Somebody to whom Roderic Radbrake owes money has asked after this very debt; if it is called in at once, Zander Talbrek cannot meet it.",
-        "es": "Es otro pequeño pago a cuenta, y Roderic Radbrake finge no darse cuenta. Zander Talbrek pidió prestado a Roderic Radbrake el dinero para empezar y aún no ha acabado de devolverlo. Alguien a quien Roderic Radbrake debe dinero ha preguntado por esta deuda; si se reclama de golpe, Zander Talbrek no podrá afrontarla."
+        "en": "Naldo Rangard reads what customers leave, since The Grey Drum wants to settle the veterans on a stretch of fallow land and knowledge is part of the means. The messages are delivered afterwards, with nothing missing. A message in a cipher would puzzle Naldo Rangard and be kept.",
+        "es": "Naldo Rangard lee lo que dejan los clientes, pues El Tambor Gris quiere asentar a los veteranos en un tramo de tierra en barbecho y el saber es parte de los medios. Los mensajes se entregan después, sin que falte nada. Un mensaje cifrado desconcertaría a Naldo Rangard y se quedaría guardado."
       },
       "sources": [
         "society"

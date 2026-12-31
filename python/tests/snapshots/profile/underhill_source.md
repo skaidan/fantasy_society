@@ -14,7 +14,6 @@ tags: [settlement, villa]
 
 - **Type:** VILLA
 - **Seed:** 12345
-- **Content:** 1
 - **Location:** Coast
 - **Size:** Medium
 - **Age:** Established
@@ -40,17 +39,17 @@ tags: [settlement, villa]
 - Fortress: Small, Rich
 - Iron Court: Large, Rich
 - Downkey Water: Large, Rich
-- Wine Shade: Large, Moderate
-- Cherry Fair: Small, Moderate
+- Wine Shade: Large
+- Cherry Fair: Small
 - Low Pass: Small, Poor
-- Greyway Road: Medium, Moderate
+- Greyway Road: Medium
 - West Underhill: Large, Poor
-- North Docks: Small, Moderate
-- Deep Docks: Small, Moderate
-- The Forge: Medium, Moderate
+- North Docks: Small
+- Deep Docks: Small
+- The Forge: Medium
 - North Docks: Medium, Poor
 - Noon Docks: Medium, Poor
-- Blue Bank: Large, Moderate
+- Blue Bank: Large
 
 ## MAP
 
@@ -96,86 +95,266 @@ tags: [settlement, villa]
 ## NOTABLE PLACES
 
 - The Careful Mallet (Jeweler, in Iron Court)
-  - Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it.
-  - A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
-- The Faithful Bridle (Stables, in Wine Shade)
-  - Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service.
-  - A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
-  - [Plan](https://watabou.github.io/dwellings/?seed=136299276&tags=large,basement&floors=3&rooms=tavern&plan=FFFF3&w=6&h=3)
-- Shrine of the Hidden Star (Shrine, in Green Mire)
-  - Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices.
-  - It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
+  - A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning.
+  - The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
+- The Dusty Horseshoe (Stables, in Wine Shade)
+  - A pair of old boots stands by the door, always polished, never claimed.
+  - A grey ghost horse is said to walk the yard on the last night of autumn, and the other horses make room.
+  - [Plan](https://watabou.github.io/dwellings/?seed=1756822013&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFFFFF3&w=7&h=6)
+- Shrine of the Gentle Star (Shrine, in Green Mire)
+  - A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season.
+  - The first offering was a single wild flower laid by someone nobody knew, who was seen to smile as if hearing a joke; ever since, only wild flowers are placed here.
   - [Plan](https://watabou.github.io/one-page-dungeon/?seed=2060059374&tags=small,temple,compact,single-level)
 
 ## PEOPLE
 
-- Brisel Kolvane, councillor (woman, 59 years): sits on the council
-  - North Docks
-  - signs with a flourish that takes longer than the decision itself; wants to learn whom to trust among those who flatter
-- Asmira Gerrane, councillor (woman, 61 years): sits on the council
-  - Downkey Water
-  - laughs at serious things and goes quiet at jokes; wants to hear one honest opinion about her work
-- Melchor Penrake, councillor (man, 52 years): sits on the council
+- Aldrine Nelmont, councillor (woman, 55 years): sits on the council
+  - The Forge
+  - gives the same reply to praise and to insult: a polite nod; wants to shorten the long meetings by one hour, then another
+- Visella Cergate, guild representative (woman, 39 years): sits on the council
+  - Green Mire
+  - cannot stand silence and fills it with a tapping foot; wants to find the perfect spot for an evening of stars and cold meat
+- Nodrik Yenmark, councillor (man, 35 years): sits on the council
   - Low Pass
-  - asks every petitioner to repeat the request in fewer words; wants to keep what he has built from falling into the wrong hands
-- Dalmira Rendmar, councillor (woman, 61 years): sits on the council
+  - keeps a jar of nails for repairs that have not yet broken; wants to find a trustworthy steward and leave the day-to-day work to him
+- Lasara Yenmark, guild representative (woman, 37 years): sits on the council
+  - Low Pass
+  - speaks very slowly to those she does not trust and very fast to those she does; wants to keep the peace for one more year
+- Moldrina Nelmont, captain of the guard (woman, 31 years): keeps order
+  - The Forge
+  - cries easily at weddings, harvests and a well-told lie; wants to find a dress or coat in the very colour of the dawn
+- Berit Barsovan, warden (woman, 52 years): leads worship
+  - The Shrine of the Gentle Star; West Underhill
+  - listens with the whole body, leaning forward and nodding too much; wants to repair the old altar with the original stones
+- Fenna Grenness, goldsmith (woman, 49 years): runs a place
+  - The Careful Mallet; Low Pass
+  - changes her mind in the middle of a sentence and finishes both; wants to find the right word for a friend who needs to hear it
+- Isolf Drerin, stable master (man, 59 years): runs a place
+  - The Dusty Horseshoe; Green Mire
+  - drums on any hollow thing, including a stranger's belly; wants to sell something to a person who swore never to buy from him
+- Caldra Indrovel, younger daughter of a great house (woman, 43 years): informal leader
+  - Deep Docks
+  - whistles to keep the dark away on any road after sunset; wants to cut a stack of firewood that will last through the longest winter
+- Belorra Urdmoor, advocate (woman, 54 years): informal leader
   - Cherry Fair
-  - receives petitioners standing, so that nobody lingers; wants to keep a promise made to somebody who is gone
-- Isendra Baldmar, captain of the guard (woman, 54 years): keeps order
-  - Low Pass
-  - remembers every name after hearing it once and says it back far too often; wants to make peace with a neighbour before it is too late
-- Lorvin Umbrake, keeper of the shrine (man, 26 years): leads worship
-  - The Shrine of the Hidden Star; The Forge
-  - carries a little notebook and shows it to nobody; wants to finish a work of devotion that others abandoned
-- Isaura Umbrake, jeweler (woman, 31 years): runs a place
-  - The Careful Mallet; The Forge
-  - bows slightly to every low doorway; wants to settle the one account that has stayed open for years
-- Lorcan Tavbrake, ostler (man, 41 years): runs a place
-  - The Faithful Bridle; Wine Shade
-  - keeps the accounts in a book full of little drawn animals instead of figures; wants to prove an old rival wrong
+  - says thank you to doors, tools and horses; wants to earn a name for one thing only, and for it to be good
+- Imbar Hammerin, disgraced priest (man, 57 years): informal leader
+  - Noon Docks
+  - smells of incense and candle wax even far from any altar; wants to carry a blessing to the furthest farm and back before dark
+- Tolvard Zilvard, moneychanger (man, 64 years): informal leader
+  - North Docks
+  - keeps the accounts in a book full of little drawn animals instead of figures; wants to hold the last tone until the room goes quiet
 
 ## FAMILIES
 
-- Kolvane (common) - North Docks
-  - Brisel Kolvane, 59: head of the family
-  - Finlo Kolvane, 19: son
-- Gerrane (craft) - Downkey Water
-  - Asmira Gerrane, 61: head of the family
-  - has lived alone since a spouse died
-- Penrake (craft) - Low Pass
-  - Melchor Penrake, 52: head of the family
-  - Anselm Penrake, 23: son
-- Rendmar (merchant) - Cherry Fair
-  - Dalmira Rendmar, 61: head of the family
-  - Larkin Rendmar, 55: husband
-- Baldmar (common) - Low Pass
-  - Isendra Baldmar, 54: head of the family
-  - Talbor Baldmar, 54: husband
-- Umbrake (common) - The Forge
-  - Lorvin Umbrake, 26: head of the family
-  - Isaura Umbrake, 31: wife
-- Tavbrake (common) - Wine Shade
-  - Lorcan Tavbrake, 41: head of the family
-  - Telvira Tavbrake, 38: wife
+- Nelmont (craft) - The Forge
+  - Aldrine Nelmont, 55: head of the family
+  - Moldrina Nelmont, 31: daughter
+- Cergate (common) - Green Mire
+  - Visella Cergate, 39: head of the family
+  - likes the quiet and says so to anyone who offers company
+- Yenmark (craft) - Low Pass
+  - Nodrik Yenmark, 35: head of the family
+  - Lasara Yenmark, 37: wife
+- Barsovan (common) - West Underhill
+  - Berit Barsovan, 52: head of the family
+  - Korvan Barsovan, 46: husband
+- Grenness (craft) - Low Pass
+  - Fenna Grenness, 49: head of the family
+  - Ilmus Grenness, 47: husband
+- Drerin (common) - Green Mire
+  - Isolf Drerin, 59: head of the family
+  - Yvanne Drerin, 80: mother
+- Indrovel (noble) - Deep Docks
+  - Caldra Indrovel, 43: head of the family
+  - Helmer Indrovel, 44: husband
+- Urdmoor (craft) - Cherry Fair
+  - Belorra Urdmoor, 54: head of the family
+  - Cenara Urdmoor, 20: daughter
+- Hammerin (poor) - Noon Docks
+  - Imbar Hammerin, 57: head of the family
+  - Stelva Hammerin, 53: wife
+  - Ostrina Hammerin, 78: mother
+  - Ferran Hammerin, 15: son
+- Zilvard (merchant) - North Docks
+  - Tolvard Zilvard, 64: head of the family
+  - Odolf Zilvard, 66: husband
 
 ## FACTIONS
 
-- The Black Door (religious order; influence 3 of 5): led by Lorvin Umbrake
-  - Aim: recover a book that went missing in the last generation
-- The Quiet Wagon (company of merchants; influence 2 of 5): led by Lorcan Tavbrake
-  - Members: Isaura Umbrake, Dalmira Rendmar
-  - Aim: buy the warehouses that stand empty
-- The Old Broom (circle of retainers; influence 4 of 5): led by Brisel Kolvane
-  - Members: Dalmira Rendmar
-  - Aim: keep a favourite steward from being dismissed
+- The Carters of the Long Haul (fellowship of carters; influence 2 of 5): led by Isolf Drerin
+  - Aim: agree on who gives way when two carts meet on a narrow road
+- The Grey Well (league of farmers; influence 5 of 5): led by Nodrik Yenmark
+  - Members: Fenna Grenness, Caldra Indrovel
+  - Aim: have a stolen village bell brought home
+- The Golden Key (circle of retainers; influence 3 of 5): led by Lasara Yenmark
+  - Aim: have a priest called to bless the new-born child of the house
 
 ## KNOWN BONDS
 
-- Debt: The Quiet Wagon \> The Old Broom
-- Debt: Lorvin Umbrake \> Asmira Gerrane
-- Rivalry: The Black Door - Melchor Penrake
-- Alliance: Lorvin Umbrake - Melchor Penrake
-- Alliance: Dalmira Rendmar - Lorvin Umbrake
+- Alliance: The Carters of the Long Haul - The Golden Key
+- Loyalty: Belorra Urdmoor \> Berit Barsovan
+- Debt: Moldrina Nelmont \> Fenna Grenness
+- Debt: Visella Cergate \> Nodrik Yenmark
+- Rivalry: Aldrine Nelmont - Tolvard Zilvard
+- Debt: Imbar Hammerin \> Lasara Yenmark
+- Debt: Visella Cergate \> Fenna Grenness
+- Rivalry: Berit Barsovan - Lasara Yenmark
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (3)
+
+- The Day of the Wheel (summer)
+  - The carters of Underhill bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year.
+  - It is organised by The Carters of the Long Haul.
+  - This year the roads are rutted and an axle may break in front of the whole crowd.
+- The Night of Masks (autumn)
+  - Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.
+- The Feast of Old Tamsin (winter)
+  - The faithful of Underhill gather in the great hall of the temple for a long procession of banners and incense in honour of Old Tamsin. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.
+  - Berit Barsovan (warden) opens it and keeps order.
+
+### Customs (2)
+
+- Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say "enough to keep the house warm".
+- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.
+
+## LOCAL LEGENDS
+
+- The Careful Mallet
+  - Two rivals settled a quarrel with swords at dawn in front of the Careful Mallet. A pedlar woman passing through watched from the doorway and alone saw how it really ended. There is a corner of the Careful Mallet that stays cold in the middle of summer, and the cats will not cross it. Every child born that year was given the same name, and Underhill still has so many people called by it that they are told apart by their trades.
+  - Told today: If it rains on the night it all happened, Underhill will have a good year for onions, and nobody has ever asked why onions.
+- The Dusty Horseshoe
+  - Two young people from feuding families used to meet in secret at the Dusty Horseshoe, until the night a hermit who came down from the hills once a year found them. What followed is never told in full. Chalk drawings appear on the wall beside the Dusty Horseshoe that nobody in Underhill admits to making, and they are always of the same tall figure. Peace was made at last by marrying two families who had never spoken, at a wedding that nobody remembers being invited to.
+  - Told today: 'As quiet as the Dusty Horseshoe at midnight' is what people say of anyone who is up to something.
+- Shrine of the Gentle Star
+  - On a foggy night a band of travelling players lit a great fire on the shore beside the Shrine of the Gentle Star. Three ships found land by its glow, and a fourth did not. A smooth stone from the water sits on the sill of the Shrine of the Gentle Star. Every spring it is found a little nearer the door, and nobody admits to moving it. The lane where it happened was renamed three times, and each new name came closer to the thing everyone refused to say.
+  - Told today: Sweethearts tie a ribbon to the railing beside the Shrine of the Gentle Star, and a knot made there is thought to hold longer than any promise.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 gold = 10 silver = 100 copper
+
+### Food and drink
+
+- A loaf of bread: 2 copper
+- A basket of fresh fish: 5 copper (cheap: the sea is at the door)
+- A plain meal: 7 copper
+- A good meal: 3 silver and 5 copper (dear: the place is rich)
+- A mug of ale: 4 copper
+- A bottle of wine: 2 silver and 5 copper (dear: the place is rich)
+- A bottle of fine wine: 7 gold and 5 silver (dear: the place is rich)
+- A waterskin of clean water: 2 copper
+
+### Lodging
+
+- A bed in the common room: 17 copper (dear: room inside the walls is scarce)
+- A private room: 8 silver and 5 copper (dear: room inside the walls is scarce)
+- A night's stabling for a horse: 9 copper
+- A hot bath: 6 copper (dear: the place is rich)
+
+### Travel
+
+- A riding horse: 61 gold (cheap: horses are bred and sold here)
+- A mule: 12 gold and 5 silver (dear: few mules are bred near the sea)
+- A cart: 12 gold and 5 silver (cheap: the wheelwrights are many)
+- A day's passage by boat: 2 silver
+
+### Arms and gear
+
+- A dagger: 2 gold and 2 silver
+- A sword: 16 gold and 5 silver
+- A bow: 23 gold
+- A shield: 15 gold (dear: there is no smith to make it)
+- A shirt of mail: 55 gold
+- Fifty feet of rope: 7 silver and 5 copper (cheap: the ropemakers are many)
+- A lantern: 2 gold and 4 silver (cheap: the tinkers are many)
+- A bundle of firewood: 4 copper
+
+### Services
+
+- A visit from a healer: 8 silver and 5 copper (cheap: healers are many)
+- A letter written by a scribe: 3 silver (dear: few can write here)
+- A guide for a day: 1 gold and 1 silver
+- A messenger to the next town: 5 silver and 5 copper
+- A lawyer for one case: 2 gold and 7 silver
+- A hired hand for a day: 2 silver
+- A hired sword for a day: 3 gold and 4 silver
+
+### Made here
+
+- A well-made tool: 1 gold and 2 silver (cheap: it is made here)
+- A sack of salt: 4 silver (cheap: it is made here)
+
+- **Market days:** On the sixth day of every week
+- **Where:** In the district called Iron Court
+- **Sold most:** Cloth, pottery and tools; fish and salt
+- **Great fair:** A great fair is held once a year, in summer
+
+## TRADE
+
+### Makes and sells
+
+- Tools: the artisans of the district called Greyway Road make them; the road to a city several days off carries the greater part.
+- Salt: the masters of the district called Greyway Road hold the rights to it; loaded carts take the road to a port two days away every few days.
+
+### Buys
+
+- Wine: dealers from the nearest market town bring it and leave with full purses.
+- Arms: they have to be brought in from the fishing harbours along the shore.
+- Glass: it comes up the road from the villages round about and is gone within days.
+- Wool: the place buys it from a port two days away.
+
+### Trade note
+
+- The gates close at dusk, and late loads pay to sleep outside.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Thick cod dumplings
+  - Nothing but sage, bean and patience; nobody here grows tired of them, or admits to it.
+- Spiced mess of boiled lentil
+  - Lard and plenty of carrot go into it; the boat crews take it with them when they put out.
+- Thick tuna chowder
+  - Flavoured with carrot, finished with turnip; no table goes without it during the Day of the Wheel.
+- Stuffed trout pie
+  - Made with watercress and a little rosemary; served at the tables where nobody counts the coins.
+- Egg omelette
+  - The secret, they say, is the cabbage and the seaweed; nobody boasts of it, and many would miss it.
+
+### What people drink
+
+- Red wine
+  - Rough when young, kinder after a year; drunk late, when the day's work is over; none is made here, and every cask has paid a carrier.
+  - A bottle costs 2 silver and 5 copper.
+- Herb infusion
+  - Whatever grows nearby, steeped in boiling water; what people order without looking at the board.
+- Brown ale
+  - Malty and a little cloudy; kept by for visitors.
+  - A mug costs 4 copper.
+
+### Taverns and inns
+
+- The Shepherd's Boar (tavern, in the district called West Underhill)
+  - House speciality: Potted paste of carp in brine. With leek and bean.
+  - People with nowhere warmer to be.
+  - A meal here: 5 copper.
+- Tobiel's Silver Spur (tavern, in the district called Wine Shade)
+  - House speciality: Mulled wine. Warmed with peel and whatever spice can be found.
+  - Fishers smelling of the morning catch.
+  - A meal here: 7 copper.
+- Nuño and the Pick (inn, in the district called Noon Docks)
+  - House speciality: White wine. Dry and pale, cooled in the well when possible.
+  - Storytellers, and those who come to interrupt them.
+  - A meal here: 5 copper.
+- And 26 more taverns and inns.
+
+### At table
+
+- Stale bread is never thrown away, and wasting it brings bad luck.
 
 ## NARRATIVE (LORE)
 
@@ -187,38 +366,38 @@ SPECIALTY: Craft - Artisan production
 
 This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
-A wall rings Underhill. It has markets in most quarters, merchant houses along the main streets and workshops on every side. Besides, it has guardhouses at many corners, a fair number of administrative buildings and quite a few noble estates.
+Underhill lies behind a wall. It holds markets in most quarters, merchant houses on the busier streets and workshops on every side. Besides, it holds a good many guardhouses, a fair number of administrative buildings and quite a few noble estates.
 
 DISTRICTS:\
-Green Mire, with 174 inhabitants, mixes homes, trade and craft, and all of it pays well. The Shrine of the Hidden Star stands here.
+Green Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well. The Shrine of the Gentle Star stands here.
 
-Fortress is a well-funded seat of administration; it has 5 inhabitants.
+Fortress has the best-paid scribes in the land; it has 5 inhabitants.
 
-Iron Court, with 545 inhabitants, lives in the shadow of old titles, and money shows plainly. Here stands The Careful Mallet.
+Iron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses. Here you will come upon The Careful Mallet.
 
-Downkey Water has a bit of everything and money to spare; 513 people live there.
+Downkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there.
 
-Wine Shade, with 667 inhabitants, mixes homes, workshops and trade without any of them standing out. The Faithful Bridle is found here.
+Wine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing. Here stands The Dusty Horseshoe.
 
-Cherry Fair makes its living from buying and selling, without getting rich; it is home to 20 people.
+Cherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.
 
-Low Pass, with 133 inhabitants, mixes homes and work, and neither pays much.
+Low Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.
 
-Greyway Road has a little of everything; it has 485 inhabitants.
+Greyway Road is hard to describe in a word; it has 485 inhabitants.
 
-West Underhill, with 689 inhabitants, is varied and hard up.
+West Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.
 
-North Docks buys and sells for a fair return; 83 people live there.
+North Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.
 
-Deep Docks, with 47 inhabitants, does steady business and keeps its head above water.
+Deep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.
 
-The Forge works with its hands and earns a modest, steady wage; it is home to 184 people.
+The Forge swaps tools and tricks of the trade over fences; it is home to 184 people.
 
-A second district called North Docks, with 431 inhabitants, depends on trade, but there is little profit in it.
+A second district called North Docks, with 431 inhabitants, marks its prices low and its debts high.
 
-Noon Docks trades hard for small returns; it has 185 inhabitants.
+Noon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.
 
-Blue Bank, with 804 inhabitants, is neither one thing nor another, and gets by.
+Blue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.
 
 COMMUNITY:
 
@@ -237,73 +416,110 @@ Services: Stables\
 Worship: Shrine
 
 NOTABLE PLACES:\
-A jeweler's workshop goes by the name of The Careful Mallet. Iron Court is where it stands. Half-finished work covers the benches, and every piece wears a tag with the name of the person who asked for it. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.
+Not to be missed is The Careful Mallet, a jeweler's workshop. Its place is in Iron Court. A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.
 
-Then there is The Faithful Bridle, a stable. It is in Wine Shade. Every animal is groomed before being fed, and the ostler says that anyone who rushes the order will be refused service. A rider once paid for a month's feed with a sealed box and never came back; the owners have never opened it.
+Visitors will hear of The Dusty Horseshoe, a stable. It stands in Wine Shade. A pair of old boots stands by the door, always polished, never claimed. A grey ghost horse is said to walk the yard on the last night of autumn, and the other horses make room.
 
-The Shrine of the Hidden Star deserves a mention. It stands in Green Mire. Nobody speaks aloud within a few paces of it, and even the dogs seem to lower their voices. It is said to mark the spot where a stranger once sat down to rest and was never seen to rise, though no one agrees on which direction he came from.
+The faithful gather at the Shrine of the Gentle Star. Green Mire is where it is. A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season. The first offering was a single wild flower laid by someone nobody knew, who was seen to smile as if hearing a joke; ever since, only wild flowers are placed here.
 
 PEOPLE:\
-Brisel Kolvane, 59, is one of those who govern Underhill, as a councillor. Those who meet her notice that she signs with a flourish that takes longer than the decision itself. She hopes to learn whom to trust among those who flatter. She comes from the Kolvane family, common folk, and shares a home in North Docks with a 19-year-old son.
+Aldrine Nelmont shares in the government of Underhill as a councillor, and is 55 years old. She wants to shorten the long meetings by one hour, then another. She comes of the Nelmont family, craftsfolk, and shares her table in The Forge with a 31-year-old daughter. It is hard to miss that she gives the same reply to praise and to insult: a polite nod.
 
-Asmira Gerrane, a woman in her early sixties, sits among the rulers of Underhill as a councillor. Her people, the Gerrane family, are craftsfolk. She has lived alone since a spouse died. She laughs at serious things and goes quiet at jokes. She would give a great deal to hear one honest opinion about her work.
+At 39, Visella Cergate counts among the rulers of Underhill as a guild representative. She would give a great deal to find the perfect spot for an evening of stars and cold meat. It is said of her that she cannot stand silence and fills it with a tapping foot. Her people, the Cergate family, are common folk. She likes the quiet and says so to anyone who offers company.
 
-Melchor Penrake shares in the government of Underhill as a councillor, and is 52 years old. The first thing you notice is that he asks every petitioner to repeat the request in fewer words. He was born into the Penrake family, craftsfolk, and lives in Low Pass with a 23-year-old son. He is determined to keep what he has built from falling into the wrong hands.
+Nodrik Yenmark has a say in how Underhill is governed, as a councillor. He has lived 35 years. His people, the Yenmark family, are craftsfolk. At home in Low Pass he has his wife. Sooner or later, he intends to find a trustworthy steward and leave the day-to-day work to him. The first thing you notice is that he keeps a jar of nails for repairs that have not yet broken.
 
-At 61, Dalmira Rendmar has a say in how Underhill is governed, as a councillor. She comes from the Rendmar family, merchants, and shares a home with her husband. She is someone who receives petitioners standing, so that nobody lingers. She wants to keep a promise made to somebody who is gone.
+Lasara Yenmark, aged 37, sits among the rulers of Underhill as a guild representative. She is the wife of Nodrik Yenmark, who heads the Yenmark family. One learns quickly that she speaks very slowly to those she does not trust and very fast to those she does. She is looking for a way to keep the peace for one more year.
 
-Isendra Baldmar is the captain of the guard, in charge of keeping order in Underhill. She is a woman in her mid-fifties. Those who meet her notice that she remembers every name after hearing it once and says it back far too often. Her people, the Baldmar family, are common folk. At home in Low Pass she has her husband. What she wants most is to make peace with a neighbour before it is too late.
+Moldrina Nelmont enforces the peace of Underhill as a captain of the guard. She is a woman in her early thirties. There is one thing to know: she cries easily at weddings, harvests and a well-told lie. She hopes to find a dress or coat in the very colour of the dawn. She is the daughter of Aldrine Nelmont, who heads the Nelmont family.
 
-Lorvin Umbrake, 26, leads the worship at the Shrine of the Hidden Star. He carries a little notebook and shows it to nobody. He hopes to finish a work of devotion that others abandoned. He was born into the Umbrake family, common folk, and lives with his wife.
+It is worth asking after Berit Barsovan, a woman in her early fifties, who watches over the Shrine of the Gentle Star and the worship held there. She lives in hope of being able to repair the old altar with the original stones. She shares a roof with her husband: the Barsovan family, common folk. Those who meet her notice that she listens with the whole body, leaning forward and nodding too much.
 
-Isaura Umbrake, a woman in her early thirties, is the jeweler of The Careful Mallet. The first thing you notice is that she bows slightly to every low doorway. She is the wife of Lorvin Umbrake, who heads the Umbrake family. She would give a great deal to settle the one account that has stayed open for years.
+Fenna Grenness has seen 49 winters, and manages The Careful Mallet as a goldsmith. She was born into the Grenness family, craftsfolk, and lives in Low Pass with her husband. More than anything, she wants to find the right word for a friend who needs to hear it. She is the sort who changes her mind in the middle of a sentence and finishes both.
 
-Lorcan Tavbrake runs The Faithful Bridle as an ostler, and is 41 years old. He is someone who keeps the accounts in a book full of little drawn animals instead of figures. He is determined to prove an old rival wrong. His people, the Tavbrake family, are common folk. At home he has his wife.
+Isolf Drerin, a man in his late fifties, is in charge of The Dusty Horseshoe as a stable master. He drums on any hollow thing, including a stranger's belly. He is the head of the Drerin family, common folk, and has his mother at home. He is determined to sell something to a person who swore never to buy from him.
+
+Caldra Indrovel, 43, holds no title in Underhill, but as a younger daughter of a great house is the one people listen to. She is one of the Indrovel family, of noble stock. She lives in Deep Docks with her husband. She is someone who whistles to keep the dark away on any road after sunset. What she wants most is to cut a stack of firewood that will last through the longest winter.
+
+Belorra Urdmoor is a woman in her mid-fifties, and has no office in Underhill, yet as an advocate is the one people turn to. She dreams of the day she can earn a name for one thing only, and for it to be good. The Urdmoor family, craftsfolk, is her own, and she has a 20-year-old daughter under her roof. Everyone who deals with her learns that she says thank you to doors, tools and horses.
+
+Among those who matter here is Imbar Hammerin, 57, who has no official say in Underhill, but as a disgraced priest his word carries. He has made up his mind to carry a blessing to the furthest farm and back before dark. He is, above all, someone who smells of incense and candle wax even far from any altar. He leads the Hammerin family, people of little means, and lives in Noon Docks with his wife, his mother and a 15-year-old son.
+
+Here lives Tolvard Zilvard, 64, who wears no title in Underhill, yet as a moneychanger speaks for many. He belongs to the Zilvard family, merchants, and keeps a household with his husband. He would like nothing better than to hold the last tone until the room goes quiet. Nobody doubts that he keeps the accounts in a book full of little drawn animals instead of figures.
 
 FACTIONS:\
-The Black Door is a religious order, led by Lorvin Umbrake, a keeper of the shrine. It has enough weight to tip a close decision. Its declared aim is to recover a book that went missing in the last generation. The Black Door has set itself against Melchor Penrake at every chance this year.
+The Carters of the Long Haul is a fellowship of carters, and its leader is Isolf Drerin, a stable master. Its declared aim is to agree on who gives way when two carts meet on a narrow road. It has a little influence, enough to be noticed. The Carters of the Long Haul and The Golden Key are named in the same generous will, and share its bequest equally.
 
-Lorcan Tavbrake, an ostler, leads The Quiet Wagon, a company of merchants. For now it is working to buy the warehouses that stand empty. It counts Isaura Umbrake and Dalmira Rendmar among its members. Few fear it, and a few rely on it. The Quiet Wagon promised The Old Broom a favour in return for a loan, and the day to pay is near.
+The Grey Well is a league of farmers. Its head is Nodrik Yenmark, a councillor. It has the last word on most things that matter. Its stated purpose is to have a stolen village bell brought home. It can count on Fenna Grenness and Caldra Indrovel.
 
-The Old Broom, a circle of retainers, is headed by Brisel Kolvane, a councillor. Dalmira Rendmar is one of its people. It wants to keep a favourite steward from being dismissed. It is listened to in most of the streets.
+The Golden Key is a circle of retainers, led by Lasara Yenmark, a guild representative. Its people are working to have a priest called to bless the new-born child of the house. It is neither the loudest voice nor the quietest.
 
-Some ties between neighbours are common knowledge. Lorvin Umbrake still owes Asmira Gerrane the price of a window broken years ago, and the sum has grown. Lorvin Umbrake spoke up for Melchor Penrake when nobody else would, and he has returned the favour more than once. Dalmira Rendmar and Lorvin Umbrake grew up on neighbouring streets and still settle their affairs over the same table.
+Some ties between neighbours are common knowledge. Berit Barsovan spoke at the burial of Belorra Urdmoor's father, and Belorra Urdmoor remembers every word. Moldrina Nelmont promised Fenna Grenness a share of whatever the old farm fetched, and Fenna Grenness is still waiting for it. Visella Cergate owes Nodrik Yenmark for the labour of rebuilding a garden wall that the cart of Visella Cergate knocked down. Aldrine Nelmont thinks Tolvard Zilvard should have left the settlement long ago, and the feeling is mutual. Imbar Hammerin owes Lasara Yenmark three bushels of barley, kept on a notched stick of which each holds half. Fenna Grenness paid for the cart that brought the family of Visella Cergate here, and the sum is still unsettled. Berit Barsovan and Lasara Yenmark were equals until one of them prospered, and they have not been since.
+
+FESTIVALS AND CUSTOMS:\
+The Day of the Wheel (summer): The carters of Underhill bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. It is organised by The Carters of the Long Haul. This year the roads are rutted and an axle may break in front of the whole crowd.
+
+The Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.
+
+The Feast of Old Tamsin (winter): The faithful of Underhill gather in the great hall of the temple for a long procession of banners and incense in honour of Old Tamsin. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Berit Barsovan (warden) opens it and keeps order.
+
+Customs:
+
+- Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say "enough to keep the house warm".
+- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.
 
 RUMOURS:\
-1\. Among the offerings left at the Shrine of the Hidden Star, a folded note is found each dawn, and the offering beside it is gone.\
-2\. Two districts are both called "North Docks", and letters keep going to the wrong one.\
-3\. Members of The Quiet Wagon are seen at The Careful Mallet every evening, whatever the weather.
+1\. They say the two districts called "North Docks" hold a joint festival each year, and nobody remembers which one is the original.\
+2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
+3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
 
-1\. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.\
-2\. A lawyer's clerk exploits the confusion: summonses delivered to the wrong district let him claim lapsed rights over houses. One family has already lost its home. Prove the mix-up and the sale is undone, but the clerk's masters will not forgive it.\
-3\. Isaura Umbrake belongs to The Quiet Wagon and runs The Careful Mallet, and the evening meetings serve its aim: to buy the warehouses that stand empty. The place is a convenient front. If it closes or changes hands, The Quiet Wagon must find another, and its rivals would be glad.
+1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
+2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
+3\. The person is Caldra Indrovel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. A boundary stone was moved one night, and Aldrine Nelmont and Caldra Indrovel know who moved it. If they ever disagree openly, the secret will leak through the gap.
 
 SECRETS:
 
-- Brisel Kolvane (councillor): Keeps the key to a house that is not her own.
-- Asmira Gerrane (councillor): Has memorised a map of a place nobody has found.
-- Melchor Penrake (councillor): Keeps a list of those who would gladly see him gone.
-- Dalmira Rendmar (councillor): Once ran away from something and lets others call it courage.
-- Isendra Baldmar (captain of the guard): Has a spare set of keys that is on no record.
-- Lorvin Umbrake (keeper of the shrine): Talks to a dead friend when alone.
-- Isaura Umbrake (jeweler): Has a partner whom nobody knows about.
-- Lorcan Tavbrake (ostler): Has money from a source he will not name.
+- Aldrine Nelmont (councillor): Was somebody else in another place, a watchman who opened a postern to an army and has been counting the cost.
+- Visella Cergate (guild representative): Owns the only good copy of a map that three people have paid for.
+- Nodrik Yenmark (councillor): Once let a dog take the blame for a broken fence that he had driven through.
+- Lasara Yenmark (guild representative): Is afraid of a particular advisor and hides it by agreeing with everything she says.
+- Moldrina Nelmont (captain of the guard): Turned a blind eye to a feud that has since turned violent, and fears the blame.
+- Berit Barsovan (warden): Is blackmailed by somebody who is blackmailed by someone else, in a ring of three.
+- Fenna Grenness (goldsmith): Sells a trusted brand of salt that is mostly sand, and keeps the real maker in poverty.
+- Isolf Drerin (stable master): Cast a minor curse in anger and now cannot find a way to lift it.
+- Caldra Indrovel (younger daughter of a great house): Rehearses a modest refusal of an honour that has not been offered.
+- Belorra Urdmoor (advocate): Has been selling a common spring's water to travellers and keeping the coins.
+- Imbar Hammerin (disgraced priest): Pays a bard to make up a miracle in a song, and has begun to believe it.
+- Tolvard Zilvard (moneychanger): Keeps the best stock back for a favoured buyer who has not shown up for years.
 
 FACTIONS AT WORK:
 
-- The Black Door: works by blessing the work of those who are friendly to it. Influence 3 of 5.
-- The Quiet Wagon: works by spreading word that a rival's goods are spoiled. Influence 2 of 5.
-- The Old Broom: works by making itself needed in a hundred small ways. Influence 4 of 5.
+- The Carters of the Long Haul: works by drawing lots for the first place in the train. Influence 2 of 5.
+- The True Copyists (hidden: a band of heretics), led by Imbar Hammerin with Berit Barsovan. It wants to stop the priests from selling pardons that the old teaching forbids. It works by arguing the old points over cups of ale. Influence 3 of 5.
+- The Whispering Circle (hidden: a secret cult), led by Visella Cergate with Caldra Indrovel, Fenna Grenness, Belorra Urdmoor and Tolvard Zilvard. It wants to commission a carved idol from a craftsman who asks no questions. It works by walking the old paths in the dark with covered lanterns. Influence 4 of 5.
+- The Grey Well: works by sharing the news of every sale, good or bad, within the hour. Influence 5 of 5.
+- The Golden Key: works by recording who comes and goes at what hour. Influence 3 of 5.
 
 SECRET RELATIONS:
 
-- Old grudge: The Black Door and The Quiet Wagon still dispute which of them rightly owns a banner.
-- Alliance: Isendra Baldmar once saved a member of The Quiet Wagon from a fine and never charged for it.
-- Alliance: A bad year brought Isaura Umbrake and Lorcan Tavbrake together, and the arrangement has outlasted it.
-- Shared secret: Brisel Kolvane knows what Dalmira Rendmar knows, and the other way round, and they greet each other very politely.
-- Loyalty: Dalmira Rendmar has stood at Asmira Gerrane's side through two disasters, and will through the next.
+- Alliance: The Grey Well and The True Copyists divide the settlement between them and call it order.
+- Debt: The Carters of the Long Haul signed over the profits of its yearly feast to The Whispering Circle for three years.
+- Alliance: Isolf Drerin grew up in a household of The Golden Key and calls its members cousins.
+- Shared secret: A boundary stone was moved one night, and Aldrine Nelmont and Caldra Indrovel know who moved it.
+- Alliance: The Golden Key and The Whispering Circle trade favours in an account that neither keeps entirely clean.
+- Debt: Nodrik Yenmark borrowed a ring from Imbar Hammerin for a wedding and never returned it.
+
+FESTIVAL HOOKS:
+
+- The Night of Masks: This year a rival means to use the masks to settle a score in the dark.
+
+LEGEND TRUTHS:
+
+- The Careful Mallet: A descendant of the one at the heart of the story lives in Underhill without knowing it, and a letter that will change that is already on the road.
+- The Dusty Horseshoe: There really is something under the Dusty Horseshoe: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+- Shrine of the Gentle Star: Members of the Grey Well tell the story at every chance, so that nobody asks what they really use the Shrine of the Gentle Star for.
 
 # Underhill (español)
 
@@ -311,7 +527,6 @@ SECRET RELATIONS:
 
 - **Tipo:** Villa
 - **Semilla:** 12345
-- **Contenido:** 1
 - **Ubicación:** Costa
 - **Tamaño:** Mediano
 - **Antigüedad:** Consolidada
@@ -337,17 +552,17 @@ SECRET RELATIONS:
 - Fortress: población pequeña, carácter acomodado
 - Iron Court: población grande, carácter acomodado
 - Downkey Water: población grande, carácter acomodado
-- Wine Shade: población grande, carácter moderado
-- Cherry Fair: población pequeña, carácter moderado
+- Wine Shade: población grande
+- Cherry Fair: población pequeña
 - Low Pass: población pequeña, carácter humilde
-- Greyway Road: población mediana, carácter moderado
+- Greyway Road: población mediana
 - West Underhill: población grande, carácter humilde
-- North Docks: población pequeña, carácter moderado
-- Deep Docks: población pequeña, carácter moderado
-- The Forge: población mediana, carácter moderado
+- North Docks: población pequeña
+- Deep Docks: población pequeña
+- The Forge: población mediana
 - North Docks: población mediana, carácter humilde
 - Noon Docks: población mediana, carácter humilde
-- Blue Bank: población grande, carácter moderado
+- Blue Bank: población grande
 
 ## MAPA
 
@@ -393,86 +608,266 @@ SECRET RELATIONS:
 ## LUGARES DESTACADOS
 
 - El Mazo Cuidadoso (Joyero, en Iron Court)
-  - Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó.
-  - Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
-- La Brida Fiel (Establos, en Wine Shade)
-  - A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio.
-  - Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
-  - [Plano](https://watabou.github.io/dwellings/?seed=136299276&tags=large,basement&floors=3&rooms=tavern&plan=FFFF3&w=6&h=3)
-- Santuario de la Estrella Oculta (Santuario, en Green Mire)
-  - Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz.
-  - Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
+  - Cada tarde se enfría en el banco una tetera olvidada, y cada mañana se trae otra nueva.
+  - La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+- La Herradura Polvorienta (Establos, en Wine Shade)
+  - Un par de botas viejas aguarda junto a la puerta, siempre lustradas y nunca reclamadas.
+  - Se dice que un caballo fantasma gris recorre el patio la última noche del otoño, y los demás caballos le hacen sitio.
+  - [Plano](https://watabou.github.io/dwellings/?seed=1756822013&tags=large,basement&floors=3&rooms=tavern&plan=FFFFFFFFFF3&w=7&h=6)
+- Santuario de la Estrella Suave (Santuario, en Green Mire)
+  - Una cuerda de hierba trenzada lo rodea, y se renueva al cambiar cada estación.
+  - La primera ofrenda fue una flor silvestre dejada por una persona que nadie conocía, que sonrió como si oyera un chiste; desde entonces aquí solo se ponen flores silvestres.
   - [Plano](https://watabou.github.io/one-page-dungeon/?seed=2060059374&tags=small,temple,compact,single-level)
 
 ## GENTE
 
-- Brisel Kolvane, concejala (mujer, 59 años): forma parte del consejo
-  - North Docks
-  - firma con un garabato que lleva más tiempo que la propia decisión; quiere saber de quién fiarse entre quienes lo adulan
-- Asmira Gerrane, concejala (mujer, 61 años): forma parte del consejo
-  - Downkey Water
-  - se ríe de lo serio y se queda en silencio ante los chistes; quiere oír, por una vez, una opinión sincera sobre su trabajo
-- Melchor Penrake, concejal (hombre, 52 años): forma parte del consejo
+- Aldrine Nelmont, concejala (mujer, 55 años): forma parte del consejo
+  - The Forge
+  - responde igual al elogio y al insulto: con un cabeceo cortés; quiere acortar las reuniones largas una hora, y luego otra
+- Visella Cergate, representante del gremio (mujer, 39 años): forma parte del consejo
+  - Green Mire
+  - no soporta el silencio y lo llena con el pie que marca el compás; quiere encontrar el sitio perfecto para una velada de estrellas y fiambre
+- Nodrik Yenmark, concejal (hombre, 35 años): forma parte del consejo
   - Low Pass
-  - pide a todo el que llega que repita su ruego con menos palabras; quiere evitar que lo que ha levantado caiga en malas manos
-- Dalmira Rendmar, concejala (mujer, 61 años): forma parte del consejo
+  - guarda un tarro de clavos para reparaciones que todavía no se han roto; quiere hallar un administrador de fiar y dejarle los asuntos del día a día
+- Lasara Yenmark, representante del gremio (mujer, 37 años): forma parte del consejo
+  - Low Pass
+  - habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí; quiere mantener la paz un año más
+- Moldrina Nelmont, capitana de la guardia (mujer, 31 años): mantiene el orden
+  - The Forge
+  - llora con facilidad en las bodas, en las cosechas y ante una mentira bien contada; quiere encontrar un vestido o un abrigo del color mismo del alba
+- Berit Barsovan, custodia (mujer, 52 años): dirige el culto
+  - El Santuario de la Estrella Suave; West Underhill
+  - escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado; quiere reparar el viejo altar con las piedras originales
+- Fenna Grenness, orfebre (mujer, 49 años): lleva un lugar
+  - El Mazo Cuidadoso; Low Pass
+  - cambia de opinión a mitad de una frase y termina las dos; quiere dar con la palabra justa para un amigo que necesita oírla
+- Isolf Drerin, jefe de cuadras (hombre, 59 años): lleva un lugar
+  - La Herradura Polvorienta; Green Mire
+  - tamborilea sobre cualquier cosa hueca, incluida la barriga de un extraño; quiere vender algo a quien juró no comprarle nunca
+- Caldra Indrovel, hija menor de una gran casa (mujer, 43 años): líder informal
+  - Deep Docks
+  - silba para ahuyentar la oscuridad en cualquier camino después del ocaso; quiere cortar una pila de leña que dure el invierno más largo
+- Belorra Urdmoor, abogada (mujer, 54 años): líder informal
   - Cherry Fair
-  - recibe de pie a quien viene a pedir, para que nadie se eternice; quiere cumplir una promesa hecha a alguien que ya no está
-- Isendra Baldmar, capitana de la guardia (mujer, 54 años): mantiene el orden
-  - Low Pass
-  - recuerda cada nombre tras oírlo una vez y lo repite demasiado; quiere hacer las paces con un vecino antes de que sea tarde
-- Lorvin Umbrake, guardián del santuario (hombre, 26 años): dirige el culto
-  - El Santuario de la Estrella Oculta; The Forge
-  - lleva una libretita encima y no se la enseña a nadie; quiere terminar una obra de devoción que otros abandonaron
-- Isaura Umbrake, joyera (mujer, 31 años): lleva un lugar
-  - El Mazo Cuidadoso; The Forge
-  - hace una pequeña reverencia ante cada puerta baja; quiere cerrar la única cuenta que lleva años abierta
-- Lorcan Tavbrake, encargado de las cuadras (hombre, 41 años): lleva un lugar
-  - La Brida Fiel; Wine Shade
-  - lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere demostrar que un viejo rival estaba equivocado
+  - da las gracias a las puertas, a las herramientas y a los caballos; quiere ganarse fama por una sola cosa, y que sea buena
+- Imbar Hammerin, sacerdote caído en desgracia (hombre, 57 años): líder informal
+  - Noon Docks
+  - huele a incienso y a cera incluso lejos de cualquier altar; quiere llevar una bendición a la granja más lejana y volver antes de que anochezca
+- Tolvard Zilvard, cambista (hombre, 64 años): líder informal
+  - North Docks
+  - lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere sostener la última nota hasta que la sala se calle
 
 ## FAMILIAS
 
-- Kolvane (corriente) - North Docks
-  - Brisel Kolvane, 59: cabeza de familia
-  - Finlo Kolvane, 19: hijo
-- Gerrane (artesana) - Downkey Water
-  - Asmira Gerrane, 61: cabeza de familia
-  - vive sola desde que enviudó
-- Penrake (artesana) - Low Pass
-  - Melchor Penrake, 52: cabeza de familia
-  - Anselm Penrake, 23: hijo
-- Rendmar (mercantil) - Cherry Fair
-  - Dalmira Rendmar, 61: cabeza de familia
-  - Larkin Rendmar, 55: esposo
-- Baldmar (corriente) - Low Pass
-  - Isendra Baldmar, 54: cabeza de familia
-  - Talbor Baldmar, 54: esposo
-- Umbrake (corriente) - The Forge
-  - Lorvin Umbrake, 26: cabeza de familia
-  - Isaura Umbrake, 31: esposa
-- Tavbrake (corriente) - Wine Shade
-  - Lorcan Tavbrake, 41: cabeza de familia
-  - Telvira Tavbrake, 38: esposa
+- Nelmont (artesana) - The Forge
+  - Aldrine Nelmont, 55: cabeza de familia
+  - Moldrina Nelmont, 31: hija
+- Cergate (corriente) - Green Mire
+  - Visella Cergate, 39: cabeza de familia
+  - aprecia el silencio y se lo dice a quien le ofrece compañía
+- Yenmark (artesana) - Low Pass
+  - Nodrik Yenmark, 35: cabeza de familia
+  - Lasara Yenmark, 37: esposa
+- Barsovan (corriente) - West Underhill
+  - Berit Barsovan, 52: cabeza de familia
+  - Korvan Barsovan, 46: esposo
+- Grenness (artesana) - Low Pass
+  - Fenna Grenness, 49: cabeza de familia
+  - Ilmus Grenness, 47: esposo
+- Drerin (corriente) - Green Mire
+  - Isolf Drerin, 59: cabeza de familia
+  - Yvanne Drerin, 80: madre
+- Indrovel (noble) - Deep Docks
+  - Caldra Indrovel, 43: cabeza de familia
+  - Helmer Indrovel, 44: esposo
+- Urdmoor (artesana) - Cherry Fair
+  - Belorra Urdmoor, 54: cabeza de familia
+  - Cenara Urdmoor, 20: hija
+- Hammerin (pobre) - Noon Docks
+  - Imbar Hammerin, 57: cabeza de familia
+  - Stelva Hammerin, 53: esposa
+  - Ostrina Hammerin, 78: madre
+  - Ferran Hammerin, 15: hijo
+- Zilvard (mercantil) - North Docks
+  - Tolvard Zilvard, 64: cabeza de familia
+  - Odolf Zilvard, 66: esposo
 
 ## FACCIONES
 
-- La Puerta Negra (orden religiosa; influencia 3 de 5): dirige Lorvin Umbrake
-  - Objetivo: recuperar un libro que se perdió en la generación pasada
-- La Carreta Callada (compañía de mercaderes; influencia 2 de 5): dirige Lorcan Tavbrake
-  - Miembros: Isaura Umbrake, Dalmira Rendmar
-  - Objetivo: comprar los almacenes que están vacíos
-- La Escoba Vieja (círculo de allegados; influencia 4 de 5): dirige Brisel Kolvane
-  - Miembros: Dalmira Rendmar
-  - Objetivo: evitar que despidan a un mayordomo apreciado
+- Los Carreteros del Largo Acarreo (cofradía de carreteros; influencia 2 de 5): dirige Isolf Drerin
+  - Objetivo: acordar quién cede el paso cuando dos carretas se encuentran en un camino estrecho
+- El Pozo Gris (liga de campesinos; influencia 5 de 5): dirige Nodrik Yenmark
+  - Miembros: Fenna Grenness, Caldra Indrovel
+  - Objetivo: recuperar la campana del pueblo que se llevaron
+- La Llave Dorada (círculo de allegados; influencia 3 de 5): dirige Lasara Yenmark
+  - Objetivo: hacer venir a un sacerdote para bendecir al recién nacido de la casa
 
 ## VÍNCULOS CONOCIDOS
 
-- Deuda: La Carreta Callada \> La Escoba Vieja
-- Deuda: Lorvin Umbrake \> Asmira Gerrane
-- Rivalidad: La Puerta Negra - Melchor Penrake
-- Alianza: Lorvin Umbrake - Melchor Penrake
-- Alianza: Dalmira Rendmar - Lorvin Umbrake
+- Alianza: Los Carreteros del Largo Acarreo - La Llave Dorada
+- Lealtad: Belorra Urdmoor \> Berit Barsovan
+- Deuda: Moldrina Nelmont \> Fenna Grenness
+- Deuda: Visella Cergate \> Nodrik Yenmark
+- Rivalidad: Aldrine Nelmont - Tolvard Zilvard
+- Deuda: Imbar Hammerin \> Lasara Yenmark
+- Deuda: Visella Cergate \> Fenna Grenness
+- Rivalidad: Berit Barsovan - Lasara Yenmark
+
+## FIESTAS Y COSTUMBRES
+
+### Fiestas (3)
+
+- El Día de la Rueda (verano)
+  - Los carreteros de Underhill sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año.
+  - Corre a cargo de los Carreteros del Largo Acarreo.
+  - Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.
+- La Noche de las Máscaras (otoño)
+  - Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio.
+- La Fiesta del Viejo Tamsin (invierno)
+  - Los fieles de Underhill se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Viejo Tamsin. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado.
+  - Berit Barsovan (custodia) abre los actos y vela por el orden.
+
+### Costumbres (2)
+
+- A los niños no se les cuenta en voz alta delante de forasteros. Si un visitante pregunta cuántos son, los padres responden «los justos para mantener caliente la casa».
+- La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río.
+
+## LEYENDAS LOCALES
+
+- El Mazo Cuidadoso
+  - Dos rivales zanjaron una disputa a espada, al amanecer, delante del Mazo Cuidadoso. Una buhonera de paso lo miró desde la puerta y fue la única en ver cómo terminó de verdad. Hay un rincón en el Mazo Cuidadoso que se mantiene frío en pleno verano, y que los gatos no cruzan. A todos los niños nacidos aquel año se les puso el mismo nombre, y en Underhill hay todavía tanta gente que lo lleva que se distingue a unos de otros por su oficio.
+  - Hoy se dice: Si llueve la noche del suceso, Underhill tendrá un buen año de cebollas, y nadie ha preguntado nunca por qué cebollas.
+- La Herradura Polvorienta
+  - Dos jóvenes de familias enemistadas se veían a escondidas en la Herradura Polvorienta, hasta la noche en que un ermitaño que bajaba de las colinas una vez al año los descubrió. Lo que vino después nunca se cuenta entero. En el muro junto a la Herradura Polvorienta aparecen dibujos de tiza que nadie en Underhill reconoce haber hecho, siempre de la misma figura alta. Al fin se hizo la paz casando a dos familias que nunca se habían hablado, en una boda a la que nadie recuerda haber sido invitado.
+  - Hoy se dice: «Más callado que la Herradura Polvorienta a medianoche» se aplica a quien trama algo.
+- Santuario de la Estrella Suave
+  - Una noche de niebla un grupo de cómicos ambulantes encendió una gran hoguera en la orilla junto al Santuario de la Estrella Suave. Tres barcos hallaron tierra por su resplandor, y un cuarto no. Una piedra lisa de la orilla descansa en el alféizar del Santuario de la Estrella Suave. Cada primavera aparece un poco más cerca de la puerta, y nadie reconoce haberla movido. La calleja donde ocurrió cambió de nombre tres veces, y cada nombre nuevo se acercaba más a lo que todos se negaban a decir.
+  - Hoy se dice: Los enamorados atan una cinta a la barandilla junto al Santuario de la Estrella Suave, y se cree que un nudo hecho allí aguanta más que cualquier promesa.
+
+## PRECIOS Y MERCADO
+
+- **Monedas:** 1 moneda de oro = 10 monedas de plata = 100 monedas de cobre
+
+### Comida y bebida
+
+- Una hogaza de pan: 2 monedas de cobre
+- Una cesta de pescado fresco: 5 monedas de cobre (precio bajo: el mar está a la puerta)
+- Una comida sencilla: 7 monedas de cobre
+- Una buena comida: 3 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+- Una jarra de cerveza: 4 monedas de cobre
+- Una botella de vino: 2 monedas de plata y 5 de cobre (precio alto: el lugar es rico)
+- Una botella de vino fino: 7 monedas de oro y 5 de plata (precio alto: el lugar es rico)
+- Un odre de agua limpia: 2 monedas de cobre
+
+### Alojamiento
+
+- Una cama en la sala común: 17 monedas de cobre (precio alto: el sitio dentro de las murallas escasea)
+- Una habitación privada: 8 monedas de plata y 5 de cobre (precio alto: el sitio dentro de las murallas escasea)
+- Una noche de cuadra para un caballo: 9 monedas de cobre
+- Un baño caliente: 6 monedas de cobre (precio alto: el lugar es rico)
+
+### Viaje
+
+- Un caballo de montar: 61 monedas de oro (precio bajo: aquí se crían y venden caballos)
+- Una mula: 12 monedas de oro y 5 de plata (precio alto: cerca del mar se crían pocas mulas)
+- Un carro: 12 monedas de oro y 5 de plata (precio bajo: los carreteros son muchos)
+- Un día de pasaje en barco: 2 monedas de plata
+
+### Armas y equipo
+
+- Una daga: 2 monedas de oro y 2 de plata
+- Una espada: 16 monedas de oro y 5 de plata
+- Un arco: 23 monedas de oro
+- Un escudo: 15 monedas de oro (precio alto: no hay herrero que lo haga)
+- Una cota de malla: 55 monedas de oro
+- Quince metros de cuerda: 7 monedas de plata y 5 de cobre (precio bajo: los cordeleros son muchos)
+- Una linterna: 2 monedas de oro y 4 de plata (precio bajo: los caldereros son muchos)
+- Un haz de leña: 4 monedas de cobre
+
+### Servicios
+
+- La visita de un curandero: 8 monedas de plata y 5 de cobre (precio bajo: los curanderos son muchos)
+- Una carta escrita por un escriba: 3 monedas de plata (precio alto: aquí pocos saben escribir)
+- Un guía por un día: 1 moneda de oro y 1 de plata
+- Un mensajero hasta el pueblo vecino: 5 monedas de plata y 5 de cobre
+- Un abogado para un caso: 2 monedas de oro y 7 de plata
+- Un jornalero por un día: 2 monedas de plata
+- Un mercenario por un día: 3 monedas de oro y 4 de plata
+
+### Hecho aquí
+
+- Una herramienta bien hecha: 1 moneda de oro y 2 de plata (precio bajo: se hace aquí)
+- Un saco de sal: 4 monedas de plata (precio bajo: se hace aquí)
+
+- **Días de mercado:** El sexto día de cada semana
+- **Dónde:** En el distrito llamado Iron Court
+- **Lo que más se vende:** Telas, cerámica y herramientas; pescado y sal
+- **Gran feria:** Una vez al año, en verano, se celebra una gran feria
+
+## COMERCIO
+
+### Hace y vende
+
+- Herramientas: los artesanos del distrito llamado Greyway Road las fabrican; por el camino a una ciudad a varios días de viaje se va la mayor parte.
+- Sal: los maestros del distrito llamado Greyway Road tienen los derechos; cada pocos días salen carros cargados por el camino a un puerto a dos días de viaje.
+
+### Compra
+
+- Vino: los tratantes de la villa de mercado más cercana lo traen y se van con la bolsa llena.
+- Armas: hay que traerlas de los puertos pesqueros de la costa.
+- Vidrio: llega por el camino de las aldeas de los alrededores y en pocos días no queda.
+- Lana: el lugar la trae de un puerto a dos días de viaje.
+
+### Apunte comercial
+
+- Las puertas se cierran al anochecer, y las cargas rezagadas pagan por dormir fuera.
+
+## COMER Y BEBER
+
+### Qué se come
+
+- Albóndigas espesas de bacalao
+  - No llevan más que salvia, alubias y paciencia; aquí nadie se cansa de ellas, o nadie lo confiesa.
+- Hervido especiado de lentejas
+  - Lleva manteca y zanahorias a manos llenas; las tripulaciones se lo llevan al hacerse a la mar.
+- Cazuela espesa de atún
+  - Se prepara con zanahorias y se remata con nabos; no falta en ninguna mesa durante «El Día de la Rueda».
+- Empanada rellena de trucha
+  - Se hace con berros y algo de romero; se sirve en las mesas donde nadie cuenta las monedas.
+- Tortilla de huevos
+  - Dicen que el secreto está en añadir col y algas; nadie presume de ella y muchos la echarían de menos.
+
+### Qué se bebe
+
+- Vino tinto
+  - Áspero de joven, más amable al cabo de un año; se bebe tarde, acabada la jornada; aquí no se hace, y cada tonel ha pagado porte.
+  - La botella cuesta 2 monedas de plata y 5 de cobre.
+- Infusión de hierbas
+  - Lo que crezca cerca, echado en agua hirviendo; es lo que la gente pide sin mirar la pizarra.
+- Cerveza tostada
+  - Con sabor a malta y algo turbia; se guarda para las visitas.
+  - La jarra cuesta 4 monedas de cobre.
+
+### Tabernas y posadas
+
+- El Jabalí del Pastor (taberna, en el distrito llamado West Underhill)
+  - Especialidad de la casa: Paté de carpa en salmuera. Lleva puerros y alubias.
+  - Gente que no tiene un sitio más caliente donde estar.
+  - Una comida aquí: 5 monedas de cobre.
+- La Espuela Plateada de Tobiel (taberna, en el distrito llamado Wine Shade)
+  - Especialidad de la casa: Vino caliente con especias. Templado con cortezas y la especia que haya.
+  - Pescadores que huelen a la pesca de la mañana.
+  - Una comida aquí: 7 monedas de cobre.
+- Nuño y el Pico (posada, en el distrito llamado Noon Docks)
+  - Especialidad de la casa: Vino blanco. Seco y claro, refrescado en el pozo cuando se puede.
+  - Cuentacuentos, y quienes vienen a interrumpirlos.
+  - Una comida aquí: 5 monedas de cobre.
+- Y 26 tabernas y posadas más.
+
+### En la mesa
+
+- El pan duro no se tira nunca, y desperdiciarlo trae mala suerte.
 
 ## RELATO (LORE)
 
@@ -484,38 +879,38 @@ ESPECIALIDAD: Artesanía - Producción artesanal
 
 Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
-Una muralla rodea Underhill. Tiene mercados en casi todos los barrios, casas mercantiles a lo largo de las calles principales y talleres por todas partes. Además, tiene puestos de guardia en muchas esquinas, un buen número de edificios administrativos y no pocas casas señoriales.
+Underhill se alza tras una muralla. Dispone de mercados en casi todos los barrios, casas mercantiles en las calles más concurridas y talleres por todas partes. Además, dispone de no pocos puestos de guardia, un buen número de edificios administrativos y no pocas casas señoriales.
 
 DISTRITOS:\
-Green Mire, de 174 habitantes, mezcla viviendas, comercio y oficios, y todo ello rinde bien. El Santuario de la Estrella Oculta se alza aquí.
+Green Mire, de 174 habitantes, bulle de todo tipo de trabajo, y todos viven bien. El Santuario de la Estrella Suave se alza aquí.
 
-Fortress es una sede administrativa bien dotada; tiene 5 habitantes.
+Fortress tiene a los escribas mejor pagados de la comarca; tiene 5 habitantes.
 
-Iron Court, de 545 habitantes, vive a la sombra de sus títulos, y el dinero se nota por todas partes. Aquí se encuentra El Mazo Cuidadoso.
+Iron Court, de 545 habitantes, luce su riqueza en sedas, dorados y buenos caballos. Aquí puede verse El Mazo Cuidadoso.
 
-Downkey Water tiene de todo un poco y dinero de sobra; allí viven 513 personas.
+Downkey Water ofrece de todo un poco, y por sus calles pasa mucha moneda; allí viven 513 personas.
 
-Wine Shade, de 667 habitantes, mezcla viviendas, talleres y comercio sin que nada destaque. Aquí está La Brida Fiel.
+Wine Shade, de 667 habitantes, bulle a cualquier hora, con gente de toda clase de paso. Aquí se encuentra La Herradura Polvorienta.
 
-Cherry Fair se gana la vida comprando y vendiendo, sin enriquecerse; cuenta con 20 habitantes.
+Cherry Fair gira en torno al precio de las cosas y a la palabra de quienes lo fijan; cuenta con 20 habitantes.
 
-Low Pass, de 133 habitantes, mezcla viviendas y trabajo, y nada de ello da mucho dinero.
+Low Pass, de 133 habitantes, tiene chamizos junto a tiendas, y en ninguno sobra nada.
 
-Greyway Road tiene un poco de todo; tiene 485 habitantes.
+Greyway Road es difícil de describir en una palabra; tiene 485 habitantes.
 
-West Underhill, de 689 habitantes, es variado y anda escaso de dinero.
+West Underhill, de 689 habitantes, intercambia géneros y favores porque la moneda escasea.
 
-North Docks compra y vende por un beneficio razonable; allí viven 83 personas.
+North Docks guarda sus libros de cuentas y sus secretos en los mismos cajones; allí viven 83 personas.
 
-Deep Docks, de 47 habitantes, hace negocios sin sobresaltos y se mantiene a flote.
+Deep Docks, de 47 habitantes, resuena de regateos de la mañana al anochecer.
 
-The Forge trabaja con las manos y cobra un jornal modesto pero seguro; cuenta con 184 habitantes.
+The Forge intercambia herramientas y trucos del oficio por encima de las vallas; cuenta con 184 habitantes.
 
-Otro distrito llamado North Docks, de 431 habitantes, depende del comercio, que le deja poco beneficio.
+Otro distrito llamado North Docks, de 431 habitantes, pone los precios bajos y las deudas altas.
 
-Noon Docks comercia con esfuerzo para ganar poco; tiene 185 habitantes.
+Noon Docks saca su género al alba y casi todo vuelve a guardarse al anochecer; tiene 185 habitantes.
 
-Blue Bank, de 804 habitantes, no es ni una cosa ni la otra, y va tirando.
+Blue Bank, de 804 habitantes, es donde oficios, casas y tabernas comparten pared.
 
 COMUNIDAD:
 
@@ -534,70 +929,107 @@ Servicios: establos\
 Lugares de culto: santuario
 
 LUGARES DESTACADOS:\
-Una joyería lleva el nombre del Mazo Cuidadoso. Se alza en Iron Court. Trabajos a medias cubren los bancos, y cada pieza lleva una etiqueta con el nombre de quien la encargó. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+No hay que dejar de ver El Mazo Cuidadoso, una joyería. Su sitio está en Iron Court. Cada tarde se enfría en el banco una tetera olvidada, y cada mañana se trae otra nueva. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
 
-Otro nombre conocido es La Brida Fiel, un establo. Queda en Wine Shade. A cada animal se le cepilla antes de darle de comer, y quien cuida las cuadras dice que a quien altere el orden se le negará el servicio. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+Cualquier visitante oirá hablar de la Herradura Polvorienta, un establo. Está en Wine Shade. Un par de botas viejas aguarda junto a la puerta, siempre lustradas y nunca reclamadas. Se dice que un caballo fantasma gris recorre el patio la última noche del otoño, y los demás caballos le hacen sitio.
 
-El Santuario de la Estrella Oculta merece una mención. Está en Green Mire. Nadie habla en voz alta a pocos pasos de allí, y hasta los perros parecen bajar la voz. Se dice que marca el lugar donde un desconocido se sentó una vez a descansar y no se le vio levantarse, aunque nadie se pone de acuerdo sobre de dónde vino.
+Los fieles se reúnen en el Santuario de la Estrella Suave. Green Mire es donde está. Una cuerda de hierba trenzada lo rodea, y se renueva al cambiar cada estación. La primera ofrenda fue una flor silvestre dejada por una persona que nadie conocía, que sonrió como si oyera un chiste; desde entonces aquí solo se ponen flores silvestres.
 
 GENTE:\
-Brisel Kolvane, de 59 años, forma parte de quienes gobiernan Underhill como concejala. Quien la conoce nota que firma con un garabato que lleva más tiempo que la propia decisión. Aspira a saber de quién fiarse entre quienes lo adulan. Es de la familia Kolvane, gente corriente, y comparte casa en North Docks con un hijo de 19 años.
+Aldrine Nelmont tiene 55 años y comparte el gobierno de Underhill como concejala. Quiere acortar las reuniones largas una hora, y luego otra. Viene de la familia Nelmont, gente de oficio, y comparte su mesa en The Forge con una hija de 31 años. Es difícil no darse cuenta de que responde igual al elogio y al insulto: con un cabeceo cortés.
 
-Asmira Gerrane, una mujer de sesenta y pocos, se sienta entre quienes gobiernan Underhill como concejala. Los Gerrane, su familia, son gente de oficio. Vive sola desde que enviudó. Se ríe de lo serio y se queda en silencio ante los chistes. Daría lo que fuera por oír, por una vez, una opinión sincera sobre su trabajo.
+A los 39 años, Visella Cergate cuenta entre quienes gobiernan Underhill como representante del gremio. Daría lo que fuera por encontrar el sitio perfecto para una velada de estrellas y fiambre. De ella se dice que no soporta el silencio y lo llena con el pie que marca el compás. Los Cergate, su familia, son gente corriente. Aprecia el silencio y se lo dice a quien le ofrece compañía.
 
-Melchor Penrake tiene 52 años y comparte el gobierno de Underhill como concejal. Lo primero que se nota es que pide a todo el que llega que repita su ruego con menos palabras. Nació en la familia Penrake, gente de oficio, y vive en Low Pass con un hijo de 23 años. Se ha propuesto evitar que lo que ha levantado caiga en malas manos.
+Nodrik Yenmark tiene voz en el gobierno de Underhill como concejal. Tiene 35 años. Los Yenmark, su familia, son gente de oficio. En su casa en Low Pass tiene a su esposa. Tarde o temprano pretende hallar un administrador de fiar y dejarle los asuntos del día a día. Lo primero que se nota es que guarda un tarro de clavos para reparaciones que todavía no se han roto.
 
-A los 61 años, Dalmira Rendmar tiene voz en el gobierno de Underhill como concejala. Es de la familia Rendmar, mercaderes, y comparte casa con su esposo. Es alguien que recibe de pie a quien viene a pedir, para que nadie se eternice. Quiere cumplir una promesa hecha a alguien que ya no está.
+Lasara Yenmark, con 37 años, se sienta entre quienes gobiernan Underhill como representante del gremio. Es la esposa de Nodrik Yenmark, cabeza de la familia Yenmark. Enseguida se aprende que habla muy despacio a quien no le inspira confianza y muy deprisa a quien sí. Busca la manera de mantener la paz un año más.
 
-Isendra Baldmar es la capitana de la guardia, a cargo del orden en Underhill. Es una mujer de unos cincuenta y cinco. Quien la conoce nota que recuerda cada nombre tras oírlo una vez y lo repite demasiado. Los Baldmar, su familia, son gente corriente. En su casa en Low Pass tiene a su esposo. Lo que más desea es hacer las paces con un vecino antes de que sea tarde.
+Moldrina Nelmont hace respetar la paz de Underhill como capitana de la guardia. Es una mujer de treinta y pocos. Hay algo que conviene saber: llora con facilidad en las bodas, en las cosechas y ante una mentira bien contada. Aspira a encontrar un vestido o un abrigo del color mismo del alba. Es la hija de Aldrine Nelmont, cabeza de la familia Nelmont.
 
-Lorvin Umbrake, de 26 años, dirige el culto del Santuario de la Estrella Oculta. Lleva una libretita encima y no se la enseña a nadie. Aspira a terminar una obra de devoción que otros abandonaron. Nació en la familia Umbrake, gente corriente, y vive con su esposa.
+Conviene preguntar por Berit Barsovan, una mujer de cincuenta y pocos, que vela por el Santuario de la Estrella Suave y por el culto que allí se celebra. Vive con la esperanza de poder reparar el viejo altar con las piedras originales. Comparte techo con su esposo: la familia Barsovan, gente corriente. Quien la conoce nota que escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado.
 
-Isaura Umbrake, una mujer de treinta y pocos, es la joyera del Mazo Cuidadoso. Lo primero que se nota es que hace una pequeña reverencia ante cada puerta baja. Es la esposa de Lorvin Umbrake, cabeza de la familia Umbrake. Daría lo que fuera por cerrar la única cuenta que lleva años abierta.
+Fenna Grenness ha visto pasar 49 inviernos y administra El Mazo Cuidadoso como orfebre. Nació en la familia Grenness, gente de oficio, y vive en Low Pass con su esposo. Más que nada, quiere dar con la palabra justa para un amigo que necesita oírla. Es esa clase de persona que cambia de opinión a mitad de una frase y termina las dos.
 
-Lorcan Tavbrake tiene 41 años y lleva La Brida Fiel como encargado de las cuadras. Es alguien que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Se ha propuesto demostrar que un viejo rival estaba equivocado. Los Tavbrake, su familia, son gente corriente. En su casa tiene a su esposa.
+Isolf Drerin, un hombre de cincuenta y tantos, está al frente de la Herradura Polvorienta como jefe de cuadras. Tamborilea sobre cualquier cosa hueca, incluida la barriga de un extraño. Es cabeza de la familia Drerin, gente corriente, y tiene a su madre en casa. Se ha propuesto vender algo a quien juró no comprarle nunca.
+
+Caldra Indrovel, de 43 años, no tiene cargo en Underhill, pero, como hija menor de una gran casa, es a quien todos escuchan. Es de los Indrovel, de sangre noble. Vive en Deep Docks con su esposo. Es alguien que silba para ahuyentar la oscuridad en cualquier camino después del ocaso. Lo que más desea es cortar una pila de leña que dure el invierno más largo.
+
+Belorra Urdmoor es una mujer de unos cincuenta y cinco, y no ocupa ningún cargo en Underhill, pero, como abogada, es a quien todos acuden. Sueña con el día en que pueda ganarse fama por una sola cosa, y que sea buena. La familia Urdmoor, gente de oficio, es la suya, y bajo su techo tiene a una hija de 20 años. Quien trata con ella aprende pronto que da las gracias a las puertas, a las herramientas y a los caballos.
+
+Entre quienes cuentan aquí está Imbar Hammerin, de 57 años, que no tiene mando oficial en Underhill, pero, como sacerdote caído en desgracia, su palabra pesa. Ha decidido llevar una bendición a la granja más lejana y volver antes de que anochezca. Es, sobre todo, alguien que huele a incienso y a cera incluso lejos de cualquier altar. Encabeza a la familia Hammerin, gente de pocos recursos, y vive en Noon Docks con su esposa, su madre y un hijo de 15 años.
+
+Aquí vive Tolvard Zilvard, de 64 años, que no lleva título en Underhill, pero, como cambista, habla en nombre de muchos. Pertenece a la familia Zilvard, mercaderes, y mantiene casa con su esposo. Nada le gustaría más que sostener la última nota hasta que la sala se calle. Nadie duda de que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras.
 
 FACCIONES:\
-La Puerta Negra es una orden religiosa que dirige Lorvin Umbrake, guardián del santuario. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada. La Puerta Negra se ha puesto en contra de Melchor Penrake a la menor ocasión este año.
+Los Carreteros del Largo Acarreo son una cofradía de carreteros, y su líder es Isolf Drerin, jefe de cuadras. Su objetivo declarado es acordar quién cede el paso cuando dos carretas se encuentran en un camino estrecho. Tienen algo de influencia, lo bastante para hacerse notar. Los Carreteros del Largo Acarreo y La Llave Dorada figuran a la vez en el testamento de una persona generosa y se reparten a partes iguales lo que dejó.
 
-Lorcan Tavbrake, encargado de las cuadras, dirige La Carreta Callada, una compañía de mercaderes. Por ahora trabaja para comprar los almacenes que están vacíos. Cuenta con Isaura Umbrake y Dalmira Rendmar entre sus miembros. Pocos la temen, y unos cuantos cuentan con ella. La Carreta Callada prometió un favor a la Escoba Vieja a cambio de un préstamo, y se acerca la fecha de pagarlo.
+El Pozo Gris es una liga de campesinos. Su responsable es Nodrik Yenmark, concejal. Tiene la última palabra en casi todo lo que importa. Su propósito declarado es recuperar la campana del pueblo que se llevaron. Puede contar con Fenna Grenness y Caldra Indrovel.
 
-Al frente de la Escoba Vieja, un círculo de allegados, está Brisel Kolvane, concejala. Entre los suyos está Dalmira Rendmar. Quiere evitar que despidan a un mayordomo apreciado. Se le escucha en casi todas las calles.
+La Llave Dorada es un círculo de allegados que dirige Lasara Yenmark, representante del gremio. Los suyos trabajan para hacer venir a un sacerdote para bendecir al recién nacido de la casa. No es la voz más fuerte ni la más débil.
 
-Hay lazos entre vecinos que todo el mundo conoce. Lorvin Umbrake sigue debiendo a Asmira Gerrane el precio de un cristal roto hace años, y la suma ha crecido. Lorvin Umbrake salió en defensa de Melchor Penrake cuando nadie más lo hacía, y él ha devuelto el favor más de una vez. Dalmira Rendmar y Lorvin Umbrake se criaron en calles vecinas y todavía arreglan sus asuntos en la misma mesa.
+Hay lazos entre vecinos que todo el mundo conoce. Berit Barsovan habló en el entierro del padre de Belorra Urdmoor, y Belorra Urdmoor recuerda cada palabra. Moldrina Nelmont prometió a Fenna Grenness una parte de lo que diera la venta de la vieja granja, y Fenna Grenness sigue esperándola. Visella Cergate debe a Nodrik Yenmark el trabajo de reconstruir un muro de huerto que derribó el carro de Visella Cergate. Aldrine Nelmont cree que Tolvard Zilvard debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Imbar Hammerin debe a Lasara Yenmark tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. Fenna Grenness pagó el carro que trajo hasta aquí a la familia de Visella Cergate, y la suma sigue sin saldarse. Berit Barsovan y Lasara Yenmark iban a la par hasta que la suerte se inclinó de un lado, y desde entonces compiten.
+
+FIESTAS Y COSTUMBRES:\
+El Día de la Rueda (verano): Los carreteros de Underhill sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año. Corre a cargo de los Carreteros del Largo Acarreo. Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.
+
+La Noche de las Máscaras (otoño): Todos llevan una máscara y un nombre prestado, y por una noche las deudas, el rango y las viejas disputas se quedan en la puerta. A medianoche las máscaras caen una a una, y a quien tarda más en ser reconocido la multitud le entrega un premio.
+
+La Fiesta del Viejo Tamsin (invierno): Los fieles de Underhill se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Viejo Tamsin. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. Berit Barsovan (custodia) abre los actos y vela por el orden.
+
+Costumbres:
+
+- A los niños no se les cuenta en voz alta delante de forasteros. Si un visitante pregunta cuántos son, los padres responden «los justos para mantener caliente la casa».
+- La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río.
 
 RUMORES:\
-1\. Entre las ofrendas que se dejan en el Santuario de la Estrella Oculta aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\
-2\. Dos distritos se llaman igual, «North Docks», y las cartas siguen llegando al equivocado.\
-3\. Cada tarde se ve a miembros de la Carreta Callada en El Mazo Cuidadoso, haga el tiempo que haga.
+1\. Dicen que los dos distritos llamados «North Docks» celebran juntos una fiesta cada año, y nadie recuerda cuál es el original.\
+2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
+3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
 
-1\. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.\
-2\. Un pasante de abogado se aprovecha del lío: las citaciones entregadas en el distrito equivocado le permiten reclamar derechos caducados sobre casas. Una familia ya ha perdido la suya. Si se prueba la confusión, la venta se anula, pero los patronos del pasante no lo perdonarán.\
-3\. Isaura Umbrake pertenece a la Carreta Callada y lleva El Mazo Cuidadoso, y las reuniones de la tarde sirven a su fin: comprar los almacenes que están vacíos. El local es una tapadera cómoda. Si cierra o cambia de manos, La Carreta Callada tendrá que buscar otro, y sus rivales se alegrarían.
+1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
+2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
+3\. Esa persona es Caldra Indrovel, y la afirmación es una mentira. Se ven para comparar lo que cada uno recuerda, y las versiones han empezado a diferir. Una noche movieron un mojón, y Aldrine Nelmont y Caldra Indrovel saben quién lo hizo. Si algún día discrepan en público, el secreto se escapará por la grieta.
 
 SECRETOS:
 
-- Brisel Kolvane (concejala): Guarda la llave de una casa que no es suya.
-- Asmira Gerrane (concejala): Se sabe de memoria el mapa de un lugar que nadie ha encontrado.
-- Melchor Penrake (concejal): Guarda una lista de quienes verían con gusto su caída.
-- Dalmira Rendmar (concejala): Huyó una vez de algo y deja que los demás lo llamen valor.
-- Isendra Baldmar (capitana de la guardia): Tiene un juego de llaves de repuesto que no consta en ningún registro.
-- Lorvin Umbrake (guardián del santuario): Habla a solas con un amigo muerto.
-- Isaura Umbrake (joyera): Tiene un socio del que nadie sabe nada.
-- Lorcan Tavbrake (encargado de las cuadras): Tiene dinero de una fuente que no nombra.
+- Aldrine Nelmont (concejala): Fue otra persona en otro lugar, una vigía que abrió un postigo a un ejército y desde entonces cuenta el precio.
+- Visella Cergate (representante del gremio): Posee la única copia buena de un mapa por el que han pagado tres personas.
+- Nodrik Yenmark (concejal): Dejó una vez que un perro cargara con la culpa de una cerca rota por la que había pasado él con el carro.
+- Lasara Yenmark (representante del gremio): Teme a un consejero y lo disimula dándole la razón en todo.
+- Moldrina Nelmont (capitana de la guardia): Hizo la vista gorda ante una enemistad que desde entonces se ha vuelto violenta, y teme que la culpen.
+- Berit Barsovan (custodia): Es chantajeada por alguien que a su vez es chantajeado por otro, en un círculo de tres.
+- Fenna Grenness (orfebre): Vende una marca de sal de confianza que es en gran parte arena, y mantiene en la pobreza al verdadero fabricante.
+- Isolf Drerin (jefe de cuadras): Lanzó una maldición menor por ira y ahora no sabe cómo levantarla.
+- Caldra Indrovel (hija menor de una gran casa): Ensaya un modesto rechazo de un honor que nadie ha ofrecido.
+- Belorra Urdmoor (abogada): Vende a los viajeros el agua de un manantial comunal y se queda con las monedas.
+- Imbar Hammerin (sacerdote caído en desgracia): Paga a un bardo para que invente un milagro en una canción, y ha empezado a creerlo.
+- Tolvard Zilvard (cambista): Reserva lo mejor del género para un comprador favorito que lleva años sin aparecer.
 
 FACCIONES EN ACCIÓN:
 
-- La Puerta Negra: actúa bendiciendo el trabajo de quienes le son favorables. Influencia 3 de 5.
-- La Carreta Callada: actúa difundiendo que el género de un rival está estropeado. Influencia 2 de 5.
-- La Escoba Vieja: actúa haciéndose imprescindible de cien pequeñas maneras. Influencia 4 de 5.
+- Los Carreteros del Largo Acarreo: actúan echando suertes por el primer puesto de la caravana. Influencia 2 de 5.
+- Los Copistas Verdaderos (ocultos: un grupo de herejes), dirigidos por Imbar Hammerin con Berit Barsovan. Quieren impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe. Actúan discutiendo los viejos puntos con jarras de cerveza. Influencia 3 de 5.
+- El Círculo Susurrante (oculto: un culto secreto), dirigido por Visella Cergate con Caldra Indrovel, Fenna Grenness, Belorra Urdmoor y Tolvard Zilvard. Quiere encargar un ídolo tallado a un artesano que no haga preguntas. Actúa recorriendo de noche los viejos senderos con faroles tapados. Influencia 4 de 5.
+- El Pozo Gris: actúa compartiendo la noticia de cada venta, buena o mala, en menos de una hora. Influencia 5 de 5.
+- La Llave Dorada: actúa anotando quién entra y sale a cada hora. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
 
-- Viejo rencor: La Puerta Negra y La Carreta Callada aún se disputan a quién pertenece una bandera.
-- Alianza: Isendra Baldmar libró de una multa a un miembro de la Carreta Callada y nunca cobró por ello.
-- Alianza: Un mal año unió a Isaura Umbrake y a Lorcan Tavbrake, y el acuerdo ha durado más que el año.
-- Secreto compartido: Brisel Kolvane sabe lo que sabe Dalmira Rendmar, y al revés, y se saludan con mucha educación.
-- Lealtad: Dalmira Rendmar ha estado al lado de Asmira Gerrane en dos desastres, y estará en el siguiente.
+- Alianza: El Pozo Gris y Los Copistas Verdaderos se reparten el lugar y lo llaman orden.
+- Deuda: Los Carreteros del Largo Acarreo cedieron al Círculo Susurrante los beneficios de su fiesta anual durante tres años.
+- Alianza: Isolf Drerin se crió en una casa de la Llave Dorada y llama primos a sus miembros.
+- Secreto compartido: Una noche movieron un mojón, y Aldrine Nelmont y Caldra Indrovel saben quién lo hizo.
+- Alianza: La Llave Dorada y El Círculo Susurrante se intercambian favores en una cuenta que ninguno lleva del todo limpia.
+- Deuda: Nodrik Yenmark pidió prestado a Imbar Hammerin un anillo para una boda y nunca lo devolvió.
+
+GANCHOS DE LAS FIESTAS:
+
+- La Noche de las Máscaras: Este año un rival piensa aprovechar las máscaras para saldar una cuenta en la oscuridad.
+
+VERDAD DE LAS LEYENDAS:
+
+- El Mazo Cuidadoso: Un descendiente de quien está en el centro de la historia vive en Underhill sin saberlo, y una carta que lo cambiará ya está en camino.
+- La Herradura Polvorienta: De verdad hay algo bajo la Herradura Polvorienta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+- Santuario de la Estrella Suave: Los miembros del Pozo Gris cuentan la historia siempre que pueden, para que nadie pregunte para qué usan en realidad el Santuario de la Estrella Suave.

@@ -16,7 +16,6 @@ tags: [settlement, villa]
 
 - **Tipo:** Villa
 - **Semilla:** 1234567890016
-- **Contenido:** 1
 - **Ubicación:** Costa
 - **Tamaño:** Mediano
 - **Antigüedad:** Consolidada
@@ -88,87 +87,255 @@ tags: [settlement, villa]
 ## LUGARES DESTACADOS
 
 - El Sello Cuidadoso (Banco)
-  - Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten.
+  - Los clientes más antiguos tienen su silla propia con una placa, y nadie más se sienta en ella.
   - El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
 - El Huso Paciente (Calderero)
-  - Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
-  - Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+  - Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca.
+  - Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más.
 - Las Nueve Estrellas (Lugar sagrado)
-  - Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta.
-  - Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits.
+  - Monedas de todas las épocas están hundidas en una grieta que los años han ensanchado hasta convertirla en sonrisa.
+  - Quien intenta contar los guijarros de la base obtiene un número distinto cada vez, y quien lo cuida dice que esa es la respuesta honrada. Sus guardianes siguen Serpents Spirits.
 
 ## GENTE
 
-- Elvane Dervane, oligarca (mujer, 51 años): forma parte del consejo
-  - nunca se le ve sin tinta en algún dedo; quiere ver su nombre grabado en algo que dure
-- Tirsa Brenmoor, oligarca (mujer, 38 años): forma parte del consejo
-  - cuenta las monedas dos veces y no apunta nada; quiere dar con alguien que se marchó sin decir por qué
-- Ronan Dervane, oligarca (hombre, 46 años): forma parte del consejo
-  - sale a pasear al amanecer sin compañía y finge que es un secreto; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
-- Fressa Venbrek, capitana de la guardia (mujer, 39 años): mantiene el orden
-  - anuda y desanuda un trozo de cordel mientras los demás hablan; quiere ver cómo un aprendiz llega a maestro
-- Renelle Vorlane, guardiana del lugar sagrado (mujer, 63 años): dirige el culto
+- Irsenne Bolverin, oligarca (mujer, 42 años): forma parte del consejo
+  - tiene una silla de madera corriente en la mejor sala, «para recordar cómo empezó todo»; quiere ir donde se acaban los caminos, y un poco más allá
+- Orsela Bolverin, magnate (mujer, 40 años): forma parte del consejo
+  - guarda una piedrecita que «sabe cuándo va a llover» y la consulta con solemnidad; quiere tener fama de que su palabra vale más que un contrato
+- Sorrel Verdell, patricia (mujer, 50 años): forma parte del consejo
+  - reserva la mejor habitación para unas visitas que nunca llegan; quiere recorrer todo el lugar una tarde sin que nadie la reconozca
+- Basko Zildar, capitán de la guardia (hombre, 42 años): mantiene el orden
+  - dispone el trabajo del día en guijarros y los va moviendo según pasan las horas; quiere coger la costumbre de pasear al atardecer y mantenerla
+- Senna Gerrane, guardiana de las piedras antiguas (mujer, 74 años): dirige el culto
   - Las Nueve Estrellas
-  - bendice cosas que nadie ha pedido, como las botas o el pan; quiere enseñar lo que sabe a alguien que quiera escuchar
-- Garmina Ostmar, banquera (mujer, 67 años): lleva un lugar
+  - suspira al final de cada relato, como si fuera el último; quiere hacer un regalo que valga más que su jornal
+- Gorella Zildar, cambista (mujer, 48 años): lleva un lugar
   - El Sello Cuidadoso
-  - sopesa cada moneda en la palma antes de guardarla; quiere cerrar la única cuenta que lleva años abierta
-- Nessa Sernmar, calderera (mujer, 66 años): lleva un lugar
+  - trata a un cliente habitual como a un amigo y a uno ocasional como a un misterio; quiere ofrecer un regalo a un vecino justo el día en que lo necesita
+- Fiora Gunmark, afiladora (mujer, 66 años): lleva un lugar
   - El Huso Paciente
-  - lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere saldar el último resto de un crédito muy antiguo
+  - marca con tiza cada viga que aprueba; quiere ser parada favorita en el camino de todo viajero
+- Evanne Zormier, predicadora callejera (mujer, 55 años): líder informal
+  - toca la campana a mano y cuenta los toques entre dientes; quiere averiguar de dónde viene el eco en la cueva larga
+- Norvane Isennor, vieja mendiga (mujer, 47 años): líder informal
+  - lleva una plomada y comprueba las paredes de cada casa en que entra; quiere hacer un regalo que sirva durante veinte años
+- Alenne Melgarn, sacerdotisa caída en desgracia (mujer, 67 años): líder informal
+  - atesora tapones de botella, botones de hueso y guantes desparejados; quiere llevar una bendición a la granja más lejana y volver antes de que anochezca
 
 ## FAMILIAS
 
-- Dervane (artesana)
-  - Elvane Dervane, 51: cabeza de familia
-  - Ronan Dervane, 46: esposo
-  - Lesbet Dervane, 14: hija
-  - Hedra Dervane, 13: hija
-- Brenmoor (artesana)
-  - Tirsa Brenmoor, 38: cabeza de familia
-  - Kaelin Brenmoor, 7: hija
-- Venbrek (corriente)
-  - Fressa Venbrek, 39: cabeza de familia
-  - Ingvar Venbrek, 58: padre
-- Vorlane (pobre)
-  - Renelle Vorlane, 63: cabeza de familia
-  - Rahel Vorlane, 59: hermana
-- Ostmar (artesana)
-  - Garmina Ostmar, 67: cabeza de familia
-  - Amris Ostmar, 46: hija
-- Sernmar (mercantil)
-  - Nessa Sernmar, 66: cabeza de familia
-  - Isendra Sernmar, 31: hija
-  - Salvine Sernmar, 26: hija
+- Bolverin (mercantil)
+  - Irsenne Bolverin, 42: cabeza de familia
+  - Orsela Bolverin, 40: hermana
+- Verdell (mercantil)
+  - Sorrel Verdell, 50: cabeza de familia
+  - Edrina Verdell, 30: hija
+- Zildar (artesana)
+  - Basko Zildar, 42: cabeza de familia
+  - Gorella Zildar, 48: esposa
+  - Yorric Zildar, 18: hijo
+  - Palvin Zildar, 16: hijo
+  - Ferrisse Zildar, 13: hija
+- Gerrane (corriente)
+  - Senna Gerrane, 74: cabeza de familia
+  - Berolf Gerrane, 72: esposo
+  - Madrenne Gerrane, 33: hija
+- Gunmark (mercantil)
+  - Fiora Gunmark, 66: cabeza de familia
+  - Kesara Gunmark, 26: hija
+- Zormier (corriente)
+  - Evanne Zormier, 55: cabeza de familia
+  - Aldmund Zormier, 49: esposo
+  - Sarvan Zormier, 71: padre
+  - Vumarra Zormier, 23: hija
+- Isennor (pobre)
+  - Norvane Isennor, 47: cabeza de familia
+  - Mirelda Isennor, 20: hija
+  - Nessa Isennor, 20: hija
+- Melgarn (pobre)
+  - Alenne Melgarn, 67: cabeza de familia
+  - Jarmel Melgarn, 68: esposo
+  - Sevanna Melgarn, 92: madre
+  - Amrik Melgarn, 31: hijo
 
 ## FACCIONES
 
-- La Llama Gris (orden religiosa; influencia 3 de 5): dirige Renelle Vorlane
-  - Objetivo: cobrar los diezmos atrasados desde hace tres años
-- La Antorcha Dorada (movimiento popular; influencia 1 de 5): dirige Garmina Ostmar
-  - Miembros: Nessa Sernmar
-  - Objetivo: bajar el precio del pan antes del invierno
-- La Mesa Firme (círculo de allegados; influencia 3 de 5): dirige Elvane Dervane
-  - Miembros: Tirsa Brenmoor, Ronan Dervane, Nessa Sernmar
-  - Objetivo: conseguir que vuelvan a pagarse a tiempo los salarios de la casa
+- La Compañía de los Harapos de Colores (compañía de comediantes; influencia 2 de 5): dirige Fiora Gunmark
+  - Objetivo: reclamar un campo en el borde del lugar para las obras de verano
+- El Círculo del Amanecer (partido de reformistas; influencia 3 de 5): dirige Alenne Melgarn
+  - Miembros: Sorrel Verdell, Gorella Zildar, Orsela Bolverin
+  - Objetivo: sustituir la vieja costumbre de juzgar por favor con reglas escritas
+- Las Hermanas de la Puerta Abierta (círculo de viudas; influencia 1 de 5): dirige Norvane Isennor
+  - Miembros: Sorrel Verdell, Orsela Bolverin
+  - Objetivo: recuperar la franja de campo que la familia perdió con una muerte
+- La Despensa Firme (círculo de allegados; influencia 3 de 5): dirige Irsenne Bolverin
+  - Miembros: Senna Gerrane, Gorella Zildar
+  - Objetivo: lograr que se honre al santo de la casa en su día
 
 ## VÍNCULOS CONOCIDOS
 
-- Viejo rencor: La Llama Gris - Elvane Dervane
-- Deuda: Tirsa Brenmoor \> Fressa Venbrek
-- Rivalidad: Renelle Vorlane - Ronan Dervane
-- Rivalidad: Garmina Ostmar - Nessa Sernmar
-- Deuda: La Antorcha Dorada \> La Mesa Firme
-- Deuda: Elvane Dervane \> Fressa Venbrek
+- Deuda: El Círculo del Amanecer \> La Compañía de los Harapos de Colores
+- Deuda: Las Hermanas de la Puerta Abierta \> La Despensa Firme
+- Lealtad: Gorella Zildar \> La Compañía de los Harapos de Colores
+- Alianza: Irsenne Bolverin - Senna Gerrane
+- Lealtad: Basko Zildar \> Fiora Gunmark
+- Lealtad: Evanne Zormier \> Sorrel Verdell
+- Rivalidad: Evanne Zormier - Fiora Gunmark
+- Viejo rencor: La Compañía de los Harapos de Colores - Las Hermanas de la Puerta Abierta
 
 ## LAZOS CON OTRAS POBLACIONES
 
-- Renelle Vorlane se crió con Malric Nelbrake en Lal'raz antes de venir aquí, y los dos han seguido unidos.
-- En Millminster vive una prima de Tirsa Brenmoor: Hedra Carvane. Hace años que no se ven, pero se mandan recado en cada fiesta.
-- Renelle Vorlane escribe a Nilda Fenvik, en Hamon's Tor, al cambiar cada estación, y las respuestas nunca se retrasan.
-  - Para el máster: Alguien de la casa de postas lee todas las cartas entre Renelle Vorlane y Nilda Fenvik y vende lo que vale la pena vender.
-- Fressa Venbrek prestó una semana de patrullas a Marsia Keldrake, de Hamon's Tor, en una mala temporada, y el favor aún no se ha cobrado.
-  - Para el máster: Las dos cobran del mismo contrabandista por dejar pasar ciertas carretas.
+- En los días de fiesta Senna Gerrane y Osmara Pardovan encienden una vela a la misma hora, una en Zassen y otra en Lal'raz, y no se lo cuentan a nadie.
+  - Para el máster: Un viejo testamento deja una herencia a las dos, y solo puede reclamarse con un encuentro que ningún lado permitiría.
+- En Millminster vive un primo de Fiora Gunmark: Isdor Fanmond. Hace años que no se ven, pero se mandan recado en cada fiesta.
+- Brandel Prugren, de Hamon's Tor, guarda en un estante, donde las visitas no pueden dejar de verla, la primera pieza que hizo Irsenne Bolverin.
+- Cedrin Fantor, de Hamon's Tor, es medio hermano de Basko Zildar, y llevaba un apellido que Basko Zildar no había oído hasta hace un año.
+
+## FIESTAS Y COSTUMBRES
+
+### Fiestas (3)
+
+- La Bendición de las Barcas (primavera)
+  - Todas las barcas de Zassen se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada.
+  - Preside Senna Gerrane (guardiana de las piedras antiguas).
+- El Día de la Marea Baja (verano)
+  - En la marea más baja del año se recorre a pie toda la costa de Zassen, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua.
+  - Corre a cargo de Norvane Isennor (vieja mendiga).
+- La Lectura de los Ahogados (otoño)
+  - Esposas, esposos e hijos de quienes no volvieron se reúnen en la orilla al anochecer. Se leen en voz alta los nombres de los ahogados, y se empujan al agua barquitas con velas para que se alejen hasta donde pueda seguirlas la luz.
+  - Ese día mandan Las Hermanas de la Puerta Abierta.
+  - Este año el mar lleva semanas bravo y quizá se añadan más nombres de lo habitual a la lista.
+
+### Costumbres (2)
+
+- Cuando alguien muere, se cubren con un paño todos los espejos de la casa hasta que acaba el entierro. Se dice que los muertos no deben verse a sí mismos marchar.
+- Al mediodía suena una campana en Zassen y todo se detiene durante una cuenta de diez: carros, martillos, voces. Los únicos que no le hacen caso son los niños y los funcionarios, y a los niños se les perdona.
+
+## LEYENDAS LOCALES
+
+- El Sello Cuidadoso
+  - Un niño de Zassen se escapó del Sello Cuidadoso una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con un espíritu del bosque con astas de madera verde. A quien llama a voces dentro del Sello Cuidadoso, le responde un momento después una voz que no es la suya y que dice algo distinto. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen.
+  - Hoy se dice: La historia se cuenta a los forasteros la primera tarde que pasan en Zassen, para que luego nadie pueda decir que no se le avisó.
+- El Huso Paciente
+  - Una primavera el agua subió hasta lamer la puerta del Huso Paciente, y la gente culpó a un agrimensor con una cadena y mal genio, a quien habían visto en la orilla la noche anterior. Una pieza sin terminar descansa en el banco de trabajo del Huso Paciente. Quienes trabajan allí la rodean sin tocarla, y a cada aprendiz le dicen el primer día cuál es. Un agrimensor con una cadena y mal genio se fue de Zassen poco después, y nadie volvió a verlo en el camino.
+  - Hoy se dice: Los niños se preguntan «¿Qué se queda quieto y sabe siempre quién ha pasado?», y la única respuesta correcta es el nombre del Huso Paciente.
+- Las Nueve Estrellas
+  - Dejaron a un bebé en el escalón de las Nueve Estrellas, en una cesta forrada de tela fina. El Círculo del Amanecer lo acogió y lo crió, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. La puerta de las Nueve Estrellas nunca ha aceptado pintura: se ampolla y se descascarilla, y cada primavera vuelve a asomar la madera vieja y gris. Reconstruyeron el lugar, más grande y más sencillo, y los albañiles se cuidaron de dejar un rincón exactamente como estaba.
+  - Hoy se dice: Las madres cantan una nana que menciona las Nueve Estrellas y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa.
+
+## PRECIOS Y MERCADO
+
+- **Monedas:** 1 torre = 10 puentes = 100 ladrillos
+
+### Comida y bebida
+
+- Una hogaza de pan: 2 ladrillos
+- Una cesta de pescado fresco: 5 ladrillos (precio bajo: el mar está a la puerta)
+- Una comida sencilla: 6 ladrillos
+- Una buena comida: 3 puentes
+- Una jarra de cerveza: 4 ladrillos
+- Una botella de vino: 17 ladrillos (precio bajo: la gente es pobre)
+- Una botella de vino fino: 4 torres y 9 puentes (precio bajo: el puerto trae mercancías)
+- Un odre de agua limpia: 2 ladrillos
+
+### Alojamiento
+
+- Una cama en la sala común: 11 ladrillos
+- Una habitación privada: 5 puentes y 5 ladrillos
+- Una noche de cuadra para un caballo: 8 ladrillos (precio bajo: hay cuadras y tratantes de caballos)
+- Un baño caliente: 5 ladrillos
+
+### Viaje
+
+- Un caballo de montar: 51 torres (precio bajo: aquí se crían y venden caballos)
+- Una mula: 7 torres y 5 puentes
+- Un carro: 14 torres
+- Un día de pasaje en barco: 13 ladrillos (precio bajo: aquí atracan muchos barcos)
+
+### Armas y equipo
+
+- Una daga: 1 torre y 6 puentes (precio bajo: la gente es pobre)
+- Una espada: 12 torres (precio bajo: la gente es pobre)
+- Un arco: 12 torres (precio bajo: el bosque está cerca)
+- Un escudo: 8 torres (precio bajo: la gente es pobre)
+- Una cota de malla: 41 torres (precio bajo: la gente es pobre)
+- Quince metros de cuerda: 6 puentes y 5 ladrillos (precio bajo: los barcos gastan cuerda)
+- Una linterna: 2 torres y 4 puentes (precio bajo: la gente es pobre)
+- Un haz de leña: 3 ladrillos (precio bajo: el bosque está a la puerta)
+
+### Servicios
+
+- La visita de un curandero: 1 torre
+- Una carta escrita por un escriba: 3 puentes (precio alto: aquí pocos saben escribir)
+- Un guía por un día: 1 torre
+- Un mensajero hasta el pueblo vecino: 3 puentes y 5 ladrillos (precio bajo: el camino está concurrido)
+- Un abogado para un caso: 3 torres
+- Un jornalero por un día: 2 puentes y 5 ladrillos
+- Un mercenario por un día: 3 torres y 1 puente
+
+### Hecho aquí
+
+- Una vela para el altar: 1 ladrillo (precio bajo: se hace aquí)
+- Una carga de madera: 9 puentes y 5 ladrillos
+
+- **Días de mercado:** Una pequeña feria una vez al mes, el primer día del mes
+- **Dónde:** En la plaza mayor
+- **Lo que más se vende:** Velas, reliquias y comida para peregrinos; mercancías de los barcos
+- **Gran feria:** Una vez al año, en primavera, se celebra una gran feria
+
+## COMERCIO
+
+### Hace y vende
+
+- Velas: nada sale sin que el gremio le haya echado un ojo; los carreteros las acarrean por el camino hasta Lal'raz.
+- Madera: el humo y el serrín delatan dónde se trabaja; lo que sobra va a Hamon's Tor.
+- Cerveza: reposa en bodegas frescas hasta que aparece comprador; casi toda se acaba vendiendo a Castrum Decimum.
+
+### Compra
+
+- Papel: un agente va dos veces por temporada a Ad Ostia a comprarlo.
+- Grano: los tenderos lo hacen traer de Vigdiszar.
+
+### De paso
+
+- Lana: los corredores la compran de Lal'raz y la revenden a Hamon's Tor sin llegar a desembalarla.
+- Ámbar: las posadas se llenan de quienes lo llevan de Ad Ostia a Vigdiszar.
+
+### Apunte comercial
+
+- Las ventas que pasan de cierta suma se anotan ante escribano.
+
+## COMER Y BEBER
+
+### Qué se come
+
+- Puré guisado de zanahorias
+  - Se sirve con eneldo y nabos aparte; es lo que casi todas las casas ponen a la mesa al anochecer.
+- Paté adobado de cordero
+  - Lleva algas y alubias; durante «La Bendición de las Barcas» el primero en probarlo es el más viejo de la mesa.
+- Buñuelos rústicos de manzana al estilo Aj'Snaga
+  - Se preparan con nueces y se rematan con miel; cuestan poco y llenan mucho: es comida de barrio pobre.
+
+### Qué se bebe
+
+- Cerveza negra
+  - Espesa y amarga, casi una comida; se sirve al cerrar un trato.
+  - La jarra cuesta 4 ladrillos.
+- Sidra
+  - Ácida y seca, escanciada desde lo alto; es lo que se bebe con cualquier comida.
+  - La jarra cuesta 4 ladrillos.
+
+### Tabernas y posadas
+
+- La Rosa del Molinero (posada)
+  - Especialidad de la casa: Envueltos a la ceniza de setas al horno de leña. No llevan más que puerros, eneldo y paciencia.
+  - Gente variada y callada que va a lo suyo.
+  - Una comida aquí: 6 ladrillos.
+
+### En la mesa
+
+- Entre la gente Aj'Snaga, se sirve primero a los mayores y nadie empieza antes que ellos.
+- Los fieles de Serpents Spirits dicen unas palabras sobre la comida antes de que nadie la toque.
 
 ## RELATO (LORE)
 
@@ -180,9 +347,9 @@ ESPECIALIDAD: Religiosa - Centro espiritual
 
 Esta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
-Zassen pertenece al estado de Blesian Empire. Se halla en Osshishass County, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Aj'Snaga, y la fe de aquí es Serpents Spirits. Blesia tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi. Los lugares más cercanos son Lal'raz (a 110 km al sureste, por camino), Ad Ostia (a 312 km al sureste) y Castrum Decimum (a 406 km al sureste). Su escudo se blasona de oro, una orla de sinople, una espada de hoja ondulada de gules. El nombre Zassen significa "bahía nueva".
+Zassen forma parte del estado de Blesian Empire. Está en Osshishass County, y la tierra de alrededor es de bosque caducifolio templado. Su gente es de cultura Aj'Snaga, y la fe de aquí es Serpents Spirits. Blesia se lleva bien con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y hace la guerra a Rhaesh Mahrisi. Los lugares más cercanos son Lal'raz (a 110 km al sureste, por camino), Ad Ostia (a 312 km al sureste) y Castrum Decimum (a 406 km al sureste). El lugar lleva un escudo que se blasona de oro, una orla de sinople, una espada de hoja ondulada de gules. Zassen es un nombre que significa "bahía nueva".
 
-Ninguna muralla cierra el recinto. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+Ninguna muralla ciñe el lugar. No hay mapa de sus calles y edificios, así que el narrador los dibuja a su gusto.
 
 COMUNIDAD:
 
@@ -201,68 +368,100 @@ Servicios: servicios bancarios\
 Lugares de culto: altar, lugar sagrado
 
 LUGARES DESTACADOS:\
-El Sello Cuidadoso es un banco. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
+Cualquier visitante oirá hablar del Sello Cuidadoso, un banco. Los clientes más antiguos tienen su silla propia con una placa, y nadie más se sienta en ella. El fundador empezó con una sola bolsa y fama de devolver más de lo prestado, y el primer libro de cuentas sigue abierto sobre el mostrador.
 
-Cualquier visitante oirá hablar del Huso Paciente, un taller de calderero. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. Se dice que una pieza hecha aquí y perdida hace mucho aparece en distintos lugares, y cada vez su dueño jura que la compró nueva.
+Un taller de calderero se llama El Huso Paciente. Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca. Se dice que la persona más dotada que se inició en el taller se fue al cabo de un día porque ya no había nada que aprender, y no se ha sabido más.
 
-Un lugar sagrado lleva el nombre de las Nueve Estrellas. Figuritas de barro, no mayores que un pulgar, se dejan en hilera en una repisa, cada una un poco distinta. Una línea de marcas antiguas rascadas en su base la leen los guardianes como un calendario, aunque nadie ha encontrado un año que coincida. Sus guardianes siguen Serpents Spirits.
+Las Nueve Estrellas, un lugar sagrado, merece una mención. Monedas de todas las épocas están hundidas en una grieta que los años han ensanchado hasta convertirla en sonrisa. Quien intenta contar los guijarros de la base obtiene un número distinto cada vez, y quien lo cuida dice que esa es la respuesta honrada. Sus guardianes siguen Serpents Spirits.
 
 GENTE:\
-Elvane Dervane, de 51 años, forma parte de quienes gobiernan Zassen como oligarca. Quien la conoce nota que nunca se le ve sin tinta en algún dedo. Aspira a ver su nombre grabado en algo que dure. Es de la familia Dervane, gente de oficio, y comparte casa con su esposo y dos hijas.
+Irsenne Bolverin ha visto pasar 42 inviernos y cuenta entre quienes gobiernan Zassen como oligarca. Nació en la familia Bolverin, mercaderes, y vive con su hermana. Enseguida se aprende que tiene una silla de madera corriente en la mejor sala, «para recordar cómo empezó todo». Tarde o temprano pretende ir donde se acaban los caminos, y un poco más allá.
 
-Tirsa Brenmoor, una mujer de treinta y tantos, se sienta entre quienes gobiernan Zassen como oligarca. Los Brenmoor, su familia, son gente de oficio. En su casa tiene a una hija de 7 años. Cuenta las monedas dos veces y no apunta nada. Daría lo que fuera por dar con alguien que se marchó sin decir por qué.
+Orsela Bolverin, una mujer de cuarenta y pocos, ayuda a gobernar Zassen como magnate. Quien trata con ella aprende pronto que guarda una piedrecita que «sabe cuándo va a llover» y la consulta con solemnidad. Nada le gustaría más que tener fama de que su palabra vale más que un contrato. Es la hermana de Irsenne Bolverin, cabeza de la familia Bolverin.
 
-Ronan Dervane tiene 46 años y comparte el gobierno de Zassen como oligarca. Lo primero que se nota es que sale a pasear al amanecer sin compañía y finge que es un secreto. Es el esposo de Elvane Dervane, cabeza de la familia Dervane. Se ha propuesto ver cuadrar las cuentas, aunque solo sea una vez, para todos.
+Conviene preguntar por Sorrel Verdell, una mujer de cincuenta y pocos, que tiene voz en el gobierno de Zassen como patricia. Quiere recorrer todo el lugar una tarde sin que nadie la reconozca. Pertenece a la familia Verdell, mercaderes, y mantiene casa con una hija de 30 años. Es esa clase de persona que reserva la mejor habitación para unas visitas que nunca llegan.
 
-A los 39 años, Fressa Venbrek es la capitana de la guardia, a cargo del orden en Zassen. Es de la familia Venbrek, gente corriente, y comparte casa con su padre. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere ver cómo un aprendiz llega a maestro.
+Aquí vive Basko Zildar, de 42 años, que es el capitán de la guardia, a cargo del orden en Zassen. Vive con la esperanza de poder coger la costumbre de pasear al atardecer y mantenerla. De él se dice que dispone el trabajo del día en guijarros y los va moviendo según pasan las horas. Vive con su esposa y tres hijos, dentro de la familia Zildar, gente de oficio.
 
-Renelle Vorlane dirige el culto de las Nueve Estrellas. Es una mujer de sesenta y pocos. Quien la conoce nota que bendice cosas que nadie ha pedido, como las botas o el pan. Los Vorlane, su familia, son gente de pocos recursos. En su casa tiene a su hermana. Lo que más desea es enseñar lo que sabe a alguien que quiera escuchar.
+A los 74 años, Senna Gerrane cuida Las Nueve Estrellas, donde dirige el culto. Es de la familia Gerrane, gente corriente, y comparte casa con su esposo y una hija de 33 años. Sueña con el día en que pueda hacer un regalo que valga más que su jornal. Quien la conoce nota que suspira al final de cada relato, como si fuera el último.
 
-Garmina Ostmar, de 67 años, es la banquera del Sello Cuidadoso. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Ostmar, gente de oficio, y vive con una hija de 46 años.
+Gorella Zildar es la cambista del Sello Cuidadoso. Es una mujer de cuarenta y tantos. Es la esposa de Basko Zildar, cabeza de la familia Zildar. Trata a un cliente habitual como a un amigo y a uno ocasional como a un misterio. Tiene la intención de ofrecer un regalo a un vecino justo el día en que lo necesita.
 
-Nessa Sernmar, una mujer ya mayor, lleva El Huso Paciente como calderera. Lo primero que se nota es que lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras. Es de la familia Sernmar, mercaderes, y comparte casa con dos hijas. Daría lo que fuera por saldar el último resto de un crédito muy antiguo.
+Fiora Gunmark (66) lleva El Huso Paciente como afiladora. Lo que más desea es ser parada favorita en el camino de todo viajero. Los Gunmark, su familia, son mercaderes. En su casa tiene a una hija de 26 años. Lo primero que se nota es que marca con tiza cada viga que aprueba.
+
+Entre quienes cuentan aquí está Evanne Zormier, de 55 años, que no tiene cargo en Zassen, pero, como predicadora callejera, es a quien todos escuchan. Hay algo que conviene saber: toca la campana a mano y cuenta los toques entre dientes. Su hogar lo comparte con su esposo, su padre y una hija de 23 años. Los Zormier son gente corriente. Anhela averiguar de dónde viene el eco en la cueva larga.
+
+Norvane Isennor es una mujer de cuarenta y tantos, y no tiene rango en Zassen, pero, como vieja mendiga, se le hace caso igualmente. Ha decidido hacer un regalo que sirva durante veinte años. Es difícil no darse cuenta de que lleva una plomada y comprueba las paredes de cada casa en que entra. Es de los Isennor, gente de pocos recursos. Vive con dos hijas.
+
+Alenne Melgarn tiene 67 años y no lleva título en Zassen, pero, como sacerdotisa caída en desgracia, habla en nombre de muchos. Comparte techo con su esposo, su madre y un hijo de 31 años: la familia Melgarn, gente de pocos recursos. Nadie duda de que atesora tapones de botella, botones de hueso y guantes desparejados. Busca la manera de llevar una bendición a la granja más lejana y volver antes de que anochezca.
 
 FACCIONES:\
-La Llama Gris es una orden religiosa de Serpents Spirits que dirige Renelle Vorlane, guardiana del lugar sagrado. Pesa lo bastante para inclinar una decisión reñida. Su objetivo declarado es cobrar los diezmos atrasados desde hace tres años. La Llama Gris culpa a Elvane Dervane de que sus primeros planes se vinieran abajo.
+La Compañía de los Harapos de Colores es una compañía de comediantes. A su cabeza está Fiora Gunmark, afiladora. Se la oye de vez en cuando y pocas veces se la obedece. Quiere reclamar un campo en el borde del lugar para las obras de verano. El Círculo del Amanecer prometió un favor a la Compañía de los Harapos de Colores a cambio de un préstamo, y se acerca la fecha de pagarlo. Gorella Zildar pasó una semana en el calabozo antes que decir dónde estaba un miembro de la Compañía de los Harapos de Colores. La Compañía de los Harapos de Colores y Las Hermanas de la Puerta Abierta aún se disputan a quién pertenece una bandera.
 
-Garmina Ostmar, banquera, dirige La Antorcha Dorada, un movimiento popular. Por ahora trabaja para bajar el precio del pan antes del invierno. Cuenta con Nessa Sernmar entre sus miembros. Pocos fuera de sus puertas piensan en él. La Antorcha Dorada firmó con La Mesa Firme un papel que ahora desearía haber leído.
+El Círculo del Amanecer es un partido de reformistas que dirige Alenne Melgarn, sacerdotisa caída en desgracia. Puede contar con Sorrel Verdell, Gorella Zildar y Orsela Bolverin. Los suyos trabajan para sustituir la vieja costumbre de juzgar por favor con reglas escritas. No se le puede dejar fuera, aunque no lleve la voz cantante.
 
-Al frente de la Mesa Firme, un círculo de allegados, está Elvane Dervane, oligarca. Entre los suyos están Tirsa Brenmoor, Ronan Dervane y Nessa Sernmar. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Quien quiere hacerse oír aquí suele tener en cuenta su opinión.
+Las Hermanas de la Puerta Abierta responden ante Norvane Isennor, vieja mendiga. Son un círculo de viudas. Cuentan a Sorrel Verdell y Orsela Bolverin entre los suyos. Pocos fuera de sus puertas piensan en ellas. Lo que buscan es recuperar la franja de campo que la familia perdió con una muerte. Las Hermanas de la Puerta Abierta pagan cada año una parte a la Despensa Firme y lo llaman regalo.
 
-Hay lazos entre vecinos que todo el mundo conoce. Tirsa Brenmoor perdió una apuesta con Fressa Venbrek y va pagando un poco cada mes. Ronan Dervane habló contra Renelle Vorlane en una reunión importante, y ella tiene anotada la fecha. Garmina Ostmar cree que Nessa Sernmar debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo. Elvane Dervane sigue debiendo a Fressa Venbrek el precio de un cristal roto hace años, y la suma ha crecido.
+La cabeza de la Despensa Firme, un círculo de allegados, es Irsenne Bolverin, oligarca. Espera que se honre al santo de la casa en su día. Se pide su opinión más a menudo de lo que se la ignora. También figuran en sus filas Senna Gerrane y Gorella Zildar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Irsenne Bolverin y Senna Gerrane intercambian esquejes cada primavera y juran que sus huertos saben igual. Basko Zildar mentiría a cualquiera por Fiora Gunmark, y ya lo ha hecho. Evanne Zormier trabaja con Sorrel Verdell desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Evanne Zormier y Fiora Gunmark se formaron con el mismo maestro, y cada cual dice haber sacado más provecho.
+
+FIESTAS Y COSTUMBRES:\
+La Bendición de las Barcas (primavera): Todas las barcas de Zassen se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada. Preside Senna Gerrane (guardiana de las piedras antiguas).
+
+El Día de la Marea Baja (verano): En la marea más baja del año se recorre a pie toda la costa de Zassen, y todos recogen conchas, peces varados y lo que el mar haya dejado. El hallazgo más extraño se lleva al puerto y se exhibe hasta que vuelve el agua. Corre a cargo de Norvane Isennor (vieja mendiga).
+
+La Lectura de los Ahogados (otoño): Esposas, esposos e hijos de quienes no volvieron se reúnen en la orilla al anochecer. Se leen en voz alta los nombres de los ahogados, y se empujan al agua barquitas con velas para que se alejen hasta donde pueda seguirlas la luz. Ese día mandan Las Hermanas de la Puerta Abierta. Este año el mar lleva semanas bravo y quizá se añadan más nombres de lo habitual a la lista.
+
+Costumbres:
+
+- Cuando alguien muere, se cubren con un paño todos los espejos de la casa hasta que acaba el entierro. Se dice que los muertos no deben verse a sí mismos marchar.
+- Al mediodía suena una campana en Zassen y todo se detiene durante una cuenta de diez: carros, martillos, voces. Los únicos que no le hacen caso son los niños y los funcionarios, y a los niños se les perdona.
 
 RUMORES:\
-1\. Al anochecer llegó un carro de la frontera con Rhaesh Mahrisi y los centinelas no quisieron decir qué traía.\
-2\. Entre las ofrendas que se dejan en Las Nueve Estrellas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\
-3\. Dicen que La Antorcha Dorada se reúne cada semana en un sótano distinto.
+1\. La gente dice que un forastero rico compra trapos y retales a buen precio, y los pobres agradecen el negocio.\
+2\. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\
+3\. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
 
-1\. Trae los cuerpos de voluntarios del lugar caídos en la guerra y las cartas que escribieron. Las familias aún no lo saben. Se puede dar la noticia con cuidado, o averiguar quién la retrasa y por qué.\
-2\. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.\
-3\. Garmina Ostmar dirige La Antorcha Dorada con un solo objetivo: bajar el precio del pan antes del invierno. Actúa reuniéndose en la plaza cada vez que se anuncia una norma. Cambia de sitio no por miedo sino por costumbre, y los sótanos son de gente de confianza. Quien escuche tras una puerta oirá planes más audaces de lo que cree la gente.
+1\. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.\
+2\. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.\
+3\. Quien copia es una persona joven que espera lograr un propósito privado como lo hizo Alenne Melgarn, sin los años de trabajo. La gente ya toma la imitación por el original. Alenne Melgarn está halagada y un poco asustada. Una palabra de guía moldearía a esa persona joven.
 
 SECRETOS:
 
-- Elvane Dervane (oligarca): Nunca ha leído las leyes antiguas enteras.
-- Tirsa Brenmoor (oligarca): Encontró una suma de dinero hace años y se la quedó.
-- Ronan Dervane (oligarca): Rompió un juramento una vez y aún conserva los pedazos.
-- Fressa Venbrek (capitana de la guardia): Vende pequeños favores a quien se los pide.
-- Renelle Vorlane (guardiana del lugar sagrado): Lleva encima una carta que nadie ha podido entregar.
-- Garmina Ostmar (banquera): Ha leído cartas ajenas y no dice nada al respecto.
-- Nessa Sernmar (calderera): Guarda la llave de una casa que no es suya.
+- Irsenne Bolverin (oligarca): Copió las últimas palabras de un amigo y las corrigió antes de leerlas a los vecinos reunidos.
+- Orsela Bolverin (magnate): Fue puesta a prueba por un forastero que ofreció un soborno, y no denunció ni la oferta ni al autor.
+- Sorrel Verdell (patricia): Paga a un espía de una comunidad rival y le da noticias falsas a propósito.
+- Basko Zildar (capitán de la guardia): Mantiene buenas relaciones con el jefe de los ladrones del lugar, y lo llama información.
+- Senna Gerrane (guardiana de las piedras antiguas): Encontró una suma de dinero hace años y se la quedó.
+- Gorella Zildar (cambista): Mantiene una lámpara en la ventana cada noche para un barco que no va a llegar.
+- Fiora Gunmark (afiladora): Es la única que sabe que un producto muy popular se hace de modo muy sucio.
+- Evanne Zormier (predicadora callejera): Traza un círculo de sal alrededor de la cama desde que un forastero le hizo una advertencia.
+- Norvane Isennor (vieja mendiga): Ha ganado el premio de tiro con arco en cada fiesta durante años pagando al único rival que podía vencerla.
+- Alenne Melgarn (sacerdotisa caída en desgracia): Lleva medicinas a una casa que rechazó la ayuda, y se va antes de que abran.
 
 FACCIONES EN ACCIÓN:
 
-- La Llama Gris: actúa predicando el día en que el mercado está más lleno. Influencia 3 de 5.
-- La Antorcha Dorada: actúa reuniéndose en la plaza cada vez que se anuncia una norma. Influencia 1 de 5.
-- La Mesa Firme: actúa susurrando al oído oportuno a la hora oportuna. Influencia 3 de 5.
+- La Compañía de los Harapos de Colores: actúa cantando las noticias en forma de canción. Influencia 2 de 5.
+- Los Seguidores del Bastón Agrietado (ocultos: un séquito de un profeta errante), dirigidos por Evanne Zormier. Quieren que familias enfrentadas durante años compartan una misma mesa. Actúan escribiendo los dichos del profeta en retazos y repartiéndolos. Influencia 2 de 5.
+- El Círculo del Amanecer: actúa revisando el presupuesto línea a línea y publicando las cifras. Influencia 3 de 5.
+- Las Hermanas de la Puerta Abierta: actúan repartiendo el coste de un buen abogado en una disputa de herencia. Influencia 1 de 5.
+- La Despensa Firme: actúa contando a cada invitado una versión distinta de la historia de la familia. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
 
-- Deuda: La Mesa Firme pagó los entierros de los miembros de la Llama Gris muertos en un mal año y aún no ha pedido que se lo devuelvan.
-- Rivalidad: La Antorcha Dorada acusa a la Llama Gris de hacer trampas y La Llama Gris acusa a la Antorcha Dorada de mentir; las dos partes tienen algo de razón.
-- Rivalidad: La Llama Gris querría ver a Nessa Sernmar fuera de su puesto.
+- Viejo rencor: Los Seguidores del Bastón Agrietado y Las Hermanas de la Puerta Abierta se pelearon por un rebaño perdido que nunca apareció.
+- Viejo rencor: Norvane Isennor repitió en público lo que Alenne Melgarn dijo en un funeral, aún en pleno duelo.
+- Secreto compartido: Gorella Zildar y Orsela Bolverin saben lo que el viejo sacerdote susurró al final, y no lo han repetido.
+- Alianza: Los Seguidores del Bastón Agrietado y La Despensa Firme plantaron un único seto entre sus tierras y lo podan por turnos.
+
+VERDAD DE LAS LEYENDAS:
+
+- El Sello Cuidadoso: El único relato escrito lo guarda un encuadernador de Zassen, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
+- El Huso Paciente: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Fiora Gunmark lleva en privado la cuenta de las fechas.
+- Las Nueve Estrellas: Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Zassen y nunca lo han reconocido.
 
 ## Poblaciones cercanas de este mundo
 
@@ -271,3 +470,11 @@ RELACIONES SECRETAS:
 - [Castrum Decimum](94-castrum-decimum.md) (a 406 km al sureste)
 - [Vigdiszar](69-vigdiszar.md) (a 558 km al sureste)
 - [Hamon's Tor](20-hamon-s-tor.md) (a 716 km al suroeste)
+
+## Socios comerciales de este mundo
+
+- [Lal'raz](1-lal-raz.md)
+- [Hamon's Tor](20-hamon-s-tor.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Ad Ostia](2-ad-ostia.md)
+- [Vigdiszar](69-vigdiszar.md)

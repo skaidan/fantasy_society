@@ -1,4 +1,4 @@
-"""Legend pieces of content version 19, second block: the objects (what remains) and the outcomes
+"""Legend pieces, second block: the objects (what remains) and the outcomes
 (how it ended). Read ``legend_pieces`` for the format and ``docs/LOCAL_LEGENDS.md`` for the design."""
 
 OBJECTS = """

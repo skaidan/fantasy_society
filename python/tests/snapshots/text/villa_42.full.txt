@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                42
-  Content:             1
   Location:            Forest
   Size:                Medium
   Age:                 Recent
@@ -48,67 +47,206 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The White Herb (Healer)
-      A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain.
-      The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.
-    - The Hidden Moth (Alchemist)
-      Visitors are asked to leave their rings at the door, in a dish that is never emptied.
-      A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
-    - Shrine of the Forgotten Stone (Shrine)
-      A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
-      A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.
+      An hourglass of green sand is turned for each new patient, and the time it measures is never explained.
+      Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.
+    - The Quiet Lantern (Alchemist)
+      Doors lead to slightly different rooms depending on the time of day, and the head of the house never explains.
+      A pact signed in a hurry was found to have been written in disappearing ink, and the other party has not been seen since.
+    - Shrine of the Open Star (Shrine)
+      The ground in front is worn bare in the shape of a kneeling figure.
+      A heron stood motionless on the stone for a whole day when a tree fell, and the fallen trunk was never cleared; it is called the heron's perch.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Teodor Iselbrek, lord (man, 42 years): rules
-      pinches his left earlobe when thinking; wants to see the accounts balance, just once, for everybody
-    - Sabrel Edmoor, captain of the guard (woman, 29 years): keeps order
-      pats horses and tables alike with the same two fingers; wants to see a younger recruit do the job better
-    - Olrina Karravin, keeper of the shrine (woman, 45 years): leads worship
-      The Shrine of the Forgotten Stone
-      blesses things nobody asked to have blessed, such as boots and bread; wants to teach what she knows to somebody willing to listen
-    - Nikolo Karravin, healer (man, 28 years): runs a place
+    - Gadrissa Brannel, lady of the manor (woman, 69 years): rules
+      mends every tear with a thread of a different colour, on purpose; wants to pay off the cost of the last building project
+    - Perric Veltor, guard lieutenant (man, 43 years): keeps order
+      talks to the beans, the onions and the one rose, in that order of seriousness; wants to find a bench in the shade of a tree he planted
+    - Dervisa Kasmoor, hermit (woman, 40 years): leads worship
+      The Shrine of the Open Star
+      folds blankets in thirds and sulks when they are unfolded; wants to make peace with something said at a deathbed
+    - Derana Bramvik, healer (woman, 56 years): runs a place
       The White Herb
-      ties and unties a bit of string while others talk; wants to see his name carved on something that will last
-    - Vidal Trebmar, alchemist (man, 46 years): runs a place
-      The Hidden Moth
-      walks with a slight limp that seems to depend on who is watching; wants to find a worthy successor
+      catches every cold going, and gives lectures on how to avoid them; wants to learn a bone-setting trick from a far traveller
+    - Larkin Denholt, natural philosopher (man, 52 years): runs a place
+      The Quiet Lantern
+      takes great pride in a walking stick that has never held his weight; wants to keep a garden alive through one bad year
+    - Rafelle Perberg, master craftsman (woman, 49 years): informal leader
+      speaks in proverbs when worried and in riddles when happy; wants to see a long-standing wrong finally put right in public
+    - Corbin Selmoor, herbalist (man, 46 years): informal leader
+      makes tea with the leaves of the plant that caused the trouble; wants to cut the pain of a hard day by a single kind word
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Iselbrek (noble)
-        Teodor Iselbrek, 42: head of the family
-        Lucenne Iselbrek, 36: wife
-        Caldra Iselbrek, 19: daughter
-        Melchor Iselbrek, 16: son
-    - Edmoor (craft)
-        Sabrel Edmoor, 29: head of the family
-        Verran Edmoor, 31: husband
-        Delric Edmoor, 13: son
-        Madrin Edmoor, 8: son
-        Hedra Edmoor, 2: daughter
-    - Karravin (common)
-        Olrina Karravin, 45: head of the family
-        Nikolo Karravin, 28: son
-    - Trebmar (craft)
-        Vidal Trebmar, 46: head of the family
-        Serafel Trebmar, 3: daughter
+    - Brannel (merchant)
+        Gadrissa Brannel, 69: head of the family
+        Tonella Brannel, 67: wife
+        Furvina Brannel, 45: daughter
+        Varnel Brannel, 36: son
+        Davor Brannel, 2: son
+    - Veltor (common)
+        Perric Veltor, 43: head of the family
+        Ulvus Veltor, 47: husband
+        Varlus Veltor, 25: son
+        Quenna Veltor, 6: daughter
+    - Kasmoor (common)
+        Dervisa Kasmoor, 40: head of the family
+        Velmar Kasmoor, 42: brother
+    - Bramvik (craft)
+        Derana Bramvik, 56: head of the family
+        Kendric Bramvik, 77: father
+    - Denholt (noble)
+        Larkin Denholt, 52: head of the family
+        Nessa Denholt, 53: wife
+    - Perberg (craft)
+        Rafelle Perberg, 49: head of the family
+        Osvel Perberg, 46: husband
+    - Selmoor (common)
+        Corbin Selmoor, 46: head of the family
+        Caldra Selmoor, 48: wife
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Black Lion (noble house; influence 5 of 5): led by Teodor Iselbrek
-      Aim: put one of its own at the head of the guard
-    - The Golden Compass (circle of scholars; influence 3 of 5): led by Vidal Trebmar
-      Members: Nikolo Karravin
-      Aim: sell its maps and almanacs to every traveller
-    - The Grey Key (circle of retainers; influence 4 of 5): led by Olrina Karravin
-      Members: Nikolo Karravin
-      Aim: see the household's wages paid on time again
+    - The Silver Book (religious order; influence 3 of 5): led by Dervisa Kasmoor
+      Aim: win over the young people who skip the services
+    - The Grey Inkwell (circle of scholars; influence 3 of 5): led by Larkin Denholt
+      Aim: stop a rival school from charging less for the same lessons
+    - The Grey Plane (guild of craftsfolk; influence 4 of 5): led by Derana Bramvik
+      Members: Rafelle Perberg
+      Aim: win the goodwill of the townsfolk after a scandal of bad work
+    - The Dusk Diggers (brotherhood of gravediggers; influence 2 of 5): led by Corbin Selmoor
+      Members: Rafelle Perberg
+      Aim: make sure that no child is buried without someone to weep
+    - The Silver Pantry (circle of retainers; influence 4 of 5): led by Gadrissa Brannel
+      Aim: keep the household's lamp burning at the family shrine
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Old grudge: The Black Lion - The Golden Compass
-    - Debt: The Golden Compass > The Grey Key
-    - Rivalry: Nikolo Karravin - Teodor Iselbrek
+    - Alliance: The Grey Inkwell - The Silver Book
+    - Alliance: The Dusk Diggers - The Silver Book
+    - Alliance: Perric Veltor - Rafelle Perberg
+    - Debt: Larkin Denholt > The Silver Book
+    - Old grudge: Corbin Selmoor - Gadrissa Brannel
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Great Market (spring)
+      For three days the stalls of Heddinholt spill into every lane, and traders arrive from far along the roads with goods that are not seen the rest of the year. The ruler's measure is hung at the gate, and a bell opens and closes each day's trade.
+      Gadrissa Brannel (lady of the manor), ruler of Heddinholt, speaks first and pays for the first round.
+    - The Dressing of the Old Tree (spring)
+      The oldest tree near Heddinholt is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch.
+      It is led by Dervisa Kasmoor (hermit).
+    - The Feast of the First Shepherd (winter)
+      The faithful of Heddinholt gather in the great hall of the temple for a long procession of banners and incense in honour of the First Shepherd. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.
+      It falls to The Silver Book to see that nothing is missing.
+
+  Customs (2):
+    - People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.
+    - No axe is lifted after dusk, and tools are left leaning on the stump they were used on, so that the wood knows who works it. A felled tree is always replaced by an acorn.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The White Herb
+      Two young people from feuding families used to meet in secret at the White Herb, until the night a widow and her young son found them. What followed is never told in full. A flat stone by the threshold of the White Herb is warm in all weathers. Children are told not to sit on it, and they sit on it. Out of it came a law of Heddinholt: from then on a visitor must be given bread before being asked a name.
+      Told today: Visitors are told to knock twice at the door of the White Herb: once for those who live there, and once for whatever else is listening.
+    - The Quiet Lantern
+      A great-grandfather of Derana Bramvik tried to summon a minor spirit in the Quiet Lantern to run an errand. The spirit came, ran the errand perfectly, and then refused to leave. There is a corner of the Quiet Lantern that stays cold in the middle of summer, and the cats will not cross it. Whatever was left of it was buried under the floor of the Quiet Lantern, and the floor was laid again with the same stones in the same order.
+      Told today: On the anniversary a pinch of salt is left on the threshold of the Quiet Lantern, and if it is gone by morning the year will be a good one.
+    - Shrine of the Open Star
+      It was at the Shrine of the Open Star that the first lord of Heddinholt sold a secret of Heddinholt to its enemies for a purse of silver. Within the month the damage was done, and the secret could not be taken back. The door of the Shrine of the Open Star has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Every year on the night it happened, they say, a figure comes back and stands at the door for a while.
+      Told today: Debts made within sight of the Shrine of the Open Star are paid on time, because it is said that its walls keep the accounts.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 2 copper
+    - A basket of fresh fish: 7 copper (dear: the place is rich)
+    - A plain meal: 7 copper (dear: the place is rich)
+    - A good meal: 4 silver (dear: the place is rich)
+    - A mug of ale: 5 copper (dear: the place is rich)
+    - A bottle of wine: 3 silver (dear: the place is rich)
+    - A bottle of fine wine: 9 gold (dear: the place is rich)
+    - A waterskin of clean water: 2 copper
+    Lodging:
+    - A bed in the common room: 13 copper (dear: the place is rich)
+    - A private room: 6 silver and 5 copper (dear: the place is rich)
+    - A night's stabling for a horse: 13 copper (dear: the place is rich)
+    - A hot bath: 6 copper (dear: the place is rich)
+    Travel:
+    - A riding horse: 94 gold (dear: the place is rich)
+    - A mule: 10 gold (dear: the place is rich)
+    - A cart: 19 gold (dear: the place is rich)
+    Arms and gear:
+    - A dagger: 2 gold and 7 silver (dear: the place is rich)
+    - A sword: 20 gold (dear: the place is rich)
+    - A bow: 19 gold and 5 silver
+    - A shield: 13 gold and 5 silver (dear: the place is rich)
+    - A shirt of mail: 68 gold (dear: the place is rich)
+    - Fifty feet of rope: 1 gold and 2 silver (dear: the place is rich)
+    - A lantern: 4 gold and 1 silver (dear: the place is rich)
+    - A bundle of firewood: 3 copper (cheap: the forest is at the door)
+    Services:
+    - A visit from a healer: 9 silver and 5 copper
+    - A letter written by a scribe: 3 silver and 5 copper (dear: few can write here)
+    - A guide for a day: 1 gold and 3 silver (dear: the place is rich)
+    - A messenger to the next town: 6 silver and 5 copper (dear: the place is rich)
+    - A lawyer for one case: 4 gold and 3 silver (dear: the place is rich)
+    - A hired hand for a day: 2 silver and 5 copper (dear: the place is rich)
+    - A hired sword for a day: 3 gold and 8 silver (dear: the place is rich)
+    Made here:
+    - A load of timber: 1 gold and 2 silver (dear: the place is rich)
+  Market days:         On the first day of every week
+  Where:               In the main square
+  Sold most:           Timber and game
+  Great fair:          A great fair is held every year with The Great Market (spring)
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Wood: sledges and mules drag it down to the yards; the trail to the clearings deeper in the woods allows only what a mule can bear, so they pack it small.
+    - Cloth: you can hear the looms and the mallets from the street; most of it ends up sold to a city several days off.
+    - Charcoal: the woods around supply it, a stand at a time; carters haul it by road to the villages round about.
+    - Honey: whole families live by it from one season to the next; traders pay for it in advance and take it to the nearest market town.
+    Buys:
+    - Wine: dealers from the clearings deeper in the woods bring it and leave with full purses.
+    - Arms: they have to be brought in from a city several days off.
+    - Ropes: they come up the road from the nearest market town and are gone within days.
+    Trade note:
+    - A seal from the Grey Plane on a bale is worth more than any promise.
+    - Debts are settled after the harvest, and a bad year leaves many unpaid.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Pork pie from the bread oven
+      Made with lard and a little nettle; a breakfast that lasts until midday.
+    - Heddinholt cheese filled pockets
+      The secret, they say, is the nettle and the mushroom; eaten standing up, between one job and the next.
+    - Heddinholt smoked mushroom ember-baked parcels
+      Flavoured with hill herbs, finished with cabbage; made in one big batch at the start of the week.
+    - Hazelnut sweetmeats
+      Served with bilberry and pear on the side; the whole street cooks them together for the Great Market.
+    - Heddinholt twice-cooked truffle stew
+      Nothing but onion, lentil and patience; eaten late, by candlelight, after business is done.
+    What people drink:
+    - Spiced root beer
+      Fizzy, peppery and barely alcoholic; shared from one jug at the table.
+      A mug costs 5 copper.
+    - Cider
+      Sour and sharp, poured from a height; poured when a bargain is struck.
+      A mug costs 5 copper.
+    - Mead
+      Honey left to work through the winter; the usual drink with any meal.
+    Taverns and inns:
+    - The Five Crowned Oaks (inn)
+      House speciality: Red wine. Rough when young, kinder after a year.
+      Travellers who did not mean to stay the night.
+      A meal here: 7 copper.
+    At table:
+    - No one drinks before the first toast during the Great Market.
+    - Whoever breaks bread passes it on with the same hand.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -136,56 +274,88 @@ Services: Banking
 Worship: Shrine, Sacred Site
 
 NOTABLE PLACES:
-The White Herb, a healer's house, deserves a mention. A brass scale on the counter weighs everything, even the keeper's tea, down to the last grain. The keeper's mother refused to charge anyone who could not walk in, and the custom has become a quiet rule of the house.
+The White Herb is a healer's house. An hourglass of green sand is turned for each new patient, and the time it measures is never explained. Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.
 
-The Hidden Moth is an alchemist's workshop. Visitors are asked to leave their rings at the door, in a dish that is never emptied. A customer once paid in full for a charm that, he insisted, never worked, and has come back every year since to complain.
+Nor should The Quiet Lantern, an alchemist's workshop, be forgotten. Doors lead to slightly different rooms depending on the time of day, and the head of the house never explains. A pact signed in a hurry was found to have been written in disappearing ink, and the other party has not been seen since.
 
-Visitors will hear of the Shrine of the Forgotten Stone. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. A craftsman carved the first figure after a dream and spent the rest of his life unable to remember its face, which he said was the point.
+The Shrine of the Open Star is worth a visit. The ground in front is worn bare in the shape of a kneeling figure. A heron stood motionless on the stone for a whole day when a tree fell, and the fallen trunk was never cleared; it is called the heron's perch.
 
 PEOPLE:
-Teodor Iselbrek, 42, is the lord of Heddinholt. Those who meet him notice that he pinches his left earlobe when thinking. He hopes to see the accounts balance, just once, for everybody. He comes from the Iselbrek family, of noble stock, and shares a home with his wife and two children.
+Gadrissa Brannel is the lady of the manor of Heddinholt. She is an elderly woman. She is the head of the Brannel family, merchants, and has her wife and three children at home. The first thing you notice is that she mends every tear with a thread of a different colour, on purpose. She would like nothing better than to pay off the cost of the last building project.
 
-Sabrel Edmoor, a young woman, is the captain of the guard, in charge of keeping order in Heddinholt. Her people, the Edmoor family, are craftsfolk. At home she has her husband and three children. She pats horses and tables alike with the same two fingers. She would give a great deal to see a younger recruit do the job better.
+It is worth asking after Perric Veltor, a man in his early forties, who answers for the order of Heddinholt as a guard lieutenant. He means to find a bench in the shade of a tree he planted. It is hard to miss that he talks to the beans, the onions and the one rose, in that order of seriousness. He shares a roof with his husband and two children: the Veltor family, common folk.
 
-Olrina Karravin leads the worship at the Shrine of the Forgotten Stone, and is 45 years old. The first thing you notice is that she blesses things nobody asked to have blessed, such as boots and bread. She was born into the Karravin family, common folk, and lives with a 28-year-old son. She is determined to teach what she knows to somebody willing to listen.
+Here lives Dervisa Kasmoor, 40, who keeps the Shrine of the Open Star and leads the prayers there. Those who meet her notice that she folds blankets in thirds and sulks when they are unfolded. What she wants most is to make peace with something said at a deathbed. She leads the Kasmoor family, common folk, and lives with her brother.
 
-At 28, Nikolo Karravin is the healer of The White Herb. He is the son of Olrina Karravin, who heads the Karravin family. He is someone who ties and unties a bit of string while others talk. He wants to see his name carved on something that will last.
+Derana Bramvik, aged 56, keeps The White Herb as a healer. It is said of her that she catches every cold going, and gives lectures on how to avoid them. Her people, the Bramvik family, are craftsfolk. At home she has her father. Sooner or later, she intends to learn a bone-setting trick from a far traveller.
 
-Vidal Trebmar runs The Hidden Moth as an alchemist. He is a man in his mid-forties. Those who meet him notice that he walks with a slight limp that seems to depend on who is watching. His people, the Trebmar family, are craftsfolk. At home he has a 3-year-old daughter. What he wants most is to find a worthy successor.
+Larkin Denholt (52) manages The Quiet Lantern as a natural philosopher. He is determined to keep a garden alive through one bad year. He is one of the Denholt family, of noble stock. He lives with his wife. People say that he takes great pride in a walking stick that has never held his weight.
+
+Rafelle Perberg, a woman in her late forties, wears no title in Heddinholt, yet as a master craftsman speaks for many. She comes from the Perberg family, craftsfolk, and shares a home with her husband. She is someone who speaks in proverbs when worried and in riddles when happy. She hopes to see a long-standing wrong finally put right in public.
+
+At 46, Corbin Selmoor has no office in Heddinholt, yet as a herbalist is the one people turn to. He is the sort who makes tea with the leaves of the plant that caused the trouble. More than anything, he wants to cut the pain of a hard day by a single kind word. He was born into the Selmoor family, common folk, and lives with his wife.
 
 FACTIONS:
-The Black Lion is a noble house, led by Teodor Iselbrek, a lord. At present no voice in the settlement is louder than its own. Its declared aim is to put one of its own at the head of the guard. The Black Lion still resents a promise that The Golden Compass broke a generation ago.
+The Silver Book answers to Dervisa Kasmoor, a hermit. It is a religious order. It carries some weight in the settlement. Its aim is to win over the young people who skip the services. The Grey Inkwell and The Silver Book have a rival in common, and a common rival makes quick friends. The Dusk Diggers and The Silver Book share a patron and keep each other informed of what that patron says. The family of Larkin Denholt has paid interest to The Silver Book for two generations, and nobody remembers the sum borrowed.
 
-Vidal Trebmar, an alchemist, leads The Golden Compass, a circle of scholars. For now it is working to sell its maps and almanacs to every traveller. It counts Nikolo Karravin among its members. It carries some weight in the settlement. The Golden Compass owes The Grey Key favours from the time it was weak, and The Grey Key has a long memory.
+The Grey Inkwell is a circle of scholars. At its head is Larkin Denholt, a natural philosopher. Anyone who wants to be heard here takes its opinion into account. These days it is busy trying to stop a rival school from charging less for the same lessons.
 
-The Grey Key, a circle of retainers, is headed by Olrina Karravin, a keeper of the shrine. Nikolo Karravin is one of its people. It wants to see the household's wages paid on time again. It is listened to in most of the streets.
+Derana Bramvik, a healer, leads The Grey Plane, a guild of craftsfolk. It wants to win the goodwill of the townsfolk after a scandal of bad work. It is hard to carry a point against it. Its ranks include Rafelle Perberg.
 
-Some ties between neighbours are common knowledge. Nikolo Karravin thinks Teodor Iselbrek should have left the settlement long ago, and the feeling is mutual.
+The Dusk Diggers, a brotherhood of gravediggers, takes its lead from Corbin Selmoor, a herbalist. It is small, but it is not ignored. It hopes to make sure that no child is buried without someone to weep. It numbers Rafelle Perberg among its people.
+
+Gadrissa Brannel, a lady of the manor, is the head of The Silver Pantry, a circle of retainers. For now it is working to keep the household's lamp burning at the family shrine. Few dare to cross it openly.
+
+Some ties between neighbours are common knowledge. Perric Veltor sheltered Rafelle Perberg from a storm on a bad road, and they dine at the same table on that date each year. Gadrissa Brannel broke a promise to build a cart for Corbin Selmoor, and Corbin Selmoor had to carry the harvest home on foot.
+
+FESTIVALS AND CUSTOMS:
+The Great Market (spring): For three days the stalls of Heddinholt spill into every lane, and traders arrive from far along the roads with goods that are not seen the rest of the year. The ruler's measure is hung at the gate, and a bell opens and closes each day's trade. Gadrissa Brannel (lady of the manor), ruler of Heddinholt, speaks first and pays for the first round.
+
+The Dressing of the Old Tree (spring): The oldest tree near Heddinholt is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch. It is led by Dervisa Kasmoor (hermit).
+
+The Feast of the First Shepherd (winter): The faithful of Heddinholt gather in the great hall of the temple for a long procession of banners and incense in honour of the First Shepherd. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. It falls to The Silver Book to see that nothing is missing.
+
+Customs:
+- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.
+- No axe is lifted after dusk, and tools are left leaning on the stump they were used on, so that the wood knows who works it. A felled tree is always replaced by an acorn.
 
 RUMOURS:
-1. The rings left in the dish at The Hidden Moth have begun to vanish one by one, and everyone who left one dreams of the same door.
-2. Half the people here have woken humming a tune nobody can name, and its last line changes every night.
-3. A new lock was fitted to a back room of The White Herb and nobody will say who has the key.
+1. A customer at The Quiet Lantern bought a charm for fair weather, and it has rained on the customer's house every day since.
+2. A man called Wat has been seen in two places at once, and both Hobs have each said they have never heard of the other.
+3. Dervisa Kasmoor sent three novices away without a word of explanation.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
-2. A sleeper who cannot be woken, kept in a locked room by a family ashamed of the illness, is singing in dreams, and the tune is the way to something the family buried long ago. The family wants the sleeper left alone, the hummers want the song finished, and if the last line is ever sung the sleeper may stop breathing.
-3. The key is held by Nikolo Karravin, who runs The White Herb and belongs to The Grey Key; the room holds what The Grey Key needs for its aim: to see the household's wages paid on time again. A burglar would find something valuable and something dangerous; a friend would be asked to keep watch.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+1. The charm is a harmless trinket, and the rain is a leak in the roof that has not been found. But the customer has begun to harass the shop, and the neighbours think the charm cursed. A friendly roofer would end the matter, and a refund would ease the customer's mind.
+2. One is the genuine Hob and the other a fugitive who took his name from a death notice and uses it to hide. The genuine Hob is a recluse who has not heard. If they meet, the fugitive will have to deal with him, one way or another.
+3. The novices were not at fault: they had begun to see that Dervisa Kasmoor pursues an aim of her own in ways the faith does not approve. Dervisa Kasmoor sent them away to protect them, and will not say so. Find them and they may speak.
 
 SECRETS:
-- Teodor Iselbrek (lord): Fears being found unfit and checks every decision with a trusted stranger.
-- Sabrel Edmoor (captain of the guard): Writes letters to somebody who has died and never sends them.
-- Olrina Karravin (keeper of the shrine): Is not from here and has changed her accent to hide it.
-- Nikolo Karravin (healer): Is terrified of deep water.
-- Vidal Trebmar (alchemist): Is learning another trade in secret in order to leave this one.
+- Gadrissa Brannel (lady of the manor): Has been selling a common spring's water to travellers and keeping the coins.
+- Perric Veltor (guard lieutenant): Has an informant among the beggars and pays in bread, and the informant is lying for the bread.
+- Dervisa Kasmoor (hermit): Once told a lie in a sermon to stop a feud, and the lie has grown beyond its use.
+- Derana Bramvik (healer): Has sworn on a stone to tell the truth in one hour of every year, and spends the rest in lies.
+- Larkin Denholt (natural philosopher): Gave a false direction to a pursuer, and hopes the pursued has got far enough.
+- Rafelle Perberg (master craftsman): Has a lover in a neighbouring community and crosses the border on false errands.
+- Corbin Selmoor (herbalist): Sleeps with a certain stone under the pillow and believes it keeps something away.
 
 FACTIONS AT WORK:
-- The Black Lion: works by keeping a private list of who owes the house a kindness. Influence 5 of 5.
-- The Golden Compass: works by testing newcomers with questions that have no good answer. Influence 3 of 5.
-- The Grey Key: works by spending the household's money slowly and in its own favour. Influence 4 of 5.
+- The Silver Book: works by copying holy writings by night and keeping some of them back. Influence 3 of 5.
+- The Grey Inkwell: works by settling an old argument with a new citation that nobody can check. Influence 3 of 5.
+- The Grey Plane: works by sending inspectors to arrive at the busiest hour. Influence 4 of 5.
+- The Dusk Diggers: works by placing a coin in the hand of the dead for the journey. Influence 2 of 5.
+- The Silver Pantry: works by sending the children of the household on errands that take them away. Influence 4 of 5.
 
 SECRET RELATIONS:
-- Alliance: Vidal Trebmar and The Black Lion share a rival, and that is enough.
-- Loyalty: Sabrel Edmoor would lie to anyone for Olrina Karravin, and has.
+- Alliance: The Grey Plane and The Silver Pantry trade favours in an account that neither keeps entirely clean.
+- Old grudge: Dervisa Kasmoor corrected Derana Bramvik before the whole congregation on a point of law, and was right, which is the worst of it.
+
+FESTIVAL HOOKS:
+- The Dressing of the Old Tree: This year a woodcutter has marked the old tree for felling and counts on the crowd looking elsewhere.
+- The Feast of the First Shepherd: This year a relic carried in the procession is a copy, and the keeper dreads an inspection.
+
+LEGEND TRUTHS:
+- The White Herb: It happened in the building that stood here before the White Herb did, which burned down a generation later. The story simply walked into the new building, and nobody noticed.
+- The Quiet Lantern: Within the Grey Inkwell the gravediggers know that the grave in the story was dug twice, and which of the two is empty.
+- Shrine of the Open Star: The only person who saw what really happened is still alive, very old, and lives in Heddinholt. They will talk to anyone who brings honey cake.
 
 ==========================================================================================

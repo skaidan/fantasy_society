@@ -16,7 +16,6 @@ tags: [settlement, villa]
 
 - **Type:** VILLA
 - **Seed:** 1234567890016
-- **Content:** 1
 - **Location:** Coast
 - **Size:** Medium
 - **Age:** Established
@@ -88,87 +87,255 @@ tags: [settlement, villa]
 ## NOTABLE PLACES
 
 - The Careful Seal (Bank)
-  - A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down.
+  - The oldest customers have their own chair with a plaque, and no one else sits in it.
   - The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
 - The Patient Spindle (Tinker)
-  - A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
-  - It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+  - Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away.
+  - The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.
 - The Nine Stars (Sacred Site)
-  - Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different.
-  - A line of old marks scratched into its base is read by the keepers as a calendar, though no one has found a year that matches. Its keepers follow Serpents Spirits.
+  - Coins of every age are pressed into a crack that has been widened by the years into a smile.
+  - Whoever tries to count the pebbles at the base gets a different number every time, and the keeper says that this is the honest answer. Its keepers follow Serpents Spirits.
 
 ## PEOPLE
 
-- Elvane Dervane, oligarch (woman, 51 years): sits on the council
-  - is never seen without ink on a finger; wants to see her name carved on something that will last
-- Tirsa Brenmoor, oligarch (woman, 38 years): sits on the council
-  - counts the coins twice and writes nothing down; wants to find somebody who left without saying why
-- Ronan Dervane, oligarch (man, 46 years): sits on the council
-  - goes out alone at dawn and pretends it is a secret; wants to see the accounts balance, just once, for everybody
-- Fressa Venbrek, captain of the guard (woman, 39 years): keeps order
-  - ties and unties a bit of string while others talk; wants to see an apprentice become a master
-- Renelle Vorlane, keeper of the sacred site (woman, 63 years): leads worship
+- Irsenne Bolverin, oligarch (woman, 42 years): sits on the council
+  - keeps a plain wooden chair in the best room, "to remember where all this began"; wants to go where the roads run out, and a little further
+- Orsela Bolverin, magnate (woman, 40 years): sits on the council
+  - keeps a small stone that "knows when it will rain" and consults it solemnly; wants to be known as somebody whose word is better than a contract
+- Sorrel Verdell, patrician (woman, 50 years): sits on the council
+  - keeps the best room for guests who never come; wants to walk through the whole place unrecognised for one afternoon
+- Basko Zildar, captain of the guard (man, 42 years): keeps order
+  - sets the day's work out in pebbles and moves them as the hours pass; wants to make a habit of an evening walk and keep it up
+- Senna Gerrane, keeper of the old stones (woman, 74 years): leads worship
   - The Nine Stars
-  - blesses things nobody asked to have blessed, such as boots and bread; wants to teach what she knows to somebody willing to listen
-- Garmina Ostmar, banker (woman, 67 years): runs a place
+  - sighs at the end of every tale, as though it were the last; wants to make a gift worth more than her wage
+- Gorella Zildar, money changer (woman, 48 years): runs a place
   - The Careful Seal
-  - weighs every coin in the palm before putting it away; wants to settle the one account that has stayed open for years
-- Nessa Sernmar, tinker (woman, 66 years): runs a place
+  - treats a regular customer as a friend and an occasional one as a mystery; wants to offer a gift to a neighbour on the very day it is needed
+- Fiora Gunmark, knife grinder (woman, 66 years): runs a place
   - The Patient Spindle
-  - keeps the accounts in a book full of little drawn animals instead of figures; wants to clear the last of a very old credit
+  - chalks a mark on every beam she approves; wants to be a favourite stop on the road of every traveller
+- Evanne Zormier, street preacher (woman, 55 years): informal leader
+  - rings the bell by hand, and counts the strokes under her breath; wants to find where the echo comes from in the long cave
+- Norvane Isennor, old beggar (woman, 47 years): informal leader
+  - carries a plumb line and checks the walls of every house she enters; wants to make a gift that is useful for twenty years
+- Alenne Melgarn, disgraced priest (woman, 67 years): informal leader
+  - hoards bottle stoppers, bone buttons and odd gloves; wants to carry a blessing to the furthest farm and back before dark
 
 ## FAMILIES
 
-- Dervane (craft)
-  - Elvane Dervane, 51: head of the family
-  - Ronan Dervane, 46: husband
-  - Lesbet Dervane, 14: daughter
-  - Hedra Dervane, 13: daughter
-- Brenmoor (craft)
-  - Tirsa Brenmoor, 38: head of the family
-  - Kaelin Brenmoor, 7: daughter
-- Venbrek (common)
-  - Fressa Venbrek, 39: head of the family
-  - Ingvar Venbrek, 58: father
-- Vorlane (poor)
-  - Renelle Vorlane, 63: head of the family
-  - Rahel Vorlane, 59: sister
-- Ostmar (craft)
-  - Garmina Ostmar, 67: head of the family
-  - Amris Ostmar, 46: daughter
-- Sernmar (merchant)
-  - Nessa Sernmar, 66: head of the family
-  - Isendra Sernmar, 31: daughter
-  - Salvine Sernmar, 26: daughter
+- Bolverin (merchant)
+  - Irsenne Bolverin, 42: head of the family
+  - Orsela Bolverin, 40: sister
+- Verdell (merchant)
+  - Sorrel Verdell, 50: head of the family
+  - Edrina Verdell, 30: daughter
+- Zildar (craft)
+  - Basko Zildar, 42: head of the family
+  - Gorella Zildar, 48: wife
+  - Yorric Zildar, 18: son
+  - Palvin Zildar, 16: son
+  - Ferrisse Zildar, 13: daughter
+- Gerrane (common)
+  - Senna Gerrane, 74: head of the family
+  - Berolf Gerrane, 72: husband
+  - Madrenne Gerrane, 33: daughter
+- Gunmark (merchant)
+  - Fiora Gunmark, 66: head of the family
+  - Kesara Gunmark, 26: daughter
+- Zormier (common)
+  - Evanne Zormier, 55: head of the family
+  - Aldmund Zormier, 49: husband
+  - Sarvan Zormier, 71: father
+  - Vumarra Zormier, 23: daughter
+- Isennor (poor)
+  - Norvane Isennor, 47: head of the family
+  - Mirelda Isennor, 20: daughter
+  - Nessa Isennor, 20: daughter
+- Melgarn (poor)
+  - Alenne Melgarn, 67: head of the family
+  - Jarmel Melgarn, 68: husband
+  - Sevanna Melgarn, 92: mother
+  - Amrik Melgarn, 31: son
 
 ## FACTIONS
 
-- The Grey Flame (religious order; influence 3 of 5): led by Renelle Vorlane
-  - Aim: collect the tithes that are three years overdue
-- The Golden Torch (popular movement; influence 1 of 5): led by Garmina Ostmar
-  - Members: Nessa Sernmar
-  - Aim: force the price of bread down before winter
-- The Steady Table (circle of retainers; influence 3 of 5): led by Elvane Dervane
-  - Members: Tirsa Brenmoor, Ronan Dervane, Nessa Sernmar
-  - Aim: see the household's wages paid on time again
+- The Motley Company (company of players; influence 2 of 5): led by Fiora Gunmark
+  - Aim: claim a field at the edge of the place for the summer plays
+- The Daybreak Circle (party of reformers; influence 3 of 5): led by Alenne Melgarn
+  - Members: Sorrel Verdell, Gorella Zildar, Orsela Bolverin
+  - Aim: replace the old custom of judging by favour with written rules
+- The Sisters of the Open Door (circle of widows; influence 1 of 5): led by Norvane Isennor
+  - Members: Sorrel Verdell, Orsela Bolverin
+  - Aim: win back the strip of field that the family lost with a death
+- The Steady Pantry (circle of retainers; influence 3 of 5): led by Irsenne Bolverin
+  - Members: Senna Gerrane, Gorella Zildar
+  - Aim: have the saint of the house honoured on the saint's day
 
 ## KNOWN BONDS
 
-- Old grudge: The Grey Flame - Elvane Dervane
-- Debt: Tirsa Brenmoor \> Fressa Venbrek
-- Rivalry: Renelle Vorlane - Ronan Dervane
-- Rivalry: Garmina Ostmar - Nessa Sernmar
-- Debt: The Golden Torch \> The Steady Table
-- Debt: Elvane Dervane \> Fressa Venbrek
+- Debt: The Daybreak Circle \> The Motley Company
+- Debt: The Sisters of the Open Door \> The Steady Pantry
+- Loyalty: Gorella Zildar \> The Motley Company
+- Alliance: Irsenne Bolverin - Senna Gerrane
+- Loyalty: Basko Zildar \> Fiora Gunmark
+- Loyalty: Evanne Zormier \> Sorrel Verdell
+- Rivalry: Evanne Zormier - Fiora Gunmark
+- Old grudge: The Motley Company - The Sisters of the Open Door
 
 ## TIES WITH OTHER TOWNS
 
-- Renelle Vorlane grew up with Malric Nelbrake in Lal'raz before coming here, and the two have stayed close.
-- Tirsa Brenmoor has a cousin in Millminster: Hedra Carvane. The two have not met in years, but they send word at every festival.
-- Renelle Vorlane writes to Nilda Fenvik in Hamon's Tor at the turn of every season, and the answers are never late.
-  - For the game master: Somebody at the post house reads every letter between Renelle Vorlane and Nilda Fenvik and sells what is worth selling.
-- Fressa Venbrek once lent a week of patrols to Marsia Keldrake of Hamon's Tor in a bad season, and the favour has not yet been called in.
-  - For the game master: Both take coin from the same smuggler to let certain carts through.
+- On feast days Senna Gerrane and Osmara Pardovan light a candle at the same hour, one in Zassen and one in Lal'raz, and tell nobody.
+  - For the game master: An old will leaves an inheritance to both of them, and it can be claimed only by a meeting that neither side would allow.
+- Fiora Gunmark has a cousin in Millminster: Isdor Fanmond. The two have not met in years, but they send word at every festival.
+- Brandel Prugren of Hamon's Tor keeps the first thing Irsenne Bolverin ever made, on a shelf where visitors cannot miss it.
+- Cedrin Fantor of Hamon's Tor is a half-brother of Basko Zildar, and carried a surname that Basko Zildar had not heard until a year ago.
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (3)
+
+- The Blessing of the Boats (spring)
+  - Every boat of Zassen is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.
+  - Senna Gerrane (keeper of the old stones) leads the day.
+- The Day of the Low Tide (summer)
+  - On the lowest tide of the year the whole shore of Zassen is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back.
+  - It is led by Norvane Isennor (old beggar).
+- The Reading of the Drowned (autumn)
+  - Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them.
+  - On the day, the last word belongs to the members of The Sisters of the Open Door.
+  - This year the sea has been rough for weeks and more names than usual may be added to the list.
+
+### Customs (2)
+
+- When someone dies, every mirror in the house is covered with a cloth until the burial is over. People say the dead should not see themselves leave.
+- At midday a bell is struck in Zassen and everything stops for a count of ten: carts, hammers, voices. The only people who ignore it are children and officials, and the children are forgiven.
+
+## LOCAL LEGENDS
+
+- The Careful Seal
+  - A child of Zassen slipped away from the Careful Seal one evening and was found three days later, unharmed and silent. It had last been seen with a forest spirit with antlers of green wood. Anyone who calls out inside the Careful Seal is answered a moment later by a voice that is not their own, and which says something different. In time everybody forgave everybody, except the dead, who were asked to wait.
+  - Told today: The story is told to strangers on their first evening in Zassen, so that nobody can say afterwards that they were not warned.
+- The Patient Spindle
+  - One spring the water rose until it lapped at the door of the Patient Spindle, and people blamed a surveyor with a chain and a bad temper, who had been seen on the bank the night before. One unfinished piece lies on the workbench at the Patient Spindle. The workers go around it and never touch it, and every apprentice is told on the first day which piece it is. A surveyor with a chain and a bad temper left Zassen soon afterwards, and nobody ever saw them on the road again.
+  - Told today: Children ask each other 'What stands still and always knows who has passed?', and the only right answer is the name of the Patient Spindle.
+- The Nine Stars
+  - A baby was left on the step of the Nine Stars in a basket lined with fine cloth. The Daybreak Circle took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. The door of the Nine Stars has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. The place was rebuilt, bigger and plainer, and the builders took care to leave one corner exactly as it was.
+  - Told today: Mothers sing a lullaby that mentions the Nine Stars and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 tower = 10 bridges = 100 bricks
+
+### Food and drink
+
+- A loaf of bread: 2 bricks
+- A basket of fresh fish: 5 bricks (cheap: the sea is at the door)
+- A plain meal: 6 bricks
+- A good meal: 3 bridges
+- A mug of ale: 4 bricks
+- A bottle of wine: 17 bricks (cheap: the people are poor)
+- A bottle of fine wine: 4 towers and 9 bridges (cheap: the port brings goods in)
+- A waterskin of clean water: 2 bricks
+
+### Lodging
+
+- A bed in the common room: 11 bricks
+- A private room: 5 bridges and 5 bricks
+- A night's stabling for a horse: 8 bricks (cheap: there are stables and horse-dealers)
+- A hot bath: 5 bricks
+
+### Travel
+
+- A riding horse: 51 towers (cheap: horses are bred and sold here)
+- A mule: 7 towers and 5 bridges
+- A cart: 14 towers
+- A day's passage by boat: 13 bricks (cheap: many boats call here)
+
+### Arms and gear
+
+- A dagger: 1 tower and 6 bridges (cheap: the people are poor)
+- A sword: 12 towers (cheap: the people are poor)
+- A bow: 12 towers (cheap: the woods are close)
+- A shield: 8 towers (cheap: the people are poor)
+- A shirt of mail: 41 towers (cheap: the people are poor)
+- Fifty feet of rope: 6 bridges and 5 bricks (cheap: the ships use rope)
+- A lantern: 2 towers and 4 bridges (cheap: the people are poor)
+- A bundle of firewood: 3 bricks (cheap: the forest is at the door)
+
+### Services
+
+- A visit from a healer: 1 tower
+- A letter written by a scribe: 3 bridges (dear: few can write here)
+- A guide for a day: 1 tower
+- A messenger to the next town: 3 bridges and 5 bricks (cheap: the road is busy)
+- A lawyer for one case: 3 towers
+- A hired hand for a day: 2 bridges and 5 bricks
+- A hired sword for a day: 3 towers and 1 bridge
+
+### Made here
+
+- A candle for the shrine: 1 brick (cheap: it is made here)
+- A load of timber: 9 bridges and 5 bricks
+
+- **Market days:** A small fair once a month, on the first day of the month
+- **Where:** In the main square
+- **Sold most:** Candles, relics and food for pilgrims; goods off the ships
+- **Great fair:** A great fair is held once a year, in spring
+
+## TRADE
+
+### Makes and sells
+
+- Candles: nothing leaves before the guild has looked it over; carters haul them by road to Lal'raz.
+- Wood: smoke and sawdust mark the places of work; the surplus goes to Hamon's Tor.
+- Beer: it rests in cool cellars until a buyer comes; most of it ends up sold to Castrum Decimum.
+
+### Buys
+
+- Paper: an agent goes to Ad Ostia twice a season to buy it.
+- Grain: the storekeepers order it from Vigdiszar.
+
+### Passes through
+
+- Wool: brokers buy it from Lal'raz and sell it on to Hamon's Tor without ever unpacking it.
+- Amber: the inns are full of those who carry it from Ad Ostia to Vigdiszar.
+
+### Trade note
+
+- Sales above a certain sum must be written down by a notary.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Braised carrot mash
+  - Served with dill and turnip on the side; what most households put on the table at dusk.
+- Marinated potted paste of lamb
+  - With seaweed and bean; the eldest at the table gets the first helping during the Blessing of the Boats.
+- Aj'Snaga rough-cut apple fritters
+  - Flavoured with walnut, finished with honey; cheap and filling, the food of the poor quarter.
+
+### What people drink
+
+- Black ale
+  - Heavy and bitter, a meal in itself; poured when a bargain is struck.
+  - A mug costs 4 bricks.
+- Cider
+  - Sour and sharp, poured from a height; the usual drink with any meal.
+  - A mug costs 4 bricks.
+
+### Taverns and inns
+
+- The Miller's Rose (inn)
+  - House speciality: Mushroom ember-baked parcels from the bread oven. Nothing but leek, dill and patience.
+  - A quiet, mixed lot who mind their own business.
+  - A meal here: 6 bricks.
+
+### At table
+
+- Among the Aj'Snaga, the eldest is served first and nobody starts until they do.
+- Followers of Serpents Spirits say a few words over the food before anyone touches it.
 
 ## NARRATIVE (LORE)
 
@@ -180,9 +347,9 @@ SPECIALTY: Religious - Spiritual center
 
 This medium villa combines commerce and community. The settlement features both merchant activity and established community structures.
 
-Zassen belongs to the Blesian Empire. It lies in Osshishass County, and the country around it is temperate deciduous forest. Its people are of the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on friendly terms with Flubuz, wary of Shas'nek and Vicia, a rival of Runjord and at war with Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). Its coat of arms is blazoned or, an orle vert, a flamberge gules. The name Zassen means "new bay".
+Zassen is part of the Blesian Empire. It sits in Osshishass County, and the land around it is temperate deciduous forest. Its people belong to the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on good terms with Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). The place bears arms blazoned or, an orle vert, a flamberge gules. Zassen is a name that means "new bay".
 
-No wall encloses the settlement. No map of its streets and buildings exists, so they are left to the storyteller.
+No wall closes the place in. There is no map of its streets and buildings, so the storyteller shapes them.
 
 COMMUNITY:
 
@@ -201,68 +368,100 @@ Services: Banking\
 Worship: Altar, Sacred Site
 
 NOTABLE PLACES:\
-The Careful Seal is a bank. A single stool is placed before the counter, and it is the owner's quiet way of telling borrowers to sit down. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
+Visitors will hear of The Careful Seal, a bank. The oldest customers have their own chair with a plaque, and no one else sits in it. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.
 
-Visitors will hear of The Patient Spindle, a tinker's workshop. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+A tinker's workshop is called The Patient Spindle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.
 
-A sacred site goes by the name of The Nine Stars. Small figures of clay, no bigger than a thumb, are left in rows on a ledge, each one a little different. A line of old marks scratched into its base is read by the keepers as a calendar, though no one has found a year that matches. Its keepers follow Serpents Spirits.
+The Nine Stars, a sacred site, deserves a mention. Coins of every age are pressed into a crack that has been widened by the years into a smile. Whoever tries to count the pebbles at the base gets a different number every time, and the keeper says that this is the honest answer. Its keepers follow Serpents Spirits.
 
 PEOPLE:\
-Elvane Dervane, 51, is one of those who govern Zassen, as an oligarch. Those who meet her notice that she is never seen without ink on a finger. She hopes to see her name carved on something that will last. She comes from the Dervane family, craftsfolk, and shares a home with her husband and two daughters.
+Irsenne Bolverin has seen 42 winters, and counts among the rulers of Zassen as an oligarch. She was born into the Bolverin family, merchants, and lives with her sister. One learns quickly that she keeps a plain wooden chair in the best room, "to remember where all this began". Sooner or later, she intends to go where the roads run out, and a little further.
 
-Tirsa Brenmoor, a woman in her late thirties, sits among the rulers of Zassen as an oligarch. Her people, the Brenmoor family, are craftsfolk. At home she has a 7-year-old daughter. She counts the coins twice and writes nothing down. She would give a great deal to find somebody who left without saying why.
+Orsela Bolverin, a woman in her early forties, helps to govern Zassen as a magnate. Everyone who deals with her learns that she keeps a small stone that "knows when it will rain" and consults it solemnly. She would like nothing better than to be known as somebody whose word is better than a contract. She is the sister of Irsenne Bolverin, who heads the Bolverin family.
 
-Ronan Dervane shares in the government of Zassen as an oligarch, and is 46 years old. The first thing you notice is that he goes out alone at dawn and pretends it is a secret. He is the husband of Elvane Dervane, who heads the Dervane family. He is determined to see the accounts balance, just once, for everybody.
+It is worth asking after Sorrel Verdell, a woman in her early fifties, who has a say in how Zassen is governed, as a patrician. She wants to walk through the whole place unrecognised for one afternoon. She belongs to the Verdell family, merchants, and keeps a household with a 30-year-old daughter. She is the sort who keeps the best room for guests who never come.
 
-At 39, Fressa Venbrek is the captain of the guard, in charge of keeping order in Zassen. She comes from the Venbrek family, common folk, and shares a home with her father. She is someone who ties and unties a bit of string while others talk. She wants to see an apprentice become a master.
+Here lives Basko Zildar, 42, who is the captain of the guard, in charge of keeping order in Zassen. He lives in hope of being able to make a habit of an evening walk and keep it up. It is said of him that he sets the day's work out in pebbles and moves them as the hours pass. He lives with his wife and three children, as part of the Zildar family, craftsfolk.
 
-Renelle Vorlane leads the worship at The Nine Stars. She is a woman in her early sixties. Those who meet her notice that she blesses things nobody asked to have blessed, such as boots and bread. Her people, the Vorlane family, are people of little means. At home she has her sister. What she wants most is to teach what she knows to somebody willing to listen.
+At 74, Senna Gerrane tends The Nine Stars and leads the worship there. She comes from the Gerrane family, common folk, and shares a home with her husband and a 33-year-old daughter. She dreams of the day she can make a gift worth more than her wage. Those who meet her notice that she sighs at the end of every tale, as though it were the last.
 
-Garmina Ostmar, 67, is the banker of The Careful Seal. She weighs every coin in the palm before putting it away. She hopes to settle the one account that has stayed open for years. She was born into the Ostmar family, craftsfolk, and lives with a 46-year-old daughter.
+Gorella Zildar is the money changer of The Careful Seal. She is a woman in her late forties. She is the wife of Basko Zildar, who heads the Zildar family. She treats a regular customer as a friend and an occasional one as a mystery. She means to offer a gift to a neighbour on the very day it is needed.
 
-Nessa Sernmar, an elderly woman, runs The Patient Spindle as a tinker. The first thing you notice is that she keeps the accounts in a book full of little drawn animals instead of figures. She comes from the Sernmar family, merchants, and shares a home with two daughters. She would give a great deal to clear the last of a very old credit.
+Fiora Gunmark (66) runs The Patient Spindle as a knife grinder. What she wants most is to be a favourite stop on the road of every traveller. Her people, the Gunmark family, are merchants. At home she has a 26-year-old daughter. The first thing you notice is that she chalks a mark on every beam she approves.
+
+Among those who matter here is Evanne Zormier, 55, who holds no title in Zassen, but as a street preacher is the one people listen to. There is one thing to know: she rings the bell by hand, and counts the strokes under her breath. She keeps her home with her husband, her father and a 23-year-old daughter. The Zormier family are common folk. She longs to find where the echo comes from in the long cave.
+
+Norvane Isennor is a woman in her late forties, and holds no rank in Zassen, but as an old beggar is heeded all the same. She has made up her mind to make a gift that is useful for twenty years. It is hard to miss that she carries a plumb line and checks the walls of every house she enters. She is one of the Isennor family, people of little means. She lives with two daughters.
+
+Alenne Melgarn wears no title in Zassen, yet as a disgraced priest speaks for many, and is 67 years old. She shares a roof with her husband, her mother and a 31-year-old son: the Melgarn family, people of little means. Nobody doubts that she hoards bottle stoppers, bone buttons and odd gloves. She is looking for a way to carry a blessing to the furthest farm and back before dark.
 
 FACTIONS:\
-The Grey Flame is a religious order of Serpents Spirits, led by Renelle Vorlane, a keeper of the sacred site. It has enough weight to tip a close decision. Its declared aim is to collect the tithes that are three years overdue. The Grey Flame blames Elvane Dervane for the collapse of its early plans.
+The Motley Company is a company of players. At its head is Fiora Gunmark, a knife grinder. It is heard now and then, and seldom obeyed. It wants to claim a field at the edge of the place for the summer plays. The Daybreak Circle promised The Motley Company a favour in return for a loan, and the day to pay is near. Gorella Zildar spent a week in the cells rather than say where a member of The Motley Company was. The Motley Company and The Sisters of the Open Door still dispute which of them rightly owns a banner.
 
-Garmina Ostmar, a banker, leads The Golden Torch, a popular movement. For now it is working to force the price of bread down before winter. It counts Nessa Sernmar among its members. Few outside its own walls give it a thought. The Golden Torch signed a paper for The Steady Table that it now wishes it had read.
+The Daybreak Circle is a party of reformers, led by Alenne Melgarn, a disgraced priest. It can count on Sorrel Verdell, Gorella Zildar and Orsela Bolverin. Its people are working to replace the old custom of judging by favour with written rules. It cannot be left out, though it does not take the lead.
 
-The Steady Table, a circle of retainers, is headed by Elvane Dervane, an oligarch. Among its people are Tirsa Brenmoor, Ronan Dervane and Nessa Sernmar. It wants to see the household's wages paid on time again. Anyone who wants to be heard here takes its opinion into account.
+The Sisters of the Open Door answers to Norvane Isennor, an old beggar. It is a circle of widows. It numbers Sorrel Verdell and Orsela Bolverin among its people. Few outside its own walls give it a thought. What it wants is to win back the strip of field that the family lost with a death. The Sisters of the Open Door pays The Steady Pantry a share every year and calls it a gift.
 
-Some ties between neighbours are common knowledge. Tirsa Brenmoor lost a wager to Fressa Venbrek and pays a little every month. Ronan Dervane spoke against Renelle Vorlane at an important meeting, and she has the date written down. Garmina Ostmar thinks Nessa Sernmar should have left the settlement long ago, and the feeling is mutual. Elvane Dervane still owes Fressa Venbrek the price of a window broken years ago, and the sum has grown.
+The head of The Steady Pantry, a circle of retainers, is Irsenne Bolverin, an oligarch. It hopes to have the saint of the house honoured on the saint's day. Its opinion is asked for more often than it is ignored. Also in its ranks are Senna Gerrane and Gorella Zildar.
+
+Some ties between neighbours are common knowledge. Irsenne Bolverin and Senna Gerrane trade seedlings every spring and swear that their orchards taste alike. Basko Zildar would lie to anyone for Fiora Gunmark, and has. Evanne Zormier has worked beside Sorrel Verdell for twenty years and never taken a day off without asking leave. Evanne Zormier and Fiora Gunmark trained under the same teacher, and each claims to have got more out of it.
+
+FESTIVALS AND CUSTOMS:\
+The Blessing of the Boats (spring): Every boat of Zassen is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Senna Gerrane (keeper of the old stones) leads the day.
+
+The Day of the Low Tide (summer): On the lowest tide of the year the whole shore of Zassen is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back. It is led by Norvane Isennor (old beggar).
+
+The Reading of the Drowned (autumn): Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them. On the day, the last word belongs to the members of The Sisters of the Open Door. This year the sea has been rough for weeks and more names than usual may be added to the list.
+
+Customs:
+
+- When someone dies, every mirror in the house is covered with a cloth until the burial is over. People say the dead should not see themselves leave.
+- At midday a bell is struck in Zassen and everything stops for a count of ten: carts, hammers, voices. The only people who ignore it are children and officials, and the children are forgiven.
 
 RUMOURS:\
-1\. A cart came in at dusk from the border with Rhaesh Mahrisi, and the sentries would not say what it carried.\
-2\. Among the offerings left at The Nine Stars, a folded note is found each dawn, and the offering beside it is gone.\
-3\. People say The Golden Torch meets in a different cellar each week.
+1\. People say a rich stranger has been buying rags and scraps for good coin, and the poor are glad of the custom.\
+2\. Strangers from Runjord have been asking too many questions about who keeps the roads.\
+3\. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
 
-1\. It carries the bodies of local volunteers who fell in the war, and the letters they wrote. The families do not know yet. Break the news with care, or find who is delaying it and why.\
-2\. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.\
-3\. Garmina Ostmar leads The Golden Torch with a single aim: to force the price of bread down before winter. It works by gathering in the square whenever a rule is announced. It moves not from fear but from habit, and the cellars belong to those it trusts. A listener at one door would hear plans that are bolder than the people think.
+1\. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.\
+2\. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.\
+3\. The copyist is a young person who hopes to reach a private aim as Alenne Melgarn did, without the years of work. People already take the imitation for the original. Alenne Melgarn is flattered and a little frightened. A word of guidance would shape the young one.
 
 SECRETS:
 
-- Elvane Dervane (oligarch): Has never read the old laws in full.
-- Tirsa Brenmoor (oligarch): Found a sum of money years ago and kept it.
-- Ronan Dervane (oligarch): Broke a vow once and still keeps the pieces.
-- Fressa Venbrek (captain of the guard): Sells small favours to anyone who asks.
-- Renelle Vorlane (keeper of the sacred site): Carries a letter that nobody has been able to deliver.
-- Garmina Ostmar (banker): Has read other people's letters and says nothing about it.
-- Nessa Sernmar (tinker): Keeps the key to a house that is not her own.
+- Irsenne Bolverin (oligarch): Copied out a friend's last words and edited them before reading them to the gathered neighbours.
+- Orsela Bolverin (magnate): Has been tested by an outsider who offered a bribe, and reported neither the offer nor the offender.
+- Sorrel Verdell (patrician): Pays a spy in a rival community and has been feeding that spy false news on purpose.
+- Basko Zildar (captain of the guard): Is on friendly terms with the leader of the local thieves, and calls it intelligence.
+- Senna Gerrane (keeper of the old stones): Found a sum of money years ago and kept it.
+- Gorella Zildar (money changer): Keeps a lamp in the window every night for a ship that is never going to come.
+- Fiora Gunmark (knife grinder): Is the only one who knows that a very popular product is made in a very dirty way.
+- Evanne Zormier (street preacher): Has been tracing a circle of salt around the bed since a stranger gave warning.
+- Norvane Isennor (old beggar): Has won the archery prize at every feast for years by paying the one rival who could beat her.
+- Alenne Melgarn (disgraced priest): Brings medicine to a house that has refused help, and leaves before it is opened.
 
 FACTIONS AT WORK:
 
-- The Grey Flame: works by preaching on the day the market is fullest. Influence 3 of 5.
-- The Golden Torch: works by gathering in the square whenever a rule is announced. Influence 1 of 5.
-- The Steady Table: works by whispering in the right ear at the right hour. Influence 3 of 5.
+- The Motley Company: works by singing the news in the form of a song. Influence 2 of 5.
+- The Followers of the Cracked Staff (hidden: a following of a wandering prophet), led by Evanne Zormier. It wants to bring families that have quarrelled for years to share one table. It works by writing the sayings of the prophet on scraps and passing them out. Influence 2 of 5.
+- The Daybreak Circle: works by reviewing the budget line by line and publishing the sums. Influence 3 of 5.
+- The Sisters of the Open Door: works by sharing the cost of a good lawyer in a dispute over an inheritance. Influence 1 of 5.
+- The Steady Pantry: works by telling every guest a different version of the family's history. Influence 3 of 5.
 
 SECRET RELATIONS:
 
-- Debt: The Steady Table covered the funeral costs of those The Grey Flame lost in a bad year and has not yet asked for repayment.
-- Rivalry: The Golden Torch accuses The Grey Flame of cheating and The Grey Flame accuses The Golden Torch of lying; both are partly right.
-- Rivalry: The Grey Flame would like to see Nessa Sernmar out of her post.
+- Old grudge: The Followers of the Cracked Staff and The Sisters of the Open Door fought over a stray herd that was never found.
+- Old grudge: Norvane Isennor repeated in public what Alenne Melgarn said in grief at a funeral.
+- Shared secret: Gorella Zildar and Orsela Bolverin both know what the old priest whispered at the end, and have not repeated it.
+- Alliance: The Followers of the Cracked Staff and The Steady Pantry planted a single hedge between their lands and trim it in turns.
+
+LEGEND TRUTHS:
+
+- The Careful Seal: The only written account is kept by a bookbinder in Zassen, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.
+- The Patient Spindle: It is not over. Whatever began it still happens every few years, and Fiora Gunmark keeps a private count of the dates.
+- The Nine Stars: It began as a prank by three children, who are now among the oldest people in Zassen and have never admitted it.
 
 ## Nearby towns in this world
 
@@ -271,3 +470,11 @@ SECRET RELATIONS:
 - [Castrum Decimum](94-castrum-decimum.md) (406 km to the south-east)
 - [Vigdiszar](69-vigdiszar.md) (558 km to the south-east)
 - [Hamon's Tor](20-hamon-s-tor.md) (716 km to the south-west)
+
+## Trade partners in this world
+
+- [Lal'raz](1-lal-raz.md)
+- [Hamon's Tor](20-hamon-s-tor.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Ad Ostia](2-ad-ostia.md)
+- [Vigdiszar](69-vigdiszar.md)

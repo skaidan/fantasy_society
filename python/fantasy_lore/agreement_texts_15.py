@@ -1,7 +1,6 @@
-"""The Spanish texts corrected from content version 15, so that every word that depends on a faction agrees with it.
+"""The Spanish texts that depend on a faction, marked so that every such word agrees with it.
 
-Version 14 and earlier read a faction as masculine and singular. From version 15 a Spanish option
-that names a faction, or that is said about one, is read through these tables (``faction_agreement``):
+A Spanish option
 the text as it was written is the key, and the text below, with the words that depend on the faction
 marked, is what is used in its place. A mark is ``<slot:forms>`` (read ``faction_agreement`` for the
 syntax); a text with its marks replaced by their first form is exactly the old option, which is what

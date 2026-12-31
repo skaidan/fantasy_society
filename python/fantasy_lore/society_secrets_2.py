@@ -1,6 +1,6 @@
-"""The secrets of content version 2: what somebody hides, for the game master only.
+"""More secrets: what somebody hides, for the game master only.
 
-One option a line, English and Spanish apart by `` || ``, written like those of version 1: a verb
+One option a line, English and Spanish apart by `` || ``, written like those of the first list: a verb
 phrase in the third person, read in the list of secrets after the name and the trade of the
 person ("Mara (baker): Has ..."). Each one gives the game master a hook: who else is involved, or
 what happens when it comes out. ``{he|she}`` marks the words that depend on the gender of the

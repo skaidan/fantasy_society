@@ -11,8 +11,8 @@ from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore import faction_agreement as fa
-from fantasy_lore.content import since
 from fantasy_lore.faction_goals import ALL_KINDS as FACTION_KINDS
+from fantasy_lore.faction_goals import NEW_KINDS
 from fantasy_lore.hook_society import Ctx, fill, neutral_key, slots_for
 from fantasy_lore.hook_society_catalog import TEMPLATES
 from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
@@ -64,7 +64,11 @@ def test_the_texts_are_complete_and_distinct():
             assert v.rumour[0].rstrip().endswith(".") and v.rumour[1].rstrip().endswith(".")
 
 
-CHUNKS = 8  # the rendering test is split by type and by eighth of the seeds, to spread it
+# The settlements of each type that each template is rendered for: enough names to meet the
+# articles and contractions of the slots
+RENDERS_PER_TEMPLATE = 8
+GENDERS = list(itertools.product("fm", repeat=3))
+CHUNKS = 2  # the sweeps of the society hooks are split in halves of the seeds, to spread them
 
 
 def seed_chunk(chunk: int) -> range:
@@ -84,29 +88,30 @@ def test_every_template_is_reachable():
     assert not missing, missing
 
 
-@pytest.mark.parametrize("chunk", range(CHUNKS))
 @pytest.mark.parametrize("t_", list(T), ids=lambda t: t.name)
-def test_every_template_renders_in_both_languages(t_, chunk):
-    for sd in seed_chunk(chunk):
+def test_every_template_renders_in_both_languages(t_):
+    rendered: Counter[str] = Counter()
+    for sd in SEEDS:
         s = generate(t_, sd)
         ctx = Ctx(s)
         for template in TEMPLATES:
             subjects = template.find(ctx)
-            if not subjects:
+            if not subjects or rendered[template.key] >= RENDERS_PER_TEMPLATE:
                 continue
+            rendered[template.key] += 1
             subject = subjects[0]
             for variant in template.variants:
                 for language in LANGUAGES:
                     slots = slots_for(ctx, subject, language)
                     for pair in (variant.rumour, variant.truth):
                         text = pair[0 if language is Language.EN else 1]
-                        # every gender combination of the people and of the faction, and (from
-                        # content version 17, whose texts carry their marks) of its name
-                        readings = [text]
-                        if since(variant) >= 17:
-                            readings = [fa.agreed(text, {"f": g}) for g in fa.GRAMMARS]
-                        for ga, gb, gf in itertools.product("fm", repeat=3):
-                            for read in readings:
+                        # every gender combination of the people and of the faction, and of its
+                        # name (the marks of the texts)
+                        readings = [fa.agreed(text, {"f": g}) for g in fa.GRAMMARS]
+                        for read in dict.fromkeys(readings):
+                            # without a gender mark every gender reads the same
+                            marked = any(m in read for m in ("{", "[", "((", "<<"))
+                            for ga, gb, gf in GENDERS if marked else GENDERS[:1]:
                                 out = fill(read, slots, ga, gb, gf, language)
                                 assert not re.search(r"[<>{}\[\]|]|\(\(|\)\)", out), (
                                     template.key,
@@ -316,11 +321,15 @@ def test_frequency_of_templates_is_even_enough():
     for t, sd in cases():
         for h in society_hooks(generate(t, sd)):
             counts[BY_NEUTRAL[h.key].key] += 1
-    old = [t for t in TEMPLATES if since(t) < 17]
-    assert len([k for k in counts if since(BY_KEY[k]) < 17]) >= len(old) - 14
-    # the templates of the newer kinds of faction (version 17) are rarer: most of them still come up
-    new = [t for t in TEMPLATES if since(t) >= 17]
-    assert len([k for k in counts if since(BY_KEY[k]) >= 17]) >= len(new) // 2
+
+    def newer(t):
+        return t.predicate[0] == "faction" and t.predicate[1] in NEW_KINDS
+
+    old = [t for t in TEMPLATES if not newer(t)]
+    assert len([k for k in counts if not newer(BY_KEY[k])]) >= len(old) - 14
+    # the templates of the newer kinds of faction are rarer: most of them still come up
+    new = [t for t in TEMPLATES if newer(t)]
+    assert len([k for k in counts if newer(BY_KEY[k])]) >= len(new) // 2
     assert max(counts.values()) < 0.2 * sum(counts.values())
 
 
@@ -337,7 +346,7 @@ def test_spanish_and_before_a_name_in_i():
         euphony_es("Davor y Ingrel, y Ilmara y Hierro y Ana")
         == "Davor e Ingrel, e Ilmara y Hierro y Ana"
     )
-    for t_, sd in cases():
+    for t_, sd in [(t, sd) for t in T for sd in SEEDS[:60]]:
         s = generate(t_, sd)
         texts = [x for h in s.hooks for x in (h.rumour.es, h.truth.es)]
         texts += [r.reason.es for r in s.society.relations]

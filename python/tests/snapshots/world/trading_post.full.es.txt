@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Puesto comercial
   Semilla:                   1234567890030
-  Contenido:                 1
   Ubicación:                 Costa - Cerca del agua y del comercio marítimo
   Tamaño:                    Enorme
   Antigüedad:                Consolidada
@@ -75,58 +74,195 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - El Prisma Plateado (Torre del mago)
-      En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora.
-      Un experimento fallido volvió azules todas las velas de la casa durante un mes, y los dueños conservaron las velas azules por precaución.
+      Un tañido suave suena en las paredes cada vez que se abre una puerta, y el tono depende de quien haya entrado.
+      El letrero sobre la puerta ha cambiado de texto tres veces sin que nadie lo repintara, y los dueños aseguran que no les importa.
     - La Lanzadera Firme (Tejedor)
-      Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió.
-      La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+      Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca.
+      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Danvel Hendrake, alcalde (hombre, 65 años): gobierna
-      mastica una ramita de menta y señala con ella; quiere dejar una decisión en manos de otra persona
-    - Melvina Kendmoor, capitana de la guardia (mujer, 39 años): mantiene el orden
-      lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez; quiere enmendar un error que nadie más recuerda
-    - Marvela Hendrake, guardiana del lugar de culto (mujer, 71 años): dirige el culto
-      presta cualquier cosa menos la pluma; quiere responder a una duda que ha sobrevivido a todas las oraciones
-    - Edrina Pellmoor, maga de la torre (mujer, 43 años): lleva un lugar
+    - Ardeva Calderin, magistrada principal (mujer, 43 años): gobierna
+      premia al portador de malas noticias con una copa de vino y al de buenas con una mirada larga; quiere encontrar un vestido o un abrigo del color mismo del alba
+    - Zavira Cellarin, teniente de la guardia (mujer, 28 años): mantiene el orden
+      se fija en las botas de cada forastero antes que en su cara; quiere devolver el buen nombre a alguien a quien se culpó sin razón
+    - Torben Nelbrake, maestro de ritos (hombre, 63 años): dirige el culto
+      lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos; quiere remendar el viejo paño del altar con el mismo dibujo
+    - Ravissa Calderin, astrónoma (mujer, 37 años): lleva un lugar
       El Prisma Plateado
-      anuda y desanuda un trozo de cordel mientras los demás hablan; quiere hacer las paces con un vecino antes de que sea tarde
-    - Ilmar Selmoor, tejedor (hombre, 27 años): lleva un lugar
+      mastica una ramita de menta y señala con ella; quiere librarse de una pesadilla que vuelve cada año
+    - Harlan Dremond, tejedor (hombre, 60 años): lleva un lugar
       La Lanzadera Firme
-      nunca se sienta de espaldas a una puerta; quiere cerrar un trato que nadie más pudiera igualar
+      escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado; quiere obtener perdón por algo sin tener que decir qué fue
+    - Quenara Casvane, rica mercader (mujer, 57 años): líder informal
+      reconoce el origen de cualquier tela, especia o madera con un olfateo; quiere rechazar una oferta que ofende al género y que se respete
+    - Vorkia Alverand, trampera (mujer, 33 años): líder informal
+      cambia el peso de un pie al otro cuando le dan una buena noticia; quiere sorprenderse en una tormenta en lo alto de una colina y reírse luego
+    - Dalmin Gritor, viejo cazador (hombre, 69 años): líder informal
+      cocina de más y le planta el resto a quien tiene cerca; quiere descubrir el origen del ruido extraño en las paredes
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Hendrake (corriente)
-        Danvel Hendrake, 65: cabeza de familia
-        Marvela Hendrake, 71: hermana
-    - Kendmoor (corriente)
-        Melvina Kendmoor, 39: cabeza de familia
-        Kelmira Kendmoor, 2: hija
-        Harlan Kendmoor, 0: hijo
-    - Pellmoor (corriente)
-        Edrina Pellmoor, 43: cabeza de familia
-        Ulmar Pellmoor, 37: esposo
-        Felmar Pellmoor, 64: padre
-        Merrin Pellmoor, 6: hija
-    - Selmoor (corriente)
-        Ilmar Selmoor, 27: cabeza de familia
-        Isaura Selmoor, 24: esposa
-        Delric Selmoor, 8: hijo
+    - Calderin (corriente)
+        Ardeva Calderin, 43: cabeza de familia
+        Ravissa Calderin, 37: esposa
+        Mirel Calderin, 13: hija
+        Aldis Calderin, 5: hija
+        Corisa Calderin, 2: hija
+    - Cellarin (corriente)
+        Zavira Cellarin, 28: cabeza de familia
+        Fendor Cellarin, 32: esposo
+        Madrin Cellarin, 4: hijo
+        Kesara Cellarin, 3: hija
+    - Nelbrake (corriente)
+        Torben Nelbrake, 63: cabeza de familia
+        Adrel Nelbrake, 73: hermana
+    - Dremond (corriente)
+        Harlan Dremond, 60: cabeza de familia
+        Yestra Dremond, 89: madre
+    - Casvane (corriente)
+        Quenara Casvane, 57: cabeza de familia
+        Lekard Casvane, 60: esposo
+    - Alverand (corriente)
+        Vorkia Alverand, 33: cabeza de familia
+        Enrel Alverand, 29: esposo
+        Ilvane Alverand, 10: hija
+    - Gritor (corriente)
+        Dalmin Gritor, 69: cabeza de familia
+        Asmira Gritor, 72: esposa
+        Quillan Gritor, 89: padre
+        Falmor Gritor, 38: hijo
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - El Cincel Rojo (gremio de gente de oficio; influencia 1 de 5): dirige Ilmar Selmoor
-      Objetivo: conseguir un puesto donde se dictan las normas del lugar
-    - La Lente Paciente (círculo de estudiosos; influencia 1 de 5): dirige Edrina Pellmoor
-      Objetivo: recuperar los apuntes de un maestro que murió sin herederos
+    - El Libro Firme (compañía de mercaderes; influencia 2 de 5): dirige Harlan Dremond
+      Objetivo: lograr que bajen los peajes para sus caravanas
+    - La Vela Callada (orden religiosa; influencia 2 de 5): dirige Torben Nelbrake
+      Objetivo: conseguir un huerto donde cultivar las hierbas para los enfermos
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Alianza: La Lente Paciente - El Cincel Rojo
-    - Alianza: La Lente Paciente - Melvina Kendmoor
-    - Alianza: La Lente Paciente - Marvela Hendrake
+    - Viejo rencor: La Vela Callada - El Libro Firme
+    - Rivalidad: El Libro Firme - Ravissa Calderin
+    - Viejo rencor: Quenara Casvane - Torben Nelbrake
+    - Lealtad: Vorkia Alverand > Ardeva Calderin
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (3):
+    - La Bendición de las Barcas (primavera)
+      Todas las barcas de Deepdean se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada.
+      La Vela Callada abre los actos con su ceremonia propia.
+      Este año se está formando una tormenta mar adentro y puede que haya que aplazar la botadura.
+    - El Día de la Rueda (verano)
+      Los carreteros de Deepdean sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año.
+      Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.
+    - La Noche de los Nombres (otoño)
+      Pasada la puesta de sol se leen en voz alta, uno a uno, los nombres de todos los que murieron durante el año, y se deja una lucecita por cada uno. Nadie habla entre un nombre y otro, y las luces se dejan consumir solas.
+      Torben Nelbrake (maestro de ritos) abre los actos y vela por el orden.
+
+  Costumbres (2):
+    - Nadie silba en la orilla, en una barca ni en un muelle, por miedo a llamar al viento. Quien se olvida rasca tres veces el mástil y escupe por la borda.
+    - Nadie silba dentro de casa, porque se dice que llama al viento a entrar. A un niño que silba se le hace apagar tres velas para espantarlo.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - El Prisma Plateado
+      Dejaron a un bebé en el escalón del Prisma Plateado, en una cesta forrada de tela fina. Tres peregrinos que iban de camino a otra parte lo acogieron y lo criaron, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. En el suelo del Prisma Plateado hay huellas de pies descalzos hundidas en la piedra, y apuntan hacia la bodega. Por mucho que se friegue el suelo, siguen ahí. Después se construyó un dique mucho más alto de lo necesario, y en Deepdean lo explican como simple prudencia.
+      Hoy se dice: «Deberle un favor al Prisma Plateado» es la manera de decir que alguien acabará pagando mucho más de lo que pidió.
+    - La Lanzadera Firme
+      Dos rivales zanjaron una disputa a espada, al amanecer, delante de la Lanzadera Firme. Tres hermanos de más allá de las colinas lo miraron desde la puerta y fueron los únicos en ver cómo terminó de verdad. Una soga gastada y lisa cuelga de una argolla de hierro en la orilla cerca de la Lanzadera Firme. Se mece contra la corriente, y nadie ha visto nunca un barco amarrado a ella. Tres hermanos de más allá de las colinas se fueron de Deepdean poco después, y nadie volvió a verlos en el camino.
+      Hoy se dice: Todos pasan deprisa ante la Lanzadera Firme al anochecer, y todos dicen que es solo porque tienen frío.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 torre = 10 puentes = 100 ladrillos
+    Comida y bebida:
+    - Una hogaza de pan: 2 ladrillos
+    - Una cesta de pescado fresco: 4 ladrillos (precio bajo: el mar está a la puerta)
+    - Una comida sencilla: 6 ladrillos
+    - Una buena comida: 2 puentes y 5 ladrillos
+    - Una jarra de cerveza: 4 ladrillos
+    - Una botella de vino: 14 ladrillos (precio bajo: la gente es pobre)
+    - Una botella de vino fino: 3 torres y 6 puentes (precio bajo: el puerto trae mercancías)
+    - Un odre de agua limpia: 1 ladrillo (precio bajo: el agua está por todas partes)
+    Alojamiento:
+    - Una cama en la sala común: 9 ladrillos
+    - Una habitación privada: 4 puentes y 5 ladrillos
+    - Una noche de cuadra para un caballo: 7 ladrillos (precio bajo: hay cuadras y tratantes de caballos)
+    - Un baño caliente: 3 ladrillos (precio bajo: el agua abunda)
+    Viaje:
+    - Un caballo de montar: 46 torres (precio bajo: aquí se crían y venden caballos)
+    - Una mula: 9 torres
+    - Un carro: 12 torres y 5 puentes (precio bajo: la gente es pobre)
+    - Un día de pasaje en barco: 12 ladrillos (precio bajo: aquí atracan muchos barcos)
+    Armas y equipo:
+    - Una daga: 1 torre y 3 puentes (precio bajo: la gente es pobre)
+    - Una espada: 10 torres (precio bajo: la gente es pobre)
+    - Un arco: 9 torres y 5 puentes (precio bajo: el bosque está cerca)
+    - Un escudo: 6 torres y 5 puentes (precio bajo: la gente es pobre)
+    - Una cota de malla: 33 torres (precio bajo: la gente es pobre)
+    - Quince metros de cuerda: 5 puentes (precio bajo: los barcos gastan cuerda)
+    - Una linterna: 2 torres (precio bajo: la gente es pobre)
+    - Un haz de leña: 3 ladrillos (precio bajo: el bosque está a la puerta)
+    Servicios:
+    - La visita de un curandero: 6 puentes y 5 ladrillos (precio bajo: los curanderos son muchos)
+    - Una carta escrita por un escriba: 13 ladrillos (precio bajo: los escribas son muchos)
+    - Un guía por un día: 6 puentes y 5 ladrillos (precio bajo: los guías son muchos)
+    - Un mensajero hasta el pueblo vecino: 3 puentes y 5 ladrillos (precio bajo: aquí se cruzan los caminos)
+    - Un abogado para un caso: 2 torres y 4 puentes
+    - Un jornalero por un día: 2 puentes
+    - Un mercenario por un día: 2 torres y 7 puentes
+    Hecho aquí:
+    - Un día de sitio en un almacén: 18 ladrillos (precio bajo: se hace aquí)
+    - Una carga de madera: 8 puentes y 5 ladrillos (precio bajo: la gente es pobre)
+  Días de mercado:           Todos los días, desde el alba hasta el anochecer; el mercado grande es el cuarto día de la semana
+  Dónde:                     En el patio junto al camino
+  Lo que más se vende:       Mercancías de lejos; mercancías de los barcos
+  Gran feria:                Una vez al año, en primavera, se celebra una gran feria
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Madera: el gremio de leñadores decide qué árboles caen; espera en el muelle el siguiente barco de los puertos pesqueros de la costa.
+    - Cuerdas: los artesanos piden adelantos a los compradores para el material; por el camino a los pueblos lejanos de la calzada se va la mayor parte.
+    - Sal: se saca de los llanos de la costa; lo que sobra va a los puertos del otro lado del mar.
+    Compra:
+    - Herramientas: llegan por el camino de un puerto a dos días de viaje y en pocos días no quedan.
+    - Velas: los carros las traen por el camino de una ciudad a varios días de viaje.
+    - Cáñamo: cuando la lluvia corta el camino de la villa de mercado más cercana, los precios se disparan.
+    De paso:
+    - Té: aquí nadie lo gasta, pero muchos viven de moverlo de las aldeas de los alrededores a los claros del interior del bosque.
+    Apunte comercial:
+    - Quien quiera vender al por mayor tiene que hablar antes al Libro Firme.
+    - Lo único que nadie fía es el hierro.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Buñuelos crujientes de perca al estilo Angshire
+      No llevan más que enebro, tubérculos de pantano y paciencia; los come a mediodía quien trabaja al aire libre.
+    - Paté de bacalao de tinaja
+      Dicen que el secreto está en añadir ajo y eneldo; durante «El Día de la Rueda» el primero en probarlo es el más viejo de la mesa.
+    - Torta de harina de castaña al estilo Angshire
+      Se hace con setas y algo de enebro; las casas más pobres la estiran dos días.
+    Qué se bebe:
+    - Hidromiel
+      Miel que ha fermentado todo el invierno; se guarda para las visitas.
+    - Cerveza tostada
+      Con sabor a malta y algo turbia; es lo primero que piden los marineros al bajar a tierra.
+      La jarra cuesta 4 ladrillos.
+    Tabernas y posadas:
+    - La Acogida del Yunque (taberna)
+      Especialidad de la casa: Sidra. Ácida y seca, escanciada desde lo alto.
+      Estibadores y los escribientes que les cuentan los bultos.
+      Una comida aquí: 6 ladrillos.
+    - La Acogida del Gato (posada)
+      Especialidad de la casa: Cazuela de conejo al estilo Angshire. Lleva setas y tubérculos de pantano.
+      Pescadores que huelen a la pesca de la mañana.
+      Una comida aquí: 6 ladrillos.
+    En la mesa:
+    - La gente Angshire nunca da la vuelta al pescado en el plato, por miedo a hundir una barca.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -144,9 +280,9 @@ ANTIGÜEDAD: Consolidada
 ESPECIALIDAD: Métodos de envío atípicos
 
 Este puesto comercial, de tamaño enorme, sirve de punto de encuentro a los viajeros, y siempre está lleno de gente que va y viene.
-El asentamiento está limpio y decorado con sobriedad, y sus habitantes son abiertos y celebran la llegada de visitantes.
+El asentamiento está aseado y sencillamente decorado, y sus habitantes son abiertos y festejan la llegada de forasteros.
 
-Deepdean pertenece al estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland tiene buenas relaciones con Runjord.
+Deepdean depende del estado de Principality of Thornland. Se halla en Edredia County, y el paisaje de alrededor es de selva templada. La gente de aquí pertenece a la cultura Angshire, y la fe de aquí es Angshire Spirits. Thornland se lleva bien con Runjord.
 
 No tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
 
@@ -164,49 +300,80 @@ Servicios: establos, maestro de caravanas, posada
 Lugares de culto: lugar de culto
 
 LUGARES DESTACADOS:
-Cualquier visitante oirá hablar del Prisma Plateado, una torre de mago. En el aire flota un leve olor a azúcar quemado, y las velas arden con un color ligeramente distinto cada hora. Un experimento fallido volvió azules todas las velas de la casa durante un mes, y los dueños conservaron las velas azules por precaución.
+Una torre de mago se llama El Prisma Plateado. Un tañido suave suena en las paredes cada vez que se abre una puerta, y el tono depende de quien haya entrado. El letrero sobre la puerta ha cambiado de texto tres veces sin que nadie lo repintara, y los dueños aseguran que no les importa.
 
-Un taller de tejedor lleva el nombre de la Lanzadera Firme. Una pared de muestras se mantiene a la altura de los ojos, cada una rotulada con el año y el error del que más se aprendió. La obra maestra de la fundadora se vendió el día en que se terminó a un comprador que pagó en efectivo y no dio nombre, y desde entonces intenta hacer otra igual.
+Un taller de tejedor lleva el nombre de la Lanzadera Firme. Los recortes de tela, cuero, madera y metal se guardan en cestos separados, y parece que nada se tira nunca. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
 
 GENTE:
-Danvel Hendrake, de 65 años, es el alcalde de Deepdean. Quien lo conoce nota que mastica una ramita de menta y señala con ella. Aspira a dejar una decisión en manos de otra persona. Es de la familia Hendrake, gente corriente, y comparte casa con su hermana.
+Ardeva Calderin, una mujer de cuarenta y pocos, es la magistrada principal que gobierna Deepdean. Ha decidido encontrar un vestido o un abrigo del color mismo del alba. Quien la conoce nota que premia al portador de malas noticias con una copa de vino y al de buenas con una mirada larga. Pertenece a la familia Calderin, gente corriente, y mantiene casa con su esposa y tres hijas.
 
-Melvina Kendmoor, una mujer de treinta y tantos, es la capitana de la guardia, a cargo del orden en Deepdean. Los Kendmoor, su familia, son gente corriente. En su casa tiene a dos hijos. Lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez. Daría lo que fuera por enmendar un error que nadie más recuerda.
+Zavira Cellarin tiene 28 años y vela por el orden de Deepdean como teniente de la guardia. Viene de la familia Cellarin, gente corriente, y comparte su mesa con su esposo y dos hijos. Daría lo que fuera por devolver el buen nombre a alguien a quien se culpó sin razón. Lo primero que se nota es que se fija en las botas de cada forastero antes que en su cara.
 
-Marvela Hendrake tiene 71 años y dirige el culto de Deepdean como guardiana del lugar de culto. Lo primero que se nota es que presta cualquier cosa menos la pluma. Es la hermana de Danvel Hendrake, cabeza de la familia Hendrake. Se ha propuesto responder a una duda que ha sobrevivido a todas las oraciones.
+Entre quienes cuentan aquí está Torben Nelbrake, de 63 años, que se ocupa del culto de Deepdean como maestro de ritos. Es alguien que lleva un cuenco para recoger lluvia y se lo ofrece a los enfermos. Es de los Nelbrake, gente corriente. Vive con su hermana. Aspira a remendar el viejo paño del altar con el mismo dibujo.
 
-A los 43 años, Edrina Pellmoor es la maga de la torre del Prisma Plateado. Es de la familia Pellmoor, gente corriente, y comparte casa con su esposo, su padre y una hija de 6 años. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere hacer las paces con un vecino antes de que sea tarde.
+Ravissa Calderin tiene a su cargo El Prisma Plateado como astrónoma. Tiene 37 años. Sueña con el día en que pueda librarse de una pesadilla que vuelve cada año. Es la esposa de Ardeva Calderin, cabeza de la familia Calderin. Dicen que mastica una ramita de menta y señala con ella.
 
-Ilmar Selmoor lleva La Lanzadera Firme como tejedor. Es un hombre joven. Quien lo conoce nota que nunca se sienta de espaldas a una puerta. Los Selmoor, su familia, son gente corriente. En su casa tiene a su esposa y un hijo de 8 años. Lo que más desea es cerrar un trato que nadie más pudiera igualar.
+Harlan Dremond ha visto pasar 60 inviernos y responde de la Lanzadera Firme como tejedor. Los Dremond, su familia, son gente corriente. En su casa tiene a su madre. Nadie duda de que escucha con todo el cuerpo, inclinándose hacia delante y asintiendo demasiado. Quiere obtener perdón por algo sin tener que decir qué fue.
+
+A los 57 años, Quenara Casvane no ejerce cargo oficial en Deepdean, aunque, como rica mercader, a menudo le piden consejo. Anhela rechazar una oferta que ofende al género y que se respete. Hay algo que conviene saber: reconoce el origen de cualquier tela, especia o madera con un olfateo. Es de la familia Casvane, gente corriente, y comparte casa con su esposo.
+
+Vorkia Alverand, de 33 años, no ocupa ningún cargo en Deepdean, pero, como trampera, es a quien todos acuden. Es difícil no darse cuenta de que cambia el peso de un pie al otro cuando le dan una buena noticia. Comparte techo con su esposo y una hija de 10 años: la familia Alverand, gente corriente. Más que nada, quiere sorprenderse en una tormenta en lo alto de una colina y reírse luego.
+
+Conviene preguntar por Dalmin Gritor, un hombre ya mayor, que no tiene cargo en Deepdean, pero, como viejo cazador, es a quien todos escuchan. Cocina de más y le planta el resto a quien tiene cerca. Tarde o temprano pretende descubrir el origen del ruido extraño en las paredes. La familia Gritor, gente corriente, es la suya, y bajo su techo tiene a su esposa, su padre y un hijo de 38 años.
 
 FACCIONES:
-El Cincel Rojo es un gremio de gente de oficio que dirige Ilmar Selmoor, tejedor. Su peso en el lugar es escaso. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar. La Lente Paciente y El Cincel Rojo han acordado no meterse en los asuntos del otro, y el acuerdo se mantiene.
+El Libro Firme es una compañía de mercaderes, y su líder es Harlan Dremond, tejedor. No oculta que quiere que bajen los peajes para sus caravanas. Algunos escuchan cuando habla, aunque la mayoría no. Los fundadores de la Vela Callada y del Libro Firme se pelearon por una campana, y nunca se colgó. El Libro Firme vende por debajo del coste lo mismo que vende Ravissa Calderin, y lleva un año haciéndolo.
 
-Edrina Pellmoor, maga de la torre, dirige La Lente Paciente, un círculo de estudiosos. Por ahora trabaja para recuperar los apuntes de un maestro que murió sin herederos. Pocos fuera de sus puertas piensan en él. Melvina Kendmoor libró de una multa a un miembro de la Lente Paciente y nunca cobró por ello. La Lente Paciente ha hecho de Marvela Hendrake su voz ante quienes mandan.
+La Vela Callada es una orden religiosa de Angshire Spirits. A su cabeza está Torben Nelbrake, maestro de ritos. Espera conseguir un huerto donde cultivar las hierbas para los enfermos. Pocos la temen, y unos cuantos cuentan con ella.
+
+Hay lazos entre vecinos que todo el mundo conoce. Torben Nelbrake derribó el cobertizo que Quenara Casvane había levantado contra el muro compartido. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora.
+
+FIESTAS Y COSTUMBRES:
+La Bendición de las Barcas (primavera): Todas las barcas de Deepdean se sacan a la orilla, se rascan, se pintan y reciben una cinta nueva con su nombre, y un sacerdote o un anciano rocía cada casco con agua. Luego toda la flota se bota a la vez, y la familia cuya barca toca el agua en último lugar paga la velada. La Vela Callada abre los actos con su ceremonia propia. Este año se está formando una tormenta mar adentro y puede que haya que aplazar la botadura.
+
+El Día de la Rueda (verano): Los carreteros de Deepdean sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año. Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.
+
+La Noche de los Nombres (otoño): Pasada la puesta de sol se leen en voz alta, uno a uno, los nombres de todos los que murieron durante el año, y se deja una lucecita por cada uno. Nadie habla entre un nombre y otro, y las luces se dejan consumir solas. Torben Nelbrake (maestro de ritos) abre los actos y vela por el orden.
+
+Costumbres:
+- Nadie silba en la orilla, en una barca ni en un muelle, por miedo a llamar al viento. Quien se olvida rasca tres veces el mástil y escupe por la borda.
+- Nadie silba dentro de casa, porque se dice que llama al viento a entrar. A un niño que silba se le hace apagar tres velas para espantarlo.
 
 RUMORES:
-1. Un encargo rechazado en La Lanzadera Firme por las prisas lo han aceptado otros tres talleres de aquí, y ninguno logra entregarlo.
-2. Alguien dibuja con tiza una raya en un marco de puerta cada mañana, una más cada día, y nadie reconoce haber visto quién es.
-3. Los fieles dicen que Marvela Hendrake ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+1. A los herbolarios y a los cocineros del lugar los han invitado a un banquete en Runjord, y no quieren decir por qué.
+2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
+3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Las piezas son las partes de un sello real falso, encargadas una a una a manos distintas para que ninguna vea el conjunto. El comprador es el intermediario de un falsificador, y el plazo es real: el sello se usará en una firma. Cabe reunir las piezas, o vendérselas al comprador.
-2. Las rayas cuentan los días que faltan para el final de un pacto sellado hace tiempo con algo que viene a cobrar. Quien las traza es un escribiente que cerró el trato en nombre de todos y le da vergüenza confesarlo. El último día se acerca: se puede renegociar, entregar lo prometido o huir.
-3. Marvela Hendrake quiere responder a una duda que ha sobrevivido a todas las oraciones, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Marvela Hendrake perderá la confianza de los fieles.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
+2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
+3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
 
 SECRETOS:
-- Danvel Hendrake (alcalde): Nunca ha leído las leyes antiguas enteras.
-- Melvina Kendmoor (capitana de la guardia): Acepta pequeños regalos por mirar hacia otro lado y los llama agradecimientos.
-- Marvela Hendrake (guardiana del lugar de culto): Guarda un libro prohibido escondido en una panera.
-- Edrina Pellmoor (maga de la torre): Va perdiendo el oído y lee los labios para disimularlo.
-- Ilmar Selmoor (tejedor): Cobra de más, sin hacer ruido, a quien nunca comprueba.
+- Ardeva Calderin (magistrada principal): Recibe amenazas desde hace meses y no dice nada para no parecer débil.
+- Zavira Cellarin (teniente de la guardia): Persiguió una vez a la persona equivocada y aún se pregunta qué fue de la acertada.
+- Torben Nelbrake (maestro de ritos): Le prometió un ascenso un protector a cambio de un favor que aún no le han pedido.
+- Ravissa Calderin (astrónoma): Recibe una reprimenda destinada a un amigo y la soporta sin decir nada.
+- Harlan Dremond (tejedor): Posee una deuda capaz de arruinar a alguien respetado.
+- Quenara Casvane (rica mercader): Recarga a los clientes el coste del transporte mientras un carretero le hace en secreto un descuento.
+- Vorkia Alverand (trampera): Pasa las tardes en un sitio que nadie imaginaría, y allí lleva capucha.
+- Dalmin Gritor (viejo cazador): Reescribió la historia de una famosa victoria para aparecer en ella.
 
 FACCIONES EN ACCIÓN:
-- El Cincel Rojo: actúa untando a quien controla pesos y medidas. Influencia 1 de 5.
-- La Lente Paciente: actúa ofreciendo su saber a ambos lados de una disputa. Influencia 1 de 5.
+- El Libro Firme: actúa ofreciendo un precio justo al primer comprador y uno alto a los demás. Influencia 2 de 5.
+- La Vela Callada: actúa bendiciendo los campos de quienes dan el diezmo, y solo esos. Influencia 2 de 5.
+- Los Escribientes sin Nombre (ocultos: una red de espías extranjeros), dirigidos por Zavira Cellarin con Dalmin Gritor, Ravissa Calderin y Quenara Casvane. Quieren comprar una parte de un negocio que envíe mercancías a la frontera. Actúan ocultando un mensaje en el hueco de un bastón. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Chantaje: Ilmar Selmoor guardó la nota que Danvel Hendrake escribió con rabia y la saca a relucir cuando una votación anda reñida.
-- Chantaje: Edrina Pellmoor pagaría muy caro por una carta de su puño y letra que Marvela Hendrake guarda bajo llave.
+- Alianza: Los Escribientes sin Nombre y El Libro Firme se elogian ante los forasteros, y los forasteros se han dado cuenta.
+- Deuda: Zavira Cellarin vendió a Ardeva Calderin una vaca que resultó estéril, y debe devolver el precio.
+- Viejo rencor: Harlan Dremond incumplió la promesa de construir un carro para Dalmin Gritor, y Dalmin Gritor tuvo que acarrear la cosecha a pie.
+
+GANCHOS DE LAS FIESTAS:
+- La Noche de los Nombres: Este año alguien ha añadido a la lista un nombre para que una persona viva pase por muerta.
+
+VERDAD DE LAS LEYENDAS:
+- El Prisma Plateado: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.
+- La Lanzadera Firme: Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Lanzadera Firme empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
 
 ==========================================================================================

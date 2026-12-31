@@ -1,4 +1,4 @@
-# Prices and market days (content version 20)
+# Prices and market days
 
 Every settlement has a price list (about thirty things in six groups), the money it counts in and
 the days its market is held. This page is for contributors: how a price is made, which variable of
@@ -7,8 +7,7 @@ shown, where the money comes from and how the market days are chosen.
 
 The code is `python/fantasy_lore/prices.py` (the factors, the market and the section),
 `price_items.py` (the catalogue of things and their reasons) and `coins.py` (the money). The tests
-are `python/tests/test_prices_20.py`. Content versions 1 to 19 have no prices: no key in the JSON,
-no section in the text.
+are `python/tests/test_prices_20.py`.
 
 Nothing is drawn. A price is the base price of the thing times the factors of the place, and every
 factor is a fact of the settlement (a lore field) or, in an Azgaar world, of the map. Two burgs with
@@ -175,7 +174,7 @@ yard beside the road of a trading post, the main yard of a fort.
 *What is sold most*: from what the place lives from, then its land: two phrases ("grain, vegetables
 and cheese; also timber and game").
 
-*The great fair*: when the settlement has a festival of content version 18 that is also a fair (the
+*The great fair*: when the settlement has a festival that is also a fair (the
 Great Market, the Return of the Caravans, the Shearing Fair, the Flock Drive, the Last Sheaf, the
 Fish Run, the guild patron, the Open Workshops, True Measures, the Horse Race, the First Ore), the
 fair is held with it, in its season. Otherwise a capital, a city, a villa and a trading post have a

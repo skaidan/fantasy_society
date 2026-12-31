@@ -1,11 +1,11 @@
-"""More wordings for the sentences of the world and of the map (content version 12).
+"""More wordings for the sentences of the world and of the map.
 
-Every sentence slot of ``world_lore``, ``map_lore`` and ``world_sheet_lore`` has its old wording
-and, from content version 12, two more that say the same thing in other words (same placeholders,
+Every sentence slot of ``world_lore``, ``map_lore`` and ``world_sheet_lore`` has its first wording
+and two more that say the same thing in other words (same placeholders,
 same grammar of the slot, the English and the Spanish on one line so that both stay on the same
 position). Which of the three a settlement uses is a stable hash of the settlement (or of the
 burg of its world) and of the ID of the slot, so it is the same in both languages and no random
-stream is used. Before version 12 only the old wording is used, byte for byte.
+stream is used.
 
 One block a slot: ``[module:CONSTANT_OR_FUNCTION:n]``, then ``= old English || old Spanish`` and
 the two new lines ``English || Español``. A fragment (no capital, no final stop) stays a fragment:
@@ -16,8 +16,8 @@ labels, ``BUILDING_NAMES``, the words of ``name_meaning`` and ``world_lore.facti
 
 from __future__ import annotations
 
-from .content import added, stable_pick, visible
 from .i18n import Language
+from .pickers import stable_pick
 
 TEXT = """
 [world_lore:_state_sentence:1]
@@ -330,9 +330,9 @@ def _load() -> dict[str, list[tuple[str, str]]]:
             continue
         slot = lines[0].strip()[1:-1]
         pairs = []
-        for number, line in enumerate(lines[1:]):
+        for line in lines[1:]:
             en, es = (part.strip() for part in line.removeprefix("= ").split(" || "))
-            pairs.append((en, es) if number == 0 else added(12, (en, es)))
+            pairs.append((en, es))
         options[slot] = pairs
     return options
 
@@ -342,7 +342,7 @@ OPTIONS = _load()
 
 def say(slot: str, key: str, language: Language, **fields: object) -> str:
     """The wording of ``slot`` for the settlement ``key`` in ``language``, its slots filled."""
-    options = visible(OPTIONS[slot])
+    options = OPTIONS[slot]
     pair = stable_pick(options, f"{key}/{slot}")
     return pair[0 if language is Language.EN else 1].format(**fields)
 

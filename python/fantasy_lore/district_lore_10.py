@@ -1,6 +1,6 @@
-"""Sentences for a district of moderate wealth, content version 10.
+"""Sentences for a district of moderate wealth.
 
-From version 10 the text names a wealth only when it is rich or poor: a district that is neither
+The text names a wealth only when it is rich or poor
 is told by what it does, with no word on its means. These are the (English, Spanish) sentences
 of each flavour, in the same forms as ``district_lore.BODIES`` (``{name}``, ``{app}``, ``{tail}``
 and the ``[is|are]`` marks), and a district of moderate wealth draws only from them.

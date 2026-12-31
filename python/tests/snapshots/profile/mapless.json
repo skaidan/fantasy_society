@@ -2,7 +2,6 @@
   "settlement_type": "villa",
   "name": "Ad Traiectum",
   "seed": 1234567890013,
-  "content": 1,
   "location": {
     "label": "Coast",
     "description": ""
@@ -95,12 +94,12 @@
         "es": "La Chispa Terca"
       },
       "trait": {
-        "en": "A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in.",
-        "es": "Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca."
+        "en": "The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door.",
+        "es": "El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta."
       },
       "story": {
-        "en": "The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.",
-        "es": "La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango."
+        "en": "Two swords forged here for people who share a birthday are said to cut only when held together, and those two have never been seen apart.",
+        "es": "Se dice que dos espadas forjadas aquí para dos personas que cumplen años el mismo día solo cortan si se sostienen juntas, y esas dos personas nunca se han visto separadas."
       }
     },
     {
@@ -111,203 +110,260 @@
         "es": "Las Siete Hierbas"
       },
       "trait": {
-        "en": "A cot always stands ready by the stove, made up with fresh linen that has never been used.",
-        "es": "Junto a la estufa siempre hay un catre preparado, con ropa blanca limpia que nunca ha sido usada."
+        "en": "A low hum comes from the back room, where something is always being ground in a mortar.",
+        "es": "De la trastienda sale un zumbido grave, donde siempre se está moliendo algo en un mortero."
       },
       "story": {
-        "en": "The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.",
-        "es": "La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo."
+        "en": "Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.",
+        "es": "En la bodega se guardan dos botes de ungüento sellados, y la tapa dice: ábrase solo si falla el otro."
       }
     },
     {
       "kind": "Sacred Site",
       "group": "worship",
       "name": {
-        "en": "The Gentle Door",
-        "es": "La Puerta Suave"
+        "en": "The Forgotten Hand",
+        "es": "La Mano Olvidada"
       },
       "trait": {
-        "en": "A faded cloth, tied around it each year, forms a thick band the colour of the seasons.",
-        "es": "Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones."
+        "en": "Everything near it is covered in a fine moss the colour of old copper, even the stones that have been moved.",
+        "es": "Todo a su alrededor está cubierto de un fino musgo del color del cobre viejo, incluso las piedras que han cambiado de sitio."
       },
       "story": {
-        "en": "Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.",
-        "es": "Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar."
+        "en": "It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.",
+        "es": "Se dice que el santuario se levantó donde quien andaba perdido encontró agua tras tres días, y que siempre se deja allí una copa en señal de gratitud."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "arlen-cellarin",
-        "name": "Arlen Cellarin",
+        "id": "ilvarra-silmont",
+        "name": "Ilvarra Silmont",
         "gender": "f",
-        "age": 35,
-        "family": "family-cellarin",
+        "age": 41,
+        "family": "family-silmont",
         "profession": {
-          "en": "mayor",
-          "es": "alcaldesa"
+          "en": "reeve",
+          "es": "corregidora"
         },
         "role": "ruler",
         "trait": {
-          "en": "arrives last, leaves first and still seems to have heard everything",
-          "es": "llega la última, se va la primera y aun así parece haberse enterado de todo"
+          "en": "catches the eye of the one person in a room who is trying not to be noticed",
+          "es": "se cruza con la mirada de la única persona de la sala que intenta no ser vista"
         },
         "motivation": {
-          "en": "see the accounts balance, just once, for everybody",
-          "es": "ver cuadrar las cuentas, aunque solo sea una vez, para todos"
+          "en": "make the lantern that wins the evening of lights",
+          "es": "hacer el farol que gane la noche de las luces"
         },
         "secret": {
-          "en": "keeps a list of those who would gladly see her gone",
-          "es": "guarda una lista de quienes verían con gusto su caída"
+          "en": "buried a lock of her own hair at a crossroads, to bind a promise that now chafes",
+          "es": "enterró un mechón de su propio pelo en una encrucijada, para sellar una promesa que ahora le pesa"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "jaspen-galbrake",
-        "name": "Jaspen Galbrake",
+        "id": "ulmero-edelkell",
+        "name": "Ulmero Edelkell",
         "gender": "m",
-        "age": 49,
-        "family": "family-galbrake",
+        "age": 39,
+        "family": "family-edelkell",
         "profession": {
           "en": "militia captain",
           "es": "capitán de la milicia"
         },
         "role": "law",
         "trait": {
-          "en": "checks every door handle twice on the way home",
-          "es": "comprueba dos veces el pomo de cada puerta de camino a casa"
+          "en": "prefers to talk a quarrel out and hates to be thanked for it",
+          "es": "prefiere zanjar una pelea hablando y odia que se lo agradezcan"
         },
         "motivation": {
-          "en": "go a whole year without owing a favour to anyone",
-          "es": "pasar un año entero sin deber un favor a nadie"
+          "en": "spend a whole day on foot with no thought of arriving",
+          "es": "pasar un día entero caminando sin pensar en llegar"
         },
         "secret": {
-          "en": "is not from here and has changed his accent to hide it",
-          "es": "no es de aquí y ha cambiado de acento para disimularlo"
+          "en": "once gave a made-up surname at a border post and has kept to it on every crossing since",
+          "es": "dio un apellido inventado en un puesto fronterizo una vez y se ha ceñido a él en cada cruce desde entonces"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "lavenne-embrel",
-        "name": "Lavenne Embrel",
+        "id": "brenna-ilmarek",
+        "name": "Brenna Ilmarek",
         "gender": "f",
         "age": 73,
-        "family": "family-embrel",
+        "family": "family-ilmarek",
         "profession": {
-          "en": "keeper of the sacred site",
-          "es": "guardiana del lugar sagrado"
+          "en": "pilgrim guide",
+          "es": "guía de peregrinos"
         },
         "role": "worship",
         "trait": {
-          "en": "leaves one chair empty at every table and will not say for whom",
-          "es": "deja siempre una silla vacía en la mesa y no dice para quién"
+          "en": "does not set a hat on a bed or a loaf upside down",
+          "es": "no pone un sombrero sobre una cama ni una hogaza boca abajo"
         },
         "motivation": {
-          "en": "bring back one of the faithful who stopped coming",
-          "es": "recuperar a un fiel que dejó de venir"
+          "en": "be believed by somebody who has not believed anything for years",
+          "es": "ser creída por alguien que lleva años sin creer en nada"
         },
         "secret": {
-          "en": "owes a debt of honour to people who no longer remember it",
-          "es": "tiene una deuda de honor con gente que ya ni la recuerda"
+          "en": "was refused by an order of her own faith and joined another without telling",
+          "es": "fue rechazada por una orden de su propia fe y entró en otra sin decirlo"
         },
         "district": null,
         "place": 2
       },
       {
-        "id": "harlan-dunbrek",
-        "name": "Harlan Dunbrek",
-        "gender": "m",
-        "age": 47,
-        "family": "family-dunbrek",
+        "id": "brivane-fradorn",
+        "name": "Brivane Fradorn",
+        "gender": "f",
+        "age": 55,
+        "family": "family-fradorn",
         "profession": {
-          "en": "smith",
-          "es": "herrero"
+          "en": "nailsmith",
+          "es": "clavera"
         },
         "role": "keeper",
         "trait": {
-          "en": "leaves a coin on every windowsill he passes",
-          "es": "deja una moneda en cada alféizar por el que pasa"
+          "en": "never throws away a bent nail, a scrap of leather or a broken wheel",
+          "es": "nunca tira un clavo torcido, un retal de cuero ni una rueda rota"
         },
         "motivation": {
-          "en": "win the trust of the hardest client around",
-          "es": "ganarse la confianza del cliente más duro de la región"
+          "en": "find out why the old oak never loses its leaves in autumn",
+          "es": "descubrir por qué el viejo roble no pierde las hojas en otoño"
         },
         "secret": {
-          "en": "found a sum of money years ago and kept it",
-          "es": "encontró una suma de dinero hace años y se la quedó"
+          "en": "is learning another trade in secret in order to leave this one",
+          "es": "aprende otro oficio en secreto para dejar el actual"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "ilmar-pellmoor",
-        "name": "Ilmar Pellmoor",
-        "gender": "m",
-        "age": 29,
-        "family": "family-pellmoor",
+        "id": "ulmira-tarnmoor",
+        "name": "Ulmira Tarnmoor",
+        "gender": "f",
+        "age": 53,
+        "family": "family-tarnmoor",
         "profession": {
-          "en": "healer",
-          "es": "curandero"
+          "en": "infirmarian",
+          "es": "enfermera"
         },
         "role": "keeper",
         "trait": {
-          "en": "carries a little notebook and shows it to nobody",
-          "es": "lleva una libretita encima y no se la enseña a nadie"
+          "en": "prefers an honest groan to a false cure",
+          "es": "prefiere un gemido honesto a una falsa cura"
         },
         "motivation": {
-          "en": "own a really good horse",
-          "es": "tener un caballo de los buenos"
+          "en": "keep a patient's secret and be trusted with another",
+          "es": "guardar el secreto de un paciente y que le confíen otro"
         },
         "secret": {
-          "en": "treats somebody in secret by night",
-          "es": "atiende en secreto, de noche, a alguien que no puede dar la cara"
+          "en": "has kept a neighbour's last request from the neighbour's loved ones because it would shame them",
+          "es": "ha ocultado a los allegados de un vecino su última petición porque los avergonzaría"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "lanrin-edelkell",
+        "name": "Lanrin Edelkell",
+        "gender": "m",
+        "age": 55,
+        "family": "family-edelkell",
+        "profession": {
+          "en": "old campaigner",
+          "es": "viejo veterano"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "dislikes a feather bed, a soft chair and a long speech",
+          "es": "le desagradan el colchón de plumas, la silla blanda y el discurso largo"
+        },
+        "motivation": {
+          "en": "make a soldier of somebody who has never held a blade",
+          "es": "hacer soldado a alguien que nunca ha sostenido una espada"
+        },
+        "secret": {
+          "en": "saved a life once and never told anyone because of what it cost",
+          "es": "salvó una vida una vez y nunca lo ha contado por lo que costó"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "quentar-hendrake",
+        "name": "Quentar Hendrake",
+        "gender": "m",
+        "age": 41,
+        "family": "family-hendrake",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rico mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "saves every nail, scrap and offcut \"for later\", and never finds a later",
+          "es": "guarda cada clavo, retal y recorte «para luego», y nunca llega el luego"
+        },
+        "motivation": {
+          "en": "have enough stock for the feast and nothing left after",
+          "es": "tener existencias para la fiesta y que no sobre nada después"
+        },
+        "secret": {
+          "en": "sells a trusted brand of salt that is mostly sand, and keeps the real maker in poverty",
+          "es": "vende una marca de sal de confianza que es en gran parte arena, y mantiene en la pobreza al verdadero fabricante"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "carine-marskoven",
+        "name": "Carine Marskoven",
+        "gender": "f",
+        "age": 42,
+        "family": "family-marskoven",
+        "profession": {
+          "en": "sellsword captain",
+          "es": "capitana de mercenarios"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "eats last and eats fast",
+          "es": "come la última y come deprisa"
+        },
+        "motivation": {
+          "en": "lose the weight of a heavy habit",
+          "es": "perder el peso de una costumbre pesada"
+        },
+        "secret": {
+          "en": "dozed on guard once and the camp was raided, and has never said who was truly on duty",
+          "es": "se adormeció de guardia una vez y asaltaron el campamento, y nunca ha dicho quién estaba de verdad de turno"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-cellarin",
-        "surname": "Cellarin",
+        "id": "family-silmont",
+        "surname": "Silmont",
         "standing": "craft",
-        "head": "arlen-cellarin",
+        "head": "ilvarra-silmont",
         "members": [
           {
-            "name": "Arlen Cellarin",
+            "name": "Ilvarra Silmont",
             "gender": "f",
-            "age": 35,
+            "age": 41,
             "kinship": "head",
-            "person": "arlen-cellarin"
+            "person": "ilvarra-silmont"
           },
           {
-            "name": "Ralvik Cellarin",
-            "gender": "m",
-            "age": 31,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Rolan Cellarin",
-            "gender": "m",
-            "age": 12,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Eldric Cellarin",
-            "gender": "m",
-            "age": 12,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Emric Cellarin",
-            "gender": "m",
-            "age": 2,
+            "name": "Ambrina Silmont",
+            "gender": "f",
+            "age": 23,
             "kinship": "child",
             "person": null
           }
@@ -319,63 +375,90 @@
         }
       },
       {
-        "id": "family-galbrake",
-        "surname": "Galbrake",
-        "standing": "craft",
-        "head": "jaspen-galbrake",
-        "members": [
-          {
-            "name": "Jaspen Galbrake",
-            "gender": "m",
-            "age": 49,
-            "kinship": "head",
-            "person": "jaspen-galbrake"
-          },
-          {
-            "name": "Corisa Galbrake",
-            "gender": "f",
-            "age": 52,
-            "kinship": "spouse",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-embrel",
-        "surname": "Embrel",
+        "id": "family-edelkell",
+        "surname": "Edelkell",
         "standing": "common",
-        "head": "lavenne-embrel",
+        "head": "ulmero-edelkell",
         "members": [
           {
-            "name": "Lavenne Embrel",
+            "name": "Ulmero Edelkell",
+            "gender": "m",
+            "age": 39,
+            "kinship": "head",
+            "person": "ulmero-edelkell"
+          },
+          {
+            "name": "Lanrin Edelkell",
+            "gender": "m",
+            "age": 55,
+            "kinship": "parent",
+            "person": "lanrin-edelkell"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-ilmarek",
+        "surname": "Ilmarek",
+        "standing": "poor",
+        "head": "brenna-ilmarek",
+        "members": [
+          {
+            "name": "Brenna Ilmarek",
             "gender": "f",
             "age": 73,
             "kinship": "head",
-            "person": "lavenne-embrel"
+            "person": "brenna-ilmarek"
           },
           {
-            "name": "Helmer Embrel",
-            "gender": "m",
-            "age": 77,
-            "kinship": "spouse",
+            "name": "Kelmira Ilmarek",
+            "gender": "f",
+            "age": 51,
+            "kinship": "child",
             "person": null
           },
           {
-            "name": "Melvina Embrel",
+            "name": "Kamrisa Ilmarek",
             "gender": "f",
-            "age": 91,
-            "kinship": "parent",
+            "age": 32,
+            "kinship": "grandchild",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-fradorn",
+        "surname": "Fradorn",
+        "standing": "craft",
+        "head": "brivane-fradorn",
+        "members": [
+          {
+            "name": "Brivane Fradorn",
+            "gender": "f",
+            "age": 55,
+            "kinship": "head",
+            "person": "brivane-fradorn"
+          },
+          {
+            "name": "Berkina Fradorn",
+            "gender": "f",
+            "age": 24,
+            "kinship": "child",
             "person": null
           },
           {
-            "name": "Valdra Embrel",
+            "name": "Pralda Fradorn",
             "gender": "f",
-            "age": 56,
+            "age": 21,
             "kinship": "child",
             "person": null
           }
@@ -387,22 +470,22 @@
         }
       },
       {
-        "id": "family-dunbrek",
-        "surname": "Dunbrek",
+        "id": "family-tarnmoor",
+        "surname": "Tarnmoor",
         "standing": "craft",
-        "head": "harlan-dunbrek",
+        "head": "ulmira-tarnmoor",
         "members": [
           {
-            "name": "Harlan Dunbrek",
-            "gender": "m",
-            "age": 47,
+            "name": "Ulmira Tarnmoor",
+            "gender": "f",
+            "age": 53,
             "kinship": "head",
-            "person": "harlan-dunbrek"
+            "person": "ulmira-tarnmoor"
           },
           {
-            "name": "Zander Dunbrek",
-            "gender": "m",
-            "age": 53,
+            "name": "Yuvella Tarnmoor",
+            "gender": "f",
+            "age": 57,
             "kinship": "spouse",
             "person": null
           }
@@ -414,23 +497,64 @@
         }
       },
       {
-        "id": "family-pellmoor",
-        "surname": "Pellmoor",
-        "standing": "common",
-        "head": "ilmar-pellmoor",
+        "id": "family-hendrake",
+        "surname": "Hendrake",
+        "standing": "merchant",
+        "head": "quentar-hendrake",
         "members": [
           {
-            "name": "Ilmar Pellmoor",
+            "name": "Quentar Hendrake",
             "gender": "m",
-            "age": 29,
+            "age": 41,
             "kinship": "head",
-            "person": "ilmar-pellmoor"
+            "person": "quentar-hendrake"
           },
           {
-            "name": "Carvel Pellmoor",
+            "name": "Lenvira Hendrake",
+            "gender": "f",
+            "age": 43,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Lander Hendrake",
             "gender": "m",
-            "age": 57,
-            "kinship": "parent",
+            "age": 1,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-marskoven",
+        "surname": "Marskoven",
+        "standing": "poor",
+        "head": "carine-marskoven",
+        "members": [
+          {
+            "name": "Carine Marskoven",
+            "gender": "f",
+            "age": 42,
+            "kinship": "head",
+            "person": "carine-marskoven"
+          },
+          {
+            "name": "Mekar Marskoven",
+            "gender": "m",
+            "age": 44,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Tadeo Marskoven",
+            "gender": "m",
+            "age": 24,
+            "kinship": "child",
             "person": null
           }
         ],
@@ -443,154 +567,1196 @@
     ],
     "factions": [
       {
-        "id": "faction-faithful-candle",
-        "kind": "temple",
+        "id": "faction-grey-shield",
+        "kind": "guard",
         "name": {
-          "en": "The Faithful Candle",
-          "es": "La Vela Fiel"
+          "en": "The Grey Shield",
+          "es": "El Escudo Gris"
         },
-        "leader": "lavenne-embrel",
+        "leader": "ulmero-edelkell",
         "members": [],
         "goal": {
-          "en": "settle a feud between two families before the next feast",
-          "es": "poner fin a una enemistad entre dos familias antes de la próxima fiesta"
+          "en": "take the families of the jailed under its protection until the trial",
+          "es": "poner bajo su protección a las familias de los presos hasta el juicio"
         },
         "method": {
-          "en": "giving alms to the poor and keeping count of them",
-          "es": "dando limosna a los pobres y llevando la cuenta"
+          "en": "lighting the torches early and putting them out late",
+          "es": "encendiendo las antorchas pronto y apagándolas tarde"
         },
         "influence": 2,
         "public": true
       },
       {
-        "id": "faction-white-shadow",
+        "id": "faction-old-fox",
         "kind": "criminal",
         "name": {
-          "en": "The White Shadow",
-          "es": "La Sombra Blanca"
+          "en": "The Old Fox",
+          "es": "El Zorro Viejo"
         },
-        "leader": "ilmar-pellmoor",
-        "members": [
-          "harlan-dunbrek"
-        ],
+        "leader": "brivane-fradorn",
+        "members": [],
         "goal": {
-          "en": "find out who has been informing on its shipments",
-          "es": "descubrir quién ha estado delatando sus cargamentos"
+          "en": "dig a tunnel between two cellars so cargo can move unseen",
+          "es": "cavar un túnel entre dos sótanos para mover mercancía sin ser visto"
         },
         "method": {
-          "en": "burying its goods in places that look innocent",
-          "es": "enterrando sus cosas en lugares de aspecto inocente"
+          "en": "using a trusted old trade as a place to hand over messages",
+          "es": "usando un viejo oficio de confianza para pasar mensajes"
         },
         "influence": 5,
         "public": false
+      },
+      {
+        "id": "faction-bare-cupboard-order",
+        "kind": "debtors",
+        "name": {
+          "en": "The Bare Cupboard Order",
+          "es": "La Orden de la Alacena Vacía"
+        },
+        "leader": "carine-marskoven",
+        "members": [
+          "ulmira-tarnmoor",
+          "lanrin-edelkell"
+        ],
+        "goal": {
+          "en": "hire a good advocate to speak for the poorest debtors before the court",
+          "es": "contratar a un buen abogado que hable por los deudores más pobres ante el tribunal"
+        },
+        "method": {
+          "en": "drawing up a long list of the lender's own unpaid favours",
+          "es": "redactando una larga lista de los favores sin pagar del propio prestamista"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-friends-of-the-forgotten-dead",
+        "kind": "gravediggers",
+        "name": {
+          "en": "The Friends of the Forgotten Dead",
+          "es": "Los Amigos de los Muertos Olvidados"
+        },
+        "leader": "quentar-hendrake",
+        "members": [
+          "ulmira-tarnmoor",
+          "lanrin-edelkell"
+        ],
+        "goal": {
+          "en": "win the plain thanks of the people for work that nobody wants",
+          "es": "ganarse el sencillo agradecimiento de la gente por un trabajo que nadie quiere"
+        },
+        "method": {
+          "en": "taking the money for the dig before the family cries",
+          "es": "cobrando el trabajo de cavar antes de que la familia llore"
+        },
+        "influence": 1,
+        "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-faithful-candle",
+        "source": "faction-friends-of-the-forgotten-dead",
         "source_type": "faction",
-        "target": "faction-white-shadow",
+        "target": "faction-grey-shield",
         "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "The Faithful Candle and The White Shadow need each other to get anything past those who say no.",
-          "es": "La Vela Fiel y La Sombra Blanca se necesitan para sacar adelante algo frente a quienes dicen que no."
+          "en": "The Friends of the Forgotten Dead and The Grey Shield are named in the same generous will, and share its bequest equally.",
+          "es": "Los Amigos de los Muertos Olvidados y El Escudo Gris figuran a la vez en el testamento de una persona generosa y se reparten a partes iguales lo que dejó."
         },
         "known": false
       },
       {
-        "source": "ilmar-pellmoor",
+        "source": "faction-bare-cupboard-order",
+        "source_type": "faction",
+        "target": "faction-old-fox",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Bare Cupboard Order and The Old Fox pooled their grain in a bad harvest, and nobody remembers who gave more.",
+          "es": "La Orden de la Alacena Vacía y El Zorro Viejo juntaron su grano en una mala cosecha, y ya nadie recuerda quién puso más."
+        },
+        "known": false
+      },
+      {
+        "source": "brenna-ilmarek",
         "source_type": "person",
-        "target": "jaspen-galbrake",
+        "target": "ulmero-edelkell",
         "target_type": "person",
         "kind": "debt",
         "reason": {
-          "en": "Jaspen Galbrake vouched for Ilmar Pellmoor when he arrived with nothing, and mentions it now and then.",
-          "es": "Jaspen Galbrake respondió por Ilmar Pellmoor cuando llegó sin nada, y se lo recuerda de vez en cuando."
+          "en": "Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half.",
+          "es": "Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad."
         },
         "known": true
       },
       {
-        "source": "faction-white-shadow",
+        "source": "brivane-fradorn",
+        "source_type": "person",
+        "target": "faction-grey-shield",
+        "target_type": "faction",
+        "kind": "loyalty",
+        "reason": {
+          "en": "The Grey Shield sheltered the family of Brivane Fradorn through a hard winter, and Brivane Fradorn speaks of The Grey Shield as family.",
+          "es": "El Escudo Gris dio cobijo a la familia de Brivane Fradorn durante un invierno duro, y Brivane Fradorn habla del Escudo Gris como de su propia familia."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-grey-shield",
         "source_type": "faction",
-        "target": "lavenne-embrel",
+        "target": "ulmira-tarnmoor",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Grey Shield and Ulmira Tarnmoor each claim the same bequest, left for the good of the place.",
+          "es": "El Escudo Gris y Ulmira Tarnmoor reclaman el mismo legado, dejado «para el bien del lugar»."
+        },
+        "known": true
+      },
+      {
+        "source": "lanrin-edelkell",
+        "source_type": "person",
+        "target": "ilvarra-silmont",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Lanrin Edelkell borrowed the cost of a wedding feast from Ilvarra Silmont and pays it back a coin at a time.",
+          "es": "Lanrin Edelkell pidió prestado a Ilvarra Silmont el coste de un banquete de bodas y lo devuelve moneda a moneda."
+        },
+        "known": true
+      },
+      {
+        "source": "carine-marskoven",
+        "source_type": "person",
+        "target": "quentar-hendrake",
         "target_type": "person",
         "kind": "old_grudge",
         "reason": {
-          "en": "Lavenne Embrel refused to join The White Shadow when asked, and was shamed for it.",
-          "es": "Lavenne Embrel se negó a unirse a la Sombra Blanca cuando se lo pidieron, y lo avergonzaron por ello."
+          "en": "Quentar Hendrake sold Carine Marskoven a sick ox and never apologised.",
+          "es": "Quentar Hendrake vendió un buey enfermo a Carine Marskoven y nunca pidió perdón."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-friends-of-the-forgotten-dead",
+        "source_type": "faction",
+        "target": "faction-bare-cupboard-order",
+        "target_type": "faction",
+        "kind": "debt",
+        "reason": {
+          "en": "The Friends of the Forgotten Dead has not yet paid The Bare Cupboard Order for the tools lent to rebuild after the fire.",
+          "es": "Los Amigos de los Muertos Olvidados aún no han pagado a la Orden de la Alacena Vacía las herramientas que les prestó para reconstruir tras el incendio."
+        },
+        "known": true
+      },
+      {
+        "source": "brivane-fradorn",
+        "source_type": "person",
+        "target": "carine-marskoven",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "Brivane Fradorn and Carine Marskoven compete every year to lay the best table at the same feast.",
+          "es": "Cada año Brivane Fradorn y Carine Marskoven compiten por poner la mejor mesa en la misma fiesta."
+        },
+        "known": true
+      },
+      {
+        "source": "ulmira-tarnmoor",
+        "source_type": "person",
+        "target": "ilvarra-silmont",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Ilvarra Silmont paid off the creditors of Ulmira Tarnmoor, who now owes the money to Ilvarra Silmont alone.",
+          "es": "Ilvarra Silmont pagó a los acreedores de Ulmira Tarnmoor, que ahora solo debe dinero a Ilvarra Silmont."
         },
         "known": false
       },
       {
-        "source": "arlen-cellarin",
-        "source_type": "person",
-        "target": "harlan-dunbrek",
-        "target_type": "person",
-        "kind": "loyalty",
+        "source": "faction-grey-shield",
+        "source_type": "faction",
+        "target": "faction-old-fox",
+        "target_type": "faction",
+        "kind": "debt",
         "reason": {
-          "en": "Arlen Cellarin carries out Harlan Dunbrek's orders before they are fully given.",
-          "es": "Arlen Cellarin cumple las órdenes de Harlan Dunbrek antes de que acaben de darse."
+          "en": "The Grey Shield signed over the profits of its yearly feast to The Old Fox for three years.",
+          "es": "El Escudo Gris cedió al Zorro Viejo los beneficios de su fiesta anual durante tres años."
         },
-        "known": true
+        "known": false
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "apprentices_day",
+      "name": {
+        "en": "The Day of the Apprentices",
+        "es": "El Día de los Aprendices"
+      },
+      "season": "summer",
+      "text": {
+        "en": "For one day the apprentices of Ad Traiectum give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.",
+        "es": "Durante un día los aprendices de Ad Traiectum dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices."
+      },
+      "hook": {
+        "en": "This year a master has refused to lend his tools, and the apprentices are in a sulk.",
+        "es": "Este año un maestro se ha negado a prestar sus herramientas y los aprendices están enfurruñados."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "holy_feast",
+      "name": {
+        "en": "The Feast of Master Awl",
+        "es": "La Fiesta del Maestro Lezna"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "The faithful of Ad Traiectum gather in the great hall of the temple for a long procession of banners and incense in honour of Master Awl. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil.",
+        "es": "Los fieles de Ad Traiectum se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Maestro Lezna. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado."
+      },
+      "leader": {
+        "en": "Brenna Ilmarek (pilgrim guide)",
+        "es": "Brenna Ilmarek (guía de peregrinos)"
+      },
+      "leader_kind": "person",
+      "leader_id": "brenna-ilmarek",
+      "hook": {
+        "en": "This year a relic carried in the procession is a copy, and the keeper dreads an inspection.",
+        "es": "Este año una reliquia de la procesión es una copia y el guardián teme una inspección."
+      },
+      "hook_secret": true
+    },
+    {
+      "key": "debtors_jubilee",
+      "name": {
+        "en": "The Jubilee of Debtors",
+        "es": "El Jubileo de los Deudores"
+      },
+      "season": "winter",
+      "text": {
+        "en": "The league of debtors marches to the market cross with a long list and a drum, and the lenders of Ad Traiectum are asked to cancel the oldest debt on it. Those who agree are given a garland, and the others must hear their names read loudly.",
+        "es": "La liga de deudores marcha hasta la cruz del mercado con una larga lista y un tambor, y se pide a los prestamistas de Ad Traiectum que cancelen la deuda más antigua. A los que aceptan se les da una guirnalda, y a los demás les toca oír sus nombres a voz en grito."
+      },
+      "leader": {
+        "en": "The Bare Cupboard Order",
+        "es": "La Orden de la Alacena Vacía"
+      },
+      "leader_kind": "faction",
+      "leader_id": "faction-bare-cupboard-order",
+      "hook": {
+        "en": "This year a lender has sworn to refuse, and the crowd has sworn to wait outside his door.",
+        "es": "Este año un prestamista ha jurado negarse y la multitud ha jurado esperar a su puerta."
+      },
+      "hook_secret": false
+    }
+  ],
+  "customs": [
+    {
+      "key": "healer_garden_gift",
+      "text": {
+        "en": "Anyone cured at The Seven Herbs leaves a plant for its garden when they are well, and the beds are said to have more varieties than all the books. The healers know every plant by the name of its giver.",
+        "es": "Quien se cura en Las Siete Hierbas deja una planta para su huerto cuando se pone bien, y se dice que los bancales tienen más variedades que todos los libros. Los sanadores conocen cada planta por el nombre de quien la dio."
+      }
+    },
+    {
+      "key": "birth_tree",
+      "text": {
+        "en": "Whenever a child is born, a young tree is planted at the edge of Ad Traiectum, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.",
+        "es": "Cuando nace un niño se planta un árbol joven en el borde de Ad Traiectum, y cada cumpleaños se lleva al niño a verlo. De un árbol que se seca no se habla delante de la familia."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "flood",
+        "stranger_cloak",
+        "horseshoe_wall",
+        "forgotten_cause",
+        "bride_grain",
+        "outside_seeker"
+      ],
+      "text": {
+        "en": "One spring the water rose until it lapped at the door of the Stubborn Spark, and people blamed a stranger in a grey cloak, who had been seen on the bank the night before. Hundreds of horseshoes are nailed to the wall of the Stubborn Spark, and every one of them is from a right front hoof. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.",
+        "es": "Una primavera el agua subió hasta lamer la puerta de la Chispa Terca, y la gente culpó a un forastero con capa gris, a quien habían visto en la orilla la noche anterior. Cientos de herraduras están clavadas en el muro de la Chispa Terca, y todas son del casco delantero derecho. En una generación nadie recordaba qué había pasado de verdad, solo que algo había pasado, lo que convenía a todos."
+      },
+      "saying": {
+        "en": "A bride who passes the Stubborn Spark on her wedding day must carry a handful of grain, and the groom must not look behind him.",
+        "es": "La novia que pasa ante la Chispa Terca el día de su boda debe llevar un puñado de grano, y el novio no debe mirar atrás."
+      },
+      "truth": {
+        "en": "Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Quentar Hendrake has already been to see them.",
+        "es": "Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Quentar Hendrake ya ha ido a verlo."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "lovers",
+        "players",
+        "covered_mirror",
+        "banned_song",
+        "bell_twice",
+        "heir_unaware"
+      ],
+      "text": {
+        "en": "Two young people from feuding families used to meet in secret at the Seven Herbs, until the night a band of travelling players found them. What followed is never told in full. A tall mirror hangs inside the Seven Herbs and shows the room as it was on a night long ago. It has been covered with a cloth ever since. Whoever ruled Ad Traiectum then forbade the tale to be sung in the market, and that is why it is sung there so often.",
+        "es": "Dos jóvenes de familias enemistadas se veían a escondidas en las Siete Hierbas, hasta la noche en que un grupo de cómicos ambulantes los descubrió. Lo que vino después nunca se cuenta entero. Un espejo alto cuelga dentro de las Siete Hierbas y muestra la sala tal como era una noche lejana. Desde entonces lo cubre un paño. Quien gobernaba Ad Traiectum entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo."
+      },
+      "saying": {
+        "en": "The night watch calls the hour twice as it passes the Seven Herbs, once for the hour and once for the story.",
+        "es": "La ronda de noche canta la hora dos veces al pasar ante las Siete Hierbas, una por la hora y otra por la historia."
+      },
+      "truth": {
+        "en": "A descendant of the one at the heart of the story lives in Ad Traiectum without knowing it, and a letter that will change that is already on the road.",
+        "es": "Un descendiente de quien está en el centro de la historia vive en Ad Traiectum sin saberlo, y una carta que lo cambiará ya está en camino."
+      }
+    },
+    {
+      "place": 2,
+      "skeleton": [
+        "lost_child",
+        "sea_serpent",
+        "crooked_tree",
+        "kept_heirloom",
+        "quiet_proverb",
+        "real_culprit"
+      ],
+      "text": {
+        "en": "A child of Ad Traiectum slipped away from the Forgotten Hand one evening and was found three days later, unharmed and silent. It had last been seen with a sea serpent as long as a barge. A crooked tree grows beside the Forgotten Hand and loses its leaves in the height of summer. The last time it flowered, they say, someone left Ad Traiectum and never came back. The family of Ulmira Tarnmoor kept what was saved, and still shows it at weddings to anyone who asks politely.",
+        "es": "Un niño de Ad Traiectum se escapó de la Mano Olvidada una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con una serpiente marina larga como una barcaza. Junto a la Mano Olvidada crece un árbol torcido que pierde las hojas en pleno verano. La última vez que floreció, dicen, alguien se fue de Ad Traiectum y no volvió. La familia de Ulmira Tarnmoor conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación."
+      },
+      "saying": {
+        "en": "'As quiet as the Forgotten Hand at midnight' is what people say of anyone who is up to something.",
+        "es": "«Más callado que la Mano Olvidada a medianoche» se aplica a quien trama algo."
+      },
+      "truth": {
+        "en": "A sea serpent as long as a barge had nothing to do with it. The deed was done by members of the Old Fox, who let the blame fall elsewhere and have kept quiet ever since.",
+        "es": "Una serpiente marina larga como una barcaza no tuvo nada que ver. Lo hicieron miembros del Zorro Viejo, que dejaron que la culpa cayera en otros y desde entonces guardan silencio."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 1,
+        "shown": {
+          "en": "1 copper",
+          "es": "1 moneda de cobre"
+        },
+        "why": {
+          "en": "cheap: the fields are close",
+          "es": "precio bajo: los campos están cerca"
+        },
+        "mood": "cheap"
       },
       {
-        "source": "arlen-cellarin",
-        "source_type": "person",
-        "target": "ilmar-pellmoor",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "The quarrel of Arlen Cellarin and Ilmar Pellmoor began as a joke at a wedding and no longer has a name.",
-          "es": "La pelea entre Arlen Cellarin e Ilmar Pellmoor empezó como una broma en una boda y ya no tiene nombre."
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
         },
-        "known": true
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the sea is at the door",
+          "es": "precio bajo: el mar está a la puerta"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the farms are close",
+          "es": "precio bajo: las granjas están cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: barley grows close by",
+          "es": "precio bajo: la cebada crece cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 19,
+        "shown": {
+          "en": "19 copper",
+          "es": "19 monedas de cobre"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 gold and 5 silver",
+          "es": "5 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: there are stables and horse-dealers",
+          "es": "precio bajo: hay cuadras y tratantes de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 4800,
+        "shown": {
+          "en": "48 gold",
+          "es": "48 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 gold and 5 silver",
+          "es": "9 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: few mules are bred near the sea",
+          "es": "precio alto: cerca del mar se crían pocas mulas"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1350,
+        "shown": {
+          "en": "13 gold and 5 silver",
+          "es": "13 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "boat",
+        "group": "travel",
+        "name": {
+          "en": "a day's passage by boat",
+          "es": "un día de pasaje en barco"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 190,
+        "shown": {
+          "en": "1 gold and 9 silver",
+          "es": "1 moneda de oro y 9 de plata"
+        }
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1400,
+        "shown": {
+          "en": "14 gold",
+          "es": "14 monedas de oro"
+        }
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 1900,
+        "shown": {
+          "en": "19 gold",
+          "es": "19 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 gold and 5 silver",
+          "es": "9 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 4700,
+        "shown": {
+          "en": "47 gold",
+          "es": "47 monedas de oro"
+        }
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 280,
+        "shown": {
+          "en": "2 gold and 8 silver",
+          "es": "2 monedas de oro y 8 de plata"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 copper",
+          "es": "13 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "why": {
+          "en": "dear: crime makes travel dangerous",
+          "es": "precio alto: el crimen hace peligrosos los viajes"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "dear: crime makes travel dangerous",
+          "es": "precio alto: el crimen hace peligrosos los viajes"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 gold and 6 silver",
+          "es": "2 monedas de oro y 6 de plata"
+        }
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 14,
+        "shown": {
+          "en": "14 copper",
+          "es": "14 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: farm hands are many",
+          "es": "precio bajo: los jornaleros son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 470,
+        "shown": {
+          "en": "4 gold and 7 silver",
+          "es": "4 monedas de oro y 7 de plata"
+        },
+        "why": {
+          "en": "dear: few fighters live here",
+          "es": "precio alto: aquí viven pocos guerreros"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_farm",
+        "group": "local",
+        "name": {
+          "en": "a sack of grain",
+          "es": "un saco de grano"
+        },
+        "copper": 40,
+        "shown": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_coast",
+        "group": "local",
+        "name": {
+          "en": "a sack of salt",
+          "es": "un saco de sal"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "none",
+      "when": {
+        "en": "No fixed market: traders sell from carts and doorsteps whenever they pass through",
+        "es": "No hay mercado fijo: los mercaderes venden desde sus carros y a pie de puerta cuando pasan"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in autumn",
+        "es": "Una vez al año, en otoño, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the fishing harbours along the shore",
+              "es": "los puertos pesqueros de la costa"
+            }
+          }
+        ],
+        "route": "sea",
+        "text": {
+          "en": "Grain: middlemen gather it from the country and grade it behind the walls of their stores; it waits on the quay for the next ship from the fishing harbours along the shore.",
+          "es": "Grano: los intermediarios lo juntan en el campo y lo clasifican en sus almacenes; espera en el muelle el siguiente barco de los puertos pesqueros de la costa."
+        }
+      },
+      {
+        "good": "Salt",
+        "name": {
+          "en": "salt",
+          "es": "sal"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a port two days away",
+              "es": "un puerto a dos días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Salt: it is measured by the basket, and the baskets are inspected; the road to a port two days away carries the greater part.",
+          "es": "Sal: se mide por espuertas, y las espuertas se inspeccionan; por el camino a un puerto a dos días de viaje se va la mayor parte."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Stone",
+        "name": {
+          "en": "stone",
+          "es": "piedra"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Stone: people pay whatever is asked for it, grumbling about the villages round about.",
+          "es": "Piedra: se paga lo que pidan, refunfuñando contra las aldeas de los alrededores."
+        }
+      },
+      {
+        "good": "Wood",
+        "name": {
+          "en": "wood",
+          "es": "madera"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the farming towns of the lowlands",
+              "es": "los pueblos labradores del llano"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Wood: what the place uses is mostly from the farming towns of the lowlands.",
+          "es": "Madera: casi todo lo que se gasta aquí viene de los pueblos labradores del llano."
+        }
+      },
+      {
+        "good": "Hemp",
+        "name": {
+          "en": "hemp",
+          "es": "cáñamo"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Hemp: it comes up the road from the nearest market town and is gone within days.",
+          "es": "Cáñamo: llega por el camino de la villa de mercado más cercana y en pocos días no queda."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Behind the honest stalls, the real hand on the trade is that of the Old Fox.",
+          "es": "Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Viejo."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "Nothing is bought or sold on the holy day, and the rule is kept.",
+          "es": "En el día sagrado no se compra ni se vende, y la norma se cumple."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Braised oxtail hotpot",
+          "es": "Puchero guisado de rabo de buey"
+        },
+        "text": {
+          "en": "The secret, they say, is the pumpkin and the lentil; eaten in the fields at harvest time.",
+          "es": "Dicen que el secreto está en añadir calabaza y lentejas; se come en el campo en tiempo de siega."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Sweet-and-sour seaweed salad",
+          "es": "Ensalada agridulce de algas"
+        },
+        "text": {
+          "en": "Flavoured with split pea, finished with mustard seed; eaten standing up, between one job and the next.",
+          "es": "Se prepara con guisantes secos y se remata con mostaza en grano; se come de pie, entre una faena y la siguiente."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Stuffed maize griddle cakes",
+          "es": "Tortas fritas rellenas de maíz"
+        },
+        "text": {
+          "en": "Nothing but pumpkin, parsnip and patience; saved up for, and eaten during the Feast of Master Awl.",
+          "es": "No llevan más que calabaza, chirivías y paciencia; se ahorra para poder comerlas en «La Fiesta del Maestro Lezna»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Ad Traiectum mussel pie",
+          "es": "Empanada de mejillones al estilo de Ad Traiectum"
+        },
+        "text": {
+          "en": "Made with chickpea and a little butter; cheap and filling, the food of the poor quarter.",
+          "es": "Se hace con garbanzos y algo de mantequilla; cuesta poco y llena mucho: es comida de barrio pobre."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Small beer",
+          "es": "Cerveza floja"
+        },
+        "text": {
+          "en": "Weak enough for children and safer than the well; carried to the fields in clay jugs.",
+          "es": "Tan floja que la beben los niños, y más segura que el pozo; se lleva al campo en cántaros de barro."
+        },
+        "price": {
+          "en": "A mug costs 3 copper.",
+          "es": "La jarra cuesta 3 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Mead",
+          "es": "Hidromiel"
+        },
+        "text": {
+          "en": "Honey left to work through the winter; kept by for visitors.",
+          "es": "Miel que ha fermentado todo el invierno; se guarda para las visitas."
+        }
+      }
+    ],
+    "taverns": [],
+    "more": 0,
+    "customs": [
+      {
+        "en": "No one drinks before the first toast during the Jubilee of Debtors.",
+        "es": "Durante «El Jubileo de los Deudores» nadie bebe antes del primer brindis."
+      },
+      {
+        "en": "Stale bread is never thrown away, and wasting it brings bad luck.",
+        "es": "El pan duro no se tira nunca, y desperdiciarlo trae mala suerte."
       }
     ]
   },
   "details": null,
   "lore": {
-    "en": "Villa: Ad Traiectum\n\nLOCATION: Coast\nAGE: Recent\nSPECIALTY: Agriculture - Community farming\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nNo wall encloses the settlement. It has no market, merchant house or workshop. Beyond that, it has no guardhouse, administrative building or noble estate.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Militia\n- Crime Rate: Very High\n- Wealth: Poor\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Tinker, Bank, Carpenter, Leatherworker, Scribe, Blacksmith, Butcher, Mason, Baker, Tailor, Weaver, Stables, Healer\nServices: none\nWorship: Sacred Site\n\nNOTABLE PLACES:\nVisitors will hear of The Stubborn Spark, a smithy. A horseshoe nailed above the door is worn smooth, because every customer touches it on the way in. The family rule says that no tool is ever sold new: each hammer is lent for a year first, so the owner can learn whether the hand fits the haft.\n\nA healer's house goes by the name of The Seven Herbs. A cot always stands ready by the stove, made up with fresh linen that has never been used. The keeper's apprentice once mixed two remedies by mistake and cured a cough that had lasted a decade, and was forbidden to repeat it.\n\nThen there is The Gentle Door, a sacred site. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. Travellers believe a coin left here brings them home safely, and a small purse is emptied each year to pay for the upkeep of the place.\n\nPEOPLE:\nArlen Cellarin, 35, is the mayor of Ad Traiectum. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to see the accounts balance, just once, for everybody. She comes from the Cellarin family, craftsfolk, and shares a home with her husband and three sons.\n\nJaspen Galbrake, a man in his late forties, is the militia captain, in charge of keeping order in Ad Traiectum. His people, the Galbrake family, are craftsfolk. At home he has his wife. He checks every door handle twice on the way home. He would give a great deal to go a whole year without owing a favour to anyone.\n\nLavenne Embrel leads the worship at The Gentle Door, and is 73 years old. The first thing you notice is that she leaves one chair empty at every table and will not say for whom. She was born into the Embrel family, common folk, and lives with her husband, her mother and a 56-year-old daughter. She is determined to bring back one of the faithful who stopped coming.\n\nAt 47, Harlan Dunbrek is the smith of The Stubborn Spark. He comes from the Dunbrek family, craftsfolk, and shares a home with his husband. He is someone who leaves a coin on every windowsill he passes. He wants to win the trust of the hardest client around.\n\nIlmar Pellmoor runs The Seven Herbs as a healer. He is a young man. Those who meet him notice that he carries a little notebook and shows it to nobody. His people, the Pellmoor family, are common folk. At home he has his father. What he wants most is to own a really good horse.\n\nFACTIONS:\nThe Faithful Candle is a religious order, led by Lavenne Embrel, a keeper of the sacred site. It is heard now and then, and seldom obeyed. Its declared aim is to settle a feud between two families before the next feast.\n\nSome ties between neighbours are common knowledge. Jaspen Galbrake vouched for Ilmar Pellmoor when he arrived with nothing, and mentions it now and then. Arlen Cellarin carries out Harlan Dunbrek's orders before they are fully given. The quarrel of Arlen Cellarin and Ilmar Pellmoor began as a joke at a wedding and no longer has a name.\n\nRUMOURS:\n1. Someone has ordered the same piece of work three times at The Stubborn Spark under three different names, and has refused every delivery.\n2. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.\n3. Those who go to The Seven Herbs say Ilmar Pellmoor has started closing early, and gives no reason.",
-    "es": "Villa: Ad Traiectum\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Agricultura - Cultivo comunitario\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nNinguna muralla cierra el recinto. No cuenta con mercado, casa mercantil ni taller. Por lo demás, no cuenta con puesto de guardia, edificio administrativo ni casa señorial.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Milicia\n- Delincuencia: Muy alta\n- Riqueza: Pobre\n- Actitud: Antipática\n\nESTABLECIMIENTOS:\nTiendas: calderero, banco, carpintero, artesano del cuero, escriba, herrero, carnicero, cantero, panadero, sastre, tejedor, establos, curandero\nServicios: ninguno\nLugares de culto: lugar sagrado\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de la Chispa Terca, una herrería. Una herradura clavada sobre la puerta está lisa de desgaste, porque todo el que entra la toca. La regla de la familia dice que ninguna herramienta se vende nueva: cada martillo se presta un año antes, para saber si la mano se ajusta al mango.\n\nUna casa de curandero lleva el nombre de las Siete Hierbas. Junto a la estufa siempre hay un catre preparado, con ropa blanca limpia que nunca ha sido usada. La aprendiz de quien atiende la casa mezcló una vez dos remedios por error y curó una tos que duraba una década, y se le prohibió repetirlo.\n\nOtro nombre conocido es La Puerta Suave, un lugar sagrado. Una tela desvaída, atada cada año a su alrededor, forma una gruesa banda del color de las estaciones. Los viajeros creen que una moneda dejada aquí los trae de vuelta sanos, y cada año se vacía una bolsita para pagar el mantenimiento del lugar.\n\nGENTE:\nArlen Cellarin, de 35 años, es la alcaldesa de Ad Traiectum. Quien la conoce nota que llega la última, se va la primera y aun así parece haberse enterado de todo. Aspira a ver cuadrar las cuentas, aunque solo sea una vez, para todos. Es de la familia Cellarin, gente de oficio, y comparte casa con su esposo y tres hijos.\n\nJaspen Galbrake, un hombre de cuarenta y tantos, es el capitán de la milicia, a cargo del orden en Ad Traiectum. Los Galbrake, su familia, son gente de oficio. En su casa tiene a su esposa. Comprueba dos veces el pomo de cada puerta de camino a casa. Daría lo que fuera por pasar un año entero sin deber un favor a nadie.\n\nLavenne Embrel tiene 73 años y dirige el culto de la Puerta Suave. Lo primero que se nota es que deja siempre una silla vacía en la mesa y no dice para quién. Nació en la familia Embrel, gente corriente, y vive con su esposo, su madre y una hija de 56 años. Se ha propuesto recuperar a un fiel que dejó de venir.\n\nA los 47 años, Harlan Dunbrek es el herrero de la Chispa Terca. Es de la familia Dunbrek, gente de oficio, y comparte casa con su esposo. Es alguien que deja una moneda en cada alféizar por el que pasa. Quiere ganarse la confianza del cliente más duro de la región.\n\nIlmar Pellmoor lleva Las Siete Hierbas como curandero. Es un hombre joven. Quien lo conoce nota que lleva una libretita encima y no se la enseña a nadie. Los Pellmoor, su familia, son gente corriente. En su casa tiene a su padre. Lo que más desea es tener un caballo de los buenos.\n\nFACCIONES:\nLa Vela Fiel es una orden religiosa que dirige Lavenne Embrel, guardiana del lugar sagrado. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es poner fin a una enemistad entre dos familias antes de la próxima fiesta.\n\nHay lazos entre vecinos que todo el mundo conoce. Jaspen Galbrake respondió por Ilmar Pellmoor cuando llegó sin nada, y se lo recuerda de vez en cuando. Arlen Cellarin cumple las órdenes de Harlan Dunbrek antes de que acaben de darse. La pelea entre Arlen Cellarin e Ilmar Pellmoor empezó como una broma en una boda y ya no tiene nombre.\n\nRUMORES:\n1. Alguien ha encargado tres veces la misma pieza en La Chispa Terca con tres nombres distintos, y ha rechazado todas las entregas.\n2. Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie.\n3. Quienes frecuentan Las Siete Hierbas dicen que Ilmar Pellmoor ha empezado a cerrar temprano, sin dar motivo."
+    "en": "Villa: Ad Traiectum\n\nLOCATION: Coast\nAGE: Recent\nSPECIALTY: Agriculture - Community farming\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nNo wall closes the place in. It has no market, merchant house or workshop. As for the rest, it has no guardhouse, administrative building or noble estate.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Militia\n- Crime Rate: Very High\n- Wealth: Poor\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Tinker, Bank, Carpenter, Leatherworker, Scribe, Blacksmith, Butcher, Mason, Baker, Tailor, Weaver, Stables, Healer\nServices: none\nWorship: Sacred Site\n\nNOTABLE PLACES:\nNot to be missed is The Stubborn Spark, a smithy. The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door. Two swords forged here for people who share a birthday are said to cut only when held together, and those two have never been seen apart.\n\nA healer's house is called The Seven Herbs. A low hum comes from the back room, where something is always being ground in a mortar. Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.\n\nThen there is The Forgotten Hand, a sacred site. Everything near it is covered in a fine moss the colour of old copper, even the stones that have been moved. It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.\n\nPEOPLE:\nIlvarra Silmont (41) stands at the head of Ad Traiectum as a reeve. She lives in hope of being able to make the lantern that wins the evening of lights. She is the head of the Silmont family, craftsfolk, and has a 23-year-old daughter at home. Those who meet her notice that she catches the eye of the one person in a room who is trying not to be noticed.\n\nUlmero Edelkell, aged 39, is the militia captain, who sees that the rules of Ad Traiectum are kept. He comes from the Edelkell family, common folk, and shares a home with his father. He would give a great deal to spend a whole day on foot with no thought of arriving. People say that he prefers to talk a quarrel out and hates to be thanked for it.\n\nBrenna Ilmarek, an elderly woman, keeps The Forgotten Hand and leads the prayers there. She keeps her home with a 51-year-old daughter and a granddaughter. The Ilmarek family are people of little means. She is someone who does not set a hat on a bed or a loaf upside down. She has made up her mind to be believed by somebody who has not believed anything for years.\n\nBrivane Fradorn works as a nailsmith at The Stubborn Spark, and is 55 years old. She is the sort who never throws away a bent nail, a scrap of leather or a broken wheel. More than anything, she wants to find out why the old oak never loses its leaves in autumn. She leads the Fradorn family, craftsfolk, and lives with two daughters.\n\nUlmira Tarnmoor has seen 53 winters, and has charge of The Seven Herbs as an infirmarian. She hopes to keep a patient's secret and be trusted with another. The first thing you notice is that she prefers an honest groan to a false cure. She belongs to the Tarnmoor family, craftsfolk, and keeps a household with her wife.\n\nAt 55, Lanrin Edelkell wears no title in Ad Traiectum, yet as an old campaigner speaks for many. What he wants most is to make a soldier of somebody who has never held a blade. He is the father of Ulmero Edelkell, who heads the Edelkell family. One learns quickly that he dislikes a feather bed, a soft chair and a long speech.\n\nIt is worth asking after Quentar Hendrake, a man in his early forties, who has no official say in Ad Traiectum, but as a wealthy merchant his word carries. His people, the Hendrake family, are merchants. At home he has his wife and a 1-year-old son. There is one thing to know: he saves every nail, scrap and offcut \"for later\", and never finds a later. He would like nothing better than to have enough stock for the feast and nothing left after.\n\nAmong those who matter here is Carine Marskoven, 42, who holds no title in Ad Traiectum, but as a sellsword captain is the one people listen to. It is hard to miss that she eats last and eats fast. She comes of the Marskoven family, people of little means, and shares her table with her husband and a 24-year-old son. She means to lose the weight of a heavy habit.\n\nFACTIONS:\nThe Grey Shield, a circle of the guard, takes its lead from Ulmero Edelkell, a militia captain. Its people are working to take the families of the jailed under its protection until the trial. Some listen when it speaks, though most do not. The Grey Shield sheltered the family of Brivane Fradorn through a hard winter, and Brivane Fradorn speaks of The Grey Shield as family. The Grey Shield and Ulmira Tarnmoor each claim the same bequest, left for the good of the place.\n\nCarine Marskoven, a sellsword captain, leads The Bare Cupboard Order, a league of debtors. It can count on Ulmira Tarnmoor and Lanrin Edelkell. Its opinion is asked for more often than it is ignored. It wants to hire a good advocate to speak for the poorest debtors before the court. The Friends of the Forgotten Dead has not yet paid The Bare Cupboard Order for the tools lent to rebuild after the fire.\n\nQuentar Hendrake, a wealthy merchant, speaks for The Friends of the Forgotten Dead, a brotherhood of gravediggers. It barely makes itself felt here. It has Ulmira Tarnmoor and Lanrin Edelkell among its own. Its aim is to win the plain thanks of the people for work that nobody wants.\n\nSome ties between neighbours are common knowledge. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. Lanrin Edelkell borrowed the cost of a wedding feast from Ilvarra Silmont and pays it back a coin at a time. Quentar Hendrake sold Carine Marskoven a sick ox and never apologised. Brivane Fradorn and Carine Marskoven compete every year to lay the best table at the same feast.\n\nFESTIVALS AND CUSTOMS:\nThe Day of the Apprentices (summer): For one day the apprentices of Ad Traiectum give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.\n\nThe Feast of Master Awl (autumn): The faithful of Ad Traiectum gather in the great hall of the temple for a long procession of banners and incense in honour of Master Awl. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Brenna Ilmarek (pilgrim guide) is the one who gives the signal to begin.\n\nThe Jubilee of Debtors (winter): The league of debtors marches to the market cross with a long list and a drum, and the lenders of Ad Traiectum are asked to cancel the oldest debt on it. Those who agree are given a garland, and the others must hear their names read loudly. On the day, the last word belongs to the members of The Bare Cupboard Order. This year a lender has sworn to refuse, and the crowd has sworn to wait outside his door.\n\nCustoms:\n- Anyone cured at The Seven Herbs leaves a plant for its garden when they are well, and the beds are said to have more varieties than all the books. The healers know every plant by the name of its giver.\n- Whenever a child is born, a young tree is planted at the edge of Ad Traiectum, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.\n\nRUMOURS:\n1. A customer returned a tool to The Stubborn Spark saying it was cursed, and since then three more have come back with the same complaint.\n2. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\n3. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.",
+    "es": "Villa: Ad Traiectum\n\nUBICACIÓN: Costa\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Agricultura - Cultivo comunitario\n\nEsta villa, de tamaño mediano, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nNinguna muralla ciñe el lugar. No cuenta con mercado, casa mercantil ni taller. En cuanto al resto, no cuenta con puesto de guardia, edificio administrativo ni casa señorial.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Dispersa\n- Liderazgo: Líder electo\n- Fuerzas del orden: Milicia\n- Delincuencia: Muy alta\n- Riqueza: Pobre\n- Actitud: Antipática\n\nESTABLECIMIENTOS:\nTiendas: calderero, banco, carpintero, artesano del cuero, escriba, herrero, carnicero, cantero, panadero, sastre, tejedor, establos, curandero\nServicios: ninguno\nLugares de culto: lugar sagrado\n\nLUGARES DESTACADOS:\nNo hay que dejar de ver La Chispa Terca, una herrería. El aire huele a hierro candente y a pelo quemado, porque los cascos de los caballos se recortan en la puerta. Se dice que dos espadas forjadas aquí para dos personas que cumplen años el mismo día solo cortan si se sostienen juntas, y esas dos personas nunca se han visto separadas.\n\nUna casa de curandero se llama Las Siete Hierbas. De la trastienda sale un zumbido grave, donde siempre se está moliendo algo en un mortero. En la bodega se guardan dos botes de ungüento sellados, y la tapa dice: ábrase solo si falla el otro.\n\nOtro nombre conocido es La Mano Olvidada, un lugar sagrado. Todo a su alrededor está cubierto de un fino musgo del color del cobre viejo, incluso las piedras que han cambiado de sitio. Se dice que el santuario se levantó donde quien andaba perdido encontró agua tras tres días, y que siempre se deja allí una copa en señal de gratitud.\n\nGENTE:\nIlvarra Silmont (41) está al frente de Ad Traiectum como corregidora. Vive con la esperanza de poder hacer el farol que gane la noche de las luces. Es cabeza de la familia Silmont, gente de oficio, y tiene a una hija de 23 años en casa. Quien la conoce nota que se cruza con la mirada de la única persona de la sala que intenta no ser vista.\n\nUlmero Edelkell, con 39 años, es el capitán de la milicia, que vela por que se cumplan las normas de Ad Traiectum. Es de la familia Edelkell, gente corriente, y comparte casa con su padre. Daría lo que fuera por pasar un día entero caminando sin pensar en llegar. Dicen que prefiere zanjar una pelea hablando y odia que se lo agradezcan.\n\nBrenna Ilmarek, una mujer ya mayor, cuida La Mano Olvidada y dirige allí las oraciones. Su hogar lo comparte con una hija de 51 años y una nieta. Los Ilmarek son gente de pocos recursos. Es alguien que no pone un sombrero sobre una cama ni una hogaza boca abajo. Ha decidido ser creída por alguien que lleva años sin creer en nada.\n\nBrivane Fradorn tiene 55 años y trabaja como clavera en La Chispa Terca. Es esa clase de persona que nunca tira un clavo torcido, un retal de cuero ni una rueda rota. Más que nada, quiere descubrir por qué el viejo roble no pierde las hojas en otoño. Encabeza a la familia Fradorn, gente de oficio, y vive con dos hijas.\n\nUlmira Tarnmoor ha visto pasar 53 inviernos y tiene a su cargo Las Siete Hierbas como enfermera. Aspira a guardar el secreto de un paciente y que le confíen otro. Lo primero que se nota es que prefiere un gemido honesto a una falsa cura. Pertenece a la familia Tarnmoor, gente de oficio, y mantiene casa con su esposa.\n\nA los 55 años, Lanrin Edelkell no lleva título en Ad Traiectum, pero, como viejo veterano, habla en nombre de muchos. Lo que más desea es hacer soldado a alguien que nunca ha sostenido una espada. Es el padre de Ulmero Edelkell, cabeza de la familia Edelkell. Enseguida se aprende que le desagradan el colchón de plumas, la silla blanda y el discurso largo.\n\nConviene preguntar por Quentar Hendrake, un hombre de cuarenta y pocos, que no tiene mando oficial en Ad Traiectum, pero, como rico mercader, su palabra pesa. Los Hendrake, su familia, son mercaderes. En su casa tiene a su esposa y un hijo de 1 año. Hay algo que conviene saber: guarda cada clavo, retal y recorte «para luego», y nunca llega el luego. Nada le gustaría más que tener existencias para la fiesta y que no sobre nada después.\n\nEntre quienes cuentan aquí está Carine Marskoven, de 42 años, que no tiene cargo en Ad Traiectum, pero, como capitana de mercenarios, es a quien todos escuchan. Es difícil no darse cuenta de que come la última y come deprisa. Viene de la familia Marskoven, gente de pocos recursos, y comparte su mesa con su esposo y un hijo de 24 años. Tiene la intención de perder el peso de una costumbre pesada.\n\nFACCIONES:\nEl Escudo Gris, un círculo de la guardia, sigue la guía de Ulmero Edelkell, capitán de la milicia. Los suyos trabajan para poner bajo su protección a las familias de los presos hasta el juicio. Algunos escuchan cuando habla, aunque la mayoría no. El Escudo Gris dio cobijo a la familia de Brivane Fradorn durante un invierno duro, y Brivane Fradorn habla del Escudo Gris como de su propia familia. El Escudo Gris y Ulmira Tarnmoor reclaman el mismo legado, dejado «para el bien del lugar».\n\nCarine Marskoven, capitana de mercenarios, dirige La Orden de la Alacena Vacía, una liga de deudores. Puede contar con Ulmira Tarnmoor y Lanrin Edelkell. Se pide su opinión más a menudo de lo que se la ignora. Quiere contratar a un buen abogado que hable por los deudores más pobres ante el tribunal. Los Amigos de los Muertos Olvidados aún no han pagado a la Orden de la Alacena Vacía las herramientas que les prestó para reconstruir tras el incendio.\n\nQuentar Hendrake, rico mercader, habla en nombre de los Amigos de los Muertos Olvidados, una hermandad de sepultureros. Apenas se hacen notar en el lugar. Tienen entre los suyos a Ulmira Tarnmoor y Lanrin Edelkell. Su meta es ganarse el sencillo agradecimiento de la gente por un trabajo que nadie quiere.\n\nHay lazos entre vecinos que todo el mundo conoce. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. Lanrin Edelkell pidió prestado a Ilvarra Silmont el coste de un banquete de bodas y lo devuelve moneda a moneda. Quentar Hendrake vendió un buey enfermo a Carine Marskoven y nunca pidió perdón. Cada año Brivane Fradorn y Carine Marskoven compiten por poner la mejor mesa en la misma fiesta.\n\nFIESTAS Y COSTUMBRES:\nEl Día de los Aprendices (verano): Durante un día los aprendices de Ad Traiectum dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices. Este año un maestro se ha negado a prestar sus herramientas y los aprendices están enfurruñados.\n\nLa Fiesta del Maestro Lezna (otoño): Los fieles de Ad Traiectum se reúnen en la gran sala del templo para una larga procesión de estandartes e incienso en honor del Maestro Lezna. Los guardianes del templo reparten pan bendecido, y a los enfermos se les lleva a la puerta para tocarlos con óleo sagrado. Quien da la señal de comienzo es Brenna Ilmarek (guía de peregrinos).\n\nEl Jubileo de los Deudores (invierno): La liga de deudores marcha hasta la cruz del mercado con una larga lista y un tambor, y se pide a los prestamistas de Ad Traiectum que cancelen la deuda más antigua. A los que aceptan se les da una guirnalda, y a los demás les toca oír sus nombres a voz en grito. Ese día manda La Orden de la Alacena Vacía. Este año un prestamista ha jurado negarse y la multitud ha jurado esperar a su puerta.\n\nCostumbres:\n- Quien se cura en Las Siete Hierbas deja una planta para su huerto cuando se pone bien, y se dice que los bancales tienen más variedades que todos los libros. Los sanadores conocen cada planta por el nombre de quien la dio.\n- Cuando nace un niño se planta un árbol joven en el borde de Ad Traiectum, y cada cumpleaños se lleva al niño a verlo. De un árbol que se seca no se habla delante de la familia.\n\nRUMORES:\n1. Un cliente devolvió una herramienta en La Chispa Terca diciendo que estaba maldita, y desde entonces han vuelto tres más con la misma queja.\n2. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\n3. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas."
   },
   "hooks": [
     {
       "key": "np_smith_orders",
       "rumour": {
-        "en": "Someone has ordered the same piece of work three times at The Stubborn Spark under three different names, and has refused every delivery.",
-        "es": "Alguien ha encargado tres veces la misma pieza en La Chispa Terca con tres nombres distintos, y ha rechazado todas las entregas."
+        "en": "A customer returned a tool to The Stubborn Spark saying it was cursed, and since then three more have come back with the same complaint.",
+        "es": "Un cliente devolvió una herramienta en La Chispa Terca diciendo que estaba maldita, y desde entonces han vuelto tres más con la misma queja."
       },
       "truth": {
-        "en": "The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.",
-        "es": "El comprador es un agente de un señor que quiere una copia de una pieza de armería famosa y prueba a cada herrero de la región para dar con uno que la iguale. Las piezas rechazadas se amontonan en un sótano, y el agente ha empezado a plantearse a quién más conviene hacer callar. Cabe avisar a los herreros, o vender al señor lo que sabe cada uno."
+        "en": "The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.",
+        "es": "Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare."
       },
       "sources": [
         "notable_places"
       ]
     },
     {
-      "key": "wealth_poor",
+      "key": "g_chalk_symbols",
       "rumour": {
-        "en": "A widow from the poorest house paid an old debt in gold, and now she will not answer her door.",
-        "es": "Una viuda de la casa más pobre saldó una vieja deuda con oro, y ahora no abre la puerta a nadie."
+        "en": "A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.",
+        "es": "Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció."
       },
       "truth": {
-        "en": "She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.",
-        "es": "Le pagaron para que callara lo que vio en una reunión entre una figura destacada del lugar y un forastero que está comprando las deudas de la comunidad. El dinero está gastado y ella, aterrada. Si se gana su confianza, puede nombrar a los dos; si el comprador sabe que habla, no estará a salvo."
+        "en": "The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.",
+        "es": "La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar."
       },
-      "sources": [
-        "wealth"
-      ]
+      "sources": []
     },
     {
-      "key": "society_b0972667",
+      "key": "society_425328cc",
       "rumour": {
-        "en": "Those who go to The Seven Herbs say Ilmar Pellmoor has started closing early, and gives no reason.",
-        "es": "Quienes frecuentan Las Siete Hierbas dicen que Ilmar Pellmoor ha empezado a cerrar temprano, sin dar motivo."
+        "en": "The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.",
+        "es": "Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas."
       },
       "truth": {
-        "en": "Ilmar Pellmoor closes early to spend the evenings on what he most wants, which is to own a really good horse. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.",
-        "es": "Ilmar Pellmoor cierra temprano para dedicar las tardes a lo que más desea, que es tener un caballo de los buenos. El negocio pierde clientela y un rival se ha dado cuenta. Quien encuentre a alguien que atienda por las tardes, o recupere la clientela, contará con su gratitud."
+        "en": "The rearranging was Brenna Ilmarek's and Ulmero Edelkell's work, and it has annoyed others who lost their seats. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. The annoyed would be glad of a reason to make the seating public.",
+        "es": "El reordenamiento fue obra de Brenna Ilmarek y Ulmero Edelkell, y ha molestado a otras familias que perdieron sus asientos. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. A los molestos les alegraría tener un motivo para hacer público el reparto."
       },
       "sources": [
         "society"

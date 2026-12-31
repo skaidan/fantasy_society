@@ -1,9 +1,11 @@
 """Rumours and adventure hooks: availability, selection, text safety and the players' copy."""
 
 import dataclasses
+import itertools
 import json
 import re
 from collections import Counter
+from collections.abc import Iterator
 
 import pytest
 from support import generate, generate_uncached, hide_festival_secrets, profile_of
@@ -289,43 +291,42 @@ def _in_a_world(s: Settlement) -> Settlement:
     return dataclasses.replace(s, world=world)
 
 
-def _available_settlements(template: HookTemplate) -> list[Settlement]:
-    found = []
-    for stype in sorted(template.types, key=lambda t: t.value):
-        # one at a time: the first one that fits is enough, no need to generate the rest
-        for s in (generate(stype, seed) for seed in range(1, 400)):
+def _available_settlements(template: HookTemplate) -> Iterator[Settlement]:
+    """Settlements the template fits, made one at a time: a test stops at the one it needs, and no
+    seed is generated past it."""
+    if template.key in ("dist_empty", "dist_twin"):  # no rolled city has them
+        for city in _sweep(T.CITY, range(1, 30)):
+            yield from (c for c in _constructed_districts(city) if template.matched_sources(c))
+        return
+    types = sorted(template.types, key=lambda t: t.value)
+    for seed in range(1, 400):
+        for stype in types:
+            s = generate(stype, seed)
             if template.key.startswith("world_"):
                 s = _in_a_world(s)
             if template.matched_sources(s) is not None:
-                found.append(s)
-                break
-    if not found and template.key in ("dist_empty", "dist_twin"):
-        for city in _sweep(T.CITY, range(1, 30)):
-            found += [c for c in _constructed_districts(city) if template.matched_sources(c)]
-    return found
+                yield s
 
 
 @pytest.mark.parametrize("template", CATALOG, ids=lambda t: t.key)
 def test_every_hook_is_reachable(template):
-    samples = _available_settlements(template)
-    assert samples, f"{template.key} is never available"
-    reached = False
-    for s in samples:
+    found = False
+    for s in itertools.islice(_available_settlements(template), 6):
+        found = True
+        # what fits does not depend on the seed: only the draw is repeated (generate_hooks)
+        available = hooks_module._available(s)
         for seed in range(400):
-            moved = dataclasses.replace(s, seed=seed)
-            if any(h.key == template.key for h in generate_hooks(moved)):
-                reached = True
-                break
-        if reached:
-            break
-    assert reached, template.key
+            chosen = hooks_module._choose(s, available, derived_rng(seed, "hooks"))
+            if any(t is template for t, _ in chosen):
+                return
+    assert found, f"{template.key} is never available"
+    raise AssertionError(f"{template.key} is never drawn")
 
 
 def test_every_variant_renders_in_both_languages():
     for template in CATALOG:
-        samples = _available_settlements(template)
-        assert samples, template.key
-        s = samples[0]
+        s = next(_available_settlements(template), None)
+        assert s is not None, template.key
         rng = derived_rng(1, "check")
         for variant in template.variants:
             slots = template.slots(s, rng) if template.slots else None

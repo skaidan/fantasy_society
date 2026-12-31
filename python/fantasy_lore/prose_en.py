@@ -100,7 +100,7 @@ def adversity_phrase_en(adversity: str, settlement: object | None = None) -> str
     match = re.fullmatch(r"(.*?)(?: - .*)? \((.*)\)", adversity)
     assert match is not None, adversity
     kind, severity = match.groups()
-    if settlement is None:  # the old phrases, whatever the content version
+    if settlement is None:  # the first phrases
         return VILLAGE_ADVERSITY_KINDS_EN[kind].format(
             severity=VILLAGE_ADVERSITY_SEVERITY_EN[severity]
         )

@@ -1,6 +1,6 @@
-"""Prices and market days (content version 20): the choice, the words and the section.
+"""Prices and market days: the choice, the words and the section.
 
-From version 20 every settlement has a price list (about thirty things in six groups), the money
+Every settlement has a price list (about thirty things in six groups), the money
 it counts in and the days its market is held. Nothing is drawn: a price is the base price of the
 thing times the factors of the place, every factor a fact of the settlement or, in an Azgaar world,
 of the map (``docs/PRICES_AND_MARKETS.md`` lists which variable moves which price and by how much).
@@ -15,11 +15,11 @@ from dataclasses import dataclass, field
 
 from . import coins as cn
 from .coins import currency_of, nice, rate_line, show_both
-from .content import stable_pick
 from .festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
 from .i18n import Language, LocalizedText, district_name, upper_first
 from .map_rules import lacks
 from .models import Currency, District, Market, Price, Prices, Settlement, SettlementType
+from .pickers import settlement_key, stable_pick
 from .price_items import (
     DEFAULT_SELLS,
     GROUP_NAMES,
@@ -34,8 +34,6 @@ from .price_items import (
 )
 from .report import Fields, Items, Section
 from .report import Item as ReportItem
-
-FROM = 20  # the first content version with prices and market days
 
 HEADING = {Language.EN: "PRICES AND MARKET", Language.ES: "PRECIOS Y MERCADO"}
 LABELS = {
@@ -398,7 +396,7 @@ def _fix_order(copper: dict[str, int]) -> None:
 
 
 def build_prices(s: Settlement) -> Prices:
-    """The prices and the market of a finished settlement (version 20 and later)."""
+    """The prices and the market of a finished settlement."""
     p = place_of(s)
     currency = currency_of(s)
     items = [i for i in ITEMS if not i.needs or p.tags & set(i.needs)]
@@ -451,7 +449,7 @@ MOONS = (
     ("at the full moon", "con la luna llena"),
     ("on the first day of the month", "el primer día del mes"),
 )
-# The festivals of version 18 that are also a great fair, in order of priority
+# The festivals that are also a great fair, in order of priority
 FAIR_FESTIVALS = (
     "market_great", "caravan_return", "shearing_fair", "flock_drive", "harvest_last_sheaf",
     "fish_run", "guild_patron", "open_workshops", "true_measures", "horse_race", "ore_first",
@@ -489,7 +487,7 @@ def market_level(s: Settlement, p: Place) -> int:
 
 
 def _day(s: Settlement) -> int:
-    return stable_pick(tuple(range(7)), f"{s.seed}/{s.name}/market-day")
+    return stable_pick(tuple(range(7)), f"{settlement_key(s)}/market-day")
 
 
 def _sells(tags: frozenset[str], specialty: tuple[str, ...]) -> tuple[str, str]:
@@ -519,7 +517,7 @@ def _when(level: int, s: Settlement) -> tuple[str, str]:
             f"El {ORDINAL_ES[day]} día de cada semana",
         )
     if level == MONTHLY:
-        moon = stable_pick(MOONS, f"{s.seed}/{s.name}/market-moon")
+        moon = stable_pick(MOONS, f"{settlement_key(s)}/market-moon")
         return (
             f"A small fair once a month, {moon[0]}",
             f"Una pequeña feria una vez al mes, {moon[1]}",
@@ -553,7 +551,7 @@ def _fair(s: Settlement) -> tuple[str, str, str]:
                 key,
             )
     if s.settlement_type in GREAT_FAIR_TYPES:
-        season = stable_pick(("spring", "summer", "autumn"), f"{s.seed}/{s.name}/fair-season")
+        season = stable_pick(("spring", "summer", "autumn"), f"{settlement_key(s)}/fair-season")
         return (
             f"A great fair is held once a year, in {SEASON_NAME[Language.EN][season]}",
             f"Una vez al año, en {SEASON_NAME[Language.ES][season]}, se celebra una gran feria",

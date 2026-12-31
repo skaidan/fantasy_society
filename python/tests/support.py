@@ -10,7 +10,7 @@ from functools import cache
 from pathlib import Path
 from typing import Any
 
-from fantasy_lore import EnclaveGenerator, SettlementType, content
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.city_profile import CityProfile, load_city_profile, parse_city_profile
 from fantasy_lore.models import Settlement
 
@@ -78,7 +78,7 @@ def _key(
 ) -> tuple[Any, ...]:
     # a profile given as an object is keyed by identity: use the same object to share
     ident = profile if profile is None or isinstance(profile, str) else id(profile)
-    return (stype, seed, ident, census, coherent, content.current())
+    return (stype, seed, ident, census, coherent)
 
 
 def generate(
@@ -162,18 +162,16 @@ def check_golden(
     path: Path,
     text: str,
     *,
-    rewritable: bool = True,
     compare: Callable[[str], str] = lambda t: t,
     message: str | None = None,
 ) -> None:
     """Compare ``text`` with the golden file; ``UPDATE_SNAPSHOTS=1`` rewrites it instead.
 
-    Line endings do not matter and the file is always written with LF. A golden that is not
-    ``rewritable`` (the English ones that must not move) is compared even when updating.
+    Line endings do not matter and the file is always written with LF.
     ``compare`` reduces both sides before the comparison.
     """
     text = lf(text)
-    if rewritable and updating():
+    if updating():
         write_golden(path, text)
         return
     assert path.exists(), f"{path.name} is missing; run with UPDATE_SNAPSHOTS=1"

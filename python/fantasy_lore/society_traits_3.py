@@ -1,10 +1,10 @@
-"""The traits of content version 3: what you notice when you meet somebody (see ``society_traits``).
+"""More traits: what you notice when you meet somebody (see ``society_traits``).
 
 The same kind of list as ``society_traits_2``: one option a line, English and Spanish apart by
 `` || ``, a verb phrase in the third person read after the name, with ``{he|she}`` marks for the
 gender of the person; nothing about age, family, wealth, the place or the settlement, nothing that
 reads or writes, and nothing a ruler nobody sees could not do. ``society_traits`` appends them
-with ``added_pairs(3, ...)``; ``tests/test_society_more.py`` holds them to the rules.
+with ``pairs(...)``; ``tests/test_society_more.py`` holds them to the rules.
 """
 
 GENERAL = """

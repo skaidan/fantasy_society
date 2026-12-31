@@ -1,13 +1,11 @@
-"""Content version 8: many more traits and stories of the notable places."""
+"""The many more traits and stories of the notable places."""
 
 import difflib
 import re
 
-import pytest
 from test_notable_places import FORBIDDEN_EN, FORBIDDEN_ES
 
-from fantasy_lore import EnclaveGenerator, SettlementType, places
-from fantasy_lore.content import since
+from fantasy_lore import EnclaveGenerator
 from fantasy_lore.places_text import STORIES, TRAITS
 from fantasy_lore.places_text_8 import STORIES_8, TRAITS_8
 
@@ -34,23 +32,14 @@ HOUSEHOLD_ES = re.compile(
 
 def _new(kind_pool, family):
     pool = kind_pool[family]
-    return [pair for pair in pool if since(pair) == 8]
+    return pool[V1.get(family, 8) :]
 
 
-def test_every_family_has_many_more_traits_and_stories_in_version_8():
+def test_every_family_has_many_more_traits_and_stories():
     for family in FAMILIES:
         for _kind, pool, _block in POOLS:
             assert len(pool[family]) >= 8 + 25, family
             assert len(_new(pool, family)) >= 25, family
-
-
-def test_the_older_texts_come_first_and_the_new_ones_are_marked():
-    for family in FAMILIES:
-        for _kind, pool, _block in POOLS:
-            marks = [since(pair) for pair in pool[family]]
-            assert marks == sorted(marks), family
-            assert set(marks) == {1, 8}, family
-            assert marks.count(1) == V1.get(family, 8), family
 
 
 def test_the_new_texts_have_the_shape_of_the_old_ones():
@@ -102,23 +91,3 @@ def test_no_text_repeats_or_is_nearly_the_same_as_another():
                     assert difflib.SequenceMatcher(None, a, b).quick_ratio() < 0.95 or (
                         difflib.SequenceMatcher(None, a, b).ratio() < 0.8
                     ), (family, a, b)
-
-
-@pytest.mark.parametrize("stype", list(SettlementType))
-def test_content_7_draws_only_the_old_texts_and_content_8_may_draw_the_new(stype):
-    drawn_new = 0
-    for seed in range(1, 60):
-        for content in (7, 8):
-            s = SYSTEM.generate_settlement(stype, seed=seed, content=content)
-            for p in s.notable_places:
-                family = places.family_of(p.kind)
-                for kind, pool, _block in POOLS:
-                    text = getattr(p, kind)
-                    pair = (text.en, text.es)
-                    assert pair in pool[family]
-                    is_old = pair in pool[family][: V1.get(family, 8)]
-                    if content == 7:
-                        assert is_old, (family, kind, text.en)
-                    elif not is_old:
-                        drawn_new += 1
-    assert drawn_new

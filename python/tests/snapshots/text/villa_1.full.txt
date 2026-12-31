@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLA
   Seed:                1
-  Content:             1
   Location:            Desert
   Size:                Small
   Age:                 Recent
@@ -47,64 +46,195 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Silent Horseshoe (Blacksmith)
-      Finished pieces are quenched in a trough that smells faintly of apples.
-      The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.
+      An old leather apron hangs on a hook and is never worn, because it is said to belong to the forge.
+      A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
     - The Steady Thimble (Leatherworker)
-      The maker works with the door open and talks to the work as if it could answer.
-      A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
-    - Temple of the Open Bell (Temple)
-      The windows are filled with panes of different colours, none matching, mended over the years with whatever glass could be found.
-      Beneath the altar lies a box that the congregation has agreed never to open, and the agreement is renewed with a new signature every generation.
+      A bright hand-painted board by the door announces what the maker is willing to make, and a fainter one underneath lists what they refuse.
+      It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+    - Temple of the Patient Candle (Temple)
+      A stone bench along the wall is kept free for the weary, and no one is asked why they are there.
+      A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Renelle Lorrik, mayor (woman, 46 years): rules
-      arrives last, leaves first and still seems to have heard everything; wants to settle a question of honour quietly
-    - Ferran Prestmar, guard sergeant (man, 26 years): keeps order
-      eats an onion like an apple in front of everyone; wants to keep a garden alive through one bad year
-    - Alenne Zelbrek, priestess (woman, 68 years): leads worship
-      The Temple of the Open Bell
-      laughs at serious things and goes quiet at jokes; wants to finish a task begun years ago
-    - Jovena Prestmar, smith (woman, 29 years): runs a place
+    - Oldrek Ebbrake, reeve (man, 53 years): rules
+      has a favourite door in the house, and uses all the others to confuse visitors; wants to plant a row of lavender that scents the whole lane
+    - Ferrisa Fanmond, guard corporal (woman, 43 years): keeps order
+      keeps a worn coin for "settling" whatever cannot be settled otherwise; wants to put one dangerous person where they can do no harm
+    - Kessa Gungarn, deaconess (woman, 48 years): leads worship
+      The Temple of the Patient Candle
+      dreads being the first to arrive and the last to leave; wants to swear an oath and keep it for life
+    - Kovela Fanmond, farrier (woman, 52 years): runs a place
       The Silent Horseshoe
-      gives a pinch of salt with every deal, for luck; wants to settle the one account that has stayed open for years
-    - Torben Maldrake, leatherworker (man, 25 years): runs a place
+      makes room on the bench for anyone, then complains of the crowding; wants to stir a kettle for a whole day and not let it catch
+    - Mirana Ebbrake, bootmaker (woman, 29 years): runs a place
       The Steady Thimble
-      opens the door before anyone has knocked; wants to take one long rest somewhere warm
+      makes a gift of a story and expects one in return; wants to set up a stall that is the first sight of the fair
+    - Rikena Dredren, wealthy merchant (woman, 44 years): informal leader
+      never sells to a customer who has not first admired the shop; wants to ship a load of goods by river and have it arrive dry
+    - Leofric Balkor, scion of an old house (man, 35 years): informal leader
+      hums while working, always a little flat, and never stops when told; wants to make a stand over something small and win
+    - Isolf Zildar, physician (man, 65 years): informal leader
+      tells a lie about the weather to calm the anxious, and a truth about the body; wants to get through the wood in the dark by sound alone
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Lorrik (common)
-        Renelle Lorrik, 46: head of the family
-        lives alone since the children grew up and left
-    - Prestmar (common)
-        Ferran Prestmar, 26: head of the family
-        Jovena Prestmar, 29: wife
-    - Zelbrek (poor)
-        Alenne Zelbrek, 68: head of the family
-        Otmar Zelbrek, 70: brother
-    - Maldrake (craft)
-        Torben Maldrake, 25: head of the family
-        Ilmara Maldrake, 5: daughter
-        Karsa Maldrake, 3: daughter
+    - Ebbrake (merchant)
+        Oldrek Ebbrake, 53: head of the family
+        Mirana Ebbrake, 29: daughter
+        Amrik Ebbrake, 14: son
+    - Fanmond (craft)
+        Ferrisa Fanmond, 43: head of the family
+        Kovela Fanmond, 52: sister
+    - Gungarn (poor)
+        Kessa Gungarn, 48: head of the family
+        Qualden Gungarn, 48: husband
+        Bertan Gungarn, 23: son
+        Elvika Gungarn, 21: daughter
+        Branko Gungarn, 17: son
+    - Dredren (merchant)
+        Rikena Dredren, 44: head of the family
+        Sigrun Dredren, 39: wife
+        Radmar Dredren, 23: son
+        Valdra Dredren, 9: daughter
+        Kelver Dredren, 2: son
+    - Balkor (noble)
+        Leofric Balkor, 35: head of the family
+        Gadrissa Balkor, 29: wife
+        Selvard Balkor, 9: son
+        Yorric Balkor, 1: son
+    - Zildar (craft)
+        Isolf Zildar, 65: head of the family
+        Idelsa Zildar, 71: wife
+        Renelle Zildar, 27: daughter
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Steady Lamp (religious order; influence 3 of 5): led by Alenne Zelbrek
-      Aim: bring back to worship the families who stopped coming
-    - The Faithful Horn (circle of the guard; influence 3 of 5): led by Ferran Prestmar
-      Aim: have the watch's fallen honoured every year
-    - The Green Anvil (guild of craftsfolk; influence 2 of 5): led by Jovena Prestmar
-      Members: Torben Maldrake
-      Aim: raise a hall for the guild before the year is out
+    - The Patient Lion (noble house; influence 2 of 5): led by Leofric Balkor
+      Aim: settle the boundary with the next estate before the spring ploughing
+    - The Third Meal (religious charity; influence 2 of 5): led by Isolf Zildar
+      Aim: pay off the debts of a family before it loses its home
+    - The Black Fist (popular movement; influence 1 of 5): led by Rikena Dredren
+      Members: Mirana Ebbrake
+      Aim: free a debtor who is rotting in the jail
+    - The Steady Broom (circle of retainers; influence 5 of 5): led by Oldrek Ebbrake
+      Members: Mirana Ebbrake
+      Aim: find out what the visitors say when they think the servants are deaf
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Rivalry: The Faithful Horn - The Steady Lamp
-    - Alliance: The Faithful Horn - The Green Anvil
-    - Loyalty: Alenne Zelbrek > Ferran Prestmar
-    - Rivalry: Ferran Prestmar - Torben Maldrake
-    - Alliance: Alenne Zelbrek - Jovena Prestmar
+    - Old grudge: The Black Fist - The Third Meal
+    - Alliance: Kessa Gungarn - Kovela Fanmond
+    - Alliance: Mirana Ebbrake - Rikena Dredren
+    - Debt: Ferrisa Fanmond > Isolf Zildar
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Commons' Day (spring)
+      The ordinary people of Drethwaste meet in the square and speak, one after another, on whatever they think the authorities have got wrong. Each speaker has the time of one candle, and the ruler's herald writes down every word so that it may be answered.
+      It opens with a ceremony of The Black Fist.
+    - The Day of Sweet Water (summer)
+      Before the heat of the day the main well of Drethwaste is opened, and every cup in the place is filled free of charge for the sake of the Silver Heron. Disputes over water rights are brought to the rim of the well and settled there before sunset.
+      Oldrek Ebbrake (reeve), who rules Drethwaste, opens it in person.
+    - The Day of the Apprentices (summer)
+      For one day the apprentices of Drethwaste give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+      This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+  Customs (2):
+    - In a dust wind everyone covers their face and nobody greets by name until it has passed, for fear of swallowing one. When the air clears, the first person to see the sun calls out and the whole place answers.
+    - The gate of the great house of The Patient Lion stands open for a single hour each evening, so that anyone with a grievance may leave a written note on the porter's table. The notes are read at breakfast, or so it is said.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Silent Horseshoe
+      At the door of the Silent Horseshoe, a band of travelling players swore an oath before witnesses and broke it before sunrise. The witnesses were never quite the same afterwards. The old anvil of the Silent Horseshoe rings by itself on the nights of hard frost, one note for every year that has gone by. A monument was begun and never finished: the mason died before he could cut the last letter of the name.
+      Told today: 'To owe the Silent Horseshoe a favour' is how people say that somebody will end up paying back far more than they borrowed.
+    - The Steady Thimble
+      Two young people from feuding families used to meet in secret at the Steady Thimble, until the night a stranger in a grey cloak found them. What followed is never told in full. There is a corner of the Steady Thimble that stays cold in the middle of summer, and the cats will not cross it. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+      Told today: Children ask each other 'What stands still and always knows who has passed?', and the only right answer is the name of the Steady Thimble.
+    - Temple of the Patient Candle
+      At the Temple of the Patient Candle, the first lord of Drethwaste saw a vision and told it aloud to everyone present. Half of what was said came true before the year was out. A tall mirror hangs inside the Temple of the Patient Candle and shows the room as it was on a night long ago. It has been covered with a cloth ever since. Pilgrims came for a generation, then fewer, then only one old woman each spring, who is received as though the crowd had never left.
+      Told today: Debts made within sight of the Temple of the Patient Candle are paid on time, because it is said that its walls keep the accounts.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 3 copper (dear: little grain grows in the desert)
+    - A basket of fresh fish: 9 copper (dear: the water is far away)
+    - A plain meal: 9 copper (dear: food is hard to come by)
+    - A good meal: 5 silver (dear: food is hard to come by)
+    - A mug of ale: 6 copper (dear: barley is scarce)
+    - A bottle of wine: 3 silver and 5 copper (dear: wine comes a long way)
+    - A bottle of fine wine: 11 gold (dear: wine comes a long way)
+    - A waterskin of clean water: 4 copper (dear: water is life in the desert)
+    Lodging:
+    - A bed in the common room: 13 copper (dear: the place is rich)
+    - A private room: 6 silver and 5 copper (dear: the place is rich)
+    - A night's stabling for a horse: 12 copper (dear: fodder is scarce)
+    - A hot bath: 9 copper (dear: water is scarce)
+    Travel:
+    - A riding horse: 66 gold
+    - A mule: 9 gold and 5 silver (dear: the place is rich)
+    - A cart: 18 gold (dear: timber is scarce)
+    Arms and gear:
+    - A dagger: 1 gold and 8 silver
+    - A sword: 13 gold
+    - A bow: 33 gold (dear: good wood is scarce)
+    - A shield: 12 gold (dear: the place is rich)
+    - A shirt of mail: 44 gold
+    - Fifty feet of rope: 8 silver (cheap: the ropemakers are many)
+    - A lantern: 2 gold and 6 silver
+    - A bundle of firewood: 6 copper (dear: trees are scarce)
+    Services:
+    - A visit from a healer: 9 silver
+    - A letter written by a scribe: 18 copper
+    - A guide for a day: 1 gold and 6 silver (dear: the paths are hard to find)
+    - A messenger to the next town: 6 silver (dear: the place is rich)
+    - A lawyer for one case: 4 gold and 1 silver (dear: the place is rich)
+    - A hired hand for a day: 2 silver and 5 copper (dear: the place is rich)
+    - A hired sword for a day: 3 gold and 7 silver (dear: the place is rich)
+    Made here:
+    - A well-made tool: 1 gold and 3 silver
+  Market days:         On the fourth day of every week
+  Where:               In the main square
+  Sold most:           Cloth, pottery and tools; water, dates and caravan goods
+  Great fair:          A great fair is held once a year, in spring
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Tools: each piece is stamped so that faults can be traced; the dealers count on the oasis towns to take them.
+    - Ropes: the trade is taught only inside the family; carters haul them by road to the caravan stations.
+    - Barrels: they are the pride of the local workshops; they leave by road to a city several days off.
+    - Garments: an inspector rejects anything short of measure; loaded carts take the road to the nearest market town every few days.
+    Buys:
+    - Wine: pack mules bring it over the trail from the oasis towns.
+    - Arms: the carriers on the road from the caravan stations charge dearly.
+    Trade note:
+    - The best contracts go to friends of the Patient Lion, and everyone knows it.
+    - Nothing is bought or sold on the holy day, and the rule is kept.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Date compote from the bread oven
+      With fig and little else; made in one big batch at the start of the week.
+    - Spiced pigeon pie
+      Flavoured with chickpea, finished with dried red pepper; a supper for the days when there is no time to cook.
+    - Slow-cooked chicken casserole
+      Served with garlic and olive oil on the side; no table goes without it during the Commons' Day.
+    - Drethwaste crisp almond tart
+      Nothing but olive oil, dried red pepper and patience; merchants close their largest deals over it.
+    What people drink:
+    - Watered wine
+      Cut with water so that it lasts the afternoon; shared from one jug at the table; it comes from elsewhere, so it is not cheap.
+      A bottle costs 3 silver and 5 copper.
+    - Honey water
+      Water and honey, a treat for children and the sick; taken in the shade at midday.
+    - Mint infusion
+      Poured from high up to make it foam; what people order without looking at the board.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -132,56 +262,91 @@ Services: Healer
 Worship: Temple
 
 NOTABLE PLACES:
-The Silent Horseshoe is a smithy. Finished pieces are quenched in a trough that smells faintly of apples. The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.
+Visitors will hear of The Silent Horseshoe, a smithy. An old leather apron hangs on a hook and is never worn, because it is said to belong to the forge. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
 
-Visitors will hear of The Steady Thimble, a leatherworker's workshop. The maker works with the door open and talks to the work as if it could answer. A rival once tried to hire away the maker's apprentice, and the apprentice declined on the grounds that the rival's tools were arranged badly.
+Another place worth knowing is The Steady Thimble, a leatherworker's workshop. A bright hand-painted board by the door announces what the maker is willing to make, and a fainter one underneath lists what they refuse. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
 
-The Temple of the Open Bell is a place the faithful know well. The windows are filled with panes of different colours, none matching, mended over the years with whatever glass could be found. Beneath the altar lies a box that the congregation has agreed never to open, and the agreement is renewed with a new signature every generation.
+Another place of worship is the Temple of the Patient Candle. A stone bench along the wall is kept free for the weary, and no one is asked why they are there. A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.
 
 PEOPLE:
-Renelle Lorrik, 46, is the mayor of Drethwaste. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, common folk. She lives alone since the children grew up and left.
+At 53, Oldrek Ebbrake is the reeve who rules Drethwaste. He comes of the Ebbrake family, merchants, and shares his table with two children. People say that he has a favourite door in the house, and uses all the others to confuse visitors. He has made up his mind to plant a row of lavender that scents the whole lane.
 
-Ferran Prestmar, a young man, is the guard sergeant, in charge of keeping order in Drethwaste. His people, the Prestmar family, are common folk. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.
+Ferrisa Fanmond (43) answers for the order of Drethwaste as a guard corporal. She is looking for a way to put one dangerous person where they can do no harm. Those who meet her notice that she keeps a worn coin for "settling" whatever cannot be settled otherwise. She belongs to the Fanmond family, craftsfolk, and keeps a household with her sister.
 
-Alenne Zelbrek leads the worship at the Temple of the Open Bell as a priestess, and is 68 years old. The first thing you notice is that she laughs at serious things and goes quiet at jokes. She was born into the Zelbrek family, people of little means, and lives with her brother. She is determined to finish a task begun years ago.
+Kessa Gungarn is a deaconess who looks after the Temple of the Patient Candle and its worship, and is 48 years old. She shares a roof with her husband and three children: the Gungarn family, people of little means. She hopes to swear an oath and keep it for life. Nobody doubts that she dreads being the first to arrive and the last to leave.
 
-At 29, Jovena Prestmar is the smith of The Silent Horseshoe. She is the wife of Ferran Prestmar, who heads the Prestmar family. She is someone who gives a pinch of salt with every deal, for luck. She wants to settle the one account that has stayed open for years.
+Kovela Fanmond is a woman in her early fifties, and works as a farrier at The Silent Horseshoe. She lives in hope of being able to stir a kettle for a whole day and not let it catch. She is the sister of Ferrisa Fanmond, who heads the Fanmond family. She is the sort who makes room on the bench for anyone, then complains of the crowding.
 
-Torben Maldrake runs The Steady Thimble as a leatherworker. He is a young man. Those who meet him notice that he opens the door before anyone has knocked. His people, the Maldrake family, are craftsfolk. At home he has two daughters. What he wants most is to take one long rest somewhere warm.
+Among those who matter here is Mirana Ebbrake, 29, who looks after The Steady Thimble as a bootmaker. One learns quickly that she makes a gift of a story and expects one in return. She is the daughter of Oldrek Ebbrake, who heads the Ebbrake family. She would give a great deal to set up a stall that is the first sight of the fair.
+
+Rikena Dredren, 44, has no official say in Drethwaste, but as a wealthy merchant her word carries. She was born into the Dredren family, merchants, and lives with her wife and three children. Everyone who deals with her learns that she never sells to a customer who has not first admired the shop. She dreams of the day she can ship a load of goods by river and have it arrive dry.
+
+Leofric Balkor has no office in Drethwaste, yet as a scion of an old house is the one people turn to. He is a man in his mid-thirties. He lives with his wife and two sons, as part of the Balkor family, of noble stock. He means to make a stand over something small and win. The first thing you notice is that he hums while working, always a little flat, and never stops when told.
+
+It is worth asking after Isolf Zildar, an elderly man, who wears no title in Drethwaste, yet as a physician speaks for many. He is, above all, someone who tells a lie about the weather to calm the anxious, and a truth about the body. He would like nothing better than to get through the wood in the dark by sound alone. He comes from the Zildar family, craftsfolk, and shares a home with his wife and a 27-year-old daughter.
 
 FACTIONS:
-The Steady Lamp is a religious order, led by Alenne Zelbrek, a priestess. It has enough weight to tip a close decision. Its declared aim is to bring back to worship the families who stopped coming. The Faithful Horn accuses The Steady Lamp of cheating and The Steady Lamp accuses The Faithful Horn of lying; both are partly right.
+The Patient Lion, a noble house, takes its lead from Leofric Balkor, a scion of an old house. It has little weight, though some listen to it. Its stated purpose is to settle the boundary with the next estate before the spring ploughing.
 
-Ferran Prestmar, a guard sergeant, leads The Faithful Horn, a circle of the guard. For now it is working to have the watch's fallen honoured every year. It carries some weight in the settlement. The Faithful Horn and The Green Anvil sit at the same table whenever something is to be shared out.
+Isolf Zildar, a physician, is the head of The Third Meal, a religious charity. In the open, it is trying to pay off the debts of a family before it loses its home. A few doors open to it, and a few stay shut. The Third Meal told the authorities where The Black Fist kept its stores.
 
-The Green Anvil, a guild of craftsfolk, is headed by Jovena Prestmar, a smith. Torben Maldrake is one of its people. It wants to raise a hall for the guild before the year is out. It has little weight, though some listen to it.
+The Black Fist, a popular movement, is headed by Rikena Dredren, a wealthy merchant. What it wants is to free a debtor who is rotting in the jail. It counts for little in the streets. Its ranks include Mirana Ebbrake.
 
-Some ties between neighbours are common knowledge. Alenne Zelbrek has stood at Ferran Prestmar's side through two disasters, and will through the next. Ferran Prestmar and Torben Maldrake have argued for years over a party wall, and neither will give an inch. A bad year brought Alenne Zelbrek and Jovena Prestmar together, and the arrangement has outlasted it.
+Oldrek Ebbrake, a reeve, speaks for The Steady Broom, a circle of retainers. It numbers Mirana Ebbrake among its people. Its people are working to find out what the visitors say when they think the servants are deaf. It holds more sway here than anyone else.
+
+Some ties between neighbours are common knowledge. Kessa Gungarn spoke up for Kovela Fanmond when nobody else would, and she has returned the favour more than once. Mirana Ebbrake and Rikena Dredren share out work that neither could carry alone, and each speaks well of the other. Ferrisa Fanmond borrowed the cost of a wedding feast from Isolf Zildar and pays it back a coin at a time.
+
+FESTIVALS AND CUSTOMS:
+The Commons' Day (spring): The ordinary people of Drethwaste meet in the square and speak, one after another, on whatever they think the authorities have got wrong. Each speaker has the time of one candle, and the ruler's herald writes down every word so that it may be answered. It opens with a ceremony of The Black Fist.
+
+The Day of Sweet Water (summer): Before the heat of the day the main well of Drethwaste is opened, and every cup in the place is filled free of charge for the sake of the Silver Heron. Disputes over water rights are brought to the rim of the well and settled there before sunset. Oldrek Ebbrake (reeve), who rules Drethwaste, opens it in person.
+
+The Day of the Apprentices (summer): For one day the apprentices of Drethwaste give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+Customs:
+- In a dust wind everyone covers their face and nobody greets by name until it has passed, for fear of swallowing one. When the air clears, the first person to see the sun calls out and the whole place answers.
+- The gate of the great house of The Patient Lion stands open for a single hour each evening, so that anyone with a grievance may leave a written note on the porter's table. The notes are read at breakfast, or so it is said.
 
 RUMOURS:
-1. They say the last stranger who asked too many questions was thanked politely, and nobody has seen him since.
-2. They say there is more gold here than the place can safely hold, and thieves from far away have started asking about it.
-3. The sentries of The Faithful Horn changed their route last week, and the thieves have not noticed yet.
+1. Newcomers say the locals have been polite but cold for a month, and that a family that arrived last spring has been shunned outright.
+2. It is said that a merchant buried his entire fortune under a dune and died before he could mark the place, and the dune has since moved a mile.
+3. A cart of The Black Fist was stopped on the road and found to contain only copied rhymes.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. He is alive, locked in a cellar by a family that took him for the informer of a tax collector. He is only a surveyor. Free him quietly and he will forget it; leave him and his masters will come looking with armed men.
-2. A trusted local, the one who keeps the community's money, is selling the information to a band to pay his own debts, believing it will be a harmless theft. The band means to burn the evidence afterwards, with the keeper inside. Warn the community and lose the bait, or let the band come and catch it.
-3. The Faithful Horn, led by Ferran Prestmar, wants to have the watch's fallen honoured every year, and it goes about it by searching carts at the gates without notice. It is a trap, and the bait is a store that looks unguarded. If the plan works, The Faithful Horn will earn credit; if it fails, a bystander will pay for it.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+1. The family is accused of causing a death, wrongly, since the dead man's heart gave out. His kin spread the claim to get compensation, and the locals half believe it. A fair inquiry would lift the suspicion, if anyone dares to ask.
+2. The fortune is not under any dune but in the merchant's house, in a false partition, and his heirs have not looked because they believe the story. A clever visitor who inspected the house might find it. The heirs would share it with whoever helped.
+3. Rikena Dredren leads The Black Fist with a single aim: to free a debtor who is rotting in the jail. It works by writing its demands on the walls at night. The rhymes name a landlord, and the copyists are children of the quarter who work for a penny. The landlord has been told and wants the copyists named. A kind word to the children would be valued.
 
 SECRETS:
-- Renelle Lorrik (mayor): Cannot remember how she got the scar everyone asks about.
-- Ferran Prestmar (guard sergeant): Once let go somebody who should have been brought in.
-- Alenne Zelbrek (priestess): Keeps a private vow that contradicts a public one.
-- Jovena Prestmar (smith): Keeps a second set of accounts that matches nothing.
-- Torben Maldrake (leatherworker): Was somebody else in another place and left that life behind.
+- Oldrek Ebbrake (reeve): Buys things on credit that he does not need, and hides them.
+- Ferrisa Fanmond (guard corporal): Has an illness that dulls the memory, and keeps notes in the hat lining so nobody will guess.
+- Kessa Gungarn (deaconess): Visits the home of a former lover while the occupant is away, to feed the cat.
+- Kovela Fanmond (farrier): Found a purse of foreign coins and has been trying to spend them one at a time.
+- Mirana Ebbrake (bootmaker): Keeps a stock of weapons in the back room for whichever side asks first.
+- Rikena Dredren (wealthy merchant): Sold the house of a person who has died and has been pretending that it was a gift to the neighbours.
+- Leofric Balkor (scion of an old house): Has been spreading a rumour about a friend to protect a more serious secret of that friend.
+- Isolf Zildar (physician): Tends the wounds of someone who must not be found, in a cellar.
 
 FACTIONS AT WORK:
-- The Steady Lamp: works by keeping the only record of births and burials. Influence 3 of 5.
-- The Faithful Horn: works by searching carts at the gates without notice. Influence 3 of 5.
-- The Green Anvil: works by paying a small fund to members in need and asking loyalty in return. Influence 2 of 5.
+- The Humble Dissent (hidden: a band of heretics), led by Kessa Gungarn. It wants to pay the guard to look away from a night meeting. It works by keeping the teaching in memory, never on paper. Influence 4 of 5.
+- The Patient Lion: works by insisting on the forms of address that are its due. Influence 2 of 5.
+- The Third Meal: works by preaching mercy to the rich with a hungry child at hand. Influence 2 of 5.
+- The Black Fist: works by writing its demands on the walls at night. Influence 1 of 5.
+- The Steady Broom: works by sending the children of the household on errands that take them away. Influence 5 of 5.
+- The Barefoot Barons (hidden: a gang of street youths), led by Kovela Fanmond. It wants to sell the odd bits and pieces they find to anyone who does not ask questions. It works by making friends with a sleepy night guard who looks the other way. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Rivalry: The quarrel of Jovena Prestmar and Renelle Lorrik began as a joke at a wedding and no longer has a name.
-- Old grudge: The Steady Lamp took a contract that The Green Anvil had spent a year trying to win.
+- Debt: The Humble Dissent agreed to send its best cook to every feast of The Steady Broom until a debt of honour is paid.
+- Alliance: The Barefoot Barons and The Patient Lion have agreed not to meddle in each other's business, and the agreement has held.
+- Blackmail: Leofric Balkor will keep quiet about Oldrek Ebbrake's lapse for as long as he votes as asked.
+
+FESTIVAL HOOKS:
+- The Commons' Day: This year an agitator is planning to turn the speeches into a march on the great house.
+- The Day of Sweet Water: This year the well has gone slightly salt, and the keepers are hiding the fact.
+
+LEGEND TRUTHS:
+- The Silent Horseshoe: What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.
+- The Steady Thimble: Whoever keeps the law in Drethwaste holds a closed file on the matter and has twice refused to let anyone read it.
+- Temple of the Patient Candle: A descendant of the one at the heart of the story lives in Drethwaste without knowing it, and a letter that will change that is already on the road.
 
 ==========================================================================================

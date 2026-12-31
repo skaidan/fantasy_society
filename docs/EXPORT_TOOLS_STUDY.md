@@ -63,7 +63,7 @@ checked against the running programs. See "What is not verified".
   (`Distritos/`, `Gente/`, `Facciones/`, `Lugares/` in Spanish). `Districts/` exists only when the
   settlement has districts. With both languages, `en/` and `es/` are two vaults.
 - A district note holds its kind and wealth (as the lore tells them: no wealth for a moderate
-  district from content version 10), its size (with the inhabitants when the profile gives
+  district), its size (with the inhabitants when the profile gives
   them), its paragraph, the count of each building type when the profile gives them, and
   lists of its notable places (those whose `district` is it), its people (those who live there
   or run a place that stands there) and its factions. The model has no seat for a faction, so a
@@ -81,9 +81,9 @@ checked against the running programs. See "What is not verified".
 ## Command line
 
 `fantasy-lore generate --format obsidian|foundry --output DIR [--lang en|es|both] [--players]
-[--content N] [--force]`: one settlement, a folder (a zip would need a writer and is not needed).
+[--force]`: one settlement, a folder (a zip would need a writer and is not needed).
 `DIR` must be new or empty unless `--force`; nothing is deleted. The notes come from the same
-report data as Markdown and HTML, so they follow `--content`; the other formats are untouched.
+report data as Markdown and HTML; the other formats are untouched.
 
 ## A whole world
 

@@ -4,22 +4,12 @@ This is the first step of [Phase 11](ROADMAP.md#phase-11--much-more-lore): what 
 from, how soon a reader sees it repeat, and how to grow it without breaking old seeds. It is a
 measurement and a proposal. The measurements below were made on the lore of the first release.
 
-**Status.** The owner chose option (a) of section 4, a content version. Step 1 of section 5, the
-mechanism with no new lore, is done: `fantasy_lore/content.py` and
-[python-lore.md](python-lore.md#the-content-version). Step 2, content version 2 with many more
-traits, wants and secrets, is done too, and so is content version 3 with many more again: see "Step 2
-results" and "Step 2b results" at the end of section 5. Step 3, content version 4 with many more
-general rumours (the place and people rumours; see "Step 3 results" below), is done. Step 4 is done in
-two parts: content version 5 has many more relation reasons (see "Step 4a results" below) and
-content version 6 has many more faction goals and methods (see "Step 4b results" below), and
-content version 7 has many more reasons why a head of household lives alone (see "Step 4c results"
-below). Step 5, content version 8 with many more traits and stories of the notable places, is done
-too (see "Step 5 results"), and so are step 6 (content version 9, "Step 6 results"), many more
-factions (content version 10, "Factions results") and step 7 (content
-version 11, with many more professions and three phrases for every label of the village, trading
-post and fortification texts, "Step 7 results"). The numbers in
-sections 1 to 4 describe **version 1** (`--content 1`), which is the first release's lore and which
-the script still gives byte for byte.
+**Status.** The lore has **no versions**: only the latest is supported. Add, edit or remove options
+directly and regenerate the goldens (see "Growing the lore" in
+[python-lore.md](python-lore.md#growing-the-lore-for-contributors)). A release may change what an
+old seed gives. The steps of section 5 are done; their results are history, measured while the lore
+still had content versions, and the version numbers in them only say in which step an option was
+added. There is no `--content` option any more.
 
 The numbers come from `scripts/count_lore_variants.py` (a test in
 `python/tests/test_count_lore_variants.py` checks that it changes nothing it measures):
@@ -29,7 +19,6 @@ cd python
 python ../scripts/count_lore_variants.py --count 3000            # mixed types, seeds 1..3000
 python ../scripts/count_lore_variants.py --count 1000 --type village
 python ../scripts/count_lore_variants.py --profiles DIR          # a folder of Azgaar profiles
-python ../scripts/count_lore_variants.py --content 1             # the lore of version 1 (default: latest)
 ```
 
 The same code and arguments give the same numbers. Three runs are used below: **mixed** (3000
@@ -252,67 +241,12 @@ What this shows:
   hard-coded modulus or a "first unused" rule do not reach an appended option, and a changed
   modulus changes the text of almost every seed.
 
-## 4. Ways to grow without breaking old seeds
+## 4. Old seeds
 
-**(a) A content version written in the output and accepted as an option.** Each option carries
-the version that added it (a number next to it, or a list per version that is appended and never
-reordered). A draw uses the options whose version is at most the settlement's. The output says
-`"content": N`, and a seed, a profile or the CLI can ask for an older one.
-
-* Effect, measured: with the ten times larger `TRAITS` and a gate that hides the new traits (version
-  0) 0 of 900 settlements changed; with the gate open (version 1) 888 changed, as in section 3.
-  A seed plus its version always gives the same text.
-* Cost on this code: every draw of a text pool needs the filter (`_Builder._pick`, `NamePool`,
-  `add_factions`, `build_relations`, `choose_places`, the hooks). The filter must come before any
-  sort or weight that reads the pool (`generate_hooks` sorts the catalogue by a hash of each key,
-  so a new template must not enter the sort in an old version). Counted frames need the
-  modulus to be the length at that version, not a literal (`% 5`, `% 4`). Old options may never
-  be removed, reordered or edited, and the goldens must be written for a chosen version (the
-  default would move on each bump, so tests pin it). One more field in the JSON
-  (`docs/JSON_SCHEMA.md`, the schema, the web page) and one more option in the CLI.
-  The code does not duplicate content, since versions are prefixes of one list.
-* What it keeps: byte-identical output for a (seed, version). What it does not do: show the old
-  seed's text in the new version, which is meant to differ.
-
-**(b) New options only in pools whose draw disturbs nothing else.** Section 3 shows that the
-pools that reach little are `names` (the last thing its stream does), the place names and traits,
-and a goal or a reason (the tail of the factions stream). But even these change the old seed in
-the part they feed (a stem: the name of 3 of 900 now, 71% when ten times larger), so this is not
-"old seeds stay": it is "old seeds change less". It is also no use for the pools that need growth
-most (traits, wants, secrets, rumours, relations) because they sit early in a stream or are read
-by later ones. Cost: nothing to build; the benefit is only a smaller blast radius.
-
-**(c) A separate derived stream for each pool.** Each text pool draws from `derived_rng(seed,
-"pool:traits")` and so on, so growing a pool moves only that pool. Prototype in memory for the
-traits, wants and secrets: switching them to their own streams changes **all** 900 old settlements
-once (the society stream is no longer consumed by them); after that, making the traits ten times
-larger changed the traits, wants and secrets of 886 settlements and **nothing else** (names, ages,
-families, factions, relations and rumours identical). The pool itself still gives different picks
-for every seed.
-
-* Cost on this code: one stream per pool, each name a permanent contract (a new pool adds a new
-  name; renaming moves every seed). The `used` sets ("not used before in this settlement") need to
-  live with the pool's stream. The one-time change of every old seed.
-* It limits the damage but keeps no old seed's text. It combines with (a): the version decides
-  which options exist, the stream decides that nothing else moves.
-
-**(d) Accept that seeds change in a major version.** Add the content, regenerate the goldens,
-state it in the changelog and the release notes (the package is 0.x, so semantic versioning allows
-it).
-
-* Cost: nothing to build, the cheapest by far. Every saved seed gives other people and other texts
-  afterwards; a game master who keeps a seed and not the text loses the settlement. The old
-  goldens go (`python/tests/snapshots`), and with them the proof that a refactor changed nothing.
-  Each later growth is another break unless the version is added then.
-
-**Recommendation: (a), with (c) as the later refinement for the three pools of the people.**
-The growth asked for is ten times larger, which by section 3 changes every seed, so (b) cannot keep
-old seeds, and (d) throws away the property that this code is built around (the generator's own contract says "seeded
-output must stay stable"). (a) is the only option that gives byte-identical output for a stored
-(seed, version), it duplicates nothing because versions are prefixes of one list, and it can be put
-in first with no content (version 1 equal to today) so that the mechanism is tested before any
-growth. (c) can come after, to keep a growth of the traits from moving the names and ages of the
-same version-2 settlement; it is not needed to keep old seeds. The owner decides.
+Ways to keep the text of an old seed while the lore grows (a content version written in the output,
+new options only in the pools that disturb little, a random stream for each pool) were weighed here,
+and a content version was used for a while. The owner then decided to support only the latest
+lore: a change of the lore may change what a seed gives, and nothing in the code keeps older texts.
 
 ## 5. Growth targets and an order of work
 
@@ -341,35 +275,10 @@ a settlement) want a few hundred. Both languages together, each option written o
 | Given names, surnames | 258, 200 | 600, 600 | rank 12, low |
 | Faction and place names, settlement names | 1128, 1403, 1700 to 2500 | leave | ranks 16 to 19 |
 
-Small pull requests, in this order (each one adds options in English and Spanish only, re-runs the
-script and updates the numbers here):
-
-1. The content version (version 1 equal to today, the field in the output and the schema, the
-   option in the CLI, the filter in every draw, tests that an old version gives today's bytes).
-   No content. **Done**: the owner chose (a); see "The content version" in
-   [python-lore.md](python-lore.md#the-content-version) and the append-only rule in "Growing the
-   lore". Every pool of this document is read through `visible` (`fantasy_lore/content.py`), the die
-   of a table is its top roll for the version in use, and the counted frames take their modulus from
-   the filtered list. `scripts/count_lore_variants.py` gives the same numbers as before.
-2. Traits, wants and secrets, with the role lists (the most prominent and the most repeated).
-   **Done** (content versions 2 and 3): see "Step 2 results" and "Step 2b results" below.
-3. Rumours: more variants for the templates that have one, then new templates; and the rumours about people.
-   The rumours about the place and the world and the rumours about the people are **done** in
-   content version 4: see "Step 3 results" below.
-4. Relation reasons, faction goals and methods, why a head lives alone. The relation reasons are
-   **done** in content version 5, the faction goals and methods in content version 6 and why a head
-   lives alone in content version 7: see "Step 4a results", "Step 4b results" and "Step 4c results"
-   below.
-5. Notable places: traits and stories. **Done** in content version 8: see "Step 5 results".
-6. Frames chosen by position: a hash of the settlement for the people paragraph, the faction
-   paragraph, the place openings; this needs the version, because it changes the text of every
-   old seed. **Done** in content version 9: see "Step 6 results". Many more factions and kinds of faction: content version 10, see "Factions results".
-7. Professions, and the label prose of the fortification, village and other generators.
-   **Done** in content version 11: see "Step 7 results".
-8. Districts and the world and map sentences. **Done** in content version 12: see "Step 8 results".
-9. Ties between towns. **Done** in content version 13: see "Step 9 results".
-10. Names, last. **Done** in content version 14: see "Step 10 results".
-11. Faction agreement. **Done** in content versions 15 and 16: see "Faction agreement (content version 15)".
+The steps, in the order they were done: traits, wants and secrets; rumours; relation reasons,
+faction goals and methods and why a head lives alone; notable places; frames in the order of each
+settlement and many more factions; professions and label prose; districts and the world and map
+sentences; ties between towns; names; faction agreement. Their results follow.
 
 ### Step 2 results (content version 2)
 

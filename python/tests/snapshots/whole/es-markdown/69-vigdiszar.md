@@ -16,7 +16,6 @@ tags: [settlement, villa]
 
 - **Tipo:** Villa
 - **Semilla:** 1234567890069
-- **Contenido:** 1
 - **Ubicación:** Bosque
 - **Tamaño:** Grande
 - **Antigüedad:** Consolidada
@@ -90,73 +89,236 @@ tags: [settlement, villa]
 ## LUGARES DESTACADOS
 
 - La Cerradura Paciente (Banco)
-  - Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten.
-  - Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar.
+  - Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano.
+  - Quien practicaba la magia pidió una vez un préstamo a cambio de una promesa de viento, y recibió una negativa cortés y un paraguas.
 - La Rueda Polvorienta (Guías)
-  - En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado.
-  - Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación.
-- Templo de la Aurora Fiel (Templo)
-  - Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta.
-  - Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure.
+  - No se vende un viaje hasta que el viajero ha dado una vuelta al edificio para probar el calzado.
+  - El último diario de un viejo guía resultó contener solo páginas en blanco, y la casa todavía lo abre para leerlo en voz alta cada aniversario.
+- Templo de la Lámpara Suave (Templo)
+  - Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año.
+  - Alguien que hacía pan dejaba una hogaza en el escalón cada mañana, y tras morir esa persona la hogaza siguió apareciendo, aún caliente, otro año más. Sus guardianes siguen Colonese Religion, en la que se honra a Flavia, The Pure.
 
 ## GENTE
 
-- Brenna Kasmoor, alcaldesa (mujer, 59 años): gobierna
-  - se ríe un instante tarde, como si el chiste tuviera que viajar primero; quiere corregir una norma injusta sin admitir que lo era
-- Nessa Valmoor, capitana de la guardia (mujer, 30 años): mantiene el orden
-  - habla de sí en tercera persona cuando se enfada; quiere ver a un recluta más joven hacer el trabajo mejor
-- Merrin Roslane, guardiana del santuario (mujer, 34 años): dirige el culto
-  - habla bajo y espera que se le oiga desde el fondo; quiere ser escuchado por alguien que no cree
-- Ottilie Brekmor, banquera (mujer, 42 años): lleva un lugar
+- Ivrisa Danovik, burgomaestre (mujer, 52 años): gobierna
+  - juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito; quiere recibir una pista sobre una decisión que la razón no puede tomar
+- Karsa Zordell, capitana de la puerta (mujer, 36 años): mantiene el orden
+  - lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez; quiere ver su nombre grabado en algo que dure
+- Lavenne Tirdorn, custodia (mujer, 30 años): dirige el culto
+  - se queda sentada mucho tiempo en silencio, y nadie se atreve a preguntar si duerme; quiere construir un tambor tan hondo que se sienta en el suelo
+- Corbin Tirdorn, llevador de cuentas (hombre, 60 años): lleva un lugar
   - La Cerradura Paciente
-  - afila una navajita mientras escucha y jamás la usa; quiere ver crecer el negocio más allá de una sola casa
-- Derrin Bramvik, guía (mujer, 44 años): lleva un lugar
+  - huye de las abejas, de las avispas y de los elogios sinceros; quiere enviar una carga de mercancías por el río y que llegue seca
+- Kalvira Yarrin, rastreadora (mujer, 40 años): lleva un lugar
   - La Rueda Polvorienta
-  - va con un perro pegado a los talones al que nadie ha oído ladrar; quiere dejar el recuerdo de una buena obra
-- Yorric Casvane, sacerdote (hombre, 61 años): lleva un lugar
-  - El Templo de la Aurora Fiel
-  - se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración; quiere descansar una larga temporada en un lugar cálido
+  - tiene un cuchillo excelente y una historia pésima sobre cómo lo consiguió; quiere cobrar por entero un trabajo hecho hace años
+- Derric Zordell, mayordomo (hombre, 37 años): lleva un lugar
+  - El Templo de la Lámpara Suave
+  - esparce grano en los escalones para los gorriones, como un sacramento propio; quiere enseñar con el ejemplo todo un año sin predicar ni una vez
+- Neresse Uskovel, juglaresa (mujer, 43 años): líder informal
+  - deja un plato de monedas menudas junto a la puerta, para quien las necesite; quiere encontrar las primeras fresas silvestres del verano
+- Bonira Sarmark, capitana de mercenarios (mujer, 52 años): líder informal
+  - nunca deja que un recluta cargue con el fardo más pesado; quiere averiguar qué dice una carta que sigue sellada
+- Mirana Gorkell, carretera (mujer, 39 años): líder informal
+  - pide a cada visitante que cuente el camino de su tierra y lo compara con el nuestro, para mal; quiere ofrecer a un forastero el mejor asiento junto al fuego
 
 ## FAMILIAS
 
-- Kasmoor (mercantil)
-  - Brenna Kasmoor, 59: cabeza de familia
-  - Orrin Kasmoor, 56: hermano
-- Valmoor (corriente)
-  - Nessa Valmoor, 30: cabeza de familia
-  - Elvane Valmoor, 50: madre
-- Roslane (artesana)
-  - Merrin Roslane, 34: cabeza de familia
-  - Barrel Roslane, 35: esposo
-  - Lorcan Roslane, 59: padre
-  - Evanne Roslane, 17: hija
-- Brekmor (mercantil)
-  - Ottilie Brekmor, 42: cabeza de familia
-  - Gerrin Brekmor, 26: hijo
-- Bramvik (artesana)
-  - Derrin Bramvik, 44: cabeza de familia
-  - llegó sola y no tiene aquí a nadie de su sangre
-- Casvane (pobre)
-  - Yorric Casvane, 61: cabeza de familia
-  - Berit Casvane, 59: esposa
+- Danovik (artesana)
+  - Ivrisa Danovik, 52: cabeza de familia
+  - Calrek Danovik, 47: esposo
+  - Zelmira Danovik, 16: hija
+- Zordell (artesana)
+  - Karsa Zordell, 36: cabeza de familia
+  - Derric Zordell, 37: esposo
+  - Rilan Zordell, 12: hijo
+  - Vedrine Zordell, 8: hija
+  - Orrin Zordell, 7: hijo
+- Tirdorn (noble)
+  - Lavenne Tirdorn, 30: cabeza de familia
+  - Corbin Tirdorn, 60: padre
+- Yarrin (mercantil)
+  - Kalvira Yarrin, 40: cabeza de familia
+  - Dervisa Yarrin, 32: hermana
+- Uskovel (pobre)
+  - Neresse Uskovel, 43: cabeza de familia
+  - Tavo Uskovel, 47: esposo
+- Sarmark (corriente)
+  - Bonira Sarmark, 52: cabeza de familia
+  - Ubrina Sarmark, 78: madre
+- Gorkell (pobre)
+  - Mirana Gorkell, 39: cabeza de familia
+  - Lorcan Gorkell, 41: esposo
+  - Rafelle Gorkell, 14: hija
+  - Ronan Gorkell, 7: hijo
 
 ## FACCIONES
 
-- La Llave Vieja (compañía de mercaderes; influencia 4 de 5): dirige Ottilie Brekmor
-  - Miembros: Brenna Kasmoor
-  - Objetivo: lograr que bajen los peajes para sus caravanas
+- Las Manos que Reciben (círculo de parteras y sabias; influencia 2 de 5): dirige Lavenne Tirdorn
+  - Objetivo: guardar los secretos de cada familia cuyos hijos ha asistido el círculo
+- El Cincel Blanco (gremio de gente de oficio; influencia 4 de 5): dirige Derric Zordell
+  - Objetivo: recuperar la simpatía de la gente tras un escándalo de mala obra
 
 ## VÍNCULOS CONOCIDOS
 
-- Alianza: Brenna Kasmoor - Merrin Roslane
-- Viejo rencor: Derrin Bramvik - Nessa Valmoor
-- Alianza: Ottilie Brekmor - Yorric Casvane
+- Lealtad: Karsa Zordell \> Kalvira Yarrin
+- Lealtad: Mirana Gorkell \> Neresse Uskovel
+- Rivalidad: Derric Zordell - Lavenne Tirdorn
+- Lealtad: Corbin Tirdorn \> Kalvira Yarrin
+- Deuda: Las Manos que Reciben \> El Cincel Blanco
+- Rivalidad: Derric Zordell - Neresse Uskovel
 
 ## LAZOS CON OTRAS POBLACIONES
 
-- Ottilie Brekmor tiene familia en Ad Ostia: Teodor Yelmar, a quien la disputa entre Vicia y Blesia ha vuelto un extraño. Las cartas siguen pasando, pero en silencio.
-- La Llave Vieja compra y vende con El Cincel Plateado, de Deepdean; casi nada de lo que se venden se encuentra más cerca.
-- Derrin Bramvik escribe a Quillan Lenbrake, en Castrum Decimum, al cambiar cada estación, y las respuestas nunca se retrasan.
+- En los días de fiesta Derric Zordell y Halvek Dunvik encienden una vela a la misma hora, una en Vigdiszar y otra en Ad Ostia, y no se lo cuentan a nadie.
+  - Para el máster: Un oficial ha ofrecido a Halvek Dunvik un perdón, un puesto o una pensión si logra convencer a Derric Zordell de que pase al otro lado.
+- El Cincel Blanco vende su mejor paño al Cepillo Paciente, de Deepdean, a buen precio, y El Cepillo Paciente vende los tintes para igualarlo.
+- Cada vez que un mercader viaja entre Vigdiszar y Castrum Decimum, lleva una carta de Lavenne Tirdorn o de Hobrin Jovander, y los mercaderes han aprendido a cobrar por ello.
+
+## FIESTAS Y COSTUMBRES
+
+### Fiestas (3)
+
+- La Bendición de los Caminos (primavera)
+  - Todos los caminos que se juntan en Vigdiszar son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas.
+  - Lavenne Tirdorn (custodia) abre los actos y vela por el orden.
+- El Día de las Coronas (verano)
+  - Todos se hacen una corona de flores u hojas verdes y la llevan todo el día, desde el niño más pequeño hasta el funcionario más severo. La mejor corona se elige por sorteo, no por belleza, y su autor recorre Vigdiszar en volandas sobre una silla.
+  - Corre a cargo de las Manos que Reciben.
+- El Día de los Libros Abiertos (invierno)
+  - Los tenderos y prestamistas de Vigdiszar sacan sus libros de cuentas a mesas en la calle, y cualquiera puede leer lo que debe. Las deudas pequeñas se perdonan en público con un sello y un aplauso, y a las grandes se les promete una audiencia justa.
+
+### Costumbres (2)
+
+- Cuando se llama a las Manos que Reciben para un parto, se toca una campanilla en la puerta, y cada vecino que la oye enciende una vela hasta que el niño llora. Dicen que es mala suerte dejar que se apague una.
+- Cuando nace un niño se planta un árbol joven en el borde de Vigdiszar, y cada cumpleaños se lleva al niño a verlo. De un árbol que se seca no se habla delante de la familia.
+
+## LEYENDAS LOCALES
+
+- La Cerradura Paciente
+  - Una noche seca empezó un incendio en la Cerradura Paciente y ardió hasta el amanecer. Unos aseguran que lo provocó un grupo de cómicos ambulantes, y otros que esas mismas manos lo apagaron; los narradores nunca se han puesto de acuerdo. Al anochecer la sombra de la Cerradura Paciente cae en la dirección contraria, y los viejos dicen que no hay que ponerse en ella. El litigio llegó a los tribunales y se alargó tanto que ambas partes murieron de viejas antes de que se cerrase.
+  - Hoy se dice: Nadie da la espalda a la Cerradura Paciente al pasar de noche, ni siquiera quienes dicen que no creen.
+- La Rueda Polvorienta
+  - En un año duro las Manos que Reciben cerraron un trato con algo que respondió en la Rueda Polvorienta, y la cosecha que siguió fue la más abundante que nadie recordaba. El precio nunca se dijo, y a todos les convino no preguntar. En el poste de la puerta de la Rueda Polvorienta hay muescas, una por cada viajero que ha pasado allí una noche. La más alta queda fuera del alcance de cualquier hombre. Se zanjó con plata y un apretón de manos, y la plata se gastó tan deprisa que pocos recuerdan quién la puso.
+  - Hoy se dice: En el aniversario se deja un pellizco de sal en el umbral de la Rueda Polvorienta, y si por la mañana ha desaparecido el año será bueno.
+- Templo de la Lámpara Suave
+  - Por una deuda que no se quiso pagar, una bisabuela de Bonira Sarmark maldijo el umbral del Templo de la Lámpara Suave con furia. Durante un año no pasó nada, y luego pasó todo. Una moneda acuñada en ninguna ciudad conocida está clavada en la viga sobre la entrada del Templo de la Lámpara Suave. Los ladrones lo han intentado; la moneda sigue allí. Se fundó una feria para recordar aquel día, y hoy es la más concurrida de la comarca, aunque sus mercaderes ya no recuerdan qué conmemora.
+  - Hoy se dice: Los niños se retan a tocar la puerta del Templo de la Lámpara Suave al anochecer, y los más valientes esperan a que salga la primera estrella.
+
+## PRECIOS Y MERCADO
+
+- **Monedas:** 1 lámpara = 10 velas = 100 mechas
+
+### Comida y bebida
+
+- Una hogaza de pan: 2 mechas
+- Una cesta de pescado fresco: 7 mechas (precio alto: es un lugar grande y la demanda es alta)
+- Una comida sencilla: 7 mechas (precio alto: es un lugar grande y la demanda es alta)
+- Una buena comida: 4 velas (precio alto: el lugar es rico)
+- Una jarra de cerveza: 5 mechas (precio alto: es un lugar grande y la demanda es alta)
+- Una botella de vino: 2 velas y 5 mechas (precio alto: el lugar es rico)
+- Una botella de vino fino: 8 lámparas y 5 velas (precio alto: el lugar es rico)
+- Un odre de agua limpia: 2 mechas
+
+### Alojamiento
+
+- Una cama en la sala común: 14 mechas (precio alto: el lugar es rico)
+- Una habitación privada: 7 velas (precio alto: el lugar es rico)
+- Una noche de cuadra para un caballo: 10 mechas
+- Un baño caliente: 7 mechas (precio alto: el lugar es rico)
+
+### Viaje
+
+- Un caballo de montar: 68 lámparas
+- Una mula: 7 lámparas
+- Un carro: 19 lámparas (precio alto: el lugar es rico)
+
+### Armas y equipo
+
+- Una daga: 2 lámparas y 5 velas (precio alto: el lugar es rico)
+- Una espada: 18 lámparas y 5 velas (precio alto: el lugar es rico)
+- Un arco: 18 lámparas
+- Un escudo: 12 lámparas y 5 velas (precio alto: el lugar es rico)
+- Una cota de malla: 62 lámparas (precio alto: el lugar es rico)
+- Quince metros de cuerda: 1 lámpara y 1 vela
+- Una linterna: 3 lámparas y 7 velas (precio alto: el lugar es rico)
+- Un haz de leña: 3 mechas (precio bajo: el bosque está a la puerta)
+
+### Servicios
+
+- La visita de un curandero: 1 lámpara y 4 velas (precio alto: el curandero más cercano vive lejos)
+- Una carta escrita por un escriba: 2 velas
+- Un guía por un día: 1 lámpara y 2 velas
+- Un mensajero hasta el pueblo vecino: 8 velas (precio alto: el lugar es rico)
+- Un abogado para un caso: 4 lámparas y 6 velas (precio alto: el lugar es rico)
+- Un jornalero por un día: 2 velas y 5 mechas (precio alto: es un lugar grande y la demanda es alta)
+- Un mercenario por un día: 4 lámparas y 8 velas (precio alto: el lugar es rico)
+
+### Hecho aquí
+
+- Un día de sitio en un almacén: 2 velas y 5 mechas
+- Una carga de madera: 1 lámpara y 2 velas (precio alto: el lugar es rico)
+
+- **Días de mercado:** Una pequeña feria una vez al mes, el primer día del mes
+- **Dónde:** En la plaza mayor
+- **Lo que más se vende:** Mercancías de lejos; madera y caza
+- **Gran feria:** Una vez al año, en verano, se celebra una gran feria
+
+## COMERCIO
+
+### Hace y vende
+
+- Madera: los bosques de alrededor la dan, tramo a tramo; vienen compradores de Ad Ostia a buscarla.
+- Miel: los intermediarios la juntan en el campo y la clasifican en sus almacenes; va a lomo de bestia a Castrum Decimum, por un mal sendero.
+- Caza: los tramperos la traen y regatean cada moneda; hay pedidos fijos de Lal'raz.
+
+### Compra
+
+- Vino: hay que traerlo de Deepdean.
+- Armas: el lugar las trae de Zassen.
+- Grano: un agente va dos veces por temporada a Deepdean a comprarlo.
+
+### Apunte comercial
+
+- Por fuero, ningún forastero vende al menudeo sin licencia del Cincel Blanco.
+
+## COMER Y BEBER
+
+### Qué se come
+
+- Hervido meloso de guisantes secos
+  - Se hace con chirivías y algo de setas; se come de una fuente común puesta en el suelo.
+- Budín de perdiz envuelto en hojas
+  - Se prepara con setas y se remata con zanahorias; cada familia jura que su receta es la buena.
+- Paté de jabalí al estilo de Vigdiszar
+  - Lleva alubias y ajo; durante «El Día de los Libros Abiertos» el primero en probarlo es el más viejo de la mesa.
+- Pierna de oso al rescoldo
+  - Lleva sal gorda y enebro a manos llenas; plato de las casas acomodadas, que la sirven en su mejor vajilla.
+
+### Qué se bebe
+
+- Vino caliente con especias
+  - Templado con cortezas y la especia que haya; se guarda para las visitas; aquí no se hace, y cada tonel ha pagado porte.
+  - La botella cuesta 2 velas y 5 mechas.
+- Vino blanco
+  - Seco y claro, refrescado en el pozo cuando se puede; se sirve al cerrar un trato; llega de fuera, así que no sale barato.
+  - La botella cuesta 2 velas y 5 mechas.
+
+### Tabernas y posadas
+
+- El Reposo del Pozo (posada)
+  - Especialidad de la casa: Asado crujiente de codorniz. Se adereza con hierbas del monte y salvia.
+  - Cualquiera con una moneda y algo que contar.
+  - Una comida aquí: 7 mechas.
+- La Enseña de la Anguila Roja (taberna)
+  - Especialidad de la casa: Saquitos rellenos de conejo al estilo de Vigdiszar. No llevan más que alubias, lentejas y paciencia.
+  - Leñadores y carboneros, tiznados y hambrientos.
+  - Una comida aquí: 7 mechas.
+
+### En la mesa
+
+- A un anfitrión Durinn le ofende que le rechacen repetir.
+- Quien parte el pan lo pasa con la misma mano.
 
 ## RELATO (LORE)
 
@@ -168,9 +330,9 @@ ESPECIALIDAD: Comercio - Enfoque comercial
 
 Esta villa, de tamaño grande, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.
 
-Vigdiszar pertenece al estado de Vician Theocracy. Se halla en Vigdiszar Parish, y el paisaje de alrededor es de bosque caducifolio templado. Su gente pertenece a la cultura Durinn, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. Vicia desconfía de Blesia y Runjord. Los lugares más cercanos son Castrum Decimum (a 154 km al noroeste, por un sendero), Ad Ostia (a 252 km al noroeste) y Deepdean (a 416 km al este). Su escudo se blasona de plata, cinco gotas de sable.
+Vigdiszar forma parte del estado de Vician Theocracy. Se encuentra en Vigdiszar Parish, y el paisaje de alrededor es de bosque caducifolio templado. La gente de aquí pertenece a la cultura Durinn, y la fe de aquí es Colonese Religion, que venera a Flavia, The Pure. En sus tratos con los vecinos, Vicia no se fía de Blesia y Runjord. Los lugares más próximos son Castrum Decimum (a 154 km al noroeste, por un sendero), Ad Ostia (a 252 km al noroeste) y Deepdean (a 416 km al este). El blasón de su escudo es de plata, cinco gotas de sable.
 
-No tiene murallas. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+No tiene murallas. Sus calles y edificios no tienen mapa, así que quedan en manos del narrador.
 
 COMUNIDAD:
 
@@ -189,59 +351,99 @@ Servicios: guías\
 Lugares de culto: santuario, templo
 
 LUGARES DESTACADOS:\
-La Cerradura Paciente, un banco, merece una mención. Un único taburete se coloca ante el mostrador, y es la manera discreta de quien lleva el banco de decir a los deudores que se sienten. Se dice que la cámara guarda una prenda tan antigua que nadie recuerda quién la dio ni qué debía garantizar.
+No hay que dejar de ver La Cerradura Paciente, un banco. Los papeles nunca se tiran, sino que se doblan en forma de barquito y se apilan en el sótano. Quien practicaba la magia pidió una vez un préstamo a cambio de una promesa de viento, y recibió una negativa cortés y un paraguas.
 
-La Rueda Polvorienta es una casa de guías. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. Un grupo partió una vez con los planes más cuidadosos y regresó un mes antes, con una cabra y sin explicación.
+La Rueda Polvorienta es una casa de guías. No se vende un viaje hasta que el viajero ha dado una vuelta al edificio para probar el calzado. El último diario de un viejo guía resultó contener solo páginas en blanco, y la casa todavía lo abre para leerlo en voz alta cada aniversario.
 
-Cualquier visitante oirá hablar del Templo de la Aurora Fiel. Se pide a los visitantes que digan en voz alta una cosa verdadera antes de entrar, y quien oficia nunca la comenta. Un desconocido regaló una vez al templo un libro pesado en una lengua que nadie lee, y cada oficiante prueba por turnos a adivinar qué dice. Sus guardianes siguen Colonese Religion, que venera a Flavia, The Pure.
+El Templo de la Lámpara Suave merece una mención. Las velas se encienden en filas, una por cada persona a la que la comunidad ha prometido recordar, y las filas se alargan cada año. Alguien que hacía pan dejaba una hogaza en el escalón cada mañana, y tras morir esa persona la hogaza siguió apareciendo, aún caliente, otro año más. Sus guardianes siguen Colonese Religion, en la que se honra a Flavia, The Pure.
 
 GENTE:\
-Brenna Kasmoor, de 59 años, es la alcaldesa de Vigdiszar. Quien la conoce nota que se ríe un instante tarde, como si el chiste tuviera que viajar primero. Aspira a corregir una norma injusta sin admitir que lo era. Es de la familia Kasmoor, mercaderes, y comparte casa con su hermano.
+Ivrisa Danovik es la burgomaestre que responde de Vigdiszar. Tiene 52 años. Enseguida se aprende que juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito. Nada le gustaría más que recibir una pista sobre una decisión que la razón no puede tomar. La familia Danovik, gente de oficio, es la suya, y bajo su techo tiene a su esposo y una hija de 16 años.
 
-Nessa Valmoor, una mujer de treinta y pocos, es la capitana de la guardia, a cargo del orden en Vigdiszar. Los Valmoor, su familia, son gente corriente. En su casa tiene a su madre. Habla de sí en tercera persona cuando se enfada. Daría lo que fuera por ver a un recluta más joven hacer el trabajo mejor.
+A los 36 años, Karsa Zordell vela por el orden de Vigdiszar como capitana de la puerta. Viene de la familia Zordell, gente de oficio, y comparte su mesa con su esposo y tres hijos. Se ha propuesto ver su nombre grabado en algo que dure. Nadie duda de que lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez.
 
-Merrin Roslane tiene 34 años y dirige el culto de Vigdiszar como guardiana del santuario. Lo primero que se nota es que habla bajo y espera que se le oiga desde el fondo. Nació en la familia Roslane, gente de oficio, y vive con su esposo, su padre y una hija de 17 años. Se ha propuesto ser escuchado por alguien que no cree.
+Lavenne Tirdorn, una mujer de treinta y pocos, dirige el culto de Vigdiszar como custodia. Vive con la esperanza de poder construir un tambor tan hondo que se sienta en el suelo. Es difícil no darse cuenta de que se queda sentada mucho tiempo en silencio, y nadie se atreve a preguntar si duerme. Es cabeza de la familia Tirdorn, de sangre noble, y tiene a su padre en casa.
 
-A los 42 años, Ottilie Brekmor es la banquera de la Cerradura Paciente. Es de la familia Brekmor, mercaderes, y comparte casa con un hijo de 26 años. Es alguien que afila una navajita mientras escucha y jamás la usa. Quiere ver crecer el negocio más allá de una sola casa.
+Entre quienes cuentan aquí está Corbin Tirdorn, de 60 años, que lleva La Cerradura Paciente como llevador de cuentas. Es el padre de Lavenne Tirdorn, cabeza de la familia Tirdorn. Dicen que huye de las abejas, de las avispas y de los elogios sinceros. Aspira a enviar una carga de mercancías por el río y que llegue seca.
 
-Derrin Bramvik lleva La Rueda Polvorienta como guía. Es una mujer de unos cuarenta y cinco. Quien la conoce nota que va con un perro pegado a los talones al que nadie ha oído ladrar. Los Bramvik, su familia, son gente de oficio. Llegó sola y no tiene aquí a nadie de su sangre. Lo que más desea es dejar el recuerdo de una buena obra.
+Kalvira Yarrin ha visto pasar 40 inviernos y se ocupa de la Rueda Polvorienta como rastreadora. Quiere cobrar por entero un trabajo hecho hace años. Encabeza a la familia Yarrin, mercaderes, y vive con su hermana. Lo primero que se nota es que tiene un cuchillo excelente y una historia pésima sobre cómo lo consiguió.
 
-Yorric Casvane, de 61 años, está al frente del Templo de la Aurora Fiel como sacerdote. Se arrodilla con facilidad, ante jóvenes y ancianos igual que en la oración. Aspira a descansar una larga temporada en un lugar cálido. Nació en la familia Casvane, gente de pocos recursos, y vive con su esposa.
+Derric Zordell (37) está al frente del Templo de la Lámpara Suave como mayordomo. Hay algo que conviene saber: esparce grano en los escalones para los gorriones, como un sacramento propio. Sueña con el día en que pueda enseñar con el ejemplo todo un año sin predicar ni una vez. Es el esposo de Karsa Zordell, cabeza de la familia Zordell.
+
+Neresse Uskovel es una mujer de cuarenta y pocos, y no tiene cargo en Vigdiszar, pero, como juglaresa, es a quien todos escuchan. Daría lo que fuera por encontrar las primeras fresas silvestres del verano. Es esa clase de persona que deja un plato de monedas menudas junto a la puerta, para quien las necesite. Pertenece a la familia Uskovel, gente de pocos recursos, y mantiene casa con su esposo.
+
+Bonira Sarmark no lleva título en Vigdiszar, pero, como capitana de mercenarios, habla en nombre de muchos. Es una mujer de cincuenta y pocos. De ella se dice que nunca deja que un recluta cargue con el fardo más pesado. Su hogar lo comparte con su madre. Los Sarmark son gente corriente. Anhela averiguar qué dice una carta que sigue sellada.
+
+Mirana Gorkell, de 39 años, no ejerce cargo oficial en Vigdiszar, aunque, como carretera, a menudo le piden consejo. Los Gorkell, su familia, son gente de pocos recursos. En su casa tiene a su esposo y dos hijos. Pide a cada visitante que cuente el camino de su tierra y lo compara con el nuestro, para mal. Tiene la intención de ofrecer a un forastero el mejor asiento junto al fuego.
 
 FACCIONES:\
-La Llave Vieja es una compañía de mercaderes que dirige Ottilie Brekmor, banquera. Aquí se decide poco sin escuchar su opinión. Su objetivo declarado es que bajen los peajes para sus caravanas. Entre los suyos está Brenna Kasmoor.
+Las Manos que Reciben, un círculo de parteras y sabias, siguen la guía de Lavenne Tirdorn, custodia. Se hacen oír, aunque sin alzar mucho la voz. Por ahora trabajan para guardar los secretos de cada familia cuyos hijos ha asistido el círculo. Las Manos que Reciben prometieron al Cincel Blanco una parte de cualquier herencia que reciban, y acaba de leerse un testamento.
 
-Hay lazos entre vecinos que todo el mundo conoce. Cuando pasaron por alto a Brenna Kasmoor y a Merrin Roslane para el mismo puesto, se juraron que no volvería a ocurrir. Derrin Bramvik no ha perdonado a Nessa Valmoor una palabra dura dicha en un entierro. Ottilie Brekmor salió en defensa de Yorric Casvane cuando nadie más lo hacía, y él ha devuelto el favor más de una vez.
+El Cincel Blanco responde ante Derric Zordell, mayordomo. Es un gremio de gente de oficio. Su propósito declarado es recuperar la simpatía de la gente tras un escándalo de mala obra. Es una fuerza con la que hay que contar en el lugar.
+
+Hay lazos entre vecinos que todo el mundo conoce. Karsa Zordell trabaja con Kalvira Yarrin desde hace veinte años y nunca ha tomado un día libre sin pedirle permiso. Mirana Gorkell se ha ofrecido para cada tarea que Neresse Uskovel no quería encargar. Derric Zordell y Lavenne Tirdorn reclaman el mismo turno en el escenario de la fiesta, y el programa no puede empezar hasta que una de las dos personas ceda. Corbin Tirdorn caminó hasta el valle vecino a buscar un curandero para un hijo de Kalvira Yarrin. Derric Zordell y Neresse Uskovel tienen huertos a ambos lados de un seto y compiten por la primera fruta madura de cada año.
+
+FIESTAS Y COSTUMBRES:\
+La Bendición de los Caminos (primavera): Todos los caminos que se juntan en Vigdiszar son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas. Lavenne Tirdorn (custodia) abre los actos y vela por el orden.
+
+El Día de las Coronas (verano): Todos se hacen una corona de flores u hojas verdes y la llevan todo el día, desde el niño más pequeño hasta el funcionario más severo. La mejor corona se elige por sorteo, no por belleza, y su autor recorre Vigdiszar en volandas sobre una silla. Corre a cargo de las Manos que Reciben.
+
+El Día de los Libros Abiertos (invierno): Los tenderos y prestamistas de Vigdiszar sacan sus libros de cuentas a mesas en la calle, y cualquiera puede leer lo que debe. Las deudas pequeñas se perdonan en público con un sello y un aplauso, y a las grandes se les promete una audiencia justa.
+
+Costumbres:
+
+- Cuando se llama a las Manos que Reciben para un parto, se toca una campanilla en la puerta, y cada vecino que la oye enciende una vela hasta que el niño llora. Dicen que es mala suerte dejar que se apague una.
+- Cuando nace un niño se planta un árbol joven en el borde de Vigdiszar, y cada cumpleaños se lleva al niño a verlo. De un árbol que se seca no se habla delante de la familia.
 
 RUMORES:\
-1\. Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después.\
-2\. Alguien saldó en La Cerradura Paciente una deuda anotada hace generaciones, a nombre de una familia que ya no existe.\
-3\. Los fieles dicen que Merrin Roslane ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+1\. Los guías de la Rueda Polvorienta han empezado a preguntar a cada viajero lo mismo: «¿Por dónde viniste?» y a anotar la respuesta.\
+2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
+3\. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
 
-1\. Es una aprendiza fugada que roba solo para rescatar el contrato de su hermano pequeño, en manos de un maestro cruel. Lo devolvería todo a cambio de que se cancele esa deuda. El maestro ha oído hablar de ella y paga a alguien para atraparla, sin hacer preguntas.\
-2\. Quien pagó es la última superviviente de la familia, con un nombre falso. El recibo cancela un gravamen sobre unas tierras arruinadas que ahora tiene un noble, y los agentes del noble pagarán bien por él o por el silencio de la superviviente. Cabe acompañarla ante el tribunal, o vender el recibo.\
-3\. Merrin Roslane quiere ser escuchado por alguien que no cree, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Merrin Roslane perderá la confianza de los fieles.
+1\. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.\
+2\. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.\
+3\. Derric Zordell dirige El Cincel Blanco con un solo objetivo: recuperar la simpatía de la gente tras un escándalo de mala obra. Actúa subiendo de categoría a sus favoritos antes de que lo merezcan. El forastero es un agente de un gremio de otra población, en busca de un socio o de una víctima. El Cincel Blanco debe decidir antes de la próxima feria, y una mala respuesta le abriría las puertas.
 
 SECRETOS:
 
-- Brenna Kasmoor (alcaldesa): Nunca ha leído las leyes antiguas enteras.
-- Nessa Valmoor (capitana de la guardia): Sabe quién estaba detrás de un caso antiguo y no se lo ha dicho a nadie.
-- Merrin Roslane (guardiana del santuario): Falsificó una firma una vez y nunca lo han descubierto.
-- Ottilie Brekmor (banquera): Cobra de más, sin hacer ruido, a quien nunca comprueba.
-- Derrin Bramvik (guía): Siente verdadero pánico al agua profunda.
-- Yorric Casvane (sacerdote): Dio una bendición que no sentía.
+- Ivrisa Danovik (burgomaestre): Comparte un secreto con un rival, y ninguno de los dos se atreve a revelarlo primero.
+- Karsa Zordell (capitana de la puerta): Aparenta más ferocidad de la que tiene y nunca ha golpeado a nadie.
+- Lavenne Tirdorn (custodia): Guarda los huesos de una bestia pequeña bajo la cama, por suerte, y no recuerda por qué.
+- Corbin Tirdorn (llevador de cuentas): Esconde en un almacén los bienes de un proscrito y ha cobrado por adelantado.
+- Kalvira Yarrin (rastreadora): Ensaya un papel para la función de verano, y actúa fatal, y el reparto no se atreve a decírselo.
+- Derric Zordell (mayordomo): Comparte el santuario con un marginado al que nadie quiere ver y dice que es su primo.
+- Neresse Uskovel (juglaresa): Vende en silencio partes de una casa heredada, estancia por estancia.
+- Bonira Sarmark (capitana de mercenarios): Vende el excedente del ejército por lo bajo, poco a poco.
+- Mirana Gorkell (carretera): Lanzó una maldición menor por ira y ahora no sabe cómo levantarla.
 
 FACCIONES EN ACCIÓN:
 
-- La Llave Vieja: actúa comerciando solo a través de sus propios agentes de confianza. Influencia 4 de 5.
-- El Cuervo Firme (oculta: una banda criminal), dirigida por Derrin Bramvik con Yorric Casvane. Quiere descubrir quién ha estado delatando sus cargamentos. Actúa pagando pequeñas deudas a los desesperados y cobrando después. Influencia 4 de 5.
+- Las Manos que Reciben: actúan reuniéndose cada luna nueva en la mesa de cocina de la miembro más anciana. Influencia 2 de 5.
+- El Cincel Blanco: actúa subiendo de categoría a sus favoritos antes de que lo merezcan. Influencia 4 de 5.
+- La Máscara Dorada (oculta: una banda criminal), dirigida por Kalvira Yarrin con Corbin Tirdorn. Quiere cobrar las deudas que los prestamistas no se atreven a reclamar. Actúa extendiendo pagarés a nombre de personas imposibles de rastrear. Influencia 4 de 5.
+- El Doble Fondo (oculto: una red de contrabandistas), dirigido por Mirana Gorkell con Karsa Zordell. Quiere sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado. Actúa repartiendo un cargamento grande entre muchas carretas pequeñas. Influencia 3 de 5.
 
 RELACIONES SECRETAS:
 
-- Viejo rencor: La Llave Vieja y El Cuervo Firme se separaron hace mucho, y cada parte lo cuenta de otra manera.
-- Rivalidad: Ottilie Brekmor negó en público un favor al Cuervo Firme, y no lo ha olvidado.
+- Viejo rencor: El Doble Fondo recuerda el día en que Las Manos que Reciben echaron a sus miembros de una sala alquilada de buena fe.
+- Alianza: La Máscara Dorada y El Cincel Blanco pagan a medias una sola ofrenda al templo, y los sacerdotes han dejado de preguntar quién dio más.
+- Chantaje: Bonira Sarmark sabe que Ivrisa Danovik falsificó una firma en un testamento, y lo recuerda siempre que le conviene.
+
+GANCHOS DE LAS FIESTAS:
+
+- El Día de los Libros Abiertos: Este año se ha alterado un libro de cuentas, y el error favorece a alguien poderoso.
+
+VERDAD DE LAS LEYENDAS:
+
+- La Cerradura Paciente: De verdad hay algo bajo la Cerradura Paciente: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+- La Rueda Polvorienta: Las Manos que Reciben no tuvieron nada que ver. Lo hicieron miembros de la Máscara Dorada, que dejaron que la culpa cayera en otros y desde entonces guardan silencio.
+- Templo de la Lámpara Suave: Es verdad a medias: algo parecido ocurrió, pero se contó primero sobre otro lugar, y los viajeros lo adaptaron al Templo de la Lámpara Suave hace mucho.
+
+LO QUE NO CUENTA EL COMERCIO:
+
+- Tras los puestos honrados, quien de verdad mueve el comercio es la gente de la Máscara Dorada.
 
 ## Poblaciones cercanas de este mundo
 
@@ -250,3 +452,11 @@ RELACIONES SECRETAS:
 - [Deepdean](30-deepdean.md) (a 416 km al este)
 - [Lal'raz](1-lal-raz.md) (a 454 km al noroeste)
 - [Zassen](16-zassen.md) (a 558 km al noroeste)
+
+## Socios comerciales de este mundo
+
+- [Ad Ostia](2-ad-ostia.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Lal'raz](1-lal-raz.md)
+- [Deepdean](30-deepdean.md)
+- [Zassen](16-zassen.md)

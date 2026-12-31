@@ -1,4 +1,4 @@
-"""The pieces of a local legend (content version 19): what a piece is and how a block of lines is read.
+"""The pieces of a local legend: what a piece is and how a block of lines is read.
 
 A legend is a skeleton of six independent pieces, each a bilingual template with conditions
 (``docs/LOCAL_LEGENDS.md`` tells the design). The six tables are in ``legend_pieces_a`` to ``_c``,
@@ -40,7 +40,6 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from .content import added
 from .festival_kinds import ROLES, TAGS
 
 TABLES = ("origin", "actor", "object", "outcome", "saying", "truth")
@@ -55,7 +54,7 @@ _TOKEN = re.compile(
 
 @dataclass(frozen=True)
 class Piece:
-    """One piece of a table (``since`` is the content version that added it)."""
+    """One piece of a table."""
 
     key: str
     need: tuple[tuple[str, ...], ...]
@@ -64,7 +63,6 @@ class Piece:
     text: tuple[str, str]
     grammar: str = ""
     gm: tuple[str, str] | None = None
-    since: int = 1
 
 
 def check_token(token: str, where: str) -> str:
@@ -106,8 +104,8 @@ def _groups(field: str, where: str) -> tuple[tuple[str, ...], ...]:
     return tuple(_tokens(group.strip(), where) for group in field.split(" & "))
 
 
-def parse_pieces(version: int, table: str, block: str) -> list[Piece]:
-    """The pieces of a block of lines of ``table``, each marked as added in ``version``."""
+def parse_pieces(table: str, block: str) -> list[Piece]:
+    """The pieces of a block of lines of ``table``."""
     if table not in TABLES:
         raise ValueError(f"unknown table {table!r}")
     actor = table == "actor"
@@ -140,7 +138,7 @@ def parse_pieces(version: int, table: str, block: str) -> list[Piece]:
             grammar=grammar,
             gm=(parts[2], parts[3]) if len(parts) == 4 else None,
         )
-        found.append(added(version, piece))
+        found.append(piece)
     keys = [p.key for p in found]
     if len(set(keys)) != len(keys):
         raise ValueError(f"{table}: a key is repeated")

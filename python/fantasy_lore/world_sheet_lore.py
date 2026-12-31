@@ -8,11 +8,11 @@ so they are written only into the game master's copy (``hooks.master_for``) and 
 has them removed (``enclave.settlement_to_dict``). See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
-from .content import settlement_key
 from .heraldry import blazon
 from .i18n import Language, join_en, join_es
 from .models import Settlement
 from .name_meaning import gloss
+from .pickers import settlement_key
 from .world_info import ProfileWorld
 from .world_more import say
 from .world_sheet import SheetMarker

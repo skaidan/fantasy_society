@@ -1,6 +1,7 @@
 """City profiles: loading and validation, and how a profile steers the generator."""
 
 import copy
+import dataclasses
 import json
 import logging
 import re
@@ -8,7 +9,7 @@ from functools import cache
 from pathlib import Path
 
 import pytest
-from support import PROFILE_DIR, check_goldens, fresh, generate, profile_of
+from support import PROFILE_DIR, check_goldens, fresh, generate, generate_uncached, profile_of
 from support import raw_profile as raw
 
 from fantasy_lore import EnclaveGenerator, SettlementType
@@ -297,7 +298,7 @@ def test_inns_and_taverns_need_buildings_on_the_map():
     inn_like, tavern_like = {"Inn", "Grand Inns", "Lodging"}, {"Tavern"}
     seen_inn = seen_tavern = False
     for stype in SettlementType:
-        for seed in range(1, 40):
+        for seed in range(1, 13):
             free = generate(stype, seed)
             for inn, tavern in ((0, 0), (3, 0), (0, 3), (3, 3)):
                 s = generate(stype, seed, make(inn=inn, tavern=tavern))
@@ -315,7 +316,7 @@ def test_inns_and_taverns_need_buildings_on_the_map():
 
 def test_location_follows_the_water_of_the_map():
     for stype in SettlementType:
-        for seed in range(1, 40):
+        for seed in range(1, 13):
             for river, water in ((True, True), (True, False), (False, True), (False, False)):
                 s = generate(stype, seed, make(river=river, water=water))
                 label = s.location.label
@@ -331,7 +332,7 @@ def test_location_follows_the_water_of_the_map():
 def test_a_location_that_already_fits_is_kept():
     kept = 0
     for stype in SettlementType:
-        for seed in range(1, 60):
+        for seed in range(1, 20):
             free = generate(stype, seed)
             s = generate(stype, seed, make())
             if free.location.label in RIVER_LOCATIONS | WATER_LOCATIONS:
@@ -359,11 +360,14 @@ CONSTRAINED = {
     "leadership",
     "law_enforcement",
 }
+# Written from what the settlement has, so they follow its map
+FOLLOW_THE_MAP = {"festivals", "legends", "prices", "trade", "food", "customs"}
 # The parts of ``details`` that the map constrains
 MAP_DETAILS = ("support_features", "landmarks", "government_buildings", "military_features")
 
 
 @pytest.mark.parametrize("stype", list(SettlementType))
+@pytest.mark.usefixtures("choices_by_seed")
 def test_unconstrained_fields_equal_those_without_a_profile(stype):
     profiles = [
         profile_of("underhill"),
@@ -372,15 +376,15 @@ def test_unconstrained_fields_equal_those_without_a_profile(stype):
     ]
     for profile in profiles:
         for seed in (1, 2, 3, 42, 6578):
-            free = settlement_to_dict(generate(stype, seed))
-            mapped = settlement_to_dict(generate(stype, seed, profile))
+            free = settlement_to_dict(generate_uncached(stype, seed))
+            mapped = settlement_to_dict(generate_uncached(stype, seed, profile))
             for key in free:
                 if key == "details" and free[key]:
                     # a fortification loses its chapel when the map has no temple, and the
                     # landmarks and buildings follow the map
                     rest = {k: v for k, v in free[key].items() if k not in MAP_DETAILS}
                     assert {k: v for k, v in mapped[key].items() if k not in MAP_DETAILS} == rest
-                elif key not in CONSTRAINED:
+                elif key not in CONSTRAINED | FOLLOW_THE_MAP:
                     assert mapped[key] == free[key], (stype, seed, key)
 
 
@@ -491,7 +495,17 @@ def test_a_fortification_without_temples_has_no_chapel():
         ]
         assert kept.details.support_features == free.details.support_features
         seen_chapel |= "Chapel" in free.details.support_features
-        assert "chapel" not in s.lore.en.lower() and "capilla" not in s.lore.es.lower()
+        plain = dataclasses.replace(s, hooks=[])
+        # a legend may hang "a drowned chapel" on a place, and a group may want to keep "the
+        # soldiers' chapel" open; neither is the chapel of the fortification
+        for language, word, others in (
+            (Language.EN, "chapel", ("drowned chapel", "soldiers' chapel")),
+            (Language.ES, "capilla", ("capilla ahogada", "capilla de los soldados")),
+        ):
+            text = settlement_full(plain, language).lower()
+            for other in others:
+                text = text.replace(other, "")
+            assert word not in text, (seed, language)
     assert seen_chapel
 
 

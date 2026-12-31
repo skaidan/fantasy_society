@@ -6,14 +6,13 @@ Neither says anything about the place or the settlement, nor about the family, s
 and any secret go with any trait. ``{a|b}`` marks a word that depends on the gender of the
 person (masculine first).
 
-The options after the lists of version 1 were added in content version 2 (``society_wants_2``,
-``society_secrets_2``) and content version 3 (``society_wants_3``, ``society_secrets_3``).
+``society_wants_2`` and ``_3`` and ``society_secrets_2`` and ``_3`` hold more options.
 """
 
 from . import society_secrets_2, society_secrets_3
 from . import society_wants_2 as more
 from . import society_wants_3 as more3
-from .content import added_pairs
+from .lore_blocks import pairs
 
 MOTIVATIONS: list[tuple[str, str]] = [
     ("pay off an old debt before the winter", "saldar una vieja deuda antes del invierno"),
@@ -481,8 +480,8 @@ ROLE_SECRETS: dict[str, list[tuple[str, str]]] = {
     ],
 }
 
-# Content version 2 (append only: nothing above this line may change)
-MOTIVATIONS += added_pairs(2, more.WANTS)
+# More options
+MOTIVATIONS += pairs(more.WANTS)
 for _tag, _block in (
     ("ruler", more.RULER),
     ("guard", more.GUARD),
@@ -491,8 +490,8 @@ for _tag, _block in (
     ("healer", more.HEALER),
     ("soldier", more.SOLDIER),
 ):
-    ROLE_MOTIVATIONS[_tag] += added_pairs(2, _block)
-SECRETS += added_pairs(2, society_secrets_2.GENERAL)
+    ROLE_MOTIVATIONS[_tag] += pairs(_block)
+SECRETS += pairs(society_secrets_2.GENERAL)
 for _tag, _block in (
     ("ruler", society_secrets_2.RULER),
     ("guard", society_secrets_2.GUARD),
@@ -501,10 +500,10 @@ for _tag, _block in (
     ("healer", society_secrets_2.HEALER),
     ("soldier", society_secrets_2.SOLDIER),
 ):
-    ROLE_SECRETS[_tag] += added_pairs(2, _block)
+    ROLE_SECRETS[_tag] += pairs(_block)
 
-# Content version 3 (append only: nothing above this line may change)
-MOTIVATIONS += added_pairs(3, more3.WANTS)
+# More options
+MOTIVATIONS += pairs(more3.WANTS)
 for _tag, _block in (
     ("ruler", more3.RULER),
     ("guard", more3.GUARD),
@@ -513,8 +512,8 @@ for _tag, _block in (
     ("healer", more3.HEALER),
     ("soldier", more3.SOLDIER),
 ):
-    ROLE_MOTIVATIONS[_tag] += added_pairs(3, _block)
-SECRETS += added_pairs(3, society_secrets_3.GENERAL)
+    ROLE_MOTIVATIONS[_tag] += pairs(_block)
+SECRETS += pairs(society_secrets_3.GENERAL)
 for _tag, _block in (
     ("ruler", society_secrets_3.RULER),
     ("guard", society_secrets_3.GUARD),
@@ -523,4 +522,4 @@ for _tag, _block in (
     ("healer", society_secrets_3.HEALER),
     ("soldier", society_secrets_3.SOLDIER),
 ):
-    ROLE_SECRETS[_tag] += added_pairs(3, _block)
+    ROLE_SECRETS[_tag] += pairs(_block)

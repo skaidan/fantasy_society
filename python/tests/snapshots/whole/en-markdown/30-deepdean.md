@@ -16,7 +16,6 @@ tags: [settlement, village]
 
 - **Type:** VILLAGE
 - **Seed:** 1234567890030
-- **Content:** 1
 - **Location:** Coast - Near water and maritime trade
 - **Size:** Tiny
 - **Age:** Recent
@@ -85,65 +84,208 @@ tags: [settlement, village]
 ## NOTABLE PLACES
 
 - The Ringing Chain (Blacksmith)
-  - An anvil older than the building sits in the yard, and children are dared to lift its rusted chain.
-  - A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+  - Prices are scratched in chalk on the anvil's face, and the numbers rise whenever the smith is in a bad mood.
+  - A knife made here is said to cut cleanly through anything except a promise, and many have tried.
 - The Sharp Loom (Potter)
-  - Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap.
-  - The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+  - A bench is polished to a mirror shine by years of elbows, and the maker works only on one end of it.
+  - The maker was once offered a fortune for the secret of a particular finish and gave it away free, on the grounds that no one would manage it.
 
 ## PEOPLE
 
-- Danvel Hendrake, hereditary elder (man, 71 years): rules
-  - chews a sprig of mint and points with it; wants to leave one decision to somebody else
-- Melvina Kendmoor, watch sergeant (woman, 37 years): keeps order
-  - wears a whistle on a cord and has been heard to blow it only once; wants to put right a mistake nobody else remembers
-- Evrin Merbrek, priest (man, 31 years): leads worship
-  - squints at everyone as if they were small print; wants to find a worthy successor
-- Orlan Karravin, smith (man, 24 years): runs a place
+- Osmund Roslane, clan elder (man, 71 years): rules
+  - adjusts a cap that is already straight; wants to leave a rule behind that people will still follow without knowing why
+- Ilmus Delmore, watch master (man, 44 years): keeps order
+  - eats the same supper every night and calls it "variety"; wants to be praised in public and know how to take it
+- Joro Kendmoor, deacon (man, 39 years): leads worship
+  - talks to the road ahead, softly, as to a reluctant mule; wants to lie awake listening to the rain on the thatch
+- Rovena Gorsel, smith (woman, 55 years): runs a place
   - The Ringing Chain
-  - names a price and then looks away, as if it were embarrassing; wants to close one deal that nobody else could match
-- Merrin Merbrek, potter (woman, 29 years): runs a place
+  - watches every newcomer for a week before saying a word to them; wants to close one deal that nobody else could match
+- Halsa Kendmoor, glazer (woman, 34 years): runs a place
   - The Sharp Loom
-  - gives a pinch of salt with every deal, for luck; wants to take one long rest somewhere warm
+  - narrows her eyes at kindness, as if it were a trick; wants to find a supplier whose goods are always as good as the sample
+- Adrolf Gorsel, wealthy merchant (man, 56 years): informal leader
+  - says "as I always say" before things he has never said; wants to win the trust of the hardest client around
+- Lindrava Kelmoor, trapper (woman, 60 years): informal leader
+  - carries a spoon of her own and uses it for everything, even soup; wants to sing a duet with somebody whose voice is a perfect match
 
 ## FAMILIES
 
-- Hendrake (common)
-  - Danvel Hendrake, 71: head of the family
-  - Marvela Hendrake, 77: sister
+- Roslane (common)
+  - Osmund Roslane, 71: head of the family
+  - Rastine Roslane, 77: sister
+- Delmore (common)
+  - Ilmus Delmore, 44: head of the family
+  - Bertan Delmore, 19: son
 - Kendmoor (common)
-  - Melvina Kendmoor, 37: head of the family
-  - Kelmira Kendmoor, 2: daughter
-  - Harlan Kendmoor, 0: son
-- Merbrek (common)
-  - Evrin Merbrek, 31: head of the family
-  - Merrin Merbrek, 29: wife
-  - Perric Merbrek, 3: son
-  - Zinna Merbrek, 3: daughter
-  - Kirsel Merbrek, 2: daughter
-- Karravin (common)
-  - Orlan Karravin, 24: head of the family
-  - Ilvane Karravin, 29: wife
-  - Benric Karravin, 4: son
-  - Derric Karravin, 3: son
-  - Serafel Karravin, 1: daughter
+  - Joro Kendmoor, 39: head of the family
+  - Halsa Kendmoor, 34: wife
+  - Cenara Kendmoor, 9: daughter
+- Gorsel (common)
+  - Rovena Gorsel, 55: head of the family
+  - Adrolf Gorsel, 56: husband
+- Kelmoor (common)
+  - Lindrava Kelmoor, 60: head of the family
+  - Helmer Kelmoor, 59: husband
+  - Derric Kelmoor, 84: father
+  - Lemarra Kelmoor, 35: daughter
 
 ## FACTIONS
 
-- The Silver Chisel (guild of craftsfolk; influence 1 of 5): led by Orlan Karravin
-  - Aim: pass a rule that only members may take on apprentices
+- The Silver Tower (noble house; influence 3 of 5): led by Osmund Roslane
+  - Aim: pay the dowry that the house promised and cannot afford
+- The Patient Plane (guild of craftsfolk; influence 1 of 5): led by Halsa Kendmoor
+  - Members: Rovena Gorsel
+  - Aim: pay for a candle to burn all winter for every member who died
 
 ## KNOWN BONDS
 
-- Old grudge: The Silver Chisel - Danvel Hendrake
-- Rivalry: Merrin Merbrek - Orlan Karravin
+- Alliance: The Silver Tower - Halsa Kendmoor
+- Loyalty: Rovena Gorsel \> Ilmus Delmore
+- Loyalty: Osmund Roslane \> The Patient Plane
+- Loyalty: Joro Kendmoor \> The Patient Plane
+- Debt: Halsa Kendmoor \> Lindrava Kelmoor
 
 ## TIES WITH OTHER TOWNS
 
-- Melvina Kendmoor's uncle, Radmar Fendmoor, lives in Lal'raz. Both of them still talk of paying the other a visit.
-- The Silver Chisel buys from and sells to The Old Key of Vigdiszar; most of what each sells the other cannot be found nearer.
-- Danvel Hendrake has sat across the same table as Halvira Irrimar of Castrum Decimum more than once, and each knows what the other will not concede.
-  - For the game master: Each keeps a private record of what the other has conceded, for the day it is needed.
+- Osmund Roslane says that Osmara Pardovan, a niece who lives in Lal'raz, has the family chin and the family temper; Osmara Pardovan says the same of Osmund Roslane.
+- The Patient Plane sells its best cloth to The White Chisel of Vigdiszar at a fair price, and The White Chisel sells the dyes to match.
+- Joro Kendmoor grew up with Yavrek Unvarel in Castrum Decimum before coming here, and the two have stayed close.
+
+## FESTIVALS AND CUSTOMS
+
+### Festivals (2)
+
+- The Feast of Many Tongues (autumn)
+  - The foreign residents of Deepdean cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one.
+  - This year old resentments between two of the foreign communities may flare on the day.
+- The Night of Names (autumn)
+  - After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves.
+  - Joro Kendmoor (deacon) takes charge of it every year.
+
+### Customs (1)
+
+- In the workshop of The Patient Plane the first stroke of each day is struck by the oldest hand, who has done it for longer than most people can remember.
+
+## LOCAL LEGENDS
+
+- The Ringing Chain
+  - A sickness came to Deepdean in a year of late frost, and the first house to fall ill stood next to the Ringing Chain. Two sisters who ran the ferry alone walked in and out of the sick houses and never caught it. A small grave with no name lies at the edge of the land of the Ringing Chain, and fresh flowers appear on it although nobody admits to bringing them. A monument was begun and never finished: the mason died before he could cut the last letter of the name.
+  - Told today: Nobody carries a lamp past the Ringing Chain towards the marsh after dark, and nobody who has done it will say why.
+- The Sharp Loom
+  - Over a debt that was refused, a band of travelling players cursed the doorstep of the Sharp Loom in a fury. For a year nothing happened, and then everything did. Chalk drawings appear on the wall beside the Sharp Loom that nobody in Deepdean admits to making, and they are always of the same tall figure. Within a generation nobody remembered what had really happened, only that something had, which suited everyone.
+  - Told today: Nobody whistles near the Sharp Loom; people say it calls something better left asleep.
+
+## PRICES AND MARKET
+
+- **Coins:** 1 tower = 10 bridges = 100 bricks
+
+### Food and drink
+
+- A loaf of bread: 2 bricks
+- A basket of fresh fish: 4 bricks (cheap: the fishers land it every day)
+- A plain meal: 6 bricks
+- A good meal: 2 bridges and 5 bricks (cheap: the people are poor)
+- A mug of ale: 4 bricks
+- A bottle of wine: 16 bricks (cheap: the people are poor)
+- A bottle of fine wine: 4 towers and 3 bridges (cheap: the port brings goods in)
+- A waterskin of clean water: 1 brick (cheap: water is everywhere)
+
+### Lodging
+
+- A bed in the common room: 9 bricks
+- A private room: 4 bridges and 5 bricks
+- A night's stabling for a horse: 9 bricks
+- A hot bath: 3 bricks (cheap: water is plentiful)
+
+### Travel
+
+- A riding horse: 63 towers (cheap: the people are poor)
+- A mule: 9 towers
+- A cart: 12 towers and 5 bridges (cheap: the people are poor)
+- A day's passage by boat: 12 bricks (cheap: a sea route starts here)
+
+### Arms and gear
+
+- A dagger: 1 tower and 6 bridges (cheap: the people are poor)
+- A sword: 12 towers (cheap: the people are poor)
+- A bow: 11 towers and 5 bridges (cheap: the woods are close)
+- A shield: 8 towers (cheap: the people are poor)
+- A shirt of mail: 39 towers (cheap: the people are poor)
+- Fifty feet of rope: 6 bridges and 5 bricks (cheap: the ships use rope)
+- A lantern: 2 towers and 4 bridges (cheap: the people are poor)
+- A bundle of firewood: 3 bricks (cheap: the forest is at the door)
+
+### Services
+
+- A visit from a healer: 8 bridges and 5 bricks (cheap: the temple tends the sick)
+- A letter written by a scribe: 2 bridges and 5 bricks (dear: few can write here)
+- A guide for a day: 9 bridges
+- A messenger to the next town: 4 bridges and 5 bricks
+- A lawyer for one case: 2 towers and 4 bridges
+- A hired hand for a day: 14 bricks (cheap: boat hands are many)
+- A hired sword for a day: 3 towers and 5 bridges (dear: few fighters live here)
+
+### Made here
+
+- A barrel of salted fish: 4 bridges (cheap: it is made here)
+- A load of timber: 8 bridges and 5 bricks (cheap: the people are poor)
+
+- **Market days:** No fixed market: traders sell from carts and doorsteps whenever they pass through
+
+## TRADE
+
+### Makes and sells
+
+- Fish: the boats go out on the night tide for it; most of it ends up sold to Lal'raz.
+- Wood: the foresters' guild decides which trees may fall; they stow it in the holds and sail to Ad Ostia.
+- Salt: it is dug by hand and sorted at the mouth of the workings; the dealers count on Castrum Decimum to take it.
+
+### Buys
+
+- Iron: without the trade with Zassen there would be none.
+- Wine: the place buys it from Vigdiszar.
+
+### Passes through
+
+- Tin: nobody here uses it, but plenty live off moving it from Lal'raz to Vigdiszar.
+- Sugar: the place takes a cut of everything bound from Ad Ostia to Zassen.
+
+### Trade note
+
+- By charter, no stranger sells retail here without the leave of the Patient Plane.
+- Iron is the one thing nobody will give credit for.
+
+## EATING AND DRINKING
+
+### What people eat here
+
+- Angshire crisp pike croquettes
+  - Nothing but juniper, split pea and patience; eaten at noon by those who work outdoors.
+- Potted paste of sardine from the crock
+  - The secret, they say, is the parsnip and the sage; the eldest at the table gets the first helping during the Night of Names.
+- Angshire split pea casserole
+  - Made with seaweed and a little juniper; the poorest households stretch it over two days.
+
+### What people drink
+
+- Cider
+  - Sour and sharp, poured from a height; kept by for visitors.
+  - A mug costs 4 bricks.
+- Brown ale
+  - Malty and a little cloudy; the sailors' first order ashore.
+  - A mug costs 4 bricks.
+
+### Taverns and inns
+
+- The Acorn's Ladle (inn)
+  - House speciality: Birch sap wine. Tapped in early spring, clear and faintly sweet.
+  - Day labourers who pay when they are paid.
+  - A meal here: 6 bricks.
+
+### At table
+
+- Followers of Angshire Spirits say a few words over the food before anyone touches it.
 
 ## MODIFIERS
 
@@ -160,13 +302,13 @@ LOCATION: Coast - Near water and maritime trade\
 AGE: Recent\
 SPECIALTY: Fishing - Aquatic resources
 
-This tiny village lives mostly from fishing and the resources of the water.\
+This tiny village depends chiefly on the catch from its waters.\
 The community is mostly homogeneous, split roughly 80/20. Houses stand far apart from one another.\
-Most people live in destitution. The villagers are unfriendly and wary.
+Most people are destitute. The villagers are standoffish and wary.
 
-The village has suffered 3 adversities: a catastrophic incursion, an external attack, a catastrophic famine caused by a food shortage and a catastrophic incursion, an external attack.
+The village has suffered 3 adversities: a devastating incursion, a raid by outsiders, a devastating famine after food ran short and a devastating incursion, a raid by outsiders.
 
-Deepdean belongs to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. Its people are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on friendly terms with Runjord. The nearest places are Vigdiszar (416 km to the west), Castrum Decimum (552 km to the north-west) and Ad Ostia (638 km to the north-west, by sea). Its coat of arms is blazoned azure, an anchor argent. The name Deepdean means "deep hollow".
+Deepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord. The nearest places are Vigdiszar (416 km to the west), Castrum Decimum (552 km to the north-west) and Ad Ostia (638 km to the north-west, by sea). Its coat of arms is blazoned azure, an anchor argent. The name Deepdean translates as "deep hollow".
 
 It has no walls. No map of its streets and buildings exists, so they are left to the storyteller.
 
@@ -185,52 +327,81 @@ Services: Blacksmith, Inn\
 Worship: Temple, Altar
 
 NOTABLE PLACES:\
-A smithy goes by the name of The Ringing Chain. An anvil older than the building sits in the yard, and children are dared to lift its rusted chain. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.
+A smithy is called The Ringing Chain. Prices are scratched in chalk on the anvil's face, and the numbers rise whenever the smith is in a bad mood. A knife made here is said to cut cleanly through anything except a promise, and many have tried.
 
-Then there is The Sharp Loom, a pottery. Tools hang on a board in the exact shape of their own outline, so that a missing one leaves a plain gap. The first thing ever made here was an apology, in the form of a small carved box, to a neighbour who never opened it.
+A pottery goes by the name of The Sharp Loom. A bench is polished to a mirror shine by years of elbows, and the maker works only on one end of it. The maker was once offered a fortune for the secret of a particular finish and gave it away free, on the grounds that no one would manage it.
 
 PEOPLE:\
-Danvel Hendrake, 71, is the hereditary elder of Deepdean. Those who meet him notice that he chews a sprig of mint and points with it. He hopes to leave one decision to somebody else. He comes from the Hendrake family, common folk, and shares a home with his sister.
+Osmund Roslane, an elderly man, is the clan elder who rules Deepdean. He has made up his mind to leave a rule behind that people will still follow without knowing why. Those who meet him notice that he adjusts a cap that is already straight. He belongs to the Roslane family, common folk, and keeps a household with his sister.
 
-Melvina Kendmoor, a woman in her late thirties, is the watch sergeant, in charge of keeping order in Deepdean. Her people, the Kendmoor family, are common folk. At home she has two children. She wears a whistle on a cord and has been heard to blow it only once. She would give a great deal to put right a mistake nobody else remembers.
+Ilmus Delmore watches over the order of Deepdean as a watch master, and is 44 years old. He comes of the Delmore family, common folk, and shares his table with a 19-year-old son. He would give a great deal to be praised in public and know how to take it. The first thing you notice is that he eats the same supper every night and calls it "variety".
 
-Evrin Merbrek leads the worship of Deepdean as a priest, and is 31 years old. The first thing you notice is that he squints at everyone as if they were small print. He was born into the Merbrek family, common folk, and lives with his wife and three children. He is determined to find a worthy successor.
+Among those who matter here is Joro Kendmoor, 39, who looks after the worship of Deepdean as a deacon. He is someone who talks to the road ahead, softly, as to a reluctant mule. He is one of the Kendmoor family, common folk. He lives with his wife and a 9-year-old daughter. He hopes to lie awake listening to the rain on the thatch.
 
-At 24, Orlan Karravin is the smith of The Ringing Chain. He comes from the Karravin family, common folk, and shares a home with his wife and three children. He is someone who names a price and then looks away, as if it were embarrassing. He wants to close one deal that nobody else could match.
+Rovena Gorsel has charge of The Ringing Chain as a smith. She has lived 55 years. She dreams of the day she can close one deal that nobody else could match. She was born into the Gorsel family, common folk, and lives with her husband. People say that she watches every newcomer for a week before saying a word to them.
 
-Merrin Merbrek runs The Sharp Loom as a potter. She is a young woman. Those who meet her notice that she gives a pinch of salt with every deal, for luck. She is the wife of Evrin Merbrek, who heads the Merbrek family. What she wants most is to take one long rest somewhere warm.
+Halsa Kendmoor has seen 34 winters, and answers for The Sharp Loom as a glazer. She is the wife of Joro Kendmoor, who heads the Kendmoor family. Nobody doubts that she narrows her eyes at kindness, as if it were a trick. She wants to find a supplier whose goods are always as good as the sample.
+
+At 56, Adrolf Gorsel holds no office in Deepdean, though as a wealthy merchant he is often asked for advice. He longs to win the trust of the hardest client around. There is one thing to know: he says "as I always say" before things he has never said. He is the husband of Rovena Gorsel, who heads the Gorsel family.
+
+Lindrava Kelmoor, 60, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that she carries a spoon of her own and uses it for everything, even soup. She shares a roof with her husband, her father and a 35-year-old daughter: the Kelmoor family, common folk. More than anything, she wants to sing a duet with somebody whose voice is a perfect match.
 
 FACTIONS:\
-The Silver Chisel is a guild of craftsfolk, led by Orlan Karravin, a smith. Its weight in the settlement is slight. Its declared aim is to pass a rule that only members may take on apprentices. The Silver Chisel has held a grudge against Danvel Hendrake since a quarrel years ago.
+The Silver Tower is a noble house, and its leader is Osmund Roslane, a clan elder. It makes no secret of wanting to pay the dowry that the house promised and cannot afford. It matters here without ruling here. The Silver Tower pays a teacher for the children of Halsa Kendmoor's street, and Halsa Kendmoor sends it volunteers whenever it asks.
 
-Some ties between neighbours are common knowledge. Merrin Merbrek and Orlan Karravin have argued for years over a party wall, and neither will give an inch.
+The Patient Plane is a guild of craftsfolk. At its head is Halsa Kendmoor, a glazer. It hopes to pay for a candle to burn all winter for every member who died. Also in its ranks is Rovena Gorsel. It is easy to overlook. Osmund Roslane learned a trade from a member of The Patient Plane and speaks well of all the rest. The Patient Plane defended Joro Kendmoor before the whole settlement once, and he has not forgotten it.
+
+Some ties between neighbours are common knowledge. Rovena Gorsel has carried Ilmus Delmore's banner in three processions. Lindrava Kelmoor hired a pleader to defend Halsa Kendmoor, and Halsa Kendmoor has not yet paid the fee.
+
+FESTIVALS AND CUSTOMS:\
+The Feast of Many Tongues (autumn): The foreign residents of Deepdean cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. This year old resentments between two of the foreign communities may flare on the day.
+
+The Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. Joro Kendmoor (deacon) takes charge of it every year.
+
+Customs:
+
+- In the workshop of The Patient Plane the first stroke of each day is struck by the oldest hand, who has done it for longer than most people can remember.
 
 RUMOURS:\
-1\. A bent nail from The Ringing Chain is driven into the door of three houses here, and nobody will say who put it there.\
-2\. Some of the first settlers are leaving by night, and they take their doors with them.\
-3\. Those who go to The Sharp Loom say Merrin Merbrek has started closing early, and gives no reason.
+1\. A bundle of nails delivered to The Ringing Chain was found to contain one made of gold, and the customer who ordered them refuses to collect.\
+2\. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\
+3\. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
 
-1\. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.\
-2\. Their patron has doubled the rent without warning, and the leavers fear a trap. The patron's agent arrives soon to collect. Negotiate a fair rent, help the families flee, or find out what the patron really wants the land for.\
-3\. Merrin Merbrek closes early to spend the evenings on what she most wants, which is to take one long rest somewhere warm. The place loses custom and a rival has noticed. Whoever finds help for the counter, or brings the custom back, will be remembered.
+1\. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.\
+2\. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.\
+3\. Osmund Roslane asked for it as part of a price. Osmund Roslane will keep quiet about Lindrava Kelmoor's lapse for as long as she votes as asked. Lindrava Kelmoor obeys to keep the rest quiet. Whoever offers Lindrava Kelmoor a way out without exposing the secret will gain a loyal ally.
 
 SECRETS:
 
-- Danvel Hendrake (hereditary elder): Has never read the old laws in full.
-- Melvina Kendmoor (watch sergeant): Takes small gifts for looking the other way and calls them thanks.
-- Evrin Merbrek (priest): Gave a blessing he did not mean.
-- Orlan Karravin (smith): Keeps a second set of accounts that matches nothing.
-- Merrin Merbrek (potter): Is carrying an illness and tells nobody.
+- Osmund Roslane (clan elder): Once forged a signature and was never found out.
+- Ilmus Delmore (watch master): Knows which stones of the old bridge are loose, and which are the weight-bearing ones.
+- Joro Kendmoor (deacon): Has a gift of healing that is not officially allowed, and uses it in the night.
+- Rovena Gorsel (smith): Has given a false account of a lost shipment to the investors and has hidden the true cargo.
+- Halsa Kendmoor (glazer): Has been smuggling spices past the toll under a cart of straw, and fears the toll-keeper's new dog.
+- Adrolf Gorsel (wealthy merchant): Keeps a second set of weights for people who never check.
+- Lindrava Kelmoor (trapper): Covers the cost of a cure for a person who would be too ashamed to accept it.
 
 FACTIONS AT WORK:
 
-- The Silver Chisel: works by buying raw materials in bulk and rationing them among members. Influence 1 of 5.
+- The Silver Tower: works by making sure a vacant office goes to a cousin's friend. Influence 3 of 5.
+- The Patient Plane: works by ordering members to buy only from one another. Influence 1 of 5.
 
 SECRET RELATIONS:
 
-- Alliance: Evrin Merbrek and Melvina Kendmoor were both passed over for the same post and agreed that it would not happen again.
+- Alliance: The Patient Plane and The Silver Tower have an understanding that neither will recruit from the other's ranks.
+- Loyalty: Lindrava Kelmoor came back after years away only because Adrolf Gorsel asked.
+- Blackmail: Osmund Roslane will keep quiet about Lindrava Kelmoor's lapse for as long as she votes as asked.
+
+FESTIVAL HOOKS:
+
+- The Night of Names: This year one name on the list was added by someone who wants a living person to be taken for dead.
+
+LEGEND TRUTHS:
+
+- The Ringing Chain: What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.
+- The Sharp Loom: There really is something under the Sharp Loom: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
 
 ## Nearby towns in this world
 
@@ -239,3 +410,11 @@ SECRET RELATIONS:
 - [Ad Ostia](2-ad-ostia.md) (638 km to the north-west, by sea)
 - [Lal'raz](1-lal-raz.md) (838 km to the north-west)
 - [Zassen](16-zassen.md) (948 km to the north-west)
+
+## Trade partners in this world
+
+- [Lal'raz](1-lal-raz.md)
+- [Ad Ostia](2-ad-ostia.md)
+- [Castrum Decimum](94-castrum-decimum.md)
+- [Zassen](16-zassen.md)
+- [Vigdiszar](69-vigdiszar.md)

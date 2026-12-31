@@ -420,6 +420,7 @@ def test_the_word_table_is_well_formed():
 # -- the lore ---------------------------------------------------------------------------------------
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_lore_tells_the_arms_the_meaning_the_markers_and_the_battles():
     s = generate(profile())
     en, es = s.lore.en, s.lore.es
@@ -460,6 +461,7 @@ def test_a_single_battle_is_told_in_the_singular():
     assert "La crónica recoge una batalla aquí: Battle of the Ford (622)." in s.lore.es
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_marker_kind_is_left_out_when_the_name_says_it():
     markers = [
         {"name": "Pepji Library", "type": "libraries"},
@@ -475,6 +477,7 @@ def test_the_marker_table_covers_the_kinds_azgaar_generates():
     assert all(en and es for en, es in MARKER_TYPES.values())
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_meaning_is_left_out_of_spanish_when_a_word_is_missing():
     s = generate(with_sheet(meaning={"pattern": "modifier-generic", "tokens": ["zzyzx", "meadow"]}))
     assert 'The name Lal\'raz means "zzyzx meadow".' in s.lore.en
@@ -483,6 +486,7 @@ def test_the_meaning_is_left_out_of_spanish_when_a_word_is_missing():
     assert "Significado del nombre" not in dict(sheet_rows(s.world, ES))
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_arms_that_cannot_be_said_in_spanish_are_left_out_of_that_text():
     arms_data = {"field": "azure", "charges": [{"charge": "pique", "tincture": "or", "count": 1}]}
     s = generate(with_sheet(arms=arms_data))
@@ -653,6 +657,7 @@ def test_the_sheet_adds_and_never_overrides_or_rolls():
         assert len(new) > len(old)
 
 
+@pytest.mark.usefixtures("first_wording")
 def test_the_sheet_works_without_the_rest_of_the_world():
     data = profile()
     data["world"] = {

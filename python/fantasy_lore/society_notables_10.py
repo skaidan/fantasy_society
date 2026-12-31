@@ -1,6 +1,6 @@
-"""More named people for the larger settlements (content version 10).
+"""More named people for the larger settlements.
 
-With many more factions a settlement needs more people who can lead one. From version 10 a
+With many factions a settlement needs more people who can lead one. A
 settlement has, besides the holders of the offices and the keepers of its notable places, a few
 well-known residents with no office: each is an informal leader (somebody people listen to), with
 a calling that tells what kind of faction they can lead (``society_factions_10``). They are drawn

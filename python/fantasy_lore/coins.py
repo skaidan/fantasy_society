@@ -1,4 +1,4 @@
-"""The money of a settlement (content version 20): the coins, the rounding and how a price reads.
+"""The money of a settlement: the coins, the rounding and how a price reads.
 
 One internal unit, the copper piece. A silver is ten coppers and a gold is a hundred. A price is
 rounded the way people round it (a meal is never "3 gold 7 silver 4 copper") and shown with at most

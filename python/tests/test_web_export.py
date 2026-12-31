@@ -35,17 +35,17 @@ def _cli_tree(profile: str, args: list[str], out: Path) -> dict[str, str]:
 
 @pytest.mark.parametrize("fmt", ["obsidian", "foundry"])
 @pytest.mark.parametrize(
-    ("lang", "players", "coherent", "content"),
+    ("lang", "players", "coherent"),
     [
-        ("en", False, False, None),
-        ("es", True, False, None),
-        ("both", False, True, 3),
-        ("both", True, False, 1),
+        ("en", False, False),
+        ("es", True, False),
+        ("both", False, True),
+        ("both", True, False),
     ],
 )
 @pytest.mark.parametrize("name", ["underhill", "greenway_wharf"])
 def test_export_files_are_the_files_the_command_writes(
-    name, fmt, lang, players, coherent, content, tmp_path
+    name, fmt, lang, players, coherent, tmp_path
 ):
     profile = (PROFILES / f"{name}.json").read_text(encoding="utf-8")
     args = ["--format", fmt, "--lang", lang]
@@ -53,10 +53,8 @@ def test_export_files_are_the_files_the_command_writes(
         args.append("--players")
     if coherent:
         args.append("--coherent")
-    if content is not None:
-        args += ["--content", str(content)]
     want = _cli_tree(profile, args, tmp_path / "out")
-    got = json.loads(export_files(profile, fmt, lang, players, coherent, content))
+    got = json.loads(export_files(profile, fmt, lang, players, coherent))
     assert got == want
     assert len(got) > 3
 
@@ -79,8 +77,6 @@ def test_export_refusals():
         export_files(profile, "obsidian", "fr")
     with pytest.raises(RenderError, match="invalid city profile"):
         export_files("{}", "obsidian", "en")
-    with pytest.raises(RenderError, match="does not exist"):
-        export_files(profile, "obsidian", "en", content=999)
 
 
 def _load() -> None:

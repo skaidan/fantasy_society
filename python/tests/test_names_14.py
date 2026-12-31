@@ -1,28 +1,23 @@
-"""Content version 14: many more given names and surnames (``docs/LORE_VARIANTS.md``, step 10).
+"""The many more given names and surnames (``docs/LORE_VARIANTS.md``).
 
-The names are plain strings and cannot carry ``added(...)``, so the new ones are the tuples
-``FEMININE_14``, ``MASCULINE_14`` and ``SURNAMES_14`` and ``pool_for`` gives the pool a version
-sees. The rules of a name are the same as for the old ones (``society_names``); on top of them a
-new name is at least two letters away from every other name, old or new.
+``FEMININE_14``, ``MASCULINE_14`` and ``SURNAMES_14`` follow the rules of a name
+(``society_names``); on top of them each is at least two letters away from every other name.
 """
 
 import itertools
 import re
 
-import pytest
 from test_society_text import KNOWN, SHAPE
 
-from fantasy_lore import EnclaveGenerator, SettlementType, content, names
+from fantasy_lore import EnclaveGenerator, SettlementType, names
 from fantasy_lore.society_names import (
     FEMININE,
     FEMININE_14,
     MASCULINE,
     MASCULINE_14,
-    NAMES_FROM,
     REJECTED,
     SURNAMES,
     SURNAMES_14,
-    pool_for,
 )
 
 NEW = (FEMININE_14, MASCULINE_14, SURNAMES_14)
@@ -49,11 +44,6 @@ def test_the_new_pools_have_the_size_the_design_asks_for():
     assert (len(FEMININE_14), len(MASCULINE_14), len(SURNAMES_14)) == (171, 171, 400)
     assert len(FEMININE) + len(FEMININE_14) + len(MASCULINE) + len(MASCULINE_14) == 600
     assert len(SURNAMES) + len(SURNAMES_14) == 600
-
-
-def test_version_one_names_are_the_ones_of_the_first_release():
-    assert (len(FEMININE), len(MASCULINE), len(SURNAMES)) == (131, 127, 200)
-    assert FEMININE[:3] == ("Adrel", "Aldis", "Alenne") and SURNAMES[-1] == "Ivanmar"
 
 
 def test_new_names_follow_the_rules_of_the_old_ones():
@@ -97,15 +87,6 @@ def test_new_names_read_feminine_and_masculine_like_the_old_ones():
         assert max(ends.count(e) for e in set(ends)) <= len(pool) * 0.1, pool[0]
 
 
-def test_a_version_sees_the_old_pool_below_fourteen_and_both_from_fourteen():
-    assert NAMES_FROM == 14
-    for old, new in zip((FEMININE, MASCULINE, SURNAMES), NEW, strict=True):
-        for version in range(1, 14):
-            assert pool_for(old, new, version) is old
-        assert pool_for(old, new, 14) == old + new
-        assert pool_for(old, new, 14)[: len(old)] == old  # what an older version sees is a prefix
-
-
 def people_names(settlement):
     given, surnames = set(), set()
     for family in settlement.society.families:
@@ -115,37 +96,13 @@ def people_names(settlement):
     return given, surnames
 
 
-@pytest.mark.parametrize("version", [1, 5, 13])
-def test_an_older_version_draws_only_the_old_names(version):
-    system = EnclaveGenerator()
-    old_given = {*FEMININE, *MASCULINE}
-    for seed in range(1, 25):
-        for kind in (SettlementType.CITY, SettlementType.CAPITAL):
-            given, surnames = people_names(
-                system.generate_settlement(kind, seed=seed, content=version)
-            )
-            assert given <= old_given and surnames <= set(SURNAMES), (version, kind, seed)
-
-
-def test_a_large_settlement_of_version_fourteen_draws_new_names():
+def test_large_settlements_draw_the_newer_names():
     system = EnclaveGenerator()
     new_given, new_surnames = set(), set()
     for seed in range(1, 25):
-        settlement = system.generate_settlement(SettlementType.CAPITAL, seed=seed, content=14)
-        assert settlement.content == 14
+        settlement = system.generate_settlement(SettlementType.CAPITAL, seed=seed)
         given, surnames = people_names(settlement)
         assert given <= {*GIVEN} and surnames <= {*SURNAMES, *SURNAMES_14}
         new_given |= given & {*FEMININE_14, *MASCULINE_14}
         new_surnames |= surnames & set(SURNAMES_14)
     assert len(new_given) > 100 and len(new_surnames) > 40
-
-
-def test_the_latest_version_is_the_one_with_the_new_names():
-    assert content.CONTENT_VERSION >= NAMES_FROM
-    system = EnclaveGenerator()
-    old = system.generate_settlement(SettlementType.CITY, seed=7, content=13)
-    new = system.generate_settlement(SettlementType.CITY, seed=7)
-    assert people_names(old) != people_names(new)
-    assert all(
-        n.split()[0] in {*FEMININE, *MASCULINE} for n in (p.name for p in old.society.people)
-    )

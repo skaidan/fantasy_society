@@ -1,4 +1,4 @@
-"""The pieces of the dishes (content version 22): ingredients, bases, ways of cooking and the
+"""The pieces of the dishes: ingredients, bases, ways of cooking and the
 lines that say what is in a dish and who eats it.
 
 A dish is a base (stew, pie, flatbread), a main ingredient and, sometimes, a way of cooking or the
@@ -34,7 +34,6 @@ class Ingredient:
     goods: tuple[str, ...]
     dear: bool = False  # for the tables of the rich
     cheap: bool = False  # for the poor quarter
-    since: int = 1  # a later version appends with ``content.added``
 
 
 # key | English | Spanish | category | one of these tags | none of these | goods | flags (r, p)
@@ -205,7 +204,6 @@ class Base:
     takes: tuple[str, ...]  # categories of the main ingredient
     group: str  # pot, oven, griddle, boil, fire, cured or cold
     sweet: bool = False
-    since: int = 1
 
 
 # key | English (* plural) | Spanish | gender (p: plural) | main categories | group | flags (s)
@@ -290,7 +288,6 @@ class Method:
     en: str
     es: str  # masculine singular of an adjective, or the whole phrase
     es_f: str = ""  # feminine of an adjective; a phrase has none
-    since: int = 1
 
     @property
     def adjective(self) -> bool:
@@ -442,7 +439,6 @@ class Line:
     need: tuple[str, ...]
     en: str
     es: str
-    since: int = 1
 
 
 def lines(text: str) -> tuple[Line, ...]:

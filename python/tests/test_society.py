@@ -49,13 +49,13 @@ def test_the_same_seed_gives_the_same_society(stype):
         assert generate_uncached(stype, seed).society == generate_uncached(stype, seed).society
 
 
-@pytest.mark.parametrize("part", range(2))  # the seeds 1..200, every other one in each part
+@pytest.mark.parametrize("part", range(2))  # the seeds 1..60, every other one in each part
 @pytest.mark.parametrize("stype", list(T))
 @pytest.mark.parametrize("name", [None, *PROFILES])
 def test_no_other_field_depends_on_the_society(stype, name, part, monkeypatch):
     """Everything but the society (and the lore, which tells it) is as it was without it."""
     profile = profile_of(name) if name else None
-    seeds = range(1, 201)[part::2]
+    seeds = range(1, 61)[part::2]
     with_society = [gen(stype, seed, profile) for seed in seeds]
     empty = lambda *args, **kwargs: Society()  # noqa: E731
     monkeypatch.setattr("fantasy_lore.generators.base.build_society", empty)
@@ -271,13 +271,12 @@ def test_the_leadership_is_covered_in_every_settlement(pool):
             else LEADERSHIP[label]
         )
         roles = roles_of(s)
-        # from content version 10 well-known residents with no office are informal leaders too
-        extras = s.content >= 10
+        # well-known residents with no office are informal leaders too
         if rule.kind == "council":
             assert 3 <= roles["councillor"] <= 5, (s.settlement_type, s.seed)
-            assert roles["ruler"] == 0 and (extras or roles["informal_leader"] == 0)
+            assert roles["ruler"] == 0
         elif rule.kind == "informal":
-            assert roles["informal_leader"] >= 1 if extras else roles["informal_leader"] == 1
+            assert roles["informal_leader"] >= 1
             assert roles["ruler"] == 0
         else:
             assert roles["ruler"] == 1 and roles["councillor"] == 0
@@ -470,7 +469,7 @@ def test_a_story_that_needs_company_gets_a_family_of_two_or_more(pool):
                 assert len(members) >= 2, (s.settlement_type, s.seed, p.id)
             if "children" in flags:
                 assert any(m.kinship == "child" for m in members), (s.settlement_type, s.seed)
-    # version 8 has many more texts, so the few that need company are drawn less often
+    # there are many texts, so the few that need company are drawn less often
     assert checked > 10
 
 

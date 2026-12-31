@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                VILLAGE
   Seed:                42
-  Content:             1
   Location:            Forest - Woodland resources
   Size:                Tiny
   Age:                 Recent
@@ -45,178 +44,276 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Proud Spindle (Tailor)
-      The maker will not take a commission without first being told who it is for and what they are like.
-      An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.
+      A small forge or kiln glows in the corner, and the maker always seems to be waiting on it with great patience.
+      A piece of work was left here half-made by a wandering craftsperson who said they would be back, and the unfinished piece is still on a shelf.
     - Altar of the Three Bells (Altar)
-      Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told.
-      A promise whispered here is said to be kept more often than a promise written down.
+      Two carved eyes watch from the top, and those who linger find they cannot look away for a few moments.
+      It is said that on the longest day the shadow of the shrine points to a place where something is buried, and that every year someone digs and finds only an old shoe.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Teodor Iselbrek, charismatic leader (man, 40 years): rules
-      pinches his left earlobe when thinking; wants to see the accounts balance, just once, for everybody
-    - Sabrel Edmoor, watch sergeant (woman, 27 years): keeps order
-      eats an onion like an apple in front of everyone; wants to catch the one who always slips away
-    - Verran Edmoor, keeper of the altar (man, 29 years): leads worship
+    - Berkina Isenvald, orator (woman, 28 years): rules
+      talks to the dough, the clay or the wool, according to the trade, and expects replies; wants to see strangers choose to settle in the place and stay
+    - Varnard Isensel, watch master (man, 27 years): keeps order
+      keeps track of the dogs of the street and which ones can be trusted; wants to walk the whole length of the beach at low tide
+    - Senna Fanmond, sexton (woman, 61 years): leads worship
       The Altar of the Three Bells
-      has a scar across one palm and tells a different story about it each time; wants to hear one honest opinion about his work
-    - Tirsa Malvane, tailor (woman, 27 years): runs a place
+      gives each of her opinions a firm price, "worth two coppers" or "worth nothing"; wants to make peace with something said at a deathbed
+    - Tandrelle Isensel, tailor (woman, 26 years): runs a place
       The Proud Spindle
-      remembers every name after hearing it once and says it back far too often; wants to own a really good horse
+      steps over cracks in the floor and shadows alike; wants to find a use for the oddments at the back of the shop
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Iselbrek (common)
-        Teodor Iselbrek, 40: head of the family
-        Lucenne Iselbrek, 34: wife
-        Caldra Iselbrek, 18: daughter
-        Melchor Iselbrek, 16: son
-    - Edmoor (common)
-        Sabrel Edmoor, 27: head of the family
-        Verran Edmoor, 29: husband
-        Quenna Edmoor, 8: daughter
-        Dalmira Edmoor, 4: daughter
-        Valmira Edmoor, 2: daughter
-    - Malvane (common)
-        Tirsa Malvane, 27: head of the family
-        Osmund Malvane, 20: brother
+    - Isenvald (common)
+        Berkina Isenvald, 28: head of the family
+        came back after years away to find nobody left at home
+    - Isensel (common)
+        Varnard Isensel, 27: head of the family
+        Tandrelle Isensel, 26: wife
+    - Fanmond (poor)
+        Senna Fanmond, 61: head of the family
+        Ilvarra Fanmond, 21: daughter
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Steady Scythe (league of farmers; influence 3 of 5): led by Teodor Iselbrek
-      Members: Tirsa Malvane, Verran Edmoor
-      Aim: have the village's old rule on water use obeyed again
+    - The Black Star (religious order; influence 2 of 5): led by Senna Fanmond
+      Aim: mend the old quarrel between two families who will not share a pew
+    - The Golden Barn (league of farmers; influence 3 of 5): led by Berkina Isenvald
+      Members: Tandrelle Isensel
+      Aim: build a hall where the village can meet when it rains
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Debt: Tirsa Malvane > Verran Edmoor
-    - Loyalty: Sabrel Edmoor > Teodor Iselbrek
+    - Alliance: The Black Star - The Golden Barn
+    - Debt: Varnard Isensel > Senna Fanmond
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (2):
+    - The Dressing of the Old Tree (spring)
+      The oldest tree near Ildrenwood is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch.
+      Senna Fanmond (sexton) is the one who gives the signal to begin.
+    - The Closing of the Hunt (autumn)
+      On the last day of the hunting season the hunters of Ildrenwood lay their bows and traps on a long board and the game they took is shared out by lot. The fiercest trophy is hung in the common hall, and the hunters swear to leave the woods alone until spring.
+      The ruler of Ildrenwood, Berkina Isenvald (orator), presides over it.
+
+  Customs (1):
+    - The oldest person of the place keeps a carved chair by the fire, and nobody else sits in it, even when the elder is away. When the elder dies, the chair is carried to the next oldest in a quiet procession.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Proud Spindle
+      One bitter winter, when the stores of Ildrenwood were nearly empty, a pedlar woman passing through stood in the Proud Spindle and asked for help. By morning the larders were full, and nobody could say how. An iron key hangs on a nail in the Proud Spindle. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. In time everybody forgave everybody, except the dead, who were asked to wait.
+      Told today: Mothers sing a lullaby that mentions the Proud Spindle and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+    - Altar of the Three Bells
+      A singing contest was held at the Altar of the Three Bells, and a hermit who came down from the hills once a year won it with a song that nobody remembered hearing before. The judges kept the winning verse a secret. The door of the Altar of the Three Bells has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Pilgrims came for a generation, then fewer, then only one old woman each spring, who is received as though the crowd had never left.
+      Told today: The cats of Ildrenwood are said to know what really happened and to be unwilling to say it, which is no different from any other cat.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 2 copper
+    - A basket of fresh fish: 5 copper (cheap: the people are poor)
+    - A plain meal: 5 copper (cheap: the people are poor)
+    - A good meal: 2 silver (cheap: the people are poor)
+    - A mug of ale: 3 copper (cheap: the people are poor)
+    - A bottle of wine: 16 copper (cheap: the people are poor)
+    - A bottle of fine wine: 4 gold and 3 silver (cheap: it is a small place with little demand)
+    - A waterskin of clean water: 2 copper
+    Lodging:
+    - A bed in the common room: 7 copper (cheap: the people are poor)
+    - A private room: 3 silver and 5 copper (cheap: the people are poor)
+    - A night's stabling for a horse: 7 copper (cheap: the people are poor)
+    - A hot bath: 4 copper (cheap: the people are poor)
+    Travel:
+    - A riding horse: 58 gold (cheap: the people are poor)
+    - A mule: 6 gold (cheap: the people are poor)
+    - A cart: 8 gold and 5 silver (cheap: the wheelwrights are many)
+    Arms and gear:
+    - A dagger: 1 gold and 6 silver (cheap: the smiths are many)
+    - A sword: 12 gold (cheap: the smiths are many)
+    - A bow: 12 gold (cheap: the woods are close)
+    - A shield: 11 gold and 5 silver
+    - A shirt of mail: 41 gold (cheap: the smiths are many)
+    - Fifty feet of rope: 6 silver and 5 copper (cheap: the ropemakers are many)
+    - A lantern: 1 gold and 8 silver (cheap: the tinkers are many)
+    - A bundle of firewood: 2 copper (cheap: the forest is at the door)
+    Services:
+    - A visit from a healer: 5 silver (cheap: healers are many)
+    - A letter written by a scribe: 19 copper
+    - A guide for a day: 7 silver (cheap: the people are poor)
+    - A messenger to the next town: 3 silver and 5 copper (cheap: the people are poor)
+    - A lawyer for one case: 1 gold and 9 silver (cheap: it is a small place with little demand)
+    - A hired hand for a day: 16 copper (cheap: the people are poor)
+    - A hired sword for a day: 2 gold and 1 silver (cheap: the people are poor)
+    Made here:
+    - A well-made tool: 8 silver and 5 copper (cheap: it is made here)
+    - A load of timber: 8 silver (cheap: the people are poor)
+  Market days:         A small fair once a month, at the new moon
+  Where:               In the village square
+  Sold most:           Cloth, pottery and tools; timber and game
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Tools: they are the pride of the local workshops; mule trains carry them to the clearings deeper in the woods over the trail.
+    - Wood: sledges and mules drag it down to the yards; carters haul it by road to the nearest market town.
+    Buys:
+    - Dyes: dealers from a city several days off bring them and leave with full purses.
+    - Candles: the storekeepers order them from the villages round about.
+    Trade note:
+    - Loans for a season's buying are most often had from the Black Star.
+    - Barter is still common: a day's work for a sack, a kid for a pot.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Ildrenwood carrot bake
+      With mustard seed and hill herbs; the first thing offered to a traveller.
+    - Ildrenwood truffle broth
+      Served with nettle and bean on the side; no table goes without it during the Dressing of the Old Tree.
+    - Blackberry salad in brine
+      Made with honey and a little plum; cooked over a shared fire in the lanes.
+    What people drink:
+    - Berry cordial
+      Red, sour and stored in stoppered jars; what people order without looking at the board.
+    - Mead
+      Honey left to work through the winter; poured when a bargain is struck.
+    - Small beer
+      Weak enough for children and safer than the well; the usual drink with any meal.
+      A mug costs 3 copper.
+    At table:
+    - Whoever pours for others must not pour their own cup.
 
 CENSUS
 ------------------------------------------------------------------------------------------
-    People: 87    Households: 26
+    People: 87    Households: 25
     By age:
-        children 0-11: 24; young people 12-17: 6; adults 18-49: 40;
-        older adults 50-64: 8; elders 65+: 9
+        children 0-11: 28; young people 12-17: 8; adults 18-49: 38;
+        older adults 50-64: 11; elders 65+: 2
     By occupation:
-        farmer 9; woodcutter 9; farm hand 8; charcoal burner 7; hunter 7; retired 5;
-        servant 5; carter 3; forager 2; labourer 2; charismatic leader 1; healer 1;
-        keeper of the altar 1; miller 1; tailor 1; watch sergeant 1
+        day labourer 5; forest beekeeper 5; ragpicker 4; woodcutter 4; farmer 3;
+        labourer 3; sawyer 3; scullion 3; charcoal burner 2; mushroom gatherer 2;
+        servant 2; smith's apprentice 2; tar burner 2; bonesetter 1; carter 1;
+        farm hand 1; flour merchant 1; forager 1; forester 1; hedger 1; herder 1;
+        hunter 1; orator 1; pig keeper 1; retired 1; sexton 1; stable hand 1;
+        street singer 1; tailor 1; thresher 1; watch master 1; weaver's apprentice 1
 
     HOUSEHOLDS
-    - Bellrake (common)
-        Velmar Bellrake, 22: head of the family, carter
-        Halsa Bellrake, 26: wife, woodcutter
-        Branko Bellrake, 5: son
-        Rovena Bellrake, 4: daughter
-    - Bolverin (common)
-        Derrin Bolverin, 30: head of the family, hunter
-    - Corbel (poor)
-        Emric Corbel, 61: head of the family, farm hand
-    - Corrimar (common)
-        Ermina Corrimar, 65: head of the family, farmer
-        Kaspar Corrimar, 60: husband, woodcutter
-        Melchor Corrimar, 25: son, woodcutter
-    - Ebbrake (poor)
-        Korvan Ebbrake, 51: head of the family, farm hand
-        Yvanne Ebbrake, 49: wife, woodcutter
-        Marden Ebbrake, 78: father, farm hand
-        Elbren Ebbrake, 21: son, farm hand
-    - Edmoor (common)
-        Sabrel Edmoor, 27: head of the family, watch sergeant
-        Verran Edmoor, 29: husband, keeper of the altar
-        Quenna Edmoor, 8: daughter
-        Dalmira Edmoor, 4: daughter
-        Valmira Edmoor, 2: daughter
-    - Edmoor (poor)
-        Maelis Edmoor, 21: head of the family, farm hand
-        Quillan Edmoor, 27: husband, farm hand
-        Evanne Edmoor, 4: daughter
-        Randel Edmoor, 1: son
-    - Eldrin (common)
-        Harlan Eldrin, 35: head of the family, farmer
-        Arvel Eldrin, 19: son, woodcutter
-        Leona Eldrin, 15: daughter, servant
-        Kelmira Eldrin, 12: daughter, servant
-        Nerval Eldrin, 7: son
-        Odmar Eldrin, 2: son
-    - Garrimar (common)
-        Derric Garrimar, 23: head of the family, charcoal burner
-        Lorna Garrimar, 29: wife, woodcutter
-    - Gorsten (poor)
-        Kaelin Gorsten, 43: head of the family, labourer
-        Elmar Gorsten, 39: husband, farm hand
-        Telvira Gorsten, 8: daughter
-        Talvine Gorsten, 1: daughter
-    - Halmoor (poor)
-        Dorrel Halmoor, 74: head of the family, hunter
-    - Ildermar (common)
-        Quenna Ildermar, 58: head of the family, hunter
-        Torben Ildermar, 34: son, woodcutter
-        Elvane Ildermar, 17: daughter, carter
-    - Iselbrek (common)
-        Teodor Iselbrek, 40: head of the family, charismatic leader
-        Lucenne Iselbrek, 34: wife, farmer
-        Caldra Iselbrek, 18: daughter, woodcutter
-        Melchor Iselbrek, 16: son, charcoal burner
-    - Kolvane (poor)
-        Aldis Kolvane, 22: head of the family, labourer
-        Davor Kolvane, 23: husband, hunter
-        Bartol Kolvane, 5: son
-        Edrina Kolvane, 1: daughter
-        Ingvar Kolvane, 1: son
-    - Lanvik (common)
-        Darrek Lanvik, 73: head of the family, charcoal burner
-        Merric Lanvik, 90: father, retired
-    - Larrimer (common)
-        Delric Larrimer, 62: head of the family, healer
-        Kessa Larrimer, 60: wife, carter
-        Jorund Larrimer, 44: son, hunter
-        Odelle Larrimer, 23: daughter, hunter
-        Ulric Larrimer, 20: son, farmer
-    - Lundmar (common)
-        Selmar Lundmar, 29: head of the family, farmer
-        Hilmar Lundmar, 29: husband, farmer
-        Corbin Lundmar, 46: father, farmer
-        Calder Lundmar, 2: son
-        Herlan Lundmar, 1: son
-        Serafel Lundmar, 0: daughter
-    - Lundmar (poor)
-        Mattis Lundmar, 31: head of the family, charcoal burner
-        Ulmar Lundmar, 15: son, servant
-        Felmar Lundmar, 7: son
-        Garmina Lundmar, 4: daughter
-        Marvin Lundmar, 3: son
-        Savrin Lundmar, 0: son
-    - Lundmar (poor)
-        Jovena Lundmar, 24: head of the family, servant
-        Carine Lundmar, 20: wife, forager
-    - Malvane (common)
-        Tirsa Malvane, 27: head of the family, tailor
-        Osmund Malvane, 20: brother, farmer
-    - Merrimoor (common)
-        Esben Merrimoor, 31: head of the family, charcoal burner
-        Brisen Merrimoor, 36: husband, hunter
-        Benric Merrimoor, 58: father, farmer
-        Brevin Merrimoor, 12: daughter, servant
-        Armine Merrimoor, 1: daughter
-    - Penrake (poor)
-        Ivonne Penrake, 38: head of the family, farm hand
-        Kerrin Penrake, 38: brother, forager
-    - Sandrake (poor)
-        Roderic Sandrake, 79: head of the family, retired
-        Virena Sandrake, 76: wife, retired
-    - Trebmar (poor)
-        Ronan Trebmar, 65: head of the family, retired
-        Liora Trebmar, 70: sister, retired
-    - Volfmar (poor)
-        Dorina Volfmar, 52: head of the family, miller
-        Lorcan Volfmar, 19: son, woodcutter
-    - Zelbrek (common)
-        Osmund Zelbrek, 37: head of the family, charcoal burner
-        Brenna Zelbrek, 34: wife, charcoal burner
-        Garrel Zelbrek, 7: son
-        Alenne Zelbrek, 5: daughter
+    - Brandun (poor)
+        Hundel Brandun, 37: head of the family, ragpicker
+        Varnel Brandun, 63: father, ragpicker
+    - Cellarin (poor)
+        Radmar Cellarin, 51: head of the family, labourer
+        Celdor Cellarin, 23: son, ragpicker
+    - Cergate (poor)
+        Alvira Cergate, 22: head of the family, forester
+        Roderic Cergate, 23: husband, scullion
+        Elbren Cergate, 5: son
+        Kalvira Cergate, 1: daughter
+        Lanrin Cergate, 1: son
+    - Cerrimar (common)
+        Hasdrik Cerrimar, 35: head of the family, charcoal burner
+        Danvel Cerrimar, 19: son, hedger
+        Halsa Cerrimar, 15: daughter, weaver's apprentice
+        Yselda Cerrimar, 12: daughter, servant
+        Arnolf Cerrimar, 7: son
+        Perlisa Cerrimar, 2: daughter
+    - Danovik (poor)
+        Jovena Danovik, 34: head of the family, scullion
+        Lavrissa Danovik, 15: daughter, smith's apprentice
+        Jarmel Danovik, 11: son
+        Talbor Danovik, 6: son
+        Ardessa Danovik, 3: daughter
+        Oldrek Danovik, 2: son
+    - Delmore (common)
+        Orlek Delmore, 32: head of the family, farmer
+        Salvine Delmore, 29: wife, farmer
+        Aubrin Delmore, 10: daughter
+        Pelira Delmore, 9: daughter
+        Lunvard Delmore, 8: son
+        Hedvira Delmore, 5: daughter
+    - Drerund (poor)
+        Dorrel Drerund, 24: head of the family, sawyer
+    - Edelkell (poor)
+        Joro Edelkell, 35: head of the family, woodcutter
+        Ardeva Edelkell, 36: wife, forest beekeeper
+        Jusenne Edelkell, 53: mother, servant
+        Navrel Edelkell, 4: son
+        Finlo Edelkell, 1: son
+    - Edelkell (poor)
+        Valdra Edelkell, 46: head of the family, forest beekeeper
+        Verran Edelkell, 22: son, sawyer
+        Korvella Edelkell, 12: daughter, herder
+    - Fanmond (poor)
+        Senna Fanmond, 61: head of the family, sexton
+        Ilvarra Fanmond, 21: daughter, day labourer
+    - Fenmarch (poor)
+        Korvan Fenmarch, 60: head of the family, day labourer
+        Rovena Fenmarch, 54: wife, day labourer
+        Kalmero Fenmarch, 22: son, forest beekeeper
+        Hevrella Fenmarch, 11: daughter
+    - Grimarch (common)
+        Gunnara Grimarch, 26: head of the family, woodcutter
+        Zander Grimarch, 27: husband, hunter
+        Elvane Grimarch, 7: daughter
+        Ostrina Grimarch, 6: daughter
+    - Isensel (common)
+        Varnard Isensel, 27: head of the family, watch master
+        Tandrelle Isensel, 26: wife, tailor
+    - Isensel (poor)
+        Iskara Isensel, 49: head of the family, charcoal burner
+        Corbin Isensel, 16: son, farm hand
+        Osmund Isensel, 6: son
+    - Isenvald (common)
+        Berkina Isenvald, 28: head of the family, orator
+    - Isenvald (poor)
+        Garsenne Isenvald, 19: head of the family, woodcutter
+        Adomin Isenvald, 18: husband, bonesetter
+        Zolena Isenvald, 0: daughter
+    - Ivolan (common)
+        Delmira Ivolan, 48: head of the family, mushroom gatherer
+        Valdric Ivolan, 44: husband, tar burner
+        Pelmus Ivolan, 21: son, mushroom gatherer
+    - Jaskoven (common)
+        Hunilde Jaskoven, 44: head of the family, carter
+        Jorvino Jaskoven, 46: husband, forest beekeeper
+        Quindra Jaskoven, 20: daughter, forest beekeeper
+        Lormar Jaskoven, 15: son, stable hand
+        Rasarra Jaskoven, 5: daughter
+    - Lanbrek (common)
+        Yarina Lanbrek, 23: head of the family, woodcutter
+        Ferdel Lanbrek, 18: husband, thresher
+        Olrina Lanbrek, 2: daughter
+        Telvira Lanbrek, 0: daughter
+    - Lislan (common)
+        Quentar Lislan, 34: head of the family, pig keeper
+        Lesbet Lislan, 38: wife, farmer
+        Ulvus Lislan, 12: son, smith's apprentice
+        Arlisa Lislan, 8: daughter
+        Jevran Lislan, 6: son
+        Borvana Lislan, 0: daughter
+    - Lislan (poor)
+        Brelise Lislan, 49: head of the family, ragpicker
+        Rufel Lislan, 52: husband, tar burner
+        Calder Lislan, 72: father, retired
+        Isvard Lislan, 11: son
+    - Lorbrek (poor)
+        Casmero Lorbrek, 70: head of the family, scullion
+        Kolben Lorbrek, 53: son, day labourer
+    - Lorgarn (poor)
+        Oreta Lorgarn, 61: head of the family, flour merchant
+        Marek Lorgarn, 58: husband, sawyer
+        Lemar Lorgarn, 19: son, labourer
+    - Varnoden (poor)
+        Bertan Varnoden, 53: head of the family, day labourer
+        Fendor Varnoden, 23: son, forager
+        Valmer Varnoden, 5: grandson
+    - Zilvard (poor)
+        Ermina Zilvard, 41: head of the family, street singer
+        Nadelle Zilvard, 16: daughter, labourer
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -233,11 +330,11 @@ LOCATION: Forest - Woodland resources
 AGE: Recent
 SPECIALTY: Crafting - Artisan goods
 
-This tiny village lives mostly from crafts and produces artisan goods.
-The community is diverse and brings together many different backgrounds. Houses stand far apart from one another.
-Most people live in destitution. The villagers are hostile and suspicious of outsiders.
+This tiny village makes its living mainly from craftsmanship and turns out handmade goods.
+The community is diverse, with people of many different backgrounds. The houses lie far apart.
+Most people live in destitution. The villagers are hostile and mistrust strangers.
 
-The village has suffered 1 adversity: a moderate incursion, an external attack.
+The village has suffered 1 adversity: a sizeable incursion, a raid by outsiders.
 
 COMMUNITY:
 - Visitor Flow: Very Low - Remote isolation
@@ -253,48 +350,62 @@ Services: Miller
 Worship: Altar
 
 NOTABLE PLACES:
-A tailor's shop goes by the name of The Proud Spindle. The maker will not take a commission without first being told who it is for and what they are like. An old bench in the corner is said to have been carved by the maker's grandmother, and nobody has ever dared to lean on it.
+Here is The Proud Spindle, a tailor's shop. A small forge or kiln glows in the corner, and the maker always seems to be waiting on it with great patience. A piece of work was left here half-made by a wandering craftsperson who said they would be back, and the unfinished piece is still on a shelf.
 
-Then there is the Altar of the Three Bells. Coins are pressed into the cracks of the base, and the oldest are so worn their faces cannot be told. A promise whispered here is said to be kept more often than a promise written down.
+Another place of worship is the Altar of the Three Bells. Two carved eyes watch from the top, and those who linger find they cannot look away for a few moments. It is said that on the longest day the shadow of the shrine points to a place where something is buried, and that every year someone digs and finds only an old shoe.
 
 PEOPLE:
-Teodor Iselbrek, 40, is the charismatic leader of Ildrenwood. Those who meet him notice that he pinches his left earlobe when thinking. He hopes to see the accounts balance, just once, for everybody. He comes from the Iselbrek family, common folk, and shares a home with his wife and two children.
+At 28, Berkina Isenvald leads Ildrenwood as an orator. Sooner or later, she intends to see strangers choose to settle in the place and stay. One learns quickly that she talks to the dough, the clay or the wool, according to the trade, and expects replies. She belongs to the Isenvald family, common folk. She came back after years away to find nobody left at home.
 
-Sabrel Edmoor, a young woman, is the watch sergeant, in charge of keeping order in Ildrenwood. Her people, the Edmoor family, are common folk. At home she has her husband and three daughters. She eats an onion like an apple in front of everyone. She would give a great deal to catch the one who always slips away.
+Varnard Isensel (27) is the watch master, in charge of keeping order in Ildrenwood. He is the head of the Isensel family, common folk, and has his wife at home. It is said of him that he keeps track of the dogs of the street and which ones can be trusted. He dreams of the day he can walk the whole length of the beach at low tide.
 
-Verran Edmoor leads the worship at the Altar of the Three Bells, and is 29 years old. The first thing you notice is that he has a scar across one palm and tells a different story about it each time. He is the husband of Sabrel Edmoor, who heads the Edmoor family. He is determined to hear one honest opinion about his work.
+Senna Fanmond, 61, serves at the Altar of the Three Bells, where she leads the worship. She lives with a 21-year-old daughter, as part of the Fanmond family, people of little means. She has made up her mind to make peace with something said at a deathbed. There is one thing to know: she gives each of her opinions a firm price, "worth two coppers" or "worth nothing".
 
-At 27, Tirsa Malvane is the tailor of The Proud Spindle. She comes from the Malvane family, common folk, and shares a home with her brother. She is someone who remembers every name after hearing it once and says it back far too often. She wants to own a really good horse.
+Among those who matter here is Tandrelle Isensel, 26, who answers for The Proud Spindle as a tailor. She is someone who steps over cracks in the floor and shadows alike. She is the wife of Varnard Isensel, who heads the Isensel family. More than anything, she wants to find a use for the oddments at the back of the shop.
 
 FACTIONS:
-The Steady Scythe is a league of farmers, led by Teodor Iselbrek, a charismatic leader. It has enough weight to tip a close decision. Its declared aim is to have the village's old rule on water use obeyed again. Among its people are Tirsa Malvane and Verran Edmoor.
+Senna Fanmond, a sexton, speaks for The Black Star, a religious order. Some listen when it speaks, though most do not. Its aim is to mend the old quarrel between two families who will not share a pew. The Black Star and The Golden Barn have an understanding that neither will recruit from the other's ranks.
 
-Some ties between neighbours are common knowledge. Tirsa Malvane lost a wager to Verran Edmoor and pays a little every month. Teodor Iselbrek gave Sabrel Edmoor a first chance when nobody else would, and she repays it with loyalty.
+The Golden Barn is a league of farmers run by Berkina Isenvald, an orator. It carries some weight in the settlement. It has Tandrelle Isensel among its own. It wants to build a hall where the village can meet when it rains.
+
+Some ties between neighbours are common knowledge. Varnard Isensel owes Senna Fanmond the price of a cow that died while Varnard Isensel had it in keeping.
+
+FESTIVALS AND CUSTOMS:
+The Dressing of the Old Tree (spring): The oldest tree near Ildrenwood is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch. Senna Fanmond (sexton) is the one who gives the signal to begin.
+
+The Closing of the Hunt (autumn): On the last day of the hunting season the hunters of Ildrenwood lay their bows and traps on a long board and the game they took is shared out by lot. The fiercest trophy is hung in the common hall, and the hunters swear to leave the woods alone until spring. The ruler of Ildrenwood, Berkina Isenvald (orator), presides over it.
+
+Customs:
+- The oldest person of the place keeps a carved chair by the fire, and nobody else sits in it, even when the elder is away. When the elder dies, the chair is carried to the next oldest in a quiet procession.
 
 CENSUS:
-The census counts 87 people in 26 households, 24 of them under twelve. The most common occupation is farmer, with 9.
+The census counts 87 people in 25 households, 28 of them under twelve. The most common occupation is day labourer, with 5.
 
 RUMOURS:
-1. Among the offerings left at the Altar of the Three Bells, a folded note is found each dawn, and the offering beside it is gone.
-2. A widow from the poorest house paid an old debt in gold, and now she will not answer her door.
-3. The faithful say Verran Edmoor has changed the order of the service, and nobody dares ask why.
+1. They say the visitors to the Altar of the Three Bells leave the night before a feast and come back at dawn with a fresh sprig of green.
+2. A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price.
+3. Berkina Isenvald was seen sharing a bench with a person of whom she claims to have no opinion.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
-2. She was paid to keep quiet about a meeting she witnessed between a leading local and a stranger who is buying up the community's debts. The coin is spent and she is terrified. Win her trust and she can name them both; if the buyer learns that she is talking, she will not be safe.
-3. Verran Edmoor wants to hear one honest opinion about his work, and the new order serves that aim. Some elders see heresy, others relief. If the change stands, a rival of the faith will use it; if it is undone, Verran Edmoor will lose the faithful's trust.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+1. The sprigs are cut from a particular tree on private land, and the landholder has begun to find a tree stripped. The reason is not known. A simple request to the landholder would allow the custom to continue lawfully.
+2. The jars hold the same plain herbal broth, and she knows it, but it does little harm and she gives the poor some free. What she is hiding is a stolen formula for a true medicine that she cannot make. The apothecary it was stolen from is two days behind.
+3. The person is Tandrelle Isensel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. Berkina Isenvald and Tandrelle Isensel watched a duel that officially never took place. If they ever disagree openly, the secret will leak through the gap.
 
 SECRETS:
-- Teodor Iselbrek (charismatic leader): Fears being found unfit and checks every decision with a trusted stranger.
-- Sabrel Edmoor (watch sergeant): Once let go somebody who should have been brought in.
-- Verran Edmoor (keeper of the altar): Gave a blessing he did not mean.
-- Tirsa Malvane (tailor): Holds a debt that could ruin somebody respected.
+- Berkina Isenvald (orator): Knows the history of every house in the area and uses it only to have something to dread.
+- Varnard Isensel (watch master): Cannot keep a promise to a certain person and keeps making it anyway.
+- Senna Fanmond (sexton): Maintains that the stars forbid certain marriages, and has arranged the stars to suit a friend.
+- Tandrelle Isensel (tailor): Keeps a shelf of broken things, each of which is somebody's treasure, to be repaired in secret.
 
 FACTIONS AT WORK:
-- The Steady Scythe: works by refusing to sell to any buyer who cheats one of them. Influence 3 of 5.
+- The Black Star: works by keeping the holy days exactly as the order sets them. Influence 2 of 5.
+- The Golden Barn: works by clearing the ditches at the same time each year. Influence 3 of 5.
 
 SECRET RELATIONS:
-- Rivalry: Sabrel Edmoor thinks The Steady Scythe has too much say in the settlement, and says so.
-- Shared secret: Teodor Iselbrek and Verran Edmoor swore never to speak of the night of the storm.
+- Shared secret: Berkina Isenvald and Tandrelle Isensel watched a duel that officially never took place.
+
+LEGEND TRUTHS:
+- The Proud Spindle: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
+- Altar of the Three Bells: The truth would shame the ancestors of Berkina Isenvald, who did what the legend blames on somebody else, and the family has quietly paid for several silences.
 
 ==========================================================================================

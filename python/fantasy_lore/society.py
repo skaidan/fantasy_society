@@ -15,7 +15,6 @@ import random
 import re
 from dataclasses import dataclass, field
 
-from .content import current, settlement_key, visible
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .map_rules import NOBLE_ROLES, noble_chance
@@ -28,6 +27,7 @@ from .models import (
     SettlementType,
     Society,
 )
+from .pickers import settlement_key
 from .places import ENTRIES, family_of
 from .society_constraints import place_flags
 from .society_family import (
@@ -109,7 +109,7 @@ class Spec:
     heir: bool = False
     forbid_trait: tuple[str, ...] = ()
     forbid_secret: tuple[str, ...] = ()
-    alts: tuple[Prof, ...] = ()  # other professions of the slot, from content version 11
+    alts: tuple[Prof, ...] = ()  # other professions of the slot
     slot: str = ""  # what tells this slot from another (the key of the stable pick)
 
 
@@ -251,10 +251,9 @@ def key_specs(
     for i, place in enumerate(s.notable_places):
         if i != merged:
             specs.append(_keeper_spec(place, i))
-    if current() >= 10:
-        # well-known residents with no office: more people who can lead a faction
-        for n in pick_notables(s.settlement_type, rng):
-            specs.append(Spec("informal_leader", (n.prof,), n.standings, n.ages, n.tags))
+    # well-known residents with no office: more people who can lead a faction
+    for n in pick_notables(s.settlement_type, rng):
+        specs.append(Spec("informal_leader", (n.prof,), n.standings, n.ages, n.tags))
     _adapt_to_hooks(specs, s, hook_keys)
     return specs
 
@@ -318,11 +317,11 @@ class _Builder:
     def _pick(
         self, kind: str, general, by_role, tags: tuple[str, ...], gender: str, forbid=()
     ) -> LocalizedText:
-        def allowed(pair) -> bool:
-            return not any(pair[0].startswith(f) for f in forbid)
-
-        pool = [x for x in visible(general) if allowed(x)]
-        special = [x for t in tags for x in visible(by_role.get(t, [])) if allowed(x)]
+        pool = general
+        special = [x for t in tags for x in by_role.get(t, [])]
+        if forbid:  # ``str.startswith`` takes a tuple: one test a text, not one a prefix
+            pool = [x for x in pool if not x[0].startswith(forbid)]
+            special = [x for x in special if not x[0].startswith(forbid)]
         taken = self.used[kind]
         if special and self.rng.random() < ROLE_TEXT_CHANCE:
             fresh = [x for x in special if x not in taken] or special
@@ -411,8 +410,8 @@ class _Builder:
         self, spec: Spec, member: FamilyMember, family: Family, district: int | None
     ) -> Person:
         gender = member.gender
-        prof = self.rng.choice(visible(spec.professions))
-        if spec.alts:  # content version 11: another profession that fits the slot, no dice
+        prof = self.rng.choice(spec.professions)
+        if spec.alts:  # another profession that fits the slot, no dice
             where = f"{settlement_key(self.s)}/prof.{spec.slot}/{len(self.people)}"
             prof = alternative(prof, spec.alts, where)
         person = Person(

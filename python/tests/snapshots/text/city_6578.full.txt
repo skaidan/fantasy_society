@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CITY
   Seed:                6578
-  Content:             1
   Location:            Crossroads
   Size:                Large
   Age:                 Old
@@ -29,7 +28,7 @@ STEP 2: COMMUNITY CHARACTERISTICS
 DISTRICTS
 ------------------------------------------------------------------------------------------
     - Merchant District: Small, Rich
-    - Temple Quarter: Large, Moderate
+    - Temple Quarter: Large
     - Noble Quarter: Large, Poor
     - Administrative Center: Medium, Rich
     - Common District: Small, Rich
@@ -84,85 +83,270 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Long Lamp (Library)
-      Shelves climb to the ceiling, and a single ladder on wheels is shared by everyone who comes in.
-      A scholar who spent a season here bequeathed his entire notebook, and the keepers refuse to catalogue it so that it may never be called finished.
-    - The Nine Lanterns (Tavern)
-      Every chair has legs of a different length, and the regulars know which to take.
-      The house ale follows a recipe the first owner swore she bought from a stranger in exchange for a promise she never explained.
+      Visitors sign their names on a long roll, and the roll is stored behind the oldest shelf.
+      A child once hid in the stacks for two days with a lantern and a loaf, and the keepers say she now knows every shelf by heart.
+    - The Gilded Crow (Tavern)
+      Nobody drinks standing: a stool is pushed under you before you can order.
+      The recipe for the black bread was supposedly traded for a night's lodging by someone who claimed to have learned it from a dream.
     - The Fine Thimble (Mason)
-      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
-      A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+      A large board of sketches, rejected and approved, covers a wall; a cross in red marks the ones that were wrong.
+      A piece made here is said to carry a small mistake on purpose, since perfection is thought to be the privilege of other things.
     - Shrine of the Open Candle (Shrines)
-      A faded cloth, tied around it each year, forms a thick band the colour of the seasons.
-      Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.
+      A ring of low stones around it is said to be the footprint of something that stood here before the shrine, and nobody has ever put a foot inside it.
+      A seed dropped by a passing bird landed in the crack and grew into the tree that now overshadows the shrine; it blossoms in winter only.
     - Cathedral of the Gentle Harvest (Cathedral)
-      The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service.
-      A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+      Prayer slips are tied to a cord that runs the length of the hall, and the cord sags with the weight of them.
+      A bell lost for a century was found in a pond by someone fishing, and it rang on its own when it was brought home.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Marek Tarravin, consul (man, 46 years): rules
+    - Kirsel Lanbrek, consul (woman, 68 years): rules
       Administrative Center
-      never decides anything before the second cup has gone cold; wants to learn what became of somebody he once travelled with
-    - Brenna Aldermir, captain of the watch (woman, 43 years): keeps order
-      Common District
-      looks at a stranger's boots before looking at the face; wants to catch the one who always slips away
-    - Jorund Aldermir, keeper of the shrine (man, 37 years): leads worship
-      The Shrine of the Open Candle; Common District
-      never accepts a gift without giving something small in return; wants to make peace with something said at a deathbed
-    - Petra Dunmar, librarian (woman, 33 years): runs a place
-      The Long Lamp; Merchant District
-      rubs the same brass button whenever the talk turns awkward; wants to spend one whole day without anyone bothering her
-    - Lorna Nordrake, tavern keeper (woman, 51 years): runs a place
-      The Nine Lanterns; Merchant District
-      never says no, only "not at that price"; wants to settle the one account that has stayed open for years
-    - Telvira Zandrake, mason (woman, 53 years): runs a place
-      The Fine Thimble; Merchant District
-      names a price and then looks away, as if it were embarrassing; wants to win the trust of the hardest client around
-    - Jorel Seldrake, prelate (man, 69 years): runs a place
-      The Cathedral of the Gentle Harvest; Common District
-      is never seen without ink on a finger; wants to answer a doubt that has outlasted every prayer
+      has a chair in the room that nobody else may sit in; wants to see the sunflowers all turn to face the morning
+    - Asmira Ivosel, ward captain (woman, 50 years): keeps order
+      Craftsman District
+      prefers to talk a quarrel out and hates to be thanked for it; wants to give a gift too big for the receiver ever to return
+    - Drumil Armoor, keeper of the shrine (man, 55 years): leads worship
+      The Shrine of the Open Candle; Administrative Center
+      sits very long in silence, and nobody dares ask if he sleeps; wants to lead a procession in which everybody walks in step, for once
+    - Calder Ivosel, archivist (man, 53 years): runs a place
+      The Long Lamp; Craftsman District
+      claims to feel a change in the weather in his left knee, and is never wrong, just early; wants to whistle a tune that makes strangers smile
+    - Lavenne Faldorn, tavern keeper (woman, 51 years): runs a place
+      The Gilded Crow; Merchant District
+      shakes every customer's hand with a different grip, to see who notices; wants to be given the last honeycomb of the year
+    - Sabrel Zelvanik, mason (woman, 53 years): runs a place
+      The Fine Thimble; Craftsman District
+      buys a trinket in every place passed through and has never kept one; wants to set a table so beautiful that guests hesitate to sit
+    - Eldric Colvane, bishop (man, 49 years): runs a place
+      The Cathedral of the Gentle Harvest; Craftsman District
+      walks round the altar in the opposite direction on feast days, "for variety"; wants to see the great comet that the old almanacs promised
+    - Edrina Tavbrake, minstrel (woman, 55 years): informal leader
+      Temple Quarter
+      is the first to leave a quarrel and the last to stop thinking about it; wants to keep a collection of useless things and love every one
+    - Leofric Horsand, painter (man, 61 years): informal leader
+      Temple Quarter
+      flinches at the sound of a dropped tray, even when it is far away; wants to understand a single proverb of a foreign people fully
+    - Gadrissa Firdun, fixer (woman, 49 years): informal leader
+      Craftsman District
+      crosses her arms and then, noticing, folds them behind the back instead; wants to see a rare beast that is said to live far from any road
+    - Qualden Firdun, old beggar (man, 49 years): informal leader
+      Craftsman District
+      claims to have met every famous person of the region, and details their habits; wants to be taken for an ordinary person and be glad of it
+    - Telvira Granmere, younger daughter of a great house (woman, 31 years): informal leader
+      Merchant District
+      keeps three pairs of spectacles and wears none of them; wants to hear every bell for ten miles ring at once
+    - Hunilde Quinness, scholar without a chair (woman, 30 years): informal leader
+      Craftsman District
+      narrows her eyes at kindness, as if it were a trick; wants to win the foot race at the spring fair
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Tarravin (noble) - Administrative Center
-        Marek Tarravin, 46: head of the family
-        Benna Tarravin, 52: sister
-    - Aldermir (common) - Common District
-        Brenna Aldermir, 43: head of the family
-        Jorund Aldermir, 37: husband
-        Faren Aldermir, 12: son
-        Lorvin Aldermir, 1: son
-    - Dunmar (craft) - Merchant District
-        Petra Dunmar, 33: head of the family
-        Emric Dunmar, 39: husband
-    - Nordrake (craft) - Merchant District
-        Lorna Nordrake, 51: head of the family
-        Dalmar Nordrake, 45: husband
-    - Zandrake (merchant) - Merchant District
-        Telvira Zandrake, 53: head of the family
-        lives alone, and the work takes all her time
-    - Seldrake (common) - Common District
-        Jorel Seldrake, 69: head of the family
-        Belmar Seldrake, 43: son
+    - Lanbrek (merchant) - Administrative Center
+        Kirsel Lanbrek, 68: head of the family
+        Ulmar Lanbrek, 74: brother
+    - Ivosel (craft) - Craftsman District
+        Asmira Ivosel, 50: head of the family
+        Calder Ivosel, 53: brother
+    - Armoor (common) - Administrative Center
+        Drumil Armoor, 55: head of the family
+        Karlek Armoor, 18: son
+        Orvard Armoor, 2: son
+    - Faldorn (craft) - Merchant District
+        Lavenne Faldorn, 51: head of the family
+        Kelmira Faldorn, 25: daughter
+    - Zelvanik (craft) - Craftsman District
+        Sabrel Zelvanik, 53: head of the family
+        Garvon Zelvanik, 57: husband
+        Jusenne Zelvanik, 33: daughter
+        Isendra Zelvanik, 23: daughter
+        Ilsavane Zelvanik, 11: daughter
+    - Colvane (common) - Craftsman District
+        Eldric Colvane, 49: head of the family
+        lives alone since a partner of many years walked out one spring
+    - Tavbrake (common) - Temple Quarter
+        Edrina Tavbrake, 55: head of the family
+        Faren Tavbrake, 80: father
+    - Horsand (common) - Temple Quarter
+        Leofric Horsand, 61: head of the family
+        Kolvar Horsand, 27: son
+        Nubar Horsand, 0: grandson
+    - Firdun (poor) - Craftsman District
+        Gadrissa Firdun, 49: head of the family
+        Qualden Firdun, 49: husband
+    - Granmere (noble) - Merchant District
+        Telvira Granmere, 31: head of the family
+        Celdor Granmere, 31: husband
+        Vivrenne Granmere, 13: daughter
+        Alenne Granmere, 1: daughter
+    - Quinness (common) - Craftsman District
+        Hunilde Quinness, 30: head of the family
+        Dracen Quinness, 35: husband
+        Odolf Quinness, 12: son
+        Nerivo Quinness, 3: son
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Quiet Star (religious order; influence 5 of 5): led by Jorund Aldermir
-      Aim: settle a feud between two families before the next feast
-    - The Steady Anvil (guild of craftsfolk; influence 4 of 5): led by Telvira Zandrake
-      Members: Petra Dunmar
-      Aim: force the merchants to pay the old price for finished work
-    - The Red Weathervane (league of burghers; influence 3 of 5): led by Lorna Nordrake
-      Members: Marek Tarravin
-      Aim: keep the city's old holidays from being shortened
+    - The Faithful Lamp (religious order; influence 3 of 5): led by Drumil Armoor
+      Aim: mend the old quarrel between two families who will not share a pew
+    - The Footwork Society (school of duellists; influence 4 of 5): led by Telvira Granmere
+      Aim: train the sons of the farmers to defend their own fields
+    - The Quiet Hammer (guild of craftsfolk; influence 4 of 5): led by Sabrel Zelvanik
+      Aim: keep outsiders from selling cheap goods in the market
+    - The Golden Pipe (circle of artists and musicians; influence 2 of 5): led by Edrina Tavbrake
+      Members: Leofric Horsand
+      Aim: stop apprentices from copying the circle's best designs
+    - The Old Keystone (league of burghers; influence 1 of 5): led by Lavenne Faldorn
+      Aim: have the city's seal given only on the vote of the council
+    - The Bare Cupboard Order (league of debtors; influence 1 of 5): led by Hunilde Quinness
+      Members: Leofric Horsand, Qualden Firdun
+      Aim: gather at every door where a seizure is about to take place
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Alliance: The Red Weathervane - The Steady Anvil
-    - Rivalry: Lorna Nordrake - Petra Dunmar
-    - Alliance: Jorund Aldermir - Telvira Zandrake
-    - Loyalty: Marek Tarravin > Brenna Aldermir
+    - Rivalry: The Bare Cupboard Order - The Faithful Lamp
+    - Debt: The Footwork Society > The Golden Pipe
+    - Old grudge: The Footwork Society - The Old Keystone
+    - Rivalry: Gadrissa Firdun - Lavenne Faldorn
+    - Debt: Edrina Tavbrake > Qualden Firdun
+    - Old grudge: Calder Ivosel - Hunilde Quinness
+    - Rivalry: Drumil Armoor - Sabrel Zelvanik
+    - Alliance: Kirsel Lanbrek - Leofric Horsand
+    - Old grudge: Calder Ivosel - Edrina Tavbrake
+    - Debt: Edrina Tavbrake > Leofric Horsand
+    - Old grudge: Calder Ivosel - Telvira Granmere
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (3):
+    - The Day of Disputation (spring)
+      The scholars of Nethfork argue in public, on a platform in the main square, about questions chosen by lot from a hat. The crowd votes with coloured pebbles, and the loser must wear a paper crown of laurel until sunset.
+      Leofric Horsand (painter) takes charge of it every year.
+    - The Innkeepers' Race (summer)
+      The innkeepers and cooks of Nethfork run through the streets balancing a full tray with a jug and a boiled egg. Whoever arrives first with everything intact wins the right to hang the year's sign above their door.
+      Gadrissa Firdun (fixer) leads the day.
+      This year one of the racers is a notorious cheat, and the crowd is already muttering.
+    - The Open Workshops (autumn)
+      For one day every craft shop of Nethfork throws open its doors and lets anyone watch the work. Children try the lathe and the loom, the masters show their secrets that are not secrets, and a prize is given for the neatest bench.
+      The order of the day is set by The Quiet Hammer.
+      This year a rival workshop from outside has been taking orders, and the masters will not let them through the door.
+
+  Customs (2):
+    - Children of the town ask a toll to cross the street on market days: one pebble, to be paid with a smile. Paid or not, a refusal is answered with a rhyme the whole street knows.
+    - The lamplighters of Nethfork are tipped a coin on the first night of the month, and it is considered unlucky to leave a street without a light the following night. Some say they know every secret of the city.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Long Lamp
+      One bitter winter, when the stores of Nethfork were nearly empty, a brotherhood that nobody names aloud stood in the Long Lamp and asked for help. By morning the larders were full, and nobody could say how. A crooked tree grows beside the Long Lamp and loses its leaves in the height of summer. The last time it flowered, they say, someone left Nethfork and never came back. In time everybody forgave everybody, except the dead, who were asked to wait.
+      Told today: The cats of Nethfork are said to know what really happened and to be unwilling to say it, which is no different from any other cat.
+    - The Gilded Crow
+      In a single week a company of hired swords bought every candle in Nethfork and stored them in the cellar of the Gilded Crow, meaning to sell them dear when the nights drew in. The whole town spent that winter by firelight, complaining about the price of candles that nobody could buy. An iron key hangs on a nail in the Gilded Crow. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. A company of hired swords left Nethfork soon afterwards, and nobody ever saw them on the road again.
+      Told today: 'To owe the Gilded Crow a favour' is how people say that somebody will end up paying back far more than they borrowed.
+    - The Fine Thimble
+      It was at the Fine Thimble that a surveyor with a chain and a bad temper sold a secret of Nethfork to its enemies for a purse of silver. Within the month the damage was done, and the secret could not be taken back. A statue in the square by the Fine Thimble is missing its right hand. Every few years the hand is found holding something that nobody put there. The place was rebuilt, bigger and plainer, and the builders took care to leave one corner exactly as it was.
+      Told today: Nobody whistles near the Fine Thimble; people say it calls something better left asleep.
+    - Shrine of the Open Candle
+      In a hard year a great-grandmother of Gadrissa Firdun made a bargain with something that answered in the Shrine of the Open Candle, and the harvest that followed was the heaviest anyone remembered. The price was never named, and everyone found it convenient not to ask. The door of the Shrine of the Open Candle has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Every child born that year was given the same name, and Nethfork still has so many people called by it that they are told apart by their trades.
+      Told today: Children ask each other 'What stands still and always knows who has passed?', and the only right answer is the name of the Shrine of the Open Candle.
+    - Cathedral of the Gentle Harvest
+      To settle a quarrel over the date of a festival, the first lord of Nethfork drew up a calendar at the Cathedral of the Gentle Harvest that was out by exactly one day. Nethfork has been that one day wrong ever since, and nobody minds. In the last stall of the Cathedral of the Gentle Harvest no animal will stand. The straw there is always fresh, and the oats vanish. Pilgrims came for a generation, then fewer, then only one old woman each spring, who is received as though the crowd had never left.
+      Told today: When the wind blows from the side where the Cathedral of the Gentle Harvest stands, the old people shut their shutters and bring the washing in, whatever the sky says.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 3 copper (dear: the place is rich)
+    - A basket of fresh fish: 8 copper (dear: the place is rich)
+    - A plain meal: 8 copper (dear: the place is rich)
+    - A good meal: 4 silver and 5 copper (dear: the place is rich)
+    - A mug of ale: 5 copper (dear: the place is rich)
+    - A bottle of wine: 2 silver and 5 copper (dear: the place is rich)
+    - A bottle of fine wine: 8 gold and 5 silver (dear: the place is rich)
+    - A waterskin of clean water: 3 copper (dear: the place is rich)
+    Lodging:
+    - A bed in the common room: 15 copper (dear: the place is rich)
+    - A private room: 7 silver and 5 copper (dear: the place is rich)
+    - A night's stabling for a horse: 11 copper
+    - A hot bath: 7 copper (dear: the place is rich)
+    Travel:
+    - A riding horse: 73 gold
+    - A mule: 11 gold (dear: the place is rich)
+    - A cart: 20 gold (dear: the place is rich)
+    Arms and gear:
+    - A dagger: 2 gold and 4 silver (dear: the place is rich)
+    - A sword: 18 gold (dear: the place is rich)
+    - A bow: 24 gold (dear: the place is rich)
+    - A shield: 12 gold (dear: the place is rich)
+    - A shirt of mail: 59 gold (dear: the place is rich)
+    - Fifty feet of rope: 1 gold
+    - A lantern: 3 gold and 6 silver (dear: the place is rich)
+    - A bundle of firewood: 5 copper (dear: the place is rich)
+    Services:
+    - A visit from a healer: 1 gold and 1 silver
+    - A letter written by a scribe: 2 silver
+    - A guide for a day: 1 gold and 4 silver (dear: the place is rich)
+    - A messenger to the next town: 6 silver and 5 copper (dear: the place is rich)
+    - A lawyer for one case: 3 gold and 7 silver (dear: the place is rich)
+    - A hired hand for a day: 2 silver and 5 copper (dear: it is a big place and demand is high)
+    - A hired sword for a day: 5 gold and 5 silver (dear: the place is rich)
+    Made here:
+    - A day's room in a warehouse: 3 silver
+  Market days:         Every day, from first light until dusk; the big market is on the seventh day of the week
+  Where:               In the main square
+  Sold most:           Goods from far away
+  Great fair:          A great fair is held every year with The Open Workshops (autumn)
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Soap: a master and a few apprentices do what a town expects of ten; loaded carts take the road to the far towns along the highway every few days.
+    - Cloth: the guild fixes the width, the weight and the price; the best lots are saved for the nearest market town.
+    - Leather: the workshops of the Craftsman District have made their name with it; the dealers count on the villages round about to take it.
+    Buys:
+    - Wine: the place buys it from a city several days off.
+    - Arms: the carriers on the road from the villages round about charge dearly.
+    - Iron: when rain closes the road from the far towns along the highway, prices jump.
+    Passes through:
+    - Silk: porters unload it from a city several days off and load it again for the nearest market town.
+    Trade note:
+    - A seal from the Quiet Hammer on a bale is worth more than any promise.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Nethfork carrot fritters
+      With sage and lentil; sold from stalls until the lamps go out.
+    - Nethfork leek filled pockets
+      Nothing but split pea, lard and patience; every family swears its own way is the right one.
+    - Marrowbone stew from the bread oven
+      The secret, they say, is the lard and the split pea; a supper for the days when there is no time to cook.
+    - Sour curd cheese spread
+      Flavoured with lard, finished with turnip; sold from trestles while the Day of Disputation lasts.
+    - Nethfork turnip pancakes
+      Served with sage and lard on the side; what a wealthy host sets out to impress a guest.
+    - Golden cabbage pie
+      Made with turnip and a little bean; nobody boasts of it, and many would miss it.
+    What people drink:
+    - White wine
+      Dry and pale, cooled in the well when possible; drunk late, when the day's work is over; none is made here, and every cask has paid a carrier.
+      A bottle costs 2 silver and 5 copper.
+    - Red wine
+      Rough when young, kinder after a year; kept by for visitors; it is brought in from outside and priced to match.
+      A bottle costs 2 silver and 5 copper.
+    - Mulled wine
+      Warmed with peel and whatever spice can be found; poured when a bargain is struck; it comes from elsewhere, so it is not cheap.
+      A bottle costs 2 silver and 5 copper.
+    Taverns and inns:
+    - The Gilded Crow (tavern)
+      House speciality: Nethfork cow's milk cheese. Turnip and plenty of split pea go into it.
+      Well-dressed patrons who expect to be recognised.
+      A meal here: 8 copper.
+    - Old Yara's Yard (inn, in the Merchant District)
+      House speciality: Nethfork wheat biscuits. Simply made, with nothing to hide behind.
+      Scribes and clerks who speak in low voices.
+      A meal here: 12 copper.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -178,13 +362,13 @@ This large city is divided into 6 distinct districts:
 
 The Merchant District, with a small population, lives by trade and has grown rich on it.
 
-The Temple Quarter turns on its faith, and there is enough to go round; it has a large population.
+The Temple Quarter gathers the faithful at every hour of prayer; it has a large population.
 
-The Noble Quarter, with a large population, still has its titles, but little money to go with them.
+The Noble Quarter, with a large population, lives on the memory of better days.
 
 The Administrative Center is a well-funded seat of administration; its population is middling.
 
-The Common District, with a small population, is a place of fine homes and quiet comfort.
+The Common District, with a small population, is all glazed windows and painted shutters.
 
 The Craftsman District works hard at its crafts for very little money; the population is middling.
 
@@ -206,71 +390,124 @@ Services: Healers, Mages Guild, Stables, Blacksmith, Caravan Master, Guides, Ban
 Worship: Shrines, Altars, Sacred Sites, Great Temple, Cathedral
 
 NOTABLE PLACES:
-The Long Lamp, a library, deserves a mention. Shelves climb to the ceiling, and a single ladder on wheels is shared by everyone who comes in. A scholar who spent a season here bequeathed his entire notebook, and the keepers refuse to catalogue it so that it may never be called finished.
+Visitors will hear of The Long Lamp, a library. Visitors sign their names on a long roll, and the roll is stored behind the oldest shelf. A child once hid in the stacks for two days with a lantern and a loaf, and the keepers say she now knows every shelf by heart.
 
-The Nine Lanterns is a tavern. Every chair has legs of a different length, and the regulars know which to take. The house ale follows a recipe the first owner swore she bought from a stranger in exchange for a promise she never explained.
+The Gilded Crow is a tavern. Nobody drinks standing: a stool is pushed under you before you can order. The recipe for the black bread was supposedly traded for a night's lodging by someone who claimed to have learned it from a dream.
 
-Visitors will hear of The Fine Thimble, a mason's yard. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+Not to be missed is The Fine Thimble, a mason's yard. A large board of sketches, rejected and approved, covers a wall; a cross in red marks the ones that were wrong. A piece made here is said to carry a small mistake on purpose, since perfection is thought to be the privilege of other things.
 
-The Shrine of the Open Candle is a place the faithful know well. A faded cloth, tied around it each year, forms a thick band the colour of the seasons. Once a year, the people nearby gather here to share a meal, and the first mouthful is always set aside for whoever is absent.
+Visitors will hear of the Shrine of the Open Candle. A ring of low stones around it is said to be the footprint of something that stood here before the shrine, and nobody has ever put a foot inside it. A seed dropped by a passing bird landed in the crack and grew into the tree that now overshadows the shrine; it blossoms in winter only.
 
-Then there is the Cathedral of the Gentle Harvest. The air smells of beeswax and cold stone, and the priest speaks softly even outside the hours of service. A thief once hid in the rafters overnight and left at dawn, leaving behind everything he had stolen elsewhere; the goods were returned to their owners.
+The Cathedral of the Gentle Harvest is a place the faithful know well. Prayer slips are tied to a cord that runs the length of the hall, and the cord sags with the weight of them. A bell lost for a century was found in a pond by someone fishing, and it rang on its own when it was brought home.
 
 PEOPLE:
-Marek Tarravin, 46, is the consul of Nethfork. Those who meet him notice that he never decides anything before the second cup has gone cold. He hopes to learn what became of somebody he once travelled with. He comes from the Tarravin family, of noble stock, and shares a home in the Administrative Center with his sister.
+At 68, Kirsel Lanbrek governs Nethfork as a consul. Those who meet her notice that she has a chair in the room that nobody else may sit in. She belongs to the Lanbrek family, merchants, and keeps a household in the Administrative Center with her brother. More than anything, she wants to see the sunflowers all turn to face the morning.
 
-Brenna Aldermir, a woman in her early forties, is the captain of the watch, in charge of keeping order in Nethfork. Her people, the Aldermir family, are common folk. At home she has her husband and two sons. She looks at a stranger's boots before looking at the face. She would give a great deal to catch the one who always slips away.
+Among those who matter here is Asmira Ivosel, 50, who watches over the order of Nethfork as a ward captain. She longs to give a gift too big for the receiver ever to return. Her people, the Ivosel family, are craftsfolk. At home she has her brother. There is one thing to know: she prefers to talk a quarrel out and hates to be thanked for it.
 
-Jorund Aldermir leads the worship at the Shrine of the Open Candle, and is 37 years old. The first thing you notice is that he never accepts a gift without giving something small in return. He is the husband of Brenna Aldermir, who heads the Aldermir family. He is determined to make peace with something said at a deathbed.
+It is worth asking after Drumil Armoor, a man in his mid-fifties, who keeps the Shrine of the Open Candle and leads the prayers there. He is one of the Armoor family, common folk. He lives in the Administrative Center with two sons. Everyone who deals with him learns that he sits very long in silence, and nobody dares ask if he sleeps. He dreams of the day he can lead a procession in which everybody walks in step, for once.
 
-At 33, Petra Dunmar is the librarian of The Long Lamp. She comes from the Dunmar family, craftsfolk, and shares a home with her husband. She is someone who rubs the same brass button whenever the talk turns awkward. She wants to spend one whole day without anyone bothering her.
+Calder Ivosel (53) has charge of The Long Lamp as an archivist. It is said of him that he claims to feel a change in the weather in his left knee, and is never wrong, just early. He lives in hope of being able to whistle a tune that makes strangers smile. He is the brother of Asmira Ivosel, who heads the Ivosel family.
 
-Lorna Nordrake runs The Nine Lanterns as a tavern keeper. She is a woman in her early fifties. Those who meet her notice that she never says no, only "not at that price". Her people, the Nordrake family, are craftsfolk. At home in the Merchant District she has her husband. What she wants most is to settle the one account that has stayed open for years.
+Lavenne Faldorn, a woman in her early fifties, is a tavern keeper and runs The Gilded Crow. Sooner or later, she intends to be given the last honeycomb of the year. She shakes every customer's hand with a different grip, to see who notices. The Faldorn family, craftsfolk, is her own, and she has a 25-year-old daughter under her roof in the Merchant District.
 
-Telvira Zandrake, 53, is in charge of The Fine Thimble as a mason. She names a price and then looks away, as if it were embarrassing. She hopes to win the trust of the hardest client around. She was born into the Zandrake family, merchants. She lives alone, and the work takes all her time.
+Here lives Sabrel Zelvanik, 53, who keeps The Fine Thimble as a mason. She is, above all, someone who buys a trinket in every place passed through and has never kept one. She leads the Zelvanik family, craftsfolk, and lives with her husband and three daughters. She hopes to set a table so beautiful that guests hesitate to sit.
 
-Jorel Seldrake, an elderly man, is the prelate of the Cathedral of the Gentle Harvest. The first thing you notice is that he is never seen without ink on a finger. He comes from the Seldrake family, common folk, and shares a home in the Common District with a 43-year-old son. He would give a great deal to answer a doubt that has outlasted every prayer.
+Eldric Colvane is a man in his late forties, and runs the Cathedral of the Gentle Harvest as a bishop. His people, the Colvane family, are common folk. He lives alone since a partner of many years walked out one spring. His home is in the Craftsman District. He is someone who walks round the altar in the opposite direction on feast days, "for variety". He has made up his mind to see the great comet that the old almanacs promised.
+
+Edrina Tavbrake has seen 55 winters, and holds no rank in Nethfork, but as a minstrel is heeded all the same. She lives with her father, as part of the Tavbrake family, common folk. She would like nothing better than to keep a collection of useless things and love every one. Nobody doubts that she is the first to leave a quarrel and the last to stop thinking about it.
+
+Leofric Horsand holds no office in Nethfork, though as a painter he is often asked for advice, and is 61 years old. It is hard to miss that he flinches at the sound of a dropped tray, even when it is far away. He wants to understand a single proverb of a foreign people fully. He was born into the Horsand family, common folk, and lives in the Temple Quarter with a 27-year-old son and a grandson.
+
+Gadrissa Firdun, 49, holds no title in Nethfork, but as a fixer is the one people listen to. She is the sort who crosses her arms and then, noticing, folds them behind the back instead. She comes of the Firdun family, people of little means, and shares her table with her husband. She is determined to see a rare beast that is said to live far from any road.
+
+Qualden Firdun has no office in Nethfork, yet as an old beggar is the one people turn to. He has lived 49 years. He would give a great deal to be taken for an ordinary person and be glad of it. He is the husband of Gadrissa Firdun, who heads the Firdun family. The first thing you notice is that he claims to have met every famous person of the region, and details their habits.
+
+Telvira Granmere wears no title in Nethfork, yet as a younger daughter of a great house speaks for many. She is a woman in her early thirties. She keeps her home with her husband and two daughters. The Granmere family are of noble stock. One learns quickly that she keeps three pairs of spectacles and wears none of them. She is looking for a way to hear every bell for ten miles ring at once.
+
+Hunilde Quinness, aged 30, has no official say in Nethfork, but as a scholar without a chair her word carries. People say that she narrows her eyes at kindness, as if it were a trick. What she wants most is to win the foot race at the spring fair. She belongs to the Quinness family, common folk, and keeps a household in the Craftsman District with her husband and two sons.
 
 FACTIONS:
-The Quiet Star is a religious order, led by Jorund Aldermir, a keeper of the shrine. At present no voice in the settlement is louder than its own. Its declared aim is to settle a feud between two families before the next feast.
+The Faithful Lamp is a religious order, and its leader is Drumil Armoor, a keeper of the shrine. It is neither the loudest voice nor the quietest. Its people are working to mend the old quarrel between two families who will not share a pew. The Bare Cupboard Order accuses The Faithful Lamp of cheating and The Faithful Lamp accuses The Bare Cupboard Order of lying; both are partly right.
 
-Telvira Zandrake, a mason, leads The Steady Anvil, a guild of craftsfolk. For now it is working to force the merchants to pay the old price for finished work. It counts Petra Dunmar among its members. It is one of the strongest voices in the settlement. The Red Weathervane and The Steady Anvil trade favours in an account that neither keeps entirely clean.
+Telvira Granmere, a younger daughter of a great house, leads The Footwork Society, a school of duellists. For now it is working to train the sons of the farmers to defend their own fields. It is hard to carry a point against it. The Golden Pipe holds the keys of the storeroom of The Footwork Society against a loan. The Old Keystone won the charter that The Footwork Society had paid to obtain.
 
-The Red Weathervane, a league of burghers, is headed by Lorna Nordrake, a tavern keeper. Marek Tarravin is one of its people. It wants to keep the city's old holidays from being shortened. Anyone who wants to be heard here takes its opinion into account.
+The Quiet Hammer is a guild of craftsfolk. Its head is Sabrel Zelvanik, a mason. Little is decided here without hearing it. It hopes to keep outsiders from selling cheap goods in the market.
 
-Some ties between neighbours are common knowledge. Lorna Nordrake and Petra Dunmar have argued for years over a party wall, and neither will give an inch. Jorund Aldermir spoke up for Telvira Zandrake when nobody else would, and she has returned the favour more than once. Marek Tarravin believes that Brenna Aldermir is the only one who sees what the settlement needs.
+The Golden Pipe is a circle of artists and musicians. At its head is Edrina Tavbrake, a minstrel. Leofric Horsand is among its members. It intends to stop apprentices from copying the circle's best designs. It has a little influence, enough to be noticed.
+
+Lavenne Faldorn, a tavern keeper, speaks for The Old Keystone, a league of burghers. Few have heard of it, and fewer take it seriously. It makes no secret of wanting to have the city's seal given only on the vote of the council.
+
+The Bare Cupboard Order, a league of debtors, is headed by Hunilde Quinness, a scholar without a chair. It numbers Leofric Horsand and Qualden Firdun among its people. It is among the smallest voices here. What it wants is to gather at every door where a seizure is about to take place.
+
+Some ties between neighbours are common knowledge. Gadrissa Firdun married the person Lavenne Faldorn had been courting, and the two have not spoken since. Edrina Tavbrake lost Qualden Firdun's deposit when a deal collapsed and has not yet paid it back. Hunilde Quinness wrote the verse that the whole place still sings about the bad luck of Calder Ivosel. Drumil Armoor and Sabrel Zelvanik sing the same part in the choir, and each thinks the other flat. Kirsel Lanbrek and Leofric Horsand want the same things for the settlement and have learned to ask for them together. Calder Ivosel and Edrina Tavbrake were close until they quarrelled over a clause in a will. Edrina Tavbrake owes Leofric Horsand a large sum from a venture that went wrong, and both pretend it is small. Telvira Granmere's dog bit Calder Ivosel, and Calder Ivosel was told it was Calder Ivosel's own fault.
+
+FESTIVALS AND CUSTOMS:
+The Day of Disputation (spring): The scholars of Nethfork argue in public, on a platform in the main square, about questions chosen by lot from a hat. The crowd votes with coloured pebbles, and the loser must wear a paper crown of laurel until sunset. Leofric Horsand (painter) takes charge of it every year.
+
+The Innkeepers' Race (summer): The innkeepers and cooks of Nethfork run through the streets balancing a full tray with a jug and a boiled egg. Whoever arrives first with everything intact wins the right to hang the year's sign above their door. Gadrissa Firdun (fixer) leads the day. This year one of the racers is a notorious cheat, and the crowd is already muttering.
+
+The Open Workshops (autumn): For one day every craft shop of Nethfork throws open its doors and lets anyone watch the work. Children try the lathe and the loom, the masters show their secrets that are not secrets, and a prize is given for the neatest bench. The order of the day is set by The Quiet Hammer. This year a rival workshop from outside has been taking orders, and the masters will not let them through the door.
+
+Customs:
+- Children of the town ask a toll to cross the street on market days: one pebble, to be paid with a smile. Paid or not, a refusal is answered with a rhyme the whole street knows.
+- The lamplighters of Nethfork are tipped a coin on the first night of the month, and it is considered unlucky to leave a street without a light the following night. Some say they know every secret of the city.
 
 RUMOURS:
-1. A commission refused at The Fine Thimble for being rushed has been taken up by three other workshops here, and none can deliver it.
+1. A customer at The Fine Thimble left a half-finished order and a deposit, and has not returned, and the pieces keep being finished by someone else in the night.
 2. Among the offerings left at the Shrine of the Open Candle, a folded note is found each dawn, and the offering beside it is gone.
-3. A shelf of the library is rearranged every night, and the librarians swear they have not touched it.
-4. A petition with a hundred signatures from The Red Weathervane has been lost on the way to the council.
-5. People say The Quiet Star is waiting for Marek Tarravin to make a mistake.
+3. The librarians say a reader has been requesting a book that is not in the catalogue, and that the request comes in a different hand each time.
+4. Every Sunday Telvira Granmere, who leads The Footwork Society, sends Kirsel Lanbrek a basket of fruit, and the basket comes back empty.
+5. Every member of The Bare Cupboard Order wore a small grey ribbon to the temple yesterday, and the creditors in the front pews turned pale.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade):
+1. A journeyman who was dismissed finishes them in secret, because the work was an own design and the wish is to see it complete. No theft is meant and the work would be signed if allowed. The workshop might take the journeyman back if the matter is explained.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
-3. A scholar who was banned from the library slips in at night and leaves coded messages for allies in the order of the books; the order points to a stolen manuscript. Catch the scholar, or join the chase for the manuscript.
-4. The Red Weathervane, led by Lorna Nordrake, wants to keep the city's old holidays from being shortened, and it goes about it by praising the officials loudly and watching them quietly. It was not lost: somebody in the council kept it back. The Red Weathervane will gather the signatures again, angrier. Find the culprit and hold both sides.
-5. It is not true that The Quiet Star wants to topple anyone: it wants to settle a feud between two families before the next feast, and for that it needs a decision from Marek Tarravin, who has not yet made up his mind. Whoever reaches Marek Tarravin first will shape that decision, and Jorund Aldermir knows it.
+3. A secret society of scholars uses the request as a signal, to arrange meetings in the stacks. The book itself is a code word. The librarians are not part of it, and one of them has begun to eavesdrop. The society wants only to be left alone.
+4. The fruit is eaten, but the answers that should come back with the basket do not. Telvira Granmere wants Kirsel Lanbrek's help to train the sons of the farmers to defend their own fields and is sending the same offer in a different form each week. Kirsel Lanbrek is amused and has not yet refused.
+5. The Bare Cupboard Order, led by Hunilde Quinness, wants to gather at every door where a seizure is about to take place, and it goes about it by lending a coin from the fund to a member on the edge of ruin. The ribbons mean a strike: nobody in the league will pay a debt until the interest is cut. The league has enough members to be dangerous. A lender who quietly accepted new terms would break the league, and be hated.
 
 SECRETS:
-- Marek Tarravin (consul): Has never read the old laws in full.
-- Brenna Aldermir (captain of the watch): Once let go somebody who should have been brought in.
-- Jorund Aldermir (keeper of the shrine): Once took the blame for a friend and regrets it.
-- Petra Dunmar (librarian): Knows who really started an old quarrel, and it was not the one who is blamed.
-- Lorna Nordrake (tavern keeper): Gambles more than she admits and loses more than she gambles.
-- Telvira Zandrake (mason): Quietly overcharges whoever never checks.
-- Jorel Seldrake (prelate): Keeps the key to a house that is not his own.
+- Kirsel Lanbrek (consul): Is carrying a stranger's seed in a pouch and has promised to plant it where it will never be found.
+- Asmira Ivosel (ward captain): Copied out a friend's last words and edited them before reading them to the gathered neighbours.
+- Drumil Armoor (keeper of the shrine): Removed a boundary stone by night, and the neighbour who lost an acre never knew.
+- Calder Ivosel (archivist): Made a pact to be spared from the next bitter winter, and does not know what has been spared in his place.
+- Lavenne Faldorn (tavern keeper): Sells a "lucky" item from the same box at triple the price, and has done for years.
+- Sabrel Zelvanik (mason): Keeps every love token ever given, however old, and burns one on each anniversary.
+- Eldric Colvane (bishop): Sells the same horse, dyed a new colour each time, to every stranger who comes through.
+- Edrina Tavbrake (minstrel): Broke a rule of hospitality once, and has been unlucky at every threshold since.
+- Leofric Horsand (painter): Carries a letter that nobody has been able to deliver.
+- Gadrissa Firdun (fixer): Once intervened in a quarrel and was thanked by the wrong side.
+- Qualden Firdun (old beggar): Lets a hated rival take an inheritance for granted, to keep the rival working.
+- Telvira Granmere (younger daughter of a great house): Has been passing counterfeit coins in small purchases, always the same three shops.
+- Hunilde Quinness (scholar without a chair): Has stored the savings of three neighbours in a single jar, and spent a tenth of it.
 
 FACTIONS AT WORK:
-- The Quiet Star: works by fasting in public until its demands are heard. Influence 5 of 5.
-- The Steady Anvil: works by paying a small fund to members in need and asking loyalty in return. Influence 4 of 5.
-- The Grey Dagger (hidden: a band of criminals), led by Jorel Seldrake with Petra Dunmar. It wants to take over the empty houses at the edge of the settlement. It works by burying its goods in places that look innocent. Influence 4 of 5.
-- The Red Weathervane: works by praising the officials loudly and watching them quietly. Influence 3 of 5.
+- The Faithful Lamp: works by preaching on one vice each season and neglecting the others. Influence 3 of 5.
+- The Footwork Society: works by holding a practice bout between two old friends to show the way. Influence 4 of 5.
+- The Rolling Bones (hidden: a gambling ring), led by Gadrissa Firdun. It wants to buy a plot beside the road where travellers stop to try their luck. It works by sending the losers home with a drink and a kind word. Influence 3 of 5.
+- The Quiet Hammer: works by starving a defiant workshop of materials and customers. Influence 4 of 5.
+- The Reformed Remnant (hidden: a band of heretics), led by Calder Ivosel. It wants to carry a hidden copy of the book out of the district. It works by arguing the old points over cups of ale. Influence 2 of 5.
+- The Quiet Fox (hidden: a band of criminals), led by Eldric Colvane. It wants to get a rich traveller to lose a fortune at cards. It works by letting a rival's goods go missing on the road. Influence 5 of 5.
+- The Golden Pipe: works by keeping a barrel of cider for every long rehearsal. Influence 2 of 5.
+- The Old Keystone: works by sending its young to learn the law. Influence 1 of 5.
+- The Bare Cupboard Order: works by lending a coin from the fund to a member on the edge of ruin. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Debt: The Grey Dagger holds its meeting place on terms that The Quiet Star set.
-- Blackmail: Jorel Seldrake kept the note that Brenna Aldermir wrote in anger and brings it out when a vote is close.
+- Alliance: The Quiet Hammer and The Rolling Bones drew up one petition between them, and each signed first on its own copy.
+- Debt: The Quiet Fox bought the right to use the sign of The Reformed Remnant and pays for it each year.
+- Blackmail: Eldric Colvane has the diary of Asmira Ivosel's late spouse, which names things best left unnamed.
+- Old grudge: Telvira Granmere left a post unwatched on the night one of the halls of The Bare Cupboard Order was robbed.
+- Blackmail: Eldric Colvane found the plan Telvira Granmere drew up to leave with the common fund, and sells silence by the month.
+
+LEGEND TRUTHS:
+- The Long Lamp: It is half true: something of the sort did happen, but it was told first about another place, and travellers fitted it to the Long Lamp long ago.
+- The Gilded Crow: Members of the Footwork Society tell the story at every chance, so that nobody asks what they really use the Gilded Crow for.
+- The Fine Thimble: The truth would shame the ancestors of Kirsel Lanbrek, who did what the legend blames on somebody else, and the family has quietly paid for several silences.
+- Shrine of the Open Candle: The only written account is kept by a bookbinder in Nethfork, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.
+- Cathedral of the Gentle Harvest: Members of the Footwork Society invented it the winter they needed new recruits, and the first recruits were the ones who claimed to have seen it.
+
+TRADE SECRETS:
+- Prices are settled in private by people of the Quiet Fox before the market opens.
 
 ==========================================================================================

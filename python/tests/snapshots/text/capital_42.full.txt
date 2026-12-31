@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CAPITAL
   Seed:                42
-  Content:             1
   Location:            Coastal Harbor
   Size:                Huge
   Age:                 Founded
@@ -99,101 +98,332 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Fair Larder (Baker)
-      A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood.
-      A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.
+      A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later.
+      A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.
     - The Careful Thread (Potter)
-      The maker works with the door open and talks to the work as if it could answer.
-      It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+      A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most.
+      A tool is said to have been made here that cuts only what it should, and no craftsperson has been able to explain how.
     - The Two Crows (Tavern)
-      The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate.
-      A debt of one silver piece has passed from owner to owner for generations, and the book that records it is the best-kept thing in the house.
-    - The Faithful Wagon (Caravan Master)
-      A chalkboard lists the day's departures, and a thick line is drawn under the one that is never allowed to leave late.
-      A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.
-    - The Curious Compass (Mages Guild)
-      A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour.
-      A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
-    - Temple of the Three Stars (Sacred Temples)
-      A single bell hangs in the hall, and it is rung only by whoever arrives first each morning.
-      A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+      Spilled drink is blessed, not mopped: the keeper says a word over it and only then fetches the rag.
+      A fiddle hangs on the wall that no one may play: whoever tried it years ago heard a second fiddler accompany from the dark.
+    - The Long Lantern (Caravan Master)
+      Guides who are between jobs are paid to sit by the window and give honest opinions about the weather.
+      Guides give back a coin to any traveller who returns without having needed them, in the spirit of an old and rather rueful warranty.
+    - The Restless Prism (Mages Guild)
+      The doorbell plays a different tune for each visitor, and none of them has ever been the same.
+      Tradition holds that the house was built overnight by a spirit that wanted a good view of the stars.
+    - Temple of the Nine Candles (Sacred Temples)
+      The cloth hung before the inner shrine is changed with the moon, and the old cloth is cut up and given away in pieces.
+      It is told that a stray goat wandered up to the altar and ate the offerings, and the priest declared it a sign; it has a stall in the courtyard.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Delric Prestmar, first magistrate (man, 63 years): rules
-      speaks of himself in the third person when annoyed; wants to be believed the first time
-    - Brannic Talbrek, commander of the city watch (man, 33 years): keeps order
-      keeps a tiny bell tied to a boot so that nobody is ever startled; wants to be thanked, once, by somebody who was in the wrong
-    - Ronan Radbrake, senior priest (man, 66 years): leads worship
-      The Temple of the Three Stars
-      comes out with proverbs nobody has heard before and swears they are old; wants to find somebody who left without saying why
-    - Jorund Redbrake, baker (man, 37 years): runs a place
+    - Furvina Penrake, first magistrate (woman, 65 years): rules
+      leads the way into a room and leaves it last, always, without comment; wants to walk the whole length of the beach at low tide
+    - Serafel Fanness, master of the city watch (woman, 49 years): keeps order
+      gives each of her opinions a firm price, "worth two coppers" or "worth nothing"; wants to prove that an old suspicion was right
+    - Enrel Cerdar, master of rites (man, 72 years): leads worship
+      The Temple of the Nine Candles
+      leaves one small flaw in everything made, "so as not to offend the gods"; wants to sail once on a big ship and be not seasick
+    - Kendric Falmar, oven keeper (man, 47 years): runs a place
       The Fair Larder
-      names a price and then looks away, as if it were embarrassing; wants to see the business grow beyond a single house
-    - Radmar Dunmar, potter (man, 65 years): runs a place
+      answers every question with a story that ends up being about something else; wants to keep a garden alive through one bad year
+    - Naldo Rankamp, glazer (man, 53 years): runs a place
       The Careful Thread
-      never finishes a sentence that is about the future; wants to close one deal that nobody else could match
-    - Hedric Valbrek, tavern keeper (man, 48 years): runs a place
+      gives a pinch of salt with every deal, for luck; wants to repaint the front of the shop and have people say it is a different place
+    - Yarmila Kalbrek, tavern keeper (woman, 28 years): runs a place
       The Two Crows
-      sniffs every cup before drinking and then drains it; wants to pay off an old debt before the winter
-    - Telvira Edmoor, caravan master (woman, 55 years): runs a place
-      The Faithful Wagon
-      gives a pinch of salt with every deal, for luck; wants to learn what became of somebody she once travelled with
-    - Arvel Hendrake, guildmaster of the mages (man, 36 years): runs a place
-      The Curious Compass
-      carries a little notebook and shows it to nobody; wants to make peace with a neighbour before it is too late
+      names the stalls on either side "the Rival" and "the Other Rival"; wants to stay warm on the coldest night of the year with nothing but a blanket
+    - Valmer Abrimar, caravan guide (man, 33 years): runs a place
+      The Long Lantern
+      talks of the goods as if they were old friends who must find a good home; wants to make the finest loaf anyone has ever tasted, just once
+    - Quindra Nelbrake, warden of the mages (woman, 61 years): runs a place
+      The Restless Prism
+      asks for the news and then speaks for an hour without drawing breath; wants to learn a charm that does only one small thing, and does it well
+    - Kesara Berenik, master craftsman (woman, 39 years): informal leader
+      weaves a pattern of her own into every cloth, as a mark of the maker; wants to keep what she has built from falling into the wrong hands
+    - Zivara Falmar, herbalist (woman, 49 years): informal leader
+      gives a sweet to every patient and then forgets to take one; wants to find the right dose for a remedy that has always been guessed
+    - Dukira Neldell, street preacher (woman, 35 years): informal leader
+      sits very long in silence, and nobody dares ask if she sleeps; wants to teach a stubborn sceptic one prayer that works for such a person
+    - Camrin Barvale, head of an old family (man, 49 years): informal leader
+      whispers to the first snow, the first fruit and the first guest of each year; wants to learn the oldest word for "friend"
+    - Gundela Framarch, wealthy merchant (woman, 60 years): informal leader
+      has been known to close a shop for a day to attend a customer's wedding; wants to admit to a mistake before anybody has found it out
+    - Vanrel Tessimar, fixer (woman, 41 years): informal leader
+      keeps all the offcuts of leather and makes something odd of them yearly; wants to reach the top of the cliff by the hard way, with no rope
+    - Nirra Adlerin, scholar without a chair (woman, 65 years): informal leader
+      is certain that bees know everyone's secrets and keeps them informed; wants to give up a point of pride that is costing more than it is worth
+    - Gonvar Ivrenal, painter (man, 53 years): informal leader
+      tears up when scolded and then does the same thing again; wants to make the house so cosy that visitors forget to leave
+    - Korvella Carvane, old beggar (woman, 63 years): informal leader
+      leans on whatever is nearest, a wall, a post or a stranger; wants to learn one song perfectly and sing it only once
+    - Lonvela Tannor, advocate (woman, 47 years): informal leader
+      wears a hat with a feather that grows a little each year; wants to sit by a still pond and watch the fish rise
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Prestmar (noble)
-        Delric Prestmar, 63: head of the family
-        Lucenne Prestmar, 29: daughter
-        Lemar Prestmar, 13: grandson
-    - Talbrek (common)
-        Brannic Talbrek, 33: head of the family
-        Lucan Talbrek, 28: husband
-        Asmira Talbrek, 12: daughter
-    - Radbrake (common)
-        Ronan Radbrake, 66: head of the family
-        Aldis Radbrake, 68: wife
-        Soren Radbrake, 23: son
-    - Redbrake (common)
-        Jorund Redbrake, 37: head of the family
-        Kaelin Redbrake, 37: wife
-        Halsa Redbrake, 18: daughter
-    - Dunmar (common)
-        Radmar Dunmar, 65: head of the family
-        lives alone since the children grew up and left
-    - Valbrek (craft)
-        Hedric Valbrek, 48: head of the family
-        has never married and lives alone
-    - Edmoor (craft)
-        Telvira Edmoor, 55: head of the family
-        came here alone and has no family in the settlement
-    - Hendrake (merchant)
-        Arvel Hendrake, 36: head of the family
-        Pelira Hendrake, 38: wife
+    - Penrake (noble)
+        Furvina Penrake, 65: head of the family
+        Danessa Penrake, 68: wife
+        Hunilde Penrake, 36: daughter
+        Torilda Penrake, 6: daughter
+    - Fanness (craft)
+        Serafel Fanness, 49: head of the family
+        Irsenne Fanness, 9: daughter
+    - Cerdar (craft)
+        Enrel Cerdar, 72: head of the family
+        Dorina Cerdar, 70: wife
+        Ulmon Cerdar, 32: son
+    - Falmar (common)
+        Kendric Falmar, 47: head of the family
+        Zivara Falmar, 49: wife
+        Jadrek Falmar, 31: son
+        Lesbet Falmar, 15: daughter
+        Oreta Falmar, 13: daughter
+    - Rankamp (merchant)
+        Naldo Rankamp, 53: head of the family
+        Orvard Rankamp, 55: husband
+    - Kalbrek (common)
+        Yarmila Kalbrek, 28: head of the family
+        Mirkal Kalbrek, 32: husband
+        Norvane Kalbrek, 12: daughter
+    - Abrimar (merchant)
+        Valmer Abrimar, 33: head of the family
+        Rusela Abrimar, 39: wife
+        Stavel Abrimar, 57: father
+        Nystra Abrimar, 16: daughter
+    - Nelbrake (noble)
+        Quindra Nelbrake, 61: head of the family
+        Belorra Nelbrake, 61: sister
+    - Berenik (craft)
+        Kesara Berenik, 39: head of the family
+        lost her home to a fire and lodges alone in a single room
+    - Neldell (common)
+        Dukira Neldell, 35: head of the family
+        Fandrik Neldell, 37: husband
+    - Barvale (merchant)
+        Camrin Barvale, 49: head of the family
+        Corvenna Barvale, 49: wife
+        Orston Barvale, 20: son
+    - Framarch (merchant)
+        Gundela Framarch, 60: head of the family
+        Borlus Framarch, 66: husband
+        Ubrik Framarch, 44: son
+        Berolf Framarch, 19: son
+    - Tessimar (common)
+        Vanrel Tessimar, 41: head of the family
+        Tadeo Tessimar, 36: husband
+        Neresse Tessimar, 19: daughter
+        Hevrella Tessimar, 15: daughter
+        Herrin Tessimar, 0: daughter
+    - Adlerin (poor)
+        Nirra Adlerin, 65: head of the family
+        Garric Adlerin, 64: husband
+        Lodrine Adlerin, 24: daughter
+        Ondira Adlerin, 20: daughter
+    - Ivrenal (craft)
+        Gonvar Ivrenal, 53: head of the family
+        Marvus Ivrenal, 32: son
+    - Carvane (poor)
+        Korvella Carvane, 63: head of the family
+        Jaspen Carvane, 20: son
+    - Tannor (craft)
+        Lonvela Tannor, 47: head of the family
+        Imbar Tannor, 53: husband
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Patient Scroll (circle of scholars; influence 3 of 5): led by Arvel Hendrake
-      Aim: sell its maps and almanacs to every traveller
-    - The Old Banner (noble house; influence 5 of 5): led by Delric Prestmar
-      Aim: have the house's founder honoured with a feast day
-    - The White Seal (company of merchants; influence 4 of 5): led by Hedric Valbrek
-      Aim: have the tolls lowered for its own caravans
-    - The Silver Plane (guild of craftsfolk; influence 3 of 5): led by Jorund Redbrake
-      Aim: keep outsiders from selling cheap goods in the market
-    - The Golden Plume (party of the court; influence 2 of 5): led by Radmar Dunmar
-      Members: Ronan Radbrake
-      Aim: win the sole right to supply the court's table
+    - The Steady Spear (circle of the guard; influence 4 of 5): led by Serafel Fanness
+      Aim: take the families of the jailed under its protection until the trial
+    - The Crust and Tankard Men (fellowship of bakers and brewers; influence 4 of 5): led by Kendric Falmar
+      Aim: keep the recipe for the best loaf from every outsider
+    - The Tuneful Rabble (circle of artists and musicians; influence 3 of 5): led by Gonvar Ivrenal
+      Aim: rent the old barn at the edge of town for rehearsals
+    - The White Chisel (guild of craftsfolk; influence 3 of 5): led by Naldo Rankamp
+      Members: Lonvela Tannor
+      Aim: win the right to cut timber for guild use at a low fee
+    - The Brothers of the Last Crust (religious charity; influence 2 of 5): led by Enrel Cerdar
+      Members: Zivara Falmar, Dukira Neldell, Camrin Barvale
+      Aim: train new brothers and sisters in the vows of service
+    - The Black Coin (company of merchants; influence 2 of 5): led by Gundela Framarch
+      Members: Camrin Barvale
+      Aim: stop customers from taking the goods and paying next season
+    - The Debt Breakers (league of debtors; influence 2 of 5): led by Kesara Berenik
+      Members: Lonvela Tannor
+      Aim: swear a holy oath that no member will ever abandon another to the jail
+    - The Gnaw Stoppers (league of ratcatchers; influence 1 of 5): led by Nirra Adlerin
+      Members: Zivara Falmar, Korvella Carvane
+      Aim: keep the pests from spreading to the next farm along the road
+    - The Old Sceptre (party of the court; influence 5 of 5): led by Furvina Penrake
+      Members: Vanrel Tessimar, Dukira Neldell, Korvella Carvane
+      Aim: stop an unwelcome treaty before the envoys sign it
+    - The Patient Bridge (league of burghers; influence 1 of 5): led by Quindra Nelbrake
+      Members: Vanrel Tessimar
+      Aim: fix a fair price for the standard loaf and stand by it
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Old grudge: The Old Banner - The White Seal
-    - Alliance: The Golden Plume - The Silver Plane
-    - Alliance: Hedric Valbrek - Jorund Redbrake
-    - Loyalty: Ronan Radbrake > Arvel Hendrake
-    - Old grudge: Delric Prestmar - Radmar Dunmar
+    - Old grudge: The Brothers of the Last Crust - The Tuneful Rabble
+    - Debt: The Patient Bridge > The Old Sceptre
+    - Old grudge: The Crust and Tankard Men - Gonvar Ivrenal
+    - Rivalry: Kendric Falmar - Nirra Adlerin
+    - Alliance: The White Chisel - Yarmila Kalbrek
+    - Old grudge: Camrin Barvale - Dukira Neldell
+    - Alliance: The Crust and Tankard Men - The Old Sceptre
+    - Loyalty: Gundela Framarch > Camrin Barvale
+    - Rivalry: The Gnaw Stoppers - The Tuneful Rabble
+    - Debt: The Patient Bridge > The Brothers of the Last Crust
+    - Alliance: The Gnaw Stoppers - The Steady Spear
+    - Debt: The Crust and Tankard Men > The Patient Bridge
+    - Rivalry: Gonvar Ivrenal - Serafel Fanness
+    - Alliance: The Crust and Tankard Men - The Debt Breakers
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (4):
+    - The Blessing of the Boats (spring)
+      Every boat of Elsinalis is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening.
+      Enrel Cerdar (master of rites) is the one who gives the signal to begin.
+    - The Night of Coloured Fire (summer)
+      The alchemists of Elsinalis set up a row of small furnaces in the main square and show the crowd what burns blue, green or violet. The children are given a pinch of sparkling powder to throw on the flames, and the loudest bang is applauded loudly.
+    - The Day of the Apprentices (summer)
+      For one day the apprentices of Elsinalis give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+      It opens with a ceremony of The White Chisel.
+    - The Night of the Great Light (winter)
+      On the stormiest night expected, the beacon above Elsinalis is lit by the oldest sailor and fed with a bundle of wood from every boat. The crews who are out at sea answer with their own lamps, and the shore sits up until the last answer is seen.
+      On the day, the last word belongs to the members of The Steady Spear.
+
+  Customs (3):
+    - Neighbours greet each other with "Bread and salt", and the answer is "And a seat by the fire". A greeting that is not answered in full is taken as a slight.
+    - A loan is not valid unless two neighbours see it handed over and the borrower licks a pinch of salt from his own palm. In Elsinalis this is thought more binding than a contract.
+    - A book kept by The Black Coin may be read by anyone in Elsinalis on the first day of the year, and the page of the longest-standing debt is read aloud. Merchants of no rank are asked to do the same.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Fair Larder
+      For thirty winters the stores of the Fair Larder came up short by exactly one barrel. A band of travelling players kept the accounts, and the accounts were always perfect. The door of the Fair Larder has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Whatever was left of it was buried under the floor of the Fair Larder, and the floor was laid again with the same stones in the same order.
+      Told today: The story is told to strangers on their first evening in Elsinalis, so that nobody can say afterwards that they were not warned.
+    - The Careful Thread
+      A baby was left on the step of the Careful Thread in a basket lined with fine cloth. A stranger in a grey cloak took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. A rope worn smooth hangs from an iron ring on the bank near the Careful Thread. It sways against the current, and nobody has ever seen a boat tied to it. The family of Lonvela Tannor kept what was saved, and still shows it at weddings to anyone who asks politely.
+      Told today: Nobody turns their back on the Careful Thread when passing it at night, not even those who say they do not believe.
+    - The Two Crows
+      A singing contest was held at the Two Crows, and two sisters who ran the ferry won it with a song that nobody remembered hearing before. The judges kept the winning verse a secret. The bell above the Two Crows cannot be rung clean: it always gives a cracked note, whoever pulls the rope. A monument was begun and never finished: the mason died before he could cut the last letter of the name.
+      Told today: At the Two Crows the first cup of every evening is poured out for the one in the story, and nobody laughs when it is done.
+    - The Long Lantern
+      Before leaving for good, a hermit who came down from the hills once a year buried something heavy close to the Long Lantern and told nobody where. All that is known is that it took two people to carry, and that it was not gold. Chalk drawings appear on the wall beside the Long Lantern that nobody in Elsinalis admits to making, and they are always of the same tall figure. The matter ended with a shrug, which is how most things end here.
+      Told today: Parents warn their children not to go down to the cellar of the Long Lantern alone, and the children, being children, go down in pairs.
+    - The Restless Prism
+      An innocent was hanged in front of the Restless Prism for a crime that the Old Sceptre had committed. It all came out too late to matter. A line is cut into the wall of the Restless Prism, higher than a tall man's head, with a date beside it that nobody can read. No flood in living memory has come anywhere near it. The lane where it happened was renamed three times, and each new name came closer to the thing everyone refused to say.
+      Told today: Everyone hurries past the Restless Prism after dark, and everyone says it is only because they are cold.
+    - Temple of the Nine Candles
+      On a wager, the first lord of Elsinalis promised to spend a whole night in the Temple of the Nine Candles with a single candle. By morning the candle was still burning and the door was barred from inside, but whoever had stayed left no trace. A single coin minted in no known town is nailed to the beam above the entrance of the Temple of the Nine Candles. Thieves have tried; the coin has stayed. A lamp has been kept lit at the Temple of the Nine Candles every night since, and whoever forgets to trim it does not forget twice.
+      Told today: Nobody in Elsinalis makes a promise inside the Temple of the Nine Candles; they step outside first, and then they mean it.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 3 copper (dear: it is a big place and demand is high)
+    - A basket of fresh fish: 5 copper
+    - A plain meal: 8 copper (dear: it is a big place and demand is high)
+    - A good meal: 4 silver (dear: it is a big place and demand is high)
+    - A mug of ale: 5 copper (dear: it is a big place and demand is high)
+    - A bottle of wine: 2 silver and 5 copper
+    - A bottle of fine wine: 7 gold (dear: the place is rich)
+    - A waterskin of clean water: 3 copper (dear: it is a big place and demand is high)
+    Lodging:
+    - A bed in the common room: 14 copper (dear: it is a big place and demand is high)
+    - A private room: 7 silver (dear: it is a big place and demand is high)
+    - A night's stabling for a horse: 10 copper
+    - A hot bath: 7 copper (dear: it is a big place and demand is high)
+    Travel:
+    - A riding horse: 67 gold
+    - A mule: 13 gold and 5 silver (dear: few mules are bred near the sea)
+    - A cart: 18 gold and 5 silver (dear: the place is rich)
+    - A day's passage by boat: 2 silver
+    Arms and gear:
+    - A dagger: 2 gold and 1 silver
+    - A sword: 15 gold and 5 silver
+    - A bow: 21 gold
+    - A shield: 10 gold and 5 silver
+    - A shirt of mail: 51 gold
+    - Fifty feet of rope: 7 silver (cheap: the ships use rope)
+    - A lantern: 3 gold and 1 silver
+    - A bundle of firewood: 5 copper (dear: it is a big place and demand is high)
+    Services:
+    - A visit from a healer: 1 gold
+    - A letter written by a scribe: 2 silver
+    - A guide for a day: 1 gold and 3 silver (dear: it is a big place and demand is high)
+    - A messenger to the next town: 9 silver (dear: it is a big place and demand is high)
+    - A lawyer for one case: 3 gold and 3 silver
+    - A hired hand for a day: 2 silver and 5 copper (dear: it is a big place and demand is high)
+    - A hired sword for a day: 3 gold and 9 silver (dear: it is a big place and demand is high)
+    Made here:
+    - A candle for the shrine: 2 copper
+    - A sack of salt: 4 silver (cheap: it is made here)
+  Market days:         Every day, from first light until dusk; the big market is on the seventh day of the week
+  Where:               In the main square
+  Sold most:           Candles, relics and food for pilgrims; goods off the ships
+  Great fair:          A great fair is held once a year, in autumn
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Candles: the yards by the water take a good share of them; carters haul them by road to a port two days away.
+    - Salt: carts wait in line for it at the end of each week; they stow it in the holds and sail to the fishing harbours along the shore.
+    - Sails: nothing leaves before the guild has looked it over; most of them end up sold to the ports across the water.
+    - Ropes: a master and a few apprentices do what a town expects of ten; buyers from the nearest market town come for them.
+    - Relics: orders pile up whenever there is talk of war or a wedding; the road to the villages round about carries the greater part.
+    Buys:
+    - Wine: carts bring it by road from a city several days off.
+    - Cheese: the storekeepers order it from a city several days off.
+    - Incense: it has to be brought in from the nearest market town.
+    - Cattle: it comes by sea from the ports across the water.
+    Trade note:
+    - Weights and quality are checked by the people of the White Chisel, who fine without hurry and without mercy.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Elsinalis tripe pasties
+      With coarse salt and fennel; children learn to make them before they learn their letters.
+    - Cod ember-baked parcels from the iron pan
+      The secret, they say, is the lard and the fennel; the dockhands buy them by the bowl at the quay.
+    - Sardine spread in brine
+      Served with dill and samphire on the side; the boat crews take it with them when they put out.
+    - Elsinalis crab broth
+      Nothing but garlic, sage and patience; the first thing offered to a traveller.
+    - Elsinalis rough-cut potted paste of beef
+      Made with lentil and a little leek; no table goes without it during the Day of the Apprentices.
+    What people drink:
+    - Watered wine
+      Cut with water so that it lasts the afternoon; the sailors' first order ashore; none is made here, and every cask has paid a carrier.
+      A bottle costs 2 silver and 5 copper.
+    - Red wine
+      Rough when young, kinder after a year; poured when a bargain is struck; it is brought in from outside and priced to match.
+      A bottle costs 2 silver and 5 copper.
+    - Mulled wine
+      Warmed with peel and whatever spice can be found; kept by for visitors; it comes from elsewhere, so it is not cheap.
+      A bottle costs 2 silver and 5 copper.
+    - Black tea
+      Strong, sweetened by those who can; drunk late, when the day's work is over.
+    Taverns and inns:
+    - The Two Crows (tavern)
+      House speciality: Elsinalis crisp cheese croquettes. Flavoured with lentil, finished with thyme.
+      Fishers smelling of the morning catch.
+      A meal here: 8 copper.
+    - The Porch of the Shield (inn)
+      House speciality: Brown ale. Malty and a little cloudy.
+      Sailors spending their pay faster than they earned it.
+      A meal here: 8 copper.
+    - The Four Owls and a Rooster (inn)
+      House speciality: White wine. Dry and pale, cooled in the well when possible.
+      Dockhands and the clerks who count their loads.
+      A meal here: 8 copper.
+    At table:
+    - Whoever breaks bread passes it on with the same hand.
+    - Whoever pours for others must not pour their own cup.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -229,83 +459,167 @@ Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guar
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
 
 NOTABLE PLACES:
-Visitors will hear of The Fair Larder, a bakery. A chalkboard lists today's goods in a hand that wobbles whenever the owner is in a good mood. A feast was once ordered for a hundred guests with a single day's notice, and the owners still treat it as the finest week of their working lives.
+The Fair Larder is a bakery, and worth a visit. A small iron bell announces fresh goods, and a rival bell somewhere nearby always answers a moment later. A traveller once gave a handful of unfamiliar seeds in payment, and what grew from them still flavours one of the house's dishes.
 
-A pottery goes by the name of The Careful Thread. The maker works with the door open and talks to the work as if it could answer. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.
+A pottery is called The Careful Thread. A wall of samples is kept at eye level, and each is labelled with the year and the mistake that taught the most. A tool is said to have been made here that cuts only what it should, and no craftsperson has been able to explain how.
 
-Then there is The Two Crows, a tavern. The tavern keeper greets strangers with a question instead of a drink and writes the answer on a slate. A debt of one silver piece has passed from owner to owner for generations, and the book that records it is the best-kept thing in the house.
+Among the places to know is The Two Crows, a tavern. Spilled drink is blessed, not mopped: the keeper says a word over it and only then fetches the rag. A fiddle hangs on the wall that no one may play: whoever tried it years ago heard a second fiddler accompany from the dark.
 
-The Faithful Wagon, a caravan master's office, deserves a mention. A chalkboard lists the day's departures, and a thick line is drawn under the one that is never allowed to leave late. A ledger of every journey is kept, and the final page of each entry carries a single word chosen by the traveller on return.
+The Long Lantern, a caravan master's office, deserves a mention. Guides who are between jobs are paid to sit by the window and give honest opinions about the weather. Guides give back a coin to any traveller who returns without having needed them, in the spirit of an old and rather rueful warranty.
 
-The Curious Compass is a mages' guildhall. A faint smell of burnt sugar hangs in the air, and the candles burn a slightly different colour each hour. A feud with a neighbouring house of the trade ended when both sides discovered they had been writing the same book in secret.
+A mages' guildhall goes by the name of The Restless Prism. The doorbell plays a different tune for each visitor, and none of them has ever been the same. Tradition holds that the house was built overnight by a spirit that wanted a good view of the stars.
 
-Visitors will hear of the Temple of the Three Stars. A single bell hangs in the hall, and it is rung only by whoever arrives first each morning. A stranger once gave the temple a heavy book in a language nobody reads, and each priest takes a turn guessing what it says.
+The Temple of the Nine Candles deserves a mention. The cloth hung before the inner shrine is changed with the moon, and the old cloth is cut up and given away in pieces. It is told that a stray goat wandered up to the altar and ate the offerings, and the priest declared it a sign; it has a stall in the courtyard.
 
 PEOPLE:
-Delric Prestmar, 63, is the first magistrate of Elsinalis. Those who meet him notice that he speaks of himself in the third person when annoyed. He hopes to be believed the first time. He comes from the Prestmar family, of noble stock, and shares a home with a 29-year-old daughter and a grandson.
+Furvina Penrake is the first magistrate who rules Elsinalis, and is 65 years old. She lives in hope of being able to walk the whole length of the beach at low tide. She leads the way into a room and leaves it last, always, without comment. She is one of the Penrake family, of noble stock. She lives with her wife and two daughters.
 
-Brannic Talbrek, a man in his early thirties, is the commander of the city watch, in charge of keeping order in Elsinalis. His people, the Talbrek family, are common folk. At home he has his husband and a 12-year-old daughter. He keeps a tiny bell tied to a boot so that nobody is ever startled. He would give a great deal to be thanked, once, by somebody who was in the wrong.
+At 49, Serafel Fanness answers for the order of Elsinalis as a master of the city watch. More than anything, she wants to prove that an old suspicion was right. She leads the Fanness family, craftsfolk, and lives with a 9-year-old daughter. People say that she gives each of her opinions a firm price, "worth two coppers" or "worth nothing".
 
-Ronan Radbrake leads the worship at the Temple of the Three Stars as a senior priest, and is 66 years old. The first thing you notice is that he comes out with proverbs nobody has heard before and swears they are old. He was born into the Radbrake family, common folk, and lives with his wife and a 23-year-old son. He is determined to find somebody who left without saying why.
+Enrel Cerdar serves at the Temple of the Nine Candles as a master of rites and leads the worship there. He has lived 72 years. One learns quickly that he leaves one small flaw in everything made, "so as not to offend the gods". He lives with his wife and a 32-year-old son, as part of the Cerdar family, craftsfolk. He wants to sail once on a big ship and be not seasick.
 
-At 37, Jorund Redbrake is the baker of The Fair Larder. He comes from the Redbrake family, common folk, and shares a home with his wife and an 18-year-old daughter. He is someone who names a price and then looks away, as if it were embarrassing. He wants to see the business grow beyond a single house.
+Kendric Falmar, a man in his late forties, answers for The Fair Larder as an oven keeper. Nobody doubts that he answers every question with a story that ends up being about something else. He dreams of the day he can keep a garden alive through one bad year. He belongs to the Falmar family, common folk, and keeps a household with his wife and three children.
 
-Radmar Dunmar runs The Careful Thread as a potter. He is an elderly man. Those who meet him notice that he never finishes a sentence that is about the future. His people, the Dunmar family, are common folk. He lives alone since the children grew up and left. What he wants most is to close one deal that nobody else could match.
+Among those who matter here is Naldo Rankamp, 53, who looks after The Careful Thread as a glazer. He comes of the Rankamp family, merchants, and shares his table with his husband. It is said of him that he gives a pinch of salt with every deal, for luck. He is determined to repaint the front of the shop and have people say it is a different place.
 
-Hedric Valbrek, 48, is in charge of The Two Crows as a tavern keeper. He sniffs every cup before drinking and then drains it. He hopes to pay off an old debt before the winter. He was born into the Valbrek family, craftsfolk. He has never married and lives alone.
+Yarmila Kalbrek is a young woman, and is in charge of The Two Crows as a tavern keeper. She has made up her mind to stay warm on the coldest night of the year with nothing but a blanket. Everyone who deals with her learns that she names the stalls on either side "the Rival" and "the Other Rival". She keeps her home with her husband and a 12-year-old daughter. The Kalbrek family are common folk.
 
-Telvira Edmoor, a woman in her mid-fifties, is the caravan master of The Faithful Wagon. The first thing you notice is that she gives a pinch of salt with every deal, for luck. She comes from the Edmoor family, craftsfolk. She came here alone and has no family in the settlement. She would give a great deal to learn what became of somebody she once travelled with.
+Valmer Abrimar manages The Long Lantern as a caravan guide. He is a man in his early thirties. The first thing you notice is that he talks of the goods as if they were old friends who must find a good home. He is the head of the Abrimar family, merchants, and has his wife, his father and a 16-year-old daughter at home. He would give a great deal to make the finest loaf anyone has ever tasted, just once.
 
-Arvel Hendrake runs The Curious Compass as a guildmaster of the mages, and is 36 years old. He is someone who carries a little notebook and shows it to nobody. He is determined to make peace with a neighbour before it is too late. His people, the Hendrake family, are merchants. At home he has his wife.
+Quindra Nelbrake has seen 61 winters, and is the warden of the mages of The Restless Prism. She shares a roof with her sister: the Nelbrake family, of noble stock. She means to learn a charm that does only one small thing, and does it well. It is hard to miss that she asks for the news and then speaks for an hour without drawing breath.
+
+Here lives Kesara Berenik, 39, who has no office in Elsinalis, yet as a master craftsman is the one people turn to. There is one thing to know: she weaves a pattern of her own into every cloth, as a mark of the maker. She would like nothing better than to keep what she has built from falling into the wrong hands. Her family name is Berenik, and they are craftsfolk. She lost her home to a fire and lodges alone in a single room.
+
+Zivara Falmar, aged 49, holds no rank in Elsinalis, but as a herbalist is heeded all the same. What she wants most is to find the right dose for a remedy that has always been guessed. She is the sort who gives a sweet to every patient and then forgets to take one. She is the wife of Kendric Falmar, who heads the Falmar family.
+
+Dukira Neldell (35) holds no title in Elsinalis, but as a street preacher is the one people listen to. She longs to teach a stubborn sceptic one prayer that works for such a person. She comes from the Neldell family, common folk, and shares a home with her husband. She is, above all, someone who sits very long in silence, and nobody dares ask if she sleeps.
+
+Camrin Barvale, 49, wears no title in Elsinalis, yet as a head of an old family speaks for many. Those who meet him notice that he whispers to the first snow, the first fruit and the first guest of each year. He was born into the Barvale family, merchants, and lives with his wife and a 20-year-old son. He hopes to learn the oldest word for "friend".
+
+It is worth asking after Gundela Framarch, a woman in her early sixties, who has no official say in Elsinalis, but as a wealthy merchant her word carries. She is someone who has been known to close a shop for a day to attend a customer's wedding. She is looking for a way to admit to a mistake before anybody has found it out. She is one of the Framarch family, merchants. She lives with her husband and two sons.
+
+Vanrel Tessimar holds no office in Elsinalis, though as a fixer she is often asked for advice, and is 41 years old. She leads the Tessimar family, common folk, and lives with her husband and three daughters. She keeps all the offcuts of leather and makes something odd of them yearly. Sooner or later, she intends to reach the top of the cliff by the hard way, with no rope.
+
+At 65, Nirra Adlerin has no office in Elsinalis, yet as a scholar without a chair is the one people turn to. She lives in hope of being able to give up a point of pride that is costing more than it is worth. People say that she is certain that bees know everyone's secrets and keeps them informed. She lives with her husband and two daughters, as part of the Adlerin family, people of little means.
+
+Gonvar Ivrenal holds no rank in Elsinalis, but as a painter is heeded all the same. He has lived 53 years. One learns quickly that he tears up when scolded and then does the same thing again. He belongs to the Ivrenal family, craftsfolk, and keeps a household with a 32-year-old son. More than anything, he wants to make the house so cosy that visitors forget to leave.
+
+Korvella Carvane, a woman in her early sixties, holds no title in Elsinalis, but as an old beggar is the one people listen to. She comes of the Carvane family, people of little means, and shares her table with a 20-year-old son. She wants to learn one song perfectly and sing it only once. Nobody doubts that she leans on whatever is nearest, a wall, a post or a stranger.
+
+Among those who matter here is Lonvela Tannor, 47, who wears no title in Elsinalis, yet as an advocate speaks for many. It is said of her that she wears a hat with a feather that grows a little each year. She dreams of the day she can sit by a still pond and watch the fish rise. She keeps her home with her husband. The Tannor family are craftsfolk.
 
 FACTIONS:
-The Patient Scroll is a circle of scholars, led by Arvel Hendrake, a guildmaster of the mages. It has enough weight to tip a close decision. Its declared aim is to sell its maps and almanacs to every traveller.
+The Steady Spear, a circle of the guard, is headed by Serafel Fanness, a master of the city watch. Many wait to learn what it thinks before they act. In the open, it is trying to take the families of the jailed under its protection until the trial. The Gnaw Stoppers and The Steady Spear pay one offering to the temple between them, and the priests have stopped asking who gave more.
 
-Delric Prestmar, a first magistrate, leads The Old Banner, a noble house. For now it is working to have the house's founder honoured with a feast day. Everyone here has to reckon with it sooner or later. The Old Banner still resents a promise that The White Seal broke a generation ago.
+The head of The Crust and Tankard Men, a fellowship of bakers and brewers, is Kendric Falmar, an oven keeper. It is one of the strongest voices in the settlement. It has set itself to keep the recipe for the best loaf from every outsider. The Crust and Tankard Men says that Gonvar Ivrenal kept a keepsake that belongs to its dead. The Crust and Tankard Men and The Old Sceptre once faced the same threat and still keep the date. The Crust and Tankard Men owes The Patient Bridge the interest on a loan whose original sum was forgiven long ago. The members of The Crust and Tankard Men and The Debt Breakers have intermarried so often that few of them could say which they belong to.
 
-The White Seal, a company of merchants, is headed by Hedric Valbrek, a tavern keeper. It wants to have the tolls lowered for its own caravans. It is listened to in most of the streets.
+The Tuneful Rabble is a circle of artists and musicians. Its head is Gonvar Ivrenal, a painter. It has enough weight to tip a close decision. For now it is working to rent the old barn at the edge of town for rehearsals. The Tuneful Rabble turned the patron of The Brothers of the Last Crust against it in a single supper. Members of The Gnaw Stoppers and The Tuneful Rabble cross the street rather than greet each other.
 
-The Silver Plane is a guild of craftsfolk, led by Jorund Redbrake, a baker. It is neither the loudest voice nor the quietest. Its declared aim is to keep outsiders from selling cheap goods in the market. The Golden Plume and The Silver Plane sit at the same table whenever something is to be shared out.
+The White Chisel is a guild of craftsfolk run by Naldo Rankamp, a glazer. Its members include Lonvela Tannor. Its declared aim is to win the right to cut timber for guild use at a low fee. It has its share of a say here. Yarmila Kalbrek warned The White Chisel of an inspection an hour before it came, and everything was found in order.
 
-Radmar Dunmar, a potter, leads The Golden Plume, a party of the court. For now it is working to win the sole right to supply the court's table. Ronan Radbrake is one of its people. It is heard now and then, and seldom obeyed.
+The Brothers of the Last Crust, a religious charity, takes its lead from Enrel Cerdar, a master of rites. It hopes to train new brothers and sisters in the vows of service. It is no great power, but it is not nothing. It numbers Zivara Falmar, Dukira Neldell and Camrin Barvale among its people. The Patient Bridge owes The Brothers of the Last Crust a cask of lamp oil each season for a favour from long ago.
 
-Some ties between neighbours are common knowledge. Hedric Valbrek and Jorund Redbrake want the same things for the settlement and have learned to ask for them together. Ronan Radbrake believes that Arvel Hendrake is the only one who sees what the settlement needs. Delric Prestmar still crosses the street to avoid Radmar Dunmar, after twenty years.
+Gundela Framarch, a wealthy merchant, speaks for The Black Coin, a company of merchants. Camrin Barvale is one of its people. Some listen when it speaks, though most do not. These days it is busy trying to stop customers from taking the goods and paying next season.
+
+The Debt Breakers is a league of debtors. At its head is Kesara Berenik, a master craftsman. It makes itself heard in a small way. It makes no secret of wanting to swear a holy oath that no member will ever abandon another to the jail. It counts Lonvela Tannor among its members.
+
+The Gnaw Stoppers is a league of ratcatchers, and its leader is Nirra Adlerin, a scholar without a chair. Its people are working to keep the pests from spreading to the next farm along the road. Among its people are Zivara Falmar and Korvella Carvane. It counts for little in the streets.
+
+Furvina Penrake, a first magistrate, is the head of The Old Sceptre, a party of the court. It can count on Vanrel Tessimar, Dukira Neldell and Korvella Carvane. It intends to stop an unwelcome treaty before the envoys sign it. Little moves here without its leave. The Patient Bridge borrowed three of the best members of The Old Sceptre for a season and has not paid their wages.
+
+The Patient Bridge is a league of burghers, led by Quindra Nelbrake, a warden of the mages. It can count on Vanrel Tessimar. It is among the smallest voices here. It wants to fix a fair price for the standard loaf and stand by it.
+
+Some ties between neighbours are common knowledge. Kendric Falmar won a lawsuit against Nirra Adlerin over a fence, and Nirra Adlerin put up another. Dukira Neldell spread a rumour that Camrin Barvale's bread was short in weight, and the bakery never recovered. Camrin Barvale pulled Gundela Framarch out of a burning barn, and Gundela Framarch shows thanks in every small thing. Gonvar Ivrenal and Serafel Fanness have not spoken since an argument over whose turn it was to tend the festival lamp.
+
+FESTIVALS AND CUSTOMS:
+The Blessing of the Boats (spring): Every boat of Elsinalis is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Enrel Cerdar (master of rites) is the one who gives the signal to begin.
+
+The Night of Coloured Fire (summer): The alchemists of Elsinalis set up a row of small furnaces in the main square and show the crowd what burns blue, green or violet. The children are given a pinch of sparkling powder to throw on the flames, and the loudest bang is applauded loudly.
+
+The Day of the Apprentices (summer): For one day the apprentices of Elsinalis give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. It opens with a ceremony of The White Chisel.
+
+The Night of the Great Light (winter): On the stormiest night expected, the beacon above Elsinalis is lit by the oldest sailor and fed with a bundle of wood from every boat. The crews who are out at sea answer with their own lamps, and the shore sits up until the last answer is seen. On the day, the last word belongs to the members of The Steady Spear.
+
+Customs:
+- Neighbours greet each other with "Bread and salt", and the answer is "And a seat by the fire". A greeting that is not answered in full is taken as a slight.
+- A loan is not valid unless two neighbours see it handed over and the borrower licks a pinch of salt from his own palm. In Elsinalis this is thought more binding than a contract.
+- A book kept by The Black Coin may be read by anyone in Elsinalis on the first day of the year, and the page of the longest-standing debt is read aloud. Merchants of no rank are asked to do the same.
 
 RUMOURS:
-1. The faithful say the offering box at the place of worship is always empty on the morning after a full house.
-2. Dockers say a ship berthed last week with every crate empty, and the captain was paid for the full cargo.
-3. A commission refused at The Careful Thread for being rushed has been taken up by three other workshops here, and none can deliver it.
-4. A rider in the colours of The Old Banner was turned away at the gate of a neighbouring house.
-5. Hedric Valbrek and Jorund Redbrake are always the first to arrive at each other's door and the last to leave.
+1. They say the order has begun to take in orphans, and that the numbers have doubled since the last cold winter.
+2. Somebody has been signalling with a lamp from the tallest roof at night, three short flashes and a long one, and somebody answers from the dark.
+3. A visitor asked to see the oldest document in the archives and was refused, and has been seen loitering in the lane outside since.
+4. Serafel Fanness let a known thief walk free, and the thief now guides the watch through the back lanes.
+5. Yarmila Kalbrek sleeps in The Two Crows now, and has sold the house.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. The keeper takes the offerings to feed a hidden group of refugees in a cellar. The faithful would help if they knew, but the keeper fears whoever is hunting them. Back the keeper, or report the refugees and take the reward.
-2. The cargo vanished at sea, taken by the captain's partners. The owner arrives at the end of the week and the captain needs a scapegoat. Find the cargo, or the partners, or let the blame fall on whoever is handy.
-3. The pieces are the parts of a forged royal seal, ordered one by one from different hands so that none sees the whole. The buyer is a fence for a forger, and the deadline is real: the seal is to be used at a signing. Gather the parts, or sell them to the buyer.
-4. Delric Prestmar leads The Old Banner with a single aim: to have the house's founder honoured with a feast day. It works by threatening lawsuits that its rivals cannot afford. He carried an offer of marriage or alliance, and the refusal was no accident. The Old Banner will not forget the insult, and somebody could profit by mending it or by feeding it.
-5. Whatever the old reason, today they hold each other up because each needs the other to keep what each has. If one falls, so does the other; ask a favour of either and you will owe both.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+1. Most are genuine orphans, but a few are children placed by relatives who cannot afford them, and the order has begun to train them for service. A relative has come to take back a boy who has improved, and the order is reluctant. A fair hearing is needed.
+2. The sender is an old man who signals to his son, a deserter hiding in the woods, to say that it is safe to come for food. The son would turn himself in if he thought he would be spared. The authorities do not know, and a fair word from the right person could save him.
+3. The visitor is a descendant of the document's author, who wants to see the signature, and the archivist refused for fear of damaging it. He is gentle and persistent. The document is a charter that grants a family privilege he does not know he holds.
+4. The thief is paying a debt, and Serafel Fanness has a private aim, which the thief's knowledge helps. The arrangement is unlawful and effective. If the thief is hurt, Serafel Fanness will be blamed, and the watch will split.
+5. The house was sold to raise the money to reach a private aim, and nobody has been told. The shop has a bed in the back that smells of damp. A buyer who knew would offer less for the shop too.
 
 SECRETS:
-- Delric Prestmar (first magistrate): Is carrying an illness and tells nobody.
-- Brannic Talbrek (commander of the city watch): Has a spare set of keys that is on no record.
-- Ronan Radbrake (senior priest): Has doubts that grow with every service.
-- Jorund Redbrake (baker): Quietly pays for the studies of a gifted stranger.
-- Radmar Dunmar (potter): Has money from a source he will not name.
-- Hedric Valbrek (tavern keeper): Owes a favour to somebody who will one day come to collect.
-- Telvira Edmoor (caravan master): Has a partner whom nobody knows about.
-- Arvel Hendrake (guildmaster of the mages): Does not believe in the cause he is known for.
+- Furvina Penrake (first magistrate): Cannot keep a promise to a certain person and keeps making it anyway.
+- Serafel Fanness (master of the city watch): Leaves a window of the watch house open for a person who comes at night for warmth, and says it is a draught.
+- Enrel Cerdar (master of rites): Covers for a friend's nightly absences and has been told nothing about the reason.
+- Kendric Falmar (oven keeper): Has an exclusive contract with a supplier who is secretly the owner of a rival firm.
+- Naldo Rankamp (glazer): Has been claiming to be the author of a song everybody sings, and the real author is a deaf old man.
+- Yarmila Kalbrek (tavern keeper): Has a cellar that connects to the cellar of a neighbour's shop, and uses it to borrow stock.
+- Valmer Abrimar (caravan guide): Has two close allies who despise each other and does not let either know.
+- Quindra Nelbrake (warden of the mages): Believes that an illness is a punishment for an old wrong, and has been paying the debt in labour.
+- Kesara Berenik (master craftsman): Carries a map of a route that exists only in a dead friend's notes, and has not dared to follow it.
+- Zivara Falmar (herbalist): Quietly pays for the studies of a gifted stranger.
+- Dukira Neldell (street preacher): Keeps a private shrine to a person who has not been declared holy by anyone else.
+- Camrin Barvale (head of an old family): Is the only person to have seen a feared stranger's face, and has been sworn to silence.
+- Gundela Framarch (wealthy merchant): Learned the winning riddle of the festival from the judge's cook and recites it as her own.
+- Vanrel Tessimar (fixer): Forged a receipt long ago to escape a fine and has lived in fear of an audit since.
+- Nirra Adlerin (scholar without a chair): Pretends to dislike a person whom she actually admires.
+- Gonvar Ivrenal (painter): Overheard a stranger confess to a crime for which somebody else was punished, and has told nobody.
+- Korvella Carvane (old beggar): Writes a love letter every year to somebody who married another, and burns it at the first frost.
+- Lonvela Tannor (advocate): Kept a lock of hair and a ring from a stranger who passed through years ago.
 
 FACTIONS AT WORK:
-- The Patient Scroll: works by keeping the best sources to itself. Influence 3 of 5.
-- The Old Banner: works by threatening lawsuits that its rivals cannot afford. Influence 5 of 5.
-- The White Seal: works by marrying its children into families with good roads. Influence 4 of 5.
-- The Silver Plane: works by slowing every order of those who stand apart. Influence 3 of 5.
-- The Black Dagger (hidden: a band of criminals), led by Telvira Edmoor. It wants to get one of its own out of the cells before the trial. It works by never taking more from one house than it can bear. Influence 4 of 5.
-- The Golden Plume: works by hosting the foreign envoys before the others can. Influence 2 of 5.
+- The Steady Spear: works by setting a curfew that it lifts for its friends. Influence 4 of 5.
+- Snake Eyes (hidden: a gambling ring), led by Yarmila Kalbrek. It wants to take a lease on the fairground for the days of the great festival. It works by buying drinks for the guards who might look in. Influence 3 of 5.
+- The Crust and Tankard Men: works by giving the old brewers a place by the fire and a free pint. Influence 4 of 5.
+- The Tuneful Rabble: works by rehearsing in the open air so that the town can listen. Influence 3 of 5.
+- The Old Fox (hidden: a band of criminals), led by Valmer Abrimar. It wants to track down the lookout who sold a hideout. It works by keeping the favour of the people nobody else helps. Influence 4 of 5.
+- The White Chisel: works by holding a yearly count of every tool and every debt. Influence 3 of 5.
+- The Brothers of the Last Crust: works by walking the streets at dusk with a basket of bread. Influence 2 of 5.
+- The Black Coin: works by cornering the supply of a single thing that everyone needs. Influence 2 of 5.
+- The Debt Breakers: works by sending a polite warning to anyone who dares to buy a seized house. Influence 2 of 5.
+- The Gnaw Stoppers: works by making a rat pie for a dare and a laugh. Influence 1 of 5.
+- The Old Sceptre: works by selling access to the sovereign's ear for a gift. Influence 5 of 5.
+- The Patient Bridge: works by pushing the authorities to adopt its measures and its fashions. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Debt: The Black Dagger owes The Patient Scroll favours from the time it was weak, and The Patient Scroll has a long memory.
-- Blackmail: Telvira Edmoor knows what Brannic Talbrek did on a night years ago and reminds him of it whenever a favour is needed.
-- Blackmail: Radmar Dunmar has the proof that Telvira Edmoor's accounts do not add up and asks for only a little at a time.
+- Debt: The Black Coin was founded with money from The Steady Spear that has never been repaid in full.
+- Debt: The Debt Breakers still owes Snake Eyes for the timber with which its hall was raised.
+- Debt: The Crust and Tankard Men owes The White Chisel compensation for a stall that its members wrecked at a fair.
+- Debt: The Gnaw Stoppers pays The Old Fox a yearly tribute of candles that began as a single payment.
+- Debt: Kesara Berenik borrowed from Enrel Cerdar the money to start out and has not yet finished paying it back.
+- Shared secret: Valmer Abrimar and Zivara Falmar each have a key to a place that is officially closed.
+- Loyalty: Vanrel Tessimar gave Gundela Framarch a first chance when nobody else would, and she repays it with loyalty.
+- Alliance: Naldo Rankamp and Serafel Fanness want the same things for the settlement and have learned to ask for them together.
+- Debt: Lonvela Tannor lost a wager to Quindra Nelbrake and pays a little every month.
+- Debt: Korvella Carvane redeemed an heirloom that Furvina Penrake had pawned, and keeps it on a shelf until Furvina Penrake pays.
+- Debt: The White Chisel pays The Old Fox a share every year and calls it a gift.
+- Rivalry: Furvina Penrake spoke against Enrel Cerdar at an important meeting, and he has the date written down.
+- Alliance: The Brothers of the Last Crust and Snake Eyes fought a fire in the same row of houses side by side, and still argue over who arrived first.
+
+FESTIVAL HOOKS:
+- The Night of the Great Light: This year a wrecker has promised to put out the beacon for a rival ship, and the storm is his cover.
+
+LEGEND TRUTHS:
+- The Fair Larder: There really is something under the Fair Larder: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+- The Careful Thread: The whole tale is an invention. The grandfather of Lonvela Tannor made it up to raise the price of the Careful Thread when he sold it, and the family has never corrected it.
+- The Two Crows: What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.
+- The Long Lantern: The ruler of Elsinalis encourages the tale because it keeps people away from the Long Lantern after dark, which suits a private arrangement.
+- The Restless Prism: Members of the Old Sceptre invented it the winter they needed new recruits, and the first recruits were the ones who claimed to have seen it.
+- Temple of the Nine Candles: It is half true: something of the sort did happen, but it was told first about another place, and travellers fitted it to the Temple of the Nine Candles long ago.
+
+TRADE SECRETS:
+- Behind the honest stalls, the real hand on the trade is that of the Old Fox.
 
 ==========================================================================================

@@ -64,7 +64,7 @@ def test_the_steps_make_the_files_the_command_writes(
     tmp_path, fmt, lang, players, state, args, batch
 ):
     _load()
-    files, calls = _page(batch, fmt, lang, players, False, None, state)
+    files, calls = _page(batch, fmt, lang, players, False, state)
     assert files == _cli(tmp_path / "out", ["--format", fmt, *args])
     assert calls[-1]["written"] > 0 and calls[-1]["skipped"] == 0
     assert calls[-1]["phase"] == "index"
@@ -99,8 +99,6 @@ def test_cancel_and_refusals():
         step_world_export(1)
     with pytest.raises(RenderError, match="no burg of a state named 'Nowhere'"):
         start_world_export("foundry", "en", state="Nowhere")
-    with pytest.raises(RenderError, match="does not exist"):
-        start_world_export("foundry", "en", content=999)
     with pytest.raises(RenderError, match="unknown format"):
         start_world_export("html", "en")
     with pytest.raises(RenderError, match="unknown language"):

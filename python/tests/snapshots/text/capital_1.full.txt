@@ -6,7 +6,6 @@ BASIC INFORMATION
 ------------------------------------------------------------------------------------------
   Type:                CAPITAL
   Seed:                1
-  Content:             1
   Location:            Coastal Harbor
   Size:                Huge
   Age:                 Established
@@ -99,106 +98,347 @@ STEP 3: ESTABLISHMENTS
 NOTABLE PLACES
 ------------------------------------------------------------------------------------------
     - The Black Crucible (Blacksmith)
-      Charcoal is stacked to the rafters, and the smith sorts it by size in a ritual nobody else may help with.
-      The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.
+      A cobbler sits on an upturned bucket and gossips with the smith, both of them working without looking up.
+      A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
     - The Careful Candle (Scribe)
-      Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed.
-      A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.
-    - The Steady Thimble (Tinker)
-      The maker will not take a commission without first being told who it is for and what they are like.
-      A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
-    - The Wandering Star (Alchemist)
-      Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful.
-      The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
-    - The Last Heron (Grand Inns)
-      Breakfast is served on a single long table, and sitting anywhere but the end is thought rude.
-      A scholar rented one room for a single night and stayed a winter, paying in lessons for the innkeeper's children.
-    - Temple of the Faithful Rain (Sacred Temples)
-      A stone bench along the wall is kept free for the weary, and no one is asked why they are there.
-      On the longest night, the entire congregation brings a spoonful of oil to refill the lamps, and no one counts how much each person gives.
+      Every letter is signed twice, once with the customer's name and once with a tiny drawing of the scribe's hand.
+      A story says that the first letter ever written here is still being answered, and the reply is not yet finished.
+    - The Steady Plane (Tinker)
+      The window is stacked with samples in order of difficulty, and the hardest, at the top, has never been sold.
+      A piece made here is said to carry a small mistake on purpose, since perfection is thought to be the privilege of other things.
+    - The Quiet Compass (Alchemist)
+      A chalk circle is drawn on the floor each morning and scrubbed away each night, and nobody may step inside it.
+      The head of the house is said to have once traded a name for a favour, and now answers to whatever is shouted.
+    - The Two Doors (Grand Inns)
+      Every blanket is a different patchwork, and guests are asked to leave a patch of their own cloak when they go.
+      A fire-eater once swallowed a lamp by mistake, and the spot is marked by a scorch on the ceiling that the innkeeper refuses to repaint.
+    - Temple of the Forgotten Door (Sacred Temples)
+      The pulpit is carved with the faces of beasts, and visitors are told each one is a sin that has been tamed.
+      A priest who lost their voice was said to have finished the sermon in silence while the entire congregation understood every word.
 
 PEOPLE
 ------------------------------------------------------------------------------------------
-    - Renelle Lorrik, constitutional queen (woman, 44 years): rules
-      arrives last, leaves first and still seems to have heard everything; wants to settle a question of honour quietly
-    - Ferran Prestmar, garrison general (man, 38 years): keeps order
-      eats an onion like an apple in front of everyone; wants to keep a garden alive through one bad year
-    - Alenne Zelbrek, senior priestess (woman, 68 years): leads worship
-      The Temple of the Faithful Rain
-      laughs at serious things and goes quiet at jokes; wants to finish a task begun years ago
-    - Kerrin Denholt, smith (man, 47 years): runs a place
+    - Alenne Gortor, regent (woman, 39 years): rules
+      is kindest to the stranger who looks most out of place; wants to make peace with a neighbour before it is too late
+    - Burnisa Abrimar, garrison governor (woman, 40 years): keeps order
+      counts the sheep twice at dusk and a third time in the dark; wants to beat a cheat at her own game
+    - Osvel Talgarn, archdeacon (man, 31 years): leads worship
+      The Temple of the Forgotten Door
+      shares his food with the first hungry person of each day, and fasts if there is none; wants to pickle enough cabbages to last until spring
+    - Kordek Bellrake, farrier (man, 42 years): runs a place
       The Black Crucible
-      never says no, only "not at that price"; wants to write down everything he has seen
-    - Rurik Albrane, scribe (man, 66 years): runs a place
+      takes the same walk after supper every night and nods at the same trees; wants to sell the slow stock to somebody who really needs it
+    - Savrin Colgarn, clerk (man, 31 years): runs a place
       The Careful Candle
-      has a scar across one palm and tells a different story about it each time; wants to make peace with a neighbour before it is too late
-    - Rolan Abrimar, tinker (man, 51 years): runs a place
-      The Steady Thimble
-      names a price and then looks away, as if it were embarrassing; wants to save enough to buy a plot of land
-    - Fenna Orlbrek, alchemist (woman, 34 years): runs a place
-      The Wandering Star
-      chews a sprig of mint and points with it; wants to meet somebody who has read every book she owns
-    - Verran Evermar, innkeeper (man, 41 years): runs a place
-      The Last Heron
-      has a laugh that can be heard from very far away; wants to settle the one account that has stayed open for years
+      loses gracefully and wins with an apology; wants to get a fair price for a whole season's work
+    - Pralda Yarrund, knife grinder (woman, 36 years): runs a place
+      The Steady Plane
+      throws in something small for free and then mentions it for a week; wants to have enough stock for the feast and nothing left after
+    - Zelvenne Gridren, natural philosopher (woman, 36 years): runs a place
+      The Quiet Compass
+      holds that anyone who raises a voice has already lost; wants to repay a favour once done by a stranger
+    - Rendisa Isensel, hosteler (woman, 33 years): runs a place
+      The Two Doors
+      opens every tale with "I was not there, but"; wants to see the face in the water change when she smiles
+    - Quenara Hulkamp, wealthy merchant (woman, 63 years): informal leader
+      says a good hedge is the best neighbour and acts accordingly; wants to see the sun rise from a ridge above the clouds
+    - Yorric Falgard, scion of an old house (man, 45 years): informal leader
+      wears a scarf in every season and pulls it over the chin when spoken to; wants to prove that a rumour about him was never true
+    - Telvira Sondrel, physician (woman, 65 years): informal leader
+      pats the patient's shoulder twice at the end and never a third time; wants to find the root that eases a pain nothing else does
+    - Jovena Yenkamp, herbalist (woman, 65 years): informal leader
+      nurses a grudge for decades and then cannot recall its cause; wants to make a hedge maze that nobody can solve
+    - Fenna Fantor, fixer (woman, 52 years): informal leader
+      laughs when asked the price of anything and then names it; wants to master a game of knucklebones
+    - Hilmar Lankell, carter (man, 37 years): informal leader
+      wipes everything with a rag that was once white; wants to find a constellation that is not in any old tale
+    - Stavira Vorlane, younger daughter of a great house (woman, 28 years): informal leader
+      wears a coat far too warm for the season; wants to build a cairn on a summit that has none
+    - Selvard Darsel, head of an old family (man, 48 years): informal leader
+      shakes out a cloth before using it, always three times; wants to play a game of quoits with a stranger and make a friend
+    - Banella Kervald, trapper (woman, 36 years): informal leader
+      stretches like a cat on rising and emits the same low sound; wants to swap clothes with a friend for a day and see what happens
+    - Yarina Tavbrake, advocate (woman, 37 years): informal leader
+      carves little game pieces from any scrap of wood; wants to learn how to see in the dark as the owls do
+    - Isolf Oakhalvane, minstrel (man, 45 years): informal leader
+      always insists on paying and is always short of coin; wants to find the right moment to say what has to be said
+    - Lodrine Varravin, scholar without a chair (woman, 32 years): informal leader
+      walks a visitor to the edge of the valley and waves until out of sight; wants to hear one honest opinion about her work
 
 FAMILIES
 ------------------------------------------------------------------------------------------
-    - Lorrik (noble)
-        Renelle Lorrik, 44: head of the family
-        came here alone and has no family in the settlement
-    - Prestmar (noble)
-        Ferran Prestmar, 38: head of the family
-        Jovena Prestmar, 41: wife
-    - Zelbrek (poor)
-        Alenne Zelbrek, 68: head of the family
-        Otmar Zelbrek, 70: brother
-    - Denholt (common)
-        Kerrin Denholt, 47: head of the family
-        Perrine Denholt, 51: wife
-        Fressa Denholt, 23: daughter
-    - Albrane (craft)
-        Rurik Albrane, 66: head of the family
-        Mirana Albrane, 70: wife
-        Kessa Albrane, 88: mother
-        Esben Albrane, 46: son
-    - Abrimar (craft)
-        Rolan Abrimar, 51: head of the family
-        Liora Abrimar, 47: wife
-        Delmira Abrimar, 30: daughter
-        Berrin Abrimar, 10: son
-        Darrek Abrimar, 4: son
-    - Orlbrek (craft)
-        Fenna Orlbrek, 34: head of the family
-        Quillan Orlbrek, 29: husband
-        Helmina Orlbrek, 61: mother
-        Brenna Orlbrek, 2: daughter
-    - Evermar (craft)
-        Verran Evermar, 41: head of the family
-        Danessa Evermar, 24: daughter
-        Keldan Evermar, 20: son
+    - Gortor (noble)
+        Alenne Gortor, 39: head of the family
+        Halolf Gortor, 35: husband
+        Visella Gortor, 7: daughter
+        Faren Gortor, 2: son
+        Tilde Gortor, 1: daughter
+    - Abrimar (noble)
+        Burnisa Abrimar, 40: head of the family
+        Gorvan Abrimar, 61: father
+    - Talgarn (craft)
+        Osvel Talgarn, 31: head of the family
+        lost his home to a fire and lodges alone in a single room
+    - Bellrake (craft)
+        Kordek Bellrake, 42: head of the family
+        Calvor Bellrake, 20: son
+    - Colgarn (craft)
+        Savrin Colgarn, 31: head of the family
+        is all that is left of a household the fever took
+    - Yarrund (craft)
+        Pralda Yarrund, 36: head of the family
+        Cordald Yarrund, 33: husband
+        Caldra Yarrund, 63: mother
+        Alvira Yarrund, 13: daughter
+    - Gridren (craft)
+        Zelvenne Gridren, 36: head of the family
+        Ismin Gridren, 36: husband
+    - Isensel (common)
+        Rendisa Isensel, 33: head of the family
+        Orvard Isensel, 31: husband
+    - Hulkamp (merchant)
+        Quenara Hulkamp, 63: head of the family
+        Borik Hulkamp, 64: husband
+        Odolf Hulkamp, 26: son
+        Yavrek Hulkamp, 25: son
+    - Falgard (noble)
+        Yorric Falgard, 45: head of the family
+        Vaskia Falgard, 25: daughter
+        Cadrik Falgard, 0: son
+    - Sondrel (merchant)
+        Telvira Sondrel, 65: head of the family
+        Ravard Sondrel, 47: son
+        Lindrava Sondrel, 13: granddaughter
+    - Yenkamp (common)
+        Jovena Yenkamp, 65: head of the family
+        has never married and lives alone
+    - Fantor (common)
+        Fenna Fantor, 52: head of the family
+        Hundel Fantor, 80: father
+    - Lankell (poor)
+        Hilmar Lankell, 37: head of the family
+        Petra Lankell, 42: wife
+    - Vorlane (noble)
+        Stavira Vorlane, 28: head of the family
+        is the last of her line here and keeps the old house open
+    - Darsel (merchant)
+        Selvard Darsel, 48: head of the family
+        Elsarine Darsel, 54: wife
+        Lisenne Darsel, 11: daughter
+    - Kervald (common)
+        Banella Kervald, 36: head of the family
+        Kolvar Kervald, 35: husband
+    - Tavbrake (merchant)
+        Yarina Tavbrake, 37: head of the family
+        likes the quiet and says so to anyone who offers company
+    - Oakhalvane (common)
+        Isolf Oakhalvane, 45: head of the family
+        Isaura Oakhalvane, 50: wife
+        Norvane Oakhalvane, 21: daughter
+        Casmero Oakhalvane, 14: son
+        Tolvard Oakhalvane, 14: son
+    - Varravin (common)
+        Lodrine Varravin, 32: head of the family
+        Marvela Varravin, 54: mother
 
 FACTIONS
 ------------------------------------------------------------------------------------------
-    - The Grey Candle (religious order; influence 4 of 5): led by Alenne Zelbrek
-      Aim: collect the tithes that are three years overdue
-    - The Silver Purse (company of merchants; influence 4 of 5): led by Rolan Abrimar
-      Aim: have the tolls lowered for its own caravans
-    - The Golden Anvil (guild of craftsfolk; influence 3 of 5): led by Kerrin Denholt
-      Members: Rurik Albrane
-      Aim: recover the tools that were seized for an old debt
-    - The Quiet Swan (party of the court; influence 5 of 5): led by Renelle Lorrik
-      Aim: take over the collection of the realm's taxes in one province
-    - The Patient Fountain (league of burghers; influence 3 of 5): led by Fenna Orlbrek
-      Aim: cut the taxes that fall on the workshops
+    - The Silver Bell (religious order; influence 4 of 5): led by Osvel Talgarn
+      Aim: learn the name of the one who defaced the holy images
+    - The Green Shield (circle of the guard; influence 4 of 5): led by Burnisa Abrimar
+      Aim: have fire buckets and ladders ready in every street
+    - The Seven Bronze Helms (mercenary company; influence 4 of 5): led by Kordek Bellrake
+      Aim: keep the true strength of the company from its enemies
+    - The Ink and Quill Fellowship (fellowship of public scribes; influence 3 of 5): led by Savrin Colgarn
+      Members: Yarina Tavbrake
+      Aim: pay the fine that the temple scribes demand for writing without a licence
+    - The Drum and Drone (circle of artists and musicians; influence 3 of 5): led by Rendisa Isensel
+      Members: Pralda Yarrund
+      Aim: rent the old barn at the edge of town for rehearsals
+    - The Dawn Duellists (school of duellists; influence 2 of 5): led by Stavira Vorlane
+      Members: Yorric Falgard
+      Aim: win the cheers of the whole place with a famous public bout
+    - The Midwives' Table (circle of midwives and wise women; influence 2 of 5): led by Telvira Sondrel
+      Aim: protect the mother who gave birth in hiding from a husband who is cruel
+    - The Patient Oak (noble house; influence 5 of 5): led by Alenne Gortor
+      Members: Yorric Falgard
+      Aim: plant the empty hillside with vines and build a name on the wine
+    - The Seals Unbroken (league of debtors; influence 2 of 5): led by Isolf Oakhalvane
+      Aim: petition the council for a law that limits how much a lender may seize
+    - The House of Many Tongues (council of foreign residents; influence 1 of 5): led by Selvard Darsel
+      Members: Jovena Yenkamp
+      Aim: keep the old feast days even when they fall on a working day
+    - The Lamp on the Table (party of reformers; influence 1 of 5): led by Banella Kervald
+      Aim: end the sale of public offices to the highest bidder
+    - The Old Plume (party of the court; influence 1 of 5): led by Quenara Hulkamp
+      Members: Pralda Yarrund, Yarina Tavbrake, Hilmar Lankell, Jovena Yenkamp
+      Aim: see its patron named chief minister before the new session of the court
 
 KNOWN BONDS
 ------------------------------------------------------------------------------------------
-    - Alliance: The Golden Anvil - The Silver Purse
-    - Rivalry: The Patient Fountain - The Quiet Swan
-    - Alliance: Renelle Lorrik - Rolan Abrimar
-    - Debt: Kerrin Denholt > Fenna Orlbrek
-    - Alliance: The Patient Fountain - The Silver Purse
+    - Debt: The Green Shield > The Silver Bell
+    - Alliance: The Lamp on the Table - The Seven Bronze Helms
+    - Debt: The Midwives' Table > The Ink and Quill Fellowship
+    - Debt: The Drum and Drone > The Seals Unbroken
+    - Old grudge: The House of Many Tongues - The Patient Oak
+    - Debt: Zelvenne Gridren > Hilmar Lankell
+    - Old grudge: Banella Kervald - Jovena Yenkamp
+    - Old grudge: The Seals Unbroken - Pralda Yarrund
+    - Alliance: Isolf Oakhalvane - Yarina Tavbrake
+    - Alliance: Lodrine Varravin - Yorric Falgard
+    - Loyalty: Savrin Colgarn > Selvard Darsel
+    - Loyalty: Stavira Vorlane > Osvel Talgarn
+    - Rivalry: Fenna Fantor - Rendisa Isensel
+    - Alliance: The House of Many Tongues - The Ink and Quill Fellowship
+    - Old grudge: The Dawn Duellists - The Drum and Drone
+
+FESTIVALS AND CUSTOMS
+------------------------------------------------------------------------------------------
+  Festivals (4):
+    - The Day of the Blunt Blades (spring)
+      The school of duellists holds an open fencing display in the square, using only blunt blades. Everyone with a grievance is allowed to challenge a master, and every bout ends with a handshake and a cup of wine.
+      It is organised by The Dawn Duellists.
+    - The Day of the Apprentices (summer)
+      For one day the apprentices of Svarora give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves.
+      This year a master has refused to lend his tools, and the apprentices are in a sulk.
+    - The Open Workshops (summer)
+      For one day every craft shop of Svarora throws open its doors and lets anyone watch the work. Children try the lathe and the loom, the masters show their secrets that are not secrets, and a prize is given for the neatest bench.
+      It is led by Quenara Hulkamp (wealthy merchant).
+    - The Night of Coloured Fire (autumn)
+      The alchemists of Svarora set up a row of small furnaces in the main square and show the crowd what burns blue, green or violet. The children are given a pinch of sparkling powder to throw on the flames, and the loudest bang is applauded loudly.
+
+  Customs (3):
+    - The gate of the great house of The Patient Oak stands open for a single hour each evening, so that anyone with a grievance may leave a written note on the porter's table. The notes are read at breakfast, or so it is said.
+    - No blade is drawn inside a tavern of Svarora, and whoever does must pay for every broken cup. If the blade is drawn in earnest, the whole room rises, and the draw is the last thing that person does that night.
+    - A sailor who comes ashore for the first time in a season is given a cup before anyone asks his name, and a bed before anyone asks his business. This is called the hospitality of the water.
+
+LOCAL LEGENDS
+------------------------------------------------------------------------------------------
+    - The Black Crucible
+      In a storm a ship broke up on the rocks within sight of the Black Crucible. The Green Shield came ashore from the wreck, and the cargo was never accounted for. The door of the Black Crucible has never taken paint: it bubbles and peels, and each spring the old grey wood shows through again. Nothing has been built on the land beside the Black Crucible since, and the weeds there grow in a ring.
+      Told today: The bench by the Black Crucible is kept for the one who is not there, and anyone who sits on it is politely asked to move.
+    - The Careful Candle
+      At the door of the Careful Candle, the first lord of Svarora swore an oath before witnesses and broke it before sunrise. The witnesses were never quite the same afterwards. A tall mirror hangs inside the Careful Candle and shows the room as it was on a night long ago. It has been covered with a cloth ever since. The dispute went to court and dragged on so long that both sides died of old age before it closed.
+      Told today: Mothers sing a lullaby that mentions the Careful Candle and a door that stays shut, and the babies, as a rule, fall asleep by the third verse.
+    - The Steady Plane
+      During a siege, enemy diggers tunnelled towards the Steady Plane. Two sisters who ran the ferry heard the picks through the floor at night and said nothing for a week, to see where the tunnel would come out. A line is cut into the wall of the Steady Plane, higher than a tall man's head, with a date beside it that nobody can read. No flood in living memory has come anywhere near it. The place was rebuilt, bigger and plainer, and the builders took care to leave one corner exactly as it was.
+      Told today: 'As quiet as the Steady Plane at midnight' is what people say of anyone who is up to something.
+    - The Quiet Compass
+      A pedlar woman passing through spent a whole year at the Quiet Compass on a single piece of work, so fine that no price was ever agreed for it. It was never sold, and nobody can say where it is now. In the floor of the Quiet Compass there are bare footprints worn into the stone, and they point toward the cellar. However often the floor is scrubbed, they stay. A small memorial was set up near the Quiet Compass, and it is kept clean by people who could not say why.
+      Told today: Sweethearts tie a ribbon to the railing beside the Quiet Compass, and a knot made there is thought to hold longer than any promise.
+    - The Two Doors
+      A play about it was staged at the Two Doors by the Drum and Drone. The audience wept, and the player who took the villain's part was not served at the inn afterwards. At dusk the shadow of the Two Doors falls in the wrong direction, and the old people say one should not stand in it. Out of it came a law of Svarora: from then on a visitor must be given bread before being asked a name.
+      Told today: Nobody in Svarora makes a promise inside the Two Doors; they step outside first, and then they mean it.
+    - Temple of the Forgotten Door
+      The first stone of the Temple of the Forgotten Door was laid by a stranger in a grey cloak, on a spot chosen because a spring had appeared there overnight. An iron key hangs on a nail in the Temple of the Forgotten Door. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. A stranger in a grey cloak blessed the place before going, and since then it has never been robbed, flooded or burned.
+      Told today: Passers-by murmur a short prayer as they go by the Temple of the Forgotten Door, even the ones who say they do not pray.
+
+PRICES AND MARKET
+------------------------------------------------------------------------------------------
+  Coins:               1 gold = 10 silver = 100 copper
+    Food and drink:
+    - A loaf of bread: 3 copper (dear: it is a big place and demand is high)
+    - A basket of fresh fish: 5 copper
+    - A plain meal: 8 copper (dear: it is a big place and demand is high)
+    - A good meal: 4 silver (dear: it is a big place and demand is high)
+    - A mug of ale: 5 copper (dear: it is a big place and demand is high)
+    - A bottle of wine: 2 silver and 5 copper
+    - A bottle of fine wine: 7 gold (dear: the place is rich)
+    - A waterskin of clean water: 3 copper (dear: it is a big place and demand is high)
+    Lodging:
+    - A bed in the common room: 14 copper (dear: it is a big place and demand is high)
+    - A private room: 7 silver (dear: it is a big place and demand is high)
+    - A night's stabling for a horse: 10 copper
+    - A hot bath: 7 copper (dear: it is a big place and demand is high)
+    Travel:
+    - A riding horse: 67 gold
+    - A mule: 13 gold and 5 silver (dear: few mules are bred near the sea)
+    - A cart: 18 gold and 5 silver (dear: the place is rich)
+    - A day's passage by boat: 18 copper
+    Arms and gear:
+    - A dagger: 1 gold and 5 silver (cheap: smiths and soldiers are many)
+    - A sword: 11 gold (cheap: smiths and soldiers are many)
+    - A bow: 21 gold
+    - A shield: 7 gold and 5 silver (cheap: smiths and soldiers are many)
+    - A shirt of mail: 37 gold (cheap: smiths and soldiers are many)
+    - Fifty feet of rope: 7 silver (cheap: the ships use rope)
+    - A lantern: 3 gold and 1 silver
+    - A bundle of firewood: 5 copper (dear: it is a big place and demand is high)
+    Services:
+    - A visit from a healer: 1 gold
+    - A letter written by a scribe: 2 silver
+    - A guide for a day: 1 gold
+    - A messenger to the next town: 7 silver (dear: it is a big place and demand is high)
+    - A lawyer for one case: 4 gold and 6 silver (dear: it is a big place and demand is high)
+    - A hired hand for a day: 2 silver and 5 copper (dear: it is a big place and demand is high)
+    - A hired sword for a day: 3 gold and 1 silver
+    Made here:
+    - A bundle of arrows: 8 silver and 5 copper (cheap: it is made here)
+    - A sack of salt: 4 silver (cheap: it is made here)
+  Market days:         Every day, from first light until dusk; the big market is on the first day of the week
+  Where:               In the main square
+  Sold most:           Arms, mail and horses; goods off the ships
+  Great fair:          A great fair is held every year with The Open Workshops (summer)
+
+TRADE
+------------------------------------------------------------------------------------------
+    Makes and sells:
+    - Arms: a master and a few apprentices do what a town expects of ten; carters haul them by road to a port two days away.
+    - Salt: an old concession says who may dig and where; it waits on the quay for the next ship from the ports across the water.
+    - Fish: the crews share the take by old custom; the road to the nearest market town carries the greater part.
+    - Ropes: they are packed in straw and counted twice; the surplus goes to the fishing harbours along the shore.
+    - Sails: nothing leaves before the guild has looked it over; loaded carts take the road to the villages round about every few days.
+    Buys:
+    - Wine: it has to be brought in from a city several days off.
+    - Spices: supplies arrive from the fishing harbours along the shore, never quite on time.
+    - Tar: dealers from the ports across the water bring it and leave with full purses.
+    Passes through:
+    - Wool: it comes in from a port two days away and goes straight out again to the nearest market town.
+    - Tin: the place takes a cut of everything bound from a city several days off to the villages round about.
+    Trade note:
+    - A tenth of what is stored goes to the Patient Oak by old right.
+    - Sales above a certain sum must be written down by a notary.
+
+EATING AND DRINKING
+------------------------------------------------------------------------------------------
+    What people eat here:
+    - Rough-cut curd cheese pie
+      Carrot and plenty of leek go into it; a breakfast that lasts until midday.
+    - Eel ember-baked parcels from the iron pan
+      Made with seaweed and a little dill; sold hot from doorways on cold mornings.
+    - Svarora twice-cooked smoked fish fritters
+      Nothing but black pepper, carrot and patience; the boat crews take them with them when they put out.
+    - Svarora toasted salt fish croquettes
+      Served with black pepper and rosemary on the side; nobody here grows tired of them, or admits to it.
+    - Svarora stuffed mussel dumplings
+      Seasoned with coarse salt and fennel; the dockhands buy them by the bowl at the quay.
+    - Svarora stuffed split pea pancakes
+      With sage and dried red pepper; saved up for, and eaten during the Day of the Blunt Blades.
+    What people drink:
+    - Mulled wine
+      Warmed with peel and whatever spice can be found; the sailors' first order ashore; it comes from elsewhere, so it is not cheap.
+      A bottle costs 2 silver and 5 copper.
+    - White wine
+      Dry and pale, cooled in the well when possible; what people order without looking at the board; it is brought in from outside and priced to match.
+      A bottle costs 2 silver and 5 copper.
+    - Barley water
+      Cool, plain and kind to a sore head; kept by for visitors.
+    Taverns and inns:
+    - The Two Doors (inn)
+      House speciality: Svarora tripe ragout. The secret, they say, is the dried red pepper and the seaweed.
+      Scribes and clerks who speak in low voices.
+      A meal here: 8 copper.
+    - The Miller's Pine (tavern)
+      House speciality: Svarora peppery bean casserole. Flavoured with leek, finished with turnip.
+      Dockhands and the clerks who count their loads.
+      A meal here: 8 copper.
+    - The Toad and Barrel (inn)
+      House speciality: Svarora wheat pottage. Nothing but carrot, dried red pepper and patience.
+      Sailors spending their pay faster than they earned it.
+      A meal here: 8 copper.
+    At table:
+    - Nobody whistles at a table near the water.
+    - Whoever pours for others must not pour their own cup.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -234,84 +474,168 @@ Services: Grand Inns, Stables, Master Healers, Banking Houses, Blacksmiths, Guar
 Worship Sites: Grand Cathedral, Temple District, Sacred Temples, Shrines, Altars, Monastic Communities, Holy Orders
 
 NOTABLE PLACES:
-The Black Crucible, a smithy, deserves a mention. Charcoal is stacked to the rafters, and the smith sorts it by size in a ritual nobody else may help with. The forge was lit with a coal carried from the founder's old workshop, and the owners swear it has never gone fully cold since.
+Here is The Black Crucible, a smithy. A cobbler sits on an upturned bucket and gossips with the smith, both of them working without looking up. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.
 
-The Careful Candle is a scribe's office. Letters are read aloud to those who cannot read, and the scribe never repeats what was said once the door has closed. A stranger paid to have a blank page sealed and kept, and asked that it be handed over only to a person who could say what was written on it.
+A scribe's office is called The Careful Candle. Every letter is signed twice, once with the customer's name and once with a tiny drawing of the scribe's hand. A story says that the first letter ever written here is still being answered, and the reply is not yet finished.
 
-Visitors will hear of The Steady Thimble, a tinker's workshop. The maker will not take a commission without first being told who it is for and what they are like. A fire once destroyed the shop's stock, and the neighbours came the next morning each carrying one thing for the maker to begin again.
+The Steady Plane is a name worth knowing: a tinker's workshop. The window is stacked with samples in order of difficulty, and the hardest, at the top, has never been sold. A piece made here is said to carry a small mistake on purpose, since perfection is thought to be the privilege of other things.
 
-An alchemist's workshop goes by the name of The Wandering Star. Questions are answered with a question, and the head of the house keeps a tally of how many were truly useful. The house was founded by a student who failed an examination elsewhere and set out to prove the examiners wrong; the examiners still send letters.
+The Quiet Compass is an alchemist's workshop, and worth a visit. A chalk circle is drawn on the floor each morning and scrubbed away each night, and nobody may step inside it. The head of the house is said to have once traded a name for a favour, and now answers to whatever is shouted.
 
-Then there is The Last Heron, a grand inn. Breakfast is served on a single long table, and sitting anywhere but the end is thought rude. A scholar rented one room for a single night and stayed a winter, paying in lessons for the innkeeper's children.
+The Two Doors, a grand inn, deserves a mention. Every blanket is a different patchwork, and guests are asked to leave a patch of their own cloak when they go. A fire-eater once swallowed a lamp by mistake, and the spot is marked by a scorch on the ceiling that the innkeeper refuses to repaint.
 
-The Temple of the Faithful Rain deserves a mention. A stone bench along the wall is kept free for the weary, and no one is asked why they are there. On the longest night, the entire congregation brings a spoonful of oil to refill the lamps, and no one counts how much each person gives.
+Prayers are offered at the Temple of the Forgotten Door. The pulpit is carved with the faces of beasts, and visitors are told each one is a sin that has been tamed. A priest who lost their voice was said to have finished the sermon in silence while the entire congregation understood every word.
 
 PEOPLE:
-Renelle Lorrik, 44, is the constitutional queen of Svarora. Those who meet her notice that she arrives last, leaves first and still seems to have heard everything. She hopes to settle a question of honour quietly. She comes from the Lorrik family, of noble stock. She came here alone and has no family in the settlement.
+Alenne Gortor is a woman in her late thirties, and governs Svarora as a regent. She is the head of the Gortor family, of noble stock, and has her husband and three children at home. People say that she is kindest to the stranger who looks most out of place. She dreams of the day she can make peace with a neighbour before it is too late.
 
-Ferran Prestmar, a man in his late thirties, is the garrison general, in charge of keeping order in Svarora. His people, the Prestmar family, are of noble stock. At home he has his wife. He eats an onion like an apple in front of everyone. He would give a great deal to keep a garden alive through one bad year.
+At 40, Burnisa Abrimar is the garrison governor, who sees that the rules of Svarora are kept. She lives with her father, as part of the Abrimar family, of noble stock. She is determined to beat a cheat at her own game. She is the sort who counts the sheep twice at dusk and a third time in the dark.
 
-Alenne Zelbrek leads the worship at the Temple of the Faithful Rain as a senior priestess, and is 68 years old. The first thing you notice is that she laughs at serious things and goes quiet at jokes. She was born into the Zelbrek family, people of little means, and lives with her brother. She is determined to finish a task begun years ago.
+Osvel Talgarn, aged 31, presides over the worship at the Temple of the Forgotten Door as an archdeacon. What he wants most is to pickle enough cabbages to last until spring. One learns quickly that he shares his food with the first hungry person of each day, and fasts if there is none. He was born into the Talgarn family, craftsfolk. He lost his home to a fire and lodges alone in a single room.
 
-At 47, Kerrin Denholt is the smith of The Black Crucible. He comes from the Denholt family, common folk, and shares a home with his wife and a 23-year-old daughter. He is someone who never says no, only "not at that price". He wants to write down everything he has seen.
+Kordek Bellrake is the farrier of The Black Crucible. He is a man in his early forties. Those who meet him notice that he takes the same walk after supper every night and nods at the same trees. Sooner or later, he intends to sell the slow stock to somebody who really needs it. He is one of the Bellrake family, craftsfolk. He lives with a 20-year-old son.
 
-Rurik Albrane runs The Careful Candle as a scribe. He is an elderly man. Those who meet him notice that he has a scar across one palm and tells a different story about it each time. His people, the Albrane family, are craftsfolk. At home he has his wife, his mother and a 46-year-old son. What he wants most is to make peace with a neighbour before it is too late.
+Savrin Colgarn, 31, keeps The Careful Candle as a clerk. He means to get a fair price for a whole season's work. He belongs to the Colgarn family, craftsfolk. He is all that is left of a household the fever took. It is said of him that he loses gracefully and wins with an apology.
 
-Rolan Abrimar, 51, is in charge of The Steady Thimble as a tinker. He names a price and then looks away, as if it were embarrassing. He hopes to save enough to buy a plot of land. He was born into the Abrimar family, craftsfolk, and lives with his wife and three children.
+Pralda Yarrund manages The Steady Plane as a knife grinder, and is 36 years old. She belongs to the Yarrund family, craftsfolk, and keeps a household with her husband, her mother and a 13-year-old daughter. The first thing you notice is that she throws in something small for free and then mentions it for a week. She lives in hope of being able to have enough stock for the feast and nothing left after.
 
-Fenna Orlbrek, a woman in her mid-thirties, is the alchemist of The Wandering Star. The first thing you notice is that she chews a sprig of mint and points with it. She comes from the Orlbrek family, craftsfolk, and shares a home with her husband, her mother and a 2-year-old daughter. She would give a great deal to meet somebody who has read every book she owns.
+Zelvenne Gridren has charge of The Quiet Compass as a natural philosopher. She has lived 36 years. She hopes to repay a favour once done by a stranger. She is someone who holds that anyone who raises a voice has already lost. She was born into the Gridren family, craftsfolk, and lives with her husband.
 
-Verran Evermar runs The Last Heron as an innkeeper, and is 41 years old. He is someone who has a laugh that can be heard from very far away. He is determined to settle the one account that has stayed open for years. His people, the Evermar family, are craftsfolk. At home he has two children.
+Among those who matter here is Rendisa Isensel, 33, who spends her days at The Two Doors as a hosteler. She opens every tale with "I was not there, but". She leads the Isensel family, common folk, and lives with her husband. She has made up her mind to see the face in the water change when she smiles.
+
+Quenara Hulkamp has seen 63 winters, and wears no title in Svarora, yet as a wealthy merchant speaks for many. Nobody doubts that she says a good hedge is the best neighbour and acts accordingly. She is looking for a way to see the sun rise from a ridge above the clouds. Her people, the Hulkamp family, are merchants. At home she has her husband and two sons.
+
+Yorric Falgard, a man in his mid-forties, holds no office in Svarora, though as a scion of an old house he is often asked for advice. The Falgard family, of noble stock, is his own, and he has two children under his roof. It is hard to miss that he wears a scarf in every season and pulls it over the chin when spoken to. He would give a great deal to prove that a rumour about him was never true.
+
+It is worth asking after Telvira Sondrel, an elderly woman, who has no official say in Svarora, but as a physician her word carries. She shares a roof with a 47-year-old son and a granddaughter: the Sondrel family, merchants. More than anything, she wants to find the root that eases a pain nothing else does. Everyone who deals with her learns that she pats the patient's shoulder twice at the end and never a third time.
+
+Jovena Yenkamp (65) holds no rank in Svarora, but as a herbalist is heeded all the same. She longs to make a hedge maze that nobody can solve. There is one thing to know: she nurses a grudge for decades and then cannot recall its cause. Her family name is Yenkamp, and they are common folk. She has never married and lives alone.
+
+Here lives Fenna Fantor, 52, who holds no title in Svarora, but as a fixer is the one people listen to. She is, above all, someone who laughs when asked the price of anything and then names it. She would like nothing better than to master a game of knucklebones. She is the head of the Fantor family, common folk, and has her father at home.
+
+Hilmar Lankell is a man in his late thirties, and has no office in Svarora, yet as a carter is the one people turn to. He wants to find a constellation that is not in any old tale. He lives with his wife, as part of the Lankell family, people of little means. People say that he wipes everything with a rag that was once white.
+
+At 28, Stavira Vorlane wears no title in Svarora, yet as a younger daughter of a great house speaks for many. She belongs to the Vorlane family, of noble stock. She is the last of her line here and keeps the old house open. She is the sort who wears a coat far too warm for the season. She dreams of the day she can build a cairn on a summit that has none.
+
+Selvard Darsel, aged 48, holds no office in Svarora, though as a head of an old family he is often asked for advice. He is determined to play a game of quoits with a stranger and make a friend. One learns quickly that he shakes out a cloth before using it, always three times. He is one of the Darsel family, merchants. He lives with his wife and an 11-year-old daughter.
+
+Banella Kervald has no official say in Svarora, but as a trapper her word carries. She is a woman in her mid-thirties. Those who meet her notice that she stretches like a cat on rising and emits the same low sound. She comes from the Kervald family, common folk, and shares a home with her husband. What she wants most is to swap clothes with a friend for a day and see what happens.
+
+Yarina Tavbrake, 37, holds no rank in Svarora, but as an advocate is heeded all the same. It is said of her that she carves little game pieces from any scrap of wood. Sooner or later, she intends to learn how to see in the dark as the owls do. She carries the name of the Tavbrake family, merchants. She likes the quiet and says so to anyone who offers company.
+
+Isolf Oakhalvane holds no title in Svarora, but as a minstrel is the one people listen to, and is 45 years old. He was born into the Oakhalvane family, common folk, and lives with his wife and three children. The first thing you notice is that he always insists on paying and is always short of coin. He means to find the right moment to say what has to be said.
+
+Lodrine Varravin has no office in Svarora, yet as a scholar without a chair is the one people turn to. She has lived 32 years. She leads the Varravin family, common folk, and lives with her mother. She lives in hope of being able to hear one honest opinion about her work. She is someone who walks a visitor to the edge of the valley and waves until out of sight.
 
 FACTIONS:
-The Grey Candle is a religious order, led by Alenne Zelbrek, a senior priestess. Little is decided here without hearing it. Its declared aim is to collect the tithes that are three years overdue.
+The Silver Bell is a religious order, led by Osvel Talgarn, an archdeacon. Its word reaches well beyond its own door. It intends to learn the name of the one who defaced the holy images. The Green Shield borrowed heavily from The Silver Bell in a bad year and is still paying.
 
-Rolan Abrimar, a tinker, leads The Silver Purse, a company of merchants. For now it is working to have the tolls lowered for its own caravans. It is one of the strongest voices in the settlement. The Golden Anvil and The Silver Purse have a rival in common, and a common rival makes quick friends. The Patient Fountain and The Silver Purse once faced the same threat and still keep the date.
+The Green Shield, a circle of the guard, is headed by Burnisa Abrimar, a garrison governor. Its people are working to have fire buckets and ladders ready in every street. It is hard to carry a point against it.
 
-The Golden Anvil, a guild of craftsfolk, is headed by Kerrin Denholt, a smith. Rurik Albrane is one of its people. It wants to recover the tools that were seized for an old debt. Anyone who wants to be heard here takes its opinion into account.
+The Seven Bronze Helms is a mercenary company. At its head is Kordek Bellrake, a farrier. It is one of the strongest voices in the settlement. It hopes to keep the true strength of the company from its enemies. The Lamp on the Table and The Seven Bronze Helms speak well of each other to strangers, and the strangers have noticed.
 
-The Quiet Swan is a party of the court, led by Renelle Lorrik, a constitutional queen. Nothing of weight is decided here against its will. Its declared aim is to take over the collection of the realm's taxes in one province. The Patient Fountain and The Quiet Swan go after the same people, and each sees the other as the obstacle.
+The Ink and Quill Fellowship answers to Savrin Colgarn, a clerk. It is a fellowship of public scribes. Its stated purpose is to pay the fine that the temple scribes demand for writing without a licence. Yarina Tavbrake is among its members. It has enough weight to tip a close decision. The Midwives' Table must send The Ink and Quill Fellowship a dozen strong hands at each harvest until an old loan is paid. The House of Many Tongues and The Ink and Quill Fellowship share a patron and keep each other informed of what that patron says.
 
-Fenna Orlbrek, an alchemist, leads The Patient Fountain, a league of burghers. For now it is working to cut the taxes that fall on the workshops. It has enough weight to tip a close decision.
+The Drum and Drone is a circle of artists and musicians, and its leader is Rendisa Isensel, a hosteler. It matters here without ruling here. It can count on Pralda Yarrund. It wants to rent the old barn at the edge of town for rehearsals. The Drum and Drone promised The Seals Unbroken a share of any inheritance it receives, and a will has just been read. A fire once broke out where The Dawn Duellists meets, and somebody from The Drum and Drone was seen leaving.
 
-Some ties between neighbours are common knowledge. Renelle Lorrik and Rolan Abrimar share out work that neither could carry alone, and each speaks well of the other. Fenna Orlbrek vouched for Kerrin Denholt when he arrived with nothing, and mentions it now and then.
+The Dawn Duellists is a school of duellists. Its head is Stavira Vorlane, a younger daughter of a great house. It counts Yorric Falgard among its members. It makes itself heard in a small way. These days it is busy trying to win the cheers of the whole place with a famous public bout.
+
+Telvira Sondrel, a physician, speaks for The Midwives' Table, a circle of midwives and wise women. It is heard now and then, and seldom obeyed. Its declared aim is to protect the mother who gave birth in hiding from a husband who is cruel.
+
+The head of The Patient Oak, a noble house, is Alenne Gortor, a regent. It has set itself to plant the empty hillside with vines and build a name on the wine. At present no voice in the settlement is louder than its own. It numbers Yorric Falgard among its people. The founders of The House of Many Tongues and The Patient Oak fell out, and the quarrel has outlived them.
+
+The Seals Unbroken, a league of debtors, takes its lead from Isolf Oakhalvane, a minstrel. Its aim is to petition the council for a law that limits how much a lender may seize. It is no great power, but it is not nothing. The Seals Unbroken blames Pralda Yarrund for the cold that its poor suffered after a tax was raised.
+
+Selvard Darsel, a head of an old family, is the head of The House of Many Tongues, a council of foreign residents. Also in its ranks is Jovena Yenkamp. It counts for little in the streets. In the open, it is trying to keep the old feast days even when they fall on a working day.
+
+The Lamp on the Table is a party of reformers run by Banella Kervald, a trapper. For now it is working to end the sale of public offices to the highest bidder. Its voice is faint, and few turn to hear it.
+
+Quenara Hulkamp, a wealthy merchant, leads The Old Plume, a party of the court. It barely makes itself felt here. What it wants is to see its patron named chief minister before the new session of the court. It has Pralda Yarrund, Yarina Tavbrake, Hilmar Lankell and Jovena Yenkamp among its own.
+
+Some ties between neighbours are common knowledge. Hilmar Lankell lent Zelvenne Gridren a loom for a season and wants back either the loom or the cloth. Jovena Yenkamp blamed Banella Kervald in a letter to the lord for a tax that went missing. Isolf Oakhalvane sheltered Yarina Tavbrake from a storm on a bad road, and they dine at the same table on that date each year. Lodrine Varravin and Yorric Falgard have closed deals on a handshake for years. Savrin Colgarn still lights a candle on the day Selvard Darsel's mother died. Stavira Vorlane sided with Osvel Talgarn in a vote that cost her friends. Fenna Fantor and Rendisa Isensel each claim to have first cleared the old path to the high pasture.
+
+FESTIVALS AND CUSTOMS:
+The Day of the Blunt Blades (spring): The school of duellists holds an open fencing display in the square, using only blunt blades. Everyone with a grievance is allowed to challenge a master, and every bout ends with a handshake and a cup of wine. It is organised by The Dawn Duellists.
+
+The Day of the Apprentices (summer): For one day the apprentices of Svarora give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.
+
+The Open Workshops (summer): For one day every craft shop of Svarora throws open its doors and lets anyone watch the work. Children try the lathe and the loom, the masters show their secrets that are not secrets, and a prize is given for the neatest bench. It is led by Quenara Hulkamp (wealthy merchant).
+
+The Night of Coloured Fire (autumn): The alchemists of Svarora set up a row of small furnaces in the main square and show the crowd what burns blue, green or violet. The children are given a pinch of sparkling powder to throw on the flames, and the loudest bang is applauded loudly.
+
+Customs:
+- The gate of the great house of The Patient Oak stands open for a single hour each evening, so that anyone with a grievance may leave a written note on the porter's table. The notes are read at breakfast, or so it is said.
+- No blade is drawn inside a tavern of Svarora, and whoever does must pay for every broken cup. If the blade is drawn in earnest, the whole room rises, and the draw is the last thing that person does that night.
+- A sailor who comes ashore for the first time in a season is given a cup before anyone asks his name, and a bed before anyone asks his business. This is called the hospitality of the water.
 
 RUMOURS:
-1. The rings left in the dish at The Wandering Star have begun to vanish one by one, and everyone who left one dreams of the same door.
-2. Someone has ordered the same piece of work three times at The Black Crucible under three different names, and has refused every delivery.
-3. Every newcomer is fed for free the first night, and the hosts always end with the same strange question.
-4. A stranger asked in the market who decides what a day's work is worth, and was sent to The Golden Anvil.
-5. Carters say the stores of The Silver Purse are fuller than the harvest explains.
+1. They say that a tiny door at the back of The Quiet Compass opens by itself in the early morning and that something small goes in and out.
+2. A rider leaves a package at The Black Crucible every month, and the work it asks for is always a lock without a key.
+3. A stranger who does not speak has taken a room, and communicates only by writing on a slate, and he has asked about a person nobody can name.
+4. The Patient Oak has taken in a ward of unknown parents, and everybody has a theory.
+5. The banquets of The Old Plume have grown longer, and the guests leave quieter.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. Seven rings are the keys of a sealed tomb far away, bound to each other so that whoever holds one dreams of the door. A collector with an accomplice among the customers is gathering all seven, and has six. Find the seventh before the collector does, or learn what sleeps behind the door.
-2. The buyer is an agent of a lord who wants a copy of a famous piece of arms and tests every smith of the region to find one who can match it. The rejected pieces pile up in a cellar, and the agent has begun to wonder who else should be kept quiet. Warn the smiths, or sell the lord what each one knows.
-3. The question is where the guest was born: a local family lost a child years ago and tests every newcomer. A fraudster has just learned of it and is rehearsing the answers. The real child may be among the visitors, or the fraud may win the family's whole fortune.
-4. Kerrin Denholt leads The Golden Anvil with a single aim: to recover the tools that were seized for an old debt. It works by slipping a coin to whoever checks the weights and measures. The stranger is an agent of a guild from another town, looking for a partner or a victim. The Golden Anvil must decide before the next fair, and the wrong answer opens its doors.
-5. The Silver Purse, led by Rolan Abrimar, wants to have the tolls lowered for its own caravans, and it goes about it by trading only through its own trusted agents. It is stocking up for a squeeze: when the price rises, it will sell. Cut its supply or buy first, or half the settlement pays more this winter.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+1. A tame ferret trained by an apprentice runs messages to a nearby house, and the apprentice is in love with someone there. The ferret is quick and well behaved. The messages would embarrass several people. A friendly word could save the apprentice from scandal.
+2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
+3. He is mute from a wound and is a loyal servant looking for the child of his late master, who was sent to be fostered here secretly. The child is now grown and does not know. The servant carries a legacy and a warning that a relative wants the child dead.
+4. Alenne Gortor runs The Patient Oak, whose aim is to plant the empty hillside with vines and build a name on the wine. Its way of going about it is paying for masses so that the house is remembered in prayer. The ward is the child of a lost branch of the house and has a better claim to something than Alenne Gortor has. Alenne Gortor keeps the secret out of conscience and fear. A proof of the claim would unseat somebody.
+5. The Old Plume, led by Quenara Hulkamp, wants to see its patron named chief minister before the new session of the court, and it goes about it by granting pensions that must be earned again each year. The banquets are where The Old Plume counts its votes and its debts. Whoever is seated near the host hears the real prices; whoever is not is the price.
 
 SECRETS:
-- Renelle Lorrik (constitutional queen): Cannot remember how she got the scar everyone asks about.
-- Ferran Prestmar (garrison general): Has a spare set of keys that is on no record.
-- Alenne Zelbrek (senior priestess): Keeps a private vow that contradicts a public one.
-- Kerrin Denholt (smith): Is writing a book about everybody here and trusts nobody to read it.
-- Rurik Albrane (scribe): Meets by night somebody nobody has ever seen by day.
-- Rolan Abrimar (tinker): Has money from a source he will not name.
-- Fenna Orlbrek (alchemist): Was somebody else in another place and left that life behind.
-- Verran Evermar (innkeeper): Owes a favour to somebody who will one day come to collect.
+- Alenne Gortor (regent): Has a secret way out of the hall and has used it to avoid three quarrels and one visit.
+- Burnisa Abrimar (garrison governor): Is hiding a deserter in a barn on the edge of the property.
+- Osvel Talgarn (archdeacon): Has offered to resign three times, on each occasion knowing it would be refused.
+- Kordek Bellrake (farrier): Has made a bargain with a bandit chief: safe passage for a share of the profits.
+- Savrin Colgarn (clerk): Gave the wrong answer on purpose to spare a friend an unpleasant duty.
+- Pralda Yarrund (knife grinder): Is secretly a very good cook and lets a bad one take the credit for the feast.
+- Zelvenne Gridren (natural philosopher): Buys goods from smugglers and sells them as local produce.
+- Rendisa Isensel (hosteler): Takes the best cut for her own table and sells the worst as a bargain to strangers.
+- Quenara Hulkamp (wealthy merchant): Has an exclusive contract with a supplier who is secretly the owner of a rival firm.
+- Yorric Falgard (scion of an old house): Dares not enter a certain street, because a creditor lives there and has a long memory.
+- Telvira Sondrel (physician): Cannot stand the sight of a certain kind of wound and passes the work to the apprentice.
+- Jovena Yenkamp (herbalist): Surprised an apprentice stealing and swore not to tell, and the apprentice has since risen far.
+- Fenna Fantor (fixer): Tied a red thread on the gate to keep out a bad luck that arrived anyway.
+- Hilmar Lankell (carter): Sets snares on the common land and blames the foxes when a neighbour finds one.
+- Stavira Vorlane (younger daughter of a great house): Once pocketed a collection taken for the loved ones of a dead friend and has since paid it back in secret, a coin at a time.
+- Selvard Darsel (head of an old family): Gives short weight on a Friday, when the buyers are in a hurry.
+- Banella Kervald (trapper): Keeps the key to a house that is not her own.
+- Yarina Tavbrake (advocate): Stole a purse at a feast and found a letter inside that she cannot stop thinking about.
+- Isolf Oakhalvane (minstrel): Left a gate open on purpose one night so that a prisoner could be rescued, and told nobody who helped.
+- Lodrine Varravin (scholar without a chair): Was somebody else in another place, a treasurer who vanished with the strongbox.
 
 FACTIONS AT WORK:
-- The Grey Candle: works by refusing the rites to those who defy the order. Influence 4 of 5.
-- The Silver Purse: works by trading only through its own trusted agents. Influence 4 of 5.
-- The Golden Anvil: works by slipping a coin to whoever checks the weights and measures. Influence 3 of 5.
-- The Patient Fox (hidden: a band of criminals), led by Verran Evermar with Rurik Albrane. It wants to take the protection money of the market stalls. It works by lending money at an interest nobody can pay. Influence 2 of 5.
-- The Quiet Swan: works by granting pensions that must be earned again each year. Influence 5 of 5.
-- The Patient Fountain: works by petitioning in the same words every month. Influence 3 of 5.
+- The Silver Bell: works by reading the holy texts in a tongue the faithful half understand. Influence 4 of 5.
+- The Green Shield: works by walking the sick home before they can be robbed. Influence 4 of 5.
+- The Seven Bronze Helms: works by guarding rich caravans along the roads for a fixed fee. Influence 4 of 5.
+- The Ink and Quill Fellowship: works by sending a trusted boy to deliver urgent letters across the town. Influence 3 of 5.
+- The Humble Dissent (hidden: a band of heretics), led by Lodrine Varravin. It wants to keep an old chapel from being torn down by the priests. It works by teaching the children a rhyme that carries the hidden message. Influence 3 of 5.
+- The Drum and Drone: works by stealing a good tune from a passing traveller. Influence 3 of 5.
+- The Dawn Duellists: works by fixing the day and hour so that the whole place can attend. Influence 2 of 5.
+- The Midwives' Table: works by watching the sky and the moon to guess when the child will come. Influence 2 of 5.
+- The Patient Oak: works by paying for masses so that the house is remembered in prayer. Influence 5 of 5.
+- The Seals Unbroken: works by copying every contract by hand and keeping it with the league's papers. Influence 2 of 5.
+- The House of Many Tongues: works by wearing a small badge of the homeland on feast days. Influence 1 of 5.
+- The Lamp on the Table: works by publishing the accounts of the party to shame the secretive. Influence 1 of 5.
+- The Old Plume: works by granting pensions that must be earned again each year. Influence 1 of 5.
 
 SECRET RELATIONS:
-- Rivalry: Members of The Grey Candle and The Patient Fox cross the street rather than greet each other.
-- Shared secret: Verran Evermar knows what Ferran Prestmar knows, and the other way round, and they greet each other very politely.
-- Debt: Rurik Albrane owes Alenne Zelbrek a large sum from a venture that went wrong, and both pretend it is small.
-- Alliance: The Golden Anvil and The Grey Candle have agreed not to meddle in each other's business, and the agreement has held.
+- Old grudge: The Dawn Duellists blames The Humble Dissent for the fire that destroyed its hall, though nothing was proved.
+- Alliance: The Dawn Duellists stood surety for The Old Plume before those who rule, and The Old Plume has never given it cause to regret it.
+- Blackmail: The Dawn Duellists has noted every time Burnisa Abrimar bent the law at a hearing.
+- Blackmail: Kordek Bellrake knows what Alenne Gortor did on a night years ago and reminds her of it whenever a favour is needed.
+- Rivalry: Quenara Hulkamp reports Telvira Sondrel to the watch whenever the lantern at Telvira Sondrel's door is unlit.
+
+FESTIVAL HOOKS:
+- The Day of the Blunt Blades: This year one challenge is meant seriously, and the challenger has brought a real blade in his sleeve.
+- The Night of Coloured Fire: This year a new powder is being tried without the owner's leave, and the smoke is not wholesome.
+
+LEGEND TRUTHS:
+- The Black Crucible: It happened in the building that stood here before the Black Crucible did, which burned down a generation later. The story simply walked into the new building, and nobody noticed.
+- The Careful Candle: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Svarora.
+- The Steady Plane: The families of Pralda Yarrund and Savrin Colgarn each tell the legend with themselves as the heroes, because the right to the plot beside the Steady Plane depends on which version is believed.
+- The Quiet Compass: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
+- The Two Doors: It is not over. Whatever began it still happens every few years, and Zelvenne Gridren keeps a private count of the dates.
+- Temple of the Forgotten Door: There really is something under the Temple of the Forgotten Door: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
 
 ==========================================================================================

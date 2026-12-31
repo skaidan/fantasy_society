@@ -428,5 +428,5 @@ PLACES: tuple[HookTemplate, ...] = (
     ),
 )
 
-# Content version 4: more variants of these templates, and new templates (appended, never edited)
+# More variants of these templates, and new templates (appended, never edited)
 PLACES = extend(PLACES)

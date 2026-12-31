@@ -37,8 +37,8 @@ function memoryStore(initial: Record<string, string> = {}): SettingsStore & {
 
 describe('the hash of a link', () => {
   it('is short and readable', () => {
-    const text = encodeSettings({ sample: 'underhill', seed: 1234, lore: 18, lang: 'es' });
-    expect(text).toBe('sample=underhill&seed=1234&lore=18&lang=es');
+    const text = encodeSettings({ sample: 'underhill', seed: 1234, lang: 'es' });
+    expect(text).toBe('sample=underhill&seed=1234&lang=es');
   });
 
   it('round trips every setting', () => {
@@ -47,7 +47,6 @@ describe('the hash of a link', () => {
       seed: -42,
       name: 'Puerto & Niebla = 100%',
       population: 2500,
-      lore: 7,
       lang: 'en',
       players: true,
       coherent: true,
@@ -64,6 +63,10 @@ describe('the hash of a link', () => {
       lang: 'es',
     };
     expect(decodeSettings(encodeSettings(settings), context)).toEqual(settings);
+  });
+
+  it('opens a link made when the lore had versions, ignoring the parameter', () => {
+    expect(decodeSettings('#seed=5&lore=18&lang=es', context)).toEqual({ seed: 5, lang: 'es' });
   });
 
   it('writes nothing for nothing and leaves false options out', () => {
@@ -92,9 +95,6 @@ describe('the hash of a link', () => {
       'pop=0',
       'pop=-3',
       'pop=2000000000',
-      'lore=0',
-      'lore=00000001',
-      'lore=latest',
       'lang=fr',
       'lang=ES',
       'players=yes',
@@ -201,12 +201,11 @@ describe('the kept choice', () => {
       seed: 1,
       name: 'A',
       population: 5,
-      lore: 2,
       lang: 'en',
       url: 'https://watabou.github.io/city-generator/?size=1',
     });
     const keys = (store.data[STORAGE_KEY] ?? '').split('&').map((pair) => pair.split('=')[0]);
-    expect(keys).toEqual(['sample', 'seed', 'name', 'pop', 'lore', 'lang', 'url']);
+    expect(keys).toEqual(['sample', 'seed', 'name', 'pop', 'lang', 'url']);
     expect((store.data[STORAGE_KEY] ?? '').length).toBeLessThan(300);
   });
 });

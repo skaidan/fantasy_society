@@ -1,4 +1,4 @@
-"""Custom kinds of content version 18, first block: everyday customs that fit any settlement, and the
+"""Custom kinds, first block: everyday customs that fit any settlement, and the
 ones of a kind of settlement (a hamlet, a village, a trading post, a fort, a town, a city). Read
 ``festival_kinds`` for the format."""
 

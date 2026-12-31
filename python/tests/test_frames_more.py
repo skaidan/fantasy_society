@@ -1,9 +1,7 @@
-"""Content version 9: the frames of the people, the factions and the places follow the order of
-each settlement, and there are many more of them.
+"""The frames of the people, the factions and the places follow the order of each settlement.
 
-Before version 9 a frame was chosen by position, so the first person of every settlement opened
-the same way. From version 9 on the options are walked in an order that depends on the settlement
-(its seed and name) and on the slot, with no random stream. Versions 1 to 8 are not touched.
+The options are walked in an order that depends on the settlement (its seed and name) and on the
+slot, with no random stream.
 """
 
 import re
@@ -13,11 +11,11 @@ from types import SimpleNamespace
 import pytest
 from support import SYSTEM
 
-from fantasy_lore import SettlementType, content, faction_lore, places, society_lore
-from fantasy_lore.content import counted, framed, framed_order, since, using_content, visible
+from fantasy_lore import SettlementType, faction_lore, places, society_lore
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import NotablePlace
+from fantasy_lore.pickers import framed, framed_order, settlement_key
 from fantasy_lore.society import agree
 
 EN, ES = Language.EN, Language.ES
@@ -48,69 +46,31 @@ for _level in range(1, 6):
 MARKS = re.compile(r"[{}<>]")
 
 
-def test_before_version_nine_the_helper_is_the_counted_frame():
-    for lists in PAIRS.values():
-        for options in lists:
-            for version in range(1, 9):
-                for number in range(40):
-                    assert framed(options, number, "any key", version) == counted(
-                        options, number, version
-                    )
-                assert framed_order(options, "any key", version) == list(visible(options, version))
-    for orders in (society_lore.ORDERS, faction_lore.ORDERS):
-        for version in range(1, 9):
-            assert framed_order(orders, "k", version) == list(visible(orders, version))
-
-
 def test_the_order_is_a_stable_function_of_the_key_and_uses_every_option_once():
     options = [f"option {i}" for i in range(12)]
-    first = framed_order(options, "12345/Brenwick/people.opening", 9)
-    assert first == framed_order(options, "12345/Brenwick/people.opening", 9)
+    first = framed_order(options, "12345/Brenwick/people.opening")
+    assert first == framed_order(options, "12345/Brenwick/people.opening")
     assert sorted(first) == sorted(options)
-    assert first != framed_order(options, "12345/Brenwick/people.trait", 9)
-    assert first != framed_order(options, "12346/Brenwick/people.opening", 9)
+    assert first != framed_order(options, "12345/Brenwick/people.trait")
+    assert first != framed_order(options, "12346/Brenwick/people.opening")
     # a fixed value: the order must not change from one release or machine to the next
-    assert framed_order(["a", "b", "c", "d"], "pin", 9) == ["c", "b", "a", "d"]
+    assert framed_order(["a", "b", "c", "d"], "pin") == ["c", "b", "a", "d"]
     for number in range(40):  # neighbours never repeat until the list is used up
-        window = [framed(options, number + k, "k", 9) for k in range(12)]
+        window = [framed(options, number + k, "k") for k in range(12)]
         assert len(set(window)) == 12
 
 
-def test_the_default_version_hides_nothing_of_the_frames_of_version_nine():
-    assert content.CONTENT_VERSION >= 9
-    for name, lists in PAIRS.items():
-        for options in lists:
-            assert len(visible(options, 9)) == len(options), name
-            assert len(visible(options, 8)) < len(options) or name.endswith("members.one"), name
-
-
 @pytest.mark.parametrize("name", sorted(PAIRS))
-def test_the_english_and_spanish_lists_stay_aligned_in_every_version(name):
+def test_the_english_and_spanish_lists_stay_aligned(name):
     en, es = PAIRS[name]
-    for version in range(1, 10):
-        assert len(visible(en, version)) == len(visible(es, version)), (name, version)
-    assert [since(o) for o in en] == [since(o) for o in es]
+    assert len(en) == len(es)
     assert len(set(en)) == len(en) and len(set(es)) == len(es)
 
 
 @pytest.mark.parametrize("name", sorted(PAIRS))
-def test_each_slot_has_many_frames_in_version_nine(name):
+def test_each_slot_has_many_frames(name):
     en, _ = PAIRS[name]
     assert len(en) >= (6 if name.startswith("places.") else 8), name
-
-
-def _placeholders(text: str) -> set[str]:
-    return {a or b for a, b in re.findall(r"<(\w+)>|\{(\w+)\}", text)}
-
-
-@pytest.mark.parametrize("name", sorted(PAIRS))
-def test_a_new_frame_keeps_the_placeholders_of_its_old_neighbours(name):
-    old = [_placeholders(o) for options in PAIRS[name] for o in options if since(o) == 1]
-    allowed = set().union(*old)
-    for options in PAIRS[name]:
-        for option in options:
-            if since(option) > 1:
-                assert _placeholders(option) <= allowed, (name, option)
 
 
 SLOTS = {
@@ -199,26 +159,17 @@ def _pred(role, index, gender, language, variant):
 @pytest.mark.parametrize("gender", ["m", "f"])
 @pytest.mark.parametrize(("role", "index"), BRANCHES)
 def test_every_predicate_renders_with_no_mark_left_and_in_both_languages_alike(role, index, gender):
-    with using_content(9):
-        out = {
-            lang: {agree(_pred(role, index, gender, lang, v), gender) for v in range(60)}
-            for lang in Language
-        }
+    out = {
+        lang: {agree(_pred(role, index, gender, lang, v), gender) for v in range(60)}
+        for lang in Language
+    }
     assert len(out[EN]) == len(out[ES]) >= (2 if role != "informal_leader" else 5)
     for texts in out.values():
         assert all(not MARKS.search(t) and t.strip() for t in texts)
-    with using_content(9):
-        new = {_pred(role, index, gender, EN, v) for v in range(60)}
-    with using_content(8):
-        old = {_pred(role, index, gender, EN, v) for v in range(60)}
-    assert old <= new and len(old) < len(new)
 
 
-def test_the_predicates_have_many_frames_in_version_nine():
-    with using_content(9):
-        sizes = [
-            len({_pred(role, index, "m", EN, v) for v in range(60)}) for role, index in BRANCHES
-        ]
+def test_the_predicates_have_many_frames():
+    sizes = [len({_pred(role, index, "m", EN, v) for v in range(60)}) for role, index in BRANCHES]
     assert min(sizes) >= 5 and max(sizes) >= 10
 
 
@@ -228,10 +179,10 @@ def test_the_predicates_have_many_frames_in_version_nine():
 def _record(monkeypatch):
     """Everything the lore draws through ``framed``: (slot, number, chosen), per settlement."""
     log: list[tuple[str, int, str]] = []
-    real = content.framed
+    real = framed
 
-    def spy(options, number, key, version=None):
-        chosen = real(options, number, key, version)
+    def spy(options, number, key):
+        chosen = real(options, number, key)
         log.append((key.split("/", 2)[-1], number, chosen))
         return chosen
 
@@ -243,8 +194,8 @@ def _record(monkeypatch):
 TYPES = list(SettlementType)
 
 
-def _lore(seed, version, language):
-    s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed, content=version)
+def _lore(seed, language):
+    s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed)
     return s, lore_text(s, language)
 
 
@@ -257,7 +208,7 @@ def test_the_first_frames_of_a_paragraph_list_are_not_always_the_same(monkeypatc
     log = _record(monkeypatch)
     for seed in range(200):
         log.clear()
-        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed, content=9)
+        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed)
         lore_text(s, EN)
         done = set()
         for slot, number, chosen in log:
@@ -279,7 +230,7 @@ def test_no_frame_repeats_between_neighbours_until_the_list_is_used_up(monkeypat
     log = _record(monkeypatch)
     for seed in range(60):
         log.clear()
-        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed, content=9)
+        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed)
         lore_text(s, EN)
         by_slot: dict[str, list[tuple[int, str]]] = {}
         for slot, number, chosen in log:
@@ -297,12 +248,11 @@ def test_a_place_section_never_opens_with_a_continuation():
     heads = {re.sub(r"\{\w+\} ?", "", f.split("{name}")[0]).strip() for f in places.NOT_FIRST}
     checked = 0
     for seed in range(120):
-        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed, content=9)
+        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed)
         for language in Language:
-            with using_content(9):
-                found = places.place_paragraphs(
-                    s.notable_places, language, s.districts, content.settlement_key(s)
-                )
+            found = places.place_paragraphs(
+                s.notable_places, language, s.districts, settlement_key(s)
+            )
             if found:
                 checked += 1
                 assert not any(found[0].startswith(h) for h in heads), (seed, found[0])
@@ -311,29 +261,13 @@ def test_a_place_section_never_opens_with_a_continuation():
 
 def test_settlements_get_different_orders():
     keys = [f"{seed}/Name/people.opening" for seed in range(50)]
-    orders = {tuple(framed_order(society_lore.OPENINGS_EN, k, 9)) for k in keys}
+    orders = {tuple(framed_order(society_lore.OPENINGS_EN, k)) for k in keys}
     assert len(orders) > 40
 
 
 @pytest.mark.parametrize("language", list(Language))
-def test_version_nine_texts_are_clean(language):
+def test_the_texts_are_clean(language):
     for seed in range(0, 140, 7):
-        _, text = _lore(seed, 9, language)
+        _, text = _lore(seed, language)
         assert not re.search(r"<\w+>|\{[^}]*\}", text), seed
         assert "  " not in text.replace("\n  ", "\n")
-
-
-@pytest.mark.parametrize("version", range(1, 9))
-def test_an_older_version_gives_the_text_it_always_gave(monkeypatch, version):
-    for seed in range(0, 70, 7):
-        s = SYSTEM.generate_settlement(TYPES[seed % len(TYPES)], seed=seed, content=version)
-        for language in Language:
-            text = lore_text(s, language)
-            for module in (society_lore, faction_lore, places):
-                monkeypatch.setattr(
-                    module,
-                    "framed",
-                    lambda options, number, key, v=None: counted(options, number, v),
-                )
-            assert lore_text(s, language) == text
-            monkeypatch.undo()

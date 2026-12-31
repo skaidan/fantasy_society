@@ -6,7 +6,6 @@ INFORMACIÓN BÁSICA
 ------------------------------------------------------------------------------------------
   Tipo:                      Capital
   Semilla:                   1234567890002
-  Contenido:                 1
   Ubicación:                 Puerto costero
   Tamaño:                    Enorme
   Antigüedad:                Antigua
@@ -119,129 +118,365 @@ PASO 3: LUGARES DE INTERÉS
 LUGARES DESTACADOS
 ------------------------------------------------------------------------------------------
     - El Cucharón Cálido (Panadero)
-      Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después.
-      Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
-    - El Telar Firme (Sastre)
-      Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder.
-      Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
-    - El Ciervo Borracho (Taberna)
-      La cerveza llega en jarras desparejadas, y cada habitual tiene una que nadie más puede tocar.
-      El reservado se guarda para una familia que dejó de venir hace años, y los dueños aún ponen la mesa la primera noche de cada mes.
-    - La Yegua Polvorienta (Establos)
-      Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta.
-      Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
-    - La Brasa Roja (Herreros)
-      En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada.
-      Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
-    - Altar de la Piedra Olvidada (Altares)
-      Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro.
-      Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+      La primera hogaza del día siempre se parte y se regala en la puerta, a quien pase por allí.
+      Una persona de crítica famosa probó una vez todo lo de la tienda y no escribió nada, lo que quien lleva el negocio considera el mayor elogio.
+    - La Lanzadera Firme (Sastre)
+      Una pequeña fragua o un horno brilla en el rincón, y quien trabaja siempre parece esperarlo con gran paciencia.
+      Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
+    - La Lechuza Borracha (Taberna)
+      Una única capa cuelga de un gancho junto al fuego, y nadie la ha reclamado nunca.
+      Se dice que en la bodega hay un barril sellado por el primer dueño, que dejó escrito que solo se abriera cuando alguien ganara una apuesta que nadie recuerda haber hecho.
+    - El Casco Polvoriento (Establos)
+      La paja se cambia cada mañana en las cuadras, y la vieja sale en una procesión de carretillas.
+      Un mensajero agotado se durmió en la silla y despertó en el patio, con el caballo esperando paciente y sin recuerdo de cómo llegaron.
+    - El Crisol Paciente (Herreros)
+      Quien forja nunca trabaja el primer día de la semana y lo dedica a pulir siempre la misma barra.
+      En un mal año la fragua hizo mil rejas de arado a crédito, y la deuda se saldó en grano, con un poco más para el yunque.
+    - Altar de la Linterna Suave (Altares)
+      La hierba a su alrededor es siempre más verde que en otras partes, y quien lo cuida insiste en que nadie la riega.
+      Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer. Sus guardianes se atienen a Romian Beliefs, que venera a Lepidus, The Teal Antelope.
 
 GENTE
 ------------------------------------------------------------------------------------------
-    - Amris Lundmar, gestora de la cooperativa (mujer, 54 años): forma parte del consejo
-      nunca decide nada antes de que se enfríe la segunda taza; quiere dejar una decisión en manos de otra persona
-    - Soren Salvane, gestor de la cooperativa (hombre, 59 años): forma parte del consejo
-      habla de sí en tercera persona cuando se enfada; quiere ver cuadrar las cuentas, aunque solo sea una vez, para todos
-    - Barrel Brannel, gestor de la cooperativa (hombre, 43 años): forma parte del consejo
-      silba por un hueco entre los dientes; quiere saber de quién fiarse entre quienes lo adulan
-    - Rurik Prestmar, general de la guarnición (hombre, 55 años): mantiene el orden
-      tiene una cicatriz en la palma y cada vez cuenta una historia distinta; quiere pasar una temporada entera sin desenvainar
-    - Edrina Elmarin, prelada (mujer, 53 años): dirige el culto
-      se detiene al final de cada oración como si esperara una respuesta; quiere devolver un favor que le hizo un desconocido
-    - Jorund Tarnmoor, panadero (hombre, 46 años): lleva un lugar
+    - Borik Zandrake, tesorero de la cooperativa (hombre, 62 años): forma parte del consejo
+      duerme en una habitación distinta cada noche de la semana, «por el bien de la casa»; quiere encontrar una amistad que comparta el largo silencio sin necesidad de llenarlo
+    - Rolan Julberg, gestor de la cooperativa (hombre, 41 años): forma parte del consejo
+      se toma una broma tan en serio que acaba en riña; quiere visitar un lugar que solo es un nombre en una canción antigua
+    - Zyrena Branmarch, tesorera de la cooperativa (mujer, 50 años): forma parte del consejo
+      pone siempre primero el pie derecho al cruzar un umbral nuevo; quiere aprender una melodía de un viajero y tocarla mejor que el propio viajero
+    - Vilmara Aldermir, general de la guarnición (mujer, 41 años): mantiene el orden
+      observa las suelas de los zapatos de quien pasa y sabe por dónde ha andado; quiere pasar una noche entera sin una sola alarma
+    - Milvana Ivodun, deana (mujer, 32 años): dirige el culto
+      se arrodilla ante el visitante más humilde y saluda con un cabeceo al más ilustre; quiere encontrar una hora tranquila cada día para rezar, por ocupada que esté
+    - Tadeo Roslane, maestro panadero (hombre, 53 años): lleva un lugar
       El Cucharón Cálido
-      sopesa cada moneda en la palma antes de guardarla; quiere cerrar la única cuenta que lleva años abierta
-    - Tarsa Armoor, sastra (mujer, 33 años): lleva un lugar
-      El Telar Firme
-      dice un precio y mira hacia otro lado, como si le diera apuro; quiere ganarse la confianza del cliente más duro de la región
-    - Marsia Lorbrek, tabernera (mujer, 49 años): lleva un lugar
-      El Ciervo Borracho
-      cuenta las monedas dos veces y no apunta nada; quiere levantar algo que le sobreviva
-    - Orlan Kerrmoor, encargado de las cuadras (hombre, 37 años): lleva un lugar
-      La Yegua Polvorienta
-      suelta refranes que nadie ha oído antes y jura que son antiguos; quiere ver crecer el negocio más allá de una sola casa
-    - Roderic Malvane, herrero (hombre, 39 años): lleva un lugar
-      La Brasa Roja
-      conoce el precio de todo y la utilidad de muy poco; quiere enmendar un error que nadie más recuerda
-    - Nilda Hornbrek, guardiana del altar (mujer, 58 años): lleva un lugar
-      El Altar de la Piedra Olvidada
-      responde a todo con una historia que acaba hablando de otra cosa; quiere responder a una duda que ha sobrevivido a todas las oraciones
+      sopesa cada moneda en la palma antes de guardarla; quiere tener un cliente que pague siempre completo, en moneda y a tiempo
+    - Brandel Hallmar, guantero (hombre, 37 años): lleva un lugar
+      La Lanzadera Firme
+      hace el mismo juego de palabras a toda cara nueva y lo disfruta más cada vez; quiere ser parada favorita en el camino de todo viajero
+    - Lurina Fanmond, vinatera (mujer, 55 años): lleva un lugar
+      La Lechuza Borracha
+      cuida una tetera abollada con más esmero que cualquier objeto de valor; quiere ganarse la confianza del cliente más duro de la región
+    - Hundel Calvald, tratante de caballos (hombre, 37 años): lleva un lugar
+      El Casco Polvoriento
+      sabe anunciar la lluvia por cómo se tumba el ganado, y pocas veces le creen; quiere probar todas las clases de queso que da la región
+    - Tavo Isensel, herrador (hombre, 35 años): lleva un lugar
+      El Crisol Paciente
+      cree que un sueño contado antes del desayuno se cumple, y lo cuenta después; quiere exponer el género tan bien que la gente compre lo que solo venía a mirar
+    - Dessa Ivolund, custodia de los altares (mujer, 39 años): lleva un lugar
+      El Altar de la Linterna Suave
+      enseña los cantos antiguos solo a quien lo pide tres veces; quiere encontrar una ganga tan buena que le dé desconfianza
+    - Bartol Velberg, viejo mendigo (hombre, 61 años): líder informal
+      lleva una pulsera de cordel anudado y cuenta los nudos cuando le entran los nervios; quiere aprender a juzgar el tiempo tan bien como un pastor
+    - Pralda Cergate, juglaresa (mujer, 58 años): líder informal
+      se esconde bajo la mesa cuando alguien viene a cobrar, y lo hace bien; quiere ver cómo dos vecinos tercos acaban compartiendo un pozo
+    - Lavrissa Talkell, vástaga de una casa antigua (mujer, 39 años): líder informal
+      suspira al final de cada relato, como si fuera el último; quiere llevar al banquete un plato sorpresa que deje callada a la mesa
+    - Quenara Roslane, escribana pública (mujer, 47 años): líder informal
+      tiene un cuenco de nueces en la mesa y las parte ante cada dificultad; quiere reparar una injuria de un pasado lejano
+    - Ibrella Urkamp, sacerdotisa caída en desgracia (mujer, 60 años): líder informal
+      se frota las palmas antes de tocar nada nuevo; quiere traer de vuelta a un creyente alejado, no con argumentos sino con acogida
+    - Valdric Tarnovik, maestro artesano (hombre, 58 años): líder informal
+      se rasca detrás de una oreja antes de decir una cifra; quiere pasar una temporada entera sin resfriarse
+    - Ilmus Melmarch, comerciante extranjero (hombre, 54 años): líder informal
+      salda cada deuda la misma mañana en que vence, antes de desayunar; quiere llevar un cargamento de especias raras por una primavera mojada sin perder nada
+    - Zolena Beslund, herbolaria (mujer, 66 años): líder informal
+      se levanta con la primera luz y se acuesta con la última, y lo llama descansar; quiere dejar una reserva de ungüentos para quien venga detrás
+    - Qualden Hallmar, cambista (hombre, 66 años): líder informal
+      habla a la mercancía mientras la envuelven, para desearle buen viaje; quiere conseguir un sitio en la mejor esquina de la calle
+    - Bervard Corbel, viejo veterano (hombre, 61 años): líder informal
+      dobla la capa con esquinas tan exactas que parece trazada a regla; quiere poner una mesa tan hermosa que los invitados duden en sentarse
+    - Yvanne Edeldar, intermediaria (mujer, 35 años): líder informal
+      lustra el mismo par de botas cada mañana y se pone otro; quiere hacer un regalo que valga más que su jornal
+    - Dorvan Pelvarik, hijo menor de una gran casa (hombre, 27 años): líder informal
+      apila monedas, tazas o guijarros en torres ordenadas mientras habla; quiere regalar algo valioso sin que nadie lo pida
+    - Ardeva Farravel, cabeza de una familia antigua (mujer, 52 años): líder informal
+      dice que sí a todo y luego evita a esa persona una semana; quiere comprobar si una ventana soleada calienta de verdad la casa
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
-    - Lundmar (corriente)
-        Amris Lundmar, 54: cabeza de familia
-        Ferrisa Lundmar, 20: hija
-    - Salvane (artesana)
-        Soren Salvane, 59: cabeza de familia
-        Elsbet Salvane, 53: esposa
-    - Brannel (artesana)
-        Barrel Brannel, 43: cabeza de familia
-        Soraya Brannel, 38: esposa
-        Marek Brannel, 19: hijo
-        Brandel Brannel, 6: hijo
-        Nadrine Brannel, 6: hija
-    - Prestmar (artesana)
-        Rurik Prestmar, 55: cabeza de familia
-        Sabrel Prestmar, 50: esposa
-    - Elmarin (corriente)
-        Edrina Elmarin, 53: cabeza de familia
-        Danvel Elmarin, 51: esposo
-        Faren Elmarin, 30: hijo
-        Naldo Elmarin, 9: hijo
-    - Tarnmoor (corriente)
-        Jorund Tarnmoor, 46: cabeza de familia
-        Petra Tarnmoor, 40: esposa
-        Aldis Tarnmoor, 19: hija
-        Hadrel Tarnmoor, 8: hijo
-    - Armoor (corriente)
-        Tarsa Armoor, 33: cabeza de familia
-        Calder Armoor, 30: esposo
-        Elvane Armoor, 12: hija
-        Gorvan Armoor, 1: hijo
-    - Lorbrek (artesana)
-        Marsia Lorbrek, 49: cabeza de familia
-        Delmira Lorbrek, 55: esposa
-        Merrin Lorbrek, 17: hija
-        Rilda Lorbrek, 8: hija
-    - Kerrmoor (corriente)
-        Orlan Kerrmoor, 37: cabeza de familia
-        Stellan Kerrmoor, 61: padre
-    - Malvane (artesana)
-        Roderic Malvane, 39: cabeza de familia
-        Fenna Malvane, 43: esposa
-        Torben Malvane, 10: hijo
-    - Hornbrek (corriente)
-        Nilda Hornbrek, 58: cabeza de familia
-        Viktor Hornbrek, 37: hijo
+    - Zandrake (artesana)
+        Borik Zandrake, 62: cabeza de familia
+        es el último de su linaje aquí y mantiene abierta la vieja casa
+    - Julberg (mercantil)
+        Rolan Julberg, 41: cabeza de familia
+        Haldrisa Julberg, 40: esposa
+        Enora Julberg, 21: hija
+        Kordelle Julberg, 15: hija
+        Talvine Julberg, 4: hija
+    - Branmarch (artesana)
+        Zyrena Branmarch, 50: cabeza de familia
+        Nardin Branmarch, 48: esposo
+        Ilsavane Branmarch, 27: hija
+        Doranna Branmarch, 22: hija
+    - Aldermir (corriente)
+        Vilmara Aldermir, 41: cabeza de familia
+        Viktor Aldermir, 36: esposo
+    - Ivodun (corriente)
+        Milvana Ivodun, 32: cabeza de familia
+        Aldren Ivodun, 35: esposo
+        Orvard Ivodun, 59: padre
+        Vandin Ivodun, 14: hijo
+    - Roslane (artesana)
+        Tadeo Roslane, 53: cabeza de familia
+        Quenara Roslane, 47: esposa
+        Melvina Roslane, 25: hija
+        Tavric Roslane, 18: hijo
+    - Hallmar (mercantil)
+        Brandel Hallmar, 37: cabeza de familia
+        Qualden Hallmar, 66: padre
+    - Fanmond (corriente)
+        Lurina Fanmond, 55: cabeza de familia
+        Mattis Fanmond, 50: esposo
+    - Calvald (artesana)
+        Hundel Calvald, 37: cabeza de familia
+        Yestra Calvald, 43: esposa
+        Ilmara Calvald, 63: madre
+        Idelsa Calvald, 18: hija
+    - Isensel (artesana)
+        Tavo Isensel, 35: cabeza de familia
+        Kirsel Isensel, 34: esposa
+        Yavrek Isensel, 4: hijo
+    - Ivolund (corriente)
+        Dessa Ivolund, 39: cabeza de familia
+        vive sola porque ronca como un fuelle y lo sabe
+    - Velberg (pobre)
+        Bartol Velberg, 61: cabeza de familia
+        Nisarel Velberg, 60: esposa
+        Kalvira Velberg, 43: hija
+        Lorvin Velberg, 33: hijo
+    - Cergate (pobre)
+        Pralda Cergate, 58: cabeza de familia
+        Lormund Cergate, 25: hijo
+        Armine Cergate, 2: nieta
+    - Talkell (noble)
+        Lavrissa Talkell, 39: cabeza de familia
+        vive sola, y el trabajo le ocupa todo el tiempo
+    - Urkamp (pobre)
+        Ibrella Urkamp, 60: cabeza de familia
+        Ilmar Urkamp, 58: esposo
+    - Tarnovik (artesana)
+        Valdric Tarnovik, 58: cabeza de familia
+        Caldra Tarnovik, 55: esposa
+        Ingvar Tarnovik, 38: hijo
+        Oleva Tarnovik, 38: hija
+        Adrel Tarnovik, 22: hija
+    - Melmarch (mercantil)
+        Ilmus Melmarch, 54: cabeza de familia
+        Anessa Melmarch, 50: esposa
+        Felisenne Melmarch, 26: hija
+        Torolf Melmarch, 24: hijo
+        Mordal Melmarch, 21: hijo
+    - Beslund (corriente)
+        Zolena Beslund, 66: cabeza de familia
+        Derric Beslund, 62: esposo
+    - Corbel (corriente)
+        Bervard Corbel, 61: cabeza de familia
+        Liora Corbel, 26: hija
+    - Edeldar (pobre)
+        Yvanne Edeldar, 35: cabeza de familia
+        Kalmero Edeldar, 32: esposo
+        Arlo Edeldar, 2: hijo
+    - Pelvarik (noble)
+        Dorvan Pelvarik, 27: cabeza de familia
+        Ulrena Pelvarik, 22: esposa
+        Kolben Pelvarik, 5: hijo
+        Renvar Pelvarik, 0: hijo
+    - Farravel (mercantil)
+        Ardeva Farravel, 52: cabeza de familia
+        Korvan Farravel, 55: esposo
 
 FACCIONES
 ------------------------------------------------------------------------------------------
-    - El Libro Firme (orden religiosa; influencia 5 de 5): dirige Edrina Elmarin
-      Objetivo: recuperar un libro que se perdió en la generación pasada
-    - El Perro Firme (círculo de la guardia; influencia 4 de 5): dirige Rurik Prestmar
-      Objetivo: acabar con los robos que empezaron esta temporada
-    - La Carreta Vieja (compañía de mercaderes; influencia 4 de 5): dirige Jorund Tarnmoor
-      Miembros: Marsia Lorbrek
-      Objetivo: lograr que bajen los peajes para sus caravanas
-    - El Cincel Rojo (gremio de gente de oficio; influencia 3 de 5): dirige Tarsa Armoor
-      Objetivo: conseguir un puesto donde se dictan las normas del lugar
-    - La Antorcha Vieja (movimiento popular; influencia 3 de 5): dirige Orlan Kerrmoor
-      Miembros: Amris Lundmar, Marsia Lorbrek
-      Objetivo: elegir a uno de los suyos para hablar en nombre de los pobres
-    - El Cetro Fiel (partido de la corte; influencia 2 de 5): dirige Nilda Hornbrek
-      Miembros: Amris Lundmar, Soren Salvane
-      Objetivo: recibir las tierras de una familia caída en desgracia
+    - Los Sargentos de la Plaza (compañía de mercenarios; influencia 5 de 5): dirige Bervard Corbel
+      Objetivo: mantener la fiesta del patrón de la compañía incluso en campaña
+    - Los Panaderos del Alba (cofradía de panaderos y cerveceros; influencia 4 de 5): dirige Tadeo Roslane
+      Objetivo: guardar la receta de la mejor hogaza de todo forastero
+    - La Torre Blanca (casa noble; influencia 4 de 5): dirige Dorvan Pelvarik
+      Miembros: Lavrissa Talkell
+      Objetivo: reconstruir la casa solariega que dañó el último invierno
+    - La Pobre Parroquia del Pavimento (hermandad de mendigos; influencia 3 de 5): dirige Bartol Velberg
+      Objetivo: asegurar un trozo de tierra donde cultivar habas y coles
+    - El Mortero Agrietado (círculo de alquimistas; influencia 3 de 5): dirige Quenara Roslane
+      Miembros: Zolena Beslund
+      Objetivo: limpiar el nombre del círculo tras el accidente que asustó a la calle
+    - La Puerta Abierta del Templo (hermandad de caridad; influencia 2 de 5): dirige Dessa Ivolund
+      Miembros: Zolena Beslund, Milvana Ivodun
+      Objetivo: impedir que los holgazanes se lleven el pan destinado a los que de verdad lo necesitan
+    - El Martillo Paciente (gremio de gente de oficio; influencia 2 de 5): dirige Brandel Hallmar
+      Miembros: Hundel Calvald
+      Objetivo: instituir inspectores que revisen el peso y la calidad del género de cada socio
+    - Los Merodeadores del Crepúsculo (pandilla de jóvenes de la calle; influencia 2 de 5): dirige Tavo Isensel
+      Miembros: Pralda Cergate
+      Objetivo: averiguar si la suerte sigue de verdad a quien lleva el amuleto
+    - Los Hijos de la Pera de Hierro (casa noble rival; influencia 1 de 5): dirige Ardeva Farravel
+      Miembros: Zyrena Branmarch, Rolan Julberg
+      Objetivo: mantener viva la fiesta de sus antepasados pese a la desaprobación del señor
 
 VÍNCULOS CONOCIDOS
 ------------------------------------------------------------------------------------------
-    - Deuda: El Cetro Fiel > La Carreta Vieja
-    - Deuda: Barrel Brannel > Marsia Lorbrek
-    - Alianza: La Carreta Vieja - Orlan Kerrmoor
-    - Rivalidad: La Antorcha Vieja - Rurik Prestmar
-    - Rivalidad: Jorund Tarnmoor - Tarsa Armoor
-    - Alianza: La Antorcha Vieja - El Perro Firme
+    - Deuda: La Puerta Abierta del Templo > Los Sargentos de la Plaza
+    - Alianza: Los Merodeadores del Crepúsculo - La Pobre Parroquia del Pavimento
+    - Alianza: Bervard Corbel - Ilmus Melmarch
+    - Alianza: Ardeva Farravel - Zyrena Branmarch
+    - Viejo rencor: Dessa Ivolund - Rolan Julberg
+    - Rivalidad: Brandel Hallmar - Vilmara Aldermir
+    - Deuda: Lurina Fanmond > Hundel Calvald
+    - Alianza: Bartol Velberg - Yvanne Edeldar
+    - Rivalidad: Quenara Roslane - Zolena Beslund
+    - Lealtad: Ibrella Urkamp > Los Panaderos del Alba
+    - Rivalidad: La Puerta Abierta del Templo - Dorvan Pelvarik
+    - Alianza: Pralda Cergate - Valdric Tarnovik
+    - Alianza: Ibrella Urkamp - Milvana Ivodun
+    - Lealtad: Lurina Fanmond > Lavrissa Talkell
+
+FIESTAS Y COSTUMBRES
+------------------------------------------------------------------------------------------
+  Fiestas (4):
+    - El Día de los Remiendos (primavera)
+      Cada cual repara algo que pertenece a un vecino: un saco roto, una bisagra floja, un cuenco agrietado. Al anochecer hay un montón de cosas arregladas en la plaza, y cada dueño reconoce lo suyo por las puntadas y se lo lleva a casa con unas palabras de gracias.
+      El Martillo Paciente abre los actos con su ceremonia propia.
+      Este año el viejo calderero que siempre dirigía la tarea está enfermo, y nadie sabe arreglar las cosas grandes.
+    - El Día de los Aprendices (verano)
+      Durante un día los aprendices de Ad Ostia dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices.
+      El Martillo Paciente fija el orden de la jornada.
+    - La Caída de las Hojas (otoño)
+      Cuando cae la primera gran ventisca de hojas, los niños se entierran unos a otros en los montones y los ancianos eligen la mejor hoja del año. Se prensa en el libro del pueblo, con la fecha y el nombre de quien la encontró.
+      Quien da la señal de comienzo es Zolena Beslund (herbolaria).
+    - La Carrera de Plata (otoño)
+      Cuando empieza a remontar el pescado, al alba se tienden las redes por el agua y todo Ad Ostia sale a tirar de ellas. La primera captura se guisa allí mismo y se reparte entre todas las manos que tiraron, y la red mejor escurrida se cuelga sobre la puerta de su dueño.
+      Al frente de los actos está El Martillo Paciente.
+      Este año los bancos son más escasos que otros años, y los ánimos por los mejores puestos pueden caldearse.
+
+  Costumbres (3):
+    - A un caballo que se aloja en El Casco Polvoriento por primera vez lo bautiza el primer niño que lo toca, y el nombre se escribe en la pared de la cuadra. Algunas cuadras están cubiertas de nombres.
+    - Los criados y arrendatarios de la Torre Blanca llevan en la muñeca izquierda un hilo del color de la casa, y a quien se ve sin él se le pregunta con firmeza a quién pertenece. El hilo roto se repone el mismo día.
+    - La Puerta Abierta del Templo no nombra nunca a quienes dan un donativo, y a quien presume de haber dado se le deja discretamente fuera de la lista de los solicitados. Los donativos se dejan en una cesta con la tapa cerrada.
+
+LEYENDAS LOCALES
+------------------------------------------------------------------------------------------
+    - El Cucharón Cálido
+      Una primavera el agua subió hasta lamer la puerta del Cucharón Cálido, y la gente culpó a una bruja del pantano con un farol, a quien habían visto en la orilla la noche anterior. A quien llama a voces dentro del Cucharón Cálido, le responde un momento después una voz que no es la suya y que dice algo distinto. A raíz de aquello, el Cucharón Cálido nunca ha pagado el impuesto de las velas, y los escribanos de la hacienda nunca han encontrado el papel que lo dice.
+      Hoy se dice: Los padres advierten a sus hijos de que no bajen solos a la bodega del Cucharón Cálido, y los niños, siendo niños, bajan de dos en dos.
+    - La Lanzadera Firme
+      Fue en la Lanzadera Firme donde tres hermanos de más allá de las colinas vendieron un secreto de Ad Ostia a sus enemigos por una bolsa de plata. En menos de un mes el daño estaba hecho, y el secreto ya no se pudo recuperar. Hay un rincón en la Lanzadera Firme que se mantiene frío en pleno verano, y que los gatos no cruzan. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen.
+      Hoy se dice: A los visitantes se les dice que llamen dos veces a la puerta de la Lanzadera Firme: una por quienes viven allí y otra por lo que escuche además.
+    - La Lechuza Borracha
+      La primera piedra de la Lechuza Borracha la puso un gran ciervo blanco, en un sitio elegido porque allí había brotado una fuente de la noche a la mañana. En el suelo de la Lechuza Borracha hay huellas de pies descalzos hundidas en la piedra, y apuntan hacia la bodega. Por mucho que se friegue el suelo, siguen ahí. Dentro del año se compuso una canción sobre ello, con una melodía alegre que no encaja con la letra.
+      Hoy se dice: Las madres cantan una nana que menciona la Lechuza Borracha y una puerta que se queda cerrada, y por lo común los bebés se duermen hacia la tercera estrofa.
+    - El Casco Polvoriento
+      Por una apuesta, un sacerdote de Lepidus, The Teal Antelope que había perdido la fe prometió pasar una noche entera en el Casco Polvoriento con una sola vela. Por la mañana la vela seguía encendida y la puerta estaba atrancada por dentro, pero quien se había quedado no dejó rastro. En el patio trasero del Casco Polvoriento hay un pozo del que nadie saca agua después de anochecer; dicen que el agua recuerda. Un sacerdote de Lepidus, The Teal Antelope que había perdido la fe bendijo el lugar antes de marcharse, y desde entonces nunca lo han robado, inundado ni quemado.
+      Hoy se dice: En el aniversario se deja un pellizco de sal en el umbral del Casco Polvoriento, y si por la mañana ha desaparecido el año será bueno.
+    - El Crisol Paciente
+      Un espíritu del bosque con astas de madera verde construyó el puente cercano al Crisol Paciente en una sola noche, a cambio del primer ser vivo que lo cruzara. Fue una cabra, y toda la comarca coincidió en que el trato se había cumplido solo por una cuestión de letra pequeña. Cerca del Crisol Paciente hay una pasarela con un tablón que suena distinto a los demás, y nadie se ha atrevido nunca a cambiarlo. La familia de Lurina Fanmond conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación.
+      Hoy se dice: Los marineros escupen una vez hacia el Crisol Paciente antes de cada viaje, y los pescadores que lo olvidan dan media vuelta a la salida del puerto.
+    - Altar de la Linterna Suave
+      Un niño de Ad Ostia se escapó del Altar de la Linterna Suave una tarde y lo encontraron tres días después, sano y callado. Se le había visto por última vez con una hermandad que nadie nombra en voz alta. Un espejo alto cuelga dentro del Altar de la Linterna Suave y muestra la sala tal como era una noche lejana. Desde entonces lo cubre un paño. Después se construyó un dique mucho más alto de lo necesario, y en Ad Ostia lo explican como simple prudencia.
+      Hoy se dice: Las deudas contraídas a la vista del Altar de la Linterna Suave se pagan a tiempo, porque sus paredes, según la gente, llevan las cuentas.
+
+PRECIOS Y MERCADO
+------------------------------------------------------------------------------------------
+  Monedas:                   1 torre = 10 puentes = 100 ladrillos
+    Comida y bebida:
+    - Una hogaza de pan: 2 ladrillos
+    - Una cesta de pescado fresco: 5 ladrillos (precio bajo: el mar está a la puerta)
+    - Una comida sencilla: 7 ladrillos (precio alto: es un lugar grande y la demanda es alta)
+    - Una buena comida: 3 puentes y 5 ladrillos (precio alto: es un lugar grande y la demanda es alta)
+    - Una jarra de cerveza: 5 ladrillos (precio alto: es un lugar grande y la demanda es alta)
+    - Una botella de vino: 2 puentes
+    - Una botella de vino fino: 6 torres y 5 puentes
+    - Un odre de agua limpia: 2 ladrillos
+    Alojamiento:
+    - Una cama en la sala común: 14 ladrillos (precio alto: es un lugar grande y la demanda es alta)
+    - Una habitación privada: 7 puentes (precio alto: es un lugar grande y la demanda es alta)
+    - Una noche de cuadra para un caballo: 10 ladrillos
+    - Un baño caliente: 5 ladrillos
+    Viaje:
+    - Un caballo de montar: 62 torres (precio bajo: aquí se crían y venden caballos)
+    - Una mula: 12 torres y 5 puentes (precio alto: cerca del mar se crían pocas mulas)
+    - Un carro: 17 torres
+    - Un día de pasaje en barco: 16 ladrillos (precio bajo: aquí atracan muchos barcos)
+    Armas y equipo:
+    - Una daga: 1 torre y 9 puentes
+    - Una espada: 14 torres y 5 puentes
+    - Un arco: 13 torres y 5 puentes (precio bajo: el bosque está cerca)
+    - Un escudo: 9 torres y 5 puentes
+    - Una cota de malla: 48 torres
+    - Quince metros de cuerda: 6 puentes y 5 ladrillos (precio bajo: los barcos gastan cuerda)
+    - Una linterna: 2 torres y 9 puentes
+    - Un haz de leña: 3 ladrillos (precio bajo: el bosque está a la puerta)
+    Servicios:
+    - La visita de un curandero: 1 torre
+    - Una carta escrita por un escriba: 2 puentes
+    - Un guía por un día: 1 torre
+    - Un mensajero hasta el pueblo vecino: 7 puentes (precio alto: es un lugar grande y la demanda es alta)
+    - Un abogado para un caso: 6 torres (precio alto: aquí se sientan los tribunales del reino)
+    - Un jornalero por un día: 2 puentes y 5 ladrillos (precio alto: es un lugar grande y la demanda es alta)
+    - Un mercenario por un día: 3 torres y 1 puente
+    Hecho aquí:
+    - Una vela para el altar: 2 ladrillos
+    - Una carga de madera: 1 torre y 1 puente
+  Días de mercado:           Todos los días, desde el alba hasta el anochecer; el mercado grande es el segundo día de la semana
+  Dónde:                     En la plaza mayor
+  Lo que más se vende:       Velas, reliquias y comida para peregrinos; mercancías de los barcos
+  Gran feria:                Cada año se celebra una gran feria durante «La Carrera de Plata» (otoño)
+
+COMERCIO
+------------------------------------------------------------------------------------------
+    Hace y vende:
+    - Velas: los astilleros de la orilla se llevan buena parte; las mejores partidas se reservan para los puertos del otro lado del mar.
+    - Madera: las almadías esperan en la orilla a que crezca el agua; cada pocos días salen carros cargados por el camino a la villa de mercado más cercana.
+    - Incienso: el templo compra lo mejor y bendice lo demás; lo que sobra va a los pueblos de río abajo.
+    - Paño: los mercaderes reparten la materia y recogen la labor hecha; sale por el camino rumbo a un puerto a dos días de viaje.
+    Compra:
+    - Seda: casi todo lo que se gasta aquí viene de los claros del interior del bosque.
+    - Hierro: un agente va dos veces por temporada a los puertos pesqueros de la costa a comprarlo.
+    - Grano: llega por el camino de las aldeas de los alrededores y en pocos días no queda.
+    - Queso: los tratantes de los embarcaderos de río arriba lo traen y se van con la bolsa llena.
+    - Fruta: las remesas llegan de una ciudad a varios días de viaje, nunca del todo a tiempo.
+    De paso:
+    - Sal: aquí cambia de manos en el viaje de los puertos del otro lado del mar a las aldeas de los alrededores.
+    - Ámbar: los corredores lo compran de los pueblos de río abajo y lo revenden a un puerto a dos días de viaje sin llegar a desembalarlo.
+    Apunte comercial:
+    - Por fuero, ningún forastero vende al menudeo sin licencia del Martillo Paciente.
+
+COMER Y BEBER
+------------------------------------------------------------------------------------------
+    Qué se come:
+    - Compota de manzana al horno de leña
+      Lleva naranja amarga y membrillo; las tripulaciones se la llevan al hacerse a la mar.
+    - Confitura de naranja amarga
+      Dicen que el secreto está en añadir granada y ciruelas; los estibadores la compran a pie de muelle.
+    - Queso de vaca al estilo de Ad Ostia
+      Se prepara con hierbabuena y se remata con algas; es lo que casi todas las casas ponen a la mesa al anochecer.
+    - Bollos de harina de castaña al estilo de Ad Ostia
+      Se sirven con chirivías y ortigas aparte; se venden en las puertas las mañanas frías, recién hechos.
+    - Caldo meloso de pescado en salazón
+      Se adereza con salvia y mantequilla; durante «La Carrera de Plata» el primero en probarlo es el más viejo de la mesa.
+    Qué se bebe:
+    - Cerveza de raíces
+      Burbujeante, picante y casi sin alcohol; se comparte de una sola jarra en la mesa.
+      La jarra cuesta 5 ladrillos.
+    - Infusión ahumada
+      Hojas secadas al fuego y hervidas largo rato; es lo primero que piden los marineros al bajar a tierra.
+    - Infusión de pino
+      Resinosa, y dicen que aleja las enfermedades; se guarda para las visitas.
+    Tabernas y posadas:
+    - La Lechuza Borracha (taberna)
+      Especialidad de la casa: Refresco de bayas. Rojo, ácido y guardado en tarros tapados.
+      Viejos amigos que discuten de lo mismo cada semana.
+      Una comida aquí: 7 ladrillos.
+    - La Sed del Pino (posada)
+      Especialidad de la casa: Empanada de algas al rescoldo. No lleva más que setas, hierbas del monte y paciencia.
+      Peregrinos que ayunan de día y lo compensan de noche.
+      Una comida aquí: 7 ladrillos.
+    - El Cucharón del Cucharón (posada)
+      Especialidad de la casa: Potaje rústico de escanda. Lleva puerros y algas a manos llenas.
+      Leñadores y carboneros, tiznados y hambrientos.
+      Una comida aquí: 7 ladrillos.
+    En la mesa:
+    - La primera hogaza de cada hornada se deja en el santuario de Romian Beliefs.
+    - La primera copa de la noche se derrama en el suelo para Lepidus, The Teal Antelope.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -262,9 +497,9 @@ palacio real, parlamento, tesorería, tribunales, archivos, edificios ministeria
 LUGARES EMBLEMÁTICOS:
 teatro, puertas, universidad, museo, templo central, academia, gran biblioteca, complejo portuario
 
-Ad Ostia es la capital del estado de Free Territory of Vrask. Se halla en Condica County, y el paisaje de alrededor es de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que venera a Lepidus, The Teal Antelope. Vrask tiene buenas relaciones con Flubuz, desconfía de Shas'nek y Vicia, es rival de Runjord y está en guerra con Rhaesh Mahrisi.
+El estado de Free Territory of Vrask tiene su capital en Ad Ostia. Se encuentra en Condica County, y las tierras de su entorno son de selva templada. Su gente pertenece a la cultura Romian, y la fe de aquí es Romian Beliefs, que reverencia a Lepidus, The Teal Antelope. Vrask tiene buenas relaciones con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y hace la guerra a Rhaesh Mahrisi.
 
-Es un lugar amurallado. No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.
+Es un lugar amurallado. No hay mapa de sus calles y edificios, así que el narrador los dibuja a su gusto.
 
 COMUNIDAD:
 - Afluencia de visitantes: Extrema - Peregrinación internacional
@@ -281,96 +516,176 @@ Servicios: grandes posadas, establos, maestros curanderos, casas de banca, herre
 Lugares de culto: gran catedral, distrito de los templos, templos sagrados, santuarios, altares, comunidades monásticas, órdenes sagradas
 
 LUGARES DESTACADOS:
-Una panadería lleva el nombre del Cucharón Cálido. Una pequeña campana de hierro anuncia lo recién hecho, y una campana rival, en algún lugar cercano, siempre responde un instante después. Un viajero pagó una vez con un puñado de semillas desconocidas, y lo que creció de ellas aún da sabor a uno de los platos de la casa.
+El Cucharón Cálido es un nombre que conviene conocer: una panadería. La primera hogaza del día siempre se parte y se regala en la puerta, a quien pase por allí. Una persona de crítica famosa probó una vez todo lo de la tienda y no escribió nada, lo que quien lleva el negocio considera el mayor elogio.
 
-Otro nombre conocido es El Telar Firme, una sastrería. Quien lleva el taller trabaja con la puerta abierta y habla a la obra como si pudiera responder. Un solo encargo tardó cuatro años en completarse, y la clienta, cuando por fin volvió, dijo que era la primera vez que llegaba pronto.
+No hay que dejar de ver La Lanzadera Firme, una sastrería. Una pequeña fragua o un horno brilla en el rincón, y quien trabaja siempre parece esperarlo con gran paciencia. Lo primero que se hizo aquí fue una disculpa, en forma de pequeña caja tallada, para un vecino que nunca la abrió.
 
-El Ciervo Borracho, una taberna, merece una mención. La cerveza llega en jarras desparejadas, y cada habitual tiene una que nadie más puede tocar. El reservado se guarda para una familia que dejó de venir hace años, y los dueños aún ponen la mesa la primera noche de cada mes.
+Una taberna se llama La Lechuza Borracha. Una única capa cuelga de un gancho junto al fuego, y nadie la ha reclamado nunca. Se dice que en la bodega hay un barril sellado por el primer dueño, que dejó escrito que solo se abriera cuando alguien ganara una apuesta que nadie recuerda haber hecho.
 
-La Yegua Polvorienta es un establo. Quien cuida las cuadras reconoce a cada animal solo por sus pasos y dice su nombre antes de que cruce la puerta. Un jinete pagó una vez un mes de pienso con una caja sellada y no volvió; los dueños nunca la han abierto.
+El Casco Polvoriento, un establo, merece una mención. La paja se cambia cada mañana en las cuadras, y la vieja sale en una procesión de carretillas. Un mensajero agotado se durmió en la silla y despertó en el patio, con el caballo esperando paciente y sin recuerdo de cómo llegaron.
 
-Cualquier visitante oirá hablar de la Brasa Roja, una herrería. En el patio hay un yunque más viejo que el edificio, y a los niños los retan a levantar su cadena oxidada. Un desconocido dejó una espada sin acabar sobre el yunque y prometió volver; quien lleva la forja la ha engrasado cada temporada desde entonces y se niega a tocar el filo.
+El Crisol Paciente es una herrería, y merece una visita. Quien forja nunca trabaja el primer día de la semana y lo dedica a pulir siempre la misma barra. En un mal año la fragua hizo mil rejas de arado a crédito, y la deuda se saldó en grano, con un poco más para el yunque.
 
-El Altar de la Piedra Olvidada es un lugar que los fieles conocen bien. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor. Sus guardianes siguen Romian Beliefs, que venera a Lepidus, The Teal Antelope.
+Otro lugar de culto es el Altar de la Linterna Suave. La hierba a su alrededor es siempre más verde que en otras partes, y quien lo cuida insiste en que nadie la riega. Cada generación cambia quien cuida el santuario, y no se elige por la sangre sino por quien se encuentra sentado a su lado un amanecer. Sus guardianes se atienen a Romian Beliefs, que venera a Lepidus, The Teal Antelope.
 
 GENTE:
-Amris Lundmar, de 54 años, forma parte de quienes gobiernan Ad Ostia como gestora de la cooperativa. Quien la conoce nota que nunca decide nada antes de que se enfríe la segunda taza. Aspira a dejar una decisión en manos de otra persona. Es de la familia Lundmar, gente corriente, y comparte casa con una hija de 20 años.
+Borik Zandrake ha visto pasar 62 inviernos y comparte el gobierno de Ad Ostia como tesorero de la cooperativa. Más que nada, quiere encontrar una amistad que comparta el largo silencio sin necesidad de llenarlo. De él se dice que duerme en una habitación distinta cada noche de la semana, «por el bien de la casa». Viene de la familia Zandrake, gente de oficio. Es el último de su linaje aquí y mantiene abierta la vieja casa.
 
-Soren Salvane, un hombre de cincuenta y tantos, se sienta entre quienes gobiernan Ad Ostia como gestor de la cooperativa. Los Salvane, su familia, son gente de oficio. En su casa tiene a su esposa. Habla de sí en tercera persona cuando se enfada. Daría lo que fuera por ver cuadrar las cuentas, aunque solo sea una vez, para todos.
+Entre quienes cuentan aquí está Rolan Julberg, de 41 años, que ayuda a gobernar Ad Ostia como gestor de la cooperativa. La familia Julberg, mercaderes, es la suya, y bajo su techo tiene a su esposa y tres hijas. Quiere visitar un lugar que solo es un nombre en una canción antigua. Dicen que se toma una broma tan en serio que acaba en riña.
 
-Barrel Brannel tiene 43 años y comparte el gobierno de Ad Ostia como gestor de la cooperativa. Lo primero que se nota es que silba por un hueco entre los dientes. Nació en la familia Brannel, gente de oficio, y vive con su esposa y tres hijos. Se ha propuesto saber de quién fiarse entre quienes lo adulan.
+Zyrena Branmarch participa en el gobierno de Ad Ostia como tesorera de la cooperativa. Tiene 50 años. Su hogar lo comparte con su esposo y dos hijas. Los Branmarch son gente de oficio. Quien la conoce nota que pone siempre primero el pie derecho al cruzar un umbral nuevo. Aspira a aprender una melodía de un viajero y tocarla mejor que el propio viajero.
 
-A los 55 años, Rurik Prestmar es el general de la guarnición, a cargo del orden en Ad Ostia. Es de la familia Prestmar, gente de oficio, y comparte casa con su esposa. Es alguien que tiene una cicatriz en la palma y cada vez cuenta una historia distinta. Quiere pasar una temporada entera sin desenvainar.
+Vilmara Aldermir, con 41 años, vela por el orden de Ad Ostia como general de la guarnición. Es difícil no darse cuenta de que observa las suelas de los zapatos de quien pasa y sabe por dónde ha andado. Es de la familia Aldermir, gente corriente, y comparte casa con su esposo. Lo que más desea es pasar una noche entera sin una sola alarma.
 
-Edrina Elmarin dirige el culto de Ad Ostia como prelada. Es una mujer de cincuenta y pocos. Quien la conoce nota que se detiene al final de cada oración como si esperara una respuesta. Los Elmarin, su familia, son gente corriente. En su casa tiene a su esposo y dos hijos. Lo que más desea es devolver un favor que le hizo un desconocido.
+Milvana Ivodun, una mujer de treinta y pocos, guía el culto de Ad Ostia como deana. Se ha propuesto encontrar una hora tranquila cada día para rezar, por ocupada que esté. Encabeza a la familia Ivodun, gente corriente, y vive con su esposo, su padre y un hijo de 14 años. Enseguida se aprende que se arrodilla ante el visitante más humilde y saluda con un cabeceo al más ilustre.
 
-Jorund Tarnmoor, de 46 años, es el panadero del Cucharón Cálido. Sopesa cada moneda en la palma antes de guardarla. Aspira a cerrar la única cuenta que lleva años abierta. Nació en la familia Tarnmoor, gente corriente, y vive con su esposa y dos hijos.
+Tadeo Roslane, de 53 años, administra El Cucharón Cálido como maestro panadero. Ha decidido tener un cliente que pague siempre completo, en moneda y a tiempo. Hay algo que conviene saber: sopesa cada moneda en la palma antes de guardarla. Los Roslane, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijos.
 
-Tarsa Armoor, una mujer de treinta y pocos, lleva El Telar Firme como sastra. Lo primero que se nota es que dice un precio y mira hacia otro lado, como si le diera apuro. Es de la familia Armoor, gente corriente, y comparte casa con su esposo y dos hijos. Daría lo que fuera por ganarse la confianza del cliente más duro de la región.
+Brandel Hallmar responde de la Lanzadera Firme como guantero. Es un hombre de treinta y tantos. Pertenece a la familia Hallmar, mercaderes, y mantiene casa con su padre. Es alguien que hace el mismo juego de palabras a toda cara nueva y lo disfruta más cada vez. Sueña con el día en que pueda ser parada favorita en el camino de todo viajero.
 
-Marsia Lorbrek tiene 49 años y está al frente del Ciervo Borracho como tabernera. Es alguien que cuenta las monedas dos veces y no apunta nada. Se ha propuesto levantar algo que le sobreviva. Los Lorbrek, su familia, son gente de oficio. En su casa tiene a su esposa y dos hijas.
+Lurina Fanmond tiene 55 años y es vinatera y lleva La Lechuza Borracha. Es, sobre todo, alguien que cuida una tetera abollada con más esmero que cualquier objeto de valor. Vive con la esperanza de poder ganarse la confianza del cliente más duro de la región. Viene de la familia Fanmond, gente corriente, y comparte su mesa con su esposo.
 
-A los 37 años, Orlan Kerrmoor es el encargado de las cuadras de la Yegua Polvorienta. Nació en la familia Kerrmoor, gente corriente, y vive con su padre. Quien lo conoce nota que suelta refranes que nadie ha oído antes y jura que son antiguos. Quiere ver crecer el negocio más allá de una sola casa.
+Aquí vive Hundel Calvald, de 37 años, que lleva El Casco Polvoriento como tratante de caballos. Sabe anunciar la lluvia por cómo se tumba el ganado, y pocas veces le creen. Nació en la familia Calvald, gente de oficio, y vive con su esposa, su madre y una hija de 18 años. Daría lo que fuera por probar todas las clases de queso que da la región.
 
-Roderic Malvane lleva La Brasa Roja como herrero. Es un hombre de treinta y tantos. Conoce el precio de todo y la utilidad de muy poco. Lo que más desea es enmendar un error que nadie más recuerda. Es de la familia Malvane, gente de oficio, y comparte casa con su esposa y un hijo de 10 años.
+Tavo Isensel es un hombre de unos treinta y cinco, y se ocupa del Crisol Paciente como herrador. Tiene la intención de exponer el género tan bien que la gente compre lo que solo venía a mirar. Es esa clase de persona que cree que un sueño contado antes del desayuno se cumple, y lo cuenta después. Es cabeza de la familia Isensel, gente de oficio, y tiene a su esposa y un hijo de 4 años en casa.
 
-Nilda Hornbrek, de 58 años, se ocupa del Altar de la Piedra Olvidada. Los Hornbrek, su familia, son gente corriente. En su casa tiene a un hijo de 37 años. Lo primero que se nota es que responde a todo con una historia que acaba hablando de otra cosa. Aspira a responder a una duda que ha sobrevivido a todas las oraciones.
+Conviene preguntar por Dessa Ivolund, una mujer de treinta y tantos, que tiene a su cargo el Altar de la Linterna Suave. Viene de la familia Ivolund, gente corriente. Vive sola porque ronca como un fuelle y lo sabe. Busca la manera de encontrar una ganga tan buena que le dé desconfianza. Nadie duda de que enseña los cantos antiguos solo a quien lo pide tres veces.
+
+A los 61 años, Bartol Velberg no ejerce cargo oficial en Ad Ostia, aunque, como viejo mendigo, a menudo le piden consejo. Es de los Velberg, gente de pocos recursos. Vive con su esposa y dos hijos. Quien trata con él aprende pronto que lleva una pulsera de cordel anudado y cuenta los nudos cuando le entran los nervios. Anhela aprender a juzgar el tiempo tan bien como un pastor.
+
+Pralda Cergate (58) no tiene rango en Ad Ostia, pero, como juglaresa, se le hace caso igualmente. Lo primero que se nota es que se esconde bajo la mesa cuando alguien viene a cobrar, y lo hace bien. Vive con un hijo de 25 años y una nieta, dentro de la familia Cergate, gente de pocos recursos. Tarde o temprano pretende ver cómo dos vecinos tercos acaban compartiendo un pozo.
+
+Lavrissa Talkell ha visto pasar 39 inviernos y no tiene mando oficial en Ad Ostia, pero, como vástaga de una casa antigua, su palabra pesa. Nada le gustaría más que llevar al banquete un plato sorpresa que deje callada a la mesa. Es de los Talkell, de sangre noble. Vive sola, y el trabajo le ocupa todo el tiempo. De ella se dice que suspira al final de cada relato, como si fuera el último.
+
+Entre quienes cuentan aquí está Quenara Roslane, de 47 años, que no tiene cargo en Ad Ostia, pero, como escribana pública, es a quien todos escuchan. Más que nada, quiere reparar una injuria de un pasado lejano. Dicen que tiene un cuenco de nueces en la mesa y las parte ante cada dificultad. Es la esposa de Tadeo Roslane, cabeza de la familia Roslane.
+
+Ibrella Urkamp no lleva título en Ad Ostia, pero, como sacerdotisa caída en desgracia, habla en nombre de muchos. Tiene 60 años. Es de la familia Urkamp, gente de pocos recursos, y comparte casa con su esposo. Quien la conoce nota que se frota las palmas antes de tocar nada nuevo. Quiere traer de vuelta a un creyente alejado, no con argumentos sino con acogida.
+
+Valdric Tarnovik, con 58 años, no ocupa ningún cargo en Ad Ostia, pero, como maestro artesano, es a quien todos acuden. Es difícil no darse cuenta de que se rasca detrás de una oreja antes de decir una cifra. Aspira a pasar una temporada entera sin resfriarse. Encabeza a la familia Tarnovik, gente de oficio, y vive con su esposa y tres hijos.
+
+Ilmus Melmarch, un hombre de unos cincuenta y cinco, no ejerce cargo oficial en Ad Ostia, aunque, como comerciante extranjero, a menudo le piden consejo. Enseguida se aprende que salda cada deuda la misma mañana en que vence, antes de desayunar. Los Melmarch, su familia, son mercaderes. En su casa tiene a su esposa y tres hijos. Lo que más desea es llevar un cargamento de especias raras por una primavera mojada sin perder nada.
+
+Zolena Beslund, de 66 años, no tiene rango en Ad Ostia, pero, como herbolaria, se le hace caso igualmente. Se ha propuesto dejar una reserva de ungüentos para quien venga detrás. Hay algo que conviene saber: se levanta con la primera luz y se acuesta con la última, y lo llama descansar. Pertenece a la familia Beslund, gente corriente, y mantiene casa con su esposo.
+
+Qualden Hallmar no tiene mando oficial en Ad Ostia, pero, como cambista, su palabra pesa. Es un hombre ya mayor. Es el padre de Brandel Hallmar, cabeza de la familia Hallmar. Ha decidido conseguir un sitio en la mejor esquina de la calle. Es alguien que habla a la mercancía mientras la envuelven, para desearle buen viaje.
+
+Bervard Corbel tiene 61 años y no tiene cargo en Ad Ostia, pero, como viejo veterano, es a quien todos escuchan. Nació en la familia Corbel, gente corriente, y vive con una hija de 26 años. Es, sobre todo, alguien que dobla la capa con esquinas tan exactas que parece trazada a regla. Sueña con el día en que pueda poner una mesa tan hermosa que los invitados duden en sentarse.
+
+Aquí vive Yvanne Edeldar, de 35 años, que no lleva título en Ad Ostia, pero, como intermediaria, habla en nombre de muchos. Lustra el mismo par de botas cada mañana y se pone otro. Es cabeza de la familia Edeldar, gente de pocos recursos, y tiene a su esposo y un hijo de 2 años en casa. Vive con la esperanza de poder hacer un regalo que valga más que su jornal.
+
+Dorvan Pelvarik es un hombre joven, y no ocupa ningún cargo en Ad Ostia, pero, como hijo menor de una gran casa, es a quien todos acuden. Daría lo que fuera por regalar algo valioso sin que nadie lo pida. Comparte techo con su esposa y dos hijos: la familia Pelvarik, de sangre noble. Es esa clase de persona que apila monedas, tazas o guijarros en torres ordenadas mientras habla.
+
+Conviene preguntar por Ardeva Farravel, una mujer de cincuenta y pocos, que no ejerce cargo oficial en Ad Ostia, aunque, como cabeza de una familia antigua, a menudo le piden consejo. Tiene la intención de comprobar si una ventana soleada calienta de verdad la casa. Nadie duda de que dice que sí a todo y luego evita a esa persona una semana. Es de los Farravel, mercaderes. Vive con su esposo.
 
 FACCIONES:
-El Libro Firme es una orden religiosa de Romian Beliefs que dirige Edrina Elmarin, prelada. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es recuperar un libro que se perdió en la generación pasada.
+Al frente de los Sargentos de la Plaza, una compañía de mercenarios, está Bervard Corbel, viejo veterano. Su propósito declarado es mantener la fiesta del patrón de la compañía incluso en campaña. Tienen más peso aquí que nadie. La Puerta Abierta del Templo tomó prestados a tres de los mejores miembros de los Sargentos de la Plaza durante una temporada y no ha pagado sus jornales.
 
-Rurik Prestmar, general de la guarnición, dirige El Perro Firme, un círculo de la guardia. Por ahora trabaja para acabar con los robos que empezaron esta temporada. Es una de las voces más fuertes del lugar. La Antorcha Vieja y El Perro Firme se reparten el lugar y lo llaman orden.
+Los Panaderos del Alba, una cofradía de panaderos y cerveceros, siguen la guía de Tadeo Roslane, maestro panadero. Muchos esperan a saber qué opinan antes de actuar. Su meta es guardar la receta de la mejor hogaza de todo forastero. Ibrella Urkamp firmó el acta de fundación de los Panaderos del Alba y desde entonces cumple sus normas.
 
-Al frente de la Carreta Vieja, una compañía de mercaderes, está Jorund Tarnmoor, panadero. Entre los suyos está Marsia Lorbrek. Quiere que bajen los peajes para sus caravanas. Se la escucha en casi todas las calles. El Cetro Fiel pidió mucho dinero prestado a la Carreta Vieja en un mal año y aún sigue pagando. Orlan Kerrmoor libró de una multa a un miembro de la Carreta Vieja y nunca cobró por ello.
+La cabeza de la Torre Blanca, una casa noble, es Dorvan Pelvarik, hijo menor de una gran casa. Entre sus filas se cuenta Lavrissa Talkell. Su palabra llega bastante más lejos que su puerta. Su objetivo declarado es reconstruir la casa solariega que dañó el último invierno.
 
-El Cincel Rojo es un gremio de gente de oficio que dirige Tarsa Armoor, sastra. No es la voz más fuerte ni la más débil. Su objetivo declarado es conseguir un puesto donde se dictan las normas del lugar.
+Bartol Velberg, viejo mendigo, habla en nombre de la Pobre Parroquia del Pavimento, una hermandad de mendigos. No es la voz más fuerte ni la más débil. Pretende asegurar un trozo de tierra donde cultivar habas y coles. Los Merodeadores del Crepúsculo y La Pobre Parroquia del Pavimento se intercambian favores en una cuenta que ninguno lleva del todo limpia.
 
-Orlan Kerrmoor, encargado de las cuadras, dirige La Antorcha Vieja, un movimiento popular. Por ahora trabaja para elegir a uno de los suyos para hablar en nombre de los pobres. Entre los suyos están Amris Lundmar y Marsia Lorbrek. Pesa lo bastante para inclinar una decisión reñida. La Antorcha Vieja y Rurik Prestmar compiten por ser el primer recurso de la gente.
+El Mortero Agrietado es un círculo de alquimistas que dirige Quenara Roslane, escribana pública. Los suyos trabajan para limpiar el nombre del círculo tras el accidente que asustó a la calle. No se le puede dejar fuera, aunque no lleve la voz cantante. También figura en sus filas Zolena Beslund.
 
-Al frente del Cetro Fiel, un partido de la corte, está Nilda Hornbrek, guardiana del altar. Cuenta con Amris Lundmar y Soren Salvane entre sus miembros. Quiere recibir las tierras de una familia caída en desgracia. Pocos lo temen, y unos cuantos cuentan con él.
+La Puerta Abierta del Templo es una hermandad de caridad que lleva Dessa Ivolund, custodia de los altares. Zolena Beslund y Milvana Ivodun están entre sus miembros. A las claras, intenta impedir que los holgazanes se lleven el pan destinado a los que de verdad lo necesitan. Se hace oír, aunque sin alzar mucho la voz. Dorvan Pelvarik fue miembro de la Puerta Abierta del Templo y se llevó a sus mejores clientes al marcharse.
 
-Hay lazos entre vecinos que todo el mundo conoce. Marsia Lorbrek pagó el entierro de alguien querido para Barrel Brannel, y él lleva años devolviéndolo. Jorund Tarnmoor cree que Tarsa Armoor se atribuyó un trabajo que no era suyo.
+El Martillo Paciente es un gremio de gente de oficio. A su cabeza está Brandel Hallmar, guantero. Tiene entre los suyos a Hundel Calvald. No es un gran poder, pero tampoco es nada. Estos días se afana en instituir inspectores que revisen el peso y la calidad del género de cada socio.
+
+Los Merodeadores del Crepúsculo son una pandilla de jóvenes de la calle. Su responsable es Tavo Isensel, herrador. Quieren averiguar si la suerte sigue de verdad a quien lleva el amuleto. Cuentan a Pralda Cergate entre los suyos. Se les abren algunas puertas, y otras siguen cerradas.
+
+Ardeva Farravel, cabeza de una familia antigua, es quien encabeza Los Hijos de la Pera de Hierro, una casa noble rival. Es fácil no reparar en ellos. Entre sus miembros están Zyrena Branmarch y Rolan Julberg. Por ahora trabajan para mantener viva la fiesta de sus antepasados pese a la desaprobación del señor.
+
+Hay lazos entre vecinos que todo el mundo conoce. Bervard Corbel mantuvo con vida a los animales de Ilmus Melmarch mientras Ilmus Melmarch guardaba cama con fiebre, y la primavera siguiente Ilmus Melmarch arregló el tejado de Bervard Corbel. Ardeva Farravel y Zyrena Branmarch se turnan para mantener la hoguera de la colina en cada cosecha. Rolan Julberg ganó un premio para el que Dessa Ivolund se había preparado durante un año. Brandel Hallmar y Vilmara Aldermir llevan años discutiendo por una pared medianera, y ninguno cede un palmo. Lurina Fanmond está en deuda de honor con Hundel Calvald por una mentira que él dijo una vez en su favor. Bartol Velberg y Yvanne Edeldar se han avalado mutuamente ante los mercaderes del valle vecino. Quenara Roslane y Zolena Beslund sobresalen en el mismo oficio, y cada cual dice que la otra persona le copia. Pralda Cergate y Valdric Tarnovik pasaron en vela una larga noche de cuentas para que los libros cuadraran, y ni Pralda Cergate ni Valdric Tarnovik culparon a la otra persona. Ibrella Urkamp y Milvana Ivodun se repartieron el coste de un carro alquilado que se perdió, y lo llamaron el precio de una amistad. Lurina Fanmond aceptó servir a Lavrissa Talkell siete años a cambio de un lugar donde vivir.
+
+FIESTAS Y COSTUMBRES:
+El Día de los Remiendos (primavera): Cada cual repara algo que pertenece a un vecino: un saco roto, una bisagra floja, un cuenco agrietado. Al anochecer hay un montón de cosas arregladas en la plaza, y cada dueño reconoce lo suyo por las puntadas y se lo lleva a casa con unas palabras de gracias. El Martillo Paciente abre los actos con su ceremonia propia. Este año el viejo calderero que siempre dirigía la tarea está enfermo, y nadie sabe arreglar las cosas grandes.
+
+El Día de los Aprendices (verano): Durante un día los aprendices de Ad Ostia dan las órdenes, y los maestros cargan las herramientas y traen el agua. Las órdenes son casi todas disparatadas y generosísimas, y la jornada acaba con un banquete que han cocinado los propios aprendices. El Martillo Paciente fija el orden de la jornada.
+
+La Caída de las Hojas (otoño): Cuando cae la primera gran ventisca de hojas, los niños se entierran unos a otros en los montones y los ancianos eligen la mejor hoja del año. Se prensa en el libro del pueblo, con la fecha y el nombre de quien la encontró. Quien da la señal de comienzo es Zolena Beslund (herbolaria).
+
+La Carrera de Plata (otoño): Cuando empieza a remontar el pescado, al alba se tienden las redes por el agua y todo Ad Ostia sale a tirar de ellas. La primera captura se guisa allí mismo y se reparte entre todas las manos que tiraron, y la red mejor escurrida se cuelga sobre la puerta de su dueño. Al frente de los actos está El Martillo Paciente. Este año los bancos son más escasos que otros años, y los ánimos por los mejores puestos pueden caldearse.
+
+Costumbres:
+- A un caballo que se aloja en El Casco Polvoriento por primera vez lo bautiza el primer niño que lo toca, y el nombre se escribe en la pared de la cuadra. Algunas cuadras están cubiertas de nombres.
+- Los criados y arrendatarios de la Torre Blanca llevan en la muñeca izquierda un hilo del color de la casa, y a quien se ve sin él se le pregunta con firmeza a quién pertenece. El hilo roto se repone el mismo día.
+- La Puerta Abierta del Templo no nombra nunca a quienes dan un donativo, y a quien presume de haber dado se le deja discretamente fuera de la lista de los solicitados. Los donativos se dejan en una cesta con la tapa cerrada.
 
 RUMORES:
-1. Los actores dicen que la función de anoche tuvo una escena que nadie escribió, y el público lloró.
-2. Hace un mes nadie conocía una canción que ahora se canta cada noche en El Ciervo Borracho, y su segundo verso nombra un vado, un día y una hora.
-3. Dicen que el camino a Flubuz es seguro ahora y que quienes lo recorren vuelven más ricos.
-4. Las familias Brannel y Lorbrek mandaron un regalo a la misma fiesta, y todo el mundo tiene una opinión sobre cuál fue mejor.
-5. Los fieles dicen que Edrina Elmarin ha cambiado el orden del oficio, y nadie se atreve a preguntar por qué.
+1. Una mano invisible ha empezado a dejar las cuentas de los pobres, pagadas y selladas, en el mostrador del Cucharón Cálido, y el personal no sabe quién es.
+2. Dicen que la melodía que se toca en La Lechuza Borracha las noches de fiesta es una nana, y que todo viejo veterano que la oye debe salir de la sala.
+3. Los fieles dicen que un forastero se sienta al fondo cada semana y se va antes del final, siempre con un nombre distinto en una moneda distinta.
+4. Rolan Julberg ha dejado de sentarse junto a un viejo aliado en la mesa del consejo.
+5. Lurina Fanmond ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Lavrissa Talkell.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une):
-1. Un dramaturgo cuela una verdad peligrosa en las funciones como escena improvisada: una acusación contra un poderoso del lugar. Los poderosos quieren que pare y han enviado a hombres a buscar al autor. Se puede esconder al dramaturgo, o ayudar a acallar la obra.
-2. Un desertor la compuso para avisar a la familia que dejó atrás: una tropa de mercenarios cruzará ese vado ese día para quedarse con sus tierras. El desertor no se atreve a volver, y la familia no sabe que la canción habla de ella. Cabe llevar el aviso, o averiguar quién paga a los mercenarios.
-3. La amistad es real, pero el camino lo mantienen seguro unos bandidos a sueldo que cobran a cada viajero en beneficio de un cargo del lugar. Si se denuncia al cargo, el camino vuelve a ser peligroso; si se calla, se comparte la ganancia.
-4. Los regalos eran un mensaje entre Barrel Brannel y Marsia Lorbrek, y nadie más lo entendió. Si un tercero lo interpreta bien, tendrá la llave de ambas familias; si lo interpreta mal, puede provocar un enfrentamiento entre ellas.
-5. Edrina Elmarin quiere devolver un favor que le hizo un desconocido, y el nuevo orden sirve a ese fin. Algunos mayores ven herejía y otros alivio. Si el cambio se mantiene, un rival de la fe lo aprovechará; si se deshace, Edrina Elmarin perderá la confianza de los fieles.
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+1. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.
+2. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.
+3. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
+4. El aliado no ha cambiado, pero sí las votaciones que vienen: Rolan Julberg persigue un fin propio, y el aliado se interpone. El cambio de asiento es una señal para un tercero. Quien capte la señal podrá elegir bando.
+5. Van tres ofertas, la última de alguien que sabe muy bien a quién dirigirse. Lurina Fanmond no se lo ha contado a Lavrissa Talkell. Si Lavrissa Talkell se entera, se emocionará; si la otra parte descubre que el precio no es el dinero, lo encontrará.
 
 SECRETOS:
-- Amris Lundmar (gestora de la cooperativa): Se reúne de noche con alguien al que nadie ha visto de día.
-- Soren Salvane (gestor de la cooperativa): Va perdiendo el oído y lee los labios para disimularlo.
-- Barrel Brannel (gestor de la cooperativa): Nunca ha leído las leyes antiguas enteras.
-- Rurik Prestmar (general de la guarnición): Siente verdadero pánico al agua profunda.
-- Edrina Elmarin (prelada): Lleva una segunda contabilidad que no coincide con nada.
-- Jorund Tarnmoor (panadero): Tiene un socio del que nadie sabe nada.
-- Tarsa Armoor (sastra): Salvó una vida una vez y nunca lo ha contado por lo que costó.
-- Marsia Lorbrek (tabernera): Cobra de más, sin hacer ruido, a quien nunca comprueba.
-- Orlan Kerrmoor (encargado de las cuadras): Paga en silencio los estudios de un desconocido con talento.
-- Roderic Malvane (herrero): Tiene dinero de una fuente que no nombra.
-- Nilda Hornbrek (guardiana del altar): Guarda un mechón de pelo en un medallón y dice que es un amuleto.
+- Borik Zandrake (tesorero de la cooperativa): Recibe amenazas desde hace meses y no dice nada para no parecer débil.
+- Rolan Julberg (gestor de la cooperativa): Lleva una bolsita de semillas en el bolsillo y planta una en cada solar vacío, sin permiso.
+- Zyrena Branmarch (tesorera de la cooperativa): Tiene un tratado privado con un poder cercano, que solo se revelará si las cosas se ponen mal.
+- Vilmara Aldermir (general de la guarnición): Sabe una canción que solo se enseñó a tres personas, y dos ya no están.
+- Milvana Ivodun (deana): Cobra de un mecenas para mantener cierta plegaria, y solo la mantiene los días en que ese mecenas mira.
+- Tadeo Roslane (maestro panadero): Fue otra persona en otro lugar, un noble que renunció a un título para huir de un mal tratado.
+- Brandel Hallmar (guantero): Rechazó un puesto en una caravana que iba a un famoso centro de estudios, y desde entonces se lo pregunta.
+- Lurina Fanmond (vinatera): Compra a crédito cosas que no necesita y las esconde.
+- Hundel Calvald (tratante de caballos): Muestra buena cara a quienes sufrirían si supieran lo que dice a sus espaldas.
+- Tavo Isensel (herrador): Ha comprado las deudas de un vecino y las dejará mientras el vecino siga siéndole leal.
+- Dessa Ivolund (custodia de los altares): Sueña con dirigir a toda la comunidad y cuenta en silencio quiénes la seguirían.
+- Bartol Velberg (viejo mendigo): Vio salir a un amigo famoso de una casa donde no debería estar, y nunca preguntó.
+- Pralda Cergate (juglaresa): Se enemistó con un amigo de toda la vida por una tontería, y ninguno de los dos da el primer paso por orgullo.
+- Lavrissa Talkell (vástaga de una casa antigua): Deja que la culpa de un impuesto impopular recaiga en un escribiente honrado.
+- Quenara Roslane (escribana pública): Oculta una enfermedad que se llevó antes a varios de su casa, y no dice a nadie que han empezado los síntomas.
+- Ibrella Urkamp (sacerdotisa caída en desgracia): Llevó un mensaje que desencadenó un golpe sin sangre, y nunca ha estado segura de haber hecho bien.
+- Valdric Tarnovik (maestro artesano): No detuvo una riña que pudo detenerse, y uno de los contendientes no se ha vuelto a ver.
+- Ilmus Melmarch (comerciante extranjero): Tiene a su favor un favor antiguo de alguien que ahora está en el poder y preferiría olvidarlo.
+- Zolena Beslund (herbolaria): Perdió a un paciente por un error que nadie notó.
+- Qualden Hallmar (cambista): Guarda un surtido de armas en la trastienda para el bando que las pida primero.
+- Bervard Corbel (viejo veterano): Adiestra en secreto una compañía de seguidores leales, y no sabe para qué.
+- Yvanne Edeldar (intermediaria): Espera a un forastero que prometió volver con noticias de los suyos, hace diez veranos.
+- Dorvan Pelvarik (hijo menor de una gran casa): Paga en secreto a un curandero por una medicina contra una enfermedad que toda la calle compadecería.
+- Ardeva Farravel (cabeza de una familia antigua): Tiene un trato fijo con un ladrón: una parte del botín a cambio de avisos a tiempo.
 
 FACCIONES EN ACCIÓN:
-- El Libro Firme: actúa ayunando en público hasta que se oigan sus peticiones. Influencia 5 de 5.
-- El Perro Firme: actúa reteniendo a todo sospechoso hasta el siguiente día de mercado. Influencia 4 de 5.
-- La Carreta Vieja: actúa vendiendo por debajo del precio hasta que los demás ceden. Influencia 4 de 5.
-- El Cincel Rojo: actúa señalando ante todo el mercado a quien rompe las normas. Influencia 3 de 5.
-- La Antorcha Vieja: actúa escribiendo sus demandas en las paredes por la noche. Influencia 3 de 5.
-- El Cetro Fiel: actúa manteniendo al soberano entretenido y bien informado. Influencia 2 de 5.
+- Los Creyentes del Séptimo Amanecer (ocultos: un séquito de un profeta errante), dirigidos por Ibrella Urkamp. Quieren alimentar a todo el séquito con los dones de los devotos sin pedir limosna. Actúan haciendo la señal de la fe antes de cada comida y cada viaje. Influencia 4 de 5.
+- Los Sargentos de la Plaza: actúan dejando cada regla escrita en un largo rollo que lleva el sargento. Influencia 5 de 5.
+- Los Panaderos del Alba: actúan presumiendo de la ligereza de su miga. Influencia 4 de 5.
+- La Torre Blanca: actúa dejando dormir una vieja querella hasta que vuelva a ser útil. Influencia 4 de 5.
+- La Pobre Parroquia del Pavimento: actúa atando trapos de colores para marcar el puesto de cada miembro. Influencia 3 de 5.
+- El Mortero Agrietado: actúa vendiendo botellas de agua de colores durante las semanas tranquilas del invierno. Influencia 3 de 5.
+- Los Contrabandistas Santos (ocultos: una red de traficantes de reliquias), dirigidos por Yvanne Edeldar con Qualden Hallmar. Quieren salvar las reliquias de una orden moribunda antes de que mueran sus últimos miembros. Actúan diciendo una palabra de saludo cifrada para reconocerse en el camino. Influencia 3 de 5.
+- El Cuervo Paciente (oculto: una banda criminal), dirigido por Lurina Fanmond con Hundel Calvald. Quiere conocer las costumbres de la casa más rica del lugar. Actúa montando juegos de dados y cartas donde la guardia no mira. Influencia 1 de 5.
+- La Puerta Abierta del Templo: actúa dejando comida en las puertas sin llamar. Influencia 2 de 5.
+- El Martillo Paciente: actúa ordenando a los socios comprar solo entre sí. Influencia 2 de 5.
+- Los Merodeadores del Crepúsculo: actúan tomando prestado un carro por la noche y devolviéndolo antes de que su dueño despierte. Influencia 2 de 5.
+- Los Hijos de la Pera de Hierro: actúan sentando a sus ancianos en la primera fila de cada reunión pública. Influencia 1 de 5.
 
 RELACIONES SECRETAS:
-- Deuda: El Perro Firme pagó los entierros de los miembros del Libro Firme muertos en un mal año y aún no ha pedido que se lo devuelvan.
-- Rivalidad: Ni La Antorcha Vieja ni El Cincel Rojo dudan de que el otro bando habrá desaparecido en un año.
-- Chantaje: La Carreta Vieja conoce una vieja deuda de Soren Salvane que lo avergonzaría ante todo el lugar.
-- Rivalidad: Edrina Elmarin y Nilda Hornbrek llevan años discutiendo por una pared medianera, y ninguno cede un palmo.
-- Rivalidad: La pelea entre Amris Lundmar y Roderic Malvane empezó como una broma en una boda y ya no tiene nombre.
+- Deuda: El Mortero Agrietado ha pagado a los Creyentes del Séptimo Amanecer solo la mitad de lo acordado por usar su pozo.
+- Deuda: Los Contrabandistas Santos entregan a los Panaderos del Alba una parte de cada cuota que cobran, para devolver el préstamo con que nacieron.
+- Viejo rencor: El Martillo Paciente recuerda el día en que La Torre Blanca echó a sus miembros de una sala alquilada de buena fe.
+- Deuda: El Cuervo Paciente compró el edificio donde se reúne Los Hijos de la Pera de Hierro, y Los Hijos de la Pera de Hierro pagan el alquiler a plazos.
+- Chantaje: Tavo Isensel pagaría muy caro por una carta de su puño y letra que Qualden Hallmar guarda bajo llave.
+- Rivalidad: Los Creyentes del Séptimo Amanecer dicen que la fiesta es suya, y Lavrissa Talkell lleva diez años organizándola.
+- Alianza: El Cuervo Paciente dio a Milvana Ivodun un sitio en su mesa cuando nadie más lo hizo.
+- Chantaje: El Cuervo Paciente conoce la verdad sobre las cuentas de la última cosecha que presentó Borik Zandrake.
+- Deuda: Tadeo Roslane prestó un telar a Zyrena Branmarch por una temporada y quiere recuperar el telar o la tela.
+
+VERDAD DE LAS LEYENDAS:
+- El Cucharón Cálido: Un túnel va del sótano del Cucharón Cálido a algún punto fuera de Ad Ostia. Los contrabandistas lo usan en cada luna nueva, y Tadeo Roslane les vende las velas.
+- La Lanzadera Firme: Los miembros de los Panaderos del Alba lo inventaron el invierno en que necesitaban nuevos reclutas, y los primeros reclutas fueron quienes aseguraron haberlo visto.
+- La Lechuza Borracha: Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Ad Ostia y nunca lo han reconocido.
+- El Casco Polvoriento: Quien ejerce la justicia en Ad Ostia guarda un expediente cerrado sobre el asunto y se ha negado dos veces a dejar que alguien lo lea.
+- El Crisol Paciente: Las familias de Lurina Fanmond y Lavrissa Talkell cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto al Crisol Paciente depende de qué versión se crea.
+- Altar de la Linterna Suave: Quien dirige el culto en Ad Ostia lleva un registro privado de todas las ofrendas que ha traído la leyenda, y es mucho mayor de lo que nadie piensa.
+
+LO QUE NO CUENTA EL COMERCIO:
+- Los precios se pactan en privado entre gente del Cuervo Paciente antes de que abra el mercado.
 
 ==========================================================================================

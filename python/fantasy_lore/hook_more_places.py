@@ -1,4 +1,4 @@
-"""The rumours about landmarks, government, districts and forts, of content version 4.
+"""The rumours about landmarks, government, districts and forts.
 
 Every line of ``TEXT`` is one variant, rumour and truth in English and in Spanish (see
 ``hook_growth``). The district hooks cite a district through a slot (``{poor}``, ``{rich}``,

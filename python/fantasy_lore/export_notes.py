@@ -11,7 +11,6 @@ copy cannot leak them.
 from collections import Counter
 from dataclasses import dataclass, replace
 
-from .content import settlement_key, using_content
 from .district_lore import KIND_EN, KIND_ES, flavour_of
 from .faction_lore import FULL_HEADING as FACTION_HEADING
 from .faction_lore import (
@@ -29,6 +28,7 @@ from .legends import HEADING as LEGENDS_HEADING
 from .legends import SAYS, legend_of, legend_story
 from .map_lore import NOUNS, Noun
 from .models import Faction, Person, Relation, Settlement
+from .pickers import settlement_key
 from .places import districts_with_places
 from .report import Fields, Items, Lore, Source, lore_groups, master_parts
 from .society_lore import (
@@ -431,7 +431,7 @@ def _district_note(
     lab = LABELS[language]
     kinds = KIND_EN if language is Language.EN else KIND_ES
     facts = [_fact(lab["kind"], kinds[flavour_of(d)][1])]
-    if not (s.content >= 10 and d.character == "Moderate"):
+    if d.character != "Moderate":
         facts.append(
             _fact(lab["character"], translate(d.character, language, "district_character"))
         )
@@ -475,7 +475,7 @@ def _district_note(
 
 
 def _district_paragraphs(s: Settlement, language: Language) -> list[str]:
-    with using_content(s.content), using_towns_of(s):
+    with using_towns_of(s):
         return districts_with_places(s.districts, language, s.notable_places, settlement_key(s))
 
 

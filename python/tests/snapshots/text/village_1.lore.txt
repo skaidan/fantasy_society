@@ -4,9 +4,9 @@ LOCATION: Desert - Arid lands
 AGE: Recent
 SPECIALTY: Mining - Extracting minerals
 
-This large village lives mostly from mining and the extraction of ore.
-The community is diverse and brings together many different backgrounds. Houses are somewhat spread out.
-Most people live in destitution. The villagers are neutral and tolerate outsiders.
+This large village depends chiefly on mining and the working of its ore.
+The community is diverse, with people of many different backgrounds. Houses are somewhat spread out.
+Most people are destitute. The villagers are impartial and accept outsiders.
 
 COMMUNITY:
 - Visitor Flow: Moderate - Some travelers
@@ -22,43 +22,72 @@ Services: Stable
 Worship: Altar
 
 NOTABLE PLACES:
-The Open Sprig is a healer's house. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The first keeper here learned the trade from a patient who turned out to be a better physician than anyone had suspected.
+A healer's house goes by the name of The Open Sprig. A small scale for weighing powders sits under a glass bell, and the keeper's hand never trembles over it. Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.
 
-Visitors will hear of The Dusty Mare, a stable. A battered saddle hangs by the door and is never for sale, however much is offered. The first ostler won the place in a wager by taming a mule nobody else could mount.
+Among the places to know is The Patient Horseshoe, a stable. A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks. A stable cat is said to have lived through nine ostlers and expects the tenth to obey.
 
 PEOPLE:
-Kalvira Kolvane, 78, is the hereditary elder of Cindercot. Those who meet her notice that she feeds every stray animal and gives it a very long name. She hopes to see her name carved on something that will last. She comes from the Kolvane family, common folk, and shares a home with a 62-year-old son.
+Felisenne Jedmond, aged 62, holds the rule of Cindercot as a matriarch. Sooner or later, she intends to be thanked for a decision that was made reluctantly. It is hard to miss that she sleeps in a different room every night of the week, "for the sake of the house". She was born into the Jedmond family, common folk, and lives with a 41-year-old son and a grandson.
 
-Madrin Quarrel, a man in his early forties, leads the worship of Cindercot as a keeper of the altar. His people, the Quarrel family, are common folk. At home he has his wife and a 2-year-old daughter. He speaks softly and expects to be heard at the back. He would give a great deal to give one really good feast.
+It is worth asking after Fenna Selbrek, a woman in her early thirties, who serves the faithful of Cindercot as an altar warden. She belongs to the Selbrek family, common folk, and keeps a household with her wife and a 1-year-old son. She would like nothing better than to keep a bed of herbs that smells of the whole summer. It is said of her that she keeps a vigil on the first night of every season and denies it.
 
-Jovena Quarrel is the healer of The Open Sprig, and is 45 years old. The first thing you notice is that she eats an onion like an apple in front of everyone. She is the wife of Madrin Quarrel, who heads the Quarrel family. She is determined to prove an old rival wrong.
+Jorlin Yenkamp (35) manages The Open Sprig as a bonesetter. He is someone who makes room on the bench for anyone, then complains of the crowding. He longs to find a bonesetter's secret that has been kept for generations. He shares a roof with his father: the Yenkamp family, common folk.
 
-At 62, Cedrin Kolvane runs The Dusty Mare as an ostler. He is the son of Kalvira Kolvane, who heads the Kolvane family. He is someone who never says no, only "not at that price". He wants to plant something that takes twenty years to bear fruit.
+Sildan Isenvald spends his days at The Patient Horseshoe as a horse trader, and is 34 years old. He hopes to be given a coin by a stranger that always comes back to the pocket. He lives with his wife, his father and a 1-year-old son, as part of the Isenvald family, people of little means. There is one thing to know: he dusts the goods with a feather and the customers with a smile.
+
+Orlan Hellbrek is a man in his late fifties, and has no official say in Cindercot, but as a wealthy merchant his word carries. Those who meet him notice that he never travels without a bit of home soil in a pouch. He leads the Hellbrek family, common folk, and lives with his brother. He dreams of the day he can find the courage to ask for what he deserves.
 
 FACTIONS:
-The Grey Tower is a noble house, led by Kalvira Kolvane, a hereditary elder. It is heard now and then, and seldom obeyed. Its declared aim is to keep the ruling seat inside the family. Cedrin Kolvane is one of its people. Jovena Quarrel has turned down every offer from the rivals of The Grey Tower.
+The Golden Compass answers to Jorlin Yenkamp, a bonesetter. It is a circle of scholars. It counts for little in the streets. What it wants is to keep the site of its work from being sold. The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near. The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right. The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.
 
-Some ties between neighbours are common knowledge. Jovena Quarrel paid for the burial of somebody dear to Kalvira Kolvane, and she has been repaying it ever since.
+The White Bell is a religious order, led by Fenna Selbrek, an altar warden. It wants to bring pilgrims to the shrine with a promise of healing. Its weight in the settlement is slight. The White Bell copied the craft of The Silver Ox and sold it cheaper.
+
+The Silver Ox is a league of farmers. Its head is Orlan Hellbrek, a wealthy merchant. Few fear it, and a few rely on it. Its stated purpose is to give each young couple a plot of their own to farm. It can count on Felisenne Jedmond and Sildan Isenvald.
+
+Some ties between neighbours are common knowledge. Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made. Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.
+
+FESTIVALS AND CUSTOMS:
+The Day of Sweet Water (summer): Before the heat of the day the main well of Cindercot is opened, and every cup in the place is filled free of charge for the sake of Grandmother Ash. Disputes over water rights are brought to the rim of the well and settled there before sunset. Felisenne Jedmond (matriarch) is expected to attend as ruler of Cindercot.
+
+The Day of the Lost Lamps (autumn): A lamp is left burning at the pithead for every miner who has not come up. Families sit beside them in silence for an hour, and then the whole of Cindercot shares the evening meal, with an empty place laid for each of the lost. The people follow the lead of Fenna Selbrek (altar warden) on that day.
+
+Customs:
+- At the hottest hour of the day the place falls silent and everything stops, including the arguments, which are picked up again at dusk. A person who works at noon is thought either foolish or in debt.
 
 RUMOURS:
-1. A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.
-2. Three nights running the night bell of The Open Sprig was rung and nobody was at the door; each morning a sealed jar waited on the step.
-3. The Grey Tower has aired the old rooms and hung the banners, and nobody knows for whom.
+1. They say a child gang has been working the lanes for a season, and the clever ones have their own seal.
+2. Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.
+3. The White Bell has begun to feed the hungry at its door and asks nothing in return.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them):
-1. She is a runaway apprentice who steals only to buy back her younger brother's indenture from a cruel master. She will return everything if that debt is cancelled. The master has heard of her and is paying someone to catch her, and he will not ask first.
-2. The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.
-3. The Grey Tower, led by Kalvira Kolvane, wants to keep the ruling seat inside the family, and it goes about it by sending gifts at every wedding and every funeral. A guest of rank is expected, and The Grey Tower wants to impress that person because of what it wants. If the visit goes badly, the house loses more than face.
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+1. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.
+2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.
+3. Under Fenna Selbrek, The White Bell exists for one thing: to bring pilgrims to the shrine with a promise of healing. It works by guarding the burial customs that bring it fees and respect. Not yet. It is building a debt of gratitude that it will call in when it needs the street. A rival temple will try to do better, and the poor will go where the bread is best.
 
 SECRETS:
-- Kalvira Kolvane (hereditary elder): Quietly changed a ruling after it was announced.
-- Madrin Quarrel (keeper of the altar): Keeps a second set of accounts that matches nothing.
-- Jovena Quarrel (healer): Quietly pays for the studies of a gifted stranger.
-- Cedrin Kolvane (ostler): Keeps a lucky charm so old that it is crumbling, and believes in it.
+- Felisenne Jedmond (matriarch): Has taken credit for the work of a rival who is now being blamed for failing.
+- Fenna Selbrek (altar warden): Knows the true name of a spirit of the stream and uses it for small favours.
+- Jorlin Yenkamp (bonesetter): Promised something to a dying stranger and has not kept the promise.
+- Sildan Isenvald (horse trader): Buys back items at a fraction of the price from people in need, and sells them at a profit.
+- Orlan Hellbrek (wealthy merchant): Buys stolen goods and sells them to the victim's neighbour.
 
 FACTIONS AT WORK:
-- The Grey Tower: works by sending gifts at every wedding and every funeral. Influence 2 of 5.
+- The Golden Compass: works by measuring everything and trusting only its own measurements. Influence 1 of 5.
+- The White Bell: works by guarding the burial customs that bring it fees and respect. Influence 1 of 5.
+- The Silver Ox: works by exchanging recipes, remedies and rumours at every meeting. Influence 2 of 5.
 
 SECRET RELATIONS:
-- Loyalty: Madrin Quarrel believes that Kalvira Kolvane is the only one who sees what the settlement needs.
-- Blackmail: Cedrin Kolvane will keep quiet about Madrin Quarrel's lapse for as long as he votes as asked.
+- Rivalry: The Golden Compass asked the court to remove Felisenne Jedmond from the post, and the court refused.
+- Blackmail: Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.
+- Shared secret: A wedding was called off at the last hour, and only Fenna Selbrek and Jorlin Yenkamp know why.
+
+FESTIVAL HOOKS:
+- The Day of Sweet Water: This year the well has gone slightly salt, and the keepers are hiding the fact.
+- The Day of the Lost Lamps: This year there is talk that the last collapse was no accident, and a widow means to say so aloud.
+
+LEGEND TRUTHS:
+- The Open Sprig: Something real remains of it, and it is small. Whoever spends a full week at the Open Sprig starts to lose little things: keys first, then names, then the way home.
+- The Patient Horseshoe: The families of Felisenne Jedmond and Sildan Isenvald each tell the legend with themselves as the heroes, because the right to the plot beside the Patient Horseshoe depends on which version is believed.
+
+TRADE SECRETS:
+- Much comes in after dark and never sees a ledger.

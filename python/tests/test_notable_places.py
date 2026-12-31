@@ -8,7 +8,6 @@ import pytest
 from support import generate, generate_uncached
 
 from fantasy_lore import EnclaveGenerator, SettlementType, places, tables
-from fantasy_lore.content import using_content
 from fantasy_lore.dice import derived_rng, seed_from_text
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language, LocalizedText
@@ -319,6 +318,13 @@ def test_settlements_do_not_all_open_the_section_alike():
     assert not any(first.startswith("Otro") for first in firsts)
 
 
+@pytest.fixture
+def counted_frames(monkeypatch):
+    """The frame of a position, not of the order of the settlement."""
+    monkeypatch.setattr(places, "framed", lambda options, n, key: options[n % len(options)])
+
+
+@pytest.mark.usefixtures("counted_frames")
 def test_a_name_that_opens_with_its_kind_takes_an_article():
     text = {
         (
@@ -336,5 +342,4 @@ def test_a_name_that_opens_with_its_kind_takes_an_article():
             trait=LocalizedText("t", "t"),
             story=LocalizedText("s", "s"),
         )
-        with using_content(8):  # the frame of a position: version 9 walks its own order
-            assert places.place_paragraph(place, index, ES).startswith(expected)
+        assert places.place_paragraph(place, index, ES).startswith(expected)

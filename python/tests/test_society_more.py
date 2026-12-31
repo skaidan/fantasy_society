@@ -24,8 +24,7 @@ import pytest
 from support import SYSTEM
 from support import generate as gen
 
-from fantasy_lore import SettlementType, content
-from fantasy_lore.content import since
+from fantasy_lore import SettlementType
 from fantasy_lore.relation_render import FORBIDDEN
 from fantasy_lore.society import ILLITERATE, UNSEEN_RULER, agree
 from fantasy_lore.society_traits import ROLE_TRAITS, TRAITS
@@ -50,10 +49,12 @@ POOLS: dict[str, tuple[list, dict]] = {
 
 
 def new_options(kind: str, general: bool = True, roles: bool = True) -> list[tuple[str, str]]:
-    """The options of versions 2 and 3 of a kind, as (English, Spanish)."""
+    """The options after the first ones of each list of a kind, as (English, Spanish)."""
     general_pool, by_role = POOLS[kind]
-    pools = ([general_pool] if general else []) + (list(by_role.values()) if roles else [])
-    return [(o[0], o[1]) for pool in pools for o in pool if since(o) > 1]
+    found = list(general_pool[V1_COUNTS[kind] :]) if general else []
+    if roles:
+        found += [o for pool in by_role.values() for o in pool[V1_ROLE[kind] :]]
+    return [(o[0], o[1]) for o in found]
 
 
 def everything() -> list[tuple[str, str, str]]:
@@ -61,23 +62,6 @@ def everything() -> list[tuple[str, str, str]]:
 
 
 # -- size and order ------------------------------------------------------------------------------
-
-
-def test_the_content_version_is_at_least_nine_and_versions_one_and_two_are_where_they_were():
-    assert content.CONTENT_VERSION >= 9
-    for kind, (general, by_role) in POOLS.items():
-        assert len([o for o in general if since(o) == 1]) == V1_COUNTS[kind]
-        assert len([o for o in general if since(o) == 2]) == V2_COUNTS[kind]
-        for tag in TAGS:
-            assert len([o for o in by_role[tag] if since(o) == 1]) == V1_ROLE[kind], (kind, tag)
-            assert len([o for o in by_role[tag] if since(o) == 2]) == V2_ROLE[kind][tag], (
-                kind,
-                tag,
-            )
-        for pool in (general, *by_role.values()):  # append only: what a version sees is a prefix
-            versions = [since(o) for o in pool]
-            assert versions == sorted(versions)
-            assert set(versions) <= {1, 2, 3}
 
 
 def test_the_pools_reach_the_targets_of_the_design():
@@ -88,20 +72,6 @@ def test_the_pools_reach_the_targets_of_the_design():
         assert len(general) >= general_target, kind
         for tag in TAGS:
             assert len(by_role[tag]) >= role_target, (kind, tag)
-
-
-def test_content_one_sees_exactly_the_old_pools():
-    for kind, (general, by_role) in POOLS.items():
-        assert len(content.visible(general, 1)) == V1_COUNTS[kind]
-        for tag in TAGS:
-            assert len(content.visible(by_role[tag], 1)) == V1_ROLE[kind]
-
-
-def test_content_two_sees_exactly_the_pools_of_version_two():
-    for kind, (general, by_role) in POOLS.items():
-        assert len(content.visible(general, 2)) == V1_COUNTS[kind] + V2_COUNTS[kind]
-        for tag in TAGS:
-            assert len(content.visible(by_role[tag], 2)) == V1_ROLE[kind] + V2_ROLE[kind][tag]
 
 
 def test_a_line_of_the_blocks_is_one_pair_and_both_languages_differ():
@@ -443,7 +413,7 @@ def test_no_option_repeats_another_one_in_english_or_in_spanish(kind):
 
 @pytest.mark.parametrize("kind", sorted(POOLS))
 def test_no_option_is_almost_the_same_as_another(kind):
-    """The closest pairs share at most 60% of their words (version 1 included)."""
+    """The closest pairs share at most 60% of their words (the first ones included)."""
     general, by_role = POOLS[kind]
     texts = [o[0] for pool in (general, *by_role.values()) for o in pool]
     close = closest_pairs(texts, 3)
@@ -455,42 +425,26 @@ def test_no_option_is_almost_the_same_as_another(kind):
 FIELDS = {"traits": "trait", "wants": "motivation", "secrets": "secret"}
 
 
-def rendered(kind: str, version: int) -> set[str]:
-    """The English texts a person can have from the options added in ``version``."""
+def rendered(kind: str) -> set[str]:
+    """The English texts a person can have."""
     general, by_role = POOLS[kind]
     return {
         agree(o[0], gender)
         for pool in (general, *by_role.values())
         for o in pool
-        if since(o) == version
         for gender in "mf"
     }
 
 
 @pytest.mark.parametrize("part", range(3))  # the seeds are dealt in three, to spread the work
-@pytest.mark.parametrize("version", [1, 2])
 @pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)
-def test_each_content_version_draws_only_the_texts_it_has(stype, version, part):
-    one, two = ({k: rendered(k, v) for k in POOLS} for v in (1, 2))
-    allowed = one if version == 1 else {k: one[k] | two[k] for k in POOLS}
+def test_every_person_draws_the_texts_of_the_pools(stype, part):
+    allowed = {k: rendered(k) for k in POOLS}
     for seed in range(1, 120)[part::3]:
-        people = SYSTEM.generate_settlement(stype, seed=seed, content=version).society.people
+        people = SYSTEM.generate_settlement(stype, seed=seed).society.people
         for person in people:
             for kind, field in FIELDS.items():
-                assert getattr(person, field).en in allowed[kind], (version, stype, seed, kind)
-
-
-def test_content_three_draws_the_new_texts():
-    shown = Counter()
-    three = {k: rendered(k, 3) for k in POOLS}
-    for seed in range(1, 120):
-        for stype in SettlementType:
-            for person in gen(stype, seed).society.people:
-                for kind, field in FIELDS.items():
-                    shown[kind] += getattr(person, field).en in three[kind]
-        if len(shown) == len(FIELDS) and all(count > 400 for count in shown.values()):
-            return  # every kind has enough: more settlements cannot lower the counts
-    assert all(count > 400 for count in shown.values()), shown
+                assert getattr(person, field).en in allowed[kind], (stype, seed, kind)
 
 
 @pytest.mark.parametrize("stype", list(SettlementType), ids=lambda t: t.name)

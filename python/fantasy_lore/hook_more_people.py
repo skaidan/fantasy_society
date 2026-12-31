@@ -1,4 +1,4 @@
-"""The rumours about the people, of content version 4: more variants and new templates.
+"""The rumours about the people: more variants and new templates.
 
 Every line of ``TEXT`` is one variant, rumour and truth in English and in Spanish (see
 ``hook_growth``). A rumour that names the watch, a guard or a soldier belongs to a template

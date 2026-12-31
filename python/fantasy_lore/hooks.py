@@ -11,8 +11,9 @@ lore without that section (``lore_text(..., players=True)``).
 """
 
 import hashlib
+from functools import cache
+from random import Random
 
-from .content import since, visible
 from .dice import derived_rng
 from .faction_lore import master_blocks
 from .festivals import HOOKS_NOTE, festivals_master
@@ -33,11 +34,7 @@ from .society_lore import secrets_section
 from .trade import SECRET_NOTE, trade_master
 from .world_sheet_lore import NOTES_NOTE, world_notes_block
 
-# Every template of an older version comes before the ones a later version adds (a stable sort, so
-# the order inside a version is the order of the modules): what a version sees is a prefix
-CATALOG: tuple[HookTemplate, ...] = tuple(
-    sorted((*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY), key=since)
-)
+CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
 
 # Hooks per settlement
 HOOK_COUNT = {
@@ -91,14 +88,29 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
     data cannot.
     """
     rng = derived_rng(settlement.seed or 0, "hooks")
-    available: list[tuple[HookTemplate, list[str]]] = []
-    for template in sorted(
-        visible(CATALOG), key=lambda t: _order(settlement.settlement_type, t.key)
-    ):
+    chosen = _choose(settlement, _available(settlement), rng)
+    hooks = []
+    for template, sources in chosen:
+        variant = rng.choice(template.usable_variants(settlement))
+        slots = template.slots(settlement, rng) if template.slots else None
+        hooks.append(_render(template, variant, slots, sources))
+    return hooks
+
+
+def _available(settlement: Settlement) -> list[tuple[HookTemplate, list[str]]]:
+    """The templates that fit the settlement, with their sources; the seed plays no part."""
+    available = []
+    for template in sorted(CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)):
         sources = template.matched_sources(settlement)
         if sources is not None:
             available.append((template, sources))
+    return available
 
+
+def _choose(
+    settlement: Settlement, available: list[tuple[HookTemplate, list[str]]], rng: Random
+) -> list[tuple[HookTemplate, list[str]]]:
+    """The templates of the hooks, drawn from the available ones."""
     chosen: list[tuple[HookTemplate, list[str]]] = []
     used_sources: set[str] = set()
     limit = PLACE_LIMIT[settlement.settlement_type]
@@ -121,13 +133,7 @@ def generate_hooks(settlement: Settlement) -> list[Hook]:
         chosen.append((template, sources))
         if not template.place_family:
             used_sources.update(sources[:1])
-
-    hooks = []
-    for template, sources in chosen:
-        variant = rng.choice(template.usable_variants(settlement))
-        slots = template.slots(settlement, rng) if template.slots else None
-        hooks.append(_render(template, variant, slots, sources))
-    return hooks
+    return chosen
 
 
 def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list[Hook]:
@@ -152,7 +158,7 @@ def generate_society_hooks(settlement: Settlement, existing: list[Hook]) -> list
 
     found = []
     for template in sorted(
-        visible(SOCIETY_CATALOG), key=lambda t: _order(settlement.settlement_type, t.key)
+        SOCIETY_CATALOG, key=lambda t: _order(settlement.settlement_type, t.key)
     ):
         if settlement.settlement_type not in template.types or set(template.topics) & topics:
             continue
@@ -199,6 +205,7 @@ def _weight(template: HookTemplate) -> int:
     return SPECIFIC_WEIGHT if template.sources else 1
 
 
+@cache
 def _order(settlement_type: SettlementType, key: str) -> str:
     """A fixed order of the catalogue per type, so one seed does not pick the same hook everywhere."""
     return hashlib.sha256(f"{settlement_type.value}:{key}".encode()).hexdigest()
@@ -248,10 +255,9 @@ def master_section(
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
-    festivals, from content version 18), ``legend_truths`` (what is really behind the local
-    legends, from content version 19), ``trade_secrets`` (who moves what out of sight, from
-    content version 21) and ``world_notes`` (what the world's author wrote, with
-    its own heading); empty without any."""
+    festivals), ``legend_truths`` (what is really behind the local legends), ``trade_secrets`` (who
+    moves what out of sight) and ``world_notes`` (what the world's author wrote, with its own
+    heading); empty without any."""
     extras = (secrets, world_notes, festival_hooks, legend_truths, trade_secrets)
     if not hooks and not any(extras):
         return ""

@@ -1,4 +1,4 @@
-"""The kinds of faction of content version 10: where each can appear and who can lead it.
+"""The thirty-six other kinds of faction: where each can appear and who can lead it.
 
 Thirty-six kinds (``faction_goals.NEW_KINDS``) join the fourteen of the first versions (their texts are in ``faction_goals_10``,
 their names and phrases come with them). A kind has a predicate on the data of the settlement

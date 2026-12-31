@@ -2,7 +2,6 @@
   "settlement_type": "villa",
   "name": "Fairden",
   "seed": 6578,
-  "content": 1,
   "location": {
     "label": "Valley",
     "description": ""
@@ -84,12 +83,12 @@
         "es": "La Cadena Honrada"
       },
       "trait": {
-        "en": "Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means.",
-        "es": "Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa."
+        "en": "Customers wait outside until the smith nods, and nobody crosses the threshold before.",
+        "es": "Los clientes esperan fuera hasta que quien forja asiente, y nadie cruza el umbral antes."
       },
       "story": {
-        "en": "A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.",
-        "es": "Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas."
+        "en": "A merchant tried to haggle a bar of iron down to nothing; the smith agreed if the merchant could lift it, and the bar is still where it fell.",
+        "es": "Alguien que comerciaba intentó regatear una barra de hierro hasta que no costara nada; quien forja aceptó si la levantaba, y la barra sigue donde cayó."
       }
     },
     {
@@ -100,12 +99,12 @@
         "es": "La Brújula Polvorienta"
       },
       "trait": {
-        "en": "A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth.",
-        "es": "En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado."
+        "en": "A broad table is kept clear for spreading maps, and the corners are held down by a mismatched set of smooth stones.",
+        "es": "Una mesa ancha se mantiene despejada para extender mapas, y sus esquinas se sujetan con piedras de forma distinta."
       },
       "story": {
-        "en": "The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.",
-        "es": "La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos."
+        "en": "The oldest guide here is said never to have lost a traveller, though a few have chosen to stay behind on the way.",
+        "es": "Se dice que el guía más veterano nunca ha perdido a un viajero, aunque algunos han decidido quedarse por el camino."
       }
     },
     {
@@ -116,289 +115,516 @@
         "es": "Altar de las Dos Campanas"
       },
       "trait": {
-        "en": "Fresh flowers appear every morning, and everyone is certain somebody else is leaving them.",
-        "es": "Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro."
+        "en": "A single iron ring is set into the base, and the faithful press their palm to it for a moment before leaving.",
+        "es": "Una argolla de hierro está empotrada en la base, y quienes acuden apoyan en ella la palma un momento antes de irse."
       },
       "story": {
-        "en": "A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.",
-        "es": "Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor."
+        "en": "A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.",
+        "es": "Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "gerrin-halbrek",
-        "name": "Gerrin Halbrek",
-        "gender": "m",
-        "age": 70,
-        "family": "family-halbrek",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "wears the same grey every day and is proud of the mending",
-          "es": "viste siempre del mismo gris y presume de los remiendos"
-        },
-        "motivation": {
-          "en": "give one really good feast",
-          "es": "ofrecer, una sola vez, un banquete como Dios manda"
-        },
-        "secret": {
-          "en": "broke a vow once and still keeps the pieces",
-          "es": "rompió un juramento una vez y aún conserva los pedazos"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "lerrin-averin",
-        "name": "Lerrin Averin",
+        "id": "zandrine-berenik",
+        "name": "Zandrine Berenik",
         "gender": "f",
         "age": 58,
-        "family": "family-averin",
+        "family": "family-berenik",
         "profession": {
           "en": "oligarch",
           "es": "oligarca"
         },
         "role": "councillor",
         "trait": {
-          "en": "never decides anything before the second cup has gone cold",
-          "es": "nunca decide nada antes de que se enfríe la segunda taza"
+          "en": "sleeps badly before a ruling and very well after it, whatever it was",
+          "es": "duerme mal antes de una sentencia y muy bien después, sea cual sea"
         },
         "motivation": {
-          "en": "repay a favour once done by a stranger",
-          "es": "devolver un favor que le hizo un desconocido"
+          "en": "put up every traveller stranded on the road by a gale",
+          "es": "alojar a todo viajero que un vendaval deje varado en el camino"
         },
         "secret": {
-          "en": "quietly changed a ruling after it was announced",
-          "es": "cambió en silencio una decisión después de anunciarla"
+          "en": "has a pot that is never empty and a promise never to ask why",
+          "es": "tiene una olla que nunca se vacía y una promesa de no preguntar por qué"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "ilvane-halbrek",
-        "name": "Ilvane Halbrek",
-        "gender": "f",
-        "age": 49,
-        "family": "family-halbrek",
-        "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
-        },
-        "role": "councillor",
-        "trait": {
-          "en": "receives petitioners standing, so that nobody lingers",
-          "es": "recibe de pie a quien viene a pedir, para que nadie se eternice"
-        },
-        "motivation": {
-          "en": "find out what a sealed letter says",
-          "es": "averiguar qué dice una carta que sigue sellada"
-        },
-        "secret": {
-          "en": "meets by night somebody nobody has ever seen by day",
-          "es": "se reúne de noche con alguien al que nadie ha visto de día"
-        },
-        "district": null,
-        "place": null
-      },
-      {
-        "id": "marek-redbrake",
-        "name": "Marek Redbrake",
+        "id": "aldren-quindorn",
+        "name": "Aldren Quindorn",
         "gender": "m",
-        "age": 66,
-        "family": "family-redbrake",
+        "age": 46,
+        "family": "family-quindorn",
         "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
+          "en": "patrician",
+          "es": "patricio"
         },
         "role": "councillor",
         "trait": {
-          "en": "ties and unties a bit of string while others talk",
-          "es": "anuda y desanuda un trozo de cordel mientras los demás hablan"
+          "en": "walks the corridors at night to check the lamps, and nobody dares mention it",
+          "es": "recorre los pasillos de noche para revisar las lámparas, y nadie se atreve a mencionarlo"
         },
         "motivation": {
-          "en": "learn whom to trust among those who flatter",
-          "es": "saber de quién fiarse entre quienes lo adulan"
+          "en": "make the roads safe from one end of the land to the other",
+          "es": "dejar seguros los caminos de un extremo al otro de la tierra"
         },
         "secret": {
-          "en": "hid a mistake of his own behind the cover of tradition",
-          "es": "ocultó un error propio bajo la excusa de la tradición"
+          "en": "paid a jester to mock a rival at every feast, and the jester has started to mock the payer",
+          "es": "pagó a un bufón para burlarse de un rival en cada fiesta, y el bufón ha empezado a burlarse de quien paga"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "evanne-nordrake",
-        "name": "Evanne Nordrake",
+        "id": "carine-tirmarch",
+        "name": "Carine Tirmarch",
         "gender": "f",
-        "age": 61,
-        "family": "family-nordrake",
+        "age": 36,
+        "family": "family-tirmarch",
         "profession": {
-          "en": "oligarch",
-          "es": "oligarca"
+          "en": "magnate",
+          "es": "magnate"
         },
         "role": "councillor",
         "trait": {
-          "en": "asks every petitioner to repeat the request in fewer words",
-          "es": "pide a todo el que llega que repita su ruego con menos palabras"
+          "en": "carries a small stone that was a gift from a rival and keeps it in plain view",
+          "es": "lleva una piedrecita que le regaló un rival y la mantiene a la vista"
         },
         "motivation": {
-          "en": "see the accounts balance, just once, for everybody",
-          "es": "ver cuadrar las cuentas, aunque solo sea una vez, para todos"
+          "en": "open the granaries in a hard year and see no one go hungry",
+          "es": "abrir los graneros en un año duro y no ver pasar hambre a nadie"
         },
         "secret": {
-          "en": "fears being found unfit and checks every decision with a trusted stranger",
-          "es": "teme que lo descubran incapaz y consulta cada decisión con un desconocido de confianza"
+          "en": "has been given a tonic for an illness of the nerves and does not trust the one who gave it",
+          "es": "le han dado un tónico para una enfermedad de los nervios y no se fía de quien se lo dio"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "tilde-yorrimar",
-        "name": "Tilde Yorrimar",
+        "id": "isaura-tarravin",
+        "name": "Isaura Tarravin",
         "gender": "f",
-        "age": 42,
-        "family": "family-yorrimar",
+        "age": 47,
+        "family": "family-tarravin",
         "profession": {
-          "en": "captain of the guard",
-          "es": "capitana de la guardia"
+          "en": "magnate",
+          "es": "magnate"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "keeps the shutters of the great hall half closed, so that visitors cannot judge the mood by the light on her face",
+          "es": "mantiene medio cerradas las contraventanas del gran salón, para que las visitas no juzguen su ánimo por la luz del rostro"
+        },
+        "motivation": {
+          "en": "find out which friends are friends of the office alone",
+          "es": "saber qué amigos lo son solo del cargo"
+        },
+        "secret": {
+          "en": "has an illness of the stomach that allows only plain bread, and has to eat elsewhere in secret",
+          "es": "tiene una enfermedad del estómago que solo permite pan sencillo, y tiene que comer a escondidas en otro sitio"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "nelvar-garrimar",
+        "name": "Nelvar Garrimar",
+        "gender": "m",
+        "age": 53,
+        "family": "family-garrimar",
+        "profession": {
+          "en": "patrician",
+          "es": "patricio"
+        },
+        "role": "councillor",
+        "trait": {
+          "en": "never finishes a drink in the presence of a guest, in case of being found wanting",
+          "es": "nunca apura una copa ante un invitado, por si lo encuentran falto de ella"
+        },
+        "motivation": {
+          "en": "skate across the frozen lake from shore to shore",
+          "es": "patinar por el lago helado de orilla a orilla"
+        },
+        "secret": {
+          "en": "has promised to step down at a certain festival and is hoping that everybody has forgotten",
+          "es": "prometió dejar el cargo en cierta fiesta y espera que todos lo hayan olvidado"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "torolf-tannor",
+        "name": "Torolf Tannor",
+        "gender": "m",
+        "age": 47,
+        "family": "family-tannor",
+        "profession": {
+          "en": "gate captain",
+          "es": "capitán de la puerta"
         },
         "role": "law",
         "trait": {
-          "en": "checks every door handle twice on the way home",
-          "es": "comprueba dos veces el pomo de cada puerta de camino a casa"
+          "en": "has a tireless, unhurried voice for an order and a very quiet one for a request",
+          "es": "tiene una voz incansable y sin prisa para una orden y otra muy baja para un ruego"
         },
         "motivation": {
-          "en": "prove that an old suspicion was right",
-          "es": "demostrar que una vieja sospecha era cierta"
+          "en": "bring a boat through a narrow gap in the rocks",
+          "es": "llevar una barca por un estrecho paso entre las rocas"
         },
         "secret": {
-          "en": "once let go somebody who should have been brought in",
-          "es": "dejó marchar una vez a alguien al que debía detener"
+          "en": "is the one who secretly lets certain people into the watch house at night",
+          "es": "es quien deja entrar en secreto a ciertas personas en el puesto de guardia de noche"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "hilmar-kasmoor",
-        "name": "Hilmar Kasmoor",
-        "gender": "m",
-        "age": 45,
-        "family": "family-kasmoor",
+        "id": "yvanne-garrimar",
+        "name": "Yvanne Garrimar",
+        "gender": "f",
+        "age": 57,
+        "family": "family-garrimar",
         "profession": {
           "en": "keeper of the altar",
-          "es": "guardián del altar"
+          "es": "guardiana del altar"
         },
         "role": "worship",
         "trait": {
-          "en": "smells of incense and candle wax even far from any altar",
-          "es": "huele a incienso y a cera incluso lejos de cualquier altar"
+          "en": "answers every request with \"we shall see what the gods say\" and then says it",
+          "es": "responde a cada petición con «veremos qué dicen los dioses» y lo dice"
         },
         "motivation": {
-          "en": "finish a work of devotion that others abandoned",
-          "es": "terminar una obra de devoción que otros abandonaron"
+          "en": "fast for a season without being praised for it",
+          "es": "ayunar una temporada sin que la alaben por ello"
         },
         "secret": {
-          "en": "has doubts that grow with every service",
-          "es": "tiene dudas que crecen con cada oficio"
+          "en": "has two households under two names across a river, and the ferryman keeps count",
+          "es": "tiene dos casas con dos nombres a un lado y otro de un río, y el barquero lleva la cuenta"
         },
         "district": null,
         "place": 2
       },
       {
-        "id": "brisen-venbrek",
-        "name": "Brisen Venbrek",
+        "id": "isvard-versel",
+        "name": "Isvard Versel",
         "gender": "m",
-        "age": 56,
-        "family": "family-venbrek",
+        "age": 28,
+        "family": "family-versel",
         "profession": {
-          "en": "smith",
-          "es": "herrero"
+          "en": "toolsmith",
+          "es": "forjador de herramientas"
         },
         "role": "keeper",
         "trait": {
-          "en": "names a price and then looks away, as if it were embarrassing",
-          "es": "dice un precio y mira hacia otro lado, como si le diera apuro"
+          "en": "keeps a straight face through the funniest tales and laughs alone later",
+          "es": "mantiene la cara seria en las historias más graciosas y se ríe a solas más tarde"
         },
         "motivation": {
-          "en": "see the business grow beyond a single house",
-          "es": "ver crecer el negocio más allá de una sola casa"
+          "en": "sell something to a person who swore never to buy from him",
+          "es": "vender algo a quien juró no comprarle nunca"
         },
         "secret": {
-          "en": "writes letters to somebody who has died and never sends them",
-          "es": "escribe cartas a alguien que ya murió y nunca las envía"
+          "en": "has underpaid a supplier for so long that the supplier thinks it is the way of things",
+          "es": "paga a un proveedor por debajo de lo debido, y desde hace tanto que este cree que así son las cosas"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "nilda-dunmar",
-        "name": "Nilda Dunmar",
+        "id": "zelvenne-fradorn",
+        "name": "Zelvenne Fradorn",
         "gender": "f",
-        "age": 51,
-        "family": "family-dunmar",
+        "age": 31,
+        "family": "family-fradorn",
         "profession": {
-          "en": "guide",
-          "es": "guía"
+          "en": "scout",
+          "es": "batidora"
         },
         "role": "keeper",
         "trait": {
-          "en": "writes with the left hand and eats with the right, and is proud of it",
-          "es": "escribe con la izquierda y come con la derecha, y presume de ello"
+          "en": "suffers a different ache each day and lists them, in order, to anyone",
+          "es": "sufre un dolor distinto cada día y los cuenta, en orden, a cualquiera"
         },
         "motivation": {
-          "en": "win the trust of the hardest client around",
-          "es": "ganarse la confianza del cliente más duro de la región"
+          "en": "be forgiven by an old friend for something that was never her fault",
+          "es": "ser perdonada por un viejo amigo por algo que nunca fue culpa suya"
         },
         "secret": {
-          "en": "has money from a source she will not name",
-          "es": "tiene dinero de una fuente que no nombra"
+          "en": "turned down a place in a caravan going to a famous seat of learning, and has wondered ever since",
+          "es": "rechazó un puesto en una caravana que iba a un famoso centro de estudios, y desde entonces se lo pregunta"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "rilda-tannor",
+        "name": "Rilda Tannor",
+        "gender": "f",
+        "age": 50,
+        "family": "family-tannor",
+        "profession": {
+          "en": "minstrel",
+          "es": "juglaresa"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "draws a small mark in the air with one finger and denies it",
+          "es": "traza una marquita en el aire con el dedo y lo niega"
+        },
+        "motivation": {
+          "en": "find the source of the strange noise in the walls",
+          "es": "descubrir el origen del ruido extraño en las paredes"
+        },
+        "secret": {
+          "en": "has an enemy who is also a secret admirer, and keeps feeding the quarrel to keep the admirer near",
+          "es": "tiene un enemigo que además es admirador secreto, y alimenta la disputa para mantenerlo cerca"
+        },
+        "district": null,
+        "place": null
+      },
+      {
+        "id": "quirsa-varmont",
+        "name": "Quirsa Varmont",
+        "gender": "f",
+        "age": 40,
+        "family": "family-varmont",
+        "profession": {
+          "en": "painter",
+          "es": "pintora"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "mixes two drinks nobody else would mix and swears by the result",
+          "es": "mezcla dos bebidas que nadie mezclaría y jura por el resultado"
+        },
+        "motivation": {
+          "en": "float down the river to the place where it meets the sea",
+          "es": "bajar flotando el río hasta donde se junta con el mar"
+        },
+        "secret": {
+          "en": "never pays for the first round, and has spent years arranging never to be the one who has to",
+          "es": "nunca paga la primera ronda, y lleva años organizándose para no ser la que tenga que hacerlo"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-halbrek",
-        "surname": "Halbrek",
+        "id": "family-berenik",
+        "surname": "Berenik",
         "standing": "merchant",
-        "head": "gerrin-halbrek",
+        "head": "zandrine-berenik",
         "members": [
           {
-            "name": "Gerrin Halbrek",
-            "gender": "m",
-            "age": 70,
+            "name": "Zandrine Berenik",
+            "gender": "f",
+            "age": 58,
             "kinship": "head",
-            "person": "gerrin-halbrek"
+            "person": "zandrine-berenik"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "lives alone since the children grew up and left",
+          "es": "vive sola desde que los hijos se hicieron mayores y se marcharon"
+        }
+      },
+      {
+        "id": "family-quindorn",
+        "surname": "Quindorn",
+        "standing": "merchant",
+        "head": "aldren-quindorn",
+        "members": [
+          {
+            "name": "Aldren Quindorn",
+            "gender": "m",
+            "age": 46,
+            "kinship": "head",
+            "person": "aldren-quindorn"
           },
           {
-            "name": "Belmar Halbrek",
+            "name": "Halmund Quindorn",
             "gender": "m",
-            "age": 73,
+            "age": 51,
             "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Ilvane Halbrek",
+            "name": "Norvisa Quindorn",
             "gender": "f",
-            "age": 49,
+            "age": 8,
             "kinship": "child",
-            "person": "ilvane-halbrek"
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tirmarch",
+        "surname": "Tirmarch",
+        "standing": "merchant",
+        "head": "carine-tirmarch",
+        "members": [
+          {
+            "name": "Carine Tirmarch",
+            "gender": "f",
+            "age": 36,
+            "kinship": "head",
+            "person": "carine-tirmarch"
           },
           {
-            "name": "Rolan Halbrek",
+            "name": "Burnisa Tirmarch",
+            "gender": "f",
+            "age": 27,
+            "kinship": "sibling",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tarravin",
+        "surname": "Tarravin",
+        "standing": "merchant",
+        "head": "isaura-tarravin",
+        "members": [
+          {
+            "name": "Isaura Tarravin",
+            "gender": "f",
+            "age": 47,
+            "kinship": "head",
+            "person": "isaura-tarravin"
+          },
+          {
+            "name": "Lormar Tarravin",
             "gender": "m",
-            "age": 7,
+            "age": 4,
             "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-garrimar",
+        "surname": "Garrimar",
+        "standing": "craft",
+        "head": "nelvar-garrimar",
+        "members": [
+          {
+            "name": "Nelvar Garrimar",
+            "gender": "m",
+            "age": 53,
+            "kinship": "head",
+            "person": "nelvar-garrimar"
+          },
+          {
+            "name": "Yvanne Garrimar",
+            "gender": "f",
+            "age": 57,
+            "kinship": "spouse",
+            "person": "yvanne-garrimar"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-tannor",
+        "surname": "Tannor",
+        "standing": "common",
+        "head": "torolf-tannor",
+        "members": [
+          {
+            "name": "Torolf Tannor",
+            "gender": "m",
+            "age": 47,
+            "kinship": "head",
+            "person": "torolf-tannor"
+          },
+          {
+            "name": "Rilda Tannor",
+            "gender": "f",
+            "age": 50,
+            "kinship": "spouse",
+            "person": "rilda-tannor"
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-versel",
+        "surname": "Versel",
+        "standing": "craft",
+        "head": "isvard-versel",
+        "members": [
+          {
+            "name": "Isvard Versel",
+            "gender": "m",
+            "age": 28,
+            "kinship": "head",
+            "person": "isvard-versel"
+          },
+          {
+            "name": "Elsbet Versel",
+            "gender": "f",
+            "age": 26,
+            "kinship": "spouse",
             "person": null
           },
           {
-            "name": "Adrel Halbrek",
+            "name": "Mekar Versel",
+            "gender": "m",
+            "age": 10,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-fradorn",
+        "surname": "Fradorn",
+        "standing": "merchant",
+        "head": "zelvenne-fradorn",
+        "members": [
+          {
+            "name": "Zelvenne Fradorn",
+            "gender": "f",
+            "age": 31,
+            "kinship": "head",
+            "person": "zelvenne-fradorn"
+          },
+          {
+            "name": "Isorra Fradorn",
             "gender": "f",
             "age": 3,
             "kinship": "child",
@@ -412,192 +638,23 @@
         }
       },
       {
-        "id": "family-averin",
-        "surname": "Averin",
-        "standing": "noble",
-        "head": "lerrin-averin",
-        "members": [
-          {
-            "name": "Lerrin Averin",
-            "gender": "f",
-            "age": 58,
-            "kinship": "head",
-            "person": "lerrin-averin"
-          },
-          {
-            "name": "Salmar Averin",
-            "gender": "m",
-            "age": 49,
-            "kinship": "sibling",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-redbrake",
-        "surname": "Redbrake",
-        "standing": "merchant",
-        "head": "marek-redbrake",
-        "members": [
-          {
-            "name": "Marek Redbrake",
-            "gender": "m",
-            "age": 66,
-            "kinship": "head",
-            "person": "marek-redbrake"
-          },
-          {
-            "name": "Halvira Redbrake",
-            "gender": "f",
-            "age": 61,
-            "kinship": "spouse",
-            "person": null
-          },
-          {
-            "name": "Barrel Redbrake",
-            "gender": "m",
-            "age": 19,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-nordrake",
-        "surname": "Nordrake",
-        "standing": "merchant",
-        "head": "evanne-nordrake",
-        "members": [
-          {
-            "name": "Evanne Nordrake",
-            "gender": "f",
-            "age": 61,
-            "kinship": "head",
-            "person": "evanne-nordrake"
-          },
-          {
-            "name": "Darrek Nordrake",
-            "gender": "m",
-            "age": 55,
-            "kinship": "spouse",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-yorrimar",
-        "surname": "Yorrimar",
-        "standing": "common",
-        "head": "tilde-yorrimar",
-        "members": [
-          {
-            "name": "Tilde Yorrimar",
-            "gender": "f",
-            "age": 42,
-            "kinship": "head",
-            "person": "tilde-yorrimar"
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "has lived alone since a spouse died",
-          "es": "vive sola desde que enviudó"
-        }
-      },
-      {
-        "id": "family-kasmoor",
-        "surname": "Kasmoor",
-        "standing": "common",
-        "head": "hilmar-kasmoor",
-        "members": [
-          {
-            "name": "Hilmar Kasmoor",
-            "gender": "m",
-            "age": 45,
-            "kinship": "head",
-            "person": "hilmar-kasmoor"
-          },
-          {
-            "name": "Telvira Kasmoor",
-            "gender": "f",
-            "age": 28,
-            "kinship": "child",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-venbrek",
-        "surname": "Venbrek",
-        "standing": "common",
-        "head": "brisen-venbrek",
-        "members": [
-          {
-            "name": "Brisen Venbrek",
-            "gender": "m",
-            "age": 56,
-            "kinship": "head",
-            "person": "brisen-venbrek"
-          },
-          {
-            "name": "Ermina Venbrek",
-            "gender": "f",
-            "age": 29,
-            "kinship": "child",
-            "person": null
-          },
-          {
-            "name": "Kaelin Venbrek",
-            "gender": "f",
-            "age": 5,
-            "kinship": "grandchild",
-            "person": null
-          }
-        ],
-        "district": null,
-        "note": {
-          "en": "",
-          "es": ""
-        }
-      },
-      {
-        "id": "family-dunmar",
-        "surname": "Dunmar",
+        "id": "family-varmont",
+        "surname": "Varmont",
         "standing": "craft",
-        "head": "nilda-dunmar",
+        "head": "quirsa-varmont",
         "members": [
           {
-            "name": "Nilda Dunmar",
+            "name": "Quirsa Varmont",
             "gender": "f",
-            "age": 51,
+            "age": 40,
             "kinship": "head",
-            "person": "nilda-dunmar"
+            "person": "quirsa-varmont"
           },
           {
-            "name": "Zander Dunmar",
-            "gender": "m",
-            "age": 22,
-            "kinship": "child",
+            "name": "Brivane Varmont",
+            "gender": "f",
+            "age": 66,
+            "kinship": "parent",
             "person": null
           }
         ],
@@ -610,187 +667,1250 @@
     ],
     "factions": [
       {
-        "id": "faction-quiet-lion",
-        "kind": "noble",
+        "id": "faction-brothers-of-the-shared-loaf",
+        "kind": "charity",
         "name": {
-          "en": "The Quiet Lion",
-          "es": "El León Callado"
+          "en": "The Brothers of the Shared Loaf",
+          "es": "Los Hermanos del Pan Compartido"
         },
-        "leader": "lerrin-averin",
+        "leader": "yvanne-garrimar",
         "members": [],
         "goal": {
-          "en": "put one of its own at the head of the guard",
-          "es": "poner a uno de los suyos al frente de la guardia"
+          "en": "stop the idle from taking the bread meant for the truly needy",
+          "es": "impedir que los holgazanes se lleven el pan destinado a los que de verdad lo necesitan"
         },
         "method": {
-          "en": "planting its relatives in every office that is open",
-          "es": "colocando a sus parientes en todos los cargos que quedan libres"
+          "en": "sharing its own meal with the hungry guest",
+          "es": "compartiendo su propia comida con el huésped hambriento"
         },
-        "influence": 5,
+        "influence": 3,
         "public": true
       },
       {
-        "id": "faction-steady-plane",
+        "id": "faction-grey-awl",
         "kind": "guild",
         "name": {
-          "en": "The Steady Plane",
-          "es": "El Cepillo Firme"
+          "en": "The Grey Awl",
+          "es": "La Lezna Gris"
         },
-        "leader": "nilda-dunmar",
+        "leader": "isvard-versel",
         "members": [
-          "brisen-venbrek"
+          "nelvar-garrimar"
         ],
         "goal": {
-          "en": "make the guild's patron day a holiday for everybody",
-          "es": "lograr que el día del patrón del gremio sea fiesta para todos"
+          "en": "force the merchants to pay the old price for finished work",
+          "es": "obligar a los mercaderes a pagar el precio de siempre por la obra acabada"
         },
         "method": {
-          "en": "lending tools for nothing to whoever joins",
-          "es": "prestando herramientas sin cobrar a quien se une"
+          "en": "seating the most useful guests at the best table of its feasts",
+          "es": "sentando a los invitados más útiles en la mejor mesa de sus banquetes"
         },
-        "influence": 2,
+        "influence": 4,
         "public": true
       },
       {
-        "id": "faction-red-pantry",
-        "kind": "household",
+        "id": "faction-moderate-voice",
+        "kind": "reformers",
         "name": {
-          "en": "The Red Pantry",
-          "es": "La Despensa Roja"
+          "en": "The Moderate Voice",
+          "es": "La Voz Prudente"
         },
-        "leader": "evanne-nordrake",
+        "leader": "quirsa-varmont",
         "members": [
-          "marek-redbrake",
-          "gerrin-halbrek",
-          "brisen-venbrek",
-          "ilvane-halbrek"
+          "rilda-tannor"
         ],
         "goal": {
-          "en": "see the household's wages paid on time again",
-          "es": "conseguir que vuelvan a pagarse a tiempo los salarios de la casa"
+          "en": "set a fixed term for the offices that are now held for life",
+          "es": "fijar un plazo para los cargos que hoy se ocupan de por vida"
         },
         "method": {
-          "en": "remembering every name and every slight",
-          "es": "recordando cada nombre y cada desaire"
+          "en": "standing in the doorway of the council on the day of a vote",
+          "es": "plantándose en la puerta del consejo el día de una votación"
+        },
+        "influence": 3,
+        "public": true
+      },
+      {
+        "id": "faction-red-candlestick",
+        "kind": "household",
+        "name": {
+          "en": "The Red Candlestick",
+          "es": "El Candelero Rojo"
+        },
+        "leader": "aldren-quindorn",
+        "members": [
+          "nelvar-garrimar"
+        ],
+        "goal": {
+          "en": "win the right to live in the cottage at the end of the garden",
+          "es": "conseguir el derecho a vivir en la casita del fondo del jardín"
+        },
+        "method": {
+          "en": "sending the children of the household on errands that take them away",
+          "es": "mandando a los niños de la casa a recados que los alejan"
         },
         "influence": 4,
+        "public": true
+      },
+      {
+        "id": "faction-old-hands-of-the-watch",
+        "kind": "watchmen",
+        "name": {
+          "en": "The Old Hands of the Watch",
+          "es": "Los Veteranos de la Ronda"
+        },
+        "leader": "torolf-tannor",
+        "members": [],
+        "goal": {
+          "en": "help lost children find the way back to their parents in the night",
+          "es": "ayudar a los niños perdidos a encontrar de noche el camino de vuelta con sus padres"
+        },
+        "method": {
+          "en": "doubling the guard around a house that holds a sick child",
+          "es": "reforzando la guardia alrededor de una casa donde hay un niño enfermo"
+        },
+        "influence": 2,
         "public": true
       }
     ],
     "relations": [
       {
-        "source": "faction-quiet-lion",
+        "source": "faction-brothers-of-the-shared-loaf",
         "source_type": "faction",
-        "target": "faction-red-pantry",
+        "target": "faction-old-hands-of-the-watch",
         "target_type": "faction",
         "kind": "alliance",
         "reason": {
-          "en": "The Quiet Lion and The Red Pantry sit at the same table whenever something is to be shared out.",
-          "es": "El León Callado y La Despensa Roja se sientan a la misma mesa cuando hay algo que repartir."
+          "en": "The Brothers of the Shared Loaf and The Old Hands of the Watch have met under one roof since a single fire took both their halls, and neither has looked for another.",
+          "es": "Los Hermanos del Pan Compartido y Los Veteranos de la Ronda se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra."
         },
         "known": true
       },
       {
-        "source": "faction-quiet-lion",
+        "source": "faction-grey-awl",
         "source_type": "faction",
-        "target": "faction-steady-plane",
+        "target": "faction-moderate-voice",
+        "target_type": "faction",
+        "kind": "alliance",
+        "reason": {
+          "en": "The Grey Awl and The Moderate Voice speak well of each other to strangers, and the strangers have noticed.",
+          "es": "La Lezna Gris y La Voz Prudente se elogian ante los forasteros, y los forasteros se han dado cuenta."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-grey-awl",
+        "source_type": "faction",
+        "target": "faction-red-candlestick",
         "target_type": "faction",
         "kind": "debt",
         "reason": {
-          "en": "The Quiet Lion signed a paper for The Steady Plane that it now wishes it had read.",
-          "es": "El León Callado firmó con El Cepillo Firme un papel que ahora desearía haber leído."
-        },
-        "known": true
-      },
-      {
-        "source": "brisen-venbrek",
-        "source_type": "person",
-        "target": "hilmar-kasmoor",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Brisen Venbrek and Hilmar Kasmoor compete every year to lay the best table at the same feast.",
-          "es": "Cada año Brisen Venbrek e Hilmar Kasmoor compiten por poner la mejor mesa en la misma fiesta."
+          "en": "The Red Candlestick paid the fine that would have broken The Grey Awl up, and holds its charter as surety.",
+          "es": "El Candelero Rojo pagó la multa que habría disuelto a la Lezna Gris, y guarda su carta como garantía."
         },
         "known": false
       },
       {
-        "source": "ilvane-halbrek",
+        "source": "isaura-tarravin",
         "source_type": "person",
-        "target": "nilda-dunmar",
-        "target_type": "person",
-        "kind": "shared_secret",
-        "reason": {
-          "en": "Ilvane Halbrek knows what Nilda Dunmar knows, and the other way round, and they greet each other very politely.",
-          "es": "Ilvane Halbrek sabe lo que sabe Nilda Dunmar, y al revés, y se saludan con mucha educación."
-        },
-        "known": false
-      },
-      {
-        "source": "faction-quiet-lion",
-        "source_type": "faction",
-        "target": "tilde-yorrimar",
+        "target": "yvanne-garrimar",
         "target_type": "person",
         "kind": "alliance",
         "reason": {
-          "en": "Tilde Yorrimar and The Quiet Lion want the same road mended.",
-          "es": "Tilde Yorrimar y El León Callado quieren que se arregle el mismo camino."
-        },
-        "known": true
-      },
-      {
-        "source": "lerrin-averin",
-        "source_type": "person",
-        "target": "marek-redbrake",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Marek Redbrake sold something that had belonged to the one who taught Lerrin Averin, and she has kept count of the years.",
-          "es": "Marek Redbrake vendió algo que había sido de quien enseñó a Lerrin Averin, y ella lleva la cuenta de los años."
-        },
-        "known": true
-      },
-      {
-        "source": "evanne-nordrake",
-        "source_type": "person",
-        "target": "gerrin-halbrek",
-        "target_type": "person",
-        "kind": "rivalry",
-        "reason": {
-          "en": "Evanne Nordrake thinks Gerrin Halbrek should have left the settlement long ago, and the feeling is mutual.",
-          "es": "Evanne Nordrake cree que Gerrin Halbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo."
-        },
-        "known": true
-      },
-      {
-        "source": "hilmar-kasmoor",
-        "source_type": "person",
-        "target": "lerrin-averin",
-        "target_type": "person",
-        "kind": "old_grudge",
-        "reason": {
-          "en": "Hilmar Kasmoor still crosses the street to avoid Lerrin Averin, after twenty years.",
-          "es": "Hilmar Kasmoor todavía cruza la calle para no encontrarse con Lerrin Averin, veinte años después."
+          "en": "When fire took Yvanne Garrimar's stock, Isaura Tarravin opened a storeroom and asked for nothing.",
+          "es": "Cuando el fuego se llevó las existencias de Yvanne Garrimar, Isaura Tarravin abrió un almacén y no pidió nada."
         },
         "known": false
+      },
+      {
+        "source": "aldren-quindorn",
+        "source_type": "person",
+        "target": "rilda-tannor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Aldren Quindorn and Rilda Tannor have stalls side by side at the fair, and each minds the other's when one is called away.",
+          "es": "Aldren Quindorn y Rilda Tannor tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse."
+        },
+        "known": true
+      },
+      {
+        "source": "quirsa-varmont",
+        "source_type": "person",
+        "target": "torolf-tannor",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Quirsa Varmont and Torolf Tannor pooled their savings to buy an ox, and the ox has outlived two quarrels.",
+          "es": "Quirsa Varmont y Torolf Tannor juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas."
+        },
+        "known": true
+      },
+      {
+        "source": "carine-tirmarch",
+        "source_type": "person",
+        "target": "isvard-versel",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "Carine Tirmarch and Isvard Versel shared out a find that should have been reported.",
+          "es": "Carine Tirmarch e Isvard Versel se repartieron un hallazgo que debieron declarar."
+        },
+        "known": false
+      },
+      {
+        "source": "faction-brothers-of-the-shared-loaf",
+        "source_type": "faction",
+        "target": "zandrine-berenik",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "The Brothers of the Shared Loaf can prove that Zandrine Berenik wrote the song that mocked those who rule.",
+          "es": "Los Hermanos del Pan Compartido pueden probar que fue Zandrine Berenik quien escribió la canción que se burlaba de quienes mandan."
+        },
+        "known": false
+      },
+      {
+        "source": "nelvar-garrimar",
+        "source_type": "person",
+        "target": "zelvenne-fradorn",
+        "target_type": "person",
+        "kind": "blackmail",
+        "reason": {
+          "en": "Nelvar Garrimar has the diary of Zelvenne Fradorn's late spouse, which names things best left unnamed.",
+          "es": "Nelvar Garrimar tiene el diario del cónyuge difunto de Zelvenne Fradorn, donde constan cosas que es mejor no nombrar."
+        },
+        "known": false
+      },
+      {
+        "source": "torolf-tannor",
+        "source_type": "person",
+        "target": "isvard-versel",
+        "target_type": "person",
+        "kind": "debt",
+        "reason": {
+          "en": "Isvard Versel redeemed an heirloom that Torolf Tannor had pawned, and keeps it on a shelf until Torolf Tannor pays.",
+          "es": "Isvard Versel redimió una reliquia que Torolf Tannor había empeñado, y la guarda en un estante hasta que Torolf Tannor pague."
+        },
+        "known": true
+      },
+      {
+        "source": "yvanne-garrimar",
+        "source_type": "person",
+        "target": "rilda-tannor",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Yvanne Garrimar refuses to buy from anyone who has cheated Rilda Tannor.",
+          "es": "Yvanne Garrimar se niega a comprar a quien haya engañado a Rilda Tannor."
+        },
+        "known": true
       }
     ]
   },
+  "festivals": [
+    {
+      "key": "road_blessing",
+      "name": {
+        "en": "The Blessing of the Roads",
+        "es": "La Bendición de los Caminos"
+      },
+      "season": "spring",
+      "text": {
+        "en": "All the roads that meet at Fairden are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question.",
+        "es": "Todos los caminos que se juntan en Fairden son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas."
+      },
+      "leader": {
+        "en": "Yvanne Garrimar (keeper of the altar)",
+        "es": "Yvanne Garrimar (guardiana del altar)"
+      },
+      "leader_kind": "person",
+      "leader_id": "yvanne-garrimar"
+    },
+    {
+      "key": "wheel_day",
+      "name": {
+        "en": "The Day of the Wheel",
+        "es": "El Día de la Rueda"
+      },
+      "season": "summer",
+      "text": {
+        "en": "The carters of Fairden bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year.",
+        "es": "Los carreteros de Fairden sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año."
+      },
+      "hook": {
+        "en": "This year the roads are rutted and an axle may break in front of the whole crowd.",
+        "es": "Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud."
+      },
+      "hook_secret": false
+    },
+    {
+      "key": "leaf_fall",
+      "name": {
+        "en": "The Falling of the Leaves",
+        "es": "La Caída de las Hojas"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "When the first great drift of leaves comes down, children bury each other in the piles and the elders choose the best leaf of the year. It is pressed in the town book, with the date and the name of whoever found it.",
+        "es": "Cuando cae la primera gran ventisca de hojas, los niños se entierran unos a otros en los montones y los ancianos eligen la mejor hoja del año. Se prensa en el libro del pueblo, con la fecha y el nombre de quien la encontró."
+      },
+      "leader": {
+        "en": "Rilda Tannor (minstrel)",
+        "es": "Rilda Tannor (juglaresa)"
+      },
+      "leader_kind": "person",
+      "leader_id": "rilda-tannor",
+      "hook": {
+        "en": "This year a blight has touched the oldest trees, and the leaves may fall early.",
+        "es": "Este año una plaga ha tocado los árboles más viejos y las hojas pueden caer antes de tiempo."
+      },
+      "hook_secret": false
+    }
+  ],
+  "customs": [
+    {
+      "key": "pebble_lucky",
+      "text": {
+        "en": "People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.",
+        "es": "La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río."
+      }
+    },
+    {
+      "key": "town_last_cart",
+      "text": {
+        "en": "The last cart through the gate of Fairden each evening is greeted with a cheer, and its driver gets a free cup at the nearest tavern. The gate is shut only when the bell has rung twice after it.",
+        "es": "Al último carro que cruza la puerta de Fairden cada tarde se le da una ovación, y su conductor gana una copa gratis en la taberna más cercana. La puerta solo se cierra cuando la campana ha sonado dos veces tras él."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "broken_oath",
+        "deserter",
+        "wall_sword",
+        "sweet_well",
+        "no_true_name",
+        "repeats"
+      ],
+      "text": {
+        "en": "At the door of the Honest Chain, a deserter from a faraway army swore an oath before witnesses and broke it before sunrise. The witnesses were never quite the same afterwards. A rusted sword is built into the wall of the Honest Chain, point down. It is said it will come loose on the day it is needed. A well was dug where it happened, and its water is the sweetest in Fairden, though nobody likes to say why.",
+        "es": "A la puerta de la Cadena Honrada, un desertor de un ejército lejano juró un voto ante testigos y lo rompió antes del amanecer. Los testigos ya no volvieron a ser los mismos. Una espada oxidada está empotrada en el muro de la Cadena Honrada, con la punta hacia abajo. Dicen que se soltará el día en que haga falta. Se cavó un pozo en el lugar de los hechos, y su agua es la más dulce de Fairden, aunque a nadie le gusta decir por qué."
+      },
+      "saying": {
+        "en": "After sunset it is bad luck to call the Honest Chain by its name, so people say 'the place down the lane' instead.",
+        "es": "Después de ponerse el sol da mala suerte nombrar la Cadena Honrada por su nombre, y se prefiere decir «el sitio de la calleja»."
+      },
+      "truth": {
+        "en": "It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.",
+        "es": "Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "duel",
+        "surveyor",
+        "iron_key",
+        "banned_song",
+        "owing_favour",
+        "older_house"
+      ],
+      "text": {
+        "en": "Two rivals settled a quarrel with swords at dawn in front of the Dusty Compass. A surveyor with a chain and a bad temper watched from the doorway and alone saw how it really ended. An iron key hangs on a nail in the Dusty Compass. It opens no lock anyone has found, and whoever takes it away finds it back on its nail the next morning. Whoever ruled Fairden then forbade the tale to be sung in the market, and that is why it is sung there so often.",
+        "es": "Dos rivales zanjaron una disputa a espada, al amanecer, delante de la Brújula Polvorienta. Un agrimensor con una cadena y mal genio lo miró desde la puerta y fue el único en ver cómo terminó de verdad. Una llave de hierro cuelga de un clavo en la Brújula Polvorienta. No abre ninguna cerradura conocida, y quien se la lleva la encuentra de nuevo en su clavo a la mañana siguiente. Quien gobernaba Fairden entonces prohibió que se cantase el cuento en el mercado, y por eso se canta allí tan a menudo."
+      },
+      "saying": {
+        "en": "'To owe the Dusty Compass a favour' is how people say that somebody will end up paying back far more than they borrowed.",
+        "es": "«Deberle un favor a la Brújula Polvorienta» es la manera de decir que alguien acabará pagando mucho más de lo que pidió."
+      },
+      "truth": {
+        "en": "It happened in the building that stood here before the Dusty Compass did, which burned down a generation later. The story simply walked into the new building, and nobody noticed.",
+        "es": "Ocurrió en el edificio que se alzaba aquí antes de que existiera la Brújula Polvorienta, que ardió una generación después. El relato se mudó sin más al edificio nuevo, y nadie se dio cuenta."
+      }
+    },
+    {
+      "place": 2,
+      "skeleton": [
+        "foundling",
+        "players",
+        "dark_stain",
+        "barren_ground",
+        "hurry_past",
+        "torn_page"
+      ],
+      "text": {
+        "en": "A baby was left on the step of the Altar of the Two Bells in a basket lined with fine cloth. A band of travelling players took the child in and raised it, and the child grew up to be nobody in particular, which people found most suspicious. A dark stain on the floorboards of the Altar of the Two Bells comes back every time it is scraped away, and it is always the same shape. Nothing has been built on the land beside the Altar of the Two Bells since, and the weeds there grow in a ring.",
+        "es": "Dejaron a un bebé en el escalón del Altar de las Dos Campanas, en una cesta forrada de tela fina. Un grupo de cómicos ambulantes lo acogió y lo crió, y el niño creció sin llegar a ser nadie en particular, lo que a todos les pareció muy sospechoso. Una mancha oscura en las tablas del suelo del Altar de las Dos Campanas vuelve cada vez que se raspa, y siempre tiene la misma forma. Desde entonces no se ha construido nada en el terreno junto al Altar de las Dos Campanas, y la maleza crece allí en círculo."
+      },
+      "saying": {
+        "en": "Everyone hurries past the Altar of the Two Bells after dark, and everyone says it is only because they are cold.",
+        "es": "Todos pasan deprisa ante el Altar de las Dos Campanas al anochecer, y todos dicen que es solo porque tienen frío."
+      },
+      "truth": {
+        "en": "The only written account is kept by a bookbinder in Fairden, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.",
+        "es": "El único relato escrito lo guarda un encuadernador de Fairden, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        }
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        }
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 16,
+        "shown": {
+          "en": "16 copper",
+          "es": "16 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: vines grow in the valley",
+          "es": "precio bajo: hay viñas en el valle"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 gold and 5 silver",
+          "es": "5 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 13,
+        "shown": {
+          "en": "13 copper",
+          "es": "13 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 9,
+        "shown": {
+          "en": "9 copper",
+          "es": "9 monedas de cobre"
+        }
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 6,
+        "shown": {
+          "en": "6 copper",
+          "es": "6 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 6600,
+        "shown": {
+          "en": "66 gold",
+          "es": "66 monedas de oro"
+        }
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 950,
+        "shown": {
+          "en": "9 gold and 5 silver",
+          "es": "9 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1850,
+        "shown": {
+          "en": "18 gold and 5 silver",
+          "es": "18 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 220,
+        "shown": {
+          "en": "2 gold and 2 silver",
+          "es": "2 monedas de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1700,
+        "shown": {
+          "en": "17 gold",
+          "es": "17 monedas de oro"
+        }
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2200,
+        "shown": {
+          "en": "22 gold",
+          "es": "22 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1100,
+        "shown": {
+          "en": "11 gold",
+          "es": "11 monedas de oro"
+        }
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 5600,
+        "shown": {
+          "en": "56 gold",
+          "es": "56 monedas de oro"
+        }
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 100,
+        "shown": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 340,
+        "shown": {
+          "en": "3 gold and 4 silver",
+          "es": "3 monedas de oro y 4 de plata"
+        }
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 4,
+        "shown": {
+          "en": "4 copper",
+          "es": "4 monedas de cobre"
+        }
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "why": {
+          "en": "dear: the nearest healer lives far off",
+          "es": "precio alto: el curandero más cercano vive lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 18,
+        "shown": {
+          "en": "18 copper",
+          "es": "18 monedas de cobre"
+        }
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 silver",
+          "es": "9 monedas de plata"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 60,
+        "shown": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 410,
+        "shown": {
+          "en": "4 gold and 1 silver",
+          "es": "4 monedas de oro y 1 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 370,
+        "shown": {
+          "en": "3 gold and 7 silver",
+          "es": "3 monedas de oro y 7 de plata"
+        },
+        "why": {
+          "en": "dear: the place is rich",
+          "es": "precio alto: el lugar es rico"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "local_trade",
+        "group": "local",
+        "name": {
+          "en": "a day's room in a warehouse",
+          "es": "un día de sitio en un almacén"
+        },
+        "copper": 25,
+        "shown": {
+          "en": "2 silver and 5 copper",
+          "es": "2 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "local_farm",
+        "group": "local",
+        "name": {
+          "en": "a sack of grain",
+          "es": "un saco de grano"
+        },
+        "copper": 65,
+        "shown": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        }
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the sixth day of every week",
+        "es": "El sexto día de cada semana"
+      },
+      "where": {
+        "en": "in the main square",
+        "es": "en la plaza mayor"
+      },
+      "sells": {
+        "en": "goods from far away; wine and fruit",
+        "es": "mercancías de lejos; vino y fruta"
+      },
+      "fair": {
+        "en": "A great fair is held once a year, in autumn",
+        "es": "Una vez al año, en otoño, se celebra una gran feria"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Grain",
+        "name": {
+          "en": "grain",
+          "es": "grano"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Grain: the smallholders bring it in by the basket; most of it ends up sold to the nearest market town.",
+          "es": "Grano: los pequeños labradores lo traen en cestos; casi todo se acaba vendiendo a la villa de mercado más cercana."
+        }
+      },
+      {
+        "good": "Wine",
+        "name": {
+          "en": "wine",
+          "es": "vino"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the hill villages",
+              "es": "los pueblos de la sierra"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Wine: part of every batch is owed to the temple cellar; once the trail is dry, packers set out to the hill villages.",
+          "es": "Vino: una parte de cada tanda se debe a la bodega del templo; cuando el sendero se seca, los arrieros salen a los pueblos de la sierra."
+        }
+      },
+      {
+        "good": "Leather",
+        "name": {
+          "en": "leather",
+          "es": "cuero"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Leather: a mark on each bundle says whose hands made it; carters haul it by road to a city several days off.",
+          "es": "Cuero: una marca en cada fardo dice de qué manos salió; los carreteros lo acarrean por el camino hasta una ciudad a varios días de viaje."
+        }
+      },
+      {
+        "good": "Cloth",
+        "name": {
+          "en": "cloth",
+          "es": "paño"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Cloth: you can hear the looms and the mallets from the street; they send it to the villages round about whenever there is enough to load.",
+          "es": "Paño: desde la calle se oyen telares y mazos; lo mandan a las aldeas de los alrededores en cuanto hay para una carga."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Iron",
+        "name": {
+          "en": "iron",
+          "es": "hierro"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the hill villages",
+              "es": "los pueblos de la sierra"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Iron: it arrives from the hill villages in small loads, along a narrow trail.",
+          "es": "Hierro: llega de los pueblos de la sierra en cargas pequeñas, por un sendero estrecho."
+        }
+      },
+      {
+        "good": "Incense",
+        "name": {
+          "en": "incense",
+          "es": "incienso"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the villages round about",
+              "es": "las aldeas de los alrededores"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Incense: when rain closes the road from the villages round about, prices jump.",
+          "es": "Incienso: cuando la lluvia corta el camino de las aldeas de los alrededores, los precios se disparan."
+        }
+      },
+      {
+        "good": "Glass",
+        "name": {
+          "en": "glass",
+          "es": "vidrio"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Glass: carts bring it by road from a city several days off.",
+          "es": "Vidrio: los carros lo traen por el camino de una ciudad a varios días de viaje."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "A seal from the Grey Awl on a bale is worth more than any promise.",
+          "es": "Un sello de la Lezna Gris en un fardo vale más que cualquier promesa."
+        }
+      },
+      {
+        "text": {
+          "en": "Sales above a certain sum must be written down by a notary.",
+          "es": "Las ventas que pasan de cierta suma se anotan ante escribano."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Fairden pumpkin fritters",
+          "es": "Buñuelos de calabaza al estilo de Fairden"
+        },
+        "text": {
+          "en": "With dried red pepper and chickpea; every family swears its own way is the right one.",
+          "es": "Llevan pimentón y garbanzos; cada familia jura que su receta es la buena."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Fairden cow's milk cheese",
+          "es": "Queso de vaca al estilo de Fairden"
+        },
+        "text": {
+          "en": "Nothing but leek, mint and patience; eaten standing up, between one job and the next.",
+          "es": "No lleva más que puerros, hierbabuena y paciencia; se come de pie, entre una faena y la siguiente."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Wheat pottage sealed in clay",
+          "es": "Potaje de trigo en olla de barro"
+        },
+        "text": {
+          "en": "The secret, they say, is the sage and the leek; a supper for the days when there is no time to cook.",
+          "es": "Dicen que el secreto está en añadir salvia y puerros; cena para los días en que no hay tiempo de cocinar."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Quince sweetmeats",
+          "es": "Dulces de membrillo"
+        },
+        "text": {
+          "en": "Flavoured with hazelnut, finished with fig; sold from trestles while the Blessing of the Roads lasts.",
+          "es": "Se preparan con avellanas y se rematan con higos; se venden en tableros mientras dura «La Bendición de los Caminos»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Stuffed carrot ember-baked parcels",
+          "es": "Envueltos a la ceniza rellenos de zanahorias"
+        },
+        "text": {
+          "en": "Served with mustard seed and mint on the side; what a wealthy host sets out to impress a guest.",
+          "es": "Se sirven con mostaza en grano y hierbabuena aparte; es lo que un anfitrión rico saca para impresionar."
+        },
+        "kind": "rich"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Red wine",
+          "es": "Vino tinto"
+        },
+        "text": {
+          "en": "Rough when young, kinder after a year; shared from one jug at the table.",
+          "es": "Áspero de joven, más amable al cabo de un año; se comparte de una sola jarra en la mesa."
+        },
+        "price": {
+          "en": "A bottle costs 16 copper.",
+          "es": "La botella cuesta 16 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Small beer",
+          "es": "Cerveza floja"
+        },
+        "text": {
+          "en": "Weak enough for children and safer than the well; drunk late, when the day's work is over.",
+          "es": "Tan floja que la beben los niños, y más segura que el pozo; se bebe tarde, acabada la jornada."
+        },
+        "price": {
+          "en": "A mug costs 5 copper.",
+          "es": "La jarra cuesta 5 monedas de cobre."
+        }
+      },
+      {
+        "name": {
+          "en": "Mulled wine",
+          "es": "Vino caliente con especias"
+        },
+        "text": {
+          "en": "Warmed with peel and whatever spice can be found; poured when a bargain is struck.",
+          "es": "Templado con cortezas y la especia que haya; se sirve al cerrar un trato."
+        },
+        "price": {
+          "en": "A bottle costs 16 copper.",
+          "es": "La botella cuesta 16 monedas de cobre."
+        }
+      }
+    ],
+    "taverns": [
+      {
+        "name": {
+          "en": "The Table of the Toad",
+          "es": "La Mesa del Sapo"
+        },
+        "kind": "tavern",
+        "speciality": {
+          "en": "Fairden thick marrowbone dumplings",
+          "es": "Albóndigas espesas de tuétano al estilo de Fairden"
+        },
+        "text": {
+          "en": "Seasoned with coarse salt and sage.",
+          "es": "Se aderezan con sal gorda y salvia."
+        },
+        "crowd": {
+          "en": "Merchants who seal their deals over the second jug.",
+          "es": "Mercaderes que cierran sus tratos a la segunda jarra."
+        },
+        "price": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        }
+      }
+    ],
+    "more": 0,
+    "customs": []
+  },
   "details": null,
   "lore": {
-    "en": "Villa: Fairden\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nVisitors will hear of The Honest Chain, a smithy. Every blade leaves the forge with a tiny mark hidden near the hilt, and the smith will not say what it means. A knife made here long ago was given away at a funeral and is said to have turned up in three different hands since.\n\nA guides' lodge goes by the name of The Dusty Compass. A small shrine to lost travellers sits on the counter: a lamp, a cup and a folded scrap of cloth. The firm began when a pair of strangers disagreed over a route so politely that they ended up taking both, in turns.\n\nThen there is the Altar of the Two Bells. Fresh flowers appear every morning, and everyone is certain somebody else is leaving them. A man who moved it three times found the stone back in place each spring, and eventually built a fence around it.\n\nPEOPLE:\nGerrin Halbrek, 70, is one of those who govern Fairden, as an oligarch. Those who meet him notice that he wears the same grey every day and is proud of the mending. He hopes to give one really good feast. He comes from the Halbrek family, merchants, and shares a home with his husband and three children.\n\nLerrin Averin, a woman in her late fifties, sits among the rulers of Fairden as an oligarch. Her people, the Averin family, are of noble stock. At home she has her brother. She never decides anything before the second cup has gone cold. She would give a great deal to repay a favour once done by a stranger.\n\nIlvane Halbrek shares in the government of Fairden as an oligarch, and is 49 years old. The first thing you notice is that she receives petitioners standing, so that nobody lingers. She is the daughter of Gerrin Halbrek, who heads the Halbrek family. She is determined to find out what a sealed letter says.\n\nAt 66, Marek Redbrake has a say in how Fairden is governed, as an oligarch. He comes from the Redbrake family, merchants, and shares a home with his wife and a 19-year-old son. He is someone who ties and unties a bit of string while others talk. He wants to learn whom to trust among those who flatter.\n\nEvanne Nordrake is one of those who govern Fairden, as an oligarch. She is a woman in her early sixties. Those who meet her notice that she asks every petitioner to repeat the request in fewer words. Her people, the Nordrake family, are merchants. At home she has her husband. What she wants most is to see the accounts balance, just once, for everybody.\n\nTilde Yorrimar, 42, is the captain of the guard, in charge of keeping order in Fairden. She checks every door handle twice on the way home. She hopes to prove that an old suspicion was right. She was born into the Yorrimar family, common folk. She has lived alone since a spouse died.\n\nHilmar Kasmoor, a man in his mid-forties, leads the worship at the Altar of the Two Bells. The first thing you notice is that he smells of incense and candle wax even far from any altar. He comes from the Kasmoor family, common folk, and shares a home with a 28-year-old daughter. He would give a great deal to finish a work of devotion that others abandoned.\n\nBrisen Venbrek is the smith of The Honest Chain, and is 56 years old. He is someone who names a price and then looks away, as if it were embarrassing. He is determined to see the business grow beyond a single house. His people, the Venbrek family, are common folk. At home he has a 29-year-old daughter and a granddaughter.\n\nAt 51, Nilda Dunmar runs The Dusty Compass as a guide. She was born into the Dunmar family, craftsfolk, and lives with a 22-year-old son. Those who meet her notice that she writes with the left hand and eats with the right, and is proud of it. She wants to win the trust of the hardest client around.\n\nFACTIONS:\nThe Quiet Lion is a noble house, led by Lerrin Averin, an oligarch. At present no voice in the settlement is louder than its own. Its declared aim is to put one of its own at the head of the guard. The Quiet Lion and The Red Pantry sit at the same table whenever something is to be shared out. The Quiet Lion signed a paper for The Steady Plane that it now wishes it had read. Tilde Yorrimar and The Quiet Lion want the same road mended.\n\nNilda Dunmar, a guide, leads The Steady Plane, a guild of craftsfolk. For now it is working to make the guild's patron day a holiday for everybody. It counts Brisen Venbrek among its members. Few fear it, and a few rely on it.\n\nThe Red Pantry, a circle of retainers, is headed by Evanne Nordrake, an oligarch. Among its people are Marek Redbrake, Gerrin Halbrek, Brisen Venbrek and Ilvane Halbrek. It wants to see the household's wages paid on time again. It is listened to in most of the streets.\n\nSome ties between neighbours are common knowledge. Marek Redbrake sold something that had belonged to the one who taught Lerrin Averin, and she has kept count of the years. Evanne Nordrake thinks Gerrin Halbrek should have left the settlement long ago, and the feeling is mutual.\n\nRUMOURS:\n1. Among the offerings left at the Altar of the Two Bells, a folded note is found each dawn, and the offering beside it is gone.\n2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.\n3. Somebody has been leaving things at The Honest Chain at night, and Brisen Venbrek, who runs it, pretends not to see.",
-    "es": "Villa: Fairden\n\nUBICACIÓN: Valle\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Comercio - Enfoque comercial\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: sastre, banco, taberna, alquimista, panadero, escriba, alfarero\nServicios: herrero, establos, guías\nLugares de culto: altar, lugar sagrado\n\nLUGARES DESTACADOS:\nCualquier visitante oirá hablar de la Cadena Honrada, una herrería. Cada hoja sale de la forja con una marca diminuta escondida junto a la empuñadura, y quien lleva la forja no quiere decir qué significa. Un cuchillo fabricado aquí hace tiempo se regaló en un funeral y se cuenta que ha aparecido desde entonces en tres manos distintas.\n\nUna casa de guías lleva el nombre de la Brújula Polvorienta. En el mostrador hay un pequeño altar a los viajeros perdidos: una lámpara, una copa y un trozo de tela doblado. La casa nació cuando dos desconocidos discreparon sobre una ruta con tanta cortesía que acabaron tomando las dos, por turnos.\n\nOtro lugar conocido es el Altar de las Dos Campanas. Cada mañana aparecen flores frescas, y todos están seguros de que las deja otro. Un hombre que la movió tres veces encontró la piedra de nuevo en su sitio cada primavera, y acabó levantando una cerca a su alrededor.\n\nGENTE:\nGerrin Halbrek, de 70 años, forma parte de quienes gobiernan Fairden como oligarca. Quien lo conoce nota que viste siempre del mismo gris y presume de los remiendos. Aspira a ofrecer, una sola vez, un banquete como Dios manda. Es de la familia Halbrek, mercaderes, y comparte casa con su esposo y tres hijos.\n\nLerrin Averin, una mujer de cincuenta y tantos, se sienta entre quienes gobiernan Fairden como oligarca. Los Averin, su familia, son de sangre noble. En su casa tiene a su hermano. Nunca decide nada antes de que se enfríe la segunda taza. Daría lo que fuera por devolver un favor que le hizo un desconocido.\n\nIlvane Halbrek tiene 49 años y comparte el gobierno de Fairden como oligarca. Lo primero que se nota es que recibe de pie a quien viene a pedir, para que nadie se eternice. Es la hija de Gerrin Halbrek, cabeza de la familia Halbrek. Se ha propuesto averiguar qué dice una carta que sigue sellada.\n\nA los 66 años, Marek Redbrake tiene voz en el gobierno de Fairden como oligarca. Es de la familia Redbrake, mercaderes, y comparte casa con su esposa y un hijo de 19 años. Es alguien que anuda y desanuda un trozo de cordel mientras los demás hablan. Quiere saber de quién fiarse entre quienes lo adulan.\n\nEvanne Nordrake forma parte de quienes gobiernan Fairden como oligarca. Es una mujer de sesenta y pocos. Quien la conoce nota que pide a todo el que llega que repita su ruego con menos palabras. Los Nordrake, su familia, son mercaderes. En su casa tiene a su esposo. Lo que más desea es ver cuadrar las cuentas, aunque solo sea una vez, para todos.\n\nTilde Yorrimar, de 42 años, es la capitana de la guardia, a cargo del orden en Fairden. Comprueba dos veces el pomo de cada puerta de camino a casa. Aspira a demostrar que una vieja sospecha era cierta. Nació en la familia Yorrimar, gente corriente. Vive sola desde que enviudó.\n\nHilmar Kasmoor, un hombre de unos cuarenta y cinco, dirige el culto del Altar de las Dos Campanas. Lo primero que se nota es que huele a incienso y a cera incluso lejos de cualquier altar. Es de la familia Kasmoor, gente corriente, y comparte casa con una hija de 28 años. Daría lo que fuera por terminar una obra de devoción que otros abandonaron.\n\nBrisen Venbrek tiene 56 años y es el herrero de la Cadena Honrada. Es alguien que dice un precio y mira hacia otro lado, como si le diera apuro. Se ha propuesto ver crecer el negocio más allá de una sola casa. Los Venbrek, su familia, son gente corriente. En su casa tiene a una hija de 29 años y una nieta.\n\nA los 51 años, Nilda Dunmar lleva La Brújula Polvorienta como guía. Nació en la familia Dunmar, gente de oficio, y vive con un hijo de 22 años. Quien la conoce nota que escribe con la izquierda y come con la derecha, y presume de ello. Quiere ganarse la confianza del cliente más duro de la región.\n\nFACCIONES:\nEl León Callado es una casa noble que dirige Lerrin Averin, oligarca. Hoy por hoy, ninguna voz del lugar suena más fuerte que la suya. Su objetivo declarado es poner a uno de los suyos al frente de la guardia. El León Callado y La Despensa Roja se sientan a la misma mesa cuando hay algo que repartir. El León Callado firmó con El Cepillo Firme un papel que ahora desearía haber leído. Tilde Yorrimar y El León Callado quieren que se arregle el mismo camino.\n\nNilda Dunmar, guía, dirige El Cepillo Firme, un gremio de gente de oficio. Por ahora trabaja para que el día del patrón del gremio sea fiesta para todos. Cuenta con Brisen Venbrek entre sus miembros. Pocos lo temen, y unos cuantos cuentan con él.\n\nAl frente de la Despensa Roja, un círculo de allegados, está Evanne Nordrake, oligarca. Entre los suyos están Marek Redbrake, Gerrin Halbrek, Brisen Venbrek e Ilvane Halbrek. Quiere que vuelvan a pagarse a tiempo los salarios de la casa. Se le escucha en casi todas las calles.\n\nHay lazos entre vecinos que todo el mundo conoce. Marek Redbrake vendió algo que había sido de quien enseñó a Lerrin Averin, y ella lleva la cuenta de los años. Evanne Nordrake cree que Gerrin Halbrek debería haberse ido del lugar hace tiempo, y el sentimiento es mutuo.\n\nRUMORES:\n1. Entre las ofrendas que se dejan en el Altar de las Dos Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.\n2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.\n3. Alguien deja cosas en La Cadena Honrada por la noche, y Brisen Venbrek, al frente del negocio, finge no verlo."
+    "en": "Villa: Fairden\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nNot to be missed is The Honest Chain, a smithy. Customers wait outside until the smith nods, and nobody crosses the threshold before. A merchant tried to haggle a bar of iron down to nothing; the smith agreed if the merchant could lift it, and the bar is still where it fell.\n\nAmong the places to know is The Dusty Compass, a guides' lodge. A broad table is kept clear for spreading maps, and the corners are held down by a mismatched set of smooth stones. The oldest guide here is said never to have lost a traveller, though a few have chosen to stay behind on the way.\n\nWorshippers know the Altar of the Two Bells. A single iron ring is set into the base, and the faithful press their palm to it for a moment before leaving. A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.\n\nPEOPLE:\nZandrine Berenik, aged 58, counts among the rulers of Fairden as an oligarch. She was born into the Berenik family, merchants. She lives alone since the children grew up and left. She dreams of the day she can put up every traveller stranded on the road by a gale. There is one thing to know: she sleeps badly before a ruling and very well after it, whatever it was.\n\nHere lives Aldren Quindorn, 46, who has a seat among those who govern Fairden, as a patrician. It is said of him that he walks the corridors at night to check the lamps, and nobody dares mention it. The Quindorn family, merchants, is his own, and he has his husband and an 8-year-old daughter under his roof. He longs to make the roads safe from one end of the land to the other.\n\nCarine Tirmarch shares in the government of Fairden as a magnate. She has lived 36 years. She means to open the granaries in a hard year and see no one go hungry. She shares a roof with her sister: the Tirmarch family, merchants. She is the sort who carries a small stone that was a gift from a rival and keeps it in plain view.\n\nAt 47, Isaura Tarravin is among those who decide matters in Fairden, as a magnate. She keeps her home with a 4-year-old son. The Tarravin family are merchants. It is hard to miss that she keeps the shutters of the great hall half closed, so that visitors cannot judge the mood by the light on her face. She is determined to find out which friends are friends of the office alone.\n\nNelvar Garrimar has a say in how Fairden is governed, as a patrician, and is 53 years old. Everyone who deals with him learns that he never finishes a drink in the presence of a guest, in case of being found wanting. He would give a great deal to skate across the frozen lake from shore to shore. He comes from the Garrimar family, craftsfolk, and shares a home with his wife.\n\nTorolf Tannor has seen 47 winters, and answers for the order of Fairden as a gate captain. He was born into the Tannor family, common folk, and lives with his wife. More than anything, he wants to bring a boat through a narrow gap in the rocks. People say that he has a tireless, unhurried voice for an order and a very quiet one for a request.\n\nAmong those who matter here is Yvanne Garrimar, 57, who looks after the Altar of the Two Bells and leads those who worship there. She wants to fast for a season without being praised for it. She is the wife of Nelvar Garrimar, who heads the Garrimar family. She is, above all, someone who answers every request with \"we shall see what the gods say\" and then says it.\n\nIsvard Versel, a young man, has charge of The Honest Chain as a toolsmith. Sooner or later, he intends to sell something to a person who swore never to buy from him. Nobody doubts that he keeps a straight face through the funniest tales and laughs alone later. He comes of the Versel family, craftsfolk, and shares his table with his wife and a 10-year-old son.\n\nZelvenne Fradorn (31) looks after The Dusty Compass as a scout. She is one of the Fradorn family, merchants. She lives with a 3-year-old daughter. She is someone who suffers a different ache each day and lists them, in order, to anyone. She would like nothing better than to be forgiven by an old friend for something that was never her fault.\n\nRilda Tannor wears no title in Fairden, yet as a minstrel speaks for many. She is a woman in her early fifties. She is the wife of Torolf Tannor, who heads the Tannor family. What she wants most is to find the source of the strange noise in the walls. Those who meet her notice that she draws a small mark in the air with one finger and denies it.\n\nQuirsa Varmont is a woman in her early forties, and holds no office in Fairden, though as a painter she is often asked for advice. One learns quickly that she mixes two drinks nobody else would mix and swears by the result. She belongs to the Varmont family, craftsfolk, and keeps a household with her mother. She has made up her mind to float down the river to the place where it meets the sea.\n\nFACTIONS:\nThe Brothers of the Shared Loaf is a religious charity run by Yvanne Garrimar, a keeper of the altar. Its stated purpose is to stop the idle from taking the bread meant for the truly needy. It cannot be left out, though it does not take the lead. The Brothers of the Shared Loaf and The Old Hands of the Watch have met under one roof since a single fire took both their halls, and neither has looked for another.\n\nThe head of The Grey Awl, a guild of craftsfolk, is Isvard Versel, a toolsmith. Its people are working to force the merchants to pay the old price for finished work. Little is decided here without hearing it. Nelvar Garrimar is among its members. The Grey Awl and The Moderate Voice speak well of each other to strangers, and the strangers have noticed.\n\nThe Moderate Voice is a party of reformers. Its head is Quirsa Varmont, a painter. It carries some weight in the settlement. It numbers Rilda Tannor among its people. In the open, it is trying to set a fixed term for the offices that are now held for life.\n\nThe Red Candlestick, a circle of retainers, is headed by Aldren Quindorn, a patrician. Few dare to cross it openly. Its declared aim is to win the right to live in the cottage at the end of the garden. Also in its ranks is Nelvar Garrimar.\n\nThe Old Hands of the Watch, a brotherhood of watchmen, takes its lead from Torolf Tannor, a gate captain. It has a little influence, enough to be noticed. It wants to help lost children find the way back to their parents in the night.\n\nSome ties between neighbours are common knowledge. Aldren Quindorn and Rilda Tannor have stalls side by side at the fair, and each minds the other's when one is called away. Quirsa Varmont and Torolf Tannor pooled their savings to buy an ox, and the ox has outlived two quarrels. Isvard Versel redeemed an heirloom that Torolf Tannor had pawned, and keeps it on a shelf until Torolf Tannor pays. Yvanne Garrimar refuses to buy from anyone who has cheated Rilda Tannor.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Fairden are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. Yvanne Garrimar (keeper of the altar) takes charge of it every year.\n\nThe Day of the Wheel (summer): The carters of Fairden bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Falling of the Leaves (autumn): When the first great drift of leaves comes down, children bury each other in the piles and the elders choose the best leaf of the year. It is pressed in the town book, with the date and the name of whoever found it. Rilda Tannor (minstrel) opens it and keeps order. This year a blight has touched the oldest trees, and the leaves may fall early.\n\nCustoms:\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n- The last cart through the gate of Fairden each evening is greeted with a cheer, and its driver gets a free cup at the nearest tavern. The gate is shut only when the bell has rung twice after it.\n\nRUMOURS:\n1. A boy from The Dusty Compass came home in tears saying that the father, a guide, had walked into the hills with a client and not come out.\n2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.\n3. Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.",
+    "es": "Villa: Fairden\n\nUBICACIÓN: Valle\nANTIGÜEDAD: Longeva\nESPECIALIDAD: Comercio - Enfoque comercial\n\nEsta villa, de tamaño pequeño, combina comercio y comunidad. El asentamiento reúne actividad mercantil y estructuras comunitarias consolidadas.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Flujo regular\n- Demografía: Homogénea\n- Densidad de población: Moderada\n- Liderazgo: Oligarquía\n- Fuerzas del orden: Guardia bien equipada\n- Delincuencia: Baja\n- Riqueza: Pudiente\n- Actitud: Neutral\n\nESTABLECIMIENTOS:\nTiendas: sastre, banco, taberna, alquimista, panadero, escriba, alfarero\nServicios: herrero, establos, guías\nLugares de culto: altar, lugar sagrado\n\nLUGARES DESTACADOS:\nNo hay que dejar de ver La Cadena Honrada, una herrería. Los clientes esperan fuera hasta que quien forja asiente, y nadie cruza el umbral antes. Alguien que comerciaba intentó regatear una barra de hierro hasta que no costara nada; quien forja aceptó si la levantaba, y la barra sigue donde cayó.\n\nEntre los lugares que conviene conocer está La Brújula Polvorienta, una casa de guías. Una mesa ancha se mantiene despejada para extender mapas, y sus esquinas se sujetan con piedras de forma distinta. Se dice que el guía más veterano nunca ha perdido a un viajero, aunque algunos han decidido quedarse por el camino.\n\nLos fieles conocen el Altar de las Dos Campanas. Una argolla de hierro está empotrada en la base, y quienes acuden apoyan en ella la palma un momento antes de irse. Una enemistad entre dos familias terminó cuando cada una encontró la ofrenda de la otra a los pies del santuario la misma mañana.\n\nGENTE:\nZandrine Berenik, con 58 años, cuenta entre quienes gobiernan Fairden como oligarca. Nació en la familia Berenik, mercaderes. Vive sola desde que los hijos se hicieron mayores y se marcharon. Sueña con el día en que pueda alojar a todo viajero que un vendaval deje varado en el camino. Hay algo que conviene saber: duerme mal antes de una sentencia y muy bien después, sea cual sea.\n\nAquí vive Aldren Quindorn, de 46 años, que tiene un puesto entre quienes gobiernan Fairden como patricio. De él se dice que recorre los pasillos de noche para revisar las lámparas, y nadie se atreve a mencionarlo. La familia Quindorn, mercaderes, es la suya, y bajo su techo tiene a su esposo y una hija de 8 años. Anhela dejar seguros los caminos de un extremo al otro de la tierra.\n\nCarine Tirmarch comparte el gobierno de Fairden como magnate. Tiene 36 años. Tiene la intención de abrir los graneros en un año duro y no ver pasar hambre a nadie. Comparte techo con su hermana: la familia Tirmarch, mercaderes. Es esa clase de persona que lleva una piedrecita que le regaló un rival y la mantiene a la vista.\n\nA los 47 años, Isaura Tarravin está entre quienes deciden en Fairden como magnate. Su hogar lo comparte con un hijo de 4 años. Los Tarravin son mercaderes. Es difícil no darse cuenta de que mantiene medio cerradas las contraventanas del gran salón, para que las visitas no juzguen su ánimo por la luz del rostro. Se ha propuesto saber qué amigos lo son solo del cargo.\n\nNelvar Garrimar tiene 53 años y tiene voz en el gobierno de Fairden como patricio. Quien trata con él aprende pronto que nunca apura una copa ante un invitado, por si lo encuentran falto de ella. Daría lo que fuera por patinar por el lago helado de orilla a orilla. Es de la familia Garrimar, gente de oficio, y comparte casa con su esposa.\n\nTorolf Tannor ha visto pasar 47 inviernos y responde del orden de Fairden como capitán de la puerta. Nació en la familia Tannor, gente corriente, y vive con su esposa. Más que nada, quiere llevar una barca por un estrecho paso entre las rocas. Dicen que tiene una voz incansable y sin prisa para una orden y otra muy baja para un ruego.\n\nEntre quienes cuentan aquí está Yvanne Garrimar, de 57 años, que cuida de el Altar de las Dos Campanas y dirige a quienes allí rinden culto. Quiere ayunar una temporada sin que la alaben por ello. Es la esposa de Nelvar Garrimar, cabeza de la familia Garrimar. Es, sobre todo, alguien que responde a cada petición con «veremos qué dicen los dioses» y lo dice.\n\nIsvard Versel, un hombre joven, tiene a su cargo La Cadena Honrada como forjador de herramientas. Tarde o temprano pretende vender algo a quien juró no comprarle nunca. Nadie duda de que mantiene la cara seria en las historias más graciosas y se ríe a solas más tarde. Viene de la familia Versel, gente de oficio, y comparte su mesa con su esposa y un hijo de 10 años.\n\nZelvenne Fradorn (31) se ocupa de la Brújula Polvorienta como batidora. Es de los Fradorn, mercaderes. Vive con una hija de 3 años. Es alguien que sufre un dolor distinto cada día y los cuenta, en orden, a cualquiera. Nada le gustaría más que ser perdonada por un viejo amigo por algo que nunca fue culpa suya.\n\nRilda Tannor no lleva título en Fairden, pero, como juglaresa, habla en nombre de muchos. Es una mujer de cincuenta y pocos. Es la esposa de Torolf Tannor, cabeza de la familia Tannor. Lo que más desea es descubrir el origen del ruido extraño en las paredes. Quien la conoce nota que traza una marquita en el aire con el dedo y lo niega.\n\nQuirsa Varmont es una mujer de cuarenta y pocos, y no ejerce cargo oficial en Fairden, aunque, como pintora, a menudo le piden consejo. Enseguida se aprende que mezcla dos bebidas que nadie mezclaría y jura por el resultado. Pertenece a la familia Varmont, gente de oficio, y mantiene casa con su madre. Ha decidido bajar flotando el río hasta donde se junta con el mar.\n\nFACCIONES:\nLos Hermanos del Pan Compartido son una hermandad de caridad que lleva Yvanne Garrimar, guardiana del altar. Su propósito declarado es impedir que los holgazanes se lleven el pan destinado a los que de verdad lo necesitan. No se los puede dejar fuera, aunque no lleven la voz cantante. Los Hermanos del Pan Compartido y Los Veteranos de la Ronda se reúnen bajo un mismo techo desde que un único incendio se llevó sus dos sedes, y no han buscado otra.\n\nLa cabeza de la Lezna Gris, un gremio de gente de oficio, es Isvard Versel, forjador de herramientas. Los suyos trabajan para obligar a los mercaderes a pagar el precio de siempre por la obra acabada. Aquí se decide poco sin escuchar su opinión. Nelvar Garrimar está entre sus miembros. La Lezna Gris y La Voz Prudente se elogian ante los forasteros, y los forasteros se han dado cuenta.\n\nLa Voz Prudente es un partido de reformistas. Su responsable es Quirsa Varmont, pintora. Tiene su peso en el lugar. Cuenta a Rilda Tannor entre los suyos. A las claras, intenta fijar un plazo para los cargos que hoy se ocupan de por vida.\n\nAl frente del Candelero Rojo, un círculo de allegados, está Aldren Quindorn, patricio. Pocos se atreven a plantarle cara. Su objetivo declarado es conseguir el derecho a vivir en la casita del fondo del jardín. También figura en sus filas Nelvar Garrimar.\n\nLos Veteranos de la Ronda, una hermandad de vigilantes, siguen la guía de Torolf Tannor, capitán de la puerta. Tienen algo de influencia, lo bastante para hacerse notar. Quieren ayudar a los niños perdidos a encontrar de noche el camino de vuelta con sus padres.\n\nHay lazos entre vecinos que todo el mundo conoce. Aldren Quindorn y Rilda Tannor tienen puestos contiguos en la feria, y cada cual vigila el puesto ajeno cuando tiene que ausentarse. Quirsa Varmont y Torolf Tannor juntaron sus ahorros para comprar un buey, y el buey ha sobrevivido a dos disputas. Isvard Versel redimió una reliquia que Torolf Tannor había empeñado, y la guarda en un estante hasta que Torolf Tannor pague. Yvanne Garrimar se niega a comprar a quien haya engañado a Rilda Tannor.\n\nFIESTAS Y COSTUMBRES:\nLa Bendición de los Caminos (primavera): Todos los caminos que se juntan en Fairden son recorridos por turno por una procesión que rocía cada uno con agua y vino y barre las piedras de espinas. En cada hito se entierra una moneda, y a los viajeros que llegan ese día se les da de comer sin preguntas. Cada año se ocupa de todo Yvanne Garrimar (guardiana del altar).\n\nEl Día de la Rueda (verano): Los carreteros de Fairden sacan sus carros y carretas, recién pintados y engrasados, y los conducen en larga fila hasta la puerta del mercado. Se hace rodar una gran rueda cuesta abajo y el carro que la detiene gana el derecho de llevar la primera carga del año. Este año los caminos están llenos de roderas y un eje puede romperse delante de toda la multitud.\n\nLa Caída de las Hojas (otoño): Cuando cae la primera gran ventisca de hojas, los niños se entierran unos a otros en los montones y los ancianos eligen la mejor hoja del año. Se prensa en el libro del pueblo, con la fecha y el nombre de quien la encontró. Rilda Tannor (juglaresa) abre los actos y vela por el orden. Este año una plaga ha tocado los árboles más viejos y las hojas pueden caer antes de tiempo.\n\nCostumbres:\n- La gente lleva en el bolsillo un guijarro liso y lo frota antes de una charla difícil o un viaje largo. Un guijarro regalado por un amigo vale más que uno encontrado, y el dado con rabia se tira al río.\n- Al último carro que cruza la puerta de Fairden cada tarde se le da una ovación, y su conductor gana una copa gratis en la taberna más cercana. La puerta solo se cierra cuando la campana ha sonado dos veces tras él.\n\nRUMORES:\n1. Un muchacho volvió llorando a casa de la Brújula Polvorienta diciendo que su padre, un guía, había entrado en las colinas con un cliente y no había salido.\n2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.\n3. Vieron a Torolf Tannor poner a un forastero en el camino de noche con una bolsa de provisiones."
   },
   "hooks": [
     {
-      "key": "np_shrine_notes",
+      "key": "np_travel_guide",
       "rumour": {
-        "en": "Among the offerings left at the Altar of the Two Bells, a folded note is found each dawn, and the offering beside it is gone.",
-        "es": "Entre las ofrendas que se dejan en el Altar de las Dos Campanas aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido."
+        "en": "A boy from The Dusty Compass came home in tears saying that the father, a guide, had walked into the hills with a client and not come out.",
+        "es": "Un muchacho volvió llorando a casa de la Brújula Polvorienta diciendo que su padre, un guía, había entrado en las colinas con un cliente y no había salido."
       },
       "truth": {
-        "en": "The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.",
-        "es": "El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo."
+        "en": "The father is alive, with a broken leg, sheltered in a cave, and the client left the guide to die and walked on with the fee. A search party would find the father and shame the client. The client's name is known.",
+        "es": "El padre está vivo. Se rompió una pierna y se refugió en una cueva, y el cliente lo dejó morir y siguió con la paga. Una partida de búsqueda hallaría al padre y avergonzaría al cliente. Se conoce el nombre del cliente."
       },
       "sources": [
         "notable_places"
@@ -811,14 +1931,14 @@
       ]
     },
     {
-      "key": "society_b0972667",
+      "key": "society_598d4ebb",
       "rumour": {
-        "en": "Somebody has been leaving things at The Honest Chain at night, and Brisen Venbrek, who runs it, pretends not to see.",
-        "es": "Alguien deja cosas en La Cadena Honrada por la noche, y Brisen Venbrek, al frente del negocio, finge no verlo."
+        "en": "Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.",
+        "es": "Vieron a Torolf Tannor poner a un forastero en el camino de noche con una bolsa de provisiones."
       },
       "truth": {
-        "en": "Brisen Venbrek knows who it is and accepts the gifts because he wants to see the business grow beyond a single house, and they help. The giver expects something in return and has not yet said what. Whoever finds out first will have a say in it.",
-        "es": "Brisen Venbrek sabe quién es y acepta los regalos porque quiere ver crecer el negocio más allá de una sola casa, y le ayudan. Quien los deja espera algo a cambio y aún no ha dicho qué. Quien lo descubra primero tendrá voz en ello."
+        "en": "The stranger was wanted elsewhere for something that Torolf Tannor thinks unjust, and Torolf Tannor is pursuing a goal of his own, so the law bends. If the stranger is caught, Torolf Tannor will have to explain. A pursuer asking at the road will learn the truth.",
+        "es": "Reclamaban al forastero en otra parte por algo que Torolf Tannor juzga injusto, y Torolf Tannor tiene una agenda propia, de modo que la ley se dobla. Si lo atrapan, Torolf Tannor tendrá que dar explicaciones. Un perseguidor que pregunte en el camino sabrá la verdad."
       },
       "sources": [
         "society"

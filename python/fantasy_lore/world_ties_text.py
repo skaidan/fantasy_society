@@ -20,8 +20,6 @@ promises a travel time: the neighbours are told by where they lie, never by how 
 import re
 from dataclasses import dataclass
 
-from .content import added
-
 
 @dataclass(frozen=True)
 class Wording:
@@ -31,7 +29,6 @@ class Wording:
     es: tuple[str, str]
     # The text names the states of the two towns, so it needs both of them
     states: bool = False
-    since: int = 1  # the content version that added it (see ``content``)
 
 
 def same(en: str, es: str, *, states: bool = False) -> Wording:
@@ -643,14 +640,13 @@ COLOURS: dict[str, tuple[Wording, ...]] = {
     ),
 }
 
-# Content version 13: twelve more wordings of every kind, more secrets and more colours. They are
-# appended (never inserted) and carry ``since=13``, so a tie of an older version draws from the
-# same lists, of the same length, as before. Imported here, after the helpers they use.
+# Twelve more wordings of every kind, more secrets and more colours. Imported here, after the
+# helpers they use.
 from .world_ties_text_13 import COLOURS_13, SECRETS_13, WORDINGS_13  # noqa: E402
 
 for _table, _more in ((WORDINGS, WORDINGS_13), (SECRETS, SECRETS_13), (COLOURS, COLOURS_13)):
     for _key, _options in _more.items():
-        _table[_key] = (*_table.get(_key, ()), *(added(13, w) for w in _options))
+        _table[_key] = (*_table.get(_key, ()), *_options)
 
 HEADING = {"en": "TIES WITH OTHER TOWNS", "es": "LAZOS CON OTRAS POBLACIONES"}
 SECRET_LABEL = {"en": "For the game master", "es": "Para el máster"}

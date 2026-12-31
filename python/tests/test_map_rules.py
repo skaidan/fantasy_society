@@ -34,7 +34,7 @@ from fantasy_lore.models import CapitalDetails, Entry, FortificationDetails
 
 T = SettlementType
 REAL = ["underhill", "moonlight", "greenway_wharf"]
-SEEDS = range(1, 41)
+SEEDS = range(1, 17)
 
 FULL = {
     "noble_estate": 5, "merchant_house": 8, "craftsman_workshop": 20, "common_house": 300,

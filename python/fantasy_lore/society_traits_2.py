@@ -1,6 +1,6 @@
-"""The traits of content version 2: what you notice when you meet somebody (see ``society_traits``).
+"""More traits: what you notice when you meet somebody (see ``society_traits``).
 
-One option a line, English and Spanish apart by `` || ``, written like those of version 1: a verb
+One option a line, English and Spanish apart by `` || ``, written like those of the first list: a verb
 phrase in the third person read after the name, with ``{he|she}`` marks for the gender of the
 person. They say nothing about age, family, wealth, the place or the settlement, nothing that
 reads or writes (a person may be one who never learned to) and nothing a ruler nobody sees could

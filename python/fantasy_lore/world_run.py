@@ -27,7 +27,6 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .city_profile import CityProfile, ProfileError, load_city_profile
-from .content import check_content, using_content
 from .enclave import EnclaveGenerator, settlement_to_dict
 from .formatting import settlement_report
 from .i18n import Language, translate
@@ -214,14 +213,11 @@ def generate(
     generator: EnclaveGenerator,
     entry: Entry,
     coherent: bool,
-    content: int,
     key: str | None = None,
 ) -> Settlement:
     """The settlement of an entry; its legends belong to the world with this ``key``."""
     with using_world(key, entry.id):
-        return generator.generate_settlement(
-            profile=entry.profile, coherent=coherent, content=content
-        )
+        return generator.generate_settlement(profile=entry.profile, coherent=coherent)
 
 
 class Legends:
@@ -291,16 +287,12 @@ def run_world(
     players: bool = False,
     coherent: bool = False,
     force: bool = False,
-    content: int | None = None,
     say: Callable[[str], None] | None = None,
 ) -> Result:
     """Write the settlements of a folder of profiles and their index to ``out``.
 
-    ``content`` is the content version of every settlement and tie (``None``: the latest; see
-    ``content``); a version that does not exist raises ``ContentVersionError`` before anything
     is written.
     """
-    content = check_content(content)
 
     def tell(line: str) -> None:
         print(line, file=sys.stderr)
@@ -325,7 +317,7 @@ def run_world(
     for number, entry in enumerate(chosen, 1):
         _progress(say, "generating", number, len(chosen))
         try:
-            settlement = generate(generator, entry, coherent, content, legends.key)
+            settlement = generate(generator, entry, coherent, legends.key)
         except Exception as exc:  # one burg must not stop the world
             say(f"Error: {entry.source.name}: {exc}")
             result.errors += 1
@@ -340,10 +332,9 @@ def run_world(
     for number, entry in enumerate(todo, 1):
         _progress(say, "writing", number, len(todo))
         try:
-            settlement = generate(generator, entry, coherent, content, legends.key)
-            with using_content(content):
-                settlement.ties = ties_of(towns[entry.id], towns, plan)
-                legends.tell(settlement, entry.id, towns)
+            settlement = generate(generator, entry, coherent, legends.key)
+            settlement.ties = ties_of(towns[entry.id], towns, plan)
+            legends.tell(settlement, entry.id, towns)
             links = nearby_links(records, settlement.world, language)
             links += partner_links(records, partner_ids(settlement.trade), entry.id)
             write_file(
@@ -365,8 +356,7 @@ def run_world(
     if done:
         groups = group_records(done)
         index = {"html": html_index, "markdown": markdown_index, "json": json_index}[fmt]
-        with using_content(content):  # the relations of a state are worded by the version
-            text = index(groups, language, state)
+        text = index(groups, language, state)
         write_file(out, file_name(INDEX_STEM, fmt), text)
     say(
         f"{result.written} settlements written to {out} with {result.ties} ties"
@@ -382,7 +372,6 @@ def burg_settlement(
     language: Language = Language.EN,
     state: str | None = None,
     coherent: bool = False,
-    content: int | None = None,
 ) -> tuple[Settlement, list[Link]]:
     """The settlement of one burg, with its ties, and the links to its nearby burgs.
 
@@ -390,9 +379,7 @@ def burg_settlement(
     costs a handful of settlements. The plan is made from every entry and the ties and the links to
     nearby burgs are those of the towns of the run (the ``state`` when it is given). Raises
     ``RunError`` for a burg that is not in the run or a state that has no burg, and
-    ``ContentVersionError`` for a version that does not exist.
     """
-    content = check_content(content)
     chosen = [e for e in entries if state is None or in_state(e, state)]
     if state is not None and not chosen:
         known = ", ".join(state_names(entries)) or "none"
@@ -411,17 +398,16 @@ def burg_settlement(
     towns: dict[int, Town] = {}
     for other in dict.fromkeys(e.id for e in needed):
         towns[other] = make_town(
-            generate(generator, by_id[other], coherent, content, legends.key), other, plan
+            generate(generator, by_id[other], coherent, legends.key), other, plan
         )
     # A link says the stem and the name of a nearby burg, and a settlement is named as its profile
     records = {
         e.id: Record(e.id, e.stem, e.profile.name, "", "", e.profile.population, e.profile.world)
         for e in chosen
     }
-    settlement = generate(generator, entry, coherent, content, legends.key)
-    with using_content(content):
-        settlement.ties = ties_of(towns[entry.id], towns, plan)
-        legends.tell(settlement, entry.id, towns)
+    settlement = generate(generator, entry, coherent, legends.key)
+    settlement.ties = ties_of(towns[entry.id], towns, plan)
+    legends.tell(settlement, entry.id, towns)
     links = nearby_links(records, settlement.world, language)
     return settlement, links + partner_links(records, partner_ids(settlement.trade), entry.id)
 
@@ -435,12 +421,11 @@ def burg_page(
     state: str | None = None,
     players: bool = False,
     coherent: bool = False,
-    content: int | None = None,
 ) -> str:
     """The text of the page that ``run_world`` writes for one burg, without running the world
     (see ``burg_settlement``), byte for byte."""
     settlement, links = burg_settlement(
-        entries, burg_id, language=language, state=state, coherent=coherent, content=content
+        entries, burg_id, language=language, state=state, coherent=coherent
     )
     return render_page(settlement, fmt, language, players, links)
 

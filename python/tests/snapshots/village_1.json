@@ -2,7 +2,6 @@
   "settlement_type": "village",
   "name": "Cindercot",
   "seed": 1,
-  "content": 1,
   "location": {
     "label": "Desert",
     "description": "Arid lands"
@@ -89,158 +88,191 @@
         "es": "La Ramita Abierta"
       },
       "trait": {
-        "en": "A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not.",
-        "es": "Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no."
+        "en": "A small scale for weighing powders sits under a glass bell, and the keeper's hand never trembles over it.",
+        "es": "Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella."
       },
       "story": {
-        "en": "The first keeper here learned the trade from a patient who turned out to be a better physician than anyone had suspected.",
-        "es": "La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba."
+        "en": "Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.",
+        "es": "Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar."
       }
     },
     {
       "kind": "Stable",
       "group": "service",
       "name": {
-        "en": "The Dusty Mare",
-        "es": "La Yegua Polvorienta"
+        "en": "The Patient Horseshoe",
+        "es": "La Herradura Paciente"
       },
       "trait": {
-        "en": "A battered saddle hangs by the door and is never for sale, however much is offered.",
-        "es": "Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca."
+        "en": "A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks.",
+        "es": "Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados."
       },
       "story": {
-        "en": "The first ostler won the place in a wager by taming a mule nobody else could mount.",
-        "es": "El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar."
+        "en": "A stable cat is said to have lived through nine ostlers and expects the tenth to obey.",
+        "es": "Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca."
       }
     }
   ],
   "society": {
     "people": [
       {
-        "id": "kalvira-kolvane",
-        "name": "Kalvira Kolvane",
+        "id": "felisenne-jedmond",
+        "name": "Felisenne Jedmond",
         "gender": "f",
-        "age": 78,
-        "family": "family-kolvane",
+        "age": 62,
+        "family": "family-jedmond",
         "profession": {
-          "en": "hereditary elder",
-          "es": "anciana de linaje"
+          "en": "matriarch",
+          "es": "matriarca"
         },
         "role": "ruler",
         "trait": {
-          "en": "feeds every stray animal and gives it a very long name",
-          "es": "da de comer a todo animal callejero y le pone un nombre larguísimo"
+          "en": "sleeps in a different room every night of the week, \"for the sake of the house\"",
+          "es": "duerme en una habitación distinta cada noche de la semana, «por el bien de la casa»"
         },
         "motivation": {
-          "en": "see her name carved on something that will last",
-          "es": "ver su nombre grabado en algo que dure"
+          "en": "be thanked for a decision that was made reluctantly",
+          "es": "recibir las gracias por una decisión tomada a regañadientes"
         },
         "secret": {
-          "en": "quietly changed a ruling after it was announced",
-          "es": "cambió en silencio una decisión después de anunciarla"
+          "en": "has taken credit for the work of a rival who is now being blamed for failing",
+          "es": "se ha atribuido el trabajo de un rival al que ahora se culpa de fracasar"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "madrin-quarrel",
-        "name": "Madrin Quarrel",
-        "gender": "m",
-        "age": 40,
-        "family": "family-quarrel",
+        "id": "fenna-selbrek",
+        "name": "Fenna Selbrek",
+        "gender": "f",
+        "age": 33,
+        "family": "family-selbrek",
         "profession": {
-          "en": "keeper of the altar",
-          "es": "guardián del altar"
+          "en": "altar warden",
+          "es": "custodia del altar"
         },
         "role": "worship",
         "trait": {
-          "en": "speaks softly and expects to be heard at the back",
-          "es": "habla bajo y espera que se le oiga desde el fondo"
+          "en": "keeps a vigil on the first night of every season and denies it",
+          "es": "vela la primera noche de cada estación y lo niega"
         },
         "motivation": {
-          "en": "give one really good feast",
-          "es": "ofrecer, una sola vez, un banquete como Dios manda"
+          "en": "keep a bed of herbs that smells of the whole summer",
+          "es": "cuidar un bancal de hierbas que huela a todo el verano"
         },
         "secret": {
-          "en": "keeps a second set of accounts that matches nothing",
-          "es": "lleva una segunda contabilidad que no coincide con nada"
+          "en": "knows the true name of a spirit of the stream and uses it for small favours",
+          "es": "sabe el verdadero nombre de un espíritu del arroyo y lo usa para pequeños favores"
         },
         "district": null,
         "place": null
       },
       {
-        "id": "jovena-quarrel",
-        "name": "Jovena Quarrel",
-        "gender": "f",
-        "age": 45,
-        "family": "family-quarrel",
+        "id": "jorlin-yenkamp",
+        "name": "Jorlin Yenkamp",
+        "gender": "m",
+        "age": 35,
+        "family": "family-yenkamp",
         "profession": {
-          "en": "healer",
-          "es": "curandera"
+          "en": "bonesetter",
+          "es": "componedor de huesos"
         },
         "role": "keeper",
         "trait": {
-          "en": "eats an onion like an apple in front of everyone",
-          "es": "se come una cebolla como si fuera una manzana, delante de todos"
+          "en": "makes room on the bench for anyone, then complains of the crowding",
+          "es": "hace sitio en el banco a cualquiera, y luego se queja del apretujón"
         },
         "motivation": {
-          "en": "prove an old rival wrong",
-          "es": "demostrar que un viejo rival estaba equivocado"
+          "en": "find a bonesetter's secret that has been kept for generations",
+          "es": "descubrir el secreto de un componedor de huesos guardado durante generaciones"
         },
         "secret": {
-          "en": "quietly pays for the studies of a gifted stranger",
-          "es": "paga en silencio los estudios de un desconocido con talento"
+          "en": "promised something to a dying stranger and has not kept the promise",
+          "es": "prometió algo a un desconocido moribundo y no lo ha cumplido"
         },
         "district": null,
         "place": 0
       },
       {
-        "id": "cedrin-kolvane",
-        "name": "Cedrin Kolvane",
+        "id": "sildan-isenvald",
+        "name": "Sildan Isenvald",
         "gender": "m",
-        "age": 62,
-        "family": "family-kolvane",
+        "age": 34,
+        "family": "family-isenvald",
         "profession": {
-          "en": "ostler",
-          "es": "encargado de las cuadras"
+          "en": "horse trader",
+          "es": "tratante de caballos"
         },
         "role": "keeper",
         "trait": {
-          "en": "never says no, only \"not at that price\"",
-          "es": "nunca dice que no, solo «a ese precio, no»"
+          "en": "dusts the goods with a feather and the customers with a smile",
+          "es": "quita el polvo al género con una pluma y a los clientes con una sonrisa"
         },
         "motivation": {
-          "en": "plant something that takes twenty years to bear fruit",
-          "es": "plantar algo que tarde veinte años en dar fruto"
+          "en": "be given a coin by a stranger that always comes back to the pocket",
+          "es": "recibir de un forastero una moneda que siempre vuelve al bolsillo"
         },
         "secret": {
-          "en": "keeps a lucky charm so old that it is crumbling, and believes in it",
-          "es": "guarda un amuleto tan viejo que se deshace, y cree en él"
+          "en": "buys back items at a fraction of the price from people in need, and sells them at a profit",
+          "es": "recompra objetos por una fracción del precio a quien lo necesita y los vende con beneficio"
         },
         "district": null,
         "place": 1
+      },
+      {
+        "id": "orlan-hellbrek",
+        "name": "Orlan Hellbrek",
+        "gender": "m",
+        "age": 59,
+        "family": "family-hellbrek",
+        "profession": {
+          "en": "wealthy merchant",
+          "es": "rico mercader"
+        },
+        "role": "informal_leader",
+        "trait": {
+          "en": "never travels without a bit of home soil in a pouch",
+          "es": "nunca viaja sin un puñado de tierra de su tierra en una bolsita"
+        },
+        "motivation": {
+          "en": "find the courage to ask for what he deserves",
+          "es": "reunir valor para pedir lo que merece"
+        },
+        "secret": {
+          "en": "buys stolen goods and sells them to the victim's neighbour",
+          "es": "compra bienes robados y los vende al vecino de la víctima"
+        },
+        "district": null,
+        "place": null
       }
     ],
     "families": [
       {
-        "id": "family-kolvane",
-        "surname": "Kolvane",
+        "id": "family-jedmond",
+        "surname": "Jedmond",
         "standing": "common",
-        "head": "kalvira-kolvane",
+        "head": "felisenne-jedmond",
         "members": [
           {
-            "name": "Kalvira Kolvane",
+            "name": "Felisenne Jedmond",
             "gender": "f",
-            "age": 78,
+            "age": 62,
             "kinship": "head",
-            "person": "kalvira-kolvane"
+            "person": "felisenne-jedmond"
           },
           {
-            "name": "Cedrin Kolvane",
+            "name": "Ubrik Jedmond",
             "gender": "m",
-            "age": 62,
+            "age": 41,
             "kinship": "child",
-            "person": "cedrin-kolvane"
+            "person": null
+          },
+          {
+            "name": "Verran Jedmond",
+            "gender": "m",
+            "age": 14,
+            "kinship": "grandchild",
+            "person": null
           }
         ],
         "district": null,
@@ -250,30 +282,125 @@
         }
       },
       {
-        "id": "family-quarrel",
-        "surname": "Quarrel",
+        "id": "family-selbrek",
+        "surname": "Selbrek",
         "standing": "common",
-        "head": "madrin-quarrel",
+        "head": "fenna-selbrek",
         "members": [
           {
-            "name": "Madrin Quarrel",
-            "gender": "m",
-            "age": 40,
+            "name": "Fenna Selbrek",
+            "gender": "f",
+            "age": 33,
             "kinship": "head",
-            "person": "madrin-quarrel"
+            "person": "fenna-selbrek"
           },
           {
-            "name": "Jovena Quarrel",
+            "name": "Ermina Selbrek",
             "gender": "f",
-            "age": 45,
+            "age": 39,
             "kinship": "spouse",
-            "person": "jovena-quarrel"
+            "person": null
           },
           {
-            "name": "Lurina Quarrel",
-            "gender": "f",
-            "age": 2,
+            "name": "Arvel Selbrek",
+            "gender": "m",
+            "age": 1,
             "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-yenkamp",
+        "surname": "Yenkamp",
+        "standing": "common",
+        "head": "jorlin-yenkamp",
+        "members": [
+          {
+            "name": "Jorlin Yenkamp",
+            "gender": "m",
+            "age": 35,
+            "kinship": "head",
+            "person": "jorlin-yenkamp"
+          },
+          {
+            "name": "Mekar Yenkamp",
+            "gender": "m",
+            "age": 61,
+            "kinship": "parent",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-isenvald",
+        "surname": "Isenvald",
+        "standing": "poor",
+        "head": "sildan-isenvald",
+        "members": [
+          {
+            "name": "Sildan Isenvald",
+            "gender": "m",
+            "age": 34,
+            "kinship": "head",
+            "person": "sildan-isenvald"
+          },
+          {
+            "name": "Salvine Isenvald",
+            "gender": "f",
+            "age": 36,
+            "kinship": "spouse",
+            "person": null
+          },
+          {
+            "name": "Borlus Isenvald",
+            "gender": "m",
+            "age": 56,
+            "kinship": "parent",
+            "person": null
+          },
+          {
+            "name": "Kordek Isenvald",
+            "gender": "m",
+            "age": 1,
+            "kinship": "child",
+            "person": null
+          }
+        ],
+        "district": null,
+        "note": {
+          "en": "",
+          "es": ""
+        }
+      },
+      {
+        "id": "family-hellbrek",
+        "surname": "Hellbrek",
+        "standing": "common",
+        "head": "orlan-hellbrek",
+        "members": [
+          {
+            "name": "Orlan Hellbrek",
+            "gender": "m",
+            "age": 59,
+            "kinship": "head",
+            "person": "orlan-hellbrek"
+          },
+          {
+            "name": "Zander Hellbrek",
+            "gender": "m",
+            "age": 51,
+            "kinship": "sibling",
             "person": null
           }
         ],
@@ -286,23 +413,64 @@
     ],
     "factions": [
       {
-        "id": "faction-grey-tower",
-        "kind": "noble",
+        "id": "faction-golden-compass",
+        "kind": "scholars",
         "name": {
-          "en": "The Grey Tower",
-          "es": "La Torre Gris"
+          "en": "The Golden Compass",
+          "es": "El Compás Dorado"
         },
-        "leader": "kalvira-kolvane",
-        "members": [
-          "cedrin-kolvane"
-        ],
+        "leader": "jorlin-yenkamp",
+        "members": [],
         "goal": {
-          "en": "keep the ruling seat inside the family",
-          "es": "mantener el mando dentro de la familia"
+          "en": "keep the site of its work from being sold",
+          "es": "evitar que se venda el lugar donde trabaja"
         },
         "method": {
-          "en": "sending gifts at every wedding and every funeral",
-          "es": "enviando regalos a cada boda y a cada entierro"
+          "en": "measuring everything and trusting only its own measurements",
+          "es": "midiéndolo todo y fiándose solo de sus propias medidas"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-white-bell",
+        "kind": "temple",
+        "name": {
+          "en": "The White Bell",
+          "es": "La Campana Blanca"
+        },
+        "leader": "fenna-selbrek",
+        "members": [],
+        "goal": {
+          "en": "bring pilgrims to the shrine with a promise of healing",
+          "es": "atraer peregrinos al santuario con la promesa de una curación"
+        },
+        "method": {
+          "en": "guarding the burial customs that bring it fees and respect",
+          "es": "velando por las costumbres funerarias que le dan ingresos y respeto"
+        },
+        "influence": 1,
+        "public": true
+      },
+      {
+        "id": "faction-silver-ox",
+        "kind": "farmers",
+        "name": {
+          "en": "The Silver Ox",
+          "es": "El Buey Plateado"
+        },
+        "leader": "orlan-hellbrek",
+        "members": [
+          "felisenne-jedmond",
+          "sildan-isenvald"
+        ],
+        "goal": {
+          "en": "give each young couple a plot of their own to farm",
+          "es": "dar a cada pareja joven una parcela propia que labrar"
+        },
+        "method": {
+          "en": "exchanging recipes, remedies and rumours at every meeting",
+          "es": "intercambiando recetas, remedios y rumores en cada reunión"
         },
         "influence": 2,
         "public": true
@@ -310,52 +478,992 @@
     ],
     "relations": [
       {
-        "source": "jovena-quarrel",
-        "source_type": "person",
-        "target": "faction-grey-tower",
+        "source": "faction-golden-compass",
+        "source_type": "faction",
+        "target": "faction-white-bell",
         "target_type": "faction",
-        "kind": "loyalty",
+        "kind": "debt",
         "reason": {
-          "en": "Jovena Quarrel has turned down every offer from the rivals of The Grey Tower.",
-          "es": "Jovena Quarrel ha rechazado todas las ofertas de los rivales de la Torre Gris."
+          "en": "The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near.",
+          "es": "El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo."
         },
         "known": true
       },
       {
-        "source": "madrin-quarrel",
-        "source_type": "person",
-        "target": "kalvira-kolvane",
-        "target_type": "person",
-        "kind": "loyalty",
+        "source": "faction-golden-compass",
+        "source_type": "faction",
+        "target": "faction-silver-ox",
+        "target_type": "faction",
+        "kind": "rivalry",
         "reason": {
-          "en": "Madrin Quarrel believes that Kalvira Kolvane is the only one who sees what the settlement needs.",
-          "es": "Madrin Quarrel cree que Kalvira Kolvane es la única persona que ve lo que necesita el lugar."
+          "en": "The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right.",
+          "es": "El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-golden-compass",
+        "source_type": "faction",
+        "target": "felisenne-jedmond",
+        "target_type": "person",
+        "kind": "rivalry",
+        "reason": {
+          "en": "The Golden Compass asked the court to remove Felisenne Jedmond from the post, and the court refused.",
+          "es": "El Compás Dorado pidió al tribunal que apartara a Felisenne Jedmond de su cargo, y el tribunal se negó."
         },
         "known": false
       },
       {
-        "source": "cedrin-kolvane",
+        "source": "sildan-isenvald",
         "source_type": "person",
-        "target": "madrin-quarrel",
+        "target": "jorlin-yenkamp",
         "target_type": "person",
         "kind": "blackmail",
         "reason": {
-          "en": "Cedrin Kolvane will keep quiet about Madrin Quarrel's lapse for as long as he votes as asked.",
-          "es": "Cedrin Kolvane callará el desliz de Madrin Quarrel mientras él vote como se le pide."
+          "en": "Sildan Isenvald saw Jorlin Yenkamp cheat at dice in a game that mattered, and keeps quiet only while Jorlin Yenkamp pays.",
+          "es": "Sildan Isenvald vio a Jorlin Yenkamp hacer trampa a los dados en una partida importante, y calla solo mientras Jorlin Yenkamp pague."
         },
         "known": false
       },
       {
-        "source": "kalvira-kolvane",
-        "source_type": "person",
-        "target": "jovena-quarrel",
+        "source": "faction-golden-compass",
+        "source_type": "faction",
+        "target": "fenna-selbrek",
         "target_type": "person",
-        "kind": "debt",
+        "kind": "rivalry",
         "reason": {
-          "en": "Jovena Quarrel paid for the burial of somebody dear to Kalvira Kolvane, and she has been repaying it ever since.",
-          "es": "Jovena Quarrel pagó el entierro de alguien querido para Kalvira Kolvane, y ella lleva años devolviéndolo."
+          "en": "The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.",
+          "es": "El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas."
         },
         "known": true
+      },
+      {
+        "source": "sildan-isenvald",
+        "source_type": "person",
+        "target": "orlan-hellbrek",
+        "target_type": "person",
+        "kind": "loyalty",
+        "reason": {
+          "en": "Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made.",
+          "es": "Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas."
+        },
+        "known": true
+      },
+      {
+        "source": "fenna-selbrek",
+        "source_type": "person",
+        "target": "jorlin-yenkamp",
+        "target_type": "person",
+        "kind": "shared_secret",
+        "reason": {
+          "en": "A wedding was called off at the last hour, and only Fenna Selbrek and Jorlin Yenkamp know why.",
+          "es": "Una boda se canceló en el último momento, y solo Fenna Selbrek y Jorlin Yenkamp saben por qué."
+        },
+        "known": false
+      },
+      {
+        "source": "jorlin-yenkamp",
+        "source_type": "person",
+        "target": "orlan-hellbrek",
+        "target_type": "person",
+        "kind": "alliance",
+        "reason": {
+          "en": "Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.",
+          "es": "Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp."
+        },
+        "known": true
+      },
+      {
+        "source": "faction-silver-ox",
+        "source_type": "faction",
+        "target": "faction-white-bell",
+        "target_type": "faction",
+        "kind": "old_grudge",
+        "reason": {
+          "en": "The White Bell copied the craft of The Silver Ox and sold it cheaper.",
+          "es": "La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato."
+        },
+        "known": true
+      }
+    ]
+  },
+  "festivals": [
+    {
+      "key": "water_day",
+      "name": {
+        "en": "The Day of Sweet Water",
+        "es": "El Día del Agua Dulce"
+      },
+      "season": "summer",
+      "text": {
+        "en": "Before the heat of the day the main well of Cindercot is opened, and every cup in the place is filled free of charge for the sake of Grandmother Ash. Disputes over water rights are brought to the rim of the well and settled there before sunset.",
+        "es": "Antes del calor del día se abre el pozo principal de Cindercot, y todas las jarras del lugar se llenan gratis por amor a la Abuela Ceniza. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol."
+      },
+      "leader": {
+        "en": "Felisenne Jedmond (matriarch)",
+        "es": "Felisenne Jedmond (matriarca)"
+      },
+      "leader_kind": "person",
+      "leader_id": "felisenne-jedmond",
+      "hook": {
+        "en": "This year the well has gone slightly salt, and the keepers are hiding the fact.",
+        "es": "Este año el pozo se ha vuelto un poco salobre, y sus guardianes lo ocultan."
+      },
+      "hook_secret": true
+    },
+    {
+      "key": "mine_lost",
+      "name": {
+        "en": "The Day of the Lost Lamps",
+        "es": "El Día de las Lámparas Perdidas"
+      },
+      "season": "autumn",
+      "text": {
+        "en": "A lamp is left burning at the pithead for every miner who has not come up. Families sit beside them in silence for an hour, and then the whole of Cindercot shares the evening meal, with an empty place laid for each of the lost.",
+        "es": "Se deja encendida una lámpara a la boca del pozo por cada minero que no ha vuelto a subir. Las familias se sientan junto a ellas en silencio durante una hora, y luego todo Cindercot comparte la cena, con un sitio vacío puesto por cada uno de los perdidos."
+      },
+      "leader": {
+        "en": "Fenna Selbrek (altar warden)",
+        "es": "Fenna Selbrek (custodia del altar)"
+      },
+      "leader_kind": "person",
+      "leader_id": "fenna-selbrek",
+      "hook": {
+        "en": "This year there is talk that the last collapse was no accident, and a widow means to say so aloud.",
+        "es": "Este año se dice que el último derrumbe no fue un accidente y una viuda piensa decirlo en voz alta."
+      },
+      "hook_secret": true
+    }
+  ],
+  "customs": [
+    {
+      "key": "hot_noon_rest",
+      "text": {
+        "en": "At the hottest hour of the day the place falls silent and everything stops, including the arguments, which are picked up again at dusk. A person who works at noon is thought either foolish or in debt.",
+        "es": "A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado."
+      }
+    }
+  ],
+  "legends": [
+    {
+      "place": 0,
+      "skeleton": [
+        "harvest_pumpkin",
+        "brothers",
+        "dark_stain",
+        "everyone_forgave",
+        "hamlet_endings",
+        "small_sting"
+      ],
+      "text": {
+        "en": "In the year of the great harvest three brothers from beyond the hills got caught stealing one pumpkin from the field behind the Open Sprig. The people who caught them had all come to steal the very same pumpkin. A dark stain on the floorboards of the Open Sprig comes back every time it is scraped away, and it is always the same shape. In time everybody forgave everybody, except the dead, who were asked to wait.",
+        "es": "El año de la gran cosecha sorprendieron a tres hermanos de más allá de las colinas robando una calabaza del campo detrás de la Ramita Abierta. Quienes los sorprendieron habían ido todos a robar esa misma calabaza. Una mancha oscura en las tablas del suelo de la Ramita Abierta vuelve cada vez que se raspa, y siempre tiene la misma forma. Con el tiempo todos perdonaron a todos, salvo a los muertos, a quienes se les pidió que esperasen."
+      },
+      "saying": {
+        "en": "Everyone in Cindercot tells the story with a different ending, and visitors are asked to pick the one they like best.",
+        "es": "En Cindercot cada cual cuenta la historia con un final distinto, y a los visitantes se les pide que elijan el que más les guste."
+      },
+      "truth": {
+        "en": "Something real remains of it, and it is small. Whoever spends a full week at the Open Sprig starts to lose little things: keys first, then names, then the way home.",
+        "es": "Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Ramita Abierta empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta."
+      }
+    },
+    {
+      "place": 1,
+      "skeleton": [
+        "mine_count",
+        "deserter",
+        "dust_glass",
+        "kept_heirloom",
+        "quiet_proverb",
+        "rival_families"
+      ],
+      "text": {
+        "en": "A gallery fell in near Cindercot. Nine miners went down and ten came up, and a deserter from a faraway army counted them at the door of the Patient Horseshoe and never knew which one was the extra. A window of green glass, fused from desert sand, is set in the wall of the Patient Horseshoe. Through it the dunes always look as though they stood somewhere else. The family of Felisenne Jedmond kept what was saved, and still shows it at weddings to anyone who asks politely.",
+        "es": "Se derrumbó una galería cerca de Cindercot. Bajaron nueve mineros y subieron diez, y un desertor de un ejército lejano los contó a la puerta de la Herradura Paciente sin llegar a saber nunca cuál sobraba. En el muro de la Herradura Paciente hay una ventana de vidrio verde, fundido con arena del desierto. A través de ella, las dunas parecen siempre estar en otro lugar. La familia de Felisenne Jedmond conservó lo que se salvó, y todavía lo enseña en las bodas a quien lo pide con educación."
+      },
+      "saying": {
+        "en": "'As quiet as the Patient Horseshoe at midnight' is what people say of anyone who is up to something.",
+        "es": "«Más callado que la Herradura Paciente a medianoche» se aplica a quien trama algo."
+      },
+      "truth": {
+        "en": "The families of Felisenne Jedmond and Sildan Isenvald each tell the legend with themselves as the heroes, because the right to the plot beside the Patient Horseshoe depends on which version is believed.",
+        "es": "Las familias de Felisenne Jedmond y Sildan Isenvald cuentan la leyenda cada una como protagonista, porque el derecho a la parcela junto a la Herradura Paciente depende de qué versión se crea."
+      }
+    }
+  ],
+  "prices": {
+    "currency": {
+      "source": "neutral",
+      "coins": [
+        {
+          "kind": "gold",
+          "copper": 100,
+          "name": {
+            "en": "gold",
+            "es": "moneda de oro"
+          },
+          "plural": {
+            "en": "gold",
+            "es": "monedas de oro"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "silver",
+          "copper": 10,
+          "name": {
+            "en": "silver",
+            "es": "moneda de plata"
+          },
+          "plural": {
+            "en": "silver",
+            "es": "monedas de plata"
+          },
+          "gender": "f"
+        },
+        {
+          "kind": "copper",
+          "copper": 1,
+          "name": {
+            "en": "copper",
+            "es": "moneda de cobre"
+          },
+          "plural": {
+            "en": "copper",
+            "es": "monedas de cobre"
+          },
+          "gender": "f"
+        }
+      ]
+    },
+    "items": [
+      {
+        "key": "bread",
+        "group": "food",
+        "name": {
+          "en": "a loaf of bread",
+          "es": "una hogaza de pan"
+        },
+        "copper": 2,
+        "shown": {
+          "en": "2 copper",
+          "es": "2 monedas de cobre"
+        }
+      },
+      {
+        "key": "fish",
+        "group": "food",
+        "name": {
+          "en": "a basket of fresh fish",
+          "es": "una cesta de pescado fresco"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: the water is far away",
+          "es": "precio alto: el agua está lejos"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "meal",
+        "group": "food",
+        "name": {
+          "en": "a plain meal",
+          "es": "una comida sencilla"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: food is hard to come by",
+          "es": "precio alto: la comida escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "good_meal",
+        "group": "food",
+        "name": {
+          "en": "a good meal",
+          "es": "una buena comida"
+        },
+        "copper": 30,
+        "shown": {
+          "en": "3 silver",
+          "es": "3 monedas de plata"
+        }
+      },
+      {
+        "key": "ale",
+        "group": "food",
+        "name": {
+          "en": "a mug of ale",
+          "es": "una jarra de cerveza"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: barley is scarce",
+          "es": "precio alto: la cebada escasea"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of wine",
+          "es": "una botella de vino"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "fine_wine",
+        "group": "food",
+        "name": {
+          "en": "a bottle of fine wine",
+          "es": "una botella de vino fino"
+        },
+        "copper": 550,
+        "shown": {
+          "en": "5 gold and 5 silver",
+          "es": "5 monedas de oro y 5 de plata"
+        }
+      },
+      {
+        "key": "water",
+        "group": "food",
+        "name": {
+          "en": "a waterskin of clean water",
+          "es": "un odre de agua limpia"
+        },
+        "copper": 3,
+        "shown": {
+          "en": "3 copper",
+          "es": "3 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: water is life in the desert",
+          "es": "precio alto: en el desierto el agua es vida"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "bed",
+        "group": "lodging",
+        "name": {
+          "en": "a bed in the common room",
+          "es": "una cama en la sala común"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "room",
+        "group": "lodging",
+        "name": {
+          "en": "a private room",
+          "es": "una habitación privada"
+        },
+        "copper": 35,
+        "shown": {
+          "en": "3 silver and 5 copper",
+          "es": "3 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "stabling",
+        "group": "lodging",
+        "name": {
+          "en": "a night's stabling for a horse",
+          "es": "una noche de cuadra para un caballo"
+        },
+        "copper": 7,
+        "shown": {
+          "en": "7 copper",
+          "es": "7 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: there are stables and horse-dealers",
+          "es": "precio bajo: hay cuadras y tratantes de caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bath",
+        "group": "lodging",
+        "name": {
+          "en": "a hot bath",
+          "es": "un baño caliente"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        }
+      },
+      {
+        "key": "horse",
+        "group": "travel",
+        "name": {
+          "en": "a riding horse",
+          "es": "un caballo de montar"
+        },
+        "copper": 4300,
+        "shown": {
+          "en": "43 gold",
+          "es": "43 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: horses are bred and sold here",
+          "es": "precio bajo: aquí se crían y venden caballos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "mule",
+        "group": "travel",
+        "name": {
+          "en": "a mule",
+          "es": "una mula"
+        },
+        "copper": 460,
+        "shown": {
+          "en": "4 gold and 6 silver",
+          "es": "4 monedas de oro y 6 de plata"
+        },
+        "why": {
+          "en": "cheap: the mines use many mules",
+          "es": "precio bajo: las minas usan muchas mulas"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "cart",
+        "group": "travel",
+        "name": {
+          "en": "a cart",
+          "es": "un carro"
+        },
+        "copper": 1600,
+        "shown": {
+          "en": "16 gold",
+          "es": "16 monedas de oro"
+        }
+      },
+      {
+        "key": "dagger",
+        "group": "gear",
+        "name": {
+          "en": "a dagger",
+          "es": "una daga"
+        },
+        "copper": 160,
+        "shown": {
+          "en": "1 gold and 6 silver",
+          "es": "1 moneda de oro y 6 de plata"
+        },
+        "why": {
+          "en": "cheap: iron is close",
+          "es": "precio bajo: el hierro está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "sword",
+        "group": "gear",
+        "name": {
+          "en": "a sword",
+          "es": "una espada"
+        },
+        "copper": 1150,
+        "shown": {
+          "en": "11 gold and 5 silver",
+          "es": "11 monedas de oro y 5 de plata"
+        },
+        "why": {
+          "en": "cheap: iron is close",
+          "es": "precio bajo: el hierro está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "bow",
+        "group": "gear",
+        "name": {
+          "en": "a bow",
+          "es": "un arco"
+        },
+        "copper": 2200,
+        "shown": {
+          "en": "22 gold",
+          "es": "22 monedas de oro"
+        }
+      },
+      {
+        "key": "shield",
+        "group": "gear",
+        "name": {
+          "en": "a shield",
+          "es": "un escudo"
+        },
+        "copper": 1100,
+        "shown": {
+          "en": "11 gold",
+          "es": "11 monedas de oro"
+        }
+      },
+      {
+        "key": "mail",
+        "group": "gear",
+        "name": {
+          "en": "a shirt of mail",
+          "es": "una cota de malla"
+        },
+        "copper": 3900,
+        "shown": {
+          "en": "39 gold",
+          "es": "39 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: iron is close",
+          "es": "precio bajo: el hierro está cerca"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "rope",
+        "group": "gear",
+        "name": {
+          "en": "fifty feet of rope",
+          "es": "quince metros de cuerda"
+        },
+        "copper": 90,
+        "shown": {
+          "en": "9 silver",
+          "es": "9 monedas de plata"
+        }
+      },
+      {
+        "key": "lantern",
+        "group": "gear",
+        "name": {
+          "en": "a lantern",
+          "es": "una linterna"
+        },
+        "copper": 240,
+        "shown": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "firewood",
+        "group": "gear",
+        "name": {
+          "en": "a bundle of firewood",
+          "es": "un haz de leña"
+        },
+        "copper": 5,
+        "shown": {
+          "en": "5 copper",
+          "es": "5 monedas de cobre"
+        },
+        "why": {
+          "en": "dear: trees are scarce",
+          "es": "precio alto: los árboles escasean"
+        },
+        "mood": "dear"
+      },
+      {
+        "key": "healer",
+        "group": "services",
+        "name": {
+          "en": "a visit from a healer",
+          "es": "la visita de un curandero"
+        },
+        "copper": 55,
+        "shown": {
+          "en": "5 silver and 5 copper",
+          "es": "5 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: healers are many",
+          "es": "precio bajo: los curanderos son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "scribe",
+        "group": "services",
+        "name": {
+          "en": "a letter written by a scribe",
+          "es": "una carta escrita por un escriba"
+        },
+        "copper": 11,
+        "shown": {
+          "en": "11 copper",
+          "es": "11 monedas de cobre"
+        },
+        "why": {
+          "en": "cheap: scribes are many",
+          "es": "precio bajo: los escribas son muchos"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "guide",
+        "group": "services",
+        "name": {
+          "en": "a guide for a day",
+          "es": "un guía por un día"
+        },
+        "copper": 120,
+        "shown": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "messenger",
+        "group": "services",
+        "name": {
+          "en": "a messenger to the next town",
+          "es": "un mensajero hasta el pueblo vecino"
+        },
+        "copper": 45,
+        "shown": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "lawyer",
+        "group": "services",
+        "name": {
+          "en": "a lawyer for one case",
+          "es": "un abogado para un caso"
+        },
+        "copper": 200,
+        "shown": {
+          "en": "2 gold",
+          "es": "2 monedas de oro"
+        },
+        "why": {
+          "en": "cheap: it is a small place with little demand",
+          "es": "precio bajo: es un lugar pequeño y con poca demanda"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "hand",
+        "group": "services",
+        "name": {
+          "en": "a hired hand for a day",
+          "es": "un jornalero por un día"
+        },
+        "copper": 20,
+        "shown": {
+          "en": "2 silver",
+          "es": "2 monedas de plata"
+        }
+      },
+      {
+        "key": "hired_sword",
+        "group": "services",
+        "name": {
+          "en": "a hired sword for a day",
+          "es": "un mercenario por un día"
+        },
+        "copper": 260,
+        "shown": {
+          "en": "2 gold and 6 silver",
+          "es": "2 monedas de oro y 6 de plata"
+        },
+        "why": {
+          "en": "cheap: the people are poor",
+          "es": "precio bajo: la gente es pobre"
+        },
+        "mood": "cheap"
+      },
+      {
+        "key": "local_mine",
+        "group": "local",
+        "name": {
+          "en": "a sack of ore",
+          "es": "un saco de mineral"
+        },
+        "copper": 70,
+        "shown": {
+          "en": "7 silver",
+          "es": "7 monedas de plata"
+        },
+        "why": {
+          "en": "cheap: it is made here",
+          "es": "precio bajo: se hace aquí"
+        },
+        "mood": "cheap"
+      }
+    ],
+    "market": {
+      "rule": "weekly",
+      "when": {
+        "en": "On the third day of every week",
+        "es": "El tercer día de cada semana"
+      },
+      "where": {
+        "en": "in the village square",
+        "es": "en la plaza del pueblo"
+      },
+      "sells": {
+        "en": "ore, iron and tools; water, dates and caravan goods",
+        "es": "mineral, hierro y herramientas; agua, dátiles y mercancías de caravana"
+      }
+    }
+  },
+  "trade": {
+    "sells": [
+      {
+        "good": "Ore",
+        "name": {
+          "en": "ore",
+          "es": "mineral"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the oasis towns",
+              "es": "los pueblos de los oasis"
+            }
+          }
+        ],
+        "route": "trail",
+        "text": {
+          "en": "Ore: the smelters guard their recipes like a family debt; they send it to the oasis towns whenever there is enough to load.",
+          "es": "Mineral: los fundidores guardan sus mezclas como una deuda de familia; lo mandan a los pueblos de los oasis en cuanto hay para una carga."
+        }
+      },
+      {
+        "good": "Iron",
+        "name": {
+          "en": "iron",
+          "es": "hierro"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the caravan stations",
+              "es": "los caravasares"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Iron: it comes down from the shafts up the valley; the road to the caravan stations carries the greater part.",
+          "es": "Hierro: baja de las galerías de valle arriba; por el camino a los caravasares se va la mayor parte."
+        }
+      },
+      {
+        "good": "Coal",
+        "name": {
+          "en": "coal",
+          "es": "carbón"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "the nearest market town",
+              "es": "la villa de mercado más cercana"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Coal: an old concession says who may dig and where; it leaves by road to the nearest market town.",
+          "es": "Carbón: una vieja concesión dice quién puede excavar y dónde; sale por el camino rumbo a la villa de mercado más cercana."
+        }
+      }
+    ],
+    "buys": [
+      {
+        "good": "Fruit",
+        "name": {
+          "en": "fruit",
+          "es": "fruta"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Fruit: it comes up the road from a city several days off and is gone within days.",
+          "es": "Fruta: llega por el camino de una ciudad a varios días de viaje y en pocos días no queda."
+        }
+      },
+      {
+        "good": "Ropes",
+        "name": {
+          "en": "ropes",
+          "es": "cuerdas"
+        },
+        "partners": [
+          {
+            "kind": "place",
+            "name": {
+              "en": "a city several days off",
+              "es": "una ciudad a varios días de viaje"
+            }
+          }
+        ],
+        "route": "road",
+        "text": {
+          "en": "Ropes: carts bring them by road from a city several days off.",
+          "es": "Cuerdas: los carros las traen por el camino de una ciudad a varios días de viaje."
+        }
+      }
+    ],
+    "through": [],
+    "notes": [
+      {
+        "text": {
+          "en": "Much comes in after dark and never sees a ledger.",
+          "es": "Mucho entra de noche y no pasa por ningún libro."
+        },
+        "secret": true
+      },
+      {
+        "text": {
+          "en": "Loans for a season's buying are most often had from the White Bell.",
+          "es": "Los préstamos para la compra de temporada suelen salir de la Campana Blanca."
+        }
+      }
+    ]
+  },
+  "food": {
+    "dishes": [
+      {
+        "name": {
+          "en": "Thick bitter orange compote",
+          "es": "Compota espesa de naranja amarga"
+        },
+        "text": {
+          "en": "Plum and plenty of cherry go into it; a breakfast that lasts until midday.",
+          "es": "Lleva ciruelas y cerezas a manos llenas; un desayuno que aguanta hasta el mediodía."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Mutton haunch from the iron pan",
+          "es": "Pierna de carnero a la sartén"
+        },
+        "text": {
+          "en": "Made with olive and a little sage; sold hot from doorways on cold mornings.",
+          "es": "Se hace con aceitunas y algo de salvia; se vende en las puertas las mañanas frías, recién hecha."
+        },
+        "kind": "staple"
+      },
+      {
+        "name": {
+          "en": "Cindercot goat cheese",
+          "es": "Queso de cabra al estilo de Cindercot"
+        },
+        "text": {
+          "en": "Served with onion and olive oil on the side; no table goes without it during the Day of Sweet Water.",
+          "es": "Se sirve con cebolla y aceite de oliva aparte; no falta en ninguna mesa durante «El Día del Agua Dulce»."
+        },
+        "kind": "festival"
+      },
+      {
+        "name": {
+          "en": "Slow-cooked cactus pad pottage",
+          "es": "Potaje meloso de pencas de cactus"
+        },
+        "text": {
+          "en": "The secret, they say, is the cumin and the rosemary; made from whatever is left at the end of the day.",
+          "es": "Dicen que el secreto está en añadir comino y romero; se hace con lo que queda al acabar el día."
+        },
+        "kind": "poor"
+      }
+    ],
+    "drinks": [
+      {
+        "name": {
+          "en": "Honey water",
+          "es": "Aguamiel"
+        },
+        "text": {
+          "en": "Water and honey, a treat for children and the sick; kept by for visitors.",
+          "es": "Agua con miel, un lujo para niños y enfermos; se guarda para las visitas."
+        }
+      },
+      {
+        "name": {
+          "en": "Mint infusion",
+          "es": "Infusión de hierbabuena"
+        },
+        "text": {
+          "en": "Poured from high up to make it foam; shared from one jug at the table.",
+          "es": "Se sirve desde lo alto para que haga espuma; se comparte de una sola jarra en la mesa."
+        }
+      }
+    ],
+    "taverns": [],
+    "more": 0,
+    "customs": [
+      {
+        "en": "Salt is never passed from hand to hand, only set down.",
+        "es": "La sal nunca se pasa de mano en mano, solo se deja sobre la mesa."
+      },
+      {
+        "en": "A place is left at the table during the Day of the Lost Lamps for whoever could not come.",
+        "es": "Durante «El Día de las Lámparas Perdidas» se deja un sitio en la mesa para quien no pudo venir."
       }
     ]
   },
@@ -364,47 +1472,45 @@
     "adversities_count": 0
   },
   "lore": {
-    "en": "Village: Cindercot\n\nLOCATION: Desert - Arid lands\nAGE: Recent\nSPECIALTY: Mining - Extracting minerals\n\nThis large village lives mostly from mining and the extraction of ore.\nThe community is diverse and brings together many different backgrounds. Houses are somewhat spread out.\nMost people live in destitution. The villagers are neutral and tolerate outsiders.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: Hereditary elder\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Impoverished\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter\nServices: Stable\nWorship: Altar\n\nNOTABLE PLACES:\nThe Open Sprig is a healer's house. A jar of honey sits on the counter, and every visitor is made to taste a spoonful whether they are ill or not. The first keeper here learned the trade from a patient who turned out to be a better physician than anyone had suspected.\n\nVisitors will hear of The Dusty Mare, a stable. A battered saddle hangs by the door and is never for sale, however much is offered. The first ostler won the place in a wager by taming a mule nobody else could mount.\n\nPEOPLE:\nKalvira Kolvane, 78, is the hereditary elder of Cindercot. Those who meet her notice that she feeds every stray animal and gives it a very long name. She hopes to see her name carved on something that will last. She comes from the Kolvane family, common folk, and shares a home with a 62-year-old son.\n\nMadrin Quarrel, a man in his early forties, leads the worship of Cindercot as a keeper of the altar. His people, the Quarrel family, are common folk. At home he has his wife and a 2-year-old daughter. He speaks softly and expects to be heard at the back. He would give a great deal to give one really good feast.\n\nJovena Quarrel is the healer of The Open Sprig, and is 45 years old. The first thing you notice is that she eats an onion like an apple in front of everyone. She is the wife of Madrin Quarrel, who heads the Quarrel family. She is determined to prove an old rival wrong.\n\nAt 62, Cedrin Kolvane runs The Dusty Mare as an ostler. He is the son of Kalvira Kolvane, who heads the Kolvane family. He is someone who never says no, only \"not at that price\". He wants to plant something that takes twenty years to bear fruit.\n\nFACTIONS:\nThe Grey Tower is a noble house, led by Kalvira Kolvane, a hereditary elder. It is heard now and then, and seldom obeyed. Its declared aim is to keep the ruling seat inside the family. Cedrin Kolvane is one of its people. Jovena Quarrel has turned down every offer from the rivals of The Grey Tower.\n\nSome ties between neighbours are common knowledge. Jovena Quarrel paid for the burial of somebody dear to Kalvira Kolvane, and she has been repaying it ever since.\n\nRUMOURS:\n1. A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.\n2. Three nights running the night bell of The Open Sprig was rung and nobody was at the door; each morning a sealed jar waited on the step.\n3. The Grey Tower has aired the old rooms and hung the banners, and nobody knows for whom.",
-    "es": "Pueblo: Cindercot\n\nUBICACIÓN: Desierto - Tierras áridas\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Minería - Extracción de minerales\n\nEste pueblo, de tamaño grande, vive sobre todo de la minería y de la extracción de minerales.\nLa comunidad es diversa y reúne orígenes muy variados. Las casas quedan algo separadas entre sí.\nLa mayoría vive en la miseria. Sus gentes son neutrales y toleran a los forasteros.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Anciano hereditario\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: calderero, panadero, escriba, artesano del cuero, curandero, sastre, tejedor, carpintero, cantero, alquimista, alfarero\nServicios: establo\nLugares de culto: altar\n\nLUGARES DESTACADOS:\nLa Ramita Abierta es una casa de curandero. Un tarro de miel descansa en el mostrador, y todo visitante debe probar una cucharada esté enfermo o no. La primera encargada de aquí aprendió el oficio de una paciente que resultó ser mejor médica de lo que nadie sospechaba.\n\nCualquier visitante oirá hablar de la Yegua Polvorienta, un establo. Una silla de montar maltrecha cuelga junto a la puerta y nunca está en venta, por mucho que se ofrezca. El primer mozo ganó el lugar en una apuesta domando una mula que nadie más lograba montar.\n\nGENTE:\nKalvira Kolvane, de 78 años, es la anciana de linaje de Cindercot. Quien la conoce nota que da de comer a todo animal callejero y le pone un nombre larguísimo. Aspira a ver su nombre grabado en algo que dure. Es de la familia Kolvane, gente corriente, y comparte casa con un hijo de 62 años.\n\nMadrin Quarrel, un hombre de cuarenta y pocos, dirige el culto de Cindercot como guardián del altar. Los Quarrel, su familia, son gente corriente. En su casa tiene a su esposa y una hija de 2 años. Habla bajo y espera que se le oiga desde el fondo. Daría lo que fuera por ofrecer, una sola vez, un banquete como Dios manda.\n\nJovena Quarrel tiene 45 años y es la curandera de la Ramita Abierta. Lo primero que se nota es que se come una cebolla como si fuera una manzana, delante de todos. Es la esposa de Madrin Quarrel, cabeza de la familia Quarrel. Se ha propuesto demostrar que un viejo rival estaba equivocado.\n\nA los 62 años, Cedrin Kolvane lleva La Yegua Polvorienta como encargado de las cuadras. Es el hijo de Kalvira Kolvane, cabeza de la familia Kolvane. Es alguien que nunca dice que no, solo «a ese precio, no». Quiere plantar algo que tarde veinte años en dar fruto.\n\nFACCIONES:\nLa Torre Gris es una casa noble que dirige Kalvira Kolvane, anciana de linaje. Se la oye de vez en cuando y pocas veces se la obedece. Su objetivo declarado es mantener el mando dentro de la familia. Entre los suyos está Cedrin Kolvane. Jovena Quarrel ha rechazado todas las ofertas de los rivales de la Torre Gris.\n\nHay lazos entre vecinos que todo el mundo conoce. Jovena Quarrel pagó el entierro de alguien querido para Kalvira Kolvane, y ella lleva años devolviéndolo.\n\nRUMORES:\n1. Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después.\n2. Tres noches seguidas sonó la campana nocturna de la Ramita Abierta y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado.\n3. La Torre Gris ha aireado las salas viejas y colgado los estandartes, y nadie sabe para quién."
+    "en": "Village: Cindercot\n\nLOCATION: Desert - Arid lands\nAGE: Recent\nSPECIALTY: Mining - Extracting minerals\n\nThis large village depends chiefly on mining and the working of its ore.\nThe community is diverse, with people of many different backgrounds. Houses are somewhat spread out.\nMost people are destitute. The villagers are impartial and accept outsiders.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Some travelers\n- Leadership: Hereditary elder\n- Law Enforcement: None\n- Crime Rate: High - Common crime\n- Population Wealth: Impoverished\n- Community Attitude: Neutral - Tolerant\n\nESTABLISHMENTS:\nShops: Tinker, Baker, Scribe, Leatherworker, Healer, Tailor, Weaver, Carpenter, Mason, Alchemist, Potter\nServices: Stable\nWorship: Altar\n\nNOTABLE PLACES:\nA healer's house goes by the name of The Open Sprig. A small scale for weighing powders sits under a glass bell, and the keeper's hand never trembles over it. Some say the pestle was carved from a tree struck by lightning, and that it mashes only what the keeper wishes to heal.\n\nAmong the places to know is The Patient Horseshoe, a stable. A fresh scent of cut grass drifts from the loft, where the hay is stacked in neat blocks. A stable cat is said to have lived through nine ostlers and expects the tenth to obey.\n\nPEOPLE:\nFelisenne Jedmond, aged 62, holds the rule of Cindercot as a matriarch. Sooner or later, she intends to be thanked for a decision that was made reluctantly. It is hard to miss that she sleeps in a different room every night of the week, \"for the sake of the house\". She was born into the Jedmond family, common folk, and lives with a 41-year-old son and a grandson.\n\nIt is worth asking after Fenna Selbrek, a woman in her early thirties, who serves the faithful of Cindercot as an altar warden. She belongs to the Selbrek family, common folk, and keeps a household with her wife and a 1-year-old son. She would like nothing better than to keep a bed of herbs that smells of the whole summer. It is said of her that she keeps a vigil on the first night of every season and denies it.\n\nJorlin Yenkamp (35) manages The Open Sprig as a bonesetter. He is someone who makes room on the bench for anyone, then complains of the crowding. He longs to find a bonesetter's secret that has been kept for generations. He shares a roof with his father: the Yenkamp family, common folk.\n\nSildan Isenvald spends his days at The Patient Horseshoe as a horse trader, and is 34 years old. He hopes to be given a coin by a stranger that always comes back to the pocket. He lives with his wife, his father and a 1-year-old son, as part of the Isenvald family, people of little means. There is one thing to know: he dusts the goods with a feather and the customers with a smile.\n\nOrlan Hellbrek is a man in his late fifties, and has no official say in Cindercot, but as a wealthy merchant his word carries. Those who meet him notice that he never travels without a bit of home soil in a pouch. He leads the Hellbrek family, common folk, and lives with his brother. He dreams of the day he can find the courage to ask for what he deserves.\n\nFACTIONS:\nThe Golden Compass answers to Jorlin Yenkamp, a bonesetter. It is a circle of scholars. It counts for little in the streets. What it wants is to keep the site of its work from being sold. The Golden Compass promised The White Bell a favour in return for a loan, and the day to pay is near. The Golden Compass accuses The Silver Ox of cheating and The Silver Ox accuses The Golden Compass of lying; both are partly right. The Golden Compass refused to admit Fenna Selbrek, who now teaches the same craft to other people.\n\nThe White Bell is a religious order, led by Fenna Selbrek, an altar warden. It wants to bring pilgrims to the shrine with a promise of healing. Its weight in the settlement is slight. The White Bell copied the craft of The Silver Ox and sold it cheaper.\n\nThe Silver Ox is a league of farmers. Its head is Orlan Hellbrek, a wealthy merchant. Few fear it, and a few rely on it. Its stated purpose is to give each young couple a plot of their own to farm. It can count on Felisenne Jedmond and Sildan Isenvald.\n\nSome ties between neighbours are common knowledge. Sildan Isenvald kept guard all night before the door of Orlan Hellbrek when threats were made. Jorlin Yenkamp hid Orlan Hellbrek's family during a night of riot, and the door of Orlan Hellbrek's house has been open to Jorlin Yenkamp ever since.\n\nFESTIVALS AND CUSTOMS:\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Cindercot is opened, and every cup in the place is filled free of charge for the sake of Grandmother Ash. Disputes over water rights are brought to the rim of the well and settled there before sunset. Felisenne Jedmond (matriarch) is expected to attend as ruler of Cindercot.\n\nThe Day of the Lost Lamps (autumn): A lamp is left burning at the pithead for every miner who has not come up. Families sit beside them in silence for an hour, and then the whole of Cindercot shares the evening meal, with an empty place laid for each of the lost. The people follow the lead of Fenna Selbrek (altar warden) on that day.\n\nCustoms:\n- At the hottest hour of the day the place falls silent and everything stops, including the arguments, which are picked up again at dusk. A person who works at noon is thought either foolish or in debt.\n\nRUMOURS:\n1. They say a child gang has been working the lanes for a season, and the clever ones have their own seal.\n2. Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.\n3. The White Bell has begun to feed the hungry at its door and asks nothing in return.",
+    "es": "Pueblo: Cindercot\n\nUBICACIÓN: Desierto - Tierras áridas\nANTIGÜEDAD: Reciente\nESPECIALIDAD: Minería - Extracción de minerales\n\nEste pueblo, de tamaño grande, depende sobre todo de la explotación minera y del mineral.\nLa comunidad es diversa, con gentes de orígenes muy distintos. Las casas quedan algo separadas entre sí.\nLa mayoría pasa verdaderas penurias. Sus gentes no toman partido y admiten a los forasteros.\n\nCOMUNIDAD:\n- Afluencia de visitantes: Moderada - Algunos viajeros\n- Liderazgo: Anciano hereditario\n- Fuerzas del orden: Ninguna\n- Delincuencia: Alta - Delincuencia común\n- Riqueza de la población: Empobrecida\n- Actitud de la comunidad: Neutral - Tolerante\n\nESTABLECIMIENTOS:\nTiendas: calderero, panadero, escriba, artesano del cuero, curandero, sastre, tejedor, carpintero, cantero, alquimista, alfarero\nServicios: establo\nLugares de culto: altar\n\nLUGARES DESTACADOS:\nUna casa de curandero lleva el nombre de la Ramita Abierta. Una pequeña balanza para pesar polvos reposa bajo una campana de cristal, y la mano de quien atiende nunca tiembla sobre ella. Algunos dicen que la mano del mortero se talló de un árbol alcanzado por un rayo, y que solo machaca lo que quien atiende quiere sanar.\n\nEntre los lugares que conviene conocer está La Herradura Paciente, un establo. Un olor fresco a hierba cortada baja del pajar, donde el heno se apila en bloques ordenados. Se dice que un gato de cuadra ha sobrevivido a nueve personas al cargo y espera que la décima le obedezca.\n\nGENTE:\nFelisenne Jedmond, con 62 años, ejerce el gobierno de Cindercot como matriarca. Tarde o temprano pretende recibir las gracias por una decisión tomada a regañadientes. Es difícil no darse cuenta de que duerme en una habitación distinta cada noche de la semana, «por el bien de la casa». Nació en la familia Jedmond, gente corriente, y vive con un hijo de 41 años y un nieto.\n\nConviene preguntar por Fenna Selbrek, una mujer de treinta y pocos, que atiende a los fieles de Cindercot como custodia del altar. Pertenece a la familia Selbrek, gente corriente, y mantiene casa con su esposa y un hijo de 1 año. Nada le gustaría más que cuidar un bancal de hierbas que huela a todo el verano. De ella se dice que vela la primera noche de cada estación y lo niega.\n\nJorlin Yenkamp (35) administra La Ramita Abierta como componedor de huesos. Es alguien que hace sitio en el banco a cualquiera, y luego se queja del apretujón. Anhela descubrir el secreto de un componedor de huesos guardado durante generaciones. Comparte techo con su padre: la familia Yenkamp, gente corriente.\n\nSildan Isenvald tiene 34 años y pasa sus días en La Herradura Paciente como tratante de caballos. Aspira a recibir de un forastero una moneda que siempre vuelve al bolsillo. Vive con su esposa, su padre y un hijo de 1 año, dentro de la familia Isenvald, gente de pocos recursos. Hay algo que conviene saber: quita el polvo al género con una pluma y a los clientes con una sonrisa.\n\nOrlan Hellbrek es un hombre de cincuenta y tantos, y no tiene mando oficial en Cindercot, pero, como rico mercader, su palabra pesa. Quien lo conoce nota que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Encabeza a la familia Hellbrek, gente corriente, y vive con su hermano. Sueña con el día en que pueda reunir valor para pedir lo que merece.\n\nFACCIONES:\nEl Compás Dorado responde ante Jorlin Yenkamp, componedor de huesos. Es un círculo de estudiosos. Cuenta poco en las calles. Lo que busca es evitar que se venda el lugar donde trabaja. El Compás Dorado prometió un favor a la Campana Blanca a cambio de un préstamo, y se acerca la fecha de pagarlo. El Compás Dorado acusa al Buey Plateado de hacer trampas y El Buey Plateado acusa al Compás Dorado de mentir; las dos partes tienen algo de razón. El Compás Dorado se negó a admitir a Fenna Selbrek, que ahora enseña el mismo oficio a otras personas.\n\nLa Campana Blanca es una orden religiosa que dirige Fenna Selbrek, custodia del altar. Quiere atraer peregrinos al santuario con la promesa de una curación. Su peso en el lugar es escaso. La Campana Blanca copió el oficio del Buey Plateado y lo vendió más barato.\n\nEl Buey Plateado es una liga de campesinos. Su responsable es Orlan Hellbrek, rico mercader. Pocos lo temen, y unos cuantos cuentan con él. Su propósito declarado es dar a cada pareja joven una parcela propia que labrar. Puede contar con Felisenne Jedmond y Sildan Isenvald.\n\nHay lazos entre vecinos que todo el mundo conoce. Sildan Isenvald montó guardia toda una noche ante la puerta de Orlan Hellbrek cuando llegaron las amenazas. Jorlin Yenkamp escondió a la familia de Orlan Hellbrek durante una noche de disturbios, y desde entonces la puerta de Orlan Hellbrek está siempre abierta para Jorlin Yenkamp.\n\nFIESTAS Y COSTUMBRES:\nEl Día del Agua Dulce (verano): Antes del calor del día se abre el pozo principal de Cindercot, y todas las jarras del lugar se llenan gratis por amor a la Abuela Ceniza. Las disputas por derechos de agua se llevan al brocal del pozo y se resuelven allí antes de la puesta de sol. Se espera que asista Felisenne Jedmond (matriarca), que gobierna Cindercot.\n\nEl Día de las Lámparas Perdidas (otoño): Se deja encendida una lámpara a la boca del pozo por cada minero que no ha vuelto a subir. Las familias se sientan junto a ellas en silencio durante una hora, y luego todo Cindercot comparte la cena, con un sitio vacío puesto por cada uno de los perdidos. Ese día la gente sigue lo que dispone Fenna Selbrek (custodia del altar).\n\nCostumbres:\n- A la hora más calurosa del día el lugar enmudece y todo se detiene, incluidas las discusiones, que se retoman al atardecer. Al que trabaja a mediodía se le tiene por tonto o por endeudado.\n\nRUMORES:\n1. Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello.\n2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.\n3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio."
   },
   "hooks": [
     {
       "key": "crime_high",
       "rumour": {
-        "en": "A pickpocket with a missing finger has lightened half the visitors this month, and nobody can say where she goes afterwards.",
-        "es": "Una ladrona de bolsillos con un dedo menos ha aligerado a media docena de visitantes este mes, y nadie sabe adónde va después."
+        "en": "They say a child gang has been working the lanes for a season, and the clever ones have their own seal.",
+        "es": "Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello."
       },
       "truth": {
-        "en": "She is a runaway apprentice who steals only to buy back her younger brother's indenture from a cruel master. She will return everything if that debt is cancelled. The master has heard of her and is paying someone to catch her, and he will not ask first.",
-        "es": "Es una aprendiza fugada que roba solo para rescatar el contrato de su hermano pequeño, en manos de un maestro cruel. Lo devolvería todo a cambio de que se cancele esa deuda. El maestro ha oído hablar de ella y paga a alguien para atraparla, sin hacer preguntas."
+        "en": "The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.",
+        "es": "A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel."
       },
       "sources": [
         "crime_rate"
       ]
     },
     {
-      "key": "np_healer_jars",
+      "key": "g_apprentice_gone",
       "rumour": {
-        "en": "Three nights running the night bell of The Open Sprig was rung and nobody was at the door; each morning a sealed jar waited on the step.",
-        "es": "Tres noches seguidas sonó la campana nocturna de la Ramita Abierta y no había nadie en la puerta; cada mañana esperaba en el umbral un tarro sellado."
+        "en": "Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.",
+        "es": "Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar."
       },
       "truth": {
-        "en": "The jars hold a salve made from a recipe stolen from a noble house, where it is kept for the family alone. A former servant of the house sends it to where it is certain to be used, and hides from those who hunt for the thief. Protect the sender, or sell the sender to the house.",
-        "es": "Los tarros contienen un ungüento hecho con una receta robada a una casa noble, que la guarda solo para la familia. Un antiguo criado de esa casa lo manda adonde seguro se va a usar, y se esconde de quienes buscan al ladrón. Cabe proteger al remitente, o venderlo a la casa."
+        "en": "The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.",
+        "es": "El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices."
       },
-      "sources": [
-        "notable_places"
-      ]
+      "sources": []
     },
     {
-      "key": "society_26a38a23",
+      "key": "society_9c86c4ce",
       "rumour": {
-        "en": "The Grey Tower has aired the old rooms and hung the banners, and nobody knows for whom.",
-        "es": "La Torre Gris ha aireado las salas viejas y colgado los estandartes, y nadie sabe para quién."
+        "en": "The White Bell has begun to feed the hungry at its door and asks nothing in return.",
+        "es": "La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio."
       },
       "truth": {
-        "en": "The Grey Tower, led by Kalvira Kolvane, wants to keep the ruling seat inside the family, and it goes about it by sending gifts at every wedding and every funeral. A guest of rank is expected, and The Grey Tower wants to impress that person because of what it wants. If the visit goes badly, the house loses more than face.",
-        "es": "La Torre Gris, que dirige Kalvira Kolvane, quiere mantener el mando dentro de la familia. Actúa enviando regalos a cada boda y a cada entierro. Se espera a un invitado de rango, y La Torre Gris quiere impresionarlo por lo que desea. Si la visita sale mal, la casa perderá algo más que el prestigio."
+        "en": "Under Fenna Selbrek, The White Bell exists for one thing: to bring pilgrims to the shrine with a promise of healing. It works by guarding the burial customs that bring it fees and respect. Not yet. It is building a debt of gratitude that it will call in when it needs the street. A rival temple will try to do better, and the poor will go where the bread is best.",
+        "es": "Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor."
       },
       "sources": [
         "society"

@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about the public factions (see ``hook_society_blocks``).
+"""Rumours about the public factions (see ``hook_society_blocks``).
 
 The third and fourth texts of a line are the stake: the truth of the hook is a frame of
 ``hook_society_factions.FRAMES`` (the leader, the goal and the method that are stored) followed by
@@ -11,7 +11,6 @@ from .hook_society_blocks import Text, block
 FACTIONS: dict[str, list[Text]] = {}
 
 FACTIONS["guild"] = block(
-    4,
     """
 A guild seal has turned up on tools that never passed through the hands of <f>. || Ha aparecido el sello del gremio en herramientas que nunca pasaron por las manos <f_de>. || Somebody is selling cheap work under its mark. Buyers have begun to doubt every tool, and <f> must find the forger before the doubt costs it its name. A forger who is caught can be made to name the supplier. || Alguien vende obra barata con su marca. Los compradores empiezan a dudar de cada herramienta, y <f> debe encontrar al falsificador antes de que la duda le cueste el nombre. Un falsificador atrapado puede ser obligado a delatar a su proveedor.
 Apprentices of <f> go from house to house collecting broken tools. || Los aprendices <f_de> van de casa en casa recogiendo herramientas rotas. || They are building a pile to prove that goods sold by outsiders break within a month, and the pile will be shown at the next gathering. A tool that is mended and returned would cost the guild its proof. || Están formando un montón para probar que el género de los forasteros se rompe en un mes, y lo enseñarán en la próxima reunión. Una herramienta arreglada y devuelta le quitaría al gremio su prueba.
@@ -29,7 +28,6 @@ People say <f> never forgets a slight and keeps a book of names. || Dicen que <f
 )
 
 FACTIONS["merchants"] = block(
-    4,
     """
 Strangers in good coats have been counting the wagons of <f> at dawn. || Unos forasteros con buenos abrigos cuentan al amanecer los carros <f_de>. || A rival house from another town is measuring <f>'s trade before it moves in. Feed them false numbers, or sell them the true ones, and either way the house will remember the person. || Una casa rival de otra población mide el negocio <f_de> antes de instalarse. Quien les dé cifras falsas, o les venda las verdaderas, será recordado por esa casa de cualquier modo.
 <f> has begun to pay its debts early, to everyone, in person. || <f> ha empezado a pagar sus deudas antes de tiempo, a todos y en persona. || It is raising credit for a large venture and wants a spotless name first. The venture needs partners who ask few questions. Be the partner and share the profit, or be the creditor who spoils the surprise. || Está reuniendo crédito para una gran empresa y quiere antes un nombre sin mancha. La empresa necesita socios que pregunten poco. Quien sea el socio compartirá el beneficio; quien sea el acreedor estropeará la sorpresa.
@@ -47,7 +45,6 @@ A song mocking <f> is sung in the taverns, and <a> has been seen tapping a foot.
 )
 
 FACTIONS["noble"] = block(
-    4,
     """
 The banners of <f> were taken down for cleaning, and the servants will not say when they will go up again. || Han quitado los estandartes <f_de> para limpiarlos, y los criados no dicen cuándo volverán a ponerlos. || The banners are down because a marriage or an alliance is being decided and the house does not wish to be seen on either side. When they go up again, the choice is made. Learn the choice first and profit. || Los estandartes están quitados porque se decide un matrimonio o una alianza y la casa no quiere que la vean de ningún lado. Cuando vuelvan a subir, la elección estará hecha. Quien la sepa primero sacará partido.
 <a>, who heads <f>, has ordered the family portraits turned to the wall. || <a>, que encabeza <f>, ha ordenado volver contra la pared los retratos de la familia. || A shameful discovery about an ancestor has reached <a>, who fears it will become public. The truth would harm the house's claim. A student of old records would be a danger, or a find. || A <a> ha llegado un descubrimiento vergonzoso sobre un antepasado, y teme que se haga público. La verdad dañaría los derechos de la casa. Un estudioso de viejos registros sería un peligro, o un hallazgo.
@@ -65,7 +62,6 @@ The roof of the hall of <f> was repaired with gold paint, and the poor laugh. ||
 )
 
 FACTIONS["temple"] = block(
-    4,
     """
 The oldest bell of <f> was taken down in the night, and the brothers say it was cracked. || Descolgaron de noche la campana más antigua <f_de>, y los hermanos dicen que estaba rajada. || It was not cracked: something was hidden inside it, and the order moved it before anybody could ask. The bell now lies in a cellar under a cloth. Whoever climbs the tower finds an empty frame and a rope that is too new. || No estaba rajada: dentro había algo escondido, y la orden lo trasladó antes de que nadie preguntara. La campana yace ahora en un sótano bajo un paño. Quien suba a la torre encontrará un armazón vacío y una cuerda demasiado nueva.
 <f> has begun to feed the hungry at its door and asks nothing in return. || <f> ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio. || Not yet. It is building a debt of gratitude that it will call in when it needs the street. A rival temple will try to do better, and the poor will go where the bread is best. || Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarlo, y los pobres irán donde el pan sea mejor.
@@ -83,7 +79,6 @@ Children of the quarter sing a hymn that <f> never taught them. || Los niños de
 )
 
 FACTIONS["criminal"] = block(
-    4,
     """
 Tavern keepers who pay <f> sleep soundly, and those who do not have taken to sleeping in their cellars. || Los taberneros que pagan a <f> duermen tranquilos, y los que no pagan han tomado la costumbre de dormir en el sótano. || The dues buy more than safety: those who pay are warned when the watch will raid. Those who do not are warned in another way. A keeper who carried the warning to the watch would become a hero or a corpse. || Las cuotas compran algo más que seguridad: a quien paga lo avisan cuando la ronda va a registrar. A quien no paga lo avisan de otro modo. Un tabernero que llevara el aviso a la ronda se convertiría en un héroe o en un cadáver.
 A pickpocket of <f> returned a purse to its owner with an apology and a bow. || Un ladrón <f_de> devolvió una bolsa a su dueño con una disculpa y una reverencia. || The purse belonged to somebody <f> cannot afford to offend: an officer or a person of a higher house. The apology admits that the band can be careless. A witness to the scene has the band's attention now. || La bolsa era de alguien a quien <f> no puede permitirse ofender: un oficial o una persona de una casa superior. La disculpa admite que la banda puede ser descuidada. Un testigo de la escena tiene ya la atención de la banda.
@@ -101,7 +96,6 @@ A rival of <f> was found sitting in a chair outside the baker's, smiling and una
 )
 
 FACTIONS["guard"] = block(
-    4,
     """
 The sentries of <f> salute a certain window at the end of every watch, and nobody has asked who lives there. || Los centinelas <f_de> saludan a cierta ventana al terminar cada guardia, y nadie ha preguntado quién vive allí. || A retired sergeant still gives advice from the window, and the advice is better than the captain's. The circle needs the sergeant and the captain resents it. Whoever sides with one will lose the other. || Un sargento retirado sigue dando consejos desde la ventana, y los consejos son mejores que los del capitán. El círculo necesita al sargento y el capitán lo resiente. Quien se ponga de parte de uno perderá al otro.
 Members of <f> were seen at dawn practising a drill that nobody recognised. || Vieron a miembros <f_de> practicar al amanecer un ejercicio que nadie reconoció. || It is a drill from another army, learned from a deserter, and meant for a danger not yet named. The circle cannot admit it knows the foreign way. A deserter who is found would be a gift or a scandal. || Es un ejercicio de otro ejército, aprendido de un desertor, y pensado para un peligro que aún no tiene nombre. El círculo no puede admitir que conoce la forma extranjera. Un desertor hallado sería un regalo o un escándalo.
@@ -119,7 +113,6 @@ A sentry of <f> was seen weeping at the foot of a tree. || Vieron a un centinela
 )
 
 FACTIONS["scholars"] = block(
-    4,
     """
 <f> has asked every household for old letters and promises to return them. || <f> ha pedido a todas las casas cartas antiguas y promete devolverlas. || It is looking for a particular hand or a family record to settle a question of old claims. When it finds the document, it will not be returned. A household that hides the letter keeps a bargaining chip. || Busca una letra concreta o un registro familiar para resolver una cuestión de viejos derechos. Cuando halle el documento, no lo devolverá. Una casa que esconda la carta conserva una ficha de negociación.
 The members of <f> were seen on the hill at night with instruments, looking at the sky. || Vieron a los miembros <f_de> en la colina de noche, con instrumentos, mirando el cielo. || They are measuring an omen that they do not want the temple to know about. The measurement says something worrying, and they differ on what. A reading that is leaked would start a panic. || Miden un presagio que no quieren que el templo conozca. La medición dice algo inquietante, y no se ponen de acuerdo sobre qué. Una lectura filtrada provocaría pánico.
@@ -137,7 +130,6 @@ Dust from the archive of <f> was found in the pockets of a stranger. || Encontra
 )
 
 FACTIONS["popular"] = block(
-    4,
     """
 <f> holds its meetings in a different yard each night, and the yards are always crowded. || <f> celebra sus reuniones en un patio distinto cada noche, y los patios siempre están llenos. || Moving the meeting keeps the authorities from planning to break it up, and tells <f> which yards have friends. A yard that refuses it has made a choice, and the choice will be remembered. || Cambiar de sitio impide que las autoridades planeen disolverla, y le dice a <f> qué patios tienen amigos. Un patio que la rechace habrá tomado una decisión, y se recordará.
 Children sing a song with new words about the people in charge. || Los niños cantan una canción con letra nueva sobre los que mandan. || <f> wrote the words and taught them to the children because nobody punishes children. The song is a test of how far it can go. Silence the singers and the song will grow louder. || <f> escribió la letra y se la enseñó a los niños porque a nadie se le ocurre castigar a los niños. La canción es una prueba de hasta dónde se puede llegar. Quien calle a los cantores hará que la canción suene más fuerte.
@@ -155,7 +147,6 @@ Fresh water now runs in the poorest street from a well dug overnight, and the di
 )
 
 FACTIONS["farmers"] = block(
-    4,
     """
 The farmers of <f> have agreed to bring no more than half their grain to town this autumn. || Los campesinos <f_de> han acordado llevar al pueblo no más de la mitad de su grano este otoño. || It is a quiet refusal meant to raise the price, and the league needs a few outsiders to hold out too. Lone growers who sell at the old price will be visited. A buyer who offers more privately would break the league. || Es una negativa callada para subir el precio, y la liga necesita que algunos de fuera también se mantengan. A los agricultores sueltos que vendan al precio de siempre los visitarán. Un comprador que ofrezca más en privado rompería la liga.
 A scarecrow wearing an official's old hat has appeared in a field of <f>. || Ha aparecido en un campo <f_de> un espantapájaros con el viejo sombrero de un oficial. || The scarecrow is a joke that is also a message to the official, who pretends not to see it. The farmers laugh and the official does not. Take the hat down and you take a side. || El espantapájaros es una broma que además es un mensaje al oficial, que finge no verlo. Los campesinos se ríen y el oficial no. Quien quite el sombrero tomará partido.
@@ -173,7 +164,6 @@ A fence of <f> was moved a stride at night, and the neighbour has not yet notice
 )
 
 FACTIONS["caravaneers"] = block(
-    4,
     """
 Wagons of <f> arrive and leave on the same day and unload nothing. || Los carros <f_de> llegan y se van el mismo día sin descargar nada. || They are a decoy or a courier chain: the real goods come another way. Whoever checks the wagons learns nothing and is noticed. Whoever follows one finds the meeting place. || Son un señuelo o una cadena de mensajeros: la mercancía de verdad llega por otro camino. Quien registre los carros no sabrá nada y será notado. Quien siga uno encontrará el punto de encuentro.
 <a>, who leads <f>, has been buying maps from anyone who sells them. || <a>, que dirige <f>, compra mapas a todo el que los vende. || A new route is being planned to avoid a toll or a danger. The maps disagree, and that suits <a>, who wants the real route to stay hidden. A mapmaker who sold the truth to a rival would hurt the league. || Se planea una ruta nueva para evitar un peaje o un peligro. Los mapas no coinciden, y eso conviene a <a>, que quiere que la ruta verdadera quede oculta. Un cartógrafo que vendiera la verdad a un rival perjudicaría a la hermandad.
@@ -191,7 +181,6 @@ Hands of <f> wear a red knot on the belt, and a hand without one is not served. 
 )
 
 FACTIONS["veterans"] = block(
-    4,
     """
 The veterans of <f> gather on the same night every year and say they drink to nobody. || Los veteranos <f_de> se reúnen la misma noche cada año y dicen que beben por nadie. || They drink to a company lost in a battle for which they were blamed. One of them has begun to say that the blame belongs to someone still alive. If the name is spoken aloud, it will be a duel or a trial. || Beben por una compañía perdida en una batalla de la que los culparon. Uno de ellos ha empezado a decir que la culpa es de alguien que sigue vivo. Si se pronuncia el nombre, habrá un duelo o un juicio.
 <a>, who leads <f>, was seen cleaning an old sword that has not been drawn in years. || Vieron a <a>, que dirige <f>, limpiar una vieja espada que no se desenvainaba desde hacía años. || A summons is coming, and <a> expects to be needed. The sword is a symbol but the readiness is real. A messenger who arrives with the wrong news would be the first to feel the edge. || Se acerca una llamada, y <a> espera que lo necesiten. La espada es un símbolo, pero la disposición es real. Un mensajero que llegue con malas noticias sería el primero en notar el filo.
@@ -209,7 +198,6 @@ Two veterans of <f> were seen shaking hands after twenty years of silence. || Vi
 )
 
 FACTIONS["household"] = block(
-    4,
     """
 The retainers of <f> have begun to speak well of the house to everyone they meet. || Los allegados <f_de> han empezado a hablar bien de la casa a todo el que encuentran. || It is a campaign: <f> wants to improve a tarnished name before something important. The praise is overdone and people have noticed. A retainer who told the truth would be a prize to a rival. || Es una campaña: <f> quiere mejorar un nombre empañado antes de algo importante. Los elogios son excesivos y la gente lo ha notado. Un allegado que dijera la verdad sería un premio para un rival.
 <a>, who leads <f>, has taken to locking up the cutlery every night, and the servants resent it. || A <a>, que dirige <f>, le ha dado por guardar bajo llave los cubiertos cada noche, y los criados lo resienten. || Something valuable is missing, and <a> suspects a servant and is waiting. A false accusation would turn the household on itself. The real thief is a guest. || Falta algo valioso, y <a> sospecha de un criado y espera. Una acusación falsa volvería la casa contra sí misma. El verdadero ladrón es un invitado.
@@ -227,7 +215,6 @@ A cook of <f> died, and the house held a funeral as for a member of the family. 
 )
 
 FACTIONS["burghers"] = block(
-    4,
     """
 <f> has asked every householder on the main street to paint the door the same colour. || <f> ha pedido a todos los vecinos de la calle mayor que pinten la puerta del mismo color. || It is a show of unity before an inspection, meant to impress an official, and the colour is a proof of numbers. Those who refuse will be marked as outsiders. A dye-seller has noticed and doubled the price. || Es una demostración de unidad antes de una inspección, para impresionar a un oficial, y el color es una prueba de cifras. Quienes se nieguen quedarán marcados como ajenos. Un vendedor de tintes lo ha notado y ha doblado el precio.
 <a>, who leads <f>, was seen measuring the width of the road with a rope. || Vieron a <a>, que dirige <f>, medir con una cuerda el ancho del camino. || The league plans to widen or narrow the road to favour its members' houses. An old charter says that the road is narrower than it should be. Whoever finds the charter first can use it. || La liga planea ensanchar o estrechar el camino en favor de las casas de sus miembros. Un viejo privilegio dice que el camino es más estrecho de lo debido. Quien encuentre primero el documento podrá usarlo.
@@ -245,7 +232,6 @@ Rumour says <f> has a secret vault under the oldest house. || Dicen que <f> tien
 )
 
 FACTIONS["court"] = block(
-    4,
     """
 <f> has begun to wear one colour, and the others at court have started to wear another. || <f> ha empezado a vestir de un color, y los demás de la corte han empezado a vestir de otro. || The colours mark the sides of a quarrel about the succession, and everyone is finding a place. Somebody who wears both is suspected by both. A tailor knows who is changing sides before the side knows. || Los colores marcan los bandos de una disputa por la sucesión, y todos buscan su sitio. Quien lleve los dos será sospechoso para ambos. Un sastre sabe quién cambia de bando antes de que lo sepa el bando.
 A page of <f> was seen carrying a message sewn into a sleeve. || Vieron a un paje <f_de> llevar un mensaje cosido en una manga. || The message is a love letter, a bribe or a warning, and in any case it will change a vote. The page does not know which. A person who intercepted it could choose what the vote will be. || El mensaje es una carta de amor, un soborno o una advertencia, y en cualquier caso cambiará un voto. El paje no sabe cuál. Quien lo interceptara podría elegir cómo será el voto.

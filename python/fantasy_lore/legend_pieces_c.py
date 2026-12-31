@@ -1,4 +1,4 @@
-"""Legend pieces of content version 19, third block: the sayings (what people say now) and the truths
+"""Legend pieces, third block: the sayings (what people say now) and the truths
 (what is really so, for the game master). Read ``legend_pieces`` for the format and
 ``docs/LOCAL_LEGENDS.md`` for the design."""
 

@@ -1,4 +1,4 @@
-"""The space of the skeletons of the local legends and a seeded bijection onto it (content version 19).
+"""The space of the skeletons of the local legends and a seeded bijection onto it.
 
 A skeleton is one piece of each of the six tables, so with tables of ``n1`` .. ``n6`` pieces there
 are ``n1 * n2 * ... * n6`` of them. Each is a number from 0 to ``total - 1`` in a mixed radix: the

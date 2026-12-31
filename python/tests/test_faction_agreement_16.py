@@ -1,10 +1,5 @@
-"""Content version 16: the rest of the Spanish agreement with the faction names.
-
-Version 15 made the reasons, rumours, goals, methods, ties and the opening of the faction
-paragraph agree with the gender and number of the name of the faction. Version 16 does the same
-for the sentences that follow the opening (the strength, the goal, the members) and for the lines
-of the game master about a hidden faction. A text of ``AGREEMENT_16`` is read through the text that
-version 15 gives; versions 1 to 15 still give what they gave.
+"""The rest of the Spanish agreement with the faction names: the sentences of the paragraph and the
+lines of the game master (``faction_agreement.AGREEMENT_16``).
 """
 
 import re
@@ -12,7 +7,7 @@ from collections import Counter
 
 import pytest
 
-from fantasy_lore import EnclaveGenerator, SettlementType, content
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore import faction_agreement as fa
 from fantasy_lore import faction_lore as fl
 from fantasy_lore.faction_lore import (
@@ -21,9 +16,7 @@ from fantasy_lore.faction_lore import (
     MEMBERS_ONE_ES,
     STRENGTH_ES,
     factions_master,
-    factions_section,
 )
-from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
 from fantasy_lore.society import agree
@@ -150,25 +143,12 @@ def test_the_table_holds_the_texts_that_were_audited_and_none_twice():
     assert not set(keys) & set(fa.AGREEMENT_15)
 
 
-def test_versions_up_to_fifteen_read_the_old_text_and_sixteen_the_marked_one():
-    for version in (1, 9, 14, 15):
-        with content.using_content(version):
-            for key in fa.AGREEMENT_16:
-                assert fa.corrected(key) == key
-    with content.using_content(16):
-        for key, marked in fa.AGREEMENT_16.items():
-            assert fa.corrected(key) == marked
-
-
-def test_a_text_corrected_in_fifteen_can_be_corrected_again_in_sixteen(monkeypatch):
+def test_a_text_corrected_once_can_be_corrected_again(monkeypatch):
     old = "<a> <a:ha|han> hecho de <b> su voz ante quienes mandan."
     marked_15 = fa.AGREEMENT_15[fa.original(old)]
     twice = "<f:Primero|Primeros> <a:ha|han> hecho"
     monkeypatch.setitem(fa.AGREEMENT_16, marked_15, twice)
-    with content.using_content(15):
-        assert fa.corrected(fa.original(old)) == marked_15
-    with content.using_content(16):
-        assert fa.corrected(fa.original(old)) == twice
+    assert fa.corrected(fa.original(old)) == twice
 
 
 # -- the words --------------------------------------------------------------------------------------
@@ -203,23 +183,19 @@ def test_the_strengths_of_a_name_in_each_gender_and_number():
             "mp": "Pocos se atreven a plantarles cara.",
         },
     }
-    with content.using_content(16):
-        for old, by_grammar in cases.items():
-            for kind, expected in by_grammar.items():
-                assert agree(fa.said(old, {"f": kind}), "m") == expected, (old, kind)
-    with content.using_content(15):
-        assert fa.said("Tiene su peso en el lugar.", {"f": "fp"}) == "Tiene su peso en el lugar."
+    for old, by_grammar in cases.items():
+        for kind, expected in by_grammar.items():
+            assert agree(fa.said(old, {"f": kind}), "m") == expected, (old, kind)
 
 
 def test_the_goal_sentences_and_the_members_agree_with_a_plural_name():
-    with content.using_content(16):
-        said = {
-            kind: [
-                fa.said(t, {"f": kind})
-                for t in ("No oculta que quiere <goal>.", "Cuenta a <list> entre los suyos.")
-            ]
-            for kind in fa.GRAMMARS
-        }
+    said = {
+        kind: [
+            fa.said(t, {"f": kind})
+            for t in ("No oculta que quiere <goal>.", "Cuenta a <list> entre los suyos.")
+        ]
+        for kind in fa.GRAMMARS
+    }
     assert said["fs"] == ["No oculta que quiere <goal>.", "Cuenta a <list> entre los suyos."]
     assert said["mp"] == ["No ocultan que quieren <goal>.", "Cuentan a <list> entre los suyos."]
 
@@ -240,7 +216,7 @@ def no_bonds(monkeypatch):
 @pytest.mark.parametrize("kind", fa.GRAMMARS)
 def test_every_sentence_of_the_paragraph_agrees_with_the_name_in_every_variant(kind, no_bonds):
     """Every strength, goal, members and order of the paragraph, for a name of each grammar."""
-    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3, content=16)
+    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3)
     base = next(f for f in settlement.society.factions if f.public and len(f.members) > 1)
     one = next((f for f in settlement.society.factions if f.public and len(f.members) == 1), None)
     seen = Counter()
@@ -257,17 +233,16 @@ def test_every_sentence_of_the_paragraph_agrees_with_the_name_in_every_variant(k
 
 @pytest.mark.parametrize("kind", fa.GRAMMARS)
 def test_every_option_of_the_strength_the_goal_and_the_members_is_read_for_the_name(kind):
-    with content.using_content(16):
-        for text in [*_strengths(), *GOAL_ES, *MEMBERS_ES, *MEMBERS_ONE_ES]:
-            text = agree(fa.said(text, {"f": kind}), "m")
-            _check(text, kind, text)
+    for text in [*_strengths(), *GOAL_ES, *MEMBERS_ES, *MEMBERS_ONE_ES]:
+        text = agree(fa.said(text, {"f": kind}), "m")
+        _check(text, kind, text)
 
 
 @pytest.mark.parametrize("stype", [SettlementType.CAPITAL, SettlementType.CITY])
 def test_the_paragraphs_and_the_master_lines_of_many_settlements_agree(stype):
     seen = Counter()
     for seed in range(120):
-        settlement = SYSTEM.generate_settlement(stype, seed=seed, content=16)
+        settlement = SYSTEM.generate_settlement(stype, seed=seed)
         by_name = {f.name.es: fa.grammar(f.name.es) for f in settlement.society.factions}
         for index, faction in enumerate(fl.public_factions(settlement)):
             original = fl._relation_sentences
@@ -321,19 +296,14 @@ def _hidden(settlement, name: str):
         ("fp", "(ocultas: una banda criminal), dirigidas por"),
     ],
 )
-def test_a_hidden_faction_is_hidden_and_led_by_its_name_from_version_sixteen(kind, words):
-    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3, content=16)
+def test_a_hidden_faction_is_hidden_and_led_by_its_name(kind, words):
+    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3)
     _hidden(settlement, NAMES[kind])
     assert words in factions_master(settlement, Language.ES)
-    settlement.content = 15
-    old = factions_master(settlement, Language.ES)
-    assert "(oculta: una banda criminal), dirigida por" in old
-    settlement.content = 14
-    assert "(oculta: una banda criminal), dirigida por" in factions_master(settlement, Language.ES)
 
 
 def test_the_master_line_of_the_example_of_the_audit():
-    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3, content=16)
+    settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=3)
     hidden = _hidden(settlement, "Los Hermanos de la Mano Vacía")
     hidden.kind = "popular"
     line = factions_master(settlement, Language.ES).splitlines()[1]
@@ -344,44 +314,4 @@ def test_the_master_line_of_the_example_of_the_audit():
     )
 
 
-def test_the_english_text_does_not_change():
-    for seed in range(5):
-        old = SYSTEM.generate_settlement(SettlementType.CITY, seed=seed, content=15)
-        new = SYSTEM.generate_settlement(SettlementType.CITY, seed=seed, content=16)
-        assert factions_section(old, Language.EN) == factions_section(new, Language.EN)
-        assert factions_master(old, Language.EN) == factions_master(new, Language.EN)
-
-
 # -- the settlement ---------------------------------------------------------------------------------
-
-
-@pytest.mark.parametrize("stype", list(SettlementType))
-def test_version_sixteen_changes_words_and_nothing_else(stype):
-    """The draws do not move: the same factions, people and bonds, the same English."""
-    from fantasy_lore.enclave import settlement_to_dict
-
-    for seed in range(15):
-        old = settlement_to_dict(SYSTEM.generate_settlement(stype, seed=seed, content=15))
-        new = settlement_to_dict(SYSTEM.generate_settlement(stype, seed=seed, content=16))
-        assert old.pop("content") == 15 and new.pop("content") == 16
-        old.pop("lore"), new.pop("lore")  # the words of the paragraph are in the lore
-        assert old == new, (stype, seed)
-        for language in Language:
-            text = settlement_full(
-                SYSTEM.generate_settlement(stype, seed=seed, content=16), language
-            )
-            assert not LEFT_OVER.search(text), (stype, seed, language)
-
-
-def test_the_checker_finds_the_gap_that_version_fifteen_left(no_bonds):
-    """In version 15 the sentences after the opening keep the agreement of the kind."""
-    failures = 0
-    for seed in range(30):
-        settlement = SYSTEM.generate_settlement(SettlementType.CAPITAL, seed=seed, content=15)
-        for index, faction in enumerate(fl.public_factions(settlement)):
-            kind = fa.grammar(faction.name.es)
-            try:
-                _check(_paragraph(settlement, faction, index), kind, "v15")
-            except AssertionError:
-                failures += 1
-    assert failures > 10

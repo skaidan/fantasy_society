@@ -1,4 +1,4 @@
-"""Rumours of content version 4 about the relations between two people (see ``hook_society_blocks``).
+"""Rumours about the relations between two people (see ``hook_society_blocks``).
 
 One block for each (kind, known) of ``hook_society_people.RELATIONS``. For a secret relation the
 rumour names only ``<a>`` and the truth names ``<b>``; ``<reason>`` is the stored reason, a whole
@@ -10,7 +10,6 @@ from .hook_society_blocks import Text, block
 RELATIONS: dict[tuple[str, bool], list[Text]] = {}
 
 RELATIONS[("alliance", True)] = block(
-    4,
     """
 <a> and <b> bought a cart between them, and by now nobody can say whose it is. || <a> y <b> compraron un carro entre los dos, y a estas alturas nadie sabe de quién es. || It is true, and the cart is only the part that shows: they share a purse, and each can empty it without asking. So far neither has, but whoever is owed by one is in practice owed by both. Offer a very good price for the cart and see which of them answers first. || Es cierto, y el carro es solo la parte visible: comparten una bolsa y cualquiera de los dos puede vaciarla sin preguntar. Hasta ahora ninguno lo ha hecho, pero a quien le debe uno le deben, en la práctica, ((los dos|las dos)). Quien ofrezca un precio muy bueno por el carro verá cuál de ellos responde primero.
 When <a> is called to answer for something, <b> is always found in the front row. || Cuando llaman a <a> a dar cuentas de algo, <b> siempre está sentad[o|a] en primera fila. || Half true. <b> comes to listen, not to defend: [he|she] is collecting every word <a> says so that nobody can twist it later. <a> is grateful and does not know that <b> writes it all down. If those notes are read by the wrong person, they prove the alliance and a good deal more. || En parte. <b> va a escuchar, no a defender: recoge cada palabra de <a> para que luego nadie pueda tergiversarla. <a> lo agradece y no sabe que <b> lo anota todo. Si esas notas las lee quien no debe, probarán la alianza y bastante más.
@@ -24,7 +23,6 @@ Each of <a> and <b> has a key to the other's house, they say, and uses it. || Di
 )
 
 RELATIONS[("alliance", False)] = block(
-    4,
     """
 <a> leaves a lamp in the window on certain nights and puts it out before the watch passes. || <a> deja una lámpara en la ventana ciertas noches y la apaga antes de que pase la ronda. || The lamp is a signal for <b>: lit means come, dark means stay away. Neither wants the watch to ask who answers it. Put out the lamp at the wrong moment and you will see <b> arrive anyway, to find out why. || La lámpara es una señal para <b>: encendida significa que venga, apagada que no se acerque. Ninguno quiere que la ronda pregunte quién responde. Quien apague la lámpara en mal momento verá llegar a <b> de todos modos, a averiguar qué pasa.
 <a> has begun to buy two of everything, and gives one away without saying to whom. || <a> ha empezado a comprar dos de todo y regala uno sin decir a quién. || The second one goes to <b>, who cannot be seen shopping from <a>'s sellers. Each supplies the other with what the other's trade refuses to sell. Ask the sellers and you learn that the orders always arrive in matching pairs. || El segundo va para <b>, a quien no conviene que vean comprando a los proveedores de <a>. Cada uno surte al otro de lo que el gremio del otro se niega a vender. Quien pregunte a los vendedores sabrá que los pedidos siempre llegan por parejas.
@@ -38,7 +36,6 @@ Whenever a rival of <a> has a small setback, <a> is the first to send a kind wor
 )
 
 RELATIONS[("debt", True)] = block(
-    4,
     """
 <a> pays for every round when <b> is at the table, and <b> lets <a>. || <a> paga todas las rondas cuando <b> está en la mesa, y <b> se lo permite. || It is interest in kind. <reason> <a> thinks the rounds keep the account square, but <b> keeps another account, in which rounds count for nothing and favours for everything. The day <b> asks a favour, <a> will learn how large the debt really is. || Es un interés en especie. <reason> <a> cree que las rondas mantienen las cuentas al día, pero <b> lleva otra cuenta, en la que las rondas no valen nada y los favores lo valen todo. El día que <b> pida un favor, <a> sabrá lo grande que es de verdad la deuda.
 It is said that <b>'s name is on the deed to <a>'s house, though <a> still lives in it. || Dicen que el nombre de <b> figura en la escritura de la casa de <a>, aunque <a> siga viviendo en ella. || The deed is only a guarantee. <reason> <b> has never claimed the house and says so loudly, which is what makes <a> uneasy. If the house changes hands for any reason, the guarantee goes with it. || La escritura es solo una garantía. <reason> <b> nunca ha reclamado la casa y lo repite en voz alta, que es lo que inquieta a <a>. Si la casa cambia de manos por la razón que sea, la garantía irá con ella.
@@ -52,7 +49,6 @@ People joke that <a> works for <b> for nothing, and <a> does not laugh. || La ge
 )
 
 RELATIONS[("debt", False)] = block(
-    4,
     """
 <a> counts coins at night behind a shuttered window, and always ends one coin short. || <a> cuenta monedas de noche tras una ventana cerrada, y siempre le falta una. || The missing coin is the interest due to <b>, one coin a week, which <a> has never missed. <reason> Anybody who leaves a coin on the sill one night will find it gone, and <b> will know that somebody knows. || La moneda que falta es el interés debido a <b>, una por semana, que <a> nunca ha dejado de pagar. <reason> Quien deje una moneda en el alféizar una noche la verá desaparecer, y <b> sabrá que alguien sabe.
 <a> was seen carrying a family keepsake to a back door at dusk and coming back without it. || Vieron a <a> llevar un recuerdo de familia a una puerta trasera al anochecer y volver sin él. || The keepsake is pledged to <b> as a guarantee. <reason> <a> means to redeem it before the season ends and has told nobody. Redeem it first and <a> is yours, or not, depending on what you want in return. || El recuerdo es una prenda en garantía para <b>. <reason> <a> piensa rescatarlo antes de que acabe la temporada y no se lo ha dicho a nadie. Quien lo rescate antes tendrá a <a> de su parte, o no, según lo que pida a cambio.
@@ -66,7 +62,6 @@ Somebody pays <a>'s tab at the tavern every week, and <a> pretends not to know w
 )
 
 RELATIONS[("rivalry", True)] = block(
-    4,
     """
 <a> and <b> opened stalls on opposite sides of the square, and the customers are made to choose a side. || <a> y <b> han puesto puestos en lados opuestos de la plaza, y a la clientela la obligan a elegir bando. || The rivalry is half staged: both profit from the crowd it draws. But a real insult hides under the show, and when it surfaces the show will stop. Whoever brings the two to the same table could earn both their gratitude and their fury. || La rivalidad es en parte teatro: a los dos les conviene la gente que atrae. Pero bajo la función hay un insulto de verdad, y cuando salga a la luz la función terminará. Quien siente a ((los dos|las dos)) a la misma mesa se ganará su gratitud y su furia a partes iguales.
 Neither <a> nor <b> will pass the other the salt, and the whole inn has noticed. || Ni <a> ni <b> quieren pasarse la sal, y toda la posada se ha dado cuenta. || It is a ritual by now, not a grudge: they play at enemies because the street enjoys it and tips well. A real enemy of either could use the game as cover, since nobody would believe the quarrel was real. || Ya es un ritual, no un rencor: juegan a ser enemigos porque a la calle le divierte y deja buenas propinas. Un enemigo de verdad de cualquiera de los dos podría usar el juego como tapadera, porque nadie creería que la disputa fuese en serio.
@@ -80,7 +75,6 @@ When <a> wins at anything, <b> bakes for the whole street, and when <b> wins, <a
 )
 
 RELATIONS[("rivalry", False)] = block(
-    4,
     """
 <a> has stopped greeting a certain household and crosses the road to avoid it, without a word of explanation. || <a> ha dejado de saludar a cierta casa y cruza el camino para evitarla, sin dar explicación alguna. || The household is <b>'s. The quarrel is private and bitter, and both fear that a public break would force the neighbours to take sides. Whoever carries a greeting from one to the other will find out how deep it goes. || La casa es la de <b>. La disputa es privada y amarga, y los dos temen que una ruptura pública obligue a los vecinos a tomar partido. Quien lleve un saludo de uno al otro averiguará hasta dónde llega.
 <a> arrives early to every gathering to see who comes, and leaves the moment one particular person appears. || <a> llega pronto a todas las reuniones para ver quién viene, y se va en cuanto aparece cierta persona. || The person is <b>. <a> counts the allies each of them has in the room before deciding whether to stay. A seat saved beside <a>, a word at the right time, could keep {him|her} there and turn the evening. || Esa persona es <b>. <a> cuenta los aliados que tiene cada uno en la sala antes de decidir si se queda. Un asiento guardado junto a <a>, una palabra a tiempo, bastarían para que se quede y para cambiar la noche.
@@ -94,7 +88,6 @@ RELATIONS[("rivalry", False)] = block(
 )
 
 RELATIONS[("love", True)] = block(
-    4,
     """
 <a> and <b> were seen sharing a cloak in the rain, and neither cared who was watching. || Vieron a <a> y a <b> compartir una capa bajo la lluvia, y a ninguno le importó quién miraba. || It is true, and it has changed their habits: <a> and <b> have stopped hiding what the whole street already knows. The trouble is the one person who has not been told, and who is owed an explanation. || Es cierto, y ha cambiado sus costumbres: <a> y <b> han dejado de esconder lo que toda la calle ya sabe. El problema es la única persona a quien nadie ha dicho nada, y que merece una explicación.
 <a> sings in the yard every morning now, and <b> has begun to listen from the fence. || <a> canta ahora cada mañana en el patio, y <b> ha empezado a escuchar desde la valla. || Both would admit it, if asked kindly. What stops them is a quarrel between their houses that neither started. A third person who made the houses speak would be thanked for years. || Los dos lo admitirían si se les preguntara con cariño. Lo que se lo impide es una disputa entre sus casas que ninguno empezó. Quien hiciera hablar a las dos casas sería agradecido durante años.
@@ -108,7 +101,6 @@ People say <a> and <b> have chosen a day, and are waiting only for a sign. || Di
 )
 
 RELATIONS[("love", False)] = block(
-    4,
     """
 <a> keeps the same pressed flower between the pages of a ledger, a flower that does not grow in these parts. || <a> guarda la misma flor prensada entre las páginas de un libro de cuentas, una flor que aquí no crece. || It was brought by <b>, from a journey that <a> never mentions. They cannot be seen together without risk, and the flower is their only keepsake. A pinch of the right scent would lead a clever nose to <b>. || La trajo <b>, de un viaje que <a> nunca menciona. No pueden dejarse ver ((juntos|juntas)) sin riesgo, y la flor es su único recuerdo. Un toque del perfume adecuado conduciría a una nariz lista hasta <b>.
 <a> forgets to eat on the days that a certain cart is due. || <a> se olvida de comer los días en que llega cierto carro. || The cart brings letters, and one of them is from <b>, who writes from a house in the same settlement because it cannot be spoken aloud. <a> reads it in the stable. Intercept the cart and you intercept the whole affair. || El carro trae cartas, y una es de <b>, que escribe desde una casa del mismo lugar porque no se puede decir en voz alta. <a> la lee en el establo. Quien intercepte el carro interceptará todo el asunto.
@@ -122,7 +114,6 @@ RELATIONS[("love", False)] = block(
 )
 
 RELATIONS[("loyalty", True)] = block(
-    4,
     """
 <a> would not hear a word against <b> at the feast, and left the table when it was said. || <a> no quiso oír una palabra contra <b> en la fiesta, y se levantó de la mesa cuando alguien la dijo. || The loyalty is real and so is the cost: the one who spoke was the host, and <a> has not been asked back. <reason> <b> was not even there, and does not know. If told, [he|she] will feel obliged to repay it. || La lealtad es real y también el precio: quien habló era el anfitrión, y a <a> no lo han vuelto a invitar. <reason> <b> ni siquiera estaba, y no lo sabe. Si se lo cuentan, se sentirá obligad[o|a] a corresponder.
 <a> vouched for <b> before the elders, and put {his|her} own name in pledge. || <a> respondió por <b> ante los ancianos, poniendo su propio nombre como garantía. || It was a good pledge, and <b> has since done something that could cost <a> dearly. <reason> <a> does not know yet. If <b> confesses first, the pledge is saved; if somebody else tells, it will be broken. || Fue una garantía sólida, y desde entonces <b> ha hecho algo que podría costarle caro a <a>. <reason> <a> aún no lo sabe. Si <b> lo confiesa primero, la garantía se salva; si lo cuenta otro, se romperá.
@@ -136,7 +127,6 @@ Whatever <b> says, <a> repeats the next day as if it were {his|her} own, and peo
 )
 
 RELATIONS[("loyalty", False)] = block(
-    4,
     """
 <a> has been seen standing guard outside a certain door at night, though nobody has asked {him|her} to. || Han visto a <a> montar guardia de noche ante cierta puerta, aunque nadie se lo ha pedido. || The door is <b>'s. <a> began after a threat that <b> never heard, and has kept it up since. <reason> If <b> learns of it, <b> will be touched and furious in equal parts. If an enemy learns it, the door has a weak point. || La puerta es la de <b>. <a> empezó tras una amenaza que <b> nunca oyó, y desde entonces no ha parado. <reason> Si <b> lo descubre, se sentirá conmovid[o|a] y furios[o|a] a la vez. Si lo descubre un enemigo, la puerta tendrá un punto débil.
 <a> hears out every rumour about a certain person, answers each with a denial, and hurries home. || <a> escucha todos los rumores sobre cierta persona, los desmiente uno por uno y se va a casa deprisa. || The person is <b>, and the denials are always true, which is odd, since <a> should not know them. It is a loyalty with sources: <a> has been watching over <b> for a long time. Follow the denials and you find the watcher. || Esa persona es <b>, y los desmentidos son siempre ciertos, lo cual es raro, porque <a> no debería saberlo. Es una lealtad con fuentes: <a> lleva mucho tiempo velando por <b>. Quien siga los desmentidos encontrará al vigilante.
@@ -150,7 +140,6 @@ RELATIONS[("loyalty", False)] = block(
 )
 
 RELATIONS[("old_grudge", True)] = block(
-    4,
     """
 <a> and <b> sit at opposite ends of every bench, and the middle seat is never taken. || <a> y <b> se sientan en los extremos opuestos de todos los bancos, y el asiento del medio nunca se ocupa. || It is a ritual older than the quarrel's cause. <reason> Each side has a story about the seat, and the story is wrong on both sides. Whoever sits in the middle will be looked at by everybody, and learn a good deal. || Es un ritual más antiguo que la causa de la disputa. <reason> Cada bando tiene una historia sobre el asiento, y la historia es falsa en los dos. Quien se siente en el medio será observado por todos, y aprenderá bastante.
 <a> will not drink from the well that <b>'s family dug. || <a> no bebe del pozo que cavó la familia de <b>. || It is a well like any other, and <a> walks a long way to another. <reason> The refusal costs <a> time and comfort, and <b> has begun to enjoy it. Fouling the well would be a way to start a war; blessing it, a way to end one. || Es un pozo como cualquier otro, y <a> camina mucho para ir a otro. <reason> La negativa le cuesta a <a> tiempo y comodidad, y <b> ha empezado a disfrutarlo. Ensuciar el pozo sería un modo de empezar una guerra; bendecirlo, de acabar con una.
@@ -164,7 +153,6 @@ When the wall between the lands of <a> and <b> fell down, each rebuilt a half an
 )
 
 RELATIONS[("old_grudge", False)] = block(
-    4,
     """
 <a> flinches every time a certain song is played. || <a> da un respingo cada vez que suena cierta canción. || The song was played the day that <b> did something that <a> has never forgiven, in front of nobody. <reason> A musician who plays it at the wrong moment would learn how deep the feeling runs. || La canción sonaba el día en que <b> hizo algo que <a> nunca ha perdonado, sin que nadie lo viera. <reason> Un músico que la toque en mal momento sabrá lo hondo que llega el sentimiento.
 <a> burned a bundle of old letters last week and kept one. || <a> quemó la semana pasada un fajo de cartas viejas y se quedó con una. || The one kept is from <b>, and it proves that the quarrel began with a misunderstanding on <a>'s own side. <reason> <a> cannot decide whether to burn it or return it. A word at the right time would decide it. || La que conservó es de <b>, y prueba que la disputa empezó con un malentendido por parte de <a>. <reason> <a> no sabe si quemarla o devolverla. Una palabra a tiempo lo decidiría.
@@ -179,7 +167,6 @@ Every spring <a> pays a mason to repaint a name on a stone that nobody visits. |
 
 # a is the one who is blackmailed and b the one who holds the secret
 RELATIONS[("blackmail", False)] = block(
-    4,
     """
 <a> has begun to say yes to things that {he|she} would once have refused, and to say it first. || <a> ha empezado a decir que sí a cosas que antes habría rechazado, y a decirlo el primero. || <b> holds something over <a>, and <a> has learned that speed spares the humiliation of being asked twice. <reason> One more demand will push <a> over the edge, in either direction. A protector who found the hiding place of the secret would make <a> a devoted friend. || <b> tiene algo contra <a>, y <a> ha aprendido que la rapidez ahorra la humillación de que se lo pidan dos veces. <reason> Una exigencia más empujará a <a> al límite, en uno u otro sentido. Un protector que encontrara dónde se guarda el secreto haría de <a> un amigo entregado.
 <a> has stopped using the shortcut past a certain house. || <a> ha dejado de usar el atajo que pasa junto a cierta casa. || The house is <b>'s, and every time <a> passed it there was a summons: a curtain moved, a hand was raised. <reason> <a> has taken the long way to spare {himself|herself} the summons. <b> has noticed and will find another way to call. || La casa es la de <b>, y cada vez que <a> pasaba había una llamada: una cortina que se movía, una mano que se alzaba. <reason> <a> da ahora un rodeo para ahorrarse las llamadas. <b> se ha dado cuenta y encontrará otra manera de llamar.
@@ -195,7 +182,6 @@ RELATIONS[("blackmail", False)] = block(
 )
 
 RELATIONS[("shared_secret", False)] = block(
-    4,
     """
 <a> laughs a little too loudly whenever a certain festival day is mentioned. || <a> ríe un poco demasiado fuerte cada vez que alguien menciona cierta fiesta. || On that festival night, <a> and <b> saw something they should not have. <reason> The laugh is a reflex: it stops anybody asking. If somebody mentions the festival at a supper where both are guests, the laugh will not be enough. || Aquella noche de fiesta, <a> y <b> vieron algo que no debían. <reason> La risa es un reflejo: evita que nadie pregunte. Si alguien menciona la fiesta en una cena donde estén los dos, la risa no bastará.
 <a> knows the way to a cellar that nobody else does, and has twice denied that there is one. || <a> conoce el camino a un sótano que nadie más conoce, y ha negado dos veces que exista. || The cellar holds what <a> and <b> hid together. <reason> They go on separate nights so as not to be seen together. A night watch at the right spot would see them both, a fortnight apart. || En el sótano está lo que <a> y <b> escondieron juntos. <reason> Van en noches distintas para que no los vean ((juntos|juntas)). Una vigilia nocturna en el sitio justo los vería a los dos con quince días de diferencia.
