@@ -144,7 +144,21 @@
           "es": "tiene una olla que nunca se vacía y una promesa de no preguntar por qué"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "cheeks reddened by the wind, a coat that was clearly someone else's, a faint smell of woodsmoke",
+            "es": "mejillas enrojecidas por el viento, un gabán que a las claras fue de otra persona, un leve olor a leña"
+          },
+          "voice": {
+            "en": "speaks through barely parted lips: “Mind the step. Everyone trips on it.”",
+            "es": "habla casi sin separar los labios: «Cuidado con el escalón. Todos tropiezan.»"
+          },
+          "habit": {
+            "en": "blows on their hands",
+            "es": "se sopla las manos"
+          }
+        }
       },
       {
         "id": "osvel-lenbrake",
@@ -170,7 +184,21 @@
           "es": "no recuerda el final de cierta plegaria y la murmura para disimularlo"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "small and bent, but spry, a hooded robe smelling of incense, a string of prayer beads",
+            "es": "cuerpo menudo y encorvado, aunque ágil, un hábito con capucha que huele a incienso, un rosario de cuentas"
+          },
+          "voice": {
+            "en": "holds your eye and does not let go",
+            "es": "habla clavando la mirada sin soltarla"
+          },
+          "habit": {
+            "en": "dozes off and wakes mid-argument",
+            "es": "da una cabezada y despierta discutiendo"
+          }
+        }
       },
       {
         "id": "aurelo-marlane",
@@ -196,7 +224,21 @@
           "es": "vende armas a los dos bandos de una disputa que aún no ha empezado"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "straight hair tied back with a cord, clothes that are clean and very carefully mended, a mole beside the nose",
+            "es": "pelo lacio atado atrás con un cordel, ropa limpia y zurcida con mucho cuidado, un lunar junto a la nariz"
+          },
+          "voice": {
+            "en": "tells everything as a long story",
+            "es": "lo cuenta todo como un largo cuento"
+          },
+          "habit": {
+            "en": "straightens whatever is crooked nearby",
+            "es": "endereza todo lo que esté torcido"
+          }
+        }
       },
       {
         "id": "jadrek-marlane",
@@ -222,7 +264,21 @@
           "es": "construyó una vez algo que se derrumbó, y lleva años pagando en secreto a las víctimas"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "sandy hair that falls over the eyes, a plain vestment frayed at the hem, a dog-eared book of rites",
+            "es": "pelo pajizo que cae sobre los ojos, una vestidura sencilla deshilachada en el bajo, un libro de ritos con las esquinas dobladas"
+          },
+          "voice": {
+            "en": "laughs through the nose",
+            "es": "se ríe por la nariz"
+          },
+          "habit": {
+            "en": "leans on whatever will hold",
+            "es": "se apoya en lo primero que aguante"
+          }
+        }
       },
       {
         "id": "kirsel-falgard",
@@ -248,7 +304,21 @@
           "es": "guarda una linterna que arde sin aceite y nunca la enciende donde la vea alguien"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a gap between the front teeth, a striped neckcloth, a lucky stone on a string",
+            "es": "un hueco entre los dientes delanteros, un corbatín a rayas, una piedra de la suerte en un cordel"
+          },
+          "voice": {
+            "en": "overstates everything: “Keep your voice down.”",
+            "es": "lo exagera todo: «Baja la voz.»"
+          },
+          "habit": {
+            "en": "cleans under the nails with a splinter",
+            "es": "se limpia las uñas con una astilla"
+          }
+        }
       },
       {
         "id": "isvard-versel",
@@ -274,7 +344,21 @@
           "es": "aprende otro oficio en secreto para dejar el actual"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "broad hands and a steady stance, a grey smock with deep pockets, a missing back tooth that shows when laughing",
+            "es": "manos anchas y pies bien plantados, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír"
+          },
+          "voice": {
+            "en": "ends half their questions with a laugh",
+            "es": "remata con una risa la mitad de sus preguntas"
+          },
+          "habit": {
+            "en": "counts the people in the room twice",
+            "es": "cuenta dos veces cuánta gente hay en la sala"
+          }
+        }
       }
     ],
     "families": [
@@ -289,7 +373,21 @@
             "gender": "f",
             "age": 54,
             "kinship": "head",
-            "person": "zandrine-berenik"
+            "person": "zandrine-berenik",
+            "glance": {
+              "look": {
+                "en": "cheeks reddened by the wind, a coat that was clearly someone else's, a faint smell of woodsmoke",
+                "es": "mejillas enrojecidas por el viento, un gabán que a las claras fue de otra persona, un leve olor a leña"
+              },
+              "voice": {
+                "en": "speaks through barely parted lips: “Mind the step. Everyone trips on it.”",
+                "es": "habla casi sin separar los labios: «Cuidado con el escalón. Todos tropiezan.»"
+              },
+              "habit": {
+                "en": "blows on their hands",
+                "es": "se sopla las manos"
+              }
+            }
           }
         ],
         "district": null,
@@ -309,7 +407,21 @@
             "gender": "m",
             "age": 65,
             "kinship": "head",
-            "person": "osvel-lenbrake"
+            "person": "osvel-lenbrake",
+            "glance": {
+              "look": {
+                "en": "small and bent, but spry, a hooded robe smelling of incense, a string of prayer beads",
+                "es": "cuerpo menudo y encorvado, aunque ágil, un hábito con capucha que huele a incienso, un rosario de cuentas"
+              },
+              "voice": {
+                "en": "holds your eye and does not let go",
+                "es": "habla clavando la mirada sin soltarla"
+              },
+              "habit": {
+                "en": "dozes off and wakes mid-argument",
+                "es": "da una cabezada y despierta discutiendo"
+              }
+            }
           }
         ],
         "district": null,
@@ -329,35 +441,105 @@
             "gender": "m",
             "age": 57,
             "kinship": "head",
-            "person": "aurelo-marlane"
+            "person": "aurelo-marlane",
+            "glance": {
+              "look": {
+                "en": "straight hair tied back with a cord, clothes that are clean and very carefully mended, a mole beside the nose",
+                "es": "pelo lacio atado atrás con un cordel, ropa limpia y zurcida con mucho cuidado, un lunar junto a la nariz"
+              },
+              "voice": {
+                "en": "tells everything as a long story",
+                "es": "lo cuenta todo como un largo cuento"
+              },
+              "habit": {
+                "en": "straightens whatever is crooked nearby",
+                "es": "endereza todo lo que esté torcido"
+              }
+            }
           },
           {
             "name": "Dessa Marlane",
             "gender": "f",
             "age": 55,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "high cheekbones and a level gaze, elbow patches in a different colour, a flask of something warming",
+                "es": "pómulos altos y mirada firme, coderas de otro color, una petaca de algo que calienta"
+              },
+              "voice": {
+                "en": "speaks in a flat, even tone",
+                "es": "habla en un tono llano, sin subir ni bajar"
+              },
+              "habit": {
+                "en": "turns a cup a quarter turn at a time",
+                "es": "va girando el vaso un cuarto de vuelta cada vez"
+              }
+            }
           },
           {
             "name": "Jadrek Marlane",
             "gender": "m",
             "age": 31,
             "kinship": "child",
-            "person": "jadrek-marlane"
+            "person": "jadrek-marlane",
+            "glance": {
+              "look": {
+                "en": "sandy hair that falls over the eyes, a plain vestment frayed at the hem, a dog-eared book of rites",
+                "es": "pelo pajizo que cae sobre los ojos, una vestidura sencilla deshilachada en el bajo, un libro de ritos con las esquinas dobladas"
+              },
+              "voice": {
+                "en": "laughs through the nose",
+                "es": "se ríe por la nariz"
+              },
+              "habit": {
+                "en": "leans on whatever will hold",
+                "es": "se apoya en lo primero que aguante"
+              }
+            }
           },
           {
             "name": "Kesmar Marlane",
             "gender": "m",
             "age": 19,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a sharp nose and a pointed chin, a fur collar turned up to the ears, bitten nails",
+                "es": "nariz afilada y barbilla en punta, un cuello de piel subido hasta las orejas, las uñas mordidas"
+              },
+              "voice": {
+                "en": "barely raises the voice above a whisper",
+                "es": "apenas levanta la voz por encima de un susurro"
+              },
+              "habit": {
+                "en": "offers food before answering",
+                "es": "ofrece algo de comer antes de contestar"
+              }
+            }
           },
           {
             "name": "Enrel Marlane",
             "gender": "m",
             "age": 11,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a mop of hair nobody can comb, shoes stuffed with rag to fit, a pocket full of pebbles",
+                "es": "una mata de pelo que no hay quien peine, zapatos rellenos de trapo para que ajusten, un bolsillo lleno de chinas"
+              },
+              "voice": {
+                "en": "pipes up louder than needed",
+                "es": "chilla más de lo necesario"
+              },
+              "habit": {
+                "en": "chases hens",
+                "es": "persigue gallinas"
+              }
+            }
           }
         ],
         "district": null,
@@ -377,14 +559,42 @@
             "gender": "f",
             "age": 53,
             "kinship": "head",
-            "person": "kirsel-falgard"
+            "person": "kirsel-falgard",
+            "glance": {
+              "look": {
+                "en": "a gap between the front teeth, a striped neckcloth, a lucky stone on a string",
+                "es": "un hueco entre los dientes delanteros, un corbatín a rayas, una piedra de la suerte en un cordel"
+              },
+              "voice": {
+                "en": "overstates everything: “Keep your voice down.”",
+                "es": "lo exagera todo: «Baja la voz.»"
+              },
+              "habit": {
+                "en": "cleans under the nails with a splinter",
+                "es": "se limpia las uñas con una astilla"
+              }
+            }
           },
           {
             "name": "Yvanne Falgard",
             "gender": "f",
             "age": 36,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "upright as a post, a tightly laced bodice over plain linen, a water skin on a strap",
+                "es": "porte tieso como una estaca, un corpiño muy ceñido sobre lino sencillo, un odre en bandolera"
+              },
+              "voice": {
+                "en": "speaks in a warm, unhurried murmur",
+                "es": "murmura con calidez y sin prisa"
+              },
+              "habit": {
+                "en": "asks the time and ignores the answer",
+                "es": "pregunta la hora y no escucha la respuesta"
+              }
+            }
           }
         ],
         "district": null,
@@ -404,14 +614,42 @@
             "gender": "m",
             "age": 50,
             "kinship": "head",
-            "person": "isvard-versel"
+            "person": "isvard-versel",
+            "glance": {
+              "look": {
+                "en": "broad hands and a steady stance, a grey smock with deep pockets, a missing back tooth that shows when laughing",
+                "es": "manos anchas y pies bien plantados, un blusón gris de bolsillos hondos, una muela que falta y se nota al reír"
+              },
+              "voice": {
+                "en": "ends half their questions with a laugh",
+                "es": "remata con una risa la mitad de sus preguntas"
+              },
+              "habit": {
+                "en": "counts the people in the room twice",
+                "es": "cuenta dos veces cuánta gente hay en la sala"
+              }
+            }
           },
           {
             "name": "Zerella Versel",
             "gender": "f",
             "age": 73,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a silver plait coiled round the head, a knitted shawl even at midday, knuckles swollen with age",
+                "es": "una trenza de plata enroscada en la cabeza, un mantón de punto aun a mediodía, nudillos hinchados por los años"
+              },
+              "voice": {
+                "en": "swallows the ends of words",
+                "es": "se come el final de las palabras"
+              },
+              "habit": {
+                "en": "sorts seeds by colour",
+                "es": "separa semillas por colores"
+              }
+            }
           }
         ],
         "district": null,

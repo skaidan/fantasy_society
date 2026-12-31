@@ -102,55 +102,115 @@ tags: [settlement, villa]
 
 - Ivrisa Danovik, burgomaestre (mujer, 52 años): gobierna
   - juega al ajedrez con un criado el primer día de cada estación y pierde siempre a propósito; quiere recibir una pista sobre una decisión que la razón no puede tomar
+  - Aspecto: piernas arqueadas de tantos días de silla, una camisa color de nata vieja, un odre en bandolera
+  - Voz: suena ronca, como tras una noche larga
+  - Manía: mira detrás de la cortina
 - Karsa Zordell, capitana de la puerta (mujer, 36 años): mantiene el orden
   - lleva un silbato colgado de un cordón y solo se le ha oído usarlo una vez; quiere ver su nombre grabado en algo que dure
+  - Aspecto: una ceja siempre levantada, un corpiño muy ceñido sobre lino sencillo, una muesca en una oreja
+  - Voz: silba un poco en cada ese: «Cada cosa a su tiempo.»
+  - Manía: recuerda cumpleaños en voz alta
 - Lavenne Tirdorn, custodia (mujer, 30 años): dirige el culto
   - se queda sentada mucho tiempo en silencio, y nadie se atreve a preguntar si duerme; quiere construir un tambor tan hondo que se sienta en el suelo
+  - Aspecto: pelo pajizo que cae sobre los ojos, un gabán que a las claras fue de otra persona, uñas limpísimas y bien cortadas
+  - Voz: deja las frases sin terminar ante quien tiene por menos: «Baja la voz.»
+  - Manía: mordisquea un palito
 - Corbin Tirdorn, llevador de cuentas (hombre, 60 años): lleva un lugar
   - La Cerradura Paciente
   - huye de las abejas, de las avispas y de los elogios sinceros; quiere enviar una carga de mercancías por el río y que llegue seca
+  - Aspecto: una barba espesa cortada en recto, un cuello bordado muy fino, una muela que falta y se nota al reír
+  - Voz: habla despacio, sopesando cada palabra
+  - Manía: se seca las palmas en la ropa una y otra vez
 - Kalvira Yarrin, rastreadora (mujer, 40 años): lleva un lugar
   - La Rueda Polvorienta
   - tiene un cuchillo excelente y una historia pésima sobre cómo lo consiguió; quiere cobrar por entero un trabajo hecho hace años
+  - Aspecto: pelo untado en aceite y peinado a la moda, un cinturón de cuerda con tres nudos, un antojo de color vino en el cuello
+  - Voz: se come el final de las palabras
+  - Manía: no se sienta ni aunque se lo pidan
 - Derric Zordell, mayordomo (hombre, 37 años): lleva un lugar
   - El Templo de la Lámpara Suave
   - esparce grano en los escalones para los gorriones, como un sacramento propio; quiere enseñar con el ejemplo todo un año sin predicar ni una vez
+  - Aspecto: rizos rebeldes que escapan a cualquier atadura, un paño oscuro atado a una muñeca, un ojo más verde que el otro
+  - Voz: habla a los mayores como a niños: «Repite eso, más despacio.»
+  - Manía: enrosca un mechón de pelo
 - Neresse Uskovel, juglaresa (mujer, 43 años): líder informal
   - deja un plato de monedas menudas junto a la puerta, para quien las necesite; quiere encontrar las primeras fresas silvestres del verano
+  - Aspecto: ojos gris pálido que apenas parpadean, un sombrero de ala ancha echado hacia atrás, una navajita de tallar
+  - Voz: tiene una voz grave que sorprende
+  - Manía: vigila de reojo dónde andan las bestias
 - Bonira Sarmark, capitana de mercenarios (mujer, 52 años): líder informal
   - nunca deja que un recluta cargue con el fardo más pesado; quiere averiguar qué dice una carta que sigue sellada
+  - Aspecto: melena suelta sujeta con dos peinetas, capas de fieltro a rayas, una pequeña cicatriz que parte una ceja
+  - Voz: pronuncia cada sílaba con esmero: «Circulando, que aquí no hay nada que ver.»
+  - Manía: echa papelitos al fuego
 - Mirana Gorkell, carretera (mujer, 39 años): líder informal
   - pide a cada visitante que cuente el camino de su tierra y lo compara con el nuestro, para mal; quiere ofrecer a un forastero el mejor asiento junto al fuego
+  - Aspecto: una sonrisa torcida y fácil, coderas de otro color, un leve olor a leña
+  - Voz: habla a golpes, con frases cortadas: «Nunca olvido una cara.»
+  - Manía: guarda cabos de cuerda y clavos torcidos
 
 ## FAMILIAS
 
 - Danovik (artesana)
   - Ivrisa Danovik, 52: cabeza de familia
   - Calrek Danovik, 47: esposo
+    - Aspecto: barba de dos días, ropa limpia y zurcida con mucho cuidado, una fina línea blanca en la barbilla
+    - Voz: saluda largamente antes de ir al grano: «¿Ah, sí?»
+    - Manía: se cruje los nudillos uno a uno
   - Zelmira Danovik, 16: hija
+    - Aspecto: hombros estrechos y paso ligero, las mangas remangadas hasta el codo, una piedra de la suerte en un cordel
+    - Voz: murmura con calidez y sin prisa
+    - Manía: afila un cuchillo que ya corta
 - Zordell (artesana)
   - Karsa Zordell, 36: cabeza de familia
   - Derric Zordell, 37: esposo
   - Rilan Zordell, 12: hijo
+    - Aspecto: una trenza gruesa sobre un hombro, un sayo rojizo de bajo bien rematado, las uñas mordidas
+    - Voz: remata con una risa la mitad de sus preguntas
+    - Manía: tamborilea con los dedos donde sea
   - Vedrine Zordell, 8: hija
+    - Aspecto: ojos enormes y curiosos, una camisa heredada que llega a las rodillas, una manzana a medio comer
+    - Voz: copia frases de mayores, un poco mal: «¿Eres un aventurero de verdad?»
+    - Manía: sigue a los forasteros a tres pasos
   - Orrin Zordell, 7: hijo
+    - Aspecto: una carita muy seria, un chaleco de punto de colores, un tarro con algo vivo dentro
+    - Voz: chilla más de lo necesario
+    - Manía: dibuja en cualquier superficie con polvo
 - Tirdorn (noble)
   - Lavenne Tirdorn, 30: cabeza de familia
   - Corbin Tirdorn, 60: padre
 - Yarrin (mercantil)
   - Kalvira Yarrin, 40: cabeza de familia
   - Dervisa Yarrin, 32: hermana
+    - Aspecto: porte tieso como una estaca, una capa parda remendada, un tatuaje viejo y desvaído en la muñeca
+    - Voz: arrastra las palabras, con la certeza de que le escucharán
+    - Manía: estruja una gorra entre las manos
 - Uskovel (pobre)
   - Neresse Uskovel, 43: cabeza de familia
   - Tavo Uskovel, 47: esposo
+    - Aspecto: nariz afilada y barbilla en punta, botas recias con costras de barro, la yema de un dedo que falta
+    - Voz: lo cuenta todo como un largo cuento: «Cuidado con el escalón. Todos tropiezan.»
+    - Manía: separa semillas por colores
 - Sarmark (corriente)
   - Bonira Sarmark, 52: cabeza de familia
   - Ubrina Sarmark, 78: madre
+    - Aspecto: manos anchas y pies bien plantados, unos zuecos que anuncian cada paso, nudillos hinchados por los años
+    - Voz: habla con compás, como en una canción de faena
+    - Manía: olfatea cada bebida antes de probarla
 - Gorkell (pobre)
   - Mirana Gorkell, 39: cabeza de familia
   - Lorcan Gorkell, 41: esposo
+    - Aspecto: ojos oscuros y hundidos, una flor fresca en el ojal, nudillos agrietados y rojos
+    - Voz: habla la jerga cerrada de las callejas
+    - Manía: se quita el barro de la bota con un palo
   - Rafelle Gorkell, 14: hija
+    - Aspecto: pecas de la frente a la mandíbula, una camisa abrochada hasta la barbilla, una carta doblada y gastada de tanto manoseo
+    - Voz: farfulla y se encoge de hombros
+    - Manía: vuelve a barrer el mismo trozo de suelo
   - Ronan Gorkell, 7: hijo
+    - Aspecto: una nariz chata llena de pecas, un cinturón recortado de uno de mayor, un palo que sin duda es una espada
+    - Voz: habla escondido tras las piernas de alguien
+    - Manía: persigue gallinas
 
 ## FACCIONES
 

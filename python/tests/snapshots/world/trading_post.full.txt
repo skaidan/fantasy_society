@@ -84,22 +84,46 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Ardeva Calderin, chief magistrate (woman, 43 years): rules
       rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look; wants to find a dress or coat in the very colour of the dawn
+      Look: hair going to iron at the temples, a salt-stiffened oilskin, a seal on a short chain
+      Voice: has a gravelly, patient voice: “I had a feeling about you.”
+      Habit: ties and unties a bit of string
     - Zavira Cellarin, guard lieutenant (woman, 28 years): keeps order
       looks at a stranger's boots before looking at the face; wants to restore the good name of somebody blamed unjustly
+      Look: jet-black hair parted in the middle, a broad-brimmed hat pushed back, a cudgel worn smooth
+      Voice: mutters asides to nobody
+      Habit: counts coins while talking
     - Torben Nelbrake, master of rites (man, 63 years): leads worship
       carries a small bowl for collecting rain and offers it to the sick; wants to mend the old altar cloth with the same pattern
+      Look: a thick beard cut square, a shirt buttoned to the chin, a sprig of something green behind one ear
+      Voice: holds your eye and does not let go: “The tide waits for nobody.”
+      Habit: stirs a pot that does not need it
     - Ravissa Calderin, astronomer (woman, 37 years): runs a place
       The Silver Prism
       chews a sprig of mint and points with it; wants to be rid of a nightmare that comes every year
+      Look: a sharp nose and a pointed chin, a dark cloth bound round one wrist, a water skin on a strap
+      Voice: barely raises the voice above a whisper
+      Habit: spits tidily to one side before a promise
     - Harlan Dremond, weaver (man, 60 years): runs a place
       The Steady Shuttle
       listens with the whole body, leaning forward and nodding too much; wants to be forgiven for something without having to say what it was
+      Look: tall and a little stooped, sturdy boots caked with mud, a walking stick with a carved knob
+      Voice: begins with “in my day”
+      Habit: sucks on a dried fruit stone
     - Quenara Casvane, wealthy merchant (woman, 57 years): informal leader
       can name the origin of any cloth, spice or timber with a sniff; wants to refuse an offer that insults the goods and have it respected
+      Look: loose hair held by two combs, sleeves rolled to the elbow, a ring of old keys
+      Voice: laughs through the nose
+      Habit: cannot keep their hands still when asked where they were
     - Vorkia Alverand, trapper (woman, 33 years): informal leader
       shifts her weight from foot to foot when told good news; wants to be caught in a thunderstorm on a hilltop and laugh about it
+      Look: round cheeks and a solemn mouth, a coat that was clearly someone else's, a heel of bread wrapped in a cloth
+      Voice: talks in short, clipped bursts: “Three coppers says you're wrong.”
+      Habit: counts the people in the room twice
     - Dalmin Gritor, old huntsman (man, 69 years): informal leader
       cooks too much and presses the rest on whoever is near; wants to find the source of the strange noise in the walls
+      Look: unruly curls that escape every tie, clogs that announce every step, a folded letter gone soft with handling
+      Voice: counts off points one by one
+      Habit: buttons and unbuttons a cuff
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -107,31 +131,73 @@ FAMILIES
         Ardeva Calderin, 43: head of the family
         Ravissa Calderin, 37: wife
         Mirel Calderin, 13: daughter
+            Look: hair wound up and pinned with a wooden stick, a tightly laced bodice over plain linen, a faint smell of woodsmoke
+            Voice: has a nasal, carrying tone
+            Habit: leans on whatever will hold
         Aldis Calderin, 5: daughter
+            Look: scabbed knees, sleeves that swallow both hands, a ball of string and feathers
+            Voice: only nods until trust is won: “Are you a real adventurer?”
+            Habit: follows strangers at three paces
         Corisa Calderin, 2: daughter
+            Look: wide dark eyes, swaddling bands of old linen, a little charm pinned to the clothes
+            Voice: squeals at dogs
+            Habit: kicks off every cover
     - Cellarin (common)
         Zavira Cellarin, 28: head of the family
         Fendor Cellarin, 32: husband
+            Look: a high, retreating hairline, trousers tied below the knee with cord, a lucky stone on a string
+            Voice: pauses long before answering
+            Habit: winks to close a point
         Madrin Cellarin, 4: son
+            Look: ears like two jug handles, a smock with a torn pocket, a spinning top
+            Voice: says it is not fair: “Watch what I can do!”
+            Habit: draws on any dusty surface
         Kesara Cellarin, 3: daughter
+            Look: small for their age and very fast, a belt cut down from a grown-up's, a rag doll missing an arm
+            Voice: tells long, tangled stories
+            Habit: spins until dizzy
     - Nelbrake (common)
         Torben Nelbrake, 63: head of the family
         Adrel Nelbrake, 73: sister
+            Look: small and bent, but spry, a short cape fastened with a bone pin, bitten nails
+            Voice: clears the throat before anything important: “Don't quote me on it.”
+            Habit: brushes off invisible crumbs
     - Dremond (common)
         Harlan Dremond, 60: head of the family
         Yestra Dremond, 89: mother
+            Look: hair cropped close to the skull, a green scarf worn in all weathers, a wine-coloured birthmark on the neck
+            Voice: pronounces every syllable with care
+            Habit: tugs one earlobe while thinking
     - Casvane (common)
         Quenara Casvane, 57: head of the family
         Lekard Casvane, 60: husband
+            Look: heavy brows that almost meet, elbow patches in a different colour, an old, faded tattoo on the wrist
+            Voice: asks twice to be sure of the answer
+            Habit: straightens whatever is crooked nearby
     - Alverand (common)
         Vorkia Alverand, 33: head of the family
         Enrel Alverand, 29: husband
+            Look: many small braids ending in beads, a russet tunic with a neat hem, a small scar through one eyebrow
+            Voice: tells everything as a long story: “Keep your voice down.”
+            Habit: taps a foot without noticing
         Ilvane Alverand, 10: daughter
+            Look: two tight little braids, a hand-me-down shirt to the knees, a half-eaten apple
+            Voice: whispers behind a hand
+            Habit: tugs at grown-ups' clothes
     - Gritor (common)
         Dalmin Gritor, 69: head of the family
         Asmira Gritor, 72: wife
+            Look: chestnut hair badly cut by their own hand, a knitted shawl even at midday, a bulging canvas satchel
+            Voice: never calls anyone by name
+            Habit: corrects other people's grammar
         Quillan Gritor, 89: father
+            Look: the slow, sure walk of someone on their feet all day, a rope belt knotted three times, a small knife for whittling
+            Voice: speaks only when the others have finished
+            Habit: splices rope ends without looking
         Falmor Gritor, 38: son
+            Look: ears that stick out a little, a grey smock with deep pockets, a clay pipe, rarely lit
+            Voice: overstates everything
+            Habit: scratches a dog that may not be theirs
 
 FACTIONS
 ------------------------------------------------------------------------------------------

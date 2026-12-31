@@ -107,46 +107,88 @@ tags: [settlement, fortification]
 
 - Lenvira Ferrovik, comandante independiente (mujer, 45 años): gobierna
   - gesticula con una pipa apagada que nadie ha visto fumar; quiere perder el peso de una costumbre pesada
+  - Aspecto: melena suelta sujeta con dos peinetas, una sobreveste con el blasón medio borrado, las uñas mordidas
+  - Voz: interrumpe y luego pide perdón
+  - Manía: pela una manzana en una sola tira
 - Dervon Drerin, oficial de puertas (hombre, 26 años): oficial a las órdenes del mando
   - saluda a todos con un mote que se ha inventado y que nunca explica; quiere rechazar un soborno y que se sepa
+  - Aspecto: el pelo rapado casi al cero, un peto abollado y bien engrasado, una porra pulida por el uso
+  - Voz: habla a los mayores como a niños
+  - Manía: se apoya en lo primero que aguante
 - Ibarr Verdolan, campanero (hombre, 40 años): dirige el culto
   - nunca acepta un regalo sin dar algo pequeño a cambio; quiere escuchar a la persona que más necesita hablar y aún no lo ha hecho
+  - Aspecto: barba de dos días, las mangas remangadas hasta el codo, una flauta de hojalata
+  - Voz: lo exagera todo
+  - Manía: se abrocha y desabrocha un puño
 - Sarnela Drerin, arnesera (mujer, 46 años): lleva un lugar
   - El Cepillo Paciente
   - asegura no haber perdido nunca a un cliente, solo haberlo extraviado; quiere vaciar los estantes de todo lo comprado con prisas
+  - Aspecto: pelo castaño mal cortado por mano propia, un delantal con las herramientas en fila, la yema de un dedo que falta
+  - Voz: deja la frase a medias y vuelve a empezar: «Siéntate, siéntate. Puede esperar.»
+  - Manía: separa semillas por colores
 - Hobrin Jovander, guardián del santuario (hombre, 45 años): lleva un lugar
   - El Santuario de la Lluvia Fiel
   - pregunta «por qué» con tanta frecuencia que hasta las respuestas se cansan; quiere tejer una sola pieza de tela que le sobreviva
+  - Aspecto: andares de piernas abiertas y balanceo, una estola bordada con signos sagrados, un rosario de cuentas
+  - Voz: apenas levanta la voz por encima de un susurro
+  - Manía: escupe con pulcritud a un lado antes de prometer
 - Calvor Firdun, trampero (hombre, 61 años): líder informal
   - marca los árboles con una muesca en el lado que mira a casa; quiere reparar un daño causado sin querer
+  - Aspecto: estatura baja y hombros cuadrados, un chaleco al que le falta un botón, un rollo de alambre para lazos
+  - Voz: escoge palabras anticuadas
+  - Manía: dobla un papelito en cuadros cada vez más pequeños
 - Dukira Grenkell, maestra artesana (mujer, 56 años): líder informal
   - pone los ojos en blanco ante cosas que a los demás ni les llaman la atención; quiere cerrar un trato con un apretón de manos que nunca se rompa
+  - Aspecto: sienes color hierro, un blusón gris de bolsillos hondos, un lunar junto a la nariz
+  - Voz: contesta a una pregunta con otra
+  - Manía: remueve un guiso que no lo necesita
 - Yavrek Unvarel, pintor (hombre, 50 años): líder informal
   - tarda mucho en divertirse y más en dejar de hacerlo; quiere encontrar un verso nuevo para una canción que todos conocen
+  - Aspecto: andares lentos y seguros de quien pasa el día en pie, una flor fresca en el ojal, una muela que falta y se nota al reír
+  - Voz: tartamudea un poco cuando le aprietan
+  - Manía: se frota la nuca
 
 ## FAMILIAS
 
 - Ferrovik (artesana)
   - Lenvira Ferrovik, 45: cabeza de familia
   - Carine Ferrovik, 6: hija
+    - Aspecto: ojos enormes y curiosos, mangas que le tapan las manos, una peonza
+    - Voz: habla sin respirar
+    - Manía: se columpia en las puertas
 - Drerin (corriente)
   - Dervon Drerin, 26: cabeza de familia
   - Sarnela Drerin, 46: madre
 - Verdolan (corriente)
   - Ibarr Verdolan, 40: cabeza de familia
   - Leona Verdolan, 22: hija
+    - Aspecto: ojos gris pálido que apenas parpadean, un cinturón de cuerda con tres nudos, un bastón de puño tallado
+    - Voz: nunca llama a nadie por su nombre
+    - Manía: rasca a un perro que quizá no sea suyo
 - Jovander (corriente)
   - Hobrin Jovander, 45: cabeza de familia
   - Uvera Jovander, 48: esposa
+    - Aspecto: pelo pajizo que cae sobre los ojos, unos zuecos que anuncian cada paso, un diente delantero mellado
+    - Voz: lo cuenta todo como un largo cuento
+    - Manía: tararea siempre las mismas tres notas
 - Firdun (corriente)
   - Calvor Firdun, 61: cabeza de familia
   - Hanela Firdun, 65: esposa
+    - Aspecto: nariz afilada y barbilla en punta, ropa limpia y zurcida con mucho cuidado, una navajita de tallar
+    - Voz: habla como quien da órdenes
+    - Manía: no se sienta ni aunque se lo pidan
 - Grenkell (artesana)
   - Dukira Grenkell, 56: cabeza de familia
   - Pondrine Grenkell, 34: hija
+    - Aspecto: labios apretados de concentración, una camisa color de nata vieja, un mendrugo envuelto en un paño
+    - Voz: grita como contra el vendaval
+    - Manía: va girando el vaso un cuarto de vuelta cada vez
 - Unvarel (artesana)
   - Yavrek Unvarel, 50: cabeza de familia
   - Zandrine Unvarel, 30: hija
+    - Aspecto: pecas de la frente a la mandíbula, un corpiño muy ceñido sobre lino sencillo, una ramita verde tras la oreja
+    - Voz: tiene una voz rasposa y paciente
+    - Manía: se cruje los nudillos uno a uno
 
 ## FACCIONES
 

@@ -445,6 +445,12 @@ only for an event of the world's Chronicle, `world: true`), `memory` (a list of 
 for the game master and only when something is hidden, `truth`. Texts are `{"en", "es"}`. See
 [HISTORY.md](HISTORY.md).
 
+### People at a glance
+
+Every entry of `society.people`, of the `members` of each family and of each household of the census
+has `glance`: `{"look": {"en", "es"}, "voice": {...}, "habit": {...}}`. With `players` a habit that
+betrays a secret is a harmless one. See [PEOPLE_AT_A_GLANCE.md](PEOPLE_AT_A_GLANCE.md).
+
 ### Plan links of the notable places
 
 When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of

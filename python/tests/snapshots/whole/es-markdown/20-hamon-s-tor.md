@@ -93,16 +93,31 @@ tags: [settlement, village]
 
 - Brandel Prugren, viejo pastor (hombre, 69 años): líder informal
   - lleva dos pendientes desparejados y dice que los que faltan están al llegar; quiere mantener vivo un jardín durante un año malo
+  - Aspecto: andares lentos y seguros de quien pasa el día en pie, un jubón de cuero bruñido por el uso, una manta de montura enrollada a la espalda
+  - Voz: habla con compás, como en una canción de faena
+  - Manía: corrige la gramática ajena
 - Tavric Corrimar, comandante de la ronda (hombre, 51 años): mantiene el orden
   - corta una vara en cada cruce de caminos y nunca la usa; quiere atrapar al ladrón que ha burlado a tres patrullas
+  - Aspecto: una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un viejo tajo cicatrizado en el antebrazo
+  - Voz: lo exagera todo: «Eso te va a costar.»
+  - Manía: arranca una astilla de la mesa
 - Ontara Prugren, mayordoma (mujer, 71 años): dirige el culto
   - sostiene la mirada un instante de más y luego sonríe como si nada; quiere encontrar el mejor sitio para el columpio y ser la primera en usarlo
+  - Aspecto: ojos oscuros y hundidos, un capote encerado tieso de sal, una pipa de barro que casi nunca enciende
+  - Voz: habla a los mayores como a niños
+  - Manía: se frota la nuca
 - Gundela Fantor, hornera (mujer, 34 años): lleva un lugar
   - El Cucharón Generoso
   - guarda un taburete para el único cliente que siempre va de pie; quiere dar con el comprador de una cosa muy rara que lleva años en el estante
+  - Aspecto: pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado
+  - Voz: calla un buen rato antes de contestar: «Límpiate los pies, por favor.»
+  - Manía: echa papelitos al fuego
 - Cedrin Fantor, herrador (hombre, 39 años): lleva un lugar
   - La Herradura Silenciosa
   - lleva las cuentas en un libro lleno de animalitos dibujados en vez de cifras; quiere ver crecer el negocio más allá de una sola casa
+  - Aspecto: piernas arqueadas de tantos días de silla, ropa limpia y zurcida con mucho cuidado, un diente delantero mellado
+  - Voz: tiene una voz aguda y clara
+  - Manía: entorna los postigos mientras charla
 
 ## FAMILIAS
 
@@ -110,6 +125,9 @@ tags: [settlement, village]
   - Brandel Prugren, 69: cabeza de familia
   - Ontara Prugren, 71: esposa
   - Ilmara Prugren, 40: hija
+    - Aspecto: el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, las uñas mordidas
+    - Voz: llama amigo a todo el mundo
+    - Manía: dobla un papelito en cuadros cada vez más pequeños
 - Corrimar (artesana)
   - Tavric Corrimar, 51: cabeza de familia
   - cuidó de sus padres hasta el final y desde entonces conserva su casa
@@ -117,7 +135,13 @@ tags: [settlement, village]
   - Gundela Fantor, 34: cabeza de familia
   - Cedrin Fantor, 39: esposo
   - Enrel Fantor, 56: padre
+    - Aspecto: sienes color hierro, una faja tejida con los colores de la familia, una muela que falta y se nota al reír
+    - Voz: repite las últimas palabras de quien habla: «Tienes cara de necesitar un plato caliente.»
+    - Manía: empalma cabos sin mirar
   - Ermina Fantor, 13: hija
+    - Aspecto: melena suelta sujeta con dos peinetas, un cinturón de cuerda con tres nudos, una navajita de tallar
+    - Voz: habla al suelo más que a quien escucha
+    - Manía: se balancea de talón a punta
 
 ## LAZOS CON OTRAS POBLACIONES
 

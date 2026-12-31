@@ -59,38 +59,80 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Felisenne Jedmond, matriarca (mujer, 62 años): gobierna
       duerme en una habitación distinta cada noche de la semana, «por el bien de la casa»; quiere recibir las gracias por una decisión tomada a regañadientes
+      Aspecto: una red de arrugas hondas, un pañuelo verde que no se quita con ningún tiempo, nudillos hinchados por los años
+      Voz: tiene una voz seca, como de papel: «Eso te va a costar.»
+      Manía: pregunta la hora y no escucha la respuesta
     - Fenna Selbrek, custodia del altar (mujer, 33 años): dirige el culto
       vela la primera noche de cada estación y lo niega; quiere cuidar un bancal de hierbas que huela a todo el verano
+      Aspecto: un paño enrollado contra el sol, un cinturón de cuerda con tres nudos, un viejo tajo cicatrizado en el antebrazo
+      Voz: llama amigo a todo el mundo: «Circulando, que aquí no hay nada que ver.»
+      Manía: se queda siempre de espaldas a la pared
     - Jorlin Yenkamp, componedor de huesos (hombre, 35 años): lleva un lugar
       La Ramita Abierta
       hace sitio en el banco a cualquiera, y luego se queja del apretujón; quiere descubrir el secreto de un componedor de huesos guardado durante generaciones
+      Aspecto: andares lentos y seguros de quien pasa el día en pie, una flor fresca en el ojal, un tatuaje viejo y desvaído en la muñeca
+      Voz: baja la voz para contar cualquier nimiedad
+      Manía: toma la muñeca de la gente para mirarle el pulso
     - Sildan Isenvald, tratante de caballos (hombre, 34 años): lleva un lugar
       La Herradura Paciente
       quita el polvo al género con una pluma y a los clientes con una sonrisa; quiere recibir de un forastero una moneda que siempre vuelve al bolsillo
+      Aspecto: ojos entornados contra el sol, una capa parda remendada, una fina línea blanca en la barbilla
+      Voz: habla tanto con las manos como con la boca
+      Manía: mira detrás de la cortina
     - Orlan Hellbrek, rico mercader (hombre, 59 años): líder informal
       nunca viaja sin un puñado de tierra de su tierra en una bolsita; quiere reunir valor para pedir lo que merece
+      Aspecto: sienes color hierro, calzas atadas bajo la rodilla con cordel, un sello colgado de una cadenilla
+      Voz: le quita importancia a todo
+      Manía: guarda un cajón con llave y se apoya en él
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
     - Jedmond (corriente)
         Felisenne Jedmond, 62: cabeza de familia
         Ubrik Jedmond, 41: hijo
+            Aspecto: barba de dos días, botas recias con costras de barro, un morral de lona a reventar
+            Voz: chasquea la lengua cuando no está de acuerdo: «Te apuesto tres cobres a que no.»
+            Manía: se quita el barro de la bota con un palo
         Verran Jedmond, 14: nieto
+            Aspecto: pelo cobrizo que atrapa la luz, un cinto del que cuelgan bolsitas, un ojo más verde que el otro
+            Voz: deja la frase a medias y vuelve a empezar: «Cada cosa a su tiempo.»
+            Manía: recuerda cumpleaños en voz alta
     - Selbrek (corriente)
         Fenna Selbrek, 33: cabeza de familia
         Ermina Selbrek, 39: esposa
+            Aspecto: el pelo rapado casi al cero, una túnica holgada de lino claro, la yema de un dedo que falta
+            Voz: habla como quien da órdenes
+            Manía: desgrana judías mientras escucha
         Arvel Selbrek, 1: hijo
+            Aspecto: una pelusilla en la coronilla, un capillo de punto, un currusco para las encías
+            Voz: berrea en cuanto le sueltan
+            Manía: sigue las lámparas con la mirada
     - Yenkamp (corriente)
         Jorlin Yenkamp, 35: cabeza de familia
         Mekar Yenkamp, 61: padre
+            Aspecto: un caminar cuidadoso que carga sobre una cadera, un gorro de fieltro deformado, un diente delantero mellado
+            Voz: habla en un tono llano, sin subir ni bajar
+            Manía: señala con la barbilla, nunca con el dedo
     - Isenvald (pobre)
         Sildan Isenvald, 34: cabeza de familia
         Salvine Isenvald, 36: esposa
+            Aspecto: una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, una nariz partida tiempo atrás
+            Voz: habla con compás, como en una canción de faena
+            Manía: cuenta monedas mientras habla
         Borlus Isenvald, 56: padre
+            Aspecto: pelo recogido en un trapo desteñido, un gabán que a las claras fue de otra persona, las uñas mordidas
+            Voz: se embala y se queda sin aliento
+            Manía: guarda cabos de cuerda y clavos torcidos
         Kordek Isenvald, 1: hijo
+            Aspecto: mofletes redondos y muy rojos, una manta remendada que todo lo envuelve, un amuleto prendido en la ropa
+            Voz: suspira como un viejo cansado
+            Manía: se duerme en plena charla
     - Hellbrek (corriente)
         Orlan Hellbrek, 59: cabeza de familia
         Zander Hellbrek, 51: hermano
+            Aspecto: manos anchas y pies bien plantados, una capita prendida con un alfiler de hueso, un soplillo de palma
+            Voz: habla a los mayores como a niños
+            Manía: corrige la gramática ajena
 
 FACCIONES
 ------------------------------------------------------------------------------------------

@@ -436,7 +436,21 @@
           "es": "fue otra persona en otro lugar, una vigía que abrió un postigo a un ejército y desde entonces cuenta el precio"
         },
         "district": 11,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "loose hair held by two combs, a salt-stiffened oilskin, a walking stick with a carved knob",
+            "es": "melena suelta sujeta con dos peinetas, un capote encerado tieso de sal, un bastón de puño tallado"
+          },
+          "voice": {
+            "en": "talks as much with the hands as the mouth",
+            "es": "habla tanto con las manos como con la boca"
+          },
+          "habit": {
+            "en": "brushes off invisible crumbs",
+            "es": "se sacude migas que no existen"
+          }
+        }
       },
       {
         "id": "visella-cergate",
@@ -462,7 +476,21 @@
           "es": "posee la única copia buena de un mapa por el que han pagado tres personas"
         },
         "district": 0,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a sharp nose and a pointed chin, a fresh flower in the buttonhole, a small scar through one eyebrow",
+            "es": "nariz afilada y barbilla en punta, una flor fresca en el ojal, una pequeña cicatriz que parte una ceja"
+          },
+          "voice": {
+            "en": "has a dry, papery voice: “My mother would have known.”",
+            "es": "tiene una voz seca, como de papel: «Mi madre lo habría sabido.»"
+          },
+          "habit": {
+            "en": "spits tidily to one side before a promise",
+            "es": "escupe con pulcritud a un lado antes de prometer"
+          }
+        }
       },
       {
         "id": "nodrik-yenmark",
@@ -488,7 +516,21 @@
           "es": "dejó una vez que un perro cargara con la culpa de una cerca rota por la que había pasado él con el carro"
         },
         "district": 6,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a high, retreating hairline, a woven sash in family colours, an old, faded tattoo on the wrist",
+            "es": "entradas muy marcadas, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca"
+          },
+          "voice": {
+            "en": "speaks to adults as if to children: “Come back tomorrow.”",
+            "es": "habla a los mayores como a niños: «Vuelve mañana.»"
+          },
+          "habit": {
+            "en": "leans on whatever will hold",
+            "es": "se apoya en lo primero que aguante"
+          }
+        }
       },
       {
         "id": "lasara-yenmark",
@@ -514,7 +556,21 @@
           "es": "teme a un consejero y lo disimula dándole la razón en todo"
         },
         "district": 6,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "coppery hair that catches the light, a striped neckcloth, a burn shiny on the back of one hand",
+            "es": "pelo cobrizo que atrapa la luz, un corbatín a rayas, una quemadura brillante en el dorso de una mano"
+          },
+          "voice": {
+            "en": "talks fast and cheerful like a market seller: “Don't quote me on it.”",
+            "es": "parlotea alegre y deprisa como en un puesto de mercado: «Que no salga de aquí.»"
+          },
+          "habit": {
+            "en": "closes the shutters while chatting",
+            "es": "entorna los postigos mientras charla"
+          }
+        }
       },
       {
         "id": "moldrina-nelmont",
@@ -540,7 +596,21 @@
           "es": "hizo la vista gorda ante una enemistad que desde entonces se ha vuelto violenta, y teme que la culpen"
         },
         "district": 11,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "unruly curls that escape every tie, a tunic dyed a stubborn blue, a missing back tooth that shows when laughing",
+            "es": "rizos rebeldes que escapan a cualquier atadura, una túnica de un azul tozudo, una muela que falta y se nota al reír"
+          },
+          "voice": {
+            "en": "trails off and starts again",
+            "es": "deja la frase a medias y vuelve a empezar"
+          },
+          "habit": {
+            "en": "sharpens a knife that is already sharp",
+            "es": "afila un cuchillo que ya corta"
+          }
+        }
       },
       {
         "id": "berit-barsovan",
@@ -566,7 +636,21 @@
           "es": "es chantajeada por alguien que a su vez es chantajeado por otro, en un círculo de tres"
         },
         "district": 8,
-        "place": 2
+        "place": 2,
+        "glance": {
+          "look": {
+            "en": "tall and a little stooped, a hooded robe smelling of incense, a notch missing from one ear",
+            "es": "estatura alta y espalda algo encorvada, un hábito con capucha que huele a incienso, una muesca en una oreja"
+          },
+          "voice": {
+            "en": "speaks in a rhythm, like a work song",
+            "es": "habla con compás, como en una canción de faena"
+          },
+          "habit": {
+            "en": "tells beads with closed eyes",
+            "es": "pasa las cuentas con los ojos cerrados"
+          }
+        }
       },
       {
         "id": "fenna-grenness",
@@ -592,7 +676,21 @@
           "es": "vende una marca de sal de confianza que es en gran parte arena, y mantiene en la pobreza al verdadero fabricante"
         },
         "district": 6,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "broad hands and a steady stance, a short cape fastened with a bone pin, a thin white line across the chin",
+            "es": "manos anchas y pies bien plantados, una capita prendida con un alfiler de hueso, una fina línea blanca en la barbilla"
+          },
+          "voice": {
+            "en": "answers a question with a question",
+            "es": "contesta a una pregunta con otra"
+          },
+          "habit": {
+            "en": "touches a doorframe in passing",
+            "es": "toca el marco de cada puerta al pasar"
+          }
+        }
       },
       {
         "id": "isolf-drerin",
@@ -618,7 +716,21 @@
           "es": "lanzó una maldición menor por ira y ahora no sabe cómo levantarla"
         },
         "district": 0,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "a bald crown shining like a kettle, a long vest with wooden toggles, perfectly clean, trimmed nails",
+            "es": "una calva reluciente como un cazo, un chaleco largo con botones de madera, uñas limpísimas y bien cortadas"
+          },
+          "voice": {
+            "en": "drops the voice to share the smallest thing",
+            "es": "baja la voz para contar cualquier nimiedad"
+          },
+          "habit": {
+            "en": "pats every pocket, looking for something",
+            "es": "se palpa todos los bolsillos buscando algo"
+          }
+        }
       },
       {
         "id": "caldra-indrovel",
@@ -644,7 +756,21 @@
           "es": "ensaya un modesto rechazo de un honor que nadie ha ofrecido"
         },
         "district": 10,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "one eyebrow forever raised, a broad-brimmed hat pushed back, one eye greener than the other",
+            "es": "una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, un ojo más verde que el otro"
+          },
+          "voice": {
+            "en": "sighs before every answer: “The tide waits for nobody.”",
+            "es": "suspira antes de cada respuesta: «La marea no espera a nadie.»"
+          },
+          "habit": {
+            "en": "squints at the sky to judge the weather",
+            "es": "escruta el cielo para adivinar el tiempo"
+          }
+        }
       },
       {
         "id": "belorra-urdmoor",
@@ -670,7 +796,21 @@
           "es": "vende a los viajeros el agua de un manantial comunal y se queda con las monedas"
         },
         "district": 5,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "upright as a post, elbow patches in a different colour, a ring of old keys",
+            "es": "porte tieso como una estaca, coderas de otro color, un aro de llaves viejas"
+          },
+          "voice": {
+            "en": "barely raises the voice above a whisper",
+            "es": "apenas levanta la voz por encima de un susurro"
+          },
+          "habit": {
+            "en": "turns a cup a quarter turn at a time",
+            "es": "va girando el vaso un cuarto de vuelta cada vez"
+          }
+        }
       },
       {
         "id": "imbar-hammerin",
@@ -696,7 +836,21 @@
           "es": "paga a un bardo para que invente un milagro en una canción, y ha empezado a creerlo"
         },
         "district": 13,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "hair cropped close to the skull, a grey smock with deep pockets, a chipped front tooth",
+            "es": "el pelo rapado casi al cero, un blusón gris de bolsillos hondos, un diente delantero mellado"
+          },
+          "voice": {
+            "en": "has a soft lisp",
+            "es": "cecea suavemente"
+          },
+          "habit": {
+            "en": "mends something small while chatting",
+            "es": "remienda alguna cosilla mientras charla"
+          }
+        }
       },
       {
         "id": "tolvard-zilvard",
@@ -722,7 +876,21 @@
           "es": "reserva lo mejor del género para un comprador favorito que lleva años sin aparecer"
         },
         "district": 9,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a rolling, wide-legged walk, a russet tunic with a neat hem, a mole beside the nose",
+            "es": "andares de piernas abiertas y balanceo, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz"
+          },
+          "voice": {
+            "en": "ends half their questions with a laugh",
+            "es": "remata con una risa la mitad de sus preguntas"
+          },
+          "habit": {
+            "en": "ties and unties a bit of string",
+            "es": "hace y deshace nudos en un cordel"
+          }
+        }
       }
     ],
     "families": [
@@ -737,14 +905,42 @@
             "gender": "f",
             "age": 55,
             "kinship": "head",
-            "person": "aldrine-nelmont"
+            "person": "aldrine-nelmont",
+            "glance": {
+              "look": {
+                "en": "loose hair held by two combs, a salt-stiffened oilskin, a walking stick with a carved knob",
+                "es": "melena suelta sujeta con dos peinetas, un capote encerado tieso de sal, un bastón de puño tallado"
+              },
+              "voice": {
+                "en": "talks as much with the hands as the mouth",
+                "es": "habla tanto con las manos como con la boca"
+              },
+              "habit": {
+                "en": "brushes off invisible crumbs",
+                "es": "se sacude migas que no existen"
+              }
+            }
           },
           {
             "name": "Moldrina Nelmont",
             "gender": "f",
             "age": 31,
             "kinship": "child",
-            "person": "moldrina-nelmont"
+            "person": "moldrina-nelmont",
+            "glance": {
+              "look": {
+                "en": "unruly curls that escape every tie, a tunic dyed a stubborn blue, a missing back tooth that shows when laughing",
+                "es": "rizos rebeldes que escapan a cualquier atadura, una túnica de un azul tozudo, una muela que falta y se nota al reír"
+              },
+              "voice": {
+                "en": "trails off and starts again",
+                "es": "deja la frase a medias y vuelve a empezar"
+              },
+              "habit": {
+                "en": "sharpens a knife that is already sharp",
+                "es": "afila un cuchillo que ya corta"
+              }
+            }
           }
         ],
         "district": 11,
@@ -764,7 +960,21 @@
             "gender": "f",
             "age": 39,
             "kinship": "head",
-            "person": "visella-cergate"
+            "person": "visella-cergate",
+            "glance": {
+              "look": {
+                "en": "a sharp nose and a pointed chin, a fresh flower in the buttonhole, a small scar through one eyebrow",
+                "es": "nariz afilada y barbilla en punta, una flor fresca en el ojal, una pequeña cicatriz que parte una ceja"
+              },
+              "voice": {
+                "en": "has a dry, papery voice: “My mother would have known.”",
+                "es": "tiene una voz seca, como de papel: «Mi madre lo habría sabido.»"
+              },
+              "habit": {
+                "en": "spits tidily to one side before a promise",
+                "es": "escupe con pulcritud a un lado antes de prometer"
+              }
+            }
           }
         ],
         "district": 0,
@@ -784,14 +994,42 @@
             "gender": "m",
             "age": 35,
             "kinship": "head",
-            "person": "nodrik-yenmark"
+            "person": "nodrik-yenmark",
+            "glance": {
+              "look": {
+                "en": "a high, retreating hairline, a woven sash in family colours, an old, faded tattoo on the wrist",
+                "es": "entradas muy marcadas, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca"
+              },
+              "voice": {
+                "en": "speaks to adults as if to children: “Come back tomorrow.”",
+                "es": "habla a los mayores como a niños: «Vuelve mañana.»"
+              },
+              "habit": {
+                "en": "leans on whatever will hold",
+                "es": "se apoya en lo primero que aguante"
+              }
+            }
           },
           {
             "name": "Lasara Yenmark",
             "gender": "f",
             "age": 37,
             "kinship": "spouse",
-            "person": "lasara-yenmark"
+            "person": "lasara-yenmark",
+            "glance": {
+              "look": {
+                "en": "coppery hair that catches the light, a striped neckcloth, a burn shiny on the back of one hand",
+                "es": "pelo cobrizo que atrapa la luz, un corbatín a rayas, una quemadura brillante en el dorso de una mano"
+              },
+              "voice": {
+                "en": "talks fast and cheerful like a market seller: “Don't quote me on it.”",
+                "es": "parlotea alegre y deprisa como en un puesto de mercado: «Que no salga de aquí.»"
+              },
+              "habit": {
+                "en": "closes the shutters while chatting",
+                "es": "entorna los postigos mientras charla"
+              }
+            }
           }
         ],
         "district": 6,
@@ -811,14 +1049,42 @@
             "gender": "f",
             "age": 52,
             "kinship": "head",
-            "person": "berit-barsovan"
+            "person": "berit-barsovan",
+            "glance": {
+              "look": {
+                "en": "tall and a little stooped, a hooded robe smelling of incense, a notch missing from one ear",
+                "es": "estatura alta y espalda algo encorvada, un hábito con capucha que huele a incienso, una muesca en una oreja"
+              },
+              "voice": {
+                "en": "speaks in a rhythm, like a work song",
+                "es": "habla con compás, como en una canción de faena"
+              },
+              "habit": {
+                "en": "tells beads with closed eyes",
+                "es": "pasa las cuentas con los ojos cerrados"
+              }
+            }
           },
           {
             "name": "Korvan Barsovan",
             "gender": "m",
             "age": 46,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a thick braid over one shoulder, a patched brown cloak, a lucky stone on a string",
+                "es": "una trenza gruesa sobre un hombro, una capa parda remendada, una piedra de la suerte en un cordel"
+              },
+              "voice": {
+                "en": "asks twice to be sure of the answer",
+                "es": "pregunta dos veces para asegurarse de la respuesta"
+              },
+              "habit": {
+                "en": "cracks each knuckle in turn",
+                "es": "se cruje los nudillos uno a uno"
+              }
+            }
           }
         ],
         "district": 8,
@@ -838,14 +1104,42 @@
             "gender": "f",
             "age": 49,
             "kinship": "head",
-            "person": "fenna-grenness"
+            "person": "fenna-grenness",
+            "glance": {
+              "look": {
+                "en": "broad hands and a steady stance, a short cape fastened with a bone pin, a thin white line across the chin",
+                "es": "manos anchas y pies bien plantados, una capita prendida con un alfiler de hueso, una fina línea blanca en la barbilla"
+              },
+              "voice": {
+                "en": "answers a question with a question",
+                "es": "contesta a una pregunta con otra"
+              },
+              "habit": {
+                "en": "touches a doorframe in passing",
+                "es": "toca el marco de cada puerta al pasar"
+              }
+            }
           },
           {
             "name": "Ilmus Grenness",
             "gender": "m",
             "age": 47,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "lips pressed thin with concentration, sleeves rolled to the elbow, a wine-coloured birthmark on the neck",
+                "es": "labios apretados de concentración, las mangas remangadas hasta el codo, un antojo de color vino en el cuello"
+              },
+              "voice": {
+                "en": "has a nasal, carrying tone: “Say that again, slower.”",
+                "es": "tiene un tono gangoso que llega lejos: «Repite eso, más despacio.»"
+              },
+              "habit": {
+                "en": "winks to close a point",
+                "es": "guiña un ojo para rematar"
+              }
+            }
           }
         ],
         "district": 6,
@@ -865,14 +1159,42 @@
             "gender": "m",
             "age": 59,
             "kinship": "head",
-            "person": "isolf-drerin"
+            "person": "isolf-drerin",
+            "glance": {
+              "look": {
+                "en": "a bald crown shining like a kettle, a long vest with wooden toggles, perfectly clean, trimmed nails",
+                "es": "una calva reluciente como un cazo, un chaleco largo con botones de madera, uñas limpísimas y bien cortadas"
+              },
+              "voice": {
+                "en": "drops the voice to share the smallest thing",
+                "es": "baja la voz para contar cualquier nimiedad"
+              },
+              "habit": {
+                "en": "pats every pocket, looking for something",
+                "es": "se palpa todos los bolsillos buscando algo"
+              }
+            }
           },
           {
             "name": "Yvanne Drerin",
             "gender": "f",
             "age": 80,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "long in the arms and legs, a rope belt knotted three times, a nose that was broken once",
+                "es": "brazos y piernas largos, un cinturón de cuerda con tres nudos, una nariz partida tiempo atrás"
+              },
+              "voice": {
+                "en": "says “well, now” before every thought: “Nothing happens here, you know.”",
+                "es": "antepone un «bueno, a ver» a cada idea: «Aquí nunca pasa nada, ya sabes.»"
+              },
+              "habit": {
+                "en": "checks their reflection in any polished thing",
+                "es": "se mira en cualquier cosa que brille"
+              }
+            }
           }
         ],
         "district": 0,
@@ -892,14 +1214,42 @@
             "gender": "f",
             "age": 43,
             "kinship": "head",
-            "person": "caldra-indrovel"
+            "person": "caldra-indrovel",
+            "glance": {
+              "look": {
+                "en": "one eyebrow forever raised, a broad-brimmed hat pushed back, one eye greener than the other",
+                "es": "una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, un ojo más verde que el otro"
+              },
+              "voice": {
+                "en": "sighs before every answer: “The tide waits for nobody.”",
+                "es": "suspira antes de cada respuesta: «La marea no espera a nadie.»"
+              },
+              "habit": {
+                "en": "squints at the sky to judge the weather",
+                "es": "escruta el cielo para adivinar el tiempo"
+              }
+            }
           },
           {
             "name": "Helmer Indrovel",
             "gender": "m",
             "age": 44,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "many small braids ending in beads, a felt cap twisted out of shape, a heel of bread wrapped in a cloth",
+                "es": "muchas trencitas rematadas con cuentas, un gorro de fieltro deformado, un mendrugo envuelto en un paño"
+              },
+              "voice": {
+                "en": "shouts as if into a gale",
+                "es": "grita como contra el vendaval"
+              },
+              "habit": {
+                "en": "shades their eyes even indoors",
+                "es": "se hace visera con la mano hasta bajo techo"
+              }
+            }
           }
         ],
         "district": 10,
@@ -919,14 +1269,42 @@
             "gender": "f",
             "age": 54,
             "kinship": "head",
-            "person": "belorra-urdmoor"
+            "person": "belorra-urdmoor",
+            "glance": {
+              "look": {
+                "en": "upright as a post, elbow patches in a different colour, a ring of old keys",
+                "es": "porte tieso como una estaca, coderas de otro color, un aro de llaves viejas"
+              },
+              "voice": {
+                "en": "barely raises the voice above a whisper",
+                "es": "apenas levanta la voz por encima de un susurro"
+              },
+              "habit": {
+                "en": "turns a cup a quarter turn at a time",
+                "es": "va girando el vaso un cuarto de vuelta cada vez"
+              }
+            }
           },
           {
             "name": "Cenara Urdmoor",
             "gender": "f",
             "age": 20,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "short and square-shouldered, a tightly laced bodice over plain linen, bitten nails",
+                "es": "estatura baja y hombros cuadrados, un corpiño muy ceñido sobre lino sencillo, las uñas mordidas"
+              },
+              "voice": {
+                "en": "has a high, bright voice",
+                "es": "tiene una voz aguda y clara"
+              },
+              "habit": {
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
+              }
+            }
           }
         ],
         "district": 5,
@@ -946,28 +1324,84 @@
             "gender": "m",
             "age": 57,
             "kinship": "head",
-            "person": "imbar-hammerin"
+            "person": "imbar-hammerin",
+            "glance": {
+              "look": {
+                "en": "hair cropped close to the skull, a grey smock with deep pockets, a chipped front tooth",
+                "es": "el pelo rapado casi al cero, un blusón gris de bolsillos hondos, un diente delantero mellado"
+              },
+              "voice": {
+                "en": "has a soft lisp",
+                "es": "cecea suavemente"
+              },
+              "habit": {
+                "en": "mends something small while chatting",
+                "es": "remienda alguna cosilla mientras charla"
+              }
+            }
           },
           {
             "name": "Stelva Hammerin",
             "gender": "f",
             "age": 53,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "the slow, sure walk of someone on their feet all day, trousers tied below the knee with cord, chapped, reddened knuckles",
+                "es": "andares lentos y seguros de quien pasa el día en pie, calzas atadas bajo la rodilla con cordel, nudillos agrietados y rojos"
+              },
+              "voice": {
+                "en": "booms as if across a field: “You did not hear it from me.”",
+                "es": "retumba como si llamara desde la otra punta de un campo: «Esto no sale de mi boca.»"
+              },
+              "habit": {
+                "en": "smells of mint from chewing it all day",
+                "es": "mastica menta todo el día"
+              }
+            }
           },
           {
             "name": "Ostrina Hammerin",
             "gender": "f",
             "age": 78,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a long, thoughtful face, clothes that are clean and very carefully mended, a clay pipe, rarely lit",
+                "es": "un rostro alargado y pensativo, ropa limpia y zurcida con mucho cuidado, una pipa de barro que casi nunca enciende"
+              },
+              "voice": {
+                "en": "talks in the thick slang of the back lanes: “Well, that depends.”",
+                "es": "habla la jerga cerrada de las callejas: «Pues eso depende.»"
+              },
+              "habit": {
+                "en": "blows on their hands",
+                "es": "se sopla las manos"
+              }
+            }
           },
           {
             "name": "Ferran Hammerin",
             "gender": "m",
             "age": 15,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "all elbows and knees, still growing, bare or rag-wrapped feet, a bundle of kindling picked up on the way",
+                "es": "puro codo y rodilla, todavía creciendo, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino"
+              },
+              "voice": {
+                "en": "laughs through the nose",
+                "es": "se ríe por la nariz"
+              },
+              "habit": {
+                "en": "scratches a dog that may not be theirs",
+                "es": "rasca a un perro que quizá no sea suyo"
+              }
+            }
           }
         ],
         "district": 13,
@@ -987,14 +1421,42 @@
             "gender": "m",
             "age": 64,
             "kinship": "head",
-            "person": "tolvard-zilvard"
+            "person": "tolvard-zilvard",
+            "glance": {
+              "look": {
+                "en": "a rolling, wide-legged walk, a russet tunic with a neat hem, a mole beside the nose",
+                "es": "andares de piernas abiertas y balanceo, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz"
+              },
+              "voice": {
+                "en": "ends half their questions with a laugh",
+                "es": "remata con una risa la mitad de sus preguntas"
+              },
+              "habit": {
+                "en": "ties and unties a bit of string",
+                "es": "hace y deshace nudos en un cordel"
+              }
+            }
           },
           {
             "name": "Odolf Zilvard",
             "gender": "m",
             "age": 66,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "small and bent, but spry, a fine embroidered collar, knuckles swollen with age",
+                "es": "cuerpo menudo y encorvado, aunque ágil, un cuello bordado muy fino, nudillos hinchados por los años"
+              },
+              "voice": {
+                "en": "speaks loudly, being hard of hearing: “Who sent you?”",
+                "es": "habla a gritos, por lo mal que oye: «¿Quién te manda?»"
+              },
+              "habit": {
+                "en": "offers food before answering",
+                "es": "ofrece algo de comer antes de contestar"
+              }
+            }
           }
         ],
         "district": 9,

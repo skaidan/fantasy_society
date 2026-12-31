@@ -102,55 +102,115 @@ tags: [settlement, villa]
 
 - Ivrisa Danovik, burgomaster (woman, 52 years): rules
   - plays chess with a servant on the first day of each season and always loses on purpose; wants to be given a hint about a decision that cannot be made by reason
+  - Look: bowed legs from long days in the saddle, a shirt the colour of old cream, a water skin on a strap
+  - Voice: sounds hoarse, as after a long night
+  - Habit: checks behind the curtain
 - Karsa Zordell, gate captain (woman, 36 years): keeps order
   - wears a whistle on a cord and has been heard to blow it only once; wants to see her name carved on something that will last
+  - Look: one eyebrow forever raised, a tightly laced bodice over plain linen, a notch missing from one ear
+  - Voice: whistles faintly on every s: “One thing at a time.”
+  - Habit: remembers birthdays aloud
 - Lavenne Tirdorn, warden (woman, 30 years): leads worship
   - sits very long in silence, and nobody dares ask if she sleeps; wants to build a drum so deep that it can be felt in the ground
+  - Look: sandy hair that falls over the eyes, a coat that was clearly someone else's, perfectly clean, trimmed nails
+  - Voice: never finishes a sentence for an inferior: “Keep your voice down.”
+  - Habit: chews on a twig
 - Corbin Tirdorn, ledger keeper (man, 60 years): runs a place
   - The Patient Lock
   - runs from bees, wasps and honest compliments; wants to ship a load of goods by river and have it arrive dry
+  - Look: a thick beard cut square, a fine embroidered collar, a missing back tooth that shows when laughing
+  - Voice: speaks slowly, weighing each word
+  - Habit: wipes both palms on their clothes again and again
 - Kalvira Yarrin, tracker (woman, 40 years): runs a place
   - The Dusty Wheel
   - owns a very good knife and a very bad story about how she got it; wants to be paid in full for a job that was done years ago
+  - Look: hair oiled and dressed in the latest fashion, a rope belt knotted three times, a wine-coloured birthmark on the neck
+  - Voice: swallows the ends of words
+  - Habit: never sits, even when asked
 - Derric Zordell, steward (man, 37 years): runs a place
   - The Temple of the Gentle Lamp
   - scatters grain on the steps for sparrows, as a sacrament of its own; wants to teach by example for a whole year and never preach once
+  - Look: unruly curls that escape every tie, a dark cloth bound round one wrist, one eye greener than the other
+  - Voice: speaks to adults as if to children: “Say that again, slower.”
+  - Habit: twists a strand of hair
 - Neresse Uskovel, minstrel (woman, 43 years): informal leader
   - keeps a dish of small coins by the door, for whoever needs one; wants to find the first wild strawberries of the summer
+  - Look: pale grey eyes that rarely blink, a broad-brimmed hat pushed back, a small knife for whittling
+  - Voice: has a deep voice that surprises people
+  - Habit: keeps glancing at where the animals are
 - Bonira Sarmark, sellsword captain (woman, 52 years): informal leader
   - never lets a younger recruit carry the heavier pack; wants to find out what a sealed letter says
+  - Look: loose hair held by two combs, layers of striped felt, a small scar through one eyebrow
+  - Voice: pronounces every syllable with care: “Move along, nothing to see.”
+  - Habit: burns small scraps of paper in the fire
 - Mirana Gorkell, carter (woman, 39 years): informal leader
   - asks every visitor to tell of their home road and compares it to ours, unfavourably; wants to give a stranger the best seat by the fire
+  - Look: a crooked, ready smile, elbow patches in a different colour, a faint smell of woodsmoke
+  - Voice: talks in short, clipped bursts: “I never forget a face.”
+  - Habit: saves string ends and bent nails
 
 ## FAMILIES
 
 - Danovik (craft)
   - Ivrisa Danovik, 52: head of the family
   - Calrek Danovik, 47: husband
+    - Look: two days of stubble, clothes that are clean and very carefully mended, a thin white line across the chin
+    - Voice: greets at length before getting to the point: “Is that so?”
+    - Habit: cracks each knuckle in turn
   - Zelmira Danovik, 16: daughter
+    - Look: narrow-shouldered and light on the feet, sleeves rolled to the elbow, a lucky stone on a string
+    - Voice: speaks in a warm, unhurried murmur
+    - Habit: sharpens a knife that is already sharp
 - Zordell (craft)
   - Karsa Zordell, 36: head of the family
   - Derric Zordell, 37: husband
   - Rilan Zordell, 12: son
+    - Look: a thick braid over one shoulder, a russet tunic with a neat hem, bitten nails
+    - Voice: ends half their questions with a laugh
+    - Habit: drums fingers on any surface
   - Vedrine Zordell, 8: daughter
+    - Look: enormous, curious eyes, a hand-me-down shirt to the knees, a half-eaten apple
+    - Voice: copies grown-up phrases, slightly wrong: “Are you a real adventurer?”
+    - Habit: follows strangers at three paces
   - Orrin Zordell, 7: son
+    - Look: a solemn little face, a bright knitted waistcoat, a jar with something alive in it
+    - Voice: pipes up louder than needed
+    - Habit: draws on any dusty surface
 - Tirdorn (noble)
   - Lavenne Tirdorn, 30: head of the family
   - Corbin Tirdorn, 60: father
 - Yarrin (merchant)
   - Kalvira Yarrin, 40: head of the family
   - Dervisa Yarrin, 32: sister
+    - Look: upright as a post, a patched brown cloak, an old, faded tattoo on the wrist
+    - Voice: drawls, certain of being heard out
+    - Habit: wrings a cap between both hands
 - Uskovel (poor)
   - Neresse Uskovel, 43: head of the family
   - Tavo Uskovel, 47: husband
+    - Look: a sharp nose and a pointed chin, sturdy boots caked with mud, a missing fingertip
+    - Voice: tells everything as a long story: “Mind the step. Everyone trips on it.”
+    - Habit: sorts seeds by colour
 - Sarmark (common)
   - Bonira Sarmark, 52: head of the family
   - Ubrina Sarmark, 78: mother
+    - Look: broad hands and a steady stance, clogs that announce every step, knuckles swollen with age
+    - Voice: speaks in a rhythm, like a work song
+    - Habit: sniffs every drink before tasting it
 - Gorkell (poor)
   - Mirana Gorkell, 39: head of the family
   - Lorcan Gorkell, 41: husband
+    - Look: dark, deep-set eyes, a fresh flower in the buttonhole, chapped, reddened knuckles
+    - Voice: talks in the thick slang of the back lanes
+    - Habit: scrapes mud off a boot with a stick
   - Rafelle Gorkell, 14: daughter
+    - Look: freckles from brow to jaw, a shirt buttoned to the chin, a folded letter gone soft with handling
+    - Voice: mumbles and shrugs
+    - Habit: sweeps the same patch of floor again
   - Ronan Gorkell, 7: son
+    - Look: a snub nose full of freckles, a belt cut down from a grown-up's, a stick that is certainly a sword
+    - Voice: hides and talks from behind a leg
+    - Habit: chases hens
 
 ## FACTIONS
 

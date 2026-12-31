@@ -59,23 +59,47 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Oldrek Ebbrake, corregidor (hombre, 53 años): gobierna
       tiene una puerta favorita en la casa y usa las demás para despistar a las visitas; quiere plantar una hilera de lavanda que perfume todo el camino
+      Aspecto: ojos entornados contra el sol, calzado blando que nunca ha pisado barro, un diente delantero mellado
+      Voz: parlotea alegre y deprisa como en un puesto de mercado
+      Manía: rasca a un perro que quizá no sea suyo
     - Ferrisa Fanmond, cabo de la guardia (mujer, 43 años): mantiene el orden
       guarda una moneda gastada para «dirimir» lo que no se puede dirimir de otro modo; quiere poner a una persona peligrosa donde no pueda hacer daño
+      Aspecto: estatura alta y espalda algo encorvada, una túnica holgada de lino claro, una ramita verde tras la oreja
+      Voz: habla a los mayores como a niños
+      Manía: alinea objetos pequeños
     - Kessa Gungarn, diaconisa (mujer, 48 años): dirige el culto
       El Templo de la Vela Paciente
       teme ser la primera en llegar y la última en irse; quiere prestar un juramento y cumplirlo toda la vida
+      Aspecto: complexión enjuta y nervuda, pies descalzos o envueltos en trapos, un libro de ritos con las esquinas dobladas
+      Voz: suelta un refrán a cada paso
+      Manía: guarda cabos de cuerda y clavos torcidos
     - Kovela Fanmond, herradora (mujer, 52 años): lleva un lugar
       La Herradura Silenciosa
       hace sitio en el banco a cualquiera, y luego se queja del apretujón; quiere remover un caldero durante un día entero sin que se pegue
+      Aspecto: melena suelta sujeta con dos peinetas, un mandil de cuero chamuscado, un soplillo de palma
+      Voz: arrastra cada erre como una rueda de carro
+      Manía: remienda alguna cosilla mientras charla
     - Mirana Ebbrake, fabricante de botas (mujer, 29 años): lleva un lugar
       El Dedal Firme
       regala una historia y espera otra a cambio; quiere montar un puesto que sea lo primero que se vea en la feria
+      Aspecto: hombros estrechos y paso ligero, una capa parda remendada, un aro de llaves viejas
+      Voz: se embala y se queda sin aliento
+      Manía: acerca un taburete a cada visita
     - Rikena Dredren, rica mercader (mujer, 44 años): líder informal
       nunca vende a un cliente que antes no haya admirado la tienda; quiere enviar una carga de mercancías por el río y que llegue seca
+      Aspecto: andares lentos y seguros de quien pasa el día en pie, una camisa abrochada hasta la barbilla, una balanza plegable para monedas
+      Voz: escoge palabras anticuadas
+      Manía: se toca un bolsillo para comprobar que algo sigue ahí
     - Leofric Balkor, vástago de una casa antigua (hombre, 35 años): líder informal
       tararea trabajando, siempre algo desafinado, y no calla aunque se lo digan; quiere plantarse por algo pequeño y ganar
+      Aspecto: estatura baja y hombros cuadrados, un cuello bordado muy fino, una tabaquera de plata
+      Voz: lo exagera todo
+      Manía: tiene siempre el cazo al fuego y rellena las tazas
     - Isolf Zildar, médico (hombre, 65 años): líder informal
       dice una mentira sobre el tiempo para calmar a los angustiados, y una verdad sobre el cuerpo; quiere atravesar el bosque a oscuras guiándose solo por el oído
+      Aspecto: un hueco entre los dientes delanteros, un pañuelo verde que no se quita con ningún tiempo, un mendrugo envuelto en un paño
+      Voz: canta el final de las frases: «¿Vienes con hambre?»
+      Manía: mira detrás de la cortina
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -83,30 +107,72 @@ FAMILIAS
         Oldrek Ebbrake, 53: cabeza de familia
         Mirana Ebbrake, 29: hija
         Amrik Ebbrake, 14: hijo
+            Aspecto: un mechón blanco en el pelo oscuro, una casaca de terciopelo con broches de plata, un morral de lona a reventar
+            Voz: tiene un acento pulido, de estudios: «Aquí tenemos nuestras maneras.»
+            Manía: lo apunta todo
     - Fanmond (artesana)
         Ferrisa Fanmond, 43: cabeza de familia
         Kovela Fanmond, 52: hermana
     - Gungarn (pobre)
         Kessa Gungarn, 48: cabeza de familia
         Qualden Gungarn, 48: esposo
+            Aspecto: barba de dos días, un abrigo dos tallas más grande, una piedra de la suerte en un cordel
+            Voz: habla al suelo más que a quien escucha: «Vuelve mañana.»
+            Manía: separa semillas por colores
         Bertan Gungarn, 23: hijo
+            Aspecto: muchas trencitas rematadas con cuentas, sandalias abiertas y un velo contra el sol, una muela que falta y se nota al reír
+            Voz: habla la jerga cerrada de las callejas: «Aquí nunca pasa nada, ya sabes.»
+            Manía: arranca una astilla de la mesa
         Elvika Gungarn, 21: hija
+            Aspecto: pelo pajizo que cae sobre los ojos, ropa limpia y zurcida con mucho cuidado, un ojo más verde que el otro
+            Voz: habla clavando la mirada sin soltarla
+            Manía: no se sienta ni aunque se lo pidan
         Branko Gungarn, 17: hijo
+            Aspecto: pecas de la frente a la mandíbula, calzas atadas bajo la rodilla con cordel, una navajita de tallar
+            Voz: se come el final de las palabras: «A mí nadie me cuenta nada.»
+            Manía: ofrece algo de comer antes de contestar
     - Dredren (mercantil)
         Rikena Dredren, 44: cabeza de familia
         Sigrun Dredren, 39: esposa
+            Aspecto: pómulos altos y mirada firme, botas recias con costras de barro, una nariz partida tiempo atrás
+            Voz: deja la frase a medias y vuelve a empezar: «Esto no sale de mi boca.»
+            Manía: se cruje los nudillos uno a uno
         Radmar Dredren, 23: hijo
+            Aspecto: una barba espesa cortada en recto, un paño oscuro atado a una muñeca, un abanico de seda pintada
+            Voz: tiene una voz aguda y clara
+            Manía: arrima la mano a la oreja
         Valdra Dredren, 9: hija
+            Aspecto: piernas largas de potrillo, un sombrerito de paja, una pelota de cuerda y plumas
+            Voz: cuchichea tapándose la boca
+            Manía: da vueltas hasta marearse
         Kelver Dredren, 2: hijo
+            Aspecto: puños diminutos siempre cerrados, fajas de lino viejo, un hilo rojo en una muñeca
+            Voz: mira en silencio
+            Manía: se chupa el pulgar
     - Balkor (noble)
         Leofric Balkor, 35: cabeza de familia
         Gadrissa Balkor, 29: esposa
+            Aspecto: pelo cobrizo que atrapa la luz, una túnica de un azul tozudo, un odre en bandolera
+            Voz: cecea suavemente
+            Manía: escupe con pulcritud a un lado antes de prometer
         Selvard Balkor, 9: hijo
+            Aspecto: un hueco donde hubo un diente de leche, un babi con un bolsillo roto, un emplasto de hojas en un codo
+            Voz: chilla más de lo necesario
+            Manía: se esconde tras los muebles y asoma
         Yorric Balkor, 1: hijo
+            Aspecto: una pelusilla en la coronilla, un mantón atado al pecho de un pariente, un mordedor de madera
+            Voz: berrea en cuanto le sueltan
+            Manía: se aferra a un dedo
     - Zildar (artesana)
         Isolf Zildar, 65: cabeza de familia
         Idelsa Zildar, 71: esposa
+            Aspecto: cejas espesas que casi se juntan, un gabán que a las claras fue de otra persona, nudillos hinchados por los años
+            Voz: lo cuenta todo como un largo cuento
+            Manía: da una cabezada y despierta discutiendo
         Renelle Zildar, 27: hija
+            Aspecto: un paño enrollado contra el sol, un corpiño muy ceñido sobre lino sencillo, un bastón de puño tallado
+            Voz: nunca llama a nadie por su nombre
+            Manía: garabatea cuentas en la pared más cercana
 
 FACCIONES
 ------------------------------------------------------------------------------------------

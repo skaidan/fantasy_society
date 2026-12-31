@@ -94,41 +94,80 @@ tags: [settlement, village]
 
 - Osmund Roslane, anciano del clan (hombre, 71 años): gobierna
   - se recoloca una gorra que ya estaba derecha; quiere dejar una norma que la gente siga sin saber por qué
+  - Aspecto: pelo lacio atado atrás con un cordel, una pesada cadena de cargo, un morral de lona a reventar
+  - Voz: masculla apartes para nadie: «Justo iba a cerrar.»
+  - Manía: pregunta quién más anda haciendo preguntas
 - Ilmus Delmore, maestro de la ronda (hombre, 44 años): mantiene el orden
   - cena lo mismo cada noche y lo llama «variedad»; quiere recibir un elogio en público y saber aceptarlo
+  - Aspecto: sienes color hierro, una faja tejida con los colores de la familia, un viejo tajo cicatrizado en el antebrazo
+  - Voz: lo exagera todo: «¿Quién te manda?»
+  - Manía: se apoya en lo primero que aguante
 - Joro Kendmoor, diácono (hombre, 39 años): dirige el culto
   - habla al camino que tiene delante, bajito, como a una mula reacia; quiere quedarse despierto escuchando la lluvia sobre la paja
+  - Aspecto: una ceja siempre levantada, un sayo rojizo de bajo bien rematado, un leve olor a leña
+  - Voz: habla tanto con las manos como con la boca
+  - Manía: repite la pregunta para ganar tiempo
 - Rovena Gorsel, herrera (mujer, 55 años): lleva un lugar
   - La Cadena Sonora
   - observa a cada recién llegado durante una semana antes de dirigirle la palabra; quiere cerrar un trato que nadie más pudiera igualar
+  - Aspecto: pelo negro azabache partido por la mitad, un corpiño muy ceñido sobre lino sencillo, un bastón de puño tallado
+  - Voz: canta el final de las frases
+  - Manía: empalma cabos sin mirar
 - Halsa Kendmoor, vidriadora (mujer, 34 años): lleva un lugar
   - El Telar Afilado
   - entrecierra los ojos ante la amabilidad, como ante una trampa; quiere encontrar un proveedor cuyo género sea siempre tan bueno como la muestra
+  - Aspecto: andares de piernas abiertas y balanceo, un chaleco largo con botones de madera, un diente delantero mellado
+  - Voz: solo habla cuando los demás han terminado
+  - Manía: escupe con pulcritud a un lado antes de prometer
 - Adrolf Gorsel, rico mercader (hombre, 56 años): líder informal
   - dice «como siempre digo» antes de cosas que no ha dicho jamás; quiere ganarse la confianza del cliente más duro de la región
+  - Aspecto: una calva reluciente como un cazo, un capote encerado tieso de sal, una balanza plegable para monedas
+  - Voz: se come el final de las palabras
+  - Manía: muerde las monedas por costumbre
 - Lindrava Kelmoor, trampera (mujer, 60 años): líder informal
   - lleva una cuchara propia y la usa para todo, sopa incluida; quiere cantar a dúo con alguien cuya voz encaje a la perfección
+  - Aspecto: cuerpo menudo y encorvado, aunque ágil, las mangas remangadas hasta el codo, una nariz partida tiempo atrás
+  - Voz: escoge palabras anticuadas
+  - Manía: guarda un cajón con llave y se apoya en él
 
 ## FAMILIAS
 
 - Roslane (corriente)
   - Osmund Roslane, 71: cabeza de familia
   - Rastine Roslane, 77: hermana
+    - Aspecto: ojos acuosos y bondadosos, calzas atadas bajo la rodilla con cordel, una fina línea blanca en la barbilla
+    - Voz: deja la frase a medias y vuelve a empezar: «Aquí tenemos nuestras maneras.»
+    - Manía: se recoloca el cuello de la ropa
 - Delmore (corriente)
   - Ilmus Delmore, 44: cabeza de familia
   - Bertan Delmore, 19: hijo
+    - Aspecto: complexión enjuta y nervuda, una capa parda remendada, una pipa de barro que casi nunca enciende
+    - Voz: habla a los mayores como a niños
+    - Manía: da migas al primer gato que pasa
 - Kendmoor (corriente)
   - Joro Kendmoor, 39: cabeza de familia
   - Halsa Kendmoor, 34: esposa
   - Cenara Kendmoor, 9: hija
+    - Aspecto: una mata de pelo que no hay quien peine, una camisa heredada que llega a las rodillas, un tiznón en la nariz
+    - Voz: copia frases de mayores, un poco mal
+    - Manía: saca la lengua al concentrarse
 - Gorsel (corriente)
   - Rovena Gorsel, 55: cabeza de familia
   - Adrolf Gorsel, 56: esposo
 - Kelmoor (corriente)
   - Lindrava Kelmoor, 60: cabeza de familia
   - Helmer Kelmoor, 59: esposo
+    - Aspecto: pelo pajizo que cae sobre los ojos, un gorro de fieltro deformado, una navajita de tallar
+    - Voz: contesta a una pregunta con otra
+    - Manía: remueve un guiso que no lo necesita
   - Derric Kelmoor, 84: padre
+    - Aspecto: nariz afilada y barbilla en punta, un pañuelo verde que no se quita con ningún tiempo, un antojo de color vino en el cuello
+    - Voz: habla como quien da órdenes: «¿Vienes con hambre?»
+    - Manía: va girando el vaso un cuarto de vuelta cada vez
   - Lemarra Kelmoor, 35: hija
+    - Aspecto: brazos y piernas largos, una capita prendida con un alfiler de hueso, un tatuaje viejo y desvaído en la muñeca
+    - Voz: se embala y se queda sin aliento
+    - Manía: pregunta la hora y no escucha la respuesta
 
 ## FACCIONES
 

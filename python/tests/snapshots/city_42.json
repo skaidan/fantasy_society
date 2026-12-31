@@ -236,7 +236,21 @@
           "es": "vende el mismo caballo, teñido de otro color cada vez, a cada forastero que pasa"
         },
         "district": 1,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a high, retreating hairline, a green scarf worn in all weathers, a small knife for whittling",
+            "es": "entradas muy marcadas, un pañuelo verde que no se quita con ningún tiempo, una navajita de tallar"
+          },
+          "voice": {
+            "en": "never finishes a sentence for an inferior: “Nothing happens here, you know.”",
+            "es": "deja las frases sin terminar ante quien tiene por menos: «Aquí nunca pasa nada, ya sabes.»"
+          },
+          "habit": {
+            "en": "cannot keep their hands still when asked where they were",
+            "es": "no sabe dónde poner las manos si le preguntan dónde estuvo"
+          }
+        }
       },
       {
         "id": "bastelle-varkamp",
@@ -262,7 +276,21 @@
           "es": "tiene dos aprendices ambiciosos y ha dicho a cada uno que el otro no tiene tanto talento"
         },
         "district": 2,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "sandy hair that falls over the eyes, a long vest with wooden toggles, a silver snuffbox",
+            "es": "pelo pajizo que cae sobre los ojos, un chaleco largo con botones de madera, una tabaquera de plata"
+          },
+          "voice": {
+            "en": "speaks to adults as if to children",
+            "es": "habla a los mayores como a niños"
+          },
+          "habit": {
+            "en": "stirs a pot that does not need it",
+            "es": "remueve un guiso que no lo necesita"
+          }
+        }
       },
       {
         "id": "mirana-cerness",
@@ -288,7 +316,21 @@
           "es": "fue elegida como solución intermedia, y los dos bandos que la eligieron creen que el otro será descartado"
         },
         "district": 0,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "ears that stick out a little, a heavy chain of office, perfectly clean, trimmed nails",
+            "es": "orejas algo salidas, una pesada cadena de cargo, uñas limpísimas y bien cortadas"
+          },
+          "voice": {
+            "en": "sings the ends of sentences: “You look like you could use a meal.”",
+            "es": "canta el final de las frases: «Tienes cara de necesitar un plato caliente.»"
+          },
+          "habit": {
+            "en": "arranges small objects in a row",
+            "es": "alinea objetos pequeños"
+          }
+        }
       },
       {
         "id": "vivrenne-goldrik",
@@ -314,7 +356,21 @@
           "es": "ha prometido a un ladrón con una enfermedad mortal cuidar de su perro, y le da las sobras de la sala de guardia"
         },
         "district": 0,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "long in the arms and legs, a tabard with the arms half faded, a ring of old keys",
+            "es": "brazos y piernas largos, una sobreveste con el blasón medio borrado, un aro de llaves viejas"
+          },
+          "voice": {
+            "en": "swears by small, harmless things",
+            "es": "jura por cosas pequeñas e inofensivas"
+          },
+          "habit": {
+            "en": "wipes both palms on their clothes again and again",
+            "es": "se seca las palmas en la ropa una y otra vez"
+          }
+        }
       },
       {
         "id": "gavrina-gorsel",
@@ -340,7 +396,21 @@
           "es": "tiene un libro herético tras el altar y lo lee a la luz de una vela"
         },
         "district": 3,
-        "place": 4
+        "place": 4,
+        "glance": {
+          "look": {
+            "en": "watery, kindly eyes, a stole stitched with holy signs, a sprig of something green behind one ear",
+            "es": "ojos acuosos y bondadosos, una estola bordada con signos sagrados, una ramita verde tras la oreja"
+          },
+          "voice": {
+            "en": "talks to the floor rather than the listener: “We have our own ways here.”",
+            "es": "habla al suelo más que a quien escucha: «Aquí tenemos nuestras maneras.»"
+          },
+          "habit": {
+            "en": "insists a little too firmly that all is well",
+            "es": "insiste demasiado en que todo va bien"
+          }
+        }
       },
       {
         "id": "ennelle-prugarn",
@@ -366,7 +436,21 @@
           "es": "paga una cuota regular a un desconocido que nunca ha explicado para qué es"
         },
         "district": 0,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "hair going to iron at the temples, a tunic dyed a stubborn blue, a bundle of papers tied with tape",
+            "es": "sienes color hierro, una túnica de un azul tozudo, un legajo atado con cinta"
+          },
+          "voice": {
+            "en": "speaks only when the others have finished: “Strictly speaking, no.”",
+            "es": "solo habla cuando los demás han terminado: «En rigor, no.»"
+          },
+          "habit": {
+            "en": "marks their place with a finger and looks up unwillingly",
+            "es": "marca la página con el dedo y alza la vista de mala gana"
+          }
+        }
       },
       {
         "id": "leona-gorsel",
@@ -392,7 +476,21 @@
           "es": "tiene un entendimiento privado con la gente del otro lado de la frontera que no llega a ser traición"
         },
         "district": 3,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "a sharp nose and a pointed chin, a coat that was clearly someone else's, fingers stained yellow by herbs",
+            "es": "nariz afilada y barbilla en punta, un gabán que a las claras fue de otra persona, dedos teñidos de amarillo por las hierbas"
+          },
+          "voice": {
+            "en": "drawls, certain of being heard out: “I had a feeling about you.”",
+            "es": "arrastra las palabras, con la certeza de que le escucharán: «Ya me olía yo algo contigo.»"
+          },
+          "habit": {
+            "en": "ties and unties a bit of string",
+            "es": "hace y deshace nudos en un cordel"
+          }
+        }
       },
       {
         "id": "stavira-ivokell",
@@ -418,7 +516,21 @@
           "es": "tiene un halcón ajeno escondido en un desván y lo alimenta a diario"
         },
         "district": 3,
-        "place": 2
+        "place": 2,
+        "glance": {
+          "look": {
+            "en": "a thick braid over one shoulder, a velvet coat with silver clasps, dye or glue that never quite washes off",
+            "es": "una trenza gruesa sobre un hombro, una casaca de terciopelo con broches de plata, restos de tinte o cola que no salen nunca"
+          },
+          "voice": {
+            "en": "stammers a little when pressed: “Not today, friend. Ask me after the rain.”",
+            "es": "tartamudea un poco cuando le aprietan: «Hoy no. Pregúntame cuando escampe.»"
+          },
+          "habit": {
+            "en": "keeps one drawer locked and leans against it",
+            "es": "guarda un cajón con llave y se apoya en él"
+          }
+        }
       },
       {
         "id": "dalmar-talkell",
@@ -444,7 +556,21 @@
           "es": "hace el tonto en las reuniones del consejo para que los demás se descuiden, y no se le escapa nada"
         },
         "district": 1,
-        "place": 3
+        "place": 3,
+        "glance": {
+          "look": {
+            "en": "two days of stubble, a waistcoat with one button missing, a silvery burn shaped like a leaf",
+            "es": "barba de dos días, un chaleco al que le falta un botón, una quemadura plateada con forma de hoja"
+          },
+          "voice": {
+            "en": "speaks slowly, weighing each word: “Say that again, slower.”",
+            "es": "habla despacio, sopesando cada palabra: «Repite eso, más despacio.»"
+          },
+          "habit": {
+            "en": "hides one hand in a sleeve",
+            "es": "esconde una mano en la manga"
+          }
+        }
       },
       {
         "id": "soraya-pruric",
@@ -470,7 +596,21 @@
           "es": "nunca ha visto por dentro un cuerpo vivo y improvisa en cada operación"
         },
         "district": 1,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "upright as a post, soft shoes that have never seen mud, a heel of bread wrapped in a cloth",
+            "es": "porte tieso como una estaca, calzado blando que nunca ha pisado barro, un mendrugo envuelto en un paño"
+          },
+          "voice": {
+            "en": "counts off points one by one",
+            "es": "enumera sus razones una por una"
+          },
+          "habit": {
+            "en": "asks to see your tongue",
+            "es": "pide ver la lengua"
+          }
+        }
       },
       {
         "id": "jusenne-dunmar",
@@ -496,7 +636,21 @@
           "es": "viaja dos veces al año a un lugar que nadie halla en el mapa, y regresa con otro abrigo"
         },
         "district": 3,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "broad hands and a steady stance, a tightly laced bodice over plain linen, a chipped front tooth",
+            "es": "manos anchas y pies bien plantados, un corpiño muy ceñido sobre lino sencillo, un diente delantero mellado"
+          },
+          "voice": {
+            "en": "sighs before every answer",
+            "es": "suspira antes de cada respuesta"
+          },
+          "habit": {
+            "en": "sorts seeds by colour",
+            "es": "separa semillas por colores"
+          }
+        }
       },
       {
         "id": "casmero-pruric",
@@ -522,7 +676,21 @@
           "es": "hace de intermediario entre dos personas que nunca se verían en público"
         },
         "district": 1,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "the slow, sure walk of someone on their feet all day, a felt cap twisted out of shape, a water skin on a strap",
+            "es": "andares lentos y seguros de quien pasa el día en pie, un gorro de fieltro deformado, un odre en bandolera"
+          },
+          "voice": {
+            "en": "speaks in a warm, unhurried murmur",
+            "es": "murmura con calidez y sin prisa"
+          },
+          "habit": {
+            "en": "checks behind the curtain",
+            "es": "mira detrás de la cortina"
+          }
+        }
       },
       {
         "id": "folina-halbrek",
@@ -548,7 +716,21 @@
           "es": "fue otra persona en otro lugar, una bufona que enojó a alguien poderoso"
         },
         "district": 0,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "jet-black hair parted in the middle, a dark cloth bound round one wrist, a lucky stone on a string",
+            "es": "pelo negro azabache partido por la mitad, un paño oscuro atado a una muñeca, una piedra de la suerte en un cordel"
+          },
+          "voice": {
+            "en": "mutters asides to nobody",
+            "es": "masculla apartes para nadie"
+          },
+          "habit": {
+            "en": "points with the chin, never a finger",
+            "es": "señala con la barbilla, nunca con el dedo"
+          }
+        }
       },
       {
         "id": "selvard-edmoor",
@@ -574,7 +756,21 @@
           "es": "muestra buena cara a quienes sufrirían si supieran lo que dice a sus espaldas"
         },
         "district": 1,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "tall and a little stooped, a leather jerkin polished by wear, a walking stick with a carved knob",
+            "es": "estatura alta y espalda algo encorvada, un jubón de cuero bruñido por el uso, un bastón de puño tallado"
+          },
+          "voice": {
+            "en": "talks out of one side of the mouth",
+            "es": "habla por un lado de la boca"
+          },
+          "habit": {
+            "en": "yawns at the worst moment",
+            "es": "bosteza en el peor momento"
+          }
+        }
       }
     ],
     "families": [
@@ -589,21 +785,63 @@
             "gender": "m",
             "age": 69,
             "kinship": "head",
-            "person": "carvel-yensel"
+            "person": "carvel-yensel",
+            "glance": {
+              "look": {
+                "en": "a high, retreating hairline, a green scarf worn in all weathers, a small knife for whittling",
+                "es": "entradas muy marcadas, un pañuelo verde que no se quita con ningún tiempo, una navajita de tallar"
+              },
+              "voice": {
+                "en": "never finishes a sentence for an inferior: “Nothing happens here, you know.”",
+                "es": "deja las frases sin terminar ante quien tiene por menos: «Aquí nunca pasa nada, ya sabes.»"
+              },
+              "habit": {
+                "en": "cannot keep their hands still when asked where they were",
+                "es": "no sabe dónde poner las manos si le preguntan dónde estuvo"
+              }
+            }
           },
           {
             "name": "Mansela Yensel",
             "gender": "f",
             "age": 40,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a crooked, ready smile, a shirt the colour of old cream, a missing back tooth that shows when laughing",
+                "es": "una sonrisa torcida y fácil, una camisa color de nata vieja, una muela que falta y se nota al reír"
+              },
+              "voice": {
+                "en": "repeats the last words of whoever is talking",
+                "es": "repite las últimas palabras de quien habla"
+              },
+              "habit": {
+                "en": "scratches a dog that may not be theirs",
+                "es": "rasca a un perro que quizá no sea suyo"
+              }
+            }
           },
           {
             "name": "Gorlen Yensel",
             "gender": "m",
             "age": 1,
             "kinship": "grandchild",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a dimpled chin, swaddling bands of old linen, a red thread round one wrist",
+                "es": "un hoyuelo en la barbilla, fajas de lino viejo, un hilo rojo en una muñeca"
+              },
+              "voice": {
+                "en": "gurgles like a brook",
+                "es": "gorjea como un arroyo"
+              },
+              "habit": {
+                "en": "drools on whoever is holding them",
+                "es": "babea encima de quien le tiene en brazos"
+              }
+            }
           }
         ],
         "district": 1,
@@ -623,14 +861,42 @@
             "gender": "f",
             "age": 44,
             "kinship": "head",
-            "person": "bastelle-varkamp"
+            "person": "bastelle-varkamp",
+            "glance": {
+              "look": {
+                "en": "sandy hair that falls over the eyes, a long vest with wooden toggles, a silver snuffbox",
+                "es": "pelo pajizo que cae sobre los ojos, un chaleco largo con botones de madera, una tabaquera de plata"
+              },
+              "voice": {
+                "en": "speaks to adults as if to children",
+                "es": "habla a los mayores como a niños"
+              },
+              "habit": {
+                "en": "stirs a pot that does not need it",
+                "es": "remueve un guiso que no lo necesita"
+              }
+            }
           },
           {
             "name": "Ulvus Varkamp",
             "gender": "m",
             "age": 52,
             "kinship": "sibling",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "coppery hair that catches the light, elbow patches in a different colour, a mole beside the nose",
+                "es": "pelo cobrizo que atrapa la luz, coderas de otro color, un lunar junto a la nariz"
+              },
+              "voice": {
+                "en": "understates everything",
+                "es": "le quita importancia a todo"
+              },
+              "habit": {
+                "en": "sharpens a knife that is already sharp",
+                "es": "afila un cuchillo que ya corta"
+              }
+            }
           }
         ],
         "district": 2,
@@ -650,7 +916,21 @@
             "gender": "f",
             "age": 39,
             "kinship": "head",
-            "person": "mirana-cerness"
+            "person": "mirana-cerness",
+            "glance": {
+              "look": {
+                "en": "ears that stick out a little, a heavy chain of office, perfectly clean, trimmed nails",
+                "es": "orejas algo salidas, una pesada cadena de cargo, uñas limpísimas y bien cortadas"
+              },
+              "voice": {
+                "en": "sings the ends of sentences: “You look like you could use a meal.”",
+                "es": "canta el final de las frases: «Tienes cara de necesitar un plato caliente.»"
+              },
+              "habit": {
+                "en": "arranges small objects in a row",
+                "es": "alinea objetos pequeños"
+              }
+            }
           }
         ],
         "district": 0,
@@ -670,14 +950,42 @@
             "gender": "f",
             "age": 60,
             "kinship": "head",
-            "person": "vivrenne-goldrik"
+            "person": "vivrenne-goldrik",
+            "glance": {
+              "look": {
+                "en": "long in the arms and legs, a tabard with the arms half faded, a ring of old keys",
+                "es": "brazos y piernas largos, una sobreveste con el blasón medio borrado, un aro de llaves viejas"
+              },
+              "voice": {
+                "en": "swears by small, harmless things",
+                "es": "jura por cosas pequeñas e inofensivas"
+              },
+              "habit": {
+                "en": "wipes both palms on their clothes again and again",
+                "es": "se seca las palmas en la ropa una y otra vez"
+              }
+            }
           },
           {
             "name": "Nisarel Goldrik",
             "gender": "f",
             "age": 86,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "short and square-shouldered, clogs that announce every step, one eye greener than the other",
+                "es": "estatura baja y hombros cuadrados, unos zuecos que anuncian cada paso, un ojo más verde que el otro"
+              },
+              "voice": {
+                "en": "sounds hoarse, as after a long night",
+                "es": "suena ronca, como tras una noche larga"
+              },
+              "habit": {
+                "en": "scribbles sums on the nearest wall",
+                "es": "garabatea cuentas en la pared más cercana"
+              }
+            }
           }
         ],
         "district": 0,
@@ -697,28 +1005,84 @@
             "gender": "f",
             "age": 66,
             "kinship": "head",
-            "person": "gavrina-gorsel"
+            "person": "gavrina-gorsel",
+            "glance": {
+              "look": {
+                "en": "watery, kindly eyes, a stole stitched with holy signs, a sprig of something green behind one ear",
+                "es": "ojos acuosos y bondadosos, una estola bordada con signos sagrados, una ramita verde tras la oreja"
+              },
+              "voice": {
+                "en": "talks to the floor rather than the listener: “We have our own ways here.”",
+                "es": "habla al suelo más que a quien escucha: «Aquí tenemos nuestras maneras.»"
+              },
+              "habit": {
+                "en": "insists a little too firmly that all is well",
+                "es": "insiste demasiado en que todo va bien"
+              }
+            }
           },
           {
             "name": "Leona Gorsel",
             "gender": "f",
             "age": 66,
             "kinship": "spouse",
-            "person": "leona-gorsel"
+            "person": "leona-gorsel",
+            "glance": {
+              "look": {
+                "en": "a sharp nose and a pointed chin, a coat that was clearly someone else's, fingers stained yellow by herbs",
+                "es": "nariz afilada y barbilla en punta, un gabán que a las claras fue de otra persona, dedos teñidos de amarillo por las hierbas"
+              },
+              "voice": {
+                "en": "drawls, certain of being heard out: “I had a feeling about you.”",
+                "es": "arrastra las palabras, con la certeza de que le escucharán: «Ya me olía yo algo contigo.»"
+              },
+              "habit": {
+                "en": "ties and unties a bit of string",
+                "es": "hace y deshace nudos en un cordel"
+              }
+            }
           },
           {
             "name": "Yarsala Gorsel",
             "gender": "f",
             "age": 82,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "heavy brows that almost meet, sleeves rolled to the elbow, a cane with an ivory head",
+                "es": "cejas espesas que casi se juntan, las mangas remangadas hasta el codo, un bastón con puño de marfil"
+              },
+              "voice": {
+                "en": "holds your eye and does not let go: “Strangers always ask that.”",
+                "es": "habla clavando la mirada sin soltarla: «Los forasteros siempre preguntan lo mismo.»"
+              },
+              "habit": {
+                "en": "offers food before answering",
+                "es": "ofrece algo de comer antes de contestar"
+              }
+            }
           },
           {
             "name": "Gundar Gorsel",
             "gender": "m",
             "age": 10,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a gap where a milk tooth was, a belt cut down from a grown-up's, a pocket full of pebbles",
+                "es": "un hueco donde hubo un diente de leche, un cinturón recortado de uno de mayor, un bolsillo lleno de chinas"
+              },
+              "voice": {
+                "en": "talks without drawing breath: “I know a secret but I'm not telling.”",
+                "es": "habla sin respirar: «Sé un secreto y no lo cuento.»"
+              },
+              "habit": {
+                "en": "draws on any dusty surface",
+                "es": "dibuja en cualquier superficie con polvo"
+              }
+            }
           }
         ],
         "district": 3,
@@ -738,14 +1102,42 @@
             "gender": "f",
             "age": 59,
             "kinship": "head",
-            "person": "ennelle-prugarn"
+            "person": "ennelle-prugarn",
+            "glance": {
+              "look": {
+                "en": "hair going to iron at the temples, a tunic dyed a stubborn blue, a bundle of papers tied with tape",
+                "es": "sienes color hierro, una túnica de un azul tozudo, un legajo atado con cinta"
+              },
+              "voice": {
+                "en": "speaks only when the others have finished: “Strictly speaking, no.”",
+                "es": "solo habla cuando los demás han terminado: «En rigor, no.»"
+              },
+              "habit": {
+                "en": "marks their place with a finger and looks up unwillingly",
+                "es": "marca la página con el dedo y alza la vista de mala gana"
+              }
+            }
           },
           {
             "name": "Ulmar Prugarn",
             "gender": "m",
             "age": 54,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "straight hair tied back with a cord, a fresh flower in the buttonhole, a thin white line across the chin",
+                "es": "pelo lacio atado atrás con un cordel, una flor fresca en el ojal, una fina línea blanca en la barbilla"
+              },
+              "voice": {
+                "en": "answers a question with a question",
+                "es": "contesta a una pregunta con otra"
+              },
+              "habit": {
+                "en": "rocks from heel to toe",
+                "es": "se balancea de talón a punta"
+              }
+            }
           }
         ],
         "district": 0,
@@ -765,14 +1157,42 @@
             "gender": "f",
             "age": 33,
             "kinship": "head",
-            "person": "stavira-ivokell"
+            "person": "stavira-ivokell",
+            "glance": {
+              "look": {
+                "en": "a thick braid over one shoulder, a velvet coat with silver clasps, dye or glue that never quite washes off",
+                "es": "una trenza gruesa sobre un hombro, una casaca de terciopelo con broches de plata, restos de tinte o cola que no salen nunca"
+              },
+              "voice": {
+                "en": "stammers a little when pressed: “Not today, friend. Ask me after the rain.”",
+                "es": "tartamudea un poco cuando le aprietan: «Hoy no. Pregúntame cuando escampe.»"
+              },
+              "habit": {
+                "en": "keeps one drawer locked and leans against it",
+                "es": "guarda un cajón con llave y se apoya en él"
+              }
+            }
           },
           {
             "name": "Herlan Ivokell",
             "gender": "m",
             "age": 50,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "pale grey eyes that rarely blink, a fine embroidered collar, a clay pipe, rarely lit",
+                "es": "ojos gris pálido que apenas parpadean, un cuello bordado muy fino, una pipa de barro que casi nunca enciende"
+              },
+              "voice": {
+                "en": "tells everything as a long story",
+                "es": "lo cuenta todo como un largo cuento"
+              },
+              "habit": {
+                "en": "smells of mint from chewing it all day",
+                "es": "mastica menta todo el día"
+              }
+            }
           }
         ],
         "district": 3,
@@ -792,7 +1212,21 @@
             "gender": "m",
             "age": 45,
             "kinship": "head",
-            "person": "dalmar-talkell"
+            "person": "dalmar-talkell",
+            "glance": {
+              "look": {
+                "en": "two days of stubble, a waistcoat with one button missing, a silvery burn shaped like a leaf",
+                "es": "barba de dos días, un chaleco al que le falta un botón, una quemadura plateada con forma de hoja"
+              },
+              "voice": {
+                "en": "speaks slowly, weighing each word: “Say that again, slower.”",
+                "es": "habla despacio, sopesando cada palabra: «Repite eso, más despacio.»"
+              },
+              "habit": {
+                "en": "hides one hand in a sleeve",
+                "es": "esconde una mano en la manga"
+              }
+            }
           }
         ],
         "district": 1,
@@ -812,14 +1246,42 @@
             "gender": "f",
             "age": 42,
             "kinship": "head",
-            "person": "soraya-pruric"
+            "person": "soraya-pruric",
+            "glance": {
+              "look": {
+                "en": "upright as a post, soft shoes that have never seen mud, a heel of bread wrapped in a cloth",
+                "es": "porte tieso como una estaca, calzado blando que nunca ha pisado barro, un mendrugo envuelto en un paño"
+              },
+              "voice": {
+                "en": "counts off points one by one",
+                "es": "enumera sus razones una por una"
+              },
+              "habit": {
+                "en": "asks to see your tongue",
+                "es": "pide ver la lengua"
+              }
+            }
           },
           {
             "name": "Casmero Pruric",
             "gender": "m",
             "age": 40,
             "kinship": "sibling",
-            "person": "casmero-pruric"
+            "person": "casmero-pruric",
+            "glance": {
+              "look": {
+                "en": "the slow, sure walk of someone on their feet all day, a felt cap twisted out of shape, a water skin on a strap",
+                "es": "andares lentos y seguros de quien pasa el día en pie, un gorro de fieltro deformado, un odre en bandolera"
+              },
+              "voice": {
+                "en": "speaks in a warm, unhurried murmur",
+                "es": "murmura con calidez y sin prisa"
+              },
+              "habit": {
+                "en": "checks behind the curtain",
+                "es": "mira detrás de la cortina"
+              }
+            }
           }
         ],
         "district": 1,
@@ -839,14 +1301,42 @@
             "gender": "f",
             "age": 34,
             "kinship": "head",
-            "person": "jusenne-dunmar"
+            "person": "jusenne-dunmar",
+            "glance": {
+              "look": {
+                "en": "broad hands and a steady stance, a tightly laced bodice over plain linen, a chipped front tooth",
+                "es": "manos anchas y pies bien plantados, un corpiño muy ceñido sobre lino sencillo, un diente delantero mellado"
+              },
+              "voice": {
+                "en": "sighs before every answer",
+                "es": "suspira antes de cada respuesta"
+              },
+              "habit": {
+                "en": "sorts seeds by colour",
+                "es": "separa semillas por colores"
+              }
+            }
           },
           {
             "name": "Danvel Dunmar",
             "gender": "m",
             "age": 29,
             "kinship": "sibling",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a thick beard cut square, rings on most fingers, a bulging canvas satchel",
+                "es": "una barba espesa cortada en recto, anillos en casi todos los dedos, un morral de lona a reventar"
+              },
+              "voice": {
+                "en": "barely raises the voice above a whisper: “Is that so?”",
+                "es": "apenas levanta la voz por encima de un susurro: «¿Ah, sí?»"
+              },
+              "habit": {
+                "en": "remembers birthdays aloud",
+                "es": "recuerda cumpleaños en voz alta"
+              }
+            }
           }
         ],
         "district": 3,
@@ -866,7 +1356,21 @@
             "gender": "f",
             "age": 46,
             "kinship": "head",
-            "person": "folina-halbrek"
+            "person": "folina-halbrek",
+            "glance": {
+              "look": {
+                "en": "jet-black hair parted in the middle, a dark cloth bound round one wrist, a lucky stone on a string",
+                "es": "pelo negro azabache partido por la mitad, un paño oscuro atado a una muñeca, una piedra de la suerte en un cordel"
+              },
+              "voice": {
+                "en": "mutters asides to nobody",
+                "es": "masculla apartes para nadie"
+              },
+              "habit": {
+                "en": "points with the chin, never a finger",
+                "es": "señala con la barbilla, nunca con el dedo"
+              }
+            }
           }
         ],
         "district": 0,
@@ -886,7 +1390,21 @@
             "gender": "m",
             "age": 48,
             "kinship": "head",
-            "person": "selvard-edmoor"
+            "person": "selvard-edmoor",
+            "glance": {
+              "look": {
+                "en": "tall and a little stooped, a leather jerkin polished by wear, a walking stick with a carved knob",
+                "es": "estatura alta y espalda algo encorvada, un jubón de cuero bruñido por el uso, un bastón de puño tallado"
+              },
+              "voice": {
+                "en": "talks out of one side of the mouth",
+                "es": "habla por un lado de la boca"
+              },
+              "habit": {
+                "en": "yawns at the worst moment",
+                "es": "bosteza en el peor momento"
+              }
+            }
           }
         ],
         "district": 1,

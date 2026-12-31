@@ -76,22 +76,46 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Zandrine Berenik, comandante (mujer, 47 años): gobierna
       recorre los pasillos de noche para revisar las lámparas, y nadie se atreve a mencionarlo; quiere alojar a todo viajero que un vendaval deje varado en el camino
+      Aspecto: una ceja siempre levantada, unos zuecos que anuncian cada paso, una muela que falta y se nota al reír
+      Voz: dice «nosotros» cuando quiere decir «yo»: «Cuidado con el escalón. Todos tropiezan.»
+      Manía: acerca un taburete a cada visita
     - Osvel Lenbrake, oficial de puertas (hombre, 45 años): oficial a las órdenes del mando
       viste siempre del mismo gris y presume de los remiendos; quiere recibir el destino que siempre ha querido
+      Aspecto: postura cuadrada de soldado, un sombrero de ala ancha echado hacia atrás, una carta doblada y gastada de tanto manoseo
+      Voz: habla sin dejar de sonreír
+      Manía: recuerda cumpleaños en voz alta
     - Aurelo Marlane, lector (hombre, 59 años): dirige el culto
       ayuna un día cada vez que se ha enorgullecido de algo; quiere guiar una procesión en la que todos caminen al mismo paso, por una vez
+      Aspecto: pelo lacio atado atrás con un cordel, un blusón gris de bolsillos hondos, un diente delantero mellado
+      Voz: suspira antes de cada respuesta
+      Manía: endereza todo lo que esté torcido
     - Jadrek Marlane, vinatero (hombre, 33 años): lleva un lugar
       La Lechuza Risueña
       pule cada mañana los mismos tres géneros y nunca los vende; quiere encontrar la esquila perdida de la oveja guía
+      Aspecto: pelo negro azabache partido por la mitad, botas recias con costras de barro, una balanza plegable para monedas
+      Voz: parlotea alegre y deprisa como en un puesto de mercado
+      Manía: zapatea sin darse cuenta
     - Kirsel Falgard, herrera (mujer, 49 años): lleva un lugar
       El Crisol Rojo
       saluda al cliente que vuelve con el nombre de lo último que compró; quiere enseñar a un cocinero torpe a cocer un huevo sin desastres
+      Aspecto: un hueco entre los dientes delanteros, una capita prendida con un alfiler de hueso, un morral de lona a reventar
+      Voz: lo exagera todo: «Aquí nunca pasa nada, ya sabes.»
+      Manía: se limpia las uñas con una astilla
     - Rovena Zelvanik, predicadora callejera (mujer, 59 años): líder informal
       gasta la bota izquierda mucho antes que la derecha y no sabe por qué; quiere arreglar la vieja escalera para que deje de quejarse
+      Aspecto: muchas trencitas rematadas con cuentas, las mangas remangadas hasta el codo, la yema de un dedo que falta
+      Voz: canta el final de las frases
+      Manía: pasa las cuentas con los ojos cerrados
     - Elbren Brismar, pintor (hombre, 47 años): líder informal
       guarda una piedra agujereada para mirar a través, «por si acaso»; quiere llegar a lo alto del risco por el camino difícil, sin cuerda
+      Aspecto: estatura alta y espalda algo encorvada, un delantal con las herramientas en fila, una ramita verde tras la oreja
+      Voz: deja la frase a medias y vuelve a empezar
+      Manía: tiene siempre el cazo al fuego y rellena las tazas
     - Gorella Brekmor, trampera (mujer, 52 años): líder informal
       alaba tanto los géneros del puesto rival que la gente va a verlos; quiere juzgar un concurso de pasteles sin hacerse un enemigo
+      Aspecto: estatura baja y hombros cuadrados, pies descalzos o envueltos en trapos, un odre en bandolera
+      Voz: jura por cosas pequeñas e inofensivas: «Yo solo digo lo que vi.»
+      Manía: cuenta monedas mientras habla
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -104,24 +128,51 @@ FAMILIAS
     - Marlane (corriente)
         Aurelo Marlane, 59: cabeza de familia
         Dessa Marlane, 57: esposa
+            Aspecto: mejillas redondas y boca solemne, un cinturón de cuerda con tres nudos, una piedra de la suerte en un cordel
+            Voz: habla en un tono llano, sin subir ni bajar
+            Manía: va girando el vaso un cuarto de vuelta cada vez
         Jadrek Marlane, 33: hijo
         Kesmar Marlane, 21: hijo
+            Aspecto: nariz afilada y barbilla en punta, un pañuelo verde que no se quita con ningún tiempo, un antojo de color vino en el cuello
+            Voz: apenas levanta la voz por encima de un susurro
+            Manía: se frota la nuca
         Enrel Marlane, 13: hijo
+            Aspecto: una sonrisa torcida y fácil, coderas de otro color, un mendrugo envuelto en un paño
+            Voz: chasquea la lengua cuando no está de acuerdo
+            Manía: remienda alguna cosilla mientras charla
     - Falgard (artesana)
         Kirsel Falgard, 49: cabeza de familia
         Kelmira Falgard, 25: hija
+            Aspecto: pómulos altos y mirada firme, un corbatín a rayas, una pipa de barro que casi nunca enciende
+            Voz: tiene una voz rasposa y paciente: «¿Ah, sí?»
+            Manía: hace rodar una china entre los dedos
     - Zelvanik (pobre)
         Rovena Zelvanik, 59: cabeza de familia
         Gadmir Zelvanik, 63: esposo
+            Aspecto: un caminar cuidadoso que carga sobre una cadera, una capa parda remendada, nudillos agrietados y rojos
+            Voz: escoge palabras anticuadas: «Que no salga de aquí.»
+            Manía: coloca en fila la sal, el cuchillo y el vaso
         Jadira Zelvanik, 39: hija
+            Aspecto: melena suelta sujeta con dos peinetas, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca
+            Voz: remata con una risa la mitad de sus preguntas
+            Manía: mordisquea un palito
         Isendra Zelvanik, 29: hija
+            Aspecto: ojos gris pálido que apenas parpadean, un corpiño muy ceñido sobre lino sencillo, un lunar junto a la nariz
+            Voz: habla a los mayores como a niños
+            Manía: olfatea cada bebida antes de probarla
         Idelsa Zelvanik, 17: hija
+            Aspecto: puro codo y rodilla, todavía creciendo, un abrigo dos tallas más grande, un ojo más verde que el otro
+            Voz: suena ronca, como tras una noche larga
+            Manía: tamborilea con los dedos donde sea
     - Brismar (artesana)
         Elbren Brismar, 47: cabeza de familia
         despidió a los suyos cuando llegaron los problemas y nunca los hizo volver
     - Brekmor (pobre)
         Gorella Brekmor, 52: cabeza de familia
         Sabrel Brekmor, 33: hija
+            Aspecto: ojos vivos e inquietos, ropa limpia y zurcida con mucho cuidado, un hatillo de leña recogida por el camino
+            Voz: tiene un tono gangoso que llega lejos
+            Manía: enrosca un mechón de pelo
 
 FACCIONES
 ------------------------------------------------------------------------------------------

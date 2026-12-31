@@ -103,87 +103,177 @@ GENTE
     - Kirsel Lanbrek, cónsul (mujer, 68 años): gobierna
       Centro administrativo
       tiene una silla en la sala en la que nadie más puede sentarse; quiere ver cómo todos los girasoles se vuelven hacia la mañana
+      Aspecto: muchas trencitas rematadas con cuentas, una casaca de terciopelo con broches de plata, las uñas mordidas
+      Voz: tartamudea un poco cuando le aprietan: «Vuelve mañana.»
+      Manía: toca madera a la primera mala palabra
     - Asmira Ivosel, capitana de barrio (mujer, 50 años): mantiene el orden
       Barrio de artesanos
       prefiere zanjar una pelea hablando y odia que se lo agradezcan; quiere hacer un regalo demasiado grande para que el receptor pueda devolverlo
+      Aspecto: pelo cobrizo que atrapa la luz, un paño oscuro atado a una muñeca, un silbato en un cordón de cuero
+      Voz: escoge palabras anticuadas
+      Manía: no se sienta ni aunque se lo pidan
     - Drumil Armoor, guardián del santuario (hombre, 55 años): dirige el culto
       El Santuario de la Vela Abierta; Centro administrativo
       se queda sentado mucho tiempo en silencio, y nadie se atreve a preguntar si duerme; quiere guiar una procesión en la que todos caminen al mismo paso, por una vez
+      Aspecto: una barba espesa cortada en recto, un cuello bordado muy fino, un aro de llaves viejas
+      Voz: habla en un tono llano, sin subir ni bajar: «Seguro que llegamos a un arreglo.»
+      Manía: se sacude migas que no existen
     - Calder Ivosel, archivero (hombre, 53 años): lleva un lugar
       La Lámpara Larga; Barrio de artesanos
       asegura notar el cambio de tiempo en la rodilla izquierda, y nunca se equivoca, solo se adelanta; quiere silbar una melodía que haga sonreír a los desconocidos
+      Aspecto: nariz afilada y barbilla en punta, un jubón de cuero bruñido por el uso, un odre en bandolera
+      Voz: tiene una voz aguda y clara
+      Manía: marca la página con el dedo y alza la vista de mala gana
     - Lavenne Faldorn, tabernera (mujer, 51 años): lleva un lugar
       El Cuervo Dorado; Distrito mercantil
       estrecha la mano de cada cliente con un apretón distinto, para ver quién se fija; quiere recibir el último panal del año
+      Aspecto: melena suelta sujeta con dos peinetas, calzas atadas bajo la rodilla con cordel, un cabo de tiza para apuntar deudas
+      Voz: tiene una voz grave que sorprende
+      Manía: mordisquea un palito
     - Sabrel Zelvanik, albañil (mujer, 53 años): lleva un lugar
       El Dedal Fino; Barrio de artesanos
       compra una baratija en cada lugar que atraviesa y nunca ha conservado ninguna; quiere poner una mesa tan hermosa que los invitados duden en sentarse
+      Aspecto: manos anchas y pies bien plantados, unos zuecos que anuncian cada paso, un bastón de puño tallado
+      Voz: silba un poco en cada ese
+      Manía: cuenta dos veces cuánta gente hay en la sala
     - Eldric Colvane, obispo (hombre, 49 años): lleva un lugar
       La Catedral de la Cosecha Suave; Barrio de artesanos
       rodea el altar en sentido contrario los días de fiesta, «por variar»; quiere ver el gran cometa que prometían los viejos calendarios
+      Aspecto: andares lentos y seguros de quien pasa el día en pie, un pañuelo verde que no se quita con ningún tiempo, una navajita de tallar
+      Voz: calla un buen rato antes de contestar: «Lo justo es lo justo.»
+      Manía: enrosca un mechón de pelo
     - Edrina Tavbrake, juglaresa (mujer, 55 años): líder informal
       Barrio de los templos
       es la primera en abandonar una riña y la última en dejar de pensar en ella; quiere guardar una colección de cosas inútiles y querer a cada una
+      Aspecto: estatura baja y hombros cuadrados, una túnica de un azul tozudo, una pipa de barro que casi nunca enciende
+      Voz: habla a los mayores como a niños
+      Manía: mira detrás de la cortina
     - Leofric Horsand, pintor (hombre, 61 años): líder informal
       Barrio de los templos
       se sobresalta cuando cae una bandeja, aunque suene lejos; quiere entender del todo un solo refrán de un país extranjero
+      Aspecto: brazos y piernas largos, un corbatín a rayas, un mendrugo envuelto en un paño
+      Voz: lo exagera todo
+      Manía: endereza todo lo que esté torcido
     - Gadrissa Firdun, intermediaria (mujer, 49 años): líder informal
       Barrio de artesanos
       cruza los brazos y, al darse cuenta, los pone a la espalda; quiere ver una bestia rara que dicen que vive lejos de cualquier camino
+      Aspecto: labios apretados de concentración, un delantal hecho de un saco, una fina línea blanca en la barbilla
+      Voz: retumba como si llamara desde la otra punta de un campo
+      Manía: alinea objetos pequeños
     - Qualden Firdun, viejo mendigo (hombre, 49 años): líder informal
       Barrio de artesanos
       afirma haber conocido a todo personaje famoso de la región, y detalla sus costumbres; quiere ser tomado por una persona corriente y alegrarse de ello
+      Aspecto: complexión enjuta y nervuda, un gabán que a las claras fue de otra persona, nudillos agrietados y rojos
+      Voz: habla como quien da órdenes
+      Manía: se recoloca el cuello de la ropa
     - Telvira Granmere, hija menor de una gran casa (mujer, 31 años): líder informal
       Distrito mercantil
       tiene tres pares de anteojos y no se pone ninguno; quiere oír repicar a la vez todas las campanas de la comarca
+      Aspecto: pecas de la frente a la mandíbula, anillos en casi todos los dedos, uñas limpísimas y bien cortadas
+      Voz: deja las frases sin terminar ante quien tiene por menos: «¿Quién te manda?»
+      Manía: se abrocha y desabrocha un puño
     - Hunilde Quinness, estudiosa sin cátedra (mujer, 30 años): líder informal
       Barrio de artesanos
       entrecierra los ojos ante la amabilidad, como ante una trampa; quiere ganar la carrera a pie de la feria de primavera
+      Aspecto: un mechón blanco en el pelo oscuro, una flor fresca en el ojal, un leve olor a leña
+      Voz: apenas levanta la voz por encima de un susurro
+      Manía: se seca las palmas en la ropa una y otra vez
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
     - Lanbrek (mercantil) - Centro administrativo
         Kirsel Lanbrek, 68: cabeza de familia
         Ulmar Lanbrek, 74: hermano
+            Aspecto: un caminar cuidadoso que carga sobre una cadera, calzado blando que nunca ha pisado barro, una tabaquera de plata
+            Voz: se embala y se queda sin aliento: «Que no salga de aquí.»
+            Manía: casca nueces con el puño
     - Ivosel (artesana) - Barrio de artesanos
         Asmira Ivosel, 50: cabeza de familia
         Calder Ivosel, 53: hermano
     - Armoor (corriente) - Centro administrativo
         Drumil Armoor, 55: cabeza de familia
         Karlek Armoor, 18: hijo
+            Aspecto: una sonrisa torcida y fácil, un cinturón de cuerda con tres nudos, una quemadura brillante en el dorso de una mano
+            Voz: suelta un refrán a cada paso: «Baja la voz.»
+            Manía: desgrana judías mientras escucha
         Orvard Armoor, 2: hijo
+            Aspecto: ojos oscuros muy abiertos, un babero con un signo de la suerte cosido, un amuleto prendido en la ropa
+            Voz: arrulla a las lámparas y a las caras
+            Manía: intenta comerse los botones
     - Faldorn (artesana) - Distrito mercantil
         Lavenne Faldorn, 51: cabeza de familia
         Kelmira Faldorn, 25: hija
+            Aspecto: un rostro alargado y pensativo, un sayo rojizo de bajo bien rematado, una muela que falta y se nota al reír
+            Voz: habla con compás, como en una canción de faena
+            Manía: se tira del lóbulo al pensar
     - Zelvanik (artesana) - Barrio de artesanos
         Sabrel Zelvanik, 53: cabeza de familia
         Garvon Zelvanik, 57: esposo
+            Aspecto: sienes color hierro, un sombrero de ala ancha echado hacia atrás, un tatuaje viejo y desvaído en la muñeca
+            Voz: tiene una voz rasposa y paciente: «¿Ah, sí?»
+            Manía: bosteza en el peor momento
         Jusenne Zelvanik, 33: hija
+            Aspecto: ojos gris pálido que apenas parpadean, botas recias con costras de barro, una ramita verde tras la oreja
+            Voz: habla al suelo más que a quien escucha
+            Manía: tiene siempre el cazo al fuego y rellena las tazas
         Isendra Zelvanik, 23: hija
+            Aspecto: ojos oscuros y hundidos, un gorro de fieltro deformado, una pequeña cicatriz que parte una ceja
+            Voz: chasquea la lengua cuando no está de acuerdo
+            Manía: hace rodar una china entre los dedos
         Ilsavane Zelvanik, 11: hija
+            Aspecto: una nariz chata llena de pecas, barro hasta las espinillas, una manzana a medio comer
+            Voz: canturrea una retahíla
+            Manía: da vueltas hasta marearse
     - Colvane (corriente) - Barrio de artesanos
         Eldric Colvane, 49: cabeza de familia
         vive solo desde que una pareja de muchos años se marchó una primavera
     - Tavbrake (corriente) - Barrio de los templos
         Edrina Tavbrake, 55: cabeza de familia
         Faren Tavbrake, 80: padre
+            Aspecto: cuerpo menudo y encorvado, aunque ágil, una bufanda aun a mediodía, una piedra de la suerte en un cordel
+            Voz: empieza con un «en mis tiempos»
+            Manía: da una cabezada y despierta discutiendo
     - Horsand (corriente) - Barrio de los templos
         Leofric Horsand, 61: cabeza de familia
         Kolvar Horsand, 27: hijo
+            Aspecto: pelo pajizo que cae sobre los ojos, una capa parda remendada, una nariz partida tiempo atrás
+            Voz: solo habla cuando los demás han terminado: «Nunca olvido una cara.»
+            Manía: cuenta monedas mientras habla
         Nubar Horsand, 0: nieto
+            Aspecto: puños diminutos siempre cerrados, una manta remendada que todo lo envuelve, olor a leche tibia
+            Voz: chilla al ver perros
+            Manía: agarra todo lo que brilla
     - Firdun (pobre) - Barrio de artesanos
         Gadrissa Firdun, 49: cabeza de familia
         Qualden Firdun, 49: esposo
     - Granmere (noble) - Distrito mercantil
         Telvira Granmere, 31: cabeza de familia
         Celdor Granmere, 31: esposo
+            Aspecto: hombros estrechos y paso ligero, un cinto del que cuelgan bolsitas, una carta doblada y gastada de tanto manoseo
+            Voz: arrastra las palabras, con la certeza de que le escucharán
+            Manía: hace y deshace nudos en un cordel
         Vivrenne Granmere, 13: hija
+            Aspecto: una ceja siempre levantada, un chaleco al que le falta un botón, un lunar junto a la nariz
+            Voz: tiene una voz seca, como de papel: «Cada cosa a su tiempo.»
+            Manía: vuelve a barrer el mismo trozo de suelo
         Alenne Granmere, 1: hija
+            Aspecto: un hoyuelo en la barbilla, fajas de lino viejo, un mordedor de madera
+            Voz: suelta grititos de alegría
+            Manía: se aferra a un dedo
     - Quinness (corriente) - Barrio de artesanos
         Hunilde Quinness, 30: cabeza de familia
         Dracen Quinness, 35: esposo
+            Aspecto: un moño sujeto con un palillo de madera, ropa limpia y zurcida con mucho cuidado, un morral de lona a reventar
+            Voz: carraspea antes de decir algo importante
+            Manía: acerca un taburete a cada visita
         Odolf Quinness, 12: hijo
+            Aspecto: puro codo y rodilla, todavía creciendo, una camisa abrochada hasta la barbilla, un ojo más verde que el otro
+            Voz: arrastra cada erre como una rueda de carro
+            Manía: se rasca un grano
         Nerivo Quinness, 3: hijo
+            Aspecto: una carita muy seria, un chaleco de punto de colores, un tarro con algo vivo dentro
+            Voz: se le escapa la risa a media palabra: «¿Eres un aventurero de verdad?»
+            Manía: chupa el puño de la manga
 
 FACCIONES
 ------------------------------------------------------------------------------------------

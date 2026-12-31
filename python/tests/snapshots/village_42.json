@@ -131,7 +131,21 @@
           "es": "sabe la historia de cada casa de la zona y solo la usa para tener algo que temer"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a single white lock in dark hair, trousers tied below the knee with cord, a clay pipe, rarely lit",
+            "es": "un mechón blanco en el pelo oscuro, calzas atadas bajo la rodilla con cordel, una pipa de barro que casi nunca enciende"
+          },
+          "voice": {
+            "en": "trails off and starts again",
+            "es": "deja la frase a medias y vuelve a empezar"
+          },
+          "habit": {
+            "en": "hums the same three notes",
+            "es": "tararea siempre las mismas tres notas"
+          }
+        }
       },
       {
         "id": "varnard-isensel",
@@ -157,7 +171,21 @@
           "es": "no sabe cumplir una promesa a cierta persona y sigue haciéndola igualmente"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a soldier's squared stance, a woven sash in family colours, a ring of old keys",
+            "es": "postura cuadrada de soldado, una faja tejida con los colores de la familia, un aro de llaves viejas"
+          },
+          "voice": {
+            "en": "speaks in a flat, even tone",
+            "es": "habla en un tono llano, sin subir ni bajar"
+          },
+          "habit": {
+            "en": "ties and unties a bit of string",
+            "es": "hace y deshace nudos en un cordel"
+          }
+        }
       },
       {
         "id": "senna-fanmond",
@@ -183,7 +211,21 @@
           "es": "sostiene que los astros prohíben ciertas bodas, y ha arreglado los astros para favorecer a un amigo"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "tall and a little stooped, sleeves rolled to the elbow, a burn shiny on the back of one hand",
+            "es": "estatura alta y espalda algo encorvada, las mangas remangadas hasta el codo, una quemadura brillante en el dorso de una mano"
+          },
+          "voice": {
+            "en": "blesses people halfway through a sentence",
+            "es": "bendice a la gente a media frase"
+          },
+          "habit": {
+            "en": "dozes off and wakes mid-argument",
+            "es": "da una cabezada y despierta discutiendo"
+          }
+        }
       },
       {
         "id": "tandrelle-isensel",
@@ -209,7 +251,21 @@
           "es": "guarda un estante de cosas rotas, cada una el tesoro de alguien, para arreglarlas en secreto"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "dark, deep-set eyes, a long vest with wooden toggles, a small knife for whittling",
+            "es": "ojos oscuros y hundidos, un chaleco largo con botones de madera, una navajita de tallar"
+          },
+          "voice": {
+            "en": "speaks as if giving orders: “I had a feeling about you.”",
+            "es": "habla como quien da órdenes: «Ya me olía yo algo contigo.»"
+          },
+          "habit": {
+            "en": "polishes a ring on one sleeve",
+            "es": "saca brillo a un anillo con la manga"
+          }
+        }
       }
     ],
     "families": [
@@ -224,7 +280,21 @@
             "gender": "f",
             "age": 28,
             "kinship": "head",
-            "person": "berkina-isenvald"
+            "person": "berkina-isenvald",
+            "glance": {
+              "look": {
+                "en": "a single white lock in dark hair, trousers tied below the knee with cord, a clay pipe, rarely lit",
+                "es": "un mechón blanco en el pelo oscuro, calzas atadas bajo la rodilla con cordel, una pipa de barro que casi nunca enciende"
+              },
+              "voice": {
+                "en": "trails off and starts again",
+                "es": "deja la frase a medias y vuelve a empezar"
+              },
+              "habit": {
+                "en": "hums the same three notes",
+                "es": "tararea siempre las mismas tres notas"
+              }
+            }
           }
         ],
         "district": null,
@@ -244,14 +314,42 @@
             "gender": "m",
             "age": 27,
             "kinship": "head",
-            "person": "varnard-isensel"
+            "person": "varnard-isensel",
+            "glance": {
+              "look": {
+                "en": "a soldier's squared stance, a woven sash in family colours, a ring of old keys",
+                "es": "postura cuadrada de soldado, una faja tejida con los colores de la familia, un aro de llaves viejas"
+              },
+              "voice": {
+                "en": "speaks in a flat, even tone",
+                "es": "habla en un tono llano, sin subir ni bajar"
+              },
+              "habit": {
+                "en": "ties and unties a bit of string",
+                "es": "hace y deshace nudos en un cordel"
+              }
+            }
           },
           {
             "name": "Tandrelle Isensel",
             "gender": "f",
             "age": 26,
             "kinship": "spouse",
-            "person": "tandrelle-isensel"
+            "person": "tandrelle-isensel",
+            "glance": {
+              "look": {
+                "en": "dark, deep-set eyes, a long vest with wooden toggles, a small knife for whittling",
+                "es": "ojos oscuros y hundidos, un chaleco largo con botones de madera, una navajita de tallar"
+              },
+              "voice": {
+                "en": "speaks as if giving orders: “I had a feeling about you.”",
+                "es": "habla como quien da órdenes: «Ya me olía yo algo contigo.»"
+              },
+              "habit": {
+                "en": "polishes a ring on one sleeve",
+                "es": "saca brillo a un anillo con la manga"
+              }
+            }
           }
         ],
         "district": null,
@@ -271,14 +369,42 @@
             "gender": "f",
             "age": 61,
             "kinship": "head",
-            "person": "senna-fanmond"
+            "person": "senna-fanmond",
+            "glance": {
+              "look": {
+                "en": "tall and a little stooped, sleeves rolled to the elbow, a burn shiny on the back of one hand",
+                "es": "estatura alta y espalda algo encorvada, las mangas remangadas hasta el codo, una quemadura brillante en el dorso de una mano"
+              },
+              "voice": {
+                "en": "blesses people halfway through a sentence",
+                "es": "bendice a la gente a media frase"
+              },
+              "habit": {
+                "en": "dozes off and wakes mid-argument",
+                "es": "da una cabezada y despierta discutiendo"
+              }
+            }
           },
           {
             "name": "Ilvarra Fanmond",
             "gender": "f",
             "age": 21,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair tied up in a faded rag, a belt hung with small pouches, a missing fingertip",
+                "es": "pelo recogido en un trapo desteñido, un cinto del que cuelgan bolsitas, la yema de un dedo que falta"
+              },
+              "voice": {
+                "en": "sighs before every answer: “Say that again, slower.”",
+                "es": "suspira antes de cada respuesta: «Repite eso, más despacio.»"
+              },
+              "habit": {
+                "en": "bites the lower lip before disagreeing",
+                "es": "se muerde el labio antes de disentir"
+              }
+            }
           }
         ],
         "district": null,

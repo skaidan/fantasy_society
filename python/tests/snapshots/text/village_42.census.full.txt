@@ -54,14 +54,26 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Berkina Isenvald, orator (woman, 28 years): rules
       talks to the dough, the clay or the wool, according to the trade, and expects replies; wants to see strangers choose to settle in the place and stay
+      Look: a single white lock in dark hair, trousers tied below the knee with cord, a clay pipe, rarely lit
+      Voice: trails off and starts again
+      Habit: hums the same three notes
     - Varnard Isensel, watch master (man, 27 years): keeps order
       keeps track of the dogs of the street and which ones can be trusted; wants to walk the whole length of the beach at low tide
+      Look: a soldier's squared stance, a woven sash in family colours, a ring of old keys
+      Voice: speaks in a flat, even tone
+      Habit: ties and unties a bit of string
     - Senna Fanmond, sexton (woman, 61 years): leads worship
       The Altar of the Three Bells
       gives each of her opinions a firm price, "worth two coppers" or "worth nothing"; wants to make peace with something said at a deathbed
+      Look: tall and a little stooped, sleeves rolled to the elbow, a burn shiny on the back of one hand
+      Voice: blesses people halfway through a sentence
+      Habit: dozes off and wakes mid-argument
     - Tandrelle Isensel, tailor (woman, 26 years): runs a place
       The Proud Spindle
       steps over cracks in the floor and shadows alike; wants to find a use for the oddments at the back of the shop
+      Look: dark, deep-set eyes, a long vest with wooden toggles, a small knife for whittling
+      Voice: speaks as if giving orders: “I had a feeling about you.”
+      Habit: polishes a ring on one sleeve
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -74,6 +86,9 @@ FAMILIES
     - Fanmond (poor)
         Senna Fanmond, 61: head of the family
         Ilvarra Fanmond, 21: daughter
+            Look: hair tied up in a faded rag, a belt hung with small pouches, a missing fingertip
+            Voice: sighs before every answer: “Say that again, slower.”
+            Habit: bites the lower lip before disagreeing
 
 FACTIONS
 ------------------------------------------------------------------------------------------
@@ -237,116 +252,377 @@ CENSUS
     HOUSEHOLDS
     - Brandun (poor)
         Hundel Brandun, 37: head of the family, ragpicker
+            Look: the slow, sure walk of someone on their feet all day, a coat two sizes too big, a missing back tooth that shows when laughing
+            Voice: talks as much with the hands as the mouth
+            Habit: writes everything down
         Varnel Brandun, 63: father, ragpicker
+            Look: lips pressed thin with concentration, a green scarf worn in all weathers, knuckles swollen with age
+            Voice: speaks only when the others have finished
+            Habit: tidies cups before they are empty
     - Cellarin (poor)
         Radmar Cellarin, 51: head of the family, labourer
+            Look: upright as a post, a sack sewn into an apron, a sprig of something green behind one ear
+            Voice: never calls anyone by name
+            Habit: hooks both thumbs in the belt
         Celdor Cellarin, 23: son, ragpicker
+            Look: a high, retreating hairline, a rope belt knotted three times, a lucky stone on a string
+            Voice: talks to the floor rather than the listener
+            Habit: scribbles sums on the nearest wall
     - Cergate (poor)
         Alvira Cergate, 22: head of the family, forester
+            Look: loose hair held by two combs, a felt cap twisted out of shape, a small scar through one eyebrow
+            Voice: pronounces every syllable with care
+            Habit: smells of mint from chewing it all day
         Roderic Cergate, 23: husband, scullion
+            Look: a thick braid over one shoulder, a striped neckcloth, an old, faded tattoo on the wrist
+            Voice: pauses long before answering: “I was just about to close.”
+            Habit: pulls up a stool for every visitor
         Elbren Cergate, 5: son
+            Look: a solemn little face, sleeves that swallow both hands, a stick that is certainly a sword
+            Voice: giggles in the middle of words
+            Habit: asks to hold whatever you carry
         Kalvira Cergate, 1: daughter
+            Look: a dimpled chin, a knitted bonnet, a crust to gum
+            Voice: squeals at dogs
+            Habit: drools on whoever is holding them
         Lanrin Cergate, 1: son
+            Look: long lashes, a bib sewn with a lucky sign, a strawberry mark on one heel
+            Voice: babbles at anyone who looks
+            Habit: tries to eat buttons
     - Cerrimar (common)
         Hasdrik Cerrimar, 35: head of the family, charcoal burner
+            Look: wiry and quick, a shirt buttoned to the chin, claw scratches on one shoulder
+            Voice: whistles faintly on every s
+            Habit: brushes off invisible crumbs
         Danvel Cerrimar, 19: son, hedger
+            Look: hair cropped close to the skull, a dark cloth bound round one wrist, a wine-coloured birthmark on the neck
+            Voice: mutters asides to nobody
+            Habit: arranges small objects in a row
         Halsa Cerrimar, 15: daughter, weaver's apprentice
+            Look: narrow-shouldered and light on the feet, a tunic dyed a stubborn blue, a nose that was broken once
+            Voice: sings the ends of sentences
+            Habit: picks at a spot
         Yselda Cerrimar, 12: daughter, servant
+            Look: sandy hair that falls over the eyes, a russet tunic with a neat hem, a faint smell of woodsmoke
+            Voice: mumbles and shrugs
+            Habit: cleans under the nails with a splinter
         Arnolf Cerrimar, 7: son
+            Look: two tight little braids, a hand-me-down shirt to the knees, a plaster of leaves on one elbow
+            Voice: hides and talks from behind a leg
+            Habit: picks at a loose tooth
         Perlisa Cerrimar, 2: daughter
+            Look: a tuft of fine hair, swaddling bands of old linen, a wooden teething ring
+            Voice: gurgles like a brook
+            Habit: kicks off every cover
     - Danovik (poor)
         Jovena Danovik, 34: head of the family, scullion
+            Look: a gap between the front teeth, a leather jerkin polished by wear, chapped, reddened knuckles
+            Voice: speaks in a warm, unhurried murmur: “Mind the step. Everyone trips on it.”
+            Habit: yawns at the worst moment
         Lavrissa Danovik, 15: daughter, smith's apprentice
+            Look: high cheekbones and a level gaze, bare or rag-wrapped feet, spark burns scattered up both arms
+            Voice: booms as if across a field
+            Habit: cracks each knuckle in turn
         Jarmel Danovik, 11: son
+            Look: long coltish legs, a bright knitted waistcoat, a spinning top
+            Voice: talks without drawing breath: “Watch what I can do!”
+            Habit: counts steps aloud
         Talbor Danovik, 6: son
+            Look: a snub nose full of freckles, mud up to the shins, a pocket full of pebbles
+            Voice: answers in one word
+            Habit: hops on one foot
         Ardessa Danovik, 3: daughter
+            Look: enormous, curious eyes, shoes stuffed with rag to fit, a jar with something alive in it
+            Voice: whispers behind a hand: “It wasn't me.”
+            Habit: spins until dizzy
         Oldrek Danovik, 2: son
+            Look: plump little legs that never stop, a shawl tied across a relative's chest, a little charm pinned to the clothes
+            Voice: stares in silence
+            Habit: pulls hair with surprising strength
     - Delmore (common)
         Orlek Delmore, 32: head of the family, farmer
+            Look: unruly curls that escape every tie, elbow patches in a different colour, one eye greener than the other
+            Voice: has a soft lisp: “You look like you could use a meal.”
+            Habit: chews on a twig
         Salvine Delmore, 29: wife, farmer
+            Look: short and square-shouldered, sturdy boots caked with mud, a bulging canvas satchel
+            Voice: sounds hoarse, as after a long night: “Come back tomorrow.”
+            Habit: braids grass or straw
         Aubrin Delmore, 10: daughter
+            Look: scabbed knees, a belt cut down from a grown-up's, a wooden whistle
+            Voice: says it is not fair
+            Habit: swings on doors
         Pelira Delmore, 9: daughter
+            Look: a mop of hair nobody can comb, a smock with a torn pocket, a rag doll missing an arm
+            Voice: asks why after everything
+            Habit: sticks out their tongue while concentrating
         Lunvard Delmore, 8: son
+            Look: ears like two jug handles, a smock with a torn pocket, a half-eaten apple
+            Voice: speaks very seriously about small things
+            Habit: chews the end of a sleeve
         Hedvira Delmore, 5: daughter
+            Look: small for their age and very fast, a hand-me-down shirt to the knees, a ball of string and feathers
+            Voice: pipes up louder than needed
+            Habit: collects things off the ground
     - Drerund (poor)
         Dorrel Drerund, 24: head of the family, sawyer
+            Look: hair wound up and pinned with a wooden stick, a short cape fastened with a bone pin, a mole beside the nose
+            Voice: stammers a little when pressed: “Are you hungry?”
+            Habit: rocks from heel to toe
     - Edelkell (poor)
         Joro Edelkell, 35: head of the family, woodcutter
+            Look: a long, thoughtful face, a deerskin vest laced at the sides, a walking stick with a carved knob
+            Voice: talks in short, clipped bursts: “Three coppers says you're wrong.”
+            Habit: tugs one earlobe while thinking
         Ardeva Edelkell, 36: wife, forest beekeeper
+            Look: a crooked, ready smile, a straw hat frayed at the edge, cracked, earth-lined hands
+            Voice: barely raises the voice above a whisper
+            Habit: corrects other people's grammar
         Jusenne Edelkell, 53: mother, servant
+            Look: long in the arms and legs, a tightly laced bodice over plain linen, a bundle of kindling picked up on the way
+            Voice: quotes proverbs at every turn
+            Habit: scrapes mud off a boot with a stick
         Navrel Edelkell, 4: son
+            Look: a gap where a milk tooth was, a bright knitted waistcoat, a sooty smudge on the nose
+            Voice: only nods until trust is won
+            Habit: tugs at grown-ups' clothes
         Finlo Edelkell, 1: son
+            Look: a bald, shining head, wrapped in a patched blanket, a red thread round one wrist
+            Voice: grizzles quietly
+            Habit: falls asleep mid-conversation
     - Edelkell (poor)
         Valdra Edelkell, 46: head of the family, forest beekeeper
+            Look: coppery hair that catches the light, a fresh flower in the buttonhole, a thin white line across the chin
+            Voice: tells everything as a long story: “That will cost you.”
+            Habit: straightens whatever is crooked nearby
         Verran Edelkell, 22: son, sawyer
+            Look: jet-black hair parted in the middle, a shirt the colour of old cream, a chipped front tooth
+            Voice: rolls every r like a cart wheel
+            Habit: buttons and unbuttons a cuff
         Korvella Edelkell, 12: daughter, herder
+            Look: a sunburnt neck and a ploughing stride, clogs that announce every step, bitten nails
+            Voice: chooses old-fashioned words
+            Habit: points with the chin, never a finger
     - Fanmond (poor)
         Senna Fanmond, 61: head of the family, sexton
+            Look: tall and a little stooped, sleeves rolled to the elbow, a burn shiny on the back of one hand
+            Voice: blesses people halfway through a sentence
+            Habit: dozes off and wakes mid-argument
         Ilvarra Fanmond, 21: daughter, day labourer
+            Look: hair tied up in a faded rag, a belt hung with small pouches, a missing fingertip
+            Voice: sighs before every answer: “Say that again, slower.”
+            Habit: bites the lower lip before disagreeing
     - Fenmarch (poor)
         Korvan Fenmarch, 60: head of the family, day labourer
+            Look: hair going to iron at the temples, a muffler even at midday, a missing back tooth that shows when laughing
+            Voice: speaks to adults as if to children
+            Habit: cracks nuts in one fist
         Rovena Fenmarch, 54: wife, day labourer
+            Look: broad hands and a steady stance, clothes that are clean and very carefully mended, a chipped front tooth
+            Voice: understates everything
+            Habit: sharpens a knife that is already sharp
         Kalmero Fenmarch, 22: son, forest beekeeper
+            Look: the slow, sure walk of someone on their feet all day, a coat that was clearly someone else's, a pruning hook
+            Voice: ends half their questions with a laugh
+            Habit: smooths a creased cloth flat
         Hevrella Fenmarch, 11: daughter
+            Look: scabbed knees, shoes stuffed with rag to fit, a ball of string and feathers
+            Voice: tells long, tangled stories: “Are you a real adventurer?”
+            Habit: draws on any dusty surface
     - Grimarch (common)
         Gunnara Grimarch, 26: head of the family, woodcutter
+            Look: round cheeks and a solemn mouth, a broad-brimmed hat pushed back, a folded letter gone soft with handling
+            Voice: has a gravelly, patient voice: “Nothing happens here, you know.”
+            Habit: picks a splinter out of the table
         Zander Grimarch, 27: husband, hunter
+            Look: freckles from brow to jaw, a grey smock with deep pockets, a heel of bread wrapped in a cloth
+            Voice: interrupts, then apologises for it
+            Habit: rolls a pebble between finger and thumb
         Elvane Grimarch, 7: daughter
+            Look: ears like two jug handles, sleeves that swallow both hands, a jar with something alive in it
+            Voice: mixes up long words
+            Habit: chases hens
         Ostrina Grimarch, 6: daughter
+            Look: enormous, curious eyes, mud up to the shins, a rag doll missing an arm
+            Voice: sing-songs a counting rhyme
+            Habit: follows strangers at three paces
     - Isensel (common)
         Varnard Isensel, 27: head of the family, watch master
+            Look: a soldier's squared stance, a woven sash in family colours, a ring of old keys
+            Voice: speaks in a flat, even tone
+            Habit: ties and unties a bit of string
         Tandrelle Isensel, 26: wife, tailor
+            Look: dark, deep-set eyes, a long vest with wooden toggles, a small knife for whittling
+            Voice: speaks as if giving orders: “I had a feeling about you.”
+            Habit: polishes a ring on one sleeve
     - Isensel (poor)
         Iskara Isensel, 49: head of the family, charcoal burner
+            Look: pale grey eyes that rarely blink, a waistcoat with one button missing, a coil of snare wire
+            Voice: says “well, now” before every thought
+            Habit: lines up the salt, the knife and the cup
         Corbin Isensel, 16: son, farm hand
+            Look: all elbows and knees, still growing, a patched brown cloak, a water skin on a strap
+            Voice: talks in the thick slang of the back lanes
+            Habit: squints at the sky to judge the weather
         Osmund Isensel, 6: son
+            Look: small for their age and very fast, a belt cut down from a grown-up's, a plaster of leaves on one elbow
+            Voice: copies grown-up phrases, slightly wrong
+            Habit: hides behind furniture and peeks
     - Isenvald (common)
         Berkina Isenvald, 28: head of the family, orator
+            Look: a single white lock in dark hair, trousers tied below the knee with cord, a clay pipe, rarely lit
+            Voice: trails off and starts again
+            Habit: hums the same three notes
     - Isenvald (poor)
         Garsenne Isenvald, 19: head of the family, woodcutter
+            Look: chestnut hair badly cut by their own hand, a deerskin vest laced at the sides, a wine-coloured birthmark on the neck
+            Voice: has a deep voice that surprises people: “We have our own ways here.”
+            Habit: picks lint from the listener's clothes
         Adomin Isenvald, 18: husband, bonesetter
+            Look: straight hair tied back with a cord, a linen apron with old brown stains, fingers stained yellow by herbs
+            Voice: talks fast and cheerful like a market seller
+            Habit: shells beans while listening
         Zolena Isenvald, 0: daughter
+            Look: tiny fists, always clenched, a gown handed down three times, a rattle made from a dried gourd
+            Voice: hiccups and looks surprised
+            Habit: grabs at anything shiny
     - Ivolan (common)
         Delmira Ivolan, 48: head of the family, mushroom gatherer
+            Look: broad hands and a steady stance, a tunic dyed a stubborn blue, a ring of old keys
+            Voice: clicks the tongue when disagreeing
+            Habit: wrings a cap between both hands
         Valdric Ivolan, 44: husband, tar burner
+            Look: a bald crown shining like a kettle, a dark cloth bound round one wrist, a bulging canvas satchel
+            Voice: repeats the last words of whoever is talking: “Not today, friend. Ask me after the rain.”
+            Habit: asks the time and ignores the answer
         Pelmus Ivolan, 21: son, mushroom gatherer
+            Look: ears that stick out a little, a striped neckcloth, a lucky stone on a string
+            Voice: laughs through the nose: “One thing at a time.”
+            Habit: tosses a key and catches it
     - Jaskoven (common)
         Hunilde Jaskoven, 44: head of the family, carter
+            Look: tall and a little stooped, a belt hung with small pouches, a burn shiny on the back of one hand
+            Voice: holds your eye and does not let go
+            Habit: rubs the back of the neck
         Jorvino Jaskoven, 46: husband, forest beekeeper
+            Look: many small braids ending in beads, a grey smock with deep pockets, a pruning hook
+            Voice: has a high, bright voice: “Rain by nightfall, mark me.”
+            Habit: peels an apple in one long strip
         Quindra Jaskoven, 20: daughter, forest beekeeper
+            Look: straight hair tied back with a cord, a tightly laced bodice over plain linen, a heel of bread wrapped in a cloth
+            Voice: swallows the ends of words
+            Habit: draws little maps in spilled drink
         Lormar Jaskoven, 15: son, stable hand
+            Look: a thick braid over one shoulder, sleeves rolled to the elbow, a sprig of something green behind one ear
+            Voice: clears the throat before anything important
+            Habit: kicks a stone while talking
         Rasarra Jaskoven, 5: daughter
+            Look: long coltish legs, a hand-me-down shirt to the knees, a sooty smudge on the nose
+            Voice: speaks very seriously about small things and nods along to every word: “I know a secret but I'm not telling.”
+            Habit: hops on one foot when caught out
     - Lanbrek (common)
         Yarina Lanbrek, 23: head of the family, woodcutter
+            Look: short and square-shouldered, a green scarf worn in all weathers, an old, faded tattoo on the wrist
+            Voice: calls everyone friend
+            Habit: rearranges their collar
         Ferdel Lanbrek, 18: husband, thresher
+            Look: long in the arms and legs, clothes that are clean and very carefully mended, a water skin on a strap
+            Voice: speaks slowly, weighing each word: “You did not hear it from me.”
+            Habit: turns a cup a quarter turn at a time
         Olrina Lanbrek, 2: daughter
+            Look: round, very red cheeks, a gown handed down three times, a smell of warm milk
+            Voice: bellows when put down
+            Habit: clings to one finger
         Telvira Lanbrek, 0: daughter
+            Look: wide dark eyes, a shawl tied across a relative's chest, a strawberry mark on one heel
+            Voice: coos at lamps and faces
+            Habit: throws things to watch them fall
     - Lislan (common)
         Quentar Lislan, 34: head of the family, pig keeper
+            Look: upright as a post, clogs that announce every step, cracked, earth-lined hands
+            Voice: answers a question with a question
+            Habit: touches a doorframe in passing
         Lesbet Lislan, 38: wife, farmer
+            Look: unruly curls that escape every tie, a short cape fastened with a bone pin, a missing fingertip
+            Voice: rushes and runs out of breath: “I only say what I saw.”
+            Habit: drums fingers on any surface
         Ulvus Lislan, 12: son, smith's apprentice
+            Look: one eyebrow forever raised, a scorched leather apron, one eye greener than the other
+            Voice: has a dry, papery voice: “Nobody tells me anything.”
+            Habit: tests the edge of anything on a thumbnail
         Arlisa Lislan, 8: daughter
+            Look: two tight little braids, a belt cut down from a grown-up's, a half-eaten apple
+            Voice: hides and talks from behind a leg and agrees before disagreeing: “Watch what I can do!”
+            Habit: tugs at grown-ups' clothes when caught out
         Jevran Lislan, 6: son
+            Look: a mop of hair nobody can comb, sleeves that swallow both hands, a pocket full of pebbles
+            Voice: talks without drawing breath and goes quiet at loud noises
+            Habit: collects things off the ground while you are still talking
         Borvana Lislan, 0: daughter
+            Look: round, very red cheeks, a bib sewn with a lucky sign, a red thread round one wrist
+            Voice: sighs like a tired elder
+            Habit: sucks a thumb
     - Lislan (poor)
         Brelise Lislan, 49: head of the family, ragpicker
+            Look: a sharp nose and a pointed chin, a shirt buttoned to the chin, a clay pipe, rarely lit
+            Voice: counts off points one by one
+            Habit: keeps a kettle on and keeps refilling cups
         Rufel Lislan, 52: husband, tar burner
+            Look: hair wound up and pinned with a wooden stick, a coat two sizes too big, chapped, reddened knuckles
+            Voice: overstates everything
+            Habit: winks to close a point
         Calder Lislan, 72: father, retired
+            Look: watery, kindly eyes, a broad-brimmed hat pushed back, a bundle of kindling picked up on the way
+            Voice: speaks through a smile
+            Habit: sniffs every drink before tasting it
         Isvard Lislan, 11: son
+            Look: a gap where a milk tooth was, shoes stuffed with rag to fit, a wooden whistle
+            Voice: giggles in the middle of words and gets louder towards the end
+            Habit: collects things off the ground when the talk turns to the past
     - Lorbrek (poor)
         Casmero Lorbrek, 70: head of the family, scullion
+            Look: a thick beard cut square, a woven sash in family colours, a folded letter gone soft with handling
+            Voice: talks out of one side of the mouth
+            Habit: saves string ends and bent nails
         Kolben Lorbrek, 53: son, day labourer
+            Look: two days of stubble, a sack sewn into an apron, a mole beside the nose
+            Voice: has a nasal, carrying tone
+            Habit: spits tidily to one side before a promise
     - Lorgarn (poor)
         Oreta Lorgarn, 61: head of the family, flour merchant
+            Look: a silver plait coiled round the head, a knitted shawl even at midday, knuckles swollen with age
+            Voice: begins with “in my day”
+            Habit: sweeps the same patch of floor again
         Marek Lorgarn, 58: husband, sawyer
+            Look: narrow-shouldered and light on the feet, an apron with tools in a row, dye or glue that never quite washes off
+            Voice: explains things as a lesson in the craft
+            Habit: counts coins while talking
         Lemar Lorgarn, 19: son, labourer
+            Look: wiry and quick, a patched brown cloak, a walking stick with a carved knob
+            Voice: swears by small, harmless things: “Strangers always ask that.”
+            Habit: remembers birthdays aloud
     - Varnoden (poor)
         Bertan Varnoden, 53: head of the family, day labourer
+            Look: broad hands and a steady stance, a long vest with wooden toggles, a small knife for whittling
+            Voice: speaks in a rhythm, like a work song: “Spare a coin and I'll spare the story.”
+            Habit: never sits, even when asked
         Fendor Varnoden, 23: son, forager
+            Look: a high, retreating hairline, a russet tunic with a neat hem, a small scar through one eyebrow
+            Voice: drops the voice to share the smallest thing
+            Habit: leans on whatever will hold
         Valmer Varnoden, 5: grandson
+            Look: a snub nose full of freckles, mud up to the shins, a stick that is certainly a sword
+            Voice: asks why after everything and ends with a little cough: “Are you a real adventurer?”
+            Habit: follows strangers at three paces when the talk turns to the past
     - Zilvard (poor)
         Ermina Zilvard, 41: head of the family, street singer
+            Look: bright, restless eyes, a motley cape sewn from festival scraps, a nose that was broken once
+            Voice: asks twice to be sure of the answer
+            Habit: walks a coin across the knuckles
         Nadelle Zilvard, 16: daughter, labourer
+            Look: all elbows and knees, still growing, a rope belt knotted three times, a faint smell of woodsmoke
+            Voice: has a voice that still cracks
+            Habit: pats every pocket, looking for something
 
 MODIFIERS
 ------------------------------------------------------------------------------------------

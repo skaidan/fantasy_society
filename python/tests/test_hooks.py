@@ -8,7 +8,14 @@ from collections import Counter
 from collections.abc import Iterator
 
 import pytest
-from support import generate, generate_uncached, hide_festival_secrets, profile_of
+from support import (
+    generate,
+    generate_uncached,
+    harmless_habits,
+    hide_festival_secrets,
+    hide_tells,
+    profile_of,
+)
 
 from fantasy_lore import EnclaveGenerator, SettlementType, tables
 from fantasy_lore import hooks as hooks_module
@@ -520,6 +527,7 @@ def test_players_leaves_no_truth_in_any_format(capsys, stype, fmt, lang):
         for language in shown:
             section = hooks_module.master_for(s, language)
             cut = cut.replace("\n\n" + section, "")
+            cut = harmless_habits(cut, s, language)
         assert cut == players
 
 
@@ -537,6 +545,7 @@ def test_the_players_json_is_the_full_json_without_the_truths(stype):
         del person["secret"]
     _hide_factions(full["society"])
     hide_festival_secrets(full)
+    hide_tells(full, s)
     assert players == full
     assert "truth" not in system.export_to_json(s, players=True)
     assert '"secret"' not in system.export_to_json(s, players=True)

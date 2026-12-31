@@ -107,46 +107,88 @@ tags: [settlement, fortification]
 
 - Lenvira Ferrovik, independent commander (woman, 45 years): rules
   - gestures with an unlit pipe that nobody has ever seen smoked; wants to lose the weight of a heavy habit
+  - Look: loose hair held by two combs, a tabard with the arms half faded, bitten nails
+  - Voice: interrupts, then apologises for it
+  - Habit: peels an apple in one long strip
 - Dervon Drerin, gate officer (man, 26 years): officer under the command
   - greets everyone by a nickname he invented and never explains; wants to refuse a bribe and have it known
+  - Look: hair cropped close to the skull, a dented breastplate, carefully oiled, a cudgel worn smooth
+  - Voice: speaks to adults as if to children
+  - Habit: leans on whatever will hold
 - Ibarr Verdolan, bell ringer (man, 40 years): leads worship
   - never accepts a gift without giving something small in return; wants to hear the confession of the person who most needs to speak and has not
+  - Look: two days of stubble, sleeves rolled to the elbow, a tin flute
+  - Voice: overstates everything
+  - Habit: buttons and unbuttons a cuff
 - Sarnela Drerin, harness maker (woman, 46 years): runs a place
   - The Patient Plane
   - claims never to have lost a customer, only misplaced them; wants to rid the shelves of everything bought in a hurry
+  - Look: chestnut hair badly cut by their own hand, an apron with tools in a row, a missing fingertip
+  - Voice: trails off and starts again: “Sit, sit. It can wait.”
+  - Habit: sorts seeds by colour
 - Hobrin Jovander, keeper of the shrine (man, 45 years): runs a place
   - The Shrine of the Faithful Rain
   - asks "why" so often that even the answers grow tired; wants to make a single piece of cloth that outlives him
+  - Look: a rolling, wide-legged walk, a stole stitched with holy signs, a string of prayer beads
+  - Voice: barely raises the voice above a whisper
+  - Habit: spits tidily to one side before a promise
 - Calvor Firdun, trapper (man, 61 years): informal leader
   - marks trees with a notch on the side that faces home; wants to make good a harm that was done by accident
+  - Look: short and square-shouldered, a waistcoat with one button missing, a coil of snare wire
+  - Voice: chooses old-fashioned words
+  - Habit: folds a scrap of paper into ever smaller squares
 - Dukira Grenkell, master craftsman (woman, 56 years): informal leader
   - rolls her eyes at things nobody else finds worth a glance; wants to shake hands on a bargain that is never broken
+  - Look: hair going to iron at the temples, a grey smock with deep pockets, a mole beside the nose
+  - Voice: answers a question with a question
+  - Habit: stirs a pot that does not need it
 - Yavrek Unvarel, painter (man, 50 years): informal leader
   - takes a long time to be amused and a longer time to stop; wants to find a new verse for a song everyone knows
+  - Look: the slow, sure walk of someone on their feet all day, a fresh flower in the buttonhole, a missing back tooth that shows when laughing
+  - Voice: stammers a little when pressed
+  - Habit: rubs the back of the neck
 
 ## FAMILIES
 
 - Ferrovik (craft)
   - Lenvira Ferrovik, 45: head of the family
   - Carine Ferrovik, 6: daughter
+    - Look: enormous, curious eyes, sleeves that swallow both hands, a spinning top
+    - Voice: talks without drawing breath
+    - Habit: swings on doors
 - Drerin (common)
   - Dervon Drerin, 26: head of the family
   - Sarnela Drerin, 46: mother
 - Verdolan (common)
   - Ibarr Verdolan, 40: head of the family
   - Leona Verdolan, 22: daughter
+    - Look: pale grey eyes that rarely blink, a rope belt knotted three times, a walking stick with a carved knob
+    - Voice: never calls anyone by name
+    - Habit: scratches a dog that may not be theirs
 - Jovander (common)
   - Hobrin Jovander, 45: head of the family
   - Uvera Jovander, 48: wife
+    - Look: sandy hair that falls over the eyes, clogs that announce every step, a chipped front tooth
+    - Voice: tells everything as a long story
+    - Habit: hums the same three notes
 - Firdun (common)
   - Calvor Firdun, 61: head of the family
   - Hanela Firdun, 65: wife
+    - Look: a sharp nose and a pointed chin, clothes that are clean and very carefully mended, a small knife for whittling
+    - Voice: speaks as if giving orders
+    - Habit: never sits, even when asked
 - Grenkell (craft)
   - Dukira Grenkell, 56: head of the family
   - Pondrine Grenkell, 34: daughter
+    - Look: lips pressed thin with concentration, a shirt the colour of old cream, a heel of bread wrapped in a cloth
+    - Voice: shouts as if into a gale
+    - Habit: turns a cup a quarter turn at a time
 - Unvarel (craft)
   - Yavrek Unvarel, 50: head of the family
   - Zandrine Unvarel, 30: daughter
+    - Look: freckles from brow to jaw, a tightly laced bodice over plain linen, a sprig of something green behind one ear
+    - Voice: has a gravelly, patient voice
+    - Habit: cracks each knuckle in turn
 
 ## FACTIONS
 

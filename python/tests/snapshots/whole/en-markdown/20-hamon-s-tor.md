@@ -93,16 +93,31 @@ tags: [settlement, village]
 
 - Brandel Prugren, old shepherd (man, 69 years): informal leader
   - wears a mismatched pair of earrings, and says the missing ones are coming; wants to keep a garden alive through one bad year
+  - Look: the slow, sure walk of someone on their feet all day, a leather jerkin polished by wear, a saddle blanket rolled on the back
+  - Voice: speaks in a rhythm, like a work song
+  - Habit: corrects other people's grammar
 - Tavric Corrimar, watch commander (man, 51 years): keeps order
   - cuts a stick at every crossroads and never uses it; wants to catch the thief who has outwitted three patrols
+  - Look: a crooked, ready smile, a grey smock with deep pockets, an old blade scar along the forearm
+  - Voice: overstates everything: “That will cost you.”
+  - Habit: picks a splinter out of the table
 - Ontara Prugren, steward (woman, 71 years): leads worship
   - holds a stare a moment too long, then smiles as if nothing had happened; wants to find the best spot for the swing and be first on it
+  - Look: dark, deep-set eyes, a salt-stiffened oilskin, a clay pipe, rarely lit
+  - Voice: speaks to adults as if to children
+  - Habit: rubs the back of the neck
 - Gundela Fantor, oven keeper (woman, 34 years): runs a place
   - The Generous Ladle
   - keeps a stool for the one customer who is always on her feet; wants to find the buyer for a very odd thing that has sat on the shelf for years
+  - Look: high cheekbones and a level gaze, a fresh flower in the buttonhole, a walking stick with a carved knob
+  - Voice: pauses long before answering: “Wipe your feet, please.”
+  - Habit: burns small scraps of paper in the fire
 - Cedrin Fantor, farrier (man, 39 years): runs a place
   - The Silent Horseshoe
   - keeps the accounts in a book full of little drawn animals instead of figures; wants to see the business grow beyond a single house
+  - Look: bowed legs from long days in the saddle, clothes that are clean and very carefully mended, a chipped front tooth
+  - Voice: has a high, bright voice
+  - Habit: closes the shutters while chatting
 
 ## FAMILIES
 
@@ -110,6 +125,9 @@ tags: [settlement, village]
   - Brandel Prugren, 69: head of the family
   - Ontara Prugren, 71: wife
   - Ilmara Prugren, 40: daughter
+    - Look: hair cropped close to the skull, a shirt buttoned to the chin, bitten nails
+    - Voice: calls everyone friend
+    - Habit: folds a scrap of paper into ever smaller squares
 - Corrimar (craft)
   - Tavric Corrimar, 51: head of the family
   - nursed his parents to the end and has kept their house since
@@ -117,7 +135,13 @@ tags: [settlement, village]
   - Gundela Fantor, 34: head of the family
   - Cedrin Fantor, 39: husband
   - Enrel Fantor, 56: father
+    - Look: hair going to iron at the temples, a woven sash in family colours, a missing back tooth that shows when laughing
+    - Voice: repeats the last words of whoever is talking: “You look like you could use a meal.”
+    - Habit: splices rope ends without looking
   - Ermina Fantor, 13: daughter
+    - Look: loose hair held by two combs, a rope belt knotted three times, a small knife for whittling
+    - Voice: talks to the floor rather than the listener
+    - Habit: rocks from heel to toe
 
 ## TIES WITH OTHER TOWNS
 

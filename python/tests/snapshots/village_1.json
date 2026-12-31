@@ -139,7 +139,21 @@
           "es": "se ha atribuido el trabajo de un rival al que ahora se culpa de fracasar"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a web of deep wrinkles, a green scarf worn in all weathers, knuckles swollen with age",
+            "es": "una red de arrugas hondas, un pañuelo verde que no se quita con ningún tiempo, nudillos hinchados por los años"
+          },
+          "voice": {
+            "en": "has a dry, papery voice: “That will cost you.”",
+            "es": "tiene una voz seca, como de papel: «Eso te va a costar.»"
+          },
+          "habit": {
+            "en": "asks the time and ignores the answer",
+            "es": "pregunta la hora y no escucha la respuesta"
+          }
+        }
       },
       {
         "id": "fenna-selbrek",
@@ -165,7 +179,21 @@
           "es": "sabe el verdadero nombre de un espíritu del arroyo y lo usa para pequeños favores"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a headcloth wound against the sun, a rope belt knotted three times, an old blade scar along the forearm",
+            "es": "un paño enrollado contra el sol, un cinturón de cuerda con tres nudos, un viejo tajo cicatrizado en el antebrazo"
+          },
+          "voice": {
+            "en": "calls everyone friend: “Move along, nothing to see.”",
+            "es": "llama amigo a todo el mundo: «Circulando, que aquí no hay nada que ver.»"
+          },
+          "habit": {
+            "en": "keeps the back to a wall",
+            "es": "se queda siempre de espaldas a la pared"
+          }
+        }
       },
       {
         "id": "jorlin-yenkamp",
@@ -191,7 +219,21 @@
           "es": "prometió algo a un desconocido moribundo y no lo ha cumplido"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "the slow, sure walk of someone on their feet all day, a fresh flower in the buttonhole, an old, faded tattoo on the wrist",
+            "es": "andares lentos y seguros de quien pasa el día en pie, una flor fresca en el ojal, un tatuaje viejo y desvaído en la muñeca"
+          },
+          "voice": {
+            "en": "drops the voice to share the smallest thing",
+            "es": "baja la voz para contar cualquier nimiedad"
+          },
+          "habit": {
+            "en": "takes people's wrists to feel the pulse",
+            "es": "toma la muñeca de la gente para mirarle el pulso"
+          }
+        }
       },
       {
         "id": "sildan-isenvald",
@@ -217,7 +259,21 @@
           "es": "recompra objetos por una fracción del precio a quien lo necesita y los vende con beneficio"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "eyes narrowed against the sun, a patched brown cloak, a thin white line across the chin",
+            "es": "ojos entornados contra el sol, una capa parda remendada, una fina línea blanca en la barbilla"
+          },
+          "voice": {
+            "en": "talks as much with the hands as the mouth",
+            "es": "habla tanto con las manos como con la boca"
+          },
+          "habit": {
+            "en": "checks behind the curtain",
+            "es": "mira detrás de la cortina"
+          }
+        }
       },
       {
         "id": "orlan-hellbrek",
@@ -243,7 +299,21 @@
           "es": "compra bienes robados y los vende al vecino de la víctima"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "hair going to iron at the temples, trousers tied below the knee with cord, a seal on a short chain",
+            "es": "sienes color hierro, calzas atadas bajo la rodilla con cordel, un sello colgado de una cadenilla"
+          },
+          "voice": {
+            "en": "understates everything",
+            "es": "le quita importancia a todo"
+          },
+          "habit": {
+            "en": "keeps one drawer locked and leans against it",
+            "es": "guarda un cajón con llave y se apoya en él"
+          }
+        }
       }
     ],
     "families": [
@@ -258,21 +328,63 @@
             "gender": "f",
             "age": 62,
             "kinship": "head",
-            "person": "felisenne-jedmond"
+            "person": "felisenne-jedmond",
+            "glance": {
+              "look": {
+                "en": "a web of deep wrinkles, a green scarf worn in all weathers, knuckles swollen with age",
+                "es": "una red de arrugas hondas, un pañuelo verde que no se quita con ningún tiempo, nudillos hinchados por los años"
+              },
+              "voice": {
+                "en": "has a dry, papery voice: “That will cost you.”",
+                "es": "tiene una voz seca, como de papel: «Eso te va a costar.»"
+              },
+              "habit": {
+                "en": "asks the time and ignores the answer",
+                "es": "pregunta la hora y no escucha la respuesta"
+              }
+            }
           },
           {
             "name": "Ubrik Jedmond",
             "gender": "m",
             "age": 41,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "two days of stubble, sturdy boots caked with mud, a bulging canvas satchel",
+                "es": "barba de dos días, botas recias con costras de barro, un morral de lona a reventar"
+              },
+              "voice": {
+                "en": "clicks the tongue when disagreeing: “Three coppers says you're wrong.”",
+                "es": "chasquea la lengua cuando no está de acuerdo: «Te apuesto tres cobres a que no.»"
+              },
+              "habit": {
+                "en": "scrapes mud off a boot with a stick",
+                "es": "se quita el barro de la bota con un palo"
+              }
+            }
           },
           {
             "name": "Verran Jedmond",
             "gender": "m",
             "age": 14,
             "kinship": "grandchild",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "coppery hair that catches the light, a belt hung with small pouches, one eye greener than the other",
+                "es": "pelo cobrizo que atrapa la luz, un cinto del que cuelgan bolsitas, un ojo más verde que el otro"
+              },
+              "voice": {
+                "en": "trails off and starts again: “One thing at a time.”",
+                "es": "deja la frase a medias y vuelve a empezar: «Cada cosa a su tiempo.»"
+              },
+              "habit": {
+                "en": "remembers birthdays aloud",
+                "es": "recuerda cumpleaños en voz alta"
+              }
+            }
           }
         ],
         "district": null,
@@ -292,21 +404,63 @@
             "gender": "f",
             "age": 33,
             "kinship": "head",
-            "person": "fenna-selbrek"
+            "person": "fenna-selbrek",
+            "glance": {
+              "look": {
+                "en": "a headcloth wound against the sun, a rope belt knotted three times, an old blade scar along the forearm",
+                "es": "un paño enrollado contra el sol, un cinturón de cuerda con tres nudos, un viejo tajo cicatrizado en el antebrazo"
+              },
+              "voice": {
+                "en": "calls everyone friend: “Move along, nothing to see.”",
+                "es": "llama amigo a todo el mundo: «Circulando, que aquí no hay nada que ver.»"
+              },
+              "habit": {
+                "en": "keeps the back to a wall",
+                "es": "se queda siempre de espaldas a la pared"
+              }
+            }
           },
           {
             "name": "Ermina Selbrek",
             "gender": "f",
             "age": 39,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair cropped close to the skull, a loose robe of pale linen, a missing fingertip",
+                "es": "el pelo rapado casi al cero, una túnica holgada de lino claro, la yema de un dedo que falta"
+              },
+              "voice": {
+                "en": "speaks as if giving orders",
+                "es": "habla como quien da órdenes"
+              },
+              "habit": {
+                "en": "shells beans while listening",
+                "es": "desgrana judías mientras escucha"
+              }
+            }
           },
           {
             "name": "Arvel Selbrek",
             "gender": "m",
             "age": 1,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a tuft of fine hair, a knitted bonnet, a crust to gum",
+                "es": "una pelusilla en la coronilla, un capillo de punto, un currusco para las encías"
+              },
+              "voice": {
+                "en": "bellows when put down",
+                "es": "berrea en cuanto le sueltan"
+              },
+              "habit": {
+                "en": "follows lamps with the eyes",
+                "es": "sigue las lámparas con la mirada"
+              }
+            }
           }
         ],
         "district": null,
@@ -326,14 +480,42 @@
             "gender": "m",
             "age": 35,
             "kinship": "head",
-            "person": "jorlin-yenkamp"
+            "person": "jorlin-yenkamp",
+            "glance": {
+              "look": {
+                "en": "the slow, sure walk of someone on their feet all day, a fresh flower in the buttonhole, an old, faded tattoo on the wrist",
+                "es": "andares lentos y seguros de quien pasa el día en pie, una flor fresca en el ojal, un tatuaje viejo y desvaído en la muñeca"
+              },
+              "voice": {
+                "en": "drops the voice to share the smallest thing",
+                "es": "baja la voz para contar cualquier nimiedad"
+              },
+              "habit": {
+                "en": "takes people's wrists to feel the pulse",
+                "es": "toma la muñeca de la gente para mirarle el pulso"
+              }
+            }
           },
           {
             "name": "Mekar Yenkamp",
             "gender": "m",
             "age": 61,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a careful walk that favours one hip, a felt cap twisted out of shape, a chipped front tooth",
+                "es": "un caminar cuidadoso que carga sobre una cadera, un gorro de fieltro deformado, un diente delantero mellado"
+              },
+              "voice": {
+                "en": "speaks in a flat, even tone",
+                "es": "habla en un tono llano, sin subir ni bajar"
+              },
+              "habit": {
+                "en": "points with the chin, never a finger",
+                "es": "señala con la barbilla, nunca con el dedo"
+              }
+            }
           }
         ],
         "district": null,
@@ -353,28 +535,84 @@
             "gender": "m",
             "age": 34,
             "kinship": "head",
-            "person": "sildan-isenvald"
+            "person": "sildan-isenvald",
+            "glance": {
+              "look": {
+                "en": "eyes narrowed against the sun, a patched brown cloak, a thin white line across the chin",
+                "es": "ojos entornados contra el sol, una capa parda remendada, una fina línea blanca en la barbilla"
+              },
+              "voice": {
+                "en": "talks as much with the hands as the mouth",
+                "es": "habla tanto con las manos como con la boca"
+              },
+              "habit": {
+                "en": "checks behind the curtain",
+                "es": "mira detrás de la cortina"
+              }
+            }
           },
           {
             "name": "Salvine Isenvald",
             "gender": "f",
             "age": 36,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "one eyebrow forever raised, a broad-brimmed hat pushed back, a nose that was broken once",
+                "es": "una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, una nariz partida tiempo atrás"
+              },
+              "voice": {
+                "en": "speaks in a rhythm, like a work song",
+                "es": "habla con compás, como en una canción de faena"
+              },
+              "habit": {
+                "en": "counts coins while talking",
+                "es": "cuenta monedas mientras habla"
+              }
+            }
           },
           {
             "name": "Borlus Isenvald",
             "gender": "m",
             "age": 56,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair tied up in a faded rag, a coat that was clearly someone else's, bitten nails",
+                "es": "pelo recogido en un trapo desteñido, un gabán que a las claras fue de otra persona, las uñas mordidas"
+              },
+              "voice": {
+                "en": "rushes and runs out of breath",
+                "es": "se embala y se queda sin aliento"
+              },
+              "habit": {
+                "en": "saves string ends and bent nails",
+                "es": "guarda cabos de cuerda y clavos torcidos"
+              }
+            }
           },
           {
             "name": "Kordek Isenvald",
             "gender": "m",
             "age": 1,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "round, very red cheeks, wrapped in a patched blanket, a little charm pinned to the clothes",
+                "es": "mofletes redondos y muy rojos, una manta remendada que todo lo envuelve, un amuleto prendido en la ropa"
+              },
+              "voice": {
+                "en": "sighs like a tired elder",
+                "es": "suspira como un viejo cansado"
+              },
+              "habit": {
+                "en": "falls asleep mid-conversation",
+                "es": "se duerme en plena charla"
+              }
+            }
           }
         ],
         "district": null,
@@ -394,14 +632,42 @@
             "gender": "m",
             "age": 59,
             "kinship": "head",
-            "person": "orlan-hellbrek"
+            "person": "orlan-hellbrek",
+            "glance": {
+              "look": {
+                "en": "hair going to iron at the temples, trousers tied below the knee with cord, a seal on a short chain",
+                "es": "sienes color hierro, calzas atadas bajo la rodilla con cordel, un sello colgado de una cadenilla"
+              },
+              "voice": {
+                "en": "understates everything",
+                "es": "le quita importancia a todo"
+              },
+              "habit": {
+                "en": "keeps one drawer locked and leans against it",
+                "es": "guarda un cajón con llave y se apoya en él"
+              }
+            }
           },
           {
             "name": "Zander Hellbrek",
             "gender": "m",
             "age": 51,
             "kinship": "sibling",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "broad hands and a steady stance, a short cape fastened with a bone pin, a woven palm fan",
+                "es": "manos anchas y pies bien plantados, una capita prendida con un alfiler de hueso, un soplillo de palma"
+              },
+              "voice": {
+                "en": "speaks to adults as if to children",
+                "es": "habla a los mayores como a niños"
+              },
+              "habit": {
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
+              }
+            }
           }
         ],
         "district": null,

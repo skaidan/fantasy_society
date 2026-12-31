@@ -120,111 +120,243 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Rikena Kilgate, regente (mujer, 42 años): gobierna
       se muerde la uña del pulgar y luego esconde la mano; quiere enseñar lo que sabe a alguien que quiera escuchar
+      Aspecto: ojos gris pálido que apenas parpadean, botas recias con costras de barro, la yema de un dedo que falta
+      Voz: tiene una voz rasposa y paciente: «Baja la voz.»
+      Manía: se limpia las uñas con una astilla
     - Kolvar Pardovan, gobernador de la guarnición (hombre, 47 años): mantiene el orden
       mantiene un garrote pulido como un tesoro y casi nunca lo ha usado; quiere recibir el destino que siempre ha querido
+      Aspecto: sienes color hierro, un blusón gris de bolsillos hondos, un silbato en un cordón de cuero
+      Voz: masculla apartes para nadie: «¿Vienes con hambre?»
+      Manía: se sopla las manos
     - Emric Prubrand, canónigo (hombre, 56 años): dirige el culto
       La Catedral del Velo Suave
       pide lluvia a los dioses en una semana seca y tiempo seco en una húmeda, y así siempre lo oyen; quiere pagar el salario completo a todos los que trabajan para él, a tiempo y siempre
+      Aspecto: una trenza gruesa sobre un hombro, un chaleco al que le falta un botón, un libro de ritos con las esquinas dobladas
+      Voz: suena ronco, como tras una noche larga
+      Manía: bosteza en el peor momento
     - Kobrisa Cressand, forjadora de placas (mujer, 61 años): lleva un lugar
       El Clavo Frío
       predice la primera helada por la piel de las cebollas, y se equivoca, a gritos; quiere lograr que un forastero honrado vuelva una segunda vez
+      Aspecto: cuerpo menudo y encorvado, aunque ágil, una capa parda remendada, una carta doblada y gastada de tanto manoseo
+      Voz: le quita importancia a todo: «Cuando tengas mis años, ya verás.»
+      Manía: no se sienta ni aunque se lo pidan
     - Jovena Hulmond, banquera (mujer, 45 años): lleva un lugar
       La Cámara Plateada
       habla de cada artículo como de un viejo amigo a punto de irse; quiere perdonar la deuda de un cliente sin decírselo a nadie
+      Aspecto: andares lentos y seguros de quien pasa el día en pie, un cinturón de cuerda con tres nudos, una muela que falta y se nota al reír
+      Voz: todo lo dice en precios y tratos
+      Manía: baja la voz cuando suenan pasos fuera
     - Jadrek Verrund, herbolario (hombre, 32 años): lleva un lugar
       Las Nueve Hierbas
       mantiene la cara seria en las historias más graciosas y se ríe a solas más tarde; quiere hallar la causa del sarpullido que ha recorrido toda la casa
+      Aspecto: porte tieso como una estaca, un pañuelo verde que no se quita con ningún tiempo, un odre en bandolera
+      Voz: habla como quien da órdenes
+      Manía: remueve un guiso que no lo necesita
     - Zelvenne Fradar, dueña de la posada (mujer, 31 años): lleva un lugar
       El Tejado Verde
       bebe un vaso de agua fría de un trago y suspira como una sabia; quiere obtener una respuesta clara de alguien que siempre da evasivas
+      Aspecto: pecas de la frente a la mandíbula, un chaleco largo con botones de madera, un aro de llaves viejas
+      Voz: tiene una voz seca, como de papel
+      Manía: endereza todo lo que esté torcido
     - Yavrek Oskarin, tratante de ingredientes arcanos (hombre, 31 años): lleva un lugar
       El Prisma Azul
       no se apresura nunca, arda lo que arda; quiere conseguir que toda la calle se una a una canción sin pedírselo
+      Aspecto: pelo cobrizo que atrapa la luz, ropa limpia y zurcida con mucho cuidado, una ramita verde tras la oreja
+      Voz: tiene un tono gangoso que llega lejos
+      Manía: manda traer vino antes de tratar nada
     - Orlek Tarravin, juglar (hombre, 45 años): líder informal
       nunca juega contra amigos, solo contra desconocidos; quiere dejar de temer a un camino concreto
+      Aspecto: estatura alta y espalda algo encorvada, pies descalzos o envueltos en trapos, un bastón de puño tallado
+      Voz: habla tanto con las manos como con la boca: «Nunca olvido una cara.»
+      Manía: traga saliva antes de dar una fecha
     - Corisa Lislan, pintora (mujer, 64 años): líder informal
       tiene un cinturón tan ancho que cuelga de él media casa; quiere recordar el nombre de cada vecino y el de sus animales
+      Aspecto: melena suelta sujeta con dos peinetas, coderas de otro color, un cordel de medir con nudos
+      Voz: habla a gritos, por lo mal que oye
+      Manía: se soba una rodilla tiesa
     - Lormund Farravel, intermediario (hombre, 45 años): líder informal
       guarda la herramienta más antigua del taller en una repisa, sin usar y siempre limpia; quiere moler un saco entero de harina con su propia rueda de molino
+      Aspecto: una ceja siempre levantada, un jubón de cuero bruñido por el uso, una pequeña cicatriz que parte una ceja
+      Voz: chasquea la lengua cuando no está de acuerdo
+      Manía: afila un cuchillo que ya corta
     - Quentar Berravel, viejo mendigo (hombre, 53 años): líder informal
       llega siempre un poco sin aliento, como si el camino hubiera sido más largo; quiere probar el vino del año de mejor cosecha
+      Aspecto: pelo pajizo que cae sobre los ojos, un cinto del que cuelgan bolsitas, nudillos agrietados y rojos
+      Voz: tartamudea un poco cuando le aprietan
+      Manía: casca nueces con el puño
     - Nardin Lomberik, hijo menor de una gran casa (hombre, 45 años): líder informal
       olvida a qué venía en el instante en que entra en la sala; quiere zanjar de una vez por todas la discusión que dividió la calle
+      Aspecto: brazos y piernas largos, calzado blando que nunca ha pisado barro, un ojo más verde que el otro
+      Voz: lo cuenta todo como un largo cuento
+      Manía: zapatea sin darse cuenta
     - Kessa Fenmere, estudiosa sin cátedra (mujer, 37 años): líder informal
       acaricia el morro de cada caballo como quien saluda a un conocido; quiere dejar que otro se lleve el mérito y quedarse tan contenta
+      Aspecto: muchas trencitas rematadas con cuentas, un gabán que a las claras fue de otra persona, un hatillo de leña recogida por el camino
+      Voz: habla en un tono llano, sin subir ni bajar
+      Manía: esconde una mano en la manga
     - Gadmir Yorrimar, predicador callejero (hombre, 44 años): líder informal
       nunca repite una oración dos veces con las mismas palabras, por principio; quiere construir un palomar donde las palomas se instalen de verdad
+      Aspecto: hombros estrechos y paso ligero, una camisa abrochada hasta la barbilla, un rosario de cuentas
+      Voz: habla con cadencia de rezo
+      Manía: pela una manzana en una sola tira
     - Sedrik Cressand, cambista (hombre, 56 años): líder informal
       va por el lado de la sombra en todas las callejas, aun en invierno; quiere saldar el último resto de un crédito muy antiguo
+      Aspecto: mejillas redondas y boca solemne, un paño oscuro atado a una muñeca, un tatuaje viejo y desvaído en la muñeca
+      Voz: habla al suelo más que a quien escucha
+      Manía: hace y deshace nudos en un cordel
     - Sendra Quindun, escribana pública (mujer, 37 años): líder informal
       masca un clavo tras cada comida y ofrece uno a todos; quiere hacer una sola cosa verdaderamente excelente antes del final
+      Aspecto: manos anchas y pies bien plantados, un sombrero de ala ancha echado hacia atrás, manchas de tinta hasta el segundo nudillo
+      Voz: arrastra cada erre como una rueda de carro: «Lo justo es lo justo.»
+      Manía: se balancea de talón a punta
     - Delora Cerdar, comerciante extranjera (mujer, 57 años): líder informal
       tiene un cuenco de dulces en el mostrador y los cuenta por la noche; quiere encontrar utilidad a los cachivaches del fondo de la tienda
+      Aspecto: pelo untado en aceite y peinado a la moda, anillos en casi todos los dedos, una nariz partida tiempo atrás
+      Voz: carraspea antes de decir algo importante
+      Manía: cuenta dos veces cuánta gente hay en la sala
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
     - Kilgate (noble)
         Rikena Kilgate, 42: cabeza de familia
         Nadrine Kilgate, 41: hermana
+            Aspecto: estatura baja y hombros cuadrados, una pesada cadena de cargo, un abanico de seda pintada
+            Voz: deja las frases sin terminar ante quien tiene por menos
+            Manía: se mira en cualquier cosa que brille
     - Pardovan (artesana)
         Kolvar Pardovan, 47: cabeza de familia
         Ulanna Pardovan, 18: hija
+            Aspecto: un mechón blanco en el pelo oscuro, un corbatín a rayas, una fina línea blanca en la barbilla
+            Voz: canta el final de las frases: «Aquí tenemos nuestras maneras.»
+            Manía: saca brillo a un anillo con la manga
     - Prubrand (pobre)
         Emric Prubrand, 56: cabeza de familia
         Irena Prubrand, 20: hija
+            Aspecto: labios apretados de concentración, un delantal hecho de un saco, una pipa de barro que casi nunca enciende
+            Voz: habla a los mayores como a niños
+            Manía: chupa un hueso de fruta seca
     - Cressand (artesana)
         Kobrisa Cressand, 61: cabeza de familia
         Sedrik Cressand, 56: esposo
         Carine Cressand, 34: hija
+            Aspecto: rizos rebeldes que escapan a cualquier atadura, un gorro de fieltro deformado, las uñas mordidas
+            Voz: pronuncia cada sílaba con esmero
+            Manía: estruja una gorra entre las manos
         Osvel Cressand, 23: hijo
+            Aspecto: entradas muy marcadas, una camisa color de nata vieja, un mendrugo envuelto en un paño
+            Voz: remata con una risa la mitad de sus preguntas
+            Manía: coloca en fila la sal, el cuchillo y el vaso
         Aldard Cressand, 21: hijo
+            Aspecto: un bigote largo encerado en las puntas, calzas atadas bajo la rodilla con cordel, una piedra de la suerte en un cordel
+            Voz: habla por un lado de la boca
+            Manía: guiña un ojo para rematar
     - Hulmond (artesana)
         Jovena Hulmond, 45: cabeza de familia
         Ingvar Hulmond, 21: hijo
+            Aspecto: complexión enjuta y nervuda, una flor fresca en el ojal, un diente delantero mellado
+            Voz: cecea suavemente
+            Manía: rasca a un perro que quizá no sea suyo
     - Verrund (artesana)
         Jadrek Verrund, 32: cabeza de familia
         Elsbet Verrund, 30: esposa
+            Aspecto: andares lentos y seguros de quien pasa el día en pie, unos zuecos que anuncian cada paso, una navajita de tallar
+            Voz: solo habla cuando los demás han terminado: «Cuidado con el escalón. Todos tropiezan.»
+            Manía: va girando el vaso un cuarto de vuelta cada vez
         Mirvan Verrund, 10: hijo
+            Aspecto: una mata de pelo que no hay quien peine, barro hasta las espinillas, un tarro con algo vivo dentro
+            Voz: cuenta historias largas y enredadas
+            Manía: recoge cosas del suelo
     - Fradar (artesana)
         Zelvenne Fradar, 31: cabeza de familia
         Iskara Fradar, 3: hija
+            Aspecto: una carita muy seria, un chaleco de punto de colores, un palo que sin duda es una espada
+            Voz: se le escapa la risa a media palabra: «¡Yo no fui!»
+            Manía: saca la lengua al concentrarse
     - Oskarin (mercantil)
         Yavrek Oskarin, 31: cabeza de familia
         perdió su casa en un incendio y vive solo en un único cuarto
     - Tarravin (pobre)
         Orlek Tarravin, 45: cabeza de familia
         Erlan Tarravin, 63: padre
+            Aspecto: un caminar cuidadoso que carga sobre una cadera, un abrigo dos tallas más grande, un leve olor a leña
+            Voz: tiene un hilo de voz tembloroso: «Límpiate los pies, por favor.»
+            Manía: ofrece algo de comer antes de contestar
     - Lislan (artesana)
         Corisa Lislan, 64: cabeza de familia
         Celdra Lislan, 83: madre
+            Aspecto: estatura alta y espalda algo encorvada, un mantón de punto aun a mediodía, un lunar junto a la nariz
+            Voz: deja la frase a medias y vuelve a empezar
+            Manía: remienda alguna cosilla mientras charla
     - Farravel (pobre)
         Lormund Farravel, 45: cabeza de familia
         Vivrenne Farravel, 48: esposa
+            Aspecto: porte tieso como una estaca, una faja tejida con los colores de la familia, un morral de lona a reventar
+            Voz: se ríe por la nariz: «Ya me olía yo algo contigo.»
+            Manía: guarda cabos de cuerda y clavos torcidos
         Brenna Farravel, 28: hija
+            Aspecto: pelo lacio atado atrás con un cordel, un sayo rojizo de bajo bien rematado, una quemadura brillante en el dorso de una mano
+            Voz: apenas levanta la voz por encima de un susurro
+            Manía: hace rodar una china entre los dedos
     - Berravel (pobre)
         Quentar Berravel, 53: cabeza de familia
         Dessira Berravel, 80: madre
+            Aspecto: hombros estrechos y paso ligero, un corpiño muy ceñido sobre lino sencillo, nudillos hinchados por los años
+            Voz: contesta a una pregunta con otra
+            Manía: se cruje los nudillos uno a uno
     - Lomberik (noble)
         Nardin Lomberik, 45: cabeza de familia
         Ibrella Lomberik, 69: madre
+            Aspecto: orejas algo salidas, una capita prendida con un alfiler de hueso, un bastón con puño de marfil
+            Voz: habla con compás, como en una canción de faena
+            Manía: lo apunta todo
     - Fenmere (pobre)
         Kessa Fenmere, 37: cabeza de familia
         Ulvek Fenmere, 31: esposo
+            Aspecto: un rostro alargado y pensativo, una túnica de un azul tozudo, un antojo de color vino en el cuello
+            Voz: habla la jerga cerrada de las callejas
+            Manía: se abrocha y desabrocha un puño
     - Yorrimar (corriente)
         Gadmir Yorrimar, 44: cabeza de familia
         Soraya Yorrimar, 43: esposa
+            Aspecto: estatura baja y hombros cuadrados, las mangas remangadas hasta el codo, una nariz partida tiempo atrás
+            Voz: se come el final de las palabras
+            Manía: da migas al primer gato que pasa
         Odilma Yorrimar, 6: hija
+            Aspecto: orejas como asas de jarra, un cinturón recortado de uno de mayor, un muñeco de trapo manco
+            Voz: contesta con una sola palabra
+            Manía: cuenta los pasos en voz alta
     - Quindun (corriente)
         Sendra Quindun, 37: cabeza de familia
         Suvira Quindun, 36: esposa
+            Aspecto: brazos y piernas largos, ropa limpia y zurcida con mucho cuidado, una muela que falta y se nota al reír
+            Voz: tiene una voz aguda y clara: «Siéntate, siéntate. Puede esperar.»
+            Manía: separa semillas por colores
         Ferdel Quindun, 64: padre
+            Aspecto: un caminar cuidadoso que carga sobre una cadera, una bufanda aun a mediodía, un bastón de puño tallado
+            Voz: empieza con un «en mis tiempos»: «Justo iba a cerrar.»
+            Manía: se palpa todos los bolsillos buscando algo
         Valdra Quindun, 1: hija
+            Aspecto: mofletes redondos y muy rojos, fajas de lino viejo, un sonajero de calabaza seca
+            Voz: mira en silencio
+            Manía: babea encima de quien le tiene en brazos
     - Cerdar (mercantil)
         Delora Cerdar, 57: cabeza de familia
         Zinna Cerdar, 58: esposa
+            Aspecto: pómulos altos y mirada firme, un cuello bordado muy fino, una tabaquera de plata
+            Voz: habla a golpes, con frases cortadas
+            Manía: alisa un paño arrugado
         Perlisa Cerdar, 33: hija
+            Aspecto: pelo negro azabache partido por la mitad, una casaca de terciopelo con broches de plata, uñas limpísimas y bien cortadas
+            Voz: lo exagera todo
+            Manía: dobla un papelito en cuadros cada vez más pequeños
         Varisa Cerdar, 3: hija
+            Aspecto: las rodillas con postillas, una camisa heredada que llega a las rodillas, una pelota de cuerda y plumas
+            Voz: chilla más de lo necesario
+            Manía: se menea un diente flojo
         Amris Cerdar, 0: hija
+            Aspecto: una cabecita calva y brillante, un capillo de punto, un currusco para las encías
+            Voz: arrulla a las lámparas y a las caras
+            Manía: se aferra a un dedo
 
 FACCIONES
 ------------------------------------------------------------------------------------------

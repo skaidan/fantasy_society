@@ -162,7 +162,7 @@ MARK = """
 - ## a mole beside the nose || un lunar junto a la nariz
 - ## a burn shiny on the back of one hand || una quemadura brillante en el dorso de una mano
 - ## a missing fingertip || la yema de un dedo que falta
-- ## a nose that was broken once || una nariz que estuvo rota
+- ## a nose that was broken once || una nariz partida tiempo atrás
 - ## a wine-coloured birthmark on the neck || un antojo de color vino en el cuello
 - ## bitten nails || las uñas mordidas
 - ## a thin white line across the chin || una fina línea blanca en la barbilla
@@ -177,7 +177,7 @@ baker ## dough under the fingernails || masa bajo las uñas
 guard ## an old blade scar along the forearm || un viejo tajo cicatrizado en el antebrazo
 guard,grown ## a notch missing from one ear || una muesca en una oreja
 farmer ## cracked, earth-lined hands || manos agrietadas con tierra en las grietas
-sailor|naval ## rope burns across both palms || quemaduras de soga en las palmas
+sailor ## rope burns across both palms || quemaduras de soga en las palmas
 healer ## fingers stained yellow by herbs || dedos teñidos de amarillo por las hierbas
 craft ## dye or glue that never quite washes off || restos de tinte o cola que no salen nunca
 mage ## a silvery burn shaped like a leaf || una quemadura plateada con forma de hoja
@@ -214,7 +214,7 @@ scholar ## two quills behind the ear || dos plumas tras la oreja
 trader ## a folding balance for coins || una balanza plegable para monedas
 trader|role_ruler ## a seal on a short chain || un sello colgado de una cadenilla
 farmer ## a pruning hook || una podadera
-sailor|naval ## a net needle and a hank of twine || una aguja de red y un ovillo de bramante
+sailor ## a net needle and a hank of twine || una aguja de red y un ovillo de bramante
 innkeep ## a chalk stub for tallying debts || un cabo de tiza para apuntar deudas
 mage ## a crystal lens on a ribbon || una lente de cristal en una cinta
 craft ## a knotted measuring cord || un cordel de medir con nudos
@@ -314,7 +314,7 @@ VOICE = """
 - ## rushes and runs out of breath || se embala y se queda sin aliento
 - ## pauses long before answering || calla un buen rato antes de contestar
 - ## answers a question with a question || contesta a una pregunta con otra
-- ## has a nasal, carrying tone || tiene un tono nasal que llega lejos
+- ## has a nasal, carrying tone || tiene un tono gangoso que llega lejos
 - ## sounds hoarse, as after a long night || suena ronc{o|a}, como tras una noche larga
 - ## sings the ends of sentences || canta el final de las frases
 - ## clears the throat before anything important || carraspea antes de decir algo importante
@@ -364,7 +364,7 @@ priest ## speaks in the cadence of prayer || habla con cadencia de rezo
 priest ## blesses people halfway through a sentence || bendice a la gente a media frase
 guard ## barks first and softens after || primero ladra y luego se ablanda
 guard,role_law ## asks names before anything else || pide el nombre antes que nada
-scholar ## corrects themselves to be exact || se corrige para ser exact{o|a}
+scholar ## corrects themselves to be exact || se corrige para no errar ni en un detalle
 trader ## talks in prices and bargains || todo lo dice en precios y tratos
 innkeep ## can be heard over a full room || se hace oír sobre una sala llena
 farmer ## talks of everything by the season || todo lo fecha por las cosechas
@@ -374,7 +374,7 @@ smith ## speaks between breaths, loud and brief || habla fuerte y breve, entre r
 mage ## drops in words nobody else knows || intercala palabras que nadie más conoce
 craft ## explains things as a lesson in the craft || lo explica todo como una lección del oficio
 role_ruler|role_councillor ## says “we” when meaning “I” || dice «nosotros» cuando quiere decir «yo»
-noble ## never finishes a sentence for an inferior || deja las frases sin terminar ante quien cree inferior
+noble ## never finishes a sentence for an inferior || deja las frases sin terminar ante quien tiene por menos
 highland ## has a broad hill burr || tiene un acento cerrado de la sierra
 river|lake ## has the soft drawl of the water folk || tiene el deje suave de la gente del agua
 nomadic ## greets at length before getting to the point || saluda largamente antes de ir al grano
@@ -457,9 +457,9 @@ SAYINGS = """
 - ## Strangers always ask that. || Los forasteros siempre preguntan lo mismo.
 - ## One thing at a time. || Cada cosa a su tiempo.
 - ## I was just about to close. || Justo iba a cerrar.
-- ## You did not hear it from me. || Yo no te he contado nada.
+- ## You did not hear it from me. || Esto no sale de mi boca.
 - ## Fair is fair. || Lo justo es lo justo.
-- ## Have you eaten? || ¿Has comido?
+- ## Are you hungry? || ¿Vienes con hambre?
 - ## Three coppers says you're wrong. || Te apuesto tres cobres a que no.
 rich ## I am sure we can come to an arrangement. || Seguro que llegamos a un arreglo.
 poor ## Spare a coin and I'll spare the story. || Dame una moneda y te ahorro el cuento.
@@ -479,7 +479,7 @@ cold ## Shut the door, the heat's getting out. || Cierra, que se escapa el calor
 hot ## Too hot to argue. || Hace demasiado calor para discutir.
 child ## I know a secret but I'm not telling. || Sé un secreto y no lo cuento.
 child ## Are you a real adventurer? || ¿Eres un aventurero de verdad?
-child ## It wasn't me. || Yo no he sido.
+child ## It wasn't me. || ¡Yo no fui!
 child ## Watch what I can do! || ¡Mira lo que sé hacer!
 """
 
@@ -648,7 +648,7 @@ TELLS = """
 - ## laughs a little too long at harmless questions || se ríe demasiado de preguntas inocentes
 - ## closes the shutters while chatting || entorna los postigos mientras charla
 - ## wipes both palms on their clothes again and again || se seca las palmas en la ropa una y otra vez
-- ## asks who else you have been talking to || pregunta con quién más has hablado
+- ## asks who else has been asking questions || pregunta quién más anda haciendo preguntas
 - ## burns small scraps of paper in the fire || echa papelitos al fuego
 - ## swallows hard before saying a date || traga saliva antes de dar una fecha
 - ## keeps one drawer locked and leans against it || guarda un cajón con llave y se apoya en él

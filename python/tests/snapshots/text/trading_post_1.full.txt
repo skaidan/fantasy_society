@@ -69,20 +69,41 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Merrin Holdorn, countess (woman, 53 years): rules
       keeps a cup of cold tea on the table to prove the meeting was long; wants to take the advice that is hardest to hear
+      Look: a gap between the front teeth, elbow patches in a different colour, an old, faded tattoo on the wrist
+      Voice: laughs through the nose
+      Habit: insists a little too firmly that all is well
     - Delric Coldun, guard lieutenant (man, 51 years): keeps order
       bows to a thief caught in the act and thanks him for the exercise; wants to carve one figure that looks truly alive
+      Look: wiry and quick, open sandals and a sun veil, bitten nails
+      Voice: sighs before every answer
+      Habit: tugs one earlobe while thinking
     - Grevan Kildun, warden (man, 60 years): leads worship
       paints one fingernail a different colour from the rest; wants to hear one honest confession that needs no absolution
+      Look: hair going to iron at the temples, a muffler even at midday, a string of prayer beads
+      Voice: has a gravelly, patient voice
+      Habit: smooths a creased cloth flat
     - Furvina Nidmere, plate smith (woman, 55 years): runs a place
       The Cold File
       leaves the shutters half open at night, "for the ones who come late"; wants to pickle enough cabbages to last until spring
+      Look: shoulders built at the anvil, a shirt buttoned to the chin, a missing fingertip
+      Voice: has a soft lisp: “Too hot to argue.”
+      Habit: remembers birthdays aloud
     - Kovrin Baldmar, tiler (man, 42 years): runs a place
       The Patient Thimble
       sits down rarely, and never when there is a chair; wants to sell the slow stock to somebody who really needs it
+      Look: jet-black hair parted in the middle, a grey smock with deep pockets, a woven palm fan
+      Voice: speaks slowly, weighing each word
+      Habit: asks the time and ignores the answer
     - Savrin Colgarn, wealthy merchant (man, 39 years): informal leader
       keeps a small scale and a large conscience, and uses the scale more; wants to stock something so rare that people travel to see it
+      Look: sandy hair that falls over the eyes, a long vest with wooden toggles, a missing back tooth that shows when laughing
+      Voice: swears by small, harmless things
+      Habit: sorts seeds by colour
     - Ilmara Darberg, scion of an old house (woman, 60 years): informal leader
       clears her throat before every truth and every lie alike; wants to take the old salt road at least once in a lifetime
+      Look: coppery hair that catches the light, soft shoes that have never seen mud, a fan of painted silk
+      Voice: speaks loudly, being hard of hearing
+      Habit: looks out of the window at the same hour
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -92,23 +113,41 @@ FAMILIES
     - Coldun (common)
         Delric Coldun, 51: head of the family
         Felmar Coldun, 35: son
+            Look: a single white lock in dark hair, clothes that are clean and very carefully mended, a folded letter gone soft with handling
+            Voice: tells everything as a long story
+            Habit: spits tidily to one side before a promise
     - Kildun (common)
         Grevan Kildun, 60: head of the family
         has outlived everyone he ever shared a roof with
     - Nidmere (craft)
         Furvina Nidmere, 55: head of the family
         Lovrek Nidmere, 57: husband
+            Look: broad hands and a steady stance, sturdy boots caked with mud, a heel of bread wrapped in a cloth
+            Voice: speaks only when the others have finished
+            Habit: fans themselves with anything flat
         Tolmar Nidmere, 79: father
+            Look: thin white hair like thistledown, a rope belt knotted three times, a ring of old keys
+            Voice: rushes and runs out of breath: “Strangers always ask that.”
+            Habit: sharpens a knife that is already sharp
         Selmar Nidmere, 10: son
+            Look: long coltish legs, a little straw hat, a ball of string and feathers
+            Voice: says it is not fair
+            Habit: chases hens
     - Baldmar (craft)
         Kovrin Baldmar, 42: head of the family
         Casmero Baldmar, 20: son
+            Look: many small braids ending in beads, sleeves rolled to the elbow, a mole beside the nose
+            Voice: understates everything
+            Habit: cleans under the nails with a splinter
     - Colgarn (merchant)
         Savrin Colgarn, 39: head of the family
         likes the quiet and says so to anyone who offers company
     - Darberg (noble)
         Ilmara Darberg, 60: head of the family
         Amrik Darberg, 77: father
+            Look: narrow-shouldered and light on the feet, a fine embroidered collar, a water skin on a strap
+            Voice: overstates everything
+            Habit: scratches a dog that may not be theirs
 
 FACTIONS
 ------------------------------------------------------------------------------------------

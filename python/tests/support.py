@@ -198,3 +198,24 @@ def hide_festival_secrets(data):
     data.get("history", {}).pop("truth", None)  # nor what really happened
     if "laws" in data:  # nor who is bought
         data["laws"]["practice"] = [n for n in data["laws"]["practice"] if not n.get("secret")]
+
+
+def harmless_habits(text: str, settlement, language) -> str:
+    """``text`` of the full copy with the habits that betray a secret as the players read them."""
+    for p in settlement.society.people:
+        if p.glance.plain:
+            text = text.replace(p.glance.habit.get(language), p.glance.plain.get(language))
+    return text
+
+
+def hide_tells(data: dict, settlement) -> None:
+    """The same in the JSON data of the full copy."""
+    plain = {p.glance.habit.en: p.glance.plain for p in settlement.society.people if p.glance.plain}
+    society = data["society"]
+    listed = list(society["people"])
+    for group in [*society["families"], *society.get("census", ())]:
+        listed += group["members"]
+    for person in listed:
+        found = plain.get(person["glance"]["habit"]["en"])
+        if found is not None:
+            person["glance"]["habit"] = {"en": found.en, "es": found.es}

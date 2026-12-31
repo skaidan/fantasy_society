@@ -69,20 +69,41 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Merrin Holdorn, condesa (mujer, 53 años): gobierna
       deja una taza de infusión fría en la mesa para demostrar que la reunión fue larga; quiere seguir el consejo más difícil de oír
+      Aspecto: un hueco entre los dientes delanteros, coderas de otro color, un tatuaje viejo y desvaído en la muñeca
+      Voz: se ríe por la nariz
+      Manía: insiste demasiado en que todo va bien
     - Delric Coldun, teniente de la guardia (hombre, 51 años): mantiene el orden
       saluda con una inclinación al ladrón sorprendido y le da las gracias por el ejercicio; quiere tallar una sola figura que parezca de verdad viva
+      Aspecto: complexión enjuta y nervuda, sandalias abiertas y un velo contra el sol, las uñas mordidas
+      Voz: suspira antes de cada respuesta
+      Manía: se tira del lóbulo al pensar
     - Grevan Kildun, custodio (hombre, 60 años): dirige el culto
       se pinta una uña de distinto color que las demás; quiere oír una confesión sincera que no necesite absolución
+      Aspecto: sienes color hierro, una bufanda aun a mediodía, un rosario de cuentas
+      Voz: tiene una voz rasposa y paciente
+      Manía: alisa un paño arrugado
     - Furvina Nidmere, forjadora de placas (mujer, 55 años): lleva un lugar
       La Lima Fría
       deja los postigos entornados por la noche, «para los que llegan tarde»; quiere poner en salmuera coles suficientes para llegar a la primavera
+      Aspecto: hombros forjados en el yunque, una camisa abrochada hasta la barbilla, la yema de un dedo que falta
+      Voz: cecea suavemente: «Hace demasiado calor para discutir.»
+      Manía: recuerda cumpleaños en voz alta
     - Kovrin Baldmar, solador (hombre, 42 años): lleva un lugar
       El Dedal Paciente
       se sienta rara vez, y nunca cuando hay una silla; quiere vender el género que no se mueve a alguien que de verdad lo necesite
+      Aspecto: pelo negro azabache partido por la mitad, un blusón gris de bolsillos hondos, un soplillo de palma
+      Voz: habla despacio, sopesando cada palabra
+      Manía: pregunta la hora y no escucha la respuesta
     - Savrin Colgarn, rico mercader (hombre, 39 años): líder informal
       tiene una balanza pequeña y una conciencia grande, y usa más la balanza; quiere tener un artículo tan raro que la gente viaje para verlo
+      Aspecto: pelo pajizo que cae sobre los ojos, un chaleco largo con botones de madera, una muela que falta y se nota al reír
+      Voz: jura por cosas pequeñas e inofensivas
+      Manía: separa semillas por colores
     - Ilmara Darberg, vástaga de una casa antigua (mujer, 60 años): líder informal
       se aclara la garganta antes de cada verdad y de cada mentira por igual; quiere recorrer el viejo camino de la sal al menos una vez en la vida
+      Aspecto: pelo cobrizo que atrapa la luz, calzado blando que nunca ha pisado barro, un abanico de seda pintada
+      Voz: habla a gritos, por lo mal que oye
+      Manía: mira por la ventana siempre a la misma hora
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -92,23 +113,41 @@ FAMILIAS
     - Coldun (corriente)
         Delric Coldun, 51: cabeza de familia
         Felmar Coldun, 35: hijo
+            Aspecto: un mechón blanco en el pelo oscuro, ropa limpia y zurcida con mucho cuidado, una carta doblada y gastada de tanto manoseo
+            Voz: lo cuenta todo como un largo cuento
+            Manía: escupe con pulcritud a un lado antes de prometer
     - Kildun (corriente)
         Grevan Kildun, 60: cabeza de familia
         ha sobrevivido a todas las personas con las que compartió techo
     - Nidmere (artesana)
         Furvina Nidmere, 55: cabeza de familia
         Lovrek Nidmere, 57: esposo
+            Aspecto: manos anchas y pies bien plantados, botas recias con costras de barro, un mendrugo envuelto en un paño
+            Voz: solo habla cuando los demás han terminado
+            Manía: se abanica con cualquier cosa plana
         Tolmar Nidmere, 79: padre
+            Aspecto: pelo blanco y fino como vilano, un cinturón de cuerda con tres nudos, un aro de llaves viejas
+            Voz: se embala y se queda sin aliento: «Los forasteros siempre preguntan lo mismo.»
+            Manía: afila un cuchillo que ya corta
         Selmar Nidmere, 10: hijo
+            Aspecto: piernas largas de potrillo, un sombrerito de paja, una pelota de cuerda y plumas
+            Voz: dice que no es justo
+            Manía: persigue gallinas
     - Baldmar (artesana)
         Kovrin Baldmar, 42: cabeza de familia
         Casmero Baldmar, 20: hijo
+            Aspecto: muchas trencitas rematadas con cuentas, las mangas remangadas hasta el codo, un lunar junto a la nariz
+            Voz: le quita importancia a todo
+            Manía: se limpia las uñas con una astilla
     - Colgarn (mercantil)
         Savrin Colgarn, 39: cabeza de familia
         aprecia el silencio y se lo dice a quien le ofrece compañía
     - Darberg (noble)
         Ilmara Darberg, 60: cabeza de familia
         Amrik Darberg, 77: padre
+            Aspecto: hombros estrechos y paso ligero, un cuello bordado muy fino, un odre en bandolera
+            Voz: lo exagera todo
+            Manía: rasca a un perro que quizá no sea suyo
 
 FACCIONES
 ------------------------------------------------------------------------------------------

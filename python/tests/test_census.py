@@ -289,7 +289,7 @@ def test_the_json_round_trips_and_is_absent_without_the_census():
         first = census[0]
         assert set(first) == {"id", "surname", "standing", "members", "district"}
         assert set(first["members"][0]) == {
-            "name", "gender", "age", "kinship", "occupation", "person"
+            "name", "gender", "age", "kinship", "occupation", "person", "glance"
         }  # fmt: skip
         assert set(first["members"][0]["occupation"]) == {"en", "es"}
     assert "census" not in settlement_to_dict(village(9, census=False))["society"]
