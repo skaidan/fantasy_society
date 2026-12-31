@@ -342,24 +342,25 @@ tags: [settlement, villa]
 ### Qué está prohibido
 
 - Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
-  - Un forastero salvó una vez el lugar, y la deuda no se ha olvidado.
+  - Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos.
 - No se puede trabajar a martillo mientras suena la campana del templo.
-  - Lo exige el templo, y es el templo quien lleva los registros.
+  - La campana llama a rezar, y los martillos la tapan.
 - Toda venta que pase de cierta suma es nula si no la anota un escribano.
-  - Un mal invierno enseñó lo que pueden hacer unos pocos acaparadores.
+  - Demasiados tratos acababan con dos versiones del precio.
 
 ### Quién juzga y cómo
 
-- Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado.
-- Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
-- Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+- Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar.
+- Bastan dos testigos que coincidan; uno solo es habladuría.
 
 ### Multas y castigos
 
-- Herir a alguien a golpes: multa de 2 torres para el herido, más lo que cueste curarle.
+- Esquivar el peaje o los derechos: quince días remendando redes y muelles.
+- Allanar una casa para robar: dos años al remo en las barcas del puerto.
 - Robar un caballo: restitución de 51 torres y confesión pública de la culpa.
-- Falsificar un sello o un contrato: destierro por siete años.
-- El contrabando: una marca a fuego en la mano, a la vista de todos.
+- Dejar lisiado a alguien: destierro por siete años.
+- Soltar una barca o robar redes: azotes y multa de 15 torres y 5 puentes.
+- Robar en un templo: una marca a fuego en la mano, a la vista de todos.
 - La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
 
 ### Cómo funciona de verdad

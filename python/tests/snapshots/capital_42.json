@@ -3070,8 +3070,8 @@
           "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
         },
         "why": {
-          "en": "The elders insist on it, having carried the buckets themselves.",
-          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+          "en": "A spark from a fire left burning once took half a street.",
+          "es": "Una chispa de un fuego que quedó encendido se llevó media calle."
         }
       },
       {
@@ -3081,8 +3081,8 @@
           "es": "Está prohibido silbar en el muelle mientras las barcas están fuera."
         },
         "why": {
-          "en": "Sailors hold that the sea takes offence.",
-          "es": "La gente de mar sostiene que el mar se ofende."
+          "en": "Sailors hold that whistling calls up the wind.",
+          "es": "La gente de mar sostiene que silbar llama al viento."
         }
       },
       {
@@ -3092,8 +3092,8 @@
           "es": "Nadie puede vender al por mayor sin avisar antes a la Moneda Negra del precio."
         },
         "why": {
-          "en": "Buyers were cheated one time too many.",
-          "es": "Ya se engañó demasiadas veces a los compradores."
+          "en": "The merchants will not be surprised by a glut.",
+          "es": "Los mercaderes no quieren que un exceso de género les pille por sorpresa."
         }
       },
       {
@@ -3110,16 +3110,12 @@
     ],
     "justice": [
       {
-        "en": "The benches of the public hall fill on market days, when the court sits with the doors open.",
-        "es": "Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan."
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
       },
       {
-        "en": "Advocates may be hired, and the good ones cost more than the fine.",
-        "es": "Se puede contratar abogado, y los buenos cuestan más que la multa."
-      },
-      {
-        "en": "Quarrels between crews are left to the captains, who meet on a neutral deck.",
-        "es": "Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral."
+        "en": "The word of the watch counts as two witnesses.",
+        "es": "La palabra de la guardia vale por dos testigos."
       }
     ],
     "penalties": [
@@ -3170,15 +3166,15 @@
       },
       {
         "crime": {
-          "en": "Stealing a horse",
-          "es": "Robar un caballo"
+          "en": "Cutting a boat adrift or stealing nets",
+          "es": "Soltar una barca o robar redes"
         },
         "sentence": {
-          "en": "a fine of 135 gold and a year of work to pay it off",
-          "es": "multa de 135 monedas de oro y un año de trabajo para saldarla"
+          "en": "a flogging and a fine of 11 gold and 5 silver",
+          "es": "azotes y multa de 11 monedas de oro y 5 de plata"
         },
         "severity": 3,
-        "fine": 13500
+        "fine": 1150
       },
       {
         "crime": {
@@ -3186,8 +3182,8 @@
           "es": "La traición"
         },
         "sentence": {
-          "en": "the gallows, and the body shown at the gate for a day",
-          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+          "en": "forced labour for life",
+          "es": "trabajos forzados de por vida"
         },
         "severity": 4
       }
@@ -3195,14 +3191,20 @@
     "practice": [
       {
         "text": {
-          "en": "The law is strict on paper and tired in the street.",
-          "es": "La ley es severa sobre el papel y va cansada por la calle."
+          "en": "Sentences grow softer in the weeks before an election or a new council.",
+          "es": "Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo."
         }
       },
       {
         "text": {
-          "en": "Evidence against the Old Fox has a way of going missing.",
-          "es": "Las pruebas contra El Zorro Viejo tienen la costumbre de extraviarse."
+          "en": "Anyone who reaches the temple door in time is safe for three nights.",
+          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+        }
+      },
+      {
+        "text": {
+          "en": "No witness against the Old Fox has lasted long enough to testify twice.",
+          "es": "Ningún testigo contra El Zorro Viejo ha durado lo bastante para declarar dos veces."
         },
         "secret": true
       }

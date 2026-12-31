@@ -123,6 +123,37 @@ def test_the_notes_of_the_trade_are_laws():
     assert {"arms", "holy_day", "toll"} <= seen
 
 
+def test_every_law_has_a_reason_of_its_own_that_may_follow_it():
+    for law in lw.laws():
+        assert law.reasons, law.en
+        for en, es in law.reasons:
+            assert en and es
+            assert "{fac}" not in en or "fac:" in str(law.need), law.en
+    for stype, seed in SWEEP:
+        s = generate(stype, seed)
+        by_key = {p.key: p for p in lw.laws()}
+        for rule in s.laws.rules:
+            said = [en for en, _ in by_key[rule.key].reasons]
+            assert rule.why.en in said, (stype, seed, rule.law.en, rule.why.en)
+
+
+def test_every_crime_has_a_sentence_and_the_temple_only_judges_what_is_its_own():
+    everywhere = {t for p in lw.punishments() for group in p.need for t in group}
+    for crime in lw.crimes():
+        have = everywhere | {f"crime:{t}" for t in lw._crime_tags(crime)}
+        for gone in ("anarchy", "leaderless"):
+            have.discard(gone)
+        assert any(crime.head[0] in p.head and lw.fits(p, have) for p in lw.punishments())
+    for stype, seed in SWEEP:
+        for p in generate(stype, seed).laws.penalties:
+            if re.search(r"fine of .* to the temple|pilgrimage|penance", p.sentence.en):
+                assert p.crime.en.startswith(
+                    ("Disrespect", "Breaking", "Robbing a temple", "Open heresy", "Brawling",
+                     "Public", "Insulting", "Fouling", "Resisting", "Bribing", "Striking",
+                     "Maiming")
+                ), (p.crime.en, p.sentence.en)  # fmt: skip
+
+
 # -- money ---------------------------------------------------------------------------------------
 
 
@@ -187,14 +218,13 @@ def test_the_json_has_both_languages_and_the_exports_the_section():
 
 
 def test_each_table_has_its_volume():
-    assert len(lw.laws()) >= 80 and len(lw.whys()) >= 40
+    reasons = [r for p in lw.laws() for r in p.reasons]
+    assert len(lw.laws()) >= 80 and len(set(reasons)) >= 40
     assert len(lw.parse(cp.COURTS)) + len(lw.parse(cp.EXTRA_COURTS)) >= 30
     assert len(lw.punishments()) >= 40
     assert len(lw.parse(cp.PRACTICE)) + len(lw.parse(cp.SECRET_PRACTICE)) >= 25
-    for table in (lw.laws(), lw.whys(), lw.punishments(), lw.crimes()):
+    for table in (lw.laws(), lw.punishments(), lw.crimes()):
         assert len({p.en for p in table}) == len(table)
-    themes = {p.head[0] for p in lw.laws()}
-    assert themes <= {w.head[0] for w in lw.whys()}
     assert set(lp.NOTE_LAWS.values()) <= {p.note for p in lw.laws()}
 
 

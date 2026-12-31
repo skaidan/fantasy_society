@@ -325,32 +325,31 @@ tags: [settlement, villa]
 ### What is forbidden here
 
 - No stranger may sell retail without the leave of the White Chisel.
-  - The place lives by trade, and trade lives by trust.
+  - A pedlar once sold bad goods and was gone before anyone noticed.
 - Hunting with snares near the paths is forbidden.
-  - A herd is a family's whole fortune here.
+  - A walker lost the use of a foot to a snare.
 - No work with a hammer may be done while the temple bell is sounding.
-  - The temple insists, and the temple keeps the records.
+  - The bell calls people to prayer, and hammers drown it out.
 - A guest who eats at your table may not be seized under your roof.
-  - The place was saved by a stranger once and has not forgotten the debt.
+  - To share bread is to promise safety, and the promise binds everyone.
 
 ### Who judges, and how
 
-- The benches of the public hall fill on market days, when the court sits with the doors open.
+- The high clergy judge in the cloister, and a sentence is read out as a lesson.
 - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
-- A condemned person may appeal once to the full assembly.
 
 ### Fines and sentences
 
 - Brawling in the street: a day of penance, barefoot at the temple door.
 - Disrespect at the temple: a fine of 1 lamp and 1 candle and an apology in public.
 - Striking someone and drawing blood: ten lashes in the square.
-- Stealing a horse: a fine of 135 lamps and a year of work to pay it off.
+- Smuggling: a fine of 14 lamps and 5 candles and a year of work to pay it off.
 - Robbing a temple: the loss of a finger, though only in the worst cases.
-- Treason: death, unless the temple grants sanctuary and lifelong exile instead.
+- Treason: the gallows.
 
 ### How it really works
 
-- A guild member gets the benefit of the doubt, and then some.
+- Foreign merchants are fined rather than locked up, since a locked merchant spends nothing.
 
 ## NARRATIVE (LORE)
 
@@ -479,7 +478,7 @@ TRADE SECRETS:
 
 WHO IS BOUGHT:
 
-- The masters of the guild settle which of their own will be found guilty before the hearing begins.
+- Confiscated goods are quietly sold back to their owners, at a profit.
 
 ## Nearby towns in this world
 

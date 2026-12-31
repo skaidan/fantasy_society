@@ -2567,8 +2567,8 @@
           "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
         },
         "why": {
-          "en": "A quarrel over water once ended with two families not speaking for a generation.",
-          "es": "Una disputa por el agua dejó una vez a dos familias sin hablarse toda una generación."
+          "en": "A summer of fevers was traced to a well beside a cesspit.",
+          "es": "Un verano de fiebres se achacó a un pozo pegado a un pozo negro."
         }
       },
       {
@@ -2578,8 +2578,8 @@
           "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
         },
         "why": {
-          "en": "Honest trade needs someone to keep an eye on it.",
-          "es": "El comercio honrado necesita quien lo vigile."
+          "en": "Too many bargains ended with two versions of the price.",
+          "es": "Demasiados tratos acababan con dos versiones del precio."
         }
       },
       {
@@ -2589,8 +2589,8 @@
           "es": "Nadie puede cobrar a un viajero el agua del abrevadero."
         },
         "why": {
-          "en": "A guest once turned out to be someone very important.",
-          "es": "Un huésped resultó ser una vez alguien muy principal."
+          "en": "Good names travel along the road, and bad ones travel faster.",
+          "es": "La buena fama viaja por los caminos, y la mala viaja más deprisa."
         }
       },
       {
@@ -2600,8 +2600,8 @@
           "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "The steps are where people wait to pray, not to trade.",
+          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos."
         }
       },
       {
@@ -2611,23 +2611,23 @@
           "es": "Ningún carro puede ir por las calles más deprisa que una persona a pie."
         },
         "why": {
-          "en": "The neighbours complained until something was done.",
-          "es": "El vecindario se quejó hasta que se hizo algo."
+          "en": "A child was knocked down in a narrow street.",
+          "es": "Una criatura fue atropellada en una calle estrecha."
         }
       }
     ],
     "justice": [
       {
-        "en": "A panel of three traders rules on quarrels between sunset and closing time.",
-        "es": "Un tribunal de tres comerciantes resuelve las riñas entre la puesta de sol y el cierre."
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
       },
       {
-        "en": "Written contracts and account books are preferred to anyone's memory.",
-        "es": "Los contratos escritos y los libros de cuentas valen más que la memoria de nadie."
+        "en": "A scholar is called to read seals and compare handwriting.",
+        "es": "Se llama a un erudito para leer sellos y comparar letras."
       },
       {
-        "en": "A condemned person may appeal once to the full assembly.",
-        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
+        "en": "Anything sworn on a holy thing goes to the temple, whoever judges the rest.",
+        "es": "Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás."
       }
     ],
     "penalties": [

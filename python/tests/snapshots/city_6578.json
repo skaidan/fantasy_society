@@ -2456,8 +2456,8 @@
           "es": "La moneda de fuera se cambia en la mesa oficial y en ningún otro sitio."
         },
         "why": {
-          "en": "The honest sellers asked for it.",
-          "es": "Lo pidieron los vendedores honrados."
+          "en": "Clipped and false coins came in with strangers.",
+          "es": "Con los forasteros entraba moneda recortada y falsa."
         }
       },
       {
@@ -2467,8 +2467,8 @@
           "es": "Está prohibido vender amuletos a la vista de la puerta del templo."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "Pilgrims were being sold trinkets as if the temple had blessed them.",
+          "es": "A los peregrinos les vendían baratijas como si el templo las hubiera bendecido."
         }
       },
       {
@@ -2478,8 +2478,8 @@
           "es": "Está prohibido pasar al galope ante una casa donde hay un enfermo."
         },
         "why": {
-          "en": "A child was once hurt, and the rule dates from that week.",
-          "es": "Una criatura salió herida una vez, y la norma es de aquella semana."
+          "en": "The sick need quiet, and a startled household once lost one of its own.",
+          "es": "Los enfermos necesitan calma, y una casa perdió a uno de los suyos por un sobresalto."
         }
       },
       {
@@ -2489,8 +2489,8 @@
           "es": "Ningún carro puede ir por las calles más deprisa que una persona a pie."
         },
         "why": {
-          "en": "The troublemakers had grown too bold.",
-          "es": "Los alborotadores se habían envalentonado demasiado."
+          "en": "A child was knocked down in a narrow street.",
+          "es": "Una criatura fue atropellada en una calle estrecha."
         }
       },
       {
@@ -2500,8 +2500,8 @@
           "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
         },
         "why": {
-          "en": "Good names travel along the road, and bad ones travel faster.",
-          "es": "La buena fama viaja por los caminos, y la mala viaja más deprisa."
+          "en": "Travellers stranded without their things ended up as everyone's burden.",
+          "es": "Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos."
         }
       },
       {
@@ -2511,19 +2511,23 @@
           "es": "Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba."
         },
         "why": {
-          "en": "One bad night once cost a whole street its roofs.",
-          "es": "Una mala noche dejó una vez sin tejados a toda una calle."
+          "en": "The first bucket thrown is worth twenty that come later.",
+          "es": "El primer cubo que se lanza vale por veinte de los que llegan después."
         }
       }
     ],
     "justice": [
       {
-        "en": "The keeper of the post holds court in the common room, with the travellers as audience.",
-        "es": "Quien regenta la posta celebra juicio en la sala común, con los viajeros de público."
+        "en": "The benches of the public hall fill on market days, when the court sits with the doors open.",
+        "es": "Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan."
       },
       {
-        "en": "Written contracts and account books are preferred to anyone's memory.",
-        "es": "Los contratos escritos y los libros de cuentas valen más que la memoria de nadie."
+        "en": "A stranger's word needs a local to stand surety for it.",
+        "es": "La palabra de un forastero necesita que alguien del lugar responda por ella."
+      },
+      {
+        "en": "A condemned person may appeal once to the full assembly.",
+        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
       }
     ],
     "penalties": [
@@ -2569,8 +2573,8 @@
           "es": "Esquivar el peaje o los derechos"
         },
         "sentence": {
-          "en": "a ban from the market until spring",
-          "es": "prohibición de pisar el mercado hasta la primavera"
+          "en": "a month of work on the roads",
+          "es": "un mes de trabajo en los caminos"
         },
         "severity": 2
       },
@@ -2592,8 +2596,8 @@
           "es": "El contrabando"
         },
         "sentence": {
-          "en": "a year in the lock-up on bread and water",
-          "es": "un año de calabozo a pan y agua"
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
         },
         "severity": 3
       },

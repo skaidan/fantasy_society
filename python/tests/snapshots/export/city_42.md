@@ -404,29 +404,29 @@ tags: [settlement, city]
 - Tanners and dyers may only work downwind of the houses.
   - The stink was more than the neighbours would bear.
 - Sounding a horn without cause is forbidden, even as a joke.
-  - A false alarm once sent half the garrison running in their nightshirts.
+  - A false alarm once sent everyone running in their nightshirts.
 - No cart may be driven faster than a walking man through the streets.
-  - It keeps small quarrels from turning into large ones.
+  - A child was knocked down in a narrow street.
 - A sale above a certain sum is void unless a notary writes it down.
-  - Buyers were cheated one time too many.
+  - Too many bargains ended with two versions of the price.
 
 ### Who judges, and how
 
-- The benches of the public hall fill on market days, when the court sits with the doors open.
+- A salaried magistrate sits in the hall by the market two mornings a week.
 - The word of the watch counts as two witnesses.
 
 ### Fines and sentences
 
-- Breaking the night peace: a day of work for whoever was wronged.
+- Breaking the night peace: a night locked in the guardhouse.
 - Stealing bread or food: a fine of 6 silver and an apology in public.
-- Passing false coin: a fine of 3 gold and 8 silver or a week of work for the town.
-- Maiming someone: a fine of 17 gold and a year of work to pay it off.
+- Passing false coin: ten lashes in the square.
+- Maiming someone: a brand on the hand, where all can see it.
 - Desertion or opening a gate to an enemy: the gallows.
 
 ### How it really works
 
-- The children of the noble houses are rarely seen in the stocks.
-- Strangers feel the full weight of the law, and neighbours feel about half.
+- A plea from the victim's family can soften a sentence a great deal.
+- Around the Day of the First Mushroom, offenders are often let go with a warning so as not to spoil the mood.
 
 ## NARRATIVE (LORE)
 
@@ -546,7 +546,7 @@ RUMOURS:\
 4\. Ennelle Prugarn gives way to Carvel Yensel on every narrow path, even on days when Carvel Yensel is plainly in the wrong.\
 5\. Dalmar Talkell has stopped buying new clothes, and wears the same patched coat everywhere.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
 
 1\. She is a former courier who has lost her post and now sells information to those who pay, collecting road news in return for tips on the best route. She is shrewd and kindly and has begun to be noticed by a band of outlaws who think she is a spy.\
 2\. A girl who cannot pay for treatment takes the coins to buy medicine for a sick brother, and believes the bowl is an offering left for the poor. It is meant to pay the healer. The healer sees and says nothing. A discreet friend could help the girl.\
@@ -601,3 +601,7 @@ LEGEND TRUTHS:
 - The Careful Spindle: Whoever keeps the law in Fernminster holds a closed file on the matter and has twice refused to let anyone read it.
 - The Quiet Mirror: The whole tale is an invention. The grandfather of Folina Halbrek made it up to raise the price of the Quiet Mirror when he sold it, and the family has never corrected it.
 - Temple of the Forgotten Lantern: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Fernminster.
+
+WHO IS BOUGHT:
+
+- A son of one of the great houses was behind a crime that another man paid for.

@@ -493,32 +493,32 @@ tags: [settlement, capital]
 ### Qué está prohibido
 
 - Ningún forastero puede vender al menudeo sin licencia del Telar Dorado.
-  - El lugar vive del comercio, y el comercio vive de la confianza.
+  - Los maestros no piensan dejar que les vendan más barato en su propia puerta.
 - Está prohibido trabajar por un jornal durante el día del Torneo de las Lanzas Romas.
-  - Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+  - Quienes trabajaban dejaban a los demás solos con las tareas de la fiesta.
 - Un herrero no puede copiar una llave a partir de un molde de cera o barro.
-  - Un pícaro muy listo enseñó una vez por qué hacía falta.
+  - Una vez vaciaron un arcón sin un solo arañazo en la cerradura.
 - Nadie puede vender armas a un forastero sin permiso escrito.
-  - Una falsa alarma sacó una vez a media guarnición en camisa de dormir.
+  - Quienes mandan quieren saber quién lleva qué.
 - No se puede imitar en ninguna mercancía la marca del Telar Dorado.
-  - Se aprobó a petición del Telar Dorado, y esas peticiones no se rechazan.
+  - Se hacían pasar por suyas imitaciones malas.
 - Los panaderos no pueden encender el horno antes de que se cante la medianoche.
-  - Los mayores insisten en ello: a más de uno le tocó acarrear cubos.
+  - Todavía se habla de un panadero que encendió temprano y se quedó dormido.
 
 ### Quién juzga y cómo
 
-- Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar.
-- Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días.
+- El capitán del puerto juzga las faltas de mar desde una mesa que mira al muelle.
+- Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
 
 ### Multas y castigos
 
 - Pelearse en la calle: barrer la plaza del mercado durante tres días.
-- Insultar a un vecino ante testigos: una mañana en el cepo.
-- Robar herramientas: quince días remendando redes y muelles.
-- Vender obra mala como buena: expulsión del oficio durante un año.
-- Profanar un día sagrado: quince días de trabajo en la muralla.
-- Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
-- Robar en un templo: un año de trabajo en la muralla con grilletes.
+- Insultar a un vecino ante testigos: una tarde en la picota con un cartel al cuello.
+- Pasar moneda falsa: quince días remendando redes y muelles.
+- Resistirse a la guardia: quince días de trabajo en la muralla.
+- Allanar una casa para robar: un año de trabajo en la muralla con grilletes.
+- Dejar lisiado a alguien: un año de calabozo a pan y agua.
+- Robar en un templo: dos años al remo en las barcas del puerto.
 - El asesinato: la horca.
 
 ### Cómo funciona de verdad

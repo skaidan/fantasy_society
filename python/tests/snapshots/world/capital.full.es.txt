@@ -450,33 +450,31 @@ LEYES Y CASTIGOS
 ------------------------------------------------------------------------------------------
     Qué está prohibido:
     - Toda venta que pase de cierta suma es nula si no la anota un escribano.
-      El lugar vive del comercio, y el comercio vive de la confianza.
+      Demasiados tratos acababan con dos versiones del precio.
     - No se puede reclamar ninguna deuda durante la Noche del Gran Faro.
-      Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+      Un acreedor sentado a la mesa estropeó una vez una fiesta.
     - Está prohibido negar la puerta a un viajero en plena tormenta.
-      Un forastero salvó una vez el lugar, y la deuda no se ha olvidado.
+      Una vez hallaron a un viajero muerto de frío a pocos pasos de una ventana encendida.
     - No se puede arrojar lastre al agua del puerto.
-      La gente de mar sostiene que el mar se ofende.
+      El puerto se ciega, y dragarlo cuesta una fortuna.
     - La gente del común no puede llevar cuellos de piel ni hebillas doradas.
-      Evita que las riñas pequeñas acaben en grandes.
+      La gente de rango quiere que se la distinga a simple vista.
     - Está prohibido imprimir o copiar libelos contra quienes gobiernan.
-      A quienes gobiernan no les hace gracia que se rían de ellos.
+      Una copla acabó una vez con la carrera de un funcionario.
     Quién juzga y cómo:
-    - Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito.
-    - Se puede contratar abogado, y los buenos cuestan más que la multa.
-    - Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+    - El alto clero juzga en el claustro, y la sentencia se lee como una lección.
+    - Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
     Multas y castigos:
-    - Robar herramientas: multa de 2 tronos y 6 cetros para el templo y penitencia pública.
-    - Pasar moneda falsa: diez azotes en la plaza.
-    - Vender obra mala como buena: expulsión del oficio durante un año.
-    - Profanar un día sagrado: quince días remendando redes y muelles.
-    - Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
-    - El contrabando: restitución de 15 tronos y 5 cetros y confesión pública de la culpa.
-    - Robar en un templo: dos años al remo en las barcas del puerto.
-    - La piratería o provocar naufragios: la horca.
+    - Vender obra mala como buena: diez azotes en la plaza.
+    - Esquivar el peaje o los derechos: quince días remendando redes y muelles.
+    - Romper una paz jurada: multa de 3 tronos y 4 cetros para el templo y penitencia pública.
+    - Allanar una casa para robar: dos años al remo en las barcas del puerto.
+    - Dejar lisiado a alguien: peregrinación a pie y multa de 19 tronos y 5 cetros para el templo.
+    - Soltar una barca o robar redes: restitución de 14 tronos y confesión pública de la culpa.
+    - Robar en un templo: un año de calabozo a pan y agua.
+    - La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
     Cómo funciona de verdad:
     - A los hijos de las casas nobles rara vez se les ve en el cepo.
-    - La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -676,6 +674,6 @@ VERDAD DE LAS LEYENDAS:
 - Altar de la Estrella Abierta: Los sacerdotes de Kassesh, The White Transcendent saben que no es verdad y lo dejan correr, porque las ofrendas que atrae pagan el tejado.
 
 QUIÉN ESTÁ COMPRADO:
-- Entre quienes juzgan hay al menos un amigo de la Sociedad del Hogar Barrido.
+- Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
 
 ==========================================================================================

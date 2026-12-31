@@ -342,24 +342,25 @@ tags: [settlement, villa]
 ### What is forbidden here
 
 - No innkeeper may keep a traveller's baggage against a debt for more than a week.
-  - The place was saved by a stranger once and has not forgotten the debt.
+  - Travellers stranded without their things ended up as everyone's burden.
 - No work with a hammer may be done while the temple bell is sounding.
-  - The temple insists, and the temple keeps the records.
+  - The bell calls people to prayer, and hammers drown it out.
 - A sale above a certain sum is void unless a notary writes it down.
-  - A bad winter showed what a few hoarders can do.
+  - Too many bargains ended with two versions of the price.
 
 ### Who judges, and how
 
-- A salaried magistrate sits in the hall by the market two mornings a week.
-- Written contracts and account books are preferred to anyone's memory.
-- Quarrels between crews are left to the captains, who meet on a neutral deck.
+- A judge named by the crown hears cases in the gatehouse when the roads let one get through.
+- Two witnesses who agree are enough; one is only gossip.
 
 ### Fines and sentences
 
-- Striking someone and drawing blood: a fine of 2 towers paid to the injured, and the cost of the healer.
+- Dodging the toll or the dues: a fortnight mending nets and quays.
+- Burglary of a house: two years at the oars of the harbour boats.
 - Stealing a horse: restitution of 51 towers and a public declaration of guilt.
-- Forging a seal or a contract: exile for seven years.
-- Smuggling: a brand on the hand, where all can see it.
+- Maiming someone: exile for seven years.
+- Cutting a boat adrift or stealing nets: a flogging and a fine of 15 towers and 5 bridges.
+- Robbing a temple: a brand on the hand, where all can see it.
 - Piracy or wrecking: the gallows, and the body shown at the gate for a day.
 
 ### How it really works

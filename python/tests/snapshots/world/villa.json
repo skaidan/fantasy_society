@@ -1841,8 +1841,8 @@
           "es": "Nadie puede dormir en un portal que no sea suyo."
         },
         "why": {
-          "en": "The troublemakers had grown too bold.",
-          "es": "Los alborotadores se habían envalentonado demasiado."
+          "en": "Householders tripped over strangers on their own thresholds.",
+          "es": "La gente tropezaba con desconocidos en su propio umbral."
         }
       },
       {
@@ -1852,8 +1852,8 @@
           "es": "No se puede trabajar a martillo mientras suena la campana del templo."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "The bell calls people to prayer, and hammers drown it out.",
+          "es": "La campana llama a rezar, y los martillos la tapan."
         }
       },
       {
@@ -1863,8 +1863,8 @@
           "es": "Nadie puede tener un gallo dentro del pueblo."
         },
         "why": {
-          "en": "The neighbours had gone without sleep and patience long enough.",
-          "es": "El vecindario ya había perdido bastante sueño y paciencia."
+          "en": "The neighbours had lost enough sleep.",
+          "es": "El vecindario ya había perdido bastante sueño."
         }
       },
       {
@@ -1874,23 +1874,23 @@
           "es": "No se puede detener a nadie mientras se celebra el Día de las Coronas, salvo que haya habido sangre."
         },
         "why": {
-          "en": "A feast was once ruined this way, and the year that followed was a lean one.",
-          "es": "Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas."
+          "en": "Nobody would come to the feast if the law came with them.",
+          "es": "Nadie iría a la fiesta si la justicia fuera detrás."
         }
       }
     ],
     "justice": [
       {
-        "en": "An elected judge serves one year in the public hall and may not be chosen twice running.",
-        "es": "Un juez electo sirve un año en la sala pública y no puede repetir dos seguidos."
+        "en": "The high clergy judge in the cloister, and a sentence is read out as a lesson.",
+        "es": "El alto clero juzga en el claustro, y la sentencia se lee como una lección."
       },
       {
-        "en": "Witnesses swear with a hand on the altar cloth, and few dare lie that way.",
-        "es": "Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así."
+        "en": "A stranger's word needs a local to stand surety for it.",
+        "es": "La palabra de un forastero necesita que alguien del lugar responda por ella."
       },
       {
-        "en": "A condemned person may appeal once to the full assembly.",
-        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
+        "en": "Members of the White Chisel are judged first by their own masters, and only the worst goes further.",
+        "es": "A la gente del Cincel Blanco la juzgan primero sus propios maestros, y solo lo más grave va más allá."
       }
     ],
     "penalties": [
@@ -1898,6 +1898,18 @@
         "crime": {
           "en": "Stealing bread or food",
           "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "a fine of 1 lamp and 1 candle and an apology in public",
+          "es": "multa de 1 lámpara y 1 vela y disculpa en público"
+        },
+        "severity": 1,
+        "fine": 110
+      },
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
         },
         "sentence": {
           "en": "a day of penance, barefoot at the temple door",
@@ -1911,27 +1923,40 @@
           "es": "Resistirse a la guardia"
         },
         "sentence": {
-          "en": "ten lashes in the square",
-          "es": "diez azotes en la plaza"
+          "en": "a fine of 2 lamps and 6 candles to the temple and a public penance",
+          "es": "multa de 2 lámparas y 6 velas para el templo y penitencia pública"
         },
-        "severity": 2
-      },
-      {
-        "crime": {
-          "en": "Stealing a horse",
-          "es": "Robar un caballo"
-        },
-        "sentence": {
-          "en": "a fine of 130 lamps and a year of work to pay it off",
-          "es": "multa de 130 lámparas y un año de trabajo para saldarla"
-        },
-        "severity": 3,
-        "fine": 13000
+        "severity": 2,
+        "fine": 260
       },
       {
         "crime": {
           "en": "Maiming someone",
           "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a flogging and a fine of 26 lamps",
+          "es": "azotes y multa de 26 lámparas"
+        },
+        "severity": 3,
+        "fine": 2600
+      },
+      {
+        "crime": {
+          "en": "Bribing an officer of the watch",
+          "es": "Sobornar a un oficial de la guardia"
+        },
+        "sentence": {
+          "en": "a pilgrimage on foot and a fine of 14 lamps to the temple",
+          "es": "peregrinación a pie y multa de 14 lámparas para el templo"
+        },
+        "severity": 3,
+        "fine": 1400
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
         },
         "sentence": {
           "en": "the loss of a finger, though only in the worst cases",
@@ -1941,24 +1966,12 @@
       },
       {
         "crime": {
-          "en": "Smuggling",
-          "es": "El contrabando"
-        },
-        "sentence": {
-          "en": "restitution of 15 lamps and a public declaration of guilt",
-          "es": "restitución de 15 lámparas y confesión pública de la culpa"
-        },
-        "severity": 3,
-        "fine": 1500
-      },
-      {
-        "crime": {
           "en": "Open heresy",
           "es": "La herejía declarada"
         },
         "sentence": {
-          "en": "the gallows",
-          "es": "la horca"
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
         },
         "severity": 4
       }
@@ -1966,14 +1979,20 @@
     "practice": [
       {
         "text": {
-          "en": "Anyone who reaches the temple door in time is safe for three nights.",
-          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+          "en": "The children of the noble houses are rarely seen in the stocks.",
+          "es": "A los hijos de las casas nobles rara vez se les ve en el cepo."
         }
       },
       {
         "text": {
-          "en": "Confiscated goods are quietly sold back to their owners, at a profit.",
-          "es": "La mercancía requisada se revende en silencio a sus dueños, con ganancia."
+          "en": "Money buys a good speaker, and a good speaker buys a lot.",
+          "es": "El dinero compra un buen orador, y un buen orador consigue mucho."
+        }
+      },
+      {
+        "text": {
+          "en": "Pardons can be had from the temple for a generous enough offering.",
+          "es": "El templo concede indultos a cambio de una ofrenda lo bastante generosa."
         },
         "secret": true
       }

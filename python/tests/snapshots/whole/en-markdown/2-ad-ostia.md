@@ -493,32 +493,32 @@ tags: [settlement, capital]
 ### What is forbidden here
 
 - No stranger may sell retail without the leave of the Golden Loom.
-  - The place lives by trade, and trade lives by trust.
+  - The masters do not mean to be undersold at their own door.
 - Working for pay during the day of the Tourney of the Blunt Lances is forbidden.
-  - A feast was once ruined this way, and the year that followed was a lean one.
+  - Those who worked left the others to do the feast's chores alone.
 - A smith may not copy a key from a print in wax or clay.
-  - A clever rogue once showed why it was needed.
+  - A strongbox was once emptied without a scratch on its lock.
 - No one may sell arms to a stranger without a written permit.
-  - A false alarm once sent half the garrison running in their nightshirts.
+  - Those in command want to know who carries what.
 - The marks of the Golden Loom may not be copied on any ware.
-  - It was passed at the request of the Golden Loom, and such requests are not refused.
+  - Poor copies were passed off as their work.
 - Bakers may not light their ovens before the watch has called the middle of the night.
-  - The elders insist on it, having carried the buckets themselves.
+  - A baker who lit early and dozed off is still spoken of.
 
 ### Who judges, and how
 
-- A judge named by the crown hears cases in the gatehouse when the roads let one get through.
-- A confession is wanted above all, and the questioning can go on for days.
+- A harbour master judges offences on the water from a desk that faces the quay.
+- Witnesses swear with a hand on the altar cloth, and few dare lie that way.
 
 ### Fines and sentences
 
 - Brawling in the street: sweeping the market square for three days.
-- Insulting a neighbour before witnesses: a morning in the stocks.
-- Stealing tools: a fortnight mending nets and quays.
-- Selling shoddy work as good: expulsion from the trade for a year.
-- Breaking a holy day: a fortnight of labour on the walls.
-- Maiming someone: two years at the oars of the harbour boats.
-- Robbing a temple: a year of labour on the walls in irons.
+- Insulting a neighbour before witnesses: an afternoon on the pillory with a sign round the neck.
+- Passing false coin: a fortnight mending nets and quays.
+- Resisting the watch: a fortnight of labour on the walls.
+- Burglary of a house: a year of labour on the walls in irons.
+- Maiming someone: a year in the lock-up on bread and water.
+- Robbing a temple: two years at the oars of the harbour boats.
 - Murder: the gallows.
 
 ### How it really works

@@ -175,32 +175,30 @@ At table:
 What is forbidden here:
 
 - No one may eat or haggle on the steps of a temple.
-  - It has been so since before anyone can remember, and nobody wishes to be the first to test it.
+  - The steps are where people wait to pray, not to trade.
 - A dog that has bitten twice may not be kept.
-  - The neighbours had gone without sleep and patience long enough.
+  - A child was badly bitten by a dog that everyone knew about.
 - Drawing steel at a wedding, a funeral or a market doubles the penalty.
-  - The last time blades came out in a crowd, the wrong man died.
+  - A burial once turned into a second one that way.
 - Bread may not be sold by eye: it must go on the scale if the buyer asks.
-  - Buyers were cheated one time too many.
+  - The loaves kept shrinking while the price did not.
 
 Who judges, and how:
 
-- The lord's steward judges at the great table of the manor, with the accused standing.
+- The head of the ruling house hears every case in person, between breakfast and the noon bell.
 - Tracks, broken branches and the barking of dogs are all heard as witnesses.
-- Anything sworn on a holy thing goes to the temple, whoever judges the rest.
+- A duel of staves may still settle a matter of honour if both sides ask and the elders agree.
 
 Fines and sentences:
 
-- Letting beasts into another's field: a morning in the stocks.
-- Striking someone and drawing blood: two days in the stocks on market days.
-- Stealing a horse: a fine of 64 gold and a year of work to pay it off.
+- Breaking a holy day: a fortnight at the worst face of the mine.
 - Stealing cattle: restitution of 9 gold and a public declaration of guilt.
-- Smuggling: a year in the lock-up on bread and water.
-- Poisoning a well: the gallows, and the body shown at the gate for a day.
+- Maiming someone: a brand on the hand, where all can see it.
+- Murder: the gallows.
 
 How it really works:
 
-- A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.
+- Half the offences never reach a court, because nobody dares to name the culprit.
 
 ## MODIFIERS
 
@@ -862,32 +860,30 @@ En la mesa:
 Qué está prohibido:
 
 - Nadie puede comer ni regatear en las escaleras de un templo.
-  - Es así desde antes de que nadie tenga memoria, y nadie quiere ser el primero en probar suerte.
+  - Las escaleras son para quienes esperan para rezar, no para hacer tratos.
 - No se puede conservar un perro que haya mordido dos veces.
-  - El vecindario ya había perdido bastante sueño y paciencia.
+  - Un perro del que todos estaban avisados mordió de gravedad a una criatura.
 - Sacar el acero en una boda, un entierro o un mercado dobla el castigo.
-  - La última vez que salieron las hojas entre la gente, murió quien no debía.
+  - Así un entierro acabó una vez en dos.
 - El pan no se vende a ojo: si el comprador lo pide, va a la balanza.
-  - Ya se engañó demasiadas veces a los compradores.
+  - Las hogazas menguaban y el precio no.
 
 Quién juzga y cómo:
 
-- El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie.
+- La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
 - Huellas, ramas rotas y ladridos se escuchan como testigos.
-- Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás.
+- Un duelo a bastones todavía puede zanjar un asunto de honor si ambas partes lo piden y los mayores aceptan.
 
 Multas y castigos:
 
-- Meter ganado en campo ajeno: una mañana en el cepo.
-- Herir a alguien a golpes: dos días de mercado en el cepo.
-- Robar un caballo: multa de 64 monedas de oro y un año de trabajo para saldarla.
+- Profanar un día sagrado: quince días en el peor frente de la mina.
 - Robar ganado: restitución de 9 monedas de oro y confesión pública de la culpa.
-- El contrabando: un año de calabozo a pan y agua.
-- Envenenar un pozo: la horca, y el cuerpo expuesto un día en la puerta.
+- Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+- El asesinato: la horca.
 
 Cómo funciona de verdad:
 
-- Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
+- La mitad de los delitos no llega a juicio, porque nadie se atreve a señalar al culpable.
 
 ## MODIFICADORES
 

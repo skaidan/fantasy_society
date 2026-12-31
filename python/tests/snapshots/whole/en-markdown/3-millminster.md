@@ -499,17 +499,17 @@ tags: [settlement, capital]
 ### What is forbidden here
 
 - No bark may be stripped from a living tree.
-  - The old boundaries were paid for in bruises.
+  - A stripped tree dies standing, and the wood is lost.
 - No innkeeper may keep a traveller's baggage against a debt for more than a week.
-  - The place was saved by a stranger once and has not forgotten the debt.
+  - Travellers stranded without their things ended up as everyone's burden.
 - Bread may not be sold by eye: it must go on the scale if the buyer asks.
-  - The place lives by trade, and trade lives by trust.
+  - The loaves kept shrinking while the price did not.
 - Whistling on the quay is forbidden while the boats are out.
-  - A boat was lost this way, and the families have not forgotten.
+  - Sailors hold that whistling calls up the wind.
 - No one may be arrested while the Day of True Measures is being kept, unless blood has been spilt.
-  - Feasts are the one time the whole place is glad at once, and that is worth guarding.
+  - Nobody would come to the feast if the law came with them.
 - Nothing is bought or sold on the holy day.
-  - The clergy preach that it draws bad luck on everyone.
+  - A market once held on that day ended badly, and nobody has wanted to try again.
 
 ### Who judges, and how
 
@@ -520,7 +520,7 @@ tags: [settlement, capital]
 ### Fines and sentences
 
 - Brawling in the street: a morning in the stocks.
-- Burglary of a house: restitution of 31 towers and a public declaration of guilt.
+- Stealing a horse: restitution of 165 towers and a public declaration of guilt.
 - Maiming someone: a year of labour on the walls in irons.
 - Forging a seal or a contract: a brand on the hand, where all can see it.
 - Robbing a temple: two years at the oars of the harbour boats.

@@ -266,28 +266,28 @@ LAWS AND PUNISHMENTS
 ------------------------------------------------------------------------------------------
     What is forbidden here:
     - Bakers may not light their ovens before the watch has called the middle of the night.
-      The elders insist on it, having carried the buckets themselves.
+      A baker who lit early and dozed off is still spoken of.
     - A sale above a certain sum is void unless a notary writes it down.
-      The place lives by trade, and trade lives by trust.
+      Too many bargains ended with two versions of the price.
     - No cart may be driven faster than a walking man through the streets.
-      A ruler long dead disliked it, and the rule outlived the dislike.
+      A child was knocked down in a narrow street.
     - Selling charms within sight of the temple door is forbidden.
-      The temple insists, and the temple keeps the records.
+      Pilgrims were being sold trinkets as if the temple had blessed them.
     - Galloping past a house where someone lies sick is forbidden.
-      Loose animals were behind half the lawsuits.
+      The sick need quiet, and a startled household once lost one of its own.
     Who judges, and how:
-    - The benches of the public hall fill on market days, when the court sits with the doors open.
-    - Two witnesses who agree are enough; one is only gossip.
-    - Members of the Grey Awl are judged first by their own masters, and only the worst goes further.
+    - A salaried magistrate sits in the hall by the market two mornings a week.
+    - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
     Fines and sentences:
-    - Striking someone and drawing blood: a fine of 3 gold and 8 silver paid to the injured, and the cost of the healer.
-    - Selling shoddy work as good: a fine of 2 gold and 8 silver and the return of what was taken.
-    - Resisting the watch: ten lashes in the square.
-    - Stealing a horse: a fine of 99 gold and a year of work to pay it off.
-    - Robbing a temple: a pilgrimage on foot and a fine of 16 gold to the temple.
+    - Insulting a neighbour before witnesses: paying a round of ale to all who saw it.
+    - Selling shoddy work as good: a fine of 3 gold and 8 silver and the loss of the goods.
+    - Resisting the watch: a month of work on the roads.
+    - Burglary of a house: a brand on the hand, where all can see it.
+    - Stealing a horse: restitution of 99 gold and a public declaration of guilt.
+    - Maiming someone: a fine of 21 gold and a year of work to pay it off.
     - Robbery with violence on the road: exile for life, with the goods forfeited.
     How it really works:
-    - Whoever confesses early usually gets off with less.
+    - The watch mostly looks the other way over small things and saves its effort for the large ones.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -373,7 +373,7 @@ RUMOURS:
 2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 3. Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
 1. The father is alive, with a broken leg, sheltered in a cave, and the client left the guide to die and walked on with the fee. A search party would find the father and shame the client. The client's name is known.
 2. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
 3. The stranger was wanted elsewhere for something that Torolf Tannor thinks unjust, and Torolf Tannor is pursuing a goal of his own, so the law bends. If the stranger is caught, Torolf Tannor will have to explain. A pursuer asking at the road will learn the truth.
@@ -409,8 +409,5 @@ LEGEND TRUTHS:
 - The Honest Chain: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
 - The Dusty Compass: It happened in the building that stood here before the Dusty Compass did, which burned down a generation later. The story simply walked into the new building, and nobody noticed.
 - Altar of the Two Bells: The only written account is kept by a bookbinder in Fairden, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.
-
-WHO IS BOUGHT:
-- Torolf Tannor takes money to forget what was seen.
 
 ==========================================================================================

@@ -292,29 +292,29 @@ tags: [settlement, village]
 ### Qué está prohibido
 
 - No se puede descortezar un árbol vivo.
-  - El hambre lo convirtió en ley un mal año.
+  - Un árbol descortezado muere en pie, y la madera se pierde.
 - Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
-  - Demasiados vivos hacían antes sus tratos sobre el agua.
+  - Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
 - Ningún forastero puede vender al menudeo sin licencia del Cepillo Paciente.
-  - Lo pidieron los vendedores honrados.
+  - Los maestros no piensan dejar que les vendan más barato en su propia puerta.
 - No se puede reclamar ninguna deuda durante la Noche de los Nombres.
-  - Nadie quiere que del año se recuerde una bronca.
+  - Un acreedor sentado a la mesa estropeó una vez una fiesta.
 
 ### Quién juzga y cómo
 
-- El capitán del puerto juzga las faltas de mar desde una mesa que mira al muelle.
-- El acusado habla el último y puede pedir a alguien que responda por él.
+- La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
+- Huellas, ramas rotas y ladridos se escuchan como testigos.
 
 ### Multas y castigos
 
-- Ensuciar la calle: multa de 4 puentes y disculpa en público.
-- Allanar una casa para robar: una marca a fuego en la mano, a la vista de todos.
-- Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
-- El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
+- Ensuciar la calle: multa de 14 ladrillos.
+- Robar ganado: restitución de 18 torres y confesión pública de la culpa.
+- Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+- La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
 
 ### Cómo funciona de verdad
 
-- En torno a la Noche de los Nombres a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
+- Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
 
 ## MODIFICADORES
 

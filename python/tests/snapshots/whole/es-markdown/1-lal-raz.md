@@ -506,39 +506,37 @@ tags: [settlement, capital]
 ### Qué está prohibido
 
 - Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
-  - La muralla es lo único que nunca ha fallado al lugar.
+  - Lo que entraba de noche no pagaba nada y nadie lo revisaba.
 - Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan.
-  - Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+  - Es el único día en que los dos bandos de cada riña comparten la calle.
 - Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio.
-  - Lo pidieron los vendedores honrados.
+  - Los mercaderes no quieren que un exceso de género les pille por sorpresa.
 - No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
-  - El molino, la colada y el ganado dependen de la misma corriente.
+  - Un verano de fiebres se achacó a un pozo pegado a un pozo negro.
 - Nadie puede dormir en un portal que no sea suyo.
-  - Evita que las riñas pequeñas acaben en grandes.
+  - La gente tropezaba con desconocidos en su propio umbral.
 - Un herrero no puede copiar una llave a partir de un molde de cera o barro.
-  - Un pícaro muy listo enseñó una vez por qué hacía falta.
+  - Una vez vaciaron un arcón sin un solo arañazo en la cerradura.
 
 ### Quién juzga y cómo
 
-- Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito.
-- Se puede contratar abogado, y los buenos cuestan más que la multa.
-- Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+- El alto clero juzga en el claustro, y la sentencia se lee como una lección.
+- Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
 
 ### Multas y castigos
 
-- Robar herramientas: multa de 2 tronos y 6 cetros para el templo y penitencia pública.
-- Pasar moneda falsa: diez azotes en la plaza.
-- Vender obra mala como buena: el doble del valor, en moneda o en trabajo, a la persona perjudicada.
-- Profanar un día sagrado: quince días remendando redes y muelles.
-- Dejar lisiado a alguien: destierro por siete años.
-- El contrabando: restitución de 15 tronos y 5 cetros y confesión pública de la culpa.
-- Robar en un templo: un año de trabajo en la muralla con grilletes.
-- La piratería o provocar naufragios: la horca.
+- Vender obra mala como buena: un mes de trabajo en los caminos.
+- Esquivar el peaje o los derechos: quince días de trabajo en la muralla.
+- Romper una paz jurada: multa de 3 tronos y 4 cetros para el templo y penitencia pública.
+- Allanar una casa para robar: un año de trabajo en la muralla con grilletes.
+- Dejar lisiado a alguien: peregrinación a pie y multa de 19 tronos y 5 cetros para el templo.
+- Soltar una barca o robar redes: restitución de 14 tronos y confesión pública de la culpa.
+- Robar en un templo: dos años al remo en las barcas del puerto.
+- La herejía declarada: la horca, y el cuerpo expuesto un día en la puerta.
 
 ### Cómo funciona de verdad
 
 - A los hijos de las casas nobles rara vez se les ve en el cepo.
-- La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
 
 ## RELATO (LORE)
 
@@ -747,7 +745,7 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 
-- Entre quienes juzgan hay al menos un amigo de la Sociedad del Hogar Barrido.
+- Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
 
 ## Poblaciones cercanas de este mundo
 

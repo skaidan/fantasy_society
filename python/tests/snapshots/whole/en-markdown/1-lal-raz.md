@@ -506,39 +506,37 @@ tags: [settlement, capital]
 ### What is forbidden here
 
 - No load may pass the gates once they are shut at dusk.
-  - The wall is the one thing that has never let the place down.
+  - Goods slipped in after dark paid nothing and were never looked at.
 - No blow may be struck during the Night of the Great Light: old quarrels must wait.
-  - A feast was once ruined this way, and the year that followed was a lean one.
+  - It is the one day when both sides of every quarrel share the street.
 - No one may sell wholesale without telling the Patient Ledger the price first.
-  - The honest sellers asked for it.
+  - The merchants will not be surprised by a glut.
 - No well may be dug within twenty paces of a privy or a tannery.
-  - The mill, the washing and the cattle all depend on the same stream.
+  - A summer of fevers was traced to a well beside a cesspit.
 - No one may sleep in a doorway that is not their own.
-  - It keeps small quarrels from turning into large ones.
+  - Householders tripped over strangers on their own thresholds.
 - A smith may not copy a key from a print in wax or clay.
-  - A clever rogue once showed why it was needed.
+  - A strongbox was once emptied without a scratch on its lock.
 
 ### Who judges, and how
 
-- Judges in red caps sit in the high court, one bench for each kind of crime.
-- Advocates may be hired, and the good ones cost more than the fine.
-- Quarrels between crews are left to the captains, who meet on a neutral deck.
+- The high clergy judge in the cloister, and a sentence is read out as a lesson.
+- Written contracts and account books are preferred to anyone's memory.
 
 ### Fines and sentences
 
-- Stealing tools: a fine of 2 thrones and 6 sceptres to the temple and a public penance.
-- Passing false coin: ten lashes in the square.
-- Selling shoddy work as good: twice the value in coin or in work, to the one who was wronged.
-- Breaking a holy day: a fortnight mending nets and quays.
-- Maiming someone: exile for seven years.
-- Smuggling: restitution of 15 thrones and 5 sceptres and a public declaration of guilt.
-- Robbing a temple: a year of labour on the walls in irons.
-- Piracy or wrecking: the gallows.
+- Selling shoddy work as good: a month of work on the roads.
+- Dodging the toll or the dues: a fortnight of labour on the walls.
+- Breaking a sworn promise of peace: a fine of 3 thrones and 4 sceptres to the temple and a public penance.
+- Burglary of a house: a year of labour on the walls in irons.
+- Maiming someone: a pilgrimage on foot and a fine of 19 thrones and 5 sceptres to the temple.
+- Cutting a boat adrift or stealing nets: restitution of 14 thrones and a public declaration of guilt.
+- Robbing a temple: two years at the oars of the harbour boats.
+- Open heresy: the gallows, and the body shown at the gate for a day.
 
 ### How it really works
 
 - The children of the noble houses are rarely seen in the stocks.
-- Most matters are settled with a handshake before anyone is formally accused.
 
 ## NARRATIVE (LORE)
 
@@ -747,7 +745,7 @@ LEGEND TRUTHS:
 
 WHO IS BOUGHT:
 
-- Among those who judge there is at least one friend of the Swept Hearth Society.
+- Two of the richest households keep a list of who has been paid and how much.
 
 ## Nearby towns in this world
 

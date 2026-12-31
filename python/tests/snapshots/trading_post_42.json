@@ -1481,8 +1481,8 @@
           "es": "Está prohibido pasar al galope ante una casa donde hay un enfermo."
         },
         "why": {
-          "en": "Loose animals were behind half the lawsuits.",
-          "es": "Los animales sueltos estaban detrás de la mitad de los pleitos."
+          "en": "The sick need quiet, and a startled household once lost one of its own.",
+          "es": "Los enfermos necesitan calma, y una casa perdió a uno de los suyos por un sobresalto."
         }
       },
       {
@@ -1492,8 +1492,8 @@
           "es": "No se puede llevar una ballesta armada por la calle."
         },
         "why": {
-          "en": "The commanders of an earlier time wrote it down, and no one has dared strike it out.",
-          "es": "Lo dejaron escrito quienes mandaban en otro tiempo, y nadie se ha atrevido a tacharlo."
+          "en": "A strung crossbow went off in a crowd once.",
+          "es": "Una ballesta armada se disparó una vez entre la gente."
         }
       },
       {
@@ -1503,8 +1503,8 @@
           "es": "No se puede talar un árbol para venderlo sin la marca del guardabosques."
         },
         "why": {
-          "en": "The old boundaries were paid for in bruises.",
-          "es": "Los viejos lindes se pagaron a golpes."
+          "en": "The warden's mark tells which trees can be spared.",
+          "es": "La marca del guardabosques señala qué árboles se pueden perder."
         }
       },
       {
@@ -1514,15 +1514,15 @@
           "es": "A quien come en tu mesa no se le puede prender bajo tu techo."
         },
         "why": {
-          "en": "A guest once turned out to be someone very important.",
-          "es": "Un huésped resultó ser una vez alguien muy principal."
+          "en": "To share bread is to promise safety, and the promise binds everyone.",
+          "es": "Compartir el pan es prometer amparo, y la promesa obliga a todos."
         }
       }
     ],
     "justice": [
       {
-        "en": "A panel of three traders rules on quarrels between sunset and closing time.",
-        "es": "Un tribunal de tres comerciantes resuelve las riñas entre la puesta de sol y el cierre."
+        "en": "The lord's steward judges at the great table of the manor, with the accused standing.",
+        "es": "El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie."
       },
       {
         "en": "A confession is wanted above all, and the questioning can go on for days.",

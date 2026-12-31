@@ -275,26 +275,28 @@ LEYES Y CASTIGOS
 ------------------------------------------------------------------------------------------
     Qué está prohibido:
     - Nadie puede dormir en un portal que no sea suyo.
-      Los alborotadores se habían envalentonado demasiado.
+      La gente tropezaba con desconocidos en su propio umbral.
     - No se puede trabajar a martillo mientras suena la campana del templo.
-      El clero predica que atrae la desgracia sobre todos.
+      La campana llama a rezar, y los martillos la tapan.
     - Nadie puede tener un gallo dentro del pueblo.
-      El vecindario ya había perdido bastante sueño y paciencia.
+      El vecindario ya había perdido bastante sueño.
     - No se puede detener a nadie mientras se celebra el Día de las Coronas, salvo que haya habido sangre.
-      Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+      Nadie iría a la fiesta si la justicia fuera detrás.
     Quién juzga y cómo:
-    - Un juez electo sirve un año en la sala pública y no puede repetir dos seguidos.
-    - Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
-    - Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
+    - El alto clero juzga en el claustro, y la sentencia se lee como una lección.
+    - La palabra de un forastero necesita que alguien del lugar responda por ella.
+    - A la gente del Cincel Blanco la juzgan primero sus propios maestros, y solo lo más grave va más allá.
     Multas y castigos:
-    - Robar pan o comida: un día de penitencia, descalzo ante la puerta del templo.
-    - Resistirse a la guardia: diez azotes en la plaza.
-    - Robar un caballo: multa de 130 lámparas y un año de trabajo para saldarla.
-    - Dejar lisiado a alguien: la pérdida de un dedo, aunque solo en los casos peores.
-    - El contrabando: restitución de 15 lámparas y confesión pública de la culpa.
-    - La herejía declarada: la horca.
+    - Robar pan o comida: multa de 1 lámpara y 1 vela y disculpa en público.
+    - Faltar al respeto en el templo: un día de penitencia, descalzo ante la puerta del templo.
+    - Resistirse a la guardia: multa de 2 lámparas y 6 velas para el templo y penitencia pública.
+    - Dejar lisiado a alguien: azotes y multa de 26 lámparas.
+    - Sobornar a un oficial de la guardia: peregrinación a pie y multa de 14 lámparas para el templo.
+    - Robar en un templo: la pérdida de un dedo, aunque solo en los casos peores.
+    - La herejía declarada: la horca, y el cuerpo expuesto un día en la puerta.
     Cómo funciona de verdad:
-    - Quien alcanza a tiempo la puerta del templo está a salvo tres noches.
+    - A los hijos de las casas nobles rara vez se les ve en el cepo.
+    - El dinero compra un buen orador, y un buen orador consigue mucho.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -413,6 +415,6 @@ LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente de la Máscara Dorada.
 
 QUIÉN ESTÁ COMPRADO:
-- La mercancía requisada se revende en silencio a sus dueños, con ganancia.
+- El templo concede indultos a cambio de una ofrenda lo bastante generosa.
 
 ==========================================================================================

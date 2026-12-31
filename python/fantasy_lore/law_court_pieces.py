@@ -12,21 +12,21 @@ from __future__ import annotations
 
 # Who judges, where and when
 COURTS = """
-crown|lord|republic|council urban !anarchy || A salaried magistrate sits in the hall by the market two mornings a week. || Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado.
-crown !anarchy !leaderless || A judge named by the crown hears cases in the gatehouse when the roads let one get through. || Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar.
-crown urban !anarchy || The crown's court sits at dawn on the first day of each month, and latecomers wait a month. || El tribunal real se reúne al alba el primer día de cada mes, y quien llega tarde espera un mes.
-lord !anarchy || The lord's steward judges at the great table of the manor, with the accused standing. || El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie.
-lord !anarchy || The head of the ruling house hears every case in person, between breakfast and the noon bell. || La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
-lord rural !anarchy || Judgement is given under the old tree by whoever holds the elder's staff. || El juicio se dicta bajo el árbol viejo por quien tenga en la mano el bastón del anciano.
-council !anarchy || Three members of the council, drawn by lot, judge in the meeting room after the evening meal. || Tres miembros del consejo, sacados a suertes, juzgan en la sala de reuniones después de la cena.
-council|leaderless rural !anarchy || A council of the oldest householders meets at the threshing floor when there is something to settle. || Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver.
-council !anarchy || The whole council sits on anything worse than a broken window, and talks until it agrees. || El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo.
-republic !anarchy || An elected judge serves one year in the public hall and may not be chosen twice running. || Un juez electo sirve un año en la sala pública y no puede repetir dos seguidos.
-republic !anarchy || A jury of twelve neighbours, drawn from the tax rolls, decides guilt; a clerk fixes the penalty. || Un jurado de doce vecinos, sacados del padrón, decide la culpa; un escribano fija la pena.
-republic|council urban !anarchy || The benches of the public hall fill on market days, when the court sits with the doors open. || Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+crown|lord|republic|council urban !anarchy !theocracy || A salaried magistrate sits in the hall by the market two mornings a week. || Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado.
+crown !anarchy !leaderless !theocracy || A judge named by the crown hears cases in the gatehouse when the roads let one get through. || Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar.
+crown urban !anarchy !theocracy || The crown's court sits at dawn on the first day of each month, and latecomers wait a month. || El tribunal real se reúne al alba el primer día de cada mes, y quien llega tarde espera un mes.
+lord !anarchy !theocracy || The lord's steward judges at the great table of the manor, with the accused standing. || El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie.
+lord !anarchy !theocracy || The head of the ruling house hears every case in person, between breakfast and the noon bell. || La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
+lord rural !anarchy !theocracy || Judgement is given under the old tree by whoever holds the elder's staff. || El juicio se dicta bajo el árbol viejo por quien tenga en la mano el bastón del anciano.
+council !anarchy !theocracy || Three members of the council, drawn by lot, judge in the meeting room after the evening meal. || Tres miembros del consejo, sacados a suertes, juzgan en la sala de reuniones después de la cena.
+council|leaderless rural !anarchy !theocracy || A council of the oldest householders meets at the threshing floor when there is something to settle. || Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver.
+council !anarchy !theocracy || The whole council sits on anything worse than a broken window, and talks until it agrees. || El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo.
+republic !anarchy !theocracy || An elected judge serves one year in the public hall and may not be chosen twice running. || Un juez electo sirve un año en la sala pública y no puede repetir dos seguidos.
+republic !anarchy !theocracy || A jury of twelve neighbours, drawn from the tax rolls, decides guilt; a clerk fixes the penalty. || Un jurado de doce vecinos, sacados del padrón, decide la culpa; un escribano fija la pena.
+republic|council urban !anarchy !theocracy || The benches of the public hall fill on market days, when the court sits with the doors open. || Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
 theocracy || Temple judges in grey sit on the temple steps after the morning rite. || Unos jueces del templo vestidos de gris se sientan en sus escaleras tras el rito de la mañana.
 theocracy || The high clergy judge in the cloister, and a sentence is read out as a lesson. || El alto clero juzga en el claustro, y la sentencia se lee como una lección.
-temple|theocracy !anarchy !crown !city !capital || The eldest of the temple hears disputes in a side chapel, and most people accept the answer. || Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta.
+temple|theocracy !anarchy !crown !republic !council !lord !military !city !capital || The eldest of the temple hears disputes in a side chapel, and most people accept the answer. || Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta.
 military|fort !anarchy || The commander judges at the foot of the keep at evening muster, briefly and without appeal. || El comandante juzga al pie de la torre en el pase de lista de la tarde, sin rodeos ni apelación.
 military|fort !anarchy || A court of two officers and one sergeant sits in the guardroom, civilians and soldiers alike. || Un tribunal de dos oficiales y un sargento juzga en el cuerpo de guardia a soldados y vecinos por igual.
 merchant !anarchy || The richest trader of the place judges at the counting table, and fines go into a common chest. || El mercader más rico del lugar juzga sobre la mesa de cuentas, y las multas van a un arca común.
@@ -61,7 +61,7 @@ fac:carters|fac:merchants || Disputes between traders are left to {fac}, and tak
 - || A duel of staves may still settle a matter of honour if both sides ask and the elders agree. || Un duelo a bastones todavía puede zanjar un asunto de honor si ambas partes lo piden y los mayores aceptan.
 - || A wronged party may accept a payment and drop the case, and many do. || La parte agraviada puede aceptar un pago y retirar la denuncia, y muchos lo hacen.
 crown !anarchy || A sentence of death needs the seal of the crown before it is carried out. || Una pena de muerte necesita el sello de la corona antes de ejecutarse.
-republic|council !anarchy || A condemned person may appeal once to the full assembly. || Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
+republic|council !anarchy !theocracy || A condemned person may appeal once to the full assembly. || Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
 """
 
 # How evidence and witnesses work
@@ -88,19 +88,19 @@ learning|capital || Advocates may be hired, and the good ones cost more than the
 CRIMES = """
 1 order - || Brawling in the street || Pelearse en la calle
 1 order - || Public drunkenness || Embriaguez pública
-1 order - || Insulting a neighbour before witnesses || Insultar a un vecino ante testigos
+1 order,victim - || Insulting a neighbour before witnesses || Insultar a un vecino ante testigos
 1 order - || Breaking the night peace || Alborotar de noche
-1 theft - || Stealing bread or food || Robar pan o comida
+1 theft,victim - || Stealing bread or food || Robar pan o comida
 1 order urban|village || Fouling the street || Ensuciar la calle
-1 land rural || Letting beasts into another's field || Meter ganado en campo ajeno
-1 trade - || Selling short measure || Vender de menos
+1 land,victim rural || Letting beasts into another's field || Meter ganado en campo ajeno
+1 trade,goods,measure,market,victim - || Selling short measure || Vender de menos
 1 faith temple|theocracy || Disrespect at the temple || Faltar al respeto en el templo
 2 theft - || Picking a pocket || Robar bolsas
 2 theft - || Stealing tools || Robar herramientas
-2 violence - || Striking someone and drawing blood || Herir a alguien a golpes
-2 trade - || Passing false coin || Pasar moneda falsa
-2 trade fac:guild|craft || Selling shoddy work as good || Vender obra mala como buena
-2 trade road|post|port|trade || Dodging the toll or the dues || Esquivar el peaje o los derechos
+2 violence,injury - || Striking someone and drawing blood || Herir a alguien a golpes
+2 trade,market - || Passing false coin || Pasar moneda falsa
+2 trade,goods,market,craft fac:guild|craft || Selling shoddy work as good || Vender obra mala como buena
+2 trade,goods road|post|port|trade || Dodging the toll or the dues || Esquivar el peaje o los derechos
 2 order !noenf !anarchy || Resisting the watch || Resistirse a la guardia
 2 faith temple|theocracy || Breaking a holy day || Profanar un día sagrado
 2 land forest || Poaching or cutting protected timber || Cazar o talar en vedado
@@ -111,9 +111,9 @@ CRIMES = """
 3 violence - || Maiming someone || Dejar lisiado a alguien
 3 trade trade|urban || Forging a seal or a contract || Falsificar un sello o un contrato
 3 order !anarchy !noenf || Bribing an officer of the watch || Sobornar a un oficial de la guardia
-3 sea harbour || Cutting a boat adrift or stealing nets || Soltar una barca o robar redes
-3 trade lawless|fac:smugglers|harbour|border || Smuggling || El contrabando
-3 faith temple|theocracy || Robbing a temple || Robar en un templo
+3 sea,theft harbour || Cutting a boat adrift or stealing nets || Soltar una barca o robar redes
+3 trade,goods lawless|fac:smugglers|harbour|border || Smuggling || El contrabando
+3 faith,theft temple|theocracy || Robbing a temple || Robar en un templo
 4 violence - || Murder || El asesinato
 4 violence - || Setting fire to a house or a barn || Incendiar una casa o un granero
 4 violence - || Poisoning a well || Envenenar un pozo
@@ -129,15 +129,15 @@ PUNISHMENTS = """
 1 !anarchy || a fine of {fine} and an apology in public || multa de {fine} y disculpa en público
 1 !anarchy urban|village || a morning in the stocks || una mañana en el cepo
 1 !anarchy || an afternoon on the pillory with a sign round the neck || una tarde en la picota con un cartel al cuello
-1 - || a day of work for whoever was wronged || un día de trabajo para la persona perjudicada
-1 !anarchy || a night locked in the guardhouse || una noche encerrado en el cuerpo de guardia
-1 - || paying a round of ale to all who saw it || pagar una ronda a cuantos lo vieron
+1 crime:victim || a day of work for whoever was wronged || un día de trabajo para la persona perjudicada
+1 !anarchy !noenf || a night locked in the guardhouse || una noche encerrado en el cuerpo de guardia
+1 crime:order || paying a round of ale to all who saw it || pagar una ronda a cuantos lo vieron
 1 !noenf urban || sweeping the market square for three days || barrer la plaza del mercado durante tres días
-1 temple|theocracy theocracy|crime:faith || a day of penance, barefoot at the temple door || un día de penitencia, descalzo ante la puerta del templo
+1 temple|theocracy theocracy|crime:faith crime:faith|crime:order|crime:violence || a day of penance, barefoot at the temple door || un día de penitencia, descalzo ante la puerta del templo
 1 anarchy|leaderless || a scolding before everyone and a promise to make it good || una reprimenda delante de todos y la promesa de enmendarlo
-1 2 crime:trade - || a fine of {fine} and the loss of the goods || multa de {fine} y pérdida de la mercancía
-1 crime:trade - || the broken measure hung over the stall for a month || la medida rota colgada sobre el puesto durante un mes
-2 crime:theft|crime:trade || a fine of {fine} and the return of what was taken || multa de {fine} y devolución de lo quitado
+1 2 crime:goods || a fine of {fine} and the loss of the goods || multa de {fine} y pérdida de la mercancía
+1 crime:measure || the broken measure hung over the stall for a month || la medida rota colgada sobre el puesto durante un mes
+2 crime:theft || a fine of {fine} and the return of what was taken || multa de {fine} y devolución de lo quitado
 2 !anarchy || a fine of {fine} or a week of work for the town || multa de {fine} o una semana de trabajo para el pueblo
 2 !anarchy || two days in the stocks on market days || dos días de mercado en el cepo
 2 !anarchy strong|military|fort|lawless || ten lashes in the square || diez azotes en la plaza
@@ -145,11 +145,11 @@ PUNISHMENTS = """
 2 walls|fort !anarchy || a fortnight of labour on the walls || quince días de trabajo en la muralla
 2 harbour !anarchy || a fortnight mending nets and quays || quince días remendando redes y muelles
 2 mine !anarchy || a fortnight at the worst face of the mine || quince días en el peor frente de la mina
-2 temple|theocracy theocracy|crime:faith || a fine of {fine} to the temple and a public penance || multa de {fine} para el templo y penitencia pública
-2 crime:theft|crime:trade|crime:land || twice the value in coin or in work, to the one who was wronged || el doble del valor, en moneda o en trabajo, a la persona perjudicada
-2 crime:trade fac:guild || expulsion from the trade for a year || expulsión del oficio durante un año
-2 crime:trade - || a ban from the market until spring || prohibición de pisar el mercado hasta la primavera
-2 crime:violence - || a fine of {fine} paid to the injured, and the cost of the healer || multa de {fine} para el herido, más lo que cueste curarle
+2 temple|theocracy theocracy|crime:faith crime:faith|crime:order|crime:violence || a fine of {fine} to the temple and a public penance || multa de {fine} para el templo y penitencia pública
+2 crime:theft || twice the value in coin or in work, to the one who was wronged || el doble del valor, en moneda o en trabajo, a la persona perjudicada
+2 crime:craft|crime:measure fac:guild || expulsion from the trade for a year || expulsión del oficio durante un año
+2 crime:market || a ban from the market until spring || prohibición de pisar el mercado hasta la primavera
+2 crime:injury || a fine of {fine} paid to the injured, and the cost of the healer || multa de {fine} para el herido, más lo que cueste curarle
 2 anarchy|leaderless || a fine of {fine} and nobody trading with them until it is paid || multa de {fine} y nadie le vende nada hasta que pague
 3 - || a fine of {fine} and a year of work to pay it off || multa de {fine} y un año de trabajo para saldarla
 3 !anarchy || a flogging and a fine of {fine} || azotes y multa de {fine}
@@ -159,9 +159,9 @@ PUNISHMENTS = """
 3 harbour !anarchy || two years at the oars of the harbour boats || dos años al remo en las barcas del puerto
 3 mine !anarchy || three years down the mine || tres años bajando a la mina
 3 !anarchy || a year in the lock-up on bread and water || un año de calabozo a pan y agua
-3 temple|theocracy theocracy|crime:faith || a pilgrimage on foot and a fine of {fine} to the temple || peregrinación a pie y multa de {fine} para el templo
+3 temple|theocracy theocracy|crime:faith crime:faith|crime:order|crime:violence || a pilgrimage on foot and a fine of {fine} to the temple || peregrinación a pie y multa de {fine} para el templo
 3 anarchy|leaderless || being driven out with what they can carry || expulsión con lo que pueda llevar encima
-3 crime:theft|crime:trade|crime:sea || restitution of {fine} and a public declaration of guilt || restitución de {fine} y confesión pública de la culpa
+3 crime:theft || restitution of {fine} and a public declaration of guilt || restitución de {fine} y confesión pública de la culpa
 3 military|fort !anarchy || the worst duties of the garrison for two years, unpaid || los peores turnos de la guarnición durante dos años, sin paga
 3 lawless|underworld || the loss of a finger, though only in the worst cases || la pérdida de un dedo, aunque solo en los casos peores
 4 !anarchy || the gallows || la horca
@@ -171,7 +171,7 @@ PUNISHMENTS = """
 4 anarchy|leaderless || exile on pain of death, agreed by all || destierro bajo pena de muerte, acordado entre todos
 4 anarchy || whatever the crowd decides that night || lo que la multitud decida esa noche
 4 !anarchy strong|military|fort|crown|lord|lawless || the gallows, and the body shown at the gate for a day || la horca, y el cuerpo expuesto un día en la puerta
-4 !anarchy temple || death, unless the temple grants sanctuary and lifelong exile instead || la muerte, salvo que el templo conceda asilo y la cambie por destierro perpetuo
+4 !anarchy !crime:faith temple || death, unless the temple grants sanctuary and lifelong exile instead || la muerte, salvo que el templo conceda asilo y la cambie por destierro perpetuo
 4 underworld || a disappearance that nobody investigates || una desaparición que nadie investiga
 4 harbour crime:sea || the gibbet on the headland || la horca en la punta del puerto
 4 - || banishment and the burning of their name from the rolls || destierro y borrado de su nombre de los registros
@@ -199,7 +199,7 @@ trade|post || Foreign merchants are fined rather than locked up, since a locked 
 military|fort || A soldier's offence tends to be settled quietly inside the garrison. || Las faltas de un soldado suelen arreglarse sin ruido dentro de la guarnición.
 anarchy || Whoever has friends is innocent, and whoever has none is in trouble. || Quien tiene amigos es inocente; quien no los tiene, está perdido.
 crown|lord || A petition to whoever rules can undo any sentence, if it gets there before the sentence is done. || Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
-republic|council || Sentences grow softer in the weeks before an election or a new council. || Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
+republic|council !theocracy || Sentences grow softer in the weeks before an election or a new council. || Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
 fest || Around {feast}, offenders are often let go with a warning so as not to spoil the mood. || En torno {a_feast} a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
 """
 

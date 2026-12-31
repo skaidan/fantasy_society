@@ -1798,8 +1798,8 @@
           "es": "Nadie puede dar un golpe durante el día de la Fiesta del Primer Pastor: las viejas rencillas esperan."
         },
         "why": {
-          "en": "Nobody wants the year remembered for a quarrel.",
-          "es": "Nadie quiere que del año se recuerde una bronca."
+          "en": "It is the one day when both sides of every quarrel share the street.",
+          "es": "Es el único día en que los dos bandos de cada riña comparten la calle."
         }
       },
       {
@@ -1809,8 +1809,8 @@
           "es": "Los panaderos no pueden encender el horno antes de que se cante la medianoche."
         },
         "why": {
-          "en": "The woods are close, and they burn faster than anyone can run.",
-          "es": "El bosque está cerca y arde más deprisa de lo que nadie corre."
+          "en": "A baker who lit early and dozed off is still spoken of.",
+          "es": "Todavía se habla de un panadero que encendió temprano y se quedó dormido."
         }
       },
       {
@@ -1820,8 +1820,8 @@
           "es": "Un testamento leído sin dos testigos no vale nada."
         },
         "why": {
-          "en": "A dispute over an inheritance once split the whole place.",
-          "es": "Un pleito por una herencia dividió una vez a todo el lugar."
+          "en": "A forged will once split a family for a generation.",
+          "es": "Un testamento falso dividió una vez a una familia durante una generación."
         }
       },
       {
@@ -1831,48 +1831,32 @@
           "es": "Está prohibido quemar o raspar una hoja escrita, a petición del Tintero Gris."
         },
         "why": {
-          "en": "A favour was owed, and this was how it was paid.",
-          "es": "Se debía un favor, y así se pagó."
+          "en": "A deed scraped clean once cost a widow her house.",
+          "es": "Una escritura raspada le costó una vez la casa a una viuda."
         }
       }
     ],
     "justice": [
       {
-        "en": "The head of the ruling house hears every case in person, between breakfast and the noon bell.",
-        "es": "La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía."
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
       },
       {
-        "en": "A scholar is called to read seals and compare handwriting.",
-        "es": "Se llama a un erudito para leer sellos y comparar letras."
-      },
-      {
-        "en": "Members of the Grey Plane are judged first by their own masters, and only the worst goes further.",
-        "es": "A la gente del Cepillo Gris la juzgan primero sus propios maestros, y solo lo más grave va más allá."
+        "en": "A confession is wanted above all, and the questioning can go on for days.",
+        "es": "Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días."
       }
     ],
     "penalties": [
       {
         "crime": {
-          "en": "Disrespect at the temple",
-          "es": "Faltar al respeto en el templo"
+          "en": "Selling short measure",
+          "es": "Vender de menos"
         },
         "sentence": {
-          "en": "an afternoon on the pillory with a sign round the neck",
-          "es": "una tarde en la picota con un cartel al cuello"
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
         },
         "severity": 1
-      },
-      {
-        "crime": {
-          "en": "Stealing tools",
-          "es": "Robar herramientas"
-        },
-        "sentence": {
-          "en": "a fine of 3 gold and 8 silver and the return of what was taken",
-          "es": "multa de 3 monedas de oro y 8 de plata y devolución de lo quitado"
-        },
-        "severity": 2,
-        "fine": 380
       },
       {
         "crime": {
@@ -1880,11 +1864,21 @@
           "es": "Herir a alguien a golpes"
         },
         "sentence": {
-          "en": "a fine of 3 gold and 4 silver or a week of work for the town",
-          "es": "multa de 3 monedas de oro y 4 de plata o una semana de trabajo para el pueblo"
+          "en": "two days in the stocks on market days",
+          "es": "dos días de mercado en el cepo"
         },
-        "severity": 2,
-        "fine": 340
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
       },
       {
         "crime": {
@@ -1892,8 +1886,8 @@
           "es": "Envenenar un pozo"
         },
         "sentence": {
-          "en": "the gallows",
-          "es": "la horca"
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
         },
         "severity": 4
       }
@@ -1907,9 +1901,16 @@
       },
       {
         "text": {
-          "en": "The watch mostly looks the other way over small things and saves its effort for the large ones.",
-          "es": "La guardia suele hacer la vista gorda con las pequeñeces y reserva el esfuerzo para lo grande."
+          "en": "Money buys a good speaker, and a good speaker buys a lot.",
+          "es": "El dinero compra un buen orador, y un buen orador consigue mucho."
         }
+      },
+      {
+        "text": {
+          "en": "A son of one of the great houses was behind a crime that another man paid for.",
+          "es": "Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona."
+        },
+        "secret": true
       }
     ]
   },

@@ -3284,8 +3284,8 @@
           "es": "Ninguna carga puede cruzar las puertas una vez cerradas al anochecer."
         },
         "why": {
-          "en": "The wall is the one thing that has never let the place down.",
-          "es": "La muralla es lo único que nunca ha fallado al lugar."
+          "en": "Goods slipped in after dark paid nothing and were never looked at.",
+          "es": "Lo que entraba de noche no pagaba nada y nadie lo revisaba."
         }
       },
       {
@@ -3295,8 +3295,8 @@
           "es": "Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan."
         },
         "why": {
-          "en": "A feast was once ruined this way, and the year that followed was a lean one.",
-          "es": "Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas."
+          "en": "It is the one day when both sides of every quarrel share the street.",
+          "es": "Es el único día en que los dos bandos de cada riña comparten la calle."
         }
       },
       {
@@ -3306,8 +3306,8 @@
           "es": "Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio."
         },
         "why": {
-          "en": "The honest sellers asked for it.",
-          "es": "Lo pidieron los vendedores honrados."
+          "en": "The merchants will not be surprised by a glut.",
+          "es": "Los mercaderes no quieren que un exceso de género les pille por sorpresa."
         }
       },
       {
@@ -3317,8 +3317,8 @@
           "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
         },
         "why": {
-          "en": "The mill, the washing and the cattle all depend on the same stream.",
-          "es": "El molino, la colada y el ganado dependen de la misma corriente."
+          "en": "A summer of fevers was traced to a well beside a cesspit.",
+          "es": "Un verano de fiebres se achacó a un pozo pegado a un pozo negro."
         }
       },
       {
@@ -3328,8 +3328,8 @@
           "es": "Nadie puede dormir en un portal que no sea suyo."
         },
         "why": {
-          "en": "It keeps small quarrels from turning into large ones.",
-          "es": "Evita que las riñas pequeñas acaben en grandes."
+          "en": "Householders tripped over strangers on their own thresholds.",
+          "es": "La gente tropezaba con desconocidos en su propio umbral."
         }
       },
       {
@@ -3339,98 +3339,60 @@
           "es": "Un herrero no puede copiar una llave a partir de un molde de cera o barro."
         },
         "why": {
-          "en": "A clever rogue once showed why it was needed.",
-          "es": "Un pícaro muy listo enseñó una vez por qué hacía falta."
+          "en": "A strongbox was once emptied without a scratch on its lock.",
+          "es": "Una vez vaciaron un arcón sin un solo arañazo en la cerradura."
         }
       }
     ],
     "justice": [
       {
-        "en": "Judges in red caps sit in the high court, one bench for each kind of crime.",
-        "es": "Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito."
+        "en": "The high clergy judge in the cloister, and a sentence is read out as a lesson.",
+        "es": "El alto clero juzga en el claustro, y la sentencia se lee como una lección."
       },
       {
-        "en": "Advocates may be hired, and the good ones cost more than the fine.",
-        "es": "Se puede contratar abogado, y los buenos cuestan más que la multa."
-      },
-      {
-        "en": "Quarrels between crews are left to the captains, who meet on a neutral deck.",
-        "es": "Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral."
+        "en": "Written contracts and account books are preferred to anyone's memory.",
+        "es": "Los contratos escritos y los libros de cuentas valen más que la memoria de nadie."
       }
     ],
     "penalties": [
-      {
-        "crime": {
-          "en": "Stealing tools",
-          "es": "Robar herramientas"
-        },
-        "sentence": {
-          "en": "a fine of 2 thrones and 6 sceptres to the temple and a public penance",
-          "es": "multa de 2 tronos y 6 cetros para el templo y penitencia pública"
-        },
-        "severity": 2,
-        "fine": 260
-      },
-      {
-        "crime": {
-          "en": "Passing false coin",
-          "es": "Pasar moneda falsa"
-        },
-        "sentence": {
-          "en": "ten lashes in the square",
-          "es": "diez azotes en la plaza"
-        },
-        "severity": 2
-      },
       {
         "crime": {
           "en": "Selling shoddy work as good",
           "es": "Vender obra mala como buena"
         },
         "sentence": {
-          "en": "twice the value in coin or in work, to the one who was wronged",
-          "es": "el doble del valor, en moneda o en trabajo, a la persona perjudicada"
+          "en": "a month of work on the roads",
+          "es": "un mes de trabajo en los caminos"
         },
         "severity": 2
       },
       {
         "crime": {
-          "en": "Breaking a holy day",
-          "es": "Profanar un día sagrado"
+          "en": "Dodging the toll or the dues",
+          "es": "Esquivar el peaje o los derechos"
         },
         "sentence": {
-          "en": "a fortnight mending nets and quays",
-          "es": "quince días remendando redes y muelles"
+          "en": "a fortnight of labour on the walls",
+          "es": "quince días de trabajo en la muralla"
         },
         "severity": 2
       },
       {
         "crime": {
-          "en": "Maiming someone",
-          "es": "Dejar lisiado a alguien"
+          "en": "Breaking a sworn promise of peace",
+          "es": "Romper una paz jurada"
         },
         "sentence": {
-          "en": "exile for seven years",
-          "es": "destierro por siete años"
+          "en": "a fine of 3 thrones and 4 sceptres to the temple and a public penance",
+          "es": "multa de 3 tronos y 4 cetros para el templo y penitencia pública"
         },
-        "severity": 3
+        "severity": 2,
+        "fine": 340
       },
       {
         "crime": {
-          "en": "Smuggling",
-          "es": "El contrabando"
-        },
-        "sentence": {
-          "en": "restitution of 15 thrones and 5 sceptres and a public declaration of guilt",
-          "es": "restitución de 15 tronos y 5 cetros y confesión pública de la culpa"
-        },
-        "severity": 3,
-        "fine": 1550
-      },
-      {
-        "crime": {
-          "en": "Robbing a temple",
-          "es": "Robar en un templo"
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
         },
         "sentence": {
           "en": "a year of labour on the walls in irons",
@@ -3440,12 +3402,47 @@
       },
       {
         "crime": {
-          "en": "Piracy or wrecking",
-          "es": "La piratería o provocar naufragios"
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
         },
         "sentence": {
-          "en": "the gallows",
-          "es": "la horca"
+          "en": "a pilgrimage on foot and a fine of 19 thrones and 5 sceptres to the temple",
+          "es": "peregrinación a pie y multa de 19 tronos y 5 cetros para el templo"
+        },
+        "severity": 3,
+        "fine": 1950
+      },
+      {
+        "crime": {
+          "en": "Cutting a boat adrift or stealing nets",
+          "es": "Soltar una barca o robar redes"
+        },
+        "sentence": {
+          "en": "restitution of 14 thrones and a public declaration of guilt",
+          "es": "restitución de 14 tronos y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 1400
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Open heresy",
+          "es": "La herejía declarada"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
         },
         "severity": 4
       }
@@ -3459,14 +3456,8 @@
       },
       {
         "text": {
-          "en": "Most matters are settled with a handshake before anyone is formally accused.",
-          "es": "La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente."
-        }
-      },
-      {
-        "text": {
-          "en": "Among those who judge there is at least one friend of the Swept Hearth Society.",
-          "es": "Entre quienes juzgan hay al menos un amigo de la Sociedad del Hogar Barrido."
+          "en": "Two of the richest households keep a list of who has been paid and how much.",
+          "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
         },
         "secret": true
       }

@@ -1760,8 +1760,8 @@
           "es": "En el día sagrado no se compra ni se vende."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "A market once held on that day ended badly, and nobody has wanted to try again.",
+          "es": "Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo."
         }
       },
       {
@@ -1771,8 +1771,8 @@
           "es": "Sacar el acero en una boda, un entierro o un mercado dobla el castigo."
         },
         "why": {
-          "en": "The commanders of an earlier time wrote it down, and no one has dared strike it out.",
-          "es": "Lo dejaron escrito quienes mandaban en otro tiempo, y nadie se ha atrevido a tacharlo."
+          "en": "A burial once turned into a second one that way.",
+          "es": "Así un entierro acabó una vez en dos."
         }
       },
       {
@@ -1782,8 +1782,8 @@
           "es": "Nadie puede dormir en un portal que no sea suyo."
         },
         "why": {
-          "en": "A ruler long dead disliked it, and the rule outlived the dislike.",
-          "es": "A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado."
+          "en": "Householders tripped over strangers on their own thresholds.",
+          "es": "La gente tropezaba con desconocidos en su propio umbral."
         }
       },
       {
@@ -1793,15 +1793,15 @@
           "es": "Los panaderos no pueden encender el horno antes de que se cante la medianoche."
         },
         "why": {
-          "en": "The elders insist on it, having carried the buckets themselves.",
-          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+          "en": "A baker who lit early and dozed off is still spoken of.",
+          "es": "Todavía se habla de un panadero que encendió temprano y se quedó dormido."
         }
       }
     ],
     "justice": [
       {
-        "en": "An elected judge serves one year in the public hall and may not be chosen twice running.",
-        "es": "Un juez electo sirve un año en la sala pública y no puede repetir dos seguidos."
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
       },
       {
         "en": "Two witnesses who agree are enough; one is only gossip.",
@@ -1874,14 +1874,15 @@
       },
       {
         "crime": {
-          "en": "Forging a seal or a contract",
-          "es": "Falsificar un sello o un contrato"
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
         },
         "sentence": {
-          "en": "a year in the lock-up on bread and water",
-          "es": "un año de calabozo a pan y agua"
+          "en": "a pilgrimage on foot and a fine of 20 gold to the temple",
+          "es": "peregrinación a pie y multa de 20 monedas de oro para el templo"
         },
-        "severity": 3
+        "severity": 3,
+        "fine": 2000
       },
       {
         "crime": {
@@ -1889,8 +1890,8 @@
           "es": "El asesinato"
         },
         "sentence": {
-          "en": "banishment and the burning of their name from the rolls",
-          "es": "destierro y borrado de su nombre de los registros"
+          "en": "exile for life, with the goods forfeited",
+          "es": "destierro de por vida y pérdida de los bienes"
         },
         "severity": 4
       }
@@ -1898,14 +1899,14 @@
     "practice": [
       {
         "text": {
-          "en": "Cases are so few that a trial is a day out for the whole place.",
-          "es": "Hay tan pocos casos que un juicio es una fiesta para todo el lugar."
+          "en": "Sentences grow softer in the weeks before an election or a new council.",
+          "es": "Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo."
         }
       },
       {
         "text": {
-          "en": "Two of the richest households keep a list of who has been paid and how much.",
-          "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
+          "en": "A son of one of the great houses was behind a crime that another man paid for.",
+          "es": "Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona."
         },
         "secret": true
       }

@@ -294,30 +294,31 @@ tags: [settlement, villa]
 ### What is forbidden here
 
 - Carrying a covered lantern by the water or the back lanes after midnight is forbidden.
-  - The night trade had grown too bold.
+  - Too many things changed hands in the dark.
 - Whistling on the quay is forbidden while the boats are out.
-  - The harbour silts up, and dredging it costs a fortune.
+  - Sailors hold that whistling calls up the wind.
 - Nothing is bought or sold on the holy day.
-  - The temple insists, and the temple keeps the records.
+  - The day is given to the rites, and the scales would draw people away.
 
 ### Who judges, and how
 
-- The benches of the public hall fill on market days, when the court sits with the doors open.
-- Anyone may speak, but a liar pays the penalty the accused would have paid.
+- A jury of twelve neighbours, drawn from the tax rolls, decides guilt; a clerk fixes the penalty.
+- Written contracts and account books are preferred to anyone's memory.
+- A condemned person may appeal once to the full assembly.
 
 ### Fines and sentences
 
 - Public drunkenness: sweeping the market square for three days.
-- Stealing bread or food: a night locked in the guardhouse.
+- Breaking the night peace: paying a round of ale to all who saw it.
 - Stealing tools: a fortnight mending nets and quays.
 - Striking someone and drawing blood: a month of work on the roads.
-- Breaking a sworn promise of peace: two days in the stocks on market days.
-- Burglary of a house: two years at the oars of the harbour boats.
-- Piracy or wrecking: the gallows, and the body shown at the gate for a day.
+- Breaking a holy day: ten lashes in the square.
+- Stealing a horse: restitution of 96 gold and a public declaration of guilt.
+- Piracy or wrecking: the gallows.
 
 ### How it really works
 
-- Anyone who reaches the temple door in time is safe for three nights.
+- Sentences grow softer in the weeks before an election or a new council.
 
 ## NARRATIVE (LORE)
 
@@ -444,7 +445,7 @@ TRADE SECRETS:
 
 WHO IS BOUGHT:
 
-- Evidence against the Old Fox has a way of going missing.
+- Confiscated goods are quietly sold back to their owners, at a profit.
 
 # Ad Traiectum (español)
 
@@ -732,30 +733,31 @@ WHO IS BOUGHT:
 ### Qué está prohibido
 
 - Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones.
-  - El trajín nocturno se había envalentonado demasiado.
+  - Demasiadas cosas cambiaban de manos a oscuras.
 - Está prohibido silbar en el muelle mientras las barcas están fuera.
-  - El puerto se ciega, y dragarlo cuesta una fortuna.
+  - La gente de mar sostiene que silbar llama al viento.
 - En el día sagrado no se compra ni se vende.
-  - Lo exige el templo, y es el templo quien lleva los registros.
+  - El día se dedica a los ritos, y las balanzas apartarían a la gente de ellos.
 
 ### Quién juzga y cómo
 
-- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
-- Cualquiera puede declarar, pero quien mienta carga con la pena que habría caído sobre el acusado.
+- Un jurado de doce vecinos, sacados del padrón, decide la culpa; un escribano fija la pena.
+- Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
+- Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
 
 ### Multas y castigos
 
 - Embriaguez pública: barrer la plaza del mercado durante tres días.
-- Robar pan o comida: una noche encerrado en el cuerpo de guardia.
+- Alborotar de noche: pagar una ronda a cuantos lo vieron.
 - Robar herramientas: quince días remendando redes y muelles.
 - Herir a alguien a golpes: un mes de trabajo en los caminos.
-- Romper una paz jurada: dos días de mercado en el cepo.
-- Allanar una casa para robar: dos años al remo en las barcas del puerto.
-- La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
+- Profanar un día sagrado: diez azotes en la plaza.
+- Robar un caballo: restitución de 96 monedas de oro y confesión pública de la culpa.
+- La piratería o provocar naufragios: la horca.
 
 ### Cómo funciona de verdad
 
-- Quien alcanza a tiempo la puerta del templo está a salvo tres noches.
+- Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
 
 ## RELATO (LORE)
 
@@ -882,4 +884,4 @@ LO QUE NO CUENTA EL COMERCIO:
 
 QUIÉN ESTÁ COMPRADO:
 
-- Las pruebas contra El Zorro Viejo tienen la costumbre de extraviarse.
+- La mercancía requisada se revende en silencio a sus dueños, con ganancia.

@@ -1640,8 +1640,8 @@
           "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
-          "en": "It has been so since before anyone can remember, and nobody wishes to be the first to test it.",
-          "es": "Es así desde antes de que nadie tenga memoria, y nadie quiere ser el primero en probar suerte."
+          "en": "The steps are where people wait to pray, not to trade.",
+          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos."
         }
       },
       {
@@ -1651,8 +1651,8 @@
           "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
         },
         "why": {
-          "en": "Good names travel along the road, and bad ones travel faster.",
-          "es": "La buena fama viaja por los caminos, y la mala viaja más deprisa."
+          "en": "Travellers stranded without their things ended up as everyone's burden.",
+          "es": "Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos."
         }
       },
       {
@@ -1662,8 +1662,8 @@
           "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
         },
         "why": {
-          "en": "What one person fouls, the whole place drinks.",
-          "es": "Lo que uno ensucia, todo el lugar se lo bebe."
+          "en": "A summer of fevers was traced to a well beside a cesspit.",
+          "es": "Un verano de fiebres se achacó a un pozo pegado a un pozo negro."
         }
       },
       {
@@ -1673,48 +1673,37 @@
           "es": "Está prohibido trabajar por un jornal durante el Día del Agua Dulce."
         },
         "why": {
-          "en": "A feast was once ruined this way, and the year that followed was a lean one.",
-          "es": "Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas."
+          "en": "Those who worked left the others to do the feast's chores alone.",
+          "es": "Quienes trabajaban dejaban a los demás solos con las tareas de la fiesta."
         }
       }
     ],
     "justice": [
       {
-        "en": "The lord's steward judges at the great table of the manor, with the accused standing.",
-        "es": "El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie."
+        "en": "The head of the ruling house hears every case in person, between breakfast and the noon bell.",
+        "es": "La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía."
       },
       {
         "en": "A confession is wanted above all, and the questioning can go on for days.",
         "es": "Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días."
       },
       {
-        "en": "Anything sworn on a holy thing goes to the temple, whoever judges the rest.",
-        "es": "Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás."
+        "en": "A duel of staves may still settle a matter of honour if both sides ask and the elders agree.",
+        "es": "Un duelo a bastones todavía puede zanjar un asunto de honor si ambas partes lo piden y los mayores aceptan."
       }
     ],
     "penalties": [
       {
         "crime": {
-          "en": "Disrespect at the temple",
-          "es": "Faltar al respeto en el templo"
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
         },
         "sentence": {
-          "en": "a day of work for whoever was wronged",
-          "es": "un día de trabajo para la persona perjudicada"
+          "en": "restitution of 18 gold and 5 silver and a public declaration of guilt",
+          "es": "restitución de 18 monedas de oro y 5 de plata y confesión pública de la culpa"
         },
-        "severity": 1
-      },
-      {
-        "crime": {
-          "en": "Striking someone and drawing blood",
-          "es": "Herir a alguien a golpes"
-        },
-        "sentence": {
-          "en": "a fine of 2 gold and 1 silver or a week of work for the town",
-          "es": "multa de 2 monedas de oro y 1 de plata o una semana de trabajo para el pueblo"
-        },
-        "severity": 2,
-        "fine": 210
+        "severity": 3,
+        "fine": 1850
       },
       {
         "crime": {
@@ -1722,39 +1711,27 @@
           "es": "Robar un caballo"
         },
         "sentence": {
-          "en": "restitution of 96 gold and a public declaration of guilt",
-          "es": "restitución de 96 monedas de oro y confesión pública de la culpa"
+          "en": "a flogging and a fine of 96 gold",
+          "es": "azotes y multa de 96 monedas de oro"
         },
         "severity": 3,
         "fine": 9600
       },
       {
         "crime": {
-          "en": "Forging a seal or a contract",
-          "es": "Falsificar un sello o un contrato"
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
         },
         "sentence": {
-          "en": "the loss of a finger, though only in the worst cases",
-          "es": "la pérdida de un dedo, aunque solo en los casos peores"
+          "en": "exile for seven years",
+          "es": "destierro por siete años"
         },
         "severity": 3
       },
       {
         "crime": {
-          "en": "Smuggling",
-          "es": "El contrabando"
-        },
-        "sentence": {
-          "en": "a flogging and a fine of 10 gold",
-          "es": "azotes y multa de 10 monedas de oro"
-        },
-        "severity": 3,
-        "fine": 1000
-      },
-      {
-        "crime": {
-          "en": "Robbery with violence on the road",
-          "es": "El asalto a mano armada en los caminos"
+          "en": "Murder",
+          "es": "El asesinato"
         },
         "sentence": {
           "en": "the gallows, and the body shown at the gate for a day",
@@ -1766,14 +1743,14 @@
     "practice": [
       {
         "text": {
-          "en": "Around the Day of Sweet Water, offenders are often let go with a warning so as not to spoil the mood.",
-          "es": "En torno al Día del Agua Dulce a menudo se suelta a los infractores con un aviso, por no aguar la fiesta."
+          "en": "A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.",
+          "es": "Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla."
         }
       },
       {
         "text": {
-          "en": "Pardons can be had from the temple for a generous enough offering.",
-          "es": "El templo concede indultos a cambio de una ofrenda lo bastante generosa."
+          "en": "Among those who judge there is at least one friend of the Lost Sack.",
+          "es": "Entre quienes juzgan hay al menos un amigo del Saco Perdido."
         },
         "secret": true
       }

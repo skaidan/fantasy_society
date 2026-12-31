@@ -404,29 +404,29 @@ tags: [settlement, city]
 - Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas.
   - El vecindario no aguantaba más la peste.
 - Está prohibido tocar un cuerno sin motivo, ni siquiera en broma.
-  - Una falsa alarma sacó una vez a media guarnición en camisa de dormir.
+  - Una falsa alarma sacó una vez a todo el mundo a la calle en camisa de dormir.
 - Ningún carro puede ir por las calles más deprisa que una persona a pie.
-  - Evita que las riñas pequeñas acaben en grandes.
+  - Una criatura fue atropellada en una calle estrecha.
 - Toda venta que pase de cierta suma es nula si no la anota un escribano.
-  - Ya se engañó demasiadas veces a los compradores.
+  - Demasiados tratos acababan con dos versiones del precio.
 
 ### Quién juzga y cómo
 
-- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado.
 - La palabra de la guardia vale por dos testigos.
 
 ### Multas y castigos
 
-- Alborotar de noche: un día de trabajo para la persona perjudicada.
+- Alborotar de noche: una noche encerrado en el cuerpo de guardia.
 - Robar pan o comida: multa de 6 monedas de plata y disculpa en público.
-- Pasar moneda falsa: multa de 3 monedas de oro y 8 de plata o una semana de trabajo para el pueblo.
-- Dejar lisiado a alguien: multa de 17 monedas de oro y un año de trabajo para saldarla.
+- Pasar moneda falsa: diez azotes en la plaza.
+- Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
 - Desertar o abrir una puerta al enemigo: la horca.
 
 ### Cómo funciona de verdad
 
-- A los hijos de las casas nobles rara vez se les ve en el cepo.
-- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+- Si la familia de la víctima intercede, la pena se ablanda mucho.
+- En torno al Día de la Primera Seta a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
 
 ## RELATO (LORE)
 
@@ -546,7 +546,7 @@ RUMORES:\
 4\. Ennelle Prugarn cede el paso a Carvel Yensel en todos los senderos estrechos, incluso los días en que Carvel Yensel no lleva razón.\
 5\. Dalmar Talkell ha dejado de comprar ropa nueva y lleva a todas partes el mismo abrigo remendado.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. Es una antigua mensajera que perdió su empleo y ahora vende información a quien paga, recogiendo noticias del camino a cambio de consejos sobre la mejor ruta. Es astuta y amable y ha empezado a llamar la atención de una banda de forajidos que cree que es espía.\
 2\. Una niña que no puede pagar un tratamiento coge las monedas para comprar medicina para su hermano, y cree que el cuenco es una ofrenda dejada para los pobres. Está pensado para pagar a la curandera. La curandera lo ve y no dice nada. Un amigo discreto podría ayudar a la niña.\
@@ -601,3 +601,7 @@ VERDAD DE LAS LEYENDAS:
 - El Huso Cuidadoso: Quien ejerce la justicia en Fernminster guarda un expediente cerrado sobre el asunto y se ha negado dos veces a dejar que alguien lo lea.
 - El Espejo Callado: El cuento entero es un invento. El abuelo de Folina Halbrek lo ideó para subir el precio del Espejo Callado cuando se vendió, y la familia nunca lo ha desmentido.
 - Templo de la Linterna Olvidada: En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Fernminster.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.

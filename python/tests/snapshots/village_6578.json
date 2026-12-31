@@ -1555,8 +1555,8 @@
           "es": "No se puede detener a nadie mientras se celebra el Día del Consejo Abierto, salvo que haya habido sangre."
         },
         "why": {
-          "en": "Nobody wants the year remembered for a quarrel.",
-          "es": "Nadie quiere que del año se recuerde una bronca."
+          "en": "Nobody would come to the feast if the law came with them.",
+          "es": "Nadie iría a la fiesta si la justicia fuera detrás."
         }
       },
       {
@@ -1566,8 +1566,8 @@
           "es": "Antes de la siembra no se puede vender fuera el grano de simiente."
         },
         "why": {
-          "en": "Hunger made it law in a bad year.",
-          "es": "El hambre lo convirtió en ley un mal año."
+          "en": "One spring there was nothing left to sow.",
+          "es": "Una primavera no quedó nada que sembrar."
         }
       },
       {
@@ -1577,8 +1577,8 @@
           "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
-          "en": "The temple insists, and the temple keeps the records.",
-          "es": "Lo exige el templo, y es el templo quien lleva los registros."
+          "en": "The steps are where people wait to pray, not to trade.",
+          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos."
         }
       },
       {
@@ -1588,47 +1588,60 @@
           "es": "Mover un mojón o meter el ganado en campo ajeno es delito."
         },
         "why": {
-          "en": "Feuds over strayed beasts have outlived the beasts.",
-          "es": "Los pleitos por reses extraviadas han durado más que las reses."
+          "en": "The old boundaries were paid for in bruises.",
+          "es": "Los viejos lindes se pagaron a golpes."
         }
       }
     ],
     "justice": [
       {
-        "en": "The whole council sits on anything worse than a broken window, and talks until it agrees.",
-        "es": "El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo."
+        "en": "A council of the oldest householders meets at the threshing floor when there is something to settle.",
+        "es": "Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver."
       },
       {
-        "en": "Whoever catches the culprit brings them in, and the catching is half the proof.",
-        "es": "Quien atrapa al culpable lo trae, y haberlo atrapado ya es media prueba."
+        "en": "Two witnesses who agree are enough; one is only gossip.",
+        "es": "Bastan dos testigos que coincidan; uno solo es habladuría."
       },
       {
-        "en": "A condemned person may appeal once to the full assembly.",
-        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
+        "en": "Anything sworn on a holy thing goes to the temple, whoever judges the rest.",
+        "es": "Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás."
       }
     ],
     "penalties": [
       {
         "crime": {
-          "en": "Letting beasts into another's field",
-          "es": "Meter ganado en campo ajeno"
+          "en": "Breaking a holy day",
+          "es": "Profanar un día sagrado"
         },
         "sentence": {
-          "en": "paying a round of ale to all who saw it",
-          "es": "pagar una ronda a cuantos lo vieron"
+          "en": "ten lashes in the square",
+          "es": "diez azotes en la plaza"
         },
-        "severity": 1
+        "severity": 2
       },
       {
         "crime": {
-          "en": "Burglary of a house",
-          "es": "Allanar una casa para robar"
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
         },
         "sentence": {
-          "en": "a year in the lock-up on bread and water",
-          "es": "un año de calabozo a pan y agua"
+          "en": "a fine of 145 gold and a year of work to pay it off",
+          "es": "multa de 145 monedas de oro y un año de trabajo para saldarla"
         },
-        "severity": 3
+        "severity": 3,
+        "fine": 14500
+      },
+      {
+        "crime": {
+          "en": "Stealing cattle",
+          "es": "Robar ganado"
+        },
+        "sentence": {
+          "en": "restitution of 24 gold and a public declaration of guilt",
+          "es": "restitución de 24 monedas de oro y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 2400
       },
       {
         "crime": {
@@ -1636,19 +1649,19 @@
           "es": "Dejar lisiado a alguien"
         },
         "sentence": {
-          "en": "exile for seven years",
-          "es": "destierro por siete años"
+          "en": "the loss of a finger, though only in the worst cases",
+          "es": "la pérdida de un dedo, aunque solo en los casos peores"
         },
         "severity": 3
       },
       {
         "crime": {
-          "en": "Poisoning a well",
-          "es": "Envenenar un pozo"
+          "en": "Treason",
+          "es": "La traición"
         },
         "sentence": {
-          "en": "the gallows, and the body shown at the gate for a day",
-          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+          "en": "exile for life, with the goods forfeited",
+          "es": "destierro de por vida y pérdida de los bienes"
         },
         "severity": 4
       }
@@ -1658,12 +1671,6 @@
         "text": {
           "en": "With no watch to speak of, the law is only as strong as the neighbours who back it.",
           "es": "Sin guardia de la que hablar, la ley vale lo que valgan los vecinos que la respalden."
-        }
-      },
-      {
-        "text": {
-          "en": "Sentences grow softer in the weeks before an election or a new council.",
-          "es": "Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo."
         }
       },
       {

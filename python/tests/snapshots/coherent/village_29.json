@@ -1215,8 +1215,8 @@
           "es": "No se puede detener a nadie mientras se celebra la Noche de las Máscaras, salvo que haya habido sangre."
         },
         "why": {
-          "en": "Nobody wants the year remembered for a quarrel.",
-          "es": "Nadie quiere que del año se recuerde una bronca."
+          "en": "Nobody would come to the feast if the law came with them.",
+          "es": "Nadie iría a la fiesta si la justicia fuera detrás."
         }
       },
       {
@@ -1226,8 +1226,8 @@
           "es": "El enjambre es de quien lo siga sin pisar tierra arada."
         },
         "why": {
-          "en": "Feuds over strayed beasts have outlived the beasts.",
-          "es": "Los pleitos por reses extraviadas han durado más que las reses."
+          "en": "Honey is worth quarrelling over, and crops are not for trampling.",
+          "es": "La miel da para pelearse, y los sembrados no son para pisarlos."
         }
       },
       {
@@ -1237,8 +1237,8 @@
           "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
         },
         "why": {
-          "en": "The elders insist on it, having carried the buckets themselves.",
-          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+          "en": "A spark from a fire left burning once took half a street.",
+          "es": "Una chispa de un fuego que quedó encendido se llevó media calle."
         }
       },
       {
@@ -1248,36 +1248,43 @@
           "es": "Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones."
         },
         "why": {
-          "en": "The night trade had grown too bold.",
-          "es": "El trajín nocturno se había envalentonado demasiado."
+          "en": "Too many things changed hands in the dark.",
+          "es": "Demasiadas cosas cambiaban de manos a oscuras."
         }
       }
     ],
     "justice": [
       {
-        "en": "The eldest of the temple hears disputes in a side chapel, and most people accept the answer.",
-        "es": "Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta."
+        "en": "A council of the oldest householders meets at the threshing floor when there is something to settle.",
+        "es": "Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver."
       },
       {
-        "en": "Proof is whatever the crowd believes, so a good speaker is worth a lot.",
-        "es": "Es prueba lo que la multitud se crea, así que saber hablar vale mucho."
-      },
-      {
-        "en": "Anything sworn on a holy thing goes to the temple, whoever judges the rest.",
-        "es": "Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás."
+        "en": "Witnesses swear with a hand on the altar cloth, and few dare lie that way.",
+        "es": "Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así."
       }
     ],
     "penalties": [
       {
         "crime": {
-          "en": "Picking a pocket",
-          "es": "Robar bolsas"
+          "en": "Public drunkenness",
+          "es": "Embriaguez pública"
         },
         "sentence": {
-          "en": "twice the value in coin or in work, to the one who was wronged",
-          "es": "el doble del valor, en moneda o en trabajo, a la persona perjudicada"
+          "en": "a morning in the stocks",
+          "es": "una mañana en el cepo"
         },
-        "severity": 2
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Letting beasts into another's field",
+          "es": "Meter ganado en campo ajeno"
+        },
+        "sentence": {
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
+        },
+        "severity": 1
       },
       {
         "crime": {
@@ -1285,31 +1292,32 @@
           "es": "Herir a alguien a golpes"
         },
         "sentence": {
-          "en": "a fine of 1 gold and 2 silver and nobody trading with them until it is paid",
-          "es": "multa de 1 moneda de oro y 2 de plata y nadie le vende nada hasta que pague"
+          "en": "a fine of 7 silver and nobody trading with them until it is paid",
+          "es": "multa de 7 monedas de plata y nadie le vende nada hasta que pague"
         },
         "severity": 2,
-        "fine": 120
+        "fine": 70
       },
       {
         "crime": {
-          "en": "Breaking a holy day",
-          "es": "Profanar un día sagrado"
+          "en": "Stealing cattle",
+          "es": "Robar ganado"
         },
         "sentence": {
-          "en": "two days in the stocks on market days",
-          "es": "dos días de mercado en el cepo"
+          "en": "restitution of 15 gold and a public declaration of guilt",
+          "es": "restitución de 15 monedas de oro y confesión pública de la culpa"
         },
-        "severity": 2
+        "severity": 3,
+        "fine": 1500
       },
       {
         "crime": {
-          "en": "Poisoning a well",
-          "es": "Envenenar un pozo"
+          "en": "Setting fire to a house or a barn",
+          "es": "Incendiar una casa o un granero"
         },
         "sentence": {
-          "en": "the gallows",
-          "es": "la horca"
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
         },
         "severity": 4
       }
@@ -1317,14 +1325,14 @@
     "practice": [
       {
         "text": {
-          "en": "Strangers feel the full weight of the law, and neighbours feel about half.",
-          "es": "Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad."
+          "en": "With no watch to speak of, the law is only as strong as the neighbours who back it.",
+          "es": "Sin guardia de la que hablar, la ley vale lo que valgan los vecinos que la respalden."
         }
       },
       {
         "text": {
-          "en": "Evidence against the Crumb Thieves has a way of going missing.",
-          "es": "Las pruebas contra Los Ladrones de Migas tienen la costumbre de extraviarse."
+          "en": "Among those who judge there is at least one friend of the Crumb Thieves.",
+          "es": "Entre quienes juzgan hay al menos un amigo de los Ladrones de Migas."
         },
         "secret": true
       }

@@ -499,17 +499,17 @@ tags: [settlement, capital]
 ### Qué está prohibido
 
 - No se puede descortezar un árbol vivo.
-  - Los viejos lindes se pagaron a golpes.
+  - Un árbol descortezado muere en pie, y la madera se pierde.
 - Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
-  - Un forastero salvó una vez el lugar, y la deuda no se ha olvidado.
+  - Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos.
 - El pan no se vende a ojo: si el comprador lo pide, va a la balanza.
-  - El lugar vive del comercio, y el comercio vive de la confianza.
+  - Las hogazas menguaban y el precio no.
 - Está prohibido silbar en el muelle mientras las barcas están fuera.
-  - Así se perdió una barca, y las familias no lo han olvidado.
+  - La gente de mar sostiene que silbar llama al viento.
 - No se puede detener a nadie mientras se celebra el Día de las Medidas Justas, salvo que haya habido sangre.
-  - La fiesta es el único momento en que todo el lugar está contento a la vez, y eso se cuida.
+  - Nadie iría a la fiesta si la justicia fuera detrás.
 - En el día sagrado no se compra ni se vende.
-  - El clero predica que atrae la desgracia sobre todos.
+  - Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo.
 
 ### Quién juzga y cómo
 
@@ -520,7 +520,7 @@ tags: [settlement, capital]
 ### Multas y castigos
 
 - Pelearse en la calle: una mañana en el cepo.
-- Allanar una casa para robar: restitución de 31 torres y confesión pública de la culpa.
+- Robar un caballo: restitución de 165 torres y confesión pública de la culpa.
 - Dejar lisiado a alguien: un año de trabajo en la muralla con grilletes.
 - Falsificar un sello o un contrato: una marca a fuego en la mano, a la vista de todos.
 - Robar en un templo: dos años al remo en las barcas del puerto.

@@ -292,29 +292,29 @@ tags: [settlement, village]
 ### What is forbidden here
 
 - No bark may be stripped from a living tree.
-  - Hunger made it law in a bad year.
+  - A stripped tree dies standing, and the wood is lost.
 - Whatever the sea casts up must be declared before anyone carries it home.
-  - Too many sharp dealers once did their business on the water.
+  - Too many finds went home under a coat, and their owners came asking.
 - No stranger may sell retail without the leave of the Patient Plane.
-  - The honest sellers asked for it.
+  - The masters do not mean to be undersold at their own door.
 - No debt may be claimed on the Night of Names.
-  - Nobody wants the year remembered for a quarrel.
+  - A feast was once ruined by a creditor at the table.
 
 ### Who judges, and how
 
-- A harbour master judges offences on the water from a desk that faces the quay.
-- The accused speaks last and may call a friend to vouch for them.
+- The head of the ruling house hears every case in person, between breakfast and the noon bell.
+- Tracks, broken branches and the barking of dogs are all heard as witnesses.
 
 ### Fines and sentences
 
-- Fouling the street: a fine of 4 bridges and an apology in public.
-- Burglary of a house: a brand on the hand, where all can see it.
-- Maiming someone: two years at the oars of the harbour boats.
-- Murder: the gallows, and the body shown at the gate for a day.
+- Fouling the street: a fine of 14 bricks.
+- Stealing cattle: restitution of 18 towers and a public declaration of guilt.
+- Maiming someone: a brand on the hand, where all can see it.
+- Piracy or wrecking: the gallows, and the body shown at the gate for a day.
 
 ### How it really works
 
-- Around the Night of Names, offenders are often let go with a warning so as not to spoil the mood.
+- A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.
 
 ## MODIFIERS
 

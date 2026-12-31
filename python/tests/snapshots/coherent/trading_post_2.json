@@ -1565,8 +1565,8 @@
           "es": "Difundir un rumor que deje vacío el mercado se castiga como un robo."
         },
         "why": {
-          "en": "A ruler long dead disliked it, and the rule outlived the dislike.",
-          "es": "A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado."
+          "en": "A rumour of fever once left the sellers with everything unsold.",
+          "es": "Un rumor de fiebres dejó una vez a los vendedores con todo sin vender."
         }
       },
       {
@@ -1576,8 +1576,8 @@
           "es": "Ninguna barca puede salir del puerto con la bandera de temporal izada."
         },
         "why": {
-          "en": "The harbour silts up, and dredging it costs a fortune.",
-          "es": "El puerto se ciega, y dragarlo cuesta una fortuna."
+          "en": "A crew went out against the flag and did not come back.",
+          "es": "Una tripulación salió con la bandera izada y no volvió."
         }
       },
       {
@@ -1587,47 +1587,59 @@
           "es": "No se puede trabajar a martillo mientras suena la campana del templo."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "The bell calls people to prayer, and hammers drown it out.",
+          "es": "La campana llama a rezar, y los martillos la tapan."
         }
       }
     ],
     "justice": [
       {
-        "en": "A general assembly in the barn hears anyone who wants to speak, and it may last all night.",
-        "es": "Una asamblea en el granero oye a quien quiera hablar, y puede durar toda la noche."
+        "en": "Whoever can raise the most friends settles the matter, and calls it justice.",
+        "es": "Zanja el asunto quien reúne más amigos, y lo llama justicia."
       },
       {
-        "en": "Two witnesses who agree are enough; one is only gossip.",
-        "es": "Bastan dos testigos que coincidan; uno solo es habladuría."
+        "en": "Proof is whatever the crowd believes, so a good speaker is worth a lot.",
+        "es": "Es prueba lo que la multitud se crea, así que saber hablar vale mucho."
       },
       {
-        "en": "Quarrels between crews are left to the captains, who meet on a neutral deck.",
-        "es": "Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral."
+        "en": "A wronged party may accept a payment and drop the case, and many do.",
+        "es": "La parte agraviada puede aceptar un pago y retirar la denuncia, y muchos lo hacen."
       }
     ],
     "penalties": [
       {
         "crime": {
-          "en": "Stealing bread or food",
-          "es": "Robar pan o comida"
+          "en": "Selling short measure",
+          "es": "Vender de menos"
         },
         "sentence": {
-          "en": "a day of work for whoever was wronged",
-          "es": "un día de trabajo para la persona perjudicada"
+          "en": "a scolding before everyone and a promise to make it good",
+          "es": "una reprimenda delante de todos y la promesa de enmendarlo"
         },
         "severity": 1
       },
       {
         "crime": {
-          "en": "Picking a pocket",
-          "es": "Robar bolsas"
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
         },
         "sentence": {
-          "en": "twice the value in coin or in work, to the one who was wronged",
-          "es": "el doble del valor, en moneda o en trabajo, a la persona perjudicada"
+          "en": "a day of penance, barefoot at the temple door",
+          "es": "un día de penitencia, descalzo ante la puerta del templo"
         },
-        "severity": 2
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Stealing tools",
+          "es": "Robar herramientas"
+        },
+        "sentence": {
+          "en": "a fine of 2 gold and 3 silver and the return of what was taken",
+          "es": "multa de 2 monedas de oro y 3 de plata y devolución de lo quitado"
+        },
+        "severity": 2,
+        "fine": 230
       },
       {
         "crime": {
@@ -1635,20 +1647,31 @@
           "es": "Herir a alguien a golpes"
         },
         "sentence": {
-          "en": "a fine of 9 silver and 5 copper and nobody trading with them until it is paid",
-          "es": "multa de 9 monedas de plata y 5 de cobre y nadie le vende nada hasta que pague"
+          "en": "a fine of 1 gold and 3 silver and nobody trading with them until it is paid",
+          "es": "multa de 1 moneda de oro y 3 de plata y nadie le vende nada hasta que pague"
         },
         "severity": 2,
-        "fine": 95
+        "fine": 130
       },
       {
         "crime": {
-          "en": "Robbery with violence on the road",
-          "es": "El asalto a mano armada en los caminos"
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
         },
         "sentence": {
-          "en": "banishment and the burning of their name from the rolls",
-          "es": "destierro y borrado de su nombre de los registros"
+          "en": "being driven out with what they can carry",
+          "es": "expulsión con lo que pueda llevar encima"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Setting fire to a house or a barn",
+          "es": "Incendiar una casa o un granero"
+        },
+        "sentence": {
+          "en": "whatever the crowd decides that night",
+          "es": "lo que la multitud decida esa noche"
         },
         "severity": 4
       }
@@ -1656,20 +1679,14 @@
     "practice": [
       {
         "text": {
-          "en": "Anyone who reaches the temple door in time is safe for three nights.",
-          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+          "en": "Whoever confesses early usually gets off with less.",
+          "es": "Quien confiesa pronto suele salir mejor parado."
         }
       },
       {
         "text": {
-          "en": "Whoever has friends is innocent, and whoever has none is in trouble.",
-          "es": "Quien tiene amigos es inocente; quien no los tiene, está perdido."
-        }
-      },
-      {
-        "text": {
-          "en": "Evidence against the Honest Peddlers has a way of going missing.",
-          "es": "Las pruebas contra Los Buhoneros Honrados tienen la costumbre de extraviarse."
+          "en": "Among those who judge there is at least one friend of the Honest Peddlers.",
+          "es": "Entre quienes juzgan hay al menos un amigo de los Buhoneros Honrados."
         },
         "secret": true
       }

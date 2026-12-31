@@ -239,26 +239,24 @@ LEYES Y CASTIGOS
 ------------------------------------------------------------------------------------------
     Qué está prohibido:
     - Nadie puede comer ni regatear en las escaleras de un templo.
-      Es así desde antes de que nadie tenga memoria, y nadie quiere ser el primero en probar suerte.
+      Las escaleras son para quienes esperan para rezar, no para hacer tratos.
     - Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
-      La buena fama viaja por los caminos, y la mala viaja más deprisa.
+      Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos.
     - No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
-      Lo que uno ensucia, todo el lugar se lo bebe.
+      Un verano de fiebres se achacó a un pozo pegado a un pozo negro.
     - Está prohibido trabajar por un jornal durante el Día del Agua Dulce.
-      Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+      Quienes trabajaban dejaban a los demás solos con las tareas de la fiesta.
     Quién juzga y cómo:
-    - El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie.
+    - La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
     - Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días.
-    - Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás.
+    - Un duelo a bastones todavía puede zanjar un asunto de honor si ambas partes lo piden y los mayores aceptan.
     Multas y castigos:
-    - Faltar al respeto en el templo: un día de trabajo para la persona perjudicada.
-    - Herir a alguien a golpes: multa de 2 monedas de oro y 1 de plata o una semana de trabajo para el pueblo.
-    - Robar un caballo: restitución de 96 monedas de oro y confesión pública de la culpa.
-    - Falsificar un sello o un contrato: la pérdida de un dedo, aunque solo en los casos peores.
-    - El contrabando: azotes y multa de 10 monedas de oro.
-    - El asalto a mano armada en los caminos: la horca, y el cuerpo expuesto un día en la puerta.
+    - Allanar una casa para robar: restitución de 18 monedas de oro y 5 de plata y confesión pública de la culpa.
+    - Robar un caballo: azotes y multa de 96 monedas de oro.
+    - Dejar lisiado a alguien: destierro por siete años.
+    - El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
     Cómo funciona de verdad:
-    - En torno al Día del Agua Dulce a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
+    - Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -367,6 +365,6 @@ LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Plateado.
 
 QUIÉN ESTÁ COMPRADO:
-- El templo concede indultos a cambio de una ofrenda lo bastante generosa.
+- Entre quienes juzgan hay al menos un amigo del Saco Perdido.
 
 ==========================================================================================

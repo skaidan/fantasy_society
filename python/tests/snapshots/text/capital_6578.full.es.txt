@@ -426,32 +426,32 @@ LEYES Y CASTIGOS
 ------------------------------------------------------------------------------------------
     Qué está prohibido:
     - Está prohibido negar la puerta a un viajero en plena tormenta.
-      Un huésped resultó ser una vez alguien muy principal.
+      Una vez hallaron a un viajero muerto de frío a pocos pasos de una ventana encendida.
     - No se puede trabajar a martillo mientras suena la campana del templo.
-      El clero predica que atrae la desgracia sobre todos.
+      La campana llama a rezar, y los martillos la tapan.
     - Está prohibido pasar al galope ante una casa donde hay un enfermo.
-      Una criatura salió herida una vez, y la norma es de aquella semana.
+      Los enfermos necesitan calma, y una casa perdió a uno de los suyos por un sobresalto.
     - Ningún carro puede ir por las calles más deprisa que una persona a pie.
-      Los alborotadores se habían envalentonado demasiado.
+      Una criatura fue atropellada en una calle estrecha.
     - Aguar el vino o la cerveza es delito, y el barril se derrama en la calle.
-      El comercio honrado necesita quien lo vigile.
+      Un tabernero aguó una vez el vino de una boda, y no se ha olvidado.
     - Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba.
-      Una mala noche dejó una vez sin tejados a toda una calle.
+      El primer cubo que se lanza vale por veinte de los que llegan después.
     Quién juzga y cómo:
-    - Cada barrio tiene su propio magistrado, y los casos graves suben al tribunal central.
-    - Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
+    - El tribunal real se reúne al alba el primer día de cada mes, y quien llega tarde espera un mes.
+    - Se puede contratar abogado, y los buenos cuestan más que la multa.
+    - Una pena de muerte necesita el sello de la corona antes de ejecutarse.
     Multas y castigos:
-    - Robar pan o comida: una tarde en la picota con un cartel al cuello.
     - Ensuciar la calle: una mañana en el cepo.
-    - Vender obra mala como buena: multa de 5 monedas de oro y 5 de plata o una semana de trabajo para el pueblo.
-    - Profanar un día sagrado: dos días de mercado en el cepo.
-    - Allanar una casa para robar: restitución de 29 monedas de oro y confesión pública de la culpa.
-    - Robar un caballo: azotes y multa de 89 monedas de oro.
+    - Faltar al respeto en el templo: barrer la plaza del mercado durante tres días.
+    - Resistirse a la guardia: un mes de trabajo en los caminos.
+    - Robar un caballo: multa de 180 monedas de oro y un año de trabajo para saldarla.
     - Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
-    - El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
+    - Falsificar un sello o un contrato: destierro por siete años.
+    - Robar en un templo: restitución de 29 monedas de oro y confesión pública de la culpa.
+    - La traición: la horca, y el cuerpo expuesto un día en la puerta.
     Cómo funciona de verdad:
-    - Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
-    - El dinero compra un buen orador, y un buen orador consigue mucho.
+    - A los hijos de las casas nobles rara vez se les ve en el cepo.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -656,6 +656,6 @@ LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente de la Daga Callada.
 
 QUIÉN ESTÁ COMPRADO:
-- Kolvar Pardovan tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
+- Kolvar Pardovan cobra por olvidar lo que ha visto.
 
 ==========================================================================================

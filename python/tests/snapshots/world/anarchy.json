@@ -3450,8 +3450,8 @@
           "es": "Ningún forastero puede vender al menudeo sin licencia del Martillo Paciente."
         },
         "why": {
-          "en": "The place lives by trade, and trade lives by trust.",
-          "es": "El lugar vive del comercio, y el comercio vive de la confianza."
+          "en": "The masters do not mean to be undersold at their own door.",
+          "es": "Los maestros no piensan dejar que les vendan más barato en su propia puerta."
         }
       },
       {
@@ -3461,8 +3461,8 @@
           "es": "Nadie puede ir enmascarado fuera de las fiestas."
         },
         "why": {
-          "en": "The neighbours complained until something was done.",
-          "es": "El vecindario se quejó hasta que se hizo algo."
+          "en": "A theft was once done by someone nobody could name.",
+          "es": "Una vez robó alguien a quien nadie pudo reconocer."
         }
       },
       {
@@ -3483,8 +3483,8 @@
           "es": "En el día sagrado no se compra ni se vende."
         },
         "why": {
-          "en": "The faithful believe Lepidus, The Teal Antelope is watching.",
-          "es": "Los fieles creen que Lepidus, The Teal Antelope lo ve todo."
+          "en": "A market once held on that day ended badly, and nobody has wanted to try again.",
+          "es": "Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo."
         }
       },
       {
@@ -3494,8 +3494,8 @@
           "es": "No se puede imitar en ninguna mercancía la marca del Martillo Paciente."
         },
         "why": {
-          "en": "It was passed at the request of the Patient Hammer, and such requests are not refused.",
-          "es": "Se aprobó a petición del Martillo Paciente, y esas peticiones no se rechazan."
+          "en": "Poor copies were passed off as their work.",
+          "es": "Se hacían pasar por suyas imitaciones malas."
         }
       },
       {
@@ -3505,19 +3505,19 @@
           "es": "Los panaderos no pueden encender el horno antes de que se cante la medianoche."
         },
         "why": {
-          "en": "The elders insist on it, having carried the buckets themselves.",
-          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+          "en": "A baker who lit early and dozed off is still spoken of.",
+          "es": "Todavía se habla de un panadero que encendió temprano y se quedó dormido."
         }
       }
     ],
     "justice": [
       {
-        "en": "Whoever can raise the most friends settles the matter, and calls it justice.",
-        "es": "Zanja el asunto quien reúne más amigos, y lo llama justicia."
+        "en": "A general assembly in the barn hears anyone who wants to speak, and it may last all night.",
+        "es": "Una asamblea en el granero oye a quien quiera hablar, y puede durar toda la noche."
       },
       {
-        "en": "Proof is whatever the crowd believes, so a good speaker is worth a lot.",
-        "es": "Es prueba lo que la multitud se crea, así que saber hablar vale mucho."
+        "en": "Witnesses swear with a hand on the altar cloth, and few dare lie that way.",
+        "es": "Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así."
       }
     ],
     "penalties": [
@@ -3538,15 +3538,15 @@
           "es": "Insultar a un vecino ante testigos"
         },
         "sentence": {
-          "en": "paying a round of ale to all who saw it",
-          "es": "pagar una ronda a cuantos lo vieron"
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
         },
         "severity": 1
       },
       {
         "crime": {
-          "en": "Stealing tools",
-          "es": "Robar herramientas"
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
         },
         "sentence": {
           "en": "a fine of 2 towers and 2 bridges and nobody trading with them until it is paid",
@@ -3557,26 +3557,27 @@
       },
       {
         "crime": {
-          "en": "Passing false coin",
-          "es": "Pasar moneda falsa"
+          "en": "Dodging the toll or the dues",
+          "es": "Esquivar el peaje o los derechos"
         },
         "sentence": {
-          "en": "expulsion from the trade for a year",
-          "es": "expulsión del oficio durante un año"
+          "en": "a fine of 1 tower and 5 bridges and the loss of the goods",
+          "es": "multa de 1 torre y 5 puentes y pérdida de la mercancía"
         },
-        "severity": 2
+        "severity": 2,
+        "fine": 150
       },
       {
         "crime": {
-          "en": "Breaking a holy day",
-          "es": "Profanar un día sagrado"
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
         },
         "sentence": {
-          "en": "a fine of 2 towers and 8 bridges to the temple and a public penance",
-          "es": "multa de 2 torres y 8 puentes para el templo y penitencia pública"
+          "en": "restitution of 16 towers and a public declaration of guilt",
+          "es": "restitución de 16 torres y confesión pública de la culpa"
         },
-        "severity": 2,
-        "fine": 280
+        "severity": 3,
+        "fine": 1600
       },
       {
         "crime": {

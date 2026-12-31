@@ -1820,8 +1820,8 @@
           "es": "Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa."
         },
         "why": {
-          "en": "Too many sharp dealers once did their business on the water.",
-          "es": "Demasiados vivos hacían antes sus tratos sobre el agua."
+          "en": "Too many finds went home under a coat, and their owners came asking.",
+          "es": "Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar."
         }
       },
       {
@@ -1831,8 +1831,8 @@
           "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "If oaths can be broken, no bargain or testimony is safe.",
+          "es": "Si se puede jurar en falso, no hay trato ni testimonio seguro."
         }
       },
       {
@@ -1842,8 +1842,8 @@
           "es": "Está prohibido cazar con lazo cerca de los caminos."
         },
         "why": {
-          "en": "What one takes from the field, another goes without.",
-          "es": "Lo que uno se lleva del campo, a otro le falta."
+          "en": "A walker lost the use of a foot to a snare.",
+          "es": "Un caminante se quedó cojo por culpa de un lazo."
         }
       },
       {
@@ -1853,26 +1853,26 @@
           "es": "Nadie puede dar un golpe durante el Día de la Rueda: las viejas rencillas esperan."
         },
         "why": {
-          "en": "Nobody wants the year remembered for a quarrel.",
-          "es": "Nadie quiere que del año se recuerde una bronca."
+          "en": "It is the one day when both sides of every quarrel share the street.",
+          "es": "Es el único día en que los dos bandos de cada riña comparten la calle."
         }
       }
     ],
     "justice": [
       {
-        "en": "A judge named by the crown hears cases in the gatehouse when the roads let one get through.",
-        "es": "Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar."
+        "en": "The keeper of the post holds court in the common room, with the travellers as audience.",
+        "es": "Quien regenta la posta celebra juicio en la sala común, con los viajeros de público."
       },
       {
-        "en": "A stranger's word needs a local to stand surety for it.",
-        "es": "La palabra de un forastero necesita que alguien del lugar responda por ella."
+        "en": "The accused speaks last and may call a friend to vouch for them.",
+        "es": "El acusado habla el último y puede pedir a alguien que responda por él."
       }
     ],
     "penalties": [
       {
         "crime": {
-          "en": "Disrespect at the temple",
-          "es": "Faltar al respeto en el templo"
+          "en": "Selling short measure",
+          "es": "Vender de menos"
         },
         "sentence": {
           "en": "a fine of 6 bridges and an apology in public",
@@ -1883,14 +1883,15 @@
       },
       {
         "crime": {
-          "en": "Stealing tools",
-          "es": "Robar herramientas"
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
         },
         "sentence": {
-          "en": "a month of work on the roads",
-          "es": "un mes de trabajo en los caminos"
+          "en": "restitution of 92 towers and a public declaration of guilt",
+          "es": "restitución de 92 torres y confesión pública de la culpa"
         },
-        "severity": 2
+        "severity": 3,
+        "fine": 9200
       },
       {
         "crime": {
@@ -1918,14 +1919,20 @@
     "practice": [
       {
         "text": {
-          "en": "Around the Day of the Wheel, offenders are often let go with a warning so as not to spoil the mood.",
-          "es": "En torno al Día de la Rueda a menudo se suelta a los infractores con un aviso, por no aguar la fiesta."
+          "en": "Foreign merchants are fined rather than locked up, since a locked merchant spends nothing.",
+          "es": "A los mercaderes de fuera se les multa en vez de encerrarlos, porque encerrados no gastan."
         }
       },
       {
         "text": {
-          "en": "Evidence against the Nameless Clerks has a way of going missing.",
-          "es": "Las pruebas contra Los Escribientes sin Nombre tienen la costumbre de extraviarse."
+          "en": "Anyone who reaches the temple door in time is safe for three nights.",
+          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+        }
+      },
+      {
+        "text": {
+          "en": "Zavira Cellarin takes money to forget what was seen.",
+          "es": "Zavira Cellarin cobra por olvidar lo que ha visto."
         },
         "secret": true
       }

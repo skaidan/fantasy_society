@@ -2,7 +2,7 @@
 
 Every settlement says what is forbidden there, who judges and how, what a crime usually costs and
 how it really works. The code is `python/fantasy_lore/laws.py` (the choice and the section),
-`law_pieces.py` (laws and their reasons) and `law_court_pieces.py` (courts, evidence, crimes,
+`law_pieces.py` (laws, each with its own reasons) and `law_court_pieces.py` (courts, evidence, crimes,
 punishments and practice).
 
 ## Sources, in order of trust
@@ -38,7 +38,7 @@ coast, no guild court without a guild, and no magistrate, stocks or gallows unde
 
 ## The section
 
-- **What is forbidden here**: 3 to 6 laws by type, each with a reason of its own theme. A note on
+- **What is forbidden here**: 3 to 6 laws by type, each with a reason written for that law. A note on
   the trade that forbids something (arms to strangers, the holy day, timber, the gates...) is
   always one of them.
 - **Who judges, and how**: the court, how evidence works and, half of the time, a second court (the
@@ -59,7 +59,7 @@ Everything random comes from `derived_rng(seed, "laws")`, a stream of its own.
 | Table | Pieces |
 |---|---|
 | Laws | 113 |
-| Reasons | 78 |
+| Reasons, each written for one law | 122 |
 | Courts and second courts | 46 |
 | Evidence and witnesses | 16 |
 | Crimes | 36 |
@@ -74,6 +74,8 @@ with and without coast and river): 498 different.
 
 ## Adding pieces
 
-A piece is one line, `theme conditions || English || Spanish`. A new theme needs at least one
-reason. Keep the Spanish free of anything that would need to agree with a faction: faction names
+A law is one line, `theme conditions || English || Spanish`, followed by its reasons, one a line,
+`+ English || Spanish`. A reason belongs to one law, so it must read well after that law alone;
+every law needs at least one. A punishment only meets the crimes it makes sense for: its
+conditions ask for the tags of a crime (`crime:theft`, `crime:injury`...). Keep the Spanish free of anything that would need to agree with a faction: faction names
 are of either gender and number, so they are never the subject of a sentence.

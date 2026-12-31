@@ -258,30 +258,30 @@ tags: [settlement, village]
 ### What is forbidden here
 
 - Carrying a picklock is itself a crime, whatever it was for.
-  - A ruler long dead disliked it, and the rule outlived the dislike.
+  - Nobody has ever given a good reason for having one.
 - No tree may be felled for sale without the warden's mark.
-  - Hunger made it law in a bad year.
+  - The warden's mark tells which trees can be spared.
 - Whatever the sea casts up must be declared before anyone carries it home.
-  - Too many sharp dealers once did their business on the water.
+  - Too many finds went home under a coat, and their owners came asking.
 - Bees that swarm belong to whoever follows them without crossing a ploughed field.
-  - A herd is a family's whole fortune here.
+  - Honey is worth quarrelling over, and crops are not for trampling.
 
 ### Who judges, and how
 
-- A council of the oldest householders meets at the threshing floor when there is something to settle.
-- The word of the watch counts as two witnesses.
+- There is no judge: the neighbours gather where the roads meet and decide by shouting and show of hands.
+- What was found on the person counts for more than what anyone says about it.
 
 ### Fines and sentences
 
-- Striking someone and drawing blood: a month of work on the roads.
-- Stealing a horse: a flogging and a fine of 65 towers.
-- Stealing cattle: restitution of 21 towers and a public declaration of guilt.
-- Cutting a boat adrift or stealing nets: a brand on the hand, where all can see it.
-- Treason: the gallows, and the body shown at the gate for a day.
+- Fouling the street: a fine of 17 bricks.
+- Stealing tools: ten lashes in the square.
+- Stealing a horse: restitution of 65 towers and a public declaration of guilt.
+- Maiming someone: two years at the oars of the harbour boats.
+- Murder: the gallows, and the body shown at the gate for a day.
 
 ### How it really works
 
-- Strangers feel the full weight of the law, and neighbours feel about half.
+- The law is strict on paper and tired in the street.
 
 ## MODIFIERS
 
@@ -389,7 +389,7 @@ TRADE SECRETS:
 
 WHO IS BOUGHT:
 
-- Several of the watch draw a second wage from the Patient Raven.
+- Tavric Corrimar has a relative in trouble, and someone knows it and uses it.
 
 ## Nearby towns in this world
 

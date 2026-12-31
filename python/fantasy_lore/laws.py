@@ -14,7 +14,7 @@ from __future__ import annotations
 import random
 import re
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import cache
 
 from . import law_court_pieces as cp
@@ -103,6 +103,7 @@ class Piece:
     es: str
     head: tuple[str, ...] = ()  # theme of a law or reason, severity and tags of a crime
     note: str = ""
+    reasons: tuple[tuple[str, str], ...] = ()  # of a law: its own, (English, Spanish)
 
     @property
     def key(self) -> str:
@@ -117,9 +118,13 @@ def _conditions(tokens: Sequence[str]) -> tuple[tuple[tuple[str, ...], ...], tup
 @cache
 def parse(block: str, heads: int = 0) -> tuple[Piece, ...]:
     """The pieces of a table. ``heads`` words before the conditions are kept apart."""
-    found = []
+    found: list[Piece] = []
     for line in block.strip().splitlines():
         if not line or line.startswith("#"):
+            continue
+        if line.startswith("+ "):
+            en, es = (part.strip() for part in line[2:].split(" || "))
+            found[-1] = replace(found[-1], reasons=(*found[-1].reasons, (en, es)))
             continue
         first, en, es = (part.strip() for part in line.split(" || "))
         words = first.split()
@@ -134,10 +139,6 @@ def parse(block: str, heads: int = 0) -> tuple[Piece, ...]:
 
 def laws() -> tuple[Piece, ...]:
     return parse(lp.LAWS, 1)
-
-
-def whys() -> tuple[Piece, ...]:
-    return parse(lp.WHYS, 1)
 
 
 def crimes() -> tuple[Piece, ...]:
@@ -175,6 +176,12 @@ def _tags(s: Settlement, env: Environment) -> frozenset[str]:
     if form == "anarchy" or "anarchy" in gov:
         gov = {"anarchy"}
     elif form:
+        # the state's form rules out a sovereign of another kind
+        gov -= {
+            "crown": {"republic"},
+            "republic": {"crown"},
+            "theocracy": {"crown", "republic"},
+        }.get(form, set())
         gov.add(form)
     tags |= gov
     if s.settlement_type is T.FORTIFICATION:
@@ -309,20 +316,11 @@ def _rules(j: _Judge) -> list[LawRule]:
         chosen.append(law)
         pool.remove(law)
     j.rng.shuffle(chosen)
-    found = []
-    used: set[str] = set()
+    found: list[LawRule] = []
     for law in chosen:
         faction = j.public_faction(law)
-        reasons = [
-            w
-            for w in whys()
-            if w.head[0] == law.head[0]
-            and fits(w, j.tags)
-            and (faction is not None or "{fac}" not in w.en)
-        ]
-        fresh_reasons = [w for w in reasons if w.en not in used] or reasons
-        why = j.weighted(fresh_reasons)
-        used.add(why.en)
+        en, es = j.rng.choice(law.reasons)
+        why = Piece((), (), en, es)
         found.append(LawRule(law.key, j.say(law, faction), j.say(why, faction)))
     return found
 
@@ -356,7 +354,7 @@ def _fine(j: _Judge, severity: int, tags: tuple[str, ...]) -> int:
 
 def _crime_tags(crime: Piece) -> tuple[str, ...]:
     """The tags of a crime, plus the beast that sets its fine."""
-    tags = [crime.head[1]]
+    tags = crime.head[1].split(",")
     if "horse" in crime.en.lower():
         tags.append("horse")
     if "cattle" in crime.en.lower():
@@ -374,9 +372,9 @@ def _crimes(j: _Judge) -> list[Piece]:
         if options and len(chosen) < count:
             chosen.append(j.weighted(options))
 
-    take([p for p in pool if p.head[1] == "theft"])
+    take([p for p in pool if "theft" in _crime_tags(p)])
     take([p for p in pool if p.head[0] == "4"])
-    take([p for p in pool if p.head[1] == "violence" and p.head[0] != "4"])
+    take([p for p in pool if "violence" in _crime_tags(p) and p.head[0] != "4"])
     while len(chosen) < count and len(chosen) < len(pool):
         # one worst crime is enough: the rest are what happens every week
         take([p for p in pool if p.head[0] != "4"] or pool)

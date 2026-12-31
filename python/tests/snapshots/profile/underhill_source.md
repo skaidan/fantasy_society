@@ -361,29 +361,30 @@ tags: [settlement, villa]
 ### What is forbidden here
 
 - No one may be arrested while the Day of the Wheel is being kept, unless blood has been spilt.
-  - Nobody wants the year remembered for a quarrel.
+  - Nobody would come to the feast if the law came with them.
 - No load may pass the gates once they are shut at dusk.
-  - A raiding party once came over the wall by way of a shed roof.
+  - Goods slipped in after dark paid nothing and were never looked at.
 - No one may be buried inside the walls.
-  - It is said that the restless ones walk otherwise.
+  - A sickness was once blamed on graves too near the houses.
 
 ### Who judges, and how
 
-- The benches of the public hall fill on market days, when the court sits with the doors open.
+- The whole council sits on anything worse than a broken window, and talks until it agrees.
 - The word of the watch counts as two witnesses.
 
 ### Fines and sentences
 
 - Striking someone and drawing blood: two days in the stocks on market days.
 - Breaking a holy day: a fortnight mending nets and quays.
-- Stealing a horse: restitution of 120 gold and a public declaration of guilt.
-- Bribing an officer of the watch: exile for seven years.
-- Smuggling: a year in the lock-up on bread and water.
-- Poisoning a well: the gallows.
+- Forging a seal or a contract: a year of labour on the walls in irons.
+- Cutting a boat adrift or stealing nets: a year in the lock-up on bread and water.
+- Smuggling: two years at the oars of the harbour boats.
+- Poisoning a well: forced labour for life.
 
 ### How it really works
 
-- Strangers feel the full weight of the law, and neighbours feel about half.
+- Whoever confesses early usually gets off with less.
+- Most matters are settled with a handshake before anyone is formally accused.
 
 ## NARRATIVE (LORE)
 
@@ -552,7 +553,7 @@ LEGEND TRUTHS:
 
 WHO IS BOUGHT:
 
-- Evidence against the Whispering Circle has a way of going missing.
+- Moldrina Nelmont has a relative in trouble, and someone knows it and uses it.
 
 # Underhill (español)
 
@@ -907,29 +908,30 @@ WHO IS BOUGHT:
 ### Qué está prohibido
 
 - No se puede detener a nadie mientras se celebra el Día de la Rueda, salvo que haya habido sangre.
-  - Nadie quiere que del año se recuerde una bronca.
+  - Nadie iría a la fiesta si la justicia fuera detrás.
 - Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
-  - Una partida saqueadora saltó una vez la muralla por el tejado de un cobertizo.
+  - Lo que entraba de noche no pagaba nada y nadie lo revisaba.
 - No se puede enterrar a nadie dentro de las murallas.
-  - Se dice que, si no, los muertos no descansan.
+  - Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas.
 
 ### Quién juzga y cómo
 
-- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo.
 - La palabra de la guardia vale por dos testigos.
 
 ### Multas y castigos
 
 - Herir a alguien a golpes: dos días de mercado en el cepo.
 - Profanar un día sagrado: quince días remendando redes y muelles.
-- Robar un caballo: restitución de 120 monedas de oro y confesión pública de la culpa.
-- Sobornar a un oficial de la guardia: destierro por siete años.
-- El contrabando: un año de calabozo a pan y agua.
-- Envenenar un pozo: la horca.
+- Falsificar un sello o un contrato: un año de trabajo en la muralla con grilletes.
+- Soltar una barca o robar redes: un año de calabozo a pan y agua.
+- El contrabando: dos años al remo en las barcas del puerto.
+- Envenenar un pozo: trabajos forzados de por vida.
 
 ### Cómo funciona de verdad
 
-- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+- Quien confiesa pronto suele salir mejor parado.
+- La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
 
 ## RELATO (LORE)
 
@@ -1098,4 +1100,4 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 
-- Las pruebas contra El Círculo Susurrante tienen la costumbre de extraviarse.
+- Moldrina Nelmont tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.

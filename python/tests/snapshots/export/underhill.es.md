@@ -359,29 +359,30 @@ tags: [settlement, villa]
 ### Qué está prohibido
 
 - No se puede detener a nadie mientras se celebra el Día de la Rueda, salvo que haya habido sangre.
-  - Nadie quiere que del año se recuerde una bronca.
+  - Nadie iría a la fiesta si la justicia fuera detrás.
 - Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
-  - Una partida saqueadora saltó una vez la muralla por el tejado de un cobertizo.
+  - Lo que entraba de noche no pagaba nada y nadie lo revisaba.
 - No se puede enterrar a nadie dentro de las murallas.
-  - Se dice que, si no, los muertos no descansan.
+  - Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas.
 
 ### Quién juzga y cómo
 
-- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo.
 - La palabra de la guardia vale por dos testigos.
 
 ### Multas y castigos
 
 - Herir a alguien a golpes: dos días de mercado en el cepo.
 - Profanar un día sagrado: quince días remendando redes y muelles.
-- Robar un caballo: restitución de 120 monedas de oro y confesión pública de la culpa.
-- Sobornar a un oficial de la guardia: destierro por siete años.
-- El contrabando: un año de calabozo a pan y agua.
-- Envenenar un pozo: la horca.
+- Falsificar un sello o un contrato: un año de trabajo en la muralla con grilletes.
+- Soltar una barca o robar redes: un año de calabozo a pan y agua.
+- El contrabando: dos años al remo en las barcas del puerto.
+- Envenenar un pozo: trabajos forzados de por vida.
 
 ### Cómo funciona de verdad
 
-- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+- Quien confiesa pronto suele salir mejor parado.
+- La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
 
 ## RELATO (LORE)
 
@@ -550,4 +551,4 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 
-- Las pruebas contra El Círculo Susurrante tienen la costumbre de extraviarse.
+- Moldrina Nelmont tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.

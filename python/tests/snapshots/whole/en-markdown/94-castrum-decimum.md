@@ -309,31 +309,30 @@ tags: [settlement, fortification]
 ### What is forbidden here
 
 - No one may be buried inside the walls.
-  - It is said that the restless ones walk otherwise.
+  - A sickness was once blamed on graves too near the houses.
 - No one may cut the dikes or open a sluice without the leave of the whole street.
-  - What one person fouls, the whole place drinks.
+  - One sluice opened at night flooded the neighbours' floors.
 - No one may sell arms to a stranger without a written permit.
-  - A false alarm once sent half the garrison running in their nightshirts.
+  - Those in command want to know who carries what.
 - Swearing a false oath by anything holy is a crime, even over a trifle.
-  - The clergy preach that it draws bad luck on everyone.
+  - If oaths can be broken, no bargain or testimony is safe.
 
 ### Who judges, and how
 
-- The eldest of the temple hears disputes in a side chapel, and most people accept the answer.
+- The high clergy judge in the cloister, and a sentence is read out as a lesson.
 - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
-- Quarrels between crews are left to the captains, who meet on a neutral deck.
 
 ### Fines and sentences
 
-- Disrespect at the temple: a day of work for whoever was wronged.
+- Disrespect at the temple: an afternoon on the pillory with a sign round the neck.
 - Picking a pocket: a fine of 2 lamps and 3 candles and the return of what was taken.
-- Stealing tools: a fortnight mending nets and quays.
 - Maiming someone: two years at the oars of the harbour boats.
+- Robbing a temple: a pilgrimage on foot and a fine of 10 lamps and 5 candles to the temple.
 - Desertion or opening a gate to an enemy: exile on pain of death, agreed by all.
 
 ### How it really works
 
-- A soldier's offence tends to be settled quietly inside the garrison.
+- The watch mostly looks the other way over small things and saves its effort for the large ones.
 
 ## NARRATIVE (LORE)
 
@@ -450,7 +449,7 @@ LEGEND TRUTHS:
 
 WHO IS BOUGHT:
 
-- Among those who judge there is at least one friend of the Faithful of the Deep Well.
+- Evidence against the Faithful of the Deep Well has a way of going missing.
 
 ## Nearby towns in this world
 

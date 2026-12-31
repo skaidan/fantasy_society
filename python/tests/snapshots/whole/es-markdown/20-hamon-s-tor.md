@@ -258,30 +258,30 @@ tags: [settlement, village]
 ### Qué está prohibido
 
 - Llevar una ganzúa ya es delito, fuera para lo que fuera.
-  - A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado.
+  - Nadie ha dado nunca una buena razón para llevar una.
 - No se puede talar un árbol para venderlo sin la marca del guardabosques.
-  - El hambre lo convirtió en ley un mal año.
+  - La marca del guardabosques señala qué árboles se pueden perder.
 - Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
-  - Demasiados vivos hacían antes sus tratos sobre el agua.
+  - Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
 - El enjambre es de quien lo siga sin pisar tierra arada.
-  - Aquí un rebaño es toda la fortuna de una familia.
+  - La miel da para pelearse, y los sembrados no son para pisarlos.
 
 ### Quién juzga y cómo
 
-- Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver.
-- La palabra de la guardia vale por dos testigos.
+- No hay juez: el vecindario se junta donde se cruzan los caminos y decide a voces y a mano alzada.
+- Lo que se le encuentre encima pesa más que lo que nadie diga.
 
 ### Multas y castigos
 
-- Herir a alguien a golpes: un mes de trabajo en los caminos.
-- Robar un caballo: azotes y multa de 65 torres.
-- Robar ganado: restitución de 21 torres y confesión pública de la culpa.
-- Soltar una barca o robar redes: una marca a fuego en la mano, a la vista de todos.
-- La traición: la horca, y el cuerpo expuesto un día en la puerta.
+- Ensuciar la calle: multa de 17 ladrillos.
+- Robar herramientas: diez azotes en la plaza.
+- Robar un caballo: restitución de 65 torres y confesión pública de la culpa.
+- Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
+- El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
 
 ### Cómo funciona de verdad
 
-- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+- La ley es severa sobre el papel y va cansada por la calle.
 
 ## MODIFICADORES
 
@@ -389,7 +389,7 @@ LO QUE NO CUENTA EL COMERCIO:
 
 QUIÉN ESTÁ COMPRADO:
 
-- Varios de la guardia cobran un segundo sueldo del Cuervo Paciente.
+- Tavric Corrimar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
 
 ## Poblaciones cercanas de este mundo
 
