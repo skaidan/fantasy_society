@@ -3151,15 +3151,15 @@
           "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
         },
         "why": {
-          "en": "The dues that come of it pay for the street lamps and the watch.",
-          "es": "Con lo que se recauda se pagan las luces y la guardia."
+          "en": "Honest trade needs someone to keep an eye on it.",
+          "es": "El comercio honrado necesita quien lo vigile."
         }
       },
       {
-        "key": "throwing_slops_from_a_window_without_calling_out",
+        "key": "no_one_may_shout_sing_or_bang_pots_in_the_street",
         "law": {
-          "en": "Throwing slops from a window without calling out first is forbidden.",
-          "es": "Está prohibido arrojar aguas sucias por la ventana sin avisar a voces."
+          "en": "No one may shout, sing or bang pots in the street after the last bell.",
+          "es": "Nadie puede gritar, cantar ni dar golpes en las calles después del último toque."
         },
         "why": {
           "en": "The neighbours complained until something was done.",
@@ -3167,10 +3167,10 @@
         }
       },
       {
-        "key": "the_catch_may_not_be_sold_from_the_boat_it_goes_",
+        "key": "whatever_the_sea_casts_up_must_be_declared_befor",
         "law": {
-          "en": "The catch may not be sold from the boat: it goes to the slabs first.",
-          "es": "La pesca no se vende desde la barca: antes pasa por los puestos."
+          "en": "Whatever the sea casts up must be declared before anyone carries it home.",
+          "es": "Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa."
         },
         "why": {
           "en": "Too many sharp dealers once did their business on the water.",
@@ -3178,10 +3178,10 @@
         }
       },
       {
-        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "key": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
         "law": {
-          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
-          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+          "en": "No one may eat or haggle on the steps of a temple.",
+          "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
           "en": "The clergy preach that it draws bad luck on everyone.",

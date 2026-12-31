@@ -1921,10 +1921,10 @@
         }
       },
       {
-        "key": "dice_for_money_may_only_be_thrown_under_a_roof_w",
+        "key": "no_cart_may_be_driven_faster_than_a_walking_man_",
         "law": {
-          "en": "Dice for money may only be thrown under a roof with a licence.",
-          "es": "A los dados por dinero solo se puede jugar bajo un techo con licencia."
+          "en": "No cart may be driven faster than a walking man through the streets.",
+          "es": "Ningún carro puede ir por las calles más deprisa que una persona a pie."
         },
         "why": {
           "en": "A ruler long dead disliked it, and the rule outlived the dislike.",
@@ -1943,14 +1943,14 @@
         }
       },
       {
-        "key": "no_grave_may_be_opened_after_the_earth_has_been_",
+        "key": "galloping_past_a_house_where_someone_lies_sick_i",
         "law": {
-          "en": "No grave may be opened after the earth has been trodden down.",
-          "es": "No se puede abrir una tumba una vez pisada la tierra."
+          "en": "Galloping past a house where someone lies sick is forbidden.",
+          "es": "Está prohibido pasar al galope ante una casa donde hay un enfermo."
         },
         "why": {
-          "en": "It is said that the restless ones walk otherwise.",
-          "es": "Se dice que, si no, los muertos no descansan."
+          "en": "Loose animals were behind half the lawsuits.",
+          "es": "Los animales sueltos estaban detrás de la mitad de los pleitos."
         }
       }
     ],

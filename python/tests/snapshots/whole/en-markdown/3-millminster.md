@@ -500,14 +500,14 @@ tags: [settlement, capital]
 
 - No bark may be stripped from a living tree.
   - The old boundaries were paid for in bruises.
-- No one may shout, sing or bang pots in the street after the last bell.
-  - It began with one incident that nobody will describe in full.
+- No innkeeper may keep a traveller's baggage against a debt for more than a week.
+  - The place was saved by a stranger once and has not forgotten the debt.
 - Bread may not be sold by eye: it must go on the scale if the buyer asks.
   - The place lives by trade, and trade lives by trust.
-- Ballast may not be thrown into the harbour.
+- Whistling on the quay is forbidden while the boats are out.
   - A boat was lost this way, and the families have not forgotten.
-- Drawing steel at a wedding, a funeral or a market doubles the penalty.
-  - The last time blades came out in a crowd, the wrong man died.
+- No one may be arrested while the Day of True Measures is being kept, unless blood has been spilt.
+  - Feasts are the one time the whole place is glad at once, and that is worth guarding.
 - Nothing is bought or sold on the holy day.
   - The clergy preach that it draws bad luck on everyone.
 

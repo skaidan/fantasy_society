@@ -38,8 +38,8 @@ market =strangers_retail fac:guild || No stranger may sell retail without the le
 market =notary urban || A sale above a certain sum is void unless a notary writes it down. || Toda venta que pase de cierta suma es nula si no la anota un escribano.
 walls =gates walls || No load may pass the gates once they are shut at dusk. || Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
 court =royal_first capital_state|court || No one may sell a thing that a royal officer has asked to buy first. || No se puede vender a otro lo que un oficial real ha pedido comprar primero.
-sea =harbour_dues port || No bale may touch the quay before the harbour dues are paid. || Ningún fardo puede tocar el muelle antes de pagar los derechos de puerto.
-market =toll road|crossroads|post || Every loaded beast pays the toll, and going round by the fields is a crime. || Toda bestia cargada paga portazgo, y rodear por los campos para evitarlo es delito.
+dues =harbour_dues port || No bale may touch the quay before the harbour dues are paid. || Ningún fardo puede tocar el muelle antes de pagar los derechos de puerto.
+dues =toll road|crossroads|post || Every loaded beast pays the toll, and going round by the fields is a crime. || Toda bestia cargada paga portazgo, y rodear por los campos para evitarlo es delito.
 
 # fire
 fire - || No one may carry an open flame into a barn or a loft. || Nadie puede entrar con una llama descubierta en un granero o un pajar.
@@ -104,7 +104,7 @@ market trade|post !anarchy || Coins from outside must be changed at the official
 market fac:merchants || No one may sell wholesale without telling {fac} the price first. || Nadie puede vender al por mayor sin avisar antes {a_fac} del precio.
 guild fac:guild || Practising a trade without having served an apprenticeship is forbidden. || Está prohibido ejercer un oficio sin haber pasado por el aprendizaje.
 market - || Watering wine or ale is a crime, and the barrel is poured into the street. || Aguar el vino o la cerveza es delito, y el barril se derrama en la calle.
-market inn|food|post|urban || No innkeeper may keep a traveller's baggage against a debt for more than a week. || Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+guests inn|food|post|urban || No innkeeper may keep a traveller's baggage against a debt for more than a week. || Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
 
 # order
 order - || No one may shout, sing or bang pots in the street after the last bell. || Nadie puede gritar, cantar ni dar golpes en las calles después del último toque.
@@ -211,7 +211,10 @@ market - || Buyers were cheated one time too many. || Ya se engañó demasiadas 
 market - || The honest sellers asked for it. || Lo pidieron los vendedores honrados.
 market - || A bad winter showed what a few hoarders can do. || Un mal invierno enseñó lo que pueden hacer unos pocos acaparadores.
 market trade|post|urban || The place lives by trade, and trade lives by trust. || El lugar vive del comercio, y el comercio vive de la confianza.
-market - || The dues that come of it pay for the street lamps and the watch. || Con lo que se recauda se pagan las luces y la guardia.
+dues - || The money that comes of it pays for the street lamps and the watch. || Con lo que se recauda se pagan las luces y la guardia.
+dues - || Whoever slips past leaves the neighbours to pay their share. || Quien se escabulle deja que los vecinos paguen su parte.
+dues - || The coffers were once found empty when a wall needed mending. || Una vez hubo que reparar algo urgente y el arca estaba vacía.
+market - || Honest trade needs someone to keep an eye on it. || El comercio honrado necesita quien lo vigile.
 guild - || It protects those who paid for years to learn the work. || Protege a quienes pasaron años pagando por aprender el oficio.
 
 order - || The neighbours complained until something was done. || El vecindario se quejó hasta que se hizo algo.

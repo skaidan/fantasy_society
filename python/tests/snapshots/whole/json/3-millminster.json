@@ -3264,14 +3264,14 @@
         }
       },
       {
-        "key": "no_one_may_shout_sing_or_bang_pots_in_the_street",
+        "key": "no_innkeeper_may_keep_a_traveller_s_baggage_agai",
         "law": {
-          "en": "No one may shout, sing or bang pots in the street after the last bell.",
-          "es": "Nadie puede gritar, cantar ni dar golpes en las calles después del último toque."
+          "en": "No innkeeper may keep a traveller's baggage against a debt for more than a week.",
+          "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
         },
         "why": {
-          "en": "It began with one incident that nobody will describe in full.",
-          "es": "Empezó con un incidente que nadie quiere contar entero."
+          "en": "The place was saved by a stranger once and has not forgotten the debt.",
+          "es": "Un forastero salvó una vez el lugar, y la deuda no se ha olvidado."
         }
       },
       {
@@ -3286,10 +3286,10 @@
         }
       },
       {
-        "key": "ballast_may_not_be_thrown_into_the_harbour",
+        "key": "whistling_on_the_quay_is_forbidden_while_the_boa",
         "law": {
-          "en": "Ballast may not be thrown into the harbour.",
-          "es": "No se puede arrojar lastre al agua del puerto."
+          "en": "Whistling on the quay is forbidden while the boats are out.",
+          "es": "Está prohibido silbar en el muelle mientras las barcas están fuera."
         },
         "why": {
           "en": "A boat was lost this way, and the families have not forgotten.",
@@ -3297,14 +3297,14 @@
         }
       },
       {
-        "key": "drawing_steel_at_a_wedding_a_funeral_or_a_market",
+        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
         "law": {
-          "en": "Drawing steel at a wedding, a funeral or a market doubles the penalty.",
-          "es": "Sacar el acero en una boda, un entierro o un mercado dobla el castigo."
+          "en": "No one may be arrested while the Day of True Measures is being kept, unless blood has been spilt.",
+          "es": "No se puede detener a nadie mientras se celebra el Día de las Medidas Justas, salvo que haya habido sangre."
         },
         "why": {
-          "en": "The last time blades came out in a crowd, the wrong man died.",
-          "es": "La última vez que salieron las hojas entre la gente, murió quien no debía."
+          "en": "Feasts are the one time the whole place is glad at once, and that is worth guarding.",
+          "es": "La fiesta es el único momento en que todo el lugar está contento a la vez, y eso se cuida."
         }
       },
       {

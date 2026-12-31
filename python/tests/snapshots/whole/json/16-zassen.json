@@ -2148,14 +2148,14 @@
   "laws": {
     "rules": [
       {
-        "key": "no_one_may_shout_sing_or_bang_pots_in_the_street",
+        "key": "no_innkeeper_may_keep_a_traveller_s_baggage_agai",
         "law": {
-          "en": "No one may shout, sing or bang pots in the street after the last bell.",
-          "es": "Nadie puede gritar, cantar ni dar golpes en las calles después del último toque."
+          "en": "No innkeeper may keep a traveller's baggage against a debt for more than a week.",
+          "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
         },
         "why": {
-          "en": "It began with one incident that nobody will describe in full.",
-          "es": "Empezó con un incidente que nadie quiere contar entero."
+          "en": "The place was saved by a stranger once and has not forgotten the debt.",
+          "es": "Un forastero salvó una vez el lugar, y la deuda no se ha olvidado."
         }
       },
       {

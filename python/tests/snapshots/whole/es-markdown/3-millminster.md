@@ -500,14 +500,14 @@ tags: [settlement, capital]
 
 - No se puede descortezar un árbol vivo.
   - Los viejos lindes se pagaron a golpes.
-- Nadie puede gritar, cantar ni dar golpes en las calles después del último toque.
-  - Empezó con un incidente que nadie quiere contar entero.
+- Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+  - Un forastero salvó una vez el lugar, y la deuda no se ha olvidado.
 - El pan no se vende a ojo: si el comprador lo pide, va a la balanza.
   - El lugar vive del comercio, y el comercio vive de la confianza.
-- No se puede arrojar lastre al agua del puerto.
+- Está prohibido silbar en el muelle mientras las barcas están fuera.
   - Así se perdió una barca, y las familias no lo han olvidado.
-- Sacar el acero en una boda, un entierro o un mercado dobla el castigo.
-  - La última vez que salieron las hojas entre la gente, murió quien no debía.
+- No se puede detener a nadie mientras se celebra el Día de las Medidas Justas, salvo que haya habido sangre.
+  - La fiesta es el único momento en que todo el lugar está contento a la vez, y eso se cuida.
 - En el día sagrado no se compra ni se vende.
   - El clero predica que atrae la desgracia sobre todos.
 

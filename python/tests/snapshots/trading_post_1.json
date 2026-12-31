@@ -1634,10 +1634,10 @@
   "laws": {
     "rules": [
       {
-        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "key": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
         "law": {
-          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
-          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+          "en": "No one may eat or haggle on the steps of a temple.",
+          "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
           "en": "It has been so since before anyone can remember, and nobody wishes to be the first to test it.",
@@ -1651,15 +1651,15 @@
           "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
         },
         "why": {
-          "en": "The dues that come of it pay for the street lamps and the watch.",
-          "es": "Con lo que se recauda se pagan las luces y la guardia."
+          "en": "Good names travel along the road, and bad ones travel faster.",
+          "es": "La buena fama viaja por los caminos, y la mala viaja más deprisa."
         }
       },
       {
-        "key": "drawing_more_than_two_skins_a_day_from_the_commo",
+        "key": "no_well_may_be_dug_within_twenty_paces_of_a_priv",
         "law": {
-          "en": "Drawing more than two skins a day from the common well is forbidden.",
-          "es": "Está prohibido sacar más de dos odres al día del pozo común."
+          "en": "No well may be dug within twenty paces of a privy or a tannery.",
+          "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
         },
         "why": {
           "en": "What one person fouls, the whole place drinks.",

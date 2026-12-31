@@ -3064,10 +3064,10 @@
   "laws": {
     "rules": [
       {
-        "key": "no_thatch_may_be_laid_within_the_built_up_street",
+        "key": "the_hearths_must_be_banked_before_the_last_bell",
         "law": {
-          "en": "No thatch may be laid within the built-up streets.",
-          "es": "No se puede techar con paja en las calles más apretadas."
+          "en": "The hearths must be banked before the last bell.",
+          "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
         },
         "why": {
           "en": "The elders insist on it, having carried the buckets themselves.",
@@ -3097,14 +3097,14 @@
         }
       },
       {
-        "key": "tanners_and_dyers_may_only_work_downwind_of_the_",
+        "key": "carrying_a_covered_lantern_by_the_water_or_the_b",
         "law": {
-          "en": "Tanners and dyers may only work downwind of the houses.",
-          "es": "Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas."
+          "en": "Carrying a covered lantern by the water or the back lanes after midnight is forbidden.",
+          "es": "Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones."
         },
         "why": {
-          "en": "The water and the air of the whole street depend on it.",
-          "es": "De ello dependen el agua y el aire de toda la calle."
+          "en": "Too many things changed hands in the dark.",
+          "es": "Demasiadas cosas cambiaban de manos a oscuras."
         }
       }
     ],

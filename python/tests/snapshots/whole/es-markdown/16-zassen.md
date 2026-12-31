@@ -341,8 +341,8 @@ tags: [settlement, villa]
 
 ### Qué está prohibido
 
-- Nadie puede gritar, cantar ni dar golpes en las calles después del último toque.
-  - Empezó con un incidente que nadie quiere contar entero.
+- Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+  - Un forastero salvó una vez el lugar, y la deuda no se ha olvidado.
 - No se puede trabajar a martillo mientras suena la campana del templo.
   - Lo exige el templo, y es el templo quien lleva los registros.
 - Toda venta que pase de cierta suma es nula si no la anota un escribano.

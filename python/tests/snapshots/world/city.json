@@ -2579,10 +2579,10 @@
         }
       },
       {
-        "key": "anyone_who_finds_a_purse_must_cry_it_aloud_three",
+        "key": "no_one_may_go_masked_outside_of_a_feast",
         "law": {
-          "en": "Anyone who finds a purse must cry it aloud three market days before keeping it.",
-          "es": "Quien encuentre una bolsa debe pregonarlo tres días de mercado antes de quedársela."
+          "en": "No one may go masked outside of a feast.",
+          "es": "Nadie puede ir enmascarado fuera de las fiestas."
         },
         "why": {
           "en": "It began with one incident that nobody will describe in full.",
@@ -2612,10 +2612,10 @@
         }
       },
       {
-        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
+        "key": "working_for_pay_during_day_is_forbidden",
         "law": {
-          "en": "No one may be arrested while the Day of True Measures is being kept, unless blood has been spilt.",
-          "es": "No se puede detener a nadie mientras se celebra el Día de las Medidas Justas, salvo que haya habido sangre."
+          "en": "Working for pay during the Day of True Measures is forbidden.",
+          "es": "Está prohibido trabajar por un jornal durante el Día de las Medidas Justas."
         },
         "why": {
           "en": "Feasts are the one time the whole place is glad at once, and that is worth guarding.",

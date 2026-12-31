@@ -3149,36 +3149,36 @@
         }
       },
       {
-        "key": "selling_charms_within_sight_of_the_temple_door_i",
+        "key": "no_debt_may_be_claimed_on_day",
         "law": {
-          "en": "Selling charms within sight of the temple door is forbidden.",
-          "es": "Está prohibido vender amuletos a la vista de la puerta del templo."
+          "en": "No debt may be claimed on the Night of the Great Light.",
+          "es": "No se puede reclamar ninguna deuda durante la Noche del Gran Faro."
         },
         "why": {
-          "en": "The clergy preach that it draws bad luck on everyone.",
-          "es": "El clero predica que atrae la desgracia sobre todos."
+          "en": "A feast was once ruined this way, and the year that followed was a lean one.",
+          "es": "Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas."
         }
       },
       {
-        "key": "no_one_may_keep_a_rooster_inside_the_town",
+        "key": "turning_a_traveller_away_from_the_door_in_a_stor",
         "law": {
-          "en": "No one may keep a rooster inside the town.",
-          "es": "Nadie puede tener un gallo dentro del pueblo."
+          "en": "Turning a traveller away from the door in a storm is forbidden.",
+          "es": "Está prohibido negar la puerta a un viajero en plena tormenta."
         },
         "why": {
-          "en": "A child was once hurt, and the rule dates from that week.",
-          "es": "Una criatura salió herida una vez, y la norma es de aquella semana."
+          "en": "The place was saved by a stranger once and has not forgotten the debt.",
+          "es": "Un forastero salvó una vez el lugar, y la deuda no se ha olvidado."
         }
       },
       {
-        "key": "no_well_may_be_dug_within_twenty_paces_of_a_priv",
+        "key": "ballast_may_not_be_thrown_into_the_harbour",
         "law": {
-          "en": "No well may be dug within twenty paces of a privy or a tannery.",
-          "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
+          "en": "Ballast may not be thrown into the harbour.",
+          "es": "No se puede arrojar lastre al agua del puerto."
         },
         "why": {
-          "en": "The mill, the washing and the cattle all depend on the same stream.",
-          "es": "El molino, la colada y el ganado dependen de la misma corriente."
+          "en": "Sailors hold that the sea takes offence.",
+          "es": "La gente de mar sostiene que el mar se ofende."
         }
       },
       {

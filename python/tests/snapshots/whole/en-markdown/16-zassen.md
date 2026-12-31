@@ -341,8 +341,8 @@ tags: [settlement, villa]
 
 ### What is forbidden here
 
-- No one may shout, sing or bang pots in the street after the last bell.
-  - It began with one incident that nobody will describe in full.
+- No innkeeper may keep a traveller's baggage against a debt for more than a week.
+  - The place was saved by a stranger once and has not forgotten the debt.
 - No work with a hammer may be done while the temple bell is sounding.
   - The temple insists, and the temple keeps the records.
 - A sale above a certain sum is void unless a notary writes it down.

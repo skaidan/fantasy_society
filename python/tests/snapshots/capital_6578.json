@@ -3144,10 +3144,10 @@
   "laws": {
     "rules": [
       {
-        "key": "a_guest_who_eats_at_your_table_may_not_be_seized",
+        "key": "turning_a_traveller_away_from_the_door_in_a_stor",
         "law": {
-          "en": "A guest who eats at your table may not be seized under your roof.",
-          "es": "A quien come en tu mesa no se le puede prender bajo tu techo."
+          "en": "Turning a traveller away from the door in a storm is forbidden.",
+          "es": "Está prohibido negar la puerta a un viajero en plena tormenta."
         },
         "why": {
           "en": "A guest once turned out to be someone very important.",
@@ -3194,8 +3194,8 @@
           "es": "Aguar el vino o la cerveza es delito, y el barril se derrama en la calle."
         },
         "why": {
-          "en": "The dues that come of it pay for the street lamps and the watch.",
-          "es": "Con lo que se recauda se pagan las luces y la guardia."
+          "en": "Honest trade needs someone to keep an eye on it.",
+          "es": "El comercio honrado necesita quien lo vigile."
         }
       },
       {

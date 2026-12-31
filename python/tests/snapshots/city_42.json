@@ -2503,10 +2503,10 @@
         }
       },
       {
-        "key": "dice_for_money_may_only_be_thrown_under_a_roof_w",
+        "key": "no_cart_may_be_driven_faster_than_a_walking_man_",
         "law": {
-          "en": "Dice for money may only be thrown under a roof with a licence.",
-          "es": "A los dados por dinero solo se puede jugar bajo un techo con licencia."
+          "en": "No cart may be driven faster than a walking man through the streets.",
+          "es": "Ningún carro puede ir por las calles más deprisa que una persona a pie."
         },
         "why": {
           "en": "It keeps small quarrels from turning into large ones.",

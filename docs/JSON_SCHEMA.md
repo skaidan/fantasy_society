@@ -430,6 +430,13 @@ and `mood` (`cheap` or `dear`). `market.rule` is `daily`, `weekly`, `monthly` or
 `sells` and `fair` are absent when empty, and `fair_festival` is the key of the festival the great fair
 is tied to. Nothing of it is secret: a players' copy has it all. See [PRICES_AND_MARKETS.md](PRICES_AND_MARKETS.md).
 
+### Laws and punishments
+
+`laws` has `rules` (each with the `key` of its piece, `law` and `why`), `justice` (a list of lines),
+`penalties` (`crime`, `sentence`, `severity` from 1 to 4 and, only when the sentence has money,
+`fine` in copper) and `practice` (`text` and, only for who is bought, `secret: true`). Texts are
+`{"en", "es"}`. A players' copy has no secret line. See [LAWS.md](LAWS.md).
+
 ### Plan links of the notable places
 
 When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of

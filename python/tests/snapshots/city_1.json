@@ -2561,14 +2561,14 @@
   "laws": {
     "rules": [
       {
-        "key": "drawing_steel_at_a_wedding_a_funeral_or_a_market",
+        "key": "no_well_may_be_dug_within_twenty_paces_of_a_priv",
         "law": {
-          "en": "Drawing steel at a wedding, a funeral or a market doubles the penalty.",
-          "es": "Sacar el acero en una boda, un entierro o un mercado dobla el castigo."
+          "en": "No well may be dug within twenty paces of a privy or a tannery.",
+          "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
         },
         "why": {
-          "en": "The commanders of an earlier time wrote it down, and no one has dared strike it out.",
-          "es": "Lo dejaron escrito quienes mandaban en otro tiempo, y nadie se ha atrevido a tacharlo."
+          "en": "A quarrel over water once ended with two families not speaking for a generation.",
+          "es": "Una disputa por el agua dejó una vez a dos familias sin hablarse toda una generación."
         }
       },
       {
@@ -2578,8 +2578,8 @@
           "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
         },
         "why": {
-          "en": "The dues that come of it pay for the street lamps and the watch.",
-          "es": "Con lo que se recauda se pagan las luces y la guardia."
+          "en": "Honest trade needs someone to keep an eye on it.",
+          "es": "El comercio honrado necesita quien lo vigile."
         }
       },
       {
@@ -2594,10 +2594,10 @@
         }
       },
       {
-        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "key": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
         "law": {
-          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
-          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+          "en": "No one may eat or haggle on the steps of a temple.",
+          "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
           "en": "The clergy preach that it draws bad luck on everyone.",

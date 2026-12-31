@@ -1853,14 +1853,14 @@
         }
       },
       {
-        "key": "galloping_past_a_house_where_someone_lies_sick_i",
+        "key": "hunting_with_snares_near_the_paths_is_forbidden",
         "law": {
-          "en": "Galloping past a house where someone lies sick is forbidden.",
-          "es": "Está prohibido pasar al galope ante una casa donde hay un enfermo."
+          "en": "Hunting with snares near the paths is forbidden.",
+          "es": "Está prohibido cazar con lazo cerca de los caminos."
         },
         "why": {
-          "en": "A child was once hurt, and the rule dates from that week.",
-          "es": "Una criatura salió herida una vez, y la norma es de aquella semana."
+          "en": "A herd is a family's whole fortune here.",
+          "es": "Aquí un rebaño es toda la fortuna de una familia."
         }
       },
       {
@@ -1875,10 +1875,10 @@
         }
       },
       {
-        "key": "a_stranger_who_stays_more_than_three_nights_must",
+        "key": "a_guest_who_eats_at_your_table_may_not_be_seized",
         "law": {
-          "en": "A stranger who stays more than three nights must give a name to the host.",
-          "es": "El forastero que pase más de tres noches debe dar su nombre a quien le hospeda."
+          "en": "A guest who eats at your table may not be seized under your roof.",
+          "es": "A quien come en tu mesa no se le puede prender bajo tu techo."
         },
         "why": {
           "en": "The place was saved by a stranger once and has not forgotten the debt.",

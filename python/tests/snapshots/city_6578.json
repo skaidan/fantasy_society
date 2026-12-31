@@ -2450,14 +2450,14 @@
   "laws": {
     "rules": [
       {
-        "key": "speaking_ill_of_the_dead_before_the_ninth_day_is",
+        "key": "coins_from_outside_must_be_changed_at_the_offici",
         "law": {
-          "en": "Speaking ill of the dead before the ninth day is forbidden.",
-          "es": "Está prohibido hablar mal de un muerto antes del noveno día."
+          "en": "Coins from outside must be changed at the official table and nowhere else.",
+          "es": "La moneda de fuera se cambia en la mesa oficial y en ningún otro sitio."
         },
         "why": {
-          "en": "The families of the dead would not stand for anything less.",
-          "es": "Las familias de los difuntos no habrían tolerado menos."
+          "en": "The honest sellers asked for it.",
+          "es": "Lo pidieron los vendedores honrados."
         }
       },
       {
@@ -2500,8 +2500,8 @@
           "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
         },
         "why": {
-          "en": "The dues that come of it pay for the street lamps and the watch.",
-          "es": "Con lo que se recauda se pagan las luces y la guardia."
+          "en": "Good names travel along the road, and bad ones travel faster.",
+          "es": "La buena fama viaja por los caminos, y la mala viaja más deprisa."
         }
       },
       {
