@@ -740,11 +740,13 @@ function markers(items: unknown[], legacy: Map<string, string>): WorldMarker[] {
     if (cell === undefined) return;
     const id = num(item, 'i') ?? index;
     const note = str(item, 'note') ?? legacy.get(`marker${id}`);
+    const [x, y] = [num(item, 'x'), num(item, 'y')];
     out.push({
       id,
       name: str(item, 'name') ?? '',
       ...(str(item, 'type') !== undefined && { type: str(item, 'type') }),
       cell,
+      ...(x !== undefined && y !== undefined && { x, y }),
       ...(note !== undefined && { note }),
     });
   });
@@ -771,12 +773,14 @@ function events(items: unknown[]): WorldEvent[] {
     const end = yearOf(str(item, 'end'));
     const [cell, x, y] = [num(item, 'cell'), num(item, 'x'), num(item, 'y')];
     const [suzerain, vassal] = [num(item, 'suzerain'), num(item, 'vassal')];
+    const parent = num(item, 'parent');
     out.push({
       id: num(item, 'i') ?? index,
       type,
       name: str(item, 'name') ?? '',
       year,
       ...(end !== undefined && { end }),
+      ...(parent !== undefined && { parent }),
       ...(cell !== undefined && { cell }),
       ...(x !== undefined && y !== undefined && { x, y }),
       attackers: numbers(item, 'attackers'),

@@ -143,6 +143,24 @@ export interface CityProfileNearby {
   by?: 'road' | 'trail' | 'sea';
 }
 
+/** A marker of the map, or a battle of the Chronicle, within a day's travel of the burg. */
+export interface CityProfileAround {
+  /** The marker's type (`ruins`, `volcanoes`...), or `battle` for a battle of the Chronicle. */
+  type: string;
+  name: string;
+  /** The first sentence of the marker's note, as text (never translated). */
+  note?: string;
+  /** The year of a battle of the Chronicle, and its war when the file links them. */
+  year?: number;
+  war?: string;
+  direction: CompassPoint;
+  /** The straight-line distance in `unit`, at most a day's travel. */
+  distance: number;
+  unit: string;
+  /** A road, a trail or a sea route passes through the place; absent when none does. */
+  by?: 'road' | 'trail' | 'sea';
+}
+
 /** Which part of the world a note of the sheet is about. */
 export type SheetNoteAbout = 'burg' | 'province' | 'state' | 'culture' | 'religion';
 
@@ -252,6 +270,8 @@ export interface CityProfileWorld {
   calendar?: { year: number; era?: string; eraShort?: string };
   /** At most 12 events that touch the burg, by year, the newest last. */
   history?: CityProfileEvent[];
+  /** At most 10: the markers and battles within a day's travel, nearest first. */
+  around?: CityProfileAround[];
 }
 
 export interface CityProfile {

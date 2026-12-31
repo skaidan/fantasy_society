@@ -25,4 +25,4 @@ cells); 904 a trail 2, 94.
 
 `world-1163.map` is not from Azgaar: a few lines made by hand in the shape of a 1.163 `.map` (a
 4 x 3 grid, three burgs, two goods, one market, a few deals) for `economy.test.ts`, and
-three states, a calendar and five events of the Chronicle for `history.test.ts`.
+three states, a calendar and five events of the Chronicle for `history.test.ts`, and seven markers and one road for `around.test.ts`.
