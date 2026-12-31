@@ -270,6 +270,30 @@ COMER Y BEBER
     En la mesa:
     - Entre la gente Durinn, se sirve primero a los mayores y nadie empieza antes que ellos.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Ningún forastero puede vender al menudeo sin licencia del Cincel Blanco.
+      Un buhonero vendió una vez género malo y se esfumó antes de que nadie se diera cuenta.
+    - Está prohibido cazar con lazo cerca de los caminos.
+      Un caminante se quedó cojo por culpa de un lazo.
+    - No se puede trabajar a martillo mientras suena la campana del templo.
+      La campana llama a rezar, y los martillos la tapan.
+    - A quien come en tu mesa no se le puede prender bajo tu techo.
+      Compartir el pan es prometer amparo, y la promesa obliga a todos.
+    Quién juzga y cómo:
+    - El alto clero juzga en el claustro, y la sentencia se lee como una lección.
+    - Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
+    Multas y castigos:
+    - Pelearse en la calle: un día de penitencia, descalzo ante la puerta del templo.
+    - Faltar al respeto en el templo: multa de 1 lámpara y 1 vela y disculpa en público.
+    - Herir a alguien a golpes: diez azotes en la plaza.
+    - El contrabando: multa de 14 lámparas y 5 velas y un año de trabajo para saldarla.
+    - Robar en un templo: la pérdida de un dedo, aunque solo en los casos peores.
+    - La traición: la horca.
+    Cómo funciona de verdad:
+    - Quien alcanza a tiempo la puerta del templo está a salvo tres noches.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -348,7 +372,7 @@ RUMORES:
 2. Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina.
 3. Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. Es un vigilante nocturno solitario que acompaña a la gente para verla llegar sana a casa, y silba para no asustarla. Es extremadamente tímido. También ha visto cosas en sus rondas, y podría dar el nombre de un ladrón si alguien le hiciera sentirse bienvenido.
 3. La libreta recoge las pequeñas deudas de todos en la calle, para que Bonira Sarmark pueda organizar quién debe a quién. Es más amabilidad que amenaza. Pero si la leen, parecerá una amenaza.
@@ -385,5 +409,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Los precios se pactan en privado entre gente de la Máscara Dorada antes de que abra el mercado.
+
+QUIÉN ESTÁ COMPRADO:
+- La mercancía requisada se revende en silencio a sus dueños, con ganancia.
 
 ==========================================================================================

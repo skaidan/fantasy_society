@@ -264,6 +264,29 @@ COMER Y BEBER
     En la mesa:
     - La gente Angshire nunca da la vuelta al pescado en el plato, por miedo a hundir una barca.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
+      Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
+    - Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.
+      Si se puede jurar en falso, no hay trato ni testimonio seguro.
+    - Está prohibido cazar con lazo cerca de los caminos.
+      Un caminante se quedó cojo por culpa de un lazo.
+    - Nadie puede dar un golpe durante el Día de la Rueda: las viejas rencillas esperan.
+      Es el único día en que los dos bandos de cada riña comparten la calle.
+    Quién juzga y cómo:
+    - Quien regenta la posta celebra juicio en la sala común, con los viajeros de público.
+    - El acusado habla el último y puede pedir a alguien que responda por él.
+    Multas y castigos:
+    - Vender de menos: multa de 6 puentes y disculpa en público.
+    - Robar un caballo: restitución de 92 torres y confesión pública de la culpa.
+    - Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+    - El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
+    Cómo funciona de verdad:
+    - A los mercaderes de fuera se les multa en vez de encerrarlos, porque encerrados no gastan.
+    - Quien alcanza a tiempo la puerta del templo está a salvo tres noches.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +0
@@ -344,7 +367,7 @@ RUMORES:
 2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
 3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
 2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
 3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
@@ -375,5 +398,8 @@ GANCHOS DE LAS FIESTAS:
 VERDAD DE LAS LEYENDAS:
 - El Prisma Plateado: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.
 - La Lanzadera Firme: Algo real queda de todo aquello, y es pequeño. Quien pasa una semana entera en la Lanzadera Firme empieza a perder cosas menudas: primero las llaves, luego los nombres, luego el camino de vuelta.
+
+QUIÉN ESTÁ COMPRADO:
+- Zavira Cellarin cobra por olvidar lo que ha visto.
 
 ==========================================================================================

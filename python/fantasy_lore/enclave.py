@@ -37,6 +37,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_prices(data)
     _tidy_trade(data, players)
     _tidy_food(data)
+    _tidy_laws(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -188,6 +189,22 @@ def _tidy_food(data: dict[str, Any]) -> None:
         for key in ("price", "district"):
             if not tavern[key]["en"]:
                 del tavern[key]
+
+
+def _tidy_laws(data: dict[str, Any], players: bool) -> None:
+    """A penalty without money has no ``fine``, and the players' copy has no secret line."""
+    laws = data["laws"]
+    if laws is None:
+        del data["laws"]
+        return
+    for penalty in laws["penalties"]:
+        if not penalty["fine"]:
+            del penalty["fine"]
+    if players:
+        laws["practice"] = [n for n in laws["practice"] if not n["secret"]]
+    for note in laws["practice"]:
+        if not note["secret"]:
+            del note["secret"]
 
 
 def _without_none(value: Any) -> Any:

@@ -270,6 +270,30 @@ EATING AND DRINKING
     At table:
     - Among the Durinn, the eldest is served first and nobody starts until they do.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No stranger may sell retail without the leave of the White Chisel.
+      A pedlar once sold bad goods and was gone before anyone noticed.
+    - Hunting with snares near the paths is forbidden.
+      A walker lost the use of a foot to a snare.
+    - No work with a hammer may be done while the temple bell is sounding.
+      The bell calls people to prayer, and hammers drown it out.
+    - A guest who eats at your table may not be seized under your roof.
+      To share bread is to promise safety, and the promise binds everyone.
+    Who judges, and how:
+    - The high clergy judge in the cloister, and a sentence is read out as a lesson.
+    - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+    Fines and sentences:
+    - Brawling in the street: a day of penance, barefoot at the temple door.
+    - Disrespect at the temple: a fine of 1 lamp and 1 candle and an apology in public.
+    - Striking someone and drawing blood: ten lashes in the square.
+    - Smuggling: a fine of 14 lamps and 5 candles and a year of work to pay it off.
+    - Robbing a temple: the loss of a finger, though only in the worst cases.
+    - Treason: the gallows.
+    How it really works:
+    - Anyone who reaches the temple door in time is safe for three nights.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -348,7 +372,7 @@ RUMOURS:
 2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.
 3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
 2. It is a lonely night watchman who follows people to see them home safely, and who whistles so as not to startle them. He is painfully shy. He has also seen things on his rounds, and could name a thief if someone made him feel welcome.
 3. The notebook holds the small debts of everybody on the street, in order that Bonira Sarmark can arrange who owes whom. It is more kindness than threat. If the notebook is read, however, it will look like a threat.
@@ -385,5 +409,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Prices are settled in private by people of the Golden Mask before the market opens.
+
+WHO IS BOUGHT:
+- Confiscated goods are quietly sold back to their owners, at a profit.
 
 ==========================================================================================

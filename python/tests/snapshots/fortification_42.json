@@ -1562,6 +1562,133 @@
     "more": 0,
     "customs": []
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
+        "law": {
+          "en": "No one may be arrested while the Parade of the Watch is being kept, unless blood has been spilt.",
+          "es": "No se puede detener a nadie mientras se celebra el Desfile de la Guardia, salvo que haya habido sangre."
+        },
+        "why": {
+          "en": "Nobody would come to the feast if the law came with them.",
+          "es": "Nadie iría a la fiesta si la justicia fuera detrás."
+        }
+      },
+      {
+        "key": "holy_day",
+        "law": {
+          "en": "Nothing is bought or sold on the holy day.",
+          "es": "En el día sagrado no se compra ni se vende."
+        },
+        "why": {
+          "en": "A market once held on that day ended badly, and nobody has wanted to try again.",
+          "es": "Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo."
+        }
+      },
+      {
+        "key": "no_one_may_build_a_hut_a_shed_or_a_ladder_agains",
+        "law": {
+          "en": "No one may build a hut, a shed or a ladder against the wall.",
+          "es": "Nadie puede arrimar una choza, un cobertizo o una escalera a la muralla."
+        },
+        "why": {
+          "en": "A raiding party once came over the wall by way of a shed roof.",
+          "es": "Una partida saqueadora saltó una vez la muralla por el tejado de un cobertizo."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The commander judges at the foot of the keep at evening muster, briefly and without appeal.",
+        "es": "El comandante juzga al pie de la torre en el pase de lista de la tarde, sin rodeos ni apelación."
+      },
+      {
+        "en": "The word of the watch counts as two witnesses.",
+        "es": "La palabra de la guardia vale por dos testigos."
+      },
+      {
+        "en": "A condemned person may appeal once to the full assembly.",
+        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Insulting a neighbour before witnesses",
+          "es": "Insultar a un vecino ante testigos"
+        },
+        "sentence": {
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fortnight of labour on the walls",
+          "es": "quince días de trabajo en la muralla"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "the worst duties of the garrison for two years, unpaid",
+          "es": "los peores turnos de la guarnición durante dos años, sin paga"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Bribing an officer of the watch",
+          "es": "Sobornar a un oficial de la guardia"
+        },
+        "sentence": {
+          "en": "exile for seven years",
+          "es": "destierro por siete años"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Desertion or opening a gate to an enemy",
+          "es": "Desertar o abrir una puerta al enemigo"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "The poor pay in work what others pay in coin, so the same law weighs very differently.",
+          "es": "Los pobres pagan en trabajo lo que otros pagan en moneda, así que la misma ley pesa muy distinto."
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

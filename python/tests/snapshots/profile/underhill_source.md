@@ -356,6 +356,36 @@ tags: [settlement, villa]
 
 - Stale bread is never thrown away, and wasting it brings bad luck.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No one may be arrested while the Day of the Wheel is being kept, unless blood has been spilt.
+  - Nobody would come to the feast if the law came with them.
+- No load may pass the gates once they are shut at dusk.
+  - Goods slipped in after dark paid nothing and were never looked at.
+- No one may be buried inside the walls.
+  - A sickness was once blamed on graves too near the houses.
+
+### Who judges, and how
+
+- The whole council sits on anything worse than a broken window, and talks until it agrees.
+- The word of the watch counts as two witnesses.
+
+### Fines and sentences
+
+- Striking someone and drawing blood: two days in the stocks on market days.
+- Breaking a holy day: a fortnight mending nets and quays.
+- Forging a seal or a contract: a year of labour on the walls in irons.
+- Cutting a boat adrift or stealing nets: a year in the lock-up on bread and water.
+- Smuggling: two years at the oars of the harbour boats.
+- Poisoning a well: forced labour for life.
+
+### How it really works
+
+- Whoever confesses early usually gets off with less.
+- Most matters are settled with a handshake before anyone is formally accused.
+
 ## NARRATIVE (LORE)
 
 Villa: Underhill
@@ -473,7 +503,7 @@ RUMOURS:\
 2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
 3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
 
 1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
 2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
@@ -520,6 +550,10 @@ LEGEND TRUTHS:
 - The Careful Mallet: A descendant of the one at the heart of the story lives in Underhill without knowing it, and a letter that will change that is already on the road.
 - The Dusty Horseshoe: There really is something under the Dusty Horseshoe: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
 - Shrine of the Gentle Star: Members of the Grey Well tell the story at every chance, so that nobody asks what they really use the Shrine of the Gentle Star for.
+
+WHO IS BOUGHT:
+
+- Moldrina Nelmont has a relative in trouble, and someone knows it and uses it.
 
 # Underhill (español)
 
@@ -869,6 +903,36 @@ LEGEND TRUTHS:
 
 - El pan duro no se tira nunca, y desperdiciarlo trae mala suerte.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- No se puede detener a nadie mientras se celebra el Día de la Rueda, salvo que haya habido sangre.
+  - Nadie iría a la fiesta si la justicia fuera detrás.
+- Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
+  - Lo que entraba de noche no pagaba nada y nadie lo revisaba.
+- No se puede enterrar a nadie dentro de las murallas.
+  - Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas.
+
+### Quién juzga y cómo
+
+- El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo.
+- La palabra de la guardia vale por dos testigos.
+
+### Multas y castigos
+
+- Herir a alguien a golpes: dos días de mercado en el cepo.
+- Profanar un día sagrado: quince días remendando redes y muelles.
+- Falsificar un sello o un contrato: un año de trabajo en la muralla con grilletes.
+- Soltar una barca o robar redes: un año de calabozo a pan y agua.
+- El contrabando: dos años al remo en las barcas del puerto.
+- Envenenar un pozo: trabajos forzados de por vida.
+
+### Cómo funciona de verdad
+
+- Quien confiesa pronto suele salir mejor parado.
+- La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
+
 ## RELATO (LORE)
 
 Villa: Underhill
@@ -986,7 +1050,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -1033,3 +1097,7 @@ VERDAD DE LAS LEYENDAS:
 - El Mazo Cuidadoso: Un descendiente de quien está en el centro de la historia vive en Underhill sin saberlo, y una carta que lo cambiará ya está en camino.
 - La Herradura Polvorienta: De verdad hay algo bajo la Herradura Polvorienta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
 - Santuario de la Estrella Suave: Los miembros del Pozo Gris cuentan la historia siempre que pueden, para que nadie pregunte para qué usan en realidad el Santuario de la Estrella Suave.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Moldrina Nelmont tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.

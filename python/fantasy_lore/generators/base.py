@@ -14,6 +14,7 @@ from ..festivals import build_traditions, festivals_section
 from ..food import build_food
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
+from ..laws import build_laws
 from ..legends import build_legends
 from ..map_lore import map_paragraph
 from ..map_places import keep_households_at_home, place_in_districts
@@ -138,6 +139,7 @@ class SettlementGenerator(ABC):
         self.settlement.prices = build_prices(self.settlement)
         self.settlement.trade = build_trade(self.settlement)
         self.settlement.food = build_food(self.settlement)
+        self.settlement.laws = build_laws(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

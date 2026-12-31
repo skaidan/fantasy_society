@@ -1271,6 +1271,114 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "insulting_the_clergy_of_fac_is_punished_as_insul",
+        "law": {
+          "en": "Insulting the clergy of the Black Star is punished as insulting the temple.",
+          "es": "Insultar al clero de la Estrella Negra se castiga como insultar al templo."
+        },
+        "why": {
+          "en": "A mocking song once led to a brawl at the temple door.",
+          "es": "Una copla de burla acabó una vez en una trifulca a la puerta del templo."
+        }
+      },
+      {
+        "key": "no_one_may_interrupt_the_leader_s_evening_speech",
+        "law": {
+          "en": "No one may interrupt the leader's evening speech, not even to agree.",
+          "es": "Nadie puede interrumpir el discurso vespertino de quien guía el lugar, ni para darle la razón."
+        },
+        "why": {
+          "en": "The one who leads holds that a place that cannot listen cannot stay together.",
+          "es": "Quien guía el lugar sostiene que un pueblo que no sabe escuchar no se mantiene unido."
+        }
+      },
+      {
+        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "law": {
+          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
+          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+        },
+        "why": {
+          "en": "If oaths can be broken, no bargain or testimony is safe.",
+          "es": "Si se puede jurar en falso, no hay trato ni testimonio seguro."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The eldest of the temple hears disputes in a side chapel, and most people accept the answer.",
+        "es": "Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta."
+      },
+      {
+        "en": "The word of the watch counts as two witnesses.",
+        "es": "La palabra de la guardia vale por dos testigos."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Stealing bread or food",
+          "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "a morning in the stocks",
+          "es": "una mañana en el cepo"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Fouling the street",
+          "es": "Ensuciar la calle"
+        },
+        "sentence": {
+          "en": "a night locked in the guardhouse",
+          "es": "una noche encerrado en el cuerpo de guardia"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a fine of 8 gold and 5 silver and a year of work to pay it off",
+          "es": "multa de 8 monedas de oro y 5 de plata y un año de trabajo para saldarla"
+        },
+        "severity": 3,
+        "fine": 850
+      },
+      {
+        "crime": {
+          "en": "Treason",
+          "es": "La traición"
+        },
+        "sentence": {
+          "en": "the gallows",
+          "es": "la horca"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Most matters are settled with a handshake before anyone is formally accused.",
+          "es": "La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente."
+        }
+      },
+      {
+        "text": {
+          "en": "Cases are so few that a trial is a day out for the whole place.",
+          "es": "Hay tan pocos casos que un juicio es una fiesta para todo el lugar."
+        }
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Moderate)"

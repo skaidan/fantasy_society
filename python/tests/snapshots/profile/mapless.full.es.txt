@@ -254,6 +254,30 @@ COMER Y BEBER
     - Durante «El Jubileo de los Deudores» nadie bebe antes del primer brindis.
     - El pan duro no se tira nunca, y desperdiciarlo trae mala suerte.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones.
+      Demasiadas cosas cambiaban de manos a oscuras.
+    - Está prohibido silbar en el muelle mientras las barcas están fuera.
+      La gente de mar sostiene que silbar llama al viento.
+    - En el día sagrado no se compra ni se vende.
+      El día se dedica a los ritos, y las balanzas apartarían a la gente de ellos.
+    Quién juzga y cómo:
+    - Un jurado de doce vecinos, sacados del padrón, decide la culpa; un escribano fija la pena.
+    - Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
+    - Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
+    Multas y castigos:
+    - Embriaguez pública: barrer la plaza del mercado durante tres días.
+    - Alborotar de noche: pagar una ronda a cuantos lo vieron.
+    - Robar herramientas: quince días remendando redes y muelles.
+    - Herir a alguien a golpes: un mes de trabajo en los caminos.
+    - Profanar un día sagrado: diez azotes en la plaza.
+    - Robar un caballo: restitución de 96 monedas de oro y confesión pública de la culpa.
+    - La piratería o provocar naufragios: la horca.
+    Cómo funciona de verdad:
+    - Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Ad Traiectum
@@ -330,7 +354,7 @@ RUMORES:
 2. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.
 3. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.
 2. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.
 3. El reordenamiento fue obra de Brenna Ilmarek y Ulmero Edelkell, y ha molestado a otras familias que perdieron sus asientos. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. A los molestos les alegraría tener un motivo para hacer público el reparto.
@@ -367,5 +391,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Viejo.
+
+QUIÉN ESTÁ COMPRADO:
+- La mercancía requisada se revende en silencio a sus dueños, con ganancia.
 
 ==========================================================================================

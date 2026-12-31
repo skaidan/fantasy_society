@@ -287,6 +287,35 @@ tags: [settlement, village]
 
 - Los fieles de Angshire Spirits dicen unas palabras sobre la comida antes de que nadie la toque.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- No se puede descortezar un árbol vivo.
+  - Un árbol descortezado muere en pie, y la madera se pierde.
+- Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
+  - Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
+- Ningún forastero puede vender al menudeo sin licencia del Cepillo Paciente.
+  - Los maestros no piensan dejar que les vendan más barato en su propia puerta.
+- No se puede reclamar ninguna deuda durante la Noche de los Nombres.
+  - Un acreedor sentado a la mesa estropeó una vez una fiesta.
+
+### Quién juzga y cómo
+
+- La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
+- Huellas, ramas rotas y ladridos se escuchan como testigos.
+
+### Multas y castigos
+
+- Ensuciar la calle: multa de 14 ladrillos.
+- Robar ganado: restitución de 18 torres y confesión pública de la culpa.
+- Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+- La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
+
 ## MODIFICADORES
 
 - **densidad de población:** -20

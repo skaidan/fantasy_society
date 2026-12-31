@@ -244,6 +244,32 @@ EATING AND DRINKING
     At table:
     - A knife pointed across the table is taken as a challenge.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No one may be arrested while the Night of the Locked Gate is being kept, unless blood has been spilt.
+      Nobody would come to the feast if the law came with them.
+    - Nothing is bought or sold on the holy day.
+      The day is given to the rites, and the scales would draw people away.
+    - No stranger may sell retail without the leave of the White Shuttle.
+      The masters do not mean to be undersold at their own door.
+    - Every household must keep a full bucket by the door from dusk to dawn.
+      The first bucket thrown is worth twenty that come later.
+    - Nobody may take stone from the old wall, even a fallen piece.
+      A stretch once fell where too many stones had gone missing.
+    Who judges, and how:
+    - The commander judges at the foot of the keep at evening muster, briefly and without appeal.
+    - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+    Fines and sentences:
+    - Breaking a holy day: ten lashes in the square.
+    - Burglary of a house: a flogging and a fine of 7 gold.
+    - Stealing a horse: restitution of 98 gold and a public declaration of guilt.
+    - Maiming someone: a brand on the hand, where all can see it.
+    - Desertion or opening a gate to an enemy: the gallows, and the body shown at the gate for a day.
+    How it really works:
+    - Around the Night of the Locked Gate, offenders are often let go with a warning so as not to spoil the mood.
+    - Anyone who reaches the temple door in time is safe for three nights.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Hayburg - Freshly raised small fortified post
@@ -313,7 +339,7 @@ RUMOURS:
 2. A bent nail from The Red Crucible is driven into the door of three houses here, and nobody will say who put it there.
 3. Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
 1. The smith is working off a large debt by fulfilling a contract that grows each time he completes a piece, and he cannot afford to stop. His creditor is deliberately adding clauses. A lawyer who read the contract would find the trap and help him out.
 2. The nails are marks left by a gang of burglars on houses with a good lock worth opening. Their leader chose that nail because everybody who knows the place can get one, and so the mark proves nothing. Warn the houses marked, or watch one and take the thieves in the act.
 3. The judge knows something about both that would settle it, and cannot say it without ruining the one who would lose. Elbren Brismar and Jadrek Marlane sense it and press harder. If the judge is pushed, the secret will reach the street before the verdict does.
@@ -344,5 +370,8 @@ FESTIVAL HOOKS:
 LEGEND TRUTHS:
 - The Laughing Owl: There really is something under the Laughing Owl: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
 - The Red Crucible: It is not over. Whatever began it still happens every few years, and Gorella Brekmor keeps a private count of the dates.
+
+WHO IS BOUGHT:
+- Among those who judge there is at least one friend of the Long Shots.
 
 ==========================================================================================

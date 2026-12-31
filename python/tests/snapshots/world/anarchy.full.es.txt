@@ -478,6 +478,36 @@ COMER Y BEBER
     - La primera hogaza de cada hornada se deja en el santuario de Romian Beliefs.
     - La primera copa de la noche se derrama en el suelo para Lepidus, The Teal Antelope.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Ningún forastero puede vender al menudeo sin licencia del Martillo Paciente.
+      Los maestros no piensan dejar que les vendan más barato en su propia puerta.
+    - Nadie puede ir enmascarado fuera de las fiestas.
+      Una vez robó alguien a quien nadie pudo reconocer.
+    - Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas.
+      El vecindario no aguantaba más la peste.
+    - En el día sagrado no se compra ni se vende.
+      Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo.
+    - No se puede imitar en ninguna mercancía la marca del Martillo Paciente.
+      Se hacían pasar por suyas imitaciones malas.
+    - Los panaderos no pueden encender el horno antes de que se cante la medianoche.
+      Todavía se habla de un panadero que encendió temprano y se quedó dormido.
+    Quién juzga y cómo:
+    - Una asamblea en el granero oye a quien quiera hablar, y puede durar toda la noche.
+    - Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
+    Multas y castigos:
+    - Pelearse en la calle: una reprimenda delante de todos y la promesa de enmendarlo.
+    - Insultar a un vecino ante testigos: un día de trabajo para la persona perjudicada.
+    - Herir a alguien a golpes: multa de 2 torres y 2 puentes y nadie le vende nada hasta que pague.
+    - Esquivar el peaje o los derechos: multa de 1 torre y 5 puentes y pérdida de la mercancía.
+    - Allanar una casa para robar: restitución de 16 torres y confesión pública de la culpa.
+    - Dejar lisiado a alguien: expulsión con lo que pueda llevar encima.
+    - Robar en un templo: peregrinación a pie y multa de 13 torres para el templo.
+    - El asesinato: lo que la multitud decida esa noche.
+    Cómo funciona de verdad:
+    - En torno al Día de los Aprendices a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Ad Ostia
@@ -619,7 +649,7 @@ RUMORES:
 4. Rolan Julberg ha dejado de sentarse junto a un viejo aliado en la mesa del consejo.
 5. Lurina Fanmond ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Lavrissa Talkell.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.
 2. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.
 3. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
@@ -687,5 +717,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Los precios se pactan en privado entre gente del Cuervo Paciente antes de que abra el mercado.
+
+QUIÉN ESTÁ COMPRADO:
+- Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.
 
 ==========================================================================================

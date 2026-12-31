@@ -501,6 +501,43 @@ tags: [settlement, capital]
 
 - Among the Aj'Snaga, a guest is fed before being asked where they come from.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No load may pass the gates once they are shut at dusk.
+  - Goods slipped in after dark paid nothing and were never looked at.
+- No blow may be struck during the Night of the Great Light: old quarrels must wait.
+  - It is the one day when both sides of every quarrel share the street.
+- No one may sell wholesale without telling the Patient Ledger the price first.
+  - The merchants will not be surprised by a glut.
+- No well may be dug within twenty paces of a privy or a tannery.
+  - A summer of fevers was traced to a well beside a cesspit.
+- No one may sleep in a doorway that is not their own.
+  - Householders tripped over strangers on their own thresholds.
+- A smith may not copy a key from a print in wax or clay.
+  - A strongbox was once emptied without a scratch on its lock.
+
+### Who judges, and how
+
+- The high clergy judge in the cloister, and a sentence is read out as a lesson.
+- Written contracts and account books are preferred to anyone's memory.
+
+### Fines and sentences
+
+- Selling shoddy work as good: a month of work on the roads.
+- Dodging the toll or the dues: a fortnight of labour on the walls.
+- Breaking a sworn promise of peace: a fine of 3 thrones and 4 sceptres to the temple and a public penance.
+- Burglary of a house: a year of labour on the walls in irons.
+- Maiming someone: a pilgrimage on foot and a fine of 19 thrones and 5 sceptres to the temple.
+- Cutting a boat adrift or stealing nets: restitution of 14 thrones and a public declaration of guilt.
+- Robbing a temple: two years at the oars of the harbour boats.
+- Open heresy: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- The children of the noble houses are rarely seen in the stocks.
+
 ## NARRATIVE (LORE)
 
 Capital: Lal'raz
@@ -636,7 +673,7 @@ RUMOURS:\
 4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
 5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
 2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
@@ -705,6 +742,10 @@ LEGEND TRUTHS:
 - The Nine Keys: The only person who saw what really happened is still alive, very old, and lives in Lal'raz. They will talk to anyone who brings honey cake.
 - The Steady Abacus: The only written account is kept by a bookbinder in Lal'raz, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.
 - Altar of the Open Star: Whoever keeps the law in Lal'raz holds a closed file on the matter and has twice refused to let anyone read it.
+
+WHO IS BOUGHT:
+
+- Two of the richest households keep a list of who has been paid and how much.
 
 ## Nearby towns in this world
 

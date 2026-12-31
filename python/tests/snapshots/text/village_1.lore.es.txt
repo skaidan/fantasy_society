@@ -59,7 +59,7 @@ RUMORES:
 2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.
 3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.
 3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
@@ -91,3 +91,6 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Mucho entra de noche y no pasa por ningún libro.
+
+QUIÉN ESTÁ COMPRADO:
+- El templo concede indultos a cambio de una ofrenda lo bastante generosa.

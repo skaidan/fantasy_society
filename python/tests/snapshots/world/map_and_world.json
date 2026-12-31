@@ -3048,6 +3048,146 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_play_an_instrument_under_another_s_wi",
+        "law": {
+          "en": "No one may play an instrument under another's window for pay without leave.",
+          "es": "Nadie puede tocar bajo ventana ajena por dinero sin permiso."
+        },
+        "why": {
+          "en": "Some players would only stop when paid to go away.",
+          "es": "Algunos músicos solo paraban si se les pagaba por marcharse."
+        }
+      },
+      {
+        "key": "nobody_may_mock_deity_not_even_in_a_song_at_the_",
+        "law": {
+          "en": "Nobody may mock Lepidus, The Teal Antelope, not even in a song at the tavern.",
+          "es": "Nadie puede burlarse de Lepidus, The Teal Antelope, ni siquiera en una copla de taberna."
+        },
+        "why": {
+          "en": "The faithful take it as an insult to themselves, and fights followed.",
+          "es": "Los fieles se lo toman como un insulto propio, y hubo peleas."
+        }
+      },
+      {
+        "key": "practising_a_trade_without_having_served_an_appr",
+        "law": {
+          "en": "Practising a trade without having served an apprenticeship is forbidden.",
+          "es": "Está prohibido ejercer un oficio sin haber pasado por el aprendizaje."
+        },
+        "why": {
+          "en": "Bad work by untrained hands shames the whole craft.",
+          "es": "El mal trabajo de manos sin formar deja en mal lugar a todo el oficio."
+        }
+      },
+      {
+        "key": "a_will_read_without_two_witnesses_is_worth_nothi",
+        "law": {
+          "en": "A will read without two witnesses is worth nothing.",
+          "es": "Un testamento leído sin dos testigos no vale nada."
+        },
+        "why": {
+          "en": "A forged will once split a family for a generation.",
+          "es": "Un testamento falso dividió una vez a una familia durante una generación."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
+      },
+      {
+        "en": "The accused speaks last and may call a friend to vouch for them.",
+        "es": "El acusado habla el último y puede pedir a alguien que responda por él."
+      },
+      {
+        "en": "A sentence of death needs the seal of the crown before it is carried out.",
+        "es": "Una pena de muerte necesita el sello de la corona antes de ejecutarse."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a morning in the stocks",
+          "es": "una mañana en el cepo"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Picking a pocket",
+          "es": "Robar bolsas"
+        },
+        "sentence": {
+          "en": "a fortnight of labour on the walls",
+          "es": "quince días de trabajo en la muralla"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "the loss of a finger, though only in the worst cases",
+          "es": "la pérdida de un dedo, aunque solo en los casos peores"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Desertion or opening a gate to an enemy",
+          "es": "Desertar o abrir una puerta al enemigo"
+        },
+        "sentence": {
+          "en": "death, unless the temple grants sanctuary and lifelong exile instead",
+          "es": "la muerte, salvo que el templo conceda asilo y la cambie por destierro perpetuo"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Anyone who reaches the temple door in time is safe for three nights.",
+          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+        }
+      },
+      {
+        "text": {
+          "en": "A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.",
+          "es": "Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla."
+        }
+      },
+      {
+        "text": {
+          "en": "Vumarra Valvard owes a debt to one of the great families and never rules against it.",
+          "es": "Vumarra Valvard debe un favor a una de las grandes familias y nunca falla en su contra."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Market Hall",

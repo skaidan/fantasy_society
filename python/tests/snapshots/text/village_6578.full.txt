@@ -230,6 +230,30 @@ EATING AND DRINKING
     - Debts are never mentioned while anyone is eating.
     - A place is left at the table during the Day of the Cairns for whoever could not come.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No one may be arrested while the Day of the Open Council is being kept, unless blood has been spilt.
+      Nobody would come to the feast if the law came with them.
+    - Seed grain may not be sold outside the place before sowing.
+      One spring there was nothing left to sow.
+    - No one may eat or haggle on the steps of a temple.
+      The steps are where people wait to pray, not to trade.
+    - Moving a boundary stone or letting a herd into another's field is a crime.
+      The old boundaries were paid for in bruises.
+    Who judges, and how:
+    - A council of the oldest householders meets at the threshing floor when there is something to settle.
+    - Two witnesses who agree are enough; one is only gossip.
+    - Anything sworn on a holy thing goes to the temple, whoever judges the rest.
+    Fines and sentences:
+    - Breaking a holy day: ten lashes in the square.
+    - Stealing a horse: a fine of 145 gold and a year of work to pay it off.
+    - Stealing cattle: restitution of 24 gold and a public declaration of guilt.
+    - Maiming someone: the loss of a finger, though only in the worst cases.
+    - Treason: exile for life, with the goods forfeited.
+    How it really works:
+    - With no watch to speak of, the law is only as strong as the neighbours who back it.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: +0
@@ -302,7 +326,7 @@ RUMOURS:
 2. The healer has been seen burying jars at night, far from any garden.
 3. When the wall between the lands of Jevran Versel and Kovela Dalmerin fell down, each rebuilt a half and left a gap.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. The fairness is enforced by a stern arbiter who has forbidden favouritism, and the people resent it. He is stubborn and incorruptible and has made enemies. A faction wants him removed and would pay handsomely to be rid of him.
 2. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
 3. Each is waiting for the other to close the gap first. Kovela Dalmerin laughed when Jevran Versel forgot the words of a song at a feast, and the laughter spread. The gap is now a path, and the path is used by people who should not be using it. Close it for them and both houses will say you have chosen a side.
@@ -334,5 +358,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Two sets of accounts are common, and the true one is under a floorboard.
+
+WHO IS BOUGHT:
+- Among those who judge there is at least one friend of the Courteous Thieves of Duty.
 
 ==========================================================================================

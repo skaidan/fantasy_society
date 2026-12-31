@@ -237,6 +237,30 @@ COMER Y BEBER
     - Quien sirve a los demás no puede llenarse su propia copa.
     - Durante «La Lectura de los Ahogados» se deja un sitio en la mesa para quien no pudo venir.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - En el día sagrado no se compra ni se vende.
+      Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo.
+    - Nadie puede arrimar una choza, un cobertizo o una escalera a la muralla.
+      Una partida saqueadora saltó una vez la muralla por el tejado de un cobertizo.
+    - Está prohibido trabajar por un jornal durante el día de la Lectura de los Ahogados.
+      Quienes trabajaban dejaban a los demás solos con las tareas de la fiesta.
+    - No se puede obstruir el canal del molino, ni pescar o bañarse en él.
+      Si se para la rueda, no hay harina.
+    Quién juzga y cómo:
+    - El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie.
+    - Bastan dos testigos que coincidan; uno solo es habladuría.
+    - Los soldados responden ante la guarnición y no ante el pueblo.
+    Multas y castigos:
+    - Robar bolsas: dos días de mercado en el cepo.
+    - Herir a alguien a golpes: multa de 2 monedas de oro para el herido, más lo que cueste curarle.
+    - Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+    - Robar en un templo: azotes y multa de 10 monedas de oro.
+    - Incendiar una casa o un granero: la horca, y el cuerpo expuesto un día en la puerta.
+    Cómo funciona de verdad:
+    - Las penas son duras para que haga falta aplicarlas pocas veces.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Durnwatch - Colosal bastión de poder de construcción reciente
@@ -303,7 +327,7 @@ RUMORES:
 2. La gente dice que un carro sin cochero pasa por el borde del lugar al cambiar cada mes, y las ruedas no dejan huellas.
 3. Oyeron reír a Merrin Holdorn por primera vez en un año, y los criados dicen que fue por una carta.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. Los huesos son de una bestia grande, y los viajeros eran cazadores que dejaron los restos como cortesía para el cocinero del puesto. La superstición de los soldados ha convertido una comida en una montaña. La bestia era un oso que aterrorizaba una granja cercana, y los cazadores merecen agradecimiento.
 2. Las ruedas van envueltas en fieltro y el cochero va tumbado bajo la lona, así que el carro parece no tener conductor. Es un evasor de impuestos que mueve carga sin declarar, y el fieltro es un truco ingenioso. Su caballo es viejo y el truco fallará pronto. Quizá pague un soborno por el silencio.
 3. La carta es buena noticia para quien comparta ese propósito, pero viene de alguien a quien Merrin Holdorn no ha perdonado. Se rió porque ya era tarde para que importara. Una respuesta reabriría una puerta que Merrin Holdorn creía cerrada.
@@ -337,5 +361,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Los precios se pactan en privado entre gente de la Máscara Vieja antes de que abra el mercado.
+
+QUIÉN ESTÁ COMPRADO:
+- Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.
 
 ==========================================================================================

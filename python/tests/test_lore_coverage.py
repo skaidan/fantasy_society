@@ -48,6 +48,7 @@ EXCLUDED = {
     "prices": "told by their own section of the report (prices and market days), not by the lore",
     "trade": "told by its own section of the report (trade), not by the lore",
     "food": "told by its own section of the report (eating and drinking), not by the lore",
+    "laws": "told by its own section of the report (laws and punishments), not by the lore",
 }
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language

@@ -56,6 +56,7 @@ DERIVED = {
     "prices",
     "trade",
     "food",
+    "laws",
 }
 
 

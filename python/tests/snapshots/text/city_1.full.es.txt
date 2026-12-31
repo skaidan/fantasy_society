@@ -362,6 +362,32 @@ COMER Y BEBER
     - Quien sirve a los demás no puede llenarse su propia copa.
     - Está mal visto levantarse antes de que se vacíe la olla.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
+      Un verano de fiebres se achacó a un pozo pegado a un pozo negro.
+    - Toda venta que pase de cierta suma es nula si no la anota un escribano.
+      Demasiados tratos acababan con dos versiones del precio.
+    - Nadie puede cobrar a un viajero el agua del abrevadero.
+      La buena fama viaja por los caminos, y la mala viaja más deprisa.
+    - Nadie puede comer ni regatear en las escaleras de un templo.
+      Las escaleras son para quienes esperan para rezar, no para hacer tratos.
+    - Ningún carro puede ir por las calles más deprisa que una persona a pie.
+      Una criatura fue atropellada en una calle estrecha.
+    Quién juzga y cómo:
+    - Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado.
+    - Se llama a un erudito para leer sellos y comparar letras.
+    - Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás.
+    Multas y castigos:
+    - Herir a alguien a golpes: diez azotes en la plaza.
+    - Romper una paz jurada: multa de 1 moneda de oro y 8 de plata o una semana de trabajo para el pueblo.
+    - Robar un caballo: restitución de 75 monedas de oro y confesión pública de la culpa.
+    - Falsificar un sello o un contrato: un año de calabozo a pan y agua.
+    - La traición: destierro de por vida y pérdida de los bienes.
+    Cómo funciona de verdad:
+    - Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Midcourt
@@ -483,7 +509,7 @@ RUMORES:
 4. Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio.
 5. La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. Su viuda falsifica su firma para mantener la casa, y la casa lo ha permitido en silencio por compasión. La cuenta está casi vacía. Un escribiente nuevo que no lo sabe ha empezado a preguntar. Cabe arreglarlo con discreción, o regularizarlo.
 2. Vio algo en el último viaje, un pequeño grupo de hombres armados acampados donde no pasa ningún camino, y no quiere llevar a nadie cerca de ellos otra vez. Los hombres son desterrados que se esconden de un señor. No pretenden hacer daño, pero lo harían a un testigo.
 3. El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre.
@@ -538,5 +564,8 @@ VERDAD DE LAS LEYENDAS:
 - El Cepillo Firme: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Jevran Yenkamp lleva en privado la cuenta de las fechas.
 - El Libro Plateado: Tras la leyenda hay un remedio real, y unos pocos de los Prestamistas de la Mesa Larga aún lo preparan en secreto, porque funciona demasiado bien para venderlo.
 - Santuario de la Piedra Olvidada: Un descendiente de quien está en el centro de la historia vive en Midcourt sin saberlo, y una carta que lo cambiará ya está en camino.
+
+QUIÉN ESTÁ COMPRADO:
+- Entre quienes juzgan hay al menos un amigo del Brindis del Rey Ausente.
 
 ==========================================================================================

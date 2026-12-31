@@ -538,6 +538,44 @@ class Food:
     customs: list[LocalizedText]
 
 
+@dataclass
+class LawRule:
+    """A local law and why it is kept; ``key`` names the piece it came from."""
+
+    key: str
+    law: LocalizedText
+    why: LocalizedText
+
+
+@dataclass
+class Penalty:
+    """A crime and its usual sentence; ``severity`` runs from 1 (petty) to 4 (the worst) and
+    ``fine`` is the money in copper, 0 when the sentence has none."""
+
+    crime: LocalizedText
+    sentence: LocalizedText
+    severity: int
+    fine: int = 0
+
+
+@dataclass
+class LawNote:
+    """How the law really works; a ``secret`` one (who is bought) is for the game master."""
+
+    text: LocalizedText
+    secret: bool = False
+
+
+@dataclass
+class Laws:
+    """What is forbidden, who judges and how, the sentences and how it really works."""
+
+    rules: list[LawRule]
+    justice: list[LocalizedText]
+    penalties: list[Penalty]
+    practice: list[LawNote]
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -615,6 +653,9 @@ class Settlement:
 
     # What it eats and drinks
     food: Food | None = None
+
+    # What is forbidden, who judges and how crimes are punished
+    laws: Laws | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

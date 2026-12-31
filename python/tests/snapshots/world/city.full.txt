@@ -386,6 +386,36 @@ EATING AND DRINKING
       Anyone with a coin and a story.
       A meal here: 5 bricks.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No one may be buried inside the walls.
+      A sickness was once blamed on graves too near the houses.
+    - No one may go masked outside of a feast.
+      A theft was once done by someone nobody could name.
+    - Watering wine or ale is a crime, and the barrel is poured into the street.
+      An innkeeper once watered a wedding's wine, and it has not been forgotten.
+    - Ballast may not be thrown into the harbour.
+      The harbour silts up, and dredging it costs a fortune.
+    - Working for pay during the Day of True Measures is forbidden.
+      Those who worked left the others to do the feast's chores alone.
+    - Nothing is bought or sold on the holy day.
+      A market once held on that day ended badly, and nobody has wanted to try again.
+    Who judges, and how:
+    - The crown's court sits at dawn on the first day of each month, and latecomers wait a month.
+    - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+    - A wronged party may accept a payment and drop the case, and many do.
+    Fines and sentences:
+    - Brawling in the street: a morning in the stocks.
+    - Burglary of a house: restitution of 17 towers and a public declaration of guilt.
+    - Stealing a horse: a flogging and a fine of 130 towers.
+    - Maiming someone: two years at the oars of the harbour boats.
+    - Robbing a temple: a brand on the hand, where all can see it.
+    - Piracy or wrecking: the gallows, and the body shown at the gate for a day.
+    How it really works:
+    - The poor pay in work what others pay in coin, so the same law weighs very differently.
+    - Anyone who reaches the temple door in time is safe for three nights.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Millminster
@@ -507,7 +537,7 @@ RUMOURS:
 4. The Silver Nails has stopped paying a certain levy, and Enora Kerrmoor has let it pass.
 5. Calrek Siltor and Melchor Hulmond have planted the same row of flowers on both sides of the fence between their yards.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
 1. Each wagon is a different one, repainted. They carry a single passenger hidden under the boards: debtors who are being smuggled out by someone who hates the creditors. Only a little is asked for the passage. Join the scheme, or tell the creditors.
 2. The sack contains the ledgers, which are being copied and hidden in case of an audit or a raid. The banker is prudent, not guilty, and has learned of a rival who plans to accuse him falsely. He would welcome a witness of good name.
 3. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.
@@ -553,5 +583,8 @@ LEGEND TRUTHS:
 - The Blue Mirror: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
 - The Dusty Signpost: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
 - Shrine of the Three Candles: A real remedy lies behind the legend, and a few among the Red Candle still make it in secret, because it works too well to be sold.
+
+WHO IS BOUGHT:
+- Jusenne Gorsel takes money to forget what was seen.
 
 ==========================================================================================

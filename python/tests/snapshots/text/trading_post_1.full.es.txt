@@ -235,6 +235,29 @@ COMER Y BEBER
     En la mesa:
     - Está mal visto levantarse antes de que se vacíe la olla.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Nadie puede comer ni regatear en las escaleras de un templo.
+      Las escaleras son para quienes esperan para rezar, no para hacer tratos.
+    - Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+      Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos.
+    - No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
+      Un verano de fiebres se achacó a un pozo pegado a un pozo negro.
+    - Está prohibido trabajar por un jornal durante el Día del Agua Dulce.
+      Quienes trabajaban dejaban a los demás solos con las tareas de la fiesta.
+    Quién juzga y cómo:
+    - La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
+    - Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días.
+    - Un duelo a bastones todavía puede zanjar un asunto de honor si ambas partes lo piden y los mayores aceptan.
+    Multas y castigos:
+    - Allanar una casa para robar: restitución de 18 monedas de oro y 5 de plata y confesión pública de la culpa.
+    - Robar un caballo: azotes y multa de 96 monedas de oro.
+    - Dejar lisiado a alguien: destierro por siete años.
+    - El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
+    Cómo funciona de verdad:
+    - Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -306,7 +329,7 @@ RUMORES:
 2. Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave.
 3. Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es cierto, y Savrin Colgarn lo sabe: lleva años encauzando las decisiones de Delric Coldun, y a Delric Coldun le conviene que sea así. Si Savrin Colgarn se marchara o cambiase de bando, Delric Coldun se quedaría sin rumbo, y hay quien espera ese día.
@@ -340,5 +363,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Plateado.
+
+QUIÉN ESTÁ COMPRADO:
+- Entre quienes juzgan hay al menos un amigo del Saco Perdido.
 
 ==========================================================================================

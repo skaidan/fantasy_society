@@ -287,6 +287,35 @@ tags: [settlement, village]
 
 - Followers of Angshire Spirits say a few words over the food before anyone touches it.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No bark may be stripped from a living tree.
+  - A stripped tree dies standing, and the wood is lost.
+- Whatever the sea casts up must be declared before anyone carries it home.
+  - Too many finds went home under a coat, and their owners came asking.
+- No stranger may sell retail without the leave of the Patient Plane.
+  - The masters do not mean to be undersold at their own door.
+- No debt may be claimed on the Night of Names.
+  - A feast was once ruined by a creditor at the table.
+
+### Who judges, and how
+
+- The head of the ruling house hears every case in person, between breakfast and the noon bell.
+- Tracks, broken branches and the barking of dogs are all heard as witnesses.
+
+### Fines and sentences
+
+- Fouling the street: a fine of 14 bricks.
+- Stealing cattle: restitution of 18 towers and a public declaration of guilt.
+- Maiming someone: a brand on the hand, where all can see it.
+- Piracy or wrecking: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.
+
 ## MODIFIERS
 
 - **density:** -20

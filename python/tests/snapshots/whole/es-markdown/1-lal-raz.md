@@ -501,6 +501,43 @@ tags: [settlement, capital]
 
 - Entre la gente Aj'Snaga, al huésped se le da de comer antes de preguntarle de dónde viene.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
+  - Lo que entraba de noche no pagaba nada y nadie lo revisaba.
+- Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan.
+  - Es el único día en que los dos bandos de cada riña comparten la calle.
+- Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio.
+  - Los mercaderes no quieren que un exceso de género les pille por sorpresa.
+- No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
+  - Un verano de fiebres se achacó a un pozo pegado a un pozo negro.
+- Nadie puede dormir en un portal que no sea suyo.
+  - La gente tropezaba con desconocidos en su propio umbral.
+- Un herrero no puede copiar una llave a partir de un molde de cera o barro.
+  - Una vez vaciaron un arcón sin un solo arañazo en la cerradura.
+
+### Quién juzga y cómo
+
+- El alto clero juzga en el claustro, y la sentencia se lee como una lección.
+- Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
+
+### Multas y castigos
+
+- Vender obra mala como buena: un mes de trabajo en los caminos.
+- Esquivar el peaje o los derechos: quince días de trabajo en la muralla.
+- Romper una paz jurada: multa de 3 tronos y 4 cetros para el templo y penitencia pública.
+- Allanar una casa para robar: un año de trabajo en la muralla con grilletes.
+- Dejar lisiado a alguien: peregrinación a pie y multa de 19 tronos y 5 cetros para el templo.
+- Soltar una barca o robar redes: restitución de 14 tronos y confesión pública de la culpa.
+- Robar en un templo: dos años al remo en las barcas del puerto.
+- La herejía declarada: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- A los hijos de las casas nobles rara vez se les ve en el cepo.
+
 ## RELATO (LORE)
 
 Capital: Lal'raz
@@ -636,7 +673,7 @@ RUMORES:\
 4\. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.\
 5\. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.\
 2\. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.\
@@ -705,6 +742,10 @@ VERDAD DE LAS LEYENDAS:
 - Las Nueve Llaves: La única persona que vio lo que pasó de verdad sigue viva, es muy anciana y vive en Lal'raz. Hablará con cualquiera que le lleve pastel de miel.
 - El Ábaco Firme: El único relato escrito lo guarda un encuadernador de Lal'raz, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
 - Altar de la Estrella Abierta: Quien ejerce la justicia en Lal'raz guarda un expediente cerrado sobre el asunto y se ha negado dos veces a dejar que alguien lo lea.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
 
 ## Poblaciones cercanas de este mundo
 

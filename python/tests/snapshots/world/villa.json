@@ -1832,6 +1832,172 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_sleep_in_a_doorway_that_is_not_their_",
+        "law": {
+          "en": "No one may sleep in a doorway that is not their own.",
+          "es": "Nadie puede dormir en un portal que no sea suyo."
+        },
+        "why": {
+          "en": "Householders tripped over strangers on their own thresholds.",
+          "es": "La gente tropezaba con desconocidos en su propio umbral."
+        }
+      },
+      {
+        "key": "no_work_with_a_hammer_may_be_done_while_the_temp",
+        "law": {
+          "en": "No work with a hammer may be done while the temple bell is sounding.",
+          "es": "No se puede trabajar a martillo mientras suena la campana del templo."
+        },
+        "why": {
+          "en": "The bell calls people to prayer, and hammers drown it out.",
+          "es": "La campana llama a rezar, y los martillos la tapan."
+        }
+      },
+      {
+        "key": "no_one_may_keep_a_rooster_inside_the_town",
+        "law": {
+          "en": "No one may keep a rooster inside the town.",
+          "es": "Nadie puede tener un gallo dentro del pueblo."
+        },
+        "why": {
+          "en": "The neighbours had lost enough sleep.",
+          "es": "El vecindario ya había perdido bastante sueño."
+        }
+      },
+      {
+        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
+        "law": {
+          "en": "No one may be arrested while the Day of Crowns is being kept, unless blood has been spilt.",
+          "es": "No se puede detener a nadie mientras se celebra el Día de las Coronas, salvo que haya habido sangre."
+        },
+        "why": {
+          "en": "Nobody would come to the feast if the law came with them.",
+          "es": "Nadie iría a la fiesta si la justicia fuera detrás."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The high clergy judge in the cloister, and a sentence is read out as a lesson.",
+        "es": "El alto clero juzga en el claustro, y la sentencia se lee como una lección."
+      },
+      {
+        "en": "A stranger's word needs a local to stand surety for it.",
+        "es": "La palabra de un forastero necesita que alguien del lugar responda por ella."
+      },
+      {
+        "en": "Members of the White Chisel are judged first by their own masters, and only the worst goes further.",
+        "es": "A la gente del Cincel Blanco la juzgan primero sus propios maestros, y solo lo más grave va más allá."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Stealing bread or food",
+          "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "a fine of 1 lamp and 1 candle and an apology in public",
+          "es": "multa de 1 lámpara y 1 vela y disculpa en público"
+        },
+        "severity": 1,
+        "fine": 110
+      },
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a day of penance, barefoot at the temple door",
+          "es": "un día de penitencia, descalzo ante la puerta del templo"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Resisting the watch",
+          "es": "Resistirse a la guardia"
+        },
+        "sentence": {
+          "en": "a fine of 2 lamps and 6 candles to the temple and a public penance",
+          "es": "multa de 2 lámparas y 6 velas para el templo y penitencia pública"
+        },
+        "severity": 2,
+        "fine": 260
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a flogging and a fine of 26 lamps",
+          "es": "azotes y multa de 26 lámparas"
+        },
+        "severity": 3,
+        "fine": 2600
+      },
+      {
+        "crime": {
+          "en": "Bribing an officer of the watch",
+          "es": "Sobornar a un oficial de la guardia"
+        },
+        "sentence": {
+          "en": "a pilgrimage on foot and a fine of 14 lamps to the temple",
+          "es": "peregrinación a pie y multa de 14 lámparas para el templo"
+        },
+        "severity": 3,
+        "fine": 1400
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "the loss of a finger, though only in the worst cases",
+          "es": "la pérdida de un dedo, aunque solo en los casos peores"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Open heresy",
+          "es": "La herejía declarada"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "The children of the noble houses are rarely seen in the stocks.",
+          "es": "A los hijos de las casas nobles rara vez se les ve en el cepo."
+        }
+      },
+      {
+        "text": {
+          "en": "Money buys a good speaker, and a good speaker buys a lot.",
+          "es": "El dinero compra un buen orador, y un buen orador consigue mucho."
+        }
+      },
+      {
+        "text": {
+          "en": "Pardons can be had from the temple for a generous enough offering.",
+          "es": "El templo concede indultos a cambio de una ofrenda lo bastante generosa."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Commerce - Trading focus\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar is part of the Vician Theocracy. It is found in Vigdiszar Parish, and the country around it is temperate deciduous forest. The folk here are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. In its dealings with its neighbours, Vicia is suspicious of Blesia and Runjord.\n\nIt has no walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nNot to be missed is The Patient Lock, a bank. Papers are never thrown away but folded into boats and stacked in the cellar. A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.\n\nThe Dusty Wheel is a guides' lodge. A journey is not sold until the traveller has walked once round the building, to test their boots. An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.\n\nThe Temple of the Gentle Lamp deserves a mention. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nIvrisa Danovik is the burgomaster who answers for Vigdiszar. She has lived 52 years. One learns quickly that she plays chess with a servant on the first day of each season and always loses on purpose. She would like nothing better than to be given a hint about a decision that cannot be made by reason. The Danovik family, craftsfolk, is her own, and she has her husband and a 16-year-old daughter under her roof.\n\nAt 36, Karsa Zordell watches over the order of Vigdiszar as a gate captain. She comes of the Zordell family, craftsfolk, and shares her table with her husband and three children. She is determined to see her name carved on something that will last. Nobody doubts that she wears a whistle on a cord and has been heard to blow it only once.\n\nLavenne Tirdorn, a woman in her early thirties, leads the worship of Vigdiszar as a warden. She lives in hope of being able to build a drum so deep that it can be felt in the ground. It is hard to miss that she sits very long in silence, and nobody dares ask if she sleeps. She is the head of the Tirdorn family, of noble stock, and has her father at home.\n\nAmong those who matter here is Corbin Tirdorn, 60, who runs The Patient Lock as a ledger keeper. He is the father of Lavenne Tirdorn, who heads the Tirdorn family. People say that he runs from bees, wasps and honest compliments. He hopes to ship a load of goods by river and have it arrive dry.\n\nKalvira Yarrin has seen 40 winters, and looks after The Dusty Wheel as a tracker. She wants to be paid in full for a job that was done years ago. She leads the Yarrin family, merchants, and lives with her sister. The first thing you notice is that she owns a very good knife and a very bad story about how she got it.\n\nDerric Zordell (37) is in charge of the Temple of the Gentle Lamp as a steward. There is one thing to know: he scatters grain on the steps for sparrows, as a sacrament of its own. He dreams of the day he can teach by example for a whole year and never preach once. He is the husband of Karsa Zordell, who heads the Zordell family.\n\nNeresse Uskovel is a woman in her early forties, and holds no title in Vigdiszar, but as a minstrel is the one people listen to. She would give a great deal to find the first wild strawberries of the summer. She is the sort who keeps a dish of small coins by the door, for whoever needs one. She belongs to the Uskovel family, people of little means, and keeps a household with her husband.\n\nBonira Sarmark wears no title in Vigdiszar, yet as a sellsword captain speaks for many. She is a woman in her early fifties. It is said of her that she never lets a younger recruit carry the heavier pack. She keeps her home with her mother. The Sarmark family are common folk. She longs to find out what a sealed letter says.\n\nMirana Gorkell, 39, holds no office in Vigdiszar, though as a carter she is often asked for advice. Her people, the Gorkell family, are people of little means. At home she has her husband and two children. She asks every visitor to tell of their home road and compares it to ours, unfavourably. She means to give a stranger the best seat by the fire.\n\nFACTIONS:\nThe Hands That Catch, a circle of midwives and wise women, takes its lead from Lavenne Tirdorn, a warden. It makes itself heard in a small way. For now it is working to keep the secrets of every family whose children the circle has delivered. The Hands That Catch promised The White Chisel a share of any inheritance it receives, and a will has just been read.\n\nThe White Chisel answers to Derric Zordell, a steward. It is a guild of craftsfolk. Its stated purpose is to win the goodwill of the townsfolk after a scandal of bad work. It is a force to be reckoned with in the settlement.\n\nSome ties between neighbours are common knowledge. Karsa Zordell has worked beside Kalvira Yarrin for twenty years and never taken a day off without asking leave. Mirana Gorkell has volunteered for every job that Neresse Uskovel disliked giving out. Derric Zordell and Lavenne Tirdorn both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Corbin Tirdorn walked to the next valley to fetch a healer for a child of Kalvira Yarrin. Derric Zordell and Neresse Uskovel keep orchards on either side of a hedge and compete for the first ripe fruit of the year.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Vigdiszar are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. Lavenne Tirdorn (warden) opens it and keeps order.\n\nThe Day of Crowns (summer): Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair. It is organised by The Hands That Catch.\n\nThe Day of Open Ledgers (winter): The shopkeepers and lenders of Vigdiszar set their account books on tables in the street, and anyone may read what they owe. Small debts are forgiven in public with a stamp and a cheer, and the large ones are promised a fair hearing.\n\nCustoms:\n- When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.\n- Whenever a child is born, a young tree is planted at the edge of Vigdiszar, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.\n\nRUMOURS:\n1. The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.\n2. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\n3. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.",

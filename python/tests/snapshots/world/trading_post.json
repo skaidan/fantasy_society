@@ -1811,6 +1811,133 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "whatever_the_sea_casts_up_must_be_declared_befor",
+        "law": {
+          "en": "Whatever the sea casts up must be declared before anyone carries it home.",
+          "es": "Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa."
+        },
+        "why": {
+          "en": "Too many finds went home under a coat, and their owners came asking.",
+          "es": "Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar."
+        }
+      },
+      {
+        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "law": {
+          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
+          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+        },
+        "why": {
+          "en": "If oaths can be broken, no bargain or testimony is safe.",
+          "es": "Si se puede jurar en falso, no hay trato ni testimonio seguro."
+        }
+      },
+      {
+        "key": "hunting_with_snares_near_the_paths_is_forbidden",
+        "law": {
+          "en": "Hunting with snares near the paths is forbidden.",
+          "es": "Está prohibido cazar con lazo cerca de los caminos."
+        },
+        "why": {
+          "en": "A walker lost the use of a foot to a snare.",
+          "es": "Un caminante se quedó cojo por culpa de un lazo."
+        }
+      },
+      {
+        "key": "no_blow_may_be_struck_during_day_old_quarrels_mu",
+        "law": {
+          "en": "No blow may be struck during the Day of the Wheel: old quarrels must wait.",
+          "es": "Nadie puede dar un golpe durante el Día de la Rueda: las viejas rencillas esperan."
+        },
+        "why": {
+          "en": "It is the one day when both sides of every quarrel share the street.",
+          "es": "Es el único día en que los dos bandos de cada riña comparten la calle."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The keeper of the post holds court in the common room, with the travellers as audience.",
+        "es": "Quien regenta la posta celebra juicio en la sala común, con los viajeros de público."
+      },
+      {
+        "en": "The accused speaks last and may call a friend to vouch for them.",
+        "es": "El acusado habla el último y puede pedir a alguien que responda por él."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Selling short measure",
+          "es": "Vender de menos"
+        },
+        "sentence": {
+          "en": "a fine of 6 bridges and an apology in public",
+          "es": "multa de 6 puentes y disculpa en público"
+        },
+        "severity": 1,
+        "fine": 60
+      },
+      {
+        "crime": {
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
+        },
+        "sentence": {
+          "en": "restitution of 92 towers and a public declaration of guilt",
+          "es": "restitución de 92 torres y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 9200
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Murder",
+          "es": "El asesinato"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Foreign merchants are fined rather than locked up, since a locked merchant spends nothing.",
+          "es": "A los mercaderes de fuera se les multa en vez de encerrarlos, porque encerrados no gastan."
+        }
+      },
+      {
+        "text": {
+          "en": "Anyone who reaches the temple door in time is safe for three nights.",
+          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+        }
+      },
+      {
+        "text": {
+          "en": "Zavira Cellarin takes money to forget what was seen.",
+          "es": "Zavira Cellarin cobra por olvidar lo que ha visto."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Deepdean\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Established\nSPECIALTY: Unusual shipping methods\n\nThis huge trading post serves as a meeting place for travelers, and it is always full of people coming and going.\nThe settlement is tidy and plainly decorated, and its people are outgoing and cheer the arrival of visitors.\n\nDeepdean answers to the Principality of Thornland. It lies in Edredia County, and the country around it is temperate rainforest. The folk here are of the Angshire culture, and the faith here is Angshire Spirits. Thornland is on good terms with Runjord.\n\nIt has no walls. No map of its streets and buildings exists, so they are left to the storyteller.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Balanced\n- Leadership: Elected leader\n- Law Enforcement: Small guard\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Alchemist, Tavern, Cooper, Carpenter, Leatherworker, Weaver, Mason, Bank, Artist, Potter, Armor Smith, Scribe, Herbalist, Blacksmith\nServices: Stables, Caravan Master, Inn\nWorship: Cult Location\n\nNOTABLE PLACES:\nA mage's tower is called The Silver Prism. A soft chime sounds in the walls each time a door opens, and the pitch depends on who has entered. The sign above the door has changed its wording three times without anyone repainting it, and the owners claim not to mind.\n\nA weaver's workshop goes by the name of The Steady Shuttle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. A single order once took four years to complete, and the customer, when she finally returned, said it was the first time she had been early.\n\nPEOPLE:\nArdeva Calderin, a woman in her early forties, is the chief magistrate who rules Deepdean. She has made up her mind to find a dress or coat in the very colour of the dawn. Those who meet her notice that she rewards the bearer of bad news with a cup of wine, and the bearer of good news with a long look. She belongs to the Calderin family, common folk, and keeps a household with her wife and three daughters.\n\nZavira Cellarin watches over the order of Deepdean as a guard lieutenant, and is 28 years old. She comes of the Cellarin family, common folk, and shares her table with her husband and two children. She would give a great deal to restore the good name of somebody blamed unjustly. The first thing you notice is that she looks at a stranger's boots before looking at the face.\n\nAmong those who matter here is Torben Nelbrake, 63, who looks after the worship of Deepdean as a master of rites. He is someone who carries a small bowl for collecting rain and offers it to the sick. He is one of the Nelbrake family, common folk. He lives with his sister. He hopes to mend the old altar cloth with the same pattern.\n\nRavissa Calderin has charge of The Silver Prism as an astronomer. She has lived 37 years. She dreams of the day she can be rid of a nightmare that comes every year. She is the wife of Ardeva Calderin, who heads the Calderin family. People say that she chews a sprig of mint and points with it.\n\nHarlan Dremond has seen 60 winters, and answers for The Steady Shuttle as a weaver. His people, the Dremond family, are common folk. At home he has his mother. Nobody doubts that he listens with the whole body, leaning forward and nodding too much. He wants to be forgiven for something without having to say what it was.\n\nAt 57, Quenara Casvane holds no office in Deepdean, though as a wealthy merchant she is often asked for advice. She longs to refuse an offer that insults the goods and have it respected. There is one thing to know: she can name the origin of any cloth, spice or timber with a sniff. She comes from the Casvane family, common folk, and shares a home with her husband.\n\nVorkia Alverand, 33, has no office in Deepdean, yet as a trapper is the one people turn to. It is hard to miss that she shifts her weight from foot to foot when told good news. She shares a roof with her husband and a 10-year-old daughter: the Alverand family, common folk. More than anything, she wants to be caught in a thunderstorm on a hilltop and laugh about it.\n\nIt is worth asking after Dalmin Gritor, an elderly man, who holds no title in Deepdean, but as an old huntsman is the one people listen to. He cooks too much and presses the rest on whoever is near. Sooner or later, he intends to find the source of the strange noise in the walls. The Gritor family, common folk, is his own, and he has his wife, his father and a 38-year-old son under his roof.\n\nFACTIONS:\nThe Steady Ledger is a company of merchants, and its leader is Harlan Dremond, a weaver. It makes no secret of wanting to have the tolls lowered for its own caravans. Some listen when it speaks, though most do not. The founders of The Quiet Candle and The Steady Ledger quarrelled over a bell, and it was never hung. The Steady Ledger sells below cost whatever Ravissa Calderin sells, and has done so for a year.\n\nThe Quiet Candle is a religious order of Angshire Spirits. At its head is Torben Nelbrake, a master of rites. It hopes to win a garden where the herbs for the sick can be grown. Few fear it, and a few rely on it.\n\nSome ties between neighbours are common knowledge. Torben Nelbrake knocked down the lean-to that Quenara Casvane had built against a shared wall. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Deepdean is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. It opens with a ceremony of The Quiet Candle. This year a storm is brewing out at sea, and the launch may have to be put off.\n\nThe Day of the Wheel (summer): The carters of Deepdean bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Night of Names (autumn): After dark the names of everyone who died in the past year are read aloud in the square, one by one, and a small light is set down for each. Nobody speaks between the names, and the lights are left to burn out by themselves. Torben Nelbrake (master of rites) opens it and keeps order.\n\nCustoms:\n- Nobody whistles on the shore, in a boat or on a quay, for fear of calling up the wind. A person who forgets scratches the mast three times and spits over the side.\n- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.\n\nRUMOURS:\n1. The herbalists and the cooks of the place have all been invited to a feast in Runjord, and they will not say why.\n2. Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.\n3. Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.",

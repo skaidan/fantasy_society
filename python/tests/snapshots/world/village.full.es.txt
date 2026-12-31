@@ -207,6 +207,29 @@ COMER Y BEBER
     En la mesa:
     - La primera hogaza de cada hornada se deja en el santuario de Redwald Deities.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Llevar una ganzúa ya es delito, fuera para lo que fuera.
+      Nadie ha dado nunca una buena razón para llevar una.
+    - No se puede talar un árbol para venderlo sin la marca del guardabosques.
+      La marca del guardabosques señala qué árboles se pueden perder.
+    - Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
+      Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
+    - El enjambre es de quien lo siga sin pisar tierra arada.
+      La miel da para pelearse, y los sembrados no son para pisarlos.
+    Quién juzga y cómo:
+    - No hay juez: el vecindario se junta donde se cruzan los caminos y decide a voces y a mano alzada.
+    - Lo que se le encuentre encima pesa más que lo que nadie diga.
+    Multas y castigos:
+    - Ensuciar la calle: multa de 16 ladrillos.
+    - Robar herramientas: diez azotes en la plaza.
+    - Robar un caballo: restitución de 89 torres y confesión pública de la culpa.
+    - Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
+    - El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
+    Cómo funciona de verdad:
+    - La ley es severa sobre el papel y va cansada por la calle.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -13
@@ -277,7 +300,7 @@ RUMORES:
 2. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.
 3. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 2. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.
 3. La carta trata de lo que comparten Cedrin Fantor y Ontara Prugren, y contiene una propuesta que ninguna familia ha oído. En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación. La casa equivocada la ha leído y ha empezado a hacer planes. Una visita rápida aún podría salvar la propuesta.
@@ -302,5 +325,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Cuervo Paciente.
+
+QUIÉN ESTÁ COMPRADO:
+- Tavric Corrimar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
 
 ==========================================================================================

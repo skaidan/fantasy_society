@@ -337,6 +337,36 @@ tags: [settlement, villa]
 - Entre la gente Aj'Snaga, se sirve primero a los mayores y nadie empieza antes que ellos.
 - Los fieles de Serpents Spirits dicen unas palabras sobre la comida antes de que nadie la toque.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+  - Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos.
+- No se puede trabajar a martillo mientras suena la campana del templo.
+  - La campana llama a rezar, y los martillos la tapan.
+- Toda venta que pase de cierta suma es nula si no la anota un escribano.
+  - Demasiados tratos acababan con dos versiones del precio.
+
+### Quién juzga y cómo
+
+- Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar.
+- Bastan dos testigos que coincidan; uno solo es habladuría.
+
+### Multas y castigos
+
+- Esquivar el peaje o los derechos: quince días remendando redes y muelles.
+- Allanar una casa para robar: dos años al remo en las barcas del puerto.
+- Robar un caballo: restitución de 51 torres y confesión pública de la culpa.
+- Dejar lisiado a alguien: destierro por siete años.
+- Soltar una barca o robar redes: azotes y multa de 15 torres y 5 puentes.
+- Robar en un templo: una marca a fuego en la mano, a la vista de todos.
+- La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- Las penas son duras para que haga falta aplicarlas pocas veces.
+
 ## RELATO (LORE)
 
 Villa: Zassen
@@ -423,7 +453,7 @@ RUMORES:\
 2\. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\
 3\. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.\
 2\. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.\
@@ -462,6 +492,10 @@ VERDAD DE LAS LEYENDAS:
 - El Sello Cuidadoso: El único relato escrito lo guarda un encuadernador de Zassen, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
 - El Huso Paciente: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Fiora Gunmark lleva en privado la cuenta de las fechas.
 - Las Nueve Estrellas: Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Zassen y nunca lo han reconocido.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Basko Zildar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
 
 ## Poblaciones cercanas de este mundo
 

@@ -209,6 +209,29 @@ COMER Y BEBER
     - La sal nunca se pasa de mano en mano, solo se deja sobre la mesa.
     - Durante «El Día de las Lámparas Perdidas» se deja un sitio en la mesa para quien no pudo venir.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Nadie puede comer ni regatear en las escaleras de un templo.
+      Las escaleras son para quienes esperan para rezar, no para hacer tratos.
+    - No se puede conservar un perro que haya mordido dos veces.
+      Un perro del que todos estaban avisados mordió de gravedad a una criatura.
+    - Sacar el acero en una boda, un entierro o un mercado dobla el castigo.
+      Así un entierro acabó una vez en dos.
+    - El pan no se vende a ojo: si el comprador lo pide, va a la balanza.
+      Las hogazas menguaban y el precio no.
+    Quién juzga y cómo:
+    - La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía.
+    - Huellas, ramas rotas y ladridos se escuchan como testigos.
+    - Un duelo a bastones todavía puede zanjar un asunto de honor si ambas partes lo piden y los mayores aceptan.
+    Multas y castigos:
+    - Profanar un día sagrado: quince días en el peor frente de la mina.
+    - Robar ganado: restitución de 9 monedas de oro y confesión pública de la culpa.
+    - Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+    - El asesinato: la horca.
+    Cómo funciona de verdad:
+    - La mitad de los delitos no llega a juicio, porque nadie se atreve a señalar al culpable.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5
@@ -278,7 +301,7 @@ RUMORES:
 2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.
 3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.
 3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
@@ -310,5 +333,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Mucho entra de noche y no pasa por ningún libro.
+
+QUIÉN ESTÁ COMPRADO:
+- El templo concede indultos a cambio de una ofrenda lo bastante generosa.
 
 ==========================================================================================

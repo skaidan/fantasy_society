@@ -1206,6 +1206,138 @@
     "more": 0,
     "customs": []
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
+        "law": {
+          "en": "No one may be arrested while the Night of Masks is being kept, unless blood has been spilt.",
+          "es": "No se puede detener a nadie mientras se celebra la Noche de las Máscaras, salvo que haya habido sangre."
+        },
+        "why": {
+          "en": "Nobody would come to the feast if the law came with them.",
+          "es": "Nadie iría a la fiesta si la justicia fuera detrás."
+        }
+      },
+      {
+        "key": "bees_that_swarm_belong_to_whoever_follows_them_w",
+        "law": {
+          "en": "Bees that swarm belong to whoever follows them without crossing a ploughed field.",
+          "es": "El enjambre es de quien lo siga sin pisar tierra arada."
+        },
+        "why": {
+          "en": "Honey is worth quarrelling over, and crops are not for trampling.",
+          "es": "La miel da para pelearse, y los sembrados no son para pisarlos."
+        }
+      },
+      {
+        "key": "the_hearths_must_be_banked_before_the_last_bell",
+        "law": {
+          "en": "The hearths must be banked before the last bell.",
+          "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
+        },
+        "why": {
+          "en": "A spark from a fire left burning once took half a street.",
+          "es": "Una chispa de un fuego que quedó encendido se llevó media calle."
+        }
+      },
+      {
+        "key": "carrying_a_covered_lantern_by_the_water_or_the_b",
+        "law": {
+          "en": "Carrying a covered lantern by the water or the back lanes after midnight is forbidden.",
+          "es": "Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones."
+        },
+        "why": {
+          "en": "Too many things changed hands in the dark.",
+          "es": "Demasiadas cosas cambiaban de manos a oscuras."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A council of the oldest householders meets at the threshing floor when there is something to settle.",
+        "es": "Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver."
+      },
+      {
+        "en": "Witnesses swear with a hand on the altar cloth, and few dare lie that way.",
+        "es": "Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Public drunkenness",
+          "es": "Embriaguez pública"
+        },
+        "sentence": {
+          "en": "a morning in the stocks",
+          "es": "una mañana en el cepo"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Letting beasts into another's field",
+          "es": "Meter ganado en campo ajeno"
+        },
+        "sentence": {
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fine of 7 silver and nobody trading with them until it is paid",
+          "es": "multa de 7 monedas de plata y nadie le vende nada hasta que pague"
+        },
+        "severity": 2,
+        "fine": 70
+      },
+      {
+        "crime": {
+          "en": "Stealing cattle",
+          "es": "Robar ganado"
+        },
+        "sentence": {
+          "en": "restitution of 15 gold and a public declaration of guilt",
+          "es": "restitución de 15 monedas de oro y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 1500
+      },
+      {
+        "crime": {
+          "en": "Setting fire to a house or a barn",
+          "es": "Incendiar una casa o un granero"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "With no watch to speak of, the law is only as strong as the neighbours who back it.",
+          "es": "Sin guardia de la que hablar, la ley vale lo que valgan los vecinos que la respalden."
+        }
+      },
+      {
+        "text": {
+          "en": "Among those who judge there is at least one friend of the Crumb Thieves.",
+          "es": "Entre quienes juzgan hay al menos un amigo de los Ladrones de Migas."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Plague - Disease outbreak (Minor)",

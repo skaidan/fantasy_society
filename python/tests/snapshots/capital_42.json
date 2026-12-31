@@ -3061,6 +3061,155 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "the_hearths_must_be_banked_before_the_last_bell",
+        "law": {
+          "en": "The hearths must be banked before the last bell.",
+          "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
+        },
+        "why": {
+          "en": "A spark from a fire left burning once took half a street.",
+          "es": "Una chispa de un fuego que quedó encendido se llevó media calle."
+        }
+      },
+      {
+        "key": "whistling_on_the_quay_is_forbidden_while_the_boa",
+        "law": {
+          "en": "Whistling on the quay is forbidden while the boats are out.",
+          "es": "Está prohibido silbar en el muelle mientras las barcas están fuera."
+        },
+        "why": {
+          "en": "Sailors hold that whistling calls up the wind.",
+          "es": "La gente de mar sostiene que silbar llama al viento."
+        }
+      },
+      {
+        "key": "no_one_may_sell_wholesale_without_telling_fac_th",
+        "law": {
+          "en": "No one may sell wholesale without telling the Black Coin the price first.",
+          "es": "Nadie puede vender al por mayor sin avisar antes a la Moneda Negra del precio."
+        },
+        "why": {
+          "en": "The merchants will not be surprised by a glut.",
+          "es": "Los mercaderes no quieren que un exceso de género les pille por sorpresa."
+        }
+      },
+      {
+        "key": "carrying_a_covered_lantern_by_the_water_or_the_b",
+        "law": {
+          "en": "Carrying a covered lantern by the water or the back lanes after midnight is forbidden.",
+          "es": "Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones."
+        },
+        "why": {
+          "en": "Too many things changed hands in the dark.",
+          "es": "Demasiadas cosas cambiaban de manos a oscuras."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
+      },
+      {
+        "en": "The word of the watch counts as two witnesses.",
+        "es": "La palabra de la guardia vale por dos testigos."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Stealing bread or food",
+          "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "an afternoon on the pillory with a sign round the neck",
+          "es": "una tarde en la picota con un cartel al cuello"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a night locked in the guardhouse",
+          "es": "una noche encerrado en el cuerpo de guardia"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "two days in the stocks on market days",
+          "es": "dos días de mercado en el cepo"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Selling shoddy work as good",
+          "es": "Vender obra mala como buena"
+        },
+        "sentence": {
+          "en": "a fine of 2 gold and 1 silver and the loss of the goods",
+          "es": "multa de 2 monedas de oro y 1 de plata y pérdida de la mercancía"
+        },
+        "severity": 2,
+        "fine": 210
+      },
+      {
+        "crime": {
+          "en": "Cutting a boat adrift or stealing nets",
+          "es": "Soltar una barca o robar redes"
+        },
+        "sentence": {
+          "en": "a flogging and a fine of 11 gold and 5 silver",
+          "es": "azotes y multa de 11 monedas de oro y 5 de plata"
+        },
+        "severity": 3,
+        "fine": 1150
+      },
+      {
+        "crime": {
+          "en": "Treason",
+          "es": "La traición"
+        },
+        "sentence": {
+          "en": "forced labour for life",
+          "es": "trabajos forzados de por vida"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Sentences grow softer in the weeks before an election or a new council.",
+          "es": "Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo."
+        }
+      },
+      {
+        "text": {
+          "en": "Anyone who reaches the temple door in time is safe for three nights.",
+          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+        }
+      },
+      {
+        "text": {
+          "en": "No witness against the Old Fox has lasted long enough to testify twice.",
+          "es": "Ningún testigo contra El Zorro Viejo ha durado lo bastante para declarar dos veces."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 4,
     "government_buildings": [

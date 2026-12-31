@@ -253,6 +253,36 @@ tags: [settlement, village]
 
 - The first loaf of each batch is left at the shrine for Redwald Deities.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- Carrying a picklock is itself a crime, whatever it was for.
+  - Nobody has ever given a good reason for having one.
+- No tree may be felled for sale without the warden's mark.
+  - The warden's mark tells which trees can be spared.
+- Whatever the sea casts up must be declared before anyone carries it home.
+  - Too many finds went home under a coat, and their owners came asking.
+- Bees that swarm belong to whoever follows them without crossing a ploughed field.
+  - Honey is worth quarrelling over, and crops are not for trampling.
+
+### Who judges, and how
+
+- There is no judge: the neighbours gather where the roads meet and decide by shouting and show of hands.
+- What was found on the person counts for more than what anyone says about it.
+
+### Fines and sentences
+
+- Fouling the street: a fine of 17 bricks.
+- Stealing tools: ten lashes in the square.
+- Stealing a horse: restitution of 65 towers and a public declaration of guilt.
+- Maiming someone: two years at the oars of the harbour boats.
+- Murder: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- The law is strict on paper and tired in the street.
+
 ## MODIFIERS
 
 - **density:** -13
@@ -325,7 +355,7 @@ RUMOURS:\
 2\. They say a bride was seen crying in the dress shop, and that it was happiness.\
 3\. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 
 1\. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.\
 2\. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.\
@@ -356,6 +386,10 @@ LEGEND TRUTHS:
 TRADE SECRETS:
 
 - Behind the honest stalls, the real hand on the trade is that of the Patient Raven.
+
+WHO IS BOUGHT:
+
+- Tavric Corrimar has a relative in trouble, and someone knows it and uses it.
 
 ## Nearby towns in this world
 

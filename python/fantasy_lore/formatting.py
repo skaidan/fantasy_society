@@ -8,6 +8,7 @@ from .festivals import festivals_report_section
 from .food import food_report_section
 from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
+from .laws import laws_report_section
 from .legends import legends_report_section
 from .map_lore import map_report_section
 from .map_places import GROUP_KEYS
@@ -330,6 +331,7 @@ def settlement_report(
         prices_report_section(s, language),
         trade_report_section(s, language),
         food_report_section(s, language),
+        laws_report_section(s, language),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),

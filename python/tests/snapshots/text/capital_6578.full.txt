@@ -422,6 +422,37 @@ EATING AND DRINKING
     At table:
     - Salt is never passed from hand to hand, only set down.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - Turning a traveller away from the door in a storm is forbidden.
+      A traveller was once found frozen a few steps from a lit window.
+    - No work with a hammer may be done while the temple bell is sounding.
+      The bell calls people to prayer, and hammers drown it out.
+    - Galloping past a house where someone lies sick is forbidden.
+      The sick need quiet, and a startled household once lost one of its own.
+    - No cart may be driven faster than a walking man through the streets.
+      A child was knocked down in a narrow street.
+    - Watering wine or ale is a crime, and the barrel is poured into the street.
+      An innkeeper once watered a wedding's wine, and it has not been forgotten.
+    - Every household must keep a full bucket by the door from dusk to dawn.
+      The first bucket thrown is worth twenty that come later.
+    Who judges, and how:
+    - The crown's court sits at dawn on the first day of each month, and latecomers wait a month.
+    - Advocates may be hired, and the good ones cost more than the fine.
+    - A sentence of death needs the seal of the crown before it is carried out.
+    Fines and sentences:
+    - Fouling the street: a morning in the stocks.
+    - Disrespect at the temple: sweeping the market square for three days.
+    - Resisting the watch: a month of work on the roads.
+    - Stealing a horse: a fine of 180 gold and a year of work to pay it off.
+    - Maiming someone: a brand on the hand, where all can see it.
+    - Forging a seal or a contract: exile for seven years.
+    - Robbing a temple: restitution of 29 gold and a public declaration of guilt.
+    - Treason: the gallows, and the body shown at the gate for a day.
+    How it really works:
+    - The children of the noble houses are rarely seen in the stocks.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne
@@ -551,7 +582,7 @@ RUMOURS:
 4. Emric Prubrand has taken to going home the long way, and comes back with a smile that he does not explain.
 5. Kolvar Pardovan was seen three evenings this month at the back door of a house that is not his own.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. A donor pays for the low note: a man whose daughter was lost on such a day and who wishes to be reminded. The donation is huge. The temple's officers have started to compete over who will ring the bells on those days. Remember the donor, or inquire after the daughter.
 2. The marks are the work of a rent-collector's boy, who was told to mark the houses where the occupants are behind on their dues. The households guess and are afraid of eviction. The collector means only to push for payment, and a joint petition could soften him.
 3. The judge is being blackmailed over an old youthful indiscretion. He is a decent man in a hard position, and he hates what he is doing. If the blackmailer is identified and stopped, the judge will make amends.
@@ -623,5 +654,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Behind the honest stalls, the real hand on the trade is that of the Quiet Dagger.
+
+WHO IS BOUGHT:
+- Kolvar Pardovan takes money to forget what was seen.
 
 ==========================================================================================

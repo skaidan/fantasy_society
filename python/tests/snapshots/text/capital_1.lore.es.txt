@@ -131,7 +131,7 @@ RUMORES:
 4. El Roble Paciente ha acogido a un pupilo de padres desconocidos, y todo el mundo tiene su teoría.
 5. Los banquetes de la Pluma Vieja se alargan, y los invitados salen más callados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es mudo a causa de una herida y es un criado fiel que busca al hijo de su difunto amo, enviado a criarse aquí en secreto. El hijo es ya adulto y no lo sabe. El criado lleva una herencia y el aviso de que un pariente quiere muerto al heredero.
@@ -193,3 +193,6 @@ VERDAD DE LAS LEYENDAS:
 - La Brújula Callada: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
 - Las Dos Puertas: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Zelvenne Gridren lleva en privado la cuenta de las fechas.
 - Templo de la Puerta Olvidada: De verdad hay algo bajo el Templo de la Puerta Olvidada: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+
+QUIÉN ESTÁ COMPRADO:
+- Burnisa Abrimar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.

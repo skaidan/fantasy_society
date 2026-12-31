@@ -494,6 +494,42 @@ tags: [settlement, capital]
 
 - La gente Kentian no come la primera pesca de la primavera, que devuelve al agua.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- No se puede descortezar un árbol vivo.
+  - Un árbol descortezado muere en pie, y la madera se pierde.
+- Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+  - Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos.
+- El pan no se vende a ojo: si el comprador lo pide, va a la balanza.
+  - Las hogazas menguaban y el precio no.
+- Está prohibido silbar en el muelle mientras las barcas están fuera.
+  - La gente de mar sostiene que silbar llama al viento.
+- No se puede detener a nadie mientras se celebra el Día de las Medidas Justas, salvo que haya habido sangre.
+  - Nadie iría a la fiesta si la justicia fuera detrás.
+- En el día sagrado no se compra ni se vende.
+  - Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo.
+
+### Quién juzga y cómo
+
+- El tribunal real se reúne al alba el primer día de cada mes, y quien llega tarde espera un mes.
+- Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
+- La parte agraviada puede aceptar un pago y retirar la denuncia, y muchos lo hacen.
+
+### Multas y castigos
+
+- Pelearse en la calle: una mañana en el cepo.
+- Robar un caballo: restitución de 165 torres y confesión pública de la culpa.
+- Dejar lisiado a alguien: un año de trabajo en la muralla con grilletes.
+- Falsificar un sello o un contrato: una marca a fuego en la mano, a la vista de todos.
+- Robar en un templo: dos años al remo en las barcas del puerto.
+- La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- El dinero compra un buen orador, y un buen orador consigue mucho.
+
 ## RELATO (LORE)
 
 Capital: Millminster
@@ -629,7 +665,7 @@ RUMORES:\
 4\. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.\
 5\. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.\
 2\. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.\
@@ -695,6 +731,10 @@ VERDAD DE LAS LEYENDAS:
 - El Estandarte Vigilante: Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Kolben Dalmoor ya ha ido a verlo.
 - El Susurro Callado: Quien gobierna Millminster fomenta el cuento porque mantiene a la gente lejos del Susurro Callado después del anochecer, lo que le conviene para un asunto privado.
 - Catedral de la Lluvia Fiel: Dentro de la Luna de Cobre los enterradores saben que la tumba del cuento se cavó dos veces, y cuál de las dos está vacía.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
 
 ## Poblaciones cercanas de este mundo
 

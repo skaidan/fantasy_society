@@ -3275,6 +3275,194 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "gates",
+        "law": {
+          "en": "No load may pass the gates once they are shut at dusk.",
+          "es": "Ninguna carga puede cruzar las puertas una vez cerradas al anochecer."
+        },
+        "why": {
+          "en": "Goods slipped in after dark paid nothing and were never looked at.",
+          "es": "Lo que entraba de noche no pagaba nada y nadie lo revisaba."
+        }
+      },
+      {
+        "key": "no_blow_may_be_struck_during_day_old_quarrels_mu",
+        "law": {
+          "en": "No blow may be struck during the Night of the Great Light: old quarrels must wait.",
+          "es": "Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan."
+        },
+        "why": {
+          "en": "It is the one day when both sides of every quarrel share the street.",
+          "es": "Es el único día en que los dos bandos de cada riña comparten la calle."
+        }
+      },
+      {
+        "key": "no_one_may_sell_wholesale_without_telling_fac_th",
+        "law": {
+          "en": "No one may sell wholesale without telling the Patient Ledger the price first.",
+          "es": "Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio."
+        },
+        "why": {
+          "en": "The merchants will not be surprised by a glut.",
+          "es": "Los mercaderes no quieren que un exceso de género les pille por sorpresa."
+        }
+      },
+      {
+        "key": "no_well_may_be_dug_within_twenty_paces_of_a_priv",
+        "law": {
+          "en": "No well may be dug within twenty paces of a privy or a tannery.",
+          "es": "No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría."
+        },
+        "why": {
+          "en": "A summer of fevers was traced to a well beside a cesspit.",
+          "es": "Un verano de fiebres se achacó a un pozo pegado a un pozo negro."
+        }
+      },
+      {
+        "key": "no_one_may_sleep_in_a_doorway_that_is_not_their_",
+        "law": {
+          "en": "No one may sleep in a doorway that is not their own.",
+          "es": "Nadie puede dormir en un portal que no sea suyo."
+        },
+        "why": {
+          "en": "Householders tripped over strangers on their own thresholds.",
+          "es": "La gente tropezaba con desconocidos en su propio umbral."
+        }
+      },
+      {
+        "key": "a_smith_may_not_copy_a_key_from_a_print_in_wax_o",
+        "law": {
+          "en": "A smith may not copy a key from a print in wax or clay.",
+          "es": "Un herrero no puede copiar una llave a partir de un molde de cera o barro."
+        },
+        "why": {
+          "en": "A strongbox was once emptied without a scratch on its lock.",
+          "es": "Una vez vaciaron un arcón sin un solo arañazo en la cerradura."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The high clergy judge in the cloister, and a sentence is read out as a lesson.",
+        "es": "El alto clero juzga en el claustro, y la sentencia se lee como una lección."
+      },
+      {
+        "en": "Written contracts and account books are preferred to anyone's memory.",
+        "es": "Los contratos escritos y los libros de cuentas valen más que la memoria de nadie."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Selling shoddy work as good",
+          "es": "Vender obra mala como buena"
+        },
+        "sentence": {
+          "en": "a month of work on the roads",
+          "es": "un mes de trabajo en los caminos"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Dodging the toll or the dues",
+          "es": "Esquivar el peaje o los derechos"
+        },
+        "sentence": {
+          "en": "a fortnight of labour on the walls",
+          "es": "quince días de trabajo en la muralla"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Breaking a sworn promise of peace",
+          "es": "Romper una paz jurada"
+        },
+        "sentence": {
+          "en": "a fine of 3 thrones and 4 sceptres to the temple and a public penance",
+          "es": "multa de 3 tronos y 4 cetros para el templo y penitencia pública"
+        },
+        "severity": 2,
+        "fine": 340
+      },
+      {
+        "crime": {
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
+        },
+        "sentence": {
+          "en": "a year of labour on the walls in irons",
+          "es": "un año de trabajo en la muralla con grilletes"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a pilgrimage on foot and a fine of 19 thrones and 5 sceptres to the temple",
+          "es": "peregrinación a pie y multa de 19 tronos y 5 cetros para el templo"
+        },
+        "severity": 3,
+        "fine": 1950
+      },
+      {
+        "crime": {
+          "en": "Cutting a boat adrift or stealing nets",
+          "es": "Soltar una barca o robar redes"
+        },
+        "sentence": {
+          "en": "restitution of 14 thrones and a public declaration of guilt",
+          "es": "restitución de 14 tronos y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 1400
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Open heresy",
+          "es": "La herejía declarada"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "The children of the noble houses are rarely seen in the stocks.",
+          "es": "A los hijos de las casas nobles rara vez se les ve en el cepo."
+        }
+      },
+      {
+        "text": {
+          "en": "Two of the richest households keep a list of who has been paid and how much.",
+          "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

@@ -2447,6 +2447,199 @@
     "more": 0,
     "customs": []
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "coins_from_outside_must_be_changed_at_the_offici",
+        "law": {
+          "en": "Coins from outside must be changed at the official table and nowhere else.",
+          "es": "La moneda de fuera se cambia en la mesa oficial y en ningún otro sitio."
+        },
+        "why": {
+          "en": "Clipped and false coins came in with strangers.",
+          "es": "Con los forasteros entraba moneda recortada y falsa."
+        }
+      },
+      {
+        "key": "selling_charms_within_sight_of_the_temple_door_i",
+        "law": {
+          "en": "Selling charms within sight of the temple door is forbidden.",
+          "es": "Está prohibido vender amuletos a la vista de la puerta del templo."
+        },
+        "why": {
+          "en": "Pilgrims were being sold trinkets as if the temple had blessed them.",
+          "es": "A los peregrinos les vendían baratijas como si el templo las hubiera bendecido."
+        }
+      },
+      {
+        "key": "galloping_past_a_house_where_someone_lies_sick_i",
+        "law": {
+          "en": "Galloping past a house where someone lies sick is forbidden.",
+          "es": "Está prohibido pasar al galope ante una casa donde hay un enfermo."
+        },
+        "why": {
+          "en": "The sick need quiet, and a startled household once lost one of its own.",
+          "es": "Los enfermos necesitan calma, y una casa perdió a uno de los suyos por un sobresalto."
+        }
+      },
+      {
+        "key": "no_cart_may_be_driven_faster_than_a_walking_man_",
+        "law": {
+          "en": "No cart may be driven faster than a walking man through the streets.",
+          "es": "Ningún carro puede ir por las calles más deprisa que una persona a pie."
+        },
+        "why": {
+          "en": "A child was knocked down in a narrow street.",
+          "es": "Una criatura fue atropellada en una calle estrecha."
+        }
+      },
+      {
+        "key": "no_innkeeper_may_keep_a_traveller_s_baggage_agai",
+        "law": {
+          "en": "No innkeeper may keep a traveller's baggage against a debt for more than a week.",
+          "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
+        },
+        "why": {
+          "en": "Travellers stranded without their things ended up as everyone's burden.",
+          "es": "Los viajeros que se quedaban sin sus cosas acababan siendo una carga para todos."
+        }
+      },
+      {
+        "key": "every_household_must_keep_a_full_bucket_by_the_d",
+        "law": {
+          "en": "Every household must keep a full bucket by the door from dusk to dawn.",
+          "es": "Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba."
+        },
+        "why": {
+          "en": "The first bucket thrown is worth twenty that come later.",
+          "es": "El primer cubo que se lanza vale por veinte de los que llegan después."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The benches of the public hall fill on market days, when the court sits with the doors open.",
+        "es": "Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan."
+      },
+      {
+        "en": "A stranger's word needs a local to stand surety for it.",
+        "es": "La palabra de un forastero necesita que alguien del lugar responda por ella."
+      },
+      {
+        "en": "A condemned person may appeal once to the full assembly.",
+        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a fine of 1 gold and 1 silver and an apology in public",
+          "es": "multa de 1 moneda de oro y 1 de plata y disculpa en público"
+        },
+        "severity": 1,
+        "fine": 110
+      },
+      {
+        "crime": {
+          "en": "Picking a pocket",
+          "es": "Robar bolsas"
+        },
+        "sentence": {
+          "en": "a fine of 3 gold or a week of work for the town",
+          "es": "multa de 3 monedas de oro o una semana de trabajo para el pueblo"
+        },
+        "severity": 2,
+        "fine": 300
+      },
+      {
+        "crime": {
+          "en": "Selling shoddy work as good",
+          "es": "Vender obra mala como buena"
+        },
+        "sentence": {
+          "en": "a fine of 3 gold and the loss of the goods",
+          "es": "multa de 3 monedas de oro y pérdida de la mercancía"
+        },
+        "severity": 2,
+        "fine": 300
+      },
+      {
+        "crime": {
+          "en": "Dodging the toll or the dues",
+          "es": "Esquivar el peaje o los derechos"
+        },
+        "sentence": {
+          "en": "a month of work on the roads",
+          "es": "un mes de trabajo en los caminos"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a flogging and a fine of 19 gold",
+          "es": "azotes y multa de 19 monedas de oro"
+        },
+        "severity": 3,
+        "fine": 1900
+      },
+      {
+        "crime": {
+          "en": "Smuggling",
+          "es": "El contrabando"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "the loss of a finger, though only in the worst cases",
+          "es": "la pérdida de un dedo, aunque solo en los casos peores"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Setting fire to a house or a barn",
+          "es": "Incendiar una casa o un granero"
+        },
+        "sentence": {
+          "en": "the gallows",
+          "es": "la horca"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "A guild member gets the benefit of the doubt, and then some.",
+          "es": "A quien es del gremio se le concede el beneficio de la duda, y bastante más."
+        }
+      },
+      {
+        "text": {
+          "en": "Two of the richest households keep a list of who has been paid and how much.",
+          "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Gates",

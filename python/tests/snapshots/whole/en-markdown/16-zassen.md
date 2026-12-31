@@ -337,6 +337,36 @@ tags: [settlement, villa]
 - Among the Aj'Snaga, the eldest is served first and nobody starts until they do.
 - Followers of Serpents Spirits say a few words over the food before anyone touches it.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No innkeeper may keep a traveller's baggage against a debt for more than a week.
+  - Travellers stranded without their things ended up as everyone's burden.
+- No work with a hammer may be done while the temple bell is sounding.
+  - The bell calls people to prayer, and hammers drown it out.
+- A sale above a certain sum is void unless a notary writes it down.
+  - Too many bargains ended with two versions of the price.
+
+### Who judges, and how
+
+- A judge named by the crown hears cases in the gatehouse when the roads let one get through.
+- Two witnesses who agree are enough; one is only gossip.
+
+### Fines and sentences
+
+- Dodging the toll or the dues: a fortnight mending nets and quays.
+- Burglary of a house: two years at the oars of the harbour boats.
+- Stealing a horse: restitution of 51 towers and a public declaration of guilt.
+- Maiming someone: exile for seven years.
+- Cutting a boat adrift or stealing nets: a flogging and a fine of 15 towers and 5 bridges.
+- Robbing a temple: a brand on the hand, where all can see it.
+- Piracy or wrecking: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- The penalties are harsh so that they need not be used often.
+
 ## NARRATIVE (LORE)
 
 Villa: Zassen
@@ -423,7 +453,7 @@ RUMOURS:\
 2\. Strangers from Runjord have been asking too many questions about who keeps the roads.\
 3\. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
 
 1\. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.\
 2\. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.\
@@ -462,6 +492,10 @@ LEGEND TRUTHS:
 - The Careful Seal: The only written account is kept by a bookbinder in Zassen, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.
 - The Patient Spindle: It is not over. Whatever began it still happens every few years, and Fiora Gunmark keeps a private count of the dates.
 - The Nine Stars: It began as a prank by three children, who are now among the oldest people in Zassen and have never admitted it.
+
+WHO IS BOUGHT:
+
+- Basko Zildar has a relative in trouble, and someone knows it and uses it.
 
 ## Nearby towns in this world
 

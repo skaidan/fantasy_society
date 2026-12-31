@@ -187,6 +187,27 @@ EATING AND DRINKING
     At table:
     - Whoever pours for others must not pour their own cup.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - Insulting the clergy of the Black Star is punished as insulting the temple.
+      A mocking song once led to a brawl at the temple door.
+    - No one may interrupt the leader's evening speech, not even to agree.
+      The one who leads holds that a place that cannot listen cannot stay together.
+    - Swearing a false oath by anything holy is a crime, even over a trifle.
+      If oaths can be broken, no bargain or testimony is safe.
+    Who judges, and how:
+    - The eldest of the temple hears disputes in a side chapel, and most people accept the answer.
+    - The word of the watch counts as two witnesses.
+    Fines and sentences:
+    - Stealing bread or food: a morning in the stocks.
+    - Fouling the street: a night locked in the guardhouse.
+    - Maiming someone: a fine of 8 gold and 5 silver and a year of work to pay it off.
+    - Treason: the gallows.
+    How it really works:
+    - Most matters are settled with a handshake before anyone is formally accused.
+    - Cases are so few that a trial is a day out for the whole place.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -7

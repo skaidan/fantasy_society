@@ -85,6 +85,7 @@ def test_nothing_else_moves(monkeypatch, t, part):
                 "prices",
                 "trade",
                 "food",
+                "laws",
             ):
                 assert getattr(plain, f) == getattr(s, f), (t, sd, f)
         for language, rumours in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
@@ -118,6 +119,7 @@ def test_nothing_else_moves_with_a_profile(monkeypatch, n):
             "prices",
             "trade",
             "food",
+            "laws",
         ):
             assert getattr(plain, f) == getattr(s, f), (n, f)
 

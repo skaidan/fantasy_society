@@ -488,6 +488,43 @@ tags: [settlement, capital]
 - The first loaf of each batch is left at the shrine for Romian Beliefs.
 - The first cup of the evening is tipped on the floor for Lepidus, The Teal Antelope.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No stranger may sell retail without the leave of the Golden Loom.
+  - The masters do not mean to be undersold at their own door.
+- Working for pay during the day of the Tourney of the Blunt Lances is forbidden.
+  - Those who worked left the others to do the feast's chores alone.
+- A smith may not copy a key from a print in wax or clay.
+  - A strongbox was once emptied without a scratch on its lock.
+- No one may sell arms to a stranger without a written permit.
+  - Those in command want to know who carries what.
+- The marks of the Golden Loom may not be copied on any ware.
+  - Poor copies were passed off as their work.
+- Bakers may not light their ovens before the watch has called the middle of the night.
+  - A baker who lit early and dozed off is still spoken of.
+
+### Who judges, and how
+
+- A harbour master judges offences on the water from a desk that faces the quay.
+- Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+
+### Fines and sentences
+
+- Brawling in the street: sweeping the market square for three days.
+- Insulting a neighbour before witnesses: an afternoon on the pillory with a sign round the neck.
+- Passing false coin: a fortnight mending nets and quays.
+- Resisting the watch: a fortnight of labour on the walls.
+- Burglary of a house: a year of labour on the walls in irons.
+- Maiming someone: a year in the lock-up on bread and water.
+- Robbing a temple: two years at the oars of the harbour boats.
+- Murder: the gallows.
+
+### How it really works
+
+- A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia
@@ -621,7 +658,7 @@ RUMOURS:\
 4\. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.\
 5\. Three households are said to follow Calvise Gunmark's advice on when to plant, to marry or to sell.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 
 1\. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.\
 2\. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.\
@@ -690,6 +727,10 @@ LEGEND TRUTHS:
 TRADE SECRETS:
 
 - Prices are settled in private by people of the Silver Mask before the market opens.
+
+WHO IS BOUGHT:
+
+- Among those who judge there is at least one friend of the Skinned Knuckles.
 
 ## Nearby towns in this world
 
