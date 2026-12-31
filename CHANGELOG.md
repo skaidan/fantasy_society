@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
-- A "A short history" / "Breve historia" section: when and why the settlement was founded and by whom, three to five events since and how they are remembered; in an Azgaar world the wars, battles, vassalages and acts of the map's Chronicle that touch the burg, in the years of its calendar, which the city profile now carries ([docs/HISTORY.md](docs/HISTORY.md)) (#?)
+- A "A short history" / "Breve historia" section: when and why the settlement was founded and by whom, three to five events since and how they are remembered; in an Azgaar world the wars, battles, vassalages and acts of the map's Chronicle that touch the burg, in the years of its calendar, which the city profile now carries ([docs/HISTORY.md](docs/HISTORY.md)) (#113)
 - A "Laws and punishments" / "Leyes y castigos" section: what is forbidden here and why, who judges and how, the usual fines (in the local money) and sentences, and how it really works; who is bought is for the game master only ([docs/LAWS.md](docs/LAWS.md)) (#112)
 - Changed: only the latest lore is supported. The content versions are gone (`--content`, the `content` argument and JSON field, the page's "Lore version" select), and the test suites are much faster (#111)
 - Fixed: in Spanish, the article of a town's name keeps its capital and is not contracted ("de El Paso", "a Las Peñas", not "del Paso", "a las Peñas"), in every content version; other names contract as before (#107)
