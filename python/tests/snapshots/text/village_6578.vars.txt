@@ -5,6 +5,7 @@ attitude = 'Neutral - Tolerant'
 condition = ''
 crime_rate = 'High - Common crime'
 demographics = 'Mixed - Multiple cultures'
+history = {'founded_ago': 185, 'founded_year': None, 'founding': 'Some 185 years ago, a preacher called Dorrel Hallmar took charge of an old grove that nobody else dared to cut. Nobody thought then that it would last ten years.', 'events': [{'key': 'house_fall', 'ago': 157, 'year': None, 'when': '157 years ago', 'text': 'The Irrimar family, which had held the best houses, lost everything in a single year.', 'world': False}, {'key': 'dry_years', 'ago': 139, 'year': None, 'when': '139 years ago', 'text': 'Three dry years emptied a third of the houses.', 'world': False}, {'key': 'ruler_visit', 'ago': 24, 'year': None, 'when': '24 years ago', 'text': 'A ruler passed through, slept one night and left a debt that is still remembered.', 'world': False}], 'memory': ['There is a song about the royal night; it has nine verses and only three are sung.', 'To call someone a friend of Ronncombe is still an insult.'], 'truth': ''}
 law_enforcement = 'None'
 leadership = 'Council of elders'
 location = 'Valley - Protected lowlands'

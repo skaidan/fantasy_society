@@ -4,6 +4,7 @@ condition = ''
 crime_rate = 'Moderate'
 demographics = 'Homogeneous'
 districts = [{'name': 'Common District', 'population': 'Large', 'character': 'Moderate'}, {'name': 'Merchant District', 'population': 'Medium', 'character': 'Moderate'}, {'name': 'Administrative Center', 'population': 'Medium', 'character': 'Moderate'}, {'name': 'Temple Quarter', 'population': 'Small', 'character': 'Rich'}]
+history = {'founded_ago': 30, 'founded_year': None, 'founding': 'Some 30 years ago, the Varkamp sisters fled a war elsewhere and stopped at the first quiet place.', 'events': [{'key': 'chapel_fire', 'ago': 29, 'year': None, 'when': '29 years ago', 'text': 'The temple caught fire from its own lamps and was built again with the offerings of one hard year.', 'world': False}, {'key': 'great_wedding', 'ago': 28, 'year': None, 'when': '28 years ago', 'text': 'Two rival families married their children, and the feast lasted five days.', 'world': False}, {'key': 'red_fever', 'ago': 4, 'year': None, 'when': '4 years ago', 'text': 'A red fever went from house to house, and the dead were buried outside the old bounds.', 'world': False}], 'memory': ['The date is scratched inside the door of the oldest alehouse, with the temple fire under it.', 'To call someone a friend of Urdholt is still an insult.'], 'truth': ''}
 landmarks = ['Bridges', 'Academy', 'Grand Temple', 'Monuments']
 law_enforcement = 'Overwhelming'
 leadership = 'Oligarchy'

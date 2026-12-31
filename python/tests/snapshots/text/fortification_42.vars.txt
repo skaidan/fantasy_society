@@ -6,6 +6,7 @@ demographics = ''
 fortification_type = 'Tower'
 garrison_size = 'Medium'
 garrison_soldiers = 67
+history = {'founded_ago': 139, 'founded_year': None, 'founding': 'Some 139 years ago, a healer called Talvine Lundmar raised a watchtower against raiders, and families came to live in its shadow.', 'events': [{'key': 'red_fever', 'ago': 130, 'year': None, 'when': '130 years ago', 'text': 'A red fever went from house to house, and the dead were buried outside the old bounds.', 'world': False}, {'key': 'falling_star', 'ago': 101, 'year': None, 'when': '101 years ago', 'text': 'A light fell from the sky into a field, and the stone is still pointed at.', 'world': False}, {'key': 'chapel_fire', 'ago': 79, 'year': None, 'when': '79 years ago', 'text': 'The temple caught fire from its own lamps and was built again with the offerings of one hard year.', 'world': False}, {'key': 'stone_bridge', 'ago': 32, 'year': None, 'when': '32 years ago', 'text': 'A stone bridge was finished after two that the water had taken.', 'world': False}], 'memory': ['Parents still say "not since the red fever" when something is very bad.', 'The saying goes that a promise from Urdford lasts until noon.'], 'truth': ''}
 law_enforcement = ''
 leadership = 'Council'
 location = 'River Crossing'

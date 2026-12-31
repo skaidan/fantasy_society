@@ -3,6 +3,7 @@ attitude = 'Neutral'
 condition = ''
 crime_rate = 'Low'
 demographics = 'Homogeneous'
+history = {'founded_ago': 185, 'founded_year': None, 'founding': 'Some 185 years ago, a preacher called Dorrel Hallmar set up stalls at the meeting of the roads, and the stalls became streets. Nobody thought then that it would last ten years.', 'events': [{'key': 'guild_rise', 'ago': 157, 'year': None, 'when': '157 years ago', 'text': 'The craftsmen swore a common oath and from then on set their own prices.', 'world': False}, {'key': 'great_fair', 'ago': 139, 'year': None, 'when': '139 years ago', 'text': 'A great fair was held for the first time and drew traders from far away.', 'world': False}, {'key': 'charter_lost', 'ago': 24, 'year': None, 'when': '24 years ago', 'text': 'The old privileges were revoked, and it took a long lawsuit to win back half of them.', 'world': False}], 'memory': ['Nobody talks about the first great fair in front of strangers.'], 'truth': 'The place is older than anyone says; the foundations under the oldest house are of another people.'}
 law_enforcement = 'Well-equipped guard'
 leadership = 'Oligarchy'
 location = 'Valley'

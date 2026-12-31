@@ -437,6 +437,14 @@ is tied to. Nothing of it is secret: a players' copy has it all. See [PRICES_AND
 `fine` in copper) and `practice` (`text` and, only for who is bought, `secret: true`). Texts are
 `{"en", "es"}`. A players' copy has no secret line. See [LAWS.md](LAWS.md).
 
+### A short history
+
+`history` has `founded_ago` (years), `founded_year` (only when the world has a calendar),
+`founding`, `events` (oldest first: `key`, `ago`, `year` only with a calendar, `when`, `text` and,
+only for an event of the world's Chronicle, `world: true`), `memory` (a list of lines) and, only
+for the game master and only when something is hidden, `truth`. Texts are `{"en", "es"}`. See
+[HISTORY.md](HISTORY.md).
+
 ### Plan links of the notable places
 
 When the city profile has `districts[].publicBuildings` (optional: `index`, `type` and `plan` of

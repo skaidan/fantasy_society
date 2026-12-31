@@ -6,6 +6,7 @@ demographics = ''
 fortification_type = 'Castle'
 garrison_size = 'Large'
 garrison_soldiers = 270
+history = {'founded_ago': 13, 'founded_year': None, 'founding': 'Some 13 years ago, the sisters of a wandering order obtained a charter granting land to whoever would build on it. The first thing built was an oven that everyone shared.', 'events': [{'key': 'ruler_visit', 'ago': 6, 'year': None, 'when': '6 years ago', 'text': 'A ruler passed through, slept one night and left a debt that is still remembered.', 'world': False}, {'key': 'bad_water', 'ago': 4, 'year': None, 'when': '4 years ago', 'text': 'The water turned foul, and many fell ill before a new well was found.', 'world': False}, {'key': 'levy', 'ago': 1, 'year': None, 'when': 'Last year', 'text': 'Every third man was called to a distant war, and fewer than half came home.', 'world': False}], 'memory': ['At the Remembrance of the Fallen a candle is lit for those lost in the great levy.'], 'truth': "The founder's name was chosen much later to flatter a family that paid for the telling."}
 law_enforcement = ''
 leadership = 'Local Noble'
 location = 'River Crossing'

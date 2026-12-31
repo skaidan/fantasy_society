@@ -134,7 +134,9 @@ def test_every_law_has_a_reason_of_its_own_that_may_follow_it():
         by_key = {p.key: p for p in lw.laws()}
         for rule in s.laws.rules:
             said = [en for en, _ in by_key[rule.key].reasons]
-            assert rule.why.en in said, (stype, seed, rule.law.en, rule.why.en)
+            # the history may add a sentence that points at one of its events
+            fits = any(rule.why.en == en or rule.why.en.startswith(f"{en} ") for en in said)
+            assert fits, (stype, seed, rule.law.en, rule.why.en)
 
 
 def test_every_crime_has_a_sentence_and_the_temple_only_judges_what_is_its_own():

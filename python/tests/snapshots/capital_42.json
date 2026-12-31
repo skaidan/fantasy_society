@@ -3210,6 +3210,61 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 16,
+    "founding": {
+      "en": "Some 16 years ago, a lady of the Nelbrake line built at the foot of a lord's keep to sell him bread and horseshoes.",
+      "es": "Hace unos 16 años, una dama del linaje Nelbrake construyó al pie de la torre de un señor para venderle pan y herraduras."
+    },
+    "events": [
+      {
+        "key": "trial_famous",
+        "ago": 15,
+        "when": {
+          "en": "15 years ago",
+          "es": "Hace 15 años"
+        },
+        "text": {
+          "en": "A trial for poisoning drew crowds, and the verdict is disputed to this day.",
+          "es": "Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy."
+        }
+      },
+      {
+        "key": "lost_children",
+        "ago": 5,
+        "when": {
+          "en": "5 years ago",
+          "es": "Hace 5 años"
+        },
+        "text": {
+          "en": "Three children went missing in one night, and two came back.",
+          "es": "Tres criaturas desaparecieron una noche, y volvieron dos."
+        }
+      },
+      {
+        "key": "sea_surge",
+        "ago": 2,
+        "when": {
+          "en": "2 years ago",
+          "es": "Hace 2 años"
+        },
+        "text": {
+          "en": "A surge of the sea broke through the front street and left boats among the houses.",
+          "es": "Una subida del mar reventó la calle de la orilla y dejó barcas entre las casas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Once a year the priest reads out what the temple wrote about the poisoning trial, and the old ones correct him.",
+        "es": "Una vez al año se lee en el templo lo que allí se escribió sobre el juicio del veneno, y los viejos corrigen al que lee."
+      },
+      {
+        "en": "To call someone a friend of Urdhaven is still an insult.",
+        "es": "Llamar a alguien amigo de Urdhaven sigue siendo un insulto."
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 4,
     "government_buildings": [

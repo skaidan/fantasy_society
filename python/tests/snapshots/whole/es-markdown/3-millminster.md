@@ -509,7 +509,7 @@ tags: [settlement, capital]
 - No se puede detener a nadie mientras se celebra el Día de las Medidas Justas, salvo que haya habido sangre.
   - Nadie iría a la fiesta si la justicia fuera detrás.
 - En el día sagrado no se compra ni se vende.
-  - Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo.
+  - Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo. Quien recuerda la defensa de los árboles no lo discute.
 
 ### Quién juzga y cómo
 
@@ -529,6 +529,25 @@ tags: [settlement, capital]
 ### Cómo funciona de verdad
 
 - El dinero compra un buen orador, y un buen orador consigue mucho.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 66 años, la casa Kerrmoor, entonces pequeña y endeudada, se asentó donde los peregrinos ya dejaban cintas en un árbol.
+
+### Desde entonces
+
+- Hace 52 años: La gente se plantó entre los árboles viejos hasta que las hachas se volvieron a casa.
+- Hace 48 años: La familia Kerrmoor se compró un sitio entre la nobleza, y no todos se lo han perdonado.
+- Hace 42 años: Unos saqueadores se llevaron los rebaños y quemaron dos alquerías antes de que nadie tomara las armas.
+- Hace 9 años: Se celebró por primera vez una gran feria que atrajo a tratantes de muy lejos.
+- El año pasado: Los artesanos hicieron un juramento común y desde entonces fijan sus precios.
+
+### Cómo se recuerda
+
+- La fecha está rayada por dentro de la puerta de la taberna más vieja, y debajo pone la primera gran feria.
+- Llamar a alguien amigo de Castrum Decimum sigue siendo un insulto.
 
 ## RELATO (LORE)
 

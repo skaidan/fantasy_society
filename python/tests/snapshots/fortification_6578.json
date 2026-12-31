@@ -1607,8 +1607,8 @@
           "es": "Nadie puede llevarse piedra de la muralla vieja, ni siquiera una caída."
         },
         "why": {
-          "en": "A stretch once fell where too many stones had gone missing.",
-          "es": "Un tramo se derrumbó una vez donde faltaban demasiadas piedras."
+          "en": "A stretch once fell where too many stones had gone missing. It was agreed after the night assault.",
+          "es": "Un tramo se derrumbó una vez donde faltaban demasiadas piedras. Se acordó después del asalto de la noche sin luna."
         }
       }
     ],
@@ -1700,6 +1700,61 @@
           "es": "Entre quienes juzgan hay al menos un amigo de las Apuestas Arriesgadas."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 11,
+    "founding": {
+      "en": "Some 11 years ago, a preacher called Dorrel Hallmar set up stalls at the meeting of the roads, and the stalls became streets. Nobody thought then that it would last ten years.",
+      "es": "Hace unos 11 años, un predicador llamado Dorrel Hallmar puso puestos en el cruce de caminos, y los puestos acabaron siendo calles. Nadie creyó entonces que aquello duraría diez años."
+    },
+    "events": [
+      {
+        "key": "road_cut",
+        "ago": 9,
+        "when": {
+          "en": "9 years ago",
+          "es": "Hace 9 años"
+        },
+        "text": {
+          "en": "The road was closed for a season, and nothing came in that had not been grown at home.",
+          "es": "El camino estuvo cortado una temporada, y no entró nada que no se cultivara en casa."
+        }
+      },
+      {
+        "key": "new_well",
+        "ago": 6,
+        "when": {
+          "en": "6 years ago",
+          "es": "Hace 6 años"
+        },
+        "text": {
+          "en": "A deep well was sunk after three summers of carrying water from afar.",
+          "es": "Se abrió un pozo hondo tras tres veranos acarreando agua desde lejos."
+        }
+      },
+      {
+        "key": "night_assault",
+        "ago": 2,
+        "when": {
+          "en": "2 years ago",
+          "es": "Hace 2 años"
+        },
+        "text": {
+          "en": "The wall was rushed one moonless night, and the baker's ladder is still shown as the one that held them off.",
+          "es": "Una noche sin luna asaltaron la muralla, y todavía se enseña la escalera del panadero con la que se les rechazó."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "The old people date everything from the night assault, as if the years before did not count.",
+        "es": "Los viejos lo fechan todo a partir del asalto de la noche sin luna, como si los años de antes no contaran."
+      },
+      {
+        "en": "To call someone a friend of Ronnlea is still an insult.",
+        "es": "Llamar a alguien amigo de Ronnlea sigue siendo un insulto."
       }
     ]
   },

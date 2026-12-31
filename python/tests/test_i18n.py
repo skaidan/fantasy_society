@@ -26,6 +26,7 @@ from fantasy_lore.models import (
     VillageDetails,
 )
 from fantasy_lore.prose_es import adversity_phrase
+from fantasy_lore.society_names import FEMININE, MASCULINE, SURNAMES
 from fantasy_lore.translations_es import CATALOG, CONTEXTUAL
 
 SEEDS = range(1, 301)
@@ -185,6 +186,9 @@ def test_no_missing_translation_in_generated_output(
     assert not missing, sorted(set(missing))
 
 
+FOUNDER_NAME = re.compile(rf"\b(?:{'|'.join(FEMININE + MASCULINE)}) (?:{'|'.join(SURNAMES)})\b")
+
+
 def _without_names(s: Settlement, text: str) -> str:
     """Without the name of the settlement and the invented names of its people (the same in
     both languages by design)."""
@@ -193,7 +197,8 @@ def _without_names(s: Settlement, text: str) -> str:
     names |= {f.surname for f in s.society.families}
     for name in sorted(names, key=len, reverse=True):
         text = text.replace(name, "")
-    return text
+    # the founder in the short history, a person of long ago with a given name and a surname
+    return FOUNDER_NAME.sub("", text)
 
 
 def test_spanish_lore_has_no_leftover_english(settlements: list[Settlement]) -> None:

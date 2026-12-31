@@ -4,6 +4,7 @@ condition = ''
 crime_rate = 'Very High'
 demographics = 'Mixed'
 government_buildings = ['Royal Palace', 'Parliament', 'Treasury', 'Courts of Law', 'Archives', 'Ministry Buildings']
+history = {'founded_ago': 16, 'founded_year': None, 'founding': "Some 16 years ago, a lady of the Nelbrake line built at the foot of a lord's keep to sell him bread and horseshoes.", 'events': [{'key': 'trial_famous', 'ago': 15, 'year': None, 'when': '15 years ago', 'text': 'A trial for poisoning drew crowds, and the verdict is disputed to this day.', 'world': False}, {'key': 'lost_children', 'ago': 5, 'year': None, 'when': '5 years ago', 'text': 'Three children went missing in one night, and two came back.', 'world': False}, {'key': 'sea_surge', 'ago': 2, 'year': None, 'when': '2 years ago', 'text': 'A surge of the sea broke through the front street and left boats among the houses.', 'world': False}], 'memory': ['Once a year the priest reads out what the temple wrote about the poisoning trial, and the old ones correct him.', 'To call someone a friend of Urdhaven is still an insult.'], 'truth': ''}
 landmarks = ['Harbor Complex', 'Grand Palace', 'Museum', 'Academy', 'Central Temple', 'Monument District', 'Gates', 'Great Library']
 law_enforcement = 'Professional city watch'
 leadership = 'Royal Republic'

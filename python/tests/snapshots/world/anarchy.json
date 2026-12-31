@@ -3630,6 +3630,57 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 707,
+    "founding": {
+      "en": "Some 707 years ago, a ferryman called Cedrin Tolvane raised houses on stakes where no tax collector would follow.",
+      "es": "Hace unos 707 años, un barquero llamado Cedrin Tolvane alzó casas sobre estacas adonde ningún recaudador les seguiría."
+    },
+    "events": [
+      {
+        "key": "new_wall",
+        "ago": 484,
+        "when": {
+          "en": "484 years ago",
+          "es": "Hace 484 años"
+        },
+        "text": {
+          "en": "A wall was raised after years of argument over who should pay for it.",
+          "es": "Se levantó una muralla tras años de discusiones sobre quién la pagaba."
+        }
+      },
+      {
+        "key": "lighthouse",
+        "ago": 381,
+        "when": {
+          "en": "381 years ago",
+          "es": "Hace 381 años"
+        },
+        "text": {
+          "en": "A light was set up on the point, fed by a tax on every catch.",
+          "es": "Se puso un fanal en la punta, mantenido con un tributo sobre cada captura."
+        }
+      },
+      {
+        "key": "newcomers",
+        "ago": 35,
+        "when": {
+          "en": "35 years ago",
+          "es": "Hace 35 años"
+        },
+        "text": {
+          "en": "Families from far off arrived in numbers, and their names are now as common as any.",
+          "es": "Llegaron muchas familias de lejos, y sus apellidos son hoy tan corrientes como cualquiera."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Those who tell of the lighting of the point always begin by saying where their own grandmother was standing.",
+        "es": "Quien cuenta algo sobre el primer fanal empieza siempre por decir dónde estaba su abuela."
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

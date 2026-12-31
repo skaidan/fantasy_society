@@ -17,6 +17,8 @@ from random import Random
 from .dice import derived_rng
 from .faction_lore import master_blocks
 from .festivals import HOOKS_NOTE, festivals_master
+from .history import SECRET_NOTE as HISTORY_NOTE
+from .history import history_master
 from .hook_diplomacy import DIPLOMACY
 from .hook_general import GENERAL
 from .hook_notable import NOTABLE
@@ -255,13 +257,23 @@ def master_section(
     legend_truths: str = "",
     trade_secrets: str = "",
     law_secrets: str = "",
+    history_secrets: str = "",
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
     festivals), ``legend_truths`` (what is really behind the local legends), ``trade_secrets`` (who
-    moves what out of sight), ``law_secrets`` (who is bought) and ``world_notes`` (what the world's author wrote, with its own
+    moves what out of sight), ``law_secrets`` (who is bought), ``history_secrets``
+    (what really happened) and ``world_notes`` (what the world's author wrote, with its own
     heading); empty without any."""
-    extras = (secrets, world_notes, festival_hooks, legend_truths, trade_secrets, law_secrets)
+    extras = (
+        secrets,
+        world_notes,
+        festival_hooks,
+        legend_truths,
+        trade_secrets,
+        law_secrets,
+        history_secrets,
+    )
     if not hooks and not any(extras):
         return ""
     notes = [MASTER_NOTE[language]] if hooks else []
@@ -275,6 +287,8 @@ def master_section(
         notes.append(SECRET_NOTE[language])
     if law_secrets:
         notes.append(LAW_NOTE[language])
+    if history_secrets:
+        notes.append(HISTORY_NOTE[language])
     if world_notes:
         notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
@@ -288,6 +302,8 @@ def master_section(
         body.append(trade_secrets)
     if law_secrets:
         body.append(law_secrets)
+    if history_secrets:
+        body.append(history_secrets)
     if world_notes:
         body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
@@ -318,6 +334,7 @@ def master_for(settlement: Settlement, language: Language) -> str:
         legends_master(settlement, language),
         trade_master(settlement, language),
         laws_master(settlement, language),
+        history_master(settlement, language),
     )
 
 

@@ -329,7 +329,7 @@ tags: [settlement, villa]
 - Hunting with snares near the paths is forbidden.
   - A walker lost the use of a foot to a snare.
 - No work with a hammer may be done while the temple bell is sounding.
-  - The bell calls people to prayer, and hammers drown it out.
+  - The bell calls people to prayer, and hammers drown it out. Nobody who remembers the consecration argues with it.
 - A guest who eats at your table may not be seized under your roof.
   - To share bread is to promise safety, and the promise binds everyone.
 
@@ -350,6 +350,25 @@ tags: [settlement, villa]
 ### How it really works
 
 - Foreign merchants are fined rather than locked up, since a locked merchant spends nothing.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 148 years ago, some twenty households that had lost their land cleared a ring in the trees and kept a fire burning there. The first thing built was an oven that everyone shared.
+
+### Since then
+
+- 139 years ago: A trial for poisoning drew crowds, and the verdict is disputed to this day.
+- 130 years ago: A new temple was consecrated, larger than anyone thought the place needed.
+- 116 years ago: A beast larger than any known was killed, and its skull hung for years over a door.
+- 107 years ago: The road was closed for a season, and nothing came in that had not been grown at home.
+- 56 years ago: Two heirs fought at dawn over a boundary, and both houses were lamed by it.
+
+### How it is remembered
+
+- Children play at the duel at dawn in the street and quarrel over who must be the villain.
+- No bride from Zassen is welcomed without a joke about the old quarrel.
 
 ## NARRATIVE (LORE)
 
@@ -431,7 +450,7 @@ RUMOURS:\
 2\. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\
 3\. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):
 
 1\. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.\
 2\. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.\
@@ -479,6 +498,10 @@ TRADE SECRETS:
 WHO IS BOUGHT:
 
 - Confiscated goods are quietly sold back to their owners, at a profit.
+
+WHAT REALLY HAPPENED:
+
+- The founding tale leaves out that the ground already had owners, who were driven off.
 
 ## Nearby towns in this world
 

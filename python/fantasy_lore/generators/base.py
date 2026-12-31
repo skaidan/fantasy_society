@@ -12,6 +12,7 @@ from ..dice import DiceRoller
 from ..faction_lore import factions_section
 from ..festivals import build_traditions, festivals_section
 from ..food import build_food
+from ..history import build_history
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
 from ..laws import build_laws
@@ -140,6 +141,7 @@ class SettlementGenerator(ABC):
         self.settlement.trade = build_trade(self.settlement)
         self.settlement.food = build_food(self.settlement)
         self.settlement.laws = build_laws(self.settlement)
+        self.settlement.history = build_history(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

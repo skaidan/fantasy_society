@@ -372,7 +372,7 @@ LEYES Y CASTIGOS
     - Nadie puede cobrar a un viajero el agua del abrevadero.
       La buena fama viaja por los caminos, y la mala viaja más deprisa.
     - Nadie puede comer ni regatear en las escaleras de un templo.
-      Las escaleras son para quienes esperan para rezar, no para hacer tratos.
+      Las escaleras son para quienes esperan para rezar, no para hacer tratos. Dicen que viene de los años de las dos campanas.
     - Ningún carro puede ir por las calles más deprisa que una persona a pie.
       Una criatura fue atropellada en una calle estrecha.
     Quién juzga y cómo:
@@ -387,6 +387,18 @@ LEYES Y CASTIGOS
     - La traición: destierro de por vida y pérdida de los bienes.
     Cómo funciona de verdad:
     - Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
+
+BREVE HISTORIA
+------------------------------------------------------------------------------------------
+    La fundación:
+    - Hace unos 13 años, las hermanas de una orden errante perdieron una rueda en el camino y, a falta de otra, pasaron allí el invierno. Lo primero que se construyó fue un horno para todos.
+    Desde entonces:
+    - Hace 6 años: Se celebró por primera vez una gran feria que atrajo a tratantes de muy lejos.
+    - Hace 4 años: Una enfermedad entró con los viajeros, y las posadas cerraron durante una temporada entera.
+    - El año pasado: Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas.
+    Cómo se recuerda:
+    - Una piedra sin adornos junto al camino lleva los nombres de quienes murieron en el mal de los viajeros.
+    - A ninguna novia de Ambermark se la recibe sin alguna broma sobre la vieja riña.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -509,7 +521,7 @@ RUMORES:
 4. Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio.
 5. La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
 1. Su viuda falsifica su firma para mantener la casa, y la casa lo ha permitido en silencio por compasión. La cuenta está casi vacía. Un escribiente nuevo que no lo sabe ha empezado a preguntar. Cabe arreglarlo con discreción, o regularizarlo.
 2. Vio algo en el último viaje, un pequeño grupo de hombres armados acampados donde no pasa ningún camino, y no quiere llevar a nadie cerca de ellos otra vez. Los hombres son desterrados que se esconden de un señor. No pretenden hacer daño, pero lo harían a un testigo.
 3. El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre.
@@ -567,5 +579,8 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 - Entre quienes juzgan hay al menos un amigo del Brindis del Rey Ausente.
+
+LO QUE PASÓ DE VERDAD:
+- Sobre los años de las dos campanas: el prodigio que atrajo a los peregrinos lo prepararon entre dos, y a una de esas personas aún se la tiene por santa.
 
 ==========================================================================================

@@ -3,6 +3,7 @@ attitude = 'Neutral - Distant but can be pleasant'
 condition = 'Good'
 crime_rate = 'Habitual crime'
 demographics = 'Wide distribution - 20% primary, rest mixed'
+history = {'founded_ago': 13, 'founded_year': None, 'founding': 'Some 13 years ago, the sisters of a wandering order had a quarrel with the neighbours and moved one valley along. The first thing built was an oven that everyone shared.', 'events': [{'key': 'false_coin', 'ago': 6, 'year': None, 'when': '6 years ago', 'text': 'A batch of false coin passed through every purse before anyone noticed.', 'world': False}, {'key': 'road_cut', 'ago': 4, 'year': None, 'when': '4 years ago', 'text': 'The road was closed for a season, and nothing came in that had not been grown at home.', 'world': False}, {'key': 'schism', 'ago': 1, 'year': None, 'when': 'Last year', 'text': 'A quarrel over the rite split the faithful, and for years two bells rang at different hours.', 'world': False}], 'memory': ['Part of the Feast of the Golden Sower was added to mark the time of the two bells, though the young have forgotten it.'], 'truth': "The founder's name was chosen much later to flatter a family that paid for the telling."}
 law_enforcement = 'Well-equipped guard'
 leadership = 'Hereditary ruler'
 location = 'Desert - Arid, dry environment'

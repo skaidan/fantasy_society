@@ -428,6 +428,23 @@ tags: [settlement, city]
 - A plea from the victim's family can soften a sentence a great deal.
 - Around the Day of the First Mushroom, offenders are often let go with a warning so as not to spoil the mood.
 
+## A SHORT HISTORY
+
+### The founding
+
+- Some 30 years ago, the Varkamp sisters fled a war elsewhere and stopped at the first quiet place.
+
+### Since then
+
+- 29 years ago: The temple caught fire from its own lamps and was built again with the offerings of one hard year.
+- 28 years ago: Two rival families married their children, and the feast lasted five days.
+- 4 years ago: A red fever went from house to house, and the dead were buried outside the old bounds.
+
+### How it is remembered
+
+- The date is scratched inside the door of the oldest alehouse, with the temple fire under it.
+- To call someone a friend of Urdholt is still an insult.
+
 ## NARRATIVE (LORE)
 
 City: Fernminster

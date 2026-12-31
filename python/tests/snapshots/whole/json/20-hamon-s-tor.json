@@ -1589,6 +1589,77 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 276,
+    "founding": {
+      "en": "Some 276 years ago, the Prugren family followed the shoals and set up drying racks on the beach. The boundary was walked with a plough, and the furrow is still pointed out.",
+      "es": "Hace unos 276 años, la familia Prugren siguió a los bancos de peces y montó secaderos en la playa. El lindero se trazó con un arado, y aún hay quien señala el surco."
+    },
+    "events": [
+      {
+        "key": "holy_woman",
+        "ago": 231,
+        "when": {
+          "en": "231 years ago",
+          "es": "Hace 231 años"
+        },
+        "text": {
+          "en": "A woman who healed by touch lived here for a year, and people still argue about her.",
+          "es": "Aquí vivió un año una mujer que curaba con las manos, y todavía se discute sobre ella."
+        }
+      },
+      {
+        "key": "newcomers",
+        "ago": 189,
+        "when": {
+          "en": "189 years ago",
+          "es": "Hace 189 años"
+        },
+        "text": {
+          "en": "Families from far off arrived in numbers, and their names are now as common as any.",
+          "es": "Llegaron muchas familias de lejos, y sus apellidos son hoy tan corrientes como cualquiera."
+        }
+      },
+      {
+        "key": "granary_fire",
+        "ago": 87,
+        "when": {
+          "en": "87 years ago",
+          "es": "Hace 87 años"
+        },
+        "text": {
+          "en": "The common granary burned after a dry summer.",
+          "es": "El granero común ardió tras un verano seco."
+        }
+      },
+      {
+        "key": "wind_storm",
+        "ago": 72,
+        "when": {
+          "en": "72 years ago",
+          "es": "Hace 72 años"
+        },
+        "text": {
+          "en": "A wind like nothing before stripped the roofs from end to end.",
+          "es": "Un viento como nunca se había visto arrancó los tejados de punta a punta."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "A newcomer is told about the great wind before being told where the well is.",
+        "es": "Al recién llegado se le cuenta el gran viento antes de decirle dónde está el pozo."
+      },
+      {
+        "en": "To call someone a friend of Millminster is still an insult.",
+        "es": "Llamar a alguien amigo de Millminster sigue siendo un insulto."
+      }
+    ],
+    "truth": {
+      "en": "About the arrival of the newcomers: one person saw what really happened, wrote it down and hid the page in a wall.",
+      "es": "Sobre la llegada de las familias forasteras: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro."
+    }
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

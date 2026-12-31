@@ -4,6 +4,7 @@ condition = ''
 crime_rate = 'Very High'
 demographics = 'Mixed'
 government_buildings = ['Royal Palace', 'Parliament', 'Treasury', 'Courts of Law', 'Archives', 'Ministry Buildings']
+history = {'founded_ago': 185, 'founded_year': None, 'founding': 'Some 185 years ago, a preacher called Dorrel Hallmar found a spring that did not fail in a dry year and marked it with stones. Nobody thought then that it would last ten years.', 'events': [{'key': 'house_rise', 'ago': 157, 'year': None, 'when': '157 years ago', 'text': 'The Hulmond family bought its way into the gentry, and not everyone has forgiven it.', 'world': False}, {'key': 'guild_strike', 'ago': 139, 'year': None, 'when': '139 years ago', 'text': 'The workshops shut for a month until the masters gave way.', 'world': False}, {'key': 'charter_lost', 'ago': 24, 'year': None, 'when': '24 years ago', 'text': 'The old privileges were revoked, and it took a long lawsuit to win back half of them.', 'world': False}], 'memory': ['Parents still say "not since the lost privileges" when something is very bad.', 'To call someone a friend of Ronnbourne is still an insult.'], 'truth': ''}
 landmarks = ['Gates', 'Theater', 'Museum', 'Monument District', 'Harbor Complex', 'University', 'Grand Palace', 'Central Temple']
 law_enforcement = 'Army garrison'
 leadership = 'Constitutional Monarchy'

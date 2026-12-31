@@ -1640,8 +1640,8 @@
           "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
-          "en": "The steps are where people wait to pray, not to trade.",
-          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos."
+          "en": "The steps are where people wait to pray, not to trade. Nobody who remembers the time of the two bells argues with it.",
+          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos. Quien recuerda los años de las dos campanas no lo discute."
         }
       },
       {
@@ -1755,6 +1755,61 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 13,
+    "founding": {
+      "en": "Some 13 years ago, the sisters of a wandering order had a quarrel with the neighbours and moved one valley along. The first thing built was an oven that everyone shared.",
+      "es": "Hace unos 13 años, las hermanas de una orden errante riñeron con los vecinos y se mudaron un poco más allá. Lo primero que se construyó fue un horno para todos."
+    },
+    "events": [
+      {
+        "key": "false_coin",
+        "ago": 6,
+        "when": {
+          "en": "6 years ago",
+          "es": "Hace 6 años"
+        },
+        "text": {
+          "en": "A batch of false coin passed through every purse before anyone noticed.",
+          "es": "Una partida de moneda falsa pasó por todas las bolsas antes de que nadie lo notara."
+        }
+      },
+      {
+        "key": "road_cut",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "The road was closed for a season, and nothing came in that had not been grown at home.",
+          "es": "El camino estuvo cortado una temporada, y no entró nada que no se cultivara en casa."
+        }
+      },
+      {
+        "key": "schism",
+        "ago": 1,
+        "when": {
+          "en": "Last year",
+          "es": "El año pasado"
+        },
+        "text": {
+          "en": "A quarrel over the rite split the faithful, and for years two bells rang at different hours.",
+          "es": "Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Part of the Feast of the Golden Sower was added to mark the time of the two bells, though the young have forgotten it.",
+        "es": "Se añadió a la Fiesta del Sembrador Dorado una parte para recordar los años de las dos campanas, aunque los jóvenes ya no lo saben."
+      }
+    ],
+    "truth": {
+      "en": "The founder's name was chosen much later to flatter a family that paid for the telling.",
+      "es": "El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato."
+    }
   },
   "details": null,
   "lore": {

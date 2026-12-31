@@ -1796,8 +1796,8 @@
           "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
         },
         "why": {
-          "en": "If oaths can be broken, no bargain or testimony is safe.",
-          "es": "Si se puede jurar en falso, no hay trato ni testimonio seguro."
+          "en": "If oaths can be broken, no bargain or testimony is safe. It was agreed after the coming of the relic.",
+          "es": "Si se puede jurar en falso, no hay trato ni testimonio seguro. Se acordó después de la llegada de la reliquia."
         }
       }
     ],
@@ -1883,6 +1883,61 @@
           "es": "Las pruebas contra Los Fieles del Pozo Hondo tienen la costumbre de extraviarse."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 30,
+    "founding": {
+      "en": "Some 30 years ago, a midwife called Pelira Rendmar built at the foot of a lord's keep to sell him bread and horseshoes. Nothing is left of those first houses but a line of stones.",
+      "es": "Hace unos 30 años, una partera llamada Pelira Rendmar construyó al pie de la torre de un señor para venderle pan y herraduras. De aquellas primeras casas no queda más que una hilera de piedras."
+    },
+    "events": [
+      {
+        "key": "great_wedding",
+        "ago": 25,
+        "when": {
+          "en": "25 years ago",
+          "es": "Hace 25 años"
+        },
+        "text": {
+          "en": "Two rival families married their children, and the feast lasted five days.",
+          "es": "Dos familias enfrentadas casaron a sus hijos, y el banquete duró cinco días."
+        }
+      },
+      {
+        "key": "relic",
+        "ago": 7,
+        "when": {
+          "en": "7 years ago",
+          "es": "Hace 7 años"
+        },
+        "text": {
+          "en": "A relic of Flavia, The Pure was carried in, and pilgrims began to take the long way round to see it.",
+          "es": "Trajeron una reliquia de Flavia, The Pure, y los peregrinos empezaron a dar un rodeo para verla."
+        }
+      },
+      {
+        "key": "great_fire",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "A fire started in a bakery and took a whole row of houses with it.",
+          "es": "Un incendio nacido en una tahona se llevó una hilera entera de casas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Parents still say \"not since the bakery fire\" when something is very bad.",
+        "es": "Los padres todavía dicen «desde el incendio de la tahona no se veía algo así» cuando algo va muy mal."
+      },
+      {
+        "en": "People here have never forgiven Deepdean for turning them away in a bad year.",
+        "es": "Aquí nunca se le ha perdonado a Deepdean que les cerrara las puertas en un año malo."
       }
     ]
   },

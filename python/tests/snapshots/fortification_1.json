@@ -1663,8 +1663,8 @@
           "es": "No se puede obstruir el canal del molino, ni pescar o bañarse en él."
         },
         "why": {
-          "en": "When the wheel stops, there is no flour.",
-          "es": "Si se para la rueda, no hay harina."
+          "en": "When the wheel stops, there is no flour. Nobody who remembers the foul water argues with it.",
+          "es": "Si se para la rueda, no hay harina. Quien recuerda el año del agua mala no lo discute."
         }
       }
     ],
@@ -1756,6 +1756,61 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 13,
+    "founding": {
+      "en": "Some 13 years ago, the sisters of a wandering order obtained a charter granting land to whoever would build on it. The first thing built was an oven that everyone shared.",
+      "es": "Hace unos 13 años, las hermanas de una orden errante obtuvieron una carta que daba tierra a quien construyera en ella. Lo primero que se construyó fue un horno para todos."
+    },
+    "events": [
+      {
+        "key": "ruler_visit",
+        "ago": 6,
+        "when": {
+          "en": "6 years ago",
+          "es": "Hace 6 años"
+        },
+        "text": {
+          "en": "A ruler passed through, slept one night and left a debt that is still remembered.",
+          "es": "Un soberano pasó por aquí, durmió una noche y dejó una deuda que aún se recuerda."
+        }
+      },
+      {
+        "key": "bad_water",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "The water turned foul, and many fell ill before a new well was found.",
+          "es": "El agua se corrompió, y muchos enfermaron antes de que se hallara otro pozo."
+        }
+      },
+      {
+        "key": "levy",
+        "ago": 1,
+        "when": {
+          "en": "Last year",
+          "es": "El año pasado"
+        },
+        "text": {
+          "en": "Every third man was called to a distant war, and fewer than half came home.",
+          "es": "Llamaron a una guerra lejana a uno de cada tres hombres, y no volvió ni la mitad."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "At the Remembrance of the Fallen a candle is lit for those lost in the great levy.",
+        "es": "En el Recuerdo de los Caídos se enciende una vela por quienes se perdieron en la gran leva."
+      }
+    ],
+    "truth": {
+      "en": "The founder's name was chosen much later to flatter a family that paid for the telling.",
+      "es": "El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato."
+    }
   },
   "details": {
     "fortification_type": {

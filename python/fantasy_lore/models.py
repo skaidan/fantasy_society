@@ -576,6 +576,34 @@ class Laws:
     practice: list[LawNote]
 
 
+@dataclass
+class HistoryEntry:
+    """Something that happened: the kind of event (``world_...`` for one of the world's
+    Chronicle, then ``world`` is true), how many years ago and, when the map has a calendar, the
+    year; ``when`` says it in words."""
+
+    key: str
+    ago: int
+    year: int | None
+    when: LocalizedText
+    text: LocalizedText
+    world: bool = False
+
+
+@dataclass
+class History:
+    """A short history (see ``history``): when the place was founded and why, what happened since
+    (oldest first) and how it is remembered. ``truth`` is what really happened, for the game
+    master only, and empty when nothing is hidden."""
+
+    founded_ago: int
+    founded_year: int | None
+    founding: LocalizedText
+    events: list[HistoryEntry]
+    memory: list[LocalizedText]
+    truth: LocalizedText = field(default_factory=LocalizedText)
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -656,6 +684,9 @@ class Settlement:
 
     # What is forbidden, who judges and how crimes are punished
     laws: Laws | None = None
+
+    # A short history: the founding, the events since and how they are remembered
+    history: History | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

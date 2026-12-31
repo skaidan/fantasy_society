@@ -3332,6 +3332,61 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 185,
+    "founding": {
+      "en": "Some 185 years ago, a preacher called Dorrel Hallmar found a spring that did not fail in a dry year and marked it with stones. Nobody thought then that it would last ten years.",
+      "es": "Hace unos 185 años, un predicador llamado Dorrel Hallmar halló una fuente que no se secaba ni en año malo y la marcó con piedras. Nadie creyó entonces que aquello duraría diez años."
+    },
+    "events": [
+      {
+        "key": "house_rise",
+        "ago": 157,
+        "when": {
+          "en": "157 years ago",
+          "es": "Hace 157 años"
+        },
+        "text": {
+          "en": "The Hulmond family bought its way into the gentry, and not everyone has forgiven it.",
+          "es": "La familia Hulmond se compró un sitio entre la nobleza, y no todos se lo han perdonado."
+        }
+      },
+      {
+        "key": "guild_strike",
+        "ago": 139,
+        "when": {
+          "en": "139 years ago",
+          "es": "Hace 139 años"
+        },
+        "text": {
+          "en": "The workshops shut for a month until the masters gave way.",
+          "es": "Los talleres cerraron un mes hasta que los patronos cedieron."
+        }
+      },
+      {
+        "key": "charter_lost",
+        "ago": 24,
+        "when": {
+          "en": "24 years ago",
+          "es": "Hace 24 años"
+        },
+        "text": {
+          "en": "The old privileges were revoked, and it took a long lawsuit to win back half of them.",
+          "es": "Se revocaron los antiguos privilegios, e hizo falta un largo pleito para recuperar la mitad."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Parents still say \"not since the lost privileges\" when something is very bad.",
+        "es": "Los padres todavía dicen «desde la pérdida de los privilegios no se veía algo así» cuando algo va muy mal."
+      },
+      {
+        "en": "To call someone a friend of Ronnbourne is still an insult.",
+        "es": "Llamar a alguien amigo de Ronnbourne sigue siendo un insulto."
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

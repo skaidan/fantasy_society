@@ -346,7 +346,7 @@ tags: [settlement, villa]
 - No se puede trabajar a martillo mientras suena la campana del templo.
   - La campana llama a rezar, y los martillos la tapan.
 - Toda venta que pase de cierta suma es nula si no la anota un escribano.
-  - Demasiados tratos acababan con dos versiones del precio.
+  - Demasiados tratos acababan con dos versiones del precio. La norma es tan vieja como el recuerdo del traslado del mercado.
 
 ### Quién juzga y cómo
 
@@ -366,6 +366,24 @@ tags: [settlement, villa]
 ### Cómo funciona de verdad
 
 - Las penas son duras para que haga falta aplicarlas pocas veces.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 105 años, las hermanas Verdell obtuvieron una carta que daba tierra a quien construyera en ella. Antes que ninguna casa se levantó un altar de piedras sueltas.
+
+### Desde entonces
+
+- Hace 94 años: El templo ardió por sus propias lámparas y se volvió a levantar con las ofrendas de un año duro.
+- Hace 90 años: Se trasladó el mercado al otro extremo, y con él se mudaron las fortunas.
+- Hace 76 años: Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy.
+- Hace 63 años: Una tormenta se llevó una docena de barcas en una sola tarde.
+- Hace 14 años: Los artesanos hicieron un juramento común y desde entonces fijan sus precios.
+
+### Cómo se recuerda
+
+- Una vez al año se lee en el templo lo que allí se escribió sobre la noche de las barcas perdidas, y los viejos corrigen al que lee.
 
 ## RELATO (LORE)
 

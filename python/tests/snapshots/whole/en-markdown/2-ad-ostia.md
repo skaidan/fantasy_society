@@ -525,6 +525,22 @@ tags: [settlement, capital]
 
 - A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.
 
+## A SHORT HISTORY
+
+### The founding
+
+- Some 707 years ago, the crews of four fishing boats raised houses on stakes where no tax collector would follow.
+
+### Since then
+
+- 484 years ago: The wall was taken down on one side and built again farther out, to take in the new houses.
+- 381 years ago: A light was set up on the point, fed by a tax on every catch.
+- 35 years ago: A better road was laid to the nearest market, and the young began to leave by it.
+
+### How it is remembered
+
+- Those who tell of the lighting of the point always begin by saying where their own grandmother was standing.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia

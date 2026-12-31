@@ -1916,8 +1916,8 @@
           "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
         },
         "why": {
-          "en": "Too many bargains ended with two versions of the price.",
-          "es": "Demasiados tratos acababan con dos versiones del precio."
+          "en": "Too many bargains ended with two versions of the price. It was agreed after the first great fair.",
+          "es": "Demasiados tratos acababan con dos versiones del precio. Se acordó después de la primera gran feria."
         }
       },
       {
@@ -2054,6 +2054,61 @@
         }
       }
     ]
+  },
+  "history": {
+    "founded_ago": 185,
+    "founding": {
+      "en": "Some 185 years ago, a preacher called Dorrel Hallmar set up stalls at the meeting of the roads, and the stalls became streets. Nobody thought then that it would last ten years.",
+      "es": "Hace unos 185 años, un predicador llamado Dorrel Hallmar puso puestos en el cruce de caminos, y los puestos acabaron siendo calles. Nadie creyó entonces que aquello duraría diez años."
+    },
+    "events": [
+      {
+        "key": "guild_rise",
+        "ago": 157,
+        "when": {
+          "en": "157 years ago",
+          "es": "Hace 157 años"
+        },
+        "text": {
+          "en": "The craftsmen swore a common oath and from then on set their own prices.",
+          "es": "Los artesanos hicieron un juramento común y desde entonces fijan sus precios."
+        }
+      },
+      {
+        "key": "great_fair",
+        "ago": 139,
+        "when": {
+          "en": "139 years ago",
+          "es": "Hace 139 años"
+        },
+        "text": {
+          "en": "A great fair was held for the first time and drew traders from far away.",
+          "es": "Se celebró por primera vez una gran feria que atrajo a tratantes de muy lejos."
+        }
+      },
+      {
+        "key": "charter_lost",
+        "ago": 24,
+        "when": {
+          "en": "24 years ago",
+          "es": "Hace 24 años"
+        },
+        "text": {
+          "en": "The old privileges were revoked, and it took a long lawsuit to win back half of them.",
+          "es": "Se revocaron los antiguos privilegios, e hizo falta un largo pleito para recuperar la mitad."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Nobody talks about the first great fair in front of strangers.",
+        "es": "De la primera gran feria no se habla delante de forasteros."
+      }
+    ],
+    "truth": {
+      "en": "The place is older than anyone says; the foundations under the oldest house are of another people.",
+      "es": "El lugar es más viejo de lo que se dice: los cimientos de la casa más antigua son de otra gente."
+    }
   },
   "details": null,
   "lore": {

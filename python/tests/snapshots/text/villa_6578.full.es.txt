@@ -268,7 +268,7 @@ LEYES Y CASTIGOS
     - Los panaderos no pueden encender el horno antes de que se cante la medianoche.
       Todavía se habla de un panadero que encendió temprano y se quedó dormido.
     - Toda venta que pase de cierta suma es nula si no la anota un escribano.
-      Demasiados tratos acababan con dos versiones del precio.
+      Demasiados tratos acababan con dos versiones del precio. Se acordó después de la primera gran feria.
     - Ningún carro puede ir por las calles más deprisa que una persona a pie.
       Una criatura fue atropellada en una calle estrecha.
     - Está prohibido vender amuletos a la vista de la puerta del templo.
@@ -288,6 +288,17 @@ LEYES Y CASTIGOS
     - El asalto a mano armada en los caminos: destierro de por vida y pérdida de los bienes.
     Cómo funciona de verdad:
     - La guardia suele hacer la vista gorda con las pequeñeces y reserva el esfuerzo para lo grande.
+
+BREVE HISTORIA
+------------------------------------------------------------------------------------------
+    La fundación:
+    - Hace unos 185 años, un predicador llamado Dorrel Hallmar puso puestos en el cruce de caminos, y los puestos acabaron siendo calles. Nadie creyó entonces que aquello duraría diez años.
+    Desde entonces:
+    - Hace 157 años: Los artesanos hicieron un juramento común y desde entonces fijan sus precios.
+    - Hace 139 años: Se celebró por primera vez una gran feria que atrajo a tratantes de muy lejos.
+    - Hace 24 años: Se revocaron los antiguos privilegios, e hizo falta un largo pleito para recuperar la mitad.
+    Cómo se recuerda:
+    - De la primera gran feria no se habla delante de forasteros.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -373,7 +384,7 @@ RUMORES:
 2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 3. Vieron a Torolf Tannor poner a un forastero en el camino de noche con una bolsa de provisiones.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad):
 1. El padre está vivo. Se rompió una pierna y se refugió en una cueva, y el cliente lo dejó morir y siguió con la paga. Una partida de búsqueda hallaría al padre y avergonzaría al cliente. Se conoce el nombre del cliente.
 2. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 3. Reclamaban al forastero en otra parte por algo que Torolf Tannor juzga injusto, y Torolf Tannor tiene una agenda propia, de modo que la ley se dobla. Si lo atrapan, Torolf Tannor tendrá que dar explicaciones. Un perseguidor que pregunte en el camino sabrá la verdad.
@@ -409,5 +420,8 @@ VERDAD DE LAS LEYENDAS:
 - La Cadena Honrada: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.
 - La Brújula Polvorienta: Ocurrió en el edificio que se alzaba aquí antes de que existiera la Brújula Polvorienta, que ardió una generación después. El relato se mudó sin más al edificio nuevo, y nadie se dio cuenta.
 - Altar de las Dos Campanas: El único relato escrito lo guarda un encuadernador de Fairden, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
+
+LO QUE PASÓ DE VERDAD:
+- El lugar es más viejo de lo que se dice: los cimientos de la casa más antigua son de otra gente.
 
 ==========================================================================================

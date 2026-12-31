@@ -510,7 +510,7 @@ tags: [settlement, capital]
 - Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan.
   - Es el único día en que los dos bandos de cada riña comparten la calle.
 - Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio.
-  - Los mercaderes no quieren que un exceso de género les pille por sorpresa.
+  - Los mercaderes no quieren que un exceso de género les pille por sorpresa. Se acordó después del traslado del mercado.
 - No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
   - Un verano de fiebres se achacó a un pozo pegado a un pozo negro.
 - Nadie puede dormir en un portal que no sea suyo.
@@ -537,6 +537,23 @@ tags: [settlement, capital]
 ### Cómo funciona de verdad
 
 - A los hijos de las casas nobles rara vez se les ve en el cepo.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 288 años, un boyero llamado Amrik Merbrek fue asentado allí por decreto, y al principio a disgusto. De aquellas primeras casas no queda más que una hilera de piedras.
+
+### Desde entonces
+
+- Hace 169 años: Se trasladó el mercado al otro extremo, y con él se mudaron las fortunas.
+- Hace 163 años: La familia Silsel, que tenía las mejores casas, lo perdió todo en un solo año.
+- Hace 117 años: Unos saqueadores se llevaron los rebaños y quemaron dos alquerías antes de que nadie tomara las armas.
+- Hace 12 años: La gente se plantó entre los árboles viejos hasta que las hachas se volvieron a casa.
+
+### Cómo se recuerda
+
+- Dos familias siguen sin ponerse de acuerdo sobre quién se portó bien durante el traslado del mercado.
 
 ## RELATO (LORE)
 
@@ -673,7 +690,7 @@ RUMORES:\
 4\. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.\
 5\. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
 
 1\. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.\
 2\. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.\
@@ -746,6 +763,10 @@ VERDAD DE LAS LEYENDAS:
 QUIÉN ESTÁ COMPRADO:
 
 - Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
+
+LO QUE PASÓ DE VERDAD:
+
+- Sobre la ruina de los Silsel: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra.
 
 ## Poblaciones cercanas de este mundo
 

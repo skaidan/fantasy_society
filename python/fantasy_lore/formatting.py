@@ -6,6 +6,7 @@ from .census_lore import census_report_section
 from .faction_lore import faction_report_sections
 from .festivals import festivals_report_section
 from .food import food_report_section
+from .history import history_report_section
 from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .laws import laws_report_section
@@ -332,6 +333,7 @@ def settlement_report(
         trade_report_section(s, language),
         food_report_section(s, language),
         laws_report_section(s, language),
+        history_report_section(s, language),
         census_report_section(s, language),
         _modifiers_section(v),
         _lore_section(v, players),

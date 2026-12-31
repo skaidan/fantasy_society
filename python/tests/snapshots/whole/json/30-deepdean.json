@@ -1749,8 +1749,8 @@
           "es": "No se puede descortezar un árbol vivo."
         },
         "why": {
-          "en": "A stripped tree dies standing, and the wood is lost.",
-          "es": "Un árbol descortezado muere en pie, y la madera se pierde."
+          "en": "A stripped tree dies standing, and the wood is lost. It is said to date from the springs of the empty nets.",
+          "es": "Un árbol descortezado muere en pie, y la madera se pierde. Dicen que viene de las primaveras de las redes vacías."
         }
       },
       {
@@ -1853,6 +1853,65 @@
         }
       }
     ]
+  },
+  "history": {
+    "founded_ago": 43,
+    "founding": {
+      "en": "Some 43 years ago, a drover called Valdric Fosmoor settled where pilgrims already left ribbons on a tree. An altar of loose stones went up before any house did.",
+      "es": "Hace unos 43 años, un boyero llamado Valdric Fosmoor se asentó donde los peregrinos ya dejaban cintas en un árbol. Antes que ninguna casa se levantó un altar de piedras sueltas."
+    },
+    "events": [
+      {
+        "key": "salt_rights",
+        "ago": 28,
+        "when": {
+          "en": "28 years ago",
+          "es": "Hace 28 años"
+        },
+        "text": {
+          "en": "The right to sell salt was won after a journey to plead for it.",
+          "es": "Se consiguió el derecho a vender sal tras un largo viaje para pedirlo."
+        }
+      },
+      {
+        "key": "empty_nets",
+        "ago": 24,
+        "when": {
+          "en": "24 years ago",
+          "es": "Hace 24 años"
+        },
+        "text": {
+          "en": "The shoals did not come for two springs, and half the boats were sold.",
+          "es": "Los bancos de peces faltaron dos primaveras, y se vendió la mitad de las barcas."
+        }
+      },
+      {
+        "key": "faction_founded",
+        "ago": 7,
+        "when": {
+          "en": "7 years ago",
+          "es": "Hace 7 años"
+        },
+        "text": {
+          "en": "The Silver Tower was formed in a back room by a handful of people with a shared grievance.",
+          "es": "En una trastienda, un puñado de gente con un agravio común dio origen a la Torre Plateada."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "The old people date everything from the oath in the back room, as if the years before did not count.",
+        "es": "Los viejos lo fechan todo a partir del juramento de la trastienda, como si los años de antes no contaran."
+      },
+      {
+        "en": "People here have never forgiven Lal'raz for turning them away in a bad year.",
+        "es": "Aquí nunca se le ha perdonado a Lal'raz que les cerrara las puertas en un año malo."
+      }
+    ],
+    "truth": {
+      "en": "The founding tale leaves out that the ground already had owners, who were driven off.",
+      "es": "El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó."
+    }
   },
   "details": {
     "adversities": [

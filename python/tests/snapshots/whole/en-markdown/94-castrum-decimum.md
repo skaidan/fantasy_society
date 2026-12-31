@@ -315,7 +315,7 @@ tags: [settlement, fortification]
 - No one may sell arms to a stranger without a written permit.
   - Those in command want to know who carries what.
 - Swearing a false oath by anything holy is a crime, even over a trifle.
-  - If oaths can be broken, no bargain or testimony is safe.
+  - If oaths can be broken, no bargain or testimony is safe. It was agreed after the coming of the relic.
 
 ### Who judges, and how
 
@@ -333,6 +333,23 @@ tags: [settlement, fortification]
 ### How it really works
 
 - The watch mostly looks the other way over small things and saves its effort for the large ones.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 30 years ago, a midwife called Pelira Rendmar built at the foot of a lord's keep to sell him bread and horseshoes. Nothing is left of those first houses but a line of stones.
+
+### Since then
+
+- 25 years ago: Two rival families married their children, and the feast lasted five days.
+- 7 years ago: A relic of Flavia, The Pure was carried in, and pilgrims began to take the long way round to see it.
+- 4 years ago: A fire started in a bakery and took a whole row of houses with it.
+
+### How it is remembered
+
+- Parents still say "not since the bakery fire" when something is very bad.
+- People here have never forgiven Deepdean for turning them away in a bad year.
 
 ## NARRATIVE (LORE)
 
