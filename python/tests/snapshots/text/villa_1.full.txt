@@ -59,23 +59,47 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Oldrek Ebbrake, reeve (man, 53 years): rules
       has a favourite door in the house, and uses all the others to confuse visitors; wants to plant a row of lavender that scents the whole lane
+      Look: eyes narrowed against the sun, a heavy chain of office, a chipped front tooth
+      Voice: talks fast and cheerful like a market seller
+      Habit: scratches a dog that may not be theirs
     - Ferrisa Fanmond, guard corporal (woman, 43 years): keeps order
       keeps a worn coin for "settling" whatever cannot be settled otherwise; wants to put one dangerous person where they can do no harm
+      Look: tall and a little stooped, a loose robe of pale linen, a sprig of something green behind one ear
+      Voice: speaks to adults as if to children
+      Habit: arranges small objects in a row
     - Kessa Gungarn, deaconess (woman, 48 years): leads worship
       The Temple of the Patient Candle
       dreads being the first to arrive and the last to leave; wants to swear an oath and keep it for life
+      Look: wiry and quick, bare or rag-wrapped feet, a dog-eared book of rites
+      Voice: quotes proverbs at every turn
+      Habit: saves string ends and bent nails
     - Kovela Fanmond, farrier (woman, 52 years): runs a place
       The Silent Horseshoe
       makes room on the bench for anyone, then complains of the crowding; wants to stir a kettle for a whole day and not let it catch
+      Look: loose hair held by two combs, a scorched leather apron, a woven palm fan
+      Voice: rolls every r like a cart wheel
+      Habit: mends something small while chatting
     - Mirana Ebbrake, bootmaker (woman, 29 years): runs a place
       The Steady Thimble
       makes a gift of a story and expects one in return; wants to set up a stall that is the first sight of the fair
+      Look: narrow-shouldered and light on the feet, a green scarf worn in all weathers, a small knife for whittling
+      Voice: rushes and runs out of breath
+      Habit: pulls up a stool for every visitor
     - Rikena Dredren, wealthy merchant (woman, 44 years): informal leader
       never sells to a customer who has not first admired the shop; wants to ship a load of goods by river and have it arrive dry
+      Look: the slow, sure walk of someone on their feet all day, a broad-brimmed hat pushed back, a folding balance for coins
+      Voice: chooses old-fashioned words
+      Habit: touches a pocket to make sure something is still there
     - Leofric Balkor, scion of an old house (man, 35 years): informal leader
       hums while working, always a little flat, and never stops when told; wants to make a stand over something small and win
+      Look: short and square-shouldered, soft shoes that have never seen mud, a silver snuffbox
+      Voice: overstates everything
+      Habit: keeps a kettle on and keeps refilling cups
     - Isolf Zildar, physician (man, 65 years): informal leader
       tells a lie about the weather to calm the anxious, and a truth about the body; wants to get through the wood in the dark by sound alone
+      Look: a gap between the front teeth, a belt hung with small pouches, a heel of bread wrapped in a cloth
+      Voice: sings the ends of sentences: “Mind your purse around here.”
+      Habit: checks behind the curtain
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -83,30 +107,44 @@ FAMILIES
         Oldrek Ebbrake, 53: head of the family
         Mirana Ebbrake, 29: daughter
         Amrik Ebbrake, 14: son
+            hair oiled and dressed in the latest fashion, a fine embroidered collar, a bulging canvas satchel; has a polished, schooled accent; drums fingers on any surface
     - Fanmond (craft)
         Ferrisa Fanmond, 43: head of the family
         Kovela Fanmond, 52: sister
     - Gungarn (poor)
         Kessa Gungarn, 48: head of the family
         Qualden Gungarn, 48: husband
+            two days of stubble, a coat two sizes too big, a lucky stone on a string; talks to the floor rather than the listener; offers food before answering
         Bertan Gungarn, 23: son
+            many small braids ending in beads, open sandals and a sun veil, a missing back tooth that shows when laughing; talks in the thick slang of the back lanes; writes everything down
         Elvika Gungarn, 21: daughter
+            sandy hair that falls over the eyes, clothes that are clean and very carefully mended, a thin white line across the chin; holds your eye and does not let go; hooks both thumbs in the belt
         Branko Gungarn, 17: son
+            freckles from brow to jaw, trousers tied below the knee with cord, a ring of old keys; swallows the ends of words; counts coins while talking
     - Dredren (merchant)
         Rikena Dredren, 44: head of the family
         Sigrun Dredren, 39: wife
+            high cheekbones and a level gaze, a woven sash in family colours, a missing fingertip; trails off and starts again; rubs the back of the neck
         Radmar Dredren, 23: son
+            a thick beard cut square, a shirt buttoned to the chin, a fan of painted silk; has a high, bright voice; checks their reflection in any polished thing
         Valdra Dredren, 9: daughter
+            long coltish legs, a collar that itches, plainly, a ball of string and feathers; whispers behind a hand; asks to hold whatever you carry
         Kelver Dredren, 2: son
+            tiny fists, always clenched, a shawl tied across a relative's chest, a red thread round one wrist; stares in silence; sucks a thumb
     - Balkor (noble)
         Leofric Balkor, 35: head of the family
         Gadrissa Balkor, 29: wife
+            straight hair tied back with a cord, a tunic dyed a stubborn blue, a water skin on a strap; has a soft lisp; points with the chin, never a finger
         Selvard Balkor, 9: son
+            a gap where a milk tooth was, a bright knitted waistcoat, a plaster of leaves on one elbow; pipes up louder than needed; follows strangers at three paces
         Yorric Balkor, 1: son
+            a tuft of fine hair, a bib sewn with a lucky sign, a wooden teething ring; bellows when put down; clings to one finger
     - Zildar (craft)
         Isolf Zildar, 65: head of the family
         Idelsa Zildar, 71: wife
+            heavy brows that almost meet, a coat that was clearly someone else's, knuckles swollen with age; tells everything as a long story; dozes off and wakes mid-argument
         Renelle Zildar, 27: daughter
+            a headcloth wound against the sun, a tightly laced bodice over plain linen, a walking stick with a carved knob; never calls anyone by name; tosses a key and catches it
 
 FACTIONS
 ------------------------------------------------------------------------------------------

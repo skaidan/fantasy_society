@@ -39,6 +39,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_food(data)
     _tidy_laws(data, players)
     _tidy_history(data, players)
+    _tidy_glances(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -69,6 +70,25 @@ def _hide_secrets(data: dict[str, Any]) -> None:
     _hide_factions(data["society"])
     for tie in data["ties"]:
         tie.pop("secret")
+
+
+def _tidy_glances(data: dict[str, Any], players: bool) -> None:
+    """``glance`` has a look, a voice and a habit; the players get the harmless habit."""
+    society = data["society"]
+    listed = list(society["people"])
+    for group in [*society["families"], *society.get("census", ())]:
+        listed += group["members"]
+    done: set[int] = set()
+    for person in listed:
+        glance = person["glance"]
+        if glance is None:
+            del person["glance"]
+        elif id(glance) not in done:
+            done.add(id(glance))
+            glance.pop("tone")
+            plain = glance.pop("plain")
+            if players and (plain["en"] or plain["es"]):
+                glance["habit"] = plain
 
 
 def _tidy_map(data: dict[str, Any]) -> None:

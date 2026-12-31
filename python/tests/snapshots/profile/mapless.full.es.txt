@@ -79,51 +79,85 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Ilvarra Silmont, corregidora (mujer, 41 años): gobierna
       se cruza con la mirada de la única persona de la sala que intenta no ser vista; quiere hacer el farol que gane la noche de las luces
+      Aspecto: una trenza gruesa sobre un hombro, una pesada cadena de cargo, un abanico de seda pintada
+      Voz: masculla apartes para nadie: «A ver, repítelo más despacio.»
+      Manía: guiña un ojo para rematar
     - Ulmero Edelkell, capitán de la milicia (hombre, 39 años): mantiene el orden
       prefiere zanjar una pelea hablando y odia que se lo agradezcan; quiere pasar un día entero caminando sin pensar en llegar
+      Aspecto: andares de piernas abiertas y balanceo, coderas de otro color, una porra pulida por el uso
+      Voz: escoge palabras anticuadas
+      Manía: pregunta quién más anda haciendo preguntas
     - Brenna Ilmarek, guía de peregrinos (mujer, 73 años): dirige el culto
       La Mano Olvidada
       no pone un sombrero sobre una cama ni una hogaza boca abajo; quiere ser creída por alguien que lleva años sin creer en nada
+      Aspecto: un caminar cuidadoso que carga sobre una cadera, un chaleco de gamuza atado a los lados, una fina línea blanca en la barbilla
+      Voz: solo habla cuando los demás han terminado: «Los forasteros siempre preguntan lo mismo.»
+      Manía: cambia de tema ofreciendo un trago
     - Brivane Fradorn, clavera (mujer, 55 años): lleva un lugar
       La Chispa Terca
       nunca tira un clavo torcido, un retal de cuero ni una rueda rota; quiere descubrir por qué el viejo roble no pierde las hojas en otoño
+      Aspecto: sienes color hierro, un corpiño muy ceñido sobre lino sencillo, un ojo más verde que el otro
+      Voz: baja la voz para contar cualquier nimiedad
+      Manía: toca el marco de cada puerta al pasar
     - Ulmira Tarnmoor, enfermera (mujer, 53 años): lleva un lugar
       Las Siete Hierbas
       prefiere un gemido honesto a una falsa cura; quiere guardar el secreto de un paciente y que le confíen otro
+      Aspecto: pelo pajizo que cae sobre los ojos, un paño oscuro atado a una muñeca, una muela que falta y se nota al reír
+      Voz: habla a los mayores como a niños: «La marea no espera a nadie.»
+      Manía: traga saliva antes de dar una fecha
     - Lanrin Edelkell, viejo veterano (hombre, 55 años): líder informal
       le desagradan el colchón de plumas, la silla blanda y el discurso largo; quiere hacer soldado a alguien que nunca ha sostenido una espada
+      Aspecto: pelo negro azabache partido por la mitad, un jubón de cuero bruñido por el uso, una pipa de barro que casi nunca enciende
+      Voz: grita como contra el vendaval
+      Manía: arranca una astilla de la mesa
     - Quentar Hendrake, rico mercader (hombre, 41 años): líder informal
       guarda cada clavo, retal y recorte «para luego», y nunca llega el luego; quiere tener existencias para la fiesta y que no sobre nada después
+      Aspecto: el pelo rapado casi al cero, un cinto del que cuelgan bolsitas, una balanza plegable para monedas
+      Voz: habla despacio, sopesando cada palabra: «Hoy no. Pregúntame cuando escampe.»
+      Manía: entorna los postigos mientras charla
     - Carine Marskoven, capitana de mercenarios (mujer, 42 años): líder informal
       come la última y come deprisa; quiere perder el peso de una costumbre pesada
+      Aspecto: pelo lacio atado atrás con un cordel, un capote encerado tieso de sal, un aro de llaves viejas
+      Voz: retumba como si llamara desde la otra punta de un campo: «Me juego tres cobres a que te equivocas.»
+      Manía: se recoloca el cuello de la ropa
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
     - Silmont (artesana)
         Ilvarra Silmont, 41: cabeza de familia
         Ambrina Silmont, 23: hija
+            un hueco entre los dientes delanteros, una faja tejida con los colores de la familia, un tatuaje viejo y desvaído en la muñeca; contesta a una pregunta con otra; mete los pulgares en el cinto
     - Edelkell (corriente)
         Ulmero Edelkell, 39: cabeza de familia
         Lanrin Edelkell, 55: padre
     - Ilmarek (pobre)
         Brenna Ilmarek, 73: cabeza de familia
         Kelmira Ilmarek, 51: hija
+            pecas de la frente a la mandíbula, un cinturón de cuerda con tres nudos, un lunar junto a la nariz; pronuncia cada sílaba con esmero; se sopla las manos
         Kamrisa Ilmarek, 32: nieta
+            andares lentos y seguros de quien pasa el día en pie, un pañuelo verde que no se quita con ningún tiempo, nudillos agrietados y rojos; se come el final de las palabras; guarda cabos de cuerda y clavos torcidos
     - Fradorn (artesana)
         Brivane Fradorn, 55: cabeza de familia
         Berkina Fradorn, 24: hija
+            un mechón blanco en el pelo oscuro, un chaleco largo con botones de madera, la yema de un dedo que falta; silba un poco en cada ese; mastica menta todo el día
         Pralda Fradorn, 21: hija
+            pómulos altos y mirada firme, un sayo rojizo de bajo bien rematado, un odre en bandolera; habla en un tono llano, sin subir ni bajar; tararea siempre las mismas tres notas
     - Tarnmoor (artesana)
         Ulmira Tarnmoor, 53: cabeza de familia
         Yuvella Tarnmoor, 57: esposa
+            brazos y piernas largos, un gabán que a las claras fue de otra persona, un bastón de puño tallado; jura por cosas pequeñas e inofensivas; mordisquea un palito
     - Hendrake (mercantil)
         Quentar Hendrake, 41: cabeza de familia
         Lenvira Hendrake, 43: esposa
+            pelo untado en aceite y peinado a la moda, una casaca de terciopelo con broches de plata, una carta doblada y gastada de tanto manoseo; tiene una voz aguda y clara; lo apunta todo
         Lander Hendrake, 1: hijo
+            una cabecita calva y brillante, un babero con un signo de la suerte cosido, una mancha de fresa en un talón; berrea en cuanto le sueltan; tira cosas para verlas caer
     - Marskoven (pobre)
         Carine Marskoven, 42: cabeza de familia
         Mekar Marskoven, 44: esposo
+            labios apretados de concentración, un corbatín a rayas, una pequeña cicatriz que parte una ceja; le quita importancia a todo; dobla un papelito en cuadros cada vez más pequeños
         Tadeo Marskoven, 24: hijo
+            un rostro alargado y pensativo, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino; llama amigo a todo el mundo; acerca un taburete a cada visita
 
 FACCIONES
 ------------------------------------------------------------------------------------------

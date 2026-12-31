@@ -54,14 +54,26 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Berkina Isenvald, oradora (mujer, 28 años): gobierna
       habla a la masa, al barro o a la lana, según el oficio, y espera respuestas; quiere ver a los forasteros elegir quedarse a vivir en el lugar
+      Aspecto: melena suelta sujeta con dos peinetas, una túnica de un azul tozudo, una piedra de la suerte en un cordel
+      Voz: habla a los mayores como a niños
+      Manía: mordisquea un palito
     - Varnard Isensel, maestro de la ronda (hombre, 27 años): mantiene el orden
       lleva la cuenta de los perros de la calle y de cuáles son de fiar; quiere recorrer toda la playa con la marea baja
+      Aspecto: postura cuadrada de soldado, una faja tejida con los colores de la familia, un aro de llaves viejas
+      Voz: carraspea antes de decir algo importante
+      Manía: hace y deshace nudos en un cordel
     - Senna Fanmond, sacristana (mujer, 61 años): dirige el culto
       El Altar de las Tres Campanas
       tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada»; quiere hacer las paces con algo que se dijo junto a un lecho de muerte
+      Aspecto: estatura alta y espalda algo encorvada, una capa parda remendada, una quemadura brillante en el dorso de una mano
+      Voz: bendice a la gente a media frase
+      Manía: da una cabezada y despierta discutiendo
     - Tandrelle Isensel, sastra (mujer, 26 años): lleva un lugar
       El Huso Orgulloso
       salta por encima de las grietas del suelo y también de las sombras; quiere encontrar utilidad a los cachivaches del fondo de la tienda
+      Aspecto: ojos oscuros y hundidos, un chaleco largo con botones de madera, una navajita de tallar
+      Voz: llama amigo a todo el mundo: «Vuelve mañana.»
+      Manía: saca brillo a un anillo con la manga
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -74,6 +86,7 @@ FAMILIAS
     - Fanmond (pobre)
         Senna Fanmond, 61: cabeza de familia
         Ilvarra Fanmond, 21: hija
+            pelo recogido en un trapo desteñido, las mangas remangadas hasta el codo, la yema de un dedo que falta; habla sin dejar de sonreír; remueve un guiso que no lo necesita
 
 FACCIONES
 ------------------------------------------------------------------------------------------
@@ -238,116 +251,203 @@ CENSO
     HOGARES
     - Brandun (pobre)
         Hundel Brandun, 37: cabeza de familia, trapero
+            andares lentos y seguros de quien pasa el día en pie, un abrigo dos tallas más grande, una muela que falta y se nota al reír; habla tanto con las manos como con la boca; arrima la mano a la oreja
         Varnel Brandun, 63: padre, trapero
+            labios apretados de concentración, una camisa abrochada hasta la barbilla, nudillos hinchados por los años; parlotea alegre y deprisa como en un puesto de mercado; toca el marco de cada puerta al pasar
     - Cellarin (pobre)
         Radmar Cellarin, 51: cabeza de familia, peón
+            porte tieso como una estaca, un delantal hecho de un saco, una ramita verde tras la oreja; nunca llama a nadie por su nombre; se quita el barro de la bota con un palo
         Celdor Cellarin, 23: hijo, trapero
+            entradas muy marcadas, un cinturón de cuerda con tres nudos, un morral de lona a reventar; pregunta dos veces para asegurarse de la respuesta; se palpa todos los bolsillos buscando algo
     - Cergate (pobre)
         Alvira Cergate, 22: cabeza de familia, guardabosques
+            un mechón blanco en el pelo oscuro, un gorro de fieltro deformado, una pequeña cicatriz que parte una ceja; pronuncia cada sílaba con esmero; guarda cabos de cuerda y clavos torcidos
         Roderic Cergate, 23: esposo, pinche
+            una trenza gruesa sobre un hombro, un corbatín a rayas, un tatuaje viejo y desvaído en la muñeca; se embala y se queda sin aliento; se cruje los nudillos uno a uno
         Elbren Cergate, 5: hijo
+            una carita muy seria, mangas que le tapan las manos, un palo que sin duda es una espada; se le escapa la risa a media palabra; da vueltas hasta marearse
         Kalvira Cergate, 1: hija
+            un hoyuelo en la barbilla, un capillo de punto, un currusco para las encías; chilla al ver perros; babea encima de quien le tiene en brazos
         Lanrin Cergate, 1: hijo
+            pestañas larguísimas, un babero con un signo de la suerte cosido, una mancha de fresa en un talón; balbucea a quien le mire; intenta comerse los botones
     - Cerrimar (corriente)
         Hasdrik Cerrimar, 35: cabeza de familia, carbonero
+            complexión enjuta y nervuda, un cinto del que cuelgan bolsitas, arañazos de garra en un hombro; deja la frase a medias y vuelve a empezar; casca nueces con el puño
         Danvel Cerrimar, 19: hijo, podador de setos
+            el pelo rapado casi al cero, una flor fresca en el ojal, un antojo de color vino en el cuello; habla al suelo más que a quien escucha; tiene siempre el cazo al fuego y rellena las tazas
         Halsa Cerrimar, 15: hija, aprendiz de tejedora
+            hombros estrechos y paso ligero, un chaleco al que le falta un botón, una nariz partida tiempo atrás; habla en un tono llano, sin subir ni bajar; guiña un ojo para ver si las cosas están rectas
         Yselda Cerrimar, 12: hija, criada
+            pelo pajizo que cae sobre los ojos, un sayo rojizo de bajo bien rematado, un leve olor a leña; farfulla y se encoge de hombros; acerca un taburete a cada visita
         Arnolf Cerrimar, 7: hijo
+            dos trencitas muy apretadas, una camisa heredada que llega a las rodillas, un emplasto de hojas en un codo; habla escondido tras las piernas de alguien; sigue a los forasteros a tres pasos
         Perlisa Cerrimar, 2: hija
+            una pelusilla en la coronilla, fajas de lino viejo, un mordedor de madera; gorjea como un arroyo; se destapa a patadas
     - Danovik (pobre)
         Jovena Danovik, 34: cabeza de familia, pinche
+            un hueco entre los dientes delanteros, un jubón de cuero bruñido por el uso, nudillos agrietados y rojos; murmura con calidez y sin prisa; corrige la gramática ajena
         Lavrissa Danovik, 15: hija, aprendiz de herrera
+            pómulos altos y mirada firme, pies descalzos o envueltos en trapos, quemaduras de chispas por los brazos; retumba como si llamara desde la otra punta de un campo; se hace visera con la mano hasta bajo techo
         Jarmel Danovik, 11: hijo
+            piernas largas de potrillo, zapatos rellenos de trapo para que ajusten, una peonza; habla sin respirar; salta a la pata coja
         Talbor Danovik, 6: hijo
+            una nariz chata llena de pecas, barro hasta las espinillas, un bolsillo lleno de chinas; contesta con una sola palabra; se menea un diente flojo
         Ardessa Danovik, 3: hija
+            ojos enormes y curiosos, un chaleco de punto de colores, un tarro con algo vivo dentro; cuchichea tapándose la boca; tira de la ropa a los mayores
         Oldrek Danovik, 2: hijo
+            piernecitas rollizas que no paran, un mantón atado al pecho de un pariente, un amuleto prendido en la ropa; mira en silencio; tira del pelo con una fuerza asombrosa
     - Delmore (corriente)
         Orlek Delmore, 32: cabeza de familia, labrador
+            rizos rebeldes que escapan a cualquier atadura, coderas de otro color, un ojo más verde que el otro; apenas levanta la voz por encima de un susurro; pela una manzana en una sola tira
         Salvine Delmore, 29: esposa, labradora
+            estatura baja y hombros cuadrados, un pañuelo verde que no se quita con ningún tiempo, una pipa de barro que casi nunca enciende; tiene un tono gangoso que llega lejos; se sacude migas que no existen
         Aubrin Delmore, 10: hija
+            las rodillas con postillas, un cinturón recortado de uno de mayor, un pito de madera; dice que no es justo; se esconde tras los muebles y asoma
         Pelira Delmore, 9: hija
+            una mata de pelo que no hay quien peine, un babi con un bolsillo roto, un muñeco de trapo manco; pregunta por qué a todo; se columpia en las puertas
         Lunvard Delmore, 8: hijo
+            orejas como asas de jarra, un babi con un bolsillo roto, una manzana a medio comer; habla muy en serio de cosas pequeñas; cuenta los pasos en voz alta
         Hedvira Delmore, 5: hija
+            poca talla para su edad y mucha velocidad, una camisa heredada que llega a las rodillas, una pelota de cuerda y plumas; chilla más de lo necesario; dibuja en cualquier superficie con polvo
     - Drerund (pobre)
         Dorrel Drerund, 24: cabeza de familia, aserrador
+            un moño sujeto con un palillo de madera, una capita prendida con un alfiler de hueso, un lunar junto a la nariz; tiene una voz aguda y clara; rasca a un perro que quizá no sea suyo
     - Edelkell (pobre)
         Joro Edelkell, 35: cabeza de familia, leñador
+            un rostro alargado y pensativo, un chaleco de gamuza atado a los lados, un bastón de puño tallado; habla despacio, sopesando cada palabra; se abrocha y desabrocha un puño
         Ardeva Edelkell, 36: esposa, apicultora del bosque
+            una sonrisa torcida y fácil, un sombrero de paja deshilachado, manos agrietadas con tierra en las grietas; habla a golpes, con frases cortadas; garabatea cuentas en la pared más cercana
         Jusenne Edelkell, 53: madre, criada
+            brazos y piernas largos, un corpiño muy ceñido sobre lino sencillo, un hatillo de leña recogida por el camino; suelta un refrán a cada paso; pregunta la hora y no escucha la respuesta
         Navrel Edelkell, 4: hijo
+            un hueco donde hubo un diente de leche, un chaleco de punto de colores, un tiznón en la nariz; solo asiente hasta que coge confianza; pide que le dejen sujetar lo que llevas
         Finlo Edelkell, 1: hijo
+            una cabecita calva y brillante, una manta remendada que todo lo envuelve, un hilo rojo en una muñeca; lloriquea bajito; se duerme en plena charla
     - Edelkell (pobre)
         Valdra Edelkell, 46: cabeza de familia, apicultora del bosque
+            pelo cobrizo que atrapa la luz, calzas atadas bajo la rodilla con cordel, una fina línea blanca en la barbilla; habla como quien da órdenes; tamborilea con los dedos donde sea
         Verran Edelkell, 22: hijo, aserrador
+            pelo negro azabache partido por la mitad, una camisa color de nata vieja, un diente delantero mellado; arrastra cada erre como una rueda de carro; afila un cuchillo que ya corta
         Korvella Edelkell, 12: hija, pastora
+            nuca quemada y zancada de arado, unos zuecos que anuncian cada paso, las uñas mordidas; solo habla cuando los demás han terminado; estruja una gorra entre las manos
     - Fanmond (pobre)
         Senna Fanmond, 61: cabeza de familia, sacristana
+            estatura alta y espalda algo encorvada, una capa parda remendada, una quemadura brillante en el dorso de una mano; bendice a la gente a media frase; da una cabezada y despierta discutiendo
         Ilvarra Fanmond, 21: hija, bracera
+            pelo recogido en un trapo desteñido, las mangas remangadas hasta el codo, la yema de un dedo que falta; habla sin dejar de sonreír; remueve un guiso que no lo necesita
     - Fenmarch (pobre)
         Korvan Fenmarch, 60: cabeza de familia, bracero
+            sienes color hierro, una bufanda aun a mediodía, una muela que falta y se nota al reír; silba un poco en cada ese; recoge las tazas antes de que se vacíen
         Rovena Fenmarch, 54: esposa, bracera
+            manos anchas y pies bien plantados, ropa limpia y zurcida con mucho cuidado, una pequeña cicatriz que parte una ceja; le quita importancia a todo; mastica menta todo el día
         Kalmero Fenmarch, 22: hijo, apicultor del bosque
+            andares lentos y seguros de quien pasa el día en pie, un gabán que a las claras fue de otra persona, una podadera; remata con una risa la mitad de sus preguntas; señala con la barbilla, nunca con el dedo
         Hevrella Fenmarch, 11: hija
+            las rodillas con postillas, zapatos rellenos de trapo para que ajusten, una pelota de cuerda y plumas; cuenta historias largas y enredadas; chupa el puño de la manga
     - Grimarch (corriente)
         Gunnara Grimarch, 26: cabeza de familia, leñadora
+            mejillas redondas y boca solemne, un sombrero de ala ancha echado hacia atrás, una carta doblada y gastada de tanto manoseo; tiene una voz rasposa y paciente; arranca una astilla de la mesa
         Zander Grimarch, 27: esposo, cazador
+            pecas de la frente a la mandíbula, un blusón gris de bolsillos hondos, un mendrugo envuelto en un paño; interrumpe y luego pide perdón; guiña un ojo para rematar
         Elvane Grimarch, 7: hija
+            orejas como asas de jarra, mangas que le tapan las manos, un tarro con algo vivo dentro; se lía con las palabras largas; persigue gallinas
         Ostrina Grimarch, 6: hija
+            ojos enormes y curiosos, barro hasta las espinillas, un muñeco de trapo manco; canturrea una retahíla; recoge cosas del suelo
     - Isensel (corriente)
         Varnard Isensel, 27: cabeza de familia, maestro de la ronda
+            postura cuadrada de soldado, una faja tejida con los colores de la familia, un aro de llaves viejas; carraspea antes de decir algo importante; hace y deshace nudos en un cordel
         Tandrelle Isensel, 26: esposa, sastra
+            ojos oscuros y hundidos, un chaleco largo con botones de madera, una navajita de tallar; llama amigo a todo el mundo; saca brillo a un anillo con la manga
     - Isensel (pobre)
         Iskara Isensel, 49: cabeza de familia, carbonera
+            ojos gris pálido que apenas parpadean, botas recias con costras de barro, un rollo de alambre para lazos; antepone un «bueno, a ver» a cada idea; coloca en fila la sal, el cuchillo y el vaso
         Corbin Isensel, 16: hijo, jornalero
+            puro codo y rodilla, todavía creciendo, un paño oscuro atado a una muñeca, un odre en bandolera; habla la jerga cerrada de las callejas; se apoya en lo primero que aguante
         Osmund Isensel, 6: hijo
+            poca talla para su edad y mucha velocidad, un cinturón recortado de uno de mayor, un emplasto de hojas en un codo; copia frases de mayores, un poco mal; saca la lengua al concentrarse
     - Isenvald (corriente)
         Berkina Isenvald, 28: cabeza de familia, oradora
+            melena suelta sujeta con dos peinetas, una túnica de un azul tozudo, una piedra de la suerte en un cordel; habla a los mayores como a niños; mordisquea un palito
     - Isenvald (pobre)
         Garsenne Isenvald, 19: cabeza de familia, leñadora
+            pelo castaño mal cortado por mano propia, un chaleco de gamuza atado a los lados, un antojo de color vino en el cuello; tiene una voz grave que sorprende; va girando el vaso un cuarto de vuelta cada vez
         Adomin Isenvald, 18: esposo, componedor de huesos
+            pelo lacio atado atrás con un cordel, un delantal de lino con viejas manchas pardas, dedos teñidos de amarillo por las hierbas; escoge palabras anticuadas; remienda alguna cosilla mientras charla
         Zolena Isenvald, 0: hija
+            puños diminutos siempre cerrados, un faldón heredado tres veces, un sonajero de calabaza seca; hipa y se sorprende; agarra todo lo que brilla
     - Ivolan (corriente)
         Delmira Ivolan, 48: cabeza de familia, recolectora de setas
+            manos anchas y pies bien plantados, una túnica de un azul tozudo, un aro de llaves viejas; chasquea la lengua cuando no está de acuerdo; toca madera a la primera mala palabra
         Valdric Ivolan, 44: esposo, alquitranero
+            una calva reluciente como un cazo, un paño oscuro atado a una muñeca, un morral de lona a reventar; repite las últimas palabras de quien habla; se frota la nuca
         Pelmus Ivolan, 21: hijo, recolector de setas
+            orejas algo salidas, un corbatín a rayas, una pipa de barro que casi nunca enciende; se ríe por la nariz; ofrece algo de comer antes de contestar
     - Jaskoven (corriente)
         Hunilde Jaskoven, 44: cabeza de familia, carretera
+            estatura alta y espalda algo encorvada, un cinto del que cuelgan bolsitas, una quemadura brillante en el dorso de una mano; masculla apartes para nadie; lanza una llave al aire y la recoge
         Jorvino Jaskoven, 46: esposo, apicultor del bosque
+            muchas trencitas rematadas con cuentas, un blusón gris de bolsillos hondos, una podadera; tartamudea un poco cuando le aprietan; lo apunta todo
         Quindra Jaskoven, 20: hija, apicultora del bosque
+            pelo lacio atado atrás con un cordel, un corpiño muy ceñido sobre lino sencillo, un mendrugo envuelto en un paño; se come el final de las palabras; mete los pulgares en el cinto
         Lormar Jaskoven, 15: hijo, mozo de cuadra
+            una trenza gruesa sobre un hombro, las mangas remangadas hasta el codo, una ramita verde tras la oreja; canta el final de las frases; alinea objetos pequeños
         Rasarra Jaskoven, 5: hija
+            piernas largas de potrillo, un babi con un bolsillo roto, un tiznón en la nariz; habla muy en serio de cosas pequeñas y asiente a cada palabra; tira de la ropa a los mayores después de cada comida
     - Lanbrek (corriente)
         Yarina Lanbrek, 23: cabeza de familia, leñadora
+            estatura baja y hombros cuadrados, un pañuelo verde que no se quita con ningún tiempo, un tatuaje viejo y desvaído en la muñeca; lo cuenta todo como un largo cuento; dibuja mapas en las gotas derramadas
         Ferdel Lanbrek, 18: esposo, trillador
+            brazos y piernas largos, ropa limpia y zurcida con mucho cuidado, un odre en bandolera; cecea suavemente; hace rodar una china entre los dedos
         Olrina Lanbrek, 2: hija
+            mofletes redondos y muy rojos, un faldón heredado tres veces, olor a leche tibia; berrea en cuanto le sueltan; se aferra a un dedo
         Telvira Lanbrek, 0: hija
+            ojos oscuros muy abiertos, un mantón atado al pecho de un pariente, una mancha de fresa en un talón; arrulla a las lámparas y a las caras; tira cosas para verlas caer
     - Lislan (corriente)
         Quentar Lislan, 34: cabeza de familia, porquero
+            porte tieso como una estaca, unos zuecos que anuncian cada paso, manos agrietadas con tierra en las grietas; contesta a una pregunta con otra; olfatea cada bebida antes de probarla
         Lesbet Lislan, 38: esposa, labradora
+            rizos rebeldes que escapan a cualquier atadura, una capita prendida con un alfiler de hueso, la yema de un dedo que falta; calla un buen rato antes de contestar; cuenta monedas mientras habla
         Ulvus Lislan, 12: hijo, aprendiz de herrero
+            una ceja siempre levantada, un mandil de cuero chamuscado, un ojo más verde que el otro; tiene una voz seca, como de papel; se tira del lóbulo al pensar
         Arlisa Lislan, 8: hija
+            dos trencitas muy apretadas, un cinturón recortado de uno de mayor, una manzana a medio comer; habla escondida tras las piernas de alguien y da la razón antes de llevar la contraria; chupa el puño de la manga cuando algo le agrada
         Jevran Lislan, 6: hijo
+            una mata de pelo que no hay quien peine, mangas que le tapan las manos, un bolsillo lleno de chinas; habla sin respirar y enmudece ante cualquier ruido; dibuja en cualquier superficie con polvo cuando alguien alaba a los vecinos
         Borvana Lislan, 0: hija
+            mofletes redondos y muy rojos, un babero con un signo de la suerte cosido, un hilo rojo en una muñeca; suspira como un viejo cansado; se chupa el pulgar
     - Lislan (pobre)
         Brelise Lislan, 49: cabeza de familia, trapera
+            nariz afilada y barbilla en punta, una camisa abrochada hasta la barbilla, una piedra de la suerte en un cordel; enumera sus razones una por una; vuelve a barrer el mismo trozo de suelo
         Rufel Lislan, 52: esposo, alquitranero
+            un moño sujeto con un palillo de madera, un abrigo dos tallas más grande, nudillos agrietados y rojos; lo exagera todo; chupa un hueso de fruta seca
         Calder Lislan, 72: padre, retirado
+            ojos acuosos y bondadosos, un sombrero de ala ancha echado hacia atrás, un hatillo de leña recogida por el camino; suspira antes de cada respuesta; escupe con pulcritud a un lado antes de prometer
         Isvard Lislan, 11: hijo
+            un hueco donde hubo un diente de leche, zapatos rellenos de trapo para que ajusten, un pito de madera; se le escapa la risa a media palabra y va subiendo el tono hasta el final; recoge cosas del suelo cuando alguien alaba a los vecinos
     - Lorbrek (pobre)
         Casmero Lorbrek, 70: cabeza de familia, pinche
+            una barba espesa cortada en recto, una faja tejida con los colores de la familia, una carta doblada y gastada de tanto manoseo; habla por un lado de la boca; se soba una rodilla tiesa
         Kolben Lorbrek, 53: hijo, bracero
+            barba de dos días, un delantal hecho de un saco, un diente delantero mellado; suena ronco, como tras una noche larga; bosteza en el peor momento
     - Lorgarn (pobre)
         Oreta Lorgarn, 61: cabeza de familia, harinera
+            una trenza de plata enroscada en la cabeza, un mantón de punto aun a mediodía, nudillos hinchados por los años; empieza con un «en mis tiempos»; sopesa las cosas en la mano y les pone precio
         Marek Lorgarn, 58: esposo, aserrador
+            hombros estrechos y paso ligero, un delantal con las herramientas en fila, restos de tinte o cola que no salen nunca; lo explica todo como una lección del oficio; no se sienta ni aunque se lo pidan
         Lemar Lorgarn, 19: hijo, peón
+            complexión enjuta y nervuda, una capa parda remendada, un bastón de puño tallado; jura por cosas pequeñas e inofensivas; da migas al primer gato que pasa
     - Varnoden (pobre)
         Bertan Varnoden, 53: cabeza de familia, bracero
+            manos anchas y pies bien plantados, un chaleco largo con botones de madera, una navajita de tallar; habla con compás, como en una canción de faena; se muerde el labio antes de disentir
         Fendor Varnoden, 23: hijo, recolector
+            entradas muy marcadas, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz; baja la voz para contar cualquier nimiedad; recuerda cumpleaños en voz alta
         Valmer Varnoden, 5: nieto
+            una nariz chata llena de pecas, barro hasta las espinillas, un palo que sin duda es una espada; pregunta por qué a todo y remata con una tosecilla; recoge cosas del suelo los días de lluvia
     - Zilvard (pobre)
         Ermina Zilvard, 41: cabeza de familia, cantora callejera
+            ojos vivos e inquietos, una capa de retales de fiestas, una nariz partida tiempo atrás; habla clavando la mirada sin soltarla; separa semillas por colores
         Nadelle Zilvard, 16: hija, peona
+            puro codo y rodilla, todavía creciendo, una camisa color de nata vieja, un leve olor a leña; tiene una voz que aún se le quiebra; se balancea de talón a punta
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------

@@ -3,11 +3,12 @@
 import html
 import json
 import re
+from dataclasses import asdict
 from html.parser import HTMLParser
 from pathlib import Path
 
 import pytest
-from support import PROFILES, check_goldens, profile_of
+from support import PROFILES, check_goldens, harmless_habits, profile_of
 from support import generate as gen
 
 from fantasy_lore import EnclaveGenerator, SettlementType
@@ -145,7 +146,8 @@ def test_the_players_copy_has_what_the_full_one_has_but_the_master():
     s = gen(T.CITY, 42)
     full = settlement_report(s, Language.EN)
     players = settlement_report(s, Language.EN, players=True)
-    assert full.sections[:-1] == players.sections[:-1]
+    told = [json.dumps([asdict(x) for x in r.sections[:-1]]) for r in (full, players)]
+    assert harmless_habits(told[0], s, Language.EN) == told[1]
     full_lore, players_lore = full.lore(), players.lore()
     assert full_lore is not None and players_lore is not None
     assert full_lore.narrative == players_lore.narrative

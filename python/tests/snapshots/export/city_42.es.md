@@ -114,72 +114,122 @@ tags: [settlement, city]
 - Carvel Yensel, patricio (hombre, 69 años): forma parte del consejo
   - Distrito mercantil
   - habla del cargo como si fuera la carga de otra persona; quiere llenar un carro entero con el trabajo honrado de un solo día
+  - Aspecto: entradas muy marcadas, un sombrero de ala ancha echado hacia atrás, una pipa de barro que casi nunca enciende
+  - Voz: deja las frases sin terminar ante quien tiene por menos: «Baja la voz.»
+  - Manía: no sabe dónde poner las manos si le preguntan dónde estuvo
 - Bastelle Varkamp, patricia (mujer, 44 años): forma parte del consejo
   - Centro administrativo
   - rompe un largo silencio con la única pregunta que nadie esperaba; quiere oír cómo anida un pájaro cantor bajo el alero de la casa
+  - Aspecto: pelo pajizo que cae sobre los ojos, una camisa color de nata vieja, una tabaquera de plata
+  - Voz: habla a los mayores como a niños
+  - Manía: remueve un guiso que no lo necesita
 - Mirana Cerness, magnate (mujer, 39 años): forma parte del consejo
   - Barrio popular
   - huele cada flor como si pudiera ser otra; quiere averiguar qué hace todo el día cierto forastero
+  - Aspecto: orejas algo salidas, una pesada cadena de cargo, uñas limpísimas y bien cortadas
+  - Voz: canta el final de las frases: «Eso no te va a salir gratis.»
+  - Manía: alinea objetos pequeños
 - Vivrenne Goldrik, mariscal de la guardia (mujer, 60 años): mantiene el orden
   - Barrio popular
   - compra una baratija en cada lugar que atraviesa y nunca ha conservado ninguna; quiere encontrar la mejor vista desde lo alto del muro y reservársela
+  - Aspecto: brazos y piernas largos, una sobreveste con el blasón medio borrado, un aro de llaves viejas
+  - Voz: jura por cosas pequeñas e inofensivas
+  - Manía: se seca las palmas en la ropa una y otra vez
 - Gavrina Gorsel, tesorera (mujer, 66 años): dirige el culto
   - El Templo de la Linterna Olvidada; Barrio de los templos
   - se arrodilla ante el visitante más humilde y saluda con un cabeceo al más ilustre; quiere recuperar a un fiel que dejó de venir
+  - Aspecto: ojos acuosos y bondadosos, un hábito con capucha que huele a incienso, un abanico de seda pintada
+  - Voz: habla al suelo más que a quien escucha: «Cada cosa a su tiempo.»
+  - Manía: insiste demasiado en que todo va bien
 - Ennelle Prugarn, escriba (mujer, 59 años): lleva un lugar
   - El Tintero Paciente; Barrio popular
   - rodea una piedra del camino antes que pasar por encima; quiere ver romper una norma por una buena razón y sin castigo
+  - Aspecto: sienes color hierro, un chaleco al que le falta un botón, un legajo atado con cinta
+  - Voz: solo habla cuando los demás han terminado: «En rigor, no.»
+  - Manía: marca la página con el dedo y alza la vista de mala gana
 - Leona Gorsel, herbolaria (mujer, 66 años): lleva un lugar
   - El Sauce Firme; Barrio de los templos
   - da un caramelo a cada paciente y luego se olvida de tomar uno; quiere ganar una votación importante por un solo voto
+  - Aspecto: nariz afilada y barbilla en punta, un corpiño muy ceñido sobre lino sencillo, dedos teñidos de amarillo por las hierbas
+  - Voz: arrastra las palabras, con la certeza de que le escucharán: «Vuelve mañana.»
+  - Manía: hace y deshace nudos en un cordel
 - Stavira Ivokell, batanera (mujer, 33 años): lleva un lugar
   - El Huso Cuidadoso; Barrio de los templos
   - está a malas con todos los gansos en varias leguas; quiere levantar algo que le sobreviva
+  - Aspecto: una trenza gruesa sobre un hombro, un cuello bordado muy fino, un tatuaje viejo y desvaído en la muñeca
+  - Voz: tartamudea un poco cuando le aprietan: «¿Quién te manda?»
+  - Manía: guarda un cajón con llave y se apoya en él
 - Dalmar Talkell, archivero de los magos (hombre, 45 años): lleva un lugar
   - El Espejo Callado; Distrito mercantil
   - reúne piedras con forma de animal y las dispone en el huerto; quiere hallar un apodo que haya sobrevivido a quien lo recibió
+  - Aspecto: barba de dos días, una camisa abrochada hasta la barbilla, una quemadura plateada con forma de hoja
+  - Voz: habla despacio, sopesando cada palabra: «Aquí nunca pasa nada, ya ves.»
+  - Manía: esconde una mano en la manga
 - Soraya Pruric, médica (mujer, 42 años): líder informal
   - Distrito mercantil
   - olvida a qué venía en el instante en que entra en la sala; quiere construir un bote pequeño que nunca se haya probado en el agua
+  - Aspecto: porte tieso como una estaca, calzado blando que nunca ha pisado barro, una navajita de tallar
+  - Voz: enumera sus razones una por una
+  - Manía: pide ver la lengua
 - Jusenne Dunmar, vástaga de una casa antigua (mujer, 34 años): líder informal
   - Barrio de los templos
   - se asombra de algo nuevo cada día y se recupera deprisa; quiere llenar la sala del olor de las castañas asadas
+  - Aspecto: manos anchas y pies bien plantados, una flor fresca en el ojal, una pequeña cicatriz que parte una ceja
+  - Voz: suspira antes de cada respuesta
+  - Manía: separa semillas por colores
 - Casmero Pruric, comerciante extranjero (hombre, 40 años): líder informal
   - Distrito mercantil
   - bebe infusión de ortiga al alba y se burla de quienes prefieren dormir; quiere aprender a decir que no a un mal trato sin sermón
+  - Aspecto: andares lentos y seguros de quien pasa el día en pie, un paño oscuro atado a una muñeca, un odre en bandolera
+  - Voz: murmura con calidez y sin prisa
+  - Manía: mira detrás de la cortina
 - Folina Halbrek, maestra artesana (mujer, 46 años): líder informal
   - Barrio popular
   - no tiene reloj, y nunca llega tarde ni temprano, solo cuando el día lo pide; quiere aprender el nombre de cada ave de la orilla
+  - Aspecto: pelo negro azabache partido por la mitad, calzas atadas bajo la rodilla con cordel, un bastón de puño tallado
+  - Voz: masculla apartes para nadie
+  - Manía: señala con la barbilla, nunca con el dedo
 - Selvard Edmoor, carretero (hombre, 48 años): líder informal
   - Distrito mercantil
   - enciende una vela por cualquier mala noticia, por pequeña que sea; quiere comprobar si una ventana soleada calienta de verdad la casa
+  - Aspecto: estatura alta y espalda algo encorvada, un jubón de cuero bruñido por el uso, una carta doblada y gastada de tanto manoseo
+  - Voz: habla por un lado de la boca
+  - Manía: bosteza en el peor momento
 
 ## FAMILIAS
 
 - Yensel (noble) - Distrito mercantil
   - Carvel Yensel, 69: cabeza de familia
   - Mansela Yensel, 40: hija
+    - una sonrisa torcida y fácil, una capita prendida con un alfiler de hueso, una fina línea blanca en la barbilla; repite las últimas palabras de quien habla; garabatea cuentas en la pared más cercana
   - Gorlen Yensel, 1: nieto
+    - un hoyuelo en la barbilla, un mantón atado al pecho de un pariente, un hilo rojo en una muñeca; gorjea como un arroyo; babea encima de quien le tiene en brazos
 - Varkamp (noble) - Centro administrativo
   - Bastelle Varkamp, 44: cabeza de familia
   - Ulvus Varkamp, 52: hermano
+    - pelo lacio atado atrás con un cordel, un sayo rojizo de bajo bien rematado, un lunar junto a la nariz; le quita importancia a todo; escupe con pulcritud a un lado antes de prometer
 - Cerness (noble) - Barrio popular
   - Mirana Cerness, 39: cabeza de familia
   - aprecia el silencio y se lo dice a quien le ofrece compañía
 - Goldrik (corriente) - Barrio popular
   - Vivrenne Goldrik, 60: cabeza de familia
   - Nisarel Goldrik, 86: madre
+    - estatura baja y hombros cuadrados, unos zuecos que anuncian cada paso, un leve olor a leña; suena ronca, como tras una noche larga; guiña un ojo para rematar
 - Gorsel (corriente) - Barrio de los templos
   - Gavrina Gorsel, 66: cabeza de familia
   - Leona Gorsel, 66: esposa
   - Yarsala Gorsel, 82: madre
+    - cejas espesas que casi se juntan, una faja tejida con los colores de la familia, un bastón con puño de marfil; habla clavando la mirada sin soltarla; se muerde el labio antes de disentir
   - Gundar Gorsel, 10: hijo
+    - un hueco donde hubo un diente de leche, mangas que le tapan las manos, un bolsillo lleno de chinas; habla sin respirar; saca la lengua al concentrarse
 - Prugarn (corriente) - Barrio popular
   - Ennelle Prugarn, 59: cabeza de familia
   - Ulmar Prugarn, 54: esposo
+    - pelo cobrizo que atrapa la luz, un gabán que a las claras fue de otra persona, las uñas mordidas; contesta a una pregunta con otra; enrosca un mechón de pelo
 - Ivokell (corriente) - Barrio de los templos
   - Stavira Ivokell, 33: cabeza de familia
   - Herlan Ivokell, 50: padre
+    - ojos gris pálido que apenas parpadean, una casaca de terciopelo con broches de plata, un morral de lona a reventar; lo cuenta todo como un largo cuento; hace rodar una china entre los dedos
 - Talkell (artesana) - Distrito mercantil
   - Dalmar Talkell, 45: cabeza de familia
   - tiene tantos animales que nadie más soportaría vivir en esa casa
@@ -189,6 +239,7 @@ tags: [settlement, city]
 - Dunmar (noble) - Barrio de los templos
   - Jusenne Dunmar, 34: cabeza de familia
   - Danvel Dunmar, 29: hermano
+    - una barba espesa cortada en recto, anillos en casi todos los dedos, una piedra de la suerte en un cordel; apenas levanta la voz por encima de un susurro; se tira del lóbulo al pensar
 - Halbrek (artesana) - Barrio popular
   - Folina Halbrek, 46: cabeza de familia
   - nunca se casó y vive sola

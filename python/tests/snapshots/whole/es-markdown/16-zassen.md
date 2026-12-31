@@ -100,27 +100,57 @@ tags: [settlement, villa]
 
 - Irsenne Bolverin, oligarca (mujer, 42 años): forma parte del consejo
   - tiene una silla de madera corriente en la mejor sala, «para recordar cómo empezó todo»; quiere ir donde se acaban los caminos, y un poco más allá
+  - Aspecto: mejillas enrojecidas por el viento, una túnica de un azul tozudo, uñas limpísimas y bien cortadas
+  - Voz: arrastra cada erre como una rueda de carro
+  - Manía: mira por la ventana siempre a la misma hora
 - Orsela Bolverin, magnate (mujer, 40 años): forma parte del consejo
   - guarda una piedrecita que «sabe cuándo va a llover» y la consulta con solemnidad; quiere tener fama de que su palabra vale más que un contrato
+  - Aspecto: el pelo rapado casi al cero, un capote encerado tieso de sal, un tatuaje viejo y desvaído en la muñeca
+  - Voz: escoge palabras anticuadas: «Estaba a punto de cerrar.»
+  - Manía: alinea objetos pequeños
 - Sorrel Verdell, patricia (mujer, 50 años): forma parte del consejo
   - reserva la mejor habitación para unas visitas que nunca llegan; quiere recorrer todo el lugar una tarde sin que nadie la reconozca
+  - Aspecto: pelo untado en aceite y peinado a la moda, calzado blando que nunca ha pisado barro, un abanico de seda pintada
+  - Voz: se embala y se queda sin aliento: «Yo solo digo lo que vi.»
+  - Manía: echa papelitos al fuego
 - Basko Zildar, capitán de la guardia (hombre, 42 años): mantiene el orden
   - dispone el trabajo del día en guijarros y los va moviendo según pasan las horas; quiere coger la costumbre de pasear al atardecer y mantenerla
+  - Aspecto: ojos vivos e inquietos, una sobreveste con el blasón medio borrado, un silbato en un cordón de cuero
+  - Voz: enumera sus razones una por una
+  - Manía: arrima la mano a la oreja
 - Senna Gerrane, guardiana de las piedras antiguas (mujer, 74 años): dirige el culto
   - Las Nueve Estrellas
   - suspira al final de cada relato, como si fuera el último; quiere hacer un regalo que valga más que su jornal
+  - Aspecto: pelo lacio atado atrás con un cordel, una camisa color de nata vieja, un rosario de cuentas
+  - Voz: empieza con un «en mis tiempos»
+  - Manía: se tira del lóbulo al pensar
 - Gorella Zildar, cambista (mujer, 48 años): lleva un lugar
   - El Sello Cuidadoso
   - trata a un cliente habitual como a un amigo y a uno ocasional como a un misterio; quiere ofrecer un regalo a un vecino justo el día en que lo necesita
+  - Aspecto: andares de piernas abiertas y balanceo, una faja tejida con los colores de la familia, una muela que falta y se nota al reír
+  - Voz: habla con compás, como en una canción de faena
+  - Manía: insiste demasiado en que todo va bien
 - Fiora Gunmark, afiladora (mujer, 66 años): lleva un lugar
   - El Huso Paciente
   - marca con tiza cada viga que aprueba; quiere ser parada favorita en el camino de todo viajero
+  - Aspecto: piernas arqueadas de tantos días de silla, un cuello de piel subido hasta las orejas, una tabaquera de plata
+  - Voz: llama amigo a todo el mundo
+  - Manía: empalma cabos sin mirar
 - Evanne Zormier, predicadora callejera (mujer, 55 años): líder informal
   - toca la campana a mano y cuenta los toques entre dientes; quiere averiguar de dónde viene el eco en la cueva larga
+  - Aspecto: una sonrisa torcida y fácil, una estola bordada con signos sagrados, un antojo de color vino en el cuello
+  - Voz: jura por cosas pequeñas e inofensivas
+  - Manía: esconde una mano en la manga
 - Norvane Isennor, vieja mendiga (mujer, 47 años): líder informal
   - lleva una plomada y comprueba las paredes de cada casa en que entra; quiere hacer un regalo que sirva durante veinte años
+  - Aspecto: andares lentos y seguros de quien pasa el día en pie, un corbatín a rayas, una manta de montura enrollada a la espalda
+  - Voz: suspira antes de cada respuesta
+  - Manía: garabatea cuentas en la pared más cercana
 - Alenne Melgarn, sacerdotisa caída en desgracia (mujer, 67 años): líder informal
   - atesora tapones de botella, botones de hueso y guantes desparejados; quiere llevar una bendición a la granja más lejana y volver antes de que anochezca
+  - Aspecto: un rostro alargado y pensativo, un mantón de punto aun a mediodía, un aro de llaves viejas
+  - Voz: habla a los mayores como a niños
+  - Manía: toca el marco de cada puerta al pasar
 
 ## FAMILIAS
 
@@ -130,33 +160,48 @@ tags: [settlement, villa]
 - Verdell (mercantil)
   - Sorrel Verdell, 50: cabeza de familia
   - Edrina Verdell, 30: hija
+    - porte tieso como una estaca, una capa forrada de piel de marta, una piedra de la suerte en un cordel; habla despacio, sopesando cada palabra; toca madera a la primera mala palabra
 - Zildar (artesana)
   - Basko Zildar, 42: cabeza de familia
   - Gorella Zildar, 48: esposa
   - Yorric Zildar, 18: hijo
+    - el pelo metido bajo un gorro de punto, mitones de lana, un odre en bandolera; murmura con calidez y sin prisa; se hace visera con la mano hasta bajo techo
   - Palvin Zildar, 16: hijo
+    - cara lampiña y con granos, un chaleco largo con botones de madera, las uñas mordidas; cecea suavemente; mete los pulgares en el cinto
   - Ferrisse Zildar, 13: hija
+    - un moño sujeto con un palillo de madera, un sayo rojizo de bajo bien rematado, una quemadura brillante en el dorso de una mano; lo cuenta todo como un largo cuento; ofrece algo de comer antes de contestar
 - Gerrane (corriente)
   - Senna Gerrane, 74: cabeza de familia
   - Berolf Gerrane, 72: esposo
+    - una calva reluciente como un cazo, capas de fieltro a rayas, una petaca de algo que calienta; masculla apartes para nadie; hace y deshace nudos en un cordel
   - Madrenne Gerrane, 33: hija
+    - pómulos altos y mirada firme, un corpiño muy ceñido sobre lino sencillo, un lunar junto a la nariz; tartamudea un poco cuando le aprietan; pregunta la hora y no escucha la respuesta
 - Gunmark (mercantil)
   - Fiora Gunmark, 66: cabeza de familia
   - Kesara Gunmark, 26: hija
+    - complexión enjuta y nervuda, una flor fresca en el ojal, la yema de un dedo que falta; nunca llama a nadie por su nombre; mastica menta todo el día
 - Zormier (corriente)
   - Evanne Zormier, 55: cabeza de familia
   - Aldmund Zormier, 49: esposo
+    - estatura alta y espalda algo encorvada, coderas de otro color, una nariz partida tiempo atrás; habla tanto con las manos como con la boca; desgrana judías mientras escucha
   - Sarvan Zormier, 71: padre
+    - una trenza gruesa sobre un hombro, ropa limpia y zurcida con mucho cuidado, una ramita verde tras la oreja; suelta un refrán a cada paso; separa semillas por colores
   - Vumarra Zormier, 23: hija
+    - una ceja siempre levantada, un chaleco al que le falta un botón, la nariz marcada por una antigua congelación; chasquea la lengua cuando no está de acuerdo; escupe con pulcritud a un lado antes de prometer
 - Isennor (pobre)
   - Norvane Isennor, 47: cabeza de familia
   - Mirelda Isennor, 20: hija
+    - pelo recogido en un trapo desteñido, unos zuecos que anuncian cada paso, una pipa de barro que casi nunca enciende; habla casi sin separar los labios; trenza briznas de paja
   - Nessa Isennor, 20: hija
+    - melena suelta sujeta con dos peinetas, un cinto del que cuelgan bolsitas, un bastón de puño tallado; habla la jerga cerrada de las callejas; chupa un hueso de fruta seca
 - Melgarn (pobre)
   - Alenne Melgarn, 67: cabeza de familia
   - Jarmel Melgarn, 68: esposo
+    - entradas muy marcadas, un jubón de cuero bruñido por el uso, una navajita de tallar; saluda largamente antes de ir al grano; mordisquea un palito
   - Sevanna Melgarn, 92: madre
+    - una red de arrugas hondas, un paño oscuro atado a una muñeca, nudillos agrietados y rojos; antepone un «bueno, a ver» a cada idea; se soba una rodilla tiesa
   - Amrik Melgarn, 31: hijo
+    - una barba espesa cortada en recto, un blusón gris de bolsillos hondos, un hatillo de leña recogida por el camino; habla como quien da órdenes; escruta el cielo para adivinar el tiempo
 
 ## FACCIONES
 

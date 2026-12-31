@@ -133,7 +133,21 @@
           "es": "es cobarde en la oscuridad y duerme con una vela encendida detrás de la cama"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "narrow-shouldered and light on the feet, elbow patches in a different colour, a missing back tooth that shows when laughing",
+            "es": "hombros estrechos y paso ligero, coderas de otro color, una muela que falta y se nota al reír"
+          },
+          "voice": {
+            "en": "has a nasal, carrying tone: “One thing at a time.”",
+            "es": "tiene un tono gangoso que llega lejos: «Cada cosa a su tiempo.»"
+          },
+          "habit": {
+            "en": "tugs one earlobe while thinking",
+            "es": "se tira del lóbulo al pensar"
+          }
+        }
       },
       {
         "id": "berald-isenmond",
@@ -159,7 +173,21 @@
           "es": "corteja el favor de un cronista con la esperanza de que lo mencione"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "two days of stubble, a hooded robe smelling of incense, a dog-eared book of rites",
+            "es": "barba de dos días, un hábito con capucha que huele a incienso, un libro de ritos con las esquinas dobladas"
+          },
+          "voice": {
+            "en": "laughs through the nose: “I never forget a face.”",
+            "es": "se ríe por la nariz: «A mí no se me olvida una cara.»"
+          },
+          "habit": {
+            "en": "trims candle wicks between sentences",
+            "es": "despabila velas entre frase y frase"
+          }
+        }
       },
       {
         "id": "carvel-hedmont",
@@ -185,7 +213,21 @@
           "es": "vela cada noche desde hace un año y ha empezado a dormirse durante la vigilia, y no se lo dice a nadie"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "a thick beard cut square, a stole stitched with holy signs, bitten nails",
+            "es": "una barba espesa cortada en recto, una estola bordada con signos sagrados, las uñas mordidas"
+          },
+          "voice": {
+            "en": "speaks in a warm, unhurried murmur",
+            "es": "murmura con calidez y sin prisa"
+          },
+          "habit": {
+            "en": "touches a pocket to make sure something is still there",
+            "es": "se toca un bolsillo para comprobar que algo sigue ahí"
+          }
+        }
       }
     ],
     "families": [
@@ -200,21 +242,63 @@
             "gender": "f",
             "age": 48,
             "kinship": "head",
-            "person": "serafel-hedmont"
+            "person": "serafel-hedmont",
+            "glance": {
+              "look": {
+                "en": "narrow-shouldered and light on the feet, elbow patches in a different colour, a missing back tooth that shows when laughing",
+                "es": "hombros estrechos y paso ligero, coderas de otro color, una muela que falta y se nota al reír"
+              },
+              "voice": {
+                "en": "has a nasal, carrying tone: “One thing at a time.”",
+                "es": "tiene un tono gangoso que llega lejos: «Cada cosa a su tiempo.»"
+              },
+              "habit": {
+                "en": "tugs one earlobe while thinking",
+                "es": "se tira del lóbulo al pensar"
+              }
+            }
           },
           {
             "name": "Carvel Hedmont",
             "gender": "m",
             "age": 46,
             "kinship": "spouse",
-            "person": "carvel-hedmont"
+            "person": "carvel-hedmont",
+            "glance": {
+              "look": {
+                "en": "a thick beard cut square, a stole stitched with holy signs, bitten nails",
+                "es": "una barba espesa cortada en recto, una estola bordada con signos sagrados, las uñas mordidas"
+              },
+              "voice": {
+                "en": "speaks in a warm, unhurried murmur",
+                "es": "murmura con calidez y sin prisa"
+              },
+              "habit": {
+                "en": "touches a pocket to make sure something is still there",
+                "es": "se toca un bolsillo para comprobar que algo sigue ahí"
+              }
+            }
           },
           {
             "name": "Hedric Hedmont",
             "gender": "m",
             "age": 5,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a solemn little face, a hand-me-down shirt to the knees, a pocket full of pebbles",
+                "es": "una carita muy seria, una camisa heredada que llega a las rodillas, un bolsillo lleno de chinas"
+              },
+              "voice": {
+                "en": "speaks very seriously about small things",
+                "es": "habla muy en serio de cosas pequeñas"
+              },
+              "habit": {
+                "en": "tugs at grown-ups' clothes",
+                "es": "tira de la ropa a los mayores"
+              }
+            }
           }
         ],
         "district": null,
@@ -234,28 +318,84 @@
             "gender": "m",
             "age": 59,
             "kinship": "head",
-            "person": "berald-isenmond"
+            "person": "berald-isenmond",
+            "glance": {
+              "look": {
+                "en": "two days of stubble, a hooded robe smelling of incense, a dog-eared book of rites",
+                "es": "barba de dos días, un hábito con capucha que huele a incienso, un libro de ritos con las esquinas dobladas"
+              },
+              "voice": {
+                "en": "laughs through the nose: “I never forget a face.”",
+                "es": "se ríe por la nariz: «A mí no se me olvida una cara.»"
+              },
+              "habit": {
+                "en": "trims candle wicks between sentences",
+                "es": "despabila velas entre frase y frase"
+              }
+            }
           },
           {
             "name": "Yedrisa Isenmond",
             "gender": "f",
             "age": 59,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "dark, deep-set eyes, a russet tunic with a neat hem, an old, faded tattoo on the wrist",
+                "es": "ojos oscuros y hundidos, un sayo rojizo de bajo bien rematado, un tatuaje viejo y desvaído en la muñeca"
+              },
+              "voice": {
+                "en": "clicks the tongue when disagreeing",
+                "es": "chasquea la lengua cuando no está de acuerdo"
+              },
+              "habit": {
+                "en": "sniffs every drink before tasting it",
+                "es": "olfatea cada bebida antes de probarla"
+              }
+            }
           },
           {
             "name": "Mavrik Isenmond",
             "gender": "m",
             "age": 23,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "high cheekbones and a level gaze, a felt cap twisted out of shape, a chipped front tooth",
+                "es": "pómulos altos y mirada firme, un gorro de fieltro deformado, un diente delantero mellado"
+              },
+              "voice": {
+                "en": "barely raises the voice above a whisper",
+                "es": "apenas levanta la voz por encima de un susurro"
+              },
+              "habit": {
+                "en": "braids grass or straw",
+                "es": "trenza briznas de paja"
+              }
+            }
           },
           {
             "name": "Ingrel Isenmond",
             "gender": "f",
             "age": 16,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "long in the arms and legs, a rope belt knotted three times, a faint smell of woodsmoke",
+                "es": "brazos y piernas largos, un cinturón de cuerda con tres nudos, un leve olor a leña"
+              },
+              "voice": {
+                "en": "has a voice that still cracks",
+                "es": "tiene una voz que aún se le quiebra"
+              },
+              "habit": {
+                "en": "writes everything down",
+                "es": "lo apunta todo"
+              }
+            }
           }
         ],
         "district": null,

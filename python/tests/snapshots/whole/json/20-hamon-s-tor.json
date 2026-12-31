@@ -143,7 +143,21 @@
           "es": "quiere que lo recuerden por una obra que hicieron otros, y va comprando los méritos"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "the slow, sure walk of someone on their feet all day, a leather jerkin polished by wear, a saddle blanket rolled on the back",
+            "es": "andares lentos y seguros de quien pasa el día en pie, un jubón de cuero bruñido por el uso, una manta de montura enrollada a la espalda"
+          },
+          "voice": {
+            "en": "speaks in a rhythm, like a work song",
+            "es": "habla con compás, como en una canción de faena"
+          },
+          "habit": {
+            "en": "corrects other people's grammar",
+            "es": "corrige la gramática ajena"
+          }
+        }
       },
       {
         "id": "tavric-corrimar",
@@ -169,7 +183,21 @@
           "es": "guarda una botella de un aguardiente rarísimo para un día especial que siempre parece pasar de largo"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a crooked, ready smile, a grey smock with deep pockets, an old blade scar along the forearm",
+            "es": "una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un viejo tajo cicatrizado en el antebrazo"
+          },
+          "voice": {
+            "en": "overstates everything: “My mother would have known.”",
+            "es": "lo exagera todo: «Eso lo habría sabido mi madre.»"
+          },
+          "habit": {
+            "en": "picks a splinter out of the table",
+            "es": "arranca una astilla de la mesa"
+          }
+        }
       },
       {
         "id": "ontara-prugren",
@@ -195,7 +223,21 @@
           "es": "tiene dudas que crecen con cada oficio"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "dark, deep-set eyes, a salt-stiffened oilskin, a clay pipe, rarely lit",
+            "es": "ojos oscuros y hundidos, un capote encerado tieso de sal, una pipa de barro que casi nunca enciende"
+          },
+          "voice": {
+            "en": "speaks to adults as if to children",
+            "es": "habla a los mayores como a niños"
+          },
+          "habit": {
+            "en": "rubs the back of the neck",
+            "es": "se frota la nuca"
+          }
+        }
       },
       {
         "id": "gundela-fantor",
@@ -221,7 +263,21 @@
           "es": "oculta que el mejor producto lo fabrica otra persona"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "high cheekbones and a level gaze, a fresh flower in the buttonhole, a walking stick with a carved knob",
+            "es": "pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado"
+          },
+          "voice": {
+            "en": "pauses long before answering: “Don't quote me on it.”",
+            "es": "calla un buen rato antes de contestar: «Que no salga de aquí.»"
+          },
+          "habit": {
+            "en": "burns small scraps of paper in the fire",
+            "es": "echa papelitos al fuego"
+          }
+        }
       },
       {
         "id": "cedrin-fantor",
@@ -247,7 +303,21 @@
           "es": "tiene un ritual privado con una copa, una vela y una silla vacía"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "bowed legs from long days in the saddle, clothes that are clean and very carefully mended, a chipped front tooth",
+            "es": "piernas arqueadas de tantos días de silla, ropa limpia y zurcida con mucho cuidado, un diente delantero mellado"
+          },
+          "voice": {
+            "en": "has a high, bright voice",
+            "es": "tiene una voz aguda y clara"
+          },
+          "habit": {
+            "en": "closes the shutters while chatting",
+            "es": "entorna los postigos mientras charla"
+          }
+        }
       }
     ],
     "families": [
@@ -262,21 +332,63 @@
             "gender": "m",
             "age": 69,
             "kinship": "head",
-            "person": "brandel-prugren"
+            "person": "brandel-prugren",
+            "glance": {
+              "look": {
+                "en": "the slow, sure walk of someone on their feet all day, a leather jerkin polished by wear, a saddle blanket rolled on the back",
+                "es": "andares lentos y seguros de quien pasa el día en pie, un jubón de cuero bruñido por el uso, una manta de montura enrollada a la espalda"
+              },
+              "voice": {
+                "en": "speaks in a rhythm, like a work song",
+                "es": "habla con compás, como en una canción de faena"
+              },
+              "habit": {
+                "en": "corrects other people's grammar",
+                "es": "corrige la gramática ajena"
+              }
+            }
           },
           {
             "name": "Ontara Prugren",
             "gender": "f",
             "age": 71,
             "kinship": "spouse",
-            "person": "ontara-prugren"
+            "person": "ontara-prugren",
+            "glance": {
+              "look": {
+                "en": "dark, deep-set eyes, a salt-stiffened oilskin, a clay pipe, rarely lit",
+                "es": "ojos oscuros y hundidos, un capote encerado tieso de sal, una pipa de barro que casi nunca enciende"
+              },
+              "voice": {
+                "en": "speaks to adults as if to children",
+                "es": "habla a los mayores como a niños"
+              },
+              "habit": {
+                "en": "rubs the back of the neck",
+                "es": "se frota la nuca"
+              }
+            }
           },
           {
             "name": "Ilmara Prugren",
             "gender": "f",
             "age": 40,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair cropped close to the skull, a shirt buttoned to the chin, a thin white line across the chin",
+                "es": "el pelo rapado casi al cero, una camisa abrochada hasta la barbilla, una fina línea blanca en la barbilla"
+              },
+              "voice": {
+                "en": "calls everyone friend",
+                "es": "llama amigo a todo el mundo"
+              },
+              "habit": {
+                "en": "cups an ear toward the speaker",
+                "es": "arrima la mano a la oreja"
+              }
+            }
           }
         ],
         "district": null,
@@ -296,7 +408,21 @@
             "gender": "m",
             "age": 51,
             "kinship": "head",
-            "person": "tavric-corrimar"
+            "person": "tavric-corrimar",
+            "glance": {
+              "look": {
+                "en": "a crooked, ready smile, a grey smock with deep pockets, an old blade scar along the forearm",
+                "es": "una sonrisa torcida y fácil, un blusón gris de bolsillos hondos, un viejo tajo cicatrizado en el antebrazo"
+              },
+              "voice": {
+                "en": "overstates everything: “My mother would have known.”",
+                "es": "lo exagera todo: «Eso lo habría sabido mi madre.»"
+              },
+              "habit": {
+                "en": "picks a splinter out of the table",
+                "es": "arranca una astilla de la mesa"
+              }
+            }
           }
         ],
         "district": null,
@@ -316,28 +442,84 @@
             "gender": "f",
             "age": 34,
             "kinship": "head",
-            "person": "gundela-fantor"
+            "person": "gundela-fantor",
+            "glance": {
+              "look": {
+                "en": "high cheekbones and a level gaze, a fresh flower in the buttonhole, a walking stick with a carved knob",
+                "es": "pómulos altos y mirada firme, una flor fresca en el ojal, un bastón de puño tallado"
+              },
+              "voice": {
+                "en": "pauses long before answering: “Don't quote me on it.”",
+                "es": "calla un buen rato antes de contestar: «Que no salga de aquí.»"
+              },
+              "habit": {
+                "en": "burns small scraps of paper in the fire",
+                "es": "echa papelitos al fuego"
+              }
+            }
           },
           {
             "name": "Cedrin Fantor",
             "gender": "m",
             "age": 39,
             "kinship": "spouse",
-            "person": "cedrin-fantor"
+            "person": "cedrin-fantor",
+            "glance": {
+              "look": {
+                "en": "bowed legs from long days in the saddle, clothes that are clean and very carefully mended, a chipped front tooth",
+                "es": "piernas arqueadas de tantos días de silla, ropa limpia y zurcida con mucho cuidado, un diente delantero mellado"
+              },
+              "voice": {
+                "en": "has a high, bright voice",
+                "es": "tiene una voz aguda y clara"
+              },
+              "habit": {
+                "en": "closes the shutters while chatting",
+                "es": "entorna los postigos mientras charla"
+              }
+            }
           },
           {
             "name": "Enrel Fantor",
             "gender": "m",
             "age": 56,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair going to iron at the temples, a woven sash in family colours, a missing back tooth that shows when laughing",
+                "es": "sienes color hierro, una faja tejida con los colores de la familia, una muela que falta y se nota al reír"
+              },
+              "voice": {
+                "en": "repeats the last words of whoever is talking",
+                "es": "repite las últimas palabras de quien habla"
+              },
+              "habit": {
+                "en": "chews on a twig",
+                "es": "mordisquea un palito"
+              }
+            }
           },
           {
             "name": "Ermina Fantor",
             "gender": "f",
             "age": 13,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "loose hair held by two combs, a rope belt knotted three times, a small knife for whittling",
+                "es": "melena suelta sujeta con dos peinetas, un cinturón de cuerda con tres nudos, una navajita de tallar"
+              },
+              "voice": {
+                "en": "talks to the floor rather than the listener",
+                "es": "habla al suelo más que a quien escucha"
+              },
+              "habit": {
+                "en": "sucks on a dried fruit stone",
+                "es": "chupa un hueso de fruta seca"
+              }
+            }
           }
         ],
         "district": null,

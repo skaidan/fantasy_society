@@ -158,69 +158,129 @@ tags: [settlement, capital]
 
 - Neresse Pelsel, reina suprema (mujer, 52 años): gobierna
   - teme los vados y solo se fía de los puentes, por podridos que estén; quiere levantarse por la mañana con ganas del día que empieza
+  - Aspecto: complexión enjuta y nervuda, anillos en casi todos los dedos, un tatuaje viejo y desvaído en la muñeca
+  - Voz: arrastra las palabras, con la certeza de que le escucharán
+  - Manía: desgrana judías mientras escucha
 - Zolena Dunvik, coronela de la guarnición (mujer, 49 años): mantiene el orden
   - pregunta primero por el tiempo a un sospechoso para oír cómo suena su voz; quiere recorrer una vez entero el antiguo camino de las procesiones, descalza
+  - Aspecto: pecas de la frente a la mandíbula, una sobreveste con el blasón medio borrado, una porra pulida por el uso
+  - Voz: llama amigo a todo el mundo
+  - Manía: pregunta la hora y no escucha la respuesta
 - Zandrine Beslund, prelada (mujer, 69 años): dirige el culto
   - da las buenas noches a mediodía y los buenos días al anochecer; quiere escuchar a la persona que más necesita hablar y aún no lo ha hecho
+  - Aspecto: estatura baja y hombros cuadrados, calzado blando que nunca ha pisado barro, una navajita de tallar
+  - Voz: habla con cadencia de rezo
+  - Manía: empalma cabos sin mirar
 - Ilmus Vesmoor, maestro panadero (hombre, 58 años): lleva un lugar
   - El Cucharón Cálido
   - frunce el ceño ante las buenas noticias y sonríe ante las malas, de puros nervios; quiere hallar el cabo de una cuerda que no lo tiene
+  - Aspecto: andares lentos y seguros de quien pasa el día en pie, un paño oscuro atado a una muñeca, una piedra de la suerte en un cordel
+  - Voz: grita como contra el vendaval
+  - Manía: tiene siempre el cazo al fuego y rellena las tazas
 - Halvek Dunvik, sombrerero (hombre, 26 años): lleva un lugar
   - La Lanzadera Firme
   - cierra el negocio una hora cada mediodía y duerme delante de la puerta; quiere tomar una copa tranquila con un viejo enemigo sin decir nada hiriente
+  - Aspecto: manos anchas y pies bien plantados, un cinturón de cuerda con tres nudos, un leve olor a leña
+  - Voz: habla en un tono llano, sin subir ni bajar
+  - Manía: se ríe demasiado de preguntas inocentes
 - Borik Varnoden, vinatero (hombre, 44 años): lleva un lugar
   - La Lechuza Borracha
   - espera su turno ante cada mostrador, aunque no haya nadie detrás; quiere hacer malabares con cinco bolas sin que se caiga ninguna
+  - Aspecto: hombros estrechos y paso ligero, una capa parda remendada, un bastón de puño tallado
+  - Voz: tiene una voz seca, como de papel: «De mi boca no ha salido.»
+  - Manía: muerde las monedas por costumbre
 - Lovrek Vermere, domador de caballos (hombre, 44 años): lleva un lugar
   - El Casco Polvoriento
   - envía un regalo a quien se ha quejado, normalmente algo que no se vende; quiere cazar copos de nieve en una manga oscura y contar sus formas
+  - Aspecto: una sonrisa torcida y fácil, un capote encerado tieso de sal, las uñas mordidas
+  - Voz: habla a los mayores como a niños: «Eso no te va a salir gratis.»
+  - Manía: separa semillas por colores
 - Isendra Tannor, forjadora de herramientas (mujer, 50 años): lleva un lugar
   - El Crisol Paciente
   - regala algo pequeño y lo menciona durante una semana; quiere averiguar qué hay en el fondo del pozo viejo
+  - Aspecto: pelo castaño mal cortado por mano propia, una faja tejida con los colores de la familia, una carta doblada y gastada de tanto manoseo
+  - Voz: solo habla cuando los demás han terminado
+  - Manía: mira la puerta antes de cada respuesta
 - Ilmar Tannor, custodio de los altares (hombre, 44 años): lleva un lugar
   - El Altar de la Linterna Suave
   - dedica la primera hora de cada día a decidir qué hacer con la segunda; quiere ser creído por alguien que lleva años sin creer en nada
+  - Aspecto: andares de piernas abiertas y balanceo, un chaleco largo con botones de madera, un libro de ritos con las esquinas dobladas
+  - Voz: remata con una risa la mitad de sus preguntas: «Ya me daba a mí en la nariz que traías algo.»
+  - Manía: se sacude migas que no existen
 - Banella Persovan, juglaresa (mujer, 35 años): líder informal
   - lleva un cordón de repuesto, un clavo de repuesto y una disculpa de repuesto; quiere ver dictar una sentencia justa en una disputa de lindes
+  - Aspecto: porte tieso como una estaca, las mangas remangadas hasta el codo, una ramita verde tras la oreja
+  - Voz: retumba como si llamara desde la otra punta de un campo: «Me juego tres cobres a que te equivocas.»
+  - Manía: mira por la ventana siempre a la misma hora
 - Tilde Derivant, comerciante extranjera (mujer, 55 años): líder informal
   - se pone a la pata coja como una garza cuando le hacen esperar; quiere descubrir por qué un rincón de la cebada madura siempre una semana tarde
+  - Aspecto: brazos y piernas largos, una túnica de un azul tozudo, un antojo de color vino en el cuello
+  - Voz: habla clavando la mirada sin soltarla: «Seguro que nos entendemos.»
+  - Manía: se apoya en lo primero que aguante
 - Ferrisse Sondrel, pintora (mujer, 49 años): líder informal
   - bendice la primera y la última de cada cosecha con un puñado de grano; quiere encontrar una moneda en un abrigo viejo y gastarla en una tontería
+  - Aspecto: pelo pajizo que cae sobre los ojos, un blusón gris de bolsillos hondos, una pequeña cicatriz que parte una ceja
+  - Voz: repite las últimas palabras de quien habla
+  - Manía: arranca una astilla de la mesa
 - Silvane Kellard, vástaga de una casa antigua (mujer, 52 años): líder informal
   - se vuelve hacia la ventana en cuanto sale el sol, a mitad de frase; quiere dar con el claro que los cazadores dicen que cambia de sitio
+  - Aspecto: estatura alta y espalda algo encorvada, un corpiño muy ceñido sobre lino sencillo, una quemadura brillante en el dorso de una mano
+  - Voz: pregunta dos veces para asegurarse de la respuesta
+  - Manía: cuenta dos veces cuánta gente hay en la sala
 - Mattis Persovan, escribano público (hombre, 37 años): líder informal
   - se detiene ante cada puesto de comida y pide «lo que más orgullo dé al cocinero»; quiere cruzar el bosque profundo de noche sin farol
+  - Aspecto: una ceja siempre levantada, manguitos negros para proteger los puños, un legajo atado con cinta
+  - Voz: tiene un tono gangoso que llega lejos: «¡No me digas!»
+  - Manía: mira detrás de la cortina
 - Lasara Cressand, sacerdotisa caída en desgracia (mujer, 51 años): líder informal
   - cuida de todo animal sin dueño, porque alguien hizo lo mismo una vez; quiere sentarse a comer con alguien a quien ofendió y pedirle perdón
+  - Aspecto: pelo lacio atado atrás con un cordel, un corbatín a rayas, una muela que falta y se nota al reír
+  - Voz: murmura con calidez y sin prisa: «Suelta una moneda y te ahorro el cuento.»
+  - Manía: echa papelitos al fuego
 - Mirel Casvane, maestra artesana (mujer, 41 años): líder informal
   - vigila las nubes y murmura un pronóstico que nadie ha pedido; quiere reunir el valor de llamar a una puerta cerrada desde hace años
+  - Aspecto: ojos gris pálido que apenas parpadean, una flor fresca en el ojal, un mendrugo envuelto en un paño
+  - Voz: habla como quien da órdenes
+  - Manía: se seca las palmas en la ropa una y otra vez
 - Calvise Gunmark, cabeza de una familia antigua (mujer, 56 años): líder informal
   - deja una lámpara encendida en la ventana cada noche, para nadie en concreto; quiere ver fracasar a un viejo rival, con toda cortesía
+  - Aspecto: nariz afilada y barbilla en punta, un cuello bordado muy fino, la yema de un dedo que falta
+  - Voz: jura por cosas pequeñas e inofensivas
+  - Manía: tararea siempre las mismas tres notas
 - Tarsa Renmier, capitana de mercenarios (mujer, 52 años): líder informal
   - lleva una punta de flecha de la suerte cosida al abrigo, y no dice de quién fue; quiere remendar una camisa favorita hasta que sea más remiendo que camisa
+  - Aspecto: una trenza gruesa sobre un hombro, una capita prendida con un alfiler de hueso, una nariz partida tiempo atrás
+  - Voz: nunca llama a nadie por su nombre
+  - Manía: mastica menta todo el día
 
 ## FAMILIAS
 
 - Pelsel (noble)
   - Neresse Pelsel, 52: cabeza de familia
   - Cuvel Pelsel, 47: esposo
+    - un bigote largo encerado en las puntas, una camisa color de nata vieja, un abanico de seda pintada; le quita importancia a todo; tamborilea con los dedos donde sea
 - Dunvik (artesana)
   - Zolena Dunvik, 49: cabeza de familia
   - Halvek Dunvik, 26: hijo
 - Beslund (noble)
   - Zandrine Beslund, 69: cabeza de familia
   - Edmar Beslund, 86: padre
+    - rizos rebeldes que escapan a cualquier atadura, un sombrero de ala ancha echado hacia atrás, un morral de lona a reventar; se ríe por la nariz; toca el marco de cada puerta al pasar
 - Vesmoor (corriente)
   - Ilmus Vesmoor, 58: cabeza de familia
   - Rikena Vesmoor, 57: esposa
+    - un moño sujeto con un palillo de madera, un cinto del que cuelgan bolsitas, un lunar junto a la nariz; cecea suavemente; dobla un papelito en cuadros cada vez más pequeños
 - Varnoden (artesana)
   - Borik Varnoden, 44: cabeza de familia
   - vive solo, y el trabajo le ocupa todo el tiempo
 - Vermere (artesana)
   - Lovrek Vermere, 44: cabeza de familia
   - Mansela Vermere, 38: esposa
+    - muchas trencitas rematadas con cuentas, calzas atadas bajo la rodilla con cordel, una fina línea blanca en la barbilla; calla un buen rato antes de contestar; acerca un taburete a cada visita
   - Rafelle Vermere, 19: hija
+    - orejas algo salidas, un pañuelo verde que no se quita con ningún tiempo, un diente delantero mellado; arrastra cada erre como una rueda de carro; pela una manzana en una sola tira
   - Marvus Vermere, 4: hijo
+    - un hueco donde hubo un diente de leche, barro hasta las espinillas, un tarro con algo vivo dentro; solo asiente hasta que coge confianza; tira de la ropa a los mayores
 - Tannor (corriente)
   - Isendra Tannor, 50: cabeza de familia
   - Ilmar Tannor, 44: esposo
@@ -230,35 +290,53 @@ tags: [settlement, capital]
 - Derivant (mercantil)
   - Tilde Derivant, 55: cabeza de familia
   - Vandin Derivant, 61: esposo
+    - un caminar cuidadoso que carga sobre una cadera, una casaca de terciopelo con broches de plata, nudillos hinchados por los años; empieza con un «en mis tiempos»; se mira en cualquier cosa que brille
   - Korvan Derivant, 32: hijo
+    - ojos vivos e inquietos, un sayo rojizo de bajo bien rematado, una tabaquera de plata; suelta un refrán a cada paso; lo apunta todo
   - Yurena Derivant, 28: hija
+    - un mechón blanco en el pelo oscuro, una camisa abrochada hasta la barbilla, un aro de llaves viejas; tiene una voz rasposa y paciente; rasca a un perro que quizá no sea suyo
   - Ulanna Derivant, 15: hija
+    - melena suelta sujeta con dos peinetas, un paño oscuro atado a una muñeca, uñas limpísimas y bien cortadas; tiene un acento pulido, de estudios; se muerde el labio antes de disentir
 - Sondrel (corriente)
   - Ferrisse Sondrel, 49: cabeza de familia
   - Kessa Sondrel, 44: esposa
+    - pelo cobrizo que atrapa la luz, botas recias con costras de barro, un ojo más verde que el otro; lo exagera todo; mete los pulgares en el cinto
   - Drumil Sondrel, 26: hijo
+    - labios apretados de concentración, ropa limpia y zurcida con mucho cuidado, un lunar junto a la nariz; escoge palabras anticuadas; se sopla las manos
   - Zelvana Sondrel, 9: hija
+    - una nariz chata llena de pecas, un chaleco de punto de colores, un palo que sin duda es una espada; chilla más de lo necesario; recoge cosas del suelo
   - Gorlen Sondrel, 4: hijo
+    - orejas como asas de jarra, un babi con un bolsillo roto, un bolsillo lleno de chinas; cuenta historias largas y enredadas; dibuja en cualquier superficie con polvo
 - Kellard (noble)
   - Silvane Kellard, 52: cabeza de familia
   - Kalmero Kellard, 61: hermano
+    - entradas muy marcadas, una bufanda aun a mediodía, una pequeña cicatriz que parte una ceja; canta el final de las frases; da migas al primer gato que pasa
 - Cressand (pobre)
   - Lasara Cressand, 51: cabeza de familia
   - Brandel Cressand, 57: esposo
+    - andares de piernas abiertas y balanceo, unos zuecos que anuncian cada paso, nudillos agrietados y rojos; habla sin dejar de sonreír; corrige la gramática ajena
 - Casvane (artesana)
   - Mirel Casvane, 41: cabeza de familia
   - Garrel Casvane, 37: esposo
+    - mejillas redondas y boca solemne, coderas de otro color, una pipa de barro que casi nunca enciende; habla despacio, sopesando cada palabra; afila un cuchillo que ya corta
   - Kamrisa Casvane, 65: madre
+    - un hueco entre los dientes delanteros, un jubón de cuero bruñido por el uso, un odre en bandolera; pronuncia cada sílaba con esmero; se quita el barro de la bota con un palo
   - Herlan Casvane, 2: hijo
+    - un hoyuelo en la barbilla, un faldón heredado tres veces, olor a leche tibia; hipa y se sorprende; babea encima de quien le tiene en brazos
 - Gunmark (mercantil)
   - Calvise Gunmark, 56: cabeza de familia
   - Odmar Gunmark, 58: esposo
+    - pelo untado en aceite y peinado a la moda, un capote encerado tieso de sal, una pipa de barro que casi nunca enciende; contesta a una pregunta con otra; guiña un ojo para rematar
   - Oldrek Gunmark, 28: hijo
+    - el pelo rapado casi al cero, un cinto del que cuelgan bolsitas, una tabaquera de plata; chasquea la lengua cuando no está de acuerdo; garabatea cuentas en la pared más cercana
   - Kelmira Gunmark, 22: hija
+    - pelo negro azabache partido por la mitad, calzado blando que nunca ha pisado barro, un aro de llaves viejas; antepone un «bueno, a ver» a cada idea; va girando el vaso un cuarto de vuelta cada vez
   - Edrina Gunmark, 11: hija
+    - poca talla para su edad y mucha velocidad, un cuello de vestir que a las claras le pica, una manzana a medio comer; contesta con una sola palabra; pide que le dejen sujetar lo que llevas
 - Renmier (corriente)
   - Tarsa Renmier, 52: cabeza de familia
   - Kobrisa Renmier, 35: hija
+    - un rostro alargado y pensativo, un chaleco al que le falta un botón, una muela que falta y se nota al reír; habla por un lado de la boca; cuenta monedas mientras habla
 
 ## FACCIONES
 

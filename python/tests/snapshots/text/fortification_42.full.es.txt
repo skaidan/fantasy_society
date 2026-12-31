@@ -73,54 +73,93 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Gadrissa Brannel, alférez (mujer, 53 años): forma parte del consejo
       deja una ventana abierta del lado del camino, por si alguien llega de noche; quiere llenar un carro entero con el trabajo honrado de un solo día
+      Aspecto: un mechón blanco en el pelo oscuro, un jubón de cuero bruñido por el uso, una fina línea blanca en la barbilla
+      Voz: repite las últimas palabras de quien habla: «Circulando, que aquí no hay nada que ver.»
+      Manía: guarda un cajón con llave y se apoya en él
     - Perric Veltor, ingeniero de asedio (hombre, 58 años): forma parte del consejo
       tasa sus opiniones con aplomo, «valen dos monedas» o «no valen nada»; quiere tener un consejero honrado y aprender a escucharlo
+      Aspecto: pelo pajizo que cae sobre los ojos, una faja tejida con los colores de la familia, una piedra de la suerte en un cordel
+      Voz: chasquea la lengua cuando no está de acuerdo: «Eso lo habría sabido mi madre.»
+      Manía: entorna los postigos mientras charla
     - Ulvus Veltor, ingeniero de asedio (hombre, 62 años): forma parte del consejo
       salta por encima de las grietas del suelo y también de las sombras; quiere ganarse la confianza de los vecinos del otro lado de la frontera
+      Aspecto: pómulos altos y mirada firme, un blusón gris de bolsillos hondos, una carta doblada y gastada de tanto manoseo
+      Voz: habla con compás, como en una canción de faena: «Que no salga de aquí.»
+      Manía: estruja una gorra entre las manos
     - Keldan Grenness, teniente (hombre, 43 años): oficial a las órdenes del mando
       gasta la bota izquierda mucho antes que la derecha y no sabe por qué; quiere dejar una cesta de comida en un umbral y marcharse sin ser visto
+      Aspecto: complexión enjuta y nervuda, una sobreveste con el blasón medio borrado, un ojo más verde que el otro
+      Voz: pregunta dos veces para asegurarse de la respuesta: «Venga, suéltalo ya.»
+      Manía: alinea objetos pequeños
     - Nisarel Grenness, campanera (mujer, 49 años): dirige el culto
       responde a todo con una historia que acaba hablando de otra cosa; quiere mantener vivo un jardín durante un año malo
+      Aspecto: sienes color hierro, una vestidura sencilla deshilachada en el bajo, una pipa de barro que casi nunca enciende
+      Voz: enumera sus razones una por una
+      Manía: pasa las cuentas con los ojos cerrados
     - Naldo Rangard, fabricante de cotas de malla (hombre, 53 años): lleva un lugar
       La Llama Roja
       regala una pizca de sal con cada trato, para dar suerte; quiere repintar la fachada de la tienda y que la gente diga que es otro sitio
+      Aspecto: un bigote largo encerado en las puntas, una camisa color de nata vieja, una navajita de tallar
+      Voz: habla a los mayores como a niños
+      Manía: separa semillas por colores
     - Vivrenne Karravin, enfermera (mujer, 30 años): lleva un lugar
       La Paloma Dulce
       cree que casi todo se cura mejor al aire libre y en buena compañía; quiere conocer el tiempo con un día entero de antelación
+      Aspecto: porte tieso como una estaca, un abrigo dos tallas más grande, un bastón de puño tallado
+      Voz: se come el final de las palabras: «Ve en paz.»
+      Manía: repite la pregunta para ganar tiempo
     - Vardon Abrimar, médico (hombre, 39 años): líder informal
       huele a menta, a vinagre y a algo más tenue que nadie nombra; quiere hacer el mejor pan que nadie haya probado, aunque sea una vez
+      Aspecto: el pelo rapado casi al cero, calzas atadas bajo la rodilla con cordel, una muela que falta y se nota al reír
+      Voz: habla sin dejar de sonreír
+      Manía: afila un cuchillo que ya corta
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
     - Brannel (artesana)
         Gadrissa Brannel, 53: cabeza de familia
         Tonella Brannel, 51: esposa
+            melena suelta sujeta con dos peinetas, coderas de otro color, un tatuaje viejo y desvaído en la muñeca; apenas levanta la voz por encima de un susurro; coloca en fila la sal, el cuchillo y el vaso
         Varnel Brannel, 22: hijo
+            un moño sujeto con un palillo de madera, un sayo rojizo de bajo bien rematado, un morral de lona a reventar; le quita importancia a todo; chupa un hueso de fruta seca
         Davor Brannel, 4: hijo
+            una nariz chata llena de pecas, un chaleco de punto de colores, un pito de madera; habla escondido tras las piernas de alguien; dibuja en cualquier superficie con polvo
         Vundek Brannel, 2: hijo
+            puños diminutos siempre cerrados, un mantón atado al pecho de un pariente, olor a leche tibia; lloriquea bajito; tira del pelo con una fuerza asombrosa
     - Veltor (artesana)
         Perric Veltor, 58: cabeza de familia
         Ulvus Veltor, 62: esposo
         Quenna Veltor, 22: hija
+            ojos vivos e inquietos, una flor fresca en el ojal, un lunar junto a la nariz; tiene una voz grave que sorprende; no se sienta ni aunque se lo pidan
         Ilvarra Veltor, 12: hija
+            puro codo y rodilla, todavía creciendo, un gabán que a las claras fue de otra persona, un mendrugo envuelto en un paño; baja la voz para contar cualquier nimiedad; toca madera a la primera mala palabra
     - Grenness (corriente)
         Keldan Grenness, 43: cabeza de familia
         Nisarel Grenness, 49: esposa
         Borik Grenness, 27: hijo
+            entradas muy marcadas, un chaleco largo con botones de madera, un odre en bandolera; habla al suelo más que a quien escucha; se hace visera con la mano hasta bajo techo
         Hobrin Grenness, 25: hijo
+            pelo castaño mal cortado por mano propia, un gorro de fieltro deformado, una nariz partida tiempo atrás; habla a golpes, con frases cortadas; hace y deshace nudos en un cordel
         Kelmira Grenness, 7: hija
+            una mata de pelo que no hay quien peine, zapatos rellenos de trapo para que ajusten, un palo que sin duda es una espada; canturrea una retahíla; persigue gallinas
     - Rangard (corriente)
         Naldo Rangard, 53: cabeza de familia
         Palvin Rangard, 55: esposo
+            un rostro alargado y pensativo, botas recias con costras de barro, una ramita verde tras la oreja; masculla apartes para nadie; acerca un taburete a cada visita
     - Karravin (pobre)
         Vivrenne Karravin, 30: cabeza de familia
         Mirkal Karravin, 34: esposo
+            una trenza gruesa sobre un hombro, pies descalzos o envueltos en trapos, un hatillo de leña recogida por el camino; tiene una voz seca, como de papel; se abrocha y desabrocha un puño
         Nessa Karravin, 12: hija
+            pelo lacio atado atrás con un cordel, un sombrero de ala ancha echado hacia atrás, la yema de un dedo que falta; calla un buen rato antes de contestar; se frota la nuca
     - Abrimar (artesana)
         Vardon Abrimar, 39: cabeza de familia
         Rendisa Abrimar, 45: esposa
+            hombros estrechos y paso ligero, una capa parda remendada, un antojo de color vino en el cuello; antepone un «bueno, a ver» a cada idea; remueve un guiso que no lo necesita
         Tarald Abrimar, 63: padre
+            orejas algo salidas, una bufanda aun a mediodía, nudillos hinchados por los años; suena ronco, como tras una noche larga; garabatea cuentas en la pared más cercana
         Norla Abrimar, 16: hija
+            una ceja siempre levantada, un pañuelo verde que no se quita con ningún tiempo, un aro de llaves viejas; solo habla cuando los demás han terminado; pregunta la hora y no escucha la respuesta
 
 FACCIONES
 ------------------------------------------------------------------------------------------

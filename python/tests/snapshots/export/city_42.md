@@ -114,72 +114,122 @@ tags: [settlement, city]
 - Carvel Yensel, patrician (man, 69 years): sits on the council
   - Merchant District
   - speaks of the office as if it were somebody else's burden; wants to fill a whole cart with one honest day's work
+  - Look: a high, retreating hairline, a broad-brimmed hat pushed back, a clay pipe, rarely lit
+  - Voice: never finishes a sentence for an inferior: “Keep your voice down.”
+  - Habit: cannot keep their hands still when asked where they were
 - Bastelle Varkamp, patrician (woman, 44 years): sits on the council
   - Administrative Center
   - breaks a long silence with the one question nobody expected; wants to hear a songbird nest in the eaves of the house
+  - Look: sandy hair that falls over the eyes, a shirt the colour of old cream, a silver snuffbox
+  - Voice: speaks to adults as if to children
+  - Habit: stirs a pot that does not need it
 - Mirana Cerness, magnate (woman, 39 years): sits on the council
   - Common District
   - sniffs every flower as if it might be a different flower; wants to find out what a certain stranger does all day
+  - Look: ears that stick out a little, a heavy chain of office, perfectly clean, trimmed nails
+  - Voice: sings the ends of sentences: “That will cost you.”
+  - Habit: arranges small objects in a row
 - Vivrenne Goldrik, marshal of the guard (woman, 60 years): keeps order
   - Common District
   - buys a trinket in every place passed through and has never kept one; wants to find the best view from the top of the wall and keep it
+  - Look: long in the arms and legs, a tabard with the arms half faded, a ring of old keys
+  - Voice: swears by small, harmless things
+  - Habit: wipes both palms on their clothes again and again
 - Gavrina Gorsel, treasurer (woman, 66 years): leads worship
   - The Temple of the Forgotten Lantern; Temple Quarter
   - kneels to the humblest visitor and nods to the finest; wants to bring back one of the faithful who stopped coming
+  - Look: watery, kindly eyes, a hooded robe smelling of incense, a fan of painted silk
+  - Voice: talks to the floor rather than the listener: “One thing at a time.”
+  - Habit: insists a little too firmly that all is well
 - Ennelle Prugarn, scribe (woman, 59 years): runs a place
   - The Patient Inkwell; Common District
   - walks round a stone on the road rather than step over it; wants to see a rule broken for a good reason and without a penalty
+  - Look: hair going to iron at the temples, a waistcoat with one button missing, a bundle of papers tied with tape
+  - Voice: speaks only when the others have finished: “Strictly speaking, no.”
+  - Habit: marks their place with a finger and looks up unwillingly
 - Leona Gorsel, herbalist (woman, 66 years): runs a place
   - The Steady Willow; Temple Quarter
   - gives a sweet to every patient and then forgets to take one; wants to win an important vote by a single voice
+  - Look: a sharp nose and a pointed chin, a tightly laced bodice over plain linen, fingers stained yellow by herbs
+  - Voice: drawls, certain of being heard out: “Come back tomorrow.”
+  - Habit: ties and unties a bit of string
 - Stavira Ivokell, fuller (woman, 33 years): runs a place
   - The Careful Spindle; Temple Quarter
   - is on bad terms with every goose for miles; wants to build something that will outlast her
+  - Look: a thick braid over one shoulder, a fine embroidered collar, an old, faded tattoo on the wrist
+  - Voice: stammers a little when pressed: “Who sent you?”
+  - Habit: keeps one drawer locked and leans against it
 - Dalmar Talkell, lorekeeper of the mages (man, 45 years): runs a place
   - The Quiet Mirror; Merchant District
   - collects stones the shape of animals and arranges them in the garden; wants to find a nickname that has outlived the one it was given to
+  - Look: two days of stubble, a shirt buttoned to the chin, a silvery burn shaped like a leaf
+  - Voice: speaks slowly, weighing each word: “Nothing happens here, you know.”
+  - Habit: hides one hand in a sleeve
 - Soraya Pruric, physician (woman, 42 years): informal leader
   - Merchant District
   - forgets what she came for the instant she enters the room; wants to build a small boat that has never been tried on the water
+  - Look: upright as a post, soft shoes that have never seen mud, a small knife for whittling
+  - Voice: counts off points one by one
+  - Habit: asks to see your tongue
 - Jusenne Dunmar, scion of an old house (woman, 34 years): informal leader
   - Temple Quarter
   - is amazed by something new each day and recovers quickly; wants to fill the hall with the smell of roasting chestnuts
+  - Look: broad hands and a steady stance, a fresh flower in the buttonhole, a small scar through one eyebrow
+  - Voice: sighs before every answer
+  - Habit: sorts seeds by colour
 - Casmero Pruric, foreign trader (man, 40 years): informal leader
   - Merchant District
   - drinks nettle tea at dawn and sneers at those who prefer sleep; wants to learn to say no to a bad deal without a speech
+  - Look: the slow, sure walk of someone on their feet all day, a dark cloth bound round one wrist, a water skin on a strap
+  - Voice: speaks in a warm, unhurried murmur
+  - Habit: checks behind the curtain
 - Folina Halbrek, master craftsman (woman, 46 years): informal leader
   - Common District
   - keeps no clock, and is never late nor early, only exactly as the day demands; wants to learn the name of every bird on the shore
+  - Look: jet-black hair parted in the middle, trousers tied below the knee with cord, a walking stick with a carved knob
+  - Voice: mutters asides to nobody
+  - Habit: points with the chin, never a finger
 - Selvard Edmoor, carter (man, 48 years): informal leader
   - Merchant District
   - lights a candle for any bad news, however small; wants to test whether a sunny window really warms the house
+  - Look: tall and a little stooped, a leather jerkin polished by wear, a folded letter gone soft with handling
+  - Voice: talks out of one side of the mouth
+  - Habit: yawns at the worst moment
 
 ## FAMILIES
 
 - Yensel (noble) - Merchant District
   - Carvel Yensel, 69: head of the family
   - Mansela Yensel, 40: daughter
+    - a crooked, ready smile, a short cape fastened with a bone pin, a thin white line across the chin; repeats the last words of whoever is talking; scribbles sums on the nearest wall
   - Gorlen Yensel, 1: grandson
+    - a dimpled chin, a shawl tied across a relative's chest, a red thread round one wrist; gurgles like a brook; drools on whoever is holding them
 - Varkamp (noble) - Administrative Center
   - Bastelle Varkamp, 44: head of the family
   - Ulvus Varkamp, 52: brother
+    - straight hair tied back with a cord, a russet tunic with a neat hem, a mole beside the nose; understates everything; spits tidily to one side before a promise
 - Cerness (noble) - Common District
   - Mirana Cerness, 39: head of the family
   - likes the quiet and says so to anyone who offers company
 - Goldrik (common) - Common District
   - Vivrenne Goldrik, 60: head of the family
   - Nisarel Goldrik, 86: mother
+    - short and square-shouldered, clogs that announce every step, a faint smell of woodsmoke; sounds hoarse, as after a long night; winks to close a point
 - Gorsel (common) - Temple Quarter
   - Gavrina Gorsel, 66: head of the family
   - Leona Gorsel, 66: wife
   - Yarsala Gorsel, 82: mother
+    - heavy brows that almost meet, a woven sash in family colours, a cane with an ivory head; holds your eye and does not let go; bites the lower lip before disagreeing
   - Gundar Gorsel, 10: son
+    - a gap where a milk tooth was, sleeves that swallow both hands, a pocket full of pebbles; talks without drawing breath; sticks out their tongue while concentrating
 - Prugarn (common) - Common District
   - Ennelle Prugarn, 59: head of the family
   - Ulmar Prugarn, 54: husband
+    - coppery hair that catches the light, a coat that was clearly someone else's, bitten nails; answers a question with a question; twists a strand of hair
 - Ivokell (common) - Temple Quarter
   - Stavira Ivokell, 33: head of the family
   - Herlan Ivokell, 50: father
+    - pale grey eyes that rarely blink, a velvet coat with silver clasps, a bulging canvas satchel; tells everything as a long story; rolls a pebble between finger and thumb
 - Talkell (craft) - Merchant District
   - Dalmar Talkell, 45: head of the family
   - keeps so many animals that nobody else could bear the house
@@ -189,6 +239,7 @@ tags: [settlement, city]
 - Dunmar (noble) - Temple Quarter
   - Jusenne Dunmar, 34: head of the family
   - Danvel Dunmar, 29: brother
+    - a thick beard cut square, rings on most fingers, a lucky stone on a string; barely raises the voice above a whisper; tugs one earlobe while thinking
 - Halbrek (craft) - Common District
   - Folina Halbrek, 46: head of the family
   - has never married and lives alone

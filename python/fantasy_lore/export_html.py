@@ -10,7 +10,7 @@ is its own ``<section class="master">``. Every piece of generated text goes thro
 from collections.abc import Sequence
 from html import escape as _escape
 
-from .report import Fields, Items, Lore, Report, Source, lore_groups, master_parts
+from .report import Fields, Item, Items, Lore, Report, Source, lore_groups, master_parts
 
 STYLE = """\
 body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; color: #222;
@@ -59,6 +59,15 @@ def _lore(lore: Lore) -> list[str]:
     return out
 
 
+def _item(item: Item) -> str:
+    nested = "".join(f"<li>{esc(d)}</li>" for d in item.details)
+    nested += "".join(_item(member) for member in item.members)
+    nested += "".join(f"<li>{esc(d)}</li>" for d in item.after)
+    if item.plan is not None:
+        nested += f'<li><a href="{esc(item.plan[1])}">{esc(item.plan[0])}</a></li>'
+    return f"<li>{esc(item.text)}<ul>{nested}</ul></li>" if nested else f"<li>{esc(item.text)}</li>"
+
+
 def _items(block: Items) -> list[str]:
     out: list[str] = []
     if block.label is not None and block.heading != "none":
@@ -69,14 +78,7 @@ def _items(block: Items) -> list[str]:
             label += f" ({len(block.items)})"
         out.append(f"<h3>{esc(label)}</h3>")
     out.append("<ul>")
-    for item in block.items:
-        if item.details:
-            nested = "".join(f"<li>{esc(d)}</li>" for d in item.details)
-            if item.plan is not None:
-                nested += f'<li><a href="{esc(item.plan[1])}">{esc(item.plan[0])}</a></li>'
-            out.append(f"<li>{esc(item.text)}<ul>{nested}</ul></li>")
-        else:
-            out.append(f"<li>{esc(item.text)}</li>")
+    out.extend(_item(item) for item in block.items)
     out.append("</ul>")
     return out
 

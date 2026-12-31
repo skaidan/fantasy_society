@@ -23,6 +23,7 @@ from .faction_lore import (
 )
 from .food import speciality_line
 from .formatting import settlement_report
+from .glance import glance_line, glance_lines
 from .i18n import Language, district_name, translate
 from .legends import HEADING as LEGENDS_HEADING
 from .legends import SAYS, legend_of, legend_story
@@ -50,7 +51,7 @@ DISTRICT = "district"
 
 LABELS = {
     Language.EN: {
-        "people": "People", "factions": "Factions", "places": "Notable places",
+        "glance": "At a glance", "people": "People", "factions": "Factions", "places": "Notable places",
         "master": "For the game master", "hidden": "Hidden factions",
         "profession": "Profession", "role": "Role", "age": "Age", "family": "Family",
         "district": "District", "place": "Place", "leader": "Leader", "members": "Members",
@@ -64,7 +65,7 @@ LABELS = {
         "legend": "Legend", "legend_truth": "The truth of the legend",
     },
     Language.ES: {
-        "people": "Gente", "factions": "Facciones", "places": "Lugares destacados",
+        "glance": "De un vistazo", "people": "Gente", "factions": "Facciones", "places": "Lugares destacados",
         "master": "Para el máster", "hidden": "Facciones ocultas",
         "profession": "Profesión", "role": "Cargo", "age": "Edad", "family": "Familia",
         "district": "Distrito", "place": "Lugar", "leader": "Líder", "members": "Miembros",
@@ -240,14 +241,15 @@ def _person_note(
     for d in person_districts(s, p):
         facts.append(_fact(lab["district"], Ref(district_key(d))))
     family = next(f for f in s.society.families if f.id == p.family)
-    kin = [
-        text_line(
-            Ref(person_key_of(m.person)) if m.person and m.person != p.id else m.name,
-            f", {KINSHIP_WORD[language][m.kinship][1 if m.gender == 'f' else 0]}",
-        )
-        for m in family.members
-        if m.person != p.id
-    ]
+    kin = []
+    for m in family.members:
+        if m.person == p.id:
+            continue
+        word = KINSHIP_WORD[language][m.kinship][1 if m.gender == "f" else 0]
+        # who has no note of their own has their look, voice and habit here
+        told = () if m.person else glance_line(m.glance, language, players=players)
+        tail = f", {word}" + (f". {told[0]}" if told else "")
+        kin.append(text_line(Ref(person_key_of(m.person)) if m.person else m.name, tail))
     facts.append(
         _fact(lab["family"], f"{family.surname} ({STANDING_NAME[language][family.standing]})")
     )
@@ -261,6 +263,9 @@ def _person_note(
         Block("", tuple(facts)),
         _paras(person_paragraph(s, index, language)),
     ]
+    traits = glance_lines(p.glance, language, players=players)
+    if traits:
+        blocks.append(Block(lab["glance"], tuple(text_line(t, bullet=False) for t in traits)))
     if kin:
         blocks.append(Block(lab["relatives"], tuple(kin)))
     if belongs:

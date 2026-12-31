@@ -37,6 +37,9 @@ class Item:
     details: tuple[str, ...] = ()
     # The link to a plan, as (label, URL): the text writes "Plan: URL", the others a link
     plan: tuple[str, str] | None = None
+    # Entries nested under this one (the members of a family), each with its own lines
+    members: tuple["Item", ...] = ()
+    after: tuple[str, ...] = ()  # lines that follow the members
 
 
 @dataclass(frozen=True)
@@ -143,6 +146,10 @@ def _text_items(block: Items) -> list[str]:
     for item in block.items:
         lines.append(f"    - {item.text}")
         lines.extend(f"{' ' * block.detail_indent}{d}" for d in item.details)
+        for member in item.members:
+            lines.append(f"{' ' * block.detail_indent}{member.text}")
+            lines.extend(f"{' ' * (block.detail_indent + 4)}{d}" for d in member.details)
+        lines.extend(f"{' ' * block.detail_indent}{d}" for d in item.after)
         if item.plan is not None:
             lines.append(f"{' ' * block.detail_indent}{item.plan[0]}: {item.plan[1]}")
     if block.heading == "count":

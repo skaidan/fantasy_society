@@ -155,7 +155,21 @@
           "es": "recibe amenazas desde hace meses y no dice nada para no parecer débil"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "loose hair held by two combs, a salt-stiffened oilskin, a seal on a short chain",
+            "es": "melena suelta sujeta con dos peinetas, un capote encerado tieso de sal, un sello colgado de una cadenilla"
+          },
+          "voice": {
+            "en": "whistles faintly on every s: “Well, that depends.”",
+            "es": "silba un poco en cada ese: «Según y cómo.»"
+          },
+          "habit": {
+            "en": "drums fingers on any surface",
+            "es": "tamborilea con los dedos donde sea"
+          }
+        }
       },
       {
         "id": "zavira-cellarin",
@@ -181,7 +195,21 @@
           "es": "persiguió una vez a la persona equivocada y aún se pregunta qué fue de la acertada"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "coppery hair that catches the light, a broad-brimmed hat pushed back, a cudgel worn smooth",
+            "es": "pelo cobrizo que atrapa la luz, un sombrero de ala ancha echado hacia atrás, una porra pulida por el uso"
+          },
+          "voice": {
+            "en": "mutters asides to nobody",
+            "es": "masculla apartes para nadie"
+          },
+          "habit": {
+            "en": "counts coins while talking",
+            "es": "cuenta monedas mientras habla"
+          }
+        }
       },
       {
         "id": "torben-nelbrake",
@@ -207,7 +235,21 @@
           "es": "le prometió un ascenso un protector a cambio de un favor que aún no le han pedido"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a thick beard cut square, a shirt buttoned to the chin, a sprig of something green behind one ear",
+            "es": "una barba espesa cortada en recto, una camisa abrochada hasta la barbilla, una ramita verde tras la oreja"
+          },
+          "voice": {
+            "en": "holds your eye and does not let go: “The tide waits for nobody.”",
+            "es": "habla clavando la mirada sin soltarla: «La marea no espera a nadie.»"
+          },
+          "habit": {
+            "en": "stirs a pot that does not need it",
+            "es": "remueve un guiso que no lo necesita"
+          }
+        }
       },
       {
         "id": "ravissa-calderin",
@@ -233,7 +275,21 @@
           "es": "recibe una reprimenda destinada a un amigo y la soporta sin decir nada"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "a sharp nose and a pointed chin, a dark cloth bound round one wrist, a water skin on a strap",
+            "es": "nariz afilada y barbilla en punta, un paño oscuro atado a una muñeca, un odre en bandolera"
+          },
+          "voice": {
+            "en": "barely raises the voice above a whisper",
+            "es": "apenas levanta la voz por encima de un susurro"
+          },
+          "habit": {
+            "en": "spits tidily to one side before a promise",
+            "es": "escupe con pulcritud a un lado antes de prometer"
+          }
+        }
       },
       {
         "id": "harlan-dremond",
@@ -259,7 +315,21 @@
           "es": "posee una deuda capaz de arruinar a alguien respetado"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "tall and a little stooped, sturdy boots caked with mud, a walking stick with a carved knob",
+            "es": "estatura alta y espalda algo encorvada, botas recias con costras de barro, un bastón de puño tallado"
+          },
+          "voice": {
+            "en": "begins with “in my day”",
+            "es": "empieza con un «en mis tiempos»"
+          },
+          "habit": {
+            "en": "sucks on a dried fruit stone",
+            "es": "chupa un hueso de fruta seca"
+          }
+        }
       },
       {
         "id": "quenara-casvane",
@@ -285,7 +355,21 @@
           "es": "recarga a los clientes el coste del transporte mientras un carretero le hace en secreto un descuento"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "hair going to iron at the temples, sleeves rolled to the elbow, a ring of old keys",
+            "es": "sienes color hierro, las mangas remangadas hasta el codo, un aro de llaves viejas"
+          },
+          "voice": {
+            "en": "laughs through the nose",
+            "es": "se ríe por la nariz"
+          },
+          "habit": {
+            "en": "cannot keep their hands still when asked where they were",
+            "es": "no sabe dónde poner las manos si le preguntan dónde estuvo"
+          }
+        }
       },
       {
         "id": "vorkia-alverand",
@@ -311,7 +395,21 @@
           "es": "pasa las tardes en un sitio que nadie imaginaría, y allí lleva capucha"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "round cheeks and a solemn mouth, a coat that was clearly someone else's, a heel of bread wrapped in a cloth",
+            "es": "mejillas redondas y boca solemne, un gabán que a las claras fue de otra persona, un mendrugo envuelto en un paño"
+          },
+          "voice": {
+            "en": "talks in short, clipped bursts: “We'll see about that.”",
+            "es": "habla a golpes, con frases cortadas: «Eso ya se verá.»"
+          },
+          "habit": {
+            "en": "counts the people in the room twice",
+            "es": "cuenta dos veces cuánta gente hay en la sala"
+          }
+        }
       },
       {
         "id": "dalmin-gritor",
@@ -337,7 +435,21 @@
           "es": "reescribió la historia de una famosa victoria para aparecer en ella"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "unruly curls that escape every tie, clogs that announce every step, a folded letter gone soft with handling",
+            "es": "rizos rebeldes que escapan a cualquier atadura, unos zuecos que anuncian cada paso, una carta doblada y gastada de tanto manoseo"
+          },
+          "voice": {
+            "en": "counts off points one by one",
+            "es": "enumera sus razones una por una"
+          },
+          "habit": {
+            "en": "buttons and unbuttons a cuff",
+            "es": "se abrocha y desabrocha un puño"
+          }
+        }
       }
     ],
     "families": [
@@ -352,35 +464,105 @@
             "gender": "f",
             "age": 43,
             "kinship": "head",
-            "person": "ardeva-calderin"
+            "person": "ardeva-calderin",
+            "glance": {
+              "look": {
+                "en": "loose hair held by two combs, a salt-stiffened oilskin, a seal on a short chain",
+                "es": "melena suelta sujeta con dos peinetas, un capote encerado tieso de sal, un sello colgado de una cadenilla"
+              },
+              "voice": {
+                "en": "whistles faintly on every s: “Well, that depends.”",
+                "es": "silba un poco en cada ese: «Según y cómo.»"
+              },
+              "habit": {
+                "en": "drums fingers on any surface",
+                "es": "tamborilea con los dedos donde sea"
+              }
+            }
           },
           {
             "name": "Ravissa Calderin",
             "gender": "f",
             "age": 37,
             "kinship": "spouse",
-            "person": "ravissa-calderin"
+            "person": "ravissa-calderin",
+            "glance": {
+              "look": {
+                "en": "a sharp nose and a pointed chin, a dark cloth bound round one wrist, a water skin on a strap",
+                "es": "nariz afilada y barbilla en punta, un paño oscuro atado a una muñeca, un odre en bandolera"
+              },
+              "voice": {
+                "en": "barely raises the voice above a whisper",
+                "es": "apenas levanta la voz por encima de un susurro"
+              },
+              "habit": {
+                "en": "spits tidily to one side before a promise",
+                "es": "escupe con pulcritud a un lado antes de prometer"
+              }
+            }
           },
           {
             "name": "Mirel Calderin",
             "gender": "f",
             "age": 13,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair wound up and pinned with a wooden stick, a tightly laced bodice over plain linen, a faint smell of woodsmoke",
+                "es": "un moño sujeto con un palillo de madera, un corpiño muy ceñido sobre lino sencillo, un leve olor a leña"
+              },
+              "voice": {
+                "en": "has a nasal, carrying tone",
+                "es": "tiene un tono gangoso que llega lejos"
+              },
+              "habit": {
+                "en": "cracks nuts in one fist",
+                "es": "casca nueces con el puño"
+              }
+            }
           },
           {
             "name": "Aldis Calderin",
             "gender": "f",
             "age": 5,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "scabbed knees, a belt cut down from a grown-up's, a ball of string and feathers",
+                "es": "las rodillas con postillas, un cinturón recortado de uno de mayor, una pelota de cuerda y plumas"
+              },
+              "voice": {
+                "en": "only nods until trust is won",
+                "es": "solo asiente hasta que coge confianza"
+              },
+              "habit": {
+                "en": "tugs at grown-ups' clothes",
+                "es": "tira de la ropa a los mayores"
+              }
+            }
           },
           {
             "name": "Corisa Calderin",
             "gender": "f",
             "age": 2,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "wide dark eyes, swaddling bands of old linen, a little charm pinned to the clothes",
+                "es": "ojos oscuros muy abiertos, fajas de lino viejo, un amuleto prendido en la ropa"
+              },
+              "voice": {
+                "en": "squeals at dogs",
+                "es": "chilla al ver perros"
+              },
+              "habit": {
+                "en": "kicks off every cover",
+                "es": "se destapa a patadas"
+              }
+            }
           }
         ],
         "district": null,
@@ -400,28 +582,84 @@
             "gender": "f",
             "age": 28,
             "kinship": "head",
-            "person": "zavira-cellarin"
+            "person": "zavira-cellarin",
+            "glance": {
+              "look": {
+                "en": "coppery hair that catches the light, a broad-brimmed hat pushed back, a cudgel worn smooth",
+                "es": "pelo cobrizo que atrapa la luz, un sombrero de ala ancha echado hacia atrás, una porra pulida por el uso"
+              },
+              "voice": {
+                "en": "mutters asides to nobody",
+                "es": "masculla apartes para nadie"
+              },
+              "habit": {
+                "en": "counts coins while talking",
+                "es": "cuenta monedas mientras habla"
+              }
+            }
           },
           {
             "name": "Fendor Cellarin",
             "gender": "m",
             "age": 32,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a high, retreating hairline, trousers tied below the knee with cord, a lucky stone on a string",
+                "es": "entradas muy marcadas, calzas atadas bajo la rodilla con cordel, una piedra de la suerte en un cordel"
+              },
+              "voice": {
+                "en": "pauses long before answering",
+                "es": "calla un buen rato antes de contestar"
+              },
+              "habit": {
+                "en": "points with the chin, never a finger",
+                "es": "señala con la barbilla, nunca con el dedo"
+              }
+            }
           },
           {
             "name": "Madrin Cellarin",
             "gender": "m",
             "age": 4,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "ears like two jug handles, a smock with a torn pocket, a spinning top",
+                "es": "orejas como asas de jarra, un babi con un bolsillo roto, una peonza"
+              },
+              "voice": {
+                "en": "says it is not fair",
+                "es": "dice que no es justo"
+              },
+              "habit": {
+                "en": "sticks out their tongue while concentrating",
+                "es": "saca la lengua al concentrarse"
+              }
+            }
           },
           {
             "name": "Kesara Cellarin",
             "gender": "f",
             "age": 3,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "small for their age and very fast, sleeves that swallow both hands, a rag doll missing an arm",
+                "es": "poca talla para su edad y mucha velocidad, mangas que le tapan las manos, un muñeco de trapo manco"
+              },
+              "voice": {
+                "en": "tells long, tangled stories",
+                "es": "cuenta historias largas y enredadas"
+              },
+              "habit": {
+                "en": "counts steps aloud",
+                "es": "cuenta los pasos en voz alta"
+              }
+            }
           }
         ],
         "district": null,
@@ -441,14 +679,42 @@
             "gender": "m",
             "age": 63,
             "kinship": "head",
-            "person": "torben-nelbrake"
+            "person": "torben-nelbrake",
+            "glance": {
+              "look": {
+                "en": "a thick beard cut square, a shirt buttoned to the chin, a sprig of something green behind one ear",
+                "es": "una barba espesa cortada en recto, una camisa abrochada hasta la barbilla, una ramita verde tras la oreja"
+              },
+              "voice": {
+                "en": "holds your eye and does not let go: “The tide waits for nobody.”",
+                "es": "habla clavando la mirada sin soltarla: «La marea no espera a nadie.»"
+              },
+              "habit": {
+                "en": "stirs a pot that does not need it",
+                "es": "remueve un guiso que no lo necesita"
+              }
+            }
           },
           {
             "name": "Adrel Nelbrake",
             "gender": "f",
             "age": 73,
             "kinship": "sibling",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "small and bent, but spry, a short cape fastened with a bone pin, bitten nails",
+                "es": "cuerpo menudo y encorvado, aunque ágil, una capita prendida con un alfiler de hueso, las uñas mordidas"
+              },
+              "voice": {
+                "en": "clears the throat before anything important",
+                "es": "carraspea antes de decir algo importante"
+              },
+              "habit": {
+                "en": "smooths a creased cloth flat",
+                "es": "alisa un paño arrugado"
+              }
+            }
           }
         ],
         "district": null,
@@ -468,14 +734,42 @@
             "gender": "m",
             "age": 60,
             "kinship": "head",
-            "person": "harlan-dremond"
+            "person": "harlan-dremond",
+            "glance": {
+              "look": {
+                "en": "tall and a little stooped, sturdy boots caked with mud, a walking stick with a carved knob",
+                "es": "estatura alta y espalda algo encorvada, botas recias con costras de barro, un bastón de puño tallado"
+              },
+              "voice": {
+                "en": "begins with “in my day”",
+                "es": "empieza con un «en mis tiempos»"
+              },
+              "habit": {
+                "en": "sucks on a dried fruit stone",
+                "es": "chupa un hueso de fruta seca"
+              }
+            }
           },
           {
             "name": "Yestra Dremond",
             "gender": "f",
             "age": 89,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "hair cropped close to the skull, a green scarf worn in all weathers, a thin white line across the chin",
+                "es": "el pelo rapado casi al cero, un pañuelo verde que no se quita con ningún tiempo, una fina línea blanca en la barbilla"
+              },
+              "voice": {
+                "en": "pronounces every syllable with care",
+                "es": "pronuncia cada sílaba con esmero"
+              },
+              "habit": {
+                "en": "shades their eyes even indoors",
+                "es": "se hace visera con la mano hasta bajo techo"
+              }
+            }
           }
         ],
         "district": null,
@@ -495,14 +789,42 @@
             "gender": "f",
             "age": 57,
             "kinship": "head",
-            "person": "quenara-casvane"
+            "person": "quenara-casvane",
+            "glance": {
+              "look": {
+                "en": "hair going to iron at the temples, sleeves rolled to the elbow, a ring of old keys",
+                "es": "sienes color hierro, las mangas remangadas hasta el codo, un aro de llaves viejas"
+              },
+              "voice": {
+                "en": "laughs through the nose",
+                "es": "se ríe por la nariz"
+              },
+              "habit": {
+                "en": "cannot keep their hands still when asked where they were",
+                "es": "no sabe dónde poner las manos si le preguntan dónde estuvo"
+              }
+            }
           },
           {
             "name": "Lekard Casvane",
             "gender": "m",
             "age": 60,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "heavy brows that almost meet, elbow patches in a different colour, an old, faded tattoo on the wrist",
+                "es": "cejas espesas que casi se juntan, coderas de otro color, un tatuaje viejo y desvaído en la muñeca"
+              },
+              "voice": {
+                "en": "asks twice to be sure of the answer",
+                "es": "pregunta dos veces para asegurarse de la respuesta"
+              },
+              "habit": {
+                "en": "pulls up a stool for every visitor",
+                "es": "acerca un taburete a cada visita"
+              }
+            }
           }
         ],
         "district": null,
@@ -522,21 +844,63 @@
             "gender": "f",
             "age": 33,
             "kinship": "head",
-            "person": "vorkia-alverand"
+            "person": "vorkia-alverand",
+            "glance": {
+              "look": {
+                "en": "round cheeks and a solemn mouth, a coat that was clearly someone else's, a heel of bread wrapped in a cloth",
+                "es": "mejillas redondas y boca solemne, un gabán que a las claras fue de otra persona, un mendrugo envuelto en un paño"
+              },
+              "voice": {
+                "en": "talks in short, clipped bursts: “We'll see about that.”",
+                "es": "habla a golpes, con frases cortadas: «Eso ya se verá.»"
+              },
+              "habit": {
+                "en": "counts the people in the room twice",
+                "es": "cuenta dos veces cuánta gente hay en la sala"
+              }
+            }
           },
           {
             "name": "Enrel Alverand",
             "gender": "m",
             "age": 29,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "many small braids ending in beads, a russet tunic with a neat hem, a small scar through one eyebrow",
+                "es": "muchas trencitas rematadas con cuentas, un sayo rojizo de bajo bien rematado, una pequeña cicatriz que parte una ceja"
+              },
+              "voice": {
+                "en": "tells everything as a long story",
+                "es": "lo cuenta todo como un largo cuento"
+              },
+              "habit": {
+                "en": "rubs the back of the neck",
+                "es": "se frota la nuca"
+              }
+            }
           },
           {
             "name": "Ilvane Alverand",
             "gender": "f",
             "age": 10,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "two tight little braids, a hand-me-down shirt to the knees, a half-eaten apple",
+                "es": "dos trencitas muy apretadas, una camisa heredada que llega a las rodillas, una manzana a medio comer"
+              },
+              "voice": {
+                "en": "whispers behind a hand",
+                "es": "cuchichea tapándose la boca"
+              },
+              "habit": {
+                "en": "asks to hold whatever you carry",
+                "es": "pide que le dejen sujetar lo que llevas"
+              }
+            }
           }
         ],
         "district": null,
@@ -556,28 +920,84 @@
             "gender": "m",
             "age": 69,
             "kinship": "head",
-            "person": "dalmin-gritor"
+            "person": "dalmin-gritor",
+            "glance": {
+              "look": {
+                "en": "unruly curls that escape every tie, clogs that announce every step, a folded letter gone soft with handling",
+                "es": "rizos rebeldes que escapan a cualquier atadura, unos zuecos que anuncian cada paso, una carta doblada y gastada de tanto manoseo"
+              },
+              "voice": {
+                "en": "counts off points one by one",
+                "es": "enumera sus razones una por una"
+              },
+              "habit": {
+                "en": "buttons and unbuttons a cuff",
+                "es": "se abrocha y desabrocha un puño"
+              }
+            }
           },
           {
             "name": "Asmira Gritor",
             "gender": "f",
             "age": 72,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "chestnut hair badly cut by their own hand, a knitted shawl even at midday, a bulging canvas satchel",
+                "es": "pelo castaño mal cortado por mano propia, un mantón de punto aun a mediodía, un morral de lona a reventar"
+              },
+              "voice": {
+                "en": "never calls anyone by name",
+                "es": "nunca llama a nadie por su nombre"
+              },
+              "habit": {
+                "en": "taps a foot without noticing",
+                "es": "zapatea sin darse cuenta"
+              }
+            }
           },
           {
             "name": "Quillan Gritor",
             "gender": "m",
             "age": 89,
             "kinship": "parent",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "the slow, sure walk of someone on their feet all day, a rope belt knotted three times, a small knife for whittling",
+                "es": "andares lentos y seguros de quien pasa el día en pie, un cinturón de cuerda con tres nudos, una navajita de tallar"
+              },
+              "voice": {
+                "en": "speaks only when the others have finished",
+                "es": "solo habla cuando los demás han terminado"
+              },
+              "habit": {
+                "en": "never sits, even when asked",
+                "es": "no se sienta ni aunque se lo pidan"
+              }
+            }
           },
           {
             "name": "Falmor Gritor",
             "gender": "m",
             "age": 38,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "ears that stick out a little, a grey smock with deep pockets, a clay pipe, rarely lit",
+                "es": "orejas algo salidas, un blusón gris de bolsillos hondos, una pipa de barro que casi nunca enciende"
+              },
+              "voice": {
+                "en": "trails off and starts again",
+                "es": "deja la frase a medias y vuelve a empezar"
+              },
+              "habit": {
+                "en": "splices rope ends without looking",
+                "es": "empalma cabos sin mirar"
+              }
+            }
           }
         ],
         "district": null,

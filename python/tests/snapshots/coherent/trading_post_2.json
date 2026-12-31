@@ -142,7 +142,21 @@
           "es": "se inventó un socio que no existe para tener a quién culpar de cada pérdida"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a thick beard cut square, a coat two sizes too big, a missing back tooth that shows when laughing",
+            "es": "una barba espesa cortada en recto, un abrigo dos tallas más grande, una muela que falta y se nota al reír"
+          },
+          "voice": {
+            "en": "counts off points one by one",
+            "es": "enumera sus razones una por una"
+          },
+          "habit": {
+            "en": "writes everything down",
+            "es": "lo apunta todo"
+          }
+        }
       },
       {
         "id": "lalvan-lanbrek",
@@ -168,7 +182,21 @@
           "es": "guió una vez a un fugitivo por el paso y le pagaron con una joya que está maldita desde entonces"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a long moustache waxed at the tips, a shirt the colour of old cream, a chipped front tooth",
+            "es": "un bigote largo encerado en las puntas, una camisa color de nata vieja, un diente delantero mellado"
+          },
+          "voice": {
+            "en": "barely raises the voice above a whisper",
+            "es": "apenas levanta la voz por encima de un susurro"
+          },
+          "habit": {
+            "en": "lines up the salt, the knife and the cup",
+            "es": "coloca en fila la sal, el cuchillo y el vaso"
+          }
+        }
       },
       {
         "id": "nadrine-olvald",
@@ -194,7 +222,21 @@
           "es": "vende oro de hadas en la feria, y cada año las monedas son un poco menos doradas"
         },
         "district": null,
-        "place": 0
+        "place": 0,
+        "glance": {
+          "look": {
+            "en": "ears that stick out a little, elbow patches in a different colour, a bundle of papers tied with tape",
+            "es": "orejas algo salidas, coderas de otro color, un legajo atado con cinta"
+          },
+          "voice": {
+            "en": "stammers a little when pressed: “You look like you could use a meal.”",
+            "es": "tartamudea un poco cuando le aprietan: «Tienes cara de no haber comido caliente en días.»"
+          },
+          "habit": {
+            "en": "twists a strand of hair",
+            "es": "enrosca un mechón de pelo"
+          }
+        }
       },
       {
         "id": "atrel-aldermir",
@@ -220,7 +262,21 @@
           "es": "guarda un manojo de llaves de casas que no son suyas, que le dejaron personas que luego se marcharon"
         },
         "district": null,
-        "place": 1
+        "place": 1,
+        "glance": {
+          "look": {
+            "en": "lips pressed thin with concentration, a green scarf worn in all weathers, a folded letter gone soft with handling",
+            "es": "labios apretados de concentración, un pañuelo verde que no se quita con ningún tiempo, una carta doblada y gastada de tanto manoseo"
+          },
+          "voice": {
+            "en": "asks twice to be sure of the answer: “The tide waits for nobody.”",
+            "es": "pregunta dos veces para asegurarse de la respuesta: «La marea no espera a nadie.»"
+          },
+          "habit": {
+            "en": "leans on whatever will hold",
+            "es": "se apoya en lo primero que aguante"
+          }
+        }
       },
       {
         "id": "ralvik-mirmont",
@@ -246,7 +302,21 @@
           "es": "dibujó una vez un escudo de armas exacto de una casa que nunca lo ha perdonado"
         },
         "district": null,
-        "place": null
+        "place": null,
+        "glance": {
+          "look": {
+            "en": "a rolling, wide-legged walk, a waistcoat with one button missing, a walking stick with a carved knob",
+            "es": "andares de piernas abiertas y balanceo, un chaleco al que le falta un botón, un bastón de puño tallado"
+          },
+          "voice": {
+            "en": "rolls every r like a cart wheel",
+            "es": "arrastra cada erre como una rueda de carro"
+          },
+          "habit": {
+            "en": "winks to close a point",
+            "es": "guiña un ojo para rematar"
+          }
+        }
       }
     ],
     "families": [
@@ -261,14 +331,42 @@
             "gender": "m",
             "age": 65,
             "kinship": "head",
-            "person": "gerrin-elmoor"
+            "person": "gerrin-elmoor",
+            "glance": {
+              "look": {
+                "en": "a thick beard cut square, a coat two sizes too big, a missing back tooth that shows when laughing",
+                "es": "una barba espesa cortada en recto, un abrigo dos tallas más grande, una muela que falta y se nota al reír"
+              },
+              "voice": {
+                "en": "counts off points one by one",
+                "es": "enumera sus razones una por una"
+              },
+              "habit": {
+                "en": "writes everything down",
+                "es": "lo apunta todo"
+              }
+            }
           },
           {
             "name": "Alenne Elmoor",
             "gender": "f",
             "age": 59,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "the slow, sure walk of someone on their feet all day, bare or rag-wrapped feet, an old, faded tattoo on the wrist",
+                "es": "andares lentos y seguros de quien pasa el día en pie, pies descalzos o envueltos en trapos, un tatuaje viejo y desvaído en la muñeca"
+              },
+              "voice": {
+                "en": "has a soft lisp",
+                "es": "cecea suavemente"
+              },
+              "habit": {
+                "en": "pulls up a stool for every visitor",
+                "es": "acerca un taburete a cada visita"
+              }
+            }
           }
         ],
         "district": null,
@@ -288,14 +386,42 @@
             "gender": "m",
             "age": 52,
             "kinship": "head",
-            "person": "lalvan-lanbrek"
+            "person": "lalvan-lanbrek",
+            "glance": {
+              "look": {
+                "en": "a long moustache waxed at the tips, a shirt the colour of old cream, a chipped front tooth",
+                "es": "un bigote largo encerado en las puntas, una camisa color de nata vieja, un diente delantero mellado"
+              },
+              "voice": {
+                "en": "barely raises the voice above a whisper",
+                "es": "apenas levanta la voz por encima de un susurro"
+              },
+              "habit": {
+                "en": "lines up the salt, the knife and the cup",
+                "es": "coloca en fila la sal, el cuchillo y el vaso"
+              }
+            }
           },
           {
             "name": "Kalsarine Lanbrek",
             "gender": "f",
             "age": 24,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a crooked, ready smile, sturdy boots caked with mud, a small knife for whittling",
+                "es": "una sonrisa torcida y fácil, botas recias con costras de barro, una navajita de tallar"
+              },
+              "voice": {
+                "en": "holds your eye and does not let go",
+                "es": "habla clavando la mirada sin soltarla"
+              },
+              "habit": {
+                "en": "rolls a pebble between finger and thumb",
+                "es": "hace rodar una china entre los dedos"
+              }
+            }
           }
         ],
         "district": null,
@@ -315,14 +441,42 @@
             "gender": "f",
             "age": 59,
             "kinship": "head",
-            "person": "nadrine-olvald"
+            "person": "nadrine-olvald",
+            "glance": {
+              "look": {
+                "en": "ears that stick out a little, elbow patches in a different colour, a bundle of papers tied with tape",
+                "es": "orejas algo salidas, coderas de otro color, un legajo atado con cinta"
+              },
+              "voice": {
+                "en": "stammers a little when pressed: “You look like you could use a meal.”",
+                "es": "tartamudea un poco cuando le aprietan: «Tienes cara de no haber comido caliente en días.»"
+              },
+              "habit": {
+                "en": "twists a strand of hair",
+                "es": "enrosca un mechón de pelo"
+              }
+            }
           },
           {
             "name": "Valdric Olvald",
             "gender": "m",
             "age": 55,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "two days of stubble, a russet tunic with a neat hem, a water skin on a strap",
+                "es": "barba de dos días, un sayo rojizo de bajo bien rematado, un odre en bandolera"
+              },
+              "voice": {
+                "en": "talks in short, clipped bursts",
+                "es": "habla a golpes, con frases cortadas"
+              },
+              "habit": {
+                "en": "picks a splinter out of the table",
+                "es": "arranca una astilla de la mesa"
+              }
+            }
           }
         ],
         "district": null,
@@ -342,28 +496,84 @@
             "gender": "f",
             "age": 39,
             "kinship": "head",
-            "person": "atrel-aldermir"
+            "person": "atrel-aldermir",
+            "glance": {
+              "look": {
+                "en": "lips pressed thin with concentration, a green scarf worn in all weathers, a folded letter gone soft with handling",
+                "es": "labios apretados de concentración, un pañuelo verde que no se quita con ningún tiempo, una carta doblada y gastada de tanto manoseo"
+              },
+              "voice": {
+                "en": "asks twice to be sure of the answer: “The tide waits for nobody.”",
+                "es": "pregunta dos veces para asegurarse de la respuesta: «La marea no espera a nadie.»"
+              },
+              "habit": {
+                "en": "leans on whatever will hold",
+                "es": "se apoya en lo primero que aguante"
+              }
+            }
           },
           {
             "name": "Calder Aldermir",
             "gender": "m",
             "age": 38,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "many small braids ending in beads, a felt cap twisted out of shape, a nose that was broken once",
+                "es": "muchas trencitas rematadas con cuentas, un gorro de fieltro deformado, una nariz partida tiempo atrás"
+              },
+              "voice": {
+                "en": "overstates everything",
+                "es": "lo exagera todo"
+              },
+              "habit": {
+                "en": "drums fingers on any surface",
+                "es": "tamborilea con los dedos donde sea"
+              }
+            }
           },
           {
             "name": "Selvard Aldermir",
             "gender": "m",
             "age": 17,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "a thick braid over one shoulder, a broad-brimmed hat pushed back, a bulging canvas satchel",
+                "es": "una trenza gruesa sobre un hombro, un sombrero de ala ancha echado hacia atrás, un morral de lona a reventar"
+              },
+              "voice": {
+                "en": "speaks as if giving orders",
+                "es": "habla como quien da órdenes"
+              },
+              "habit": {
+                "en": "yawns at the worst moment",
+                "es": "bosteza en el peor momento"
+              }
+            }
           },
           {
             "name": "Radmar Aldermir",
             "gender": "m",
             "age": 5,
             "kinship": "child",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "two tight little braids, a belt cut down from a grown-up's, a rag doll missing an arm",
+                "es": "dos trencitas muy apretadas, un cinturón recortado de uno de mayor, un muñeco de trapo manco"
+              },
+              "voice": {
+                "en": "answers in one word",
+                "es": "contesta con una sola palabra"
+              },
+              "habit": {
+                "en": "hops on one foot",
+                "es": "salta a la pata coja"
+              }
+            }
           }
         ],
         "district": null,
@@ -383,14 +593,42 @@
             "gender": "m",
             "age": 38,
             "kinship": "head",
-            "person": "ralvik-mirmont"
+            "person": "ralvik-mirmont",
+            "glance": {
+              "look": {
+                "en": "a rolling, wide-legged walk, a waistcoat with one button missing, a walking stick with a carved knob",
+                "es": "andares de piernas abiertas y balanceo, un chaleco al que le falta un botón, un bastón de puño tallado"
+              },
+              "voice": {
+                "en": "rolls every r like a cart wheel",
+                "es": "arrastra cada erre como una rueda de carro"
+              },
+              "habit": {
+                "en": "winks to close a point",
+                "es": "guiña un ojo para rematar"
+              }
+            }
           },
           {
             "name": "Fressa Mirmont",
             "gender": "f",
             "age": 43,
             "kinship": "spouse",
-            "person": null
+            "person": null,
+            "glance": {
+              "look": {
+                "en": "dark, deep-set eyes, a dark cloth bound round one wrist, a lucky stone on a string",
+                "es": "ojos oscuros y hundidos, un paño oscuro atado a una muñeca, una piedra de la suerte en un cordel"
+              },
+              "voice": {
+                "en": "says “well, now” before every thought",
+                "es": "antepone un «bueno, a ver» a cada idea"
+              },
+              "habit": {
+                "en": "buttons and unbuttons a cuff",
+                "es": "se abrocha y desabrocha un puño"
+              }
+            }
           }
         ],
         "district": null,

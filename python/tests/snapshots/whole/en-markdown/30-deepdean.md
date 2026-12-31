@@ -94,41 +94,68 @@ tags: [settlement, village]
 
 - Osmund Roslane, clan elder (man, 71 years): rules
   - adjusts a cap that is already straight; wants to leave a rule behind that people will still follow without knowing why
+  - Look: coppery hair that catches the light, a heavy chain of office, a folded letter gone soft with handling
+  - Voice: speaks only when the others have finished: “Mind your purse around here.”
+  - Habit: asks who else has been asking questions
 - Ilmus Delmore, watch master (man, 44 years): keeps order
   - eats the same supper every night and calls it "variety"; wants to be praised in public and know how to take it
+  - Look: hair going to iron at the temples, a woven sash in family colours, an old blade scar along the forearm
+  - Voice: overstates everything: “Who sent you?”
+  - Habit: leans on whatever will hold
 - Joro Kendmoor, deacon (man, 39 years): leads worship
   - talks to the road ahead, softly, as to a reluctant mule; wants to lie awake listening to the rain on the thatch
+  - Look: one eyebrow forever raised, a russet tunic with a neat hem, a faint smell of woodsmoke
+  - Voice: talks as much with the hands as the mouth
+  - Habit: repeats the question to gain time
 - Rovena Gorsel, smith (woman, 55 years): runs a place
   - The Ringing Chain
   - watches every newcomer for a week before saying a word to them; wants to close one deal that nobody else could match
+  - Look: jet-black hair parted in the middle, a tightly laced bodice over plain linen, a lucky stone on a string
+  - Voice: sings the ends of sentences
+  - Habit: splices rope ends without looking
 - Halsa Kendmoor, glazer (woman, 34 years): runs a place
   - The Sharp Loom
   - narrows her eyes at kindness, as if it were a trick; wants to find a supplier whose goods are always as good as the sample
+  - Look: a rolling, wide-legged walk, a long vest with wooden toggles, a chipped front tooth
+  - Voice: talks fast and cheerful like a market seller
+  - Habit: spits tidily to one side before a promise
 - Adrolf Gorsel, wealthy merchant (man, 56 years): informal leader
   - says "as I always say" before things he has never said; wants to win the trust of the hardest client around
+  - Look: a bald crown shining like a kettle, a salt-stiffened oilskin, a folding balance for coins
+  - Voice: swallows the ends of words
+  - Habit: bites a coin out of habit
 - Lindrava Kelmoor, trapper (woman, 60 years): informal leader
   - carries a spoon of her own and uses it for everything, even soup; wants to sing a duet with somebody whose voice is a perfect match
+  - Look: small and bent, but spry, sleeves rolled to the elbow, a nose that was broken once
+  - Voice: mutters asides to nobody
+  - Habit: keeps one drawer locked and leans against it
 
 ## FAMILIES
 
 - Roslane (common)
   - Osmund Roslane, 71: head of the family
   - Rastine Roslane, 77: sister
+    - watery, kindly eyes, trousers tied below the knee with cord, bitten nails; trails off and starts again; ties and unties a bit of string
 - Delmore (common)
   - Ilmus Delmore, 44: head of the family
   - Bertan Delmore, 19: son
+    - wiry and quick, a patched brown cloak, a clay pipe, rarely lit; speaks to adults as if to children; cups an ear toward the speaker
 - Kendmoor (common)
   - Joro Kendmoor, 39: head of the family
   - Halsa Kendmoor, 34: wife
   - Cenara Kendmoor, 9: daughter
+    - a mop of hair nobody can comb, a hand-me-down shirt to the knees, a sooty smudge on the nose; copies grown-up phrases, slightly wrong; follows strangers at three paces
 - Gorsel (common)
   - Rovena Gorsel, 55: head of the family
   - Adrolf Gorsel, 56: husband
 - Kelmoor (common)
   - Lindrava Kelmoor, 60: head of the family
   - Helmer Kelmoor, 59: husband
+    - sandy hair that falls over the eyes, a felt cap twisted out of shape, a small knife for whittling; answers a question with a question; asks the time and ignores the answer
   - Derric Kelmoor, 84: father
+    - a sharp nose and a pointed chin, a green scarf worn in all weathers, a missing back tooth that shows when laughing; speaks as if giving orders; drums fingers on any surface
   - Lemarra Kelmoor, 35: daughter
+    - long in the arms and legs, a rope belt knotted three times, an old, faded tattoo on the wrist; rushes and runs out of breath; scratches a dog that may not be theirs
 
 ## FACTIONS
 

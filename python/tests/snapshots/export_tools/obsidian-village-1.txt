@@ -450,10 +450,18 @@ aliases: []
 
 Felisenne Jedmond, aged 62, holds the rule of Cindercot as a matriarch. Sooner or later, she intends to be thanked for a decision that was made reluctantly. It is hard to miss that she sleeps in a different room every night of the week, "for the sake of the house". She was born into the Jedmond family, common folk, and lives with a 41-year-old son and a grandson.
 
+## At a glance
+
+Look: a web of deep wrinkles, a velvet coat with silver clasps, perfectly clean, trimmed nails
+
+Voice: speaks in a warm, unhurried murmur: “My mother would have known.”
+
+Habit: cups an ear toward the speaker
+
 ## Relatives
 
-- Ubrik Jedmond, son
-- Verran Jedmond, grandson
+- Ubrik Jedmond, son. two days of stubble, a green scarf worn in all weathers, a bulging canvas satchel; clicks the tongue when disagreeing; smooths a creased cloth flat
+- Verran Jedmond, grandson. coppery hair that catches the light, a belt hung with small pouches, one eye greener than the other; trails off and starts again; bites the lower lip before disagreeing
 
 ## Belongs to
 
@@ -488,10 +496,18 @@ aliases: []
 
 It is worth asking after Fenna Selbrek, a woman in her early thirties, who serves the faithful of Cindercot as an altar warden. She belongs to the Selbrek family, common folk, and keeps a household with her wife and a 1-year-old son. She would like nothing better than to keep a bed of herbs that smells of the whole summer. It is said of her that she keeps a vigil on the first night of every season and denies it.
 
+## At a glance
+
+Look: a headcloth wound against the sun, a long vest with wooden toggles, an old blade scar along the forearm
+
+Voice: calls everyone friend: “Move along, nothing to see.”
+
+Habit: keeps the back to a wall
+
 ## Relatives
 
-- Ermina Selbrek, wife
-- Arvel Selbrek, son
+- Ermina Selbrek, wife. hair cropped close to the skull, a loose robe of pale linen, a missing fingertip; speaks as if giving orders; pats every pocket, looking for something
+- Arvel Selbrek, son. a tuft of fine hair, a knitted bonnet, a crust to gum; bellows when put down; follows lamps with the eyes
 
 ## Belongs to
 
@@ -531,9 +547,17 @@ aliases: []
 
 Jorlin Yenkamp (35) manages The Open Sprig as a bonesetter. He is someone who makes room on the bench for anyone, then complains of the crowding. He longs to find a bonesetter's secret that has been kept for generations. He shares a roof with his father: the Yenkamp family, common folk.
 
+## At a glance
+
+Look: the slow, sure walk of someone on their feet all day, a fresh flower in the buttonhole, an old, faded tattoo on the wrist
+
+Voice: drops the voice to share the smallest thing
+
+Habit: takes people's wrists to feel the pulse
+
 ## Relatives
 
-- Mekar Yenkamp, father
+- Mekar Yenkamp, father. a careful walk that favours one hip, a felt cap twisted out of shape, a chipped front tooth; speaks in a flat, even tone; smells of mint from chewing it all day
 
 ## Belongs to
 
@@ -573,9 +597,17 @@ aliases: []
 
 Orlan Hellbrek is a man in his late fifties, and has no official say in Cindercot, but as a wealthy merchant his word carries. Those who meet him notice that he never travels without a bit of home soil in a pouch. He leads the Hellbrek family, common folk, and lives with his brother. He dreams of the day he can find the courage to ask for what he deserves.
 
+## At a glance
+
+Look: hair going to iron at the temples, trousers tied below the knee with cord, a seal on a short chain
+
+Voice: understates everything
+
+Habit: keeps one drawer locked and leans against it
+
 ## Relatives
 
-- Zander Hellbrek, brother
+- Zander Hellbrek, brother. broad hands and a steady stance, elbow patches in a different colour, a woven palm fan; speaks to adults as if to children; scratches a dog that may not be theirs
 
 ## Belongs to
 
@@ -612,11 +644,19 @@ aliases: []
 
 Sildan Isenvald spends his days at The Patient Horseshoe as a horse trader, and is 34 years old. He hopes to be given a coin by a stranger that always comes back to the pocket. He lives with his wife, his father and a 1-year-old son, as part of the Isenvald family, people of little means. There is one thing to know: he dusts the goods with a feather and the customers with a smile.
 
+## At a glance
+
+Look: eyes narrowed against the sun, a patched brown cloak, a thin white line across the chin
+
+Voice: talks as much with the hands as the mouth
+
+Habit: checks behind the curtain
+
 ## Relatives
 
-- Salvine Isenvald, wife
-- Borlus Isenvald, father
-- Kordek Isenvald, son
+- Salvine Isenvald, wife. one eyebrow forever raised, a broad-brimmed hat pushed back, a nose that was broken once; speaks in a rhythm, like a work song; scrapes mud off a boot with a stick
+- Borlus Isenvald, father. hair tied up in a faded rag, clogs that announce every step, bitten nails; rushes and runs out of breath; fans themselves with anything flat
+- Kordek Isenvald, son. round, very red cheeks, wrapped in a patched blanket, a little charm pinned to the clothes; sighs like a tired elder; falls asleep mid-conversation
 
 ## Belongs to
 
@@ -1155,10 +1195,18 @@ aliases: []
 
 Felisenne Jedmond, con 62 años, ejerce el gobierno de Cindercot como matriarca. Tarde o temprano pretende recibir las gracias por una decisión tomada a regañadientes. Es difícil no darse cuenta de que duerme en una habitación distinta cada noche de la semana, «por el bien de la casa». Nació en la familia Jedmond, gente corriente, y vive con un hijo de 41 años y un nieto.
 
+## De un vistazo
+
+Aspecto: una red de arrugas hondas, una casaca de terciopelo con broches de plata, uñas limpísimas y bien cortadas
+
+Voz: murmura con calidez y sin prisa: «Eso lo habría sabido mi madre.»
+
+Manía: arrima la mano a la oreja
+
 ## Parientes
 
-- Ubrik Jedmond, hijo
-- Verran Jedmond, nieto
+- Ubrik Jedmond, hijo. barba de dos días, un pañuelo verde que no se quita con ningún tiempo, un morral de lona a reventar; chasquea la lengua cuando no está de acuerdo; alisa un paño arrugado
+- Verran Jedmond, nieto. pelo cobrizo que atrapa la luz, un cinto del que cuelgan bolsitas, un ojo más verde que el otro; deja la frase a medias y vuelve a empezar; se muerde el labio antes de disentir
 
 ## Pertenece a
 
@@ -1193,10 +1241,18 @@ aliases: []
 
 Conviene preguntar por Fenna Selbrek, una mujer de treinta y pocos, que atiende a los fieles de Cindercot como custodia del altar. Pertenece a la familia Selbrek, gente corriente, y mantiene casa con su esposa y un hijo de 1 año. Nada le gustaría más que cuidar un bancal de hierbas que huela a todo el verano. De ella se dice que vela la primera noche de cada estación y lo niega.
 
+## De un vistazo
+
+Aspecto: un paño enrollado contra el sol, un chaleco largo con botones de madera, un viejo tajo cicatrizado en el antebrazo
+
+Voz: llama amigo a todo el mundo: «Circulando, que aquí no hay nada que ver.»
+
+Manía: se queda siempre de espaldas a la pared
+
 ## Parientes
 
-- Ermina Selbrek, esposa
-- Arvel Selbrek, hijo
+- Ermina Selbrek, esposa. el pelo rapado casi al cero, una túnica holgada de lino claro, la yema de un dedo que falta; habla como quien da órdenes; se palpa todos los bolsillos buscando algo
+- Arvel Selbrek, hijo. una pelusilla en la coronilla, un capillo de punto, un currusco para las encías; berrea en cuanto le sueltan; sigue las lámparas con la mirada
 
 ## Pertenece a
 
@@ -1236,9 +1292,17 @@ aliases: []
 
 Jorlin Yenkamp (35) administra La Ramita Abierta como componedor de huesos. Es alguien que hace sitio en el banco a cualquiera, y luego se queja del apretujón. Anhela descubrir el secreto de un componedor de huesos guardado durante generaciones. Comparte techo con su padre: la familia Yenkamp, gente corriente.
 
+## De un vistazo
+
+Aspecto: andares lentos y seguros de quien pasa el día en pie, una flor fresca en el ojal, un tatuaje viejo y desvaído en la muñeca
+
+Voz: baja la voz para contar cualquier nimiedad
+
+Manía: toma la muñeca de la gente para mirarle el pulso
+
 ## Parientes
 
-- Mekar Yenkamp, padre
+- Mekar Yenkamp, padre. un caminar cuidadoso que carga sobre una cadera, un gorro de fieltro deformado, un diente delantero mellado; habla en un tono llano, sin subir ni bajar; mastica menta todo el día
 
 ## Pertenece a
 
@@ -1278,9 +1342,17 @@ aliases: []
 
 Orlan Hellbrek es un hombre de cincuenta y tantos, y no tiene mando oficial en Cindercot, pero, como rico mercader, su palabra pesa. Quien lo conoce nota que nunca viaja sin un puñado de tierra de su tierra en una bolsita. Encabeza a la familia Hellbrek, gente corriente, y vive con su hermano. Sueña con el día en que pueda reunir valor para pedir lo que merece.
 
+## De un vistazo
+
+Aspecto: sienes color hierro, calzas atadas bajo la rodilla con cordel, un sello colgado de una cadenilla
+
+Voz: le quita importancia a todo
+
+Manía: guarda un cajón con llave y se apoya en él
+
 ## Parientes
 
-- Zander Hellbrek, hermano
+- Zander Hellbrek, hermano. manos anchas y pies bien plantados, coderas de otro color, un soplillo de palma; habla a los mayores como a niños; rasca a un perro que quizá no sea suyo
 
 ## Pertenece a
 
@@ -1317,11 +1389,19 @@ aliases: []
 
 Sildan Isenvald tiene 34 años y pasa sus días en La Herradura Paciente como tratante de caballos. Aspira a recibir de un forastero una moneda que siempre vuelve al bolsillo. Vive con su esposa, su padre y un hijo de 1 año, dentro de la familia Isenvald, gente de pocos recursos. Hay algo que conviene saber: quita el polvo al género con una pluma y a los clientes con una sonrisa.
 
+## De un vistazo
+
+Aspecto: ojos entornados contra el sol, una capa parda remendada, una fina línea blanca en la barbilla
+
+Voz: habla tanto con las manos como con la boca
+
+Manía: mira detrás de la cortina
+
 ## Parientes
 
-- Salvine Isenvald, esposa
-- Borlus Isenvald, padre
-- Kordek Isenvald, hijo
+- Salvine Isenvald, esposa. una ceja siempre levantada, un sombrero de ala ancha echado hacia atrás, una nariz partida tiempo atrás; habla con compás, como en una canción de faena; se quita el barro de la bota con un palo
+- Borlus Isenvald, padre. pelo recogido en un trapo desteñido, unos zuecos que anuncian cada paso, las uñas mordidas; se embala y se queda sin aliento; se abanica con cualquier cosa plana
+- Kordek Isenvald, hijo. mofletes redondos y muy rojos, una manta remendada que todo lo envuelve, un amuleto prendido en la ropa; suspira como un viejo cansado; se duerme en plena charla
 
 ## Pertenece a
 

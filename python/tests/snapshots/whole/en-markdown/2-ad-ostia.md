@@ -158,69 +158,129 @@ tags: [settlement, capital]
 
 - Neresse Pelsel, high queen (woman, 52 years): rules
   - fears fords and trusts only bridges, however rotten; wants to get up in the morning looking forward to the day
+  - Look: wiry and quick, rings on most fingers, an old, faded tattoo on the wrist
+  - Voice: drawls, certain of being heard out
+  - Habit: shells beans while listening
 - Zolena Dunvik, garrison colonel (woman, 49 years): keeps order
   - asks a suspect about the weather first, to hear how the voice sounds; wants to walk the old processional road once, in full, barefoot
+  - Look: freckles from brow to jaw, a tabard with the arms half faded, a cudgel worn smooth
+  - Voice: calls everyone friend
+  - Habit: asks the time and ignores the answer
 - Zandrine Beslund, prelate (woman, 69 years): leads worship
   - bids good evening at noon and good morning at dusk; wants to hear the confession of the person who most needs to speak and has not
+  - Look: short and square-shouldered, soft shoes that have never seen mud, a small knife for whittling
+  - Voice: speaks in the cadence of prayer
+  - Habit: splices rope ends without looking
 - Ilmus Vesmoor, master baker (man, 58 years): runs a place
   - The Warm Ladle
   - frowns at good news and beams at bad, from sheer nerves; wants to find the end of a rope that has no end
+  - Look: the slow, sure walk of someone on their feet all day, a dark cloth bound round one wrist, a lucky stone on a string
+  - Voice: shouts as if into a gale
+  - Habit: keeps a kettle on and keeps refilling cups
 - Halvek Dunvik, hatter (man, 26 years): runs a place
   - The Steady Shuttle
   - shuts the shop for an hour each noon and sleeps in front of the door; wants to have a quiet drink with an old enemy and say nothing hurtful
+  - Look: broad hands and a steady stance, a rope belt knotted three times, a faint smell of woodsmoke
+  - Voice: speaks in a flat, even tone
+  - Habit: laughs a little too long at harmless questions
 - Borik Varnoden, wine seller (man, 44 years): runs a place
   - The Drunken Owl
   - waits in line at every counter, even when nobody is behind; wants to juggle five balls without dropping any
+  - Look: narrow-shouldered and light on the feet, a patched brown cloak, a walking stick with a carved knob
+  - Voice: has a dry, papery voice: “You did not hear it from me.”
+  - Habit: bites a coin out of habit
 - Lovrek Vermere, horse breaker (man, 44 years): runs a place
   - The Dusty Hoof
   - sends a gift to anyone who has complained, usually something unsold; wants to catch snowflakes on a dark sleeve and count the shapes
+  - Look: a crooked, ready smile, a salt-stiffened oilskin, bitten nails
+  - Voice: speaks to adults as if to children: “That will cost you.”
+  - Habit: sorts seeds by colour
 - Isendra Tannor, toolsmith (woman, 50 years): runs a place
   - The Patient Crucible
   - throws in something small for free and then mentions it for a week; wants to find out what lies at the bottom of the old well
+  - Look: chestnut hair badly cut by their own hand, a woven sash in family colours, a folded letter gone soft with handling
+  - Voice: speaks only when the others have finished
+  - Habit: glances at the door before every answer
 - Ilmar Tannor, altar warden (man, 44 years): runs a place
   - The Altar of the Gentle Lantern
   - spends the first hour of every day deciding what to do with the second; wants to be believed by somebody who has not believed anything for years
+  - Look: a rolling, wide-legged walk, a long vest with wooden toggles, a dog-eared book of rites
+  - Voice: ends half their questions with a laugh: “I had a feeling about you.”
+  - Habit: brushes off invisible crumbs
 - Banella Persovan, minstrel (woman, 35 years): informal leader
   - carries a spare lace, a spare nail and a spare apology; wants to see a fair judgement given in a dispute over a boundary
+  - Look: upright as a post, sleeves rolled to the elbow, a sprig of something green behind one ear
+  - Voice: booms as if across a field: “Three coppers says you're wrong.”
+  - Habit: looks out of the window at the same hour
 - Tilde Derivant, foreign trader (woman, 55 years): informal leader
   - stands on one leg like a heron when kept waiting; wants to find out why one corner of the barley always ripens a week late
+  - Look: long in the arms and legs, a tunic dyed a stubborn blue, a wine-coloured birthmark on the neck
+  - Voice: holds your eye and does not let go: “I am sure we can come to an arrangement.”
+  - Habit: leans on whatever will hold
 - Ferrisse Sondrel, painter (woman, 49 years): informal leader
   - blesses the first and the last of every harvest with a handful of grain; wants to find a coin in an old coat and spend it on something foolish
+  - Look: sandy hair that falls over the eyes, a grey smock with deep pockets, a small scar through one eyebrow
+  - Voice: repeats the last words of whoever is talking
+  - Habit: picks a splinter out of the table
 - Silvane Kellard, scion of an old house (woman, 52 years): informal leader
   - turns toward the window whenever the sun comes out, mid-sentence; wants to find the clearing that the hunters say moves
+  - Look: tall and a little stooped, a tightly laced bodice over plain linen, a burn shiny on the back of one hand
+  - Voice: asks twice to be sure of the answer
+  - Habit: counts the people in the room twice
 - Mattis Persovan, public scribe (man, 37 years): informal leader
   - stops by every cook-stall and orders "whatever the cook is proudest of"; wants to walk through the deep wood at night without a lantern
+  - Look: one eyebrow forever raised, black oversleeves to spare the cuffs, a bundle of papers tied with tape
+  - Voice: has a nasal, carrying tone: “Is that so?”
+  - Habit: checks behind the curtain
 - Lasara Cressand, disgraced priest (woman, 51 years): informal leader
   - nurses every stray, on the ground that somebody once did the same; wants to sit down to a meal with somebody she has wronged and say sorry
+  - Look: straight hair tied back with a cord, a striped neckcloth, a missing back tooth that shows when laughing
+  - Voice: speaks in a warm, unhurried murmur: “Spare a coin and I'll spare the story.”
+  - Habit: burns small scraps of paper in the fire
 - Mirel Casvane, master craftsman (woman, 41 years): informal leader
   - watches the clouds and mutters a forecast no one asked for; wants to find the courage to knock on a door that has been closed for years
+  - Look: pale grey eyes that rarely blink, a fresh flower in the buttonhole, a heel of bread wrapped in a cloth
+  - Voice: speaks as if giving orders
+  - Habit: wipes both palms on their clothes again and again
 - Calvise Gunmark, head of an old family (woman, 56 years): informal leader
   - leaves a lamp lit in the window every night, for nobody in particular; wants to watch an old rival fail, politely
+  - Look: a sharp nose and a pointed chin, a fine embroidered collar, a missing fingertip
+  - Voice: swears by small, harmless things
+  - Habit: hums the same three notes
 - Tarsa Renmier, sellsword captain (woman, 52 years): informal leader
   - keeps a lucky arrowhead sewn into the coat, and will not say whose it was; wants to mend a favourite shirt until it is more patch than shirt
+  - Look: a thick braid over one shoulder, a short cape fastened with a bone pin, a nose that was broken once
+  - Voice: never calls anyone by name
+  - Habit: smells of mint from chewing it all day
 
 ## FAMILIES
 
 - Pelsel (noble)
   - Neresse Pelsel, 52: head of the family
   - Cuvel Pelsel, 47: husband
+    - a long moustache waxed at the tips, a shirt the colour of old cream, a fan of painted silk; understates everything; drums fingers on any surface
 - Dunvik (craft)
   - Zolena Dunvik, 49: head of the family
   - Halvek Dunvik, 26: son
 - Beslund (noble)
   - Zandrine Beslund, 69: head of the family
   - Edmar Beslund, 86: father
+    - unruly curls that escape every tie, a broad-brimmed hat pushed back, a bulging canvas satchel; laughs through the nose; touches a doorframe in passing
 - Vesmoor (common)
   - Ilmus Vesmoor, 58: head of the family
   - Rikena Vesmoor, 57: wife
+    - hair wound up and pinned with a wooden stick, a belt hung with small pouches, a mole beside the nose; has a soft lisp; folds a scrap of paper into ever smaller squares
 - Varnoden (craft)
   - Borik Varnoden, 44: head of the family
   - lives alone, and the work takes all his time
 - Vermere (craft)
   - Lovrek Vermere, 44: head of the family
   - Mansela Vermere, 38: wife
+    - many small braids ending in beads, trousers tied below the knee with cord, a thin white line across the chin; pauses long before answering; pulls up a stool for every visitor
   - Rafelle Vermere, 19: daughter
+    - ears that stick out a little, a green scarf worn in all weathers, a chipped front tooth; rolls every r like a cart wheel; peels an apple in one long strip
   - Marvus Vermere, 4: son
+    - a gap where a milk tooth was, mud up to the shins, a jar with something alive in it; only nods until trust is won; tugs at grown-ups' clothes
 - Tannor (common)
   - Isendra Tannor, 50: head of the family
   - Ilmar Tannor, 44: husband
@@ -230,35 +290,53 @@ tags: [settlement, capital]
 - Derivant (merchant)
   - Tilde Derivant, 55: head of the family
   - Vandin Derivant, 61: husband
+    - a careful walk that favours one hip, a velvet coat with silver clasps, knuckles swollen with age; begins with “in my day”; checks their reflection in any polished thing
   - Korvan Derivant, 32: son
+    - bright, restless eyes, a russet tunic with a neat hem, a silver snuffbox; quotes proverbs at every turn; writes everything down
   - Yurena Derivant, 28: daughter
+    - a single white lock in dark hair, a shirt buttoned to the chin, a ring of old keys; has a gravelly, patient voice; scratches a dog that may not be theirs
   - Ulanna Derivant, 15: daughter
+    - loose hair held by two combs, a dark cloth bound round one wrist, perfectly clean, trimmed nails; has a polished, schooled accent; bites the lower lip before disagreeing
 - Sondrel (common)
   - Ferrisse Sondrel, 49: head of the family
   - Kessa Sondrel, 44: wife
+    - coppery hair that catches the light, sturdy boots caked with mud, one eye greener than the other; overstates everything; hooks both thumbs in the belt
   - Drumil Sondrel, 26: son
+    - lips pressed thin with concentration, clothes that are clean and very carefully mended, a mole beside the nose; chooses old-fashioned words; blows on their hands
   - Zelvana Sondrel, 9: daughter
+    - a snub nose full of freckles, a bright knitted waistcoat, a stick that is certainly a sword; pipes up louder than needed; collects things off the ground
   - Gorlen Sondrel, 4: son
+    - ears like two jug handles, a smock with a torn pocket, a pocket full of pebbles; tells long, tangled stories; draws on any dusty surface
 - Kellard (noble)
   - Silvane Kellard, 52: head of the family
   - Kalmero Kellard, 61: brother
+    - a high, retreating hairline, a muffler even at midday, a small scar through one eyebrow; sings the ends of sentences; feeds crumbs to whatever cat is near
 - Cressand (poor)
   - Lasara Cressand, 51: head of the family
   - Brandel Cressand, 57: husband
+    - a rolling, wide-legged walk, clogs that announce every step, chapped, reddened knuckles; speaks through a smile; corrects other people's grammar
 - Casvane (craft)
   - Mirel Casvane, 41: head of the family
   - Garrel Casvane, 37: husband
+    - round cheeks and a solemn mouth, elbow patches in a different colour, a clay pipe, rarely lit; speaks slowly, weighing each word; sharpens a knife that is already sharp
   - Kamrisa Casvane, 65: mother
+    - a gap between the front teeth, a leather jerkin polished by wear, a water skin on a strap; pronounces every syllable with care; scrapes mud off a boot with a stick
   - Herlan Casvane, 2: son
+    - a dimpled chin, a gown handed down three times, a smell of warm milk; hiccups and looks surprised; drools on whoever is holding them
 - Gunmark (merchant)
   - Calvise Gunmark, 56: head of the family
   - Odmar Gunmark, 58: husband
+    - hair oiled and dressed in the latest fashion, a salt-stiffened oilskin, a clay pipe, rarely lit; answers a question with a question; winks to close a point
   - Oldrek Gunmark, 28: son
+    - hair cropped close to the skull, a belt hung with small pouches, a silver snuffbox; clicks the tongue when disagreeing; scribbles sums on the nearest wall
   - Kelmira Gunmark, 22: daughter
+    - jet-black hair parted in the middle, soft shoes that have never seen mud, a ring of old keys; says “well, now” before every thought; turns a cup a quarter turn at a time
   - Edrina Gunmark, 11: daughter
+    - small for their age and very fast, a collar that itches, plainly, a half-eaten apple; answers in one word; asks to hold whatever you carry
 - Renmier (common)
   - Tarsa Renmier, 52: head of the family
   - Kobrisa Renmier, 35: daughter
+    - a long, thoughtful face, a waistcoat with one button missing, a missing back tooth that shows when laughing; talks out of one side of the mouth; counts coins while talking
 
 ## FACTIONS
 

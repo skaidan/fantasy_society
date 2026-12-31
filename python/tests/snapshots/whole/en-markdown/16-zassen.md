@@ -100,27 +100,57 @@ tags: [settlement, villa]
 
 - Irsenne Bolverin, oligarch (woman, 42 years): sits on the council
   - keeps a plain wooden chair in the best room, "to remember where all this began"; wants to go where the roads run out, and a little further
+  - Look: cheeks reddened by the wind, a tunic dyed a stubborn blue, perfectly clean, trimmed nails
+  - Voice: rolls every r like a cart wheel
+  - Habit: looks out of the window at the same hour
 - Orsela Bolverin, magnate (woman, 40 years): sits on the council
   - keeps a small stone that "knows when it will rain" and consults it solemnly; wants to be known as somebody whose word is better than a contract
+  - Look: hair cropped close to the skull, a salt-stiffened oilskin, an old, faded tattoo on the wrist
+  - Voice: chooses old-fashioned words: “I was just about to close.”
+  - Habit: arranges small objects in a row
 - Sorrel Verdell, patrician (woman, 50 years): sits on the council
   - keeps the best room for guests who never come; wants to walk through the whole place unrecognised for one afternoon
+  - Look: hair oiled and dressed in the latest fashion, soft shoes that have never seen mud, a fan of painted silk
+  - Voice: rushes and runs out of breath: “I only say what I saw.”
+  - Habit: burns small scraps of paper in the fire
 - Basko Zildar, captain of the guard (man, 42 years): keeps order
   - sets the day's work out in pebbles and moves them as the hours pass; wants to make a habit of an evening walk and keep it up
+  - Look: bright, restless eyes, a tabard with the arms half faded, a whistle on a leather cord
+  - Voice: counts off points one by one
+  - Habit: cups an ear toward the speaker
 - Senna Gerrane, keeper of the old stones (woman, 74 years): leads worship
   - The Nine Stars
   - sighs at the end of every tale, as though it were the last; wants to make a gift worth more than her wage
+  - Look: straight hair tied back with a cord, a shirt the colour of old cream, a string of prayer beads
+  - Voice: begins with “in my day”
+  - Habit: tugs one earlobe while thinking
 - Gorella Zildar, money changer (woman, 48 years): runs a place
   - The Careful Seal
   - treats a regular customer as a friend and an occasional one as a mystery; wants to offer a gift to a neighbour on the very day it is needed
+  - Look: a rolling, wide-legged walk, a woven sash in family colours, a missing back tooth that shows when laughing
+  - Voice: speaks in a rhythm, like a work song
+  - Habit: insists a little too firmly that all is well
 - Fiora Gunmark, knife grinder (woman, 66 years): runs a place
   - The Patient Spindle
   - chalks a mark on every beam she approves; wants to be a favourite stop on the road of every traveller
+  - Look: bowed legs from long days in the saddle, a fur collar turned up to the ears, a silver snuffbox
+  - Voice: calls everyone friend
+  - Habit: splices rope ends without looking
 - Evanne Zormier, street preacher (woman, 55 years): informal leader
   - rings the bell by hand, and counts the strokes under her breath; wants to find where the echo comes from in the long cave
+  - Look: a crooked, ready smile, a stole stitched with holy signs, a wine-coloured birthmark on the neck
+  - Voice: swears by small, harmless things
+  - Habit: hides one hand in a sleeve
 - Norvane Isennor, old beggar (woman, 47 years): informal leader
   - carries a plumb line and checks the walls of every house she enters; wants to make a gift that is useful for twenty years
+  - Look: the slow, sure walk of someone on their feet all day, a striped neckcloth, a saddle blanket rolled on the back
+  - Voice: sighs before every answer
+  - Habit: scribbles sums on the nearest wall
 - Alenne Melgarn, disgraced priest (woman, 67 years): informal leader
   - hoards bottle stoppers, bone buttons and odd gloves; wants to carry a blessing to the furthest farm and back before dark
+  - Look: a long, thoughtful face, a knitted shawl even at midday, a ring of old keys
+  - Voice: speaks to adults as if to children
+  - Habit: touches a doorframe in passing
 
 ## FAMILIES
 
@@ -130,33 +160,48 @@ tags: [settlement, villa]
 - Verdell (merchant)
   - Sorrel Verdell, 50: head of the family
   - Edrina Verdell, 30: daughter
+    - upright as a post, a cloak lined with marten fur, a lucky stone on a string; speaks slowly, weighing each word; knocks on wood at any bad word
 - Zildar (craft)
   - Basko Zildar, 42: head of the family
   - Gorella Zildar, 48: wife
   - Yorric Zildar, 18: son
+    - hair tucked under a knitted cap, fingerless wool mittens, a water skin on a strap; speaks in a warm, unhurried murmur; shades their eyes even indoors
   - Palvin Zildar, 16: son
+    - a face still spotted and smooth, a long vest with wooden toggles, bitten nails; has a soft lisp; hooks both thumbs in the belt
   - Ferrisse Zildar, 13: daughter
+    - hair wound up and pinned with a wooden stick, a russet tunic with a neat hem, a burn shiny on the back of one hand; tells everything as a long story; offers food before answering
 - Gerrane (common)
   - Senna Gerrane, 74: head of the family
   - Berolf Gerrane, 72: husband
+    - a bald crown shining like a kettle, layers of striped felt, a flask of something warming; mutters asides to nobody; ties and unties a bit of string
   - Madrenne Gerrane, 33: daughter
+    - high cheekbones and a level gaze, a tightly laced bodice over plain linen, a mole beside the nose; stammers a little when pressed; asks the time and ignores the answer
 - Gunmark (merchant)
   - Fiora Gunmark, 66: head of the family
   - Kesara Gunmark, 26: daughter
+    - wiry and quick, a fresh flower in the buttonhole, a missing fingertip; never calls anyone by name; smells of mint from chewing it all day
 - Zormier (common)
   - Evanne Zormier, 55: head of the family
   - Aldmund Zormier, 49: husband
+    - tall and a little stooped, elbow patches in a different colour, a nose that was broken once; talks as much with the hands as the mouth; shells beans while listening
   - Sarvan Zormier, 71: father
+    - a thick braid over one shoulder, clothes that are clean and very carefully mended, a sprig of something green behind one ear; quotes proverbs at every turn; sorts seeds by colour
   - Vumarra Zormier, 23: daughter
+    - one eyebrow forever raised, a waistcoat with one button missing, a nose nipped by old frostbite; clicks the tongue when disagreeing; spits tidily to one side before a promise
 - Isennor (poor)
   - Norvane Isennor, 47: head of the family
   - Mirelda Isennor, 20: daughter
+    - hair tied up in a faded rag, clogs that announce every step, a clay pipe, rarely lit; speaks through barely parted lips; braids grass or straw
   - Nessa Isennor, 20: daughter
+    - loose hair held by two combs, a belt hung with small pouches, a walking stick with a carved knob; talks in the thick slang of the back lanes; sucks on a dried fruit stone
 - Melgarn (poor)
   - Alenne Melgarn, 67: head of the family
   - Jarmel Melgarn, 68: husband
+    - a high, retreating hairline, a leather jerkin polished by wear, a small knife for whittling; greets at length before getting to the point; chews on a twig
   - Sevanna Melgarn, 92: mother
+    - a web of deep wrinkles, a dark cloth bound round one wrist, chapped, reddened knuckles; says “well, now” before every thought; massages a stiff knee
   - Amrik Melgarn, 31: son
+    - a thick beard cut square, a grey smock with deep pockets, a bundle of kindling picked up on the way; speaks as if giving orders; squints at the sky to judge the weather
 
 ## FACTIONS
 

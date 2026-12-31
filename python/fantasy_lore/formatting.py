@@ -323,7 +323,7 @@ def settlement_report(
     notable = _notable_places_section(v)
     if notable is not None:
         sections.append(notable)
-    sections += people_report_sections(s, language)
+    sections += people_report_sections(s, language, players=players)
     sections += faction_report_sections(s, language)
     for section in (
         ties_report_section(s, language, players=players),
@@ -334,7 +334,7 @@ def settlement_report(
         food_report_section(s, language),
         laws_report_section(s, language),
         history_report_section(s, language),
-        census_report_section(s, language),
+        census_report_section(s, language, players=players),
         _modifiers_section(v),
         _lore_section(v, players),
     ):

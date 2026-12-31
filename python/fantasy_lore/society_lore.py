@@ -8,6 +8,7 @@ gender of the person (English pronouns, Spanish articles and clitics).
 """
 
 from .district_lore import ROLLED
+from .glance import glance_line, glance_lines
 from .i18n import (
     NUMBERS_EN,
     NUMBERS_ES,
@@ -675,7 +676,9 @@ ROLE_NAME = {
 }  # fmt: skip
 
 
-def people_report_sections(s: Settlement, language: Language) -> list[Section]:
+def people_report_sections(
+    s: Settlement, language: Language, *, players: bool = False
+) -> list[Section]:
     """The people and the families for the full report (no secrets): two sections of lists."""
     if not s.society.people:
         return []
@@ -705,6 +708,7 @@ def people_report_sections(s: Settlement, language: Language) -> list[Section]:
                 else f"quiere {p.motivation.get(language)}"
             )
         )
+        details += glance_lines(p.glance, language, players=players)
         people.append(
             Item(
                 f"{p.name}, {p.profession.get(language)} ({sex}, {age}): {ROLE_NAME[language][p.role]}",
@@ -720,12 +724,16 @@ def people_report_sections(s: Settlement, language: Language) -> list[Section]:
             if f.district is not None
             else ""
         )
-        details = [
-            f"{m.name}, {m.age}: {word[m.kinship][1 if m.gender == 'f' else 0]}" for m in f.members
-        ]
-        if f.note:
-            details.append(f.note.get(language))
-        families.append(Item(f"{f.surname} ({standing}){where}", tuple(details)))
+        # who is a key character has the look, voice and habit under PEOPLE already
+        members = tuple(
+            Item(
+                f"{m.name}, {m.age}: {word[m.kinship][1 if m.gender == 'f' else 0]}",
+                () if m.person else glance_line(m.glance, language, players=players),
+            )
+            for m in f.members
+        )
+        note = (f.note.get(language),) if f.note else ()
+        families.append(Item(f"{f.surname} ({standing}){where}", members=members, after=note))
     return [
         Section(people_title, (Items(tuple(people)),)),
         Section(families_title, (Items(tuple(families), detail_indent=8),)),

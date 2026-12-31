@@ -61,29 +61,62 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Zandrine Berenik, oligarch (woman, 58 years): sits on the council
       sleeps badly before a ruling and very well after it, whatever it was; wants to put up every traveller stranded on the road by a gale
+      Look: one eyebrow forever raised, a tightly laced bodice over plain linen, a missing back tooth that shows when laughing
+      Voice: says “we” when meaning “I”: “You look like you could use a meal.”
+      Habit: pulls up a stool for every visitor
     - Aldren Quindorn, patrician (man, 46 years): sits on the council
       walks the corridors at night to check the lamps, and nobody dares mention it; wants to make the roads safe from one end of the land to the other
+      Look: narrow-shouldered and light on the feet, trousers tied below the knee with cord, an old, faded tattoo on the wrist
+      Voice: talks as much with the hands as the mouth: “Mind your purse around here.”
+      Habit: twists a strand of hair
     - Carine Tirmarch, magnate (woman, 36 years): sits on the council
       carries a small stone that was a gift from a rival and keeps it in plain view; wants to open the granaries in a hard year and see no one go hungry
+      Look: the slow, sure walk of someone on their feet all day, rings on most fingers, a folding balance for coins
+      Voice: talks in short, clipped bursts: “Keep your voice down.”
+      Habit: turns a ring round and round at certain names
     - Isaura Tarravin, magnate (woman, 47 years): sits on the council
       keeps the shutters of the great hall half closed, so that visitors cannot judge the mood by the light on her face; wants to find out which friends are friends of the office alone
+      Look: a single white lock in dark hair, a belt hung with small pouches, a silver snuffbox
+      Voice: booms as if across a field
+      Habit: asks who else has been asking questions
     - Nelvar Garrimar, patrician (man, 53 years): sits on the council
       never finishes a drink in the presence of a guest, in case of being found wanting; wants to skate across the frozen lake from shore to shore
+      Look: a high, retreating hairline, a leather jerkin polished by wear, a walking stick with a carved knob
+      Voice: has a high, bright voice
+      Habit: winks to close a point
     - Torolf Tannor, gate captain (man, 47 years): keeps order
       has a tireless, unhurried voice for an order and a very quiet one for a request; wants to bring a boat through a narrow gap in the rocks
+      Look: wiry and quick, a fresh flower in the buttonhole, a whistle on a leather cord
+      Voice: barks first and softens after: “I only say what I saw.”
+      Habit: looks out of the window at the same hour
     - Yvanne Garrimar, keeper of the altar (woman, 57 years): leads worship
       The Altar of the Two Bells
       answers every request with "we shall see what the gods say" and then says it; wants to fast for a season without being praised for it
+      Look: dark, deep-set eyes, a broad-brimmed hat pushed back, a faint smell of woodsmoke
+      Voice: talks out of one side of the mouth
+      Habit: spits tidily to one side before a promise
     - Isvard Versel, toolsmith (man, 28 years): runs a place
       The Honest Chain
       keeps a straight face through the funniest tales and laughs alone later; wants to sell something to a person who swore never to buy from him
+      Look: upright as a post, a dark cloth bound round one wrist, a missing fingertip
+      Voice: quotes proverbs at every turn
+      Habit: wipes both palms on their clothes again and again
     - Zelvenne Fradorn, scout (woman, 31 years): runs a place
       The Dusty Compass
       suffers a different ache each day and lists them, in order, to anyone; wants to be forgiven by an old friend for something that was never her fault
+      Look: loose hair held by two combs, a tabard with the arms half faded, a cudgel worn smooth
+      Voice: chooses old-fashioned words
+      Habit: points with the chin, never a finger
     - Rilda Tannor, minstrel (woman, 50 years): informal leader
       draws a small mark in the air with one finger and denies it; wants to find the source of the strange noise in the walls
+      Look: tall and a little stooped, elbow patches in a different colour, a mole beside the nose
+      Voice: asks twice to be sure of the answer
+      Habit: cleans under the nails with a splinter
     - Quirsa Varmont, painter (woman, 40 years): informal leader
       mixes two drinks nobody else would mix and swears by the result; wants to float down the river to the place where it meets the sea
+      Look: high cheekbones and a level gaze, sleeves rolled to the elbow, bitten nails
+      Voice: explains things as a lesson in the craft: “Three coppers says you're wrong.”
+      Habit: repeats the question to gain time
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -93,13 +126,17 @@ FAMILIES
     - Quindorn (merchant)
         Aldren Quindorn, 46: head of the family
         Halmund Quindorn, 51: husband
+            a neatly trimmed, scented beard, a velvet coat with silver clasps, a ring of old keys; has a polished, schooled accent; shells beans while listening
         Norvisa Quindorn, 8: daughter
+            small for their age and very fast, sleeves that swallow both hands, a pocket full of pebbles; sing-songs a counting rhyme; collects things off the ground
     - Tirmarch (merchant)
         Carine Tirmarch, 36: head of the family
         Burnisa Tirmarch, 27: sister
+            broad hands and a steady stance, a tunic dyed a stubborn blue, a chipped front tooth; speaks slowly, weighing each word; tugs one earlobe while thinking
     - Tarravin (merchant)
         Isaura Tarravin, 47: head of the family
         Lormar Tarravin, 4: son
+            two tight little braids, a collar that itches, plainly, a wooden whistle; only nods until trust is won; counts steps aloud
     - Garrimar (craft)
         Nelvar Garrimar, 53: head of the family
         Yvanne Garrimar, 57: wife
@@ -109,13 +146,17 @@ FAMILIES
     - Versel (craft)
         Isvard Versel, 28: head of the family
         Elsbet Versel, 26: wife
+            unruly curls that escape every tie, clogs that announce every step, a folded letter gone soft with handling; has a nasal, carrying tone; folds a scrap of paper into ever smaller squares
         Mekar Versel, 10: son
+            ears like two jug handles, a smock with a torn pocket, a rag doll missing an arm; hides and talks from behind a leg; tugs at grown-ups' clothes
     - Fradorn (merchant)
         Zelvenne Fradorn, 31: head of the family
         Isorra Fradorn, 3: daughter
+            a gap where a milk tooth was, a bright knitted waistcoat, a sooty smudge on the nose; mixes up long words; hides behind furniture and peeks
     - Varmont (craft)
         Quirsa Varmont, 40: head of the family
         Brivane Varmont, 66: mother
+            hair going to iron at the temples, a shirt the colour of old cream, a heel of bread wrapped in a cloth; speaks as if giving orders; bites the lower lip before disagreeing
 
 FACTIONS
 ------------------------------------------------------------------------------------------

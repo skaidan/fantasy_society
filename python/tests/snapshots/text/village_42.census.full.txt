@@ -54,14 +54,26 @@ PEOPLE
 ------------------------------------------------------------------------------------------
     - Berkina Isenvald, orator (woman, 28 years): rules
       talks to the dough, the clay or the wool, according to the trade, and expects replies; wants to see strangers choose to settle in the place and stay
+      Look: loose hair held by two combs, a tunic dyed a stubborn blue, a lucky stone on a string
+      Voice: speaks to adults as if to children
+      Habit: chews on a twig
     - Varnard Isensel, watch master (man, 27 years): keeps order
       keeps track of the dogs of the street and which ones can be trusted; wants to walk the whole length of the beach at low tide
+      Look: a soldier's squared stance, a woven sash in family colours, a ring of old keys
+      Voice: clears the throat before anything important
+      Habit: ties and unties a bit of string
     - Senna Fanmond, sexton (woman, 61 years): leads worship
       The Altar of the Three Bells
       gives each of her opinions a firm price, "worth two coppers" or "worth nothing"; wants to make peace with something said at a deathbed
+      Look: tall and a little stooped, a patched brown cloak, a burn shiny on the back of one hand
+      Voice: blesses people halfway through a sentence
+      Habit: dozes off and wakes mid-argument
     - Tandrelle Isensel, tailor (woman, 26 years): runs a place
       The Proud Spindle
       steps over cracks in the floor and shadows alike; wants to find a use for the oddments at the back of the shop
+      Look: dark, deep-set eyes, a long vest with wooden toggles, a small knife for whittling
+      Voice: calls everyone friend: “Come back tomorrow.”
+      Habit: polishes a ring on one sleeve
 
 FAMILIES
 ------------------------------------------------------------------------------------------
@@ -74,6 +86,7 @@ FAMILIES
     - Fanmond (poor)
         Senna Fanmond, 61: head of the family
         Ilvarra Fanmond, 21: daughter
+            hair tied up in a faded rag, sleeves rolled to the elbow, a missing fingertip; speaks through a smile; stirs a pot that does not need it
 
 FACTIONS
 ------------------------------------------------------------------------------------------
@@ -237,116 +250,203 @@ CENSUS
     HOUSEHOLDS
     - Brandun (poor)
         Hundel Brandun, 37: head of the family, ragpicker
+            the slow, sure walk of someone on their feet all day, a coat two sizes too big, a missing back tooth that shows when laughing; talks as much with the hands as the mouth; cups an ear toward the speaker
         Varnel Brandun, 63: father, ragpicker
+            lips pressed thin with concentration, a shirt buttoned to the chin, knuckles swollen with age; talks fast and cheerful like a market seller; touches a doorframe in passing
     - Cellarin (poor)
         Radmar Cellarin, 51: head of the family, labourer
+            upright as a post, a sack sewn into an apron, a sprig of something green behind one ear; never calls anyone by name; scrapes mud off a boot with a stick
         Celdor Cellarin, 23: son, ragpicker
+            a high, retreating hairline, a rope belt knotted three times, a bulging canvas satchel; asks twice to be sure of the answer; pats every pocket, looking for something
     - Cergate (poor)
         Alvira Cergate, 22: head of the family, forester
+            a single white lock in dark hair, a felt cap twisted out of shape, a small scar through one eyebrow; pronounces every syllable with care; saves string ends and bent nails
         Roderic Cergate, 23: husband, scullion
+            a thick braid over one shoulder, a striped neckcloth, an old, faded tattoo on the wrist; rushes and runs out of breath; cracks each knuckle in turn
         Elbren Cergate, 5: son
+            a solemn little face, sleeves that swallow both hands, a stick that is certainly a sword; giggles in the middle of words; spins until dizzy
         Kalvira Cergate, 1: daughter
+            a dimpled chin, a knitted bonnet, a crust to gum; squeals at dogs; drools on whoever is holding them
         Lanrin Cergate, 1: son
+            long lashes, a bib sewn with a lucky sign, a strawberry mark on one heel; babbles at anyone who looks; tries to eat buttons
     - Cerrimar (common)
         Hasdrik Cerrimar, 35: head of the family, charcoal burner
+            wiry and quick, a belt hung with small pouches, claw scratches on one shoulder; trails off and starts again; cracks nuts in one fist
         Danvel Cerrimar, 19: son, hedger
+            hair cropped close to the skull, a fresh flower in the buttonhole, a wine-coloured birthmark on the neck; talks to the floor rather than the listener; keeps a kettle on and keeps refilling cups
         Halsa Cerrimar, 15: daughter, weaver's apprentice
+            narrow-shouldered and light on the feet, a waistcoat with one button missing, a nose that was broken once; speaks in a flat, even tone; sights along every straight edge
         Yselda Cerrimar, 12: daughter, servant
+            sandy hair that falls over the eyes, a russet tunic with a neat hem, a faint smell of woodsmoke; mumbles and shrugs; pulls up a stool for every visitor
         Arnolf Cerrimar, 7: son
+            two tight little braids, a hand-me-down shirt to the knees, a plaster of leaves on one elbow; hides and talks from behind a leg; follows strangers at three paces
         Perlisa Cerrimar, 2: daughter
+            a tuft of fine hair, swaddling bands of old linen, a wooden teething ring; gurgles like a brook; kicks off every cover
     - Danovik (poor)
         Jovena Danovik, 34: head of the family, scullion
+            a gap between the front teeth, a leather jerkin polished by wear, chapped, reddened knuckles; speaks in a warm, unhurried murmur; corrects other people's grammar
         Lavrissa Danovik, 15: daughter, smith's apprentice
+            high cheekbones and a level gaze, bare or rag-wrapped feet, spark burns scattered up both arms; booms as if across a field; shades their eyes even indoors
         Jarmel Danovik, 11: son
+            long coltish legs, shoes stuffed with rag to fit, a spinning top; talks without drawing breath; hops on one foot
         Talbor Danovik, 6: son
+            a snub nose full of freckles, mud up to the shins, a pocket full of pebbles; answers in one word; picks at a loose tooth
         Ardessa Danovik, 3: daughter
+            enormous, curious eyes, a bright knitted waistcoat, a jar with something alive in it; whispers behind a hand; tugs at grown-ups' clothes
         Oldrek Danovik, 2: son
+            plump little legs that never stop, a shawl tied across a relative's chest, a little charm pinned to the clothes; stares in silence; pulls hair with surprising strength
     - Delmore (common)
         Orlek Delmore, 32: head of the family, farmer
+            unruly curls that escape every tie, elbow patches in a different colour, one eye greener than the other; barely raises the voice above a whisper; peels an apple in one long strip
         Salvine Delmore, 29: wife, farmer
+            short and square-shouldered, a green scarf worn in all weathers, a clay pipe, rarely lit; has a nasal, carrying tone; brushes off invisible crumbs
         Aubrin Delmore, 10: daughter
+            scabbed knees, a belt cut down from a grown-up's, a wooden whistle; says it is not fair; hides behind furniture and peeks
         Pelira Delmore, 9: daughter
+            a mop of hair nobody can comb, a smock with a torn pocket, a rag doll missing an arm; asks why after everything; swings on doors
         Lunvard Delmore, 8: son
+            ears like two jug handles, a smock with a torn pocket, a half-eaten apple; speaks very seriously about small things; counts steps aloud
         Hedvira Delmore, 5: daughter
+            small for their age and very fast, a hand-me-down shirt to the knees, a ball of string and feathers; pipes up louder than needed; draws on any dusty surface
     - Drerund (poor)
         Dorrel Drerund, 24: head of the family, sawyer
+            hair wound up and pinned with a wooden stick, a short cape fastened with a bone pin, a mole beside the nose; has a high, bright voice; scratches a dog that may not be theirs
     - Edelkell (poor)
         Joro Edelkell, 35: head of the family, woodcutter
+            a long, thoughtful face, a deerskin vest laced at the sides, a walking stick with a carved knob; speaks slowly, weighing each word; buttons and unbuttons a cuff
         Ardeva Edelkell, 36: wife, forest beekeeper
+            a crooked, ready smile, a straw hat frayed at the edge, cracked, earth-lined hands; talks in short, clipped bursts; scribbles sums on the nearest wall
         Jusenne Edelkell, 53: mother, servant
+            long in the arms and legs, a tightly laced bodice over plain linen, a bundle of kindling picked up on the way; quotes proverbs at every turn; asks the time and ignores the answer
         Navrel Edelkell, 4: son
+            a gap where a milk tooth was, a bright knitted waistcoat, a sooty smudge on the nose; only nods until trust is won; asks to hold whatever you carry
         Finlo Edelkell, 1: son
+            a bald, shining head, wrapped in a patched blanket, a red thread round one wrist; grizzles quietly; falls asleep mid-conversation
     - Edelkell (poor)
         Valdra Edelkell, 46: head of the family, forest beekeeper
+            coppery hair that catches the light, trousers tied below the knee with cord, a thin white line across the chin; speaks as if giving orders; drums fingers on any surface
         Verran Edelkell, 22: son, sawyer
+            jet-black hair parted in the middle, a shirt the colour of old cream, a chipped front tooth; rolls every r like a cart wheel; sharpens a knife that is already sharp
         Korvella Edelkell, 12: daughter, herder
+            a sunburnt neck and a ploughing stride, clogs that announce every step, bitten nails; speaks only when the others have finished; wrings a cap between both hands
     - Fanmond (poor)
         Senna Fanmond, 61: head of the family, sexton
+            tall and a little stooped, a patched brown cloak, a burn shiny on the back of one hand; blesses people halfway through a sentence; dozes off and wakes mid-argument
         Ilvarra Fanmond, 21: daughter, day labourer
+            hair tied up in a faded rag, sleeves rolled to the elbow, a missing fingertip; speaks through a smile; stirs a pot that does not need it
     - Fenmarch (poor)
         Korvan Fenmarch, 60: head of the family, day labourer
+            hair going to iron at the temples, a muffler even at midday, a missing back tooth that shows when laughing; whistles faintly on every s; tidies cups before they are empty
         Rovena Fenmarch, 54: wife, day labourer
+            broad hands and a steady stance, clothes that are clean and very carefully mended, a small scar through one eyebrow; understates everything; smells of mint from chewing it all day
         Kalmero Fenmarch, 22: son, forest beekeeper
+            the slow, sure walk of someone on their feet all day, a coat that was clearly someone else's, a pruning hook; ends half their questions with a laugh; points with the chin, never a finger
         Hevrella Fenmarch, 11: daughter
+            scabbed knees, shoes stuffed with rag to fit, a ball of string and feathers; tells long, tangled stories; chews the end of a sleeve
     - Grimarch (common)
         Gunnara Grimarch, 26: head of the family, woodcutter
+            round cheeks and a solemn mouth, a broad-brimmed hat pushed back, a folded letter gone soft with handling; has a gravelly, patient voice; picks a splinter out of the table
         Zander Grimarch, 27: husband, hunter
+            freckles from brow to jaw, a grey smock with deep pockets, a heel of bread wrapped in a cloth; interrupts, then apologises for it; winks to close a point
         Elvane Grimarch, 7: daughter
+            ears like two jug handles, sleeves that swallow both hands, a jar with something alive in it; mixes up long words; chases hens
         Ostrina Grimarch, 6: daughter
+            enormous, curious eyes, mud up to the shins, a rag doll missing an arm; sing-songs a counting rhyme; collects things off the ground
     - Isensel (common)
         Varnard Isensel, 27: head of the family, watch master
+            a soldier's squared stance, a woven sash in family colours, a ring of old keys; clears the throat before anything important; ties and unties a bit of string
         Tandrelle Isensel, 26: wife, tailor
+            dark, deep-set eyes, a long vest with wooden toggles, a small knife for whittling; calls everyone friend; polishes a ring on one sleeve
     - Isensel (poor)
         Iskara Isensel, 49: head of the family, charcoal burner
+            pale grey eyes that rarely blink, sturdy boots caked with mud, a coil of snare wire; says “well, now” before every thought; lines up the salt, the knife and the cup
         Corbin Isensel, 16: son, farm hand
+            all elbows and knees, still growing, a dark cloth bound round one wrist, a water skin on a strap; talks in the thick slang of the back lanes; leans on whatever will hold
         Osmund Isensel, 6: son
+            small for their age and very fast, a belt cut down from a grown-up's, a plaster of leaves on one elbow; copies grown-up phrases, slightly wrong; sticks out their tongue while concentrating
     - Isenvald (common)
         Berkina Isenvald, 28: head of the family, orator
+            loose hair held by two combs, a tunic dyed a stubborn blue, a lucky stone on a string; speaks to adults as if to children; chews on a twig
     - Isenvald (poor)
         Garsenne Isenvald, 19: head of the family, woodcutter
+            chestnut hair badly cut by their own hand, a deerskin vest laced at the sides, a wine-coloured birthmark on the neck; has a deep voice that surprises people; turns a cup a quarter turn at a time
         Adomin Isenvald, 18: husband, bonesetter
+            straight hair tied back with a cord, a linen apron with old brown stains, fingers stained yellow by herbs; chooses old-fashioned words; mends something small while chatting
         Zolena Isenvald, 0: daughter
+            tiny fists, always clenched, a gown handed down three times, a rattle made from a dried gourd; hiccups and looks surprised; grabs at anything shiny
     - Ivolan (common)
         Delmira Ivolan, 48: head of the family, mushroom gatherer
+            broad hands and a steady stance, a tunic dyed a stubborn blue, a ring of old keys; clicks the tongue when disagreeing; knocks on wood at any bad word
         Valdric Ivolan, 44: husband, tar burner
+            a bald crown shining like a kettle, a dark cloth bound round one wrist, a bulging canvas satchel; repeats the last words of whoever is talking; rubs the back of the neck
         Pelmus Ivolan, 21: son, mushroom gatherer
+            ears that stick out a little, a striped neckcloth, a clay pipe, rarely lit; laughs through the nose; offers food before answering
     - Jaskoven (common)
         Hunilde Jaskoven, 44: head of the family, carter
+            tall and a little stooped, a belt hung with small pouches, a burn shiny on the back of one hand; mutters asides to nobody; tosses a key and catches it
         Jorvino Jaskoven, 46: husband, forest beekeeper
+            many small braids ending in beads, a grey smock with deep pockets, a pruning hook; stammers a little when pressed; writes everything down
         Quindra Jaskoven, 20: daughter, forest beekeeper
+            straight hair tied back with a cord, a tightly laced bodice over plain linen, a heel of bread wrapped in a cloth; swallows the ends of words; hooks both thumbs in the belt
         Lormar Jaskoven, 15: son, stable hand
+            a thick braid over one shoulder, sleeves rolled to the elbow, a sprig of something green behind one ear; sings the ends of sentences; arranges small objects in a row
         Rasarra Jaskoven, 5: daughter
+            long coltish legs, a smock with a torn pocket, a sooty smudge on the nose; speaks very seriously about small things and nods along to every word; tugs at grown-ups' clothes after every meal
     - Lanbrek (common)
         Yarina Lanbrek, 23: head of the family, woodcutter
+            short and square-shouldered, a green scarf worn in all weathers, an old, faded tattoo on the wrist; tells everything as a long story; draws little maps in spilled drink
         Ferdel Lanbrek, 18: husband, thresher
+            long in the arms and legs, clothes that are clean and very carefully mended, a water skin on a strap; has a soft lisp; rolls a pebble between finger and thumb
         Olrina Lanbrek, 2: daughter
+            round, very red cheeks, a gown handed down three times, a smell of warm milk; bellows when put down; clings to one finger
         Telvira Lanbrek, 0: daughter
+            wide dark eyes, a shawl tied across a relative's chest, a strawberry mark on one heel; coos at lamps and faces; throws things to watch them fall
     - Lislan (common)
         Quentar Lislan, 34: head of the family, pig keeper
+            upright as a post, clogs that announce every step, cracked, earth-lined hands; answers a question with a question; sniffs every drink before tasting it
         Lesbet Lislan, 38: wife, farmer
+            unruly curls that escape every tie, a short cape fastened with a bone pin, a missing fingertip; pauses long before answering; counts coins while talking
         Ulvus Lislan, 12: son, smith's apprentice
+            one eyebrow forever raised, a scorched leather apron, one eye greener than the other; has a dry, papery voice; tugs one earlobe while thinking
         Arlisa Lislan, 8: daughter
+            two tight little braids, a belt cut down from a grown-up's, a half-eaten apple; hides and talks from behind a leg and agrees before disagreeing; chews the end of a sleeve when pleased
         Jevran Lislan, 6: son
+            a mop of hair nobody can comb, sleeves that swallow both hands, a pocket full of pebbles; talks without drawing breath and goes quiet at loud noises; draws on any dusty surface when someone praises the neighbours
         Borvana Lislan, 0: daughter
+            round, very red cheeks, a bib sewn with a lucky sign, a red thread round one wrist; sighs like a tired elder; sucks a thumb
     - Lislan (poor)
         Brelise Lislan, 49: head of the family, ragpicker
+            a sharp nose and a pointed chin, a shirt buttoned to the chin, a lucky stone on a string; counts off points one by one; sweeps the same patch of floor again
         Rufel Lislan, 52: husband, tar burner
+            hair wound up and pinned with a wooden stick, a coat two sizes too big, chapped, reddened knuckles; overstates everything; sucks on a dried fruit stone
         Calder Lislan, 72: father, retired
+            watery, kindly eyes, a broad-brimmed hat pushed back, a bundle of kindling picked up on the way; sighs before every answer; spits tidily to one side before a promise
         Isvard Lislan, 11: son
+            a gap where a milk tooth was, shoes stuffed with rag to fit, a wooden whistle; giggles in the middle of words and gets louder towards the end; collects things off the ground when someone praises the neighbours
     - Lorbrek (poor)
         Casmero Lorbrek, 70: head of the family, scullion
+            a thick beard cut square, a woven sash in family colours, a folded letter gone soft with handling; talks out of one side of the mouth; massages a stiff knee
         Kolben Lorbrek, 53: son, day labourer
+            two days of stubble, a sack sewn into an apron, a chipped front tooth; sounds hoarse, as after a long night; yawns at the worst moment
     - Lorgarn (poor)
         Oreta Lorgarn, 61: head of the family, flour merchant
+            a silver plait coiled round the head, a knitted shawl even at midday, knuckles swollen with age; begins with “in my day”; weighs things in one hand and names a price
         Marek Lorgarn, 58: husband, sawyer
+            narrow-shouldered and light on the feet, an apron with tools in a row, dye or glue that never quite washes off; explains things as a lesson in the craft; never sits, even when asked
         Lemar Lorgarn, 19: son, labourer
+            wiry and quick, a patched brown cloak, a walking stick with a carved knob; swears by small, harmless things; feeds crumbs to whatever cat is near
     - Varnoden (poor)
         Bertan Varnoden, 53: head of the family, day labourer
+            broad hands and a steady stance, a long vest with wooden toggles, a small knife for whittling; speaks in a rhythm, like a work song; bites the lower lip before disagreeing
         Fendor Varnoden, 23: son, forager
+            a high, retreating hairline, a russet tunic with a neat hem, a mole beside the nose; drops the voice to share the smallest thing; remembers birthdays aloud
         Valmer Varnoden, 5: grandson
+            a snub nose full of freckles, mud up to the shins, a stick that is certainly a sword; asks why after everything and ends with a little cough; collects things off the ground on rainy days
     - Zilvard (poor)
         Ermina Zilvard, 41: head of the family, street singer
+            bright, restless eyes, a motley cape sewn from festival scraps, a nose that was broken once; holds your eye and does not let go; sorts seeds by colour
         Nadelle Zilvard, 16: daughter, labourer
+            all elbows and knees, still growing, a shirt the colour of old cream, a faint smell of woodsmoke; has a voice that still cracks; rocks from heel to toe
 
 MODIFIERS
 ------------------------------------------------------------------------------------------

@@ -64,18 +64,36 @@ GENTE
 ------------------------------------------------------------------------------------------
     - Zandrine Berenik, corregidora (mujer, 54 años): gobierna
       duerme mal antes de una sentencia y muy bien después, sea cual sea; quiere alojar a todo viajero que un vendaval deje varado en el camino
+      Aspecto: mejillas enrojecidas por el viento, una flor fresca en el ojal, una muela que falta y se nota al reír
+      Voz: habla casi sin separar los labios: «Tienes cara de no haber comido caliente en días.»
+      Manía: bosteza en el peor momento
     - Osvel Lenbrake, guardián del lugar de culto (hombre, 65 años): dirige el culto
       La Vela Humilde
       viste siempre del mismo gris y presume de los remiendos; quiere remendar el viejo paño del altar con el mismo dibujo
+      Aspecto: cuerpo menudo y encorvado, aunque ágil, un hábito con capucha que huele a incienso, un rosario de cuentas
+      Voz: habla clavando la mirada sin soltarla
+      Manía: da una cabezada y despierta discutiendo
     - Aurelo Marlane, partero (hombre, 57 años): lleva un lugar
       La Amapola Serena
       da un caramelo a cada paciente y luego se olvida de tomar uno; quiere curar una herida terca que tres curanderos no lograron cerrar
+      Aspecto: pelo lacio atado atrás con un cordel, ropa limpia y zurcida con mucho cuidado, un lunar junto a la nariz
+      Voz: lo cuenta todo como un largo cuento
+      Manía: endereza todo lo que esté torcido
     - Jadrek Marlane, predicador callejero (hombre, 31 años): líder informal
       barre el santuario al alba antes de encender nada, «para que los dioses lo vean limpio»; quiere encontrar la esquila perdida de la oveja guía
+      Aspecto: pelo pajizo que cae sobre los ojos, una vestidura sencilla deshilachada en el bajo, un libro de ritos con las esquinas dobladas
+      Voz: se ríe por la nariz
+      Manía: se apoya en lo primero que aguante
     - Kirsel Falgard, pintora (mujer, 53 años): líder informal
       habla en refranes cuando se preocupa y en acertijos cuando se alegra; quiere morder una fruta que solo madura más allá de las montañas del sur
+      Aspecto: un hueco entre los dientes delanteros, un corbatín a rayas, una piedra de la suerte en un cordel
+      Voz: lo exagera todo: «Ya me daba a mí en la nariz que traías algo.»
+      Manía: se limpia las uñas con una astilla
     - Isvard Versel, trampero (hombre, 50 años): líder informal
       lleva una pluma de alondra como amuleto contra la mañana; quiere pasar un día sin decir a nadie lo que piensa
+      Aspecto: manos anchas y pies bien plantados, un sombrero de ala ancha echado hacia atrás, un leve olor a leña
+      Voz: remata con una risa la mitad de sus preguntas
+      Manía: cuenta dos veces cuánta gente hay en la sala
 
 FAMILIAS
 ------------------------------------------------------------------------------------------
@@ -88,15 +106,20 @@ FAMILIAS
     - Marlane (corriente)
         Aurelo Marlane, 57: cabeza de familia
         Dessa Marlane, 55: esposa
+            pómulos altos y mirada firme, coderas de otro color, una petaca de algo que calienta; habla en un tono llano, sin subir ni bajar; guiña un ojo para rematar
         Jadrek Marlane, 31: hijo
         Kesmar Marlane, 19: hijo
+            nariz afilada y barbilla en punta, un cuello de piel subido hasta las orejas, la yema de un dedo que falta; apenas levanta la voz por encima de un susurro; estruja una gorra entre las manos
         Enrel Marlane, 11: hijo
+            una mata de pelo que no hay quien peine, zapatos rellenos de trapo para que ajusten, un bolsillo lleno de chinas; chilla más de lo necesario; se menea un diente flojo
     - Falgard (corriente)
         Kirsel Falgard, 53: cabeza de familia
         Yvanne Falgard, 36: hija
+            porte tieso como una estaca, un corpiño muy ceñido sobre lino sencillo, un odre en bandolera; murmura con calidez y sin prisa; se palpa todos los bolsillos buscando algo
     - Versel (pobre)
         Isvard Versel, 50: cabeza de familia
         Zerella Versel, 73: madre
+            una trenza de plata enroscada en la cabeza, un mantón de punto aun a mediodía, nudillos hinchados por los años; se come el final de las palabras; se recoloca el cuello de la ropa
 
 FACCIONES
 ------------------------------------------------------------------------------------------
