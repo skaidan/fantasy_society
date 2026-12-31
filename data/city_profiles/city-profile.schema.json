@@ -770,6 +770,121 @@
             }
           }
         },
+        "calendar": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "year"
+          ],
+          "description": "Optional. The current year of the world's map and its era.",
+          "properties": {
+            "year": {
+              "type": "integer"
+            },
+            "era": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            },
+            "eraShort": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              }
+            }
+          }
+        },
+        "history": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "description": "Optional. The events of the Azgaar Chronicle that touch the burg, by year, the newest last: the wars, vassalages and alliances of its state, the battles near it and the other events that name its state or cell. See docs/AZGAAR_MAPPINGS.md.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "name",
+              "year"
+            ],
+            "properties": {
+              "type": {
+                "type": "string",
+                "pattern": "^[a-z][a-z-]{0,29}$",
+                "description": "war, battle, alliance, vassalage or custom."
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              },
+              "year": {
+                "type": "integer"
+              },
+              "end": {
+                "type": "integer",
+                "description": "The year it ended; a war, alliance or vassalage without one is still going on."
+              },
+              "role": {
+                "enum": [
+                  "attacker",
+                  "defender",
+                  "suzerain",
+                  "vassal",
+                  "ally",
+                  "first",
+                  "other"
+                ],
+                "description": "The part of the burg's state; absent when only the place is touched. first and other tell its place among the states of a custom event."
+              },
+              "states": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 6,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "not": {
+                    "pattern": "[\\u0000-\\u001f\\u007f]"
+                  }
+                },
+                "description": "The other states: the other side of a war or battle, the other end of a vassalage."
+              },
+              "allies": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 6,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120,
+                  "not": {
+                    "pattern": "[\\u0000-\\u001f\\u007f]"
+                  }
+                },
+                "description": "The states on the same side as the burg's state."
+              },
+              "tags": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 6,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z-]{0,29}$"
+                }
+              }
+            }
+          }
+        },
         "sheet": {
           "type": "object",
           "additionalProperties": false,

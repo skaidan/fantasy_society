@@ -3068,8 +3068,8 @@
           "es": "Nadie puede burlarse de Lepidus, The Teal Antelope, ni siquiera en una copla de taberna."
         },
         "why": {
-          "en": "The faithful take it as an insult to themselves, and fights followed.",
-          "es": "Los fieles se lo toman como un insulto propio, y hubo peleas."
+          "en": "The faithful take it as an insult to themselves, and fights followed. It is said to date from the consecration.",
+          "es": "Los fieles se lo toman como un insulto propio, y hubo peleas. Dicen que viene de la consagración."
         }
       },
       {
@@ -3185,6 +3185,85 @@
           "es": "Vumarra Valvard debe un favor a una de las grandes familias y nunca falla en su contra."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 134,
+    "founding": {
+      "en": "Some 134 years ago, an old soldier called Tristel Hammerin raised a shrine after a dream and settled beside it. They built everything from the trees they had felled to make room.",
+      "es": "Hace unos 134 años, un viejo soldado llamado Tristel Hammerin alzó una ermita tras un sueño y se quedó a su lado. Construyeron todo con los árboles que talaron para hacer sitio."
+    },
+    "events": [
+      {
+        "key": "charter",
+        "ago": 94,
+        "when": {
+          "en": "94 years ago",
+          "es": "Hace 94 años"
+        },
+        "text": {
+          "en": "A charter granted the place its own court and its own market day.",
+          "es": "Una carta concedió al lugar tribunal propio y día de mercado."
+        }
+      },
+      {
+        "key": "new_temple",
+        "ago": 79,
+        "when": {
+          "en": "79 years ago",
+          "es": "Hace 79 años"
+        },
+        "text": {
+          "en": "A new temple was consecrated, larger than anyone thought the place needed.",
+          "es": "Se consagró un templo nuevo, mayor de lo que nadie creía que el lugar necesitaba."
+        }
+      },
+      {
+        "key": "wolves",
+        "ago": 71,
+        "when": {
+          "en": "71 years ago",
+          "es": "Hace 71 años"
+        },
+        "text": {
+          "en": "A hungry winter brought wolves into the streets, and a hunt of a month followed.",
+          "es": "Un invierno de hambre trajo lobos hasta las calles, y siguió una batida de un mes."
+        }
+      },
+      {
+        "key": "duel",
+        "ago": 53,
+        "when": {
+          "en": "53 years ago",
+          "es": "Hace 53 años"
+        },
+        "text": {
+          "en": "Two heirs fought at dawn over a boundary, and both houses were lamed by it.",
+          "es": "Dos herederos se batieron al alba por un lindero, y las dos casas quedaron marcadas."
+        }
+      },
+      {
+        "key": "great_beast",
+        "ago": 29,
+        "when": {
+          "en": "29 years ago",
+          "es": "Hace 29 años"
+        },
+        "text": {
+          "en": "A beast larger than any known was killed, and its skull hung for years over a door.",
+          "es": "Cayó una bestia mayor que ninguna conocida, y su cráneo colgó años sobre una puerta."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Parents still say \"not since the killing of the beast\" when something is very bad.",
+        "es": "Los padres todavía dicen «desde la caza de la bestia no se veía algo así» cuando algo va muy mal."
+      },
+      {
+        "en": "People here have never forgiven Feldbay for turning them away in a bad year.",
+        "es": "Aquí nunca se le ha perdonado a Feldbay que les cerrara las puertas en un año malo."
       }
     ]
   },

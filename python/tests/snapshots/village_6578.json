@@ -1682,6 +1682,61 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 185,
+    "founding": {
+      "en": "Some 185 years ago, a preacher called Dorrel Hallmar took charge of an old grove that nobody else dared to cut. Nobody thought then that it would last ten years.",
+      "es": "Hace unos 185 años, un predicador llamado Dorrel Hallmar se hizo cargo de una arboleda antigua que nadie más se atrevía a talar. Nadie creyó entonces que aquello duraría diez años."
+    },
+    "events": [
+      {
+        "key": "house_fall",
+        "ago": 157,
+        "when": {
+          "en": "157 years ago",
+          "es": "Hace 157 años"
+        },
+        "text": {
+          "en": "The Irrimar family, which had held the best houses, lost everything in a single year.",
+          "es": "La familia Irrimar, que tenía las mejores casas, lo perdió todo en un solo año."
+        }
+      },
+      {
+        "key": "dry_years",
+        "ago": 139,
+        "when": {
+          "en": "139 years ago",
+          "es": "Hace 139 años"
+        },
+        "text": {
+          "en": "Three dry years emptied a third of the houses.",
+          "es": "Tres años secos dejaron vacía una casa de cada tres."
+        }
+      },
+      {
+        "key": "ruler_visit",
+        "ago": 24,
+        "when": {
+          "en": "24 years ago",
+          "es": "Hace 24 años"
+        },
+        "text": {
+          "en": "A ruler passed through, slept one night and left a debt that is still remembered.",
+          "es": "Un soberano pasó por aquí, durmió una noche y dejó una deuda que aún se recuerda."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "There is a song about the royal night; it has nine verses and only three are sung.",
+        "es": "Hay una canción sobre la noche del soberano: tiene nueve estrofas y solo se cantan tres."
+      },
+      {
+        "en": "To call someone a friend of Ronncombe is still an insult.",
+        "es": "Llamar a alguien amigo de Ronncombe sigue siendo un insulto."
+      }
+    ]
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

@@ -6,6 +6,7 @@ demographics = ''
 fortification_type = 'Fortress'
 garrison_size = 'Large'
 garrison_soldiers = 175
+history = {'founded_ago': 11, 'founded_year': None, 'founding': 'Some 11 years ago, a preacher called Dorrel Hallmar set up stalls at the meeting of the roads, and the stalls became streets. Nobody thought then that it would last ten years.', 'events': [{'key': 'road_cut', 'ago': 9, 'year': None, 'when': '9 years ago', 'text': 'The road was closed for a season, and nothing came in that had not been grown at home.', 'world': False}, {'key': 'new_well', 'ago': 6, 'year': None, 'when': '6 years ago', 'text': 'A deep well was sunk after three summers of carrying water from afar.', 'world': False}, {'key': 'night_assault', 'ago': 2, 'year': None, 'when': '2 years ago', 'text': "The wall was rushed one moonless night, and the baker's ladder is still shown as the one that held them off.", 'world': False}], 'memory': ['The old people date everything from the night assault, as if the years before did not count.', 'To call someone a friend of Ronnlea is still an insult.'], 'truth': ''}
 law_enforcement = ''
 leadership = 'Military Commander'
 location = 'Plains Fort'

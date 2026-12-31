@@ -3,6 +3,7 @@ attitude = 'Unfriendly - Suspicious or fearful'
 condition = 'Poor'
 crime_rate = 'Scarce crime'
 demographics = 'Single race - 100%'
+history = {'founded_ago': 30, 'founded_year': None, 'founding': "Some 30 years ago, the Veltor sisters built at the foot of a lord's keep to sell him bread and horseshoes.", 'events': [{'key': 'sweating_sickness', 'ago': 29, 'year': None, 'when': '29 years ago', 'text': 'A sickness came in with travellers, and the gates of the inns stayed shut for a whole season.', 'world': False}, {'key': 'smugglers_taken', 'ago': 28, 'year': None, 'when': '28 years ago', 'text': 'A cellar full of untaxed goods was found, and three respected people left in a hurry.', 'world': False}, {'key': 'great_fire', 'ago': 4, 'year': None, 'when': '4 years ago', 'text': 'A fire started in a bakery and took a whole row of houses with it.', 'world': False}], 'memory': ['Parents still say "not since the cellar affair" when something is very bad.'], 'truth': ''}
 law_enforcement = 'Overwhelming presence'
 leadership = 'Hereditary ruler'
 location = 'Forest - Among dense trees'

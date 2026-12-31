@@ -2596,8 +2596,8 @@
           "es": "Aguar el vino o la cerveza es delito, y el barril se derrama en la calle."
         },
         "why": {
-          "en": "An innkeeper once watered a wedding's wine, and it has not been forgotten.",
-          "es": "Un tabernero aguó una vez el vino de una boda, y no se ha olvidado."
+          "en": "An innkeeper once watered a wedding's wine, and it has not been forgotten. Nobody who remembers the moving of the market argues with it.",
+          "es": "Un tabernero aguó una vez el vino de una boda, y no se ha olvidado. Quien recuerda el traslado del mercado no lo discute."
         }
       },
       {
@@ -2737,6 +2737,85 @@
           "es": "Jusenne Gorsel cobra por olvidar lo que ha visto."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 66,
+    "founding": {
+      "en": "Some 66 years ago, the house of Hulmond, then small and in debt, set up stalls at the meeting of the roads, and the stalls became streets.",
+      "es": "Hace unos 66 años, la casa Hulmond, entonces pequeña y endeudada, puso puestos en el cruce de caminos, y los puestos acabaron siendo calles."
+    },
+    "events": [
+      {
+        "key": "trial_famous",
+        "ago": 52,
+        "when": {
+          "en": "52 years ago",
+          "es": "Hace 52 años"
+        },
+        "text": {
+          "en": "A trial for poisoning drew crowds, and the verdict is disputed to this day.",
+          "es": "Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy."
+        }
+      },
+      {
+        "key": "house_fall",
+        "ago": 48,
+        "when": {
+          "en": "48 years ago",
+          "es": "Hace 48 años"
+        },
+        "text": {
+          "en": "The Hulmond family, which had held the best houses, lost everything in a single year.",
+          "es": "La familia Hulmond, que tenía las mejores casas, lo perdió todo en un solo año."
+        }
+      },
+      {
+        "key": "raiders",
+        "ago": 42,
+        "when": {
+          "en": "42 years ago",
+          "es": "Hace 42 años"
+        },
+        "text": {
+          "en": "Raiders drove off the flocks and burned two farms before anyone could arm.",
+          "es": "Unos saqueadores se llevaron los rebaños y quemaron dos alquerías antes de que nadie tomara las armas."
+        }
+      },
+      {
+        "key": "faction_founded",
+        "ago": 9,
+        "when": {
+          "en": "9 years ago",
+          "es": "Hace 9 años"
+        },
+        "text": {
+          "en": "The Silver Nails was formed in a back room by a handful of people with a shared grievance.",
+          "es": "En una trastienda, un puñado de gente con un agravio común dio origen a los Clavos de Plata."
+        }
+      },
+      {
+        "key": "market_moved",
+        "ago": 1,
+        "when": {
+          "en": "Last year",
+          "es": "El año pasado"
+        },
+        "text": {
+          "en": "The market was moved to the other end of the place, and fortunes moved with it.",
+          "es": "Se trasladó el mercado al otro extremo, y con él se mudaron las fortunas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "The date is scratched inside the door of the oldest alehouse, with the oath in the back room under it.",
+        "es": "La fecha está rayada por dentro de la puerta de la taberna más vieja, y debajo pone el juramento de la trastienda."
+      },
+      {
+        "en": "No bride from Otterton is welcomed without a joke about the old quarrel.",
+        "es": "A ninguna novia de Otterton se la recibe sin alguna broma sobre la vieja riña."
       }
     ]
   },

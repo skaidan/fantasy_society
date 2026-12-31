@@ -509,7 +509,7 @@ tags: [settlement, capital]
 - No one may be arrested while the Day of True Measures is being kept, unless blood has been spilt.
   - Nobody would come to the feast if the law came with them.
 - Nothing is bought or sold on the holy day.
-  - A market once held on that day ended badly, and nobody has wanted to try again.
+  - A market once held on that day ended badly, and nobody has wanted to try again. Nobody who remembers the standing among the trees argues with it.
 
 ### Who judges, and how
 
@@ -529,6 +529,25 @@ tags: [settlement, capital]
 ### How it really works
 
 - Money buys a good speaker, and a good speaker buys a lot.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 66 years ago, the house of Kerrmoor, then small and in debt, settled where pilgrims already left ribbons on a tree.
+
+### Since then
+
+- 52 years ago: The people stood among the old trees until the axes went home.
+- 48 years ago: The Kerrmoor family bought its way into the gentry, and not everyone has forgiven it.
+- 42 years ago: Raiders drove off the flocks and burned two farms before anyone could arm.
+- 9 years ago: A great fair was held for the first time and drew traders from far away.
+- Last year: The craftsmen swore a common oath and from then on set their own prices.
+
+### How it is remembered
+
+- The date is scratched inside the door of the oldest alehouse, with the first great fair under it.
+- To call someone a friend of Castrum Decimum is still an insult.
 
 ## NARRATIVE (LORE)
 

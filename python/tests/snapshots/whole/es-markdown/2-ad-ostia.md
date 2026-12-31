@@ -525,6 +525,22 @@ tags: [settlement, capital]
 
 - Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
 
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 707 años, las tripulaciones de cuatro barcas alzaron casas sobre estacas adonde ningún recaudador les seguiría.
+
+### Desde entonces
+
+- Hace 484 años: Se derribó un lienzo de la muralla y se rehízo más afuera, para meter dentro las casas nuevas.
+- Hace 381 años: Se puso un fanal en la punta, mantenido con un tributo sobre cada captura.
+- Hace 35 años: Se abrió un camino mejor hasta el mercado más cercano, y por él empezaron a irse los jóvenes.
+
+### Cómo se recuerda
+
+- Quien cuenta algo sobre el primer fanal empieza siempre por decir dónde estaba su abuela.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia

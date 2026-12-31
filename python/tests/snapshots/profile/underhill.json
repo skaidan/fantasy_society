@@ -2376,8 +2376,8 @@
           "es": "No se puede enterrar a nadie dentro de las murallas."
         },
         "why": {
-          "en": "A sickness was once blamed on graves too near the houses.",
-          "es": "Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas."
+          "en": "A sickness was once blamed on graves too near the houses. It is said to date from the great wind.",
+          "es": "Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas. Dicen que viene del gran viento."
         }
       }
     ],
@@ -2480,6 +2480,89 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 134,
+    "founding": {
+      "en": "Some 134 years ago, an old soldier called Tristel Hammerin settled where pilgrims already left ribbons on a tree. The first houses stood so close to the water that fish were caught from the doors.",
+      "es": "Hace unos 134 años, un viejo soldado llamado Tristel Hammerin se asentó donde los peregrinos ya dejaban cintas en un árbol. Las primeras casas estaban tan cerca del agua que se pescaba desde la puerta."
+    },
+    "events": [
+      {
+        "key": "tax_revolt",
+        "ago": 94,
+        "when": {
+          "en": "94 years ago",
+          "es": "Hace 94 años"
+        },
+        "text": {
+          "en": "The people refused a new tax and threw the collector's ledgers into the mud.",
+          "es": "La gente se negó a pagar un impuesto nuevo y tiró al barro los libros del recaudador."
+        }
+      },
+      {
+        "key": "schism",
+        "ago": 79,
+        "when": {
+          "en": "79 years ago",
+          "es": "Hace 79 años"
+        },
+        "text": {
+          "en": "A quarrel over the rite split the faithful, and for years two bells rang at different hours.",
+          "es": "Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas."
+        }
+      },
+      {
+        "key": "wind_storm",
+        "ago": 71,
+        "when": {
+          "en": "71 years ago",
+          "es": "Hace 71 años"
+        },
+        "text": {
+          "en": "A wind like nothing before stripped the roofs from end to end.",
+          "es": "Un viento como nunca se había visto arrancó los tejados de punta a punta."
+        }
+      },
+      {
+        "key": "duel",
+        "ago": 53,
+        "when": {
+          "en": "53 years ago",
+          "es": "Hace 53 años"
+        },
+        "text": {
+          "en": "Two heirs fought at dawn over a boundary, and both houses were lamed by it.",
+          "es": "Dos herederos se batieron al alba por un lindero, y las dos casas quedaron marcadas."
+        }
+      },
+      {
+        "key": "great_beast",
+        "ago": 29,
+        "when": {
+          "en": "29 years ago",
+          "es": "Hace 29 años"
+        },
+        "text": {
+          "en": "A beast larger than any known was killed, and its skull hung for years over a door.",
+          "es": "Cayó una bestia mayor que ninguna conocida, y su cráneo colgó años sobre una puerta."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Part of the Feast of Old Tamsin was added to mark the time of the two bells, though the young have forgotten it.",
+        "es": "Se añadió a la Fiesta del Viejo Tamsin una parte para recordar los años de las dos campanas, aunque los jóvenes ya no lo saben."
+      },
+      {
+        "en": "The saying goes that a promise from Feldbay lasts until noon.",
+        "es": "Aquí se dice que una promesa de Feldbay dura hasta mediodía."
+      }
+    ],
+    "truth": {
+      "en": "The founder's name was chosen much later to flatter a family that paid for the telling.",
+      "es": "El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato."
+    }
   },
   "details": null,
   "lore": {

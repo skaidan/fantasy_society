@@ -292,7 +292,7 @@ tags: [settlement, village]
 ### What is forbidden here
 
 - No bark may be stripped from a living tree.
-  - A stripped tree dies standing, and the wood is lost.
+  - A stripped tree dies standing, and the wood is lost. It is said to date from the springs of the empty nets.
 - Whatever the sea casts up must be declared before anyone carries it home.
   - Too many finds went home under a coat, and their owners came asking.
 - No stranger may sell retail without the leave of the Patient Plane.
@@ -315,6 +315,23 @@ tags: [settlement, village]
 ### How it really works
 
 - A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 43 years ago, a drover called Valdric Fosmoor settled where pilgrims already left ribbons on a tree. An altar of loose stones went up before any house did.
+
+### Since then
+
+- 28 years ago: The right to sell salt was won after a journey to plead for it.
+- 24 years ago: The shoals did not come for two springs, and half the boats were sold.
+- 7 years ago: The Silver Tower was formed in a back room by a handful of people with a shared grievance.
+
+### How it is remembered
+
+- The old people date everything from the oath in the back room, as if the years before did not count.
+- People here have never forgiven Lal'raz for turning them away in a bad year.
 
 ## MODIFIERS
 
@@ -396,7 +413,7 @@ RUMOURS:\
 2\. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\
 3\. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened):
 
 1\. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.\
 2\. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.\
@@ -431,6 +448,10 @@ LEGEND TRUTHS:
 
 - The Ringing Chain: What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.
 - The Sharp Loom: There really is something under the Sharp Loom: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.
+
+WHAT REALLY HAPPENED:
+
+- The founding tale leaves out that the ground already had owners, who were driven off.
 
 ## Nearby towns in this world
 

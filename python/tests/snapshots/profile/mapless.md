@@ -320,6 +320,22 @@ tags: [settlement, villa]
 
 - Sentences grow softer in the weeks before an election or a new council.
 
+## A SHORT HISTORY
+
+### The founding
+
+- Some 24 years ago, the brothers of a small religious order bought the ground for a sack of salt, as the deed still says. The oldest beam in Ad Traiectum is said to come from that first house.
+
+### Since then
+
+- 13 years ago: A beast larger than any known was killed, and its skull hung for years over a door.
+- 12 years ago: Pirates came in under fog and left with the harbour's strongbox.
+- 5 years ago: The lordship passed by marriage to people nobody here had ever seen.
+
+### How it is remembered
+
+- There is a song about the change of lords; it has nine verses and only three are sung.
+
 ## NARRATIVE (LORE)
 
 Villa: Ad Traiectum
@@ -758,6 +774,22 @@ WHO IS BOUGHT:
 ### Cómo funciona de verdad
 
 - Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 24 años, los hermanos de una pequeña orden religiosa compraron el terreno por un saco de sal, como todavía dice la escritura. Dicen que la viga más vieja de Ad Traiectum salió de aquella primera casa.
+
+### Desde entonces
+
+- Hace 13 años: Cayó una bestia mayor que ninguna conocida, y su cráneo colgó años sobre una puerta.
+- Hace 12 años: Unos piratas entraron con la niebla y se marcharon con el arca del puerto.
+- Hace 5 años: El señorío pasó por matrimonio a unos a quienes aquí nadie había visto.
+
+### Cómo se recuerda
+
+- Hay una canción sobre el cambio de señores: tiene nueve estrofas y solo se cantan tres.
 
 ## RELATO (LORE)
 

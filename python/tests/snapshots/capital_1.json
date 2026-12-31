@@ -3184,8 +3184,8 @@
           "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
-          "en": "The steps are where people wait to pray, not to trade.",
-          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos."
+          "en": "The steps are where people wait to pray, not to trade. The rule is as old as the memory of the time of the two bells.",
+          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos. La norma es tan vieja como el recuerdo de los años de las dos campanas."
         }
       }
     ],
@@ -3310,6 +3310,89 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 70,
+    "founding": {
+      "en": "Some 70 years ago, an old soldier called Bertan Sarnmoor obtained a charter granting land to whoever would build on it. Nothing is left of those first houses but a line of stones.",
+      "es": "Hace unos 70 años, un viejo soldado llamado Bertan Sarnmoor obtuvo una carta que daba tierra a quien construyera en ella. De aquellas primeras casas no queda más que una hilera de piedras."
+    },
+    "events": [
+      {
+        "key": "schism",
+        "ago": 49,
+        "when": {
+          "en": "49 years ago",
+          "es": "Hace 49 años"
+        },
+        "text": {
+          "en": "A quarrel over the rite split the faithful, and for years two bells rang at different hours.",
+          "es": "Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas."
+        }
+      },
+      {
+        "key": "levy",
+        "ago": 43,
+        "when": {
+          "en": "43 years ago",
+          "es": "Hace 43 años"
+        },
+        "text": {
+          "en": "Every third man was called to a distant war, and fewer than half came home.",
+          "es": "Llamaron a una guerra lejana a uno de cada tres hombres, y no volvió ni la mitad."
+        }
+      },
+      {
+        "key": "sea_surge",
+        "ago": 29,
+        "when": {
+          "en": "29 years ago",
+          "es": "Hace 29 años"
+        },
+        "text": {
+          "en": "A surge of the sea broke through the front street and left boats among the houses.",
+          "es": "Una subida del mar reventó la calle de la orilla y dejó barcas entre las casas."
+        }
+      },
+      {
+        "key": "school",
+        "ago": 5,
+        "when": {
+          "en": "5 years ago",
+          "es": "Hace 5 años"
+        },
+        "text": {
+          "en": "A school was opened with seven pupils and one borrowed book.",
+          "es": "Se abrió una escuela con siete alumnos y un libro prestado."
+        }
+      },
+      {
+        "key": "aqueduct",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "Water was brought in along a stone channel that still runs.",
+          "es": "Se trajo el agua por un canal de piedra que sigue corriendo."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "A rusty blade from the great levy hangs over more than one hearth, not always honestly come by.",
+        "es": "Sobre más de un hogar cuelga un hierro oxidado de la gran leva, no siempre conseguido limpiamente."
+      },
+      {
+        "en": "To call someone a friend of Amberwharf is still an insult.",
+        "es": "Llamar a alguien amigo de Amberwharf sigue siendo un insulto."
+      }
+    ],
+    "truth": {
+      "en": "The place is older than anyone says; the foundations under the oldest house are of another people.",
+      "es": "El lugar es más viejo de lo que se dice: los cimientos de la casa más antigua son de otra gente."
+    }
   },
   "details": {
     "regions_influenced": 6,

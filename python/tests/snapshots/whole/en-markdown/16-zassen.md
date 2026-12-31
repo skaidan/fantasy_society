@@ -346,7 +346,7 @@ tags: [settlement, villa]
 - No work with a hammer may be done while the temple bell is sounding.
   - The bell calls people to prayer, and hammers drown it out.
 - A sale above a certain sum is void unless a notary writes it down.
-  - Too many bargains ended with two versions of the price.
+  - Too many bargains ended with two versions of the price. The rule is as old as the memory of the moving of the market.
 
 ### Who judges, and how
 
@@ -366,6 +366,24 @@ tags: [settlement, villa]
 ### How it really works
 
 - The penalties are harsh so that they need not be used often.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 105 years ago, the Verdell sisters obtained a charter granting land to whoever would build on it. An altar of loose stones went up before any house did.
+
+### Since then
+
+- 94 years ago: The temple caught fire from its own lamps and was built again with the offerings of one hard year.
+- 90 years ago: The market was moved to the other end of the place, and fortunes moved with it.
+- 76 years ago: A trial for poisoning drew crowds, and the verdict is disputed to this day.
+- 63 years ago: A storm took a dozen boats in one evening.
+- 14 years ago: The craftsmen swore a common oath and from then on set their own prices.
+
+### How it is remembered
+
+- Once a year the priest reads out what the temple wrote about the night of the lost boats, and the old ones correct him.
 
 ## NARRATIVE (LORE)
 

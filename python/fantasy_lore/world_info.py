@@ -23,6 +23,13 @@ from .world_economy import (
     parse_market,
     parse_trade,
 )
+from .world_history import (
+    HistoryError,
+    WorldCalendar,
+    WorldEvent,
+    parse_calendar,
+    parse_history,
+)
 from .world_sheet import SheetError, WorldSheet, parse_sheet
 
 if TYPE_CHECKING:  # models imports this module
@@ -166,6 +173,9 @@ class ProfileWorld:
     goods: tuple[WorldGood, ...] | None = None
     market: WorldMarket | None = None
     trade: WorldTrade | None = None
+    # The current year of the map and the events of its Chronicle that touch the burg
+    calendar: WorldCalendar | None = None
+    history: tuple[WorldEvent, ...] = ()
 
 
 class WorldError(ValueError):
@@ -278,7 +288,7 @@ def parse_world(value: Any) -> ProfileWorld:
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
         "id", "nearby", "currency", "people", "features", "temperature", "economy",
-        "goods", "market", "trade",
+        "goods", "market", "trade", "calendar", "history",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -350,6 +360,13 @@ def parse_world(value: Any) -> ProfileWorld:
         trade = parse_trade(root["trade"]) if "trade" in root else None
     except EconomyError as error:
         raise WorldError(str(error)) from None
+    calendar = None
+    history: tuple[WorldEvent, ...] = ()
+    try:
+        calendar = parse_calendar(root["calendar"]) if "calendar" in root else None
+        history = parse_history(root["history"]) if "history" in root else ()
+    except HistoryError as error:
+        raise WorldError(str(error)) from None
     people = None
     if "people" in root:
         people = integer_of(WorldError, root["people"], "world.people")
@@ -391,4 +408,6 @@ def parse_world(value: Any) -> ProfileWorld:
         goods=goods,
         market=market,
         trade=trade,
+        calendar=calendar,
+        history=history,
     )

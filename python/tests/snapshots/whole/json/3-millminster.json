@@ -3314,8 +3314,8 @@
           "es": "En el día sagrado no se compra ni se vende."
         },
         "why": {
-          "en": "A market once held on that day ended badly, and nobody has wanted to try again.",
-          "es": "Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo."
+          "en": "A market once held on that day ended badly, and nobody has wanted to try again. Nobody who remembers the standing among the trees argues with it.",
+          "es": "Un mercado abierto en ese día acabó mal, y nadie ha querido repetirlo. Quien recuerda la defensa de los árboles no lo discute."
         }
       }
     ],
@@ -3415,6 +3415,85 @@
           "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 66,
+    "founding": {
+      "en": "Some 66 years ago, the house of Kerrmoor, then small and in debt, settled where pilgrims already left ribbons on a tree.",
+      "es": "Hace unos 66 años, la casa Kerrmoor, entonces pequeña y endeudada, se asentó donde los peregrinos ya dejaban cintas en un árbol."
+    },
+    "events": [
+      {
+        "key": "grove_saved",
+        "ago": 52,
+        "when": {
+          "en": "52 years ago",
+          "es": "Hace 52 años"
+        },
+        "text": {
+          "en": "The people stood among the old trees until the axes went home.",
+          "es": "La gente se plantó entre los árboles viejos hasta que las hachas se volvieron a casa."
+        }
+      },
+      {
+        "key": "house_rise",
+        "ago": 48,
+        "when": {
+          "en": "48 years ago",
+          "es": "Hace 48 años"
+        },
+        "text": {
+          "en": "The Kerrmoor family bought its way into the gentry, and not everyone has forgiven it.",
+          "es": "La familia Kerrmoor se compró un sitio entre la nobleza, y no todos se lo han perdonado."
+        }
+      },
+      {
+        "key": "raiders",
+        "ago": 42,
+        "when": {
+          "en": "42 years ago",
+          "es": "Hace 42 años"
+        },
+        "text": {
+          "en": "Raiders drove off the flocks and burned two farms before anyone could arm.",
+          "es": "Unos saqueadores se llevaron los rebaños y quemaron dos alquerías antes de que nadie tomara las armas."
+        }
+      },
+      {
+        "key": "great_fair",
+        "ago": 9,
+        "when": {
+          "en": "9 years ago",
+          "es": "Hace 9 años"
+        },
+        "text": {
+          "en": "A great fair was held for the first time and drew traders from far away.",
+          "es": "Se celebró por primera vez una gran feria que atrajo a tratantes de muy lejos."
+        }
+      },
+      {
+        "key": "guild_rise",
+        "ago": 1,
+        "when": {
+          "en": "Last year",
+          "es": "El año pasado"
+        },
+        "text": {
+          "en": "The craftsmen swore a common oath and from then on set their own prices.",
+          "es": "Los artesanos hicieron un juramento común y desde entonces fijan sus precios."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "The date is scratched inside the door of the oldest alehouse, with the first great fair under it.",
+        "es": "La fecha está rayada por dentro de la puerta de la taberna más vieja, y debajo pone la primera gran feria."
+      },
+      {
+        "en": "To call someone a friend of Castrum Decimum is still an insult.",
+        "es": "Llamar a alguien amigo de Castrum Decimum sigue siendo un insulto."
       }
     ]
   },

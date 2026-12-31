@@ -365,7 +365,7 @@ tags: [settlement, villa]
 - No load may pass the gates once they are shut at dusk.
   - Goods slipped in after dark paid nothing and were never looked at.
 - No one may be buried inside the walls.
-  - A sickness was once blamed on graves too near the houses.
+  - A sickness was once blamed on graves too near the houses. It is said to date from the great wind.
 
 ### Who judges, and how
 
@@ -385,6 +385,25 @@ tags: [settlement, villa]
 
 - Whoever confesses early usually gets off with less.
 - Most matters are settled with a handshake before anyone is formally accused.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 134 years ago, an old soldier called Tristel Hammerin settled where pilgrims already left ribbons on a tree. The first houses stood so close to the water that fish were caught from the doors.
+
+### Since then
+
+- 94 years ago: The people refused a new tax and threw the collector's ledgers into the mud.
+- 79 years ago: A quarrel over the rite split the faithful, and for years two bells rang at different hours.
+- 71 years ago: A wind like nothing before stripped the roofs from end to end.
+- 53 years ago: Two heirs fought at dawn over a boundary, and both houses were lamed by it.
+- 29 years ago: A beast larger than any known was killed, and its skull hung for years over a door.
+
+### How it is remembered
+
+- Part of the Feast of Old Tamsin was added to mark the time of the two bells, though the young have forgotten it.
+- The saying goes that a promise from Feldbay lasts until noon.
 
 ## NARRATIVE (LORE)
 
@@ -503,7 +522,7 @@ RUMOURS:\
 2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
 3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened):
 
 1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
 2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
@@ -554,6 +573,10 @@ LEGEND TRUTHS:
 WHO IS BOUGHT:
 
 - Moldrina Nelmont has a relative in trouble, and someone knows it and uses it.
+
+WHAT REALLY HAPPENED:
+
+- The founder's name was chosen much later to flatter a family that paid for the telling.
 
 # Underhill (español)
 
@@ -912,7 +935,7 @@ WHO IS BOUGHT:
 - Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
   - Lo que entraba de noche no pagaba nada y nadie lo revisaba.
 - No se puede enterrar a nadie dentro de las murallas.
-  - Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas.
+  - Una vez se achacó una enfermedad a las tumbas demasiado cerca de las casas. Dicen que viene del gran viento.
 
 ### Quién juzga y cómo
 
@@ -932,6 +955,25 @@ WHO IS BOUGHT:
 
 - Quien confiesa pronto suele salir mejor parado.
 - La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 134 años, un viejo soldado llamado Tristel Hammerin se asentó donde los peregrinos ya dejaban cintas en un árbol. Las primeras casas estaban tan cerca del agua que se pescaba desde la puerta.
+
+### Desde entonces
+
+- Hace 94 años: La gente se negó a pagar un impuesto nuevo y tiró al barro los libros del recaudador.
+- Hace 79 años: Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas.
+- Hace 71 años: Un viento como nunca se había visto arrancó los tejados de punta a punta.
+- Hace 53 años: Dos herederos se batieron al alba por un lindero, y las dos casas quedaron marcadas.
+- Hace 29 años: Cayó una bestia mayor que ninguna conocida, y su cráneo colgó años sobre una puerta.
+
+### Cómo se recuerda
+
+- Se añadió a la Fiesta del Viejo Tamsin una parte para recordar los años de las dos campanas, aunque los jóvenes ya no lo saben.
+- Aquí se dice que una promesa de Feldbay dura hasta mediodía.
 
 ## RELATO (LORE)
 
@@ -1050,7 +1092,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -1101,3 +1143,7 @@ VERDAD DE LAS LEYENDAS:
 QUIÉN ESTÁ COMPRADO:
 
 - Moldrina Nelmont tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
+
+LO QUE PASÓ DE VERDAD:
+
+- El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato.

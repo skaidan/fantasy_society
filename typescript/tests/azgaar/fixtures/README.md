@@ -24,4 +24,5 @@ the real ones are too large to keep: 900 a road 16, 1, 2; 901 a trail 94, 69; 90
 cells); 904 a trail 2, 94.
 
 `world-1163.map` is not from Azgaar: a few lines made by hand in the shape of a 1.163 `.map` (a
-4 x 3 grid, three burgs, two goods, one market, a few deals) for `economy.test.ts`.
+4 x 3 grid, three burgs, two goods, one market, a few deals) for `economy.test.ts`, and
+three states, a calendar and five events of the Chronicle for `history.test.ts`.

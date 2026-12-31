@@ -268,7 +268,7 @@ LEYES Y CASTIGOS
 ------------------------------------------------------------------------------------------
     Qué está prohibido:
     - Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
-      Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
+      Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar. Dicen que viene de la obra del muelle de piedra.
     - Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.
       Si se puede jurar en falso, no hay trato ni testimonio seguro.
     - Está prohibido cazar con lazo cerca de los caminos.
@@ -286,6 +286,20 @@ LEYES Y CASTIGOS
     Cómo funciona de verdad:
     - A los mercaderes de fuera se les multa en vez de encerrarlos, porque encerrados no gastan.
     - Quien alcanza a tiempo la puerta del templo está a salvo tres noches.
+
+BREVE HISTORIA
+------------------------------------------------------------------------------------------
+    La fundación:
+    - Hace unos 130 años, una dama del linaje Casvane abrió una casa donde se cruzaban dos caminos. La primera deuda del lugar se anotó esa misma semana.
+    Desde entonces:
+    - Hace 94 años: Un invierno de hambre trajo lobos hasta las calles, y siguió una batida de un mes.
+    - Hace 43 años: Una primavera se marchó un hogar de cada tres en busca de mejores tierras.
+    - Hace 22 años: La gente se plantó entre los árboles viejos hasta que las hachas se volvieron a casa.
+    - Hace 16 años: Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy.
+    - Hace 7 años: Un muelle de piedra sustituyó a las viejas tablas, y empezaron a atracar barcos mayores.
+    Cómo se recuerda:
+    - Hay una canción sobre el juicio del veneno: tiene nueve estrofas y solo se cantan tres.
+    - Aquí nunca se le ha perdonado a Sprayton que les cerrara las puertas en un año malo.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -367,7 +381,7 @@ RUMORES:
 2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
 3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
 1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
 2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
 3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
@@ -401,5 +415,8 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 - Zavira Cellarin cobra por olvidar lo que ha visto.
+
+LO QUE PASÓ DE VERDAD:
+- Sobre el invierno de los lobos: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro.
 
 ==========================================================================================

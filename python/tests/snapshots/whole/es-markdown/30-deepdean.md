@@ -292,7 +292,7 @@ tags: [settlement, village]
 ### Qué está prohibido
 
 - No se puede descortezar un árbol vivo.
-  - Un árbol descortezado muere en pie, y la madera se pierde.
+  - Un árbol descortezado muere en pie, y la madera se pierde. Dicen que viene de las primaveras de las redes vacías.
 - Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
   - Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar.
 - Ningún forastero puede vender al menudeo sin licencia del Cepillo Paciente.
@@ -315,6 +315,23 @@ tags: [settlement, village]
 ### Cómo funciona de verdad
 
 - Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 43 años, un boyero llamado Valdric Fosmoor se asentó donde los peregrinos ya dejaban cintas en un árbol. Antes que ninguna casa se levantó un altar de piedras sueltas.
+
+### Desde entonces
+
+- Hace 28 años: Se consiguió el derecho a vender sal tras un largo viaje para pedirlo.
+- Hace 24 años: Los bancos de peces faltaron dos primaveras, y se vendió la mitad de las barcas.
+- Hace 7 años: En una trastienda, un puñado de gente con un agravio común dio origen a la Torre Plateada.
+
+### Cómo se recuerda
+
+- Los viejos lo fechan todo a partir del juramento de la trastienda, como si los años de antes no contaran.
+- Aquí nunca se le ha perdonado a Lal'raz que les cerrara las puertas en un año malo.
 
 ## MODIFICADORES
 
@@ -396,7 +413,7 @@ RUMORES:\
 2\. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\
 3\. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad):
 
 1\. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.\
 2\. Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada.\
@@ -431,6 +448,10 @@ VERDAD DE LAS LEYENDAS:
 
 - La Cadena Sonora: Lo que se enseña como prueba lo hizo, hace menos de una vida, un artesano local, a quien pagaron para que no lo contara.
 - El Telar Afilado: De verdad hay algo bajo el Telar Afilado: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+
+LO QUE PASÓ DE VERDAD:
+
+- El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.
 
 ## Poblaciones cercanas de este mundo
 

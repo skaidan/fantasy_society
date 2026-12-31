@@ -2456,8 +2456,8 @@
           "es": "La moneda de fuera se cambia en la mesa oficial y en ningún otro sitio."
         },
         "why": {
-          "en": "Clipped and false coins came in with strangers.",
-          "es": "Con los forasteros entraba moneda recortada y falsa."
+          "en": "Clipped and false coins came in with strangers. It was agreed after the moving of the market.",
+          "es": "Con los forasteros entraba moneda recortada y falsa. Se acordó después del traslado del mercado."
         }
       },
       {
@@ -2637,6 +2637,61 @@
           "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 185,
+    "founding": {
+      "en": "Some 185 years ago, a preacher called Dorrel Hallmar opened a house where two roads crossed. Nobody thought then that it would last ten years.",
+      "es": "Hace unos 185 años, un predicador llamado Dorrel Hallmar abrió una casa donde se cruzaban dos caminos. Nadie creyó entonces que aquello duraría diez años."
+    },
+    "events": [
+      {
+        "key": "guild_rise",
+        "ago": 157,
+        "when": {
+          "en": "157 years ago",
+          "es": "Hace 157 años"
+        },
+        "text": {
+          "en": "The craftsmen swore a common oath and from then on set their own prices.",
+          "es": "Los artesanos hicieron un juramento común y desde entonces fijan sus precios."
+        }
+      },
+      {
+        "key": "market_moved",
+        "ago": 139,
+        "when": {
+          "en": "139 years ago",
+          "es": "Hace 139 años"
+        },
+        "text": {
+          "en": "The market was moved to the other end of the place, and fortunes moved with it.",
+          "es": "Se trasladó el mercado al otro extremo, y con él se mudaron las fortunas."
+        }
+      },
+      {
+        "key": "council_born",
+        "ago": 24,
+        "when": {
+          "en": "24 years ago",
+          "es": "Hace 24 años"
+        },
+        "text": {
+          "en": "The householders won the right to choose who would speak for them.",
+          "es": "Los vecinos ganaron el derecho a elegir quién hablaría por ellos."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Parents still say \"not since the oath of the craftsmen\" when something is very bad.",
+        "es": "Los padres todavía dicen «desde el juramento de los artesanos no se veía algo así» cuando algo va muy mal."
+      },
+      {
+        "en": "To call someone a friend of Ronnwend is still an insult.",
+        "es": "Llamar a alguien amigo de Ronnwend sigue siendo un insulto."
       }
     ]
   },

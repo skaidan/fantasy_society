@@ -444,6 +444,7 @@ def test_the_hooks_move_no_other_field(monkeypatch):
             "trade",
             "food",
             "laws",
+            "history",
         ):
             da.pop(key)
             db.pop(key)

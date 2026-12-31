@@ -2600,8 +2600,8 @@
           "es": "Nadie puede comer ni regatear en las escaleras de un templo."
         },
         "why": {
-          "en": "The steps are where people wait to pray, not to trade.",
-          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos."
+          "en": "The steps are where people wait to pray, not to trade. It is said to date from the time of the two bells.",
+          "es": "Las escaleras son para quienes esperan para rezar, no para hacer tratos. Dicen que viene de los años de las dos campanas."
         }
       },
       {
@@ -2704,6 +2704,65 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 13,
+    "founding": {
+      "en": "Some 13 years ago, the sisters of a wandering order lost a wheel on the road and, for want of another, stayed the winter. The first thing built was an oven that everyone shared.",
+      "es": "Hace unos 13 años, las hermanas de una orden errante perdieron una rueda en el camino y, a falta de otra, pasaron allí el invierno. Lo primero que se construyó fue un horno para todos."
+    },
+    "events": [
+      {
+        "key": "great_fair",
+        "ago": 6,
+        "when": {
+          "en": "6 years ago",
+          "es": "Hace 6 años"
+        },
+        "text": {
+          "en": "A great fair was held for the first time and drew traders from far away.",
+          "es": "Se celebró por primera vez una gran feria que atrajo a tratantes de muy lejos."
+        }
+      },
+      {
+        "key": "sweating_sickness",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "A sickness came in with travellers, and the gates of the inns stayed shut for a whole season.",
+          "es": "Una enfermedad entró con los viajeros, y las posadas cerraron durante una temporada entera."
+        }
+      },
+      {
+        "key": "schism",
+        "ago": 1,
+        "when": {
+          "en": "Last year",
+          "es": "El año pasado"
+        },
+        "text": {
+          "en": "A quarrel over the rite split the faithful, and for years two bells rang at different hours.",
+          "es": "Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "A plain stone by the road bears the names of those who died in the travellers' sickness.",
+        "es": "Una piedra sin adornos junto al camino lleva los nombres de quienes murieron en el mal de los viajeros."
+      },
+      {
+        "en": "No bride from Ambermark is welcomed without a joke about the old quarrel.",
+        "es": "A ninguna novia de Ambermark se la recibe sin alguna broma sobre la vieja riña."
+      }
+    ],
+    "truth": {
+      "en": "About the time of the two bells: the wonder that drew the pilgrims was arranged by two people, one of whom is still remembered as holy.",
+      "es": "Sobre los años de las dos campanas: el prodigio que atrajo a los peregrinos lo prepararon entre dos, y a una de esas personas aún se la tiene por santa."
+    }
   },
   "details": {
     "landmarks": [

@@ -1591,6 +1591,61 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 13,
+    "founding": {
+      "en": "Some 13 years ago, the sisters of a wandering order refused to pay a new due and walked until nobody asked for it. The first thing built was an oven that everyone shared.",
+      "es": "Hace unos 13 años, las hermanas de una orden errante se negaron a pagar un tributo nuevo y anduvieron hasta que nadie se lo pidió. Lo primero que se construyó fue un horno para todos."
+    },
+    "events": [
+      {
+        "key": "new_well",
+        "ago": 6,
+        "when": {
+          "en": "6 years ago",
+          "es": "Hace 6 años"
+        },
+        "text": {
+          "en": "A deep well was sunk after three summers of carrying water from afar.",
+          "es": "Se abrió un pozo hondo tras tres veranos acarreando agua desde lejos."
+        }
+      },
+      {
+        "key": "bad_water",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "The water turned foul, and many fell ill before a new well was found.",
+          "es": "El agua se corrompió, y muchos enfermaron antes de que se hallara otro pozo."
+        }
+      },
+      {
+        "key": "tax_revolt",
+        "ago": 1,
+        "when": {
+          "en": "Last year",
+          "es": "El año pasado"
+        },
+        "text": {
+          "en": "The people refused a new tax and threw the collector's ledgers into the mud.",
+          "es": "La gente se negó a pagar un impuesto nuevo y tiró al barro los libros del recaudador."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Part of the Day of Sweet Water was added to mark the digging of the well, though the young have forgotten it.",
+        "es": "Se añadió al Día del Agua Dulce una parte para recordar la apertura del pozo, aunque los jóvenes ya no lo saben."
+      }
+    ],
+    "truth": {
+      "en": "About the day of the ledgers: the verdict had been agreed before the hearing began, and the paper that shows it survives.",
+      "es": "Sobre el día de los libros: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra."
+    }
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

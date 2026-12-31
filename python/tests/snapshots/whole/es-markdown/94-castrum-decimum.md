@@ -315,7 +315,7 @@ tags: [settlement, fortification]
 - Nadie puede vender armas a un forastero sin permiso escrito.
   - Quienes mandan quieren saber quién lleva qué.
 - Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.
-  - Si se puede jurar en falso, no hay trato ni testimonio seguro.
+  - Si se puede jurar en falso, no hay trato ni testimonio seguro. Se acordó después de la llegada de la reliquia.
 
 ### Quién juzga y cómo
 
@@ -333,6 +333,23 @@ tags: [settlement, fortification]
 ### Cómo funciona de verdad
 
 - La guardia suele hacer la vista gorda con las pequeñeces y reserva el esfuerzo para lo grande.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 30 años, una partera llamada Pelira Rendmar construyó al pie de la torre de un señor para venderle pan y herraduras. De aquellas primeras casas no queda más que una hilera de piedras.
+
+### Desde entonces
+
+- Hace 25 años: Dos familias enfrentadas casaron a sus hijos, y el banquete duró cinco días.
+- Hace 7 años: Trajeron una reliquia de Flavia, The Pure, y los peregrinos empezaron a dar un rodeo para verla.
+- Hace 4 años: Un incendio nacido en una tahona se llevó una hilera entera de casas.
+
+### Cómo se recuerda
+
+- Los padres todavía dicen «desde el incendio de la tahona no se veía algo así» cuando algo va muy mal.
+- Aquí nunca se le ha perdonado a Deepdean que les cerrara las puertas en un año malo.
 
 ## RELATO (LORE)
 

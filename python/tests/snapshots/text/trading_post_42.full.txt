@@ -232,6 +232,17 @@ LAWS AND PUNISHMENTS
     - The penalties are harsh so that they need not be used often.
     - Most matters are settled with a handshake before anyone is formally accused.
 
+A SHORT HISTORY
+------------------------------------------------------------------------------------------
+    The founding:
+    - Some 30 years ago, the Veltor sisters built at the foot of a lord's keep to sell him bread and horseshoes.
+    Since then:
+    - 29 years ago: A sickness came in with travellers, and the gates of the inns stayed shut for a whole season.
+    - 28 years ago: A cellar full of untaxed goods was found, and three respected people left in a hurry.
+    - 4 years ago: A fire started in a bakery and took a whole row of houses with it.
+    How it is remembered:
+    - Parents still say "not since the cellar affair" when something is very bad.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1

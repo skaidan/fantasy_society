@@ -5,6 +5,7 @@ attitude = 'Hostile - Suspicious of outsiders'
 condition = ''
 crime_rate = 'Low - Infrequent crime'
 demographics = 'Diverse - Many different backgrounds'
+history = {'founded_ago': 30, 'founded_year': None, 'founding': 'Some 30 years ago, the Isenvald sisters refused to pay a new due and walked until nobody asked for it.', 'events': [{'key': 'chapel_fire', 'ago': 29, 'year': None, 'when': '29 years ago', 'text': 'The temple caught fire from its own lamps and was built again with the offerings of one hard year.', 'world': False}, {'key': 'hanging_oak', 'ago': 28, 'year': None, 'when': '28 years ago', 'text': 'A wrong man was hanged, and the truth came out within the month.', 'world': False}, {'key': 'red_fever', 'ago': 4, 'year': None, 'when': '4 years ago', 'text': 'A red fever went from house to house, and the dead were buried outside the old bounds.', 'world': False}], 'memory': ['The date is scratched inside the door of the oldest alehouse, with the temple fire under it.', 'To call someone a friend of Urdholt is still an insult.'], 'truth': ''}
 law_enforcement = 'Local watch'
 leadership = 'Charismatic leader'
 location = 'Forest - Woodland resources'

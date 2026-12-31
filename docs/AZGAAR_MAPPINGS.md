@@ -227,6 +227,28 @@ burgs has no battles, so it gives no events.)
 | markers (`pack.markers`) | yes | yes | yes (record 35) |
 | events (`pack.events`) | yes | yes | yes (record 56) |
 
+## The calendar and the history (`world.calendar`, `world.history`)
+
+Optional, inside `world`. Read from the Chronicle of the map (`pack.events`, record 56 of a `.map`)
+and its calendar (`options.map.lore.calendar`), in the shape Azgaar 1.163 writes them.
+
+`calendar` is `{year, era, eraShort}`: the current year and the era. `history` is at most 12
+events that touch the burg, by year, the newest last, each `{type, name, year, end, role, states,
+allies, tags}`:
+
+| Event of Azgaar | Its fields | When it touches the burg | `role` and `states` |
+|---|---|---|---|
+| `war` (a campaign too) | `attackers`, `defenders`, `start`, `end` | the burg's state is on a side | `attacker` or `defender`; `states` the other side, `allies` its own |
+| `battle` | `cell`, `x`, `y`, `attackers`, `defenders`, `parent` | near: on the burg's cell, or no farther than the farthest burg of `nearby` | the side of the burg's state, if it fought; else both sides in `states` |
+| `vassalage` | `suzerain`, `vassal` | the burg's state is one of them | `suzerain` or `vassal`; `states` the other |
+| `alliance` | `states` | the burg's state is in it | `ally`; `states` the others |
+| `custom` (acts: tags `independence`, `cession`, `capital`, `annexation`; or the user's own) | `states` | the burg's state is named, or the event has the burg's cell | `first` when it is the first of `states`, else `other` |
+
+A war, alliance or vassalage with no `end` is still going on. An end before the start is ignored.
+A state that the map no longer has is left out of the names; an event with no name is left out, and
+one that starts after the current year too. When more than 12 touch the burg, those still going on
+stay, then the newest. A province or a burg is named by no event other than by `cell`.
+
 ## The nearest burgs (`world.nearby`)
 
 `world.nearby` lists up to 5 burgs, nearest first: `{id, name, group?, state?, direction, distance?,

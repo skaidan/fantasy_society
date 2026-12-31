@@ -283,6 +283,24 @@ tags: [settlement, village]
 
 - The law is strict on paper and tired in the street.
 
+## A SHORT HISTORY
+
+### The founding
+
+- Some 276 years ago, the Prugren family followed the shoals and set up drying racks on the beach. The boundary was walked with a plough, and the furrow is still pointed out.
+
+### Since then
+
+- 231 years ago: A woman who healed by touch lived here for a year, and people still argue about her.
+- 189 years ago: Families from far off arrived in numbers, and their names are now as common as any.
+- 87 years ago: The common granary burned after a dry summer.
+- 72 years ago: A wind like nothing before stripped the roofs from end to end.
+
+### How it is remembered
+
+- A newcomer is told about the great wind before being told where the well is.
+- To call someone a friend of Millminster is still an insult.
+
 ## MODIFIERS
 
 - **density:** -13
@@ -355,7 +373,7 @@ RUMOURS:\
 2\. They say a bride was seen crying in the dress shop, and that it was happiness.\
 3\. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):
 
 1\. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.\
 2\. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.\
@@ -390,6 +408,10 @@ TRADE SECRETS:
 WHO IS BOUGHT:
 
 - Tavric Corrimar has a relative in trouble, and someone knows it and uses it.
+
+WHAT REALLY HAPPENED:
+
+- About the arrival of the newcomers: one person saw what really happened, wrote it down and hid the page in a wall.
 
 ## Nearby towns in this world
 

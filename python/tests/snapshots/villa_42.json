@@ -1809,8 +1809,8 @@
           "es": "Los panaderos no pueden encender el horno antes de que se cante la medianoche."
         },
         "why": {
-          "en": "A baker who lit early and dozed off is still spoken of.",
-          "es": "Todavía se habla de un panadero que encendió temprano y se quedó dormido."
+          "en": "A baker who lit early and dozed off is still spoken of. Nobody who remembers the temple fire argues with it.",
+          "es": "Todavía se habla de un panadero que encendió temprano y se quedó dormido. Quien recuerda el incendio del templo no lo discute."
         }
       },
       {
@@ -1911,6 +1911,61 @@
           "es": "Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona."
         },
         "secret": true
+      }
+    ]
+  },
+  "history": {
+    "founded_ago": 30,
+    "founding": {
+      "en": "Some 30 years ago, the Selmoor sisters built at the foot of a lord's keep to sell him bread and horseshoes.",
+      "es": "Hace unos 30 años, las hermanas Selmoor construyeron al pie de la torre de un señor para venderle pan y herraduras."
+    },
+    "events": [
+      {
+        "key": "chapel_fire",
+        "ago": 29,
+        "when": {
+          "en": "29 years ago",
+          "es": "Hace 29 años"
+        },
+        "text": {
+          "en": "The temple caught fire from its own lamps and was built again with the offerings of one hard year.",
+          "es": "El templo ardió por sus propias lámparas y se volvió a levantar con las ofrendas de un año duro."
+        }
+      },
+      {
+        "key": "great_wedding",
+        "ago": 28,
+        "when": {
+          "en": "28 years ago",
+          "es": "Hace 28 años"
+        },
+        "text": {
+          "en": "Two rival families married their children, and the feast lasted five days.",
+          "es": "Dos familias enfrentadas casaron a sus hijos, y el banquete duró cinco días."
+        }
+      },
+      {
+        "key": "red_fever",
+        "ago": 4,
+        "when": {
+          "en": "4 years ago",
+          "es": "Hace 4 años"
+        },
+        "text": {
+          "en": "A red fever went from house to house, and the dead were buried outside the old bounds.",
+          "es": "Unas fiebres rojas pasaron de casa en casa, y a los muertos se les enterró fuera de los límites."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "The date is scratched inside the door of the oldest alehouse, with the temple fire under it.",
+        "es": "La fecha está rayada por dentro de la puerta de la taberna más vieja, y debajo pone el incendio del templo."
+      },
+      {
+        "en": "To call someone a friend of Urdholt is still an insult.",
+        "es": "Llamar a alguien amigo de Urdholt sigue siendo un insulto."
       }
     ]
   },

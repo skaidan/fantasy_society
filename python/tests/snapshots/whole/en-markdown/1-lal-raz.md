@@ -510,7 +510,7 @@ tags: [settlement, capital]
 - No blow may be struck during the Night of the Great Light: old quarrels must wait.
   - It is the one day when both sides of every quarrel share the street.
 - No one may sell wholesale without telling the Patient Ledger the price first.
-  - The merchants will not be surprised by a glut.
+  - The merchants will not be surprised by a glut. It was agreed after the moving of the market.
 - No well may be dug within twenty paces of a privy or a tannery.
   - A summer of fevers was traced to a well beside a cesspit.
 - No one may sleep in a doorway that is not their own.
@@ -537,6 +537,23 @@ tags: [settlement, capital]
 ### How it really works
 
 - The children of the noble houses are rarely seen in the stocks.
+
+## A SHORT HISTORY
+
+### The founding
+
+- Some 288 years ago, a drover called Amrik Merbrek was settled there by decree, and not willingly at first. Nothing is left of those first houses but a line of stones.
+
+### Since then
+
+- 169 years ago: The market was moved to the other end of the place, and fortunes moved with it.
+- 163 years ago: The Silsel family, which had held the best houses, lost everything in a single year.
+- 117 years ago: Raiders drove off the flocks and burned two farms before anyone could arm.
+- 12 years ago: The people stood among the old trees until the axes went home.
+
+### How it is remembered
+
+- Two families still disagree about who behaved well during the moving of the market.
 
 ## NARRATIVE (LORE)
 
@@ -673,7 +690,7 @@ RUMOURS:\
 4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
 5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
 2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
@@ -746,6 +763,10 @@ LEGEND TRUTHS:
 WHO IS BOUGHT:
 
 - Two of the richest households keep a list of who has been paid and how much.
+
+WHAT REALLY HAPPENED:
+
+- About the fall of the Silsel family: the verdict had been agreed before the hearing began, and the paper that shows it survives.
 
 ## Nearby towns in this world
 

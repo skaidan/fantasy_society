@@ -4,6 +4,7 @@ condition = ''
 crime_rate = 'Very High'
 demographics = 'Mixed'
 districts = [{'name': 'Merchant District', 'population': 'Small', 'character': 'Rich'}, {'name': 'Temple Quarter', 'population': 'Large', 'character': 'Moderate'}, {'name': 'Noble Quarter', 'population': 'Large', 'character': 'Poor'}, {'name': 'Administrative Center', 'population': 'Medium', 'character': 'Rich'}, {'name': 'Common District', 'population': 'Small', 'character': 'Rich'}, {'name': 'Craftsman District', 'population': 'Medium', 'character': 'Poor'}]
+history = {'founded_ago': 185, 'founded_year': None, 'founding': 'Some 185 years ago, a preacher called Dorrel Hallmar opened a house where two roads crossed. Nobody thought then that it would last ten years.', 'events': [{'key': 'guild_rise', 'ago': 157, 'year': None, 'when': '157 years ago', 'text': 'The craftsmen swore a common oath and from then on set their own prices.', 'world': False}, {'key': 'market_moved', 'ago': 139, 'year': None, 'when': '139 years ago', 'text': 'The market was moved to the other end of the place, and fortunes moved with it.', 'world': False}, {'key': 'council_born', 'ago': 24, 'year': None, 'when': '24 years ago', 'text': 'The householders won the right to choose who would speak for them.', 'world': False}], 'memory': ['Parents still say "not since the oath of the craftsmen" when something is very bad.', 'To call someone a friend of Ronnwend is still an insult.'], 'truth': ''}
 landmarks = ['Gates', 'Academy', 'Library']
 law_enforcement = 'Moderate'
 leadership = 'Republic'

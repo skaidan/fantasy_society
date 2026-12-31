@@ -327,7 +327,7 @@ describe('the sheet of a burg, in every format', () => {
       { type: 'battle', start: '7', cell: 2295, i: 3 },
     ];
     const world = read(data);
-    expect(world.events).toHaveLength(2);
+    expect(world.events).toHaveLength(3);
     expect(sheetOf(world, burgOf(world))).not.toHaveProperty('events');
   });
 });

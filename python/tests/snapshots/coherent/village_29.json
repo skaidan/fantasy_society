@@ -1237,8 +1237,8 @@
           "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
         },
         "why": {
-          "en": "A spark from a fire left burning once took half a street.",
-          "es": "Una chispa de un fuego que quedó encendido se llevó media calle."
+          "en": "A spark from a fire left burning once took half a street. It was agreed after the bakery fire.",
+          "es": "Una chispa de un fuego que quedó encendido se llevó media calle. Se acordó después del incendio de la tahona."
         }
       },
       {
@@ -1337,6 +1337,61 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 344,
+    "founding": {
+      "en": "Some 344 years ago, a preacher called Marvin Elmoor bought the ground for a sack of salt, as the deed still says. The first seed was borrowed and paid back double.",
+      "es": "Hace unos 344 años, un predicador llamado Marvin Elmoor compró el terreno por un saco de sal, como todavía dice la escritura. La primera simiente fue prestada y se devolvió doblada."
+    },
+    "events": [
+      {
+        "key": "great_fire",
+        "ago": 229,
+        "when": {
+          "en": "229 years ago",
+          "es": "Hace 229 años"
+        },
+        "text": {
+          "en": "A fire started in a bakery and took a whole row of houses with it.",
+          "es": "Un incendio nacido en una tahona se llevó una hilera entera de casas."
+        }
+      },
+      {
+        "key": "hanging_oak",
+        "ago": 215,
+        "when": {
+          "en": "215 years ago",
+          "es": "Hace 215 años"
+        },
+        "text": {
+          "en": "A wrong man was hanged, and the truth came out within the month.",
+          "es": "Ahorcaron a quien no era, y antes de un mes se supo la verdad."
+        }
+      },
+      {
+        "key": "harvest_record",
+        "ago": 49,
+        "when": {
+          "en": "49 years ago",
+          "es": "Hace 49 años"
+        },
+        "text": {
+          "en": "A harvest came so heavy that barns had to be borrowed.",
+          "es": "Vino una cosecha tan abundante que hubo que pedir graneros prestados."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Two families still disagree about who behaved well during the year of plenty.",
+        "es": "Dos familias siguen sin ponerse de acuerdo sobre quién se portó bien durante el año de la abundancia."
+      }
+    ],
+    "truth": {
+      "en": "About the bakery fire: the fire was set on purpose to clear ground that someone then bought cheaply.",
+      "es": "Sobre el incendio de la tahona: el fuego se prendió a propósito para despejar un solar que alguien compró después por nada."
+    }
   },
   "details": {
     "adversities": [

@@ -38,6 +38,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_trade(data, players)
     _tidy_food(data)
     _tidy_laws(data, players)
+    _tidy_history(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -86,7 +87,7 @@ def _tidy_world(data: dict[str, Any], players: bool) -> None:
         return
     data["world"] = _without_none(data["world"])
     # carried from the profile; nothing is generated from the economy yet
-    for key in ("goods", "market", "trade"):
+    for key in ("goods", "market", "trade", "calendar", "history"):
         data["world"].pop(key, None)
     if not data["world"]["nearby"]:
         del data["world"]["nearby"]
@@ -205,6 +206,24 @@ def _tidy_laws(data: dict[str, Any], players: bool) -> None:
     for note in laws["practice"]:
         if not note["secret"]:
             del note["secret"]
+
+
+def _tidy_history(data: dict[str, Any], players: bool) -> None:
+    """A year only when the map has a calendar, ``world`` only when true and the secret only for
+    the game master."""
+    history = data["history"]
+    if history is None:
+        del data["history"]
+        return
+    if history["founded_year"] is None:
+        del history["founded_year"]
+    for event in history["events"]:
+        if event["year"] is None:
+            del event["year"]
+        if not event["world"]:
+            del event["world"]
+    if players or not history["truth"]["en"]:
+        del history["truth"]
 
 
 def _without_none(value: Any) -> Any:

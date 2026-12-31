@@ -3352,6 +3352,57 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 707,
+    "founding": {
+      "en": "Some 707 years ago, the crews of four fishing boats raised houses on stakes where no tax collector would follow.",
+      "es": "Hace unos 707 años, las tripulaciones de cuatro barcas alzaron casas sobre estacas adonde ningún recaudador les seguiría."
+    },
+    "events": [
+      {
+        "key": "wall_extended",
+        "ago": 484,
+        "when": {
+          "en": "484 years ago",
+          "es": "Hace 484 años"
+        },
+        "text": {
+          "en": "The wall was taken down on one side and built again farther out, to take in the new houses.",
+          "es": "Se derribó un lienzo de la muralla y se rehízo más afuera, para meter dentro las casas nuevas."
+        }
+      },
+      {
+        "key": "lighthouse",
+        "ago": 381,
+        "when": {
+          "en": "381 years ago",
+          "es": "Hace 381 años"
+        },
+        "text": {
+          "en": "A light was set up on the point, fed by a tax on every catch.",
+          "es": "Se puso un fanal en la punta, mantenido con un tributo sobre cada captura."
+        }
+      },
+      {
+        "key": "new_road",
+        "ago": 35,
+        "when": {
+          "en": "35 years ago",
+          "es": "Hace 35 años"
+        },
+        "text": {
+          "en": "A better road was laid to the nearest market, and the young began to leave by it.",
+          "es": "Se abrió un camino mejor hasta el mercado más cercano, y por él empezaron a irse los jóvenes."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Those who tell of the lighting of the point always begin by saying where their own grandmother was standing.",
+        "es": "Quien cuenta algo sobre el primer fanal empieza siempre por decir dónde estaba su abuela."
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

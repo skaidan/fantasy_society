@@ -1870,8 +1870,8 @@
           "es": "No se puede trabajar a martillo mientras suena la campana del templo."
         },
         "why": {
-          "en": "The bell calls people to prayer, and hammers drown it out.",
-          "es": "La campana llama a rezar, y los martillos la tapan."
+          "en": "The bell calls people to prayer, and hammers drown it out. Nobody who remembers the consecration argues with it.",
+          "es": "La campana llama a rezar, y los martillos la tapan. Quien recuerda la consagración no lo discute."
         }
       },
       {
@@ -1981,6 +1981,89 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 148,
+    "founding": {
+      "en": "Some 148 years ago, some twenty households that had lost their land built at the foot of a lord's keep to sell him bread and horseshoes. The first thing built was an oven that everyone shared.",
+      "es": "Hace unos 148 años, unos veinte hogares que habían perdido sus tierras construyeron al pie de la torre de un señor para venderle pan y herraduras. Lo primero que se construyó fue un horno para todos."
+    },
+    "events": [
+      {
+        "key": "trial_famous",
+        "ago": 139,
+        "when": {
+          "en": "139 years ago",
+          "es": "Hace 139 años"
+        },
+        "text": {
+          "en": "A trial for poisoning drew crowds, and the verdict is disputed to this day.",
+          "es": "Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy."
+        }
+      },
+      {
+        "key": "new_temple",
+        "ago": 130,
+        "when": {
+          "en": "130 years ago",
+          "es": "Hace 130 años"
+        },
+        "text": {
+          "en": "A new temple was consecrated, larger than anyone thought the place needed.",
+          "es": "Se consagró un templo nuevo, mayor de lo que nadie creía que el lugar necesitaba."
+        }
+      },
+      {
+        "key": "great_beast",
+        "ago": 116,
+        "when": {
+          "en": "116 years ago",
+          "es": "Hace 116 años"
+        },
+        "text": {
+          "en": "A beast larger than any known was killed, and its skull hung for years over a door.",
+          "es": "Cayó una bestia mayor que ninguna conocida, y su cráneo colgó años sobre una puerta."
+        }
+      },
+      {
+        "key": "sweating_sickness",
+        "ago": 107,
+        "when": {
+          "en": "107 years ago",
+          "es": "Hace 107 años"
+        },
+        "text": {
+          "en": "A sickness came in with travellers, and the gates of the inns stayed shut for a whole season.",
+          "es": "Una enfermedad entró con los viajeros, y las posadas cerraron durante una temporada entera."
+        }
+      },
+      {
+        "key": "duel",
+        "ago": 56,
+        "when": {
+          "en": "56 years ago",
+          "es": "Hace 56 años"
+        },
+        "text": {
+          "en": "Two heirs fought at dawn over a boundary, and both houses were lamed by it.",
+          "es": "Dos herederos se batieron al alba por un lindero, y las dos casas quedaron marcadas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Children play at the duel at dawn in the street and quarrel over who must be the villain.",
+        "es": "Los niños juegan en la calle al duelo del alba y riñen por quién hace de malo."
+      },
+      {
+        "en": "No bride from Crengrove is welcomed without a joke about the old quarrel.",
+        "es": "A ninguna novia de Crengrove se la recibe sin alguna broma sobre la vieja riña."
+      }
+    ],
+    "truth": {
+      "en": "The founding tale leaves out that the ground already had owners, who were driven off.",
+      "es": "El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó."
+    }
   },
   "details": null,
   "lore": {

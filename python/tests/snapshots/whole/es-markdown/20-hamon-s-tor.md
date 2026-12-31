@@ -283,6 +283,24 @@ tags: [settlement, village]
 
 - La ley es severa sobre el papel y va cansada por la calle.
 
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 276 años, la familia Prugren siguió a los bancos de peces y montó secaderos en la playa. El lindero se trazó con un arado, y aún hay quien señala el surco.
+
+### Desde entonces
+
+- Hace 231 años: Aquí vivió un año una mujer que curaba con las manos, y todavía se discute sobre ella.
+- Hace 189 años: Llegaron muchas familias de lejos, y sus apellidos son hoy tan corrientes como cualquiera.
+- Hace 87 años: El granero común ardió tras un verano seco.
+- Hace 72 años: Un viento como nunca se había visto arrancó los tejados de punta a punta.
+
+### Cómo se recuerda
+
+- Al recién llegado se le cuenta el gran viento antes de decirle dónde está el pozo.
+- Llamar a alguien amigo de Millminster sigue siendo un insulto.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13
@@ -355,7 +373,7 @@ RUMORES:\
 2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
 3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
 
 1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
 2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
@@ -390,6 +408,10 @@ LO QUE NO CUENTA EL COMERCIO:
 QUIÉN ESTÁ COMPRADO:
 
 - Tavric Corrimar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
+
+LO QUE PASÓ DE VERDAD:
+
+- Sobre la llegada de las familias forasteras: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro.
 
 ## Poblaciones cercanas de este mundo
 

@@ -3,6 +3,7 @@ attitude = 'Neutral - Distant but can be pleasant'
 condition = 'Ramshackle'
 crime_rate = 'Average crime'
 demographics = 'Single race - 100%'
+history = {'founded_ago': 185, 'founded_year': None, 'founding': 'Some 185 years ago, a preacher called Dorrel Hallmar opened a house where two roads crossed. Nobody thought then that it would last ten years.', 'events': [{'key': 'great_fair', 'ago': 157, 'year': None, 'when': '157 years ago', 'text': 'A great fair was held for the first time and drew traders from far away.', 'world': False}, {'key': 'new_road', 'ago': 139, 'year': None, 'when': '139 years ago', 'text': 'A better road was laid to the nearest market, and the young began to leave by it.', 'world': False}, {'key': 'council_born', 'ago': 24, 'year': None, 'when': '24 years ago', 'text': 'The householders won the right to choose who would speak for them.', 'world': False}], 'memory': ['Children play at the new road in the street and quarrel over who must be the villain.', 'To call someone a friend of Ronncairn is still an insult.'], 'truth': ''}
 law_enforcement = 'None'
 leadership = 'Elected leader'
 location = 'Tundra - Very cold environment'

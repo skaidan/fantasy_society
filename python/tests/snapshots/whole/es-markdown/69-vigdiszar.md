@@ -329,7 +329,7 @@ tags: [settlement, villa]
 - Está prohibido cazar con lazo cerca de los caminos.
   - Un caminante se quedó cojo por culpa de un lazo.
 - No se puede trabajar a martillo mientras suena la campana del templo.
-  - La campana llama a rezar, y los martillos la tapan.
+  - La campana llama a rezar, y los martillos la tapan. Quien recuerda la consagración no lo discute.
 - A quien come en tu mesa no se le puede prender bajo tu techo.
   - Compartir el pan es prometer amparo, y la promesa obliga a todos.
 
@@ -350,6 +350,25 @@ tags: [settlement, villa]
 ### Cómo funciona de verdad
 
 - A los mercaderes de fuera se les multa en vez de encerrarlos, porque encerrados no gastan.
+
+## BREVE HISTORIA
+
+### La fundación
+
+- Hace unos 148 años, unos veinte hogares que habían perdido sus tierras abrieron un claro entre los árboles y allí mantuvieron un fuego encendido. Lo primero que se construyó fue un horno para todos.
+
+### Desde entonces
+
+- Hace 139 años: Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy.
+- Hace 130 años: Se consagró un templo nuevo, mayor de lo que nadie creía que el lugar necesitaba.
+- Hace 116 años: Cayó una bestia mayor que ninguna conocida, y su cráneo colgó años sobre una puerta.
+- Hace 107 años: El camino estuvo cortado una temporada, y no entró nada que no se cultivara en casa.
+- Hace 56 años: Dos herederos se batieron al alba por un lindero, y las dos casas quedaron marcadas.
+
+### Cómo se recuerda
+
+- Los niños juegan en la calle al duelo del alba y riñen por quién hace de malo.
+- A ninguna novia de Zassen se la recibe sin alguna broma sobre la vieja riña.
 
 ## RELATO (LORE)
 
@@ -431,7 +450,7 @@ RUMORES:\
 2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
 3\. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
 
 1\. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.\
 2\. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.\
@@ -479,6 +498,10 @@ LO QUE NO CUENTA EL COMERCIO:
 QUIÉN ESTÁ COMPRADO:
 
 - La mercancía requisada se revende en silencio a sus dueños, con ganancia.
+
+LO QUE PASÓ DE VERDAD:
+
+- El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.
 
 ## Poblaciones cercanas de este mundo
 

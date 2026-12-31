@@ -3012,6 +3012,71 @@
       }
     ]
   },
+  "history": {
+    "founded_ago": 292,
+    "founding": {
+      "en": "Some 292 years ago, a drover called Radmar Ulbrek built at the foot of a lord's keep to sell him bread and horseshoes.",
+      "es": "Hace unos 292 años, un boyero llamado Radmar Ulbrek construyó al pie de la torre de un señor para venderle pan y herraduras."
+    },
+    "events": [
+      {
+        "key": "world_other",
+        "ago": 194,
+        "when": {
+          "en": "194 years ago",
+          "es": "Hace 194 años"
+        },
+        "text": {
+          "en": "Word of \"Battle of the Ford\" reached the town and changed what people dared to hope.",
+          "es": "La noticia de «Battle of the Ford» llegó al pueblo y cambió lo que la gente se atrevía a esperar."
+        },
+        "world": true
+      },
+      {
+        "key": "night_fire",
+        "ago": 164,
+        "when": {
+          "en": "164 years ago",
+          "es": "Hace 164 años"
+        },
+        "text": {
+          "en": "A fire in the night burned the oldest quarter to the sills, and it was rebuilt wider.",
+          "es": "Un fuego nocturno dejó el barrio más viejo en los cimientos, y se rehízo con calles más anchas."
+        }
+      },
+      {
+        "key": "world_other",
+        "ago": 16,
+        "when": {
+          "en": "16 years ago",
+          "es": "Hace 16 años"
+        },
+        "text": {
+          "en": "The year of \"Not a battle\" is one that every household dates things by.",
+          "es": "El año de «Not a battle» es de los que en cada casa se usan para fechar las cosas."
+        },
+        "world": true
+      },
+      {
+        "key": "schism",
+        "ago": 14,
+        "when": {
+          "en": "14 years ago",
+          "es": "Hace 14 años"
+        },
+        "text": {
+          "en": "A quarrel over the rite split the faithful, and for years two bells rang at different hours.",
+          "es": "Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "A newcomer is told about the time of the two bells before being told where the well is.",
+        "es": "Al recién llegado se le cuenta los años de las dos campanas antes de decirle dónde está el pozo."
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

@@ -126,6 +126,33 @@
           "name": "Battle of the Ford"
         }
       ]
-    }
+    },
+    "history": [
+      {
+        "type": "battle",
+        "name": "Older Fight",
+        "year": -5
+      },
+      {
+        "type": "war",
+        "name": "A War",
+        "year": 10,
+        "end": 12,
+        "role": "attacker",
+        "states": [
+          "Blesia"
+        ]
+      },
+      {
+        "type": "battle",
+        "name": "Battle of the Ford",
+        "year": 622
+      },
+      {
+        "type": "custom",
+        "name": "Not a battle",
+        "year": 800
+      }
+    ]
   }
 }

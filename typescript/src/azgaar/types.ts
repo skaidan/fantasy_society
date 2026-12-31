@@ -31,6 +31,8 @@ export interface WorldSettings {
    * version than the one the fixtures were made with).
    */
   money?: string;
+  /** The current year and the era of the map, when the file says. */
+  calendar?: WorldCalendar;
 }
 
 /** A road, a trail or a sea route, as the cells it passes through (`pack.routes`). */
@@ -108,15 +110,37 @@ export interface WorldMarker {
   note?: string;
 }
 
-/** An event of the Chronicle that names a place by its cell (a battle); others name states only. */
+/** An event of the Chronicle (`pack.events`): a war, a battle, an alliance, a vassalage... */
 export interface WorldEvent {
   id: number;
+  /** `war`, `battle`, `alliance`, `vassalage` or `custom`. */
   type: string;
   name: string;
   /** The year of its start. */
   year: number;
-  /** The cell of a battle. */
+  /** The year of its end; absent while it goes on (and for what happens at one time). */
+  end?: number;
+  /** The place of a battle: its cell and its point on the map. */
   cell?: number;
+  x?: number;
+  y?: number;
+  /** The state ids of a war or a battle, the leader of each side first. */
+  attackers: number[];
+  defenders: number[];
+  /** The state ids of an alliance or a custom event. */
+  states: number[];
+  /** The two states of a vassalage. */
+  suzerain?: number;
+  vassal?: number;
+  /** The tags: a custom event of the app has one (`independence`, `cession`, `capital`...). */
+  tags: string[];
+}
+
+/** The calendar of the map (`options.map.lore.calendar`): its current year and its era. */
+export interface WorldCalendar {
+  year: number;
+  era?: string;
+  eraShort?: string;
 }
 
 export interface WorldBiome {
@@ -272,7 +296,7 @@ export interface World {
   biomes: WorldBiome[];
   /** The markers of the map (Full and Minimal JSON and `.map` all carry them). */
   markers: WorldMarker[];
-  /** The Chronicle events that name a cell (battles). */
+  /** The events of the Chronicle that have a type and a start year. */
   events: WorldEvent[];
   /** The roads, trails and sea routes (every format has them; only the cells of the points are kept). */
   routes: WorldRoute[];

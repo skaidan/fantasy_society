@@ -5,6 +5,7 @@ attitude = 'Neutral - Tolerant'
 condition = ''
 crime_rate = 'High - Common crime'
 demographics = 'Diverse - Many different backgrounds'
+history = {'founded_ago': 13, 'founded_year': None, 'founding': 'Some 13 years ago, the sisters of a wandering order refused to pay a new due and walked until nobody asked for it. The first thing built was an oven that everyone shared.', 'events': [{'key': 'new_well', 'ago': 6, 'year': None, 'when': '6 years ago', 'text': 'A deep well was sunk after three summers of carrying water from afar.', 'world': False}, {'key': 'bad_water', 'ago': 4, 'year': None, 'when': '4 years ago', 'text': 'The water turned foul, and many fell ill before a new well was found.', 'world': False}, {'key': 'tax_revolt', 'ago': 1, 'year': None, 'when': 'Last year', 'text': "The people refused a new tax and threw the collector's ledgers into the mud.", 'world': False}], 'memory': ['Part of the Day of Sweet Water was added to mark the digging of the well, though the young have forgotten it.'], 'truth': 'About the day of the ledgers: the verdict had been agreed before the hearing began, and the paper that shows it survives.'}
 law_enforcement = 'None'
 leadership = 'Hereditary elder'
 location = 'Desert - Arid lands'

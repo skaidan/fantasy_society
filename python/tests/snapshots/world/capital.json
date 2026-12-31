@@ -3144,8 +3144,8 @@
           "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
         },
         "why": {
-          "en": "Too many bargains ended with two versions of the price.",
-          "es": "Demasiados tratos acababan con dos versiones del precio."
+          "en": "Too many bargains ended with two versions of the price. It was agreed after the moving of the market.",
+          "es": "Demasiados tratos acababan con dos versiones del precio. Se acordó después del traslado del mercado."
         }
       },
       {
@@ -3322,6 +3322,73 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 288,
+    "founding": {
+      "en": "Some 288 years ago, a drover called Amrik Merbrek was settled there by decree, and not willingly at first. Nothing is left of those first houses but a line of stones.",
+      "es": "Hace unos 288 años, un boyero llamado Amrik Merbrek fue asentado allí por decreto, y al principio a disgusto. De aquellas primeras casas no queda más que una hilera de piedras."
+    },
+    "events": [
+      {
+        "key": "market_moved",
+        "ago": 169,
+        "when": {
+          "en": "169 years ago",
+          "es": "Hace 169 años"
+        },
+        "text": {
+          "en": "The market was moved to the other end of the place, and fortunes moved with it.",
+          "es": "Se trasladó el mercado al otro extremo, y con él se mudaron las fortunas."
+        }
+      },
+      {
+        "key": "house_fall",
+        "ago": 163,
+        "when": {
+          "en": "163 years ago",
+          "es": "Hace 163 años"
+        },
+        "text": {
+          "en": "The Silsel family, which had held the best houses, lost everything in a single year.",
+          "es": "La familia Silsel, que tenía las mejores casas, lo perdió todo en un solo año."
+        }
+      },
+      {
+        "key": "raiders",
+        "ago": 117,
+        "when": {
+          "en": "117 years ago",
+          "es": "Hace 117 años"
+        },
+        "text": {
+          "en": "Raiders drove off the flocks and burned two farms before anyone could arm.",
+          "es": "Unos saqueadores se llevaron los rebaños y quemaron dos alquerías antes de que nadie tomara las armas."
+        }
+      },
+      {
+        "key": "grove_saved",
+        "ago": 12,
+        "when": {
+          "en": "12 years ago",
+          "es": "Hace 12 años"
+        },
+        "text": {
+          "en": "The people stood among the old trees until the axes went home.",
+          "es": "La gente se plantó entre los árboles viejos hasta que las hachas se volvieron a casa."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "Two families still disagree about who behaved well during the moving of the market.",
+        "es": "Dos familias siguen sin ponerse de acuerdo sobre quién se portó bien durante el traslado del mercado."
+      }
+    ],
+    "truth": {
+      "en": "About the fall of the Silsel family: the verdict had been agreed before the hearing began, and the paper that shows it survives.",
+      "es": "Sobre la ruina de los Silsel: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra."
+    }
   },
   "details": {
     "regions_influenced": 3,

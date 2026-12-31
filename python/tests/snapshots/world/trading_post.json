@@ -1820,8 +1820,8 @@
           "es": "Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa."
         },
         "why": {
-          "en": "Too many finds went home under a coat, and their owners came asking.",
-          "es": "Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar."
+          "en": "Too many finds went home under a coat, and their owners came asking. It is said to date from the building of the stone quay.",
+          "es": "Demasiados hallazgos se iban a casa bajo el abrigo, y luego venían los dueños a preguntar. Dicen que viene de la obra del muelle de piedra."
         }
       },
       {
@@ -1937,6 +1937,89 @@
         "secret": true
       }
     ]
+  },
+  "history": {
+    "founded_ago": 130,
+    "founding": {
+      "en": "Some 130 years ago, a lady of the Casvane line opened a house where two roads crossed. The first debt of the place was written down that very week.",
+      "es": "Hace unos 130 años, una dama del linaje Casvane abrió una casa donde se cruzaban dos caminos. La primera deuda del lugar se anotó esa misma semana."
+    },
+    "events": [
+      {
+        "key": "wolves",
+        "ago": 94,
+        "when": {
+          "en": "94 years ago",
+          "es": "Hace 94 años"
+        },
+        "text": {
+          "en": "A hungry winter brought wolves into the streets, and a hunt of a month followed.",
+          "es": "Un invierno de hambre trajo lobos hasta las calles, y siguió una batida de un mes."
+        }
+      },
+      {
+        "key": "exodus",
+        "ago": 43,
+        "when": {
+          "en": "43 years ago",
+          "es": "Hace 43 años"
+        },
+        "text": {
+          "en": "A third of the households left in one spring for better land.",
+          "es": "Una primavera se marchó un hogar de cada tres en busca de mejores tierras."
+        }
+      },
+      {
+        "key": "grove_saved",
+        "ago": 22,
+        "when": {
+          "en": "22 years ago",
+          "es": "Hace 22 años"
+        },
+        "text": {
+          "en": "The people stood among the old trees until the axes went home.",
+          "es": "La gente se plantó entre los árboles viejos hasta que las hachas se volvieron a casa."
+        }
+      },
+      {
+        "key": "trial_famous",
+        "ago": 16,
+        "when": {
+          "en": "16 years ago",
+          "es": "Hace 16 años"
+        },
+        "text": {
+          "en": "A trial for poisoning drew crowds, and the verdict is disputed to this day.",
+          "es": "Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy."
+        }
+      },
+      {
+        "key": "new_quay",
+        "ago": 7,
+        "when": {
+          "en": "7 years ago",
+          "es": "Hace 7 años"
+        },
+        "text": {
+          "en": "A stone quay replaced the old timbers, and bigger ships began to call.",
+          "es": "Un muelle de piedra sustituyó a las viejas tablas, y empezaron a atracar barcos mayores."
+        }
+      }
+    ],
+    "memory": [
+      {
+        "en": "There is a song about the poisoning trial; it has nine verses and only three are sung.",
+        "es": "Hay una canción sobre el juicio del veneno: tiene nueve estrofas y solo se cantan tres."
+      },
+      {
+        "en": "People here have never forgiven Sprayton for turning them away in a bad year.",
+        "es": "Aquí nunca se le ha perdonado a Sprayton que les cerrara las puertas en un año malo."
+      }
+    ],
+    "truth": {
+      "en": "About the winter of the wolves: one person saw what really happened, wrote it down and hid the page in a wall.",
+      "es": "Sobre el invierno de los lobos: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro."
+    }
   },
   "details": null,
   "lore": {
