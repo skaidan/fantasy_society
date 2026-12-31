@@ -3250,6 +3250,174 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_bark_may_be_stripped_from_a_living_tree",
+        "law": {
+          "en": "No bark may be stripped from a living tree.",
+          "es": "No se puede descortezar un árbol vivo."
+        },
+        "why": {
+          "en": "The old boundaries were paid for in bruises.",
+          "es": "Los viejos lindes se pagaron a golpes."
+        }
+      },
+      {
+        "key": "no_one_may_shout_sing_or_bang_pots_in_the_street",
+        "law": {
+          "en": "No one may shout, sing or bang pots in the street after the last bell.",
+          "es": "Nadie puede gritar, cantar ni dar golpes en las calles después del último toque."
+        },
+        "why": {
+          "en": "It began with one incident that nobody will describe in full.",
+          "es": "Empezó con un incidente que nadie quiere contar entero."
+        }
+      },
+      {
+        "key": "bread_may_not_be_sold_by_eye_it_must_go_on_the_s",
+        "law": {
+          "en": "Bread may not be sold by eye: it must go on the scale if the buyer asks.",
+          "es": "El pan no se vende a ojo: si el comprador lo pide, va a la balanza."
+        },
+        "why": {
+          "en": "The place lives by trade, and trade lives by trust.",
+          "es": "El lugar vive del comercio, y el comercio vive de la confianza."
+        }
+      },
+      {
+        "key": "ballast_may_not_be_thrown_into_the_harbour",
+        "law": {
+          "en": "Ballast may not be thrown into the harbour.",
+          "es": "No se puede arrojar lastre al agua del puerto."
+        },
+        "why": {
+          "en": "A boat was lost this way, and the families have not forgotten.",
+          "es": "Así se perdió una barca, y las familias no lo han olvidado."
+        }
+      },
+      {
+        "key": "drawing_steel_at_a_wedding_a_funeral_or_a_market",
+        "law": {
+          "en": "Drawing steel at a wedding, a funeral or a market doubles the penalty.",
+          "es": "Sacar el acero en una boda, un entierro o un mercado dobla el castigo."
+        },
+        "why": {
+          "en": "The last time blades came out in a crowd, the wrong man died.",
+          "es": "La última vez que salieron las hojas entre la gente, murió quien no debía."
+        }
+      },
+      {
+        "key": "holy_day",
+        "law": {
+          "en": "Nothing is bought or sold on the holy day.",
+          "es": "En el día sagrado no se compra ni se vende."
+        },
+        "why": {
+          "en": "The clergy preach that it draws bad luck on everyone.",
+          "es": "El clero predica que atrae la desgracia sobre todos."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The crown's court sits at dawn on the first day of each month, and latecomers wait a month.",
+        "es": "El tribunal real se reúne al alba el primer día de cada mes, y quien llega tarde espera un mes."
+      },
+      {
+        "en": "Witnesses swear with a hand on the altar cloth, and few dare lie that way.",
+        "es": "Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así."
+      },
+      {
+        "en": "A wronged party may accept a payment and drop the case, and many do.",
+        "es": "La parte agraviada puede aceptar un pago y retirar la denuncia, y muchos lo hacen."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Brawling in the street",
+          "es": "Pelearse en la calle"
+        },
+        "sentence": {
+          "en": "a morning in the stocks",
+          "es": "una mañana en el cepo"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
+        },
+        "sentence": {
+          "en": "restitution of 31 towers and a public declaration of guilt",
+          "es": "restitución de 31 torres y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 3100
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a year of labour on the walls in irons",
+          "es": "un año de trabajo en la muralla con grilletes"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Forging a seal or a contract",
+          "es": "Falsificar un sello o un contrato"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Piracy or wrecking",
+          "es": "La piratería o provocar naufragios"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Money buys a good speaker, and a good speaker buys a lot.",
+          "es": "El dinero compra un buen orador, y un buen orador consigue mucho."
+        }
+      },
+      {
+        "text": {
+          "en": "Two of the richest households keep a list of who has been paid and how much.",
+          "es": "Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 5,
     "government_buildings": [

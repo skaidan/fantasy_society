@@ -417,6 +417,30 @@ COMER Y BEBER
     - Los fieles de Romian Beliefs dicen unas palabras sobre la comida antes de que nadie la toque.
     - En los días de ayuno de Romian Beliefs no se enciende el fuego de la cocina hasta la puesta de sol.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Nadie puede tocar bajo ventana ajena por dinero sin permiso.
+      Un pícaro muy listo enseñó una vez por qué hacía falta.
+    - Nadie puede burlarse de Lepidus, The Teal Antelope, ni siquiera en una copla de taberna.
+      Los fieles creen que Lepidus, The Teal Antelope lo ve todo.
+    - Está prohibido ejercer un oficio sin haber pasado por el aprendizaje.
+      Los maestros se empeñaron mucho en ello.
+    - Un testamento leído sin dos testigos no vale nada.
+      A los muertos ya no se les puede preguntar qué querían decir.
+    Quién juzga y cómo:
+    - El capitán del puerto juzga las faltas de mar desde una mesa que mira al muelle.
+    - Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días.
+    - Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás.
+    Multas y castigos:
+    - Herir a alguien a golpes: quince días remendando redes y muelles.
+    - Profanar un día sagrado: multa de 3 torres y 2 puentes para el templo y penitencia pública.
+    - Cazar o talar en vedado: quince días de trabajo en la muralla.
+    - Robar un caballo: azotes y multa de 150 torres.
+    - La piratería o provocar naufragios: trabajos forzados de por vida.
+    Cómo funciona de verdad:
+    - En torno al Día de la Disputa a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Underhill
@@ -556,7 +580,7 @@ RUMORES:
 4. Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver.
 5. La Estrella Vieja envía cada noche a un hermano con una linterna a cierto cruce de caminos.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. El suelo tiene una pendiente de una pulgada y las monedas ruedan hacia fuera. Un mendigo cojo espera en el callejón y las recoge. Lo hace desde hace años, y los visitantes están demasiado contentos con la historia para corregirla. Una pequeña tabla inclinada arreglaría la historia y el suelo.
 2. Un jinete rival los pintó como marca, para que sus amigos del camino reconocieran el caballo y detuvieran al viajero. El viajero lleva algo que el rival quiere. Cabe quitar la pintura y cambiar la ruta, o tender una trampa.
 3. No hay veneno: lo inventó un niño con una queja. Pero los panaderos, que fueron amigos, se han vuelto pendencieros, y su gremio ha tomado partido. Una ocasión compartida, una hogaza de fiesta, podría reconciliarlos si alguien lo organiza.
@@ -613,5 +637,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Los precios se pactan en privado entre gente de la Polilla Gris antes de que abra el mercado.
+
+QUIÉN ESTÁ COMPRADO:
+- El silencio de la guardia se compra con una parte de cada carga nocturna de la Llave de Repuesto.
 
 ==========================================================================================

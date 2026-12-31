@@ -1457,6 +1457,138 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "carrying_a_picklock_is_itself_a_crime_whatever_i",
+        "law": {
+          "en": "Carrying a picklock is itself a crime, whatever it was for.",
+          "es": "Llevar una ganzúa ya es delito, fuera para lo que fuera."
+        },
+        "why": {
+          "en": "A ruler long dead disliked it, and the rule outlived the dislike.",
+          "es": "A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado."
+        }
+      },
+      {
+        "key": "timber",
+        "law": {
+          "en": "No tree may be felled for sale without the warden's mark.",
+          "es": "No se puede talar un árbol para venderlo sin la marca del guardabosques."
+        },
+        "why": {
+          "en": "Hunger made it law in a bad year.",
+          "es": "El hambre lo convirtió en ley un mal año."
+        }
+      },
+      {
+        "key": "whatever_the_sea_casts_up_must_be_declared_befor",
+        "law": {
+          "en": "Whatever the sea casts up must be declared before anyone carries it home.",
+          "es": "Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa."
+        },
+        "why": {
+          "en": "Too many sharp dealers once did their business on the water.",
+          "es": "Demasiados vivos hacían antes sus tratos sobre el agua."
+        }
+      },
+      {
+        "key": "bees_that_swarm_belong_to_whoever_follows_them_w",
+        "law": {
+          "en": "Bees that swarm belong to whoever follows them without crossing a ploughed field.",
+          "es": "El enjambre es de quien lo siga sin pisar tierra arada."
+        },
+        "why": {
+          "en": "A herd is a family's whole fortune here.",
+          "es": "Aquí un rebaño es toda la fortuna de una familia."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A council of the oldest householders meets at the threshing floor when there is something to settle.",
+        "es": "Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver."
+      },
+      {
+        "en": "The word of the watch counts as two witnesses.",
+        "es": "La palabra de la guardia vale por dos testigos."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a month of work on the roads",
+          "es": "un mes de trabajo en los caminos"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
+        },
+        "sentence": {
+          "en": "a flogging and a fine of 65 towers",
+          "es": "azotes y multa de 65 torres"
+        },
+        "severity": 3,
+        "fine": 6500
+      },
+      {
+        "crime": {
+          "en": "Stealing cattle",
+          "es": "Robar ganado"
+        },
+        "sentence": {
+          "en": "restitution of 21 towers and a public declaration of guilt",
+          "es": "restitución de 21 torres y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 2100
+      },
+      {
+        "crime": {
+          "en": "Cutting a boat adrift or stealing nets",
+          "es": "Soltar una barca o robar redes"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Treason",
+          "es": "La traición"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Strangers feel the full weight of the law, and neighbours feel about half.",
+          "es": "Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad."
+        }
+      },
+      {
+        "text": {
+          "en": "Several of the watch draw a second wage from the Patient Raven.",
+          "es": "Varios de la guardia cobran un segundo sueldo del Cuervo Paciente."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

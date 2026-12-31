@@ -1631,6 +1631,154 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "law": {
+          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
+          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+        },
+        "why": {
+          "en": "It has been so since before anyone can remember, and nobody wishes to be the first to test it.",
+          "es": "Es así desde antes de que nadie tenga memoria, y nadie quiere ser el primero en probar suerte."
+        }
+      },
+      {
+        "key": "no_innkeeper_may_keep_a_traveller_s_baggage_agai",
+        "law": {
+          "en": "No innkeeper may keep a traveller's baggage against a debt for more than a week.",
+          "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
+        },
+        "why": {
+          "en": "The dues that come of it pay for the street lamps and the watch.",
+          "es": "Con lo que se recauda se pagan las luces y la guardia."
+        }
+      },
+      {
+        "key": "drawing_more_than_two_skins_a_day_from_the_commo",
+        "law": {
+          "en": "Drawing more than two skins a day from the common well is forbidden.",
+          "es": "Está prohibido sacar más de dos odres al día del pozo común."
+        },
+        "why": {
+          "en": "What one person fouls, the whole place drinks.",
+          "es": "Lo que uno ensucia, todo el lugar se lo bebe."
+        }
+      },
+      {
+        "key": "working_for_pay_during_day_is_forbidden",
+        "law": {
+          "en": "Working for pay during the Day of Sweet Water is forbidden.",
+          "es": "Está prohibido trabajar por un jornal durante el Día del Agua Dulce."
+        },
+        "why": {
+          "en": "A feast was once ruined this way, and the year that followed was a lean one.",
+          "es": "Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The lord's steward judges at the great table of the manor, with the accused standing.",
+        "es": "El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie."
+      },
+      {
+        "en": "A confession is wanted above all, and the questioning can go on for days.",
+        "es": "Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días."
+      },
+      {
+        "en": "Anything sworn on a holy thing goes to the temple, whoever judges the rest.",
+        "es": "Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fine of 2 gold and 1 silver or a week of work for the town",
+          "es": "multa de 2 monedas de oro y 1 de plata o una semana de trabajo para el pueblo"
+        },
+        "severity": 2,
+        "fine": 210
+      },
+      {
+        "crime": {
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
+        },
+        "sentence": {
+          "en": "restitution of 96 gold and a public declaration of guilt",
+          "es": "restitución de 96 monedas de oro y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 9600
+      },
+      {
+        "crime": {
+          "en": "Forging a seal or a contract",
+          "es": "Falsificar un sello o un contrato"
+        },
+        "sentence": {
+          "en": "the loss of a finger, though only in the worst cases",
+          "es": "la pérdida de un dedo, aunque solo en los casos peores"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Smuggling",
+          "es": "El contrabando"
+        },
+        "sentence": {
+          "en": "a flogging and a fine of 10 gold",
+          "es": "azotes y multa de 10 monedas de oro"
+        },
+        "severity": 3,
+        "fine": 1000
+      },
+      {
+        "crime": {
+          "en": "Robbery with violence on the road",
+          "es": "El asalto a mano armada en los caminos"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Around the Day of Sweet Water, offenders are often let go with a warning so as not to spoil the mood.",
+          "es": "En torno al Día del Agua Dulce a menudo se suelta a los infractores con un aviso, por no aguar la fiesta."
+        }
+      },
+      {
+        "text": {
+          "en": "Pardons can be had from the temple for a generous enough offering.",
+          "es": "El templo concede indultos a cambio de una ofrenda lo bastante generosa."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people keep their distance, though they can be kind.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nHere is The Cold File, an armorer's forge. Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire. A ring made here for a wedding was never collected, and it is said that whoever tries it on feels a pull toward a person they have not yet met.\n\nThe Patient Thimble, a mason's yard, deserves a mention. A chorus of ticking, tapping and filing is audible long before the shop comes into sight. A promise was made here to carve a gift for someone who never came back, and the gift has been remade every year in the hope.\n\nPEOPLE:\nHere lives Merrin Holdorn, 53, who holds the rule of Amberstand as a countess. Those who meet her notice that she keeps a cup of cold tea on the table to prove the meeting was long. She hopes to take the advice that is hardest to hear. She is counted among the Holdorn family, merchants. She is the last of her line here and keeps the old house open.\n\nAmong those who matter here is Delric Coldun, 51, who is the guard lieutenant, in charge of keeping order in Amberstand. He wants to carve one figure that looks truly alive. He belongs to the Coldun family, common folk, and keeps a household with a 35-year-old son. It is hard to miss that he bows to a thief caught in the act and thanks him for the exercise.\n\nAt 60, Grevan Kildun is a warden in charge of the worship of Amberstand. The Kildun family, common folk, is his own. He has outlived everyone he ever shared a roof with. He has made up his mind to hear one honest confession that needs no absolution. Nobody doubts that he paints one fingernail a different colour from the rest.\n\nFurvina Nidmere is a woman in her mid-fifties, and is the plate smith of The Cold File. She comes of the Nidmere family, craftsfolk, and shares her table with her husband, her father and a 10-year-old son. One learns quickly that she leaves the shutters half open at night, \"for the ones who come late\". She means to pickle enough cabbages to last until spring.\n\nKovrin Baldmar has seen 42 winters, and has charge of The Patient Thimble as a tiler. People say that he sits down rarely, and never when there is a chair. He lives with a 20-year-old son, as part of the Baldmar family, craftsfolk. He would like nothing better than to sell the slow stock to somebody who really needs it.\n\nSavrin Colgarn, 39, holds no office in Amberstand, though as a wealthy merchant he is often asked for advice. He is someone who keeps a small scale and a large conscience, and uses the scale more. What he wants most is to stock something so rare that people travel to see it. He belongs to the Colgarn family, merchants. He likes the quiet and says so to anyone who offers company.\n\nIlmara Darberg (60) has no office in Amberstand, yet as a scion of an old house is the one people turn to. The Darberg family, of noble stock, is her own, and she has her father under her roof. She dreams of the day she can take the old salt road at least once in a lifetime. It is said of her that she clears her throat before every truth and every lie alike.\n\nFACTIONS:\nGrevan Kildun, a warden, is the head of The Old Door, a religious order. It matters here without ruling here. Its declared aim is to stop the lord from taking a share of the offerings. The Old Door mends Kovrin Baldmar's tools without charge, and Kovrin Baldmar praises the work at every door. The Old Door refused to admit Furvina Nidmere, who now teaches the same craft to other people.\n\nThe Golden Wheel is a league of caravan hands. Its head is Merrin Holdorn, a countess. It numbers Furvina Nidmere among its people. Its people are working to have the customs officials agree on a single list of fees. It is one of the strongest voices in the settlement.\n\nSome ties between neighbours are common knowledge. Grevan Kildun and Ilmara Darberg keep a pressed flower from the day they met. Delric Coldun and Savrin Colgarn were both passed over for the same post and agreed that it would not happen again.\n\nFESTIVALS AND CUSTOMS:\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Amberstand is opened, and every cup in the place is filled free of charge for the sake of the Dust Prophet. Disputes over water rights are brought to the rim of the well and settled there before sunset. Merrin Holdorn (countess), who rules Amberstand, opens it in person.\n\nThe Feast of the Golden Sower (winter): The faithful of Amberstand gather in the great hall of the temple for a long procession of banners and incense in honour of the Golden Sower. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. It falls to The Old Door to see that nothing is missing.\n\nCustoms:\n- No bargain is struck after sundown at the post: a night is the time for talking, not for signing. Any deal made in the dark is reviewed in the morning, and its maker is entitled to change his mind.\n\nRUMOURS:\n1. A traveller says the healer cured her by singing, and that she cannot remember the tune.\n2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.\n3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.",

@@ -440,6 +440,33 @@ COMER Y BEBER
     - Junto al agua nadie silba en la mesa.
     - Quien sirve a los demás no puede llenarse su propia copa.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Ninguna barca puede salir del puerto con la bandera de temporal izada.
+      Una fiebre llegó una vez a tierra en la bodega de un barco.
+    - Toda venta que pase de cierta suma es nula si no la anota un escribano.
+      Con lo que se recauda se pagan las luces y la guardia.
+    - Está prohibido arrojar aguas sucias por la ventana sin avisar a voces.
+      El vecindario se quejó hasta que se hizo algo.
+    - La pesca no se vende desde la barca: antes pasa por los puestos.
+      Demasiados vivos hacían antes sus tratos sobre el agua.
+    - Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.
+      El clero predica que atrae la desgracia sobre todos.
+    Quién juzga y cómo:
+    - Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito.
+    - Los contratos escritos y los libros de cuentas valen más que la memoria de nadie.
+    - La parte agraviada puede aceptar un pago y retirar la denuncia, y muchos lo hacen.
+    Multas y castigos:
+    - Robar bolsas: multa de 1 moneda de oro y 8 de plata y devolución de lo quitado.
+    - Herir a alguien a golpes: multa de 2 monedas de oro y 8 de plata para el herido, más lo que cueste curarle.
+    - Robar un caballo: restitución de 67 monedas de oro y confesión pública de la culpa.
+    - Falsificar un sello o un contrato: dos años al remo en las barcas del puerto.
+    - Soltar una barca o robar redes: una marca a fuego en la mano, a la vista de todos.
+    - Desertar o abrir una puerta al enemigo: la horca, y el cuerpo expuesto un día en la puerta.
+    Cómo funciona de verdad:
+    - En torno al Día de los Aprendices a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Svarora
@@ -575,7 +602,7 @@ RUMORES:
 4. El Roble Paciente ha acogido a un pupilo de padres desconocidos, y todo el mundo tiene su teoría.
 5. Los banquetes de la Pluma Vieja se alargan, y los invitados salen más callados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es mudo a causa de una herida y es un criado fiel que busca al hijo de su difunto amo, enviado a criarse aquí en secreto. El hijo es ya adulto y no lo sabe. El criado lleva una herencia y el aviso de que un pariente quiere muerto al heredero.
@@ -637,5 +664,8 @@ VERDAD DE LAS LEYENDAS:
 - La Brújula Callada: El cuento se inventó para alejar a los niños de un peligro real cercano: un pozo viejo, un suelo podrido o un mal aljibe. El peligro sigue ahí.
 - Las Dos Puertas: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Zelvenne Gridren lleva en privado la cuenta de las fechas.
 - Templo de la Puerta Olvidada: De verdad hay algo bajo el Templo de la Puerta Olvidada: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
+
+QUIÉN ESTÁ COMPRADO:
+- Burnisa Abrimar cobra por olvidar lo que ha visto.
 
 ==========================================================================================

@@ -287,6 +287,35 @@ tags: [settlement, village]
 
 - Followers of Angshire Spirits say a few words over the food before anyone touches it.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No bark may be stripped from a living tree.
+  - Hunger made it law in a bad year.
+- Whatever the sea casts up must be declared before anyone carries it home.
+  - Too many sharp dealers once did their business on the water.
+- No stranger may sell retail without the leave of the Patient Plane.
+  - The honest sellers asked for it.
+- No debt may be claimed on the Night of Names.
+  - Nobody wants the year remembered for a quarrel.
+
+### Who judges, and how
+
+- A harbour master judges offences on the water from a desk that faces the quay.
+- The accused speaks last and may call a friend to vouch for them.
+
+### Fines and sentences
+
+- Fouling the street: a fine of 4 bridges and an apology in public.
+- Burglary of a house: a brand on the hand, where all can see it.
+- Maiming someone: two years at the oars of the harbour boats.
+- Murder: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- Around the Night of Names, offenders are often let go with a warning so as not to spoil the mood.
+
 ## MODIFIERS
 
 - **density:** -20

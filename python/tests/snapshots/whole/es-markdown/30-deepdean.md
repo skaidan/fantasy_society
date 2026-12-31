@@ -287,6 +287,35 @@ tags: [settlement, village]
 
 - Los fieles de Angshire Spirits dicen unas palabras sobre la comida antes de que nadie la toque.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- No se puede descortezar un árbol vivo.
+  - El hambre lo convirtió en ley un mal año.
+- Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
+  - Demasiados vivos hacían antes sus tratos sobre el agua.
+- Ningún forastero puede vender al menudeo sin licencia del Cepillo Paciente.
+  - Lo pidieron los vendedores honrados.
+- No se puede reclamar ninguna deuda durante la Noche de los Nombres.
+  - Nadie quiere que del año se recuerde una bronca.
+
+### Quién juzga y cómo
+
+- El capitán del puerto juzga las faltas de mar desde una mesa que mira al muelle.
+- El acusado habla el último y puede pedir a alguien que responda por él.
+
+### Multas y castigos
+
+- Ensuciar la calle: multa de 4 puentes y disculpa en público.
+- Allanar una casa para robar: una marca a fuego en la mano, a la vista de todos.
+- Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
+- El asesinato: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- En torno a la Noche de los Nombres a menudo se suelta a los infractores con un aviso, por no aguar la fiesta.
+
 ## MODIFICADORES
 
 - **densidad de población:** -20

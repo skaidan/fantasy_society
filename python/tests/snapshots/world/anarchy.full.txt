@@ -478,6 +478,36 @@ EATING AND DRINKING
     - The first loaf of each batch is left at the shrine for Romian Beliefs.
     - The first cup of the evening is tipped on the floor for Lepidus, The Teal Antelope.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No stranger may sell retail without the leave of the Patient Hammer.
+      The place lives by trade, and trade lives by trust.
+    - Spreading a tale that empties the market is punished as theft.
+      The neighbours complained until something was done.
+    - Tanners and dyers may only work downwind of the houses.
+      The stink was more than the neighbours would bear.
+    - Nothing is bought or sold on the holy day.
+      The faithful believe Lepidus, The Teal Antelope is watching.
+    - The marks of the Patient Hammer may not be copied on any ware.
+      It was passed at the request of the Patient Hammer, and such requests are not refused.
+    - Bakers may not light their ovens before the watch has called the middle of the night.
+      The elders insist on it, having carried the buckets themselves.
+    Who judges, and how:
+    - Whoever can raise the most friends settles the matter, and calls it justice.
+    - Proof is whatever the crowd believes, so a good speaker is worth a lot.
+    Fines and sentences:
+    - Brawling in the street: a scolding before everyone and a promise to make it good.
+    - Insulting a neighbour before witnesses: paying a round of ale to all who saw it.
+    - Stealing tools: a fine of 2 towers and 2 bridges and nobody trading with them until it is paid.
+    - Passing false coin: expulsion from the trade for a year.
+    - Breaking a holy day: a fine of 2 towers and 8 bridges to the temple and a public penance.
+    - Maiming someone: being driven out with what they can carry.
+    - Robbing a temple: a pilgrimage on foot and a fine of 13 towers to the temple.
+    - Murder: whatever the crowd decides that night.
+    How it really works:
+    - Around the Day of the Apprentices, offenders are often let go with a warning so as not to spoil the mood.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Ad Ostia
@@ -619,7 +649,7 @@ RUMOURS:
 4. Rolan Julberg has stopped sitting beside an old ally at the council table.
 5. Offers have come to Lurina Fanmond from elsewhere, and Lurina Fanmond keeps refusing them for Lavrissa Talkell's sake.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.
 2. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.
 3. The coins are payments from a debtor to a creditor through the offering-plate, a way of paying without meeting. The two men are estranged brothers who cannot speak. The offering box is their post. A kind hand could bring them together.
@@ -687,5 +717,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Prices are settled in private by people of the Patient Raven before the market opens.
+
+WHO IS BOUGHT:
+- A son of one of the great houses was behind a crime that another man paid for.
 
 ==========================================================================================

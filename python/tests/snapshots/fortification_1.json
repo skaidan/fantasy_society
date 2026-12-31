@@ -1621,6 +1621,141 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "holy_day",
+        "law": {
+          "en": "Nothing is bought or sold on the holy day.",
+          "es": "En el día sagrado no se compra ni se vende."
+        },
+        "why": {
+          "en": "The clergy preach that it draws bad luck on everyone.",
+          "es": "El clero predica que atrae la desgracia sobre todos."
+        }
+      },
+      {
+        "key": "no_one_may_build_a_hut_a_shed_or_a_ladder_agains",
+        "law": {
+          "en": "No one may build a hut, a shed or a ladder against the wall.",
+          "es": "Nadie puede arrimar una choza, un cobertizo o una escalera a la muralla."
+        },
+        "why": {
+          "en": "Whoever breaks the watch's routine puts everyone to bed uneasy.",
+          "es": "Quien rompe la rutina de la guardia quita el sueño a todos."
+        }
+      },
+      {
+        "key": "working_for_pay_during_day_is_forbidden",
+        "law": {
+          "en": "Working for pay during the day of the Reading of the Drowned is forbidden.",
+          "es": "Está prohibido trabajar por un jornal durante el día de la Lectura de los Ahogados."
+        },
+        "why": {
+          "en": "Nobody wants the year remembered for a quarrel.",
+          "es": "Nadie quiere que del año se recuerde una bronca."
+        }
+      },
+      {
+        "key": "the_mill_race_may_not_be_blocked_fished_or_swum_",
+        "law": {
+          "en": "The mill race may not be blocked, fished or swum in.",
+          "es": "No se puede obstruir el canal del molino, ni pescar o bañarse en él."
+        },
+        "why": {
+          "en": "A quarrel over water once ended with two families not speaking for a generation.",
+          "es": "Una disputa por el agua dejó una vez a dos familias sin hablarse toda una generación."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The lord's steward judges at the great table of the manor, with the accused standing.",
+        "es": "El mayordomo del señor juzga en la gran mesa de la casa solariega, con el acusado en pie."
+      },
+      {
+        "en": "Two witnesses who agree are enough; one is only gossip.",
+        "es": "Bastan dos testigos que coincidan; uno solo es habladuría."
+      },
+      {
+        "en": "Soldiers answer to the garrison and not to the town.",
+        "es": "Los soldados responden ante la guarnición y no ante el pueblo."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Picking a pocket",
+          "es": "Robar bolsas"
+        },
+        "sentence": {
+          "en": "two days in the stocks on market days",
+          "es": "dos días de mercado en el cepo"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Stealing tools",
+          "es": "Robar herramientas"
+        },
+        "sentence": {
+          "en": "twice the value in coin or in work, to the one who was wronged",
+          "es": "el doble del valor, en moneda o en trabajo, a la persona perjudicada"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Breaking a holy day",
+          "es": "Profanar un día sagrado"
+        },
+        "sentence": {
+          "en": "a fine of 2 gold and 8 silver to the temple and a public penance",
+          "es": "multa de 2 monedas de oro y 8 de plata para el templo y penitencia pública"
+        },
+        "severity": 2,
+        "fine": 280
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a year of labour on the walls in irons",
+          "es": "un año de trabajo en la muralla con grilletes"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Setting fire to a house or a barn",
+          "es": "Incendiar una casa o un granero"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.",
+          "es": "Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla."
+        }
+      },
+      {
+        "text": {
+          "en": "The silence of the watch is bought with a share of each night's cargo, paid by the Dusk Haulers.",
+          "es": "El silencio de la guardia se compra con una parte de cada carga nocturna de los Acarreadores del Anochecer."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Castle",

@@ -230,6 +230,30 @@ COMER Y BEBER
     - No se habla de deudas mientras alguien come.
     - Durante «El Día de los Mojones» se deja un sitio en la mesa para quien no pudo venir.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - No se puede detener a nadie mientras se celebra el Día del Consejo Abierto, salvo que haya habido sangre.
+      Nadie quiere que del año se recuerde una bronca.
+    - Antes de la siembra no se puede vender fuera el grano de simiente.
+      El hambre lo convirtió en ley un mal año.
+    - Nadie puede comer ni regatear en las escaleras de un templo.
+      Lo exige el templo, y es el templo quien lleva los registros.
+    - Mover un mojón o meter el ganado en campo ajeno es delito.
+      Los pleitos por reses extraviadas han durado más que las reses.
+    Quién juzga y cómo:
+    - El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo.
+    - Quien atrapa al culpable lo trae, y haberlo atrapado ya es media prueba.
+    - Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
+    Multas y castigos:
+    - Meter ganado en campo ajeno: pagar una ronda a cuantos lo vieron.
+    - Allanar una casa para robar: un año de calabozo a pan y agua.
+    - Dejar lisiado a alguien: destierro por siete años.
+    - Envenenar un pozo: la horca, y el cuerpo expuesto un día en la puerta.
+    Cómo funciona de verdad:
+    - Sin guardia de la que hablar, la ley vale lo que valgan los vecinos que la respalden.
+    - Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: +0
@@ -302,7 +326,7 @@ RUMORES:
 2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 3. Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. La justicia la impone un árbitro severo que ha prohibido el favoritismo, y la gente lo lleva mal. Es obstinado e incorruptible y se ha ganado enemigos. Una facción quiere apartarlo y pagaría bien por librarse de él.
 2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 3. Cada uno espera que el otro cierre antes el hueco. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. El hueco ya es un sendero, y lo usa gente que no debería. Quien lo cierre por ellos oirá de las dos casas que ha elegido bando.
@@ -334,5 +358,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Lo corriente es llevar dos cuentas, y la buena está bajo una tabla del suelo.
+
+QUIÉN ESTÁ COMPRADO:
+- Entre quienes juzgan hay al menos un amigo de los Ladrones Corteses del Arancel.
 
 ==========================================================================================

@@ -271,6 +271,31 @@ EATING AND DRINKING
     - Any Durinn host who is refused a second helping takes it as an insult.
     - Whoever breaks bread passes it on with the same hand.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No one may sleep in a doorway that is not their own.
+      The troublemakers had grown too bold.
+    - No work with a hammer may be done while the temple bell is sounding.
+      The clergy preach that it draws bad luck on everyone.
+    - No one may keep a rooster inside the town.
+      The neighbours had gone without sleep and patience long enough.
+    - No one may be arrested while the Day of Crowns is being kept, unless blood has been spilt.
+      A feast was once ruined this way, and the year that followed was a lean one.
+    Who judges, and how:
+    - An elected judge serves one year in the public hall and may not be chosen twice running.
+    - Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+    - A condemned person may appeal once to the full assembly.
+    Fines and sentences:
+    - Stealing bread or food: a day of penance, barefoot at the temple door.
+    - Resisting the watch: ten lashes in the square.
+    - Stealing a horse: a fine of 130 lamps and a year of work to pay it off.
+    - Maiming someone: the loss of a finger, though only in the worst cases.
+    - Smuggling: restitution of 15 lamps and a public declaration of guilt.
+    - Open heresy: the gallows.
+    How it really works:
+    - Anyone who reaches the temple door in time is safe for three nights.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -349,7 +374,7 @@ RUMOURS:
 2. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.
 3. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
 2. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.
 3. Derric Zordell leads The White Chisel with a single aim: to win the goodwill of the townsfolk after a scandal of bad work. It works by raising its favourites to the top rank before they have earned it. The stranger is an agent of a guild from another town, looking for a partner or a victim. The White Chisel must decide before the next fair, and the wrong answer opens its doors.
@@ -386,5 +411,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Behind the honest stalls, the real hand on the trade is that of the Golden Mask.
+
+WHO IS BOUGHT:
+- Confiscated goods are quietly sold back to their owners, at a profit.
 
 ==========================================================================================

@@ -235,6 +235,29 @@ EATING AND DRINKING
     At table:
     - Salt is never passed from hand to hand, only set down.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - No debt may be claimed on the day of the Feast of Many Tongues.
+      Nobody wants the year remembered for a quarrel.
+    - Nothing is bought or sold on the holy day.
+      The temple insists, and the temple keeps the records.
+    - Every household must keep a full bucket by the door from dusk to dawn.
+      The elders insist on it, having carried the buckets themselves.
+    - Throwing slops from a window without calling out first is forbidden.
+      It keeps small quarrels from turning into large ones.
+    Who judges, and how:
+    - A jury of twelve neighbours, drawn from the tax rolls, decides guilt; a clerk fixes the penalty.
+    - Whoever catches the culprit brings them in, and the catching is half the proof.
+    - A duel of staves may still settle a matter of honour if both sides ask and the elders agree.
+    Fines and sentences:
+    - Picking a pocket: twice the value in coin or in work, to the one who was wronged.
+    - Stealing tools: a fine of 2 gold and 4 silver or a week of work for the town.
+    - Maiming someone: a fine of 9 gold and a year of work to pay it off.
+    - Robbery with violence on the road: exile for life, with the goods forfeited.
+    How it really works:
+    - A guild member gets the benefit of the doubt, and then some.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +2

@@ -3131,6 +3131,165 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_boat_may_leave_the_harbour_once_the_storm_fla",
+        "law": {
+          "en": "No boat may leave the harbour once the storm flag is up.",
+          "es": "Ninguna barca puede salir del puerto con la bandera de temporal izada."
+        },
+        "why": {
+          "en": "A fever once came ashore in a ship's hold.",
+          "es": "Una fiebre llegó una vez a tierra en la bodega de un barco."
+        }
+      },
+      {
+        "key": "notary",
+        "law": {
+          "en": "A sale above a certain sum is void unless a notary writes it down.",
+          "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
+        },
+        "why": {
+          "en": "The dues that come of it pay for the street lamps and the watch.",
+          "es": "Con lo que se recauda se pagan las luces y la guardia."
+        }
+      },
+      {
+        "key": "throwing_slops_from_a_window_without_calling_out",
+        "law": {
+          "en": "Throwing slops from a window without calling out first is forbidden.",
+          "es": "Está prohibido arrojar aguas sucias por la ventana sin avisar a voces."
+        },
+        "why": {
+          "en": "The neighbours complained until something was done.",
+          "es": "El vecindario se quejó hasta que se hizo algo."
+        }
+      },
+      {
+        "key": "the_catch_may_not_be_sold_from_the_boat_it_goes_",
+        "law": {
+          "en": "The catch may not be sold from the boat: it goes to the slabs first.",
+          "es": "La pesca no se vende desde la barca: antes pasa por los puestos."
+        },
+        "why": {
+          "en": "Too many sharp dealers once did their business on the water.",
+          "es": "Demasiados vivos hacían antes sus tratos sobre el agua."
+        }
+      },
+      {
+        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "law": {
+          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
+          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+        },
+        "why": {
+          "en": "The clergy preach that it draws bad luck on everyone.",
+          "es": "El clero predica que atrae la desgracia sobre todos."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "Judges in red caps sit in the high court, one bench for each kind of crime.",
+        "es": "Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito."
+      },
+      {
+        "en": "Written contracts and account books are preferred to anyone's memory.",
+        "es": "Los contratos escritos y los libros de cuentas valen más que la memoria de nadie."
+      },
+      {
+        "en": "A wronged party may accept a payment and drop the case, and many do.",
+        "es": "La parte agraviada puede aceptar un pago y retirar la denuncia, y muchos lo hacen."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Picking a pocket",
+          "es": "Robar bolsas"
+        },
+        "sentence": {
+          "en": "a fine of 1 gold and 8 silver and the return of what was taken",
+          "es": "multa de 1 moneda de oro y 8 de plata y devolución de lo quitado"
+        },
+        "severity": 2,
+        "fine": 180
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fine of 2 gold and 8 silver paid to the injured, and the cost of the healer",
+          "es": "multa de 2 monedas de oro y 8 de plata para el herido, más lo que cueste curarle"
+        },
+        "severity": 2,
+        "fine": 280
+      },
+      {
+        "crime": {
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
+        },
+        "sentence": {
+          "en": "restitution of 67 gold and a public declaration of guilt",
+          "es": "restitución de 67 monedas de oro y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 6700
+      },
+      {
+        "crime": {
+          "en": "Forging a seal or a contract",
+          "es": "Falsificar un sello o un contrato"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Cutting a boat adrift or stealing nets",
+          "es": "Soltar una barca o robar redes"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Desertion or opening a gate to an enemy",
+          "es": "Desertar o abrir una puerta al enemigo"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Around the Day of the Apprentices, offenders are often let go with a warning so as not to spoil the mood.",
+          "es": "En torno al Día de los Aprendices a menudo se suelta a los infractores con un aviso, por no aguar la fiesta."
+        }
+      },
+      {
+        "text": {
+          "en": "Burnisa Abrimar takes money to forget what was seen.",
+          "es": "Burnisa Abrimar cobra por olvidar lo que ha visto."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

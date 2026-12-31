@@ -304,6 +304,37 @@ tags: [settlement, fortification]
 
 - A knife pointed across the table is taken as a challenge.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No one may be buried inside the walls.
+  - It is said that the restless ones walk otherwise.
+- No one may cut the dikes or open a sluice without the leave of the whole street.
+  - What one person fouls, the whole place drinks.
+- No one may sell arms to a stranger without a written permit.
+  - A false alarm once sent half the garrison running in their nightshirts.
+- Swearing a false oath by anything holy is a crime, even over a trifle.
+  - The clergy preach that it draws bad luck on everyone.
+
+### Who judges, and how
+
+- The eldest of the temple hears disputes in a side chapel, and most people accept the answer.
+- Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+- Quarrels between crews are left to the captains, who meet on a neutral deck.
+
+### Fines and sentences
+
+- Disrespect at the temple: a day of work for whoever was wronged.
+- Picking a pocket: a fine of 2 lamps and 3 candles and the return of what was taken.
+- Stealing tools: a fortnight mending nets and quays.
+- Maiming someone: two years at the oars of the harbour boats.
+- Desertion or opening a gate to an enemy: exile on pain of death, agreed by all.
+
+### How it really works
+
+- A soldier's offence tends to be settled quietly inside the garrison.
+
 ## NARRATIVE (LORE)
 
 Fortification: Castrum Decimum - Newly constructed well-established fortification
@@ -378,7 +409,7 @@ RUMOURS:\
 2\. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\
 3\. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
 
 1\. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.\
 2\. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.\
@@ -416,6 +447,10 @@ LEGEND TRUTHS:
 
 - The Patient Plane: The ruler of Castrum Decimum encourages the tale because it keeps people away from the Patient Plane after dark, which suits a private arrangement.
 - Shrine of the Faithful Rain: It began as a prank by three children, who are now among the oldest people in Castrum Decimum and have never admitted it.
+
+WHO IS BOUGHT:
+
+- Among those who judge there is at least one friend of the Faithful of the Deep Well.
 
 ## Nearby towns in this world
 

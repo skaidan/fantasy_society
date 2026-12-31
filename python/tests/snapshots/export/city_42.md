@@ -397,6 +397,37 @@ tags: [settlement, city]
 - No one drinks before the first toast during the Night of Masks.
 - Whoever pours for others must not pour their own cup.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- Tanners and dyers may only work downwind of the houses.
+  - The stink was more than the neighbours would bear.
+- Sounding a horn without cause is forbidden, even as a joke.
+  - A false alarm once sent half the garrison running in their nightshirts.
+- Dice for money may only be thrown under a roof with a licence.
+  - It keeps small quarrels from turning into large ones.
+- A sale above a certain sum is void unless a notary writes it down.
+  - Buyers were cheated one time too many.
+
+### Who judges, and how
+
+- The benches of the public hall fill on market days, when the court sits with the doors open.
+- The word of the watch counts as two witnesses.
+
+### Fines and sentences
+
+- Breaking the night peace: a day of work for whoever was wronged.
+- Stealing bread or food: a fine of 6 silver and an apology in public.
+- Passing false coin: a fine of 3 gold and 8 silver or a week of work for the town.
+- Maiming someone: a fine of 17 gold and a year of work to pay it off.
+- Desertion or opening a gate to an enemy: the gallows.
+
+### How it really works
+
+- The children of the noble houses are rarely seen in the stocks.
+- Strangers feel the full weight of the law, and neighbours feel about half.
+
 ## NARRATIVE (LORE)
 
 City: Fernminster

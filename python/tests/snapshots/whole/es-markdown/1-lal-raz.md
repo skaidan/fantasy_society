@@ -501,6 +501,45 @@ tags: [settlement, capital]
 
 - Entre la gente Aj'Snaga, al huésped se le da de comer antes de preguntarle de dónde viene.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
+  - La muralla es lo único que nunca ha fallado al lugar.
+- Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan.
+  - Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+- Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio.
+  - Lo pidieron los vendedores honrados.
+- No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
+  - El molino, la colada y el ganado dependen de la misma corriente.
+- Nadie puede dormir en un portal que no sea suyo.
+  - Evita que las riñas pequeñas acaben en grandes.
+- Un herrero no puede copiar una llave a partir de un molde de cera o barro.
+  - Un pícaro muy listo enseñó una vez por qué hacía falta.
+
+### Quién juzga y cómo
+
+- Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito.
+- Se puede contratar abogado, y los buenos cuestan más que la multa.
+- Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+
+### Multas y castigos
+
+- Robar herramientas: multa de 2 tronos y 6 cetros para el templo y penitencia pública.
+- Pasar moneda falsa: diez azotes en la plaza.
+- Vender obra mala como buena: el doble del valor, en moneda o en trabajo, a la persona perjudicada.
+- Profanar un día sagrado: quince días remendando redes y muelles.
+- Dejar lisiado a alguien: destierro por siete años.
+- El contrabando: restitución de 15 tronos y 5 cetros y confesión pública de la culpa.
+- Robar en un templo: un año de trabajo en la muralla con grilletes.
+- La piratería o provocar naufragios: la horca.
+
+### Cómo funciona de verdad
+
+- A los hijos de las casas nobles rara vez se les ve en el cepo.
+- La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
+
 ## RELATO (LORE)
 
 Capital: Lal'raz
@@ -636,7 +675,7 @@ RUMORES:\
 4\. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.\
 5\. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.\
 2\. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.\
@@ -705,6 +744,10 @@ VERDAD DE LAS LEYENDAS:
 - Las Nueve Llaves: La única persona que vio lo que pasó de verdad sigue viva, es muy anciana y vive en Lal'raz. Hablará con cualquiera que le lleve pastel de miel.
 - El Ábaco Firme: El único relato escrito lo guarda un encuadernador de Lal'raz, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
 - Altar de la Estrella Abierta: Quien ejerce la justicia en Lal'raz guarda un expediente cerrado sobre el asunto y se ha negado dos veces a dejar que alguien lo lea.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Entre quienes juzgan hay al menos un amigo de la Sociedad del Hogar Barrido.
 
 ## Poblaciones cercanas de este mundo
 

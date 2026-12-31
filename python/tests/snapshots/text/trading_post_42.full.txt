@@ -209,6 +209,29 @@ EATING AND DRINKING
     At table:
     - Debts are never mentioned while anyone is eating.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - Galloping past a house where someone lies sick is forbidden.
+      Loose animals were behind half the lawsuits.
+    - No crossbow may be carried strung in the street.
+      The commanders of an earlier time wrote it down, and no one has dared strike it out.
+    - No tree may be felled for sale without the warden's mark.
+      The old boundaries were paid for in bruises.
+    - A guest who eats at your table may not be seized under your roof.
+      A guest once turned out to be someone very important.
+    Who judges, and how:
+    - A panel of three traders rules on quarrels between sunset and closing time.
+    - A confession is wanted above all, and the questioning can go on for days.
+    Fines and sentences:
+    - Breaking the night peace: an afternoon on the pillory with a sign round the neck.
+    - Stealing bread or food: a day of work for whoever was wronged.
+    - Maiming someone: a flogging and a fine of 10 gold and 5 silver.
+    - Robbery with violence on the road: the gallows, and the body shown at the gate for a day.
+    How it really works:
+    - The penalties are harsh so that they need not be used often.
+    - Most matters are settled with a handshake before anyone is formally accused.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1

@@ -320,6 +320,38 @@ tags: [settlement, villa]
 - Any Durinn host who is refused a second helping takes it as an insult.
 - Whoever breaks bread passes it on with the same hand.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No stranger may sell retail without the leave of the White Chisel.
+  - The place lives by trade, and trade lives by trust.
+- Galloping past a house where someone lies sick is forbidden.
+  - A child was once hurt, and the rule dates from that week.
+- No work with a hammer may be done while the temple bell is sounding.
+  - The temple insists, and the temple keeps the records.
+- A stranger who stays more than three nights must give a name to the host.
+  - The place was saved by a stranger once and has not forgotten the debt.
+
+### Who judges, and how
+
+- The benches of the public hall fill on market days, when the court sits with the doors open.
+- Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+- A condemned person may appeal once to the full assembly.
+
+### Fines and sentences
+
+- Brawling in the street: a day of penance, barefoot at the temple door.
+- Disrespect at the temple: a fine of 1 lamp and 1 candle and an apology in public.
+- Striking someone and drawing blood: ten lashes in the square.
+- Stealing a horse: a fine of 135 lamps and a year of work to pay it off.
+- Robbing a temple: the loss of a finger, though only in the worst cases.
+- Treason: death, unless the temple grants sanctuary and lifelong exile instead.
+
+### How it really works
+
+- A guild member gets the benefit of the doubt, and then some.
+
 ## NARRATIVE (LORE)
 
 Villa: Vigdiszar
@@ -400,7 +432,7 @@ RUMOURS:\
 2\. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\
 3\. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 
 1\. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.\
 2\. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.\
@@ -444,6 +476,10 @@ LEGEND TRUTHS:
 TRADE SECRETS:
 
 - Behind the honest stalls, the real hand on the trade is that of the Golden Mask.
+
+WHO IS BOUGHT:
+
+- The masters of the guild settle which of their own will be found guilty before the hearing begins.
 
 ## Nearby towns in this world
 

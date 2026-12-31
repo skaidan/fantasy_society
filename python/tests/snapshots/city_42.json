@@ -2478,6 +2478,138 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "tanners_and_dyers_may_only_work_downwind_of_the_",
+        "law": {
+          "en": "Tanners and dyers may only work downwind of the houses.",
+          "es": "Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas."
+        },
+        "why": {
+          "en": "The stink was more than the neighbours would bear.",
+          "es": "El vecindario no aguantaba más la peste."
+        }
+      },
+      {
+        "key": "sounding_a_horn_without_cause_is_forbidden_even_",
+        "law": {
+          "en": "Sounding a horn without cause is forbidden, even as a joke.",
+          "es": "Está prohibido tocar un cuerno sin motivo, ni siquiera en broma."
+        },
+        "why": {
+          "en": "A false alarm once sent half the garrison running in their nightshirts.",
+          "es": "Una falsa alarma sacó una vez a media guarnición en camisa de dormir."
+        }
+      },
+      {
+        "key": "dice_for_money_may_only_be_thrown_under_a_roof_w",
+        "law": {
+          "en": "Dice for money may only be thrown under a roof with a licence.",
+          "es": "A los dados por dinero solo se puede jugar bajo un techo con licencia."
+        },
+        "why": {
+          "en": "It keeps small quarrels from turning into large ones.",
+          "es": "Evita que las riñas pequeñas acaben en grandes."
+        }
+      },
+      {
+        "key": "notary",
+        "law": {
+          "en": "A sale above a certain sum is void unless a notary writes it down.",
+          "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
+        },
+        "why": {
+          "en": "Buyers were cheated one time too many.",
+          "es": "Ya se engañó demasiadas veces a los compradores."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The benches of the public hall fill on market days, when the court sits with the doors open.",
+        "es": "Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan."
+      },
+      {
+        "en": "The word of the watch counts as two witnesses.",
+        "es": "La palabra de la guardia vale por dos testigos."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Breaking the night peace",
+          "es": "Alborotar de noche"
+        },
+        "sentence": {
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Stealing bread or food",
+          "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "a fine of 6 silver and an apology in public",
+          "es": "multa de 6 monedas de plata y disculpa en público"
+        },
+        "severity": 1,
+        "fine": 60
+      },
+      {
+        "crime": {
+          "en": "Passing false coin",
+          "es": "Pasar moneda falsa"
+        },
+        "sentence": {
+          "en": "a fine of 3 gold and 8 silver or a week of work for the town",
+          "es": "multa de 3 monedas de oro y 8 de plata o una semana de trabajo para el pueblo"
+        },
+        "severity": 2,
+        "fine": 380
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "a fine of 17 gold and a year of work to pay it off",
+          "es": "multa de 17 monedas de oro y un año de trabajo para saldarla"
+        },
+        "severity": 3,
+        "fine": 1700
+      },
+      {
+        "crime": {
+          "en": "Desertion or opening a gate to an enemy",
+          "es": "Desertar o abrir una puerta al enemigo"
+        },
+        "sentence": {
+          "en": "the gallows",
+          "es": "la horca"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "The children of the noble houses are rarely seen in the stocks.",
+          "es": "A los hijos de las casas nobles rara vez se les ve en el cepo."
+        }
+      },
+      {
+        "text": {
+          "en": "Strangers feel the full weight of the law, and neighbours feel about half.",
+          "es": "Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad."
+        }
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Bridges",

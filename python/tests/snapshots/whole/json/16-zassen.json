@@ -2145,6 +2145,131 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_shout_sing_or_bang_pots_in_the_street",
+        "law": {
+          "en": "No one may shout, sing or bang pots in the street after the last bell.",
+          "es": "Nadie puede gritar, cantar ni dar golpes en las calles después del último toque."
+        },
+        "why": {
+          "en": "It began with one incident that nobody will describe in full.",
+          "es": "Empezó con un incidente que nadie quiere contar entero."
+        }
+      },
+      {
+        "key": "no_work_with_a_hammer_may_be_done_while_the_temp",
+        "law": {
+          "en": "No work with a hammer may be done while the temple bell is sounding.",
+          "es": "No se puede trabajar a martillo mientras suena la campana del templo."
+        },
+        "why": {
+          "en": "The temple insists, and the temple keeps the records.",
+          "es": "Lo exige el templo, y es el templo quien lleva los registros."
+        }
+      },
+      {
+        "key": "notary",
+        "law": {
+          "en": "A sale above a certain sum is void unless a notary writes it down.",
+          "es": "Toda venta que pase de cierta suma es nula si no la anota un escribano."
+        },
+        "why": {
+          "en": "A bad winter showed what a few hoarders can do.",
+          "es": "Un mal invierno enseñó lo que pueden hacer unos pocos acaparadores."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A salaried magistrate sits in the hall by the market two mornings a week.",
+        "es": "Un magistrado a sueldo se sienta dos mañanas por semana en la sala junto al mercado."
+      },
+      {
+        "en": "Written contracts and account books are preferred to anyone's memory.",
+        "es": "Los contratos escritos y los libros de cuentas valen más que la memoria de nadie."
+      },
+      {
+        "en": "Quarrels between crews are left to the captains, who meet on a neutral deck.",
+        "es": "Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fine of 2 towers paid to the injured, and the cost of the healer",
+          "es": "multa de 2 torres para el herido, más lo que cueste curarle"
+        },
+        "severity": 2,
+        "fine": 200
+      },
+      {
+        "crime": {
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
+        },
+        "sentence": {
+          "en": "restitution of 51 towers and a public declaration of guilt",
+          "es": "restitución de 51 torres y confesión pública de la culpa"
+        },
+        "severity": 3,
+        "fine": 5100
+      },
+      {
+        "crime": {
+          "en": "Forging a seal or a contract",
+          "es": "Falsificar un sello o un contrato"
+        },
+        "sentence": {
+          "en": "exile for seven years",
+          "es": "destierro por siete años"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Smuggling",
+          "es": "El contrabando"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Piracy or wrecking",
+          "es": "La piratería o provocar naufragios"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "The penalties are harsh so that they need not be used often.",
+          "es": "Las penas son duras para que haga falta aplicarlas pocas veces."
+        }
+      },
+      {
+        "text": {
+          "en": "Basko Zildar has a relative in trouble, and someone knows it and uses it.",
+          "es": "Basko Zildar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Villa: Zassen\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nZassen is part of the Blesian Empire. It sits in Osshishass County, and the land around it is temperate deciduous forest. Its people belong to the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on good terms with Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). The place bears arms blazoned or, an orle vert, a flamberge gules. Zassen is a name that means \"new bay\".\n\nNo wall closes the place in. There is no map of its streets and buildings, so the storyteller shapes them.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Baker, Armor Smith, Butcher, Carpenter, Tailor, Alchemist, Leatherworker, Stables, Potter, Bank, Inn, Mason, Weaver, Tinker\nServices: Banking\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nVisitors will hear of The Careful Seal, a bank. The oldest customers have their own chair with a plaque, and no one else sits in it. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nA tinker's workshop is called The Patient Spindle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.\n\nThe Nine Stars, a sacred site, deserves a mention. Coins of every age are pressed into a crack that has been widened by the years into a smile. Whoever tries to count the pebbles at the base gets a different number every time, and the keeper says that this is the honest answer. Its keepers follow Serpents Spirits.\n\nPEOPLE:\nIrsenne Bolverin has seen 42 winters, and counts among the rulers of Zassen as an oligarch. She was born into the Bolverin family, merchants, and lives with her sister. One learns quickly that she keeps a plain wooden chair in the best room, \"to remember where all this began\". Sooner or later, she intends to go where the roads run out, and a little further.\n\nOrsela Bolverin, a woman in her early forties, helps to govern Zassen as a magnate. Everyone who deals with her learns that she keeps a small stone that \"knows when it will rain\" and consults it solemnly. She would like nothing better than to be known as somebody whose word is better than a contract. She is the sister of Irsenne Bolverin, who heads the Bolverin family.\n\nIt is worth asking after Sorrel Verdell, a woman in her early fifties, who has a say in how Zassen is governed, as a patrician. She wants to walk through the whole place unrecognised for one afternoon. She belongs to the Verdell family, merchants, and keeps a household with a 30-year-old daughter. She is the sort who keeps the best room for guests who never come.\n\nHere lives Basko Zildar, 42, who is the captain of the guard, in charge of keeping order in Zassen. He lives in hope of being able to make a habit of an evening walk and keep it up. It is said of him that he sets the day's work out in pebbles and moves them as the hours pass. He lives with his wife and three children, as part of the Zildar family, craftsfolk.\n\nAt 74, Senna Gerrane tends The Nine Stars and leads the worship there. She comes from the Gerrane family, common folk, and shares a home with her husband and a 33-year-old daughter. She dreams of the day she can make a gift worth more than her wage. Those who meet her notice that she sighs at the end of every tale, as though it were the last.\n\nGorella Zildar is the money changer of The Careful Seal. She is a woman in her late forties. She is the wife of Basko Zildar, who heads the Zildar family. She treats a regular customer as a friend and an occasional one as a mystery. She means to offer a gift to a neighbour on the very day it is needed.\n\nFiora Gunmark (66) runs The Patient Spindle as a knife grinder. What she wants most is to be a favourite stop on the road of every traveller. Her people, the Gunmark family, are merchants. At home she has a 26-year-old daughter. The first thing you notice is that she chalks a mark on every beam she approves.\n\nAmong those who matter here is Evanne Zormier, 55, who holds no title in Zassen, but as a street preacher is the one people listen to. There is one thing to know: she rings the bell by hand, and counts the strokes under her breath. She keeps her home with her husband, her father and a 23-year-old daughter. The Zormier family are common folk. She longs to find where the echo comes from in the long cave.\n\nNorvane Isennor is a woman in her late forties, and holds no rank in Zassen, but as an old beggar is heeded all the same. She has made up her mind to make a gift that is useful for twenty years. It is hard to miss that she carries a plumb line and checks the walls of every house she enters. She is one of the Isennor family, people of little means. She lives with two daughters.\n\nAlenne Melgarn wears no title in Zassen, yet as a disgraced priest speaks for many, and is 67 years old. She shares a roof with her husband, her mother and a 31-year-old son: the Melgarn family, people of little means. Nobody doubts that she hoards bottle stoppers, bone buttons and odd gloves. She is looking for a way to carry a blessing to the furthest farm and back before dark.\n\nFACTIONS:\nThe Motley Company is a company of players. At its head is Fiora Gunmark, a knife grinder. It is heard now and then, and seldom obeyed. It wants to claim a field at the edge of the place for the summer plays. The Daybreak Circle promised The Motley Company a favour in return for a loan, and the day to pay is near. Gorella Zildar spent a week in the cells rather than say where a member of The Motley Company was. The Motley Company and The Sisters of the Open Door still dispute which of them rightly owns a banner.\n\nThe Daybreak Circle is a party of reformers, led by Alenne Melgarn, a disgraced priest. It can count on Sorrel Verdell, Gorella Zildar and Orsela Bolverin. Its people are working to replace the old custom of judging by favour with written rules. It cannot be left out, though it does not take the lead.\n\nThe Sisters of the Open Door answers to Norvane Isennor, an old beggar. It is a circle of widows. It numbers Sorrel Verdell and Orsela Bolverin among its people. Few outside its own walls give it a thought. What it wants is to win back the strip of field that the family lost with a death. The Sisters of the Open Door pays The Steady Pantry a share every year and calls it a gift.\n\nThe head of The Steady Pantry, a circle of retainers, is Irsenne Bolverin, an oligarch. It hopes to have the saint of the house honoured on the saint's day. Its opinion is asked for more often than it is ignored. Also in its ranks are Senna Gerrane and Gorella Zildar.\n\nSome ties between neighbours are common knowledge. Irsenne Bolverin and Senna Gerrane trade seedlings every spring and swear that their orchards taste alike. Basko Zildar would lie to anyone for Fiora Gunmark, and has. Evanne Zormier has worked beside Sorrel Verdell for twenty years and never taken a day off without asking leave. Evanne Zormier and Fiora Gunmark trained under the same teacher, and each claims to have got more out of it.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Zassen is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Senna Gerrane (keeper of the old stones) leads the day.\n\nThe Day of the Low Tide (summer): On the lowest tide of the year the whole shore of Zassen is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back. It is led by Norvane Isennor (old beggar).\n\nThe Reading of the Drowned (autumn): Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them. On the day, the last word belongs to the members of The Sisters of the Open Door. This year the sea has been rough for weeks and more names than usual may be added to the list.\n\nCustoms:\n- When someone dies, every mirror in the house is covered with a cloth until the burial is over. People say the dead should not see themselves leave.\n- At midday a bell is struck in Zassen and everything stops for a count of ten: carts, hammers, voices. The only people who ignore it are children and officials, and the children are forgiven.\n\nRUMOURS:\n1. People say a rich stranger has been buying rags and scraps for good coin, and the poor are glad of the custom.\n2. Strangers from Runjord have been asking too many questions about who keeps the roads.\n3. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.",

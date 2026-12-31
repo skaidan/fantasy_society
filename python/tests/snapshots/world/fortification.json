@@ -1635,6 +1635,141 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_be_buried_inside_the_walls",
+        "law": {
+          "en": "No one may be buried inside the walls.",
+          "es": "No se puede enterrar a nadie dentro de las murallas."
+        },
+        "why": {
+          "en": "It is said that the restless ones walk otherwise.",
+          "es": "Se dice que, si no, los muertos no descansan."
+        }
+      },
+      {
+        "key": "no_one_may_cut_the_dikes_or_open_a_sluice_withou",
+        "law": {
+          "en": "No one may cut the dikes or open a sluice without the leave of the whole street.",
+          "es": "Nadie puede romper un dique ni abrir una compuerta sin permiso de toda la calle."
+        },
+        "why": {
+          "en": "What one person fouls, the whole place drinks.",
+          "es": "Lo que uno ensucia, todo el lugar se lo bebe."
+        }
+      },
+      {
+        "key": "arms",
+        "law": {
+          "en": "No one may sell arms to a stranger without a written permit.",
+          "es": "Nadie puede vender armas a un forastero sin permiso escrito."
+        },
+        "why": {
+          "en": "A false alarm once sent half the garrison running in their nightshirts.",
+          "es": "Una falsa alarma sacó una vez a media guarnición en camisa de dormir."
+        }
+      },
+      {
+        "key": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+        "law": {
+          "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
+          "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+        },
+        "why": {
+          "en": "The clergy preach that it draws bad luck on everyone.",
+          "es": "El clero predica que atrae la desgracia sobre todos."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The eldest of the temple hears disputes in a side chapel, and most people accept the answer.",
+        "es": "Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta."
+      },
+      {
+        "en": "Witnesses swear with a hand on the altar cloth, and few dare lie that way.",
+        "es": "Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así."
+      },
+      {
+        "en": "Quarrels between crews are left to the captains, who meet on a neutral deck.",
+        "es": "Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a day of work for whoever was wronged",
+          "es": "un día de trabajo para la persona perjudicada"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Picking a pocket",
+          "es": "Robar bolsas"
+        },
+        "sentence": {
+          "en": "a fine of 2 lamps and 3 candles and the return of what was taken",
+          "es": "multa de 2 lámparas y 3 velas y devolución de lo quitado"
+        },
+        "severity": 2,
+        "fine": 230
+      },
+      {
+        "crime": {
+          "en": "Stealing tools",
+          "es": "Robar herramientas"
+        },
+        "sentence": {
+          "en": "a fortnight mending nets and quays",
+          "es": "quince días remendando redes y muelles"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Desertion or opening a gate to an enemy",
+          "es": "Desertar o abrir una puerta al enemigo"
+        },
+        "sentence": {
+          "en": "exile on pain of death, agreed by all",
+          "es": "destierro bajo pena de muerte, acordado entre todos"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "A soldier's offence tends to be settled quietly inside the garrison.",
+          "es": "Las faltas de un soldado suelen arreglarse sin ruido dentro de la guarnición."
+        }
+      },
+      {
+        "text": {
+          "en": "Among those who judge there is at least one friend of the Faithful of the Deep Well.",
+          "es": "Entre quienes juzgan hay al menos un amigo de los Fieles del Pozo Hondo."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

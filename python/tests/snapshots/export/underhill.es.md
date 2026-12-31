@@ -354,6 +354,35 @@ tags: [settlement, villa]
 
 - El pan duro no se tira nunca, y desperdiciarlo trae mala suerte.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- No se puede detener a nadie mientras se celebra el Día de la Rueda, salvo que haya habido sangre.
+  - Nadie quiere que del año se recuerde una bronca.
+- Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
+  - Una partida saqueadora saltó una vez la muralla por el tejado de un cobertizo.
+- No se puede enterrar a nadie dentro de las murallas.
+  - Se dice que, si no, los muertos no descansan.
+
+### Quién juzga y cómo
+
+- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- La palabra de la guardia vale por dos testigos.
+
+### Multas y castigos
+
+- Herir a alguien a golpes: dos días de mercado en el cepo.
+- Profanar un día sagrado: quince días remendando redes y muelles.
+- Robar un caballo: restitución de 120 monedas de oro y confesión pública de la culpa.
+- Sobornar a un oficial de la guardia: destierro por siete años.
+- El contrabando: un año de calabozo a pan y agua.
+- Envenenar un pozo: la horca.
+
+### Cómo funciona de verdad
+
+- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+
 ## RELATO (LORE)
 
 Villa: Underhill
@@ -471,7 +500,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -518,3 +547,7 @@ VERDAD DE LAS LEYENDAS:
 - El Mazo Cuidadoso: Un descendiente de quien está en el centro de la historia vive en Underhill sin saberlo, y una carta que lo cambiará ya está en camino.
 - La Herradura Polvorienta: De verdad hay algo bajo la Herradura Polvorienta: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
 - Santuario de la Estrella Suave: Los miembros del Pozo Gris cuentan la historia siempre que pueden, para que nadie pregunte para qué usan en realidad el Santuario de la Estrella Suave.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Las pruebas contra El Círculo Susurrante tienen la costumbre de extraviarse.

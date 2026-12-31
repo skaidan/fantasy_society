@@ -262,6 +262,33 @@ COMER Y BEBER
       Mercaderes que cierran sus tratos a la segunda jarra.
       Una comida aquí: 7 monedas de cobre.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Los panaderos no pueden encender el horno antes de que se cante la medianoche.
+      Los mayores insisten en ello: a más de uno le tocó acarrear cubos.
+    - Toda venta que pase de cierta suma es nula si no la anota un escribano.
+      El lugar vive del comercio, y el comercio vive de la confianza.
+    - A los dados por dinero solo se puede jugar bajo un techo con licencia.
+      A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado.
+    - Está prohibido vender amuletos a la vista de la puerta del templo.
+      Lo exige el templo, y es el templo quien lleva los registros.
+    - No se puede abrir una tumba una vez pisada la tierra.
+      Se dice que, si no, los muertos no descansan.
+    Quién juzga y cómo:
+    - Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+    - Bastan dos testigos que coincidan; uno solo es habladuría.
+    - A la gente de la Lezna Gris la juzgan primero sus propios maestros, y solo lo más grave va más allá.
+    Multas y castigos:
+    - Herir a alguien a golpes: multa de 3 monedas de oro y 8 de plata para el herido, más lo que cueste curarle.
+    - Vender obra mala como buena: multa de 2 monedas de oro y 8 de plata y devolución de lo quitado.
+    - Resistirse a la guardia: diez azotes en la plaza.
+    - Robar un caballo: multa de 99 monedas de oro y un año de trabajo para saldarla.
+    - Robar en un templo: peregrinación a pie y multa de 16 monedas de oro para el templo.
+    - El asalto a mano armada en los caminos: destierro de por vida y pérdida de los bienes.
+    Cómo funciona de verdad:
+    - Quien confiesa pronto suele salir mejor parado.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -346,7 +373,7 @@ RUMORES:
 2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 3. Vieron a Torolf Tannor poner a un forastero en el camino de noche con una bolsa de provisiones.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. El padre está vivo. Se rompió una pierna y se refugió en una cueva, y el cliente lo dejó morir y siguió con la paga. Una partida de búsqueda hallaría al padre y avergonzaría al cliente. Se conoce el nombre del cliente.
 2. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 3. Reclamaban al forastero en otra parte por algo que Torolf Tannor juzga injusto, y Torolf Tannor tiene una agenda propia, de modo que la ley se dobla. Si lo atrapan, Torolf Tannor tendrá que dar explicaciones. Un perseguidor que pregunte en el camino sabrá la verdad.
@@ -382,5 +409,8 @@ VERDAD DE LAS LEYENDAS:
 - La Cadena Honrada: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.
 - La Brújula Polvorienta: Ocurrió en el edificio que se alzaba aquí antes de que existiera la Brújula Polvorienta, que ardió una generación después. El relato se mudó sin más al edificio nuevo, y nadie se dio cuenta.
 - Altar de las Dos Campanas: El único relato escrito lo guarda un encuadernador de Fairden, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.
+
+QUIÉN ESTÁ COMPRADO:
+- Torolf Tannor cobra por olvidar lo que ha visto.
 
 ==========================================================================================

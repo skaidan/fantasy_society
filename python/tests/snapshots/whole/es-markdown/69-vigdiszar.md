@@ -320,6 +320,38 @@ tags: [settlement, villa]
 - A un anfitrión Durinn le ofende que le rechacen repetir.
 - Quien parte el pan lo pasa con la misma mano.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Ningún forastero puede vender al menudeo sin licencia del Cincel Blanco.
+  - El lugar vive del comercio, y el comercio vive de la confianza.
+- Está prohibido pasar al galope ante una casa donde hay un enfermo.
+  - Una criatura salió herida una vez, y la norma es de aquella semana.
+- No se puede trabajar a martillo mientras suena la campana del templo.
+  - Lo exige el templo, y es el templo quien lleva los registros.
+- El forastero que pase más de tres noches debe dar su nombre a quien le hospeda.
+  - Un forastero salvó una vez el lugar, y la deuda no se ha olvidado.
+
+### Quién juzga y cómo
+
+- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
+- Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
+
+### Multas y castigos
+
+- Pelearse en la calle: un día de penitencia, descalzo ante la puerta del templo.
+- Faltar al respeto en el templo: multa de 1 lámpara y 1 vela y disculpa en público.
+- Herir a alguien a golpes: diez azotes en la plaza.
+- Robar un caballo: multa de 135 lámparas y un año de trabajo para saldarla.
+- Robar en un templo: la pérdida de un dedo, aunque solo en los casos peores.
+- La traición: la muerte, salvo que el templo conceda asilo y la cambie por destierro perpetuo.
+
+### Cómo funciona de verdad
+
+- A quien es del gremio se le concede el beneficio de la duda, y bastante más.
+
 ## RELATO (LORE)
 
 Villa: Vigdiszar
@@ -400,7 +432,7 @@ RUMORES:\
 2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
 3\. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 
 1\. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.\
 2\. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.\
@@ -444,6 +476,10 @@ VERDAD DE LAS LEYENDAS:
 LO QUE NO CUENTA EL COMERCIO:
 
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente de la Máscara Dorada.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Los maestros del gremio deciden antes de la vista cuál de los suyos saldrá culpable.
 
 ## Poblaciones cercanas de este mundo
 

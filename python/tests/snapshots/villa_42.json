@@ -1789,6 +1789,130 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_blow_may_be_struck_during_day_old_quarrels_mu",
+        "law": {
+          "en": "No blow may be struck during the day of the Feast of the First Shepherd: old quarrels must wait.",
+          "es": "Nadie puede dar un golpe durante el día de la Fiesta del Primer Pastor: las viejas rencillas esperan."
+        },
+        "why": {
+          "en": "Nobody wants the year remembered for a quarrel.",
+          "es": "Nadie quiere que del año se recuerde una bronca."
+        }
+      },
+      {
+        "key": "bakers_may_not_light_their_ovens_before_the_watc",
+        "law": {
+          "en": "Bakers may not light their ovens before the watch has called the middle of the night.",
+          "es": "Los panaderos no pueden encender el horno antes de que se cante la medianoche."
+        },
+        "why": {
+          "en": "The woods are close, and they burn faster than anyone can run.",
+          "es": "El bosque está cerca y arde más deprisa de lo que nadie corre."
+        }
+      },
+      {
+        "key": "a_will_read_without_two_witnesses_is_worth_nothi",
+        "law": {
+          "en": "A will read without two witnesses is worth nothing.",
+          "es": "Un testamento leído sin dos testigos no vale nada."
+        },
+        "why": {
+          "en": "A dispute over an inheritance once split the whole place.",
+          "es": "Un pleito por una herencia dividió una vez a todo el lugar."
+        }
+      },
+      {
+        "key": "burning_or_scraping_a_written_page_is_forbidden_",
+        "law": {
+          "en": "Burning or scraping a written page is forbidden at the request of the Grey Inkwell.",
+          "es": "Está prohibido quemar o raspar una hoja escrita, a petición del Tintero Gris."
+        },
+        "why": {
+          "en": "A favour was owed, and this was how it was paid.",
+          "es": "Se debía un favor, y así se pagó."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The head of the ruling house hears every case in person, between breakfast and the noon bell.",
+        "es": "La cabeza de la casa que gobierna oye en persona cada causa, entre el desayuno y las campanadas del mediodía."
+      },
+      {
+        "en": "A scholar is called to read seals and compare handwriting.",
+        "es": "Se llama a un erudito para leer sellos y comparar letras."
+      },
+      {
+        "en": "Members of the Grey Plane are judged first by their own masters, and only the worst goes further.",
+        "es": "A la gente del Cepillo Gris la juzgan primero sus propios maestros, y solo lo más grave va más allá."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "an afternoon on the pillory with a sign round the neck",
+          "es": "una tarde en la picota con un cartel al cuello"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Stealing tools",
+          "es": "Robar herramientas"
+        },
+        "sentence": {
+          "en": "a fine of 3 gold and 8 silver and the return of what was taken",
+          "es": "multa de 3 monedas de oro y 8 de plata y devolución de lo quitado"
+        },
+        "severity": 2,
+        "fine": 380
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fine of 3 gold and 4 silver or a week of work for the town",
+          "es": "multa de 3 monedas de oro y 4 de plata o una semana de trabajo para el pueblo"
+        },
+        "severity": 2,
+        "fine": 340
+      },
+      {
+        "crime": {
+          "en": "Poisoning a well",
+          "es": "Envenenar un pozo"
+        },
+        "sentence": {
+          "en": "the gallows",
+          "es": "la horca"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "A guild member gets the benefit of the doubt, and then some.",
+          "es": "A quien es del gremio se le concede el beneficio de la duda, y bastante más."
+        }
+      },
+      {
+        "text": {
+          "en": "The watch mostly looks the other way over small things and saves its effort for the large ones.",
+          "es": "La guardia suele hacer la vista gorda con las pequeñeces y reserva el esfuerzo para lo grande."
+        }
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Villa: Heddinholt\n\nLOCATION: Forest\nAGE: Recent\nSPECIALTY: Mixed - Balanced economy\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Local lord/lady\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Armor Smith, Bank, Healer, Inn, Jeweler, Leatherworker, Alchemist, Tailor\nServices: Banking\nWorship: Shrine, Sacred Site\n\nNOTABLE PLACES:\nThe White Herb is a healer's house. An hourglass of green sand is turned for each new patient, and the time it measures is never explained. Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.\n\nNor should The Quiet Lantern, an alchemist's workshop, be forgotten. Doors lead to slightly different rooms depending on the time of day, and the head of the house never explains. A pact signed in a hurry was found to have been written in disappearing ink, and the other party has not been seen since.\n\nThe Shrine of the Open Star is worth a visit. The ground in front is worn bare in the shape of a kneeling figure. A heron stood motionless on the stone for a whole day when a tree fell, and the fallen trunk was never cleared; it is called the heron's perch.\n\nPEOPLE:\nGadrissa Brannel is the lady of the manor of Heddinholt. She is an elderly woman. She is the head of the Brannel family, merchants, and has her wife and three children at home. The first thing you notice is that she mends every tear with a thread of a different colour, on purpose. She would like nothing better than to pay off the cost of the last building project.\n\nIt is worth asking after Perric Veltor, a man in his early forties, who answers for the order of Heddinholt as a guard lieutenant. He means to find a bench in the shade of a tree he planted. It is hard to miss that he talks to the beans, the onions and the one rose, in that order of seriousness. He shares a roof with his husband and two children: the Veltor family, common folk.\n\nHere lives Dervisa Kasmoor, 40, who keeps the Shrine of the Open Star and leads the prayers there. Those who meet her notice that she folds blankets in thirds and sulks when they are unfolded. What she wants most is to make peace with something said at a deathbed. She leads the Kasmoor family, common folk, and lives with her brother.\n\nDerana Bramvik, aged 56, keeps The White Herb as a healer. It is said of her that she catches every cold going, and gives lectures on how to avoid them. Her people, the Bramvik family, are craftsfolk. At home she has her father. Sooner or later, she intends to learn a bone-setting trick from a far traveller.\n\nLarkin Denholt (52) manages The Quiet Lantern as a natural philosopher. He is determined to keep a garden alive through one bad year. He is one of the Denholt family, of noble stock. He lives with his wife. People say that he takes great pride in a walking stick that has never held his weight.\n\nRafelle Perberg, a woman in her late forties, wears no title in Heddinholt, yet as a master craftsman speaks for many. She comes from the Perberg family, craftsfolk, and shares a home with her husband. She is someone who speaks in proverbs when worried and in riddles when happy. She hopes to see a long-standing wrong finally put right in public.\n\nAt 46, Corbin Selmoor has no office in Heddinholt, yet as a herbalist is the one people turn to. He is the sort who makes tea with the leaves of the plant that caused the trouble. More than anything, he wants to cut the pain of a hard day by a single kind word. He was born into the Selmoor family, common folk, and lives with his wife.\n\nFACTIONS:\nThe Silver Book answers to Dervisa Kasmoor, a hermit. It is a religious order. It carries some weight in the settlement. Its aim is to win over the young people who skip the services. The Grey Inkwell and The Silver Book have a rival in common, and a common rival makes quick friends. The Dusk Diggers and The Silver Book share a patron and keep each other informed of what that patron says. The family of Larkin Denholt has paid interest to The Silver Book for two generations, and nobody remembers the sum borrowed.\n\nThe Grey Inkwell is a circle of scholars. At its head is Larkin Denholt, a natural philosopher. Anyone who wants to be heard here takes its opinion into account. These days it is busy trying to stop a rival school from charging less for the same lessons.\n\nDerana Bramvik, a healer, leads The Grey Plane, a guild of craftsfolk. It wants to win the goodwill of the townsfolk after a scandal of bad work. It is hard to carry a point against it. Its ranks include Rafelle Perberg.\n\nThe Dusk Diggers, a brotherhood of gravediggers, takes its lead from Corbin Selmoor, a herbalist. It is small, but it is not ignored. It hopes to make sure that no child is buried without someone to weep. It numbers Rafelle Perberg among its people.\n\nGadrissa Brannel, a lady of the manor, is the head of The Silver Pantry, a circle of retainers. For now it is working to keep the household's lamp burning at the family shrine. Few dare to cross it openly.\n\nSome ties between neighbours are common knowledge. Perric Veltor sheltered Rafelle Perberg from a storm on a bad road, and they dine at the same table on that date each year. Gadrissa Brannel broke a promise to build a cart for Corbin Selmoor, and Corbin Selmoor had to carry the harvest home on foot.\n\nFESTIVALS AND CUSTOMS:\nThe Great Market (spring): For three days the stalls of Heddinholt spill into every lane, and traders arrive from far along the roads with goods that are not seen the rest of the year. The ruler's measure is hung at the gate, and a bell opens and closes each day's trade. Gadrissa Brannel (lady of the manor), ruler of Heddinholt, speaks first and pays for the first round.\n\nThe Dressing of the Old Tree (spring): The oldest tree near Heddinholt is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch. It is led by Dervisa Kasmoor (hermit).\n\nThe Feast of the First Shepherd (winter): The faithful of Heddinholt gather in the great hall of the temple for a long procession of banners and incense in honour of the First Shepherd. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. It falls to The Silver Book to see that nothing is missing.\n\nCustoms:\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n- No axe is lifted after dusk, and tools are left leaning on the stump they were used on, so that the wood knows who works it. A felled tree is always replaced by an acorn.\n\nRUMOURS:\n1. A customer at The Quiet Lantern bought a charm for fair weather, and it has rained on the customer's house every day since.\n2. A man called Wat has been seen in two places at once, and both Hobs have each said they have never heard of the other.\n3. Dervisa Kasmoor sent three novices away without a word of explanation.",

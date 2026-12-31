@@ -253,6 +253,36 @@ tags: [settlement, village]
 
 - La primera hogaza de cada hornada se deja en el santuario de Redwald Deities.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Llevar una ganzúa ya es delito, fuera para lo que fuera.
+  - A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado.
+- No se puede talar un árbol para venderlo sin la marca del guardabosques.
+  - El hambre lo convirtió en ley un mal año.
+- Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.
+  - Demasiados vivos hacían antes sus tratos sobre el agua.
+- El enjambre es de quien lo siga sin pisar tierra arada.
+  - Aquí un rebaño es toda la fortuna de una familia.
+
+### Quién juzga y cómo
+
+- Un consejo de los vecinos de más edad se junta en la era cuando hay algo que resolver.
+- La palabra de la guardia vale por dos testigos.
+
+### Multas y castigos
+
+- Herir a alguien a golpes: un mes de trabajo en los caminos.
+- Robar un caballo: azotes y multa de 65 torres.
+- Robar ganado: restitución de 21 torres y confesión pública de la culpa.
+- Soltar una barca o robar redes: una marca a fuego en la mano, a la vista de todos.
+- La traición: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13
@@ -325,7 +355,7 @@ RUMORES:\
 2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
 3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 
 1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
 2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
@@ -356,6 +386,10 @@ VERDAD DE LAS LEYENDAS:
 LO QUE NO CUENTA EL COMERCIO:
 
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Cuervo Paciente.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Varios de la guardia cobran un segundo sueldo del Cuervo Paciente.
 
 ## Poblaciones cercanas de este mundo
 

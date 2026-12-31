@@ -304,6 +304,37 @@ tags: [settlement, fortification]
 
 - Un cuchillo apuntando al otro lado de la mesa se toma como un desafío.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- No se puede enterrar a nadie dentro de las murallas.
+  - Se dice que, si no, los muertos no descansan.
+- Nadie puede romper un dique ni abrir una compuerta sin permiso de toda la calle.
+  - Lo que uno ensucia, todo el lugar se lo bebe.
+- Nadie puede vender armas a un forastero sin permiso escrito.
+  - Una falsa alarma sacó una vez a media guarnición en camisa de dormir.
+- Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.
+  - El clero predica que atrae la desgracia sobre todos.
+
+### Quién juzga y cómo
+
+- Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta.
+- Los testigos juran con la mano sobre el paño del altar, y pocos se atreven a mentir así.
+- Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+
+### Multas y castigos
+
+- Faltar al respeto en el templo: un día de trabajo para la persona perjudicada.
+- Robar bolsas: multa de 2 lámparas y 3 velas y devolución de lo quitado.
+- Robar herramientas: quince días remendando redes y muelles.
+- Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
+- Desertar o abrir una puerta al enemigo: destierro bajo pena de muerte, acordado entre todos.
+
+### Cómo funciona de verdad
+
+- Las faltas de un soldado suelen arreglarse sin ruido dentro de la guarnición.
+
 ## RELATO (LORE)
 
 Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente
@@ -378,7 +409,7 @@ RUMORES:\
 2\. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.\
 3\. Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 
 1\. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.\
 2\. Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla.\
@@ -416,6 +447,10 @@ VERDAD DE LAS LEYENDAS:
 
 - El Cepillo Paciente: Quien gobierna Castrum Decimum fomenta el cuento porque mantiene a la gente lejos del Cepillo Paciente después del anochecer, lo que le conviene para un asunto privado.
 - Santuario de la Lluvia Fiel: Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Castrum Decimum y nunca lo han reconocido.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Entre quienes juzgan hay al menos un amigo de los Fieles del Pozo Hondo.
 
 ## Poblaciones cercanas de este mundo
 

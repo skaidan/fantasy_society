@@ -1546,6 +1546,135 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
+        "law": {
+          "en": "No one may be arrested while the Day of the Open Council is being kept, unless blood has been spilt.",
+          "es": "No se puede detener a nadie mientras se celebra el Día del Consejo Abierto, salvo que haya habido sangre."
+        },
+        "why": {
+          "en": "Nobody wants the year remembered for a quarrel.",
+          "es": "Nadie quiere que del año se recuerde una bronca."
+        }
+      },
+      {
+        "key": "seed_grain",
+        "law": {
+          "en": "Seed grain may not be sold outside the place before sowing.",
+          "es": "Antes de la siembra no se puede vender fuera el grano de simiente."
+        },
+        "why": {
+          "en": "Hunger made it law in a bad year.",
+          "es": "El hambre lo convirtió en ley un mal año."
+        }
+      },
+      {
+        "key": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
+        "law": {
+          "en": "No one may eat or haggle on the steps of a temple.",
+          "es": "Nadie puede comer ni regatear en las escaleras de un templo."
+        },
+        "why": {
+          "en": "The temple insists, and the temple keeps the records.",
+          "es": "Lo exige el templo, y es el templo quien lleva los registros."
+        }
+      },
+      {
+        "key": "moving_a_boundary_stone_or_letting_a_herd_into_a",
+        "law": {
+          "en": "Moving a boundary stone or letting a herd into another's field is a crime.",
+          "es": "Mover un mojón o meter el ganado en campo ajeno es delito."
+        },
+        "why": {
+          "en": "Feuds over strayed beasts have outlived the beasts.",
+          "es": "Los pleitos por reses extraviadas han durado más que las reses."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The whole council sits on anything worse than a broken window, and talks until it agrees.",
+        "es": "El consejo entero juzga todo lo que pase de una ventana rota, y habla hasta ponerse de acuerdo."
+      },
+      {
+        "en": "Whoever catches the culprit brings them in, and the catching is half the proof.",
+        "es": "Quien atrapa al culpable lo trae, y haberlo atrapado ya es media prueba."
+      },
+      {
+        "en": "A condemned person may appeal once to the full assembly.",
+        "es": "Quien resulte condenado puede apelar una vez ante la asamblea en pleno."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Letting beasts into another's field",
+          "es": "Meter ganado en campo ajeno"
+        },
+        "sentence": {
+          "en": "paying a round of ale to all who saw it",
+          "es": "pagar una ronda a cuantos lo vieron"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
+        },
+        "sentence": {
+          "en": "a year in the lock-up on bread and water",
+          "es": "un año de calabozo a pan y agua"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "exile for seven years",
+          "es": "destierro por siete años"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Poisoning a well",
+          "es": "Envenenar un pozo"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "With no watch to speak of, the law is only as strong as the neighbours who back it.",
+          "es": "Sin guardia de la que hablar, la ley vale lo que valgan los vecinos que la respalden."
+        }
+      },
+      {
+        "text": {
+          "en": "Sentences grow softer in the weeks before an election or a new council.",
+          "es": "Las sentencias se ablandan en las semanas previas a una elección o a un consejo nuevo."
+        }
+      },
+      {
+        "text": {
+          "en": "Among those who judge there is at least one friend of the Courteous Thieves of Duty.",
+          "es": "Entre quienes juzgan hay al menos un amigo de los Ladrones Corteses del Arancel."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

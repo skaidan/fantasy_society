@@ -450,6 +450,38 @@ COMER Y BEBER
     En la mesa:
     - Entre la gente Aj'Snaga, al huésped se le da de comer antes de preguntarle de dónde viene.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Ninguna carga puede cruzar las puertas una vez cerradas al anochecer.
+      La muralla es lo único que nunca ha fallado al lugar.
+    - Nadie puede dar un golpe durante la Noche del Gran Faro: las viejas rencillas esperan.
+      Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+    - Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.
+      Lo pidieron los vendedores honrados.
+    - Ninguna barca puede salir del puerto con la bandera de temporal izada.
+      La gente de mar sostiene que el mar se ofende.
+    - Quien encuentre una bolsa debe pregonarlo tres días de mercado antes de quedársela.
+      Evita que las riñas pequeñas acaben en grandes.
+    - Está prohibido imprimir o copiar libelos contra quienes gobiernan.
+      A quienes gobiernan no les hace gracia que se rían de ellos.
+    Quién juzga y cómo:
+    - Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito.
+    - Se puede contratar abogado, y los buenos cuestan más que la multa.
+    - Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+    Multas y castigos:
+    - Robar herramientas: multa de 2 tronos y 6 cetros para el templo y penitencia pública.
+    - Pasar moneda falsa: diez azotes en la plaza.
+    - Vender obra mala como buena: el doble del valor, en moneda o en trabajo, a la persona perjudicada.
+    - Profanar un día sagrado: quince días remendando redes y muelles.
+    - Dejar lisiado a alguien: destierro por siete años.
+    - El contrabando: restitución de 15 tronos y 5 cetros y confesión pública de la culpa.
+    - Robar en un templo: un año de trabajo en la muralla con grilletes.
+    - La piratería o provocar naufragios: la horca.
+    Cómo funciona de verdad:
+    - A los hijos de las casas nobles rara vez se les ve en el cepo.
+    - La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Lal'raz
@@ -583,7 +615,7 @@ RUMORES:
 4. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.
 5. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir):
 1. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.
 2. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.
 3. Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento.
@@ -646,6 +678,9 @@ VERDAD DE LAS LEYENDAS:
 - Las Nueve Llaves: Lo que la leyenda omite lo guardan los Ojos bajo el Suelo en un cofre bajo las Nueve Llaves, y pagarán bien para que nadie lo examine nunca.
 - El Ábaco Firme: Ocurrió en el edificio que se alzaba aquí antes de que existiera el Ábaco Firme, que ardió una generación después. El relato se mudó sin más al edificio nuevo, y nadie se dio cuenta.
 - Altar de la Estrella Abierta: Los sacerdotes de Kassesh, The White Transcendent saben que no es verdad y lo dejan correr, porque las ofrendas que atrae pagan el tejado.
+
+QUIÉN ESTÁ COMPRADO:
+- Entre quienes juzgan hay al menos un amigo de la Sociedad del Hogar Barrido.
 
 De las notas del mundo:
 Sobre el burgo: «Founding

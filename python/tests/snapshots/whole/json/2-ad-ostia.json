@@ -3167,6 +3167,191 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "strangers_retail",
+        "law": {
+          "en": "No stranger may sell retail without the leave of the Golden Loom.",
+          "es": "Ningún forastero puede vender al menudeo sin licencia del Telar Dorado."
+        },
+        "why": {
+          "en": "The place lives by trade, and trade lives by trust.",
+          "es": "El lugar vive del comercio, y el comercio vive de la confianza."
+        }
+      },
+      {
+        "key": "working_for_pay_during_day_is_forbidden",
+        "law": {
+          "en": "Working for pay during the day of the Tourney of the Blunt Lances is forbidden.",
+          "es": "Está prohibido trabajar por un jornal durante el día del Torneo de las Lanzas Romas."
+        },
+        "why": {
+          "en": "A feast was once ruined this way, and the year that followed was a lean one.",
+          "es": "Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas."
+        }
+      },
+      {
+        "key": "a_smith_may_not_copy_a_key_from_a_print_in_wax_o",
+        "law": {
+          "en": "A smith may not copy a key from a print in wax or clay.",
+          "es": "Un herrero no puede copiar una llave a partir de un molde de cera o barro."
+        },
+        "why": {
+          "en": "A clever rogue once showed why it was needed.",
+          "es": "Un pícaro muy listo enseñó una vez por qué hacía falta."
+        }
+      },
+      {
+        "key": "arms",
+        "law": {
+          "en": "No one may sell arms to a stranger without a written permit.",
+          "es": "Nadie puede vender armas a un forastero sin permiso escrito."
+        },
+        "why": {
+          "en": "A false alarm once sent half the garrison running in their nightshirts.",
+          "es": "Una falsa alarma sacó una vez a media guarnición en camisa de dormir."
+        }
+      },
+      {
+        "key": "the_marks_of_fac_may_not_be_copied_on_any_ware",
+        "law": {
+          "en": "The marks of the Golden Loom may not be copied on any ware.",
+          "es": "No se puede imitar en ninguna mercancía la marca del Telar Dorado."
+        },
+        "why": {
+          "en": "It was passed at the request of the Golden Loom, and such requests are not refused.",
+          "es": "Se aprobó a petición del Telar Dorado, y esas peticiones no se rechazan."
+        }
+      },
+      {
+        "key": "bakers_may_not_light_their_ovens_before_the_watc",
+        "law": {
+          "en": "Bakers may not light their ovens before the watch has called the middle of the night.",
+          "es": "Los panaderos no pueden encender el horno antes de que se cante la medianoche."
+        },
+        "why": {
+          "en": "The elders insist on it, having carried the buckets themselves.",
+          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A judge named by the crown hears cases in the gatehouse when the roads let one get through.",
+        "es": "Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar."
+      },
+      {
+        "en": "A confession is wanted above all, and the questioning can go on for days.",
+        "es": "Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Brawling in the street",
+          "es": "Pelearse en la calle"
+        },
+        "sentence": {
+          "en": "sweeping the market square for three days",
+          "es": "barrer la plaza del mercado durante tres días"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Insulting a neighbour before witnesses",
+          "es": "Insultar a un vecino ante testigos"
+        },
+        "sentence": {
+          "en": "a morning in the stocks",
+          "es": "una mañana en el cepo"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Stealing tools",
+          "es": "Robar herramientas"
+        },
+        "sentence": {
+          "en": "a fortnight mending nets and quays",
+          "es": "quince días remendando redes y muelles"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Selling shoddy work as good",
+          "es": "Vender obra mala como buena"
+        },
+        "sentence": {
+          "en": "expulsion from the trade for a year",
+          "es": "expulsión del oficio durante un año"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Breaking a holy day",
+          "es": "Profanar un día sagrado"
+        },
+        "sentence": {
+          "en": "a fortnight of labour on the walls",
+          "es": "quince días de trabajo en la muralla"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Robbing a temple",
+          "es": "Robar en un templo"
+        },
+        "sentence": {
+          "en": "a year of labour on the walls in irons",
+          "es": "un año de trabajo en la muralla con grilletes"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Murder",
+          "es": "El asesinato"
+        },
+        "sentence": {
+          "en": "the gallows",
+          "es": "la horca"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "A petition to whoever rules can undo any sentence, if it gets there before the sentence is done.",
+          "es": "Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla."
+        }
+      },
+      {
+        "text": {
+          "en": "Among those who judge there is at least one friend of the Skinned Knuckles.",
+          "es": "Entre quienes juzgan hay al menos un amigo de los Nudillos Pelados."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

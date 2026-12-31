@@ -397,6 +397,37 @@ tags: [settlement, city]
 - Durante «La Noche de las Máscaras» nadie bebe antes del primer brindis.
 - Quien sirve a los demás no puede llenarse su propia copa.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas.
+  - El vecindario no aguantaba más la peste.
+- Está prohibido tocar un cuerno sin motivo, ni siquiera en broma.
+  - Una falsa alarma sacó una vez a media guarnición en camisa de dormir.
+- A los dados por dinero solo se puede jugar bajo un techo con licencia.
+  - Evita que las riñas pequeñas acaben en grandes.
+- Toda venta que pase de cierta suma es nula si no la anota un escribano.
+  - Ya se engañó demasiadas veces a los compradores.
+
+### Quién juzga y cómo
+
+- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- La palabra de la guardia vale por dos testigos.
+
+### Multas y castigos
+
+- Alborotar de noche: un día de trabajo para la persona perjudicada.
+- Robar pan o comida: multa de 6 monedas de plata y disculpa en público.
+- Pasar moneda falsa: multa de 3 monedas de oro y 8 de plata o una semana de trabajo para el pueblo.
+- Dejar lisiado a alguien: multa de 17 monedas de oro y un año de trabajo para saldarla.
+- Desertar o abrir una puerta al enemigo: la horca.
+
+### Cómo funciona de verdad
+
+- A los hijos de las casas nobles rara vez se les ve en el cepo.
+- Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad.
+
 ## RELATO (LORE)
 
 Ciudad: Fernminster

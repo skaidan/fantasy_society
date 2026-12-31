@@ -1740,6 +1740,119 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_bark_may_be_stripped_from_a_living_tree",
+        "law": {
+          "en": "No bark may be stripped from a living tree.",
+          "es": "No se puede descortezar un árbol vivo."
+        },
+        "why": {
+          "en": "Hunger made it law in a bad year.",
+          "es": "El hambre lo convirtió en ley un mal año."
+        }
+      },
+      {
+        "key": "whatever_the_sea_casts_up_must_be_declared_befor",
+        "law": {
+          "en": "Whatever the sea casts up must be declared before anyone carries it home.",
+          "es": "Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa."
+        },
+        "why": {
+          "en": "Too many sharp dealers once did their business on the water.",
+          "es": "Demasiados vivos hacían antes sus tratos sobre el agua."
+        }
+      },
+      {
+        "key": "strangers_retail",
+        "law": {
+          "en": "No stranger may sell retail without the leave of the Patient Plane.",
+          "es": "Ningún forastero puede vender al menudeo sin licencia del Cepillo Paciente."
+        },
+        "why": {
+          "en": "The honest sellers asked for it.",
+          "es": "Lo pidieron los vendedores honrados."
+        }
+      },
+      {
+        "key": "no_debt_may_be_claimed_on_day",
+        "law": {
+          "en": "No debt may be claimed on the Night of Names.",
+          "es": "No se puede reclamar ninguna deuda durante la Noche de los Nombres."
+        },
+        "why": {
+          "en": "Nobody wants the year remembered for a quarrel.",
+          "es": "Nadie quiere que del año se recuerde una bronca."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "A harbour master judges offences on the water from a desk that faces the quay.",
+        "es": "El capitán del puerto juzga las faltas de mar desde una mesa que mira al muelle."
+      },
+      {
+        "en": "The accused speaks last and may call a friend to vouch for them.",
+        "es": "El acusado habla el último y puede pedir a alguien que responda por él."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Fouling the street",
+          "es": "Ensuciar la calle"
+        },
+        "sentence": {
+          "en": "a fine of 4 bridges and an apology in public",
+          "es": "multa de 4 puentes y disculpa en público"
+        },
+        "severity": 1,
+        "fine": 40
+      },
+      {
+        "crime": {
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
+        },
+        "sentence": {
+          "en": "a brand on the hand, where all can see it",
+          "es": "una marca a fuego en la mano, a la vista de todos"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Maiming someone",
+          "es": "Dejar lisiado a alguien"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Murder",
+          "es": "El asesinato"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Around the Night of Names, offenders are often let go with a warning so as not to spoil the mood.",
+          "es": "En torno a la Noche de los Nombres a menudo se suelta a los infractores con un aviso, por no aguar la fiesta."
+        }
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Catastrophic)",

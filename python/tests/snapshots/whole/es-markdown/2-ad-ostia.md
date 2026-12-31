@@ -488,6 +488,43 @@ tags: [settlement, capital]
 - La primera hogaza de cada hornada se deja en el santuario de Romian Beliefs.
 - La primera copa de la noche se derrama en el suelo para Lepidus, The Teal Antelope.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Ningún forastero puede vender al menudeo sin licencia del Telar Dorado.
+  - El lugar vive del comercio, y el comercio vive de la confianza.
+- Está prohibido trabajar por un jornal durante el día del Torneo de las Lanzas Romas.
+  - Así se estropeó una vez una fiesta, y el año que vino fue de vacas flacas.
+- Un herrero no puede copiar una llave a partir de un molde de cera o barro.
+  - Un pícaro muy listo enseñó una vez por qué hacía falta.
+- Nadie puede vender armas a un forastero sin permiso escrito.
+  - Una falsa alarma sacó una vez a media guarnición en camisa de dormir.
+- No se puede imitar en ninguna mercancía la marca del Telar Dorado.
+  - Se aprobó a petición del Telar Dorado, y esas peticiones no se rechazan.
+- Los panaderos no pueden encender el horno antes de que se cante la medianoche.
+  - Los mayores insisten en ello: a más de uno le tocó acarrear cubos.
+
+### Quién juzga y cómo
+
+- Un juez nombrado por la corona oye las causas en la casa de la puerta cuando los caminos le dejan llegar.
+- Lo que se busca ante todo es la confesión, y el interrogatorio puede durar días.
+
+### Multas y castigos
+
+- Pelearse en la calle: barrer la plaza del mercado durante tres días.
+- Insultar a un vecino ante testigos: una mañana en el cepo.
+- Robar herramientas: quince días remendando redes y muelles.
+- Vender obra mala como buena: expulsión del oficio durante un año.
+- Profanar un día sagrado: quince días de trabajo en la muralla.
+- Dejar lisiado a alguien: dos años al remo en las barcas del puerto.
+- Robar en un templo: un año de trabajo en la muralla con grilletes.
+- El asesinato: la horca.
+
+### Cómo funciona de verdad
+
+- Una súplica a quien gobierna puede deshacer cualquier sentencia, si llega antes de que se cumpla.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia
@@ -621,7 +658,7 @@ RUMORES:\
 4\. Miembros de la Página Siguiente se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado.\
 5\. Dicen que tres familias siguen los consejos de Calvise Gunmark sobre cuándo sembrar, casarse o vender.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 
 1\. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.\
 2\. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.\
@@ -690,6 +727,10 @@ VERDAD DE LAS LEYENDAS:
 LO QUE NO CUENTA EL COMERCIO:
 
 - Los precios se pactan en privado entre gente de la Máscara Plateada antes de que abra el mercado.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Entre quienes juzgan hay al menos un amigo de los Nudillos Pelados.
 
 ## Poblaciones cercanas de este mundo
 

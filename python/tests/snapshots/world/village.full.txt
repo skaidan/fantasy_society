@@ -207,6 +207,29 @@ EATING AND DRINKING
     At table:
     - The first loaf of each batch is left at the shrine for Redwald Deities.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - Carrying a picklock is itself a crime, whatever it was for.
+      A ruler long dead disliked it, and the rule outlived the dislike.
+    - No tree may be felled for sale without the warden's mark.
+      Hunger made it law in a bad year.
+    - Whatever the sea casts up must be declared before anyone carries it home.
+      Too many sharp dealers once did their business on the water.
+    - Bees that swarm belong to whoever follows them without crossing a ploughed field.
+      A herd is a family's whole fortune here.
+    Who judges, and how:
+    - A council of the oldest householders meets at the threshing floor when there is something to settle.
+    - The word of the watch counts as two witnesses.
+    Fines and sentences:
+    - Striking someone and drawing blood: a month of work on the roads.
+    - Stealing a horse: a flogging and a fine of 89 towers.
+    - Stealing cattle: restitution of 28 towers and a public declaration of guilt.
+    - Cutting a boat adrift or stealing nets: a brand on the hand, where all can see it.
+    - Treason: the gallows, and the body shown at the gate for a day.
+    How it really works:
+    - Strangers feel the full weight of the law, and neighbours feel about half.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -13
@@ -277,7 +300,7 @@ RUMOURS:
 2. They say a bride was seen crying in the dress shop, and that it was happiness.
 3. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 2. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.
 3. The letter is about what Cedrin Fantor and Ontara Prugren share, and it holds a proposal that neither family has heard. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. The wrong house has read it and has begun to make plans. A quick visit could still save the proposal.
@@ -302,5 +325,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Behind the honest stalls, the real hand on the trade is that of the Patient Raven.
+
+WHO IS BOUGHT:
+- Several of the watch draw a second wage from the Patient Raven.
 
 ==========================================================================================

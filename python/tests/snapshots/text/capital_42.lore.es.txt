@@ -123,7 +123,7 @@ RUMORES:
 4. Serafel Fanness dejó libre a un ladrón conocido, y ahora el ladrón guía a la ronda por los callejones.
 5. Yarmila Kalbrek duerme ahora en Los Dos Cuervos, y ha vendido la casa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 1. La mayoría son huérfanos de verdad, pero unos pocos son niños entregados por parientes que no pueden mantenerlos, y la orden ha empezado a formarlos para el servicio. Un pariente ha venido a recuperar a un chico que ha mejorado, y la orden se resiste. Hace falta una audiencia justa.
 2. El emisor es un anciano que avisa a su hijo, un desertor escondido en el bosque, de que es seguro venir a por comida. El hijo se entregaría si creyera que lo perdonarían. Las autoridades no lo saben, y una palabra justa de la persona adecuada podría salvarlo.
 3. El visitante es descendiente del autor del documento y quiere ver la firma, y el archivero se negó por miedo a dañarlo. Es amable y persistente. El documento es una carta que concede a su familia un privilegio que él no sabe que posee.
@@ -192,3 +192,6 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE NO CUENTA EL COMERCIO:
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Viejo.
+
+QUIÉN ESTÁ COMPRADO:
+- Las pruebas contra El Zorro Viejo tienen la costumbre de extraviarse.

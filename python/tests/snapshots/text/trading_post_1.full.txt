@@ -235,6 +235,31 @@ EATING AND DRINKING
     At table:
     - It is bad form to leave the table before the pot is empty.
 
+LAWS AND PUNISHMENTS
+------------------------------------------------------------------------------------------
+    What is forbidden here:
+    - Swearing a false oath by anything holy is a crime, even over a trifle.
+      It has been so since before anyone can remember, and nobody wishes to be the first to test it.
+    - No innkeeper may keep a traveller's baggage against a debt for more than a week.
+      The dues that come of it pay for the street lamps and the watch.
+    - Drawing more than two skins a day from the common well is forbidden.
+      What one person fouls, the whole place drinks.
+    - Working for pay during the Day of Sweet Water is forbidden.
+      A feast was once ruined this way, and the year that followed was a lean one.
+    Who judges, and how:
+    - The lord's steward judges at the great table of the manor, with the accused standing.
+    - A confession is wanted above all, and the questioning can go on for days.
+    - Anything sworn on a holy thing goes to the temple, whoever judges the rest.
+    Fines and sentences:
+    - Disrespect at the temple: a day of work for whoever was wronged.
+    - Striking someone and drawing blood: a fine of 2 gold and 1 silver or a week of work for the town.
+    - Stealing a horse: restitution of 96 gold and a public declaration of guilt.
+    - Forging a seal or a contract: the loss of a finger, though only in the worst cases.
+    - Smuggling: a flogging and a fine of 10 gold.
+    - Robbery with violence on the road: the gallows, and the body shown at the gate for a day.
+    How it really works:
+    - Around the Day of Sweet Water, offenders are often let go with a warning so as not to spoil the mood.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1
@@ -306,7 +331,7 @@ RUMOURS:
 2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.
 3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 1. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
 2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 3. It is true, and Savrin Colgarn knows it: he has steered Delric Coldun's decisions for years and Delric Coldun prefers it so. If Savrin Colgarn leaves or changes sides, Delric Coldun will be lost, and several people are waiting for that day.
@@ -340,5 +365,8 @@ LEGEND TRUTHS:
 
 TRADE SECRETS:
 - Behind the honest stalls, the real hand on the trade is that of the Silver Fox.
+
+WHO IS BOUGHT:
+- Pardons can be had from the temple for a generous enough offering.
 
 ==========================================================================================

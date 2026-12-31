@@ -236,6 +236,32 @@ COMER Y BEBER
     - Infusión de hierbabuena
       Se sirve desde lo alto para que haga espuma; es lo que la gente pide sin mirar la pizarra.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - En el día sagrado no se compra ni se vende.
+      El clero predica que atrae la desgracia sobre todos.
+    - Sacar el acero en una boda, un entierro o un mercado dobla el castigo.
+      Lo dejaron escrito quienes mandaban en otro tiempo, y nadie se ha atrevido a tacharlo.
+    - Nadie puede dormir en un portal que no sea suyo.
+      A alguien que gobernó hace mucho le molestaba, y la norma sobrevivió al enfado.
+    - Los panaderos no pueden encender el horno antes de que se cante la medianoche.
+      Los mayores insisten en ello: a más de uno le tocó acarrear cubos.
+    Quién juzga y cómo:
+    - Un juez electo sirve un año en la sala pública y no puede repetir dos seguidos.
+    - Bastan dos testigos que coincidan; uno solo es habladuría.
+    - Quien resulte condenado puede apelar una vez ante la asamblea en pleno.
+    Multas y castigos:
+    - Vender de menos: multa de 6 monedas de plata y pérdida de la mercancía.
+    - Herir a alguien a golpes: multa de 2 monedas de oro y 2 de plata para el herido, más lo que cueste curarle.
+    - Resistirse a la guardia: un mes de trabajo en los caminos.
+    - Robar un caballo: restitución de 99 monedas de oro y confesión pública de la culpa.
+    - Dejar lisiado a alguien: multa de 10 monedas de oro y 5 de plata y un año de trabajo para saldarla.
+    - Falsificar un sello o un contrato: un año de calabozo a pan y agua.
+    - El asesinato: destierro y borrado de su nombre de los registros.
+    Cómo funciona de verdad:
+    - Hay tan pocos casos que un juicio es una fiesta para todo el lugar.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Drethwaste
@@ -312,7 +338,7 @@ RUMORES:
 2. Se dice que un mercader enterró toda su fortuna bajo una duna y murió antes de marcar el lugar, y la duna se ha movido desde entonces una milla.
 3. Detuvieron en el camino un carro del Puño Negro y solo llevaba versos copiados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. A la familia la acusan de haber causado una muerte, injustamente, pues al muerto le falló el corazón. Sus parientes difundieron la acusación para obtener una compensación, y los vecinos la creen a medias. Una investigación justa disiparía la sospecha, si alguien se atreve a pedirla.
 2. La fortuna no está bajo ninguna duna sino en la casa del mercader, tras un tabique falso, y sus herederos no han mirado porque creen la historia. Un visitante listo que inspeccionara la casa podría hallarla. Los herederos la compartirían con quien ayudara.
 3. Rikena Dredren dirige El Puño Negro con un solo objetivo: sacar de la cárcel a un deudor que se pudre allí. Actúa escribiendo sus demandas en las paredes por la noche. Los versos nombran a un casero, y los copistas son niños del barrio que trabajan por unas monedas. El casero lo sabe y quiere que se nombre a los copistas. Una palabra amable a los niños se agradecería.
@@ -348,5 +374,8 @@ VERDAD DE LAS LEYENDAS:
 - La Herradura Silenciosa: Lo que se enseña como prueba lo hizo, hace menos de una vida, un artesano local, a quien pagaron para que no lo contara.
 - El Dedal Firme: Quien ejerce la justicia en Drethwaste guarda un expediente cerrado sobre el asunto y se ha negado dos veces a dejar que alguien lo lea.
 - Templo de la Vela Paciente: Un descendiente de quien está en el centro de la historia vive en Drethwaste sin saberlo, y una carta que lo cambiará ya está en camino.
+
+QUIÉN ESTÁ COMPRADO:
+- Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
 
 ==========================================================================================

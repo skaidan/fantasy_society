@@ -289,6 +289,36 @@ tags: [settlement, villa]
 - No one drinks before the first toast during the Jubilee of Debtors.
 - Stale bread is never thrown away, and wasting it brings bad luck.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- Carrying a covered lantern by the water or the back lanes after midnight is forbidden.
+  - The night trade had grown too bold.
+- Whistling on the quay is forbidden while the boats are out.
+  - The harbour silts up, and dredging it costs a fortune.
+- Nothing is bought or sold on the holy day.
+  - The temple insists, and the temple keeps the records.
+
+### Who judges, and how
+
+- The benches of the public hall fill on market days, when the court sits with the doors open.
+- Anyone may speak, but a liar pays the penalty the accused would have paid.
+
+### Fines and sentences
+
+- Public drunkenness: sweeping the market square for three days.
+- Stealing bread or food: a night locked in the guardhouse.
+- Stealing tools: a fortnight mending nets and quays.
+- Striking someone and drawing blood: a month of work on the roads.
+- Breaking a sworn promise of peace: two days in the stocks on market days.
+- Burglary of a house: two years at the oars of the harbour boats.
+- Piracy or wrecking: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- Anyone who reaches the temple door in time is safe for three nights.
+
 ## NARRATIVE (LORE)
 
 Villa: Ad Traiectum
@@ -367,7 +397,7 @@ RUMOURS:\
 2\. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\
 3\. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
 
 1\. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.\
 2\. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.\
@@ -411,6 +441,10 @@ LEGEND TRUTHS:
 TRADE SECRETS:
 
 - Behind the honest stalls, the real hand on the trade is that of the Old Fox.
+
+WHO IS BOUGHT:
+
+- Evidence against the Old Fox has a way of going missing.
 
 # Ad Traiectum (español)
 
@@ -693,6 +727,36 @@ TRADE SECRETS:
 - Durante «El Jubileo de los Deudores» nadie bebe antes del primer brindis.
 - El pan duro no se tira nunca, y desperdiciarlo trae mala suerte.
 
+## LEYES Y CASTIGOS
+
+### Qué está prohibido
+
+- Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones.
+  - El trajín nocturno se había envalentonado demasiado.
+- Está prohibido silbar en el muelle mientras las barcas están fuera.
+  - El puerto se ciega, y dragarlo cuesta una fortuna.
+- En el día sagrado no se compra ni se vende.
+  - Lo exige el templo, y es el templo quien lleva los registros.
+
+### Quién juzga y cómo
+
+- Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan.
+- Cualquiera puede declarar, pero quien mienta carga con la pena que habría caído sobre el acusado.
+
+### Multas y castigos
+
+- Embriaguez pública: barrer la plaza del mercado durante tres días.
+- Robar pan o comida: una noche encerrado en el cuerpo de guardia.
+- Robar herramientas: quince días remendando redes y muelles.
+- Herir a alguien a golpes: un mes de trabajo en los caminos.
+- Romper una paz jurada: dos días de mercado en el cepo.
+- Allanar una casa para robar: dos años al remo en las barcas del puerto.
+- La piratería o provocar naufragios: la horca, y el cuerpo expuesto un día en la puerta.
+
+### Cómo funciona de verdad
+
+- Quien alcanza a tiempo la puerta del templo está a salvo tres noches.
+
 ## RELATO (LORE)
 
 Villa: Ad Traiectum
@@ -771,7 +835,7 @@ RUMORES:\
 2\. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\
 3\. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
 
 1\. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.\
 2\. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.\
@@ -815,3 +879,7 @@ VERDAD DE LAS LEYENDAS:
 LO QUE NO CUENTA EL COMERCIO:
 
 - Tras los puestos honrados, quien de verdad mueve el comercio es la gente del Zorro Viejo.
+
+QUIÉN ESTÁ COMPRADO:
+
+- Las pruebas contra El Zorro Viejo tienen la costumbre de extraviarse.

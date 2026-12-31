@@ -494,6 +494,42 @@ tags: [settlement, capital]
 
 - The Kentian will not eat the first catch of spring, which is returned to the water.
 
+## LAWS AND PUNISHMENTS
+
+### What is forbidden here
+
+- No bark may be stripped from a living tree.
+  - The old boundaries were paid for in bruises.
+- No one may shout, sing or bang pots in the street after the last bell.
+  - It began with one incident that nobody will describe in full.
+- Bread may not be sold by eye: it must go on the scale if the buyer asks.
+  - The place lives by trade, and trade lives by trust.
+- Ballast may not be thrown into the harbour.
+  - A boat was lost this way, and the families have not forgotten.
+- Drawing steel at a wedding, a funeral or a market doubles the penalty.
+  - The last time blades came out in a crowd, the wrong man died.
+- Nothing is bought or sold on the holy day.
+  - The clergy preach that it draws bad luck on everyone.
+
+### Who judges, and how
+
+- The crown's court sits at dawn on the first day of each month, and latecomers wait a month.
+- Witnesses swear with a hand on the altar cloth, and few dare lie that way.
+- A wronged party may accept a payment and drop the case, and many do.
+
+### Fines and sentences
+
+- Brawling in the street: a morning in the stocks.
+- Burglary of a house: restitution of 31 towers and a public declaration of guilt.
+- Maiming someone: a year of labour on the walls in irons.
+- Forging a seal or a contract: a brand on the hand, where all can see it.
+- Robbing a temple: two years at the oars of the harbour boats.
+- Piracy or wrecking: the gallows, and the body shown at the gate for a day.
+
+### How it really works
+
+- Money buys a good speaker, and a good speaker buys a lot.
+
 ## NARRATIVE (LORE)
 
 Capital: Millminster
@@ -629,7 +665,7 @@ RUMOURS:\
 4\. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.\
 5\. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
 
 1\. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.\
 2\. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.\
@@ -695,6 +731,10 @@ LEGEND TRUTHS:
 - The Watchful Banner: Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Kolben Dalmoor has already been to see them.
 - The Quiet Whisper: The ruler of Millminster encourages the tale because it keeps people away from the Quiet Whisper after dark, which suits a private arrangement.
 - Cathedral of the Faithful Rain: Within the Copper Moon the gravediggers know that the grave in the story was dug twice, and which of the two is empty.
+
+WHO IS BOUGHT:
+
+- Two of the richest households keep a list of who has been paid and how much.
 
 ## Nearby towns in this world
 

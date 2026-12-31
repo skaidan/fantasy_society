@@ -446,6 +446,38 @@ COMER Y BEBER
     En la mesa:
     - La gente Aj'Snaga nunca da la vuelta al pescado en el plato, por miedo a hundir una barca.
 
+LEYES Y CASTIGOS
+------------------------------------------------------------------------------------------
+    Qué está prohibido:
+    - Toda venta que pase de cierta suma es nula si no la anota un escribano.
+      El lugar vive del comercio, y el comercio vive de la confianza.
+    - Está prohibido vender amuletos a la vista de la puerta del templo.
+      El clero predica que atrae la desgracia sobre todos.
+    - Nadie puede tener un gallo dentro del pueblo.
+      Una criatura salió herida una vez, y la norma es de aquella semana.
+    - No se puede abrir un pozo a menos de veinte pasos de una letrina o una curtiduría.
+      El molino, la colada y el ganado dependen de la misma corriente.
+    - La gente del común no puede llevar cuellos de piel ni hebillas doradas.
+      Evita que las riñas pequeñas acaben en grandes.
+    - Está prohibido imprimir o copiar libelos contra quienes gobiernan.
+      A quienes gobiernan no les hace gracia que se rían de ellos.
+    Quién juzga y cómo:
+    - Jueces con bonete rojo ocupan el alto tribunal, con un estrado para cada clase de delito.
+    - Se puede contratar abogado, y los buenos cuestan más que la multa.
+    - Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral.
+    Multas y castigos:
+    - Robar herramientas: multa de 2 tronos y 6 cetros para el templo y penitencia pública.
+    - Pasar moneda falsa: diez azotes en la plaza.
+    - Vender obra mala como buena: expulsión del oficio durante un año.
+    - Profanar un día sagrado: quince días remendando redes y muelles.
+    - Dejar lisiado a alguien: una marca a fuego en la mano, a la vista de todos.
+    - El contrabando: restitución de 15 tronos y 5 cetros y confesión pública de la culpa.
+    - Robar en un templo: dos años al remo en las barcas del puerto.
+    - La piratería o provocar naufragios: la horca.
+    Cómo funciona de verdad:
+    - A los hijos de las casas nobles rara vez se les ve en el cepo.
+    - La mayoría de los asuntos se arreglan con un apretón de manos antes de que nadie acuse formalmente.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Lal'raz
@@ -579,7 +611,7 @@ RUMORES:
 4. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.
 5. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.
 2. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.
 3. Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento.
@@ -642,5 +674,8 @@ VERDAD DE LAS LEYENDAS:
 - Las Nueve Llaves: Lo que la leyenda omite lo guardan los Ojos bajo el Suelo en un cofre bajo las Nueve Llaves, y pagarán bien para que nadie lo examine nunca.
 - El Ábaco Firme: Ocurrió en el edificio que se alzaba aquí antes de que existiera el Ábaco Firme, que ardió una generación después. El relato se mudó sin más al edificio nuevo, y nadie se dio cuenta.
 - Altar de la Estrella Abierta: Los sacerdotes de Kassesh, The White Transcendent saben que no es verdad y lo dejan correr, porque las ofrendas que atrae pagan el tejado.
+
+QUIÉN ESTÁ COMPRADO:
+- Entre quienes juzgan hay al menos un amigo de la Sociedad del Hogar Barrido.
 
 ==========================================================================================

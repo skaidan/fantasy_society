@@ -1206,6 +1206,130 @@
     "more": 0,
     "customs": []
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_one_may_be_arrested_while_feast_is_being_kept",
+        "law": {
+          "en": "No one may be arrested while the Night of Masks is being kept, unless blood has been spilt.",
+          "es": "No se puede detener a nadie mientras se celebra la Noche de las Máscaras, salvo que haya habido sangre."
+        },
+        "why": {
+          "en": "Nobody wants the year remembered for a quarrel.",
+          "es": "Nadie quiere que del año se recuerde una bronca."
+        }
+      },
+      {
+        "key": "bees_that_swarm_belong_to_whoever_follows_them_w",
+        "law": {
+          "en": "Bees that swarm belong to whoever follows them without crossing a ploughed field.",
+          "es": "El enjambre es de quien lo siga sin pisar tierra arada."
+        },
+        "why": {
+          "en": "Feuds over strayed beasts have outlived the beasts.",
+          "es": "Los pleitos por reses extraviadas han durado más que las reses."
+        }
+      },
+      {
+        "key": "the_hearths_must_be_banked_before_the_last_bell",
+        "law": {
+          "en": "The hearths must be banked before the last bell.",
+          "es": "Los hogares deben quedar cubiertos antes del último toque de campana."
+        },
+        "why": {
+          "en": "The elders insist on it, having carried the buckets themselves.",
+          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+        }
+      },
+      {
+        "key": "carrying_a_covered_lantern_by_the_water_or_the_b",
+        "law": {
+          "en": "Carrying a covered lantern by the water or the back lanes after midnight is forbidden.",
+          "es": "Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones."
+        },
+        "why": {
+          "en": "The night trade had grown too bold.",
+          "es": "El trajín nocturno se había envalentonado demasiado."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The eldest of the temple hears disputes in a side chapel, and most people accept the answer.",
+        "es": "Quien preside el templo oye las disputas en una capilla lateral, y casi todo el mundo acepta la respuesta."
+      },
+      {
+        "en": "Proof is whatever the crowd believes, so a good speaker is worth a lot.",
+        "es": "Es prueba lo que la multitud se crea, así que saber hablar vale mucho."
+      },
+      {
+        "en": "Anything sworn on a holy thing goes to the temple, whoever judges the rest.",
+        "es": "Todo lo jurado sobre algo sagrado pasa al templo, juzgue quien juzgue lo demás."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Picking a pocket",
+          "es": "Robar bolsas"
+        },
+        "sentence": {
+          "en": "twice the value in coin or in work, to the one who was wronged",
+          "es": "el doble del valor, en moneda o en trabajo, a la persona perjudicada"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a fine of 1 gold and 2 silver and nobody trading with them until it is paid",
+          "es": "multa de 1 moneda de oro y 2 de plata y nadie le vende nada hasta que pague"
+        },
+        "severity": 2,
+        "fine": 120
+      },
+      {
+        "crime": {
+          "en": "Breaking a holy day",
+          "es": "Profanar un día sagrado"
+        },
+        "sentence": {
+          "en": "two days in the stocks on market days",
+          "es": "dos días de mercado en el cepo"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Poisoning a well",
+          "es": "Envenenar un pozo"
+        },
+        "sentence": {
+          "en": "the gallows",
+          "es": "la horca"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Strangers feel the full weight of the law, and neighbours feel about half.",
+          "es": "Al forastero le cae todo el peso de la ley; al vecino, más o menos la mitad."
+        }
+      },
+      {
+        "text": {
+          "en": "Evidence against the Crumb Thieves has a way of going missing.",
+          "es": "Las pruebas contra Los Ladrones de Migas tienen la costumbre de extraviarse."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Plague - Disease outbreak (Minor)",

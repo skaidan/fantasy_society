@@ -117,7 +117,7 @@ RUMORES:
 4. Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio.
 5. La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
 1. Su viuda falsifica su firma para mantener la casa, y la casa lo ha permitido en silencio por compasión. La cuenta está casi vacía. Un escribiente nuevo que no lo sabe ha empezado a preguntar. Cabe arreglarlo con discreción, o regularizarlo.
 2. Vio algo en el último viaje, un pequeño grupo de hombres armados acampados donde no pasa ningún camino, y no quiere llevar a nadie cerca de ellos otra vez. Los hombres son desterrados que se esconden de un señor. No pretenden hacer daño, pero lo harían a un testigo.
 3. El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre.
@@ -172,3 +172,6 @@ VERDAD DE LAS LEYENDAS:
 - El Cepillo Firme: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Jevran Yenkamp lleva en privado la cuenta de las fechas.
 - El Libro Plateado: Tras la leyenda hay un remedio real, y unos pocos de los Prestamistas de la Mesa Larga aún lo preparan en secreto, porque funciona demasiado bien para venderlo.
 - Santuario de la Piedra Olvidada: Un descendiente de quien está en el centro de la historia vive en Midcourt sin saberlo, y una carta que lo cambiará ya está en camino.
+
+QUIÉN ESTÁ COMPRADO:
+- Entre quienes juzgan hay al menos un amigo del Brindis del Rey Ausente.

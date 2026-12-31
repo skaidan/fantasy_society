@@ -3061,6 +3061,153 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "no_thatch_may_be_laid_within_the_built_up_street",
+        "law": {
+          "en": "No thatch may be laid within the built-up streets.",
+          "es": "No se puede techar con paja en las calles más apretadas."
+        },
+        "why": {
+          "en": "The elders insist on it, having carried the buckets themselves.",
+          "es": "Los mayores insisten en ello: a más de uno le tocó acarrear cubos."
+        }
+      },
+      {
+        "key": "whistling_on_the_quay_is_forbidden_while_the_boa",
+        "law": {
+          "en": "Whistling on the quay is forbidden while the boats are out.",
+          "es": "Está prohibido silbar en el muelle mientras las barcas están fuera."
+        },
+        "why": {
+          "en": "Sailors hold that the sea takes offence.",
+          "es": "La gente de mar sostiene que el mar se ofende."
+        }
+      },
+      {
+        "key": "no_one_may_sell_wholesale_without_telling_fac_th",
+        "law": {
+          "en": "No one may sell wholesale without telling the Black Coin the price first.",
+          "es": "Nadie puede vender al por mayor sin avisar antes a la Moneda Negra del precio."
+        },
+        "why": {
+          "en": "Buyers were cheated one time too many.",
+          "es": "Ya se engañó demasiadas veces a los compradores."
+        }
+      },
+      {
+        "key": "tanners_and_dyers_may_only_work_downwind_of_the_",
+        "law": {
+          "en": "Tanners and dyers may only work downwind of the houses.",
+          "es": "Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas."
+        },
+        "why": {
+          "en": "The water and the air of the whole street depend on it.",
+          "es": "De ello dependen el agua y el aire de toda la calle."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The benches of the public hall fill on market days, when the court sits with the doors open.",
+        "es": "Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan."
+      },
+      {
+        "en": "Advocates may be hired, and the good ones cost more than the fine.",
+        "es": "Se puede contratar abogado, y los buenos cuestan más que la multa."
+      },
+      {
+        "en": "Quarrels between crews are left to the captains, who meet on a neutral deck.",
+        "es": "Las riñas entre tripulaciones quedan en manos de los patrones, que se reúnen en una cubierta neutral."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Stealing bread or food",
+          "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "an afternoon on the pillory with a sign round the neck",
+          "es": "una tarde en la picota con un cartel al cuello"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Disrespect at the temple",
+          "es": "Faltar al respeto en el templo"
+        },
+        "sentence": {
+          "en": "a night locked in the guardhouse",
+          "es": "una noche encerrado en el cuerpo de guardia"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "two days in the stocks on market days",
+          "es": "dos días de mercado en el cepo"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Selling shoddy work as good",
+          "es": "Vender obra mala como buena"
+        },
+        "sentence": {
+          "en": "a fine of 2 gold and 1 silver and the loss of the goods",
+          "es": "multa de 2 monedas de oro y 1 de plata y pérdida de la mercancía"
+        },
+        "severity": 2,
+        "fine": 210
+      },
+      {
+        "crime": {
+          "en": "Stealing a horse",
+          "es": "Robar un caballo"
+        },
+        "sentence": {
+          "en": "a fine of 135 gold and a year of work to pay it off",
+          "es": "multa de 135 monedas de oro y un año de trabajo para saldarla"
+        },
+        "severity": 3,
+        "fine": 13500
+      },
+      {
+        "crime": {
+          "en": "Treason",
+          "es": "La traición"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "The law is strict on paper and tired in the street.",
+          "es": "La ley es severa sobre el papel y va cansada por la calle."
+        }
+      },
+      {
+        "text": {
+          "en": "Evidence against the Old Fox has a way of going missing.",
+          "es": "Las pruebas contra El Zorro Viejo tienen la costumbre de extraviarse."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 4,
     "government_buildings": [

@@ -1716,6 +1716,147 @@
       }
     ]
   },
+  "laws": {
+    "rules": [
+      {
+        "key": "carrying_a_covered_lantern_by_the_water_or_the_b",
+        "law": {
+          "en": "Carrying a covered lantern by the water or the back lanes after midnight is forbidden.",
+          "es": "Está prohibido andar pasada la medianoche con un farol tapado por las orillas o los callejones."
+        },
+        "why": {
+          "en": "The night trade had grown too bold.",
+          "es": "El trajín nocturno se había envalentonado demasiado."
+        }
+      },
+      {
+        "key": "whistling_on_the_quay_is_forbidden_while_the_boa",
+        "law": {
+          "en": "Whistling on the quay is forbidden while the boats are out.",
+          "es": "Está prohibido silbar en el muelle mientras las barcas están fuera."
+        },
+        "why": {
+          "en": "The harbour silts up, and dredging it costs a fortune.",
+          "es": "El puerto se ciega, y dragarlo cuesta una fortuna."
+        }
+      },
+      {
+        "key": "holy_day",
+        "law": {
+          "en": "Nothing is bought or sold on the holy day.",
+          "es": "En el día sagrado no se compra ni se vende."
+        },
+        "why": {
+          "en": "The temple insists, and the temple keeps the records.",
+          "es": "Lo exige el templo, y es el templo quien lleva los registros."
+        }
+      }
+    ],
+    "justice": [
+      {
+        "en": "The benches of the public hall fill on market days, when the court sits with the doors open.",
+        "es": "Los días de mercado, cuando el tribunal juzga a puertas abiertas, los bancos de la sala pública se llenan."
+      },
+      {
+        "en": "Anyone may speak, but a liar pays the penalty the accused would have paid.",
+        "es": "Cualquiera puede declarar, pero quien mienta carga con la pena que habría caído sobre el acusado."
+      }
+    ],
+    "penalties": [
+      {
+        "crime": {
+          "en": "Public drunkenness",
+          "es": "Embriaguez pública"
+        },
+        "sentence": {
+          "en": "sweeping the market square for three days",
+          "es": "barrer la plaza del mercado durante tres días"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Stealing bread or food",
+          "es": "Robar pan o comida"
+        },
+        "sentence": {
+          "en": "a night locked in the guardhouse",
+          "es": "una noche encerrado en el cuerpo de guardia"
+        },
+        "severity": 1
+      },
+      {
+        "crime": {
+          "en": "Stealing tools",
+          "es": "Robar herramientas"
+        },
+        "sentence": {
+          "en": "a fortnight mending nets and quays",
+          "es": "quince días remendando redes y muelles"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Striking someone and drawing blood",
+          "es": "Herir a alguien a golpes"
+        },
+        "sentence": {
+          "en": "a month of work on the roads",
+          "es": "un mes de trabajo en los caminos"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Breaking a sworn promise of peace",
+          "es": "Romper una paz jurada"
+        },
+        "sentence": {
+          "en": "two days in the stocks on market days",
+          "es": "dos días de mercado en el cepo"
+        },
+        "severity": 2
+      },
+      {
+        "crime": {
+          "en": "Burglary of a house",
+          "es": "Allanar una casa para robar"
+        },
+        "sentence": {
+          "en": "two years at the oars of the harbour boats",
+          "es": "dos años al remo en las barcas del puerto"
+        },
+        "severity": 3
+      },
+      {
+        "crime": {
+          "en": "Piracy or wrecking",
+          "es": "La piratería o provocar naufragios"
+        },
+        "sentence": {
+          "en": "the gallows, and the body shown at the gate for a day",
+          "es": "la horca, y el cuerpo expuesto un día en la puerta"
+        },
+        "severity": 4
+      }
+    ],
+    "practice": [
+      {
+        "text": {
+          "en": "Anyone who reaches the temple door in time is safe for three nights.",
+          "es": "Quien alcanza a tiempo la puerta del templo está a salvo tres noches."
+        }
+      },
+      {
+        "text": {
+          "en": "Evidence against the Old Fox has a way of going missing.",
+          "es": "Las pruebas contra El Zorro Viejo tienen la costumbre de extraviarse."
+        },
+        "secret": true
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Villa: Ad Traiectum\n\nLOCATION: Coast\nAGE: Recent\nSPECIALTY: Agriculture - Community farming\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nNo wall closes the place in. It has no market, merchant house or workshop. As for the rest, it has no guardhouse, administrative building or noble estate.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Militia\n- Crime Rate: Very High\n- Wealth: Poor\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Tinker, Bank, Carpenter, Leatherworker, Scribe, Blacksmith, Butcher, Mason, Baker, Tailor, Weaver, Stables, Healer\nServices: none\nWorship: Sacred Site\n\nNOTABLE PLACES:\nNot to be missed is The Stubborn Spark, a smithy. The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door. Two swords forged here for people who share a birthday are said to cut only when held together, and those two have never been seen apart.\n\nA healer's house is called The Seven Herbs. A low hum comes from the back room, where something is always being ground in a mortar. Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.\n\nThen there is The Forgotten Hand, a sacred site. Everything near it is covered in a fine moss the colour of old copper, even the stones that have been moved. It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.\n\nPEOPLE:\nIlvarra Silmont (41) stands at the head of Ad Traiectum as a reeve. She lives in hope of being able to make the lantern that wins the evening of lights. She is the head of the Silmont family, craftsfolk, and has a 23-year-old daughter at home. Those who meet her notice that she catches the eye of the one person in a room who is trying not to be noticed.\n\nUlmero Edelkell, aged 39, is the militia captain, who sees that the rules of Ad Traiectum are kept. He comes from the Edelkell family, common folk, and shares a home with his father. He would give a great deal to spend a whole day on foot with no thought of arriving. People say that he prefers to talk a quarrel out and hates to be thanked for it.\n\nBrenna Ilmarek, an elderly woman, keeps The Forgotten Hand and leads the prayers there. She keeps her home with a 51-year-old daughter and a granddaughter. The Ilmarek family are people of little means. She is someone who does not set a hat on a bed or a loaf upside down. She has made up her mind to be believed by somebody who has not believed anything for years.\n\nBrivane Fradorn works as a nailsmith at The Stubborn Spark, and is 55 years old. She is the sort who never throws away a bent nail, a scrap of leather or a broken wheel. More than anything, she wants to find out why the old oak never loses its leaves in autumn. She leads the Fradorn family, craftsfolk, and lives with two daughters.\n\nUlmira Tarnmoor has seen 53 winters, and has charge of The Seven Herbs as an infirmarian. She hopes to keep a patient's secret and be trusted with another. The first thing you notice is that she prefers an honest groan to a false cure. She belongs to the Tarnmoor family, craftsfolk, and keeps a household with her wife.\n\nAt 55, Lanrin Edelkell wears no title in Ad Traiectum, yet as an old campaigner speaks for many. What he wants most is to make a soldier of somebody who has never held a blade. He is the father of Ulmero Edelkell, who heads the Edelkell family. One learns quickly that he dislikes a feather bed, a soft chair and a long speech.\n\nIt is worth asking after Quentar Hendrake, a man in his early forties, who has no official say in Ad Traiectum, but as a wealthy merchant his word carries. His people, the Hendrake family, are merchants. At home he has his wife and a 1-year-old son. There is one thing to know: he saves every nail, scrap and offcut \"for later\", and never finds a later. He would like nothing better than to have enough stock for the feast and nothing left after.\n\nAmong those who matter here is Carine Marskoven, 42, who holds no title in Ad Traiectum, but as a sellsword captain is the one people listen to. It is hard to miss that she eats last and eats fast. She comes of the Marskoven family, people of little means, and shares her table with her husband and a 24-year-old son. She means to lose the weight of a heavy habit.\n\nFACTIONS:\nThe Grey Shield, a circle of the guard, takes its lead from Ulmero Edelkell, a militia captain. Its people are working to take the families of the jailed under its protection until the trial. Some listen when it speaks, though most do not. The Grey Shield sheltered the family of Brivane Fradorn through a hard winter, and Brivane Fradorn speaks of The Grey Shield as family. The Grey Shield and Ulmira Tarnmoor each claim the same bequest, left for the good of the place.\n\nCarine Marskoven, a sellsword captain, leads The Bare Cupboard Order, a league of debtors. It can count on Ulmira Tarnmoor and Lanrin Edelkell. Its opinion is asked for more often than it is ignored. It wants to hire a good advocate to speak for the poorest debtors before the court. The Friends of the Forgotten Dead has not yet paid The Bare Cupboard Order for the tools lent to rebuild after the fire.\n\nQuentar Hendrake, a wealthy merchant, speaks for The Friends of the Forgotten Dead, a brotherhood of gravediggers. It barely makes itself felt here. It has Ulmira Tarnmoor and Lanrin Edelkell among its own. Its aim is to win the plain thanks of the people for work that nobody wants.\n\nSome ties between neighbours are common knowledge. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. Lanrin Edelkell borrowed the cost of a wedding feast from Ilvarra Silmont and pays it back a coin at a time. Quentar Hendrake sold Carine Marskoven a sick ox and never apologised. Brivane Fradorn and Carine Marskoven compete every year to lay the best table at the same feast.\n\nFESTIVALS AND CUSTOMS:\nThe Day of the Apprentices (summer): For one day the apprentices of Ad Traiectum give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.\n\nThe Feast of Master Awl (autumn): The faithful of Ad Traiectum gather in the great hall of the temple for a long procession of banners and incense in honour of Master Awl. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Brenna Ilmarek (pilgrim guide) is the one who gives the signal to begin.\n\nThe Jubilee of Debtors (winter): The league of debtors marches to the market cross with a long list and a drum, and the lenders of Ad Traiectum are asked to cancel the oldest debt on it. Those who agree are given a garland, and the others must hear their names read loudly. On the day, the last word belongs to the members of The Bare Cupboard Order. This year a lender has sworn to refuse, and the crowd has sworn to wait outside his door.\n\nCustoms:\n- Anyone cured at The Seven Herbs leaves a plant for its garden when they are well, and the beds are said to have more varieties than all the books. The healers know every plant by the name of its giver.\n- Whenever a child is born, a young tree is planted at the edge of Ad Traiectum, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.\n\nRUMOURS:\n1. A customer returned a tool to The Stubborn Spark saying it was cursed, and since then three more have come back with the same complaint.\n2. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\n3. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.",
