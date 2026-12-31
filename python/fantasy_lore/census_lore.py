@@ -8,6 +8,7 @@ from collections import Counter
 from functools import cache
 
 from . import society_prof_more, society_roles, society_work
+from .glance import glance_lines
 from .i18n import Language, district_name
 from .models import Settlement
 from .report import Fields, Item, Items, Section
@@ -102,8 +103,11 @@ def census_section(s: Settlement, language: Language) -> str:
     return f"{HEADING[language]}:\n" + " ".join(parts)
 
 
-def census_report_section(s: Settlement, language: Language) -> Section | None:
-    """The census for the full report: totals, then the households one person per line."""
+def census_report_section(
+    s: Settlement, language: Language, *, players: bool = False
+) -> Section | None:
+    """The census for the full report: totals, then the households with each person and their
+    look, voice and habit."""
     if not s.society.census:
         return None
     en = language is Language.EN
@@ -156,9 +160,13 @@ def census_report_section(s: Settlement, language: Language) -> Section | None:
         for m in h.members:
             kin = word[m.kinship][1 if m.gender == "f" else 0]
             work = m.occupation.get(language)
-            members.append(f"{m.name}, {m.age}: {kin}" + (f", {work}" if work else ""))
+            line = f"{m.name}, {m.age}: {kin}" + (f", {work}" if work else "")
+            members.append(Item(line, glance_lines(m.glance, language, players=players)))
         households.append(
-            Item(f"{h.surname} ({STANDING_NAME[language][h.standing]}){where}", tuple(members))
+            Item(
+                f"{h.surname} ({STANDING_NAME[language][h.standing]}){where}",
+                members=tuple(members),
+            )
         )
     blocks.append(
         Items(tuple(households), "HOUSEHOLDS" if en else "HOGARES", "bare", detail_indent=8)

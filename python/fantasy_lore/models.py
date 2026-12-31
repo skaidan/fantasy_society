@@ -165,6 +165,17 @@ class NotablePlace:
 
 
 @dataclass
+class Glance:
+    """What a game master needs to play somebody on the spot (see ``glance``). ``plain`` is a
+    harmless habit for the players' copy when ``habit`` betrays a secret, else empty."""
+
+    look: LocalizedText
+    voice: LocalizedText
+    habit: LocalizedText
+    plain: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
 class Person:
     """A key character of the settlement.
 
@@ -187,6 +198,7 @@ class Person:
     secret: LocalizedText
     district: int | None = None
     place: int | None = None
+    glance: Glance | None = None
 
 
 @dataclass
@@ -200,6 +212,7 @@ class FamilyMember:
     age: int
     kinship: str
     person: str | None = None
+    glance: Glance | None = None
 
 
 @dataclass
@@ -234,6 +247,7 @@ class Resident:
     kinship: str
     occupation: LocalizedText = field(default_factory=LocalizedText)
     person: str | None = None
+    glance: Glance | None = None
 
 
 @dataclass

@@ -12,6 +12,7 @@ from ..dice import DiceRoller
 from ..faction_lore import factions_section
 from ..festivals import build_traditions, festivals_section
 from ..food import build_food
+from ..glance import add_glances
 from ..history import build_history
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
@@ -134,6 +135,8 @@ class SettlementGenerator(ABC):
         # The census only adds to the society: it reads the final people and draws on its own
         if census:
             self.settlement.society.census = build_census(self.settlement)
+        # Everybody is there now: each gets a look, a voice and a habit (a stream of their own)
+        add_glances(self.settlement)
         # and draw on a stream of their own
         self.settlement.festivals, self.settlement.customs = build_traditions(self.settlement)
         self.settlement.legends = build_legends(self.settlement)
