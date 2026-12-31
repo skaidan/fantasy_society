@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
-- A "Laws and punishments" / "Leyes y castigos" section: what is forbidden here and why, who judges and how, the usual fines (in the local money) and sentences, and how it really works; who is bought is for the game master only ([docs/LAWS.md](docs/LAWS.md)) (#?)
+- A "Laws and punishments" / "Leyes y castigos" section: what is forbidden here and why, who judges and how, the usual fines (in the local money) and sentences, and how it really works; who is bought is for the game master only ([docs/LAWS.md](docs/LAWS.md)) (#112)
 - Changed: only the latest lore is supported. The content versions are gone (`--content`, the `content` argument and JSON field, the page's "Lore version" select), and the test suites are much faster (#111)
 - Fixed: in Spanish, the article of a town's name keeps its capital and is not contracted ("de El Paso", "a Las Peñas", not "del Paso", "a las Peñas"), in every content version; other names contract as before (#107)
 - Content version 22, the new default: an "Eating and drinking" / "Comer y beber" section with the dishes and drinks of the place, its taverns and inns with a house speciality and the price of a meal, and customs at table; in an Azgaar world from the map's food goods, land, culture and faith ([docs/FOOD_AND_DRINK.md](docs/FOOD_AND_DRINK.md)) (#109)
