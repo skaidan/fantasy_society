@@ -7,6 +7,7 @@
  */
 
 import type { CityProfileFlow, CityProfileWorld, WorldRelation } from '../services/CityProfile';
+import { calendarOf, historyOf } from './history';
 import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
 import { cleanText } from './text';
@@ -178,5 +179,9 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (nearby.length > 0) block.nearby = nearby;
   const sheet = sheetOf(world, burg);
   if (sheet !== undefined) block.sheet = sheet;
+  const calendar = calendarOf(world);
+  if (calendar !== undefined) block.calendar = calendar;
+  const history = historyOf(world, burg);
+  if (history.length > 0) block.history = history;
   return block as CityProfileWorld;
 }

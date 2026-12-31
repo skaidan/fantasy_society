@@ -169,6 +169,31 @@ export type CityProfileFlow<K extends 'to' | 'from'> = { good: string; amount: n
   { id: number; name: string }
 >;
 
+/** What the burg's state is in an event: a side of a war, an end of a vassalage... */
+export type HistoryRole =
+  'attacker' | 'defender' | 'suzerain' | 'vassal' | 'ally' | 'first' | 'other';
+
+/** An event of the Chronicle that touches the burg. */
+export interface CityProfileEvent {
+  /** `war`, `battle`, `alliance`, `vassalage` or `custom`. */
+  type: string;
+  name: string;
+  year: number;
+  /** The year it ended; a war, alliance or vassalage with none is still going on. */
+  end?: number;
+  /**
+   * The part of the burg's state; absent when only the place is touched (a battle near the
+   * burg). `first` and `other` tell its place in the states of a `custom` event.
+   */
+  role?: HistoryRole;
+  /** The other states: the other side of a war or battle, the other end of a vassalage. */
+  states?: string[];
+  /** The states on the burg's state's side. */
+  allies?: string[];
+  /** The tags, as `independence`, `cession`, `capital` or `annexation`. */
+  tags?: string[];
+}
+
 /**
  * The world around a burg, from an Azgaar export (`fantasy-city world`). A field the export does
  * not carry is left out. Every text is the user's own: at most 120 characters, no control
@@ -223,6 +248,10 @@ export interface CityProfileWorld {
   nearby?: CityProfileNearby[];
   /** The burg's own sheet: coat of arms, meaning of the name, notes, markers, events. */
   sheet?: CityProfileSheet;
+  /** The current year of the map and its era. */
+  calendar?: { year: number; era?: string; eraShort?: string };
+  /** At most 12 events that touch the burg, by year, the newest last. */
+  history?: CityProfileEvent[];
 }
 
 export interface CityProfile {

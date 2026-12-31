@@ -203,6 +203,16 @@ function readDistance(top: unknown, optionsMap: unknown): WorldSettings['distanc
 }
 
 /** From the top-level settings of a JSON export, or `options.map.units.population`. */
+/** The calendar of the map's lore: no calendar without a whole current year. */
+function readCalendar(optionsMap: unknown): WorldSettings['calendar'] {
+  const calendar = own(own(optionsMap, 'lore'), 'calendar');
+  const year = num(calendar, 'year');
+  if (year === undefined || !Number.isSafeInteger(year)) return undefined;
+  const era = str(calendar, 'era');
+  const eraShort = str(calendar, 'eraShort');
+  return { year, ...(era !== undefined && { era }), ...(eraShort !== undefined && { eraShort }) };
+}
+
 function readSettings(top: unknown, optionsMap: unknown): WorldSettings {
   const population = own(own(optionsMap, 'units'), 'population');
   const urbanization = own(population, 'urbanization');
@@ -210,7 +220,9 @@ function readSettings(top: unknown, optionsMap: unknown): WorldSettings {
   const money = (str(top, 'moneyUnit') ?? str(own(own(optionsMap, 'units'), 'money'), 'unit'))
     ?.replace(/\s+/g, ' ')
     .trim();
+  const calendar = readCalendar(optionsMap);
   return {
+    ...(calendar !== undefined && { calendar }),
     ...(distance !== undefined && { distance }),
     ...(money !== undefined && money !== '' && { money }),
     populationRate: positive(
@@ -746,9 +758,8 @@ function yearOf(date: string | undefined): number | undefined {
 }
 
 /**
- * The Chronicle events that name a cell. Only a battle does (`cell`); a war, an alliance and a
- * vassalage name states and a custom event names states or nothing, so none of those can be tied
- * to one burg.
+ * The events of the Chronicle that have a type and a start year. Which of them touch a burg is
+ * for `history.ts` and `sheet.ts`.
  */
 function events(items: unknown[]): WorldEvent[] {
   const out: WorldEvent[] = [];
@@ -756,14 +767,24 @@ function events(items: unknown[]): WorldEvent[] {
     if (!isObject(item)) return;
     const type = str(item, 'type');
     const year = yearOf(str(item, 'start'));
-    const cell = num(item, 'cell');
-    if (type === undefined || year === undefined || cell === undefined) return;
+    if (type === undefined || year === undefined) return;
+    const end = yearOf(str(item, 'end'));
+    const [cell, x, y] = [num(item, 'cell'), num(item, 'x'), num(item, 'y')];
+    const [suzerain, vassal] = [num(item, 'suzerain'), num(item, 'vassal')];
     out.push({
       id: num(item, 'i') ?? index,
       type,
       name: str(item, 'name') ?? '',
       year,
-      cell,
+      ...(end !== undefined && { end }),
+      ...(cell !== undefined && { cell }),
+      ...(x !== undefined && y !== undefined && { x, y }),
+      attackers: numbers(item, 'attackers'),
+      defenders: numbers(item, 'defenders'),
+      states: numbers(item, 'states'),
+      ...(suzerain !== undefined && { suzerain }),
+      ...(vassal !== undefined && { vassal }),
+      tags: strings(item, 'tags'),
     });
   });
   return out;
