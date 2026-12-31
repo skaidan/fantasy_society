@@ -408,6 +408,26 @@ tags: [settlement, villa]
 - Los niños juegan en la calle al duelo del alba y riñen por quién hace de malo.
 - A ninguna novia de Zassen se la recibe sin alguna broma sobre la vieja riña.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la puerta del templo
+
+- Guardia de noche para un almacén: se paga bien
+  - Un asunto que atañe al Cincel Blanco. Un almacén lleno de vino necesita a alguien despierto desde el anochecer hasta el alba. Los interesados, al banco de la entrada del templo. Colgado con licencia del templo.
+  - Firma: El Cincel Blanco · Recompensa: 2 lámparas y 5 velas · Condiciones: En un mes, ni un día más.
+- Sin prisa: un hallazgo
+  - Pregunten dentro, sobrios a ser posible. Alguien olvidó un bastón con puño de hueso y no ha preguntado. Se guarda un mes. Entren por la puerta de atrás. Colgado con licencia del templo.
+  - Firma: El Reposo del Pozo
+- Con reserva: una tarea poco corriente
+  - Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien sepa algo sabrá dónde encontrarme. Colgado con licencia del templo.
+  - Firma: Sin firma · Recompensa: 1 lámpara y 5 velas · Condiciones: Antes de que sea tarde.
+- Ruego: la verdad de un cuento
+  - Estudio en curso. Sobre estas voces: «Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos». Se paga a quien demuestre que son ciertas o falsas. Las exageraciones se anotarán como tales. Colgado con licencia del templo.
+  - Firma: Lavenne Tirdorn, custodia · Recompensa: 1 lámpara · Condiciones: Antes del día primero.
+- Cartel de recompensa: salteadores del camino
+  - Condiciones claras y sin regateos. Hay gente armada junto al callejón de los curtidores que se queda con todo lo que pasa. Una bolsa por cada uno que caiga. Se paga al terminar. Colgado con licencia del templo.
+  - Firma: Kalvira Yarrin, rastreadora · Recompensa: 82 lámparas · Condiciones: Antes de que haya más daño.
+
 ## RELATO (LORE)
 
 Villa: Vigdiszar
@@ -488,7 +508,7 @@ RUMORES:\
 2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
 3\. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 
 1\. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.\
 2\. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.\
@@ -540,6 +560,12 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE PASÓ DE VERDAD:
 
 - El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.
+- Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
+- Cartel de recompensa: salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
 
 ## Poblaciones cercanas de este mundo
 

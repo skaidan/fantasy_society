@@ -360,6 +360,23 @@ tags: [settlement, village]
 - The old people date everything from the oath in the back room, as if the years before did not count.
 - People here have never forgiven Lal'raz for turning them away in a bad year.
 
+## NOTICE BOARD
+
+- There is no board: word is passed at the well
+
+- Urgent: a few days' work
+  - By agreement of the Patient Plane: Work that starts at the rotten jetty after dark. It breaks no law that has been written down. Nobody who helps the Patient Plane goes unpaid.
+  - Posted by: The Patient Plane · Reward: 1 tower and 8 bridges · Terms: While there is still hope.
+- Starting soon: escort to Zassen
+  - Business, not charity. A traveller with more baggage than courage must reach Zassen across open country. Company sought, the armed kind preferred. Apply to Halsa Kendmoor, early.
+  - Posted by: Halsa Kendmoor, glazer · Reward: 9 bridges and 5 bricks
+- WANTED: a den to be cleared
+  - Those who wish to be remembered well by the Silver Tower should read on. A great reward for the end of a great boar. Those who went before are not to be asked about. Discretion is valued.
+  - Posted by: The Silver Tower · Reward: 76 towers · Terms: The sum falls by half after ten days.
+- Concerning a day of prayer
+  - Children of this house of prayer: All are asked to come and pray for good weather. Those who prayed for rain last time are asked to agree first. Ask in the side chapel, or wherever Joro Kendmoor may be.
+  - Posted by: Joro Kendmoor, deacon
+
 ## MODIFIERS
 
 - **density:** -20
@@ -440,7 +457,7 @@ RUMOURS:\
 2\. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\
 3\. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices):
 
 1\. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.\
 2\. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.\
@@ -479,6 +496,10 @@ LEGEND TRUTHS:
 WHAT REALLY HAPPENED:
 
 - The founding tale leaves out that the ground already had owners, who were driven off.
+
+BEHIND THE NOTICES:
+
+- Urgent: a few days' work: The errand serves a plan of the Patient Plane to pay for a candle to burn all winter for every member who died, carried out by ordering members to buy only from one another.
 
 ## Nearby towns in this world
 

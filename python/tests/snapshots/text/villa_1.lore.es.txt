@@ -72,7 +72,7 @@ RUMORES:
 2. Se dice que un mercader enterró toda su fortuna bajo una duna y murió antes de marcar el lugar, y la duna se ha movido desde entonces una milla.
 3. Detuvieron en el camino un carro del Puño Negro y solo llevaba versos copiados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
 1. A la familia la acusan de haber causado una muerte, injustamente, pues al muerto le falló el corazón. Sus parientes difundieron la acusación para obtener una compensación, y los vecinos la creen a medias. Una investigación justa disiparía la sospecha, si alguien se atreve a pedirla.
 2. La fortuna no está bajo ninguna duna sino en la casa del mercader, tras un tabique falso, y sus herederos no han mirado porque creen la historia. Un visitante listo que inspeccionara la casa podría hallarla. Los herederos la compartirían con quien ayudara.
 3. Rikena Dredren dirige El Puño Negro con un solo objetivo: sacar de la cárcel a un deudor que se pudre allí. Actúa escribiendo sus demandas en las paredes por la noche. Los versos nombran a un casero, y los copistas son niños del barrio que trabajan por unas monedas. El casero lo sabe y quiere que se nombre a los copistas. Una palabra amable a los niños se agradecería.
@@ -111,3 +111,6 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 - Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se pide ayuda: la verdad de un cuento: Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad.

@@ -496,6 +496,32 @@ tags: [settlement, city]
 - La fecha está rayada por dentro de la puerta de la taberna más vieja, y debajo pone el incendio del templo.
 - Llamar a alguien amigo de Urdholt sigue siendo un insulto.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la pared del cuerpo de guardia
+
+- Precio por salteadores del camino
+  - A quien interese, y sin rodeos. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Preguntar por Casmero Pruric, temprano.
+  - Firma: Casmero Pruric, comerciante extranjero · Recompensa: 71 monedas de oro · Condiciones: Pasados diez días, la suma se reduce a la mitad.
+- Encargo: compañía para cumplir un voto
+  - A cualquiera de esta calle o de la de al lado. Un viejo peregrino pide dos buenas espaldas que carguen ofrendas y agua en la caminata santa. Soy Yarsala Gorsel; ya saben dónde encontrarme.
+  - Firma: Yarsala Gorsel · Recompensa: 1 moneda de oro y 2 de plata · Condiciones: Hay pocas plazas y vuelan.
+- Se ofrece recompensa por Melvina Tarnmoor
+  - Atención, vecindario. Melvina Tarnmoor no ha comparecido por una acusación (desertar o abrir una puerta al enemigo). Se pagará a quien la entregue sin daño. Den parte a Vivrenne Goldrik.
+  - Firma: Vivrenne Goldrik, mariscal de la guardia · Recompensa: 3 monedas de oro · Condiciones: Con vida: en otro caso no se paga nada.
+- Se ruega un favor: unos días de trabajo
+  - Atiendan, amigos de las Sombras Danzantes y forasteros por igual. Se necesita gente que sepa cargar, vigilar y recordar, y que no sea chismosa. Los interesados, al banco de la entrada del templo.
+  - Firma: Las Sombras Danzantes · Recompensa: 3 monedas de oro · Condiciones: Antes de la próxima luna llena.
+- Aviso: una queja
+  - Pueden reírse, pero lean hasta el final. El olor de cierto sótano ya lo ha notado todo el mundo. Este es el último aviso amable. Abstenerse graciosos.
+  - Firma: Carvel Yensel, patricio · Condiciones: Cuando gusten.
+- Particular: un perro perdido
+  - Para que se sepa. Un perro con una pata blanca no ha venido a cenar. Le gusta el queso. Vengan después del trabajo.
+  - Firma: Gavrina Gorsel, tesorera · Recompensa: un queso entero
+- ¿Alguien sabe algo? Un cuchicheo incómodo
+  - En interés del saber. Se oyó en la encina torcida y ya está en todas partes: «Dicen que un plan para erigir un monumento nuevo ha dividido a las familias principales, y que el escultor ha recibido amenazas». Se piden relatos de primera mano. Las exageraciones se anotarán como tales.
+  - Firma: Ennelle Prugarn, escriba · Recompensa: 5 monedas de plata · Condiciones: A ser posible, esta misma noche.
+
 ## RELATO (LORE)
 
 Ciudad: Fernminster
@@ -614,7 +640,7 @@ RUMORES:\
 4\. Ennelle Prugarn cede el paso a Carvel Yensel en todos los senderos estrechos, incluso los días en que Carvel Yensel no lleva razón.\
 5\. Dalmar Talkell ha dejado de comprar ropa nueva y lleva a todas partes el mismo abrigo remendado.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
 
 1\. Es una antigua mensajera que perdió su empleo y ahora vende información a quien paga, recogiendo noticias del camino a cambio de consejos sobre la mejor ruta. Es astuta y amable y ha empezado a llamar la atención de una banda de forajidos que cree que es espía.\
 2\. Una niña que no puede pagar un tratamiento coge las monedas para comprar medicina para su hermano, y cree que el cuenco es una ofrenda dejada para los pobres. Está pensado para pagar a la curandera. La curandera lo ve y no dice nada. Un amigo discreto podría ayudar a la niña.\
@@ -673,3 +699,10 @@ VERDAD DE LAS LEYENDAS:
 QUIÉN ESTÁ COMPRADO:
 
 - Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Se ruega un favor: unos días de trabajo: Detrás está la mano de las Sombras Danzantes: la intención es tallar de nuevo los santos de la puerta del templo, y este encargo es un paso para lograrlo.
+- Aviso: una queja: La queja esconde algo mucho peor en la casa de al lado, que quien escribe conoce y no se atreve a nombrar.
+- Particular: un perro perdido: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
+- ¿Alguien sabe algo? Un cuchicheo incómodo: Quien lo cuelga se cree una versión falsa del rumor 3 y actuará conforme a ella si nadie le lleva la verdad.

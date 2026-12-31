@@ -450,6 +450,29 @@ tags: [settlement, villa]
 - Part of the Feast of Old Tamsin was added to mark the time of the two bells, though the young have forgotten it.
 - The saying goes that a promise from Feldbay lasts until noon.
 
+## NOTICE BOARD
+
+- Where: By the door of Tobiel's Silver Spur
+
+- In confidence: an awkward whisper
+  - No name given. Word goes round: "A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper". Someone with open ears is wanted to get to the bottom of it. Answer under this same nail.
+  - Posted by: Unsigned · Reward: 4 silver and 5 copper · Terms: Tell no one.
+- Starting soon: order at the Feast of Old Tamsin
+  - Friends of the Grey Well and strangers alike, attend. Cool heads wanted to stand about during the Feast of Old Tamsin and stop quarrels before the benches fly. Those interested, to the last door before the fields.
+  - Posted by: The Grey Well · Reward: 6 silver and 5 copper · Terms: The offer stands while this paper stays on the nail.
+- Wanted: a few days' work
+  - Written in a careful, disguised hand. Good with words? There is a person to be persuaded, gently, before tomorrow. Ask no further here.
+  - Posted by: Unsigned · Reward: 1 gold and 2 silver
+- Of no great weight: a challenge
+  - To the right person. A contest of riddles is open to all. The loser buys for the whole table. Burn after reading, if you can reach it.
+  - Posted by: Unsigned
+- Hunters take note: what lurks in the water
+  - To anyone on this street or the next. Nets torn, a dog gone, and a bull seal seen near the old landing stage. Boat provided. Thank you, truly.
+  - Posted by: Belorra Urdmoor, advocate · Reward: 24 gold
+- Who can help? A go-between
+  - On behalf of the Carters of the Long Haul: Tactful person sought to deliver a gift to Nyrbay and report how it is received. Discretion is valued.
+  - Posted by: The Carters of the Long Haul · Reward: 2 gold and 5 silver
+
 ## NARRATIVE (LORE)
 
 Villa: Underhill
@@ -567,7 +590,7 @@ RUMOURS:\
 2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
 3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
 
 1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
 2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
@@ -622,6 +645,11 @@ WHO IS BOUGHT:
 WHAT REALLY HAPPENED:
 
 - The founder's name was chosen much later to flatter a family that paid for the telling.
+
+BEHIND THE NOTICES:
+
+- In confidence: an awkward whisper: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
+- Wanted: a few days' work: Whoever does this helps the True Copyists to stop the priests from selling pardons that the old teaching forbids, and will be remembered by the other side.
 
 # Underhill (español)
 
@@ -1065,6 +1093,29 @@ WHAT REALLY HAPPENED:
 - Se añadió a la Fiesta del Viejo Tamsin una parte para recordar los años de las dos campanas, aunque los jóvenes ya no lo saben.
 - Aquí se dice que una promesa de Feldbay dura hasta mediodía.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: Junto a la puerta de la Espuela Plateada de Tobiel
+
+- Con reserva: un cuchicheo incómodo
+  - Sin firma. Corre la voz: «Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.
+  - Firma: Sin firma · Recompensa: 4 monedas de plata y 5 de cobre · Condiciones: Sin contárselo a nadie.
+- Empieza pronto: orden en «La Fiesta del Viejo Tamsin»
+  - Atiendan, amigos del Pozo Gris y forasteros por igual. Se necesitan cabezas frías que estén por allí durante «La Fiesta del Viejo Tamsin» y corten las riñas antes de que vuelen los bancos. Los interesados, a la última puerta antes de los campos.
+  - Firma: El Pozo Gris · Recompensa: 6 monedas de plata y 5 de cobre · Condiciones: La oferta vale mientras este papel siga en el clavo.
+- Se necesita: unos días de trabajo
+  - Con letra cuidada y disimulada. ¿Buena labia? Hay que convencer a una persona, con suavidad, antes de mañana. Aquí no se pregunta más.
+  - Firma: Sin firma · Recompensa: 1 moneda de oro y 2 de plata
+- Cosa de poca monta: un reto
+  - A la persona adecuada. Queda abierto a todos un duelo de acertijos. Quien pierda invita a la mesa entera. Quémese después de leer, quien alcance.
+  - Firma: Sin firma
+- Aviso a cazadores: lo que acecha en el agua
+  - A cualquiera de esta calle o de la de al lado. Redes rotas, un perro desaparecido y un lobo marino a la vista cerca del viejo atracadero. Se presta la barca. Gracias de verdad.
+  - Firma: Belorra Urdmoor, abogada · Recompensa: 24 monedas de oro
+- ¿Quién puede ayudar? Un intermediario
+  - De parte de los Carreteros del Largo Acarreo: Se busca persona con tacto que entregue un regalo en Nyrbay y cuente cómo lo reciben. Se valora la discreción.
+  - Firma: Los Carreteros del Largo Acarreo · Recompensa: 2 monedas de oro y 5 de plata
+
 ## RELATO (LORE)
 
 Villa: Underhill
@@ -1182,7 +1233,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -1237,3 +1288,8 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE PASÓ DE VERDAD:
 
 - El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Se necesita: unos días de trabajo: Quien lo haga ayuda a los Copistas Verdaderos a impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe, y el bando contrario no lo olvidará.

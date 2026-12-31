@@ -361,7 +361,17 @@ CONSTRAINED = {
     "law_enforcement",
 }
 # Written from what the settlement has, so they follow its map
-FOLLOW_THE_MAP = {"festivals", "legends", "prices", "trade", "food", "laws", "history", "customs"}
+FOLLOW_THE_MAP = {
+    "festivals",
+    "legends",
+    "prices",
+    "trade",
+    "food",
+    "laws",
+    "history",
+    "notices",
+    "customs",
+}
 # The parts of ``details`` that the map constrains
 MAP_DETAILS = ("support_features", "landmarks", "government_buildings", "military_features")
 

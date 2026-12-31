@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -303,6 +312,18 @@ ul.index li { margin: .15rem 0; }
 <li>People here have never forgiven Lal&#x27;raz for turning them away in a bad year.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>There is no board: word is passed at the well</li>
+</ul>
+<ul>
+<li>Urgent: a few days&#x27; work<ul><li>By agreement of the Patient Plane: Work that starts at the rotten jetty after dark. It breaks no law that has been written down. Nobody who helps the Patient Plane goes unpaid.</li><li>Posted by: The Patient Plane · Reward: 1 tower and 8 bridges · Terms: While there is still hope.</li></ul></li>
+<li>Starting soon: escort to Zassen<ul><li>Business, not charity. A traveller with more baggage than courage must reach Zassen across open country. Company sought, the armed kind preferred. Apply to Halsa Kendmoor, early.</li><li>Posted by: Halsa Kendmoor, glazer · Reward: 9 bridges and 5 bricks</li></ul></li>
+<li>WANTED: a den to be cleared<ul><li>Those who wish to be remembered well by the Silver Tower should read on. A great reward for the end of a great boar. Those who went before are not to be asked about. Discretion is valued.</li><li>Posted by: The Silver Tower · Reward: 76 towers · Terms: The sum falls by half after ten days.</li></ul></li>
+<li>Concerning a day of prayer<ul><li>Children of this house of prayer: All are asked to come and pray for good weather. Those who prayed for rain last time are asked to agree first. Ask in the side chapel, or wherever Joro Kendmoor may be.</li><li>Posted by: Joro Kendmoor, deacon</li></ul></li>
+</ul>
+</section>
 <section>
 <h2>MODIFIERS</h2>
 <dl><dt>density</dt><dd>-20</dd><dt>adversity</dt><dd>-4</dd><dt>wealth</dt><dd>-15</dd><dt>crime</dt><dd>+2</dd></dl>
@@ -350,7 +371,7 @@ The Feast of Many Tongues (autumn): The foreign residents of Deepdean cook the d
 2. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.<br>
 3. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices):</h3>
 <p>1. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.<br>
 2. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.<br>
 3. Osmund Roslane asked for it as part of a price. Osmund Roslane will keep quiet about Lindrava Kelmoor&#x27;s lapse for as long as she votes as asked. Lindrava Kelmoor obeys to keep the rest quiet. Whoever offers Lindrava Kelmoor a way out without exposing the secret will gain a loyal ally.</p>
@@ -366,6 +387,8 @@ The Feast of Many Tongues (autumn): The foreign residents of Deepdean cook the d
 <ul><li>The Ringing Chain: What is shown as proof was made within living memory by a local craftsman, who was paid not to mention it.</li><li>The Sharp Loom: There really is something under the Sharp Loom: a sealed cellar older than the building. The legend was kept alive to explain the noises and to stop anyone from digging.</li></ul>
 <p>WHAT REALLY HAPPENED:</p>
 <ul><li>The founding tale leaves out that the ground already had owners, who were driven off.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>Urgent: a few days&#x27; work: The errand serves a plan of the Patient Plane to pay for a candle to burn all winter for every member who died, carried out by ordering members to buy only from one another.</li></ul>
 </section>
 </section>
 </article>

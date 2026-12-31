@@ -88,6 +88,7 @@ Block = Fields | Items | Lore | Source
 class Section:
     title: str
     blocks: tuple[Block, ...]
+    css: str = ""  # a class of the HTML section, for the renderers that style it
 
 
 @dataclass(frozen=True)

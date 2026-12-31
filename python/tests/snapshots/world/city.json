@@ -3491,6 +3491,179 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "By the door of The Eel and the Empty Jug",
+      "es": "Junto a la puerta de la Anguila y la Jarra Vacía"
+    },
+    "items": [
+      {
+        "key": "nurse",
+        "category": "job",
+        "voice": "temple",
+        "title": {
+          "en": "Errand: someone to sit with the sick",
+          "es": "Encargo: alguien que vele a un enfermo"
+        },
+        "text": {
+          "en": "In charity we make this known. A sickbed needs watching at night. No physician's skill asked, only that you stay awake. Ask in the side chapel, or wherever Lovrek Drerin may be.",
+          "es": "Por caridad se hace saber. Hay que velar de noche a un enfermo. No se pide ciencia de médico, solo no dormirse. Pregunten en la capilla o donde esté Lovrek Drerin."
+        },
+        "signed": {
+          "en": "Lovrek Drerin, master of rites",
+          "es": "Lovrek Drerin, maestro de ritos"
+        },
+        "poster_kind": "person",
+        "poster_id": "lovrek-drerin",
+        "reward": 110,
+        "reward_text": {
+          "en": "1 tower and 1 bridge",
+          "es": "1 torre y 1 puente"
+        },
+        "truth": {
+          "en": "The work is a cover: what is wanted is a pair of strangers who can be blamed.",
+          "es": "El trabajo es una tapadera: lo que se quiere son dos forasteros a quienes echar la culpa."
+        }
+      },
+      {
+        "key": "escort_pilgrim",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "A word about company for a vow",
+          "es": "Unas palabras sobre compañía para cumplir un voto"
+        },
+        "text": {
+          "en": "Just so you know. A vow must be paid at a far shrine before the season turns. Companions wanted who walk slowly and do not mock. Ask at the little room by the gate.",
+          "es": "Para que se sepa. Hay que cumplir un voto en un santuario lejano antes de que cambie la estación. Se buscan acompañantes de paso tranquilo y sin ganas de burla. Razón en el cuartillo de la puerta."
+        },
+        "signed": {
+          "en": "Enora Kerrmoor, queen",
+          "es": "Enora Kerrmoor, reina"
+        },
+        "poster_kind": "person",
+        "poster_id": "enora-kerrmoor",
+        "reward": 50,
+        "reward_text": {
+          "en": "5 bridges",
+          "es": "5 puentes"
+        },
+        "deadline": {
+          "en": "First to come, first to be paid.",
+          "es": "Quien llegue antes, cobra."
+        }
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "Concerning the one who wronged this house",
+          "es": "Sobre quien agravió a esta casa"
+        },
+        "text": {
+          "en": "Offer of work. This house has suffered and the law is slow. Find Jaspen Bressin and bring him before the judge. Offence: piracy or wrecking. Payment on completion.",
+          "es": "Oferta de trabajo. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Jaspen Bressin y lo lleve ante el juez. Delito: la piratería o provocar naufragios. Se paga al terminar."
+        },
+        "signed": {
+          "en": "Lindrava Hellbrek, guide",
+          "es": "Lindrava Hellbrek, guía"
+        },
+        "poster_kind": "person",
+        "poster_id": "lindrava-hellbrek",
+        "reward": 700,
+        "reward_text": {
+          "en": "7 towers",
+          "es": "7 torres"
+        },
+        "deadline": {
+          "en": "Within three days.",
+          "es": "En un plazo de tres días."
+        }
+      },
+      {
+        "key": "heir",
+        "category": "request",
+        "voice": "decree",
+        "title": {
+          "en": "Pending matter: an heir",
+          "es": "Asunto pendiente: quien herede"
+        },
+        "text": {
+          "en": "By order, and let none claim not to have read it. Seeking kin of the late owner, last heard of far off. Papers will be asked for. Present yourselves to Jusenne Gorsel at the second floor over the chandler's.",
+          "es": "Por orden de la autoridad, y que nadie alegue no haberlo leído. Se busca pariente del difunto dueño, del que no hay noticias desde hace años. Se pedirán papeles. Preséntense ante Jusenne Gorsel en el piso de encima de la cerería."
+        },
+        "signed": {
+          "en": "Jusenne Gorsel, marshal of the guard",
+          "es": "Jusenne Gorsel, mariscal de la guardia"
+        },
+        "poster_kind": "person",
+        "poster_id": "jusenne-gorsel",
+        "reward": 200,
+        "reward_text": {
+          "en": "2 towers",
+          "es": "2 torres"
+        },
+        "deadline": {
+          "en": "Tonight if possible.",
+          "es": "A ser posible, esta misma noche."
+        }
+      },
+      {
+        "key": "found_item",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Also: something found",
+          "es": "Además: un hallazgo"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. Somebody left an iron key as long as a hand behind and has not asked. It will be kept one month. Ask for Bervard Quarrel.",
+          "es": "Pueden reírse, pero lean hasta el final. Alguien olvidó una llave de hierro larga como una mano y no ha preguntado. Se guarda un mes. Pregunten por Bervard Quarrel."
+        },
+        "signed": {
+          "en": "Bervard Quarrel, painter",
+          "es": "Bervard Quarrel, pintor"
+        },
+        "poster_kind": "person",
+        "poster_id": "bervard-quarrel"
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "neighbour",
+        "title": {
+          "en": "A favour asked: the truth of a tale",
+          "es": "Se ruega un favor: la verdad de un cuento"
+        },
+        "text": {
+          "en": "To anyone on this street or the next. To those who repeat it: \"Drivers say the same red-painted wagon has left The Dusty Signpost on the first day of every month for a year, always empty, and never comes back\". Bring proof or hold your tongues. Come after work.",
+          "es": "A cualquiera de esta calle o de la de al lado. A quienes lo repiten: «Los conductores dicen que la misma carreta pintada de rojo sale del Poste Polvoriento el primer día de cada mes desde hace un año, siempre vacía, y nunca vuelve». Traigan pruebas o cállense. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Talvine Ostrand, tapestry weaver",
+          "es": "Talvine Ostrand, tapicera"
+        },
+        "poster_kind": "person",
+        "poster_id": "talvine-ostrand",
+        "reward": 70,
+        "reward_text": {
+          "en": "7 bridges",
+          "es": "7 puentes"
+        },
+        "deadline": {
+          "en": "Before it is too late.",
+          "es": "Antes de que sea tarde."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.",
+          "es": "Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral."
+        }
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Gates",

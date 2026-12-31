@@ -3297,6 +3297,205 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On a board in the open street",
+      "es": "En un tablón en plena calle"
+    },
+    "items": [
+      {
+        "key": "investigate_theft",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Things that vanish",
+          "es": "Cosas que desaparecen"
+        },
+        "text": {
+          "en": "A matter that concerns the Quiet Hammer. Small sums and one heirloom have gone from a locked chest. A clear head wanted, not a loud one. Nobody who helps the Quiet Hammer goes unpaid.",
+          "es": "Un asunto que atañe al Martillo Callado. De un arcón cerrado han volado monedas sueltas y una joya de familia. Se busca cabeza fría, no voces. Nadie que ayude al Martillo Callado se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Quiet Hammer",
+          "es": "El Martillo Callado"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-quiet-hammer",
+        "reward": 220,
+        "reward_text": {
+          "en": "2 gold and 2 silver",
+          "es": "2 monedas de oro y 2 de plata"
+        },
+        "deadline": {
+          "en": "Within the week.",
+          "es": "Antes de que acabe la semana."
+        }
+      },
+      {
+        "key": "found_item",
+        "category": "odd",
+        "voice": "temple",
+        "title": {
+          "en": "Scrawled: something found",
+          "es": "Garabateado: un hallazgo"
+        },
+        "text": {
+          "en": "With the blessing of the altar. Found by the leaning oak: a walking staff with a bone handle. Describe it well and it is yours. What is given for this is given well.",
+          "es": "Con la bendición del altar. Se ha encontrado junto a la encina torcida un bastón con puño de hueso. Quien lo describa bien se lo lleva. Lo que se dé para esto, bien dado está."
+        },
+        "signed": {
+          "en": "Drumil Armoor, keeper of the shrine",
+          "es": "Drumil Armoor, guardián del santuario"
+        },
+        "poster_kind": "person",
+        "poster_id": "drumil-armoor",
+        "deadline": {
+          "en": "Or never mind.",
+          "es": "O déjenlo, da igual."
+        },
+        "truth": {
+          "en": "It is exactly what it says, and the writer will talk for hours about anything else in town.",
+          "es": "Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Pending matter: work for quiet people",
+          "es": "Asunto pendiente: trabajo para gente callada"
+        },
+        "text": {
+          "en": "Friends of the Faithful Lamp and strangers alike, attend. Someone is wanted to stand as witness to a bargain and remember every word. Members are not to apply.",
+          "es": "Atiendan, amigos de la Lámpara Fiel y forasteros por igual. Se necesita quien sea testigo de un trato y recuerde cada palabra. Abstenerse los de la casa."
+        },
+        "signed": {
+          "en": "The Faithful Lamp",
+          "es": "La Lámpara Fiel"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-faithful-lamp",
+        "reward": 200,
+        "reward_text": {
+          "en": "2 gold",
+          "es": "2 monedas de oro"
+        },
+        "deadline": {
+          "en": "First to come, first to be paid.",
+          "es": "Quien llegue antes, cobra."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Part of what is learned goes straight to the Faithful Lamp, for one purpose: to mend the old quarrel between two families who will not share a pew.",
+          "es": "Parte de lo que se averigüe irá derecho a la Lámpara Fiel, con un solo fin: arreglar la vieja riña entre dos familias que no comparten banco."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "anon",
+        "title": {
+          "en": "Attend: a certain rumour",
+          "es": "Atención: cierto rumor"
+        },
+        "text": {
+          "en": "Nobody admits to having put this about. You will have heard what people say: \"The librarians say a reader has been requesting a book that is not in the catalogue, and that the request comes in a different hand each time\". Paid for facts, not for more talk. You will be found.",
+          "es": "Nadie reconoce haberlo hecho correr. Habrán oído lo que se cuenta: «Los bibliotecarios dicen que un lector pide un libro que no figura en el catálogo, y que cada vez la petición viene con distinta letra». Se paga por hechos, no por más habladurías. Ya les encontraremos."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "reward": 70,
+        "reward_text": {
+          "en": "7 silver",
+          "es": "7 monedas de plata"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        }
+      },
+      {
+        "key": "labour_well",
+        "category": "job",
+        "voice": "decree",
+        "title": {
+          "en": "Errand: cleaning a well",
+          "es": "Encargo: limpieza de un pozo"
+        },
+        "text": {
+          "en": "Public notice. Something has fouled the water of a well. A thin and fearless person wanted on the end of a rope. False claims will be punished.",
+          "es": "Bando. Algo ha estropeado el agua de un pozo. Se busca persona menuda y valiente para colgar de una cuerda. Las reclamaciones falsas se castigarán."
+        },
+        "signed": {
+          "en": "Kirsel Lanbrek, consul",
+          "es": "Kirsel Lanbrek, cónsul"
+        },
+        "poster_kind": "person",
+        "poster_id": "kirsel-lanbrek",
+        "reward": 70,
+        "reward_text": {
+          "en": "7 silver",
+          "es": "7 monedas de plata"
+        },
+        "deadline": {
+          "en": "Before the new moon.",
+          "es": "Antes de la luna nueva."
+        }
+      },
+      {
+        "key": "outlaws",
+        "category": "bounty",
+        "voice": "faction",
+        "title": {
+          "en": "Concerning robbers on the road",
+          "es": "Sobre salteadores del camino"
+        },
+        "text": {
+          "en": "Those who wish to be remembered well by the Footwork Society should read on. Three carts stripped in a month. The traders have pooled their coin. Ask for the Footwork Society.",
+          "es": "Quien quiera quedar bien con La Sociedad del Juego de Pies que siga leyendo. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Pregunten por La Sociedad del Juego de Pies."
+        },
+        "signed": {
+          "en": "The Footwork Society",
+          "es": "La Sociedad del Juego de Pies"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-footwork-society",
+        "reward": 5800,
+        "reward_text": {
+          "en": "58 gold",
+          "es": "58 monedas de oro"
+        }
+      },
+      {
+        "key": "lonely_heart",
+        "category": "odd",
+        "voice": "anon",
+        "title": {
+          "en": "Of no great weight: a companion for the winter",
+          "es": "Cosa de poca monta: compañía para el invierno"
+        },
+        "text": {
+          "en": "No name given. Person of sound teeth and modest roof seeks another to share both fire and silence. Leave a chalk mark under this note.",
+          "es": "Sin firma. Persona con buenos dientes y techo modesto busca otra con quien compartir lumbre y silencios. Dejen una marca de tiza bajo este papel."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon"
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Gates",

@@ -339,6 +339,28 @@ BREVE HISTORIA
     - Hay una canción sobre el juicio del veneno: tiene nueve estrofas y solo se cantan tres.
     - Aquí nunca se le ha perdonado a Sprayton que les cerrara las puertas en un año malo.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En el poste del mercado
+    - Urgente: unos días de trabajo
+      Por acuerdo de la Vela Callada: Trabajo que empieza en el vado al oscurecer. No quebranta ninguna ley escrita. Nadie que ayude a la Vela Callada se queda sin cobrar.
+      Firma: La Vela Callada · Recompensa: 2 torres y 5 puentes · Condiciones: Mientras quede esperanza.
+    - Aviso a cazadores: un saqueador de corrales
+      Buena gente, pedimos ayuda. Un perro vagabundo de una sola oreja viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Pregunten sin ruido por Enrel Alverand.
+      Firma: Enrel Alverand · Recompensa: 2 torres · Condiciones: Antes del día primero.
+    - Sobre un día de rogativas
+      Hijos de esta casa de oración: Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Pregunten en la capilla o donde esté Torben Nelbrake.
+      Firma: Torben Nelbrake, maestro de ritos
+    - Unas palabras sobre un tónico prodigioso
+      Con letra cuidada y disimulada. Devuelve el pelo, el valor y el apetito. Un frasco por casa y sin devoluciones. Quien sepa algo sabrá dónde encontrarme.
+      Firma: Sin firma
+    - Se pide ayuda: una carta que nadie debe ver
+      Que a quien lea esto se lo premie también el cielo. Una carta para Renvar Rovane, que se entrega en mano y no se deja en ningún otro sitio. No lo olvidaremos.
+      Firma: Asmira Gritor · Recompensa: 7 puentes
+    - Se ofrece trabajo: gente para la próxima caravana
+      Puesto en día de mercado. La caravana sale cuando esté completa. Hacen falta cargadores, cocineros y alguien que mienta bien en los peajes. Preguntar por El Libro Firme, temprano.
+      Firma: El Libro Firme · Recompensa: 3 torres · Condiciones: Se empieza pasado mañana al alba.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +0
@@ -419,7 +441,7 @@ RUMORES:
 2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
 3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
 2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
 3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
@@ -456,5 +478,9 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - Sobre el invierno de los lobos: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Urgente: unos días de trabajo: El encargo sirve a un plan de la Vela Callada para conseguir un huerto donde cultivar las hierbas para los enfermos, que se lleva a cabo bendiciendo los campos de quienes dan el diezmo, y solo esos.
+- Se pide ayuda: una carta que nadie debe ver: Quien lo firma lo negará todo si pregunta la guardia.
 
 ==========================================================================================

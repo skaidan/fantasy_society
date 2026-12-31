@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -323,6 +332,19 @@ ul.index li { margin: .15rem 0; }
 <li>Una vez al año se lee en el templo lo que allí se escribió sobre la noche de las barcas perdidas, y los viejos corrigen al que lee.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>Dónde: En la pared del cuerpo de guardia</li>
+</ul>
+<ul>
+<li>Se pide ayuda: una cara nueva<ul><li>Por acuerdo de la Despensa Firme: Se busca a alguien sin ataduras que ayude en un asunto que no puede esperar. Se valora la discreción.</li><li>Firma: La Despensa Firme · Recompensa: 3 torres</li></ul></li>
+<li>Alguien que nade bien: se paga bien<ul><li>A quien interese, y sin rodeos. En el fondo hay una red, un ancla y algo más. Se pagan buenos pulmones por cada zambullida. Se paga al terminar.</li><li>Firma: Edrina Verdell · Recompensa: 3 torres y 6 puentes</li></ul></li>
+<li>¿Quién se anima? Maestro con paciencia<ul><li>Condiciones claras y sin regateos. Una criatura de la casa tiene que aprender las letras antes de la primavera. Los dos últimos maestros se rindieron. Razón en el altillo de las redes.</li><li>Firma: Gorella Zildar, cambista · Recompensa: 1 torre y 1 puente</li></ul></li>
+<li>Para quien quiera: un día de rogativas<ul><li>Paz a cuantos lean. Se encenderá una vela por cada nombre de ausente que se deje en la puerta. También se admiten limosnas.</li><li>Firma: Senna Gerrane, guardiana de las piedras antiguas · Condiciones: O déjenlo, da igual.</li></ul></li>
+<li>Unas palabras sobre Benric Kolvane<ul><li>El consejo ha acordado lo siguiente. Benric Kolvane no ha comparecido por una acusación (la piratería o provocar naufragios). Se pagará a quien lo entregue sin daño. Firmado y sellado.</li><li>Firma: Orsela Bolverin, magnate · Recompensa: 7 torres · Condiciones: Sin prisa, pero no para el año que viene.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>RELATO (LORE)</h2>
 <p>Villa: Zassen</p>
@@ -370,7 +392,7 @@ La Bendición de las Barcas (primavera): Todas las barcas de Zassen se sacan a l
 2. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.<br>
 3. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):</h3>
 <p>1. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.<br>
 2. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.<br>
 3. Quien copia es una persona joven que espera lograr un propósito privado como lo hizo Alenne Melgarn, sin los años de trabajo. La gente ya toma la imitación por el original. Alenne Melgarn está halagada y un poco asustada. Una palabra de guía moldearía a esa persona joven.</p>
@@ -384,6 +406,8 @@ La Bendición de las Barcas (primavera): Todas las barcas de Zassen se sacan a l
 <ul><li>El Sello Cuidadoso: El único relato escrito lo guarda un encuadernador de Zassen, que no lo vende. Falta la última página, y el encuadernador sabe quién la tiene.</li><li>El Huso Paciente: No ha terminado. Lo que lo empezó vuelve a ocurrir cada pocos años, y Fiora Gunmark lleva en privado la cuenta de las fechas.</li><li>Las Nueve Estrellas: Empezó como una travesura de tres niños, que ahora están entre los más ancianos de Zassen y nunca lo han reconocido.</li></ul>
 <p>QUIÉN ESTÁ COMPRADO:</p>
 <ul><li>Basko Zildar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Se pide ayuda: una cara nueva: Quien lo haga ayuda a la Despensa Firme a que se honre al santo de la casa en su día, y el bando contrario no lo olvidará.</li><li>Para quien quiera: un día de rogativas: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.</li><li>Unas palabras sobre Benric Kolvane: La persona buscada sabe algo de alguien poderoso, a quien le convendría más muerta.</li></ul>
 </section>
 </section>
 </article>

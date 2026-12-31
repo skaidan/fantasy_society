@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -415,6 +424,20 @@ ul.index li { margin: .15rem 0; }
 <li>Dos familias siguen sin ponerse de acuerdo sobre quién se portó bien durante el traslado del mercado.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>Dónde: En la puerta del templo</li>
+</ul>
+<ul>
+<li>Unos días de trabajo: léase<ul><li>Por acuerdo de la Escalera Larga: Un cofre pequeño tiene que cambiar de manos cerca del haya hueca sin que nadie arme ruido. Pregunten por La Escalera Larga. Colgado con licencia del templo.</li><li>Firma: La Escalera Larga · Recompensa: 3 tronos y 2 cetros</li></ul></li>
+<li>Guía para salir al monte: se paga bien<ul><li>Pueden reírse, pero lean hasta el final. Se busca guía que conozca los senderos de más allá del pecio de la playa y reconozca cuándo se ha perdido. Gracias de verdad. Colgado con licencia del templo.</li><li>Firma: Vundek Ardane, factor de la casa · Recompensa: 3 tronos y 4 cetros</li></ul></li>
+<li>Precio por salteadores del camino<ul><li>Negocio, que no caridad. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Se paga al terminar. Colgado con licencia del templo.</li><li>Firma: El Libro Paciente · Recompensa: 115 tronos · Condiciones: Pueden repartirlo dos, sin pleitos por las partes.</li></ul></li>
+<li>Se necesita gente: mozos de carga en el muelle<ul><li>Puesto en día de mercado. Toneles, fardos y una caja pesadísima que descargar. Se paga bien el cuidado. Se paga bien el trabajo bien hecho. Colgado con licencia del templo.</li><li>Firma: Quenara Pruholt, sacristana · Recompensa: un par de calcetines de punto</li></ul></li>
+<li>A ser posible con vida: quien agravió a esta casa<ul><li>Para que se sepa. Recompensa particular por Salvine Vendrake, para entregar a la justicia y a nadie más. Lo que hizo: allanar una casa para robar. Vengan después del trabajo. Colgado con licencia del templo.</li><li>Firma: Kessa Kestrin, vieja cazadora · Recompensa: 3 tronos y 6 cetros</li></ul></li>
+<li>Anuncio breve: un tónico prodigioso<ul><li>Léase una vez, que no se repite. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos. Colgado con licencia del templo.</li><li>Firma: Ralvik Edelmarch · Condiciones: O déjenlo, da igual.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>RELATO (LORE)</h2>
 <p>Capital: Lal&#x27;raz</p>
@@ -490,7 +513,7 @@ La Noche de las Máscaras (otoño): Todos llevan una máscara y un nombre presta
 4. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.<br>
 5. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):</h3>
 <p>1. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.<br>
 2. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.<br>
 3. Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento.<br>
@@ -510,6 +533,8 @@ La Noche de las Máscaras (otoño): Todos llevan una máscara y un nombre presta
 <ul><li>Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.</li></ul>
 <p>LO QUE PASÓ DE VERDAD:</p>
 <ul><li>Sobre la ruina de los Silsel: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Unos días de trabajo: léase: Quien lo haga ayuda a la Escalera Larga a sustituir la vieja costumbre de juzgar por favor con reglas escritas, y el bando contrario no lo olvidará.</li><li>Guía para salir al monte: se paga bien: Antes se lo ofrecieron a alguien de aquí, que dijo que no y cuenta por qué a cambio de un trago.</li><li>Precio por salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.</li></ul>
 </section>
 </section>
 </article>

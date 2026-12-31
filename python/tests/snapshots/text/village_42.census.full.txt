@@ -233,6 +233,22 @@ A SHORT HISTORY
     - The date is scratched inside the door of the oldest alehouse, with the temple fire under it.
     - To call someone a friend of Urdholt is still an insult.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: On the post in the market
+    - Paid work: hands before the Dressing of the Old Tree
+      I will be plain. The preparations for the Dressing of the Old Tree are behind. Anyone who can sew, carry or carve may apply. Come after work.
+      Posted by: Senna Fanmond, sexton · Reward: a week of suppers
+    - Reward offered for the unknown offender
+      You all know the house. Nobody knows the name. The deed is known: treason, near the charcoal burners' clearing. Pay for a name with proof. No jokers, please.
+      Posted by: Varnard Isensel, watch master · Reward: 1 gold and 9 silver · Terms: The sum falls by half after ten days.
+    - A favour asked: what people are saying
+      Read once, I will not repeat it. About this talk: "A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price". Whoever can prove it true or false will be paid. Bring references or a strong handshake.
+      Posted by: Tandrelle Isensel, tailor · Reward: 6 silver · Terms: Within the week.
+    - Scrawled: a child's tin drum for sale
+      A small matter, or so I hope. To be sold: a child's tin drum. Little used, reason for selling not to be discussed. Thank you, truly.
+      Posted by: Ilvarra Fanmond
+
 CENSUS
 ------------------------------------------------------------------------------------------
     People: 87    Households: 25
@@ -519,7 +535,7 @@ RUMOURS:
 2. A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price.
 3. Berkina Isenvald was seen sharing a bench with a person of whom she claims to have no opinion.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices):
 1. The sprigs are cut from a particular tree on private land, and the landholder has begun to find a tree stripped. The reason is not known. A simple request to the landholder would allow the custom to continue lawfully.
 2. The jars hold the same plain herbal broth, and she knows it, but it does little harm and she gives the poor some free. What she is hiding is a stolen formula for a true medicine that she cannot make. The apothecary it was stolen from is two days behind.
 3. The person is Tandrelle Isensel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. Berkina Isenvald and Tandrelle Isensel watched a duel that officially never took place. If they ever disagree openly, the secret will leak through the gap.
@@ -540,5 +556,8 @@ SECRET RELATIONS:
 LEGEND TRUTHS:
 - The Proud Spindle: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.
 - Altar of the Three Bells: The truth would shame the ancestors of Berkina Isenvald, who did what the legend blames on somebody else, and the family has quietly paid for several silences.
+
+BEHIND THE NOTICES:
+- A favour asked: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
 
 ==========================================================================================

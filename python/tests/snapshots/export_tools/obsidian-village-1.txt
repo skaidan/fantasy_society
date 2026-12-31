@@ -216,6 +216,23 @@ How it is remembered:
 
 - Part of the Day of Sweet Water was added to mark the digging of the well, though the young have forgotten it.
 
+## NOTICE BOARD
+
+Where: On a plank nailed by the well
+
+- A word about escort to Wernham
+  - Hands are wanted by the Golden Compass. Two steady people wanted to walk beside a loaded cart to Wernham, by the road. Members are not to apply.
+  - Posted by: [[The Golden Compass]] · Reward: 2 gold and 7 silver
+- Attend: a lost dog
+  - Just so you know. A dog with one white paw did not come to supper. He likes cheese. Ask at the house by the well.
+  - Posted by: Ubrik Jedmond · Reward: a pair of hand-knit socks
+- Reward offered for the one who wronged this house
+  - To whom it may concern, briefly. This house has suffered and the law is slow. Find Brisen Dunbrek and bring him before the judge. Offence: maiming someone. Enquiries at the last door before the fields.
+  - Posted by: [[Jorlin Yenkamp|Jorlin Yenkamp, bonesetter]] · Reward: 2 gold and 4 silver · Terms: Within the week.
+- Help sought: the truth of a tale
+  - You may laugh, but read to the end. Money for whoever can tell me more than this: "They say a child gang has been working the lanes for a season, and the clever ones have their own seal". Ask for Sildan Isenvald.
+  - Posted by: [[Sildan Isenvald|Sildan Isenvald, horse trader]] · Reward: 4 silver and 5 copper
+
 ## MODIFIERS
 
 - density: -5
@@ -308,7 +325,7 @@ RUMOURS:\
 
 ## For the game master
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened)
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices)
 
 1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
@@ -355,6 +372,10 @@ WHO IS BOUGHT:
 WHAT REALLY HAPPENED:
 
 - About the day of the ledgers: the verdict had been agreed before the hearing began, and the paper that shows it survives.
+
+BEHIND THE NOTICES:
+
+- Help sought: the truth of a tale: The poster believes a false version of rumour 1 and will act on it unless someone brings the truth.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -961,6 +982,23 @@ Cómo se recuerda:
 
 - Se añadió al Día del Agua Dulce una parte para recordar la apertura del pozo, aunque los jóvenes ya no lo saben.
 
+## TABLÓN DE ANUNCIOS
+
+Dónde: En una tabla clavada junto al pozo
+
+- Unas palabras sobre escolta hasta Wernham
+  - Hacen falta manos al Compás Dorado. Se necesitan dos personas de fiar que acompañen un carro cargado hasta Wernham, por el camino. Abstenerse los de la casa.
+  - Firma: [[El Compás Dorado]] · Recompensa: 2 monedas de oro y 7 de plata
+- Atención: un perro perdido
+  - Para que se sepa. Un perro con una pata blanca no ha venido a cenar. Le gusta el queso. Razón en la casa junto al pozo.
+  - Firma: Ubrik Jedmond · Recompensa: un par de calcetines de punto
+- Se ofrece recompensa por quien agravió a esta casa
+  - A quien interese, y sin rodeos. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Brisen Dunbrek y lo lleve ante el juez. Delito: dejar lisiado a alguien. Razón en la última puerta antes de los campos.
+  - Firma: [[Jorlin Yenkamp|Jorlin Yenkamp, componedor de huesos]] · Recompensa: 2 monedas de oro y 4 de plata · Condiciones: Antes de que acabe la semana.
+- Se pide ayuda: la verdad de un cuento
+  - Pueden reírse, pero lean hasta el final. Hay dinero para quien sepa contar algo más que esto: «Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello». Pregunten por Sildan Isenvald.
+  - Firma: [[Sildan Isenvald|Sildan Isenvald, tratante de caballos]] · Recompensa: 4 monedas de plata y 5 de cobre
+
 ## MODIFICADORES
 
 - densidad de población: -5
@@ -1053,7 +1091,7 @@ RUMORES:\
 
 ## Para el máster
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad)
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios)
 
 1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
@@ -1100,6 +1138,10 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE PASÓ DE VERDAD:
 
 - Sobre el día de los libros: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Se pide ayuda: la verdad de un cuento: Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"

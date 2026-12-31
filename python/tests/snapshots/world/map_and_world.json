@@ -4107,6 +4107,209 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "By the door of The Heron that Waits",
+      "es": "Junto a la puerta de la Garza que Espera"
+    },
+    "items": [
+      {
+        "key": "wanted_fled",
+        "category": "bounty",
+        "voice": "watch",
+        "title": {
+          "en": "Bounty posted: runaway from justice",
+          "es": "Cartel de recompensa: fugada de la justicia"
+        },
+        "text": {
+          "en": "Public order matter. Reward for news or person of Adrel Malvane, fled after being accused. Offence: robbing a temple. Known by a limp in the left leg. Report to Vumarra Valvard.",
+          "es": "Asunto de orden público. Recompensa por noticias o por la persona de Adrel Malvane, huida tras la acusación. Delito: robar en un templo. Se la reconoce por una cojera de la pierna izquierda. Den parte a Vumarra Valvard."
+        },
+        "signed": {
+          "en": "Vumarra Valvard, marshal of the guard",
+          "es": "Vumarra Valvard, mariscal de la guardia"
+        },
+        "poster_kind": "person",
+        "poster_id": "vumarra-valvard",
+        "reward": 360,
+        "reward_text": {
+          "en": "3 towers and 6 bridges",
+          "es": "3 torres y 6 puentes"
+        }
+      },
+      {
+        "key": "guard_store",
+        "category": "job",
+        "voice": "tavern",
+        "title": {
+          "en": "Now hiring: night guard for a store",
+          "es": "Se contrata: guardia de noche para un almacén"
+        },
+        "text": {
+          "en": "Hear this before you drink. Locks have failed twice. A watchman is wanted who sleeps only by day. The Rest Below will tell the rest.",
+          "es": "Oigan esto antes de beber. Las cerraduras han fallado dos veces. Se necesita quien vele de noche y duerma solo de día. El Reposo de Abajo cuenta el resto."
+        },
+        "signed": {
+          "en": "The Rest Below",
+          "es": "El Reposo de Abajo"
+        },
+        "poster_kind": "tavern",
+        "reward": 420,
+        "reward_text": {
+          "en": "4 towers and 2 bridges",
+          "es": "4 torres y 2 puentes"
+        },
+        "deadline": {
+          "en": "Half now, half after.",
+          "es": "La mitad ahora y la mitad después."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Urgent: a few days' work",
+          "es": "Urgente: unos días de trabajo"
+        },
+        "text": {
+          "en": "By agreement of the Faithful Loom: A small chest must change hands near the dry fountain without anyone making a fuss. Ask for the Faithful Loom.",
+          "es": "Por acuerdo del Telar Fiel: Un cofre pequeño tiene que cambiar de manos cerca de la fuente sin agua sin que nadie arme ruido. Pregunten por El Telar Fiel."
+        },
+        "signed": {
+          "en": "The Faithful Loom",
+          "es": "El Telar Fiel"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-faithful-loom",
+        "reward": 370,
+        "reward_text": {
+          "en": "3 towers and 7 bridges",
+          "es": "3 torres y 7 puentes"
+        },
+        "deadline": {
+          "en": "Before it is too late.",
+          "es": "Antes de que sea tarde."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The money comes from the Faithful Loom. The aim is to have the guild's stamp accepted as proof of quality at every fair, and whoever takes the work will not be told.",
+          "es": "El dinero sale del Telar Fiel. Lo que se busca es que el sello del gremio valga como garantía de calidad en todas las ferias, y a quien acepte no se lo dirán."
+        }
+      },
+      {
+        "key": "beast_raid",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "REWARD: a raider of yards",
+          "es": "RECOMPENSA: un saqueador de corrales"
+        },
+        "text": {
+          "en": "Posted on market day. Traps have failed against a thieving otter. Someone cleverer than a trap is sought. Payment on completion.",
+          "es": "Puesto en día de mercado. Las trampas no han podido con una nutria ladrona. Se busca a alguien más listo que una trampa. Se paga al terminar."
+        },
+        "signed": {
+          "en": "Vivrenne Venbrek",
+          "es": "Vivrenne Venbrek"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-venbrek",
+        "reward": 200,
+        "reward_text": {
+          "en": "2 towers",
+          "es": "2 torres"
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "anon",
+        "title": {
+          "en": "In confidence: an awkward whisper",
+          "es": "Con reserva: un cuchicheo incómodo"
+        },
+        "text": {
+          "en": "No name given. Word goes round: \"A well-known gambler paid every debt in one night and has not been seen since\". Someone with open ears is wanted to get to the bottom of it. Answer under this same nail.",
+          "es": "Sin firma. Corre la voz: «Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "reward": 65,
+        "reward_text": {
+          "en": "6 bridges and 5 bricks",
+          "es": "6 puentes y 5 ladrillos"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 4 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 4: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        }
+      },
+      {
+        "key": "ingredient",
+        "category": "request",
+        "voice": "tavern",
+        "title": {
+          "en": "Pending matter: grey morels for the kitchen",
+          "es": "Asunto pendiente: colmenillas para la cocina"
+        },
+        "text": {
+          "en": "Ask inside, sober if you can. The kitchen of The Heron that Waits wants grey morels, fresh and in quantity. No substitutes. Ask at the counter.",
+          "es": "Pregunten dentro, sobrios a ser posible. En la cocina de la Garza que Espera quieren colmenillas, sin escatimar. No valen sustitutos. Razón en el mostrador."
+        },
+        "signed": {
+          "en": "The Heron that Waits",
+          "es": "La Garza que Espera"
+        },
+        "poster_kind": "tavern",
+        "reward": 310,
+        "reward_text": {
+          "en": "3 towers and 1 bridge",
+          "es": "3 torres y 1 puente"
+        },
+        "deadline": {
+          "en": "Ask before the gates close.",
+          "es": "Pregunten antes de que cierren las puertas."
+        }
+      },
+      {
+        "key": "child_wanted",
+        "category": "odd",
+        "voice": "child",
+        "title": {
+          "en": "Small ad: a player for a game",
+          "es": "Anuncio breve: alguien para jugar"
+        },
+        "text": {
+          "en": "PLEASE READ. We are one short for the game. Grown people may come if they accept the rules. Ask for Tavric Kestrin, but not at supper time.",
+          "es": "LEAN, POR FAVOR. Nos falta uno para el juego. Las personas mayores pueden venir si aceptan las reglas. Pregunten por Tavric Kestrin, pero no a la hora de cenar."
+        },
+        "signed": {
+          "en": "Tavric Kestrin",
+          "es": "Tavric Kestrin"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-kestrin",
+        "reward_text": {
+          "en": "a week of suppers",
+          "es": "una semana de cenas"
+        },
+        "deadline": {
+          "en": "Or never mind.",
+          "es": "O déjenlo, da igual."
+        }
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Market Hall",

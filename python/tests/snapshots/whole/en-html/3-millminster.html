@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -417,6 +426,20 @@ ul.index li { margin: .15rem 0; }
 <li>To call someone a friend of Castrum Decimum is still an insult.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>Where: By the door of The Pine at the House</li>
+</ul>
+<ul>
+<li>Pending matter: what the old tale of The Seven Mugs left behind<ul><li>In the interest of knowledge. Wanted: proof of the story told about The Seven Mugs, an object if there is one, a witness if not. Write or call on Sarnia Lundmar.</li><li>Posted by: Sarnia Lundmar · Reward: 44 towers · Terms: Tell no one.</li></ul></li>
+<li>Paid work: escort to Hamon&#x27;s Tor<ul><li>To whom it may concern, briefly. Two steady people wanted to walk beside a loaded cart to Hamon&#x27;s Tor, by the trail. Ask for Dessa Drerund at the sign of the blue shutter.</li><li>Posted by: Dessa Drerund · Reward: 6 towers and 5 bridges · Terms: Ask before the gates close.</li></ul></li>
+<li>Concerning the one who wronged this house<ul><li>Posted on market day. This house has suffered and the law is slow. Find Jaspen Bressin and bring him before the judge. Offence: piracy or wrecking. Payment on completion.</li><li>Posted by: Mondrin Velmoor, money changer · Reward: 13 towers · Terms: Within three days.</li></ul></li>
+<li>Small ad: a public apology<ul><li>Just so you know. To the owner of the hen: regrets, sincerely. The hen was delicious. Ask at the loft above the net store.</li><li>Posted by: Tristel Fanmond</li></ul></li>
+<li>Errand: guide into the wild<ul><li>Courteous reader: A guide is wanted who knows the paths past the alley of the tanners and will admit it when lost. All sources will be thanked.</li><li>Posted by: Dracen Yarkoven · Reward: 6 towers and 5 bridges · Terms: Starts at dawn the day after tomorrow.</li></ul></li>
+<li>A favour asked: the truth of a tale<ul><li>To anyone on this street or the next. To those who repeat it: &quot;It is said that the mage has stopped selling charms, and that people have begun to suspect something has gone wrong&quot;. Bring proof or hold your tongues. Come after work.</li><li>Posted by: Gundar Velmoor, head of an old family · Reward: 1 tower and 3 bridges · Terms: Before it is too late.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>NARRATIVE (LORE)</h2>
 <p>Capital: Millminster</p>
@@ -492,7 +515,7 @@ The Day of True Measures (spring): All the scales, weights and measures of Millm
 4. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.<br>
 5. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):</h3>
 <p>1. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.<br>
 2. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.<br>
 3. The customer had been paid to do it by a rival of the debtor, who wanted the debtor&#x27;s creditor humiliated. The payment was a trap: the money was marked and traced to a theft. The house is now quietly being investigated. Find the rival, or tip off the debtor.<br>
@@ -508,6 +531,8 @@ The Day of True Measures (spring): All the scales, weights and measures of Millm
 <ul><li>The Fine Chisel: It repeats: something of the kind happens again, on a smaller scale, whenever the place changes hands, and the buyers are never told.</li><li>The Seven Mugs: An old oath of the Green Scale binds its members to guard the Seven Mugs every year on the night it happened, and none of them can say what from.</li><li>The Patient Chest: A debt that was never paid lies at the root of it, and the creditor&#x27;s heirs have found the old papers and are asking questions in Millminster.</li><li>The Watchful Banner: Someone from outside is asking about the legend, a scholar or an heir depending on who is asked, and Kolben Dalmoor has already been to see them.</li><li>The Quiet Whisper: The ruler of Millminster encourages the tale because it keeps people away from the Quiet Whisper after dark, which suits a private arrangement.</li><li>Cathedral of the Faithful Rain: Within the Copper Moon the gravediggers know that the grave in the story was dug twice, and which of the two is empty.</li></ul>
 <p>WHO IS BOUGHT:</p>
 <ul><li>Two of the richest households keep a list of who has been paid and how much.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>Small ad: a public apology: It is exactly what it says, and the writer will talk for hours about anything else in town.</li><li>A favour asked: the truth of a tale: This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.</li></ul>
 </section>
 </section>
 </article>

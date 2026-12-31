@@ -654,6 +654,29 @@ tags: [settlement, capital]
 
 - Two families still disagree about who behaved well during the moving of the market.
 
+## NOTICE BOARD
+
+- Where: On the temple door
+
+- A few days' work: read this
+  - By agreement of the Long Ladder: A small chest must change hands near the hollow beech without anyone making a fuss. Ask for the Long Ladder. Posted with the leave of the temple.
+  - Posted by: The Long Ladder · Reward: 3 thrones and 2 sceptres
+- Guide into the wild, good pay
+  - You may laugh, but read to the end. A guide is wanted who knows the paths past the wreck on the sand and will admit it when lost. Thank you, truly. Posted with the leave of the temple.
+  - Posted by: Vundek Ardane, factor of the house · Reward: 3 thrones and 4 sceptres
+- A price on robbers on the road
+  - Business, not charity. Three carts stripped in a month. The traders have pooled their coin. Payment on completion. Posted with the leave of the temple.
+  - Posted by: The Patient Ledger · Reward: 115 thrones · Terms: Two may share it; no quarrels over the split.
+- Hands wanted: porters on the quay
+  - Posted on market day. Barrels, bales and one very heavy crate to unload. Fair pay for care. Good pay for good work. Posted with the leave of the temple.
+  - Posted by: Quenara Pruholt, sexton · Reward: a pair of hand-knit socks
+- Alive if possible: the one who wronged this house
+  - Just so you know. Private reward for Salvine Vendrake, to be handed to the law and to no one else. What was done: burglary of a house. Come after work. Posted with the leave of the temple.
+  - Posted by: Kessa Kestrin, old huntsman · Reward: 3 thrones and 6 sceptres
+- Small ad: a wondrous tonic
+  - Read once, I will not repeat it. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake. Posted with the leave of the temple.
+  - Posted by: Ralvik Edelmarch · Terms: Or never mind.
+
 ## NARRATIVE (LORE)
 
 Capital: Lal'raz
@@ -789,7 +812,7 @@ RUMOURS:\
 4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
 5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
 2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
@@ -866,6 +889,12 @@ WHO IS BOUGHT:
 WHAT REALLY HAPPENED:
 
 - About the fall of the Silsel family: the verdict had been agreed before the hearing began, and the paper that shows it survives.
+
+BEHIND THE NOTICES:
+
+- A few days' work: read this: Whoever does this helps the Long Ladder to replace the old custom of judging by favour with written rules, and will be remembered by the other side.
+- Guide into the wild, good pay: The job was offered to someone of the place first, who refused and will say why for a drink.
+- A price on robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.
 
 ## Nearby towns in this world
 

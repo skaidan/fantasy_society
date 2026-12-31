@@ -1985,6 +1985,158 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "In the common room of the post",
+      "es": "En la sala común de la posta"
+    },
+    "items": [
+      {
+        "key": "found_item",
+        "category": "odd",
+        "voice": "tavern",
+        "title": {
+          "en": "Scrawled: something found",
+          "es": "Garabateado: un hallazgo"
+        },
+        "text": {
+          "en": "Between one jug and the next: Found by the burnt barn: a brass seal. Describe it well and it is yours. Ask at the counter.",
+          "es": "Entre jarra y jarra: Se ha encontrado junto al granero quemado un sello de latón. Quien lo describa bien se lo lleva. Razón en el mostrador."
+        },
+        "signed": {
+          "en": "The Oak under the Toad",
+          "es": "El Roble bajo el Sapo"
+        },
+        "poster_kind": "tavern",
+        "deadline": {
+          "en": "Whenever you like.",
+          "es": "Cuando gusten."
+        }
+      },
+      {
+        "key": "caravan_hands",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Now hiring: hands for the next caravan",
+          "es": "Se contrata: gente para la próxima caravana"
+        },
+        "text": {
+          "en": "Posted on market day. The caravan leaves when it is full. Loaders, cooks and one good liar for the tolls. Enquiries at the corner stall with the striped cloth.",
+          "es": "Puesto en día de mercado. La caravana sale cuando esté completa. Hacen falta cargadores, cocineros y alguien que mienta bien en los peajes. Razón en el puesto de la esquina, el del toldo a rayas."
+        },
+        "signed": {
+          "en": "Nadrine Olvald, clerk",
+          "es": "Nadrine Olvald, escribana"
+        },
+        "poster_kind": "person",
+        "poster_id": "nadrine-olvald",
+        "reward": 100,
+        "reward_text": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        },
+        "deadline": {
+          "en": "No hurry, but not next year either.",
+          "es": "Sin prisa, pero no para el año que viene."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "anon",
+        "title": {
+          "en": "Who can help? An unusual task",
+          "es": "¿Quién puede ayudar? Una tarea poco corriente"
+        },
+        "text": {
+          "en": "Do not ask who writes this. Someone without ties is sought to help with a matter that cannot wait. Answer under this same nail.",
+          "es": "No pregunten quién escribe. Se busca a alguien sin ataduras que ayude en un asunto que no puede esperar. Respondan en este mismo clavo."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "reward": 160,
+        "reward_text": {
+          "en": "1 gold and 6 silver",
+          "es": "1 moneda de oro y 6 de plata"
+        },
+        "deadline": {
+          "en": "Before the spring tides.",
+          "es": "Antes de las mareas vivas."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The errand serves a plan of the Honest Peddlers to keep each cell of the ring apart so one capture cannot ruin all, carried out by hiring a scribe who cannot read the language of the letters.",
+          "es": "El encargo sirve a un plan de los Buhoneros Honrados para mantener cada célula de la red separada para que una captura no lo arruine todo, que se lleva a cabo contratando a un escriba que no sabe leer el idioma de las cartas."
+        }
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Bounty posted: the one who wronged this house",
+          "es": "Cartel de recompensa: quien agravió a esta casa"
+        },
+        "text": {
+          "en": "Just so you know. Private reward for Norvane Lanbrek, to be handed to the law and to no one else. What was done: setting fire to a house or a barn. Ask for Fressa Mirmont.",
+          "es": "Para que se sepa. Recompensa particular por Norvane Lanbrek, para entregar a la justicia y a nadie más. Lo que hizo: incendiar una casa o un granero. Pregunten por Fressa Mirmont."
+        },
+        "signed": {
+          "en": "Fressa Mirmont",
+          "es": "Fressa Mirmont"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-mirmont",
+        "reward": 230,
+        "reward_text": {
+          "en": "2 gold and 3 silver",
+          "es": "2 monedas de oro y 3 de plata"
+        },
+        "deadline": {
+          "en": "First to come, first to be paid.",
+          "es": "Quien llegue antes, cobra."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "A certain rumour: read this",
+          "es": "Cierto rumor: léase"
+        },
+        "text": {
+          "en": "I beg a moment of your attention. Before anyone is blamed, somebody should look into this: \"They say the few who should keep order are afraid of one family, and that the family quietly runs everything\". All sources will be thanked.",
+          "es": "Ruego un momento de atención. Antes de culpar a nadie, alguien debería averiguarlo: «Dicen que los pocos que deberían mantener el orden temen a una sola familia, y que esa familia lo gobierna todo sin hacer ruido». Se agradecerá toda fuente."
+        },
+        "signed": {
+          "en": "Atrel Aldermir, natural philosopher",
+          "es": "Atrel Aldermir, filósofa natural"
+        },
+        "poster_kind": "person",
+        "poster_id": "atrel-aldermir",
+        "reward": 55,
+        "reward_text": {
+          "en": "5 silver and 5 copper",
+          "es": "5 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "The poster believes a false version of rumour 2 and will act on it unless someone brings the truth.",
+          "es": "Quien lo cuelga se cree una versión falsa del rumor 2 y actuará conforme a ella si nadie le lleva la verdad."
+        }
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Packmart\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Unusual shipping methods\n\nThis medium trading post serves as a meeting place for travelers, and strangers arrive nearly every day.\nThe settlement is grimy and in bad repair, and its people are frank and rejoice when visitors arrive.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Two races - 60/40\n- Population Density: Balanced\n- Leadership: Anarcho-syndicalist commune\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Leatherworker, Tavern, Tailor, Potter, Blacksmith, Scribe, Herbalist, Mason, Alchemist, Healer, Cooper\nServices: Moneylender, Stables\nWorship: Temple\n\nNOTABLE PLACES:\nHere is The Quiet Raven, a scribe's office. A faded map of imaginary lands hangs on the wall, drawn in idle moments by whoever works here. A will that contradicted itself on every line was framed here, and visitors are invited to find the legal way out.\n\nThe Curious Comet is a name worth knowing: an alchemist's workshop. Shadows in the corners do not quite match the objects that cast them, and one of them waves. The oldest spell on record here is a recipe for a soufflé, which is thought to have gone wrong in an interesting way.\n\nPEOPLE:\nGerrin Elmoor holds no title in Packmart, but as a moderator of the commune is the one people listen to. He is an elderly man. He belongs to the Elmoor family, people of little means, and keeps a household with his wife. He is looking for a way to master a game of knucklebones. Those who meet him notice that he never turns his back on an open door.\n\nLalvan Lanbrek is a man in his early fifties, and is a cantor who leads the worship of Packmart. He keeps his home with a 24-year-old daughter. The Lanbrek family are common folk. People say that he prays facing a different direction each day of the week, and will not explain why. He hopes to make up with a friend after a bitter argument over nothing.\n\nNadrine Olvald, 59, keeps The Quiet Raven as a clerk. She would like nothing better than to gather the old people's sayings before they are lost. It is hard to miss that she leaves the last candle lit for \"whoever is out late\". She is the head of the Olvald family, common folk, and has her husband at home.\n\nAtrel Aldermir has seen 39 winters, and manages The Curious Comet as a natural philosopher. She is determined to meet the stranger who has been sending kind words. She is one of the Aldermir family, common folk. She lives with her husband and two sons. She is the sort who treats every headache with a cold cloth and a long story.\n\nHere lives Ralvik Mirmont, 38, who holds no rank in Packmart, but as a painter is heeded all the same. There is one thing to know: he cannot stomach the smell of tallow, and yet burns it. The Mirmont family, common folk, is his own, and he has his wife under his roof. He wants to nurse back to life a tree that was struck by lightning.\n\nFACTIONS:\nLalvan Lanbrek, a cantor, leads The Orphans' Table, a religious charity. It hopes to mend and give out the clothes of the dead to those in need. Few fear it, and a few rely on it.\n\nThe Fair Copy Society is a fellowship of public scribes run by Nadrine Olvald, a clerk. Its aim is to teach the children of the lane to read the signs of the street. Few have heard of it, and fewer take it seriously. The Fair Copy Society lost a lawsuit against The Faithful Mule that its members still call a theft.\n\nThe Faithful Mule answers to Atrel Aldermir, a natural philosopher. It is a league of caravan hands. It counts for little in the streets. It has Ralvik Mirmont among its own. Its declared aim is to be paid fairly for the last three shipments.\n\nSome ties between neighbours are common knowledge. Atrel Aldermir vouched for Ralvik Mirmont when he arrived with nothing, and mentions it now and then. Gerrin Elmoor let Atrel Aldermir face the magistrate without company. Gerrin Elmoor reports Lalvan Lanbrek to the watch whenever the lantern at Lalvan Lanbrek's door is unlit.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Packmart is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Lalvan Lanbrek (cantor) opens it and keeps order.\n\nThe Sharing of Bread (autumn): The bakers of Packmart work through the night, and at dawn the whole batch is set out in baskets at the crossroads. Anyone may take a loaf, no questions asked, and those who can pay leave a coin in the jar for those who cannot. It falls to The Orphans' Table to see that nothing is missing. This year flour is dear this year and the bakers may bake fewer loaves than the crowd expects.\n\nCustoms:\n- A cup of water is left on the doorstep of the hall of The Faithful Mule for every caravan that is expected, and the cup is not touched until the caravan has come. A cup found dry means a caravan has been lost.\n\nRUMOURS:\n1. The poorest families have begun to receive bread from a door that is never opened, and the baker says he did not bake it.\n2. They say the few who should keep order are afraid of one family, and that the family quietly runs everything.\n3. A strongbox was delivered to The Quiet Raven at night, with the seal of The Fair Copy Society filed off.",

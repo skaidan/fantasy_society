@@ -4622,6 +4622,198 @@
       "es": "Sobre la ruina de los Silsel: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra."
     }
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the temple door",
+      "es": "En la puerta del templo"
+    },
+    "items": [
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A few days' work: read this",
+          "es": "Unos días de trabajo: léase"
+        },
+        "text": {
+          "en": "By agreement of the Long Ladder: A small chest must change hands near the hollow beech without anyone making a fuss. Ask for the Long Ladder.",
+          "es": "Por acuerdo de la Escalera Larga: Un cofre pequeño tiene que cambiar de manos cerca del haya hueca sin que nadie arme ruido. Pregunten por La Escalera Larga."
+        },
+        "signed": {
+          "en": "The Long Ladder",
+          "es": "La Escalera Larga"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-long-ladder",
+        "reward": 320,
+        "reward_text": {
+          "en": "3 thrones and 2 sceptres",
+          "es": "3 tronos y 2 cetros"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Whoever does this helps the Long Ladder to replace the old custom of judging by favour with written rules, and will be remembered by the other side.",
+          "es": "Quien lo haga ayuda a la Escalera Larga a sustituir la vieja costumbre de juzgar por favor con reglas escritas, y el bando contrario no lo olvidará."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "guide",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Guide into the wild, good pay",
+          "es": "Guía para salir al monte: se paga bien"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. A guide is wanted who knows the paths past the wreck on the sand and will admit it when lost. Thank you, truly.",
+          "es": "Pueden reírse, pero lean hasta el final. Se busca guía que conozca los senderos de más allá del pecio de la playa y reconozca cuándo se ha perdido. Gracias de verdad."
+        },
+        "signed": {
+          "en": "Vundek Ardane, factor of the house",
+          "es": "Vundek Ardane, factor de la casa"
+        },
+        "poster_kind": "person",
+        "poster_id": "vundek-ardane",
+        "reward": 340,
+        "reward_text": {
+          "en": "3 thrones and 4 sceptres",
+          "es": "3 tronos y 4 cetros"
+        },
+        "truth": {
+          "en": "The job was offered to someone of the place first, who refused and will say why for a drink.",
+          "es": "Antes se lo ofrecieron a alguien de aquí, que dijo que no y cuenta por qué a cambio de un trago."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "outlaws",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "A price on robbers on the road",
+          "es": "Precio por salteadores del camino"
+        },
+        "text": {
+          "en": "Business, not charity. Three carts stripped in a month. The traders have pooled their coin. Payment on completion.",
+          "es": "Negocio, que no caridad. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Se paga al terminar."
+        },
+        "signed": {
+          "en": "The Patient Ledger",
+          "es": "El Libro Paciente"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-patient-ledger",
+        "reward": 11500,
+        "reward_text": {
+          "en": "115 thrones",
+          "es": "115 tronos"
+        },
+        "deadline": {
+          "en": "Two may share it; no quarrels over the split.",
+          "es": "Pueden repartirlo dos, sin pleitos por las partes."
+        },
+        "truth": {
+          "en": "The reward will be paid to the first and disputed by the second, who has friends.",
+          "es": "La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "labour_docks",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Hands wanted: porters on the quay",
+          "es": "Se necesita gente: mozos de carga en el muelle"
+        },
+        "text": {
+          "en": "Posted on market day. Barrels, bales and one very heavy crate to unload. Fair pay for care. Good pay for good work.",
+          "es": "Puesto en día de mercado. Toneles, fardos y una caja pesadísima que descargar. Se paga bien el cuidado. Se paga bien el trabajo bien hecho."
+        },
+        "signed": {
+          "en": "Quenara Pruholt, sexton",
+          "es": "Quenara Pruholt, sacristana"
+        },
+        "poster_kind": "person",
+        "poster_id": "quenara-pruholt",
+        "reward_text": {
+          "en": "a pair of hand-knit socks",
+          "es": "un par de calcetines de punto"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Alive if possible: the one who wronged this house",
+          "es": "A ser posible con vida: quien agravió a esta casa"
+        },
+        "text": {
+          "en": "Just so you know. Private reward for Salvine Vendrake, to be handed to the law and to no one else. What was done: burglary of a house. Come after work.",
+          "es": "Para que se sepa. Recompensa particular por Salvine Vendrake, para entregar a la justicia y a nadie más. Lo que hizo: allanar una casa para robar. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Kessa Kestrin, old huntsman",
+          "es": "Kessa Kestrin, vieja cazadora"
+        },
+        "poster_kind": "person",
+        "poster_id": "kessa-kestrin",
+        "reward": 360,
+        "reward_text": {
+          "en": "3 thrones and 6 sceptres",
+          "es": "3 tronos y 6 cetros"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "tonic",
+        "category": "odd",
+        "voice": "merchant",
+        "title": {
+          "en": "Small ad: a wondrous tonic",
+          "es": "Anuncio breve: un tónico prodigioso"
+        },
+        "text": {
+          "en": "Read once, I will not repeat it. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake.",
+          "es": "Léase una vez, que no se repite. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos."
+        },
+        "signed": {
+          "en": "Ralvik Edelmarch",
+          "es": "Ralvik Edelmarch"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-edelmarch",
+        "deadline": {
+          "en": "Or never mind.",
+          "es": "O déjenlo, da igual."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

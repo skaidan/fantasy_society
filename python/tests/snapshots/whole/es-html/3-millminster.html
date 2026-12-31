@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -417,6 +426,20 @@ ul.index li { margin: .15rem 0; }
 <li>Llamar a alguien amigo de Castrum Decimum sigue siendo un insulto.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>Dónde: Junto a la puerta del Pino de la Casa</li>
+</ul>
+<ul>
+<li>Asunto pendiente: lo que dejó la vieja historia de las Siete Jarras<ul><li>En interés del saber. Se busca prueba de lo que se cuenta de las Siete Jarras: un objeto, si lo hay, y si no, un testigo. Escriban o visiten a Sarnia Lundmar.</li><li>Firma: Sarnia Lundmar · Recompensa: 44 torres · Condiciones: Sin contárselo a nadie.</li></ul></li>
+<li>Trabajo pagado: escolta hasta Hamon&#x27;s Tor<ul><li>A quien interese, y sin rodeos. Se necesitan dos personas de fiar que acompañen un carro cargado hasta Hamon&#x27;s Tor, por la senda. Razón: Dessa Drerund, en la casa del postigo azul.</li><li>Firma: Dessa Drerund · Recompensa: 6 torres y 5 puentes · Condiciones: Pregunten antes de que cierren las puertas.</li></ul></li>
+<li>Sobre quien agravió a esta casa<ul><li>Puesto en día de mercado. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Jaspen Bressin y lo lleve ante el juez. Delito: la piratería o provocar naufragios. Se paga al terminar.</li><li>Firma: Mondrin Velmoor, cambista · Recompensa: 13 torres · Condiciones: En un plazo de tres días.</li></ul></li>
+<li>Anuncio breve: disculpas en público<ul><li>Para que se sepa. A quien tenía una gallina: lo sentimos de corazón. Estaba muy rica. Razón en el altillo de las redes.</li><li>Firma: Tristel Fanmond</li></ul></li>
+<li>Encargo: guía para salir al monte<ul><li>Amable lector: Se busca guía que conozca los senderos de más allá del callejón de los curtidores y reconozca cuándo se ha perdido. Se agradecerá toda fuente.</li><li>Firma: Dracen Yarkoven · Recompensa: 6 torres y 5 puentes · Condiciones: Se empieza pasado mañana al alba.</li></ul></li>
+<li>Se ruega un favor: la verdad de un cuento<ul><li>A cualquiera de esta calle o de la de al lado. A quienes lo repiten: «Se dice que el mago ha dejado de vender amuletos, y que la gente ha empezado a sospechar que algo ha salido mal». Traigan pruebas o cállense. Vengan después del trabajo.</li><li>Firma: Gundar Velmoor, cabeza de una familia antigua · Recompensa: 1 torre y 3 puentes · Condiciones: Antes de que sea tarde.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>RELATO (LORE)</h2>
 <p>Capital: Millminster</p>
@@ -492,7 +515,7 @@ El Día de las Medidas Justas (primavera): Todas las balanzas, pesas y medidas d
 4. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.<br>
 5. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):</h3>
 <p>1. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.<br>
 2. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.<br>
 3. Le habían pagado para hacerlo un rival del deudor, que quería humillar al acreedor del deudor. El pago era una trampa: el dinero estaba marcado y se rastreó hasta un robo. La casa es ahora investigada en silencio. Cabe hallar al rival, o avisar al deudor.<br>
@@ -508,6 +531,8 @@ El Día de las Medidas Justas (primavera): Todas las balanzas, pesas y medidas d
 <ul><li>El Cincel Fino: Se repite: algo parecido vuelve a ocurrir, en pequeño, cada vez que el lugar cambia de dueño, y a los compradores nunca se les avisa.</li><li>Las Siete Jarras: Un antiguo juramento de la Balanza Verde obliga a sus miembros a vigilar las Siete Jarras cada año la noche del suceso, y ninguno sabe decir de qué.</li><li>El Cofre Paciente: En la raíz de todo hay una deuda que nunca se pagó, y los herederos del acreedor han encontrado los papeles viejos y hacen preguntas en Millminster.</li><li>El Estandarte Vigilante: Alguien de fuera pregunta por la leyenda, un erudito o un heredero según a quién se pregunte, y Kolben Dalmoor ya ha ido a verlo.</li><li>El Susurro Callado: Quien gobierna Millminster fomenta el cuento porque mantiene a la gente lejos del Susurro Callado después del anochecer, lo que le conviene para un asunto privado.</li><li>Catedral de la Lluvia Fiel: Dentro de la Luna de Cobre los enterradores saben que la tumba del cuento se cavó dos veces, y cuál de las dos está vacía.</li></ul>
 <p>QUIÉN ESTÁ COMPRADO:</p>
 <ul><li>Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Anuncio breve: disculpas en público: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.</li><li>Se ruega un favor: la verdad de un cuento: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.</li></ul>
 </section>
 </section>
 </article>

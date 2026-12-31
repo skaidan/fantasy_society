@@ -267,6 +267,25 @@ BREVE HISTORIA
     Cómo se recuerda:
     - Los padres todavía dicen «desde el asunto del sótano no se veía algo así» cuando algo va muy mal.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la sala común de la posta
+    - Se pide ayuda: trabajo para gente callada
+      Por acuerdo de los Hospederos de la Larga Caminata: Un cofre pequeño tiene que cambiar de manos cerca del haya hueca sin que nadie arme ruido. Nadie que ayude a los Hospederos de la Larga Caminata se queda sin cobrar.
+      Firma: Los Hospederos de la Larga Caminata · Recompensa: 1 moneda de oro y 5 de plata · Condiciones: Mientras quede esperanza.
+    - ¿Alguien sabe algo? Un cuchicheo incómodo
+      En interés del saber. Se oyó en las tres cruces del camino y ya está en todas partes: «Los viajeros dicen que el guía que los llevó por el paso los dejó al pie con una sonrisa y una factura del doble de lo acordado». Se piden relatos de primera mano. Las exageraciones se anotarán como tales.
+      Firma: Keldan Grenness, guía · Recompensa: 4 monedas de plata · Condiciones: A ser posible, esta misma noche.
+    - ¡Peligro! Un saqueador de corrales
+      Hablaré claro. Las trampas no han podido con un gato montés. Se busca a alguien más listo que una trampa. Abstenerse graciosos.
+      Firma: Nolsia Grenness · Recompensa: 1 moneda de oro y 2 de plata
+    - Para quien quiera: unos versos
+      No pregunten quién escribe. «Pisa despacio, lector del tablón: / la luna es gratis, el pan no». Quien sepa algo sabrá dónde encontrarme.
+      Firma: Sin firma
+    - Trabajo pagado: manos antes de «El Gran Mercado»
+      Un asunto menor, o eso espero. Los preparativos de «El Gran Mercado» van con retraso. Puede presentarse quien sepa coser, cargar o tallar. Vengan después del trabajo.
+      Firma: Kelmira Grenness · Recompensa: 4 monedas de plata · Condiciones: Todo listo antes de «El Gran Mercado».
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -339,7 +358,7 @@ RUMORES:
 2. Los viajeros dicen que el guía que los llevó por el paso los dejó al pie con una sonrisa y una factura del doble de lo acordado.
 3. Un peregrino con los pies llagados llamó a medianoche a la puerta de los Hospederos de la Larga Caminata, y los anfitriones velaron con él hasta el alba.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios):
 1. El tío existe pero su fortuna es pequeña, y vino a poner a prueba la bondad de su familia antes de revelarla. Ya ha visto lo peor. La casa verdaderamente pobre es la que no reclamó nada, y todavía no la ha encontrado.
 2. El guía lo hacía para pagar un rescate: su hermana está retenida por un acreedor y él está desesperado. Ha cobrado de más según un patrón, y unos cuantos viajeros se han quejado a las autoridades. Si se le ayuda con el rescate, devolverá todo.
 3. Los Hospederos de la Larga Caminata, que dirige Ulvus Veltor, quieren descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera. Actúan manteniendo al fuego una olla de sopa de más toda la noche. Recorre el camino santo en nombre de un moribundo y lleva sus últimas monedas al santuario. Los anfitriones le han prometido un guía para el último tramo. El camino es más largo de lo que puede andar, y no lo sabe.
@@ -364,5 +383,9 @@ RELACIONES SECRETAS:
 VERDAD DE LAS LEYENDAS:
 - El Mojón Temprano: De verdad hay algo bajo el Mojón Temprano: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.
 - Las Siete Campanas: Un túnel va del sótano de las Siete Campanas a algún punto fuera de Quellweald. Los contrabandistas lo usan en cada luna nueva, y Gadrissa Brannel les vende las velas.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se pide ayuda: trabajo para gente callada: Es una prueba para elegir gente nueva al servicio de los Hospederos de la Larga Caminata, donde lo siguiente es descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera.
+- ¿Alguien sabe algo? Un cuchicheo incómodo: Quien lo cuelga se cree una versión falsa del rumor 2 y actuará conforme a ella si nadie le lleva la verdad.
 
 ==========================================================================================

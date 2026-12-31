@@ -2130,6 +2130,175 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the temple door",
+      "es": "En la puerta del templo"
+    },
+    "items": [
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "merchant",
+        "title": {
+          "en": "A favour asked: what people are saying",
+          "es": "Se ruega un favor: lo que anda diciendo la gente"
+        },
+        "text": {
+          "en": "Offer of work. To those who repeat it: \"The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known\". Bring proof or hold your tongues. Enquiries at the loft above the net store.",
+          "es": "Oferta de trabajo. A quienes lo repiten: «Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa». Traigan pruebas o cállense. Razón en el altillo de las redes."
+        },
+        "signed": {
+          "en": "Zandrine Unvarel",
+          "es": "Zandrine Unvarel"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-unvarel",
+        "reward": 90,
+        "reward_text": {
+          "en": "9 candles",
+          "es": "9 velas"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "beast_water",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "What lurks in the water",
+          "es": "Lo que acecha en el agua"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. Nets torn, a dog gone, and a shark seen near the shallows past the last house. Boat provided. Ask for Dukira Grenkell.",
+          "es": "Pueden reírse, pero lean hasta el final. Redes rotas, un perro desaparecido y un tiburón a la vista cerca de los bajíos tras la última casa. Se presta la barca. Pregunten por Dukira Grenkell."
+        },
+        "signed": {
+          "en": "Dukira Grenkell, master craftsman",
+          "es": "Dukira Grenkell, maestra artesana"
+        },
+        "poster_kind": "person",
+        "poster_id": "dukira-grenkell",
+        "reward": 2600,
+        "reward_text": {
+          "en": "26 lamps",
+          "es": "26 lámparas"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A request: a matter between friends",
+          "es": "Ruego: un asunto entre amigos"
+        },
+        "text": {
+          "en": "By agreement of the Birthing Stool Sisters: Help wanted to set right something that has been wrong too long. Discretion is valued.",
+          "es": "Por acuerdo de las Hermanas de la Silla de Parir: Se pide ayuda para arreglar algo que lleva demasiado tiempo torcido. Se valora la discreción."
+        },
+        "signed": {
+          "en": "The Birthing Stool Sisters",
+          "es": "Las Hermanas de la Silla de Parir"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-birthing-stool-sisters",
+        "reward": 160,
+        "reward_text": {
+          "en": "1 lamp and 6 candles",
+          "es": "1 lámpara y 6 velas"
+        },
+        "deadline": {
+          "en": "Ask before the gates close.",
+          "es": "Pregunten antes de que cierren las puertas."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The errand serves a plan of the Birthing Stool Sisters to resist the physicians who want every birth under their own orders, carried out by guiding frightened young women quietly to a safe room.",
+          "es": "El encargo sirve a un plan de las Hermanas de la Silla de Parir para resistir a los médicos que quieren todos los partos bajo sus órdenes, que se lleva a cabo guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "for_sale",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Small ad: a ledger with a broken clasp for sale",
+          "es": "Anuncio breve: venta de un libro de cuentas con el broche roto"
+        },
+        "text": {
+          "en": "I will be plain. To be sold: a ledger with a broken clasp. Little used, reason for selling not to be discussed. No jokers, please.",
+          "es": "Hablaré claro. Se vende un libro de cuentas con el broche roto. Poco uso; el motivo de la venta no se discute. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Hobrin Jovander, keeper of the shrine",
+          "es": "Hobrin Jovander, guardián del santuario"
+        },
+        "poster_kind": "person",
+        "poster_id": "hobrin-jovander",
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "guard_feast",
+        "category": "job",
+        "voice": "tavern",
+        "title": {
+          "en": "Apply within: order at the Remembrance of the Fallen",
+          "es": "Razón dentro: orden en «El Recuerdo de los Caídos»"
+        },
+        "text": {
+          "en": "Between one jug and the next: Last year the Remembrance of the Fallen ended with broken teeth. This year there will be paid stewards. The Shepherd's Boot will tell the rest.",
+          "es": "Entre jarra y jarra: El año pasado «El Recuerdo de los Caídos» acabó con dientes rotos. Este año habrá vigilantes pagados. La Bota del Pastor cuenta el resto."
+        },
+        "signed": {
+          "en": "The Shepherd's Boot",
+          "es": "La Bota del Pastor"
+        },
+        "poster_kind": "tavern",
+        "reward": 70,
+        "reward_text": {
+          "en": "7 candles",
+          "es": "7 velas"
+        },
+        "deadline": {
+          "en": "Starts at dawn the day after tomorrow.",
+          "es": "Se empieza pasado mañana al alba."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

@@ -24,6 +24,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -31,6 +38,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 """
 
@@ -86,7 +95,8 @@ def _items(block: Items) -> list[str]:
 def _section(report: Report, index: int) -> list[str]:
     section = report.sections[index]
     is_lore = any(isinstance(b, Lore) for b in section.blocks)
-    out = ['<section class="lore">' if is_lore else "<section>", f"<h2>{esc(section.title)}</h2>"]
+    css = "lore" if is_lore else section.css
+    out = [f'<section class="{css}">' if css else "<section>", f"<h2>{esc(section.title)}</h2>"]
     for block in section.blocks:
         if isinstance(block, Fields):
             rows = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in block.rows)

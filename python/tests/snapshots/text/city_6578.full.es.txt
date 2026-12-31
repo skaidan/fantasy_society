@@ -447,6 +447,31 @@ BREVE HISTORIA
     - Los padres todavía dicen «desde el juramento de los artesanos no se veía algo así» cuando algo va muy mal.
     - Llamar a alguien amigo de Ronnwend sigue siendo un insulto.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En un tablón en plena calle
+    - Cosas que desaparecen
+      Un asunto que atañe al Martillo Callado. De un arcón cerrado han volado monedas sueltas y una joya de familia. Se busca cabeza fría, no voces. Nadie que ayude al Martillo Callado se queda sin cobrar.
+      Firma: El Martillo Callado · Recompensa: 2 monedas de oro y 2 de plata · Condiciones: Antes de que acabe la semana.
+    - Garabateado: un hallazgo
+      Con la bendición del altar. Se ha encontrado junto a la encina torcida un bastón con puño de hueso. Quien lo describa bien se lo lleva. Lo que se dé para esto, bien dado está.
+      Firma: Drumil Armoor, guardián del santuario · Condiciones: O déjenlo, da igual.
+    - Asunto pendiente: trabajo para gente callada
+      Atiendan, amigos de la Lámpara Fiel y forasteros por igual. Se necesita quien sea testigo de un trato y recuerde cada palabra. Abstenerse los de la casa.
+      Firma: La Lámpara Fiel · Recompensa: 2 monedas de oro · Condiciones: Quien llegue antes, cobra.
+    - Atención: cierto rumor
+      Nadie reconoce haberlo hecho correr. Habrán oído lo que se cuenta: «Los bibliotecarios dicen que un lector pide un libro que no figura en el catálogo, y que cada vez la petición viene con distinta letra». Se paga por hechos, no por más habladurías. Ya les encontraremos.
+      Firma: Sin firma · Recompensa: 7 monedas de plata · Condiciones: Para el próximo día de mercado.
+    - Encargo: limpieza de un pozo
+      Bando. Algo ha estropeado el agua de un pozo. Se busca persona menuda y valiente para colgar de una cuerda. Las reclamaciones falsas se castigarán.
+      Firma: Kirsel Lanbrek, cónsul · Recompensa: 7 monedas de plata · Condiciones: Antes de la luna nueva.
+    - Sobre salteadores del camino
+      Quien quiera quedar bien con La Sociedad del Juego de Pies que siga leyendo. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Pregunten por La Sociedad del Juego de Pies.
+      Firma: La Sociedad del Juego de Pies · Recompensa: 58 monedas de oro
+    - Cosa de poca monta: compañía para el invierno
+      Sin firma. Persona con buenos dientes y techo modesto busca otra con quien compartir lumbre y silencios. Dejen una marca de tiza bajo este papel.
+      Firma: Sin firma
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Nethfork
@@ -559,7 +584,7 @@ RUMORES:
 4. Cada domingo Telvira Granmere, que dirige La Sociedad del Juego de Pies, envía a Kirsel Lanbrek una cesta de fruta, y la cesta vuelve vacía.
 5. Todos los miembros de la Orden de la Alacena Vacía llevaron ayer una cinta gris al templo, y los acreedores de los primeros bancos palidecieron.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
 1. Un oficial que fue despedido las termina en secreto, porque el trabajo era diseño suyo y quiere verlo concluido. No pretende robar y firmaría la obra si se lo permitiesen. El taller quizá lo contrate si se le explica el asunto.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 3. Una sociedad secreta de eruditos usa la petición como señal, para concertar reuniones entre las estanterías. El libro es una palabra clave. Los bibliotecarios no forman parte de ella, y uno ha empezado a escuchar a escondidas. La sociedad solo quiere que la dejen en paz.
@@ -611,5 +636,10 @@ LO QUE NO CUENTA EL COMERCIO:
 
 QUIÉN ESTÁ COMPRADO:
 - Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Garabateado: un hallazgo: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
+- Asunto pendiente: trabajo para gente callada: Parte de lo que se averigüe irá derecho a la Lámpara Fiel, con un solo fin: arreglar la vieja riña entre dos familias que no comparten banco.
+- Atención: cierto rumor: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 
 ==========================================================================================

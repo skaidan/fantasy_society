@@ -2249,6 +2249,172 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the temple door",
+      "es": "En la puerta del templo"
+    },
+    "items": [
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "merchant",
+        "title": {
+          "en": "A favour asked: what people are saying",
+          "es": "Se ruega un favor: lo que anda diciendo la gente"
+        },
+        "text": {
+          "en": "Offer of work. To those who repeat it: \"The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known\". Bring proof or hold your tongues. Enquiries at the loft above the net store.",
+          "es": "Oferta de trabajo. A quienes lo repiten: «Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa». Traigan pruebas o cállense. Razón en el altillo de las redes."
+        },
+        "signed": {
+          "en": "Zandrine Unvarel",
+          "es": "Zandrine Unvarel"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-unvarel",
+        "reward": 90,
+        "reward_text": {
+          "en": "9 candles",
+          "es": "9 velas"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "beast_raid",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "Reward offered for a raider of yards",
+          "es": "Se ofrece recompensa por un saqueador de corrales"
+        },
+        "text": {
+          "en": "Posted on market day. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Good pay for good work.",
+          "es": "Puesto en día de mercado. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Se paga bien el trabajo bien hecho."
+        },
+        "signed": {
+          "en": "Pondrine Grenkell",
+          "es": "Pondrine Grenkell"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-grenkell",
+        "reward": 200,
+        "reward_text": {
+          "en": "2 lamps",
+          "es": "2 lámparas"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A request: a matter between friends",
+          "es": "Ruego: un asunto entre amigos"
+        },
+        "text": {
+          "en": "By agreement of the Birthing Stool Sisters: Help wanted to set right something that has been wrong too long. Discretion is valued.",
+          "es": "Por acuerdo de las Hermanas de la Silla de Parir: Se pide ayuda para arreglar algo que lleva demasiado tiempo torcido. Se valora la discreción."
+        },
+        "signed": {
+          "en": "The Birthing Stool Sisters",
+          "es": "Las Hermanas de la Silla de Parir"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-birthing-stool-sisters",
+        "reward": 160,
+        "reward_text": {
+          "en": "1 lamp and 6 candles",
+          "es": "1 lámpara y 6 velas"
+        },
+        "deadline": {
+          "en": "Ask before the gates close.",
+          "es": "Pregunten antes de que cierren las puertas."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The errand serves a plan of the Birthing Stool Sisters to resist the physicians who want every birth under their own orders, carried out by guiding frightened young women quietly to a safe room.",
+          "es": "El encargo sirve a un plan de las Hermanas de la Silla de Parir para resistir a los médicos que quieren todos los partos bajo sus órdenes, que se lleva a cabo guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "apology",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Scrawled: a public apology",
+          "es": "Garabateado: disculpas en público"
+        },
+        "text": {
+          "en": "Just so you know. What was said about the neighbour's bread was untrue and said in drink. This is written sober. No jokers, please.",
+          "es": "Para que se sepa. Lo que se dijo del pan de la casa vecina era falso y fruto del vino. Esto se escribe en ayunas. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Uvera Jovander",
+          "es": "Uvera Jovander"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-jovander",
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "delivery_parcel",
+        "category": "job",
+        "voice": "scholar",
+        "title": {
+          "en": "Paid work: parcel to be carried",
+          "es": "Trabajo pagado: paquete que hay que llevar"
+        },
+        "text": {
+          "en": "In the interest of knowledge. Someone quick on foot is wanted to take a ship's glass to Fenna Calvern and bring back a signed line. Write or call on Yavrek Unvarel.",
+          "es": "En interés del saber. Se busca a alguien de pie ligero que lleve un catalejo de barco a Fenna Calvern y vuelva con dos líneas firmadas. Escriban o visiten a Yavrek Unvarel."
+        },
+        "signed": {
+          "en": "Yavrek Unvarel, painter",
+          "es": "Yavrek Unvarel, pintor"
+        },
+        "poster_kind": "person",
+        "poster_id": "yavrek-unvarel",
+        "reward": 65,
+        "reward_text": {
+          "en": "6 candles and 5 wicks",
+          "es": "6 velas y 5 mechas"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

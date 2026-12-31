@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -316,6 +325,19 @@ ul.index li { margin: .15rem 0; }
 <li>A ninguna novia de Zassen se la recibe sin alguna broma sobre la vieja riña.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>Dónde: En la puerta del templo</li>
+</ul>
+<ul>
+<li>Guardia de noche para un almacén: se paga bien<ul><li>Un asunto que atañe al Cincel Blanco. Un almacén lleno de vino necesita a alguien despierto desde el anochecer hasta el alba. Los interesados, al banco de la entrada del templo. Colgado con licencia del templo.</li><li>Firma: El Cincel Blanco · Recompensa: 2 lámparas y 5 velas · Condiciones: En un mes, ni un día más.</li></ul></li>
+<li>Sin prisa: un hallazgo<ul><li>Pregunten dentro, sobrios a ser posible. Alguien olvidó un bastón con puño de hueso y no ha preguntado. Se guarda un mes. Entren por la puerta de atrás. Colgado con licencia del templo.</li><li>Firma: El Reposo del Pozo</li></ul></li>
+<li>Con reserva: una tarea poco corriente<ul><li>Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien sepa algo sabrá dónde encontrarme. Colgado con licencia del templo.</li><li>Firma: Sin firma · Recompensa: 1 lámpara y 5 velas · Condiciones: Antes de que sea tarde.</li></ul></li>
+<li>Ruego: la verdad de un cuento<ul><li>Estudio en curso. Sobre estas voces: «Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos». Se paga a quien demuestre que son ciertas o falsas. Las exageraciones se anotarán como tales. Colgado con licencia del templo.</li><li>Firma: Lavenne Tirdorn, custodia · Recompensa: 1 lámpara · Condiciones: Antes del día primero.</li></ul></li>
+<li>Cartel de recompensa: salteadores del camino<ul><li>Condiciones claras y sin regateos. Hay gente armada junto al callejón de los curtidores que se queda con todo lo que pasa. Una bolsa por cada uno que caiga. Se paga al terminar. Colgado con licencia del templo.</li><li>Firma: Kalvira Yarrin, rastreadora · Recompensa: 82 lámparas · Condiciones: Antes de que haya más daño.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>RELATO (LORE)</h2>
 <p>Villa: Vigdiszar</p>
@@ -360,7 +382,7 @@ La Bendición de los Caminos (primavera): Todos los caminos que se juntan en Vig
 2. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.<br>
 3. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):</h3>
 <p>1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.<br>
 2. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.<br>
 3. Derric Zordell dirige El Cincel Blanco con un solo objetivo: recuperar la simpatía de la gente tras un escándalo de mala obra. Actúa subiendo de categoría a sus favoritos antes de que lo merezcan. El forastero es un agente de un gremio de otra población, en busca de un socio o de una víctima. El Cincel Blanco debe decidir antes de la próxima feria, y una mala respuesta le abriría las puertas.</p>
@@ -380,6 +402,8 @@ La Bendición de los Caminos (primavera): Todos los caminos que se juntan en Vig
 <ul><li>La mercancía requisada se revende en silencio a sus dueños, con ganancia.</li></ul>
 <p>LO QUE PASÓ DE VERDAD:</p>
 <ul><li>El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.</li><li>Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.</li><li>Cartel de recompensa: salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.</li></ul>
 </section>
 </section>
 </article>

@@ -408,6 +408,26 @@ tags: [settlement, villa]
 - Children play at the duel at dawn in the street and quarrel over who must be the villain.
 - No bride from Zassen is welcomed without a joke about the old quarrel.
 
+## NOTICE BOARD
+
+- Where: On the temple door
+
+- Night guard for a store, good pay
+  - A matter that concerns the White Chisel. A store full of wine needs somebody awake from dusk to first light. Those interested, to the bench outside the temple. Posted with the leave of the temple.
+  - Posted by: The White Chisel · Reward: 2 lamps and 5 candles · Terms: Within a month, not a day more.
+- Not urgent: something found
+  - Ask inside, sober if you can. Somebody left a walking staff with a bone handle behind and has not asked. It will be kept one month. Come by the back door. Posted with the leave of the temple.
+  - Posted by: The Well's Rest
+- In confidence: an unusual task
+  - Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. Whoever knows something will know where to find me. Posted with the leave of the temple.
+  - Posted by: Unsigned · Reward: 1 lamp and 5 candles · Terms: Before it is too late.
+- A request: the truth of a tale
+  - Research in progress. About this talk: "They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway". Whoever can prove it true or false will be paid. Exaggerations will be noted as such. Posted with the leave of the temple.
+  - Posted by: Lavenne Tirdorn, warden · Reward: 1 lamp · Terms: Before the first of the month.
+- Bounty posted: robbers on the road
+  - Terms clear, no haggling. Armed people wait by the alley of the tanners and take what passes. A purse for each one stopped. Payment on completion. Posted with the leave of the temple.
+  - Posted by: Kalvira Yarrin, tracker · Reward: 82 lamps · Terms: Before more harm is done.
+
 ## NARRATIVE (LORE)
 
 Villa: Vigdiszar
@@ -488,7 +508,7 @@ RUMOURS:\
 2\. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\
 3\. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
 
 1\. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.\
 2\. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.\
@@ -540,6 +560,12 @@ WHO IS BOUGHT:
 WHAT REALLY HAPPENED:
 
 - The founding tale leaves out that the ground already had owners, who were driven off.
+
+BEHIND THE NOTICES:
+
+- In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.
+- A request: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
+- Bounty posted: robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.
 
 ## Nearby towns in this world
 

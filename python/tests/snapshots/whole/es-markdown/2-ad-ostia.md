@@ -619,6 +619,32 @@ tags: [settlement, capital]
 
 - Quien cuenta algo sobre el primer fanal empieza siempre por decir dónde estaba su abuela.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la puerta del templo
+
+- Se necesita gente: guardia de noche para un almacén
+  - Condiciones claras y sin regateos. Un almacén lleno de especias necesita a alguien despierto desde el anochecer hasta el alba. Razón en el patio de detrás de los tintoreros.
+  - Firma: Mansela Vermere · Recompensa: 3 torres y 8 puentes · Condiciones: Antes de que acabe la semana.
+- Se ofrece recompensa por salteadores del camino
+  - Puesto en día de mercado. Hay gente armada junto al haya hueca que se queda con todo lo que pasa. Una bolsa por cada uno que caiga. Se paga bien el trabajo bien hecho.
+  - Firma: Odmar Gunmark · Recompensa: 76 torres · Condiciones: Se exigen pruebas antes de pagar.
+- Razón dentro: leñadores
+  - Hablaré claro. Falta leña. Se buscan leñadores, solo para los árboles marcados. Gracias de verdad.
+  - Firma: Halvek Dunvik, sombrerero · Recompensa: 1 torre y 3 puentes · Condiciones: Pregunten antes de que cierren las puertas.
+- Urgente: una tarea poco corriente
+  - Por acuerdo de los Hijos de la Casa de Malta: Se necesita quien sea testigo de un trato y recuerde cada palabra. Nadie que ayude a los Hijos de la Casa de Malta se queda sin cobrar.
+  - Firma: Los Hijos de la Casa de Malta · Recompensa: 4 torres
+- Unas palabras sobre unos versos
+  - Con letra cuidada y disimulada. «Planté habas donde hubo amor. / Las habas, al menos, salieron». Aquí no se pregunta más.
+  - Firma: Sin firma
+- Atención: miel silvestre para la cocina
+  - La casa tiene una necesidad. En la cocina del Cucharón del Cucharón quieren miel silvestre, sin escatimar. No valen sustitutos. El Cucharón del Cucharón cuenta el resto.
+  - Firma: El Cucharón del Cucharón · Recompensa: 2 torres y 8 puentes · Condiciones: Mientras quede esperanza.
+- Por cierto: un perro perdido
+  - A cualquiera de esta calle o de la de al lado. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Soy Yurena Derivant; ya saben dónde encontrarme.
+  - Firma: Yurena Derivant · Recompensa: cama y mesa durante un mes · Condiciones: Cuando gusten.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia
@@ -752,7 +778,7 @@ RUMORES:\
 4\. Miembros de la Página Siguiente se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado.\
 5\. Dicen que tres familias siguen los consejos de Calvise Gunmark sobre cuándo sembrar, casarse o vender.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
 
 1\. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.\
 2\. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.\
@@ -825,6 +851,11 @@ LO QUE NO CUENTA EL COMERCIO:
 QUIÉN ESTÁ COMPRADO:
 
 - Entre quienes juzgan hay al menos un amigo de los Nudillos Pelados.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Urgente: una tarea poco corriente: El dinero sale de los Hijos de la Casa de Malta. Lo que se busca es acordar los días en que no se puede elaborar cerveza durante una sequía, y a quien acepte no se lo dirán.
+- Unas palabras sobre unos versos: Las primeras letras de los versos colgados este mes forman un lugar de reunión y una noche.
 
 ## Poblaciones cercanas de este mundo
 

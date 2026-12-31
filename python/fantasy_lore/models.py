@@ -620,6 +620,43 @@ class History:
     truth: LocalizedText = field(default_factory=LocalizedText)
 
 
+@dataclass
+class Notice:
+    """A notice of the board (see ``notices``). ``category`` is job, bounty, request or odd;
+    ``voice`` how it is written; ``signed`` who posted it, with ``poster_kind`` person, member
+    (of the family ``poster_id``), faction, tavern, office or anon. ``reward`` is in copper (0
+    when there is none or it is paid in kind). ``town`` and ``route`` are the neighbour it is
+    about. ``truth`` is for the game master and ``tie`` says it comes from a rumour (``hook``) or
+    the aim of a faction (``faction``). ``seal`` is what a theocracy adds."""
+
+    key: str
+    category: str
+    voice: str
+    title: LocalizedText
+    text: LocalizedText
+    signed: LocalizedText
+    poster_kind: str
+    poster_id: str = ""
+    reward: int = 0
+    reward_text: LocalizedText = field(default_factory=LocalizedText)
+    deadline: LocalizedText = field(default_factory=LocalizedText)
+    town: str = ""
+    route: str = ""
+    tie: str = ""
+    truth: LocalizedText = field(default_factory=LocalizedText)
+    seal: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
+class NoticeBoard:
+    """Where the notices hang (``written`` is false when there is no board, only word of mouth)
+    and the notices."""
+
+    written: bool
+    where: LocalizedText
+    items: list[Notice]
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -703,6 +740,9 @@ class Settlement:
 
     # A short history: the founding, the events since and how they are remembered
     history: History | None = None
+
+    # The notice board: jobs, bounties and requests
+    notices: NoticeBoard | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

@@ -430,6 +430,26 @@ tags: [settlement, villa]
 
 - Una vez al año se lee en el templo lo que allí se escribió sobre la noche de las barcas perdidas, y los viejos corrigen al que lee.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la pared del cuerpo de guardia
+
+- Se pide ayuda: una cara nueva
+  - Por acuerdo de la Despensa Firme: Se busca a alguien sin ataduras que ayude en un asunto que no puede esperar. Se valora la discreción.
+  - Firma: La Despensa Firme · Recompensa: 3 torres
+- Alguien que nade bien: se paga bien
+  - A quien interese, y sin rodeos. En el fondo hay una red, un ancla y algo más. Se pagan buenos pulmones por cada zambullida. Se paga al terminar.
+  - Firma: Edrina Verdell · Recompensa: 3 torres y 6 puentes
+- ¿Quién se anima? Maestro con paciencia
+  - Condiciones claras y sin regateos. Una criatura de la casa tiene que aprender las letras antes de la primavera. Los dos últimos maestros se rindieron. Razón en el altillo de las redes.
+  - Firma: Gorella Zildar, cambista · Recompensa: 1 torre y 1 puente
+- Para quien quiera: un día de rogativas
+  - Paz a cuantos lean. Se encenderá una vela por cada nombre de ausente que se deje en la puerta. También se admiten limosnas.
+  - Firma: Senna Gerrane, guardiana de las piedras antiguas · Condiciones: O déjenlo, da igual.
+- Unas palabras sobre Benric Kolvane
+  - El consejo ha acordado lo siguiente. Benric Kolvane no ha comparecido por una acusación (la piratería o provocar naufragios). Se pagará a quien lo entregue sin daño. Firmado y sellado.
+  - Firma: Orsela Bolverin, magnate · Recompensa: 7 torres · Condiciones: Sin prisa, pero no para el año que viene.
+
 ## RELATO (LORE)
 
 Villa: Zassen
@@ -516,7 +536,7 @@ RUMORES:\
 2\. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\
 3\. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
 
 1\. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.\
 2\. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.\
@@ -559,6 +579,12 @@ VERDAD DE LAS LEYENDAS:
 QUIÉN ESTÁ COMPRADO:
 
 - Basko Zildar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Se pide ayuda: una cara nueva: Quien lo haga ayuda a la Despensa Firme a que se honre al santo de la casa en su día, y el bando contrario no lo olvidará.
+- Para quien quiera: un día de rogativas: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
+- Unas palabras sobre Benric Kolvane: La persona buscada sabe algo de alguien poderoso, a quien le convendría más muerta.
 
 ## Poblaciones cercanas de este mundo
 

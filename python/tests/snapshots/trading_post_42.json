@@ -1908,6 +1908,151 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "In the common room of the post",
+      "es": "En la sala común de la posta"
+    },
+    "items": [
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Help sought: work for quiet people",
+          "es": "Se pide ayuda: trabajo para gente callada"
+        },
+        "text": {
+          "en": "By agreement of the Hosts of the Long Walk: A small chest must change hands near the hollow beech without anyone making a fuss. Nobody who helps the Hosts of the Long Walk goes unpaid.",
+          "es": "Por acuerdo de los Hospederos de la Larga Caminata: Un cofre pequeño tiene que cambiar de manos cerca del haya hueca sin que nadie arme ruido. Nadie que ayude a los Hospederos de la Larga Caminata se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Hosts of the Long Walk",
+          "es": "Los Hospederos de la Larga Caminata"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-hosts-of-the-long-walk",
+        "reward": 150,
+        "reward_text": {
+          "en": "1 gold and 5 silver",
+          "es": "1 moneda de oro y 5 de plata"
+        },
+        "deadline": {
+          "en": "While there is still hope.",
+          "es": "Mientras quede esperanza."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "It is a test: new hands are being tried out for the Hosts of the Long Walk, where the next thing on the list is to find out who among the guests is a thief using the holy walk as cover.",
+          "es": "Es una prueba para elegir gente nueva al servicio de los Hospederos de la Larga Caminata, donde lo siguiente es descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Has anyone news? An awkward whisper",
+          "es": "¿Alguien sabe algo? Un cuchicheo incómodo"
+        },
+        "text": {
+          "en": "In the interest of knowledge. Heard at the three crosses of the track and everywhere since: \"Travellers say that the guide who led them over the pass left them at the foot with a smile and a bill for twice the agreed fee\". First-hand accounts wanted. Exaggerations will be noted as such.",
+          "es": "En interés del saber. Se oyó en las tres cruces del camino y ya está en todas partes: «Los viajeros dicen que el guía que los llevó por el paso los dejó al pie con una sonrisa y una factura del doble de lo acordado». Se piden relatos de primera mano. Las exageraciones se anotarán como tales."
+        },
+        "signed": {
+          "en": "Keldan Grenness, guide",
+          "es": "Keldan Grenness, guía"
+        },
+        "poster_kind": "person",
+        "poster_id": "keldan-grenness",
+        "reward": 40,
+        "reward_text": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "deadline": {
+          "en": "Tonight if possible.",
+          "es": "A ser posible, esta misma noche."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "The poster believes a false version of rumour 2 and will act on it unless someone brings the truth.",
+          "es": "Quien lo cuelga se cree una versión falsa del rumor 2 y actuará conforme a ella si nadie le lleva la verdad."
+        }
+      },
+      {
+        "key": "beast_raid",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Danger! A raider of yards",
+          "es": "¡Peligro! Un saqueador de corrales"
+        },
+        "text": {
+          "en": "I will be plain. Traps have failed against a wildcat. Someone cleverer than a trap is sought. No jokers, please.",
+          "es": "Hablaré claro. Las trampas no han podido con un gato montés. Se busca a alguien más listo que una trampa. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Nolsia Grenness",
+          "es": "Nolsia Grenness"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-grenness",
+        "reward": 120,
+        "reward_text": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        }
+      },
+      {
+        "key": "poem",
+        "category": "odd",
+        "voice": "anon",
+        "title": {
+          "en": "For your amusement: some verses",
+          "es": "Para quien quiera: unos versos"
+        },
+        "text": {
+          "en": "Do not ask who writes this. \"Go lightly, you who read this board: / the moon is free, the bread is not.\" Whoever knows something will know where to find me.",
+          "es": "No pregunten quién escribe. «Pisa despacio, lector del tablón: / la luna es gratis, el pan no». Quien sepa algo sabrá dónde encontrarme."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon"
+      },
+      {
+        "key": "feast_hands",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Paid work: hands before the Great Market",
+          "es": "Trabajo pagado: manos antes de «El Gran Mercado»"
+        },
+        "text": {
+          "en": "A small matter, or so I hope. The preparations for the Great Market are behind. Anyone who can sew, carry or carve may apply. Come after work.",
+          "es": "Un asunto menor, o eso espero. Los preparativos de «El Gran Mercado» van con retraso. Puede presentarse quien sepa coser, cargar o tallar. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Kelmira Grenness",
+          "es": "Kelmira Grenness"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-grenness",
+        "reward": 40,
+        "reward_text": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "deadline": {
+          "en": "Everything ready before the Great Market.",
+          "es": "Todo listo antes de «El Gran Mercado»."
+        }
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Quellweald\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a meeting place for travelers, and strangers arrive nearly every day.\nThe settlement is dirty and run down, and its people are cold, wary and fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nAmong the places to know is The Early Milestone, a guides' lodge. Postcards, pressed leaves and scraps of foreign coin are pinned to every beam, sent back by travellers who left. Every new guide must walk a route blindfolded in the company of the oldest, and the oldest has never once said the route's name.\n\nThe Seven Bells, a cult site, deserves a mention. Coins of every age are pressed into a crack that has been widened by the years into a smile. A rumour holds that a coin left here at midnight is returned, transformed into something that its giver needs more.\n\nPEOPLE:\nGadrissa Brannel has seen 69 winters, and stands at the head of Quellweald as a countess. She wants to pay off the cost of the last building project. Everyone who deals with her learns that she mends every tear with a thread of a different colour, on purpose. She comes from the Brannel family, common folk, and shares a home with her wife and three children.\n\nPerric Veltor enforces the peace of Quellweald as a provost, and is 49 years old. He keeps his home with his husband and two daughters. The Veltor family are common folk. It is hard to miss that he gives each of his opinions a firm price, \"worth two coppers\" or \"worth nothing\". He is looking for a way to prove that an old suspicion was right.\n\nHere lives Ulvus Veltor, 53, who is the officiant of The Seven Bells, where he leads the worship. There is one thing to know: he sits on the edge of every chair, ready to leave. Sooner or later, he intends to bring two quarrelling congregations to the same rite. He is the husband of Perric Veltor, who heads the Veltor family.\n\nAmong those who matter here is Keldan Grenness, 63, who answers for The Early Milestone as a guide. The first thing you notice is that he leads the way and is always the first to ask whether anyone knows it. He is one of the Grenness family, common folk. He lives with his wife and three children. More than anything, he wants to make a gift that is useful for twenty years.\n\nHobrin Grenness (45) holds no title in Quellweald, but as a master craftsman is the one people listen to. He has made up his mind to carry a lantern through the snow to somebody who is waiting. He is the son of Keldan Grenness, who heads the Grenness family. He is someone who never sits before the most senior person in the room has chosen a seat.\n\nFACTIONS:\nPerric Veltor, a provost, is the head of The Old Lantern, a circle of the guard. Few have heard of it, and fewer take it seriously. It wants to clear the abandoned houses where the outlaws shelter. The Old Lantern bought the land that The Black Compass had saved for years to buy.\n\nThe Hosts of the Long Walk is a brotherhood of pilgrims' hosts run by Ulvus Veltor, an officiant. It is among the smallest voices here. For now it is working to find out who among the guests is a thief using the holy walk as cover. The Black Compass and The Hosts of the Long Walk trace themselves to one founder, and each says the other betrayed that founder's wishes.\n\nThe Black Compass is a league of caravan hands. Its head is Keldan Grenness, a guide. Hobrin Grenness and Gadrissa Brannel are among its members. What it wants is to pay for prayers for the safe return of the convoy. Its weight in the settlement is slight.\n\nSome ties between neighbours are common knowledge. A bad year brought Keldan Grenness and Perric Veltor together, and the arrangement has outlasted it.\n\nFESTIVALS AND CUSTOMS:\nThe Great Market (spring): For three days the stalls of Quellweald spill into every lane, and traders arrive from far along the roads with goods that are not seen the rest of the year. The ruler's measure is hung at the gate, and a bell opens and closes each day's trade. It is organised by The Black Compass.\n\nThe Day of True Measures (spring): All the scales, weights and measures of Quellweald are carried to the main square and checked against the standard by an official. Those found false are broken in public, and the honest ones receive a ribbon to hang on the stall. Gadrissa Brannel (countess), who rules Quellweald, opens it in person.\n\nThe Return of the Caravans (autumn): When the great caravans are sighted as dust on the horizon, a boy is sent running to ring the bell in Quellweald. Every household sets a plate for a stranger, and the first driver to arrive is given a gift of dates and a place at the fire. The order of the day is set by The Black Compass.\n\nCustoms:\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n- No axe is lifted after dusk, and tools are left leaning on the stump they were used on, so that the wood knows who works it. A felled tree is always replaced by an acorn.\n\nRUMOURS:\n1. They say a long-lost uncle has returned with a fortune and means to give it to the poorest house, and half the place is claiming kinship.\n2. Travellers say that the guide who led them over the pass left them at the foot with a smile and a bill for twice the agreed fee.\n3. A pilgrim with blistered feet knocked at the door of The Hosts of the Long Walk at midnight, and the hosts sat up with him till dawn.",

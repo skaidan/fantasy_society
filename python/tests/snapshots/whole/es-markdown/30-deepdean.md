@@ -360,6 +360,23 @@ tags: [settlement, village]
 - Los viejos lo fechan todo a partir del juramento de la trastienda, como si los años de antes no contaran.
 - Aquí nunca se le ha perdonado a Lal'raz que les cerrara las puertas en un año malo.
 
+## TABLÓN DE ANUNCIOS
+
+- No hay tablón: las noticias corren de boca en boca junto al pozo
+
+- Urgente: unos días de trabajo
+  - Por acuerdo del Cepillo Paciente: Trabajo que empieza en el embarcadero podrido al oscurecer. No quebranta ninguna ley escrita. Nadie que ayude al Cepillo Paciente se queda sin cobrar.
+  - Firma: El Cepillo Paciente · Recompensa: 1 torre y 8 puentes · Condiciones: Mientras quede esperanza.
+- Empieza pronto: escolta hasta Zassen
+  - Negocio, que no caridad. Alguien con más equipaje que valor tiene que llegar a Zassen a campo través. Se busca compañía, a ser posible armada. Preguntar por Halsa Kendmoor, temprano.
+  - Firma: Halsa Kendmoor, vidriadora · Recompensa: 9 puentes y 5 ladrillos
+- SE BUSCA: una guarida que limpiar
+  - Quien quiera quedar bien con La Torre Plateada que siga leyendo. Gran recompensa por acabar con un jabalí enorme. Más vale no preguntar por los que lo intentaron antes. Se valora la discreción.
+  - Firma: La Torre Plateada · Recompensa: 76 torres · Condiciones: Pasados diez días, la suma se reduce a la mitad.
+- Sobre un día de rogativas
+  - Hijos de esta casa de oración: Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Pregunten en la capilla o donde esté Joro Kendmoor.
+  - Firma: Joro Kendmoor, diácono
+
 ## MODIFICADORES
 
 - **densidad de población:** -20
@@ -440,7 +457,7 @@ RUMORES:\
 2\. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\
 3\. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios):
 
 1\. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.\
 2\. Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada.\
@@ -479,6 +496,10 @@ VERDAD DE LAS LEYENDAS:
 LO QUE PASÓ DE VERDAD:
 
 - El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Urgente: unos días de trabajo: El encargo sirve a un plan del Cepillo Paciente para costear una vela que arda todo el invierno por cada socio fallecido, que se lleva a cabo ordenando a los socios comprar solo entre sí.
 
 ## Poblaciones cercanas de este mundo
 

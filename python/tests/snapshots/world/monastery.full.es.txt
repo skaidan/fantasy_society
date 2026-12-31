@@ -346,6 +346,25 @@ BREVE HISTORIA
     - Los niños juegan en la calle al duelo del alba y riñen por quién hace de malo.
     - A ninguna novia de Crengrove se la recibe sin alguna broma sobre la vieja riña.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la puerta del templo
+    - Sin prisa: un hallazgo
+      Pregunten dentro, sobrios a ser posible. Alguien olvidó un bastón con puño de hueso y no ha preguntado. Se guarda un mes. Entren por la puerta de atrás. Colgado con licencia del templo.
+      Firma: El Farol del Carnero
+    - Se ofrece trabajo: orden en «El Día de la Abuela Ceniza»
+      A cualquiera de esta calle o de la de al lado. Se necesitan cabezas frías que estén por allí durante «El Día de la Abuela Ceniza» y corten las riñas antes de que vuelen los bancos. Pregunten por Dervisa Yarrin. Colgado con licencia del templo.
+      Firma: Dervisa Yarrin · Recompensa: 9 velas · Condiciones: Cada cual con su arma.
+    - Con reserva: una tarea poco corriente
+      Con letra cuidada y disimulada. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Quien sepa algo sabrá dónde encontrarme. Colgado con licencia del templo.
+      Firma: Sin firma · Recompensa: 1 lámpara y 5 velas · Condiciones: Antes de que sea tarde.
+    - Ruego: la verdad de un cuento
+      Estudio en curso. Sobre estas voces: «Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina». Se paga a quien demuestre que son ciertas o falsas. Las exageraciones se anotarán como tales. Colgado con licencia del templo.
+      Firma: Lavenne Tirdorn, custodia · Recompensa: 1 lámpara · Condiciones: Antes del día primero.
+    - Cartel de recompensa: una guarida que limpiar
+      Hacen falta manos al Cincel Blanco. Un perro rabioso tiene su guarida más allá del callejón de los curtidores y dos caminantes no han vuelto. Solo cazadores de verdad. Nadie que ayude al Cincel Blanco se queda sin cobrar. Colgado con licencia del templo.
+      Firma: El Cincel Blanco · Recompensa: 70 lámparas · Condiciones: En un mes, ni un día más.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -424,7 +443,7 @@ RUMORES:
 2. Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina.
 3. Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. Es un vigilante nocturno solitario que acompaña a la gente para verla llegar sana a casa, y silba para no asustarla. Es extremadamente tímido. También ha visto cosas en sus rondas, y podría dar el nombre de un ladrón si alguien le hiciera sentirse bienvenido.
 3. La libreta recoge las pequeñas deudas de todos en la calle, para que Bonira Sarmark pueda organizar quién debe a quién. Es más amabilidad que amenaza. Pero si la leen, parecerá una amenaza.
@@ -467,5 +486,11 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se ofrece trabajo: orden en «El Día de la Abuela Ceniza»: El trabajo es una tapadera: lo que se quiere son dos forasteros a quienes echar la culpa.
+- Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.
+- Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
+- Cartel de recompensa: una guarida que limpiar: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
 
 ==========================================================================================

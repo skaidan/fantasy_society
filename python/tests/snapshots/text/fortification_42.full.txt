@@ -318,6 +318,25 @@ A SHORT HISTORY
     - Parents still say "not since the red fever" when something is very bad.
     - The saying goes that a promise from Urdford lasts until noon.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: In the main yard, under the sergeant's eye
+    - Help sought: work for quiet people
+      By agreement of the Patchwork Pack: A small chest must change hands near the ford without anyone making a fuss. Nobody who helps the Patchwork Pack goes unpaid.
+      Posted by: The Patchwork Pack · Reward: 1 gold and 5 silver · Terms: By next market day.
+    - Has anyone news? An awkward whisper
+      In the interest of knowledge. Heard at the dry ditch and everywhere since: "The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year". First-hand accounts wanted. Exaggerations will be noted as such.
+      Posted by: Quenna Veltor · Reward: 4 silver · Terms: Before the first of the month.
+    - A price on robbers on the road
+      A matter that concerns the Grey Drum. Three carts stripped in a month. The traders have pooled their coin. Discretion is valued.
+      Posted by: The Grey Drum · Reward: 40 gold · Terms: The sum falls by half after ten days.
+    - Of no great weight: a player for a game
+      Written by us, spelling helped by a grown person. Wanted: someone tall to get our ball off a roof. We pay what we promise.
+      Posted by: Ilvarra Veltor · Reward: three marbles and a whistle
+    - Attend: labour on the walls
+      The council has resolved as follows. The wall ditch is choked with rubbish. Diggers wanted, shovels lent. Whoever tears down this notice answers for it.
+      Posted by: Ulvus Veltor, siege engineer · Reward: 6 silver and 5 copper · Terms: Within three days.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Skarnward - Enduring well-established fortification
@@ -388,7 +407,7 @@ RUMOURS:
 2. The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year.
 3. Every message left at The Red Flame reaches The Grey Drum before it reaches the person it is for.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices):
 1. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
 2. Whoever commands has stopped sending the report that justifies the fort's funding, and has been forging its numbers to claim a larger garrison. An inspector is expected. Fill the ranks with hired men to deceive him, or reveal the swindle to him.
 3. Naldo Rangard reads what customers leave, since The Grey Drum wants to settle the veterans on a stretch of fallow land and knowledge is part of the means. The messages are delivered afterwards, with nothing missing. A message in a cipher would puzzle Naldo Rangard and be kept.
@@ -415,5 +434,9 @@ SECRET RELATIONS:
 LEGEND TRUTHS:
 - The Red Flame: Something real remains of it, and it is small. Whoever spends a full week at the Red Flame starts to lose little things: keys first, then names, then the way home.
 - The Sweet Dove: It began as a prank by three children, who are now among the oldest people in Skarnward and have never admitted it.
+
+BEHIND THE NOTICES:
+- Help sought: work for quiet people: It is a test: new hands are being tried out for the Patchwork Pack, where the next thing on the list is to earn the respect of the neighbours who always shout at them.
+- Has anyone news? An awkward whisper: The poster believes a false version of rumour 2 and will act on it unless someone brings the truth.
 
 ==========================================================================================

@@ -23,6 +23,7 @@ from ..map_places import keep_households_at_home, place_in_districts
 from ..map_plans import place_buildings
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
+from ..notices import build_notices
 from ..pickers import settlement_key
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
 from ..prices import build_prices
@@ -145,6 +146,7 @@ class SettlementGenerator(ABC):
         self.settlement.food = build_food(self.settlement)
         self.settlement.laws = build_laws(self.settlement)
         self.settlement.history = build_history(self.settlement)
+        self.settlement.notices = build_notices(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

@@ -1533,6 +1533,122 @@
       "es": "Sobre el incendio de la tahona: el fuego se prendió a propósito para despejar un solar que alguien compró después por nada."
     }
   },
+  "notices": {
+    "written": false,
+    "where": {
+      "en": "There is no board: word is passed at the well",
+      "es": "No hay tablón: las noticias corren de boca en boca junto al pozo"
+    },
+    "items": [
+      {
+        "key": "blessing",
+        "category": "odd",
+        "voice": "temple",
+        "title": {
+          "en": "By the way: a day of prayer",
+          "es": "Por cierto: un día de rogativas"
+        },
+        "text": {
+          "en": "In charity we make this known. All are asked to come and pray for good weather. Those who prayed for rain last time are asked to agree first. What is given for this is given well.",
+          "es": "Por caridad se hace saber. Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Lo que se dé para esto, bien dado está."
+        },
+        "signed": {
+          "en": "Berald Isenmond, acolyte of the altar",
+          "es": "Berald Isenmond, acólito del altar"
+        },
+        "poster_kind": "person",
+        "poster_id": "berald-isenmond"
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Attend: the one who wronged this house",
+          "es": "Atención: quien agravió a esta casa"
+        },
+        "text": {
+          "en": "I will be plain. This house has suffered and the law is slow. Find Yorric Tolvane and bring him before the judge. Offence: stealing cattle. Thank you, truly.",
+          "es": "Hablaré claro. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Yorric Tolvane y lo lleve ante el juez. Delito: robar ganado. Gracias de verdad."
+        },
+        "signed": {
+          "en": "Yedrisa Isenmond",
+          "es": "Yedrisa Isenmond"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-isenmond",
+        "reward": 2000,
+        "reward_text": {
+          "en": "20 gold",
+          "es": "20 monedas de oro"
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "anon",
+        "title": {
+          "en": "Pending matter: work for quiet people",
+          "es": "Asunto pendiente: trabajo para gente callada"
+        },
+        "text": {
+          "en": "Do not ask who writes this. A small chest must change hands near the old boundary stone without anyone making a fuss. Burn after reading, if you can reach it.",
+          "es": "No pregunten quién escribe. Un cofre pequeño tiene que cambiar de manos cerca del viejo mojón sin que nadie arme ruido. Quémese después de leer, quien alcance."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "reward": 160,
+        "reward_text": {
+          "en": "1 gold and 6 silver",
+          "es": "1 moneda de oro y 6 de plata"
+        },
+        "deadline": {
+          "en": "Tonight if possible.",
+          "es": "A ser posible, esta misma noche."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Whoever does this helps the Crumb Thieves to give the old beggar by the corner a warm coat before winter comes, and will be remembered by the other side.",
+          "es": "Quien lo haga ayuda a los Ladrones de Migas a dar al viejo mendigo de la esquina un abrigo caliente antes de que llegue el invierno, y el bando contrario no lo olvidará."
+        }
+      },
+      {
+        "key": "escort_pilgrim",
+        "category": "job",
+        "voice": "plea",
+        "title": {
+          "en": "Hands wanted: company for a vow",
+          "es": "Se necesita gente: compañía para cumplir un voto"
+        },
+        "text": {
+          "en": "Our house is in trouble. A vow must be paid at a far shrine before the season turns. Companions wanted who walk slowly and do not mock. We will not forget it.",
+          "es": "Nuestra casa pasa un mal trance. Hay que cumplir un voto en un santuario lejano antes de que cambie la estación. Se buscan acompañantes de paso tranquilo y sin ganas de burla. No lo olvidaremos."
+        },
+        "signed": {
+          "en": "Serafel Hedmont, old smith",
+          "es": "Serafel Hedmont, vieja herrera"
+        },
+        "poster_kind": "person",
+        "poster_id": "serafel-hedmont",
+        "reward": 55,
+        "reward_text": {
+          "en": "5 silver and 5 copper",
+          "es": "5 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        },
+        "truth": {
+          "en": "It is more dangerous than it says, and the poster knows of the last accident.",
+          "es": "Es más peligroso de lo que dice, y quien contrata sabe lo del último accidente."
+        }
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Plague - Disease outbreak (Minor)",

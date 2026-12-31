@@ -196,6 +196,9 @@ def hide_festival_secrets(data):
     if "trade" in data:  # nor the secret notes on the trade (a public one has no mark)
         data["trade"]["notes"] = [n for n in data["trade"]["notes"] if not n.get("secret")]
     data.get("history", {}).pop("truth", None)  # nor what really happened
+    for notice in data.get("notices", {}).get("items", []):  # nor what is behind a notice
+        notice.pop("truth", None)
+        notice.pop("tie", None)
     if "laws" in data:  # nor who is bought
         data["laws"]["practice"] = [n for n in data["laws"]["practice"] if not n.get("secret")]
 

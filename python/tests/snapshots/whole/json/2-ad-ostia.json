@@ -4243,6 +4243,204 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the temple door",
+      "es": "En la puerta del templo"
+    },
+    "items": [
+      {
+        "key": "guard_store",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Hands wanted: night guard for a store",
+          "es": "Se necesita gente: guardia de noche para un almacén"
+        },
+        "text": {
+          "en": "Terms clear, no haggling. A store full of spices needs somebody awake from dusk to first light. Enquiries at the yard behind the dyers.",
+          "es": "Condiciones claras y sin regateos. Un almacén lleno de especias necesita a alguien despierto desde el anochecer hasta el alba. Razón en el patio de detrás de los tintoreros."
+        },
+        "signed": {
+          "en": "Mansela Vermere",
+          "es": "Mansela Vermere"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-vermere",
+        "reward": 380,
+        "reward_text": {
+          "en": "3 towers and 8 bridges",
+          "es": "3 torres y 8 puentes"
+        },
+        "deadline": {
+          "en": "Within the week.",
+          "es": "Antes de que acabe la semana."
+        }
+      },
+      {
+        "key": "outlaws",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "Reward offered for robbers on the road",
+          "es": "Se ofrece recompensa por salteadores del camino"
+        },
+        "text": {
+          "en": "Posted on market day. Armed people wait by the hollow beech and take what passes. A purse for each one stopped. Good pay for good work.",
+          "es": "Puesto en día de mercado. Hay gente armada junto al haya hueca que se queda con todo lo que pasa. Una bolsa por cada uno que caiga. Se paga bien el trabajo bien hecho."
+        },
+        "signed": {
+          "en": "Odmar Gunmark",
+          "es": "Odmar Gunmark"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-gunmark",
+        "reward": 7600,
+        "reward_text": {
+          "en": "76 towers",
+          "es": "76 torres"
+        },
+        "deadline": {
+          "en": "Proof required before payment.",
+          "es": "Se exigen pruebas antes de pagar."
+        }
+      },
+      {
+        "key": "labour_timber",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Apply within: woodcutters",
+          "es": "Razón dentro: leñadores"
+        },
+        "text": {
+          "en": "I will be plain. Firewood is short. Cutters wanted for the marked trees only. Thank you, truly.",
+          "es": "Hablaré claro. Falta leña. Se buscan leñadores, solo para los árboles marcados. Gracias de verdad."
+        },
+        "signed": {
+          "en": "Halvek Dunvik, hatter",
+          "es": "Halvek Dunvik, sombrerero"
+        },
+        "poster_kind": "person",
+        "poster_id": "halvek-dunvik",
+        "reward": 130,
+        "reward_text": {
+          "en": "1 tower and 3 bridges",
+          "es": "1 torre y 3 puentes"
+        },
+        "deadline": {
+          "en": "Ask before the gates close.",
+          "es": "Pregunten antes de que cierren las puertas."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Urgent: an unusual task",
+          "es": "Urgente: una tarea poco corriente"
+        },
+        "text": {
+          "en": "By agreement of the Sons of the Malt House: Someone is wanted to stand as witness to a bargain and remember every word. Nobody who helps the Sons of the Malt House goes unpaid.",
+          "es": "Por acuerdo de los Hijos de la Casa de Malta: Se necesita quien sea testigo de un trato y recuerde cada palabra. Nadie que ayude a los Hijos de la Casa de Malta se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Sons of the Malt House",
+          "es": "Los Hijos de la Casa de Malta"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-sons-of-the-malt-house",
+        "reward": 400,
+        "reward_text": {
+          "en": "4 towers",
+          "es": "4 torres"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The money comes from the Sons of the Malt House. The aim is to agree on the days when no brewing is allowed during a drought, and whoever takes the work will not be told.",
+          "es": "El dinero sale de los Hijos de la Casa de Malta. Lo que se busca es acordar los días en que no se puede elaborar cerveza durante una sequía, y a quien acepte no se lo dirán."
+        }
+      },
+      {
+        "key": "poem",
+        "category": "odd",
+        "voice": "anon",
+        "title": {
+          "en": "A word about some verses",
+          "es": "Unas palabras sobre unos versos"
+        },
+        "text": {
+          "en": "Written in a careful, disguised hand. \"I planted beans where love had been. / The beans, at least, came up.\" Ask no further here.",
+          "es": "Con letra cuidada y disimulada. «Planté habas donde hubo amor. / Las habas, al menos, salieron». Aquí no se pregunta más."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "truth": {
+          "en": "The first letters of the verses hung this month spell a meeting place and a night.",
+          "es": "Las primeras letras de los versos colgados este mes forman un lugar de reunión y una noche."
+        }
+      },
+      {
+        "key": "ingredient",
+        "category": "request",
+        "voice": "tavern",
+        "title": {
+          "en": "Attend: wild honey for the kitchen",
+          "es": "Atención: miel silvestre para la cocina"
+        },
+        "text": {
+          "en": "The house has a need. The kitchen of The Ladle's Ladle wants wild honey, fresh and in quantity. No substitutes. The Ladle's Ladle will tell the rest.",
+          "es": "La casa tiene una necesidad. En la cocina del Cucharón del Cucharón quieren miel silvestre, sin escatimar. No valen sustitutos. El Cucharón del Cucharón cuenta el resto."
+        },
+        "signed": {
+          "en": "The Ladle's Ladle",
+          "es": "El Cucharón del Cucharón"
+        },
+        "poster_kind": "tavern",
+        "reward": 280,
+        "reward_text": {
+          "en": "2 towers and 8 bridges",
+          "es": "2 torres y 8 puentes"
+        },
+        "deadline": {
+          "en": "While there is still hope.",
+          "es": "Mientras quede esperanza."
+        }
+      },
+      {
+        "key": "lost_dog",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "By the way: a lost dog",
+          "es": "Por cierto: un perro perdido"
+        },
+        "text": {
+          "en": "To anyone on this street or the next. If you see a brown dog who is afraid of hats, please bring him. He is all we have to play with. I am Yurena Derivant; you know where to find me.",
+          "es": "A cualquiera de esta calle o de la de al lado. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Soy Yurena Derivant; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Yurena Derivant",
+          "es": "Yurena Derivant"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-derivant",
+        "reward_text": {
+          "en": "bed and board for a month",
+          "es": "cama y mesa durante un mes"
+        },
+        "deadline": {
+          "en": "Whenever you like.",
+          "es": "Cuando gusten."
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

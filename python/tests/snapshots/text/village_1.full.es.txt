@@ -267,6 +267,22 @@ BREVE HISTORIA
     Cómo se recuerda:
     - Se añadió al Día del Agua Dulce una parte para recordar la apertura del pozo, aunque los jóvenes ya no lo saben.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En una tabla clavada junto al pozo
+    - Unas palabras sobre escolta hasta Wernham
+      Hacen falta manos al Compás Dorado. Se necesitan dos personas de fiar que acompañen un carro cargado hasta Wernham, por el camino. Abstenerse los de la casa.
+      Firma: El Compás Dorado · Recompensa: 2 monedas de oro y 7 de plata
+    - Atención: un perro perdido
+      Para que se sepa. Un perro con una pata blanca no ha venido a cenar. Le gusta el queso. Razón en la casa junto al pozo.
+      Firma: Ubrik Jedmond · Recompensa: un par de calcetines de punto
+    - Se ofrece recompensa por quien agravió a esta casa
+      A quien interese, y sin rodeos. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Brisen Dunbrek y lo lleve ante el juez. Delito: dejar lisiado a alguien. Razón en la última puerta antes de los campos.
+      Firma: Jorlin Yenkamp, componedor de huesos · Recompensa: 2 monedas de oro y 4 de plata · Condiciones: Antes de que acabe la semana.
+    - Se pide ayuda: la verdad de un cuento
+      Pueden reírse, pero lean hasta el final. Hay dinero para quien sepa contar algo más que esto: «Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello». Pregunten por Sildan Isenvald.
+      Firma: Sildan Isenvald, tratante de caballos · Recompensa: 4 monedas de plata y 5 de cobre
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5
@@ -336,7 +352,7 @@ RUMORES:
 2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.
 3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.
 3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
@@ -374,5 +390,8 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - Sobre el día de los libros: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se pide ayuda: la verdad de un cuento: Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad.
 
 ==========================================================================================

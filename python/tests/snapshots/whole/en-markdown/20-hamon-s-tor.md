@@ -319,6 +319,23 @@ tags: [settlement, village]
 - A newcomer is told about the great wind before being told where the well is.
 - To call someone a friend of Millminster is still an insult.
 
+## NOTICE BOARD
+
+- There is no board: word is passed at the well
+
+- A word about the unknown offender
+  - You may laugh, but read to the end. Nobody knows the name. The deed is known: stealing a horse, near the old boundary stone. Pay for a name with proof. I am Enrel Fantor; you know where to find me.
+  - Posted by: Enrel Fantor · Reward: 26 towers · Terms: Two may share it; no quarrels over the split.
+- Pending matter: a few days' work
+  - Read and say nothing. Somebody patient is wanted to watch a door near the threshing floor and write down who goes in. Answer under this same nail.
+  - Posted by: Unsigned · Reward: 1 tower and 2 bridges
+- A favour asked: the talk of the town
+  - For the records of Hamon's Tor. Money for whoever can tell me more than this: "A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key". Exaggerations will be noted as such.
+  - Posted by: Tavric Corrimar, watch commander · Reward: 5 bridges · Terms: Tell no one.
+- Now hiring: guide into the wild
+  - Research in progress. Three days out and back, with a stranger who carries too many instruments. With my respects.
+  - Posted by: Cedrin Fantor, farrier · Reward: 1 tower and 3 bridges · Terms: Within a month, not a day more.
+
 ## MODIFIERS
 
 - **density:** -13
@@ -391,7 +408,7 @@ RUMOURS:\
 2\. They say a bride was seen crying in the dress shop, and that it was happiness.\
 3\. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
 
 1\. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.\
 2\. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.\
@@ -430,6 +447,11 @@ WHO IS BOUGHT:
 WHAT REALLY HAPPENED:
 
 - About the arrival of the newcomers: one person saw what really happened, wrote it down and hid the page in a wall.
+
+BEHIND THE NOTICES:
+
+- Pending matter: a few days' work: The errand serves a plan of the Patient Raven to smuggle in a load of untaxed wine before the roads are watched, carried out by renting out hiding places by the night.
+- A favour asked: the talk of the town: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
 
 ## Nearby towns in this world
 

@@ -381,6 +381,26 @@ tags: [settlement, fortification]
 - Parents still say "not since the bakery fire" when something is very bad.
 - People here have never forgiven Deepdean for turning them away in a bad year.
 
+## NOTICE BOARD
+
+- Where: On the temple door
+
+- A favour asked: what people are saying
+  - Offer of work. To those who repeat it: "The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known". Bring proof or hold your tongues. Enquiries at the loft above the net store. Posted with the leave of the temple.
+  - Posted by: Zandrine Unvarel · Reward: 9 candles · Terms: Tell no one.
+- Reward offered for a raider of yards
+  - Posted on market day. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Good pay for good work. Posted with the leave of the temple.
+  - Posted by: Pondrine Grenkell · Reward: 2 lamps
+- A request: a matter between friends
+  - By agreement of the Birthing Stool Sisters: Help wanted to set right something that has been wrong too long. Discretion is valued. Posted with the leave of the temple.
+  - Posted by: The Birthing Stool Sisters · Reward: 1 lamp and 6 candles · Terms: Ask before the gates close.
+- Scrawled: a public apology
+  - Just so you know. What was said about the neighbour's bread was untrue and said in drink. This is written sober. No jokers, please. Posted with the leave of the temple.
+  - Posted by: Uvera Jovander
+- Paid work: parcel to be carried
+  - In the interest of knowledge. Someone quick on foot is wanted to take a ship's glass to Fenna Calvern and bring back a signed line. Write or call on Yavrek Unvarel. Posted with the leave of the temple.
+  - Posted by: Yavrek Unvarel, painter · Reward: 6 candles and 5 wicks · Terms: By next market day.
+
 ## NARRATIVE (LORE)
 
 Fortification: Castrum Decimum - Newly constructed well-established fortification
@@ -455,7 +475,7 @@ RUMOURS:\
 2\. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\
 3\. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices):
 
 1\. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.\
 2\. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.\
@@ -497,6 +517,11 @@ LEGEND TRUTHS:
 WHO IS BOUGHT:
 
 - Evidence against the Faithful of the Deep Well has a way of going missing.
+
+BEHIND THE NOTICES:
+
+- A favour asked: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
+- A request: a matter between friends: The errand serves a plan of the Birthing Stool Sisters to resist the physicians who want every birth under their own orders, carried out by guiding frightened young women quietly to a safe room.
 
 ## Nearby towns in this world
 

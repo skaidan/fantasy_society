@@ -4435,6 +4435,185 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "By the door of The Pine at the House",
+      "es": "Junto a la puerta del Pino de la Casa"
+    },
+    "items": [
+      {
+        "key": "legend_relic",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Pending matter: what the old tale of The Seven Mugs left behind",
+          "es": "Asunto pendiente: lo que dejó la vieja historia de las Siete Jarras"
+        },
+        "text": {
+          "en": "In the interest of knowledge. Wanted: proof of the story told about The Seven Mugs, an object if there is one, a witness if not. Write or call on Sarnia Lundmar.",
+          "es": "En interés del saber. Se busca prueba de lo que se cuenta de las Siete Jarras: un objeto, si lo hay, y si no, un testigo. Escriban o visiten a Sarnia Lundmar."
+        },
+        "signed": {
+          "en": "Sarnia Lundmar",
+          "es": "Sarnia Lundmar"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-lundmar",
+        "reward": 4400,
+        "reward_text": {
+          "en": "44 towers",
+          "es": "44 torres"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        }
+      },
+      {
+        "key": "escort_road",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Paid work: escort to Hamon's Tor",
+          "es": "Trabajo pagado: escolta hasta Hamon's Tor"
+        },
+        "text": {
+          "en": "To whom it may concern, briefly. Two steady people wanted to walk beside a loaded cart to Hamon's Tor, by the trail. Ask for Dessa Drerund at the sign of the blue shutter.",
+          "es": "A quien interese, y sin rodeos. Se necesitan dos personas de fiar que acompañen un carro cargado hasta Hamon's Tor, por la senda. Razón: Dessa Drerund, en la casa del postigo azul."
+        },
+        "signed": {
+          "en": "Dessa Drerund",
+          "es": "Dessa Drerund"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-drerund",
+        "reward": 650,
+        "reward_text": {
+          "en": "6 towers and 5 bridges",
+          "es": "6 torres y 5 puentes"
+        },
+        "deadline": {
+          "en": "Ask before the gates close.",
+          "es": "Pregunten antes de que cierren las puertas."
+        },
+        "town": "Hamon's Tor",
+        "route": "by the trail"
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "Concerning the one who wronged this house",
+          "es": "Sobre quien agravió a esta casa"
+        },
+        "text": {
+          "en": "Posted on market day. This house has suffered and the law is slow. Find Jaspen Bressin and bring him before the judge. Offence: piracy or wrecking. Payment on completion.",
+          "es": "Puesto en día de mercado. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Jaspen Bressin y lo lleve ante el juez. Delito: la piratería o provocar naufragios. Se paga al terminar."
+        },
+        "signed": {
+          "en": "Mondrin Velmoor, money changer",
+          "es": "Mondrin Velmoor, cambista"
+        },
+        "poster_kind": "person",
+        "poster_id": "mondrin-velmoor",
+        "reward": 1300,
+        "reward_text": {
+          "en": "13 towers",
+          "es": "13 torres"
+        },
+        "deadline": {
+          "en": "Within three days.",
+          "es": "En un plazo de tres días."
+        }
+      },
+      {
+        "key": "apology",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Small ad: a public apology",
+          "es": "Anuncio breve: disculpas en público"
+        },
+        "text": {
+          "en": "Just so you know. To the owner of the hen: regrets, sincerely. The hen was delicious. Ask at the loft above the net store.",
+          "es": "Para que se sepa. A quien tenía una gallina: lo sentimos de corazón. Estaba muy rica. Razón en el altillo de las redes."
+        },
+        "signed": {
+          "en": "Tristel Fanmond",
+          "es": "Tristel Fanmond"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-fanmond",
+        "truth": {
+          "en": "It is exactly what it says, and the writer will talk for hours about anything else in town.",
+          "es": "Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar."
+        }
+      },
+      {
+        "key": "guide",
+        "category": "job",
+        "voice": "scholar",
+        "title": {
+          "en": "Errand: guide into the wild",
+          "es": "Encargo: guía para salir al monte"
+        },
+        "text": {
+          "en": "Courteous reader: A guide is wanted who knows the paths past the alley of the tanners and will admit it when lost. All sources will be thanked.",
+          "es": "Amable lector: Se busca guía que conozca los senderos de más allá del callejón de los curtidores y reconozca cuándo se ha perdido. Se agradecerá toda fuente."
+        },
+        "signed": {
+          "en": "Dracen Yarkoven",
+          "es": "Dracen Yarkoven"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-yarkoven",
+        "reward": 650,
+        "reward_text": {
+          "en": "6 towers and 5 bridges",
+          "es": "6 torres y 5 puentes"
+        },
+        "deadline": {
+          "en": "Starts at dawn the day after tomorrow.",
+          "es": "Se empieza pasado mañana al alba."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "neighbour",
+        "title": {
+          "en": "A favour asked: the truth of a tale",
+          "es": "Se ruega un favor: la verdad de un cuento"
+        },
+        "text": {
+          "en": "To anyone on this street or the next. To those who repeat it: \"It is said that the mage has stopped selling charms, and that people have begun to suspect something has gone wrong\". Bring proof or hold your tongues. Come after work.",
+          "es": "A cualquiera de esta calle o de la de al lado. A quienes lo repiten: «Se dice que el mago ha dejado de vender amuletos, y que la gente ha empezado a sospechar que algo ha salido mal». Traigan pruebas o cállense. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Gundar Velmoor, head of an old family",
+          "es": "Gundar Velmoor, cabeza de una familia antigua"
+        },
+        "poster_kind": "person",
+        "poster_id": "gundar-velmoor",
+        "reward": 130,
+        "reward_text": {
+          "en": "1 tower and 3 bridges",
+          "es": "1 torre y 3 puentes"
+        },
+        "deadline": {
+          "en": "Before it is too late.",
+          "es": "Antes de que sea tarde."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.",
+          "es": "Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral."
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 5,
     "government_buildings": [

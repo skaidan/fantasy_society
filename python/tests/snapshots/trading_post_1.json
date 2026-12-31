@@ -2091,6 +2091,165 @@
       "es": "El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato."
     }
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the wall of the guardhouse",
+      "es": "En la pared del cuerpo de guardia"
+    },
+    "items": [
+      {
+        "key": "blessing",
+        "category": "odd",
+        "voice": "temple",
+        "title": {
+          "en": "Of no great weight: a day of prayer",
+          "es": "Cosa de poca monta: un día de rogativas"
+        },
+        "text": {
+          "en": "Posted at the door of the faithful. A candle will be lit for every absent name left at the door. Ask in the side chapel, or wherever Grevan Kildun may be.",
+          "es": "Puesto en la puerta de los fieles. Se encenderá una vela por cada nombre de ausente que se deje en la puerta. Pregunten en la capilla o donde esté Grevan Kildun."
+        },
+        "signed": {
+          "en": "Grevan Kildun, warden",
+          "es": "Grevan Kildun, custodio"
+        },
+        "poster_kind": "person",
+        "poster_id": "grevan-kildun"
+      },
+      {
+        "key": "guide",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Starting soon: guide into the wild",
+          "es": "Empieza pronto: guía para salir al monte"
+        },
+        "text": {
+          "en": "Offer of work. Three days out and back, with a stranger who carries too many instruments. Ask for Merrin Holdorn at the bench outside the temple.",
+          "es": "Oferta de trabajo. Tres días de ida y vuelta con un forastero que carga demasiados instrumentos. Razón: Merrin Holdorn, en el banco de la entrada del templo."
+        },
+        "signed": {
+          "en": "Merrin Holdorn, countess",
+          "es": "Merrin Holdorn, condesa"
+        },
+        "poster_kind": "person",
+        "poster_id": "merrin-holdorn",
+        "reward": 240,
+        "reward_text": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        },
+        "truth": {
+          "en": "The pay is real but the last two who took the work were never paid, and they are still waiting nearby.",
+          "es": "La paga existe, pero a los dos últimos que hicieron el trabajo no se la dieron, y siguen rondando por aquí."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "anon",
+        "title": {
+          "en": "A new face: read this",
+          "es": "Una cara nueva: léase"
+        },
+        "text": {
+          "en": "Read and say nothing. Two or three with honest faces wanted to ask questions that residents cannot ask. Answer under this same nail.",
+          "es": "Lean y callen. Se buscan dos o tres caras honradas que hagan las preguntas que nadie de aquí puede hacer. Respondan en este mismo clavo."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "reward": 250,
+        "reward_text": {
+          "en": "2 gold and 5 silver",
+          "es": "2 monedas de oro y 5 de plata"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Behind it is the Lost Sack, with a plan to plant a false trail that leads the watch to an innocent carter; this errand is one step towards it.",
+          "es": "Detrás está la mano del Saco Perdido: la intención es sembrar una pista falsa que lleve a la ronda hasta un carretero inocente, y este encargo es un paso para lograrlo."
+        }
+      },
+      {
+        "key": "found_item",
+        "category": "odd",
+        "voice": "tavern",
+        "title": {
+          "en": "Scrawled: something found",
+          "es": "Garabateado: un hallazgo"
+        },
+        "text": {
+          "en": "Good appetite, and a good errand too. Somebody left a ledger with a broken clasp behind and has not asked. It will be kept one month. The first jug is on the house.",
+          "es": "Buen provecho, y de paso un buen encargo. Alguien olvidó un libro de cuentas con el broche roto y no ha preguntado. Se guarda un mes. La primera jarra la pone la casa."
+        },
+        "signed": {
+          "en": "The Black Rose",
+          "es": "La Rosa Negra"
+        },
+        "poster_kind": "tavern"
+      },
+      {
+        "key": "beast_raid",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Reward offered for a raider of yards",
+          "es": "Se ofrece recompensa por un saqueador de corrales"
+        },
+        "text": {
+          "en": "Just so you know. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. I am Tolmar Nidmere; you know where to find me.",
+          "es": "Para que se sepa. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Soy Tolmar Nidmere; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Tolmar Nidmere",
+          "es": "Tolmar Nidmere"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-nidmere",
+        "reward": 270,
+        "reward_text": {
+          "en": "2 gold and 7 silver",
+          "es": "2 monedas de oro y 7 de plata"
+        },
+        "deadline": {
+          "en": "Proof required before payment.",
+          "es": "Se exigen pruebas antes de pagar."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Notice: the talk of the town",
+          "es": "Aviso: la comidilla del lugar"
+        },
+        "text": {
+          "en": "For the records of Amberstand. You will have heard what people say: \"A traveller says the healer cured her by singing, and that she cannot remember the tune\". Paid for facts, not for more talk. All sources will be thanked.",
+          "es": "Para la crónica de Amberstand. Habrán oído lo que se cuenta: «Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía». Se paga por hechos, no por más habladurías. Se agradecerá toda fuente."
+        },
+        "signed": {
+          "en": "Amrik Darberg",
+          "es": "Amrik Darberg"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-darberg",
+        "reward": 95,
+        "reward_text": {
+          "en": "9 silver and 5 copper",
+          "es": "9 monedas de plata y 5 de cobre"
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.",
+          "es": "Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral."
+        }
+      }
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people keep their distance, though they can be kind.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nHere is The Cold File, an armorer's forge. Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire. A ring made here for a wedding was never collected, and it is said that whoever tries it on feels a pull toward a person they have not yet met.\n\nThe Patient Thimble, a mason's yard, deserves a mention. A chorus of ticking, tapping and filing is audible long before the shop comes into sight. A promise was made here to carve a gift for someone who never came back, and the gift has been remade every year in the hope.\n\nPEOPLE:\nHere lives Merrin Holdorn, 53, who holds the rule of Amberstand as a countess. Those who meet her notice that she keeps a cup of cold tea on the table to prove the meeting was long. She hopes to take the advice that is hardest to hear. She is counted among the Holdorn family, merchants. She is the last of her line here and keeps the old house open.\n\nAmong those who matter here is Delric Coldun, 51, who is the guard lieutenant, in charge of keeping order in Amberstand. He wants to carve one figure that looks truly alive. He belongs to the Coldun family, common folk, and keeps a household with a 35-year-old son. It is hard to miss that he bows to a thief caught in the act and thanks him for the exercise.\n\nAt 60, Grevan Kildun is a warden in charge of the worship of Amberstand. The Kildun family, common folk, is his own. He has outlived everyone he ever shared a roof with. He has made up his mind to hear one honest confession that needs no absolution. Nobody doubts that he paints one fingernail a different colour from the rest.\n\nFurvina Nidmere is a woman in her mid-fifties, and is the plate smith of The Cold File. She comes of the Nidmere family, craftsfolk, and shares her table with her husband, her father and a 10-year-old son. One learns quickly that she leaves the shutters half open at night, \"for the ones who come late\". She means to pickle enough cabbages to last until spring.\n\nKovrin Baldmar has seen 42 winters, and has charge of The Patient Thimble as a tiler. People say that he sits down rarely, and never when there is a chair. He lives with a 20-year-old son, as part of the Baldmar family, craftsfolk. He would like nothing better than to sell the slow stock to somebody who really needs it.\n\nSavrin Colgarn, 39, holds no office in Amberstand, though as a wealthy merchant he is often asked for advice. He is someone who keeps a small scale and a large conscience, and uses the scale more. What he wants most is to stock something so rare that people travel to see it. He belongs to the Colgarn family, merchants. He likes the quiet and says so to anyone who offers company.\n\nIlmara Darberg (60) has no office in Amberstand, yet as a scion of an old house is the one people turn to. The Darberg family, of noble stock, is her own, and she has her father under her roof. She dreams of the day she can take the old salt road at least once in a lifetime. It is said of her that she clears her throat before every truth and every lie alike.\n\nFACTIONS:\nGrevan Kildun, a warden, is the head of The Old Door, a religious order. It matters here without ruling here. Its declared aim is to stop the lord from taking a share of the offerings. The Old Door mends Kovrin Baldmar's tools without charge, and Kovrin Baldmar praises the work at every door. The Old Door refused to admit Furvina Nidmere, who now teaches the same craft to other people.\n\nThe Golden Wheel is a league of caravan hands. Its head is Merrin Holdorn, a countess. It numbers Furvina Nidmere among its people. Its people are working to have the customs officials agree on a single list of fees. It is one of the strongest voices in the settlement.\n\nSome ties between neighbours are common knowledge. Grevan Kildun and Ilmara Darberg keep a pressed flower from the day they met. Delric Coldun and Savrin Colgarn were both passed over for the same post and agreed that it would not happen again.\n\nFESTIVALS AND CUSTOMS:\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Amberstand is opened, and every cup in the place is filled free of charge for the sake of the Dust Prophet. Disputes over water rights are brought to the rim of the well and settled there before sunset. Merrin Holdorn (countess), who rules Amberstand, opens it in person.\n\nThe Feast of the Golden Sower (winter): The faithful of Amberstand gather in the great hall of the temple for a long procession of banners and incense in honour of the Golden Sower. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. It falls to The Old Door to see that nothing is missing.\n\nCustoms:\n- No bargain is struck after sundown at the post: a night is the time for talking, not for signing. Any deal made in the dark is reviewed in the morning, and its maker is entitled to change his mind.\n\nRUMOURS:\n1. A traveller says the healer cured her by singing, and that she cannot remember the tune.\n2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.\n3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.",

@@ -632,6 +632,31 @@ BREVE HISTORIA
     Cómo se recuerda:
     - Quien cuenta algo sobre el primer fanal empieza siempre por decir dónde estaba su abuela.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la puerta del templo
+    - Anuncio breve: venta de un anillo de plata con una piedra verde
+      Para que se sepa. Se ofrece al primer precio justo un anillo de plata con una piedra verde, con una silla que solo se mece de un lado. Gracias de verdad.
+      Firma: Anessa Melmarch
+    - Precio por una guarida que limpiar
+      Pregonado en las cuatro esquinas y aquí escrito. Un oso viejo tiene su guarida más allá del haya hueca y dos caminantes no han vuelto. Solo cazadores de verdad. Las reclamaciones falsas se castigarán.
+      Firma: Rolan Julberg, gestor de la cooperativa · Recompensa: 63 torres · Condiciones: Pregunten antes de que cierren las puertas.
+    - Empieza pronto: alguien que nade bien
+      Puesto en día de mercado. Un bastón con puño de hueso cayó al agua cerca del callejón de los curtidores. Se busca quien bucee antes de que se lo trague el fango. Razón en el banco de la entrada del templo.
+      Firma: Tavric Roslane · Recompensa: 1 torre y 6 puentes
+    - Un perro perdido: léase
+      Un asunto menor, o eso espero. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Pregunten por Doranna Branmarch.
+      Firma: Doranna Branmarch · Recompensa: cama y mesa durante un mes
+    - ¿Quién se anima? Mozos de carga en el muelle
+      Quien quiera quedar bien con Los Hijos de la Pera de Hierro que siga leyendo. Hay que vaciar un barco entre dos mareas. Toda espalda cuenta. Se valora la discreción.
+      Firma: Los Hijos de la Pera de Hierro · Recompensa: 7 puentes · Condiciones: Hay pocas plazas y vuelan.
+    - Urgente: una tarea poco corriente
+      Por acuerdo de la Pobre Parroquia del Pavimento: Se necesita quien sea testigo de un trato y recuerde cada palabra. Nadie que ayude a la Pobre Parroquia del Pavimento se queda sin cobrar.
+      Firma: La Pobre Parroquia del Pavimento · Recompensa: 3 torres y 3 puentes
+    - Se pide ayuda: una hija que no ha vuelto
+      Pueden reírse, pero lean hasta el final. ¿Alguien ha visto a una hija de esta casa? Falta hace nueve noches y se reconoce por una quemadura en el dorso de la mano. Soy Nardin Branmarch; ya saben dónde encontrarme.
+      Firma: Nardin Branmarch · Recompensa: 3 torres y 1 puente · Condiciones: Antes de que sea tarde.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Ad Ostia
@@ -773,7 +798,7 @@ RUMORES:
 4. Rolan Julberg ha dejado de sentarse junto a un viejo aliado en la mesa del consejo.
 5. Lurina Fanmond ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Lavrissa Talkell.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
 1. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.
 2. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.
 3. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
@@ -844,5 +869,10 @@ LO QUE NO CUENTA EL COMERCIO:
 
 QUIÉN ESTÁ COMPRADO:
 - Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Un perro perdido: léase: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
+- ¿Quién se anima? Mozos de carga en el muelle: El trabajo es una tapadera: lo que se quiere son dos forasteros a quienes echar la culpa.
+- Urgente: una tarea poco corriente: El dinero sale de la Pobre Parroquia del Pavimento. Lo que se busca es asegurar un trozo de tierra donde cultivar habas y coles, y a quien acepte no se lo dirán.
 
 ==========================================================================================

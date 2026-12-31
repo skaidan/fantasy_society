@@ -303,6 +303,28 @@ BREVE HISTORIA
     Cómo se recuerda:
     - En el Recuerdo de los Caídos se enciende una vela por quienes se perdieron en la gran leva.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: Junto a la puerta principal
+    - Cosa de poca monta: una queja
+      Un asunto menor, o eso espero. Se ruega a quien tenga el gallo que canta a medianoche que hable seriamente con él. Gracias de verdad.
+      Firma: Halbren Skarmoor, capellán · Condiciones: O déjenlo, da igual.
+    - Para quien quiera: un perro perdido
+      Pueden reírse, pero lean hasta el final. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Abstenerse graciosos.
+      Firma: Delric Coldun, alférez · Recompensa: un tarro de conserva · Condiciones: Cuando gusten.
+    - Sobre limpieza de un pozo
+      Para que se sepa. Un sótano se inunda cada noche sin que nadie sepa por qué. Se piden brazos e ingenio. Vengan después del trabajo.
+      Firma: Isolf Fracoll, almacenero · Recompensa: 4 monedas de plata · Condiciones: Ni una gota hasta acabar.
+    - Aviso a cazadores: lo que acecha en el agua
+      Léase una vez, que no se repite. Redes rotas, un perro desaparecido y una tortuga mordedora como una rueda de carro a la vista cerca de los lavaderos. Se presta la barca. Razón: Doresse Calderin, en el cuartillo de la puerta.
+      Firma: Doresse Calderin, rica mercader · Recompensa: 39 monedas de oro · Condiciones: Para el próximo día de mercado.
+    - Una cara nueva: léase
+      Hacen falta manos al Muro Firme. Se buscan dos o tres caras honradas que hagan las preguntas que nadie de aquí puede hacer. Nadie que ayude al Muro Firme se queda sin cobrar.
+      Firma: El Muro Firme · Recompensa: 2 monedas de oro
+    - Aviso: la comidilla del lugar
+      Para la crónica de Durnwatch. Habrán oído lo que se cuenta: «Un grupo de viajeros acampó fuera del puesto la semana pasada y dejó un montón de huesos extraños que los soldados no quieren tocar». Se paga por hechos, no por más habladurías. Se agradecerá toda fuente.
+      Firma: Furvina Balkor · Recompensa: 7 monedas de plata y 5 de cobre
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Durnwatch - Colosal bastión de poder de construcción reciente
@@ -369,7 +391,7 @@ RUMORES:
 2. La gente dice que un carro sin cochero pasa por el borde del lugar al cambiar cada mes, y las ruedas no dejan huellas.
 3. Oyeron reír a Merrin Holdorn por primera vez en un año, y los criados dicen que fue por una carta.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. Los huesos son de una bestia grande, y los viajeros eran cazadores que dejaron los restos como cortesía para el cocinero del puesto. La superstición de los soldados ha convertido una comida en una montaña. La bestia era un oso que aterrorizaba una granja cercana, y los cazadores merecen agradecimiento.
 2. Las ruedas van envueltas en fieltro y el cochero va tumbado bajo la lona, así que el carro parece no tener conductor. Es un evasor de impuestos que mueve carga sin declarar, y el fieltro es un truco ingenioso. Su caballo es viejo y el truco fallará pronto. Quizá pague un soborno por el silencio.
 3. La carta es buena noticia para quien comparta ese propósito, pero viene de alguien a quien Merrin Holdorn no ha perdonado. Se rió porque ya era tarde para que importara. Una respuesta reabriría una puerta que Merrin Holdorn creía cerrada.
@@ -409,5 +431,10 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Cosa de poca monta: una queja: La queja esconde algo mucho peor en la casa de al lado, que quien escribe conoce y no se atreve a nombrar.
+- Una cara nueva: léase: Detrás está la mano del Muro Firme: la intención es despejar las casas abandonadas donde se refugian los forajidos, y este encargo es un paso para lograrlo.
+- Aviso: la comidilla del lugar: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
 
 ==========================================================================================

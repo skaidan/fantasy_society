@@ -2108,6 +2108,147 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "In the main yard, under the sergeant's eye",
+      "es": "En el patio principal, a la vista del sargento"
+    },
+    "items": [
+      {
+        "key": "labour_harvest",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Errand: harvest hands",
+          "es": "Encargo: jornaleros para la cosecha"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. The fields will not wait. Cutters and binders taken on, dinner in the field. I am Dessa Marlane; you know where to find me.",
+          "es": "Pueden reírse, pero lean hasta el final. El campo no espera. Se admiten segadores y atadores, con la comida en el tajo. Soy Dessa Marlane; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Dessa Marlane",
+          "es": "Dessa Marlane"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-marlane",
+        "reward": 55,
+        "reward_text": {
+          "en": "5 silver and 5 copper",
+          "es": "5 monedas de plata y 5 de cobre"
+        }
+      },
+      {
+        "key": "deserters",
+        "category": "bounty",
+        "voice": "decree",
+        "title": {
+          "en": "Bounty posted: deserters",
+          "es": "Cartel de recompensa: desertores"
+        },
+        "text": {
+          "en": "Be it known to all who dwell in or pass through Hayburg. Casmira Colvane walked away from the colours with a comrade's pay. Look for a burn on the back of the hand. Signed and sealed.",
+          "es": "Sépanlo cuantos viven en Hayburg o pasan por aquí. Casmira Colvane abandonó la bandera con la paga de un compañero. Señas: una quemadura en el dorso de la mano. Firmado y sellado."
+        },
+        "signed": {
+          "en": "Zandrine Berenik, commander",
+          "es": "Zandrine Berenik, comandante"
+        },
+        "poster_kind": "person",
+        "poster_id": "zandrine-berenik",
+        "reward": 230,
+        "reward_text": {
+          "en": "2 gold and 3 silver",
+          "es": "2 monedas de oro y 3 de plata"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        }
+      },
+      {
+        "key": "poem",
+        "category": "odd",
+        "voice": "anon",
+        "title": {
+          "en": "Of no great weight: some verses",
+          "es": "Cosa de poca monta: unos versos"
+        },
+        "text": {
+          "en": "Read and say nothing. \"Go lightly, you who read this board: / the moon is free, the bread is not.\" Whoever knows something will know where to find me.",
+          "es": "Lean y callen. «Pisa despacio, lector del tablón: / la luna es gratis, el pan no». Quien sepa algo sabrá dónde encontrarme."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon"
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "In confidence: a discreet errand",
+          "es": "Con reserva: un encargo discreto"
+        },
+        "text": {
+          "en": "Hands are wanted by the White Shuttle. Work that starts at the postern gate after dark. It breaks no law that has been written down. Those interested, to the corner stall with the striped cloth.",
+          "es": "Hacen falta manos a la Lanzadera Blanca. Trabajo que empieza en el portillo al oscurecer. No quebranta ninguna ley escrita. Los interesados, al puesto de la esquina, el del toldo a rayas."
+        },
+        "signed": {
+          "en": "The White Shuttle",
+          "es": "La Lanzadera Blanca"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-white-shuttle",
+        "reward": 140,
+        "reward_text": {
+          "en": "1 gold and 4 silver",
+          "es": "1 moneda de oro y 4 de plata"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Part of what is learned goes straight to the White Shuttle, for one purpose: to forbid any member to teach the craft to someone outside the guild.",
+          "es": "Parte de lo que se averigüe irá derecho a la Lanzadera Blanca, con un solo fin: prohibir a los socios enseñar el oficio a quien no pertenezca al gremio."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "A favour asked: the truth of a tale",
+          "es": "Se ruega un favor: la verdad de un cuento"
+        },
+        "text": {
+          "en": "I beg a moment of your attention. To those who repeat it: \"Somebody neutral was asked to judge between Elbren Brismar and Jadrek Marlane, and has begged off three times\". Bring proof or hold your tongues. All sources will be thanked.",
+          "es": "Ruego un momento de atención. A quienes lo repiten: «Han pedido a alguien imparcial que juzgue entre Elbren Brismar y Jadrek Marlane, y ya se ha excusado tres veces». Traigan pruebas o cállense. Se agradecerá toda fuente."
+        },
+        "signed": {
+          "en": "Kirsel Falgard, smith",
+          "es": "Kirsel Falgard, herrera"
+        },
+        "poster_kind": "person",
+        "poster_id": "kirsel-falgard",
+        "reward": 55,
+        "reward_text": {
+          "en": "5 silver and 5 copper",
+          "es": "5 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Fortress",

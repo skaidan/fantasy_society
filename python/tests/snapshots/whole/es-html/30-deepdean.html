@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -303,6 +312,18 @@ ul.index li { margin: .15rem 0; }
 <li>Aquí nunca se le ha perdonado a Lal&#x27;raz que les cerrara las puertas en un año malo.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>No hay tablón: las noticias corren de boca en boca junto al pozo</li>
+</ul>
+<ul>
+<li>Urgente: unos días de trabajo<ul><li>Por acuerdo del Cepillo Paciente: Trabajo que empieza en el embarcadero podrido al oscurecer. No quebranta ninguna ley escrita. Nadie que ayude al Cepillo Paciente se queda sin cobrar.</li><li>Firma: El Cepillo Paciente · Recompensa: 1 torre y 8 puentes · Condiciones: Mientras quede esperanza.</li></ul></li>
+<li>Empieza pronto: escolta hasta Zassen<ul><li>Negocio, que no caridad. Alguien con más equipaje que valor tiene que llegar a Zassen a campo través. Se busca compañía, a ser posible armada. Preguntar por Halsa Kendmoor, temprano.</li><li>Firma: Halsa Kendmoor, vidriadora · Recompensa: 9 puentes y 5 ladrillos</li></ul></li>
+<li>SE BUSCA: una guarida que limpiar<ul><li>Quien quiera quedar bien con La Torre Plateada que siga leyendo. Gran recompensa por acabar con un jabalí enorme. Más vale no preguntar por los que lo intentaron antes. Se valora la discreción.</li><li>Firma: La Torre Plateada · Recompensa: 76 torres · Condiciones: Pasados diez días, la suma se reduce a la mitad.</li></ul></li>
+<li>Sobre un día de rogativas<ul><li>Hijos de esta casa de oración: Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Pregunten en la capilla o donde esté Joro Kendmoor.</li><li>Firma: Joro Kendmoor, diácono</li></ul></li>
+</ul>
+</section>
 <section>
 <h2>MODIFICADORES</h2>
 <dl><dt>densidad de población</dt><dd>-20</dd><dt>adversidades</dt><dd>-4</dd><dt>riqueza</dt><dd>-15</dd><dt>delincuencia</dt><dd>+2</dd></dl>
@@ -350,7 +371,7 @@ La Fiesta de las Mil Lenguas (otoño): Los residentes extranjeros de Deepdean co
 2. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.<br>
 3. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios):</h3>
 <p>1. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.<br>
 2. Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada.<br>
 3. Osmund Roslane lo pidió como parte de un precio. Osmund Roslane callará el desliz de Lindrava Kelmoor mientras ella vote como se le pide. Lindrava Kelmoor obedece para que lo demás siga callado. Quien ofrezca a Lindrava Kelmoor una salida sin exponer el secreto ganará un aliado leal.</p>
@@ -366,6 +387,8 @@ La Fiesta de las Mil Lenguas (otoño): Los residentes extranjeros de Deepdean co
 <ul><li>La Cadena Sonora: Lo que se enseña como prueba lo hizo, hace menos de una vida, un artesano local, a quien pagaron para que no lo contara.</li><li>El Telar Afilado: De verdad hay algo bajo el Telar Afilado: una bodega sellada más antigua que el edificio. La leyenda se mantuvo viva para explicar los ruidos y para que nadie cavara.</li></ul>
 <p>LO QUE PASÓ DE VERDAD:</p>
 <ul><li>El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Urgente: unos días de trabajo: El encargo sirve a un plan del Cepillo Paciente para costear una vela que arda todo el invierno por cada socio fallecido, que se lleva a cabo ordenando a los socios comprar solo entre sí.</li></ul>
 </section>
 </section>
 </article>

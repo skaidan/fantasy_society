@@ -635,6 +635,29 @@ tags: [settlement, capital]
 - The date is scratched inside the door of the oldest alehouse, with the first great fair under it.
 - To call someone a friend of Castrum Decimum is still an insult.
 
+## NOTICE BOARD
+
+- Where: By the door of The Pine at the House
+
+- Pending matter: what the old tale of The Seven Mugs left behind
+  - In the interest of knowledge. Wanted: proof of the story told about The Seven Mugs, an object if there is one, a witness if not. Write or call on Sarnia Lundmar.
+  - Posted by: Sarnia Lundmar · Reward: 44 towers · Terms: Tell no one.
+- Paid work: escort to Hamon's Tor
+  - To whom it may concern, briefly. Two steady people wanted to walk beside a loaded cart to Hamon's Tor, by the trail. Ask for Dessa Drerund at the sign of the blue shutter.
+  - Posted by: Dessa Drerund · Reward: 6 towers and 5 bridges · Terms: Ask before the gates close.
+- Concerning the one who wronged this house
+  - Posted on market day. This house has suffered and the law is slow. Find Jaspen Bressin and bring him before the judge. Offence: piracy or wrecking. Payment on completion.
+  - Posted by: Mondrin Velmoor, money changer · Reward: 13 towers · Terms: Within three days.
+- Small ad: a public apology
+  - Just so you know. To the owner of the hen: regrets, sincerely. The hen was delicious. Ask at the loft above the net store.
+  - Posted by: Tristel Fanmond
+- Errand: guide into the wild
+  - Courteous reader: A guide is wanted who knows the paths past the alley of the tanners and will admit it when lost. All sources will be thanked.
+  - Posted by: Dracen Yarkoven · Reward: 6 towers and 5 bridges · Terms: Starts at dawn the day after tomorrow.
+- A favour asked: the truth of a tale
+  - To anyone on this street or the next. To those who repeat it: "It is said that the mage has stopped selling charms, and that people have begun to suspect something has gone wrong". Bring proof or hold your tongues. Come after work.
+  - Posted by: Gundar Velmoor, head of an old family · Reward: 1 tower and 3 bridges · Terms: Before it is too late.
+
 ## NARRATIVE (LORE)
 
 Capital: Millminster
@@ -770,7 +793,7 @@ RUMOURS:\
 4\. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.\
 5\. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
 
 1\. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.\
 2\. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.\
@@ -840,6 +863,11 @@ LEGEND TRUTHS:
 WHO IS BOUGHT:
 
 - Two of the richest households keep a list of who has been paid and how much.
+
+BEHIND THE NOTICES:
+
+- Small ad: a public apology: It is exactly what it says, and the writer will talk for hours about anything else in town.
+- A favour asked: the truth of a tale: This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.
 
 ## Nearby towns in this world
 

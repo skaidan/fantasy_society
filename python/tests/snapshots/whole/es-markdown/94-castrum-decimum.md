@@ -381,6 +381,26 @@ tags: [settlement, fortification]
 - Los padres todavía dicen «desde el incendio de la tahona no se veía algo así» cuando algo va muy mal.
 - Aquí nunca se le ha perdonado a Deepdean que les cerrara las puertas en un año malo.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la puerta del templo
+
+- Se ruega un favor: lo que anda diciendo la gente
+  - Oferta de trabajo. A quienes lo repiten: «Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa». Traigan pruebas o cállense. Razón en el altillo de las redes. Colgado con licencia del templo.
+  - Firma: Zandrine Unvarel · Recompensa: 9 velas · Condiciones: Sin contárselo a nadie.
+- Se ofrece recompensa por un saqueador de corrales
+  - Puesto en día de mercado. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Se paga bien el trabajo bien hecho. Colgado con licencia del templo.
+  - Firma: Pondrine Grenkell · Recompensa: 2 lámparas
+- Ruego: un asunto entre amigos
+  - Por acuerdo de las Hermanas de la Silla de Parir: Se pide ayuda para arreglar algo que lleva demasiado tiempo torcido. Se valora la discreción. Colgado con licencia del templo.
+  - Firma: Las Hermanas de la Silla de Parir · Recompensa: 1 lámpara y 6 velas · Condiciones: Pregunten antes de que cierren las puertas.
+- Garabateado: disculpas en público
+  - Para que se sepa. Lo que se dijo del pan de la casa vecina era falso y fruto del vino. Esto se escribe en ayunas. Abstenerse graciosos. Colgado con licencia del templo.
+  - Firma: Uvera Jovander
+- Trabajo pagado: paquete que hay que llevar
+  - En interés del saber. Se busca a alguien de pie ligero que lleve un catalejo de barco a Fenna Calvern y vuelva con dos líneas firmadas. Escriban o visiten a Yavrek Unvarel. Colgado con licencia del templo.
+  - Firma: Yavrek Unvarel, pintor · Recompensa: 6 velas y 5 mechas · Condiciones: Para el próximo día de mercado.
+
 ## RELATO (LORE)
 
 Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente
@@ -455,7 +475,7 @@ RUMORES:\
 2\. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.\
 3\. Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
 
 1\. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.\
 2\. Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla.\
@@ -497,6 +517,11 @@ VERDAD DE LAS LEYENDAS:
 QUIÉN ESTÁ COMPRADO:
 
 - Las pruebas contra Los Fieles del Pozo Hondo tienen la costumbre de extraviarse.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Se ruega un favor: lo que anda diciendo la gente: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+- Ruego: un asunto entre amigos: El encargo sirve a un plan de las Hermanas de la Silla de Parir para resistir a los médicos que quieren todos los partos bajo sus órdenes, que se lleva a cabo guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura.
 
 ## Poblaciones cercanas de este mundo
 
