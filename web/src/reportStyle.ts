@@ -82,6 +82,7 @@ dd{min-width:0;overflow-wrap:anywhere}
 a:focus-visible{outline:2px solid var(--madder);outline-offset:2px}
 section.master{border:0;border-left:4px solid var(--madder);background:var(--land);padding:.2rem 1.1rem;margin:1.4rem 0}
 ul{padding-left:1.3rem}
+section.notices>ul+ul>li{border-color:var(--rule);border-radius:4px;background:var(--land)}
 `;
 
 /** Links of the report open in a new tab: inside the iframe the page's policy blocks them, and the

@@ -2157,6 +2157,145 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On a board in the open street",
+      "es": "En un tablón en plena calle"
+    },
+    "items": [
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Urgent: the truth of a tale",
+          "es": "Urgente: la verdad de un cuento"
+        },
+        "text": {
+          "en": "I beg a moment of your attention. To those who repeat it: \"When the wall between the lands of Jevran Versel and Kovela Dalmerin fell down, each rebuilt a half and left a gap\". Bring proof or hold your tongues. All sources will be thanked.",
+          "es": "Ruego un momento de atención. A quienes lo repiten: «Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco». Traigan pruebas o cállense. Se agradecerá toda fuente."
+        },
+        "signed": {
+          "en": "Serafel Tessimar",
+          "es": "Serafel Tessimar"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-tessimar",
+        "reward": 40,
+        "reward_text": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "deadline": {
+          "en": "Before it is too late.",
+          "es": "Antes de que sea tarde."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        }
+      },
+      {
+        "key": "delivery_news",
+        "category": "job",
+        "voice": "plea",
+        "title": {
+          "en": "Starting soon: word to be taken to Elsinglen",
+          "es": "Para ya: recado para Elsinglen"
+        },
+        "text": {
+          "en": "It shames us to ask, but we must. A spoken message for Elsinglen, to be said to one person only and never written down. What we have is yours if you help.",
+          "es": "Da apuro pedirlo, pero no queda otra. Recado de palabra para Elsinglen, que se dice a una sola persona y no se escribe jamás. Lo que tenemos es suyo si nos ayudan."
+        },
+        "signed": {
+          "en": "Gorlen Tessimar, speaker of the elders",
+          "es": "Gorlen Tessimar, portavoz de los ancianos"
+        },
+        "poster_kind": "person",
+        "poster_id": "gorlen-tessimar",
+        "reward": 45,
+        "reward_text": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        },
+        "town": "Elsinglen",
+        "route": "by the road"
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "In confidence: a discreet errand",
+          "es": "Con reserva: un encargo discreto"
+        },
+        "text": {
+          "en": "Hands are wanted by the Steady Plough. Work that starts at the threshing floor after dark. It breaks no law that has been written down. Those interested, to the corner stall with the striped cloth.",
+          "es": "Hacen falta manos al Arado Firme. Trabajo que empieza en la era al oscurecer. No quebranta ninguna ley escrita. Los interesados, al puesto de la esquina, el del toldo a rayas."
+        },
+        "signed": {
+          "en": "The Steady Plough",
+          "es": "El Arado Firme"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-steady-plough",
+        "reward": 95,
+        "reward_text": {
+          "en": "9 silver and 5 copper",
+          "es": "9 monedas de plata y 5 de cobre"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Part of what is learned goes straight to the Steady Plough, for one purpose: to have the old law on straying cattle obeyed again.",
+          "es": "Parte de lo que se averigüe irá derecho al Arado Firme, con un solo fin: que se vuelva a cumplir la vieja ley sobre el ganado extraviado."
+        }
+      },
+      {
+        "key": "beast_raid",
+        "category": "bounty",
+        "voice": "plea",
+        "title": {
+          "en": "A raider of yards",
+          "es": "Un saqueador de corrales"
+        },
+        "text": {
+          "en": "Our house is in trouble. Traps have failed against a one-eared stray dog. Someone cleverer than a trap is sought. We will not forget it.",
+          "es": "Nuestra casa pasa un mal trance. Las trampas no han podido con un perro vagabundo de una sola oreja. Se busca a alguien más listo que una trampa. No lo olvidaremos."
+        },
+        "signed": {
+          "en": "Calder Ivosel",
+          "es": "Calder Ivosel"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-ivosel",
+        "reward": 140,
+        "reward_text": {
+          "en": "1 gold and 4 silver",
+          "es": "1 moneda de oro y 4 de plata"
+        }
+      },
+      {
+        "key": "poem",
+        "category": "odd",
+        "voice": "anon",
+        "title": {
+          "en": "Of no great weight: some verses",
+          "es": "Cosa de poca monta: unos versos"
+        },
+        "text": {
+          "en": "Read and say nothing. \"Go lightly, you who read this board: / the moon is free, the bread is not.\" The right one knows where.",
+          "es": "Lean y callen. «Pisa despacio, lector del tablón: / la luna es gratis, el pan no». Quien debe saberlo sabe dónde."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon"
+      }
+    ]
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

@@ -496,6 +496,32 @@ tags: [settlement, city]
 - The date is scratched inside the door of the oldest alehouse, with the temple fire under it.
 - To call someone a friend of Urdholt is still an insult.
 
+## NOTICE BOARD
+
+- Where: On the wall of the guardhouse
+
+- A price on robbers on the road
+  - To whom it may concern, briefly. Three carts stripped in a month. The traders have pooled their coin. Apply to Casmero Pruric, early.
+  - Posted by: Casmero Pruric, foreign trader · Reward: 71 gold · Terms: The sum falls by half after ten days.
+- Errand: company for a vow
+  - To anyone on this street or the next. An old pilgrim asks for two sound backs to carry offerings and water on the holy walk. I am Yarsala Gorsel; you know where to find me.
+  - Posted by: Yarsala Gorsel · Reward: 1 gold and 2 silver · Terms: Places are few and fill fast.
+- Reward offered for Melvina Tarnmoor
+  - Attention, all residents. Melvina Tarnmoor has not appeared to answer a charge (desertion or opening a gate to an enemy). Whoever brings her in unharmed will be paid. Report to Vivrenne Goldrik.
+  - Posted by: Vivrenne Goldrik, marshal of the guard · Reward: 3 gold · Terms: Alive; a dead one is worth nothing.
+- A favour asked: a few days' work
+  - Friends of the Dancing Shadows and strangers alike, attend. Wanted: people who can carry, watch and remember, and who do not gossip. Those interested, to the bench outside the temple.
+  - Posted by: The Dancing Shadows · Reward: 3 gold · Terms: Before the next full moon.
+- Notice: a complaint
+  - You may laugh, but read to the end. The smell from a certain cellar has been noticed by all. This is the last polite notice. No jokers, please.
+  - Posted by: Carvel Yensel, patrician · Terms: Whenever you like.
+- Personal: a lost dog
+  - Just so you know. A dog with one white paw did not come to supper. He likes cheese. Come after work.
+  - Posted by: Gavrina Gorsel, treasurer · Reward: a pair of hand-knit socks
+- Has anyone news? An awkward whisper
+  - In the interest of knowledge. Heard at the leaning oak and everywhere since: "They say that a plan to raise a new monument has split the leading families, and that the sculptor has received threats". First-hand accounts wanted. Exaggerations will be noted as such.
+  - Posted by: Ennelle Prugarn, scribe · Reward: 5 silver · Terms: Tonight if possible.
+
 ## NARRATIVE (LORE)
 
 City: Fernminster
@@ -614,7 +640,7 @@ RUMOURS:\
 4\. Ennelle Prugarn gives way to Carvel Yensel on every narrow path, even on days when Carvel Yensel is plainly in the wrong.\
 5\. Dalmar Talkell has stopped buying new clothes, and wears the same patched coat everywhere.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
 
 1\. She is a former courier who has lost her post and now sells information to those who pay, collecting road news in return for tips on the best route. She is shrewd and kindly and has begun to be noticed by a band of outlaws who think she is a spy.\
 2\. A girl who cannot pay for treatment takes the coins to buy medicine for a sick brother, and believes the bowl is an offering left for the poor. It is meant to pay the healer. The healer sees and says nothing. A discreet friend could help the girl.\
@@ -673,3 +699,10 @@ LEGEND TRUTHS:
 WHO IS BOUGHT:
 
 - A son of one of the great houses was behind a crime that another man paid for.
+
+BEHIND THE NOTICES:
+
+- A favour asked: a few days' work: Behind it is the Dancing Shadows, with a plan to carve the saints of the temple door anew; this errand is one step towards it.
+- Notice: a complaint: The complaint hides something far worse next door, which the writer knows and dares not name.
+- Personal: a lost dog: It is exactly what it says, and the writer will talk for hours about anything else in town.
+- Has anyone news? An awkward whisper: The poster believes a false version of rumour 3 and will act on it unless someone brings the truth.

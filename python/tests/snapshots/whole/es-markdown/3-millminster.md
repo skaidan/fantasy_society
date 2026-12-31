@@ -635,6 +635,29 @@ tags: [settlement, capital]
 - La fecha está rayada por dentro de la puerta de la taberna más vieja, y debajo pone la primera gran feria.
 - Llamar a alguien amigo de Castrum Decimum sigue siendo un insulto.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: Junto a la puerta del Pino de la Casa
+
+- Asunto pendiente: lo que dejó la vieja historia de las Siete Jarras
+  - En interés del saber. Se busca prueba de lo que se cuenta de las Siete Jarras: un objeto, si lo hay, y si no, un testigo. Escriban o visiten a Sarnia Lundmar.
+  - Firma: Sarnia Lundmar · Recompensa: 44 torres · Condiciones: Sin contárselo a nadie.
+- Trabajo pagado: escolta hasta Hamon's Tor
+  - A quien interese, y sin rodeos. Se necesitan dos personas de fiar que acompañen un carro cargado hasta Hamon's Tor, por la senda. Razón: Dessa Drerund, en la casa del postigo azul.
+  - Firma: Dessa Drerund · Recompensa: 6 torres y 5 puentes · Condiciones: Pregunten antes de que cierren las puertas.
+- Sobre quien agravió a esta casa
+  - Puesto en día de mercado. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Jaspen Bressin y lo lleve ante el juez. Delito: la piratería o provocar naufragios. Se paga al terminar.
+  - Firma: Mondrin Velmoor, cambista · Recompensa: 13 torres · Condiciones: En un plazo de tres días.
+- Anuncio breve: disculpas en público
+  - Para que se sepa. A quien tenía una gallina: lo sentimos de corazón. Estaba muy rica. Razón en el altillo de las redes.
+  - Firma: Tristel Fanmond
+- Encargo: guía para salir al monte
+  - Amable lector: Se busca guía que conozca los senderos de más allá del callejón de los curtidores y reconozca cuándo se ha perdido. Se agradecerá toda fuente.
+  - Firma: Dracen Yarkoven · Recompensa: 6 torres y 5 puentes · Condiciones: Se empieza pasado mañana al alba.
+- Se ruega un favor: la verdad de un cuento
+  - A cualquiera de esta calle o de la de al lado. A quienes lo repiten: «Se dice que el mago ha dejado de vender amuletos, y que la gente ha empezado a sospechar que algo ha salido mal». Traigan pruebas o cállense. Vengan después del trabajo.
+  - Firma: Gundar Velmoor, cabeza de una familia antigua · Recompensa: 1 torre y 3 puentes · Condiciones: Antes de que sea tarde.
+
 ## RELATO (LORE)
 
 Capital: Millminster
@@ -770,7 +793,7 @@ RUMORES:\
 4\. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.\
 5\. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
 
 1\. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.\
 2\. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.\
@@ -840,6 +863,11 @@ VERDAD DE LAS LEYENDAS:
 QUIÉN ESTÁ COMPRADO:
 
 - Dos de las casas más ricas guardan una lista de a quién se ha pagado y cuánto.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Anuncio breve: disculpas en público: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
+- Se ruega un favor: la verdad de un cuento: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
 
 ## Poblaciones cercanas de este mundo
 

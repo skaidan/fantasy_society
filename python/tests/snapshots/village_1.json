@@ -1912,6 +1912,121 @@
       "es": "Sobre el día de los libros: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra."
     }
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On a plank nailed by the well",
+      "es": "En una tabla clavada junto al pozo"
+    },
+    "items": [
+      {
+        "key": "escort_road",
+        "category": "job",
+        "voice": "faction",
+        "title": {
+          "en": "A word about escort to Wernham",
+          "es": "Unas palabras sobre escolta hasta Wernham"
+        },
+        "text": {
+          "en": "Hands are wanted by the Golden Compass. Two steady people wanted to walk beside a loaded cart to Wernham, by the road. Members are not to apply.",
+          "es": "Hacen falta manos al Compás Dorado. Se necesitan dos personas de fiar que acompañen un carro cargado hasta Wernham, por el camino. Abstenerse los de la casa."
+        },
+        "signed": {
+          "en": "The Golden Compass",
+          "es": "El Compás Dorado"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-golden-compass",
+        "reward": 270,
+        "reward_text": {
+          "en": "2 gold and 7 silver",
+          "es": "2 monedas de oro y 7 de plata"
+        },
+        "town": "Wernham",
+        "route": "by the road"
+      },
+      {
+        "key": "lost_dog",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Attend: a lost dog",
+          "es": "Atención: un perro perdido"
+        },
+        "text": {
+          "en": "Just so you know. A dog with one white paw did not come to supper. He likes cheese. Ask at the house by the well.",
+          "es": "Para que se sepa. Un perro con una pata blanca no ha venido a cenar. Le gusta el queso. Razón en la casa junto al pozo."
+        },
+        "signed": {
+          "en": "Ubrik Jedmond",
+          "es": "Ubrik Jedmond"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-jedmond",
+        "reward_text": {
+          "en": "a jar of preserves",
+          "es": "un tarro de conserva"
+        }
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "Reward offered for the one who wronged this house",
+          "es": "Se ofrece recompensa por quien agravió a esta casa"
+        },
+        "text": {
+          "en": "To whom it may concern, briefly. This house has suffered and the law is slow. Find Brisen Dunbrek and bring him before the judge. Offence: maiming someone. Enquiries at the last door before the fields.",
+          "es": "A quien interese, y sin rodeos. Esta casa ha sufrido y la justicia va despacio. Que alguien encuentre a Brisen Dunbrek y lo lleve ante el juez. Delito: dejar lisiado a alguien. Razón en la última puerta antes de los campos."
+        },
+        "signed": {
+          "en": "Jorlin Yenkamp, bonesetter",
+          "es": "Jorlin Yenkamp, componedor de huesos"
+        },
+        "poster_kind": "person",
+        "poster_id": "jorlin-yenkamp",
+        "reward": 240,
+        "reward_text": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        },
+        "deadline": {
+          "en": "Within the week.",
+          "es": "Antes de que acabe la semana."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "neighbour",
+        "title": {
+          "en": "Help sought: the truth of a tale",
+          "es": "Se pide ayuda: la verdad de un cuento"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. Money for whoever can tell me more than this: \"They say a child gang has been working the lanes for a season, and the clever ones have their own seal\". Ask for Sildan Isenvald.",
+          "es": "Pueden reírse, pero lean hasta el final. Hay dinero para quien sepa contar algo más que esto: «Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello». Pregunten por Sildan Isenvald."
+        },
+        "signed": {
+          "en": "Sildan Isenvald, horse trader",
+          "es": "Sildan Isenvald, tratante de caballos"
+        },
+        "poster_kind": "person",
+        "poster_id": "sildan-isenvald",
+        "reward": 45,
+        "reward_text": {
+          "en": "4 silver and 5 copper",
+          "es": "4 monedas de plata y 5 de cobre"
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "The poster believes a false version of rumour 1 and will act on it unless someone brings the truth.",
+          "es": "Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad."
+        }
+      }
+    ]
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

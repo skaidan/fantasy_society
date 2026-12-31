@@ -445,6 +445,16 @@ only for an event of the world's Chronicle, `world: true`), `memory` (a list of 
 for the game master and only when something is hidden, `truth`. Texts are `{"en", "es"}`. See
 [HISTORY.md](HISTORY.md).
 
+### The notice board
+
+`notices` has `written` (false when there is no board, only word of mouth), `where` and `items`.
+Each item has `key` (its kind), `category` (`job`, `bounty`, `request` or `odd`), `voice`, `title`,
+`text`, `signed` (who posted it) and `poster_kind` (`person`, `member`, `faction`, `tavern`,
+`office` or `anon`), and, only when they apply, `poster_id` (the person, family or faction),
+`reward` (copper), `reward_text` (also alone, for a payment in kind), `deadline`, `town` and
+`route` (the neighbour it is about), `seal` (a theocracy's) and, for the game master only, `truth`
+and `tie` (`hook` or `faction`). Texts are `{"en", "es"}`. See [NOTICE_BOARD.md](NOTICE_BOARD.md).
+
 ### People at a glance
 
 Every entry of `society.people`, of the `members` of each family and of each household of the census

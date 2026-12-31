@@ -619,6 +619,32 @@ tags: [settlement, capital]
 
 - Those who tell of the lighting of the point always begin by saying where their own grandmother was standing.
 
+## NOTICE BOARD
+
+- Where: On the temple door
+
+- Hands wanted: night guard for a store
+  - Terms clear, no haggling. A store full of spices needs somebody awake from dusk to first light. Enquiries at the yard behind the dyers.
+  - Posted by: Mansela Vermere · Reward: 3 towers and 8 bridges · Terms: Within the week.
+- Reward offered for robbers on the road
+  - Posted on market day. Armed people wait by the hollow beech and take what passes. A purse for each one stopped. Good pay for good work.
+  - Posted by: Odmar Gunmark · Reward: 76 towers · Terms: Proof required before payment.
+- Apply within: woodcutters
+  - I will be plain. Firewood is short. Cutters wanted for the marked trees only. Thank you, truly.
+  - Posted by: Halvek Dunvik, hatter · Reward: 1 tower and 3 bridges · Terms: Ask before the gates close.
+- Urgent: an unusual task
+  - By agreement of the Sons of the Malt House: Someone is wanted to stand as witness to a bargain and remember every word. Nobody who helps the Sons of the Malt House goes unpaid.
+  - Posted by: The Sons of the Malt House · Reward: 4 towers
+- A word about some verses
+  - Written in a careful, disguised hand. "I planted beans where love had been. / The beans, at least, came up." Ask no further here.
+  - Posted by: Unsigned
+- Attend: wild honey for the kitchen
+  - The house has a need. The kitchen of The Ladle's Ladle wants wild honey, fresh and in quantity. No substitutes. The Ladle's Ladle will tell the rest.
+  - Posted by: The Ladle's Ladle · Reward: 2 towers and 8 bridges · Terms: While there is still hope.
+- By the way: a lost dog
+  - To anyone on this street or the next. If you see a brown dog who is afraid of hats, please bring him. He is all we have to play with. I am Yurena Derivant; you know where to find me.
+  - Posted by: Yurena Derivant · Reward: bed and board for a month · Terms: Whenever you like.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia
@@ -752,7 +778,7 @@ RUMOURS:\
 4\. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.\
 5\. Three households are said to follow Calvise Gunmark's advice on when to plant, to marry or to sell.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
 
 1\. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.\
 2\. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.\
@@ -825,6 +851,11 @@ TRADE SECRETS:
 WHO IS BOUGHT:
 
 - Among those who judge there is at least one friend of the Skinned Knuckles.
+
+BEHIND THE NOTICES:
+
+- Urgent: an unusual task: The money comes from the Sons of the Malt House. The aim is to agree on the days when no brewing is allowed during a drought, and whoever takes the work will not be told.
+- A word about some verses: The first letters of the verses hung this month spell a meeting place and a night.
 
 ## Nearby towns in this world
 

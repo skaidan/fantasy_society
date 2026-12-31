@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -323,6 +332,19 @@ ul.index li { margin: .15rem 0; }
 <li>Once a year the priest reads out what the temple wrote about the night of the lost boats, and the old ones correct him.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>Where: On the wall of the guardhouse</li>
+</ul>
+<ul>
+<li>Help sought: a new face<ul><li>By agreement of the Steady Pantry: Someone without ties is sought to help with a matter that cannot wait. Discretion is valued.</li><li>Posted by: The Steady Pantry · Reward: 3 towers</li></ul></li>
+<li>A strong swimmer, good pay<ul><li>To whom it may concern, briefly. A net, an anchor and a secret lie at the bottom. Good lungs paid by the dive. Payment on completion.</li><li>Posted by: Edrina Verdell · Reward: 3 towers and 6 bridges</li></ul></li>
+<li>Who will take it? A patient teacher<ul><li>Terms clear, no haggling. A child of the house must learn letters before spring. The last two teachers gave up. Enquiries at the loft above the net store.</li><li>Posted by: Gorella Zildar, money changer · Reward: 1 tower and 1 bridge</li></ul></li>
+<li>For your amusement: a day of prayer<ul><li>Peace to all who read. A candle will be lit for every absent name left at the door. Alms also accepted.</li><li>Posted by: Senna Gerrane, keeper of the old stones · Terms: Or never mind.</li></ul></li>
+<li>A word about Benric Kolvane<ul><li>The council has resolved as follows. Benric Kolvane has not appeared to answer a charge (piracy or wrecking). Whoever brings him in unharmed will be paid. Signed and sealed.</li><li>Posted by: Orsela Bolverin, magnate · Reward: 7 towers · Terms: No hurry, but not next year either.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>NARRATIVE (LORE)</h2>
 <p>Villa: Zassen</p>
@@ -370,7 +392,7 @@ The Blessing of the Boats (spring): Every boat of Zassen is hauled up on the ban
 2. Strangers from Runjord have been asking too many questions about who keeps the roads.<br>
 3. Somebody has begun to copy Alenne Melgarn&#x27;s way of speaking, down to the pauses.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):</h3>
 <p>1. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.<br>
 2. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.<br>
 3. The copyist is a young person who hopes to reach a private aim as Alenne Melgarn did, without the years of work. People already take the imitation for the original. Alenne Melgarn is flattered and a little frightened. A word of guidance would shape the young one.</p>
@@ -384,6 +406,8 @@ The Blessing of the Boats (spring): Every boat of Zassen is hauled up on the ban
 <ul><li>The Careful Seal: The only written account is kept by a bookbinder in Zassen, who will not sell it. The last page has been torn out, and the bookbinder knows who has it.</li><li>The Patient Spindle: It is not over. Whatever began it still happens every few years, and Fiora Gunmark keeps a private count of the dates.</li><li>The Nine Stars: It began as a prank by three children, who are now among the oldest people in Zassen and have never admitted it.</li></ul>
 <p>WHO IS BOUGHT:</p>
 <ul><li>Basko Zildar has a relative in trouble, and someone knows it and uses it.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>Help sought: a new face: Whoever does this helps the Steady Pantry to have the saint of the house honoured on the saint&#x27;s day, and will be remembered by the other side.</li><li>For your amusement: a day of prayer: It is exactly what it says, and the writer will talk for hours about anything else in town.</li><li>A word about Benric Kolvane: Whoever is wanted knows something about a person in power, and dead would suit that person better.</li></ul>
 </section>
 </section>
 </article>

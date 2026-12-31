@@ -28,7 +28,9 @@ from .i18n import Language, district_name, translate
 from .legends import HEADING as LEGENDS_HEADING
 from .legends import SAYS, legend_of, legend_story
 from .map_lore import NOUNS, Noun
-from .models import Faction, Person, Relation, Settlement
+from .models import Faction, Notice, Person, Relation, Settlement
+from .notices import HEADING as NOTICES_HEADING
+from .notices import signed_line, text_of, where_line
 from .pickers import settlement_key
 from .places import districts_with_places
 from .report import Fields, Items, Lore, Source, lore_groups, master_parts
@@ -496,6 +498,9 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
     }
     blocks: list[Block] = []
     for section in report.sections:
+        if section.title == NOTICES_HEADING[language]:
+            blocks.append(_notices_block(s, language))
+            continue
         if section.title in own:
             continue
         lines: list[Line] = []
@@ -529,6 +534,37 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
         if lines:
             blocks.append(Block(title, tuple(lines)))
     return blocks
+
+
+def _poster_ref(s: Settlement, n: Notice) -> str | None:
+    """The note of who posted a notice, when it has one."""
+    if n.poster_kind == "person":
+        return person_key_of(n.poster_id)
+    if n.poster_kind == "faction":
+        return f"faction:{n.poster_id}"
+    if n.poster_kind == "tavern":
+        for i, place in enumerate(s.notable_places):
+            if place.name.en == n.signed.en:
+                return place_key(i)
+    return None
+
+
+def _notices_block(s: Settlement, language: Language) -> Block:
+    """The notice board, with a link to who posted each notice."""
+    board = s.notices
+    assert board is not None
+    lines = [text_line(where_line(board, language), bullet=False)]
+    for n in board.items:
+        signed = signed_line(n, language)
+        key = _poster_ref(s, n)
+        parts: tuple[Part, ...] = (signed,)
+        if key is not None:
+            name = n.signed.get(language)
+            head, _, rest = signed.partition(name)
+            parts = (head, Ref(key, name), rest)
+        sub = (text_line(text_of(n, language)), Line(parts))
+        lines.append(Line((n.title.get(language),), True, sub))
+    return Block(NOTICES_HEADING[language], tuple(lines))
 
 
 def _faction_headings(language: Language) -> tuple[str, ...]:

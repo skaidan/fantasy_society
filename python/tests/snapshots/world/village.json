@@ -1731,6 +1731,132 @@
       }
     ]
   },
+  "notices": {
+    "written": false,
+    "where": {
+      "en": "There is no board: word is passed at the well",
+      "es": "No hay tablón: las noticias corren de boca en boca junto al pozo"
+    },
+    "items": [
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "anon",
+        "title": {
+          "en": "Pending matter: a few days' work",
+          "es": "Asunto pendiente: unos días de trabajo"
+        },
+        "text": {
+          "en": "Read and say nothing. Somebody patient is wanted to watch a door near the threshing floor and write down who goes in. Answer under this same nail.",
+          "es": "Lean y callen. Hace falta alguien con paciencia que vigile una puerta cerca de la era y apunte quién entra. Respondan en este mismo clavo."
+        },
+        "signed": {
+          "en": "Unsigned",
+          "es": "Sin firma"
+        },
+        "poster_kind": "anon",
+        "reward": 110,
+        "reward_text": {
+          "en": "1 tower and 1 bridge",
+          "es": "1 torre y 1 puente"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The errand serves a plan of the Patient Raven to smuggle in a load of untaxed wine before the roads are watched, carried out by renting out hiding places by the night.",
+          "es": "El encargo sirve a un plan del Cuervo Paciente para introducir una carga de vino sin gravar antes de que vigilen los caminos, que se lleva a cabo alquilando escondites por noches."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "In confidence: the talk of the town",
+          "es": "Con reserva: la comidilla del lugar"
+        },
+        "text": {
+          "en": "For the records of Hamon's Tor. Money for whoever can tell me more than this: \"A rider leaves a package at The Silent Horseshoe every month, and the work it asks for is always a lock without a key\". Exaggerations will be noted as such.",
+          "es": "Para la crónica de Hamon's Tor. Hay dinero para quien sepa contar algo más que esto: «Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave». Las exageraciones se anotarán como tales."
+        },
+        "signed": {
+          "en": "Tavric Corrimar, watch commander",
+          "es": "Tavric Corrimar, comandante de la ronda"
+        },
+        "poster_kind": "person",
+        "poster_id": "tavric-corrimar",
+        "reward": 45,
+        "reward_text": {
+          "en": "4 bridges and 5 bricks",
+          "es": "4 puentes y 5 ladrillos"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Whoever answers about rumour 1 is followed afterwards to see who else they talk to.",
+          "es": "A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla."
+        }
+      },
+      {
+        "key": "wanted_unknown",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "A word about the unknown offender",
+          "es": "Unas palabras sobre quien lo hizo"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. Nobody knows the name. The deed is known: stealing a horse, near the old boundary stone. Pay for a name with proof. I am Enrel Fantor; you know where to find me.",
+          "es": "Pueden reírse, pero lean hasta el final. Nadie sabe el nombre. El hecho sí se sabe: robar un caballo, cerca del viejo mojón. Se paga por un nombre con pruebas. Soy Enrel Fantor; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Enrel Fantor",
+          "es": "Enrel Fantor"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-fantor",
+        "reward": 3600,
+        "reward_text": {
+          "en": "36 towers",
+          "es": "36 torres"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        }
+      },
+      {
+        "key": "pest",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Vermin to be cleared, good pay",
+          "es": "Plaga que limpiar: se paga bien"
+        },
+        "text": {
+          "en": "Posted on market day. An owl in the loft, and the family will not go up. A firm hand wanted. Bring references or a strong handshake.",
+          "es": "Puesto en día de mercado. Hay una lechuza en el desván y la familia no se atreve a subir. Se busca mano firme. Traigan referencias o un buen apretón de manos."
+        },
+        "signed": {
+          "en": "Cedrin Fantor, farrier",
+          "es": "Cedrin Fantor, herrador"
+        },
+        "poster_kind": "person",
+        "poster_id": "cedrin-fantor",
+        "reward": 35,
+        "reward_text": {
+          "en": "3 bridges and 5 bricks",
+          "es": "3 puentes y 5 ladrillos"
+        },
+        "deadline": {
+          "en": "Before the spring tides.",
+          "es": "Antes de las mareas vivas."
+        }
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

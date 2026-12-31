@@ -50,6 +50,7 @@ EXCLUDED = {
     "food": "told by its own section of the report (eating and drinking), not by the lore",
     "laws": "told by its own section of the report (laws and punishments), not by the lore",
     "history": "told by its own section of the report (a short history), not by the lore",
+    "notices": "told by its own section of the report (the notice board), not by the lore",
 }
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language

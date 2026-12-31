@@ -39,6 +39,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_food(data)
     _tidy_laws(data, players)
     _tidy_history(data, players)
+    _tidy_notices(data, players)
     _tidy_glances(data, players)
     if not data["coherent"]:
         del data["coherent"]
@@ -244,6 +245,25 @@ def _tidy_history(data: dict[str, Any], players: bool) -> None:
             del event["world"]
     if players or not history["truth"]["en"]:
         del history["truth"]
+
+
+def _tidy_notices(data: dict[str, Any], players: bool) -> None:
+    """Empty fields are left out; the players' copy has no truth and no word of where a notice
+    comes from."""
+    board = data["notices"]
+    if board is None:
+        del data["notices"]
+        return
+    for notice in board["items"]:
+        for key in ("reward_text", "deadline", "truth", "seal"):
+            if not notice[key]["en"]:
+                del notice[key]
+        for key in ("poster_id", "reward", "town", "route", "tie"):
+            if not notice[key]:
+                del notice[key]
+        if players:
+            notice.pop("truth", None)
+            notice.pop("tie", None)
 
 
 def _without_none(value: Any) -> Any:

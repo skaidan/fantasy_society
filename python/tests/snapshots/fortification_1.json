@@ -2148,6 +2148,183 @@
       "es": "El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato."
     }
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "Beside the main gate",
+      "es": "Junto a la puerta principal"
+    },
+    "items": [
+      {
+        "key": "complaint",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Of no great weight: a complaint",
+          "es": "Cosa de poca monta: una queja"
+        },
+        "text": {
+          "en": "A small matter, or so I hope. Whoever keeps the rooster that sings at midnight is asked to have a word with it. Thank you, truly.",
+          "es": "Un asunto menor, o eso espero. Se ruega a quien tenga el gallo que canta a medianoche que hable seriamente con él. Gracias de verdad."
+        },
+        "signed": {
+          "en": "Halbren Skarmoor, chaplain",
+          "es": "Halbren Skarmoor, capellán"
+        },
+        "poster_kind": "person",
+        "poster_id": "halbren-skarmoor",
+        "deadline": {
+          "en": "Or never mind.",
+          "es": "O déjenlo, da igual."
+        },
+        "truth": {
+          "en": "The complaint hides something far worse next door, which the writer knows and dares not name.",
+          "es": "La queja esconde algo mucho peor en la casa de al lado, que quien escribe conoce y no se atreve a nombrar."
+        }
+      },
+      {
+        "key": "lost_dog",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "For your amusement: a lost dog",
+          "es": "Para quien quiera: un perro perdido"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. If you see a brown dog who is afraid of hats, please bring him. He is all we have to play with. No jokers, please.",
+          "es": "Pueden reírse, pero lean hasta el final. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Delric Coldun, ensign",
+          "es": "Delric Coldun, alférez"
+        },
+        "poster_kind": "person",
+        "poster_id": "delric-coldun",
+        "reward_text": {
+          "en": "three marbles and a whistle",
+          "es": "tres canicas y un silbato"
+        },
+        "deadline": {
+          "en": "Whenever you like.",
+          "es": "Cuando gusten."
+        }
+      },
+      {
+        "key": "labour_well",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Concerning cleaning a well",
+          "es": "Sobre limpieza de un pozo"
+        },
+        "text": {
+          "en": "Just so you know. A cellar floods every night for no reason anyone can find. Labour and wits wanted. Come after work.",
+          "es": "Para que se sepa. Un sótano se inunda cada noche sin que nadie sepa por qué. Se piden brazos e ingenio. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Isolf Fracoll, storekeeper",
+          "es": "Isolf Fracoll, almacenero"
+        },
+        "poster_kind": "person",
+        "poster_id": "isolf-fracoll",
+        "reward": 40,
+        "reward_text": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "deadline": {
+          "en": "No drink until the work is done.",
+          "es": "Ni una gota hasta acabar."
+        }
+      },
+      {
+        "key": "beast_water",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "Hunters take note: what lurks in the water",
+          "es": "Aviso a cazadores: lo que acecha en el agua"
+        },
+        "text": {
+          "en": "Read once, I will not repeat it. Nets torn, a dog gone, and a snapping turtle like a cartwheel seen near the washing steps. Boat provided. Ask for Doresse Calderin at the little room by the gate.",
+          "es": "Léase una vez, que no se repite. Redes rotas, un perro desaparecido y una tortuga mordedora como una rueda de carro a la vista cerca de los lavaderos. Se presta la barca. Razón: Doresse Calderin, en el cuartillo de la puerta."
+        },
+        "signed": {
+          "en": "Doresse Calderin, wealthy merchant",
+          "es": "Doresse Calderin, rica mercader"
+        },
+        "poster_kind": "person",
+        "poster_id": "doresse-calderin",
+        "reward": 3900,
+        "reward_text": {
+          "en": "39 gold",
+          "es": "39 monedas de oro"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A new face: read this",
+          "es": "Una cara nueva: léase"
+        },
+        "text": {
+          "en": "Hands are wanted by the Steady Wall. Two or three with honest faces wanted to ask questions that residents cannot ask. Nobody who helps the Steady Wall goes unpaid.",
+          "es": "Hacen falta manos al Muro Firme. Se buscan dos o tres caras honradas que hagan las preguntas que nadie de aquí puede hacer. Nadie que ayude al Muro Firme se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Steady Wall",
+          "es": "El Muro Firme"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-steady-wall",
+        "reward": 200,
+        "reward_text": {
+          "en": "2 gold",
+          "es": "2 monedas de oro"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Behind it is the Steady Wall, with a plan to clear the abandoned houses where the outlaws shelter; this errand is one step towards it.",
+          "es": "Detrás está la mano del Muro Firme: la intención es despejar las casas abandonadas donde se refugian los forajidos, y este encargo es un paso para lograrlo."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Notice: the talk of the town",
+          "es": "Aviso: la comidilla del lugar"
+        },
+        "text": {
+          "en": "For the records of Durnwatch. You will have heard what people say: \"A group of travellers camped outside the post last week and left a pile of strange bones that the soldiers will not touch\". Paid for facts, not for more talk. All sources will be thanked.",
+          "es": "Para la crónica de Durnwatch. Habrán oído lo que se cuenta: «Un grupo de viajeros acampó fuera del puesto la semana pasada y dejó un montón de huesos extraños que los soldados no quieren tocar». Se paga por hechos, no por más habladurías. Se agradecerá toda fuente."
+        },
+        "signed": {
+          "en": "Furvina Balkor",
+          "es": "Furvina Balkor"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-balkor",
+        "reward": 75,
+        "reward_text": {
+          "en": "7 silver and 5 copper",
+          "es": "7 monedas de plata y 5 de cobre"
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.",
+          "es": "Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral."
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Castle",

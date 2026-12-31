@@ -346,6 +346,25 @@ A SHORT HISTORY
     - Children play at the duel at dawn in the street and quarrel over who must be the villain.
     - No bride from Crengrove is welcomed without a joke about the old quarrel.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: On the temple door
+    - Not urgent: something found
+      Ask inside, sober if you can. Somebody left a walking staff with a bone handle behind and has not asked. It will be kept one month. Come by the back door. Posted with the leave of the temple.
+      Posted by: The Ram's Lantern
+    - Work offered: order at the Day of Grandmother Ash
+      To anyone on this street or the next. Cool heads wanted to stand about during the Day of Grandmother Ash and stop quarrels before the benches fly. Ask for Dervisa Yarrin. Posted with the leave of the temple.
+      Posted by: Dervisa Yarrin · Reward: 9 candles · Terms: Bring your own blade.
+    - In confidence: an unusual task
+      Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. The right one knows where. Posted with the leave of the temple.
+      Posted by: Unsigned · Reward: 1 lamp and 5 candles · Terms: Before it is too late.
+    - Wanted: the truth of a tale
+      Research in progress. About this talk: "They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner". Whoever can prove it true or false will be paid. Exaggerations will be noted as such. Posted with the leave of the temple.
+      Posted by: Lavenne Tirdorn, warden · Reward: 1 lamp · Terms: Before the first of the month.
+    - Bounty posted: a den to be cleared
+      Hands are wanted by the White Chisel. A rabid dog has its den beyond the alley of the tanners and two travellers have not come home. Only serious hunters. Nobody who helps the White Chisel goes unpaid. Posted with the leave of the temple.
+      Posted by: The White Chisel · Reward: 70 lamps · Terms: Within a month, not a day more.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -424,7 +443,7 @@ RUMOURS:
 2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.
 3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
 1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
 2. It is a lonely night watchman who follows people to see them home safely, and who whistles so as not to startle them. He is painfully shy. He has also seen things on his rounds, and could name a thief if someone made him feel welcome.
 3. The notebook holds the small debts of everybody on the street, in order that Bonira Sarmark can arrange who owes whom. It is more kindness than threat. If the notebook is read, however, it will look like a threat.
@@ -467,5 +486,11 @@ WHO IS BOUGHT:
 
 WHAT REALLY HAPPENED:
 - The founding tale leaves out that the ground already had owners, who were driven off.
+
+BEHIND THE NOTICES:
+- Work offered: order at the Day of Grandmother Ash: The work is a cover: what is wanted is a pair of strangers who can be blamed.
+- In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.
+- Wanted: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
+- Bounty posted: a den to be cleared: The reward will be paid to the first and disputed by the second, who has friends.
 
 ==========================================================================================

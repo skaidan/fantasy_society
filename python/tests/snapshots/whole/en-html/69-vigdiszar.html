@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -316,6 +325,19 @@ ul.index li { margin: .15rem 0; }
 <li>No bride from Zassen is welcomed without a joke about the old quarrel.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>Where: On the temple door</li>
+</ul>
+<ul>
+<li>Night guard for a store, good pay<ul><li>A matter that concerns the White Chisel. A store full of wine needs somebody awake from dusk to first light. Those interested, to the bench outside the temple. Posted with the leave of the temple.</li><li>Posted by: The White Chisel · Reward: 2 lamps and 5 candles · Terms: Within a month, not a day more.</li></ul></li>
+<li>Not urgent: something found<ul><li>Ask inside, sober if you can. Somebody left a walking staff with a bone handle behind and has not asked. It will be kept one month. Come by the back door. Posted with the leave of the temple.</li><li>Posted by: The Well&#x27;s Rest</li></ul></li>
+<li>In confidence: an unusual task<ul><li>Written in a careful, disguised hand. Wanted for a short while: somebody who can read a map and forget it afterwards. The right one knows where. Posted with the leave of the temple.</li><li>Posted by: Unsigned · Reward: 1 lamp and 5 candles · Terms: Before it is too late.</li></ul></li>
+<li>Wanted: the truth of a tale<ul><li>Research in progress. About this talk: &quot;They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway&quot;. Whoever can prove it true or false will be paid. Exaggerations will be noted as such. Posted with the leave of the temple.</li><li>Posted by: Lavenne Tirdorn, warden · Reward: 1 lamp · Terms: Before the first of the month.</li></ul></li>
+<li>Bounty posted: robbers on the road<ul><li>Terms clear, no haggling. Armed people wait by the alley of the tanners and take what passes. A purse for each one stopped. Payment on completion. Posted with the leave of the temple.</li><li>Posted by: Kalvira Yarrin, tracker · Reward: 82 lamps · Terms: Before more harm is done.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>NARRATIVE (LORE)</h2>
 <p>Villa: Vigdiszar</p>
@@ -360,7 +382,7 @@ The Blessing of the Roads (spring): All the roads that meet at Vigdiszar are wal
 2. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.<br>
 3. A stranger asked in the market who decides what a day&#x27;s work is worth, and was sent to The White Chisel.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):</h3>
 <p>1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads&#x27; users.<br>
 2. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.<br>
 3. Derric Zordell leads The White Chisel with a single aim: to win the goodwill of the townsfolk after a scandal of bad work. It works by raising its favourites to the top rank before they have earned it. The stranger is an agent of a guild from another town, looking for a partner or a victim. The White Chisel must decide before the next fair, and the wrong answer opens its doors.</p>
@@ -380,6 +402,8 @@ The Blessing of the Roads (spring): All the roads that meet at Vigdiszar are wal
 <ul><li>Confiscated goods are quietly sold back to their owners, at a profit.</li></ul>
 <p>WHAT REALLY HAPPENED:</p>
 <ul><li>The founding tale leaves out that the ground already had owners, who were driven off.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.</li><li>Wanted: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.</li><li>Bounty posted: robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.</li></ul>
 </section>
 </section>
 </article>

@@ -571,6 +571,34 @@ BREVE HISTORIA
     - Sobre más de un hogar cuelga un hierro oxidado de la gran leva, no siempre conseguido limpiamente.
     - Llamar a alguien amigo de Amberwharf sigue siendo un insulto.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la pared del cuerpo de guardia
+    - SE BUSCA: salteadores del camino
+      En nombre de la corona. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Las reclamaciones falsas se castigarán.
+      Firma: Alenne Gortor, regente · Recompensa: 100 monedas de oro · Condiciones: Antes de que haya más daño.
+    - Compañía para cumplir un voto
+      ¡Vecinos! Hay que cumplir un voto en un santuario lejano antes de que cambie la estación. Se buscan acompañantes de paso tranquilo y sin ganas de burla. Razón en el banco de la entrada del templo.
+      Firma: Savrin Colgarn, escribano · Recompensa: 5 monedas de plata
+    - Se ruega un favor: una muerte que llaman accidente
+      Nuestra casa pasa un mal trance. Dijeron que fue una caída. En esta casa no lo creemos. Se paga por la verdad, sea cual sea. No lo olvidaremos.
+      Firma: Zelvenne Gridren, filósofa natural · Recompensa: 27 monedas de oro · Condiciones: Para el próximo día de mercado.
+    - Por cierto: una queja
+      A cualquiera de esta calle o de la de al lado. Se ruega a quien tenga el gallo que canta a medianoche que hable seriamente con él. Pregunten por Yorric Falgard.
+      Firma: Yorric Falgard, vástago de una casa antigua
+    - RECOMPENSA: lo que acecha en el agua
+      Puesto en día de mercado. Redes rotas, un perro desaparecido y un tiburón a la vista cerca del último amarradero. Se presta la barca. Razón en el piso de encima de la cerería.
+      Firma: Osvel Talgarn, arcediano · Recompensa: 27 monedas de oro
+    - Se necesita: un encargo discreto
+      Quien quiera quedar bien con La Casa de las Muchas Lenguas que siga leyendo. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Abstenerse los de la casa.
+      Firma: La Casa de las Muchas Lenguas · Recompensa: 1 moneda de oro y 4 de plata
+    - Atención: cierto rumor
+      En interés del saber. Corre la voz: «Los banquetes de la Pluma Vieja se alargan, y los invitados salen más callados». Se busca a alguien de buen oído que llegue al fondo. Las exageraciones se anotarán como tales.
+      Firma: Ismin Gridren · Recompensa: 9 monedas de plata · Condiciones: Sin contárselo a nadie.
+    - Mozos de carga en el muelle: léase
+      Hacen falta manos a la Campana Plateada. Hay que vaciar un barco entre dos mareas. Toda espalda cuenta. Se valora la discreción.
+      Firma: La Campana Plateada · Recompensa: 1 moneda de oro
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Svarora
@@ -706,7 +734,7 @@ RUMORES:
 4. El Roble Paciente ha acogido a un pupilo de padres desconocidos, y todo el mundo tiene su teoría.
 5. Los banquetes de la Pluma Vieja se alargan, y los invitados salen más callados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es mudo a causa de una herida y es un criado fiel que busca al hijo de su difunto amo, enviado a criarse aquí en secreto. El hijo es ya adulto y no lo sabe. El criado lleva una herencia y el aviso de que un pariente quiere muerto al heredero.
@@ -774,5 +802,10 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - El lugar es más viejo de lo que se dice: los cimientos de la casa más antigua son de otra gente.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se ruega un favor: una muerte que llaman accidente: Quien lo firma lo negará todo si pregunta la guardia.
+- Se necesita: un encargo discreto: El dinero sale de la Casa de las Muchas Lenguas. Lo que se busca es guardar las viejas fiestas aunque caigan en día de trabajo, y a quien acepte no se lo dirán.
+- Atención: cierto rumor: Lee antes la verdad del rumor 5: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 
 ==========================================================================================

@@ -20,6 +20,7 @@ from .models import (
     Settlement,
     VillageDetails,
 )
+from .notices import notices_report_section
 from .prices import prices_report_section
 from .report import (
     PAD,
@@ -334,6 +335,7 @@ def settlement_report(
         food_report_section(s, language),
         laws_report_section(s, language),
         history_report_section(s, language),
+        notices_report_section(s, language),
         census_report_section(s, language, players=players),
         _modifiers_section(v),
         _lore_section(v, players),

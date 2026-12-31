@@ -4927,6 +4927,202 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the temple door",
+      "es": "En la puerta del templo"
+    },
+    "items": [
+      {
+        "key": "for_sale",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Small ad: a silver ring with a green stone for sale",
+          "es": "Anuncio breve: venta de un anillo de plata con una piedra verde"
+        },
+        "text": {
+          "en": "Just so you know. Offered to the first fair bidder: a silver ring with a green stone, and a chair that only rocks on one side. Thank you, truly.",
+          "es": "Para que se sepa. Se ofrece al primer precio justo un anillo de plata con una piedra verde, con una silla que solo se mece de un lado. Gracias de verdad."
+        },
+        "signed": {
+          "en": "Anessa Melmarch",
+          "es": "Anessa Melmarch"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-melmarch"
+      },
+      {
+        "key": "beast_den",
+        "category": "bounty",
+        "voice": "decree",
+        "title": {
+          "en": "A price on a den to be cleared",
+          "es": "Precio por una guarida que limpiar"
+        },
+        "text": {
+          "en": "Proclaimed at the four corners and here set down. An old bear has its den beyond the hollow beech and two travellers have not come home. Only serious hunters. False claims will be punished.",
+          "es": "Pregonado en las cuatro esquinas y aquí escrito. Un oso viejo tiene su guarida más allá del haya hueca y dos caminantes no han vuelto. Solo cazadores de verdad. Las reclamaciones falsas se castigarán."
+        },
+        "signed": {
+          "en": "Rolan Julberg, steward of the cooperative",
+          "es": "Rolan Julberg, gestor de la cooperativa"
+        },
+        "poster_kind": "person",
+        "poster_id": "rolan-julberg",
+        "reward": 6300,
+        "reward_text": {
+          "en": "63 towers",
+          "es": "63 torres"
+        },
+        "deadline": {
+          "en": "Ask before the gates close.",
+          "es": "Pregunten antes de que cierren las puertas."
+        }
+      },
+      {
+        "key": "dive",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Starting soon: a strong swimmer",
+          "es": "Para ya: alguien que nade bien"
+        },
+        "text": {
+          "en": "Posted on market day. A walking staff with a bone handle went into the water near the alley of the tanners. A diver is wanted before the mud takes it. Enquiries at the bench outside the temple.",
+          "es": "Puesto en día de mercado. Un bastón con puño de hueso cayó al agua cerca del callejón de los curtidores. Se busca quien bucee antes de que se lo trague el fango. Razón en el banco de la entrada del templo."
+        },
+        "signed": {
+          "en": "Tavric Roslane",
+          "es": "Tavric Roslane"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-roslane",
+        "reward": 160,
+        "reward_text": {
+          "en": "1 tower and 6 bridges",
+          "es": "1 torre y 6 puentes"
+        }
+      },
+      {
+        "key": "lost_dog",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "A lost dog: read this",
+          "es": "Un perro perdido: léase"
+        },
+        "text": {
+          "en": "A small matter, or so I hope. If you see a brown dog who is afraid of hats, please bring him. He is all we have to play with. Ask for Doranna Branmarch.",
+          "es": "Un asunto menor, o eso espero. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Pregunten por Doranna Branmarch."
+        },
+        "signed": {
+          "en": "Doranna Branmarch",
+          "es": "Doranna Branmarch"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-branmarch",
+        "reward_text": {
+          "en": "bed and board for a month",
+          "es": "cama y mesa durante un mes"
+        },
+        "truth": {
+          "en": "It is exactly what it says, and the writer will talk for hours about anything else in town.",
+          "es": "Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar."
+        }
+      },
+      {
+        "key": "labour_docks",
+        "category": "job",
+        "voice": "faction",
+        "title": {
+          "en": "Who will take it? Porters on the quay",
+          "es": "¿Quién se anima? Mozos de carga en el muelle"
+        },
+        "text": {
+          "en": "Those who wish to be remembered well by the Sons of the Iron Pear should read on. A ship must be emptied between two tides. Every back counts. Discretion is valued.",
+          "es": "Quien quiera quedar bien con Los Hijos de la Pera de Hierro que siga leyendo. Hay que vaciar un barco entre dos mareas. Toda espalda cuenta. Se valora la discreción."
+        },
+        "signed": {
+          "en": "The Sons of the Iron Pear",
+          "es": "Los Hijos de la Pera de Hierro"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-sons-of-the-iron-pear",
+        "reward": 70,
+        "reward_text": {
+          "en": "7 bridges",
+          "es": "7 puentes"
+        },
+        "deadline": {
+          "en": "Places are few and fill fast.",
+          "es": "Hay pocas plazas y vuelan."
+        },
+        "truth": {
+          "en": "The work is a cover: what is wanted is a pair of strangers who can be blamed.",
+          "es": "El trabajo es una tapadera: lo que se quiere son dos forasteros a quienes echar la culpa."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Urgent: an unusual task",
+          "es": "Urgente: una tarea poco corriente"
+        },
+        "text": {
+          "en": "By agreement of the Poor Parish of the Pavement: Someone is wanted to stand as witness to a bargain and remember every word. Nobody who helps the Poor Parish of the Pavement goes unpaid.",
+          "es": "Por acuerdo de la Pobre Parroquia del Pavimento: Se necesita quien sea testigo de un trato y recuerde cada palabra. Nadie que ayude a la Pobre Parroquia del Pavimento se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Poor Parish of the Pavement",
+          "es": "La Pobre Parroquia del Pavimento"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-poor-parish-of-the-pavement",
+        "reward": 330,
+        "reward_text": {
+          "en": "3 towers and 3 bridges",
+          "es": "3 torres y 3 puentes"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The money comes from the Poor Parish of the Pavement. The aim is to secure a patch of ground on which to grow beans and cabbages, and whoever takes the work will not be told.",
+          "es": "El dinero sale de la Pobre Parroquia del Pavimento. Lo que se busca es asegurar un trozo de tierra donde cultivar habas y coles, y a quien acepte no se lo dirán."
+        }
+      },
+      {
+        "key": "find_person",
+        "category": "request",
+        "voice": "neighbour",
+        "title": {
+          "en": "Help sought: a daughter who did not come home",
+          "es": "Se pide ayuda: una hija que no ha vuelto"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. Has anyone seen a daughter of this house? Gone nine nights, known by a burn on the back of the hand. I am Nardin Branmarch; you know where to find me.",
+          "es": "Pueden reírse, pero lean hasta el final. ¿Alguien ha visto a una hija de esta casa? Falta hace nueve noches y se reconoce por una quemadura en el dorso de la mano. Soy Nardin Branmarch; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Nardin Branmarch",
+          "es": "Nardin Branmarch"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-branmarch",
+        "reward": 310,
+        "reward_text": {
+          "en": "3 towers and 1 bridge",
+          "es": "3 torres y 1 puente"
+        },
+        "deadline": {
+          "en": "Before it is too late.",
+          "es": "Antes de que sea tarde."
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

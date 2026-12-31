@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -311,6 +320,19 @@ ul.index li { margin: .15rem 0; }
 <li>People here have never forgiven Deepdean for turning them away in a bad year.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>Where: On the temple door</li>
+</ul>
+<ul>
+<li>In confidence: what people are saying<ul><li>Offer of work. To those who repeat it: &quot;The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known&quot;. Bring proof or hold your tongues. Enquiries at the loft above the net store. Posted with the leave of the temple.</li><li>Posted by: Zandrine Unvarel · Reward: 9 candles · Terms: Tell no one.</li></ul></li>
+<li>Reward offered for a raider of yards<ul><li>Posted on market day. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Good pay for good work. Posted with the leave of the temple.</li><li>Posted by: Pondrine Grenkell · Reward: 2 lamps</li></ul></li>
+<li>A request: a matter between friends<ul><li>By agreement of the Birthing Stool Sisters: Help wanted to set right something that has been wrong too long. Discretion is valued. Posted with the leave of the temple.</li><li>Posted by: The Birthing Stool Sisters · Reward: 1 lamp and 6 candles · Terms: Ask before the gates close.</li></ul></li>
+<li>Scrawled: a public apology<ul><li>Just so you know. What was said about the neighbour&#x27;s bread was untrue and said in drink. This is written sober. No jokers, please. Posted with the leave of the temple.</li><li>Posted by: Uvera Jovander</li></ul></li>
+<li>Paid work: parcel to be carried<ul><li>In the interest of knowledge. Someone quick on foot is wanted to take a ship&#x27;s glass to Fenna Calvern and bring back a signed line. Write or call on Yavrek Unvarel. Posted with the leave of the temple.</li><li>Posted by: Yavrek Unvarel, painter · Reward: 6 candles and 5 wicks · Terms: By next market day.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>NARRATIVE (LORE)</h2>
 <p>Fortification: Castrum Decimum - Newly constructed well-established fortification</p>
@@ -356,7 +378,7 @@ This tower represents an important military installation, maintaining difficult 
 2. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.<br>
 3. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices):</h3>
 <p>1. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.<br>
 2. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.<br>
 3. It is not a building but a tomb for somebody still living: Lenvira Ferrovik wants to settle the matter of her own memory and of what comes next. The mason has been sworn to silence and drinks more than he did.</p>
@@ -372,6 +394,8 @@ This tower represents an important military installation, maintaining difficult 
 <ul><li>The Patient Plane: The ruler of Castrum Decimum encourages the tale because it keeps people away from the Patient Plane after dark, which suits a private arrangement.</li><li>Shrine of the Faithful Rain: It began as a prank by three children, who are now among the oldest people in Castrum Decimum and have never admitted it.</li></ul>
 <p>WHO IS BOUGHT:</p>
 <ul><li>Evidence against the Faithful of the Deep Well has a way of going missing.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>In confidence: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.</li><li>A request: a matter between friends: The errand serves a plan of the Birthing Stool Sisters to resist the physicians who want every birth under their own orders, carried out by guiding frightened young women quietly to a safe room.</li></ul>
 </section>
 </section>
 </article>

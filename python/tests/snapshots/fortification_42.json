@@ -2190,6 +2190,160 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "In the main yard, under the sergeant's eye",
+      "es": "En el patio principal, a la vista del sargento"
+    },
+    "items": [
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Help sought: work for quiet people",
+          "es": "Se pide ayuda: trabajo para gente callada"
+        },
+        "text": {
+          "en": "By agreement of the Patchwork Pack: A small chest must change hands near the ford without anyone making a fuss. Nobody who helps the Patchwork Pack goes unpaid.",
+          "es": "Por acuerdo de la Manada Remendada: Un cofre pequeño tiene que cambiar de manos cerca del vado sin que nadie arme ruido. Nadie que ayude a la Manada Remendada se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Patchwork Pack",
+          "es": "La Manada Remendada"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-patchwork-pack",
+        "reward": 150,
+        "reward_text": {
+          "en": "1 gold and 5 silver",
+          "es": "1 moneda de oro y 5 de plata"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "It is a test: new hands are being tried out for the Patchwork Pack, where the next thing on the list is to earn the respect of the neighbours who always shout at them.",
+          "es": "Es una prueba para elegir gente nueva al servicio de la Manada Remendada, donde lo siguiente es ganarse el respeto de los vecinos que siempre les gritan."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Has anyone news? An awkward whisper",
+          "es": "¿Alguien sabe algo? Un cuchicheo incómodo"
+        },
+        "text": {
+          "en": "In the interest of knowledge. Heard at the dry ditch and everywhere since: \"The fort answers to nobody close by, and the soldiers have begun to wonder who will pay them next year\". First-hand accounts wanted. Exaggerations will be noted as such.",
+          "es": "En interés del saber. Se oyó en la acequia seca y ya está en todas partes: «El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene». Se piden relatos de primera mano. Las exageraciones se anotarán como tales."
+        },
+        "signed": {
+          "en": "Quenna Veltor",
+          "es": "Quenna Veltor"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-veltor",
+        "reward": 40,
+        "reward_text": {
+          "en": "4 silver",
+          "es": "4 monedas de plata"
+        },
+        "deadline": {
+          "en": "Before the first of the month.",
+          "es": "Antes del día primero."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "The poster believes a false version of rumour 2 and will act on it unless someone brings the truth.",
+          "es": "Quien lo cuelga se cree una versión falsa del rumor 2 y actuará conforme a ella si nadie le lleva la verdad."
+        }
+      },
+      {
+        "key": "outlaws",
+        "category": "bounty",
+        "voice": "faction",
+        "title": {
+          "en": "A price on robbers on the road",
+          "es": "Precio por salteadores del camino"
+        },
+        "text": {
+          "en": "A matter that concerns the Grey Drum. Three carts stripped in a month. The traders have pooled their coin. Discretion is valued.",
+          "es": "Un asunto que atañe al Tambor Gris. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Se valora la discreción."
+        },
+        "signed": {
+          "en": "The Grey Drum",
+          "es": "El Tambor Gris"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-grey-drum",
+        "reward": 4000,
+        "reward_text": {
+          "en": "40 gold",
+          "es": "40 monedas de oro"
+        },
+        "deadline": {
+          "en": "The sum falls by half after ten days.",
+          "es": "Pasados diez días, la suma se reduce a la mitad."
+        }
+      },
+      {
+        "key": "child_wanted",
+        "category": "odd",
+        "voice": "child",
+        "title": {
+          "en": "Of no great weight: a player for a game",
+          "es": "Cosa de poca monta: alguien para jugar"
+        },
+        "text": {
+          "en": "Written by us, spelling helped by a grown person. Wanted: someone tall to get our ball off a roof. We pay what we promise.",
+          "es": "Escrito por nosotros, con ayuda para las faltas. Se busca alguien alto que baje nuestra pelota de un tejado. Pagamos lo prometido."
+        },
+        "signed": {
+          "en": "Ilvarra Veltor",
+          "es": "Ilvarra Veltor"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-veltor",
+        "reward_text": {
+          "en": "a pair of hand-knit socks",
+          "es": "un par de calcetines de punto"
+        }
+      },
+      {
+        "key": "labour_wall",
+        "category": "job",
+        "voice": "decree",
+        "title": {
+          "en": "Attend: labour on the walls",
+          "es": "Atención: jornaleros para la muralla"
+        },
+        "text": {
+          "en": "The council has resolved as follows. The wall ditch is choked with rubbish. Diggers wanted, shovels lent. Whoever tears down this notice answers for it.",
+          "es": "El consejo ha acordado lo siguiente. El foso está cegado de basura. Se buscan cavadores; las palas se prestan. Quien arranque este bando responderá de ello."
+        },
+        "signed": {
+          "en": "Ulvus Veltor, siege engineer",
+          "es": "Ulvus Veltor, ingeniero de asedio"
+        },
+        "poster_kind": "person",
+        "poster_id": "ulvus-veltor",
+        "reward": 65,
+        "reward_text": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "Within three days.",
+          "es": "En un plazo de tres días."
+        }
+      }
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

@@ -12,6 +12,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
+- A "Notice board" / "Tablón de anuncios" section: 4 to 8 jobs, bounties, requests and odd notices as they are posted, with who posted them, a reward in the local money and, for the game master only, what is behind some of them ([docs/NOTICE_BOARD.md](docs/NOTICE_BOARD.md)); in the HTML report the notices are small cards (#?)
 - People at a glance: every living named person (key characters, their families and the residents of a census) has a look, a voice and a habit in every format (three labelled lines for key characters, one line for family members and residents); the players' copy swaps a habit that betrays a secret for a harmless one ([docs/PEOPLE_AT_A_GLANCE.md](docs/PEOPLE_AT_A_GLANCE.md)) (#114)
 - A "A short history" / "Breve historia" section: when and why the settlement was founded and by whom, three to five events since and how they are remembered; in an Azgaar world the wars, battles, vassalages and acts of the map's Chronicle that touch the burg, in the years of its calendar, which the city profile now carries ([docs/HISTORY.md](docs/HISTORY.md)) (#113)
 - A "Laws and punishments" / "Leyes y castigos" section: what is forbidden here and why, who judges and how, the usual fines (in the local money) and sentences, and how it really works; who is bought is for the game master only ([docs/LAWS.md](docs/LAWS.md)) (#112)
@@ -26,6 +27,7 @@ Every pull request adds its line here.
 
 ### Web page
 
+- The notices of the notice board look like small cards in the report, in the colours of the page (#?)
 - Fixed: in world mode, Generate did nothing after the page was reopened (the hidden city fields were empty and the browser refused the form); they are now disabled in world mode (#103)
 - Fixed: with the page in Spanish, world mode no longer shows English: the warnings about the file, Azgaar's default burg groups (also in the search), the library's messages, the status lines, which now change with the language, and the burg group, state title and religion kind of the report (#110)
 - World mode shows the world map (Azgaar's own drawing of a `.map`, only as an image; the burgs as dots for a JSON export), with the chosen burg marked and click to choose; a burg's watabou JSON can be loaded beside its link, drawing its city map and lore with the world still loaded (#108)

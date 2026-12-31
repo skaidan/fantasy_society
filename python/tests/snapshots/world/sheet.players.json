@@ -4169,6 +4169,181 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the temple door",
+      "es": "En la puerta del templo"
+    },
+    "items": [
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A few days' work: read this",
+          "es": "Unos días de trabajo: léase"
+        },
+        "text": {
+          "en": "By agreement of the Long Ladder: A small chest must change hands near the hollow beech without anyone making a fuss. Ask for the Long Ladder.",
+          "es": "Por acuerdo de la Escalera Larga: Un cofre pequeño tiene que cambiar de manos cerca del haya hueca sin que nadie arme ruido. Pregunten por La Escalera Larga."
+        },
+        "signed": {
+          "en": "The Long Ladder",
+          "es": "La Escalera Larga"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-long-ladder",
+        "reward": 320,
+        "reward_text": {
+          "en": "3 thrones and 2 sceptres",
+          "es": "3 tronos y 2 cetros"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "nurse",
+        "category": "job",
+        "voice": "temple",
+        "title": {
+          "en": "Someone to sit with the sick, good pay",
+          "es": "Alguien que vele a un enfermo: se paga bien"
+        },
+        "text": {
+          "en": "After the morning rite it was agreed to ask this. A sickbed needs watching at night. No physician's skill asked, only that you stay awake. Alms also accepted.",
+          "es": "Tras el rito de la mañana se acordó pedir esto. Hay que velar de noche a un enfermo. No se pide ciencia de médico, solo no dormirse. También se admiten limosnas."
+        },
+        "signed": {
+          "en": "Lorna Besmarch, canon",
+          "es": "Lorna Besmarch, canonesa"
+        },
+        "poster_kind": "person",
+        "poster_id": "lorna-besmarch",
+        "reward": 120,
+        "reward_text": {
+          "en": "1 throne and 2 sceptres",
+          "es": "1 trono y 2 cetros"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "beast_den",
+        "category": "bounty",
+        "voice": "faction",
+        "title": {
+          "en": "Danger! A den to be cleared",
+          "es": "¡Peligro! Una guarida que limpiar"
+        },
+        "text": {
+          "en": "On behalf of the Grey Mirror: A great reward for the end of an old bear. Those who went before are not to be asked about. Nobody who helps the Grey Mirror goes unpaid.",
+          "es": "De parte del Espejo Gris: Gran recompensa por acabar con un oso viejo. Más vale no preguntar por los que lo intentaron antes. Nadie que ayude al Espejo Gris se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Grey Mirror",
+          "es": "El Espejo Gris"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-grey-mirror",
+        "reward": 3200,
+        "reward_text": {
+          "en": "32 thrones",
+          "es": "32 tronos"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "labour_timber",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Hands wanted: woodcutters",
+          "es": "Se necesita gente: leñadores"
+        },
+        "text": {
+          "en": "Posted on market day. A fallen giant lies across the track and someone must saw it up. Payment on completion.",
+          "es": "Puesto en día de mercado. Un árbol enorme ha caído sobre la senda y alguien tiene que serrarlo. Se paga al terminar."
+        },
+        "signed": {
+          "en": "Quenara Pruholt, sexton",
+          "es": "Quenara Pruholt, sacristana"
+        },
+        "poster_kind": "person",
+        "poster_id": "quenara-pruholt",
+        "reward_text": {
+          "en": "a pair of hand-knit socks",
+          "es": "un par de calcetines de punto"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "wanted_victim",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Alive if possible: the one who wronged this house",
+          "es": "A ser posible con vida: quien agravió a esta casa"
+        },
+        "text": {
+          "en": "Just so you know. Private reward for Salvine Vendrake, to be handed to the law and to no one else. What was done: burglary of a house. Come after work.",
+          "es": "Para que se sepa. Recompensa particular por Salvine Vendrake, para entregar a la justicia y a nadie más. Lo que hizo: allanar una casa para robar. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Kessa Kestrin, old huntsman",
+          "es": "Kessa Kestrin, vieja cazadora"
+        },
+        "poster_kind": "person",
+        "poster_id": "kessa-kestrin",
+        "reward": 360,
+        "reward_text": {
+          "en": "3 thrones and 6 sceptres",
+          "es": "3 tronos y 6 cetros"
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      },
+      {
+        "key": "tonic",
+        "category": "odd",
+        "voice": "merchant",
+        "title": {
+          "en": "Small ad: a wondrous tonic",
+          "es": "Anuncio breve: un tónico prodigioso"
+        },
+        "text": {
+          "en": "Business, not charity. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake.",
+          "es": "Negocio, que no caridad. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos."
+        },
+        "signed": {
+          "en": "Kesara Edelmarch",
+          "es": "Kesara Edelmarch"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-edelmarch",
+        "deadline": {
+          "en": "Or never mind.",
+          "es": "O déjenlo, da igual."
+        },
+        "seal": {
+          "en": "Posted with the leave of the temple.",
+          "es": "Colgado con licencia del templo."
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

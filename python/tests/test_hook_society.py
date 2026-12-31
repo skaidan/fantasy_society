@@ -154,7 +154,7 @@ def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch, t, chu
         old = [h for h in s.hooks if h.sources != ["society"]]
         assert old == plain.hooks, (t, sd)
         for f in dataclasses.fields(Settlement):
-            if f.name not in ("hooks", "lore"):
+            if f.name not in ("hooks", "lore", "notices"):  # a notice may quote a rumour
                 assert getattr(plain, f.name) == getattr(s, f.name), (t, sd, f.name)
         for language, heading in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
             assert (
@@ -170,7 +170,7 @@ def test_existing_hooks_and_every_other_field_stay_identical_with_a_profile(monk
     plain = generate_uncached(t, 3, profile_of(n))
     assert [h for h in s.hooks if h.sources != ["society"]] == plain.hooks
     for f in dataclasses.fields(Settlement):
-        if f.name not in ("hooks", "lore"):
+        if f.name not in ("hooks", "lore", "notices"):  # a notice may quote a rumour
             assert getattr(plain, f.name) == getattr(s, f.name), (n, t, f.name)
 
 

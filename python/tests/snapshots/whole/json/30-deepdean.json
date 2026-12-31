@@ -2193,6 +2193,121 @@
       "es": "El relato de la fundación calla que aquella tierra ya tenía dueños, a los que se echó."
     }
   },
+  "notices": {
+    "written": false,
+    "where": {
+      "en": "There is no board: word is passed at the well",
+      "es": "No hay tablón: las noticias corren de boca en boca junto al pozo"
+    },
+    "items": [
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Urgent: a few days' work",
+          "es": "Urgente: unos días de trabajo"
+        },
+        "text": {
+          "en": "By agreement of the Patient Plane: Work that starts at the rotten jetty after dark. It breaks no law that has been written down. Nobody who helps the Patient Plane goes unpaid.",
+          "es": "Por acuerdo del Cepillo Paciente: Trabajo que empieza en el embarcadero podrido al oscurecer. No quebranta ninguna ley escrita. Nadie que ayude al Cepillo Paciente se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Patient Plane",
+          "es": "El Cepillo Paciente"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-patient-plane",
+        "reward": 180,
+        "reward_text": {
+          "en": "1 tower and 8 bridges",
+          "es": "1 torre y 8 puentes"
+        },
+        "deadline": {
+          "en": "While there is still hope.",
+          "es": "Mientras quede esperanza."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The errand serves a plan of the Patient Plane to pay for a candle to burn all winter for every member who died, carried out by ordering members to buy only from one another.",
+          "es": "El encargo sirve a un plan del Cepillo Paciente para costear una vela que arda todo el invierno por cada socio fallecido, que se lleva a cabo ordenando a los socios comprar solo entre sí."
+        }
+      },
+      {
+        "key": "escort_road",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Starting soon: escort to Zassen",
+          "es": "Para ya: escolta hasta Zassen"
+        },
+        "text": {
+          "en": "Business, not charity. A traveller with more baggage than courage must reach Zassen across open country. Company sought, the armed kind preferred. Apply to Halsa Kendmoor, early.",
+          "es": "Negocio, que no caridad. Alguien con más equipaje que valor tiene que llegar a Zassen a campo través. Se busca compañía, a ser posible armada. Preguntar por Halsa Kendmoor, temprano."
+        },
+        "signed": {
+          "en": "Halsa Kendmoor, glazer",
+          "es": "Halsa Kendmoor, vidriadora"
+        },
+        "poster_kind": "person",
+        "poster_id": "halsa-kendmoor",
+        "reward": 95,
+        "reward_text": {
+          "en": "9 bridges and 5 bricks",
+          "es": "9 puentes y 5 ladrillos"
+        },
+        "town": "Zassen",
+        "route": "across open country"
+      },
+      {
+        "key": "beast_den",
+        "category": "bounty",
+        "voice": "faction",
+        "title": {
+          "en": "WANTED: a den to be cleared",
+          "es": "SE BUSCA: una guarida que limpiar"
+        },
+        "text": {
+          "en": "Those who wish to be remembered well by the Silver Tower should read on. A great reward for the end of a great boar. Those who went before are not to be asked about. Discretion is valued.",
+          "es": "Quien quiera quedar bien con La Torre Plateada que siga leyendo. Gran recompensa por acabar con un jabalí enorme. Más vale no preguntar por los que lo intentaron antes. Se valora la discreción."
+        },
+        "signed": {
+          "en": "The Silver Tower",
+          "es": "La Torre Plateada"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-silver-tower",
+        "reward": 7600,
+        "reward_text": {
+          "en": "76 towers",
+          "es": "76 torres"
+        },
+        "deadline": {
+          "en": "The sum falls by half after ten days.",
+          "es": "Pasados diez días, la suma se reduce a la mitad."
+        }
+      },
+      {
+        "key": "blessing",
+        "category": "odd",
+        "voice": "temple",
+        "title": {
+          "en": "Concerning a day of prayer",
+          "es": "Sobre un día de rogativas"
+        },
+        "text": {
+          "en": "Children of this house of prayer: All are asked to come and pray for good weather. Those who prayed for rain last time are asked to agree first. Ask in the side chapel, or wherever Joro Kendmoor may be.",
+          "es": "Hijos de esta casa de oración: Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Pregunten en la capilla o donde esté Joro Kendmoor."
+        },
+        "signed": {
+          "en": "Joro Kendmoor, deacon",
+          "es": "Joro Kendmoor, diácono"
+        },
+        "poster_kind": "person",
+        "poster_id": "joro-kendmoor"
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Catastrophic)",

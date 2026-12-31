@@ -430,6 +430,26 @@ tags: [settlement, villa]
 
 - Once a year the priest reads out what the temple wrote about the night of the lost boats, and the old ones correct him.
 
+## NOTICE BOARD
+
+- Where: On the wall of the guardhouse
+
+- Help sought: a new face
+  - By agreement of the Steady Pantry: Someone without ties is sought to help with a matter that cannot wait. Discretion is valued.
+  - Posted by: The Steady Pantry · Reward: 3 towers
+- A strong swimmer, good pay
+  - To whom it may concern, briefly. A net, an anchor and a secret lie at the bottom. Good lungs paid by the dive. Payment on completion.
+  - Posted by: Edrina Verdell · Reward: 3 towers and 6 bridges
+- Who will take it? A patient teacher
+  - Terms clear, no haggling. A child of the house must learn letters before spring. The last two teachers gave up. Enquiries at the loft above the net store.
+  - Posted by: Gorella Zildar, money changer · Reward: 1 tower and 1 bridge
+- For your amusement: a day of prayer
+  - Peace to all who read. A candle will be lit for every absent name left at the door. Alms also accepted.
+  - Posted by: Senna Gerrane, keeper of the old stones · Terms: Or never mind.
+- A word about Benric Kolvane
+  - The council has resolved as follows. Benric Kolvane has not appeared to answer a charge (piracy or wrecking). Whoever brings him in unharmed will be paid. Signed and sealed.
+  - Posted by: Orsela Bolverin, magnate · Reward: 7 towers · Terms: No hurry, but not next year either.
+
 ## NARRATIVE (LORE)
 
 Villa: Zassen
@@ -516,7 +536,7 @@ RUMOURS:\
 2\. Strangers from Runjord have been asking too many questions about who keeps the roads.\
 3\. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
 
 1\. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.\
 2\. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.\
@@ -559,6 +579,12 @@ LEGEND TRUTHS:
 WHO IS BOUGHT:
 
 - Basko Zildar has a relative in trouble, and someone knows it and uses it.
+
+BEHIND THE NOTICES:
+
+- Help sought: a new face: Whoever does this helps the Steady Pantry to have the saint of the house honoured on the saint's day, and will be remembered by the other side.
+- For your amusement: a day of prayer: It is exactly what it says, and the writer will talk for hours about anything else in town.
+- A word about Benric Kolvane: Whoever is wanted knows something about a person in power, and dead would suit that person better.
 
 ## Nearby towns in this world
 

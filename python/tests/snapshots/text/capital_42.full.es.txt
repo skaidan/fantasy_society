@@ -548,6 +548,31 @@ BREVE HISTORIA
     - Una vez al año se lee en el templo lo que allí se escribió sobre el juicio del veneno, y los viejos corrigen al que lee.
     - Llamar a alguien amigo de Urdhaven sigue siendo un insulto.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En una tabla del muelle
+    - Se necesita gente: orden en «La Noche del Fuego de Colores»
+      A cualquiera de esta calle o de la de al lado. Se necesitan cabezas frías que estén por allí durante «La Noche del Fuego de Colores» y corten las riñas antes de que vuelen los bancos. Vengan después del trabajo.
+      Firma: Tadeo Tessimar · Recompensa: 8 monedas de plata
+    - Por cierto: alguien para jugar
+      LEAN, POR FAVOR. Se busca alguien alto que baje nuestra pelota de un tejado. No se lo digan a nuestros padres.
+      Firma: Torilda Penrake · Recompensa: un par de calcetines de punto
+    - ¿Alguien sabe algo? Un cuchicheo incómodo
+      En interés del saber. Se oyó en el horno abandonado y ya está en todas partes: «Un visitante pidió ver el documento más antiguo del archivo y se lo negaron, y desde entonces lo han visto merodear en la callejuela de fuera». Se piden relatos de primera mano. Las exageraciones se anotarán como tales.
+      Firma: Stavel Abrimar · Recompensa: 5 monedas de plata · Condiciones: Antes del día primero.
+    - Unas palabras sobre salteadores del camino
+      Negocio, que no caridad. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Se paga bien el trabajo bien hecho.
+      Firma: Enrel Cerdar, maestro de ritos · Recompensa: 27 monedas de oro · Condiciones: Antes de las mareas vivas.
+    - Urgente: trabajo para gente callada
+      Quien quiera quedar bien con El Cetro Viejo que siga leyendo. Se pide ayuda para arreglar algo que lleva demasiado tiempo torcido. Los interesados, al puesto de la esquina, el del toldo a rayas.
+      Firma: El Cetro Viejo · Recompensa: 3 monedas de oro y 7 de plata · Condiciones: Mientras quede esperanza.
+    - SE BUSCA: un saqueador de corrales
+      Puesto en día de mercado. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Razón en el altillo de las redes.
+      Firma: Gonvar Ivrenal, pintor · Recompensa: 2 monedas de oro y 3 de plata
+    - En busca del paradero de un atado de cartas
+      Por favor, no pasen sin leer. Falta un atado de cartas desde el último mercado. A quien lo devuelva entero no se le preguntará nada. Busquen a Zivara Falmar; la puerta está abierta.
+      Firma: Zivara Falmar, herbolaria · Recompensa: 8 monedas de plata · Condiciones: Para el próximo día de mercado.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis
@@ -675,7 +700,7 @@ RUMORES:
 4. Serafel Fanness dejó libre a un ladrón conocido, y ahora el ladrón guía a la ronda por los callejones.
 5. Yarmila Kalbrek duerme ahora en Los Dos Cuervos, y ha vendido la casa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
 1. La mayoría son huérfanos de verdad, pero unos pocos son niños entregados por parientes que no pueden mantenerlos, y la orden ha empezado a formarlos para el servicio. Un pariente ha venido a recuperar a un chico que ha mejorado, y la orden se resiste. Hace falta una audiencia justa.
 2. El emisor es un anciano que avisa a su hijo, un desertor escondido en el bosque, de que es seguro venir a por comida. El hijo se entregaría si creyera que lo perdonarían. Las autoridades no lo saben, y una palabra justa de la persona adecuada podría salvarlo.
 3. El visitante es descendiente del autor del documento y quiere ver la firma, y el archivero se negó por miedo a dañarlo. Es amable y persistente. El documento es una carta que concede a su familia un privilegio que él no sabe que posee.
@@ -747,5 +772,10 @@ LO QUE NO CUENTA EL COMERCIO:
 
 QUIÉN ESTÁ COMPRADO:
 - Ningún testigo contra El Zorro Viejo ha durado lo bastante para declarar dos veces.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- ¿Alguien sabe algo? Un cuchicheo incómodo: Quien lo cuelga se cree una versión falsa del rumor 3 y actuará conforme a ella si nadie le lleva la verdad.
+- Urgente: trabajo para gente callada: Es una prueba para elegir gente nueva al servicio del Cetro Viejo, donde lo siguiente es frenar un tratado inconveniente antes de que lo firmen los enviados.
+- SE BUSCA: un saqueador de corrales: Al corral no entra ningún animal: las huellas las hace con una pata tallada alguien del vecindario que pasa hambre.
 
 ==========================================================================================

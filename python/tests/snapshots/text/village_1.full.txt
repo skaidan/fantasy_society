@@ -267,6 +267,22 @@ A SHORT HISTORY
     How it is remembered:
     - Part of the Day of Sweet Water was added to mark the digging of the well, though the young have forgotten it.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: On a plank nailed by the well
+    - A word about escort to Wernham
+      Hands are wanted by the Golden Compass. Two steady people wanted to walk beside a loaded cart to Wernham, by the road. Members are not to apply.
+      Posted by: The Golden Compass · Reward: 2 gold and 7 silver
+    - Attend: a lost dog
+      Just so you know. A dog with one white paw did not come to supper. He likes cheese. Ask at the house by the well.
+      Posted by: Ubrik Jedmond · Reward: a jar of preserves
+    - Reward offered for the one who wronged this house
+      To whom it may concern, briefly. This house has suffered and the law is slow. Find Brisen Dunbrek and bring him before the judge. Offence: maiming someone. Enquiries at the last door before the fields.
+      Posted by: Jorlin Yenkamp, bonesetter · Reward: 2 gold and 4 silver · Terms: Within the week.
+    - Help sought: the truth of a tale
+      You may laugh, but read to the end. Money for whoever can tell me more than this: "They say a child gang has been working the lanes for a season, and the clever ones have their own seal". Ask for Sildan Isenvald.
+      Posted by: Sildan Isenvald, horse trader · Reward: 4 silver and 5 copper
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -5
@@ -336,7 +352,7 @@ RUMOURS:
 2. Everyone saw the cooper's apprentice walk out of the workshop with a barrel on his back and never walk back in.
 3. The White Bell has begun to feed the hungry at its door and asks nothing in return.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
 1. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.
 3. Under Fenna Selbrek, The White Bell exists for one thing: to bring pilgrims to the shrine with a promise of healing. It works by guarding the burial customs that bring it fees and respect. Not yet. It is building a debt of gratitude that it will call in when it needs the street. A rival temple will try to do better, and the poor will go where the bread is best.
@@ -374,5 +390,8 @@ WHO IS BOUGHT:
 
 WHAT REALLY HAPPENED:
 - About the day of the ledgers: the verdict had been agreed before the hearing began, and the paper that shows it survives.
+
+BEHIND THE NOTICES:
+- Help sought: the truth of a tale: The poster believes a false version of rumour 1 and will act on it unless someone brings the truth.
 
 ==========================================================================================

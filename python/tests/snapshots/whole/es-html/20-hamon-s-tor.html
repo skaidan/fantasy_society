@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -275,6 +284,18 @@ ul.index li { margin: .15rem 0; }
 <li>Llamar a alguien amigo de Millminster sigue siendo un insulto.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>No hay tablón: las noticias corren de boca en boca junto al pozo</li>
+</ul>
+<ul>
+<li>Unas palabras sobre quien lo hizo<ul><li>Pueden reírse, pero lean hasta el final. Nadie sabe el nombre. El hecho sí se sabe: robar un caballo, cerca del viejo mojón. Se paga por un nombre con pruebas. Soy Enrel Fantor; ya saben dónde encontrarme.</li><li>Firma: Enrel Fantor · Recompensa: 26 torres · Condiciones: Pueden repartirlo dos, sin pleitos por las partes.</li></ul></li>
+<li>Asunto pendiente: unos días de trabajo<ul><li>Lean y callen. Hace falta alguien con paciencia que vigile una puerta cerca de la era y apunte quién entra. Respondan en este mismo clavo.</li><li>Firma: Sin firma · Recompensa: 1 torre y 2 puentes</li></ul></li>
+<li>Con reserva: la comidilla del lugar<ul><li>Para la crónica de Hamon&#x27;s Tor. Hay dinero para quien sepa contar algo más que esto: «Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave». Las exageraciones se anotarán como tales.</li><li>Firma: Tavric Corrimar, comandante de la ronda · Recompensa: 5 puentes · Condiciones: Sin contárselo a nadie.</li></ul></li>
+<li>Se contrata: guía para salir al monte<ul><li>Estudio en curso. Tres días de ida y vuelta con un forastero que carga demasiados instrumentos. Con mis respetos.</li><li>Firma: Cedrin Fantor, herrador · Recompensa: 1 torre y 3 puentes · Condiciones: En un mes, ni un día más.</li></ul></li>
+</ul>
+</section>
 <section>
 <h2>MODIFICADORES</h2>
 <dl><dt>densidad de población</dt><dd>-13</dd><dt>adversidades</dt><dd>+2</dd><dt>riqueza</dt><dd>-13</dd><dt>delincuencia</dt><dd>+4</dd></dl>
@@ -318,7 +339,7 @@ La Carrera de Plata (primavera): Cuando empieza a remontar el pescado, al alba s
 2. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.<br>
 3. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):</h3>
 <p>1. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.<br>
 2. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.<br>
 3. La carta trata de lo que comparten Cedrin Fantor y Ontara Prugren, y contiene una propuesta que ninguna familia ha oído. En el santuario cuelga una campana pagada por Cedrin Fantor y por Ontara Prugren, y cada cual insiste en pagar la mitad de cada reparación. La casa equivocada la ha leído y ha empezado a hacer planes. Una visita rápida aún podría salvar la propuesta.</p>
@@ -336,6 +357,8 @@ La Carrera de Plata (primavera): Cuando empieza a remontar el pescado, al alba s
 <ul><li>Tavric Corrimar tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.</li></ul>
 <p>LO QUE PASÓ DE VERDAD:</p>
 <ul><li>Sobre la llegada de las familias forasteras: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Asunto pendiente: unos días de trabajo: El encargo sirve a un plan del Cuervo Paciente para introducir una carga de vino sin gravar antes de que vigilen los caminos, que se lleva a cabo alquilando escondites por noches.</li><li>Con reserva: la comidilla del lugar: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.</li></ul>
 </section>
 </section>
 </article>

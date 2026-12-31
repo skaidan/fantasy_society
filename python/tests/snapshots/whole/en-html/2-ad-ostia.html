@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -414,6 +423,21 @@ ul.index li { margin: .15rem 0; }
 <li>Those who tell of the lighting of the point always begin by saying where their own grandmother was standing.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>Where: On the temple door</li>
+</ul>
+<ul>
+<li>Hands wanted: night guard for a store<ul><li>Terms clear, no haggling. A store full of spices needs somebody awake from dusk to first light. Enquiries at the yard behind the dyers.</li><li>Posted by: Mansela Vermere · Reward: 3 towers and 8 bridges · Terms: Within the week.</li></ul></li>
+<li>Reward offered for robbers on the road<ul><li>Posted on market day. Armed people wait by the hollow beech and take what passes. A purse for each one stopped. Good pay for good work.</li><li>Posted by: Odmar Gunmark · Reward: 76 towers · Terms: Proof required before payment.</li></ul></li>
+<li>Apply within: woodcutters<ul><li>I will be plain. Firewood is short. Cutters wanted for the marked trees only. Thank you, truly.</li><li>Posted by: Halvek Dunvik, hatter · Reward: 1 tower and 3 bridges · Terms: Ask before the gates close.</li></ul></li>
+<li>Urgent: an unusual task<ul><li>By agreement of the Sons of the Malt House: Someone is wanted to stand as witness to a bargain and remember every word. Nobody who helps the Sons of the Malt House goes unpaid.</li><li>Posted by: The Sons of the Malt House · Reward: 4 towers</li></ul></li>
+<li>A word about some verses<ul><li>Written in a careful, disguised hand. &quot;I planted beans where love had been. / The beans, at least, came up.&quot; Ask no further here.</li><li>Posted by: Unsigned</li></ul></li>
+<li>Attend: wild honey for the kitchen<ul><li>The house has a need. The kitchen of The Ladle&#x27;s Ladle wants wild honey, fresh and in quantity. No substitutes. The Ladle&#x27;s Ladle will tell the rest.</li><li>Posted by: The Ladle&#x27;s Ladle · Reward: 2 towers and 8 bridges · Terms: While there is still hope.</li></ul></li>
+<li>By the way: a lost dog<ul><li>To anyone on this street or the next. If you see a brown dog who is afraid of hats, please bring him. He is all we have to play with. I am Yurena Derivant; you know where to find me.</li><li>Posted by: Yurena Derivant · Reward: bed and board for a month · Terms: Whenever you like.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>NARRATIVE (LORE)</h2>
 <p>Capital: Ad Ostia</p>
@@ -488,7 +512,7 @@ The Day of the Founders (spring): The story of how Ad Ostia began is acted out b
 4. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.<br>
 5. Three households are said to follow Calvise Gunmark&#x27;s advice on when to plant, to marry or to sell.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):</h3>
 <p>1. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.<br>
 2. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.<br>
 3. The sale is a desperate means of paying a war debt, and the buyers are mostly honest merchants. The old nobility are furious and plan a protest. A skilled mediator could persuade the old families to accept the new ones in exchange for a share of the revenue.<br>
@@ -508,6 +532,8 @@ The Day of the Founders (spring): The story of how Ad Ostia began is acted out b
 <ul><li>Prices are settled in private by people of the Silver Mask before the market opens.</li></ul>
 <p>WHO IS BOUGHT:</p>
 <ul><li>Among those who judge there is at least one friend of the Skinned Knuckles.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>Urgent: an unusual task: The money comes from the Sons of the Malt House. The aim is to agree on the days when no brewing is allowed during a drought, and whoever takes the work will not be told.</li><li>A word about some verses: The first letters of the verses hung this month spell a meeting place and a night.</li></ul>
 </section>
 </section>
 </article>

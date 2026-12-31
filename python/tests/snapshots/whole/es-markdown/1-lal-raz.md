@@ -654,6 +654,29 @@ tags: [settlement, capital]
 
 - Dos familias siguen sin ponerse de acuerdo sobre quién se portó bien durante el traslado del mercado.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la puerta del templo
+
+- Unos días de trabajo: léase
+  - Por acuerdo de la Escalera Larga: Un cofre pequeño tiene que cambiar de manos cerca del haya hueca sin que nadie arme ruido. Pregunten por La Escalera Larga. Colgado con licencia del templo.
+  - Firma: La Escalera Larga · Recompensa: 3 tronos y 2 cetros
+- Guía para salir al monte: se paga bien
+  - Pueden reírse, pero lean hasta el final. Se busca guía que conozca los senderos de más allá del pecio de la playa y reconozca cuándo se ha perdido. Gracias de verdad. Colgado con licencia del templo.
+  - Firma: Vundek Ardane, factor de la casa · Recompensa: 3 tronos y 4 cetros
+- Precio por salteadores del camino
+  - Negocio, que no caridad. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Se paga al terminar. Colgado con licencia del templo.
+  - Firma: El Libro Paciente · Recompensa: 115 tronos · Condiciones: Pueden repartirlo dos, sin pleitos por las partes.
+- Se necesita gente: mozos de carga en el muelle
+  - Puesto en día de mercado. Toneles, fardos y una caja pesadísima que descargar. Se paga bien el cuidado. Se paga bien el trabajo bien hecho. Colgado con licencia del templo.
+  - Firma: Quenara Pruholt, sacristana · Recompensa: un par de calcetines de punto
+- A ser posible con vida: quien agravió a esta casa
+  - Para que se sepa. Recompensa particular por Salvine Vendrake, para entregar a la justicia y a nadie más. Lo que hizo: allanar una casa para robar. Vengan después del trabajo. Colgado con licencia del templo.
+  - Firma: Kessa Kestrin, vieja cazadora · Recompensa: 3 tronos y 6 cetros
+- Anuncio breve: un tónico prodigioso
+  - Léase una vez, que no se repite. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos. Colgado con licencia del templo.
+  - Firma: Ralvik Edelmarch · Condiciones: O déjenlo, da igual.
+
 ## RELATO (LORE)
 
 Capital: Lal'raz
@@ -789,7 +812,7 @@ RUMORES:\
 4\. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.\
 5\. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 
 1\. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.\
 2\. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.\
@@ -866,6 +889,12 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE PASÓ DE VERDAD:
 
 - Sobre la ruina de los Silsel: la sentencia estaba pactada antes de la vista, y se conserva el papel que lo demuestra.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Unos días de trabajo: léase: Quien lo haga ayuda a la Escalera Larga a sustituir la vieja costumbre de juzgar por favor con reglas escritas, y el bando contrario no lo olvidará.
+- Guía para salir al monte: se paga bien: Antes se lo ofrecieron a alguien de aquí, que dijo que no y cuenta por qué a cambio de un trago.
+- Precio por salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
 
 ## Poblaciones cercanas de este mundo
 

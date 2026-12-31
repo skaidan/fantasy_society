@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 </style>
 </head>
@@ -323,6 +332,20 @@ article { margin-bottom: 2rem; }
 <li>Aquí se dice que una promesa de Feldbay dura hasta mediodía.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>Dónde: Junto a la puerta de la Espuela Plateada de Tobiel</li>
+</ul>
+<ul>
+<li>Urgente: un cuchicheo incómodo<ul><li>Sin firma. Corre la voz: «Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente». Se busca a alguien de buen oído que llegue al fondo. Respondan en este mismo clavo.</li><li>Firma: Sin firma · Recompensa: 4 monedas de plata y 5 de cobre · Condiciones: Sin contárselo a nadie.</li></ul></li>
+<li>Para ya: orden en «La Fiesta del Viejo Tamsin»<ul><li>Atiendan, amigos del Pozo Gris y forasteros por igual. Se necesitan cabezas frías que estén por allí durante «La Fiesta del Viejo Tamsin» y corten las riñas antes de que vuelen los bancos. Los interesados, a la última puerta antes de los campos.</li><li>Firma: El Pozo Gris · Recompensa: 6 monedas de plata y 5 de cobre · Condiciones: La oferta vale mientras este papel siga en el clavo.</li></ul></li>
+<li>Se necesita: unos días de trabajo<ul><li>Con letra cuidada y disimulada. ¿Buena labia? Hay que convencer a una persona, con suavidad, antes de mañana. Aquí no se pregunta más.</li><li>Firma: Sin firma · Recompensa: 1 moneda de oro y 2 de plata</li></ul></li>
+<li>Cosa de poca monta: un reto<ul><li>A la persona adecuada. Queda abierto a todos un duelo de acertijos. Quien pierda invita a la mesa entera. Quémese después de leer, quien alcance.</li><li>Firma: Sin firma</li></ul></li>
+<li>Aviso a cazadores: lo que acecha en el agua<ul><li>A cualquiera de esta calle o de la de al lado. Redes rotas, un perro desaparecido y un lobo marino a la vista cerca del viejo atracadero. Se presta la barca. Gracias de verdad.</li><li>Firma: Belorra Urdmoor, abogada · Recompensa: 24 monedas de oro</li></ul></li>
+<li>¿Quién puede ayudar? Un intermediario<ul><li>De parte de los Carreteros del Largo Acarreo: Se busca persona con tacto que entregue un regalo en Nyrbay y cuente cómo lo reciben. Se valora la discreción.</li><li>Firma: Los Carreteros del Largo Acarreo · Recompensa: 2 monedas de oro y 5 de plata</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>RELATO (LORE)</h2>
 <p>Villa: Underhill</p>
@@ -386,7 +409,7 @@ El Día de la Rueda (verano): Los carreteros de Underhill sacan sus carros y car
 2. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.<br>
 3. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):</h3>
 <p>1. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.<br>
 2. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.<br>
 3. Esa persona es Caldra Indrovel, y la afirmación es una mentira. Se ven para comparar lo que cada uno recuerda, y las versiones han empezado a diferir. Una noche movieron un mojón, y Aldrine Nelmont y Caldra Indrovel saben quién lo hizo. Si algún día discrepan en público, el secreto se escapará por la grieta.</p>
@@ -404,6 +427,8 @@ El Día de la Rueda (verano): Los carreteros de Underhill sacan sus carros y car
 <ul><li>Moldrina Nelmont tiene a alguien de la familia en apuros, y hay quien lo sabe y lo aprovecha.</li></ul>
 <p>LO QUE PASÓ DE VERDAD:</p>
 <ul><li>El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Urgente: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.</li><li>Se necesita: unos días de trabajo: Quien lo haga ayuda a los Copistas Verdaderos a impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe, y el bando contrario no lo olvidará.</li></ul>
 </section>
 </section>
 </article>

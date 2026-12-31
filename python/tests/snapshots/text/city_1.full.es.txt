@@ -465,6 +465,34 @@ BREVE HISTORIA
     - Una piedra sin adornos junto al camino lleva los nombres de quienes murieron en el mal de los viajeros.
     - A ninguna novia de Ambermark se la recibe sin alguna broma sobre la vieja riña.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la pared del cuerpo de guardia
+    - Compañía para cumplir un voto: se paga bien
+      Para que se sepa. Hay que cumplir un voto en un santuario lejano antes de que cambie la estación. Se buscan acompañantes de paso tranquilo y sin ganas de burla. Razón en el patio de detrás de los tintoreros.
+      Firma: Mavrik Yenkamp · Recompensa: 6 monedas de plata y 5 de cobre · Condiciones: Quien llegue antes, cobra.
+    - Asunto pendiente: un asunto entre amigos
+      Un asunto que atañe al Reloj Gris. Unos días de trabajo, que se explican en persona y nunca por escrito. Pregunten por El Reloj Gris.
+      Firma: El Reloj Gris · Recompensa: 2 monedas de oro y 8 de plata
+    - Precio por Lesbet Abrimar
+      Bando. Se busca a Lesbet Abrimar, alias «Tres Capas», para que responda ante la ley por este delito: robar un caballo. Última vez que se la vio: cerca de las tres cruces del camino. Se abonará del arca común.
+      Firma: Lovrek Quivenar, capitán de la guardia urbana · Recompensa: 2 monedas de oro y 4 de plata
+    - ¿Quién se anima? Recado para Wernham
+      Puesto en día de mercado. Recado de palabra para Wernham, que se dice a una sola persona y no se escribe jamás. Razón en la casa del postigo azul.
+      Firma: Esmerel Cerness · Recompensa: 7 monedas de plata y 5 de cobre · Condiciones: La mitad ahora y la mitad después.
+    - Se necesita gente: gente para la próxima caravana
+      Por acuerdo de la Caña y el Sonajero: La caravana sale cuando esté completa. Hacen falta cargadores, cocineros y alguien que mienta bien en los peajes. Nadie que ayude a la Caña y el Sonajero se queda sin cobrar.
+      Firma: La Caña y el Sonajero · Recompensa: 1 moneda de oro y 2 de plata · Condiciones: Ni una gota hasta acabar.
+    - Atención: una deuda por cobrar
+      Hacen falta manos a la Llama Callada. Hay un dinero que Fressa Irrimar debe desde hace tiempo. Solo persuasión: con los huesos rotos no se paga. Se valora la discreción.
+      Firma: La Llama Callada · Recompensa: 1 moneda de oro y 2 de plata · Condiciones: Para el próximo día de mercado.
+    - Por cierto: una queja
+      A cualquiera de esta calle o de la de al lado. Se ruega a quien tenga el gallo que canta a medianoche que hable seriamente con él. Soy Ilmus Yennor; ya saben dónde encontrarme.
+      Firma: Ilmus Yennor
+    - ¿Alguien sabe algo? Un cuchicheo incómodo
+      Léase una vez, que no se repite. No habrá descanso en esta casa hasta saber qué hay de cierto en esto: «La casa de cuentas ha tenido una lámpara encendida toda la noche durante una semana, y a un escribiente lo han visto sacar un saco pesado al alba». Preguntar por Kaspar Cerness, temprano.
+      Firma: Kaspar Cerness, patricio · Recompensa: 8 monedas de plata y 5 de cobre · Condiciones: Antes de que sea tarde.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Midcourt
@@ -586,7 +614,7 @@ RUMORES:
 4. Se dice que el voto de Odrisa Rovane está en venta, y Odrisa Rovane ha empezado a ofenderse por el precio.
 5. La gente vigila a las familias Perlund y Edmoor: cuando una tiene un invitado, la otra lo sabe en menos de una hora.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. Su viuda falsifica su firma para mantener la casa, y la casa lo ha permitido en silencio por compasión. La cuenta está casi vacía. Un escribiente nuevo que no lo sabe ha empezado a preguntar. Cabe arreglarlo con discreción, o regularizarlo.
 2. Vio algo en el último viaje, un pequeño grupo de hombres armados acampados donde no pasa ningún camino, y no quiere llevar a nadie cerca de ellos otra vez. Los hombres son desterrados que se esconden de un señor. No pretenden hacer daño, pero lo harían a un testigo.
 3. El saco contiene los libros de cuentas, que se copian y se esconden por si hay una auditoría o un registro. El banquero es prudente, no culpable, y se ha enterado de un rival que planea acusarlo en falso. Agradecería un testigo de buen nombre.
@@ -647,5 +675,11 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - Sobre los años de las dos campanas: el prodigio que atrajo a los peregrinos lo prepararon entre dos, y a una de esas personas aún se la tiene por santa.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Asunto pendiente: un asunto entre amigos: El encargo sirve a un plan del Reloj Gris para mantener los bienes del templo fuera de los registros de impuestos de la ciudad, que se lleva a cabo costeando un reloj o una estatua con su nombre.
+- ¿Quién se anima? Recado para Wernham: Es más peligroso de lo que dice, y quien contrata sabe lo del último accidente.
+- Atención: una deuda por cobrar: El pagaré es falso, y la única falta del deudor es tener una casa que el acreedor codicia.
+- ¿Alguien sabe algo? Un cuchicheo incómodo: Esto va del rumor 3: quien paga quiere enterarse antes que nadie, y no es neutral.
 
 ==========================================================================================

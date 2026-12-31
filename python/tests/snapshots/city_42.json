@@ -3188,6 +3188,219 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the wall of the guardhouse",
+      "es": "En la pared del cuerpo de guardia"
+    },
+    "items": [
+      {
+        "key": "outlaws",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "A price on robbers on the road",
+          "es": "Precio por salteadores del camino"
+        },
+        "text": {
+          "en": "To whom it may concern, briefly. Three carts stripped in a month. The traders have pooled their coin. Apply to Casmero Pruric, early.",
+          "es": "A quien interese, y sin rodeos. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Preguntar por Casmero Pruric, temprano."
+        },
+        "signed": {
+          "en": "Casmero Pruric, foreign trader",
+          "es": "Casmero Pruric, comerciante extranjero"
+        },
+        "poster_kind": "person",
+        "poster_id": "casmero-pruric",
+        "reward": 7100,
+        "reward_text": {
+          "en": "71 gold",
+          "es": "71 monedas de oro"
+        },
+        "deadline": {
+          "en": "The sum falls by half after ten days.",
+          "es": "Pasados diez días, la suma se reduce a la mitad."
+        }
+      },
+      {
+        "key": "escort_pilgrim",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Errand: company for a vow",
+          "es": "Encargo: compañía para cumplir un voto"
+        },
+        "text": {
+          "en": "To anyone on this street or the next. An old pilgrim asks for two sound backs to carry offerings and water on the holy walk. I am Yarsala Gorsel; you know where to find me.",
+          "es": "A cualquiera de esta calle o de la de al lado. Un viejo peregrino pide dos buenas espaldas que carguen ofrendas y agua en la caminata santa. Soy Yarsala Gorsel; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Yarsala Gorsel",
+          "es": "Yarsala Gorsel"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-gorsel",
+        "reward": 120,
+        "reward_text": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "deadline": {
+          "en": "Places are few and fill fast.",
+          "es": "Hay pocas plazas y vuelan."
+        }
+      },
+      {
+        "key": "wanted_thief",
+        "category": "bounty",
+        "voice": "watch",
+        "title": {
+          "en": "Reward offered for Melvina Tarnmoor",
+          "es": "Se ofrece recompensa por Melvina Tarnmoor"
+        },
+        "text": {
+          "en": "Attention, all residents. Melvina Tarnmoor has not appeared to answer a charge (desertion or opening a gate to an enemy). Whoever brings her in unharmed will be paid. Report to Vivrenne Goldrik.",
+          "es": "Atención, vecindario. Melvina Tarnmoor no ha comparecido por una acusación (desertar o abrir una puerta al enemigo). Se pagará a quien la entregue sin daño. Den parte a Vivrenne Goldrik."
+        },
+        "signed": {
+          "en": "Vivrenne Goldrik, marshal of the guard",
+          "es": "Vivrenne Goldrik, mariscal de la guardia"
+        },
+        "poster_kind": "person",
+        "poster_id": "vivrenne-goldrik",
+        "reward": 300,
+        "reward_text": {
+          "en": "3 gold",
+          "es": "3 monedas de oro"
+        },
+        "deadline": {
+          "en": "Alive; a dead one is worth nothing.",
+          "es": "Con vida: en otro caso no se paga nada."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A favour asked: a few days' work",
+          "es": "Se ruega un favor: unos días de trabajo"
+        },
+        "text": {
+          "en": "Friends of the Dancing Shadows and strangers alike, attend. Wanted: people who can carry, watch and remember, and who do not gossip. Those interested, to the bench outside the temple.",
+          "es": "Atiendan, amigos de las Sombras Danzantes y forasteros por igual. Se necesita gente que sepa cargar, vigilar y recordar, y que no sea chismosa. Los interesados, al banco de la entrada del templo."
+        },
+        "signed": {
+          "en": "The Dancing Shadows",
+          "es": "Las Sombras Danzantes"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-dancing-shadows",
+        "reward": 300,
+        "reward_text": {
+          "en": "3 gold",
+          "es": "3 monedas de oro"
+        },
+        "deadline": {
+          "en": "Before the next full moon.",
+          "es": "Antes de la próxima luna llena."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Behind it is the Dancing Shadows, with a plan to carve the saints of the temple door anew; this errand is one step towards it.",
+          "es": "Detrás está la mano de las Sombras Danzantes: la intención es tallar de nuevo los santos de la puerta del templo, y este encargo es un paso para lograrlo."
+        }
+      },
+      {
+        "key": "complaint",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Notice: a complaint",
+          "es": "Aviso: una queja"
+        },
+        "text": {
+          "en": "You may laugh, but read to the end. The smell from a certain cellar has been noticed by all. This is the last polite notice. No jokers, please.",
+          "es": "Pueden reírse, pero lean hasta el final. El olor de cierto sótano ya lo ha notado todo el mundo. Este es el último aviso amable. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Carvel Yensel, patrician",
+          "es": "Carvel Yensel, patricio"
+        },
+        "poster_kind": "person",
+        "poster_id": "carvel-yensel",
+        "deadline": {
+          "en": "Whenever you like.",
+          "es": "Cuando gusten."
+        },
+        "truth": {
+          "en": "The complaint hides something far worse next door, which the writer knows and dares not name.",
+          "es": "La queja esconde algo mucho peor en la casa de al lado, que quien escribe conoce y no se atreve a nombrar."
+        }
+      },
+      {
+        "key": "lost_dog",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Personal: a lost dog",
+          "es": "Particular: un perro perdido"
+        },
+        "text": {
+          "en": "Just so you know. A dog with one white paw did not come to supper. He likes cheese. Come after work.",
+          "es": "Para que se sepa. Un perro con una pata blanca no ha venido a cenar. Le gusta el queso. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Gavrina Gorsel, treasurer",
+          "es": "Gavrina Gorsel, tesorera"
+        },
+        "poster_kind": "person",
+        "poster_id": "gavrina-gorsel",
+        "reward_text": {
+          "en": "a pair of hand-knit socks",
+          "es": "un par de calcetines de punto"
+        },
+        "truth": {
+          "en": "It is exactly what it says, and the writer will talk for hours about anything else in town.",
+          "es": "Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Has anyone news? An awkward whisper",
+          "es": "¿Alguien sabe algo? Un cuchicheo incómodo"
+        },
+        "text": {
+          "en": "In the interest of knowledge. Heard at the leaning oak and everywhere since: \"They say that a plan to raise a new monument has split the leading families, and that the sculptor has received threats\". First-hand accounts wanted. Exaggerations will be noted as such.",
+          "es": "En interés del saber. Se oyó en la encina torcida y ya está en todas partes: «Dicen que un plan para erigir un monumento nuevo ha dividido a las familias principales, y que el escultor ha recibido amenazas». Se piden relatos de primera mano. Las exageraciones se anotarán como tales."
+        },
+        "signed": {
+          "en": "Ennelle Prugarn, scribe",
+          "es": "Ennelle Prugarn, escriba"
+        },
+        "poster_kind": "person",
+        "poster_id": "ennelle-prugarn",
+        "reward": 50,
+        "reward_text": {
+          "en": "5 silver",
+          "es": "5 monedas de plata"
+        },
+        "deadline": {
+          "en": "Tonight if possible.",
+          "es": "A ser posible, esta misma noche."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "The poster believes a false version of rumour 3 and will act on it unless someone brings the truth.",
+          "es": "Quien lo cuelga se cree una versión falsa del rumor 3 y actuará conforme a ella si nadie le lleva la verdad."
+        }
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Bridges",

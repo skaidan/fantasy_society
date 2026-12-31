@@ -3464,6 +3464,242 @@
       "es": "Sobre los años de las dos campanas: el prodigio que atrajo a los peregrinos lo prepararon entre dos, y a una de esas personas aún se la tiene por santa."
     }
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the wall of the guardhouse",
+      "es": "En la pared del cuerpo de guardia"
+    },
+    "items": [
+      {
+        "key": "escort_pilgrim",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Company for a vow, good pay",
+          "es": "Compañía para cumplir un voto: se paga bien"
+        },
+        "text": {
+          "en": "Just so you know. A vow must be paid at a far shrine before the season turns. Companions wanted who walk slowly and do not mock. Ask at the yard behind the dyers.",
+          "es": "Para que se sepa. Hay que cumplir un voto en un santuario lejano antes de que cambie la estación. Se buscan acompañantes de paso tranquilo y sin ganas de burla. Razón en el patio de detrás de los tintoreros."
+        },
+        "signed": {
+          "en": "Mavrik Yenkamp",
+          "es": "Mavrik Yenkamp"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-yenkamp",
+        "reward": 65,
+        "reward_text": {
+          "en": "6 silver and 5 copper",
+          "es": "6 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "First to come, first to be paid.",
+          "es": "Quien llegue antes, cobra."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Pending matter: a matter between friends",
+          "es": "Asunto pendiente: un asunto entre amigos"
+        },
+        "text": {
+          "en": "A matter that concerns the Grey Clock. A few days of work, explained face to face and never in writing. Ask for the Grey Clock.",
+          "es": "Un asunto que atañe al Reloj Gris. Unos días de trabajo, que se explican en persona y nunca por escrito. Pregunten por El Reloj Gris."
+        },
+        "signed": {
+          "en": "The Grey Clock",
+          "es": "El Reloj Gris"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-grey-clock",
+        "reward": 280,
+        "reward_text": {
+          "en": "2 gold and 8 silver",
+          "es": "2 monedas de oro y 8 de plata"
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "The errand serves a plan of the Grey Clock to keep the temple's property out of the city's tax rolls, carried out by sponsoring a clock or a statue with its name on it.",
+          "es": "El encargo sirve a un plan del Reloj Gris para mantener los bienes del templo fuera de los registros de impuestos de la ciudad, que se lleva a cabo costeando un reloj o una estatua con su nombre."
+        }
+      },
+      {
+        "key": "wanted_thief",
+        "category": "bounty",
+        "voice": "decree",
+        "title": {
+          "en": "A price on Lesbet Abrimar",
+          "es": "Precio por Lesbet Abrimar"
+        },
+        "text": {
+          "en": "Public notice. Wanted: Lesbet Abrimar, called \"Three Coats\", to answer before the law for this offence: stealing a horse. Last seen near the three crosses of the track. Payment from the common chest.",
+          "es": "Bando. Se busca a Lesbet Abrimar, alias «Tres Capas», para que responda ante la ley por este delito: robar un caballo. Última vez que se la vio: cerca de las tres cruces del camino. Se abonará del arca común."
+        },
+        "signed": {
+          "en": "Lovrek Quivenar, captain of the city guard",
+          "es": "Lovrek Quivenar, capitán de la guardia urbana"
+        },
+        "poster_kind": "person",
+        "poster_id": "lovrek-quivenar",
+        "reward": 240,
+        "reward_text": {
+          "en": "2 gold and 4 silver",
+          "es": "2 monedas de oro y 4 de plata"
+        }
+      },
+      {
+        "key": "delivery_news",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Who will take it? Word to be taken to Wernham",
+          "es": "¿Quién se anima? Recado para Wernham"
+        },
+        "text": {
+          "en": "Posted on market day. A spoken message for Wernham, to be said to one person only and never written down. Enquiries at the sign of the blue shutter.",
+          "es": "Puesto en día de mercado. Recado de palabra para Wernham, que se dice a una sola persona y no se escribe jamás. Razón en la casa del postigo azul."
+        },
+        "signed": {
+          "en": "Esmerel Cerness",
+          "es": "Esmerel Cerness"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-cerness",
+        "reward": 75,
+        "reward_text": {
+          "en": "7 silver and 5 copper",
+          "es": "7 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "Half now, half after.",
+          "es": "La mitad ahora y la mitad después."
+        },
+        "town": "Wernham",
+        "route": "by the road",
+        "truth": {
+          "en": "It is more dangerous than it says, and the poster knows of the last accident.",
+          "es": "Es más peligroso de lo que dice, y quien contrata sabe lo del último accidente."
+        }
+      },
+      {
+        "key": "caravan_hands",
+        "category": "job",
+        "voice": "faction",
+        "title": {
+          "en": "Hands wanted: hands for the next caravan",
+          "es": "Se necesita gente: gente para la próxima caravana"
+        },
+        "text": {
+          "en": "By agreement of the Reed and Rattle: The caravan leaves when it is full. Loaders, cooks and one good liar for the tolls. Nobody who helps the Reed and Rattle goes unpaid.",
+          "es": "Por acuerdo de la Caña y el Sonajero: La caravana sale cuando esté completa. Hacen falta cargadores, cocineros y alguien que mienta bien en los peajes. Nadie que ayude a la Caña y el Sonajero se queda sin cobrar."
+        },
+        "signed": {
+          "en": "The Reed and Rattle",
+          "es": "La Caña y el Sonajero"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-reed-and-rattle",
+        "reward": 120,
+        "reward_text": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "deadline": {
+          "en": "No drink until the work is done.",
+          "es": "Ni una gota hasta acabar."
+        }
+      },
+      {
+        "key": "recover_debt",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Attend: a debt to be collected",
+          "es": "Atención: una deuda por cobrar"
+        },
+        "text": {
+          "en": "Hands are wanted by the Quiet Flame. A sum long overdue from Fressa Irrimar. Persuasion only: broken bones cannot pay. Discretion is valued.",
+          "es": "Hacen falta manos a la Llama Callada. Hay un dinero que Fressa Irrimar debe desde hace tiempo. Solo persuasión: con los huesos rotos no se paga. Se valora la discreción."
+        },
+        "signed": {
+          "en": "The Quiet Flame",
+          "es": "La Llama Callada"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-quiet-flame",
+        "reward": 120,
+        "reward_text": {
+          "en": "1 gold and 2 silver",
+          "es": "1 moneda de oro y 2 de plata"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        },
+        "truth": {
+          "en": "The paper is forged, and the debtor's only fault is owning a house the poster wants.",
+          "es": "El pagaré es falso, y la única falta del deudor es tener una casa que el acreedor codicia."
+        }
+      },
+      {
+        "key": "complaint",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "By the way: a complaint",
+          "es": "Por cierto: una queja"
+        },
+        "text": {
+          "en": "To anyone on this street or the next. Whoever keeps the rooster that sings at midnight is asked to have a word with it. I am Ilmus Yennor; you know where to find me.",
+          "es": "A cualquiera de esta calle o de la de al lado. Se ruega a quien tenga el gallo que canta a medianoche que hable seriamente con él. Soy Ilmus Yennor; ya saben dónde encontrarme."
+        },
+        "signed": {
+          "en": "Ilmus Yennor",
+          "es": "Ilmus Yennor"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-yennor"
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "merchant",
+        "title": {
+          "en": "Has anyone news? An awkward whisper",
+          "es": "¿Alguien sabe algo? Un cuchicheo incómodo"
+        },
+        "text": {
+          "en": "Read once, I will not repeat it. I will not sleep until I know the truth of this: \"The counting-house has been burning a lamp all night for a week, and a clerk has been seen carrying out a heavy sack at dawn\". Apply to Kaspar Cerness, early.",
+          "es": "Léase una vez, que no se repite. No habrá descanso en esta casa hasta saber qué hay de cierto en esto: «La casa de cuentas ha tenido una lámpara encendida toda la noche durante una semana, y a un escribiente lo han visto sacar un saco pesado al alba». Preguntar por Kaspar Cerness, temprano."
+        },
+        "signed": {
+          "en": "Kaspar Cerness, patrician",
+          "es": "Kaspar Cerness, patricio"
+        },
+        "poster_kind": "person",
+        "poster_id": "kaspar-cerness",
+        "reward": 85,
+        "reward_text": {
+          "en": "8 silver and 5 copper",
+          "es": "8 monedas de plata y 5 de cobre"
+        },
+        "deadline": {
+          "en": "Before it is too late.",
+          "es": "Antes de que sea tarde."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "This is about rumour 3: whoever pays wants to hear it before anyone else does, and is not neutral.",
+          "es": "Esto va del rumor 3: quien paga quiere enterarse antes que nadie, y no es neutral."
+        }
+      }
+    ]
+  },
   "details": {
     "landmarks": [
       "Monuments",

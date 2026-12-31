@@ -341,6 +341,28 @@ A SHORT HISTORY
     How it is remembered:
     - Nobody talks about the first great fair in front of strangers.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: On a board in the open street
+    - To be brought to justice: Gerda Caldrake
+      Proclaimed at the four corners and here set down. Wanted: Gerda Caldrake, called "the Cooper", to answer before the law for this offence: selling shoddy work as good. Last seen near the alley of the tanners. Whoever tears down this notice answers for it.
+      Posted by: Aldren Quindorn, patrician · Reward: 4 gold
+    - Paid work: company for a vow
+      Just so you know. An old pilgrim asks for two sound backs to carry offerings and water on the holy walk. Thank you, truly.
+      Posted by: Yvanne Garrimar, keeper of the altar · Reward: 6 silver
+    - Help sought: a few days' work
+      Those who wish to be remembered well by the Red Candlestick should read on. Wanted: people who can carry, watch and remember, and who do not gossip. Those interested, to the corner stall with the striped cloth.
+      Posted by: The Red Candlestick · Reward: 3 gold and 4 silver
+    - Concerning a companion for the winter
+      To anyone on this street or the next. Person of sound teeth and modest roof seeks another to share both fire and silence. I am Rilda Tannor; you know where to find me.
+      Posted by: Rilda Tannor, minstrel
+    - Small ad: a challenge
+      Found pinned here at dawn. A contest of riddles is open to all. The loser buys for the whole table. Ask no further here.
+      Posted by: Unsigned
+    - Recruits for the watch, good pay
+      Listen well, for the guard is tired of repeating it. The watch is short of boots to fill. Sober applicants of either sex may present themselves. Do not take the law into your own hands.
+      Posted by: Torolf Tannor, gate captain · Reward: 2 gold and 1 silver · Terms: No drink until the work is done.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -425,7 +447,7 @@ RUMOURS:
 2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 3. Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what really happened):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what really happened; and what is behind the notices):
 1. The father is alive, with a broken leg, sheltered in a cave, and the client left the guide to die and walked on with the fee. A search party would find the father and shame the client. The client's name is known.
 2. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
 3. The stranger was wanted elsewhere for something that Torolf Tannor thinks unjust, and Torolf Tannor is pursuing a goal of his own, so the law bends. If the stranger is caught, Torolf Tannor will have to explain. A pursuer asking at the road will learn the truth.
@@ -464,5 +486,8 @@ LEGEND TRUTHS:
 
 WHAT REALLY HAPPENED:
 - The place is older than anyone says; the foundations under the oldest house are of another people.
+
+BEHIND THE NOTICES:
+- Help sought: a few days' work: The money comes from the Red Candlestick. The aim is to win the right to live in the cottage at the end of the garden, and whoever takes the work will not be told.
 
 ==========================================================================================

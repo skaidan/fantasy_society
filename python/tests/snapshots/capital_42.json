@@ -4217,6 +4217,212 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On a board at the quay",
+      "es": "En una tabla del muelle"
+    },
+    "items": [
+      {
+        "key": "guard_feast",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Hands wanted: order at the Night of Coloured Fire",
+          "es": "Se necesita gente: orden en «La Noche del Fuego de Colores»"
+        },
+        "text": {
+          "en": "To anyone on this street or the next. Cool heads wanted to stand about during the Night of Coloured Fire and stop quarrels before the benches fly. Come after work.",
+          "es": "A cualquiera de esta calle o de la de al lado. Se necesitan cabezas frías que estén por allí durante «La Noche del Fuego de Colores» y corten las riñas antes de que vuelen los bancos. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Tadeo Tessimar",
+          "es": "Tadeo Tessimar"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-tessimar",
+        "reward": 80,
+        "reward_text": {
+          "en": "8 silver",
+          "es": "8 monedas de plata"
+        }
+      },
+      {
+        "key": "child_wanted",
+        "category": "odd",
+        "voice": "child",
+        "title": {
+          "en": "By the way: a player for a game",
+          "es": "Por cierto: alguien para jugar"
+        },
+        "text": {
+          "en": "PLEASE READ. Wanted: someone tall to get our ball off a roof. Do not tell our parents.",
+          "es": "LEAN, POR FAVOR. Se busca alguien alto que baje nuestra pelota de un tejado. No se lo digan a nuestros padres."
+        },
+        "signed": {
+          "en": "Torilda Penrake",
+          "es": "Torilda Penrake"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-penrake",
+        "reward_text": {
+          "en": "a pair of hand-knit socks",
+          "es": "un par de calcetines de punto"
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "scholar",
+        "title": {
+          "en": "Has anyone news? An awkward whisper",
+          "es": "¿Alguien sabe algo? Un cuchicheo incómodo"
+        },
+        "text": {
+          "en": "In the interest of knowledge. Heard at the abandoned kiln and everywhere since: \"A visitor asked to see the oldest document in the archives and was refused, and has been seen loitering in the lane outside since\". First-hand accounts wanted. Exaggerations will be noted as such.",
+          "es": "En interés del saber. Se oyó en el horno abandonado y ya está en todas partes: «Un visitante pidió ver el documento más antiguo del archivo y se lo negaron, y desde entonces lo han visto merodear en la callejuela de fuera». Se piden relatos de primera mano. Las exageraciones se anotarán como tales."
+        },
+        "signed": {
+          "en": "Stavel Abrimar",
+          "es": "Stavel Abrimar"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-abrimar",
+        "reward": 50,
+        "reward_text": {
+          "en": "5 silver",
+          "es": "5 monedas de plata"
+        },
+        "deadline": {
+          "en": "Before the first of the month.",
+          "es": "Antes del día primero."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "The poster believes a false version of rumour 3 and will act on it unless someone brings the truth.",
+          "es": "Quien lo cuelga se cree una versión falsa del rumor 3 y actuará conforme a ella si nadie le lleva la verdad."
+        }
+      },
+      {
+        "key": "outlaws",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "A word about robbers on the road",
+          "es": "Unas palabras sobre salteadores del camino"
+        },
+        "text": {
+          "en": "Business, not charity. Three carts stripped in a month. The traders have pooled their coin. Good pay for good work.",
+          "es": "Negocio, que no caridad. Tres carros desvalijados en un mes. Los mercaderes han juntado el dinero. Se paga bien el trabajo bien hecho."
+        },
+        "signed": {
+          "en": "Enrel Cerdar, master of rites",
+          "es": "Enrel Cerdar, maestro de ritos"
+        },
+        "poster_kind": "person",
+        "poster_id": "enrel-cerdar",
+        "reward": 2700,
+        "reward_text": {
+          "en": "27 gold",
+          "es": "27 monedas de oro"
+        },
+        "deadline": {
+          "en": "Before the spring tides.",
+          "es": "Antes de las mareas vivas."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "Urgent: work for quiet people",
+          "es": "Urgente: trabajo para gente callada"
+        },
+        "text": {
+          "en": "Those who wish to be remembered well by the Old Sceptre should read on. Help wanted to set right something that has been wrong too long. Those interested, to the corner stall with the striped cloth.",
+          "es": "Quien quiera quedar bien con El Cetro Viejo que siga leyendo. Se pide ayuda para arreglar algo que lleva demasiado tiempo torcido. Los interesados, al puesto de la esquina, el del toldo a rayas."
+        },
+        "signed": {
+          "en": "The Old Sceptre",
+          "es": "El Cetro Viejo"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-old-sceptre",
+        "reward": 370,
+        "reward_text": {
+          "en": "3 gold and 7 silver",
+          "es": "3 monedas de oro y 7 de plata"
+        },
+        "deadline": {
+          "en": "While there is still hope.",
+          "es": "Mientras quede esperanza."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "It is a test: new hands are being tried out for the Old Sceptre, where the next thing on the list is to stop an unwelcome treaty before the envoys sign it.",
+          "es": "Es una prueba para elegir gente nueva al servicio del Cetro Viejo, donde lo siguiente es frenar un tratado inconveniente antes de que lo firmen los enviados."
+        }
+      },
+      {
+        "key": "beast_raid",
+        "category": "bounty",
+        "voice": "merchant",
+        "title": {
+          "en": "WANTED: a raider of yards",
+          "es": "SE BUSCA: un saqueador de corrales"
+        },
+        "text": {
+          "en": "Posted on market day. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Enquiries at the loft above the net store.",
+          "es": "Puesto en día de mercado. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Razón en el altillo de las redes."
+        },
+        "signed": {
+          "en": "Gonvar Ivrenal, painter",
+          "es": "Gonvar Ivrenal, pintor"
+        },
+        "poster_kind": "person",
+        "poster_id": "gonvar-ivrenal",
+        "reward": 230,
+        "reward_text": {
+          "en": "2 gold and 3 silver",
+          "es": "2 monedas de oro y 3 de plata"
+        },
+        "truth": {
+          "en": "There is no animal at the yard at night: a hungry neighbour makes the tracks with a carved foot.",
+          "es": "Al corral no entra ningún animal: las huellas las hace con una pata tallada alguien del vecindario que pasa hambre."
+        }
+      },
+      {
+        "key": "find_item",
+        "category": "request",
+        "voice": "plea",
+        "title": {
+          "en": "Seeking a bundle of letters gone missing",
+          "es": "En busca del paradero de un atado de cartas"
+        },
+        "text": {
+          "en": "Please do not pass without reading. A bundle of letters has been missing since the last market. Returned whole, no questions asked. Look for Zivara Falmar; the door is open.",
+          "es": "Por favor, no pasen sin leer. Falta un atado de cartas desde el último mercado. A quien lo devuelva entero no se le preguntará nada. Busquen a Zivara Falmar; la puerta está abierta."
+        },
+        "signed": {
+          "en": "Zivara Falmar, herbalist",
+          "es": "Zivara Falmar, herbolaria"
+        },
+        "poster_kind": "person",
+        "poster_id": "zivara-falmar",
+        "reward": 80,
+        "reward_text": {
+          "en": "8 silver",
+          "es": "8 monedas de plata"
+        },
+        "deadline": {
+          "en": "By next market day.",
+          "es": "Para el próximo día de mercado."
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 4,
     "government_buildings": [

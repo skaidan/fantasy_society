@@ -319,6 +319,23 @@ tags: [settlement, village]
 - Al recién llegado se le cuenta el gran viento antes de decirle dónde está el pozo.
 - Llamar a alguien amigo de Millminster sigue siendo un insulto.
 
+## TABLÓN DE ANUNCIOS
+
+- No hay tablón: las noticias corren de boca en boca junto al pozo
+
+- Unas palabras sobre quien lo hizo
+  - Pueden reírse, pero lean hasta el final. Nadie sabe el nombre. El hecho sí se sabe: robar un caballo, cerca del viejo mojón. Se paga por un nombre con pruebas. Soy Enrel Fantor; ya saben dónde encontrarme.
+  - Firma: Enrel Fantor · Recompensa: 26 torres · Condiciones: Pueden repartirlo dos, sin pleitos por las partes.
+- Asunto pendiente: unos días de trabajo
+  - Lean y callen. Hace falta alguien con paciencia que vigile una puerta cerca de la era y apunte quién entra. Respondan en este mismo clavo.
+  - Firma: Sin firma · Recompensa: 1 torre y 2 puentes
+- Con reserva: la comidilla del lugar
+  - Para la crónica de Hamon's Tor. Hay dinero para quien sepa contar algo más que esto: «Un jinete deja un paquete en La Herradura Silenciosa cada mes, y el trabajo que pide es siempre una cerradura sin llave». Las exageraciones se anotarán como tales.
+  - Firma: Tavric Corrimar, comandante de la ronda · Recompensa: 5 puentes · Condiciones: Sin contárselo a nadie.
+- Se contrata: guía para salir al monte
+  - Estudio en curso. Tres días de ida y vuelta con un forastero que carga demasiados instrumentos. Con mis respetos.
+  - Firma: Cedrin Fantor, herrador · Recompensa: 1 torre y 3 puentes · Condiciones: En un mes, ni un día más.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13
@@ -391,7 +408,7 @@ RUMORES:\
 2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
 3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 
 1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
 2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
@@ -430,6 +447,11 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE PASÓ DE VERDAD:
 
 - Sobre la llegada de las familias forasteras: hubo quien vio lo que pasó de verdad, lo escribió y escondió la hoja en un muro.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Asunto pendiente: unos días de trabajo: El encargo sirve a un plan del Cuervo Paciente para introducir una carga de vino sin gravar antes de que vigilen los caminos, que se lleva a cabo alquilando escondites por noches.
+- Con reserva: la comidilla del lugar: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.
 
 ## Poblaciones cercanas de este mundo
 

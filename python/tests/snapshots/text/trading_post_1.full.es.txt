@@ -296,6 +296,28 @@ BREVE HISTORIA
     Cómo se recuerda:
     - Se añadió a la Fiesta del Sembrador Dorado una parte para recordar los años de las dos campanas, aunque los jóvenes ya no lo saben.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la pared del cuerpo de guardia
+    - Cosa de poca monta: un día de rogativas
+      Puesto en la puerta de los fieles. Se encenderá una vela por cada nombre de ausente que se deje en la puerta. Pregunten en la capilla o donde esté Grevan Kildun.
+      Firma: Grevan Kildun, custodio
+    - Para ya: guía para salir al monte
+      Oferta de trabajo. Tres días de ida y vuelta con un forastero que carga demasiados instrumentos. Razón: Merrin Holdorn, en el banco de la entrada del templo.
+      Firma: Merrin Holdorn, condesa · Recompensa: 2 monedas de oro y 4 de plata
+    - Una cara nueva: léase
+      Lean y callen. Se buscan dos o tres caras honradas que hagan las preguntas que nadie de aquí puede hacer. Respondan en este mismo clavo.
+      Firma: Sin firma · Recompensa: 2 monedas de oro y 5 de plata
+    - Garabateado: un hallazgo
+      Buen provecho, y de paso un buen encargo. Alguien olvidó un libro de cuentas con el broche roto y no ha preguntado. Se guarda un mes. La primera jarra la pone la casa.
+      Firma: La Rosa Negra
+    - Se ofrece recompensa por un saqueador de corrales
+      Para que se sepa. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Soy Tolmar Nidmere; ya saben dónde encontrarme.
+      Firma: Tolmar Nidmere · Recompensa: 2 monedas de oro y 7 de plata · Condiciones: Se exigen pruebas antes de pagar.
+    - Aviso: la comidilla del lugar
+      Para la crónica de Amberstand. Habrán oído lo que se cuenta: «Una viajera dice que el curandero la curó cantando, y que no recuerda la melodía». Se paga por hechos, no por más habladurías. Se agradecerá toda fuente.
+      Firma: Amrik Darberg · Recompensa: 9 monedas de plata y 5 de cobre
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -367,7 +389,7 @@ RUMORES:
 2. Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave.
 3. Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es cierto, y Savrin Colgarn lo sabe: lleva años encauzando las decisiones de Delric Coldun, y a Delric Coldun le conviene que sea así. Si Savrin Colgarn se marchara o cambiase de bando, Delric Coldun se quedaría sin rumbo, y hay quien espera ese día.
@@ -407,5 +429,10 @@ QUIÉN ESTÁ COMPRADO:
 
 LO QUE PASÓ DE VERDAD:
 - El nombre de quien fundó el lugar se eligió mucho después, para halagar a una familia que pagó por el relato.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Para ya: guía para salir al monte: La paga existe, pero a los dos últimos que hicieron el trabajo no se la dieron, y siguen rondando por aquí.
+- Una cara nueva: léase: Detrás está la mano del Saco Perdido: la intención es sembrar una pista falsa que lleve a la ronda hasta un carretero inocente, y este encargo es un paso para lograrlo.
+- Aviso: la comidilla del lugar: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
 
 ==========================================================================================

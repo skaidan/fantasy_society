@@ -1560,6 +1560,118 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On the post in the market",
+      "es": "En el poste del mercado"
+    },
+    "items": [
+      {
+        "key": "feast_hands",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Paid work: hands before the Dressing of the Old Tree",
+          "es": "Trabajo pagado: manos antes de «El Vestido del Árbol Viejo»"
+        },
+        "text": {
+          "en": "I will be plain. The preparations for the Dressing of the Old Tree are behind. Anyone who can sew, carry or carve may apply. Come after work.",
+          "es": "Hablaré claro. Los preparativos de «El Vestido del Árbol Viejo» van con retraso. Puede presentarse quien sepa coser, cargar o tallar. Vengan después del trabajo."
+        },
+        "signed": {
+          "en": "Senna Fanmond, sexton",
+          "es": "Senna Fanmond, sacristana"
+        },
+        "poster_kind": "person",
+        "poster_id": "senna-fanmond",
+        "reward_text": {
+          "en": "a week of suppers",
+          "es": "una semana de cenas"
+        }
+      },
+      {
+        "key": "wanted_unknown",
+        "category": "bounty",
+        "voice": "neighbour",
+        "title": {
+          "en": "Reward offered for the unknown offender",
+          "es": "Se ofrece recompensa por quien lo hizo"
+        },
+        "text": {
+          "en": "You all know the house. Nobody knows the name. The deed is known: treason, near the charcoal burners' clearing. Pay for a name with proof. No jokers, please.",
+          "es": "Ya conocen todos la casa. Nadie sabe el nombre. El hecho sí se sabe: la traición, cerca del claro de los carboneros. Se paga por un nombre con pruebas. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Varnard Isensel, watch master",
+          "es": "Varnard Isensel, maestro de la ronda"
+        },
+        "poster_kind": "person",
+        "poster_id": "varnard-isensel",
+        "reward": 190,
+        "reward_text": {
+          "en": "1 gold and 9 silver",
+          "es": "1 moneda de oro y 9 de plata"
+        },
+        "deadline": {
+          "en": "The sum falls by half after ten days.",
+          "es": "Pasados diez días, la suma se reduce a la mitad."
+        }
+      },
+      {
+        "key": "asking",
+        "category": "request",
+        "voice": "merchant",
+        "title": {
+          "en": "A favour asked: what people are saying",
+          "es": "Se ruega un favor: lo que anda diciendo la gente"
+        },
+        "text": {
+          "en": "Read once, I will not repeat it. About this talk: \"A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price\". Whoever can prove it true or false will be paid. Bring references or a strong handshake.",
+          "es": "Léase una vez, que no se repite. Sobre estas voces: «Una vendedora de remedios se ha instalado en la callejuela con un carro de tarros, y dice que cada uno cura un mal distinto y todos cuestan lo mismo». Se paga a quien demuestre que son ciertas o falsas. Traigan referencias o un buen apretón de manos."
+        },
+        "signed": {
+          "en": "Tandrelle Isensel, tailor",
+          "es": "Tandrelle Isensel, sastra"
+        },
+        "poster_kind": "person",
+        "poster_id": "tandrelle-isensel",
+        "reward": 60,
+        "reward_text": {
+          "en": "6 silver",
+          "es": "6 monedas de plata"
+        },
+        "deadline": {
+          "en": "Within the week.",
+          "es": "Antes de que acabe la semana."
+        },
+        "tie": "hook",
+        "truth": {
+          "en": "Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.",
+          "es": "Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias."
+        }
+      },
+      {
+        "key": "for_sale",
+        "category": "odd",
+        "voice": "neighbour",
+        "title": {
+          "en": "Scrawled: a child's tin drum for sale",
+          "es": "Garabateado: venta de un tambor de juguete"
+        },
+        "text": {
+          "en": "A small matter, or so I hope. To be sold: a child's tin drum. Little used, reason for selling not to be discussed. Thank you, truly.",
+          "es": "Un asunto menor, o eso espero. Se vende un tambor de juguete. Poco uso; el motivo de la venta no se discute. Gracias de verdad."
+        },
+        "signed": {
+          "en": "Ilvarra Fanmond",
+          "es": "Ilvarra Fanmond"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-fanmond"
+      }
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Moderate)"

@@ -465,6 +465,34 @@ A SHORT HISTORY
     - A plain stone by the road bears the names of those who died in the travellers' sickness.
     - No bride from Ambermark is welcomed without a joke about the old quarrel.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: On the wall of the guardhouse
+    - Company for a vow, good pay
+      Just so you know. A vow must be paid at a far shrine before the season turns. Companions wanted who walk slowly and do not mock. Ask at the yard behind the dyers.
+      Posted by: Mavrik Yenkamp · Reward: 6 silver and 5 copper · Terms: First to come, first to be paid.
+    - Pending matter: a matter between friends
+      A matter that concerns the Grey Clock. A few days of work, explained face to face and never in writing. Ask for the Grey Clock.
+      Posted by: The Grey Clock · Reward: 2 gold and 8 silver
+    - A price on Lesbet Abrimar
+      Public notice. Wanted: Lesbet Abrimar, called "Three Coats", to answer before the law for this offence: stealing a horse. Last seen near the three crosses of the track. Payment from the common chest.
+      Posted by: Lovrek Quivenar, captain of the city guard · Reward: 2 gold and 4 silver
+    - Who will take it? Word to be taken to Wernham
+      Posted on market day. A spoken message for Wernham, to be said to one person only and never written down. Enquiries at the sign of the blue shutter.
+      Posted by: Esmerel Cerness · Reward: 7 silver and 5 copper · Terms: Half now, half after.
+    - Hands wanted: hands for the next caravan
+      By agreement of the Reed and Rattle: The caravan leaves when it is full. Loaders, cooks and one good liar for the tolls. Nobody who helps the Reed and Rattle goes unpaid.
+      Posted by: The Reed and Rattle · Reward: 1 gold and 2 silver · Terms: No drink until the work is done.
+    - Attend: a debt to be collected
+      Hands are wanted by the Quiet Flame. A sum long overdue from Fressa Irrimar. Persuasion only: broken bones cannot pay. Discretion is valued.
+      Posted by: The Quiet Flame · Reward: 1 gold and 2 silver · Terms: By next market day.
+    - By the way: a complaint
+      To anyone on this street or the next. Whoever keeps the rooster that sings at midnight is asked to have a word with it. I am Ilmus Yennor; you know where to find me.
+      Posted by: Ilmus Yennor
+    - Has anyone news? An awkward whisper
+      Read once, I will not repeat it. I will not sleep until I know the truth of this: "The counting-house has been burning a lamp all night for a week, and a clerk has been seen carrying out a heavy sack at dawn". Apply to Kaspar Cerness, early.
+      Posted by: Kaspar Cerness, patrician · Reward: 8 silver and 5 copper · Terms: Before it is too late.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Midcourt
@@ -586,7 +614,7 @@ RUMOURS:
 4. People say Odrisa Rovane's vote is for sale, and Odrisa Rovane has begun to take offence at the price.
 5. People watch the Perlund and Edmoor households: when one has a guest, the other knows within the hour.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
 1. The widow forges the signature to keep the household alive, and the house has quietly allowed it out of pity. The account is nearly empty. A new clerk who does not know has begun to ask questions. Smooth it over, or make it official.
 2. He saw something on the last journey, a small party of armed men camping where no road runs, and he does not want to lead anyone near them again. The men are exiles hiding from a lord. They mean no harm, but would harm a witness.
 3. The sack contains the ledgers, which are being copied and hidden in case of an audit or a raid. The banker is prudent, not guilty, and has learned of a rival who plans to accuse him falsely. He would welcome a witness of good name.
@@ -647,5 +675,11 @@ WHO IS BOUGHT:
 
 WHAT REALLY HAPPENED:
 - About the time of the two bells: the wonder that drew the pilgrims was arranged by two people, one of whom is still remembered as holy.
+
+BEHIND THE NOTICES:
+- Pending matter: a matter between friends: The errand serves a plan of the Grey Clock to keep the temple's property out of the city's tax rolls, carried out by sponsoring a clock or a statue with its name on it.
+- Who will take it? Word to be taken to Wernham: It is more dangerous than it says, and the poster knows of the last accident.
+- Attend: a debt to be collected: The paper is forged, and the debtor's only fault is owning a house the poster wants.
+- Has anyone news? An awkward whisper: This is about rumour 3: whoever pays wants to hear it before anyone else does, and is not neutral.
 
 ==========================================================================================

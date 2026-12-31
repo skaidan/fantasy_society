@@ -341,6 +341,28 @@ BREVE HISTORIA
     Cómo se recuerda:
     - De la primera gran feria no se habla delante de forasteros.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En un tablón en plena calle
+    - Ante la justicia: Gerda Caldrake
+      Pregonado en las cuatro esquinas y aquí escrito. Se busca a Gerda Caldrake, alias «el Tonelero», para que responda ante la ley por este delito: vender obra mala como buena. Última vez que se la vio: cerca del callejón de los curtidores. Quien arranque este bando responderá de ello.
+      Firma: Aldren Quindorn, patricio · Recompensa: 4 monedas de oro
+    - Trabajo pagado: compañía para cumplir un voto
+      Para que se sepa. Un viejo peregrino pide dos buenas espaldas que carguen ofrendas y agua en la caminata santa. Gracias de verdad.
+      Firma: Yvanne Garrimar, guardiana del altar · Recompensa: 6 monedas de plata
+    - Se pide ayuda: unos días de trabajo
+      Quien quiera quedar bien con El Candelero Rojo que siga leyendo. Se necesita gente que sepa cargar, vigilar y recordar, y que no sea chismosa. Los interesados, al puesto de la esquina, el del toldo a rayas.
+      Firma: El Candelero Rojo · Recompensa: 3 monedas de oro y 4 de plata
+    - Sobre compañía para el invierno
+      A cualquiera de esta calle o de la de al lado. Persona con buenos dientes y techo modesto busca otra con quien compartir lumbre y silencios. Soy Rilda Tannor; ya saben dónde encontrarme.
+      Firma: Rilda Tannor, juglaresa
+    - Anuncio breve: un reto
+      Apareció clavado al amanecer. Queda abierto a todos un duelo de acertijos. Quien pierda invita a la mesa entera. Aquí no se pregunta más.
+      Firma: Sin firma
+    - Reclutas para la guardia: se paga bien
+      Atiendan bien, que la guardia está cansada de repetirlo. La guardia tiene botas sin dueño. Pueden presentarse hombres y mujeres que lleguen sobrios. Que nadie se tome la justicia por su mano.
+      Firma: Torolf Tannor, capitán de la puerta · Recompensa: 2 monedas de oro y 1 de plata · Condiciones: Ni una gota hasta acabar.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -425,7 +447,7 @@ RUMORES:
 2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 3. Vieron a Torolf Tannor poner a un forastero en el camino de noche con una bolsa de provisiones.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios):
 1. El padre está vivo. Se rompió una pierna y se refugió en una cueva, y el cliente lo dejó morir y siguió con la paga. Una partida de búsqueda hallaría al padre y avergonzaría al cliente. Se conoce el nombre del cliente.
 2. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 3. Reclamaban al forastero en otra parte por algo que Torolf Tannor juzga injusto, y Torolf Tannor tiene una agenda propia, de modo que la ley se dobla. Si lo atrapan, Torolf Tannor tendrá que dar explicaciones. Un perseguidor que pregunte en el camino sabrá la verdad.
@@ -464,5 +486,8 @@ VERDAD DE LAS LEYENDAS:
 
 LO QUE PASÓ DE VERDAD:
 - El lugar es más viejo de lo que se dice: los cimientos de la casa más antigua son de otra gente.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se pide ayuda: unos días de trabajo: El dinero sale del Candelero Rojo. Lo que se busca es conseguir el derecho a vivir en la casita del fondo del jardín, y a quien acepte no se lo dirán.
 
 ==========================================================================================

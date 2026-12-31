@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -415,6 +424,20 @@ ul.index li { margin: .15rem 0; }
 <li>Two families still disagree about who behaved well during the moving of the market.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>NOTICE BOARD</h2>
+<ul>
+<li>Where: On the temple door</li>
+</ul>
+<ul>
+<li>A few days&#x27; work: read this<ul><li>By agreement of the Long Ladder: A small chest must change hands near the hollow beech without anyone making a fuss. Ask for the Long Ladder. Posted with the leave of the temple.</li><li>Posted by: The Long Ladder · Reward: 3 thrones and 2 sceptres</li></ul></li>
+<li>Guide into the wild, good pay<ul><li>You may laugh, but read to the end. A guide is wanted who knows the paths past the wreck on the sand and will admit it when lost. Thank you, truly. Posted with the leave of the temple.</li><li>Posted by: Vundek Ardane, factor of the house · Reward: 3 thrones and 4 sceptres</li></ul></li>
+<li>A price on robbers on the road<ul><li>Business, not charity. Three carts stripped in a month. The traders have pooled their coin. Payment on completion. Posted with the leave of the temple.</li><li>Posted by: The Patient Ledger · Reward: 115 thrones · Terms: Two may share it; no quarrels over the split.</li></ul></li>
+<li>Hands wanted: porters on the quay<ul><li>Posted on market day. Barrels, bales and one very heavy crate to unload. Fair pay for care. Good pay for good work. Posted with the leave of the temple.</li><li>Posted by: Quenara Pruholt, sexton · Reward: a pair of hand-knit socks</li></ul></li>
+<li>Alive if possible: the one who wronged this house<ul><li>Just so you know. Private reward for Salvine Vendrake, to be handed to the law and to no one else. What was done: burglary of a house. Come after work. Posted with the leave of the temple.</li><li>Posted by: Kessa Kestrin, old huntsman · Reward: 3 thrones and 6 sceptres</li></ul></li>
+<li>Small ad: a wondrous tonic<ul><li>Read once, I will not repeat it. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake. Posted with the leave of the temple.</li><li>Posted by: Ralvik Edelmarch · Terms: Or never mind.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>NARRATIVE (LORE)</h2>
 <p>Capital: Lal&#x27;raz</p>
@@ -490,7 +513,7 @@ The Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for 
 4. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.<br>
 5. Lorna Besmarch sent three novices away without a word of explanation.</p>
 <section class="master">
-<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened):</h3>
+<h3>FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):</h3>
 <p>1. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.<br>
 2. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.<br>
 3. They are assessors for a new levy that has not yet been announced, and they have been ordered not to speak. A friendly bribe could persuade one of them to hint at the sum. The levy is high, and a quiet arrangement among the households might lower the count.<br>
@@ -510,6 +533,8 @@ The Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for 
 <ul><li>Two of the richest households keep a list of who has been paid and how much.</li></ul>
 <p>WHAT REALLY HAPPENED:</p>
 <ul><li>About the fall of the Silsel family: the verdict had been agreed before the hearing began, and the paper that shows it survives.</li></ul>
+<p>BEHIND THE NOTICES:</p>
+<ul><li>A few days&#x27; work: read this: Whoever does this helps the Long Ladder to replace the old custom of judging by favour with written rules, and will be remembered by the other side.</li><li>Guide into the wild, good pay: The job was offered to someone of the place first, who refused and will say why for a drink.</li><li>A price on robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.</li></ul>
 </section>
 </section>
 </article>

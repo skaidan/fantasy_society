@@ -370,6 +370,26 @@ tags: [settlement, villa]
 
 - There is a song about the change of lords; it has nine verses and only three are sung.
 
+## NOTICE BOARD
+
+- Where: On the wall of the guardhouse
+
+- Hunters take note: what lurks in the water
+  - The council has resolved as follows. Nets torn, a dog gone, and a shark seen near the end of the breakwater. Boat provided. False claims will be punished.
+  - Posted by: Ilvarra Silmont, reeve · Reward: 18 gold and 5 silver
+- A go-between: read this
+  - Hands are wanted by the Bare Cupboard Order. A talk with people from Bervinham has stalled. Someone neither side knows is wanted to carry offers. Members are not to apply.
+  - Posted by: The Bare Cupboard Order · Reward: 9 silver · Terms: Before it is too late.
+- Attend: a story going round
+  - Neighbours! "A customer returned a tool to The Stubborn Spark saying it was cursed, and since then three more have come back with the same complaint". So they say. Who saw it with their own eyes? No jokers, please.
+  - Posted by: Ambrina Silmont · Reward: 5 silver · Terms: Within a month, not a day more.
+- Who will take it? Order at the Feast of Master Awl
+  - I will be plain. Last year the Feast of Master Awl ended with broken teeth. This year there will be paid stewards. Come after work.
+  - Posted by: Ulmero Edelkell, militia captain · Reward: 5 silver and 5 copper · Terms: Tonight if possible.
+- By the way: a wondrous tonic
+  - Written in a careful, disguised hand. Learn to sleep soundly in three lessons. The first is free and very dull. Answer under this same nail.
+  - Posted by: Unsigned
+
 ## NARRATIVE (LORE)
 
 Villa: Ad Traiectum
@@ -448,7 +468,7 @@ RUMOURS:\
 2\. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\
 3\. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
 
 1\. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.\
 2\. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.\
@@ -496,6 +516,11 @@ TRADE SECRETS:
 WHO IS BOUGHT:
 
 - Confiscated goods are quietly sold back to their owners, at a profit.
+
+BEHIND THE NOTICES:
+
+- Hunters take note: what lurks in the water: Somebody feeds it, to keep strangers away from what is buried there.
+- Attend: a story going round: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
 
 # Ad Traiectum (español)
 
@@ -859,6 +884,26 @@ WHO IS BOUGHT:
 
 - Hay una canción sobre el cambio de señores: tiene nueve estrofas y solo se cantan tres.
 
+## TABLÓN DE ANUNCIOS
+
+- Dónde: En la pared del cuerpo de guardia
+
+- Aviso a cazadores: lo que acecha en el agua
+  - El consejo ha acordado lo siguiente. Redes rotas, un perro desaparecido y un tiburón a la vista cerca de la punta del espigón. Se presta la barca. Las reclamaciones falsas se castigarán.
+  - Firma: Ilvarra Silmont, corregidora · Recompensa: 18 monedas de oro y 5 de plata
+- Un intermediario: léase
+  - Hacen falta manos a la Orden de la Alacena Vacía. Las conversaciones con gente de Bervinham se han atascado. Se busca a alguien que ningún bando conozca para llevar propuestas. Abstenerse los de la casa.
+  - Firma: La Orden de la Alacena Vacía · Recompensa: 9 monedas de plata · Condiciones: Antes de que sea tarde.
+- Atención: una historia que corre
+  - ¡Vecinos! «Un cliente devolvió una herramienta en La Chispa Terca diciendo que estaba maldita, y desde entonces han vuelto tres más con la misma queja». Eso dicen. ¿Quién lo ha visto con sus propios ojos? Abstenerse graciosos.
+  - Firma: Ambrina Silmont · Recompensa: 5 monedas de plata · Condiciones: En un mes, ni un día más.
+- ¿Quién se anima? Orden en «La Fiesta del Maestro Lezna»
+  - Hablaré claro. El año pasado «La Fiesta del Maestro Lezna» acabó con dientes rotos. Este año habrá vigilantes pagados. Vengan después del trabajo.
+  - Firma: Ulmero Edelkell, capitán de la milicia · Recompensa: 5 monedas de plata y 5 de cobre · Condiciones: A ser posible, esta misma noche.
+- Por cierto: un tónico prodigioso
+  - Con letra cuidada y disimulada. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Respondan en este mismo clavo.
+  - Firma: Sin firma
+
 ## RELATO (LORE)
 
 Villa: Ad Traiectum
@@ -937,7 +982,7 @@ RUMORES:\
 2\. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\
 3\. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
 
 1\. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.\
 2\. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.\
@@ -985,3 +1030,8 @@ LO QUE NO CUENTA EL COMERCIO:
 QUIÉN ESTÁ COMPRADO:
 
 - La mercancía requisada se revende en silencio a sus dueños, con ganancia.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+
+- Aviso a cazadores: lo que acecha en el agua: Alguien le da de comer para que nadie se acerque a lo que hay enterrado allí.
+- Atención: una historia que corre: A quien responda sobre el rumor 1 lo seguirán después para ver con quién más habla.

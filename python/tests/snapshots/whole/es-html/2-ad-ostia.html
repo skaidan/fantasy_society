@@ -16,6 +16,13 @@ dd { margin: 0; }
 ul { margin: .3rem 0 .8rem; padding-left: 1.4rem; }
 ul ul { margin: .1rem 0; font-size: .95rem; }
 section.master { border: 1px solid #888; padding: .1rem 1rem; margin-top: 1.2rem; background: #f4f4f4; }
+section.notices > ul { list-style: none; padding: 0; }
+section.notices > ul + ul { display: grid; gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+section.notices > ul + ul > li { border: 1px solid #888; padding: .5rem .8rem;
+  break-inside: avoid; font-weight: bold; }
+section.notices > ul + ul > li ul { list-style: none; padding: 0; font-weight: normal; }
+section.notices > ul + ul > li li + li { font-size: .85rem; margin-top: .4rem; }
 article { margin-bottom: 2rem; }
 @media print {
   body { max-width: none; margin: 0; font-size: 11pt; }
@@ -23,6 +30,8 @@ article { margin-bottom: 2rem; }
   h1, h2, h3 { break-after: avoid; }
   li, dt, dd, p { break-inside: avoid; }
   section.master { background: none; }
+  section.notices > ul + ul { display: block; }
+  section.notices > ul + ul > li { margin-bottom: .5rem; }
 }
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
@@ -414,6 +423,21 @@ ul.index li { margin: .15rem 0; }
 <li>Quien cuenta algo sobre el primer fanal empieza siempre por decir dónde estaba su abuela.</li>
 </ul>
 </section>
+<section class="notices">
+<h2>TABLÓN DE ANUNCIOS</h2>
+<ul>
+<li>Dónde: En la puerta del templo</li>
+</ul>
+<ul>
+<li>Se necesita gente: guardia de noche para un almacén<ul><li>Condiciones claras y sin regateos. Un almacén lleno de especias necesita a alguien despierto desde el anochecer hasta el alba. Razón en el patio de detrás de los tintoreros.</li><li>Firma: Mansela Vermere · Recompensa: 3 torres y 8 puentes · Condiciones: Antes de que acabe la semana.</li></ul></li>
+<li>Se ofrece recompensa por salteadores del camino<ul><li>Puesto en día de mercado. Hay gente armada junto al haya hueca que se queda con todo lo que pasa. Una bolsa por cada uno que caiga. Se paga bien el trabajo bien hecho.</li><li>Firma: Odmar Gunmark · Recompensa: 76 torres · Condiciones: Se exigen pruebas antes de pagar.</li></ul></li>
+<li>Razón dentro: leñadores<ul><li>Hablaré claro. Falta leña. Se buscan leñadores, solo para los árboles marcados. Gracias de verdad.</li><li>Firma: Halvek Dunvik, sombrerero · Recompensa: 1 torre y 3 puentes · Condiciones: Pregunten antes de que cierren las puertas.</li></ul></li>
+<li>Urgente: una tarea poco corriente<ul><li>Por acuerdo de los Hijos de la Casa de Malta: Se necesita quien sea testigo de un trato y recuerde cada palabra. Nadie que ayude a los Hijos de la Casa de Malta se queda sin cobrar.</li><li>Firma: Los Hijos de la Casa de Malta · Recompensa: 4 torres</li></ul></li>
+<li>Unas palabras sobre unos versos<ul><li>Con letra cuidada y disimulada. «Planté habas donde hubo amor. / Las habas, al menos, salieron». Aquí no se pregunta más.</li><li>Firma: Sin firma</li></ul></li>
+<li>Atención: miel silvestre para la cocina<ul><li>La casa tiene una necesidad. En la cocina del Cucharón del Cucharón quieren miel silvestre, sin escatimar. No valen sustitutos. El Cucharón del Cucharón cuenta el resto.</li><li>Firma: El Cucharón del Cucharón · Recompensa: 2 torres y 8 puentes · Condiciones: Mientras quede esperanza.</li></ul></li>
+<li>Por cierto: un perro perdido<ul><li>A cualquiera de esta calle o de la de al lado. Si ven un perro canelo que tiene miedo a los sombreros, tráiganlo, por favor. No tenemos con quién más jugar. Soy Yurena Derivant; ya saben dónde encontrarme.</li><li>Firma: Yurena Derivant · Recompensa: cama y mesa durante un mes · Condiciones: Cuando gusten.</li></ul></li>
+</ul>
+</section>
 <section class="lore">
 <h2>RELATO (LORE)</h2>
 <p>Capital: Ad Ostia</p>
@@ -488,7 +512,7 @@ El Día de los Fundadores (primavera): La historia de cómo nació Ad Ostia la r
 4. Miembros de la Página Siguiente se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado.<br>
 5. Dicen que tres familias siguen los consejos de Calvise Gunmark sobre cuándo sembrar, casarse o vender.</p>
 <section class="master">
-<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado):</h3>
+<h3>PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):</h3>
 <p>1. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.<br>
 2. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.<br>
 3. La venta es un medio desesperado de pagar una deuda de guerra, y los compradores son casi todos comerciantes honrados. La vieja nobleza está furiosa y planea una protesta. Un mediador hábil podría convencer a las viejas familias de aceptar a las nuevas a cambio de una parte de los ingresos.<br>
@@ -508,6 +532,8 @@ El Día de los Fundadores (primavera): La historia de cómo nació Ad Ostia la r
 <ul><li>Los precios se pactan en privado entre gente de la Máscara Plateada antes de que abra el mercado.</li></ul>
 <p>QUIÉN ESTÁ COMPRADO:</p>
 <ul><li>Entre quienes juzgan hay al menos un amigo de los Nudillos Pelados.</li></ul>
+<p>LO QUE HAY TRAS LOS ANUNCIOS:</p>
+<ul><li>Urgente: una tarea poco corriente: El dinero sale de los Hijos de la Casa de Malta. Lo que se busca es acordar los días en que no se puede elaborar cerveza durante una sequía, y a quien acepte no se lo dirán.</li><li>Unas palabras sobre unos versos: Las primeras letras de los versos colgados este mes forman un lugar de reunión y una noche.</li></ul>
 </section>
 </section>
 </article>

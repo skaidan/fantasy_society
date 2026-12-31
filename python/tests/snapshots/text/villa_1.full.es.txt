@@ -312,6 +312,25 @@ BREVE HISTORIA
     - Una piedra sin adornos junto al camino lleva los nombres de quienes murieron en el año del agua mala.
     - Llamar a alguien amigo de Amberscar sigue siendo un insulto.
 
+TABLÓN DE ANUNCIOS
+------------------------------------------------------------------------------------------
+    - Dónde: En la pared del cuerpo de guardia
+    - A ser posible con vida: fugada de la justicia
+      Pregonado en las cuatro esquinas y aquí escrito. Recompensa por noticias o por la persona de Odrisa Yorrimar, huida tras la acusación. Delito: herir a alguien a golpes. Se la reconoce por una cicatriz en una ceja. Preséntense ante Ferrisa Fanmond en el piso de encima de la cerería.
+      Firma: Ferrisa Fanmond, cabo de la guardia · Recompensa: 2 monedas de oro y 1 de plata · Condiciones: Pueden repartirlo dos, sin pleitos por las partes.
+    - Un saqueador de corrales: léase
+      Para que se sepa. Una comadreja sin vergüenza viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Razón en el banco de la entrada del templo.
+      Firma: Isolf Zildar, médico · Recompensa: 2 monedas de oro y 6 de plata · Condiciones: Se exigen pruebas antes de pagar.
+    - Se contrata: orden en «El Día de los Aprendices»
+      Un asunto menor, o eso espero. Se necesitan cabezas frías que estén por allí durante «El Día de los Aprendices» y corten las riñas antes de que vuelen los bancos. Vengan después del trabajo.
+      Firma: Mirana Ebbrake, fabricante de botas · Recompensa: 1 moneda de oro · Condiciones: Antes del día primero.
+    - Sobre una queja
+      A cualquiera de esta calle o de la de al lado. Se ruega a quien tenga el gallo que canta a medianoche que hable seriamente con él. Gracias de verdad.
+      Firma: Oldrek Ebbrake, corregidor
+    - Se pide ayuda: la verdad de un cuento
+      Pueden reírse, pero lean hasta el final. Hay dinero para quien sepa contar algo más que esto: «Los recién llegados dicen que los vecinos son corteses pero fríos desde hace un mes, y que a una familia llegada la primavera pasada la evitan sin disimulo». Pregunten por Sigrun Dredren.
+      Firma: Sigrun Dredren · Recompensa: 1 moneda de oro · Condiciones: Para el próximo día de mercado.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Drethwaste
@@ -388,7 +407,7 @@ RUMORES:
 2. Se dice que un mercader enterró toda su fortuna bajo una duna y murió antes de marcar el lugar, y la duna se ha movido desde entonces una milla.
 3. Detuvieron en el camino un carro del Puño Negro y solo llevaba versos copiados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
 1. A la familia la acusan de haber causado una muerte, injustamente, pues al muerto le falló el corazón. Sus parientes difundieron la acusación para obtener una compensación, y los vecinos la creen a medias. Una investigación justa disiparía la sospecha, si alguien se atreve a pedirla.
 2. La fortuna no está bajo ninguna duna sino en la casa del mercader, tras un tabique falso, y sus herederos no han mirado porque creen la historia. Un visitante listo que inspeccionara la casa podría hallarla. Los herederos la compartirían con quien ayudara.
 3. Rikena Dredren dirige El Puño Negro con un solo objetivo: sacar de la cárcel a un deudor que se pudre allí. Actúa escribiendo sus demandas en las paredes por la noche. Los versos nombran a un casero, y los copistas son niños del barrio que trabajan por unas monedas. El casero lo sabe y quiere que se nombre a los copistas. Una palabra amable a los niños se agradecería.
@@ -427,5 +446,8 @@ VERDAD DE LAS LEYENDAS:
 
 QUIÉN ESTÁ COMPRADO:
 - Un hijo de una gran casa estuvo detrás de un delito que pagó otra persona.
+
+LO QUE HAY TRAS LOS ANUNCIOS:
+- Se pide ayuda: la verdad de un cuento: Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad.
 
 ==========================================================================================

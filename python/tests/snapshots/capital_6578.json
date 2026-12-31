@@ -4255,6 +4255,202 @@
       }
     ]
   },
+  "notices": {
+    "written": true,
+    "where": {
+      "en": "On a board in the open street",
+      "es": "En un tablón en plena calle"
+    },
+    "items": [
+      {
+        "key": "dive",
+        "category": "job",
+        "voice": "neighbour",
+        "title": {
+          "en": "Work offered: a strong swimmer",
+          "es": "Se ofrece trabajo: alguien que nade bien"
+        },
+        "text": {
+          "en": "Neighbours! A string of amber beads went into the water near the rotten jetty. A diver is wanted before the mud takes it. No jokers, please.",
+          "es": "¡Vecinos! Un collar de cuentas de ámbar cayó al agua cerca del embarcadero podrido. Se busca quien bucee antes de que se lo trague el fango. Abstenerse graciosos."
+        },
+        "signed": {
+          "en": "Yavrek Oskarin, dealer in arcane reagents",
+          "es": "Yavrek Oskarin, tratante de ingredientes arcanos"
+        },
+        "poster_kind": "person",
+        "poster_id": "yavrek-oskarin",
+        "reward": 490,
+        "reward_text": {
+          "en": "4 gold and 9 silver",
+          "es": "4 monedas de oro y 9 de plata"
+        },
+        "deadline": {
+          "en": "No drink until the work is done.",
+          "es": "Ni una gota hasta acabar."
+        }
+      },
+      {
+        "key": "wanted_thief",
+        "category": "bounty",
+        "voice": "decree",
+        "title": {
+          "en": "REWARD: Anessa Ebbrake",
+          "es": "RECOMPENSA: Anessa Ebbrake"
+        },
+        "text": {
+          "en": "By order, and let none claim not to have read it. Wanted: Anessa Ebbrake, called \"the Lamb\", to answer before the law for this offence: forging a seal or a contract. Last seen near the dry fountain. Whoever tears down this notice answers for it.",
+          "es": "Por orden de la autoridad, y que nadie alegue no haberlo leído. Se busca a Anessa Ebbrake, alias «el Cordero», para que responda ante la ley por este delito: falsificar un sello o un contrato. Última vez que se la vio: cerca de la fuente sin agua. Quien arranque este bando responderá de ello."
+        },
+        "signed": {
+          "en": "Rikena Kilgate, regent",
+          "es": "Rikena Kilgate, regente"
+        },
+        "poster_kind": "person",
+        "poster_id": "rikena-kilgate",
+        "reward": 1000,
+        "reward_text": {
+          "en": "10 gold",
+          "es": "10 monedas de oro"
+        },
+        "deadline": {
+          "en": "Until the matter is settled.",
+          "es": "Hasta que el asunto quede resuelto."
+        }
+      },
+      {
+        "key": "errand",
+        "category": "request",
+        "voice": "faction",
+        "title": {
+          "en": "A request: a new face",
+          "es": "Ruego: una cara nueva"
+        },
+        "text": {
+          "en": "Hands are wanted by the Memory of the Crown. There is work for strangers who would like to make friends in Narvbourne. Those interested, to the common oven.",
+          "es": "Hacen falta manos a la Memoria de la Corona. Hay trabajo para gente de fuera que quiera hacer amistades en Narvbourne. Los interesados, al horno común."
+        },
+        "signed": {
+          "en": "The Memory of the Crown",
+          "es": "La Memoria de la Corona"
+        },
+        "poster_kind": "faction",
+        "poster_id": "faction-memory-of-the-crown",
+        "reward": 600,
+        "reward_text": {
+          "en": "6 gold",
+          "es": "6 monedas de oro"
+        },
+        "deadline": {
+          "en": "Tell no one.",
+          "es": "Sin contárselo a nadie."
+        },
+        "tie": "faction",
+        "truth": {
+          "en": "Whoever does this helps the Memory of the Crown to defend the borders as they were drawn in the days of the old line, and will be remembered by the other side.",
+          "es": "Quien lo haga ayuda a la Memoria de la Corona a defender las fronteras tal como se trazaron en tiempos de la vieja estirpe, y el bando contrario no lo olvidará."
+        }
+      },
+      {
+        "key": "found_item",
+        "category": "odd",
+        "voice": "tavern",
+        "title": {
+          "en": "Small ad: something found",
+          "es": "Anuncio breve: un hallazgo"
+        },
+        "text": {
+          "en": "Ask inside, sober if you can. Found by the alley of the tanners: a brass seal. Describe it well and it is yours. Come by the back door.",
+          "es": "Pregunten dentro, sobrios a ser posible. Se ha encontrado junto al callejón de los curtidores un sello de latón. Quien lo describa bien se lo lleva. Entren por la puerta de atrás."
+        },
+        "signed": {
+          "en": "The Den of the Anvil",
+          "es": "La Guarida del Yunque"
+        },
+        "poster_kind": "tavern",
+        "truth": {
+          "en": "The thing was taken from a dead man, and whoever claims it will have to say how they know it.",
+          "es": "El objeto se le quitó a un muerto, y quien lo reclame tendrá que explicar de qué lo conoce."
+        }
+      },
+      {
+        "key": "delivery_parcel",
+        "category": "job",
+        "voice": "scholar",
+        "title": {
+          "en": "Hands wanted: parcel to be carried",
+          "es": "Se necesita gente: paquete que hay que llevar"
+        },
+        "text": {
+          "en": "Research in progress. Someone quick on foot is wanted to take a fiddle without strings to Helmer Ulbrek and bring back a signed line. Corisa Lislan receives callers at the bench outside the temple.",
+          "es": "Estudio en curso. Se busca a alguien de pie ligero que lleve un violín sin cuerdas a Helmer Ulbrek y vuelva con dos líneas firmadas. Corisa Lislan recibe en el banco de la entrada del templo."
+        },
+        "signed": {
+          "en": "Corisa Lislan, painter",
+          "es": "Corisa Lislan, pintora"
+        },
+        "poster_kind": "person",
+        "poster_id": "corisa-lislan",
+        "reward": 140,
+        "reward_text": {
+          "en": "1 gold and 4 silver",
+          "es": "1 moneda de oro y 4 de plata"
+        }
+      },
+      {
+        "key": "teach_letters",
+        "category": "job",
+        "voice": "plea",
+        "title": {
+          "en": "A patient teacher, good pay",
+          "es": "Maestro con paciencia: se paga bien"
+        },
+        "text": {
+          "en": "May whoever reads this be rewarded in heaven too. Somebody who writes a clear hand is needed to copy accounts for a few weeks. Leave word at the corner stall with the striped cloth.",
+          "es": "Que a quien lea esto se lo premie también el cielo. Se necesita quien tenga buena letra para copiar cuentas durante unas semanas. Dejen recado en el puesto de la esquina, el del toldo a rayas."
+        },
+        "signed": {
+          "en": "Elsbet Verrund",
+          "es": "Elsbet Verrund"
+        },
+        "poster_kind": "member",
+        "poster_id": "family-verrund",
+        "reward": 100,
+        "reward_text": {
+          "en": "1 gold",
+          "es": "1 moneda de oro"
+        },
+        "truth": {
+          "en": "It is more dangerous than it says, and the poster knows of the last accident.",
+          "es": "Es más peligroso de lo que dice, y quien contrata sabe lo del último accidente."
+        }
+      },
+      {
+        "key": "demolish",
+        "category": "job",
+        "voice": "merchant",
+        "title": {
+          "en": "Errand: pulling down an old house",
+          "es": "Encargo: derribo de una casa vieja"
+        },
+        "text": {
+          "en": "Posted on market day. Walls to knock through and a sealed room nobody remembers. Labourers wanted. Bring references or a strong handshake.",
+          "es": "Puesto en día de mercado. Hay tabiques que derribar y un cuarto tapiado que nadie recuerda. Se buscan peones. Traigan referencias o un buen apretón de manos."
+        },
+        "signed": {
+          "en": "Zelvenne Fradar, landlady",
+          "es": "Zelvenne Fradar, dueña de la posada"
+        },
+        "poster_kind": "person",
+        "poster_id": "zelvenne-fradar",
+        "reward": 600,
+        "reward_text": {
+          "en": "6 gold",
+          "es": "6 monedas de oro"
+        }
+      }
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

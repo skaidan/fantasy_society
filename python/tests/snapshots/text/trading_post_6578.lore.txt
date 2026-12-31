@@ -61,7 +61,7 @@ RUMOURS:
 2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.
 3. A mule of The White Mule came back alone, still laden, with the harness cut.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices):
 1. The thief was a former employee, sacked unfairly, who took what he was owed and no more. The cart's owner had refused to pay him. It is a robbery but also a debt, and a fair settlement would make it right. The driver does not mind.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. Under Kirsel Falgard, The White Mule exists for one thing: to train the younger drivers before they lose a wagon. It works by keeping a list of honest innkeepers along the road. There was a fight by the roadside over a stolen cargo, and the survivor is hiding. The White Mule wants the survivor found before the thieves do. The cargo is still on the mule and belongs to somebody important.
@@ -87,3 +87,7 @@ SECRET RELATIONS:
 LEGEND TRUTHS:
 - The Calm Poppy: The tale was made up to keep children away from a real danger nearby: an old shaft, a rotten floor or a bad well. The danger is still there.
 - The Humble Candle: A debt that was never paid lies at the root of it, and the creditor's heirs have found the old papers and are asking questions in Tarnwick.
+
+BEHIND THE NOTICES:
+- Urgent: the truth of a tale: Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.
+- In confidence: a discreet errand: Part of what is learned goes straight to the Penny and the Prayer, for one purpose: to outbid a rival charity for the gifts of the pilgrims.

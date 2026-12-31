@@ -447,6 +447,31 @@ A SHORT HISTORY
     - Parents still say "not since the oath of the craftsmen" when something is very bad.
     - To call someone a friend of Ronnwend is still an insult.
 
+NOTICE BOARD
+------------------------------------------------------------------------------------------
+    - Where: On a board in the open street
+    - Things that vanish
+      A matter that concerns the Quiet Hammer. Small sums and one heirloom have gone from a locked chest. A clear head wanted, not a loud one. Nobody who helps the Quiet Hammer goes unpaid.
+      Posted by: The Quiet Hammer · Reward: 2 gold and 2 silver · Terms: Within the week.
+    - Scrawled: something found
+      With the blessing of the altar. Found by the leaning oak: a walking staff with a bone handle. Describe it well and it is yours. What is given for this is given well.
+      Posted by: Drumil Armoor, keeper of the shrine · Terms: Or never mind.
+    - Pending matter: work for quiet people
+      Friends of the Faithful Lamp and strangers alike, attend. Someone is wanted to stand as witness to a bargain and remember every word. Members are not to apply.
+      Posted by: The Faithful Lamp · Reward: 2 gold · Terms: First to come, first to be paid.
+    - Attend: a certain rumour
+      Found pinned here at dawn. You will have heard what people say: "The librarians say a reader has been requesting a book that is not in the catalogue, and that the request comes in a different hand each time". Paid for facts, not for more talk. You will be found.
+      Posted by: Unsigned · Reward: 7 silver · Terms: By next market day.
+    - Errand: cleaning a well
+      Public notice. Something has fouled the water of a well. A thin and fearless person wanted on the end of a rope. False claims will be punished.
+      Posted by: Kirsel Lanbrek, consul · Reward: 7 silver · Terms: Before the new moon.
+    - Concerning robbers on the road
+      Those who wish to be remembered well by the Footwork Society should read on. Three carts stripped in a month. The traders have pooled their coin. Ask for the Footwork Society.
+      Posted by: The Footwork Society · Reward: 58 gold
+    - Of no great weight: a companion for the winter
+      No name given. Person of sound teeth and modest roof seeks another to share both fire and silence. Leave a chalk mark under this note.
+      Posted by: Unsigned
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Nethfork
@@ -559,7 +584,7 @@ RUMOURS:
 4. Every Sunday Telvira Granmere, who leads The Footwork Society, sends Kirsel Lanbrek a basket of fruit, and the basket comes back empty.
 5. Every member of The Bare Cupboard Order wore a small grey ribbon to the temple yesterday, and the creditors in the front pews turned pale.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
 1. A journeyman who was dismissed finishes them in secret, because the work was an own design and the wish is to see it complete. No theft is meant and the work would be signed if allowed. The workshop might take the journeyman back if the matter is explained.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. A secret society of scholars uses the request as a signal, to arrange meetings in the stacks. The book itself is a code word. The librarians are not part of it, and one of them has begun to eavesdrop. The society wants only to be left alone.
@@ -611,5 +636,10 @@ TRADE SECRETS:
 
 WHO IS BOUGHT:
 - Two of the richest households keep a list of who has been paid and how much.
+
+BEHIND THE NOTICES:
+- Scrawled: something found: It is exactly what it says, and the writer will talk for hours about anything else in town.
+- Pending matter: work for quiet people: Part of what is learned goes straight to the Faithful Lamp, for one purpose: to mend the old quarrel between two families who will not share a pew.
+- Attend: a certain rumour: Read the truth of rumour 3 first: the poster has a stake in it and will buy silence as readily as news.
 
 ==========================================================================================
