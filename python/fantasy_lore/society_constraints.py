@@ -1,6 +1,6 @@
 """What the stories of the notable places say about whoever runs them.
 
-The traits and stories of ``places_text`` name people only by role, but a few imply something
+The traits and stories of ``places.traits`` name people only by role, but a few imply something
 about the keeper's household: "the owners still lay the table" needs more than one person in
 the house, "the innkeeper's children" needs a child. Each is keyed by a piece of the English
 text (so reordering the pools breaks nothing) and the flags are:
@@ -9,12 +9,11 @@ text (so reordering the pools breaks nothing) and the flags are:
 ``children``  the family lists at least one child
 
 Gender is never constrained: the Spanish texts say "quien lleva la posada" instead of a noun
-that would pick a gender (see the rewordings in ``places_text``).
+that would pick a gender (see the rewordings in ``places.traits``).
 """
 
 from .models import NotablePlace
-from .places import family_of
-from .places_text import STORIES, TRAITS
+from .places import STORIES, TRAITS, family_of
 
 # (family, "story" or "trait", start of the English text) -> flag
 CONSTRAINTS: dict[tuple[str, str, str], str] = {

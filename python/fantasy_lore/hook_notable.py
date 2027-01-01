@@ -20,7 +20,8 @@ from .hook_more_notable import extend
 from .hook_types import ALL, HookTemplate, Slots, hook, say
 from .i18n import Language, with_article_es
 from .models import NotablePlace, Settlement
-from .places import PREFIXES, _articles_es, family_of
+from .places import PREFIXES, family_of
+from .places.build import _articles_es
 
 
 def place_of(settlement: Settlement, family: str) -> NotablePlace:

@@ -18,10 +18,10 @@ import pytest
 from support import SYSTEM, fresh, generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore import festivals as fest
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.tree import settlement_markdown, settlement_tree, settlements_html
 from fantasy_lore.faction_agreement import agreed, grammar
+from fantasy_lore.festivals import build as fest
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText, with_article_es
@@ -681,7 +681,7 @@ CASES_18 = [
 def _environment_for(kind) -> fest.Environment:
     """An environment that fits ``kind``: the first token of each group is true."""
     from fantasy_lore.models import Faction, NotablePlace, Person
-    from fantasy_lore.places import ENTRIES
+    from fantasy_lore.places.build import ENTRIES
 
     tags: set[str] = set()
     factions: dict = {}

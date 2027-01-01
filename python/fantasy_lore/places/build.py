@@ -8,13 +8,14 @@ written from the stored data and draws nothing.
 
 import re
 
-from .dice import derived_rng
-from .district_lore import ROLLED, district_paragraphs
-from .i18n import Language, LocalizedText, district_name, upper_first, with_article_es
-from .models import District, NotablePlace, Settlement, SettlementType
-from .pickers import framed
-from .places_names import NAMES
-from .places_text import STORIES, TRAITS
+from ..dice import derived_rng
+from ..i18n import Language, LocalizedText, district_name, upper_first, with_article_es
+from ..models import District, NotablePlace, Settlement, SettlementType
+from ..pickers import framed
+from .districts import ROLLED, district_paragraphs
+from .names import NAMES
+from .stories import STORIES
+from .traits import TRAITS
 
 # How many notable places each type has at most
 PLACE_COUNTS = {
@@ -124,12 +125,14 @@ PREFIXES = {
     "Altar": ("Altar", "Altar"),
     "Altars": ("Altar", "Altar"),
 }
+
 # Cult sites and sacred sites are named with the bare phrase ("The Humble Seed")
 
 # Families whose pools hold the end of a name ("the Quiet Veil"), not a whole name
 TAIL_FAMILIES = ("temple", "shrine")
 
 GROUPS = ("shop", "service", "worship")
+
 HEADING = {Language.EN: "NOTABLE PLACES", Language.ES: "LUGARES DESTACADOS"}
 
 
@@ -229,6 +232,7 @@ OPENING_EN = [
     "{name} is a name worth knowing: {a_kind}.",
     "Nor should {name}, {a_kind}, be forgotten.",
 ]
+
 OPENING_ES = [
     "{name} es {a_kind}.",
     "Cualquier visitante oirá hablar de {name}, {a_kind}.",
@@ -244,6 +248,7 @@ OPENING_ES = [
     "{name} es un nombre que conviene conocer: {a_kind}.",
     "Tampoco hay que olvidar {name}, {a_kind}.",
 ]
+
 # Entries whose name already says what they are ("Shrine of ..."): the opening does not repeat it
 NAMED_OPENING_EN = [
     "The {name} is a place of worship.",
@@ -260,6 +265,7 @@ NAMED_OPENING_EN = [
     "Nor is the {name} to be forgotten.",
     "The faithful gather at the {name}.",
 ]
+
 NAMED_OPENING_ES = [
     "{El} {name} es un lugar de culto.",
     "Cualquier visitante oirá hablar {del} {name}.",
@@ -275,9 +281,12 @@ NAMED_OPENING_ES = [
     "Tampoco hay que olvidar {el} {name}.",
     "Los fieles se reúnen en {el} {name}.",
 ]
+
 FEMININE_PREFIXES = ("Catedral", "Capilla")
+
 # "Then there is ..." cannot open the section
 FIRST_OPENINGS = (0, 1, 2, 4)
+
 # The order of the openings is the settlement's own, so the rule is on the frame itself
 NOT_FIRST = frozenset(
     {
@@ -337,6 +346,7 @@ WHERE_EN = [
     "It is set in {d}.",
     "{D} is where it is.",
 ]
+
 WHERE_ES = [
     "Está en {d}.",
     "Se encuentra en {d}.",
@@ -441,6 +451,7 @@ STAND_EN = [
     "Here one finds {P}.",
     "The district holds {P}.",
 ]
+
 ALSO_EN = [
     "{P} also stands here.",
     "In the same district stands {P}.",
@@ -453,6 +464,7 @@ ALSO_EN = [
     "Another place here is {P}.",
     "You will also find {P} here.",
 ]
+
 STAND_ES = [
     "{P} se alza aquí.",
     "Aquí se encuentra {P}.",
@@ -467,6 +479,7 @@ STAND_ES = [
     "Aquí se halla {P}.",
     "El distrito acoge {P}.",
 ]
+
 ALSO_ES = [
     "También se alza aquí {P}.",
     "En el mismo distrito está {P}.",

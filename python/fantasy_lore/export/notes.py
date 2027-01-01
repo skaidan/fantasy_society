@@ -13,7 +13,6 @@ from dataclasses import dataclass, replace
 
 from ..around import HEADING as AROUND_HEADING
 from ..around import detail_lines
-from ..district_lore import KIND_EN, KIND_ES, flavour_of
 from ..faction_lore import FULL_HEADING as FACTION_HEADING
 from ..faction_lore import (
     KIND_LABEL,
@@ -34,7 +33,7 @@ from ..models import Faction, Notice, Person, Relation, Settlement
 from ..notices import HEADING as NOTICES_HEADING
 from ..notices import signed_line, text_of, where_line
 from ..pickers import settlement_key
-from ..places import districts_with_places
+from ..places import KIND_EN, KIND_ES, districts_with_places, flavour_of
 from ..report import Fields, Items, Lore, Source, lore_groups, master_parts
 from ..society_lore import FULL_HEADING as PEOPLE_HEADING
 from ..society_lore import KINSHIP_WORD, ROLE_NAME, STANDING_NAME, person_paragraph

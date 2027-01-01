@@ -12,7 +12,7 @@ from fantasy_lore import EnclaveGenerator, SettlementType, faction_lore, tables
 from fantasy_lore import society_factions as sf
 from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS
 from fantasy_lore.faction_names import NAMES
-from fantasy_lore.festivals import festivals_section
+from fantasy_lore.festivals.build import festivals_section
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText, contract_es
 from fantasy_lore.models import Entry, Faction, Person, Settlement

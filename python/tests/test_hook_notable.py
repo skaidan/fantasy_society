@@ -10,7 +10,7 @@ from fantasy_lore.hook_notable import NOTABLE, place_of, place_slots
 from fantasy_lore.hooks import CATALOG, PLACE_LIMIT, generate_hooks
 from fantasy_lore.i18n import Language, LocalizedText, with_article_es
 from fantasy_lore.models import NotablePlace
-from fantasy_lore.places import ENTRIES, PREFIXES, _name_pair, family_of
+from fantasy_lore.places.build import ENTRIES, PREFIXES, _name_pair, family_of
 
 SEEDS = range(1, 61)
 FAMILIES = {t.place_family for t in NOTABLE}

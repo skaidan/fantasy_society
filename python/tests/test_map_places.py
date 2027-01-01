@@ -20,7 +20,7 @@ from fantasy_lore.maps.places import (
     rule_for,
 )
 from fantasy_lore.pickers import settlement_key
-from fantasy_lore.places import (
+from fantasy_lore.places.build import (
     ENTRIES,
     NEVER_NOTABLE,
     districts_with_places,

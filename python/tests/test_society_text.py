@@ -13,7 +13,8 @@ from fantasy_lore.enclave import _hide_factions, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
-from fantasy_lore.places_text import STORIES, TRAITS
+from fantasy_lore.places.stories import STORIES
+from fantasy_lore.places.traits import TRAITS
 from fantasy_lore.society import agree
 from fantasy_lore.society_constraints import CONSTRAINTS, constrained_texts
 from fantasy_lore.society_family import ALONE_REASONS

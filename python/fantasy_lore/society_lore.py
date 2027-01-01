@@ -7,7 +7,6 @@ Templates use ``<name>``-style slots and ``{masculine|feminine}`` marks for what
 gender of the person (English pronouns, Spanish articles and clitics).
 """
 
-from .district_lore import ROLLED
 from .glance import glance_line, glance_lines
 from .i18n import (
     NUMBERS_EN,
@@ -21,7 +20,7 @@ from .i18n import (
 )
 from .models import Family, FamilyMember, Person, Settlement
 from .pickers import framed, settlement_key
-from .places import place_ref
+from .places import ROLLED, place_ref
 from .report import Item, Items, Section
 from .society import agree
 

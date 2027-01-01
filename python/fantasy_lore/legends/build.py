@@ -3,13 +3,13 @@
 Every notable place of a settlement has a legend: what happened there, what people
 say about it now and, for the game master, what is really so. A legend is a *skeleton* of six
 independent pieces (origin, actor, object, outcome, saying, truth) written as bilingual templates
-with conditions (``legend_pieces``, ``legend_pieces_a`` to ``_c``); this module reads what the
+with conditions (``legends.pieces``); this module reads what the
 finished settlement is, picks the skeleton of each place, writes it and builds the sections.
 ``docs/LOCAL_LEGENDS.md`` tells the design and the guarantee of low repetition.
 
 The choice runs after everything else is final (the society, the places, the festivals) and uses
 no random stream that another part reads: the skeleton of a slot is a pure function of the key of
-its world (or of the settlement, standing alone) and of the slot (``legend_space``), so a version
+its world (or of the settlement, standing alone) and of the slot (``legends.space``), so a version
 before 19 never gets here and no older draw moves.
 """
 
@@ -23,13 +23,11 @@ from contextvars import ContextVar
 from dataclasses import dataclass
 from functools import lru_cache
 
-from . import legend_pieces_a, legend_pieces_b, legend_pieces_c
-from . import legend_space as space
-from .dice import derived_rng
-from .faction_agreement import agreed, grammar
-from .festivals import Environment, environment
-from .hook_notable import place_slots
-from .i18n import (
+from ..dice import derived_rng
+from ..faction_agreement import agreed, grammar
+from ..festivals import Environment, environment
+from ..hook_notable import place_slots
+from ..i18n import (
     LANGUAGES,
     Language,
     LocalizedText,
@@ -38,41 +36,58 @@ from .i18n import (
     upper_first,
     with_article_es,
 )
-from .legend_pieces import TABLES, Piece, parse_pieces
-from .models import Legend, NotablePlace, Settlement
-from .pickers import settlement_key, stable_pick
-from .places import family_of
-from .report import Item, Items, Section
-from .world import using_towns_of
+from ..models import Legend, NotablePlace, Settlement
+from ..pickers import settlement_key, stable_pick
+from ..places import family_of
+from ..report import Item, Items, Section
+from ..world import using_towns_of
+from . import pieces as legend_pieces_a
+from . import pieces as legend_pieces_b
+from . import pieces as legend_pieces_c
+from . import space
+from .pieces import TABLES, Piece, parse_pieces
 
 PLACE_SLOTS = 6  # the most notable places of a settlement (a capital): slots of a burg
+
 WANDER_SHARE = 0.03  # at most this share of the burgs of a world tell a wandering legend
 
 HEADING = {Language.EN: "LOCAL LEGENDS", Language.ES: "LEYENDAS LOCALES"}
+
 TRUTH_HEADING = {Language.EN: "LEGEND TRUTHS", Language.ES: "VERDAD DE LAS LEYENDAS"}
+
 TRUTH_NOTE = {
     Language.EN: "what is really behind the local legends",
     Language.ES: "lo que hay de verdad tras las leyendas locales",
 }
+
 SAYS = {Language.EN: "Told today:", Language.ES: "Hoy se dice:"}
+
 ALSO = {
     Language.EN: "They tell the same story in {name}.",
     Language.ES: "También la cuentan en {name}.",
 }
 
 ORIGINS: list[Piece] = parse_pieces("origin", legend_pieces_a.ORIGINS)
+
 ACTORS: list[Piece] = parse_pieces("actor", legend_pieces_a.ACTORS)
+
 OBJECTS: list[Piece] = parse_pieces("object", legend_pieces_b.OBJECTS)
+
 OUTCOMES: list[Piece] = parse_pieces("outcome", legend_pieces_b.OUTCOMES)
+
 SAYINGS: list[Piece] = parse_pieces("saying", legend_pieces_c.SAYINGS)
+
 TRUTHS: list[Piece] = parse_pieces("truth", legend_pieces_c.TRUTHS)
+
 POOLS: tuple[list[Piece], ...] = (ORIGINS, ACTORS, OBJECTS, OUTCOMES, SAYINGS, TRUTHS)
 
 # What the full volume of the design holds (``docs/LOCAL_LEGENDS.md``)
 TARGETS = (50, 30, 60, 30, 40, 25)
 
 _SLOT = re.compile(r"<([a-z_0-9]+)>")
+
 _ARTICLES = ("the", "el", "la", "los", "las")
+
 _SENTENCE_END = re.compile(r"(?<=[.!?]) ")
 
 # The world a settlement belongs to, as (its key, the id of the burg); set around a whole-world run
@@ -207,7 +222,7 @@ def choose(
 ) -> tuple[int, ...]:
     """The positions of the six pieces of the legend of ``slot`` in the world ``key``.
 
-    A lane of the space belongs to the slot (see ``legend_space``); the stream of the slot draws
+    A lane of the space belongs to the slot (see ``legends.space``); the stream of the slot draws
     inside it until a skeleton whose six pieces fit the place comes up, then reads the whole lane
     for one. A lane with none (the tables are too small for the place) gives the skeleton with
     the fewest pieces that do not fit. ``used`` holds the pieces (table, position) that the other

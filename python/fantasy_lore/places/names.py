@@ -5,10 +5,11 @@ article and agreement are always right ("El Yunque Frío", "La Jarra Afortunada"
 of a pool is the same name in both languages.
 """
 
-from .i18n import NUMBERS_EN, NUMBERS_ES, article_es
+from ..i18n import NUMBERS_EN, NUMBERS_ES, article_es
 
 # noun: (English, Spanish, gender); a plural noun: (English plural, Spanish plural, gender)
 Noun = tuple[str, str, str]
+
 # adjective: (English, Spanish masculine, Spanish feminine)
 Adj = tuple[str, str, str]
 
@@ -250,6 +251,7 @@ _RITE_NOUNS: list[Noun] = [
     ("Hand", "Mano", "f"),
     ("Veil", "Velo", "m"),
 ]
+
 _RITE_PLURALS: list[Noun] = [
     ("Candles", "Velas", "f"),
     ("Bells", "Campanas", "f"),
@@ -257,7 +259,9 @@ _RITE_PLURALS: list[Noun] = [
     ("Stones", "Piedras", "f"),
     ("Stars", "Estrellas", "f"),
 ]
+
 NAMES["temple"] = tails(_RITE_NOUNS, COMMON_ADJECTIVES[:6], _RITE_PLURALS)
+
 NAMES["shrine"] = tails(_RITE_NOUNS[3:], COMMON_ADJECTIVES[2:], _RITE_PLURALS)
 
 NAMES["grove"] = adjective_names(

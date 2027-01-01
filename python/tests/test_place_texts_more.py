@@ -6,8 +6,8 @@ import re
 from test_notable_places import FORBIDDEN_EN, FORBIDDEN_ES
 
 from fantasy_lore import EnclaveGenerator
-from fantasy_lore.places_text import STORIES, TRAITS
-from fantasy_lore.places_text_8 import STORIES_8, TRAITS_8
+from fantasy_lore.places.stories import STORIES, STORIES_8
+from fantasy_lore.places.traits import TRAITS, TRAITS_8
 
 SYSTEM = EnclaveGenerator()
 FAMILIES = sorted(TRAITS)

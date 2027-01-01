@@ -7,12 +7,12 @@ Spanish, so the article of a rolled name ("el puerto") needs no contraction or a
 
 from random import Random
 
-from .district_lore import ROLLED
 from .hook_more_places import extend
 from .hook_types import HookTemplate, Slots, hook, kinds, say, when
 from .i18n import Language, district_name, lower_first
 from .models import CapitalDetails, District, Settlement
 from .models import SettlementType as T
+from .places import ROLLED
 
 
 def _mid_name(district: District, language: Language) -> str:

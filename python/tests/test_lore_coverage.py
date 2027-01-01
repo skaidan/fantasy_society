@@ -16,13 +16,14 @@ from typing import Any
 import pytest
 from support import PROFILES, generate
 
-from fantasy_lore import EnclaveGenerator, SettlementType, district_lore, faction_lore, society_lore
-from fantasy_lore import places as places_module
+from fantasy_lore import EnclaveGenerator, SettlementType, faction_lore, society_lore
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
 from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
 from fantasy_lore.pickers import settlement_key
+from fantasy_lore.places import build as places_module
+from fantasy_lore.places import districts as district_lore
 from fantasy_lore.prose import en as prose_en
 from fantasy_lore.prose import es as prose_es
 from fantasy_lore.prose import variants as prose_more

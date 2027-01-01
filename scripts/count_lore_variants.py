@@ -44,12 +44,12 @@ from typing import Any, ClassVar
 import fantasy_lore
 from fantasy_lore import dice, tables
 from fantasy_lore.city_profile import load_city_profile
-from fantasy_lore.district_lore import district_paragraphs
 from fantasy_lore.enclave import EnclaveGenerator
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Person, Settlement, SettlementType
+from fantasy_lore.places.districts import district_paragraphs
 from fantasy_lore.world.lore import world_paragraph
 from fantasy_lore.world.ties import PlanEntry, Town, make_plan, make_town, ties_of
 
@@ -739,30 +739,30 @@ def pools() -> list[Pool]:
             "hooks",
         ),
         Pool(
-            "places_names",
+            "places.names",
             "NAMES",
             f"{own} 'places'",
             "family; not used; no shared word",
             "keyed",
         ),
-        Pool("places_text", "TRAITS", f"{own} 'places'", "family of the place", "keyed"),
-        Pool("places_text", "STORIES", f"{own} 'places'", "family of the place", "keyed"),
+        Pool("places.traits", "TRAITS", f"{own} 'places'", "family of the place", "keyed"),
+        Pool("places.stories", "STORIES", f"{own} 'places'", "family of the place", "keyed"),
         Pool(
-            "district_lore",
+            "places.districts",
             "BODIES",
             "counted: first unused",
             "kind and wealth of the district",
             "keyed",
         ),
-        Pool("places", "OPENING_EN", f"counted: place number{order}", "kind of place", "lists"),
+        Pool("places.build", "OPENING_EN", f"counted: place number{order}", "kind of place", "lists"),
         Pool(
-            "places",
+            "places.build",
             "NAMED_OPENING_EN",
             f"counted: place number{order}",
             "temples and shrines",
             "lists",
         ),
-        Pool("places", "WHERE_EN", f"counted: place number{order}", "has a district", "lists"),
+        Pool("places.build", "WHERE_EN", f"counted: place number{order}", "has a district", "lists"),
         Pool("society_lore", "OPENINGS_EN", f"counted: person number{order}", "none", "lists"),
         Pool("society_lore", "TRAIT_EN", f"counted: person number{order}", "none", "lists"),
         Pool("society_lore", "WANT_EN", f"counted: person number{order}", "none", "lists"),
@@ -785,8 +785,8 @@ def pools() -> list[Pool]:
             "faction_lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
         ),
         Pool("society_lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
-        Pool("places", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
-        Pool("places", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
+        Pool("places.build", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
+        Pool("places.build", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
         Pool(
             "world.ties_text",
             "WORDINGS",

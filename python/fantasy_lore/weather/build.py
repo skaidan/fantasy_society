@@ -21,8 +21,7 @@ from functools import cache
 
 from ..around import tags_of as around_tags
 from ..dice import derived_rng
-from ..festival_kinds import SEASONS
-from ..festivals import SEASON_NAME
+from ..festivals import SEASON_NAME, SEASONS
 from ..i18n import (
     Language,
     LocalizedText,

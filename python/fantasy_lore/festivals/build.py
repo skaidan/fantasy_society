@@ -1,7 +1,7 @@
 """Festivals and customs: the choice, the words and the sections.
 
 Every settlement keeps two to four festivals a year and one to three local
-customs. The kinds are in ``festival_kinds_*`` and ``custom_kinds_*`` (see ``festival_kinds``);
+customs. The kinds are in ``festival_kinds_*`` and ``custom_kinds_*`` (see ``festivals.kinds``);
 this module reads what the finished settlement is (``environment``), keeps the kinds that fit it,
 chooses among them and writes the sections of the lore, the full report and the game master.
 
@@ -17,70 +17,85 @@ import random
 import re
 from dataclasses import dataclass, field
 
-from . import (
-    custom_kinds_a,
-    custom_kinds_b,
-    custom_kinds_c,
-    festival_kinds_a,
-    festival_kinds_b,
-    festival_kinds_c,
-    festival_kinds_d,
+from ..dice import derived_rng
+from ..faction_agreement import agreed, grammar
+from ..hook_notable import place_slots
+from ..i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, with_article_es
+from ..lore_blocks import pairs
+from ..models import Custom, Faction, Festival, NotablePlace, Person, Settlement, SettlementType
+from ..pickers import framed, settlement_key, stable_pick
+from ..places import family_of
+from ..report import Item, Items, Section
+from ..world import using_towns_of
+from .customs import CUSTOMS_ANY, CUSTOMS_FAITH, CUSTOMS_LAND
+from .kinds import (
+    FESTIVALS_FACTION,
+    FESTIVALS_LAND,
+    FESTIVALS_TRADE,
+    FESTIVALS_YEAR,
+    SEASONS,
+    CustomKind,
+    FestivalKind,
+    parse_customs,
+    parse_festivals,
 )
-from .dice import derived_rng
-from .faction_agreement import agreed, grammar
-from .festival_kinds import SEASONS, CustomKind, FestivalKind, parse_customs, parse_festivals
-from .hook_notable import place_slots
-from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, with_article_es
-from .lore_blocks import pairs
-from .models import Custom, Faction, Festival, NotablePlace, Person, Settlement, SettlementType
-from .pickers import framed, settlement_key, stable_pick
-from .places import family_of
-from .report import Item, Items, Section
-from .world import using_towns_of
 
 _SLOT = re.compile(r"<([a-z_]+)>")
 
 HEADING = {Language.EN: "FESTIVALS AND CUSTOMS", Language.ES: "FIESTAS Y COSTUMBRES"}
+
 FESTIVALS_LABEL = {Language.EN: "Festivals", Language.ES: "Fiestas"}
+
 CUSTOMS_LABEL = {Language.EN: "Customs", Language.ES: "Costumbres"}
+
 HOOKS_HEADING = {Language.EN: "FESTIVAL HOOKS", Language.ES: "GANCHOS DE LAS FIESTAS"}
+
 HOOKS_NOTE = {
     Language.EN: "what may go wrong at the festivals this year",
     Language.ES: "lo que puede torcerse en las fiestas este año",
 }
+
 SEASON_NAME = {
     Language.EN: {"spring": "spring", "summer": "summer", "autumn": "autumn", "winter": "winter"},
     Language.ES: {
         "spring": "primavera", "summer": "verano", "autumn": "otoño", "winter": "invierno",
     },
 }  # fmt: skip
+
 THIS_YEAR = {Language.EN: "This year", Language.ES: "Este año"}
 
 T = SettlementType
+
 # (least, most) festivals and customs of a settlement, by type; a hamlet-sized village has fewer
 FESTIVAL_COUNT: dict[SettlementType, tuple[int, int]] = {
     T.VILLAGE: (2, 3), T.TRADING_POST: (2, 3), T.FORTIFICATION: (2, 2), T.VILLA: (3, 3),
     T.CITY: (3, 4), T.CAPITAL: (4, 4),
 }  # fmt: skip
+
 CUSTOM_COUNT: dict[SettlementType, tuple[int, int]] = {
     T.VILLAGE: (1, 2), T.TRADING_POST: (1, 2), T.FORTIFICATION: (1, 2), T.VILLA: (2, 2),
     T.CITY: (2, 3), T.CAPITAL: (3, 3),
 }  # fmt: skip
+
 HAMLET_SIZES = ("Tiny", "Small")  # the sizes of a village that make it a hamlet
+
 HAMLET_FESTIVALS = (2, 2)
+
 HAMLET_CUSTOMS = (1, 1)
+
 HOOK_CHANCE = 0.6  # the share of festivals that carry a hook
 
 FESTIVALS: list[FestivalKind] = [
-    *parse_festivals(festival_kinds_a.BLOCK),
-    *parse_festivals(festival_kinds_b.BLOCK),
-    *parse_festivals(festival_kinds_c.BLOCK),
-    *parse_festivals(festival_kinds_d.BLOCK),
+    *parse_festivals(FESTIVALS_YEAR),
+    *parse_festivals(FESTIVALS_LAND),
+    *parse_festivals(FESTIVALS_TRADE),
+    *parse_festivals(FESTIVALS_FACTION),
 ]
+
 CUSTOMS: list[CustomKind] = [
-    *parse_customs(custom_kinds_a.BLOCK),
-    *parse_customs(custom_kinds_b.BLOCK),
-    *parse_customs(custom_kinds_c.BLOCK),
+    *parse_customs(CUSTOMS_ANY),
+    *parse_customs(CUSTOMS_LAND),
+    *parse_customs(CUSTOMS_FAITH),
 ]
 
 # The patrons that a festival may name when the world gives no deity: English || Spanish (the
@@ -139,7 +154,6 @@ the Smiling Debtor || el Deudor Sonriente
 """,
 )
 
-
 # -- what the settlement is --------------------------------------------------------------------
 
 LOCATION_TAGS: dict[str, tuple[str, ...]] = {
@@ -169,6 +183,7 @@ LOCATION_TAGS: dict[str, tuple[str, ...]] = {
     "Crossroads": ("crossroads", "travel"),
     "Border Control": ("border",),
 }
+
 BIOME_TAGS: dict[str, tuple[str, ...]] = {
     "Marine": ("water",),
     "Hot desert": ("desert", "hot"),
@@ -184,6 +199,7 @@ BIOME_TAGS: dict[str, tuple[str, ...]] = {
     "Glacier": ("tundra", "cold"),
     "Wetland": ("swamp", "wet"),
 }
+
 # The label of the specialty (a village's production, a villa's focus...) -> what it lives from
 SPECIALTY_TAGS: dict[str, tuple[str, ...]] = {
     "Agriculture": ("farm",), "Livestock": ("herd",), "Mining": ("mine",), "Forestry": ("wood",),
@@ -199,6 +215,7 @@ SPECIALTY_TAGS: dict[str, tuple[str, ...]] = {
     "Hospitality": ("inn",), "Information hub": ("trade",), "Connections": ("trade",),
     "Unscrupulous contractors": ("crime",),
 }  # fmt: skip
+
 TYPE_TAGS: dict[SettlementType, tuple[str, ...]] = {
     T.VILLAGE: ("village", "rural"),
     T.TRADING_POST: ("post", "trade", "travel"),
@@ -207,6 +224,7 @@ TYPE_TAGS: dict[SettlementType, tuple[str, ...]] = {
     T.CAPITAL: ("capital", "urban", "big"),
     T.FORTIFICATION: ("fort", "war"),
 }
+
 GOVERNMENT_TAGS = (
     ("theocra", "theocracy"),
     ("monarch", "monarchy"),
@@ -382,6 +400,7 @@ The people follow the lead of <who> on that day. || Ese día la gente sigue lo q
 <who> is the one who gives the signal to begin. || Quien da la señal de comienzo es <who>.
 """,
 )
+
 LEAD_FACTION = pairs(
     """
 It is organised by <fac>. || Corre a cargo <fac_de>.
@@ -392,6 +411,7 @@ It opens with a ceremony of <fac>. || <fac> <f:abre|abren> los actos con su cere
 The order of the day is set by <fac>. || <fac> <f:fija|fijan> el orden de la jornada.
 """,
 )
+
 LEAD_RULER = pairs(
     """
 <who>, who rules <town>, opens it in person. || <who>, que gobierna <town>, <n:lo|la|los|las> abre en persona.

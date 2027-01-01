@@ -27,7 +27,9 @@ from functools import lru_cache
 from math import isqrt, prod
 
 LANES = 1 << 20  # the number of slots that can be told apart (a world of 174,762 burgs of 6 places)
+
 _MASK64 = (1 << 64) - 1
+
 ROUNDS = 6
 
 

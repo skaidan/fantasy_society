@@ -13,7 +13,8 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass, field
 
-from ..festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
+from ..festivals import SEASON_NAME, SPECIALTY_TAGS, environment
+from ..festivals.build import _hamlet
 from ..i18n import Language, LocalizedText, district_name, upper_first
 from ..maps import lacks
 from ..models import Currency, District, Market, Price, Prices, Settlement, SettlementType
