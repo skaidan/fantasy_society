@@ -383,6 +383,36 @@ LA FE
     Clero: Los ritos figuran en el cuadrante como un servicio más, y los veteranos echan una mano. Sirve aquí: Halbren Skarmoor (capellán). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso.
     La fe y la gente: Quien gobierna se apoya en la fe: los bandos se leen desde su umbral. Una campana nueva lleva el nombre del donante en letras mayores que la bendición. Los mejores sitios en los ritos se dan por rango y no por llegada.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (raro): Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada.
+    - 2 (tranquilo): Un barbero afeita a un cliente en plena calle y le cuenta la vida de todos los vecinos. ¿Se paran a escuchar?
+    - 3 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    - 4 (tranquilo): Un vendedor ambulante pregona envueltos a la ceniza de perca a la sartén y da a probar a quien parece indeciso.
+    - 5 (tranquilo): Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido trabajar por un jornal durante el día de la Lectura de los Ahogados.»
+    - 6 (tranquilo): Unos reclutas hacen mal la instrucción en el patio y un sargento busca voluntarios que les enseñen.
+    - 7 (peligro): Un perro con espuma en la boca dobla la esquina al trote.
+    - 8 (tranquilo): Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios.
+    Calles de noche (d8):
+    - 1 (problema): La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan.
+    - 2 (tranquilo): Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave.
+    - 3 (raro): Alguien ha dejado en un cruce un plato tapado de sopa de pescado ahumado al estilo de Durnwatch con dos cucharas.
+    - 4 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+    - 5 (tranquilo): El que vela una carga de incienso paga a un forastero para que vigile mientras da una cabezada.
+    - 6 (problema): Un soldado ausente sin permiso quiere volver escondido entre los personajes.
+    - 7 (tranquilo): Gente del Muro Firme vuelve a casa cantando y se empeña en que los personajes aprendan el estribillo.
+    - 8 (peligro): Una pelea de taberna revienta la puerta, con los bancos por delante.
+    Caminos cercanos (d8):
+    - 1 (tranquilo): Un colmenero que traslada sus colmenas pide que pasen despacio y en silencio.
+    - 2 (raro): Un pastor avisa de que el camino a la Fuente de Nerval está distinto últimamente y no sabe explicar cómo.
+    - 3 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+    - 4 (peligro): En la vereda que lleva a la Poza del Recodo hay huellas recientes y un fardo destripado.
+    - 5 (peligro): Una balsa se deshace en los rápidos con gente encima.
+    - 6 (problema): El vado es más hondo de lo que parece y una mercader paga por pasar sus fardos en seco.
+    - 7 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 8 (tranquilo): A una barquera le falta quien tire de la maroma y perdona el pasaje a quien ayude.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Durnwatch - Colosal bastión de poder de construcción reciente

@@ -624,6 +624,48 @@ LA FE
     - Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en el distrito de Downkey Water.
     - Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la trastienda de una casa particular.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d12):
+    - 1 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+    - 2 (raro): Un anciano asegura que el Ajuste de Cuentas saldrá mal este año y explica qué señal se lo ha dicho.
+    - 3 (raro): Un marinero ofrece un bicho enjaulado por lo que cuesta un pasaje a casa.
+    - 4 (tranquilo): Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados.
+    - 5 (raro): Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta.
+    - 6 (tranquilo): En The Forge, dos talleres compiten por el rótulo más grande y preguntan cuál se lee desde más lejos.
+    - 7 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 8 (raro): Una mujer pide a los personajes que respondan en su nombre al anuncio «Anuncio breve: alguien para jugar» y repartan la ganancia.
+    - 9 (raro): Un forastero pregunta por tercera vez cómo llegar a Altar de la Lluvia Luminosa, cada vez dando un nombre distinto.
+    - 10 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+    - 11 (tranquilo): Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos.
+    - 12 (tranquilo): Un viajero perdido, con un plano inútil, pregunta por una casa que ardió hace años.
+    Calles de noche (d12):
+    - 1 (raro): En Iron Court, una casa grande tiene todas las ventanas encendidas y no sale de ella ni un ruido.
+    - 2 (tranquilo): Vumarra Valvard, mariscal de la guardia, no puede dormir e invita a compartir una jarra a quien ande cerca.
+    - 3 (raro): Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla.
+    - 4 (tranquilo): Un velatorio se desborda a la calle y los dolientes ponen un vaso en la mano a quien pasa.
+    - 5 (raro): Alguien llama a las puertas, pregunta por quien nunca vivió allí y apunta algo.
+    - 6 (tranquilo): Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama.
+    - 7 (tranquilo): En la Mula Orgullosa están cerrando tarde y ofrecen las sobras a quien ayude con los bancos.
+    - 8 (raro): La luna descubre una figura sentada en un caballete de tejado, muy quieta, con un hato.
+    - 9 (tranquilo): En The Forge, unos oficiales celebran una obra maestra terminada y exigen que la admiren ya.
+    - 10 (problema): Han pintado en un muro un insulto contra Romian Beliefs, y quien pasa tiene las manos manchadas.
+    - 11 (tranquilo): En West Underhill, el zapatero, la cocinera y el huésped de arriba comparten brasero y hacen sitio.
+    - 12 (tranquilo): Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro.
+    Caminos cercanos (d12):
+    - 1 (tranquilo): Una familia que se muda con todo encima pregunta cómo la recibirán en Underhill.
+    - 2 (peligro): Unos bandoleros cortan el paso por delante y por detrás.
+    - 3 (peligro): El borde del camino se hunde y arrastra a un compañero de viaje.
+    - 4 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+    - 5 (problema): Las sanguijuelas y la hojarasca honda frenan a todos, y un porteador se sienta y no quiere seguir.
+    - 6 (tranquilo): Los vecinos salen a recoger lo necesario para la Noche del Fuego de Colores y reclutan a quien pasa.
+    - 7 (problema): Los cobradores abren todos los sacos a la entrada, incluido uno que su dueño prefiere cerrado.
+    - 8 (tranquilo): Un caminante que viene del Molino del Haya Hueca cuenta las novedades a cambio de algo de comer.
+    - 9 (problema): Un guía muy amable ofrece un atajo con demasiado entusiasmo.
+    - 10 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 11 (tranquilo): Delric Skelmar, deán, vuelve a pie hacia Underhill y agradece la compañía.
+    - 12 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Underhill

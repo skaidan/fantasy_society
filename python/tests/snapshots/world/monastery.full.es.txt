@@ -428,6 +428,42 @@ LA FE
     Otras creencias:
     - Las parteras guardan para los partos unas palabras antiguas que el clero nunca aprobó. Se reúnen en la Arboleda de los Carboneros.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d10):
+    - 1 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+    - 2 (tranquilo): Un viajero perdido, con un plano inútil, pregunta por una casa que ardió hace años.
+    - 3 (tranquilo): Lavenne Tirdorn, custodia, anda por la calle preguntando por un perro perdido y se acordará de quien ayude.
+    - 4 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+    - 5 (tranquilo): Ensayan la procesión para el Día Callado y faltan dos que carguen las andas.
+    - 6 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+    - 7 (raro): Alguien del Cincel Blanco ofrece una moneda por saber con quién han hablado los personajes esta mañana.
+    - 8 (problema): Ha desaparecido lo recaudado para el Día de la Abuela Ceniza y los vecinos miran mal a los de fuera.
+    - 9 (tranquilo): Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas.
+    - 10 (problema): Unos chavales vuelcan un puesto a propósito mientras un compinche se lleva la recaudación. ¿A cuál atrapan?
+    Calles de noche (d10):
+    - 1 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+    - 2 (tranquilo): Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave.
+    - 3 (problema): Kalvira Yarrin, rastreadora, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo.
+    - 4 (tranquilo): Un joven ensaya una serenata bajo la ventana equivocada y pide antes una opinión sincera.
+    - 5 (peligro): Tres encapuchados cierran las salidas de un callejón y piden amablemente todo lo que lleven.
+    - 6 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+    - 7 (problema): Unos ladrones en un tejado bajo susurran a quien pasa que siga andando, y le tiran una moneda.
+    - 8 (raro): Una luz se mueve dentro de la Rueda Polvorienta, mucho después del cierre.
+    - 9 (tranquilo): El que vela una carga de armas paga a un forastero para que vigile mientras da una cabezada.
+    - 10 (problema): La ronda acusa a los personajes de saltarse esta norma: «Ningún forastero puede vender al menudeo sin licencia del Cincel Blanco.» ¿Pagan, discuten o corren?
+    Caminos cercanos (d10):
+    - 1 (raro): Se cruzan con Neresse Uskovel, juglaresa, sin recado que lo explique, y la excusa es floja.
+    - 2 (raro): Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más.
+    - 3 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+    - 4 (peligro): En la vereda que lleva al Revolcadero del Hilo Rojo hay huellas recientes y un fardo destripado.
+    - 5 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 6 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+    - 7 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 8 (raro): Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Vigdiszar.
+    - 9 (problema): Un carromato de velas ha volcado y la gente de los campos se sirve a manos llenas.
+    - 10 (raro): Un desconocido del camino ya sabe del anuncio «Sin prisa: un hallazgo» y ofrece más por dejarlo estar.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar

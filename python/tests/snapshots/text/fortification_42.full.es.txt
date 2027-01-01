@@ -395,6 +395,36 @@ LA FE
     Otras creencias:
     - Los del Libro Cerrado custodian un texto santo que ninguno ha abierto. Se reúnen en la trastienda de una casa particular.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (tranquilo): Un guardia con un pie dolorido pide a los personajes que lleven un recado a su mujer.
+    - 2 (raro): El río ha dejado en la orilla una silla tallada, seca y entera.
+    - 3 (tranquilo): Los cocineros de la guarnición venden el pan de ayer por la poterna, contra las órdenes.
+    - 4 (raro): Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto.
+    - 5 (tranquilo): Unos aprendices doblan una esquina con una viga larga y piden a alguien que detenga el paso.
+    - 6 (tranquilo): Alguien regala gatitos de una cesta y no acepta un no.
+    - 7 (problema): Un comprador jura que lo que le han vendido como queso de vaca de tinaja le ha sentado mal, y la vendedora mira a los personajes.
+    - 8 (problema): Un predicador de una fe menor se burla de la Casa de Berreth en una esquina y ya hay quien recoge piedras.
+    Calles de noche (d8):
+    - 1 (raro): Naldo Rangard, fabricante de cotas de malla, pasa con un farol tapado y pide que nadie diga haber coincidido.
+    - 2 (tranquilo): Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama.
+    - 3 (tranquilo): Dos viejos amigos que se despiden por quinta vez piden que alguien decida dónde vive cada cual.
+    - 4 (peligro): Un candil volcado en un pajar prende la paja y las llamas buscan el techo.
+    - 5 (raro): Alguien se salta sin disimulo la norma «En el día sagrado no se compra ni se vende.» amparado en la oscuridad y pide que vigilen.
+    - 6 (problema): La cita de esta noche por el anuncio «Cosa de poca monta: alguien para jugar» se ha torcido y una de las partes huye hacia aquí.
+    - 7 (peligro): El agua sube contra las puertas bajas y sus habitantes siguen dormidos.
+    - 8 (tranquilo): Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave.
+    Caminos cercanos (d8):
+    - 1 (problema): Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo.
+    - 2 (tranquilo): Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude.
+    - 3 (tranquilo): Dos jóvenes que van en sentido contrario piden que nadie diga que los han visto.
+    - 4 (raro): Se cruzan con Keldan Grenness, teniente, sin recado que lo explique, y la excusa es floja.
+    - 5 (problema): Gente del Tambor Gris para a los viajeros en el camino y registra la carga.
+    - 6 (tranquilo): Un caminante que viene del Pozo de la Mano Blanca cuenta las novedades a cambio de algo de comer.
+    - 7 (problema): Un grupo que salió a cumplir el anuncio «Se pide ayuda: trabajo para gente callada» está en apuros y pide auxilio a voces.
+    - 8 (tranquilo): Un colmenero que traslada sus colmenas pide que pasen despacio y en silencio.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Skarnward - Fortificación consolidada de larga data

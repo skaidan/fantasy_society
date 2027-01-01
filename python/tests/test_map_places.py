@@ -218,6 +218,7 @@ def test_the_counts_do_not_change_the_rest_of_the_settlement():
                     "around",
                     "weather",
                     "faith",
+                    "encounters",
                 ):
                     continue  # the homes of the keepers can follow their places; the text tells it
                 assert a[key] == b[key], (name, stype, key)

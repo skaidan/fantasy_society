@@ -418,6 +418,36 @@ LA FE
     Otras creencias:
     - Carreteros de lejos honran a un espíritu del camino con una cinta en el eje. Se reúnen en la trastienda de una casa particular.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (tranquilo): Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados.
+    - 2 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+    - 3 (tranquilo): Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Nadie puede dar un golpe durante el Día de la Rueda: las viejas rencillas esperan.»
+    - 4 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+    - 5 (tranquilo): Gente del Libro Firme reparte pan y, de momento, no pide nada a cambio.
+    - 6 (tranquilo): Un barbero afeita a un cliente en plena calle y le cuenta la vida de todos los vecinos. ¿Se paran a escuchar?
+    - 7 (tranquilo): Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Un muelle de piedra sustituyó a las viejas tablas, y empezaron a atracar barcos mayores.» Otra dice que no fue así.
+    - 8 (raro): Una mujer pide a los personajes que respondan en su nombre al anuncio «Sobre un día de rogativas» y repartan la ganancia.
+    Calles de noche (d8):
+    - 1 (raro): Se disuelve una reunión de la Vela Callada y alguien olvida un morral en un escalón.
+    - 2 (raro): Un bebedor sentado en un umbral jura que su familia sabe la verdad sobre aquello de «Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy.»
+    - 3 (raro): A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Se ofrece trabajo: gente para la próxima caravana»
+    - 4 (raro): Una voz desde un sumidero pregunta con educación qué calle es esta.
+    - 5 (tranquilo): Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave.
+    - 6 (raro): Un hombre cava bajo un umbral y ofrece un tercio de lo que salga a quien vigile.
+    - 7 (tranquilo): Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana.
+    - 8 (problema): Unos fardos esquivan de noche el puesto del peaje y un porteador pide a los personajes que miren a otro lado.
+    Caminos cercanos (d8):
+    - 1 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 2 (problema): Un carretero repite el aviso de la temporada (verano): «Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.» ¿Esperar o seguir?
+    - 3 (problema): Un grupo que salió a cumplir el anuncio «Se pide ayuda: una carta que nadie debe ver» está en apuros y pide auxilio a voces.
+    - 4 (problema): Una caravana lleva dos días parada porque no se decide a quién toca ir delante.
+    - 5 (tranquilo): Una pareja con una carretilla llena de quesos, trastos y una abuela pide un empujón en la cuesta.
+    - 6 (tranquilo): Los vecinos salen a recoger lo necesario para el Día de la Rueda y reclutan a quien pasa.
+    - 7 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+    - 8 (problema): Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +0

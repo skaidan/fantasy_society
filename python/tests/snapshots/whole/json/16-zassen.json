@@ -3411,6 +3411,283 @@
       ]
     }
   ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone greets a character warmly by a name that is not theirs and hands over a parcel.",
+            "es": "Alguien saluda con cariño a un personaje por un nombre que no es el suyo y le entrega un paquete."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours clear snow from the doors and recruit every idle hand.",
+            "es": "Los vecinos quitan nieve de las puertas y reclutan a todo el que está ocioso."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A woodpile has shrunk in the night and its owner suspects the house opposite.",
+            "es": "Un montón de leña ha menguado durante la noche y su dueño sospecha de la casa de enfrente."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A lost glove has been hung on a post with a note asking its owner to call for soup.",
+            "es": "Alguien ha colgado en un poste un guante perdido con una nota que invita a su dueño a tomar sopa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart loaded with wood is stuck in the way, and its owner pays for shoulders.",
+            "es": "Un carro cargado de madera está atascado en mitad del paso y su dueño paga por hombros."
+          },
+          "tie": "good",
+          "about": {
+            "en": "wood",
+            "es": "madera"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An innkeeper rolls a barrel uphill and offers a free jug for help.",
+            "es": "Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.",
+            "es": "Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Garlands are going up for the Blessing of the Boats, and whoever is tall is put to work.",
+            "es": "Cuelgan adornos para la Bendición de las Barcas y ponen a trabajar a quien sea alto."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Blessing of the Boats",
+            "es": "la Bendición de las Barcas"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.",
+            "es": "Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night stall still ladles marinated potted paste of lamb and gives credit to honest faces.",
+            "es": "Un puesto nocturno aún despacha paté adobado de cordero y fía a las caras honradas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "marinated potted paste of lamb",
+            "es": "paté adobado de cordero"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light moves inside the Careful Seal, long after it closed.",
+            "es": "Una luz se mueve dentro del Sello Cuidadoso, mucho después del cierre."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Careful Seal",
+            "es": "el Sello Cuidadoso"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night watcher at the shrine offers shelter and asks only that the flame not go out.",
+            "es": "Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Posters go up by night, and by the time the paste dries someone is tearing them down.",
+            "es": "De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Lamplighters quarrel over whose street this is, leaving both sides dark.",
+            "es": "Dos faroleros riñen sobre a quién toca la calle y la dejan a oscuras por los dos lados."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A well-dressed stranger asks the date, then the year, and seems upset by the answer.",
+            "es": "Un desconocido bien vestido pregunta el día, luego el año, y la respuesta lo altera."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A tavern brawl bursts through the door, benches first.",
+            "es": "Una pelea de taberna revienta la puerta, con los bancos por delante."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The same tune is whistled from one end of the street and answered from the other.",
+            "es": "Alguien silba una tonada en un extremo de la calle y le contestan desde el otro."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "On the eve of the Night of Names, lamps are set out on the sills, and one keeps being put out.",
+            "es": "En la víspera de la Noche de los Nombres ponen candiles en los alféizares, y uno se apaga una y otra vez."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Night of Names",
+            "es": "la Noche de los Nombres"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A meeting set for tonight about the notice “Who will take it? A patient teacher” has gone wrong, and one side runs this way.",
+            "es": "La cita de esta noche por el anuncio «¿Quién se anima? Maestro con paciencia» se ha torcido y una de las partes huye hacia aquí."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Who will take it? A patient teacher",
+            "es": "¿Quién se anima? Maestro con paciencia"
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Wreckers argue over a chest the tide left, and want a fourth to make the vote.",
+            "es": "Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying grain offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta grano ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "grain",
+            "es": "grano"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wolves keep pace among the trunks and grow bolder toward evening.",
+            "es": "Los lobos caminan a la par entre los troncos y se envalentonan al atardecer."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A milestone has fresh flowers and a plate of food, and no grave in sight.",
+            "es": "Un mojón tiene flores frescas y un plato de comida, sin tumba a la vista."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Basko Zildar, captain of the guard, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Basko Zildar, capitán de la guardia, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Basko Zildar",
+            "es": "Basko Zildar"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A saddled mule waits alone, its saddlebags still buckled.",
+            "es": "Una mula ensillada espera sola, con las alforjas aún cerradas."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A shepherd warns that the way to the Shrine of the Two Keys has been different of late, and cannot say how.",
+            "es": "Un pastor avisa de que el camino a la Ermita de las Dos Llaves está distinto últimamente y no sabe explicar cómo."
+          },
+          "tie": "around",
+          "about": {
+            "en": "the Shrine of the Two Keys",
+            "es": "la Ermita de las Dos Llaves"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman gathering herbs names what the characters should not have touched.",
+            "es": "Una mujer que recoge hierbas les dice qué es lo que no debían haber tocado."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A carter repeats the warning for the season (spring): “A late frost blackens the blossom in one night, and the year's fruit with it.” Wait, or push on?",
+            "es": "Un carretero repite el aviso de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.» ¿Esperar o seguir?"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+            "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+          }
+        }
+      ]
+    }
+  },
   "links": {
     "index": "index.json",
     "nearby": [

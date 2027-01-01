@@ -2542,5 +2542,245 @@
       ]
     }
   ],
-  "coherent": true
+  "coherent": true,
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A man tears down the notice “Now hiring: hands for the next caravan” and hurries off with it. Who wants it unread?",
+            "es": "Un hombre arranca el anuncio «Se contrata: gente para la próxima caravana» y se marcha a toda prisa. ¿Quién no quiere que se lea?"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Now hiring: hands for the next caravan",
+            "es": "Se contrata: gente para la próxima caravana"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “No boat may leave the harbour once the storm flag is up.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Ninguna barca puede salir del puerto con la bandera de temporal izada.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No boat may leave the harbour once the storm flag is up.",
+            "es": "Ninguna barca puede salir del puerto con la bandera de temporal izada."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A scale at a stall is a thumb short, and only the characters seem to have noticed.",
+            "es": "La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A very old woman says she remembers the characters from her girlhood, and describes their clothes.",
+            "es": "Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone of the Faithful Mule offers a coin to learn whom the characters spoke with this morning.",
+            "es": "Alguien de la Mula Fiel ofrece una moneda por saber con quién han hablado los personajes esta mañana."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Faithful Mule",
+            "es": "la Mula Fiel"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "An angry customer stands outside the Curious Comet telling everyone not to go in.",
+            "es": "Un cliente furioso, plantado ante el Cometa Curioso, dice a todos que no entren."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Curious Comet",
+            "es": "el Cometa Curioso"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.",
+            "es": "Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Two buyers each hold a receipt for the same load. One receipt is forged.",
+            "es": "Dos compradores tienen un recibo cada uno por la misma carga. Uno de los dos es falso."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old man with a jar of glowing coals asks to borrow kindling to save his fire.",
+            "es": "Un anciano con un puchero de brasas pide algo de leña menuda para que no se le apague."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A tavern brawl bursts through the door, benches first.",
+            "es": "Una pelea de taberna revienta la puerta, con los bancos por delante."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Gerrin Elmoor, moderator of the commune, hammers on doors looking for help and will not say for what until inside.",
+            "es": "Gerrin Elmoor, moderador de la comuna, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Gerrin Elmoor",
+            "es": "Gerrin Elmoor"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A watcher over a load of cloth pays a stranger to sit up while he dozes.",
+            "es": "El que vela una carga de paño paga a un forastero para que vigile mientras da una cabezada."
+          },
+          "tie": "good",
+          "about": {
+            "en": "cloth",
+            "es": "paño"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "By candlelight someone is writing an answer under the notice “A certain rumour: read this”",
+            "es": "A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Cierto rumor: léase»"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "A certain rumour: read this",
+            "es": "Cierto rumor: léase"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A family is carrying everything it owns away before rent day and asks for a hand and silence.",
+            "es": "Una familia se lleva todo antes de que venza el alquiler y pide ayuda y silencio."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Late arrivals hammer at a full inn and offer to share their food for a corner of anyone's floor.",
+            "es": "Unos viajeros rezagados aporrean una posada llena y comparten su cena a cambio de un rincón."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.",
+            "es": "Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Wreckers argue over a chest the tide left, and want a fourth to make the vote.",
+            "es": "Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Lalvan Lanbrek, cantor, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Lalvan Lanbrek, cantor, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Lalvan Lanbrek",
+            "es": "Lalvan Lanbrek"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A footbridge keeper will not lower the plank until someone settles a wager he has lost.",
+            "es": "El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone hurrying away from Faren's Deep begs the characters not to go there today.",
+            "es": "Alguien que huye del Hondón de Faren ruega a los personajes que hoy no vayan allí."
+          },
+          "tie": "around",
+          "about": {
+            "en": "Faren's Deep",
+            "es": "el Hondón de Faren"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying leather offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta cuero ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "leather",
+            "es": "cuero"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.",
+            "es": "Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old soldier walking home asks to travel along as far as the next roof.",
+            "es": "Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "People of the Fair Copy Society are stopping travellers on the road and searching the loads.",
+            "es": "Gente de la Sociedad de la Copia en Limpio para a los viajeros en el camino y registra la carga."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Fair Copy Society",
+            "es": "la Sociedad de la Copia en Limpio"
+          }
+        }
+      ]
+    }
+  }
 }

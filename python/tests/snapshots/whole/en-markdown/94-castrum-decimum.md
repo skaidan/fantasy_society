@@ -468,6 +468,41 @@ tags: [settlement, fortification]
 - **Clergy:** Rites are held at the change of guard so that every shift can attend one. Serving here: Ibarr Verdolan (bell ringer). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.
 - **Faith and people:** The faith is part of the day like bread: nobody remarks on it, and nobody skips it. People touch the doorframe and murmur before setting out. Shops shut for the holy days without being told.
 
+## ENCOUNTERS
+
+### Streets by day (d8)
+
+- 1 (harmless): A cart loaded with wood is stuck in the way, and its owner pays for shoulders.
+- 2 (trouble): The watch has stopped a visitor under this rule: “No one may sell arms to a stranger without a written permit.” The visitor begs the characters to speak up.
+- 3 (trouble): The gate is held shut for a count of the people inside, and someone near the characters must not be counted.
+- 4 (odd): A funeral passes with only the bearers, and they are arguing about the weight.
+- 5 (odd): The same sentry salutes an empty road at the same hour every day.
+- 6 (trouble): A buyer swears the parsnip roast in a salt crust from a stall has made him ill, and the seller looks to the characters.
+- 7 (harmless): A lost glove has been hung on a post with a note asking its owner to call for soup.
+- 8 (trouble): A man tears down the notice “A favour asked: what people are saying” and hurries off with it. Who wants it unread?
+
+### Streets by night (d8)
+
+- 1 (trouble): The night watch accuses the characters of breaking this rule: “Swearing a false oath by anything holy is a crime, even over a trifle.” Pay, argue or run?
+- 2 (odd): Nothing ever happens at night here, and yet a crowd stands silently round an empty handcart.
+- 3 (harmless): A baker works by one lamp and trades a warm crust for help with the sacks.
+- 4 (harmless): People who share beds by turns sit on steps waiting for theirs and trade stories.
+- 5 (harmless): The night watch calls the hour, gets it wrong and argues with a window about it.
+- 6 (odd): Somebody has left a covered dish of romian salt pork dumplings at a crossing of lanes, with two spoons.
+- 7 (odd): Through a tavern shutter comes a toast to somebody who was buried last month.
+- 8 (harmless): Women baking for the Settling of Accounts through the night want somebody to taste and be blunt.
+
+### Roads around (d8)
+
+- 1 (trouble): Leeches and deep leaf litter slow everyone, and a porter sits down and refuses to go on.
+- 2 (trouble): A carter repeats the warning for the season (spring): “A late frost blackens the blossom in one night, and the year's fruit with it.” Wait, or push on?
+- 3 (danger): Wolves keep pace among the trunks and grow bolder toward evening.
+- 4 (odd): Dervon Drerin, gate officer, is met far from any errand and offers a poor reason for being there.
+- 5 (odd): A lone penitent drags a bell along the road and begs nobody to help.
+- 6 (danger): Fresh tracks and a broken pack lie on the side path that leads to the Oak of the Fallen Banner.
+- 7 (harmless): Neighbours are out gathering what the Remembrance of the Fallen will need, and recruit passing hands.
+- 8 (trouble): Foragers of the garrison are requisitioning a cart over its owner's protests.
+
 ## NARRATIVE (LORE)
 
 Fortification: Castrum Decimum - Newly constructed well-established fortification

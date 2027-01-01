@@ -341,6 +341,30 @@ LA FE
     Clero: Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirve aquí: Fenna Selbrek (custodia del altar). Mientras sirven van sin cubrirse, haga el tiempo que haga. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
     La fe y la gente: La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. Las tiendas cierran en los días santos sin que nadie lo mande. Los niños juegan a celebrar ritos con mucha seriedad. En público, la fe tiene quien la defienda: la Campana Blanca.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d6):
+    - 1 (raro): Un anciano asegura que la Noche de los Nombres saldrá mal este año y explica qué señal se lo ha dicho.
+    - 2 (tranquilo): Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo.
+    - 3 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+    - 4 (problema): Un comprador jura que lo que le han vendido como pierna de carnero a la sartén le ha sentado mal, y la vendedora mira a los personajes.
+    - 5 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+    - 6 (problema): Dos familias tiran de la misma cabra, una de cada extremo, y quieren que juzgue alguien de fuera.
+    Calles de noche (d6):
+    - 1 (raro): Unos enmascarados ensayan en secreto para el Día del Agua Dulce y sobra una máscara.
+    - 2 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+    - 3 (problema): Hay un zorro en el gallinero y el dueño reparte escobas.
+    - 4 (peligro): Cede la trampilla de un sótano bajo sus pies, y abajo hay algo despierto.
+    - 5 (tranquilo): Felisenne Jedmond, matriarca, no puede dormir e invita a compartir una jarra a quien ande cerca.
+    - 6 (raro): Una niña vestida de calle espera en un escalón y dice que aguarda a la otra.
+    Caminos cercanos (d6):
+    - 1 (raro): Una mula ensillada espera sola, con las alforjas aún cerradas.
+    - 2 (problema): Gente del Compás Dorado para a los viajeros en el camino y registra la carga.
+    - 3 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 4 (raro): Se cruzan con Orlan Hellbrek, rico mercader, sin recado que lo explique, y la excusa es floja.
+    - 5 (tranquilo): Bajan despacio carros de mineral y un carretero busca quien lleve el freno.
+    - 6 (peligro): A lo lejos se levanta un muro de arena que avanza deprisa.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5

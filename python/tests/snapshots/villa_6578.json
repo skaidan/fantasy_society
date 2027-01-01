@@ -3083,5 +3083,282 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the quince sweetmeats from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como dulces de membrillo le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "quince sweetmeats",
+            "es": "dulces de membrillo"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart loaded with leather is stuck in the way, and its owner pays for shoulders.",
+            "es": "Un carro cargado de cuero está atascado en mitad del paso y su dueño paga por hombros."
+          },
+          "tie": "good",
+          "about": {
+            "en": "leather",
+            "es": "cuero"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A lost glove has been hung on a post with a note asking its owner to call for soup.",
+            "es": "Alguien ha colgado en un poste un guante perdido con una nota que invita a su dueño a tomar sopa."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.",
+            "es": "Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Passers-by argue over the notice “Paid work: company for a vow”. One of them claims to know more than it says.",
+            "es": "La gente discute sobre el anuncio «Trabajo pagado: compañía para cumplir un voto». Alguien dice saber más de lo que pone."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Paid work: company for a vow",
+            "es": "Trabajo pagado: compañía para cumplir un voto"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Garlands are going up for the Falling of the Leaves, and whoever is tall is put to work.",
+            "es": "Cuelgan adornos para la Caída de las Hojas y ponen a trabajar a quien sea alto."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Falling of the Leaves",
+            "es": "la Caída de las Hojas"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sexton needs two people to steady a ladder while a bell rope is changed.",
+            "es": "Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An innkeeper rolls a barrel uphill and offers a free jug for help.",
+            "es": "Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old scribe offers to write a letter for half price, if the characters tell him something worth writing down.",
+            "es": "Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Goods move by night past the place where tolls are paid, and a porter asks the characters to look elsewhere.",
+            "es": "Unos fardos esquivan de noche el puesto del peaje y un porteador pide a los personajes que miren a otro lado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A well-dressed stranger asks the date, then the year, and seems upset by the answer.",
+            "es": "Un desconocido bien vestido pregunta el día, luego el año, y la respuesta lo altera."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A dice game on a barrel turns sour, and each side wants the characters to swear what fell.",
+            "es": "Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman watches the stars from a stool and asks someone with better eyes to count one cluster.",
+            "es": "Una mujer mira las estrellas desde un taburete y pide a alguien con mejor vista que le cuente un grupo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone knocks at doors, asks for a person who never lived there and writes something down.",
+            "es": "Alguien llama a las puertas, pregunta por quien nunca vivió allí y apunta algo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light moves inside the Honest Chain, long after it closed.",
+            "es": "Una luz se mueve dentro de la Cadena Honrada, mucho después del cierre."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Honest Chain",
+            "es": "la Cadena Honrada"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A meeting of the Old Hands of the Watch breaks up, and one member leaves a satchel on a step.",
+            "es": "Se disuelve una reunión de los Veteranos de la Ronda y alguien olvida un morral en un escalón."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Old Hands of the Watch",
+            "es": "los Veteranos de la Ronda"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A jealous man with a blade has mistaken one of the characters for a rival.",
+            "es": "Un celoso con un cuchillo ha tomado a un personaje por su rival."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A landlord pushes out his last guest and asks the characters to see him home.",
+            "es": "Un tabernero echa al último parroquiano y pide a los personajes que lo acompañen a casa."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Posters go up by night, and by the time the paste dries someone is tearing them down.",
+            "es": "De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying glass offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta vidrio ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "glass",
+            "es": "vidrio"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Whatever troubles the Claypit of the Pilgrim has come down to the road at dusk.",
+            "es": "Lo que ronda el Barrero del Peregrino ha bajado al camino con el crepúsculo."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Claypit of the Pilgrim",
+            "es": "el Barrero del Peregrino"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A man lies groaning by the way. He may be hurt, or he may be the bait.",
+            "es": "Un hombre gime al borde del camino. Puede que esté herido o puede que sea el cebo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone hurrying away from the Claypit of the Pilgrim begs the characters not to go there today.",
+            "es": "Alguien que huye del Barrero del Peregrino ruega a los personajes que hoy no vayan allí."
+          },
+          "tie": "around",
+          "about": {
+            "en": "the Claypit of the Pilgrim",
+            "es": "el Barrero del Peregrino"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lone penitent drags a bell along the road and begs nobody to help.",
+            "es": "Un penitente arrastra una campana por el camino y ruega que nadie le ayude."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Armed strangers ask for a toll on a stretch that has never had one.",
+            "es": "Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A footbridge keeper will not lower the plank until someone settles a wager he has lost.",
+            "es": "El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (spring) are early: “A late frost blackens the blossom in one night, and the year's fruit with it.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+            "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+          }
+        }
+      ]
+    }
+  }
 }

@@ -726,6 +726,72 @@ LA FE
     - La gente de las barcas echa el primer bocado por la borda para la Madre Ahogada. Se reúnen en la trastienda de una casa particular.
     - Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en un granero prestado por una tarde.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d20):
+    - 1 (peligro): Un caballo espantado se desboca por una calle estrecha con un carro en el que va un niño.
+    - 2 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+    - 3 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+    - 4 (tranquilo): Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia.
+    - 5 (tranquilo): Un niño pide a los personajes que bajen una pelota de un tejado antes de que su abuelo se entere.
+    - 6 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+    - 7 (tranquilo): Un viajero perdido, con un plano inútil, pregunta por una casa que ardió hace años.
+    - 8 (peligro): Un niño resbala del embarcadero donde más tira la corriente.
+    - 9 (tranquilo): Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Llegaron muchas familias de lejos, y sus apellidos son hoy tan corrientes como cualquiera.» Otra dice que no fue así.
+    - 10 (raro): Un marinero ofrece un bicho enjaulado por lo que cuesta un pasaje a casa.
+    - 11 (raro): Pasa un entierro sin más compañía que los porteadores, que discuten sobre el peso.
+    - 12 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+    - 13 (tranquilo): Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo.
+    - 14 (tranquilo): Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado.
+    - 15 (raro): Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada.
+    - 16 (peligro): Un borracho con un hacha de leñador ha decidido que uno de los personajes le debe dinero.
+    - 17 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 18 (tranquilo): Unos canteros que remiendan la muralla dejan caer una piedra con letras antiguas en la cara oculta.
+    - 19 (problema): Lurina Fanmond, vinatera, discute a gritos y pone a los personajes por testigos.
+    - 20 (peligro): La cola del pan se agria y aplasta a los personajes contra los postigos.
+    Calles de noche (d20):
+    - 1 (tranquilo): Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina.
+    - 2 (problema): La ronda acusa a los personajes de saltarse esta norma: «Los curtidores y tintoreros solo pueden trabajar a sotavento de las casas.» ¿Pagan, discuten o corren?
+    - 3 (tranquilo): El sereno canta la hora, se equivoca y discute con una ventana.
+    - 4 (raro): Sale humo de la chimenea de una casa que lleva un año tapiada.
+    - 5 (raro): Alguien barre la calle con todo cuidado y no se detiene ante ningún saludo.
+    - 6 (problema): Las puertas están atrancadas y una voz desde fuera jura ser un vecino que llega tarde.
+    - 7 (tranquilo): Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave.
+    - 8 (problema): Una discusión al otro lado de la pared se corta de golpe con un ruido sordo.
+    - 9 (raro): De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando.
+    - 10 (peligro): Un toro suelto se ha colado y resopla al final de la calle.
+    - 11 (problema): Unos marineros en su última noche en tierra quieren compañía y no aceptan irse a dormir.
+    - 12 (tranquilo): Quienes hornean de noche para el Día del Remiendo quieren un catador sincero.
+    - 13 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 14 (raro): Alguien silba una tonada en un extremo de la calle y le contestan desde el otro.
+    - 15 (tranquilo): Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana.
+    - 16 (tranquilo): Un puesto nocturno aún despacha queso de vaca al estilo de Ad Ostia y fía a las caras honradas.
+    - 17 (peligro): El agua sube contra las puertas bajas y sus habitantes siguen dormidos.
+    - 18 (tranquilo): Un panadero trabaja a la luz de un candil y cambia un currusco caliente por ayuda con los sacos.
+    - 19 (peligro): Un sonámbulo camina tan tranquilo hacia un pozo abierto.
+    - 20 (peligro): La guardia carga calle abajo tras una sombra que corre y no mira bien a quién agarra.
+    Caminos cercanos (d20):
+    - 1 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 2 (raro): Un desconocido sigue el mismo rumbo que los personajes, siempre a la misma distancia.
+    - 3 (tranquilo): Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo.
+    - 4 (peligro): Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida.
+    - 5 (raro): Un desconocido del camino ya sabe del anuncio «Urgente: una tarea poco corriente» y ofrece más por dejarlo estar.
+    - 6 (peligro): Una jabalina con crías carga desde la maleza.
+    - 7 (tranquilo): Una caravana que transporta velas ofrece asiento y cena a quien haga una guardia.
+    - 8 (problema): Las sanguijuelas y la hojarasca honda frenan a todos, y un porteador se sienta y no quiere seguir.
+    - 9 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+    - 10 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+    - 11 (tranquilo): Una mujer con una vara ahorquillada busca agua y quiere que alguien señale el sitio.
+    - 12 (tranquilo): Un pescador que va tierra adentro con su nasa cambia pescado ahumado por indicaciones.
+    - 13 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+    - 14 (tranquilo): Un buhonero remienda una correa y vende noticias de la próxima curva por un bocado de pan.
+    - 15 (raro): El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado.
+    - 16 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+    - 17 (problema): Un hombre gime al borde del camino. Puede que esté herido o puede que sea el cebo.
+    - 18 (tranquilo): Una fila de carros espera para entrar y se venden los primeros puestos.
+    - 19 (problema): Un carretero repite el aviso de la temporada (verano): «Un aguacero convierte la calle principal en torrente y se lleva el camino de salida.» ¿Esperar o seguir?
+    - 20 (raro): Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Ad Ostia

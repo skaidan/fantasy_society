@@ -586,6 +586,48 @@ FAITH
     Other faiths:
     - Scholars meet to honour Doubt, with a candle and rather too much wine. They meet in the district of Administrative Center.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d12):
+    - 1 (trouble): The watch is moving a beggar along, roughly, and looks round to see who objects.
+    - 2 (odd): A very old woman says she remembers the characters from her girlhood, and describes their clothes.
+    - 3 (trouble): A buyer swears the kentian marinated monkfish spread from a stall has made him ill, and the seller looks to the characters.
+    - 4 (danger): A child slips off the landing stage where the current runs fastest.
+    - 5 (odd): Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.
+    - 6 (harmless): A servant in fine livery asks where to buy one particular ribbon before his mistress loses patience.
+    - 7 (odd): A funeral passes with only the bearers, and they are arguing about the weight.
+    - 8 (harmless): In the Slums, a grandmother shouts down from a window for someone to catch her key and feed the cat.
+    - 9 (trouble): A scale at a stall is a thumb short, and only the characters seem to have noticed.
+    - 10 (trouble): In the Merchant District, a ruined trader sells his stock for nothing while his creditors run to stop him.
+    - 11 (harmless): A market crier has lost his voice and pays someone with good lungs to shout the prices.
+    - 12 (odd): Someone of the Fellowship of the Long Sleep offers a coin to learn whom the characters spoke with this morning.
+    Streets by night (d12):
+    - 1 (trouble): In the Merchant District, a watch dog is silent, a warehouse door is ajar and the owner's clerk says not to worry.
+    - 2 (harmless): The night watch calls the hour, gets it wrong and argues with a window about it.
+    - 3 (odd): In the Common District, someone has left bread on every step, and the hungry are afraid to touch it.
+    - 4 (harmless): Lamplighters quarrel over whose street this is, leaving both sides dark.
+    - 5 (odd): Somebody has left a covered dish of marinated sheep's milk cheese at a crossing of lanes, with two spoons.
+    - 6 (harmless): A young watchman on his first night asks the characters to walk the dark stretch with him.
+    - 7 (danger): A tavern brawl bursts through the door, benches first.
+    - 8 (trouble): The gates are barred, and a voice outside swears it is a neighbour caught late.
+    - 9 (odd): A rope hangs from the wall, still swaying.
+    - 10 (trouble): Sailors on their last night ashore want company, and will not hear of going to bed.
+    - 11 (odd): Melchor Hulmond, wealthy merchant, slips by with a covered lamp and asks not to have been seen.
+    - 12 (trouble): Goods move by night past the place where tolls are paid, and a porter asks the characters to look elsewhere.
+    Roads around (d12):
+    - 1 (harmless): A pedlar sits mending a strap and sells news of the next bend for a bite of bread.
+    - 2 (odd): A scarecrow far from any field wears a coat much too fine.
+    - 3 (trouble): A wagon of hemp lies overturned, and people from the fields are helping themselves.
+    - 4 (harmless): A cart has lost a wheel, and its owner will share the load's value with whoever helps.
+    - 5 (trouble): Someone hurrying away from the Hamlet of the Last Candle begs the characters not to go there today.
+    - 6 (trouble): Wreckers argue over a chest the tide left, and want a fourth to make the vote.
+    - 7 (trouble): A footbridge keeper will not lower the plank until someone settles a wager he has lost.
+    - 8 (odd): A traveller asks how long the characters have been walking, and insists it has been a day longer.
+    - 9 (odd): A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.
+    - 10 (harmless): Woodcutters warn which side a great tree will fall and ask for hands on the rope.
+    - 11 (trouble): A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.
+    - 12 (danger): The tide cuts the coast path behind the group, faster than anyone warned.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Millminster

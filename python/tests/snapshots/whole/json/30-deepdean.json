@@ -2681,6 +2681,184 @@
       ]
     }
   ],
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Washerwomen call the group over to settle which of two stories about last night is true.",
+            "es": "Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "An old man insists that the Day of Empty Hands will go badly this year, and says which sign told him.",
+            "es": "Un anciano asegura que el Día de las Manos Vacías saldrá mal este año y explica qué señal se lo ha dicho."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Day of Empty Hands",
+            "es": "el Día de las Manos Vacías"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch has stopped a visitor under this rule: “No debt may be claimed on the Night of Names.” The visitor begs the characters to speak up.",
+            "es": "La guardia ha parado a un forastero por esta norma: «No se puede reclamar ninguna deuda durante la Noche de los Nombres.» El hombre suplica a los personajes que hablen por él."
+          },
+          "tie": "law",
+          "about": {
+            "en": "No debt may be claimed on the Night of Names.",
+            "es": "No se puede reclamar ninguna deuda durante la Noche de los Nombres."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An innkeeper rolls a barrel uphill and offers a free jug for help.",
+            "es": "Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A water carrier offers a ladle and warns against one particular well.",
+            "es": "Una aguadora ofrece un cazo y previene contra cierto pozo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A digger turns up a relic he ties to the old story: “The Silver Tower was formed in a back room by a handful of people with a shared grievance.” He wants it valued.",
+            "es": "Un cavador desentierra un objeto que relaciona con la vieja historia: «En una trastienda, un puñado de gente con un agravio común dio origen a la Torre Plateada.» Quiere que se lo tasen."
+          },
+          "tie": "history",
+          "about": {
+            "en": "The Silver Tower was formed in a back room by a handful of people with a shared grievance.",
+            "es": "En una trastienda, un puñado de gente con un agravio común dio origen a la Torre Plateada."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A drinker on a doorstep swears his family knows the truth behind “The right to sell salt was won after a journey to plead for it.”",
+            "es": "Un bebedor sentado en un umbral jura que su familia sabe la verdad sobre aquello de «Se consiguió el derecho a vender sal tras un largo viaje para pedirlo.»"
+          },
+          "tie": "history",
+          "about": {
+            "en": "The right to sell salt was won after a journey to plead for it.",
+            "es": "Se consiguió el derecho a vender sal tras un largo viaje para pedirlo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A dice game on a barrel turns sour, and each side wants the characters to swear what fell.",
+            "es": "Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Boats put out with lamps, and one crew is a hand short.",
+            "es": "Las barcas salen con faroles y a una tripulación le falta un remero."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A watcher over a load of fish pays a stranger to sit up while he dozes.",
+            "es": "El que vela una carga de pescado paga a un forastero para que vigile mientras da una cabezada."
+          },
+          "tie": "good",
+          "about": {
+            "en": "fish",
+            "es": "pescado"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A loose bull has found its way in and stands breathing at the end of the street.",
+            "es": "Un toro suelto se ha colado y resopla al final de la calle."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.",
+            "es": "Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart has lost a wheel, and its owner will share the load's value with whoever helps.",
+            "es": "Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Woodcutters warn which side a great tree will fall and ask for hands on the rope.",
+            "es": "Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The tide cuts the coast path behind the group, faster than anyone warned.",
+            "es": "La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A traveller who has just come from Dorvan's Wallow tells what is new there, for a price in food.",
+            "es": "Un caminante que viene del Revolcadero de Dorvan cuenta las novedades a cambio de algo de comer."
+          },
+          "tie": "around",
+          "about": {
+            "en": "Dorvan's Wallow",
+            "es": "el Revolcadero de Dorvan"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (summer) are early: “A thunderstorm with hail flattens the gardens and breaks tiles across the town.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A thunderstorm with hail flattens the gardens and breaks tiles across the town.",
+            "es": "Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A tinker sets up by a spring and mends anything for a meal and company.",
+            "es": "Un calderero acampa junto a un manantial y arregla lo que sea por comida y compañía."
+          }
+        }
+      ]
+    }
+  },
   "links": {
     "index": "index.json",
     "nearby": [

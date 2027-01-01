@@ -249,6 +249,10 @@ Where: On a plank nailed by the well
 
 - [[Faith]]
 
+## ENCOUNTERS
+
+- [[Encounters]]
+
 ## MODIFIERS
 
 - density: -5
@@ -406,6 +410,45 @@ SECRETS OF THE FAITH:
 
 - Secret: The oldest holy text has a page cut out, and the page is not lost.
 - Hook: An envoy of the faith is due to inspect, and something must be put right before then. There is a faction with its eye on it: the White Bell.
+=== en/Encounters.md
+---
+name: "Encounters"
+type: "encounters"
+seed: 1
+language: "en"
+tags: [encounters]
+aliases: []
+---
+
+# Encounters
+
+## Streets by day (d6)
+
+- Settlement: [[Cindercot]]
+- 1 (odd): An old man insists that the Night of Names will go badly this year, and says which sign told him.
+- 2 (harmless): Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.
+- 3 (harmless): A wedding party blocks the lane and will not let anyone pass without a toast.
+- 4 (trouble): A buyer swears the mutton haunch from the iron pan from a stall has made him ill, and the seller looks to the characters.
+- 5 (trouble): A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.
+- 6 (trouble): Two families pull at the same goat from both ends and want an outsider to judge.
+
+## Streets by night (d6)
+
+- 1 (odd): Masked figures rehearse in secret for the Day of Sweet Water, and one has one mask too many.
+- 2 (harmless): A woman waiting up for her son describes him to every passer-by.
+- 3 (trouble): A fox is in the hen house and the owner hands out brooms.
+- 4 (danger): A cellar door gives way underfoot, and something below is awake.
+- 5 (harmless): Felisenne Jedmond, matriarch, cannot sleep and invites whoever is about to share a jug.
+- 6 (odd): A child in day clothes sits on a step and says she is waiting for the other one.
+
+## Roads around (d6)
+
+- 1 (odd): A saddled mule waits alone, its saddlebags still buckled.
+- 2 (trouble): People of the Golden Compass are stopping travellers on the road and searching the loads.
+- 3 (odd): A scarecrow far from any field wears a coat much too fine.
+- 4 (odd): Orlan Hellbrek, wealthy merchant, is met far from any errand and offers a poor reason for being there.
+- 5 (harmless): Ore wagons creep downhill and a driver wants someone to work the brake.
+- 6 (danger): A wall of sand rises in the distance, coming fast.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -1256,6 +1299,10 @@ Dónde: En una tabla clavada junto al pozo
 
 - [[La fe]]
 
+## ENCUENTROS
+
+- [[Encuentros]]
+
 ## MODIFICADORES
 
 - densidad de población: -5
@@ -1465,6 +1512,45 @@ Qué hace la gente: Los pozos se ahondan mientras el aire permite dar con el pic
 
 - Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
 - Aventura en la peor estación (verano): Quien lee el tiempo en Cindercot ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
+=== es/Encuentros.md
+---
+name: "Encuentros"
+type: "encounters"
+seed: 1
+language: "es"
+tags: [encounters]
+aliases: []
+---
+
+# Encuentros
+
+## Calles de día (d6)
+
+- Asentamiento: [[Cindercot]]
+- 1 (raro): Un anciano asegura que la Noche de los Nombres saldrá mal este año y explica qué señal se lo ha dicho.
+- 2 (tranquilo): Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo.
+- 3 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+- 4 (problema): Un comprador jura que lo que le han vendido como pierna de carnero a la sartén le ha sentado mal, y la vendedora mira a los personajes.
+- 5 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+- 6 (problema): Dos familias tiran de la misma cabra, una de cada extremo, y quieren que juzgue alguien de fuera.
+
+## Calles de noche (d6)
+
+- 1 (raro): Unos enmascarados ensayan en secreto para el Día del Agua Dulce y sobra una máscara.
+- 2 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+- 3 (problema): Hay un zorro en el gallinero y el dueño reparte escobas.
+- 4 (peligro): Cede la trampilla de un sótano bajo sus pies, y abajo hay algo despierto.
+- 5 (tranquilo): Felisenne Jedmond, matriarca, no puede dormir e invita a compartir una jarra a quien ande cerca.
+- 6 (raro): Una niña vestida de calle espera en un escalón y dice que aguarda a la otra.
+
+## Caminos cercanos (d6)
+
+- 1 (raro): Una mula ensillada espera sola, con las alforjas aún cerradas.
+- 2 (problema): Gente del Compás Dorado para a los viajeros en el camino y registra la carga.
+- 3 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+- 4 (raro): Se cruzan con Orlan Hellbrek, rico mercader, sin recado que lo explique, y la excusa es floja.
+- 5 (tranquilo): Bajan despacio carros de mineral y un carretero busca quien lleve el freno.
+- 6 (peligro): A lo lejos se levanta un muro de arena que avanza deprisa.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"

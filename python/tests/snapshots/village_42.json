@@ -2036,5 +2036,193 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the blackberry salad in brine from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como ensalada de moras en salmuera le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "blackberry salad in brine",
+            "es": "ensalada de moras en salmuera"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Doors stand open, and an old man sleeps beside a full purse that nobody touches.",
+            "es": "Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Neighbours are arguing whether a case counts under the rule “No one may interrupt the leader's evening speech, not even to agree.” They want a judge with no cousins here.",
+            "es": "Los vecinos discuten si cierto caso entra en la norma «Nadie puede interrumpir el discurso vespertino de quien guía el lugar, ni para darle la razón.» Quieren un juez sin primos en el lugar."
+          },
+          "tie": "law",
+          "about": {
+            "en": "No one may interrupt the leader's evening speech, not even to agree.",
+            "es": "Nadie puede interrumpir el discurso vespertino de quien guía el lugar, ni para darle la razón."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.",
+            "es": "Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A master throws an apprentice's work into the street. The apprentice asks passers-by to judge it.",
+            "es": "Un maestro tira a la calle la pieza de un aprendiz. El muchacho pide a quien pasa que la juzgue."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher of a minor faith mocks the Green Bargain at a corner, and stones are being picked up.",
+            "es": "Un predicador de una fe menor se burla del Trato Verde en una esquina y ya hay quien recoge piedras."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Green Bargain",
+            "es": "el Trato Verde"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lantern moves along a field at the edge of the houses, and everyone indoors says they are all at home.",
+            "es": "Un farol recorre un campo al borde de las casas, y en todas juran que no falta nadie."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Somebody has left a covered dish of Ildrenwood carrot bake at a crossing of lanes, with two spoons.",
+            "es": "Alguien ha dejado en un cruce un plato tapado de gratinado de zanahorias al estilo de Ildrenwood con dos cucharas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "Ildrenwood carrot bake",
+            "es": "gratinado de zanahorias al estilo de Ildrenwood"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “Insulting the clergy of the Black Star is punished as insulting the temple.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «Insultar al clero de la Estrella Negra se castiga como insultar al templo.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Insulting the clergy of the Black Star is punished as insulting the temple.",
+            "es": "Insultar al clero de la Estrella Negra se castiga como insultar al templo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A lullaby comes through a shutter, stops, and a tired voice asks whoever is there to take over.",
+            "es": "Una nana se oye tras un postigo, se corta y una voz cansada pide relevo a quien ande fuera."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A meeting of the Golden Barn breaks up, and one member leaves a satchel on a step.",
+            "es": "Se disuelve una reunión del Granero Dorado y alguien olvida un morral en un escalón."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Golden Barn",
+            "es": "el Granero Dorado"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Smoke rises from the chimney of a house that has been boarded up for a year.",
+            "es": "Sale humo de la chimenea de una casa que lleva un año tapiada."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sow with young charges out of the undergrowth.",
+            "es": "Una jabalina con crías carga desde la maleza."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A party out to answer the notice “A favour asked: what people are saying” has got into difficulty and shouts for help.",
+            "es": "Un grupo que salió a cumplir el anuncio «Se ruega un favor: lo que anda diciendo la gente» está en apuros y pide auxilio a voces."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "A favour asked: what people are saying",
+            "es": "Se ruega un favor: lo que anda diciendo la gente"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (summer) are early: “A spell of heavy heat spoils the meat and milk and shortens every temper.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A spell of heavy heat spoils the meat and milk and shortens every temper.",
+            "es": "Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The path goes round a tree that the map, and the characters' memory, put on the other side.",
+            "es": "El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Dressing of the Old Tree will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para el Vestido del Árbol Viejo y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Dressing of the Old Tree",
+            "es": "el Vestido del Árbol Viejo"
+          }
+        }
+      ]
+    }
+  }
 }

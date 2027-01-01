@@ -760,6 +760,77 @@ tags: [settlement, capital]
 
 - Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en la Ermita de la Marea Negra.
 
+## ENCUENTROS
+
+### Calles de día (d20)
+
+- 1 (tranquilo): Cuelgan adornos para el Día de la Mano Abierta y ponen a trabajar a quien sea alto.
+- 2 (tranquilo): Los vecinos quitan nieve de las puertas y reclutan a todo el que está ocioso.
+- 3 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+- 4 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+- 5 (tranquilo): Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca.
+- 6 (tranquilo): Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas.
+- 7 (peligro): Un borracho con un hacha de leñador ha decidido que uno de los personajes le debe dinero.
+- 8 (tranquilo): Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito.
+- 9 (tranquilo): Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado.
+- 10 (tranquilo): Unos aprendices doblan una esquina con una viga larga y piden a alguien que detenga el paso.
+- 11 (tranquilo): Un cantor ciego pregunta de qué color van vestidos los personajes y los mete en la siguiente estrofa.
+- 12 (tranquilo): Una anciana cuenta a un corro de niños lo que pasó hace mucho: «La familia Silsel, que tenía las mejores casas, lo perdió todo en un solo año.» Otra dice que no fue así.
+- 13 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+- 14 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+- 15 (problema): Un cliente furioso, plantado ante el Ábaco Firme, dice a todos que no entren.
+- 16 (raro): Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto.
+- 17 (tranquilo): Ensayan la procesión para el Día de las Barcas que Vuelven y faltan dos que carguen las andas.
+- 18 (problema): Un montón de leña ha menguado durante la noche y su dueño sospecha de la casa de enfrente.
+- 19 (tranquilo): Alguien regala gatitos de una cesta y no acepta un no.
+- 20 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+
+### Calles de noche (d20)
+
+- 1 (raro): De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando.
+- 2 (tranquilo): La calle está tan callada que un ronquido la cruza entera, y un vecino pide ayuda para despertar a su autor.
+- 3 (tranquilo): Un brasero en una esquina reúne a quienes no duermen de frío, y aún caben algunos.
+- 4 (raro): Una soga cuelga de la muralla y todavía se mece.
+- 5 (problema): Han pintado en un muro un insulto contra Lal'raz Faith, y quien pasa tiene las manos manchadas.
+- 6 (tranquilo): Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana.
+- 7 (tranquilo): Una vecina deja sopa en el alféizar para quien ande fuera a esas horas y lo llama para que se acerque.
+- 8 (peligro): Un hombre dormido en la nieve no despierta, y la puerta más cercana no quiere abrirse.
+- 9 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+- 10 (peligro): Una pelea de taberna revienta la puerta, con los bancos por delante.
+- 11 (tranquilo): Un gato maúlla dentro de una pared. Su dueña despertará a toda la calle si nadie la ayuda.
+- 12 (raro): Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla.
+- 13 (tranquilo): Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama.
+- 14 (peligro): Algo grande ha volcado las basuras y sigue ahí, en la oscuridad.
+- 15 (tranquilo): El sereno canta la hora, se equivoca y discute con una ventana.
+- 16 (problema): La ronda acusa a los personajes de saltarse esta norma: «Nadie puede vender al por mayor sin avisar antes al Libro Paciente del precio.» ¿Pagan, discuten o corren?
+- 17 (tranquilo): Un puesto nocturno aún despacha queso picante de vaca y fía a las caras honradas.
+- 18 (problema): La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan.
+- 19 (tranquilo): Un tabernero echa al último parroquiano y pide a los personajes que lo acompañen a casa.
+- 20 (tranquilo): Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina.
+
+### Caminos cercanos (d20)
+
+- 1 (tranquilo): Un trampero ofrece una piel a cambio de ayuda para revisar sus lazos.
+- 2 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+- 3 (problema): La nieve ha tapado las estacas que marcan la ruta, y dos viajeros no se ponen de acuerdo.
+- 4 (tranquilo): Una caravana que transporta herramientas ofrece asiento y cena a quien haga una guardia.
+- 5 (peligro): Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida.
+- 6 (raro): Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Lal'raz.
+- 7 (tranquilo): Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho.
+- 8 (raro): Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella.
+- 9 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+- 10 (raro): Unos peregrinos que vuelven de la Ermita de la Marea Negra ya no se ponen de acuerdo sobre lo que vieron.
+- 11 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+- 12 (tranquilo): Una mujer que recoge hierbas les dice qué es lo que no debían haber tocado.
+- 13 (raro): El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado.
+- 14 (peligro): Un oso hambriento ha seguido el olor de la cena.
+- 15 (problema): Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto.
+- 16 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+- 17 (raro): Se cruzan con Ardeva Silsel, estudiosa sin cátedra, sin recado que lo explique, y la excusa es floja.
+- 18 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+- 19 (problema): Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo.
+- 20 (problema): Un granizo repentino manda a todo el mundo al único refugio, que ya está ocupado.
+
 ## RELATO (LORE)
 
 Capital: Lal'raz

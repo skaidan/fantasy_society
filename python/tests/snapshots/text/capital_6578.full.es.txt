@@ -638,6 +638,72 @@ LA FE
     Otras creencias:
     - Una pequeña hermandad de viudas tiene sus rezos propios y no admite a nadie más. Se reúnen en la Ermita del Barquero.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d20):
+    - 1 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 2 (tranquilo): Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios.
+    - 3 (tranquilo): Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito.
+    - 4 (tranquilo): Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos.
+    - 5 (raro): Alguien de los Chales Grises ofrece una moneda por saber con quién han hablado los personajes esta mañana.
+    - 6 (peligro): Una pared vieja se comba y cruje junto a una fila de gente que espera turno.
+    - 7 (tranquilo): Un vendedor ambulante pregona envueltos a la ceniza de zanahorias al estilo de Narvbourne y da a probar a quien parece indeciso.
+    - 8 (tranquilo): Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado.
+    - 9 (tranquilo): Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados.
+    - 10 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+    - 11 (raro): Los vecinos discuten si cierto caso entra en la norma «Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba.» Quieren un juez sin primos en el lugar.
+    - 12 (raro): Un parroquiano de primera hora apuesta que nadie adivina qué lleva en el saco. El saco se mueve.
+    - 13 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+    - 14 (problema): Unos chavales vuelcan un puesto a propósito mientras un compinche se lleva la recaudación. ¿A cuál atrapan?
+    - 15 (raro): Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada.
+    - 16 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+    - 17 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    - 18 (peligro): Un niño resbala del embarcadero donde más tira la corriente.
+    - 19 (raro): Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan.
+    - 20 (tranquilo): Ensayan la procesión para el Día de la Puerta Abierta y faltan dos que carguen las andas.
+    Calles de noche (d20):
+    - 1 (problema): Nardin Lomberik, hijo menor de una gran casa, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo.
+    - 2 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 3 (problema): Un vigía de la Luna de Cobre toma a los personajes por espías y silba pidiendo compañía.
+    - 4 (raro): Sale humo de la chimenea de una casa que lleva un año tapiada.
+    - 5 (peligro): Un sonámbulo camina tan tranquilo hacia un pozo abierto.
+    - 6 (problema): Un perista extiende su género sobre una manta y lo recoge a cada paso que oye.
+    - 7 (tranquilo): Una nana se oye tras un postigo, se corta y una voz cansada pide relevo a quien ande fuera.
+    - 8 (raro): De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando.
+    - 9 (peligro): Un hombre sale de la oscuridad sangrando y dice que quienes lo hicieron vienen detrás.
+    - 10 (tranquilo): Una partera con prisa pide a los personajes que le lleven el bolso y no se queden atrás.
+    - 11 (tranquilo): Un farolero se ofrece a alumbrar el camino y sabe qué calles evitar.
+    - 12 (problema): Una silla de manos se detiene y una voz tras las cortinas ofrece dinero por seguir a alguien.
+    - 13 (raro): A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Anuncio breve: un hallazgo»
+    - 14 (problema): Un recadero entrega una nota a un personaje, dice que quieren respuesta antes del alba y echa a correr.
+    - 15 (peligro): El agua sube contra las puertas bajas y sus habitantes siguen dormidos.
+    - 16 (tranquilo): Un tonelero que remata un barril a deshora pide que se lo sujeten para los últimos golpes.
+    - 17 (peligro): Un candil volcado en un pajar prende la paja y las llamas buscan el techo.
+    - 18 (raro): Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla.
+    - 19 (peligro): Prende una casa mientras la calle duerme y solo los personajes lo han visto.
+    - 20 (tranquilo): Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina.
+    Caminos cercanos (d20):
+    - 1 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 2 (tranquilo): Una partida del Yunque Callado comparte su fuego y tantea a los personajes.
+    - 3 (peligro): Unos bandoleros cortan el paso por delante y por detrás.
+    - 4 (tranquilo): Una fila de carros espera para entrar y se venden los primeros puestos.
+    - 5 (tranquilo): Unos peregrinos que van a la Ermita del Barquero piden que les guarden los hatos mientras rezan ante un mojón.
+    - 6 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+    - 7 (raro): Una mula ensillada espera sola, con las alforjas aún cerradas.
+    - 8 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+    - 9 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+    - 10 (problema): Los cobradores abren todos los sacos a la entrada, incluido uno que su dueño prefiere cerrado.
+    - 11 (problema): El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido.
+    - 12 (raro): Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más.
+    - 13 (raro): Río abajo llega flotando una mesa puesta para cenar.
+    - 14 (tranquilo): A una barquera le falta quien tire de la maroma y perdona el pasaje a quien ayude.
+    - 15 (raro): Una sola bota, atada y aún tibia, está en mitad del camino.
+    - 16 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 17 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+    - 18 (tranquilo): Dos jóvenes que van en sentido contrario piden que nadie diga que los han visto.
+    - 19 (problema): Un guía muy amable ofrece un atajo con demasiado entusiasmo.
+    - 20 (peligro): Unos honderos apostados entre las rocas disparan primero a las bestias de carga.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne

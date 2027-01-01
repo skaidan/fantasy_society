@@ -443,6 +443,35 @@ tags: [settlement, village]
 
 - Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.
 
+## ENCOUNTERS
+
+### Streets by day (d6)
+
+- 1 (harmless): Washerwomen call the group over to settle which of two stories about last night is true.
+- 2 (odd): An old man insists that the Day of Empty Hands will go badly this year, and says which sign told him.
+- 3 (trouble): The watch has stopped a visitor under this rule: “No debt may be claimed on the Night of Names.” The visitor begs the characters to speak up.
+- 4 (harmless): An innkeeper rolls a barrel uphill and offers a free jug for help.
+- 5 (harmless): A water carrier offers a ladle and warns against one particular well.
+- 6 (odd): A digger turns up a relic he ties to the old story: “The Silver Tower was formed in a back room by a handful of people with a shared grievance.” He wants it valued.
+
+### Streets by night (d6)
+
+- 1 (odd): A drinker on a doorstep swears his family knows the truth behind “The right to sell salt was won after a journey to plead for it.”
+- 2 (trouble): A dice game on a barrel turns sour, and each side wants the characters to swear what fell.
+- 3 (harmless): Boats put out with lamps, and one crew is a hand short.
+- 4 (harmless): A watcher over a load of fish pays a stranger to sit up while he dozes.
+- 5 (danger): A loose bull has found its way in and stands breathing at the end of the street.
+- 6 (odd): A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.
+
+### Roads around (d6)
+
+- 1 (harmless): A cart has lost a wheel, and its owner will share the load's value with whoever helps.
+- 2 (harmless): Woodcutters warn which side a great tree will fall and ask for hands on the rope.
+- 3 (danger): The tide cuts the coast path behind the group, faster than anyone warned.
+- 4 (harmless): A traveller who has just come from Dorvan's Wallow tells what is new there, for a price in food.
+- 5 (odd): A hermit by the road insists the signs for the season (summer) are early: “A thunderstorm with hail flattens the gardens and breaks tiles across the town.”
+- 6 (harmless): A tinker sets up by a spring and mends anything for a meal and company.
+
 ## MODIFIERS
 
 - **density:** -20

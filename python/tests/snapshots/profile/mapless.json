@@ -2826,5 +2826,277 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.",
+            "es": "Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Small coins lie along the gutter in a trail that ends at a closed cellar.",
+            "es": "Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Passers-by argue over the notice “Attend: a story going round”. One of them claims to know more than it says.",
+            "es": "La gente discute sobre el anuncio «Atención: una historia que corre». Alguien dice saber más de lo que pone."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Attend: a story going round",
+            "es": "Atención: una historia que corre"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A street seller cries sweet-and-sour seaweed salad and offers a taste to whoever looks undecided.",
+            "es": "Un vendedor ambulante pregona ensalada agridulce de algas y da a probar a quien parece indeciso."
+          },
+          "tie": "food",
+          "about": {
+            "en": "sweet-and-sour seaweed salad",
+            "es": "ensalada agridulce de algas"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Ulmira Tarnmoor, infirmarian, is in a loud quarrel and calls on the characters as witnesses.",
+            "es": "Ulmira Tarnmoor, enfermera, discute a gritos y pone a los personajes por testigos."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Ulmira Tarnmoor",
+            "es": "Ulmira Tarnmoor"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Knives come out between two crews over a debt, right across the characters' path.",
+            "es": "Dos bandas sacan los cuchillos por una deuda justo en el camino de los personajes."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A quick hand goes for a purse in the crush, and the thief cannot be much past ten.",
+            "es": "Una mano rápida busca una bolsa entre el gentío, y quien roba no pasa de los diez años."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A wedding party blocks the lane and will not let anyone pass without a toast.",
+            "es": "Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "People of the Grey Shield are handing out bread and asking nothing yet in return.",
+            "es": "Gente del Escudo Gris reparte pan y, de momento, no pide nada a cambio."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Grey Shield",
+            "es": "el Escudo Gris"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A fence sets out wares on a blanket and snatches them up at every footstep.",
+            "es": "Un perista extiende su género sobre una manta y lo recoge a cada paso que oye."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A watcher over a load of wood pays a stranger to sit up while he dozes.",
+            "es": "El que vela una carga de madera paga a un forastero para que vigile mientras da una cabezada."
+          },
+          "tie": "good",
+          "about": {
+            "en": "wood",
+            "es": "madera"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A rival crew is about to spoil what has been built for the Day of the Apprentices.",
+            "es": "Una cuadrilla rival se dispone a estropear lo que se ha montado para el Día de los Aprendices."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Apprentices",
+            "es": "el Día de los Aprendices"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A sedan of curtains stops, and a voice inside offers money to have someone followed.",
+            "es": "Una silla de manos se detiene y una voz tras las cortinas ofrece dinero por seguir a alguien."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A patrol offers to forget a curfew nobody has heard of, for a price.",
+            "es": "Una ronda ofrece olvidar un toque de queda del que nadie ha oído hablar, a cambio de algo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A young man practises a serenade under the wrong window and wants an honest opinion first.",
+            "es": "Un joven ensaya una serenata bajo la ventana equivocada y pide antes una opinión sincera."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A figure asks for a light and uses the glow to count the characters.",
+            "es": "Una sombra pide lumbre y aprovecha el resplandor para contar a los personajes."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone has daubed an insult to the Old Courtesy on a wall, and the paint is on a passer-by's hands.",
+            "es": "Han pintado en un muro un insulto contra la Vieja Cortesía, y quien pasa tiene las manos manchadas."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Old Courtesy",
+            "es": "la Vieja Cortesía"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A wake spills into the street, and the mourners press a cup on every passer-by.",
+            "es": "Un velatorio se desborda a la calle y los dolientes ponen un vaso en la mano a quien pasa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone has left a ladder against a lit window, and a voice inside asks for it to be moved, quietly.",
+            "es": "Hay una escalera apoyada en una ventana con luz, y desde dentro piden que la quiten sin ruido."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wild dogs or something larger howl on both sides as the light goes.",
+            "es": "Aúllan perros salvajes, o algo mayor, a ambos lados según cae la luz."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A sudden hailstorm sends everyone to the one shelter, which is already taken.",
+            "es": "Un granizo repentino manda a todo el mundo al único refugio, que ya está ocupado."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.",
+            "es": "Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A milestone has fresh flowers and a plate of food, and no grave in sight.",
+            "es": "Un mojón tiene flores frescas y un plato de comida, sin tumba a la vista."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Two parties claim the same camp site, and both have already unpacked.",
+            "es": "Dos grupos reclaman el mismo sitio de acampada y los dos han deshecho ya el equipaje."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Salt rakers ask for help to get the heaps covered before the weather turns.",
+            "es": "Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "People of the Friends of the Forgotten Dead are stopping travellers on the road and searching the loads.",
+            "es": "Gente de los Amigos de los Muertos Olvidados para a los viajeros en el camino y registra la carga."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Friends of the Forgotten Dead",
+            "es": "los Amigos de los Muertos Olvidados"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A farmer with a fork accuses passers-by of trampling his seedlings.",
+            "es": "Un labrador con la horca en la mano acusa a quien pasa de pisarle los brotes."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Feast of Master Awl will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para la Fiesta del Maestro Lezna y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Feast of Master Awl",
+            "es": "la Fiesta del Maestro Lezna"
+          }
+        }
+      ]
+    }
+  }
 }

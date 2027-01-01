@@ -500,6 +500,47 @@ tags: [settlement, villa]
 
 - Charcoal burners honour a horned shadow they prefer not to describe. They meet at the Shrine of the Charcoal Burners.
 
+## ENCOUNTERS
+
+### Streets by day (d10)
+
+- 1 (odd): Small coins lie along the gutter in a trail that ends at a closed cellar.
+- 2 (harmless): Neighbours raise a new roof beam together and shout for one more pair of arms.
+- 3 (harmless): Lavenne Tirdorn, warden, is in the street asking after a lost dog and will remember who helped.
+- 4 (harmless): A wedding party blocks the lane and will not let anyone pass without a toast.
+- 5 (harmless): A procession rehearses for the Night of Names and needs two more to carry the litter.
+- 6 (harmless): A woman with an armful of firewood offers a coin to whoever carries half of it home.
+- 7 (odd): Someone of the White Chisel offers a coin to learn whom the characters spoke with this morning.
+- 8 (trouble): The money gathered for the Day of Open Ledgers has gone missing, and neighbours look hard at outsiders.
+- 9 (harmless): Foragers spread their baskets and ask someone to tell the good mushrooms from the bad.
+- 10 (trouble): Boys upset a stall on purpose while their friend empties the takings. Catch which one?
+
+### Streets by night (d10)
+
+- 1 (harmless): A woman waiting up for her son describes him to every passer-by.
+- 2 (harmless): Bell ringers practising softly ask whether the low bell can be heard from here.
+- 3 (trouble): Kalvira Yarrin, tracker, hammers on doors looking for help and will not say for what until inside.
+- 4 (harmless): A young man practises a serenade under the wrong window and wants an honest opinion first.
+- 5 (trouble): Burglars on a low roof whisper to the passers-by to keep walking, with a coin thrown down.
+- 6 (trouble): A dice game on a barrel turns sour, and each side wants the characters to swear what fell.
+- 7 (danger): Three hooded shapes close the ends of an alley and ask politely for everything.
+- 8 (odd): A light moves inside the Dusty Wheel, long after it closed.
+- 9 (harmless): A watcher over a load of arms pays a stranger to sit up while he dozes.
+- 10 (trouble): The night watch accuses the characters of breaking this rule: “No stranger may sell retail without the leave of the White Chisel.” Pay, argue or run?
+
+### Roads around (d10)
+
+- 1 (odd): Corbin Tirdorn, ledger keeper, is met far from any errand and offers a poor reason for being there.
+- 2 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+- 3 (odd): A way stone has been turned so that both its arrows point back to Vigdiszar.
+- 4 (harmless): Woodcutters warn which side a great tree will fall and ask for hands on the rope.
+- 5 (danger): A sow with young charges out of the undergrowth.
+- 6 (harmless): A caravan carrying grain offers a seat and supper to anyone who will stand a watch.
+- 7 (trouble): A party out to answer the notice “In confidence: an unusual task” has got into difficulty and shouts for help.
+- 8 (harmless): Children run a good way out to meet the characters and ask if they bring a fiddler.
+- 9 (danger): Fresh tracks and a broken pack lie on the side path that leads to the Wallow of Small Mercies.
+- 10 (odd): A line of small cairns has appeared beside the way, one more at each bend.
+
 ## NARRATIVE (LORE)
 
 Villa: Vigdiszar

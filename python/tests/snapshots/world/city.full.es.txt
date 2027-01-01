@@ -586,6 +586,48 @@ LA FE
     Otras creencias:
     - Unos eruditos se juntan a honrar a la Duda con una vela y bastante vino. Se reúnen en el distrito de Centro administrativo.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d12):
+    - 1 (problema): La guardia echa de mala manera a un mendigo y mira a ver quién protesta.
+    - 2 (raro): Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan.
+    - 3 (problema): Un comprador jura que lo que le han vendido como pasta para untar adobada de rape al estilo Kentian le ha sentado mal, y la vendedora mira a los personajes.
+    - 4 (peligro): Un niño resbala del embarcadero donde más tira la corriente.
+    - 5 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+    - 6 (tranquilo): Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia.
+    - 7 (raro): Pasa un entierro sin más compañía que los porteadores, que discuten sobre el peso.
+    - 8 (tranquilo): En los Barrios bajos, una abuela pide desde la ventana que alguien atrape su llave y dé de comer al gato.
+    - 9 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 10 (problema): En el Distrito mercantil, un mercader arruinado liquida su género por nada mientras los acreedores corren a impedirlo.
+    - 11 (tranquilo): Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios.
+    - 12 (raro): Alguien de la Cofradía del Sueño Largo ofrece una moneda por saber con quién han hablado los personajes esta mañana.
+    Calles de noche (d12):
+    - 1 (problema): En el Distrito mercantil, el perro no ladra, un almacén está entornado y el empleado dice que no hay de qué preocuparse.
+    - 2 (tranquilo): El sereno canta la hora, se equivoca y discute con una ventana.
+    - 3 (raro): En el Barrio popular, alguien ha dejado pan en cada escalón y los hambrientos no se atreven a tocarlo.
+    - 4 (tranquilo): Dos faroleros riñen sobre a quién toca la calle y la dejan a oscuras por los dos lados.
+    - 5 (raro): Alguien ha dejado en un cruce un plato tapado de queso adobado de oveja con dos cucharas.
+    - 6 (tranquilo): Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro.
+    - 7 (peligro): Una pelea de taberna revienta la puerta, con los bancos por delante.
+    - 8 (problema): Las puertas están atrancadas y una voz desde fuera jura ser un vecino que llega tarde.
+    - 9 (raro): Una soga cuelga de la muralla y todavía se mece.
+    - 10 (problema): Unos marineros en su última noche en tierra quieren compañía y no aceptan irse a dormir.
+    - 11 (raro): Melchor Hulmond, rico mercader, pasa con un farol tapado y pide que nadie diga haber coincidido.
+    - 12 (problema): Unos fardos esquivan de noche el puesto del peaje y un porteador pide a los personajes que miren a otro lado.
+    Caminos cercanos (d12):
+    - 1 (tranquilo): Un buhonero remienda una correa y vende noticias de la próxima curva por un bocado de pan.
+    - 2 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 3 (problema): Un carromato de cáñamo ha volcado y la gente de los campos se sirve a manos llenas.
+    - 4 (tranquilo): Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude.
+    - 5 (problema): Alguien que huye de la Aldea de la Última Vela ruega a los personajes que hoy no vayan allí.
+    - 6 (problema): Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto.
+    - 7 (problema): El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido.
+    - 8 (raro): Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más.
+    - 9 (raro): Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella.
+    - 10 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+    - 11 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+    - 12 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Millminster

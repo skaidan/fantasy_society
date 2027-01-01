@@ -304,6 +304,30 @@ FAITH
     Clergy: One person does all of it: rites, burials, advice and the sweeping. Serving here: Senna Fanmond (sexton). They dress in grey, patched where it wears, and make no apology for it. There is no wage at all; households feed them by turns.
     Faith and people: The faith is respected the way an old relative is: warmly, briefly and not too often. The roof of the house of prayer has waited two years for a collection. Candles are lit and left by people already walking away. In public, the faith has a champion: the Black Star.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d6):
+    - 1 (trouble): A buyer swears the blackberry salad in brine from a stall has made him ill, and the seller looks to the characters.
+    - 2 (harmless): Doors stand open, and an old man sleeps beside a full purse that nobody touches.
+    - 3 (odd): Neighbours are arguing whether a case counts under the rule “No one may interrupt the leader's evening speech, not even to agree.” They want a judge with no cousins here.
+    - 4 (harmless): Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.
+    - 5 (harmless): A master throws an apprentice's work into the street. The apprentice asks passers-by to judge it.
+    - 6 (trouble): A preacher of a minor faith mocks the Green Bargain at a corner, and stones are being picked up.
+    Streets by night (d6):
+    - 1 (odd): A lantern moves along a field at the edge of the houses, and everyone indoors says they are all at home.
+    - 2 (odd): Somebody has left a covered dish of Ildrenwood carrot bake at a crossing of lanes, with two spoons.
+    - 3 (trouble): The night watch accuses the characters of breaking this rule: “Insulting the clergy of the Black Star is punished as insulting the temple.” Pay, argue or run?
+    - 4 (harmless): A lullaby comes through a shutter, stops, and a tired voice asks whoever is there to take over.
+    - 5 (odd): A meeting of the Golden Barn breaks up, and one member leaves a satchel on a step.
+    - 6 (odd): Smoke rises from the chimney of a house that has been boarded up for a year.
+    Roads around (d6):
+    - 1 (danger): A sow with young charges out of the undergrowth.
+    - 2 (trouble): A party out to answer the notice “A favour asked: what people are saying” has got into difficulty and shouts for help.
+    - 3 (odd): A hermit by the road insists the signs for the season (summer) are early: “A spell of heavy heat spoils the meat and milk and shortens every temper.”
+    - 4 (odd): The path goes round a tree that the map, and the characters' memory, put on the other side.
+    - 5 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+    - 6 (harmless): Neighbours are out gathering what the Dressing of the Old Tree will need, and recruit passing hands.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -7

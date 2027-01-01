@@ -79,6 +79,7 @@ def test_no_other_field_depends_on_the_places(stype, monkeypatch):
             "around",
             "weather",
             "faith",
+            "encounters",
         )
     ]
     for name in fields:

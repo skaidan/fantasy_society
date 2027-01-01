@@ -43,6 +43,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_around(data, players)
     _tidy_weather(data, players)
     _tidy_faith(data, players)
+    _tidy_encounters(data, players)
     _tidy_glances(data, players)
     if not data["coherent"]:
         del data["coherent"]
@@ -314,6 +315,20 @@ def _tidy_faith(data: dict[str, Any], players: bool) -> None:
             del day["festival"]
     if players:
         del faith["secret"], faith["hook"]
+
+
+def _tidy_encounters(data: dict[str, Any], players: bool) -> None:
+    """Empty fields are left out; the players' copy has no table at all."""
+    tables = data.pop("encounters")
+    if tables is None or players:
+        return
+    for table in tables.values():
+        for entry in table["entries"]:
+            if not entry["tie"]:
+                del entry["tie"], entry["about"]
+            if entry["district"] is None:
+                del entry["district"]
+    data["encounters"] = tables
 
 
 def _without_none(value: Any) -> Any:

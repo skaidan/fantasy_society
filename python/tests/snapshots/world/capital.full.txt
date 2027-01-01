@@ -683,6 +683,72 @@ FAITH
     Other faiths:
     - Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet at Old Korvan's Spring.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d20):
+    - 1 (harmless): Garlands are going up for the Day of the Open Hand, and whoever is tall is put to work.
+    - 2 (harmless): Foragers spread their baskets and ask someone to tell the good mushrooms from the bad.
+    - 3 (harmless): A woman with an armful of firewood offers a coin to whoever carries half of it home.
+    - 4 (odd): Small coins lie along the gutter in a trail that ends at a closed cellar.
+    - 5 (trouble): The watch is moving a beggar along, roughly, and looks round to see who objects.
+    - 6 (harmless): Gulls rob a stall and the seller hires anyone who can keep them off until noon.
+    - 7 (danger): An old wall bulges and cracks beside a line of people waiting their turn.
+    - 8 (harmless): Washerwomen call the group over to settle which of two stories about last night is true.
+    - 9 (harmless): Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.
+    - 10 (harmless): A sudden shower drives a dozen strangers under one awning, and one of them talks too much.
+    - 11 (harmless): Someone is giving away kittens from a basket and will not take no for an answer.
+    - 12 (harmless): An old woman tells a ring of children what happened long ago: “The Silsel family, which had held the best houses, lost everything in a single year.” Another says it was not so.
+    - 13 (trouble): A scale at a stall is a thumb short, and only the characters seem to have noticed.
+    - 14 (harmless): A market crier has lost his voice and pays someone with good lungs to shout the prices.
+    - 15 (trouble): An angry customer stands outside the Steady Abacus telling everyone not to go in.
+    - 16 (odd): A seller offers a locked box at a low price and swears he has never opened it.
+    - 17 (harmless): A procession rehearses for the Day of Boats Come Home and needs two more to carry the litter.
+    - 18 (odd): A sailor offers a caged creature for the price of a passage home.
+    - 19 (harmless): A blind singer asks what colour the characters are wearing and puts them into the next verse.
+    - 20 (harmless): Alms are being shared at the temple door, and the queue takes the characters for latecomers.
+    Streets by night (d20):
+    - 1 (trouble): A sedan of curtains stops, and a voice inside offers money to have someone followed.
+    - 2 (danger): The watch charges down the street after a running figure and does not look closely at who it grabs.
+    - 3 (odd): The moon shows a figure on a ridge tile, sitting quite still with a bundle.
+    - 4 (odd): A rope hangs from the wall, still swaying.
+    - 5 (trouble): Someone has daubed an insult to Lal'raz Faith on a wall, and the paint is on a passer-by's hands.
+    - 6 (harmless): Someone locked out in a nightshirt asks for a leg up to a window.
+    - 7 (harmless): A householder leaves soup on the sill for whoever is out late and calls them to it.
+    - 8 (harmless): Charcoal men come in late with black faces and frighten a child, who needs convincing.
+    - 9 (harmless): A woman watches the stars from a stool and asks someone with better eyes to count one cluster.
+    - 10 (danger): A tavern brawl bursts through the door, benches first.
+    - 11 (harmless): A wake spills into the street, and the mourners press a cup on every passer-by.
+    - 12 (odd): A light out on the water blinks three times, and someone ashore answers.
+    - 13 (harmless): A night watcher at the shrine offers shelter and asks only that the flame not go out.
+    - 14 (danger): A house fire takes hold while the street sleeps, and only the characters have seen it.
+    - 15 (odd): A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.
+    - 16 (trouble): The night watch accuses the characters of breaking this rule: “Turning a traveller away from the door in a storm is forbidden.” Pay, argue or run?
+    - 17 (harmless): A night stall still ladles peppery cow's milk cheese and gives credit to honest faces.
+    - 18 (harmless): A young watchman on his first night asks the characters to walk the dark stretch with him.
+    - 19 (harmless): A landlord pushes out his last guest and asks the characters to see him home.
+    - 20 (odd): Posters go up by night, and by the time the paste dries someone is tearing them down.
+    Roads around (d20):
+    - 1 (danger): Wolves keep pace among the trunks and grow bolder toward evening.
+    - 2 (danger): A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.
+    - 3 (danger): A sow with young charges out of the undergrowth.
+    - 4 (harmless): A caravan carrying tools offers a seat and supper to anyone who will stand a watch.
+    - 5 (danger): The ground gives way at the edge of the road and takes a fellow traveller with it.
+    - 6 (odd): A stranger walks the same way as the characters, always the same distance behind.
+    - 7 (harmless): A messenger with blistered feet begs someone else to carry his letter the last stretch.
+    - 8 (trouble): Wreckers argue over a chest the tide left, and want a fourth to make the vote.
+    - 9 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+    - 10 (odd): Pilgrims coming back from Old Korvan's Spring no longer agree on what they saw.
+    - 11 (odd): Ravens follow the group from post to post as if they expect something.
+    - 12 (harmless): A woman gathering herbs names what the characters should not have touched.
+    - 13 (harmless): Woodcutters warn which side a great tree will fall and ask for hands on the rope.
+    - 14 (harmless): Salt rakers ask for help to get the heaps covered before the weather turns.
+    - 15 (danger): The tide cuts the coast path behind the group, faster than anyone warned.
+    - 16 (trouble): A charcoal burner's clearing is deserted, with the stack still smoking and in need of care.
+    - 17 (odd): Ardeva Silsel, scholar without a chair, is met far from any errand and offers a poor reason for being there.
+    - 18 (harmless): A queue of carts waits to enter, and places near the front are for sale.
+    - 19 (odd): A way stone has been turned so that both its arrows point back to Lal'raz.
+    - 20 (trouble): A sudden hailstorm sends everyone to the one shelter, which is already taken.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Lal'raz

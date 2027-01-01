@@ -541,6 +541,48 @@ LA FE
     - Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en el distrito de Barrio de artesanos.
     - Unos observadores del cielo llevan la cuenta de las estrellas y leen en ella la suerte. Se reúnen en la Ermita de San Nadie.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d12):
+    - 1 (tranquilo): Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido pasar al galope ante una casa donde hay un enfermo.»
+    - 2 (raro): Un anciano asegura que el Ajuste de Cuentas saldrá mal este año y explica qué señal se lo ha dicho.
+    - 3 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 4 (raro): En el Barrio de los templos, un peregrino pide ayuda para ir andando de espaldas hasta el santuario, como prometió.
+    - 5 (raro): Un forastero pregunta por tercera vez cómo llegar a Santuario de la Vela Abierta, cada vez dando un nombre distinto.
+    - 6 (tranquilo): Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia.
+    - 7 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+    - 8 (tranquilo): En el Centro administrativo, el perrillo de una dama escapa con un anillo al cuello y la recompensa se pregona dos veces.
+    - 9 (problema): Un guardia pone precio a pasar por la calle. Otros lo están pagando.
+    - 10 (tranquilo): Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios.
+    - 11 (raro): Un cavador desentierra un objeto que relaciona con la vieja historia: «Los vecinos ganaron el derecho a elegir quién hablaría por ellos.» Quiere que se lo tasen.
+    - 12 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    Calles de noche (d12):
+    - 1 (raro): Alguien barre la calle con todo cuidado y no se detiene ante ningún saludo.
+    - 2 (tranquilo): Un anciano con un puchero de brasas pide algo de leña menuda para que no se le apague.
+    - 3 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+    - 4 (raro): En el Barrio de artesanos, suena un martillo en un taller cuyo dueño está fuera, en la calle.
+    - 5 (raro): Alguien se salta sin disimulo la norma «Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba.» amparado en la oscuridad y pide que vigilen.
+    - 6 (problema): La cita de esta noche por el anuncio «Asunto pendiente: trabajo para gente callada» se ha torcido y una de las partes huye hacia aquí.
+    - 7 (problema): Una sombra pide lumbre y aprovecha el resplandor para contar a los personajes.
+    - 8 (raro): En el Centro administrativo, hay luz en una ventana del archivo en la noche de descanso.
+    - 9 (problema): Un vigía del Martillo Callado toma a los personajes por espías y silba pidiendo compañía.
+    - 10 (problema): Una cuadrilla rival se dispone a estropear lo que se ha montado para el Día de la Disputa.
+    - 11 (tranquilo): Dos viejos amigos que se despiden por quinta vez piden que alguien decida dónde vive cada cual.
+    - 12 (raro): En el Barrio noble, alguien ha dejado pan en cada escalón y los hambrientos no se atreven a tocarlo.
+    Caminos cercanos (d12):
+    - 1 (raro): Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Nethfork.
+    - 2 (tranquilo): Una familia que se muda con todo encima pregunta cómo la recibirán en Nethfork.
+    - 3 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+    - 4 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+    - 5 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+    - 6 (problema): Dos grupos reclaman el mismo sitio de acampada y los dos han deshecho ya el equipaje.
+    - 7 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 8 (problema): Una caravana lleva dos días parada porque no se decide a quién toca ir delante.
+    - 9 (tranquilo): Una caravana que transporta paño ofrece asiento y cena a quien haga una guardia.
+    - 10 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 11 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 12 (peligro): Lo que ronda el Barrero del Hilo Rojo ha bajado al camino con el crepúsculo.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Nethfork

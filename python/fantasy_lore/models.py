@@ -753,6 +753,36 @@ class Faith:
     clergy: list[str] = field(default_factory=list)
 
 
+@dataclass
+class Encounter:
+    """One entry of an encounter table (see ``encounters``): ``tone`` is harmless, odd, trouble or
+    danger. An entry that names a thing of the sheet has ``tie`` (its kind) and ``about`` (the
+    words that name it); one that happens in a district has its index in ``district``."""
+
+    tone: str
+    text: LocalizedText
+    tie: str = ""
+    about: LocalizedText = field(default_factory=LocalizedText)
+    district: int | None = None
+
+
+@dataclass
+class EncounterTable:
+    """A table a game master rolls on: one entry for each face of the die."""
+
+    die: int
+    entries: list[Encounter]
+
+
+@dataclass
+class Encounters:
+    """The streets by day and by night and the roads around; for the game master only."""
+
+    day: EncounterTable
+    night: EncounterTable
+    road: EncounterTable
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -845,6 +875,8 @@ class Settlement:
     weather: Weather | None = None
     # Its gods, holy days, clergy and how the people take them
     faith: Faith | None = None
+    # What can be met in the streets and on the roads, for the game master
+    encounters: Encounters | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

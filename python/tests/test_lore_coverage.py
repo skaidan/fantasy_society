@@ -51,6 +51,7 @@ EXCLUDED = {
     "around": "told by its own section of the report (around the town), not by the lore",
     "weather": "told by its own section of the report (weather through the year), not by the lore",
     "faith": "told by its own section of the report (faith), not by the lore",
+    "encounters": "tables for the game master in their own section (encounters)",
 }
 
 # Values that the prose paraphrases: (type, field) -> {label: phrase} in each language

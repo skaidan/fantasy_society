@@ -408,6 +408,35 @@ tags: [settlement, village]
 
 - Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Ermita de los Cuervos.
 
+## ENCUENTROS
+
+### Calles de día (d6)
+
+- 1 (raro): Un forastero pregunta por tercera vez cómo llegar a la Herradura Silenciosa, cada vez dando un nombre distinto.
+- 2 (problema): Una cuadrilla de matones jóvenes cobra peaje por cruzar su esquina.
+- 3 (raro): Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan.
+- 4 (tranquilo): Un vendedor ambulante pregona envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor y da a probar a quien parece indeciso.
+- 5 (raro): Alguien ofrece pescado a mitad de lo habitual y quiere cobrar antes de que caiga el sol.
+- 6 (raro): A mediodía, todos los postigos de un lado de la calle están cerrados y nadie quiere decir por qué.
+
+### Calles de noche (d6)
+
+- 1 (raro): Brandel Prugren, viejo pastor, pasa con un farol tapado y pide que nadie diga haber coincidido.
+- 2 (problema): La ronda acusa a los personajes de saltarse esta norma: «Llevar una ganzúa ya es delito, fuera para lo que fuera.» ¿Pagan, discuten o corren?
+- 3 (raro): Una luz se mueve dentro del Cucharón Generoso, mucho después del cierre.
+- 4 (raro): Una niña vestida de calle espera en un escalón y dice que aguarda a la otra.
+- 5 (raro): Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla.
+- 6 (peligro): Un sonámbulo camina tan tranquilo hacia un pozo abierto.
+
+### Caminos cercanos (d6)
+
+- 1 (tranquilo): Los vecinos salen a recoger lo necesario para el Día de la Marea Baja y reclutan a quien pasa.
+- 2 (raro): El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado.
+- 3 (tranquilo): Ontara Prugren, mayordoma, vuelve a pie hacia Hamon's Tor y agradece la compañía.
+- 4 (problema): Un carretero repite el aviso de la temporada (invierno): «Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles.» ¿Esperar o seguir?
+- 5 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+- 6 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13

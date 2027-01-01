@@ -2378,6 +2378,194 @@
       ]
     }
   ],
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger asks the way to the Silent Horseshoe for the third time this morning, each time with another name.",
+            "es": "Un forastero pregunta por tercera vez cómo llegar a la Herradura Silenciosa, cada vez dando un nombre distinto."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Silent Horseshoe",
+            "es": "la Herradura Silenciosa"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A gang of young toughs claims a toll for crossing their corner.",
+            "es": "Una cuadrilla de matones jóvenes cobra peaje por cruzar su esquina."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A very old woman says she remembers the characters from her girlhood, and describes their clothes.",
+            "es": "Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A street seller cries Hamon's Tor peppery sardine ember-baked parcels and offers a taste to whoever looks undecided.",
+            "es": "Un vendedor ambulante pregona envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor y da a probar a quien parece indeciso."
+          },
+          "tie": "food",
+          "about": {
+            "en": "Hamon's Tor peppery sardine ember-baked parcels",
+            "es": "envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone offers fish at half the usual price and wants to be paid before sunset.",
+            "es": "Alguien ofrece pescado a mitad de lo habitual y quiere cobrar antes de que caiga el sol."
+          },
+          "tie": "good",
+          "about": {
+            "en": "fish",
+            "es": "pescado"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every shutter on one side of the lane is closed at noon, and nobody will say why.",
+            "es": "A mediodía, todos los postigos de un lado de la calle están cerrados y nadie quiere decir por qué."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Brandel Prugren, old shepherd, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Brandel Prugren, viejo pastor, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Brandel Prugren",
+            "es": "Brandel Prugren"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “Carrying a picklock is itself a crime, whatever it was for.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «Llevar una ganzúa ya es delito, fuera para lo que fuera.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Carrying a picklock is itself a crime, whatever it was for.",
+            "es": "Llevar una ganzúa ya es delito, fuera para lo que fuera."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light moves inside the Generous Ladle, long after it closed.",
+            "es": "Una luz se mueve dentro del Cucharón Generoso, mucho después del cierre."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Generous Ladle",
+            "es": "el Cucharón Generoso"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A child in day clothes sits on a step and says she is waiting for the other one.",
+            "es": "Una niña vestida de calle espera en un escalón y dice que aguarda a la otra."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light out on the water blinks three times, and someone ashore answers.",
+            "es": "Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sleepwalker steps calmly toward an open well.",
+            "es": "Un sonámbulo camina tan tranquilo hacia un pozo abierto."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Day of the Low Tide will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para el Día de la Marea Baja y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Low Tide",
+            "es": "el Día de la Marea Baja"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The path goes round a tree that the map, and the characters' memory, put on the other side.",
+            "es": "El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Ontara Prugren, steward, is walking back to Hamon's Tor and is glad of company.",
+            "es": "Ontara Prugren, mayordoma, vuelve a pie hacia Hamon's Tor y agradece la compañía."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Ontara Prugren",
+            "es": "Ontara Prugren"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A carter repeats the warning for the season (winter): “A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.” Wait, or push on?",
+            "es": "Un carretero repite el aviso de la temporada (invierno): «Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles.» ¿Esperar o seguir?"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.",
+            "es": "Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wolves keep pace among the trunks and grow bolder toward evening.",
+            "es": "Los lobos caminan a la par entre los troncos y se envalentonan al atardecer."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old soldier walking home asks to travel along as far as the next roof.",
+            "es": "Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo."
+          }
+        }
+      ]
+    }
+  },
   "links": {
     "index": "index.json",
     "nearby": [

@@ -2642,5 +2642,240 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the Amberstand golden lentil casserole from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como cazuela dorada de lentejas al estilo de Amberstand le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "Amberstand golden lentil casserole",
+            "es": "cazuela dorada de lentejas al estilo de Amberstand"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Washerwomen call the group over to settle which of two stories about last night is true.",
+            "es": "Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.",
+            "es": "Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A juggler drops a knife at the characters' feet and asks, with a bow, for an assistant.",
+            "es": "Un malabarista deja caer un cuchillo a los pies de los personajes y pide, con una reverencia, un ayudante."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "An angry customer stands outside the Patient Thimble telling everyone not to go in.",
+            "es": "Un cliente furioso, plantado ante el Dedal Paciente, dice a todos que no entren."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Patient Thimble",
+            "es": "el Dedal Paciente"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A man tears down the notice “A new face: read this” and hurries off with it. Who wants it unread?",
+            "es": "Un hombre arranca el anuncio «Una cara nueva: léase» y se marcha a toda prisa. ¿Quién no quiere que se lea?"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "A new face: read this",
+            "es": "Una cara nueva: léase"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “Working for pay during the Day of Sweet Water is forbidden.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido trabajar por un jornal durante el Día del Agua Dulce.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Working for pay during the Day of Sweet Water is forbidden.",
+            "es": "Está prohibido trabajar por un jornal durante el Día del Agua Dulce."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Grevan Kildun, warden, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Grevan Kildun, custodio, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Grevan Kildun",
+            "es": "Grevan Kildun"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Late arrivals hammer at a full inn and offer to share their food for a corner of anyone's floor.",
+            "es": "Unos viajeros rezagados aporrean una posada llena y comparten su cena a cambio de un rincón."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A rope stretched at shin height waits across the darkest stretch, with company behind it.",
+            "es": "Una cuerda tensada a la altura de la espinilla aguarda en el tramo más oscuro, y no está sola."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sand-coloured scorpion rides out on someone's shoe into a crowded doorway.",
+            "es": "Un escorpión del color de la arena entra en un portal concurrido subido a un zapato."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A late feast sends out leftovers by the basket to whoever waits at the kitchen door.",
+            "es": "Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night nurse keeps a child awake with the old tale: “A quarrel over the rite split the faithful, and for years two bells rang at different hours.”",
+            "es": "Una niñera entretiene a un crío desvelado con la vieja historia: «Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas.»"
+          },
+          "tie": "history",
+          "about": {
+            "en": "A quarrel over the rite split the faithful, and for years two bells rang at different hours.",
+            "es": "Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A rival crew is about to spoil what has been built for the Feast of the Golden Sower.",
+            "es": "Una cuadrilla rival se dispone a estropear lo que se ha montado para la Fiesta del Sembrador Dorado."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Feast of the Golden Sower",
+            "es": "la Fiesta del Sembrador Dorado"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A meeting set for tonight about the notice “Of no great weight: a day of prayer” has gone wrong, and one side runs this way.",
+            "es": "La cita de esta noche por el anuncio «Cosa de poca monta: un día de rogativas» se ha torcido y una de las partes huye hacia aquí."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Of no great weight: a day of prayer",
+            "es": "Cosa de poca monta: un día de rogativas"
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (summer) are early: “A wall of sand hides the sun for a day and fills wells, lungs and stores.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A wall of sand hides the sun for a day and fills wells, lungs and stores.",
+            "es": "Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Bandits have felled a barrier ahead and another behind.",
+            "es": "Unos bandoleros cortan el paso por delante y por detrás."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman with a forked stick is looking for water and wants someone to mark the spot.",
+            "es": "Una mujer con una vara ahorquillada busca agua y quiere que alguien señale el sitio."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Day of Sweet Water will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para el Día del Agua Dulce y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of Sweet Water",
+            "es": "el Día del Agua Dulce"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Children run a good way out to meet the characters and ask if they bring a fiddler.",
+            "es": "Unos niños salen a buen trecho del lugar y preguntan si traen un violinista."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.",
+            "es": "El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wild dogs or something larger howl on both sides as the light goes.",
+            "es": "Aúllan perros salvajes, o algo mayor, a ambos lados según cae la luz."
+          }
+        }
+      ]
+    }
+  }
 }

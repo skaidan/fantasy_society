@@ -458,6 +458,47 @@ tags: [settlement, villa]
 - **Clergy:** Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Brenna Ilmarek (pilgrim guide). They go bareheaded in every weather while serving. There is no wage at all; households feed them by turns.
 - **Faith and people:** Most people here mean what they say at their prayers, and the clergy are trusted with quarrels. Shops shut for the holy days without being told. Children play at holding rites, with great seriousness.
 
+## ENCOUNTERS
+
+### Streets by day (d10)
+
+- 1 (harmless): Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.
+- 2 (odd): Small coins lie along the gutter in a trail that ends at a closed cellar.
+- 3 (harmless): Passers-by argue over the notice “Attend: a story going round”. One of them claims to know more than it says.
+- 4 (harmless): A street seller cries sweet-and-sour seaweed salad and offers a taste to whoever looks undecided.
+- 5 (trouble): Ulmira Tarnmoor, infirmarian, is in a loud quarrel and calls on the characters as witnesses.
+- 6 (odd): Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.
+- 7 (danger): Knives come out between two crews over a debt, right across the characters' path.
+- 8 (trouble): A quick hand goes for a purse in the crush, and the thief cannot be much past ten.
+- 9 (harmless): A wedding party blocks the lane and will not let anyone pass without a toast.
+- 10 (harmless): People of the Grey Shield are handing out bread and asking nothing yet in return.
+
+### Streets by night (d10)
+
+- 1 (trouble): A fence sets out wares on a blanket and snatches them up at every footstep.
+- 2 (harmless): A watcher over a load of wood pays a stranger to sit up while he dozes.
+- 3 (trouble): A rival crew is about to spoil what has been built for the Day of the Apprentices.
+- 4 (trouble): A sedan of curtains stops, and a voice inside offers money to have someone followed.
+- 5 (trouble): A patrol offers to forget a curfew nobody has heard of, for a price.
+- 6 (harmless): A young man practises a serenade under the wrong window and wants an honest opinion first.
+- 7 (trouble): A figure asks for a light and uses the glow to count the characters.
+- 8 (trouble): Someone has daubed an insult to the Old Courtesy on a wall, and the paint is on a passer-by's hands.
+- 9 (harmless): A wake spills into the street, and the mourners press a cup on every passer-by.
+- 10 (harmless): Someone has left a ladder against a lit window, and a voice inside asks for it to be moved, quietly.
+
+### Roads around (d10)
+
+- 1 (danger): Wild dogs or something larger howl on both sides as the light goes.
+- 2 (trouble): A sudden hailstorm sends everyone to the one shelter, which is already taken.
+- 3 (danger): A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.
+- 4 (odd): A milestone has fresh flowers and a plate of food, and no grave in sight.
+- 5 (harmless): Players on their way to a festival rehearse in the road and need someone to be the villain.
+- 6 (trouble): Two parties claim the same camp site, and both have already unpacked.
+- 7 (harmless): Salt rakers ask for help to get the heaps covered before the weather turns.
+- 8 (trouble): People of the Friends of the Forgotten Dead are stopping travellers on the road and searching the loads.
+- 9 (trouble): A farmer with a fork accuses passers-by of trampling his seedlings.
+- 10 (harmless): Neighbours are out gathering what the Feast of Master Awl will need, and recruit passing hands.
+
 ## NARRATIVE (LORE)
 
 Villa: Ad Traiectum
@@ -1053,6 +1094,47 @@ SECRETS OF THE FAITH:
 
 - **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Brenna Ilmarek (guía de peregrinos). Mientras sirven van sin cubrirse, haga el tiempo que haga. No hay sueldo: las casas les dan de comer por turnos.
 - **La fe y la gente:** Aquí casi todos rezan de corazón, y se confían las riñas al clero. Las tiendas cierran en los días santos sin que nadie lo mande. Los niños juegan a celebrar ritos con mucha seriedad.
+
+## ENCUENTROS
+
+### Calles de día (d10)
+
+- 1 (tranquilo): Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo.
+- 2 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+- 3 (tranquilo): La gente discute sobre el anuncio «Atención: una historia que corre». Alguien dice saber más de lo que pone.
+- 4 (tranquilo): Un vendedor ambulante pregona ensalada agridulce de algas y da a probar a quien parece indeciso.
+- 5 (problema): Ulmira Tarnmoor, enfermera, discute a gritos y pone a los personajes por testigos.
+- 6 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+- 7 (peligro): Dos bandas sacan los cuchillos por una deuda justo en el camino de los personajes.
+- 8 (problema): Una mano rápida busca una bolsa entre el gentío, y quien roba no pasa de los diez años.
+- 9 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+- 10 (tranquilo): Gente del Escudo Gris reparte pan y, de momento, no pide nada a cambio.
+
+### Calles de noche (d10)
+
+- 1 (problema): Un perista extiende su género sobre una manta y lo recoge a cada paso que oye.
+- 2 (tranquilo): El que vela una carga de madera paga a un forastero para que vigile mientras da una cabezada.
+- 3 (problema): Una cuadrilla rival se dispone a estropear lo que se ha montado para el Día de los Aprendices.
+- 4 (problema): Una silla de manos se detiene y una voz tras las cortinas ofrece dinero por seguir a alguien.
+- 5 (problema): Una ronda ofrece olvidar un toque de queda del que nadie ha oído hablar, a cambio de algo.
+- 6 (tranquilo): Un joven ensaya una serenata bajo la ventana equivocada y pide antes una opinión sincera.
+- 7 (problema): Una sombra pide lumbre y aprovecha el resplandor para contar a los personajes.
+- 8 (problema): Han pintado en un muro un insulto contra la Vieja Cortesía, y quien pasa tiene las manos manchadas.
+- 9 (tranquilo): Un velatorio se desborda a la calle y los dolientes ponen un vaso en la mano a quien pasa.
+- 10 (tranquilo): Hay una escalera apoyada en una ventana con luz, y desde dentro piden que la quiten sin ruido.
+
+### Caminos cercanos (d10)
+
+- 1 (peligro): Aúllan perros salvajes, o algo mayor, a ambos lados según cae la luz.
+- 2 (problema): Un granizo repentino manda a todo el mundo al único refugio, que ya está ocupado.
+- 3 (peligro): Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida.
+- 4 (raro): Un mojón tiene flores frescas y un plato de comida, sin tumba a la vista.
+- 5 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+- 6 (problema): Dos grupos reclaman el mismo sitio de acampada y los dos han deshecho ya el equipaje.
+- 7 (tranquilo): Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo.
+- 8 (problema): Gente de los Amigos de los Muertos Olvidados para a los viajeros en el camino y registra la carga.
+- 9 (problema): Un labrador con la horca en la mano acusa a quien pasa de pisarle los brotes.
+- 10 (tranquilo): Los vecinos salen a recoger lo necesario para la Fiesta del Maestro Lezna y reclutan a quien pasa.
 
 ## RELATO (LORE)
 

@@ -373,6 +373,7 @@ FOLLOW_THE_MAP = {
     "around",
     "weather",
     "faith",
+    "encounters",
     "customs",
 }
 # The parts of ``details`` that the map constrains

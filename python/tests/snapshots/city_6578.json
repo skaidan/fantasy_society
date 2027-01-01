@@ -3985,5 +3985,329 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “Galloping past a house where someone lies sick is forbidden.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido pasar al galope ante una casa donde hay un enfermo.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Galloping past a house where someone lies sick is forbidden.",
+            "es": "Está prohibido pasar al galope ante una casa donde hay un enfermo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "An old man insists that the Settling of Accounts will go badly this year, and says which sign told him.",
+            "es": "Un anciano asegura que el Ajuste de Cuentas saldrá mal este año y explica qué señal se lo ha dicho."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Settling of Accounts",
+            "es": "el Ajuste de Cuentas"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A scale at a stall is a thumb short, and only the characters seem to have noticed.",
+            "es": "La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In the Temple Quarter, a pilgrim asks for help to walk backwards to the shrine, as promised.",
+            "es": "En el Barrio de los templos, un peregrino pide ayuda para ir andando de espaldas hasta el santuario, como prometió."
+          },
+          "district": 1
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger asks the way to Shrine of the Open Candle for the third time this morning, each time with another name.",
+            "es": "Un forastero pregunta por tercera vez cómo llegar a Santuario de la Vela Abierta, cada vez dando un nombre distinto."
+          },
+          "tie": "place",
+          "about": {
+            "en": "Shrine of the Open Candle",
+            "es": "Santuario de la Vela Abierta"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A servant in fine livery asks where to buy one particular ribbon before his mistress loses patience.",
+            "es": "Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman with an armful of firewood offers a coin to whoever carries half of it home.",
+            "es": "Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Administrative Center, a lady's small dog escapes with a ring on its collar, and the reward is shouted twice.",
+            "es": "En el Centro administrativo, el perrillo de una dama escapa con un anillo al cuello y la recompensa se pregona dos veces."
+          },
+          "district": 3
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A watchman names a small fee for walking this street. Others are paying it.",
+            "es": "Un guardia pone precio a pasar por la calle. Otros lo están pagando."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A market crier has lost his voice and pays someone with good lungs to shout the prices.",
+            "es": "Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A digger turns up a relic he ties to the old story: “The householders won the right to choose who would speak for them.” He wants it valued.",
+            "es": "Un cavador desentierra un objeto que relaciona con la vieja historia: «Los vecinos ganaron el derecho a elegir quién hablaría por ellos.» Quiere que se lo tasen."
+          },
+          "tie": "history",
+          "about": {
+            "en": "The householders won the right to choose who would speak for them.",
+            "es": "Los vecinos ganaron el derecho a elegir quién hablaría por ellos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sexton needs two people to steady a ladder while a bell rope is changed.",
+            "es": "Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone is sweeping the street with great care and will not stop at any greeting.",
+            "es": "Alguien barre la calle con todo cuidado y no se detiene ante ningún saludo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old man with a jar of glowing coals asks to borrow kindling to save his fire.",
+            "es": "Un anciano con un puchero de brasas pide algo de leña menuda para que no se le apague."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Through a tavern shutter comes a toast to somebody who was buried last month.",
+            "es": "Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In the Craftsman District, a hammer rings in a workshop whose owner stands outside in the street.",
+            "es": "En el Barrio de artesanos, suena un martillo en un taller cuyo dueño está fuera, en la calle."
+          },
+          "district": 5
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone is plainly breaking the rule “Every household must keep a full bucket by the door from dusk to dawn.” under cover of dark and asks the characters to keep watch.",
+            "es": "Alguien se salta sin disimulo la norma «Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba.» amparado en la oscuridad y pide que vigilen."
+          },
+          "tie": "law",
+          "about": {
+            "en": "Every household must keep a full bucket by the door from dusk to dawn.",
+            "es": "Cada casa debe tener un cubo lleno junto a la puerta desde el anochecer hasta el alba."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A meeting set for tonight about the notice “Pending matter: work for quiet people” has gone wrong, and one side runs this way.",
+            "es": "La cita de esta noche por el anuncio «Asunto pendiente: trabajo para gente callada» se ha torcido y una de las partes huye hacia aquí."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Pending matter: work for quiet people",
+            "es": "Asunto pendiente: trabajo para gente callada"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A figure asks for a light and uses the glow to count the characters.",
+            "es": "Una sombra pide lumbre y aprovecha el resplandor para contar a los personajes."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In the Administrative Center, one window of the record house is lit on the night of rest.",
+            "es": "En el Centro administrativo, hay luz en una ventana del archivo en la noche de descanso."
+          },
+          "district": 3
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A lookout of the Quiet Hammer takes the characters for spies and whistles for company.",
+            "es": "Un vigía del Martillo Callado toma a los personajes por espías y silba pidiendo compañía."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Quiet Hammer",
+            "es": "el Martillo Callado"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A rival crew is about to spoil what has been built for the Day of Disputation.",
+            "es": "Una cuadrilla rival se dispone a estropear lo que se ha montado para el Día de la Disputa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of Disputation",
+            "es": "el Día de la Disputa"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Old friends saying goodbye for the fifth time ask the characters to settle where each one lives.",
+            "es": "Dos viejos amigos que se despiden por quinta vez piden que alguien decida dónde vive cada cual."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In the Noble Quarter, someone has left bread on every step, and the hungry are afraid to touch it.",
+            "es": "En el Barrio noble, alguien ha dejado pan en cada escalón y los hambrientos no se atreven a tocarlo."
+          },
+          "district": 2
+        }
+      ]
+    },
+    "road": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A way stone has been turned so that both its arrows point back to Nethfork.",
+            "es": "Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Nethfork."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A family on the move with all their goods asks how they will be received in Nethfork.",
+            "es": "Una familia que se muda con todo encima pregunta cómo la recibirán en Nethfork."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old soldier walking home asks to travel along as far as the next roof.",
+            "es": "Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lone penitent drags a bell along the road and begs nobody to help.",
+            "es": "Un penitente arrastra una campana por el camino y ruega que nadie le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Two parties claim the same camp site, and both have already unpacked.",
+            "es": "Dos grupos reclaman el mismo sitio de acampada y los dos han deshecho ya el equipaje."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A caravan has been held two days by a quarrel over whose turn it is to lead.",
+            "es": "Una caravana lleva dos días parada porque no se decide a quién toca ir delante."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying cloth offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta paño ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "cloth",
+            "es": "paño"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Whatever troubles the Claypit of the Red Thread has come down to the road at dusk.",
+            "es": "Lo que ronda el Barrero del Hilo Rojo ha bajado al camino con el crepúsculo."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Claypit of the Red Thread",
+            "es": "el Barrero del Hilo Rojo"
+          }
+        }
+      ]
+    }
+  }
 }

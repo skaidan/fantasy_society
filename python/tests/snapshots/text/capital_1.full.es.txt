@@ -669,6 +669,72 @@ LA FE
     Otras creencias:
     - Unos eruditos se juntan a honrar a la Duda con una vela y bastante vino. Se reúnen en el Santuario de la Marea Negra.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d20):
+    - 1 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+    - 2 (tranquilo): Descargan barcas con prisa y el patrón paga por cajón sin hacer preguntas.
+    - 3 (tranquilo): Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas.» Otra dice que no fue así.
+    - 4 (raro): Un parroquiano de primera hora apuesta que nadie adivina qué lleva en el saco. El saco se mueve.
+    - 5 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+    - 6 (peligro): Un caballo espantado se desboca por una calle estrecha con un carro en el que va un niño.
+    - 7 (raro): Un muchacho cobra por seguir al grupo y lo hace fatal. ¿Quién le paga?
+    - 8 (peligro): Sale humo de una ventana alta y dentro alguien sigue llamando.
+    - 9 (problema): La guardia echa de mala manera a un mendigo y mira a ver quién protesta.
+    - 10 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 11 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+    - 12 (tranquilo): Un guardia con un pie dolorido pide a los personajes que lleven un recado a su mujer.
+    - 13 (raro): Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada.
+    - 14 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    - 15 (tranquilo): Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo.
+    - 16 (tranquilo): Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito.
+    - 17 (tranquilo): Un malabarista deja caer un cuchillo a los pies de los personajes y pide, con una reverencia, un ayudante.
+    - 18 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+    - 19 (problema): Dos miembros de los Duelistas del Alba acorralan a un tendero por algo que debe. ¿Intervienen los personajes?
+    - 20 (raro): Lodrine Varravin, estudiosa sin cátedra, pregunta en voz baja a los personajes si alguien ha estado vigilando la puerta.
+    Calles de noche (d20):
+    - 1 (tranquilo): Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro.
+    - 2 (raro): Sale humo de la chimenea de una casa que lleva un año tapiada.
+    - 3 (tranquilo): Dos viejos amigos que se despiden por quinta vez piden que alguien decida dónde vive cada cual.
+    - 4 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+    - 5 (problema): Mueven a oscuras carretillas de especias, y quienes las empujan no quieren que nadie las cuente.
+    - 6 (tranquilo): Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave.
+    - 7 (raro): Alguien ha dejado en un cruce un plato tapado de buñuelos recocidos de pescado ahumado al estilo de Svarora con dos cucharas.
+    - 8 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 9 (raro): En la víspera del Día de la Puerta Abierta ponen candiles en los alféizares, y uno se apaga una y otra vez.
+    - 10 (tranquilo): Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana.
+    - 11 (problema): La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan.
+    - 12 (tranquilo): Un matrimonio anciano sentado en un banco dice que lloverá antes del amanecer y se juega un chorizo.
+    - 13 (problema): Una discusión al otro lado de la pared se corta de golpe con un ruido sordo.
+    - 14 (peligro): Un sonámbulo camina tan tranquilo hacia un pozo abierto.
+    - 15 (raro): Alguien se salta sin disimulo la norma «Todo lo que arroje el mar debe declararse antes de que nadie se lo lleve a casa.» amparado en la oscuridad y pide que vigilen.
+    - 16 (peligro): Cede la trampilla de un sótano bajo sus pies, y abajo hay algo despierto.
+    - 17 (raro): De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando.
+    - 18 (peligro): La guardia carga calle abajo tras una sombra que corre y no mira bien a quién agarra.
+    - 19 (problema): Unos marineros en su última noche en tierra quieren compañía y no aceptan irse a dormir.
+    - 20 (raro): Alguien silba una tonada en un extremo de la calle y le contestan desde el otro.
+    Caminos cercanos (d20):
+    - 1 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+    - 2 (problema): Los cobradores abren todos los sacos a la entrada, incluido uno que su dueño prefiere cerrado.
+    - 3 (problema): El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido.
+    - 4 (problema): Un granizo repentino manda a todo el mundo al único refugio, que ya está ocupado.
+    - 5 (tranquilo): Un pescador que va tierra adentro con su nasa cambia pescado ahumado por indicaciones.
+    - 6 (tranquilo): Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude.
+    - 7 (peligro): En la vereda que lleva al Arrecife del Ancla Perdida hay huellas recientes y un fardo destripado.
+    - 8 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+    - 9 (peligro): El borde del camino se hunde y arrastra a un compañero de viaje.
+    - 10 (tranquilo): Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo.
+    - 11 (raro): Una sola bota, atada y aún tibia, está en mitad del camino.
+    - 12 (tranquilo): Una pareja con una carretilla llena de quesos, trastos y una abuela pide un empujón en la cuesta.
+    - 13 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 14 (tranquilo): Un colmenero que traslada sus colmenas pide que pasen despacio y en silencio.
+    - 15 (raro): Un pastor avisa de que el camino a la Trinchera de la Mano Blanca está distinto últimamente y no sabe explicar cómo.
+    - 16 (tranquilo): Los vecinos salen a recoger lo necesario para el Día de las Hojas sin Filo y reclutan a quien pasa.
+    - 17 (problema): Dos grupos reclaman el mismo sitio de acampada y los dos han deshecho ya el equipaje.
+    - 18 (tranquilo): Una fila de carros espera para entrar y se venden los primeros puestos.
+    - 19 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+    - 20 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Svarora

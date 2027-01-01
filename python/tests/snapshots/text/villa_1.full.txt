@@ -394,6 +394,42 @@ FAITH
     Clergy: A small household serves the faith: one who leads and a few neighbours who help by turns. Serving here: Kessa Gungarn (deaconess). On great days the vestments are heavy with stitched thread that took years to finish. They are paid in kind: eggs, firewood, a share of the baking.
     Faith and people: People turn up for births, burials and feasts, and have other things to do otherwise. Candles are lit and left by people already walking away.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d10):
+    - 1 (danger): A frightened horse bolts with a cart down a narrow street, with a child in the back.
+    - 2 (trouble): The watch is moving a beggar along, roughly, and looks round to see who objects.
+    - 3 (danger): A dog with a frothing mouth comes trotting round the corner.
+    - 4 (harmless): Doors stand open, and an old man sleeps beside a full purse that nobody touches.
+    - 5 (harmless): Neighbours raise a new roof beam together and shout for one more pair of arms.
+    - 6 (trouble): The money gathered for the Day of the Apprentices has gone missing, and neighbours look hard at outsiders.
+    - 7 (harmless): A servant in fine livery asks where to buy one particular ribbon before his mistress loses patience.
+    - 8 (odd): A seller offers a locked box at a low price and swears he has never opened it.
+    - 9 (odd): Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.
+    - 10 (odd): An old man insists that the Turning of the Sky will go badly this year, and says which sign told him.
+    Streets by night (d10):
+    - 1 (trouble): A messenger hands a character a note, says the reply is wanted by dawn and runs.
+    - 2 (odd): A child in day clothes sits on a step and says she is waiting for the other one.
+    - 3 (odd): A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.
+    - 4 (trouble): Someone is forcing a shutter at the back of the Steady Thimble and offers a share for silence.
+    - 5 (danger): Something large has knocked over the refuse and is still there in the dark.
+    - 6 (trouble): Handcarts of barrels are being moved in the dark, and the men pushing them do not want to be counted.
+    - 7 (harmless): The heat keeps people out late, with mattresses in the street and gossip from bed to bed.
+    - 8 (harmless): A late feast sends out leftovers by the basket to whoever waits at the kitchen door.
+    - 9 (odd): A row of shoes stands neatly outside a house where one person lives.
+    - 10 (odd): Wet footprints lead up to a door and none lead away, though nobody answers.
+    Roads around (d10):
+    - 1 (danger): A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.
+    - 2 (odd): Ravens follow the group from post to post as if they expect something.
+    - 3 (trouble): A wagon of arms lies overturned, and people from the fields are helping themselves.
+    - 4 (odd): Pilgrims coming back from the Cairn of the Dry Palm no longer agree on what they saw.
+    - 5 (harmless): A tinker sets up by a spring and mends anything for a meal and company.
+    - 6 (odd): A milestone has fresh flowers and a plate of food, and no grave in sight.
+    - 7 (harmless): A couple with a handcart of beehives, cheeses and one grandmother ask for a push up the slope.
+    - 8 (odd): A lone penitent drags a bell along the road and begs nobody to help.
+    - 9 (danger): Fresh tracks and a broken pack lie on the side path that leads to Old Bertan's Gully.
+    - 10 (odd): A traveller asks how long the characters have been walking, and insists it has been a day longer.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Drethwaste

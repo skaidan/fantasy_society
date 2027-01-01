@@ -408,6 +408,35 @@ tags: [settlement, village]
 
 - Charcoal burners honour a horned shadow they prefer not to describe. They meet at the Shrine of Crows.
 
+## ENCOUNTERS
+
+### Streets by day (d6)
+
+- 1 (odd): A stranger asks the way to the Silent Horseshoe for the third time this morning, each time with another name.
+- 2 (trouble): A gang of young toughs claims a toll for crossing their corner.
+- 3 (odd): A very old woman says she remembers the characters from her girlhood, and describes their clothes.
+- 4 (harmless): A street seller cries Hamon's Tor peppery sardine ember-baked parcels and offers a taste to whoever looks undecided.
+- 5 (odd): Someone offers fish at half the usual price and wants to be paid before sunset.
+- 6 (odd): Every shutter on one side of the lane is closed at noon, and nobody will say why.
+
+### Streets by night (d6)
+
+- 1 (odd): Brandel Prugren, old shepherd, slips by with a covered lamp and asks not to have been seen.
+- 2 (trouble): The night watch accuses the characters of breaking this rule: “Carrying a picklock is itself a crime, whatever it was for.” Pay, argue or run?
+- 3 (odd): A light moves inside the Generous Ladle, long after it closed.
+- 4 (odd): A child in day clothes sits on a step and says she is waiting for the other one.
+- 5 (odd): A light out on the water blinks three times, and someone ashore answers.
+- 6 (danger): A sleepwalker steps calmly toward an open well.
+
+### Roads around (d6)
+
+- 1 (harmless): Neighbours are out gathering what the Day of the Low Tide will need, and recruit passing hands.
+- 2 (odd): The path goes round a tree that the map, and the characters' memory, put on the other side.
+- 3 (harmless): Ontara Prugren, steward, is walking back to Hamon's Tor and is glad of company.
+- 4 (trouble): A carter repeats the warning for the season (winter): “A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.” Wait, or push on?
+- 5 (danger): Wolves keep pace among the trunks and grow bolder toward evening.
+- 6 (harmless): An old soldier walking home asks to travel along as far as the next roof.
+
 ## MODIFIERS
 
 - **density:** -13

@@ -2975,5 +2975,240 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Alms are being shared at the temple door, and the queue takes the characters for latecomers.",
+            "es": "Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.",
+            "es": "Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “No blow may be struck during the Day of the Wheel: old quarrels must wait.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Nadie puede dar un golpe durante el Día de la Rueda: las viejas rencillas esperan.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No blow may be struck during the Day of the Wheel: old quarrels must wait.",
+            "es": "Nadie puede dar un golpe durante el Día de la Rueda: las viejas rencillas esperan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "People of the Steady Ledger are handing out bread and asking nothing yet in return.",
+            "es": "Gente del Libro Firme reparte pan y, de momento, no pide nada a cambio."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Steady Ledger",
+            "es": "el Libro Firme"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A barber shaves a customer in the open and tells him every neighbour's business. Do they stop to listen?",
+            "es": "Un barbero afeita a un cliente en plena calle y le cuenta la vida de todos los vecinos. ¿Se paran a escuchar?"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old woman tells a ring of children what happened long ago: “A stone quay replaced the old timbers, and bigger ships began to call.” Another says it was not so.",
+            "es": "Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Un muelle de piedra sustituyó a las viejas tablas, y empezaron a atracar barcos mayores.» Otra dice que no fue así."
+          },
+          "tie": "history",
+          "about": {
+            "en": "A stone quay replaced the old timbers, and bigger ships began to call.",
+            "es": "Un muelle de piedra sustituyó a las viejas tablas, y empezaron a atracar barcos mayores."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A woman asks the characters to answer the notice “Concerning a day of prayer” in her name and split the gain.",
+            "es": "Una mujer pide a los personajes que respondan en su nombre al anuncio «Sobre un día de rogativas» y repartan la ganancia."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Concerning a day of prayer",
+            "es": "Sobre un día de rogativas"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A meeting of the Quiet Candle breaks up, and one member leaves a satchel on a step.",
+            "es": "Se disuelve una reunión de la Vela Callada y alguien olvida un morral en un escalón."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Quiet Candle",
+            "es": "la Vela Callada"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A drinker on a doorstep swears his family knows the truth behind “A trial for poisoning drew crowds, and the verdict is disputed to this day.”",
+            "es": "Un bebedor sentado en un umbral jura que su familia sabe la verdad sobre aquello de «Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy.»"
+          },
+          "tie": "history",
+          "about": {
+            "en": "A trial for poisoning drew crowds, and the verdict is disputed to this day.",
+            "es": "Un juicio por envenenamiento llenó las calles, y la sentencia se discute hasta hoy."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "By candlelight someone is writing an answer under the notice “Work offered: hands for the next caravan”",
+            "es": "A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Se ofrece trabajo: gente para la próxima caravana»"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Work offered: hands for the next caravan",
+            "es": "Se ofrece trabajo: gente para la próxima caravana"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A voice from a drain asks politely what street this is.",
+            "es": "Una voz desde un sumidero pregunta con educación qué calle es esta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Bell ringers practising softly ask whether the low bell can be heard from here.",
+            "es": "Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A man digs under a doorstep and offers a third of whatever he finds for a lookout.",
+            "es": "Un hombre cava bajo un umbral y ofrece un tercio de lo que salga a quien vigile."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone locked out in a nightshirt asks for a leg up to a window.",
+            "es": "Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Goods move by night past the place where tolls are paid, and a porter asks the characters to look elsewhere.",
+            "es": "Unos fardos esquivan de noche el puesto del peaje y un porteador pide a los personajes que miren a otro lado."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A carter repeats the warning for the season (summer): “A thunderstorm with hail flattens the gardens and breaks tiles across the town.” Wait, or push on?",
+            "es": "Un carretero repite el aviso de la temporada (verano): «Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.» ¿Esperar o seguir?"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A thunderstorm with hail flattens the gardens and breaks tiles across the town.",
+            "es": "Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A party out to answer the notice “Help sought: a letter that must not be seen” has got into difficulty and shouts for help.",
+            "es": "Un grupo que salió a cumplir el anuncio «Se pide ayuda: una carta que nadie debe ver» está en apuros y pide auxilio a voces."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Help sought: a letter that must not be seen",
+            "es": "Se pide ayuda: una carta que nadie debe ver"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A caravan has been held two days by a quarrel over whose turn it is to lead.",
+            "es": "Una caravana lleva dos días parada porque no se decide a quién toca ir delante."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A couple with a handcart of beehives, cheeses and one grandmother ask for a push up the slope.",
+            "es": "Una pareja con una carretilla llena de quesos, trastos y una abuela pide un empujón en la cuesta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Day of the Wheel will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para el Día de la Rueda y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Wheel",
+            "es": "el Día de la Rueda"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The tide cuts the coast path behind the group, faster than anyone warned.",
+            "es": "La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Wreckers argue over a chest the tide left, and want a fourth to make the vote.",
+            "es": "Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto."
+          }
+        }
+      ]
+    }
+  }
 }

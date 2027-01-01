@@ -379,6 +379,36 @@ FAITH
     - Some follow the Well Sleeper and will not draw water at noon. They meet at the Sanctuary of Noon.
     - Carters from far off honour a road spirit with a ribbon on the axle. They meet in the back room of a private house.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d8):
+    - 1 (trouble): A buyer swears the Amberstand golden lentil casserole from a stall has made him ill, and the seller looks to the characters.
+    - 2 (harmless): Washerwomen call the group over to settle which of two stories about last night is true.
+    - 3 (odd): Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.
+    - 4 (harmless): A juggler drops a knife at the characters' feet and asks, with a bow, for an assistant.
+    - 5 (trouble): An angry customer stands outside the Patient Thimble telling everyone not to go in.
+    - 6 (trouble): A man tears down the notice “A new face: read this” and hurries off with it. Who wants it unread?
+    - 7 (odd): Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.
+    - 8 (harmless): Someone kindly warns the characters, as newcomers, of one rule: “Working for pay during the Day of Sweet Water is forbidden.”
+    Streets by night (d8):
+    - 1 (odd): Grevan Kildun, warden, slips by with a covered lamp and asks not to have been seen.
+    - 2 (harmless): Late arrivals hammer at a full inn and offer to share their food for a corner of anyone's floor.
+    - 3 (danger): A rope stretched at shin height waits across the darkest stretch, with company behind it.
+    - 4 (danger): A sand-coloured scorpion rides out on someone's shoe into a crowded doorway.
+    - 5 (harmless): A late feast sends out leftovers by the basket to whoever waits at the kitchen door.
+    - 6 (harmless): A night nurse keeps a child awake with the old tale: “A quarrel over the rite split the faithful, and for years two bells rang at different hours.”
+    - 7 (trouble): A rival crew is about to spoil what has been built for the Feast of the Golden Sower.
+    - 8 (trouble): A meeting set for tonight about the notice “Of no great weight: a day of prayer” has gone wrong, and one side runs this way.
+    Roads around (d8):
+    - 1 (odd): A hermit by the road insists the signs for the season (summer) are early: “A wall of sand hides the sun for a day and fills wells, lungs and stores.”
+    - 2 (harmless): Players on their way to a festival rehearse in the road and need someone to be the villain.
+    - 3 (danger): Bandits have felled a barrier ahead and another behind.
+    - 4 (harmless): A woman with a forked stick is looking for water and wants someone to mark the spot.
+    - 5 (harmless): Neighbours are out gathering what the Day of Sweet Water will need, and recruit passing hands.
+    - 6 (harmless): Children run a good way out to meet the characters and ask if they bring a fiddler.
+    - 7 (trouble): A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.
+    - 8 (danger): Wild dogs or something larger howl on both sides as the light goes.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1

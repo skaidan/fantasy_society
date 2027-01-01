@@ -161,6 +161,7 @@ def test_existing_hooks_and_every_other_field_stay_identical(monkeypatch, t, chu
                 "around",
                 "weather",
                 "faith",
+                "encounters",
             ):  # may quote a rumour
                 assert getattr(plain, f.name) == getattr(s, f.name), (t, sd, f.name)
         for language, heading in ((Language.EN, "RUMOURS"), (Language.ES, "RUMORES")):
@@ -184,6 +185,7 @@ def test_existing_hooks_and_every_other_field_stay_identical_with_a_profile(monk
             "around",
             "weather",
             "faith",
+            "encounters",
         ):  # may quote a rumour
             assert getattr(plain, f.name) == getattr(s, f.name), (n, t, f.name)
 

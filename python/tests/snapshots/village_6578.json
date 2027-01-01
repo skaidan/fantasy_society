@@ -2675,5 +2675,188 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A worshipper leaves the same offering for the third time and it comes back to her door each night.",
+            "es": "Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A street seller cries golden chard scramble and offers a taste to whoever looks undecided.",
+            "es": "Un vendedor ambulante pregona revuelto dorado de acelgas y da a probar a quien parece indeciso."
+          },
+          "tie": "food",
+          "about": {
+            "en": "golden chard scramble",
+            "es": "revuelto dorado de acelgas"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Women shelling beans on a doorstep ask each stranger who their mother was.",
+            "es": "Unas mujeres que desgranan judías en un umbral preguntan a cada forastero quién fue su madre."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "An old man insists that the Night of Names will go badly this year, and says which sign told him.",
+            "es": "Un anciano asegura que la Noche de los Nombres saldrá mal este año y explica qué señal se lo ha dicho."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Night of Names",
+            "es": "la Noche de los Nombres"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old woman tells a ring of children what happened long ago: “A ruler passed through, slept one night and left a debt that is still remembered.” Another says it was not so.",
+            "es": "Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Un soberano pasó por aquí, durmió una noche y dejó una deuda que aún se recuerda.» Otra dice que no fue así."
+          },
+          "tie": "history",
+          "about": {
+            "en": "A ruler passed through, slept one night and left a debt that is still remembered.",
+            "es": "Un soberano pasó por aquí, durmió una noche y dejó una deuda que aún se recuerda."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Harvest carts clog the way and a driver offers a ride to whoever helps unload.",
+            "es": "Los carros de la cosecha atascan el paso y un carretero ofrece llevar a quien le ayude a descargar."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone is plainly breaking the rule “No one may be arrested while the Day of the Open Council is being kept, unless blood has been spilt.” under cover of dark and asks the characters to keep watch.",
+            "es": "Alguien se salta sin disimulo la norma «No se puede detener a nadie mientras se celebra el Día del Consejo Abierto, salvo que haya habido sangre.» amparado en la oscuridad y pide que vigilen."
+          },
+          "tie": "law",
+          "about": {
+            "en": "No one may be arrested while the Day of the Open Council is being kept, unless blood has been spilt.",
+            "es": "No se puede detener a nadie mientras se celebra el Día del Consejo Abierto, salvo que haya habido sangre."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A fence sets out wares on a blanket and snatches them up at every footstep.",
+            "es": "Un perista extiende su género sobre una manta y lo recoge a cada paso que oye."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A lookout of the Steady Plough takes the characters for spies and whistles for company.",
+            "es": "Un vigía del Arado Firme toma a los personajes por espías y silba pidiendo compañía."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Steady Plough",
+            "es": "el Arado Firme"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Every dog in the place barks at once until somebody walks out to see the cause.",
+            "es": "Todos los perros del lugar ladran a la vez hasta que alguien sale a ver el motivo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Followers of the Field Courtesy walk barefoot in silence and beckon the characters to join.",
+            "es": "Fieles de la Cortesía del Surco caminan descalzos en silencio y hacen señas a los personajes para que se unan."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Field Courtesy",
+            "es": "la Cortesía del Surco"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Three hooded shapes close the ends of an alley and ask politely for everything.",
+            "es": "Tres encapuchados cierran las salidas de un callejón y piden amablemente todo lo que lleven."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A farmer with a fork accuses passers-by of trampling his seedlings.",
+            "es": "Un labrador con la horca en la mano acusa a quien pasa de pisarle los brotes."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A party out to answer the notice “Of no great weight: some verses” has got into difficulty and shouts for help.",
+            "es": "Un grupo que salió a cumplir el anuncio «Cosa de poca monta: unos versos» está en apuros y pide auxilio a voces."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Of no great weight: some verses",
+            "es": "Cosa de poca monta: unos versos"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old soldier walking home asks to travel along as far as the next roof.",
+            "es": "Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Pilgrims coming back from the Spring of the Pilgrim no longer agree on what they saw.",
+            "es": "Unos peregrinos que vuelven de la Fuente del Peregrino ya no se ponen de acuerdo sobre lo que vieron."
+          },
+          "tie": "shrine",
+          "about": {
+            "en": "the Spring of the Pilgrim",
+            "es": "la Fuente del Peregrino"
+          }
+        }
+      ]
+    }
+  }
 }

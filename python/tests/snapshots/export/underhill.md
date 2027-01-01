@@ -541,6 +541,47 @@ tags: [settlement, villa]
 
 - The knot-tiers bind a thread for every wish and never say which. They meet in the district of The Forge.
 
+## ENCOUNTERS
+
+### Streets by day (d10)
+
+- 1 (harmless): Someone kindly warns the characters, as newcomers, of one rule: “No one may be buried inside the walls.”
+- 2 (harmless): A stray dog adopts the group and follows them from door to door. Someone may be looking for it.
+- 3 (odd): A funeral passes with only the bearers, and they are arguing about the weight.
+- 4 (odd): In Iron Court, a house displays its portraits in the street for airing, and one looks like a character.
+- 5 (harmless): In Downkey Water, a lady's small dog escapes with a ring on its collar, and the reward is shouted twice.
+- 6 (trouble): A preacher of a minor faith mocks the Hidden Door of Seiel at a corner, and stones are being picked up.
+- 7 (harmless): People of the Golden Key are handing out bread and asking nothing yet in return.
+- 8 (harmless): An old scribe offers to write a letter for half price, if the characters tell him something worth writing down.
+- 9 (harmless): A sexton needs two people to steady a ladder while a bell rope is changed.
+- 10 (harmless): Garlands are going up for the Day of the Wheel, and whoever is tall is put to work.
+
+### Streets by night (d10)
+
+- 1 (harmless): Bell ringers practising softly ask whether the low bell can be heard from here.
+- 2 (odd): Masked figures rehearse in secret for the Night of Masks, and one has one mask too many.
+- 3 (trouble): The watch wants to know why strangers are out, and the answer had better agree.
+- 4 (trouble): In North Docks, a watch dog is silent, a warehouse door is ajar and the owner's clerk says not to worry.
+- 5 (harmless): A baker works by one lamp and trades a warm crust for help with the sacks.
+- 6 (odd): Smoke rises from the chimney of a house that has been boarded up for a year.
+- 7 (trouble): In Fortress, a clerk sneaks out with rolls under his cloak and drops one.
+- 8 (trouble): The night watch accuses the characters of breaking this rule: “No one may be arrested while the Day of the Wheel is being kept, unless blood has been spilt.” Pay, argue or run?
+- 9 (harmless): In North Docks, a trader who cannot sleep pays for someone to check her sums aloud.
+- 10 (harmless): A lantern bearer offers to light the way and knows which streets to skip.
+
+### Roads around (d10)
+
+- 1 (trouble): Someone hurrying away from the Well of Noon begs the characters not to go there today.
+- 2 (harmless): A woman with a forked stick is looking for water and wants someone to mark the spot.
+- 3 (harmless): Shepherds share a fire and ask for a song or a story in return.
+- 4 (trouble): A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.
+- 5 (harmless): Children run a good way out to meet the characters and ask if they bring a fiddler.
+- 6 (odd): A hermit by the road insists the signs for the season (spring) are early: “A late frost blackens the blossom in one night, and the year's fruit with it.”
+- 7 (harmless): Players on their way to a festival rehearse in the road and need someone to be the villain.
+- 8 (odd): A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.
+- 9 (odd): A scarecrow far from any field wears a coat much too fine.
+- 10 (odd): A line of small cairns has appeared beside the way, one more at each bend.
+
 ## NARRATIVE (LORE)
 
 Villa: Underhill

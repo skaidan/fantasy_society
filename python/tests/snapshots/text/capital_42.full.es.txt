@@ -641,6 +641,72 @@ LA FE
     - Un círculo de gente pudiente, muy de moda, consulta a una durmiente que habla. Se reúnen en la trastienda de una casa particular.
     - Las parteras guardan para los partos unas palabras antiguas que el clero nunca aprobó. Se reúnen en un granero prestado por una tarde.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d20):
+    - 1 (raro): Un muchacho cobra por seguir al grupo y lo hace fatal. ¿Quién le paga?
+    - 2 (tranquilo): Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia.
+    - 3 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 4 (problema): Un comprador jura que lo que le han vendido como paté rústico de ternera al estilo de Elsinalis le ha sentado mal, y la vendedora mira a los personajes.
+    - 5 (raro): Un parroquiano de primera hora apuesta que nadie adivina qué lleva en el saco. El saco se mueve.
+    - 6 (peligro): Un borracho con un hacha de leñador ha decidido que uno de los personajes le debe dinero.
+    - 7 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+    - 8 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    - 9 (tranquilo): Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos.
+    - 10 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+    - 11 (problema): La guardia echa de mala manera a un mendigo y mira a ver quién protesta.
+    - 12 (problema): Un cliente furioso, plantado ante la Despensa Justa, dice a todos que no entren.
+    - 13 (tranquilo): Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena.
+    - 14 (raro): Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada.
+    - 15 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+    - 16 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+    - 17 (problema): Ha desaparecido lo recaudado para el Día de los Aprendices y los vecinos miran mal a los de fuera.
+    - 18 (raro): Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto.
+    - 19 (tranquilo): Un viajero perdido, con un plano inútil, pregunta por una casa que ardió hace años.
+    - 20 (tranquilo): Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados.
+    Calles de noche (d20):
+    - 1 (tranquilo): Un puesto nocturno aún despacha envueltos a la ceniza de bacalao a la sartén y fía a las caras honradas.
+    - 2 (peligro): Una cuerda tensada a la altura de la espinilla aguarda en el tramo más oscuro, y no está sola.
+    - 3 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 4 (raro): Hay una fila de zapatos bien puestos a la puerta de una casa donde vive una sola persona.
+    - 5 (tranquilo): Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave.
+    - 6 (problema): Una cuadrilla rival se dispone a estropear lo que se ha montado para la Noche del Gran Faro.
+    - 7 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+    - 8 (peligro): La guardia carga calle abajo tras una sombra que corre y no mira bien a quién agarra.
+    - 9 (raro): Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave.
+    - 10 (raro): Fieles de la Alta Corte del Cielo caminan descalzos en silencio y hacen señas a los personajes para que se unan.
+    - 11 (raro): Unas huellas mojadas llegan hasta una puerta, ninguna se va y nadie contesta.
+    - 12 (problema): La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan.
+    - 13 (problema): Una sombra pide lumbre y aprovecha el resplandor para contar a los personajes.
+    - 14 (raro): Sale humo de la chimenea de una casa que lleva un año tapiada.
+    - 15 (peligro): Una pelea de taberna revienta la puerta, con los bancos por delante.
+    - 16 (raro): A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Unas palabras sobre salteadores del camino»
+    - 17 (tranquilo): Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana.
+    - 18 (problema): Unos ladrones en un tejado bajo susurran a quien pasa que siga andando, y le tiran una moneda.
+    - 19 (tranquilo): El sereno canta la hora, se equivoca y discute con una ventana.
+    - 20 (tranquilo): Dos faroleros riñen sobre a quién toca la calle y la dejan a oscuras por los dos lados.
+    Caminos cercanos (d20):
+    - 1 (problema): Un guía muy amable ofrece un atajo con demasiado entusiasmo.
+    - 2 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+    - 3 (peligro): Unos honderos apostados entre las rocas disparan primero a las bestias de carga.
+    - 4 (tranquilo): Un colmenero que traslada sus colmenas pide que pasen despacio y en silencio.
+    - 5 (peligro): El borde del camino se hunde y arrastra a un compañero de viaje.
+    - 6 (problema): Alguien que huye de la Gruta de las Tres Hermanas ruega a los personajes que hoy no vayan allí.
+    - 7 (tranquilo): Una fila de carros espera para entrar y se venden los primeros puestos.
+    - 8 (problema): Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto.
+    - 9 (raro): Un desconocido sigue el mismo rumbo que los personajes, siempre a la misma distancia.
+    - 10 (tranquilo): Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo.
+    - 11 (problema): Un granizo repentino manda a todo el mundo al único refugio, que ya está ocupado.
+    - 12 (raro): Una mula ensillada espera sola, con las alforjas aún cerradas.
+    - 13 (tranquilo): Los vecinos salen a recoger lo necesario para la Bendición de las Barcas y reclutan a quien pasa.
+    - 14 (problema): Gente de los Hermanos de la Última Corteza para a los viajeros en el camino y registra la carga.
+    - 15 (tranquilo): Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho.
+    - 16 (tranquilo): Una familia que se muda con todo encima pregunta cómo la recibirán en Elsinalis.
+    - 17 (tranquilo): Dos jóvenes que van en sentido contrario piden que nadie diga que los han visto.
+    - 18 (peligro): Unos bandoleros cortan el paso por delante y por detrás.
+    - 19 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+    - 20 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis

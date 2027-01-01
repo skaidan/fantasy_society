@@ -16,6 +16,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
+- Every settlement has encounter tables for the game master: the streets by day and by night and the roads around, on a die that fits its size, by district, wealth, crime, siting and biome, naming things of the sheet ([docs/ENCOUNTERS.md](docs/ENCOUNTERS.md)) (#?)
 - Every settlement has a faith: its tenets, holy days tied to the festivals, clergy, how it gets along with the people and other faiths, with a secret and a hook for the game master ([docs/FAITH.md](docs/FAITH.md)) (#119)
 - A "Weather through the year" / "El tiempo del año" section: what each season brings here (sky, land, what people do, one or two hazards and ties to festivals, food, trade, places around and notices), from the biome, temperature, water, height and, new in the city profile, the map's precipitation (`world.precipitation`); an omen and an adventure for the game master ([docs/WEATHER.md](docs/WEATHER.md)) (#117)
 - An "Around the town" / "Alrededores" section: 4 to 8 lairs, ruins, shrines, haunted spots and other places within a day's travel, with their danger and, for the game master only, a secret; in an Azgaar world the map's markers and battles come first, carried in the city profile's `world.around` ([docs/AROUND.md](docs/AROUND.md)) (#116)

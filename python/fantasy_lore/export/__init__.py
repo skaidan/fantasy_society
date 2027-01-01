@@ -12,6 +12,7 @@ if TYPE_CHECKING:
     from .html import STYLE, esc, html_article
     from .markdown import escape, front_matter, markdown_body, yaml_quote
     from .notes import (
+        ENCOUNTERS,
         FAITH,
         SETTLEMENT,
         WEATHER,
@@ -56,6 +57,7 @@ else:
                 "Ref",
                 "SETTLEMENT",
                 "WEATHER",
+                "ENCOUNTERS",
                 "FAITH",
                 "build_notes",
                 "note_heads",
@@ -88,6 +90,7 @@ __all__ = [
     "STYLE",
     "TREE_FORMATS",
     "WEATHER",
+    "ENCOUNTERS",
     "FAITH",
     "build_notes",
     "esc",

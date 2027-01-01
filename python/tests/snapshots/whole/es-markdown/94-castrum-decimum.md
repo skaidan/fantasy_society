@@ -468,6 +468,41 @@ tags: [settlement, fortification]
 - **Clero:** Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirve aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso.
 - **La fe y la gente:** La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. La gente toca el marco de la puerta y murmura antes de salir. Las tiendas cierran en los días santos sin que nadie lo mande.
 
+## ENCUENTROS
+
+### Calles de día (d8)
+
+- 1 (tranquilo): Un carro cargado de madera está atascado en mitad del paso y su dueño paga por hombros.
+- 2 (problema): La guardia ha parado a un forastero por esta norma: «Nadie puede vender armas a un forastero sin permiso escrito.» El hombre suplica a los personajes que hablen por él.
+- 3 (problema): La puerta se cierra para contar a quienes están dentro, y alguien junto a los personajes no debe ser contado.
+- 4 (raro): Pasa un entierro sin más compañía que los porteadores, que discuten sobre el peso.
+- 5 (raro): El mismo centinela saluda cada día, a la misma hora, a un camino vacío.
+- 6 (problema): Un comprador jura que lo que le han vendido como asado de chirivías a la sal le ha sentado mal, y la vendedora mira a los personajes.
+- 7 (tranquilo): Alguien ha colgado en un poste un guante perdido con una nota que invita a su dueño a tomar sopa.
+- 8 (problema): Un hombre arranca el anuncio «Se ruega un favor: lo que anda diciendo la gente» y se marcha a toda prisa. ¿Quién no quiere que se lea?
+
+### Calles de noche (d8)
+
+- 1 (problema): La ronda acusa a los personajes de saltarse esta norma: «Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.» ¿Pagan, discuten o corren?
+- 2 (raro): Aquí nunca pasa nada de noche y, sin embargo, un corro mira en silencio una carretilla vacía.
+- 3 (tranquilo): Un panadero trabaja a la luz de un candil y cambia un currusco caliente por ayuda con los sacos.
+- 4 (tranquilo): Quienes comparten cama por turnos esperan el suyo en los escalones y se cuentan historias.
+- 5 (tranquilo): El sereno canta la hora, se equivoca y discute con una ventana.
+- 6 (raro): Alguien ha dejado en un cruce un plato tapado de albóndigas de tocino al estilo Romian con dos cucharas.
+- 7 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+- 8 (tranquilo): Quienes hornean de noche para el Ajuste de Cuentas quieren un catador sincero.
+
+### Caminos cercanos (d8)
+
+- 1 (problema): Las sanguijuelas y la hojarasca honda frenan a todos, y un porteador se sienta y no quiere seguir.
+- 2 (problema): Un carretero repite el aviso de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.» ¿Esperar o seguir?
+- 3 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+- 4 (raro): Se cruzan con Dervon Drerin, oficial de puertas, sin recado que lo explique, y la excusa es floja.
+- 5 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+- 6 (peligro): En la vereda que lleva a la Encina del Pendón Caído hay huellas recientes y un fardo destripado.
+- 7 (tranquilo): Los vecinos salen a recoger lo necesario para el Recuerdo de los Caídos y reclutan a quien pasa.
+- 8 (problema): Unos forrajeadores de la guarnición requisan un carro pese a las protestas del dueño.
+
 ## RELATO (LORE)
 
 Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente

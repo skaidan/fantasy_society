@@ -2732,5 +2732,225 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A man pays a stranger to stand on one spot until noon and say nothing of it.",
+            "es": "Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A barber shaves a customer in the open and tells him every neighbour's business. Do they stop to listen?",
+            "es": "Un barbero afeita a un cliente en plena calle y le cuenta la vida de todos los vecinos. ¿Se paran a escuchar?"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sexton needs two people to steady a ladder while a bell rope is changed.",
+            "es": "Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A street seller cries perch ember-baked parcels from the iron pan and offers a taste to whoever looks undecided.",
+            "es": "Un vendedor ambulante pregona envueltos a la ceniza de perca a la sartén y da a probar a quien parece indeciso."
+          },
+          "tie": "food",
+          "about": {
+            "en": "perch ember-baked parcels from the iron pan",
+            "es": "envueltos a la ceniza de perca a la sartén"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “Working for pay during the day of the Reading of the Drowned is forbidden.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido trabajar por un jornal durante el día de la Lectura de los Ahogados.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Working for pay during the day of the Reading of the Drowned is forbidden.",
+            "es": "Está prohibido trabajar por un jornal durante el día de la Lectura de los Ahogados."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Recruits drill badly in the yard while a sergeant looks for volunteers to show them how.",
+            "es": "Unos reclutas hacen mal la instrucción en el patio y un sargento busca voluntarios que les enseñen."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A dog with a frothing mouth comes trotting round the corner.",
+            "es": "Un perro con espuma en la boca dobla la esquina al trote."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A market crier has lost his voice and pays someone with good lungs to shout the prices.",
+            "es": "Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch wants to know why strangers are out, and the answer had better agree.",
+            "es": "La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Bell ringers practising softly ask whether the low bell can be heard from here.",
+            "es": "Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Somebody has left a covered dish of Durnwatch smoked fish soup at a crossing of lanes, with two spoons.",
+            "es": "Alguien ha dejado en un cruce un plato tapado de sopa de pescado ahumado al estilo de Durnwatch con dos cucharas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "Durnwatch smoked fish soup",
+            "es": "sopa de pescado ahumado al estilo de Durnwatch"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Through a tavern shutter comes a toast to somebody who was buried last month.",
+            "es": "Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A watcher over a load of incense pays a stranger to sit up while he dozes.",
+            "es": "El que vela una carga de incienso paga a un forastero para que vigile mientras da una cabezada."
+          },
+          "tie": "good",
+          "about": {
+            "en": "incense",
+            "es": "incienso"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A soldier absent without leave asks to walk back among the characters as one of their party.",
+            "es": "Un soldado ausente sin permiso quiere volver escondido entre los personajes."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Members of the Steady Wall stagger home singing and insist the characters learn the chorus.",
+            "es": "Gente del Muro Firme vuelve a casa cantando y se empeña en que los personajes aprendan el estribillo."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Steady Wall",
+            "es": "el Muro Firme"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A tavern brawl bursts through the door, benches first.",
+            "es": "Una pelea de taberna revienta la puerta, con los bancos por delante."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A beekeeper moving hives asks everyone to pass slowly and quietly.",
+            "es": "Un colmenero que traslada sus colmenas pide que pasen despacio y en silencio."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A shepherd warns that the way to Nerval's Spring has been different of late, and cannot say how.",
+            "es": "Un pastor avisa de que el camino a la Fuente de Nerval está distinto últimamente y no sabe explicar cómo."
+          },
+          "tie": "around",
+          "about": {
+            "en": "Nerval's Spring",
+            "es": "la Fuente de Nerval"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Fresh tracks and a broken pack lie on the side path that leads to the Pool at the Bend.",
+            "es": "En la vereda que lleva a la Poza del Recodo hay huellas recientes y un fardo destripado."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Pool at the Bend",
+            "es": "la Poza del Recodo"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A raft breaks up in the rapids with people still aboard.",
+            "es": "Una balsa se deshace en los rápidos con gente encima."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The ford is higher than it looks, and a merchant offers pay to get her bales over dry.",
+            "es": "El vado es más hondo de lo que parece y una mercader paga por pasar sus fardos en seco."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A ferrywoman is short of a hand on the rope and waives the fare for one.",
+            "es": "A una barquera le falta quien tire de la maroma y perdona el pasaje a quien ayude."
+          }
+        }
+      ]
+    }
+  }
 }

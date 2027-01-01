@@ -418,6 +418,36 @@ FAITH
     Other faiths:
     - Carters from far off honour a road spirit with a ribbon on the axle. They meet in the back room of a private house.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d8):
+    - 1 (harmless): Alms are being shared at the temple door, and the queue takes the characters for latecomers.
+    - 2 (odd): Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.
+    - 3 (harmless): Someone kindly warns the characters, as newcomers, of one rule: “No blow may be struck during the Day of the Wheel: old quarrels must wait.”
+    - 4 (odd): Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.
+    - 5 (harmless): People of the Steady Ledger are handing out bread and asking nothing yet in return.
+    - 6 (harmless): A barber shaves a customer in the open and tells him every neighbour's business. Do they stop to listen?
+    - 7 (harmless): An old woman tells a ring of children what happened long ago: “A stone quay replaced the old timbers, and bigger ships began to call.” Another says it was not so.
+    - 8 (odd): A woman asks the characters to answer the notice “Concerning a day of prayer” in her name and split the gain.
+    Streets by night (d8):
+    - 1 (odd): A meeting of the Quiet Candle breaks up, and one member leaves a satchel on a step.
+    - 2 (odd): A drinker on a doorstep swears his family knows the truth behind “A trial for poisoning drew crowds, and the verdict is disputed to this day.”
+    - 3 (odd): By candlelight someone is writing an answer under the notice “Work offered: hands for the next caravan”
+    - 4 (odd): A voice from a drain asks politely what street this is.
+    - 5 (harmless): Bell ringers practising softly ask whether the low bell can be heard from here.
+    - 6 (odd): A man digs under a doorstep and offers a third of whatever he finds for a lookout.
+    - 7 (harmless): Someone locked out in a nightshirt asks for a leg up to a window.
+    - 8 (trouble): Goods move by night past the place where tolls are paid, and a porter asks the characters to look elsewhere.
+    Roads around (d8):
+    - 1 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+    - 2 (trouble): A carter repeats the warning for the season (summer): “A thunderstorm with hail flattens the gardens and breaks tiles across the town.” Wait, or push on?
+    - 3 (trouble): A party out to answer the notice “Help sought: a letter that must not be seen” has got into difficulty and shouts for help.
+    - 4 (trouble): A caravan has been held two days by a quarrel over whose turn it is to lead.
+    - 5 (harmless): A couple with a handcart of beehives, cheeses and one grandmother ask for a push up the slope.
+    - 6 (harmless): Neighbours are out gathering what the Day of the Wheel will need, and recruit passing hands.
+    - 7 (danger): The tide cuts the coast path behind the group, faster than anyone warned.
+    - 8 (trouble): Wreckers argue over a chest the tide left, and want a fourth to make the vote.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +0

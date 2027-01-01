@@ -2539,5 +2539,230 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An innkeeper rolls a barrel uphill and offers a free jug for help.",
+            "es": "Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A market crier has lost his voice and pays someone with good lungs to shout the prices.",
+            "es": "Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The money gathered for the Blessing of the Roads has gone missing, and neighbours look hard at outsiders.",
+            "es": "Ha desaparecido lo recaudado para la Bendición de los Caminos y los vecinos miran mal a los de fuera."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Blessing of the Roads",
+            "es": "la Bendición de los Caminos"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher of a minor faith mocks the Lamp of Morssa at a corner, and stones are being picked up.",
+            "es": "Un predicador de una fe menor se burla de la Lámpara de Morssa en una esquina y ya hay quien recoge piedras."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Lamp of Morssa",
+            "es": "la Lámpara de Morssa"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A factor counts bales aloud, loses his place and offers pay for a second pair of eyes.",
+            "es": "Un factor cuenta fardos en voz alta, pierde la cuenta y ofrece paga a unos segundos ojos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “Throwing slops from a window without calling out first is forbidden.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido arrojar aguas sucias por la ventana sin avisar a voces.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Throwing slops from a window without calling out first is forbidden.",
+            "es": "Está prohibido arrojar aguas sucias por la ventana sin avisar a voces."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the golden leek scramble from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como revuelto dorado de puerros le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "golden leek scramble",
+            "es": "revuelto dorado de puerros"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Handcarts of spices are being moved in the dark, and the men pushing them do not want to be counted.",
+            "es": "Mueven a oscuras carretillas de especias, y quienes las empujan no quieren que nadie las cuente."
+          },
+          "tie": "good",
+          "about": {
+            "en": "spices",
+            "es": "especias"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A goat wearing somebody's hat walks the empty street with great purpose.",
+            "es": "Una cabra con el sombrero de alguien recorre la calle vacía con mucha decisión."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone is sweeping the street with great care and will not stop at any greeting.",
+            "es": "Alguien barre la calle con todo cuidado y no se detiene ante ningún saludo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A voice from a drain asks politely what street this is.",
+            "es": "Una voz desde un sumidero pregunta con educación qué calle es esta."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Neighbours keep their own rounds with sticks and stop the characters for a good look.",
+            "es": "Los vecinos hacen sus propias rondas con garrotes y paran a los personajes para verles bien la cara."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A guest is slipping out of a stable with a horse that may not be his.",
+            "es": "Un huésped saca a hurtadillas de la cuadra un caballo que quizá no sea suyo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone is plainly breaking the rule “Nothing is bought or sold on the holy day.” under cover of dark and asks the characters to keep watch.",
+            "es": "Alguien se salta sin disimulo la norma «En el día sagrado no se compra ni se vende.» amparado en la oscuridad y pide que vigilen."
+          },
+          "tie": "law",
+          "about": {
+            "en": "Nothing is bought or sold on the holy day.",
+            "es": "En el día sagrado no se compra ni se vende."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman waiting up for her son describes him to every passer-by.",
+            "es": "Una mujer que espera despierta a su hijo se lo describe a todo el que pasa."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Children run a good way out to meet the characters and ask if they bring a fiddler.",
+            "es": "Unos niños salen a buen trecho del lugar y preguntan si traen un violinista."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lone penitent drags a bell along the road and begs nobody to help.",
+            "es": "Un penitente arrastra una campana por el camino y ruega que nadie le ayude."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.",
+            "es": "Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old soldier walking home asks to travel along as far as the next roof.",
+            "es": "Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger on the road already knows of the notice “A raider of yards” and offers more to leave it alone.",
+            "es": "Un desconocido del camino ya sabe del anuncio «Un saqueador de corrales» y ofrece más por dejarlo estar."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "A raider of yards",
+            "es": "Un saqueador de corrales"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A family on the move with all their goods asks how they will be received in Tarnwick.",
+            "es": "Una familia que se muda con todo encima pregunta cómo la recibirán en Tarnwick."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Fresh tracks and a broken pack lie on the side path that leads to the Claypit of the North Wind.",
+            "es": "En la vereda que lleva al Barrero del Cierzo hay huellas recientes y un fardo destripado."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Claypit of the North Wind",
+            "es": "el Barrero del Cierzo"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        }
+      ]
+    }
+  }
 }

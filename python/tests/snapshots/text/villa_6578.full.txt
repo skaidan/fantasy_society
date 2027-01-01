@@ -426,6 +426,42 @@ FAITH
     Other faiths:
     - Followers of a wandering healer keep a stick and a bowl as relics. They meet at the Spring Outside the Walls.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d10):
+    - 1 (odd): Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.
+    - 2 (trouble): A buyer swears the quince sweetmeats from a stall has made him ill, and the seller looks to the characters.
+    - 3 (harmless): A cart loaded with leather is stuck in the way, and its owner pays for shoulders.
+    - 4 (harmless): A lost glove has been hung on a post with a note asking its owner to call for soup.
+    - 5 (trouble): A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.
+    - 6 (harmless): Passers-by argue over the notice “Paid work: company for a vow”. One of them claims to know more than it says.
+    - 7 (harmless): Garlands are going up for the Falling of the Leaves, and whoever is tall is put to work.
+    - 8 (harmless): A sexton needs two people to steady a ladder while a bell rope is changed.
+    - 9 (harmless): An innkeeper rolls a barrel uphill and offers a free jug for help.
+    - 10 (harmless): An old scribe offers to write a letter for half price, if the characters tell him something worth writing down.
+    Streets by night (d10):
+    - 1 (trouble): Goods move by night past the place where tolls are paid, and a porter asks the characters to look elsewhere.
+    - 2 (odd): A well-dressed stranger asks the date, then the year, and seems upset by the answer.
+    - 3 (trouble): A dice game on a barrel turns sour, and each side wants the characters to swear what fell.
+    - 4 (harmless): A woman watches the stars from a stool and asks someone with better eyes to count one cluster.
+    - 5 (odd): Someone knocks at doors, asks for a person who never lived there and writes something down.
+    - 6 (odd): A light moves inside the Honest Chain, long after it closed.
+    - 7 (odd): A meeting of the Old Hands of the Watch breaks up, and one member leaves a satchel on a step.
+    - 8 (danger): A jealous man with a blade has mistaken one of the characters for a rival.
+    - 9 (harmless): A landlord pushes out his last guest and asks the characters to see him home.
+    - 10 (odd): Posters go up by night, and by the time the paste dries someone is tearing them down.
+    Roads around (d10):
+    - 1 (harmless): A caravan carrying glass offers a seat and supper to anyone who will stand a watch.
+    - 2 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+    - 3 (danger): Whatever troubles the Claypit of the Pilgrim has come down to the road at dusk.
+    - 4 (trouble): A man lies groaning by the way. He may be hurt, or he may be the bait.
+    - 5 (trouble): Someone hurrying away from the Claypit of the Pilgrim begs the characters not to go there today.
+    - 6 (odd): A lone penitent drags a bell along the road and begs nobody to help.
+    - 7 (odd): A scarecrow far from any field wears a coat much too fine.
+    - 8 (trouble): Armed strangers ask for a toll on a stretch that has never had one.
+    - 9 (trouble): A footbridge keeper will not lower the plank until someone settles a wager he has lost.
+    - 10 (odd): A hermit by the road insists the signs for the season (spring) are early: “A late frost blackens the blossom in one night, and the year's fruit with it.”
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden

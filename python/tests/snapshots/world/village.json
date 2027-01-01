@@ -2266,5 +2266,193 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger asks the way to the Silent Horseshoe for the third time this morning, each time with another name.",
+            "es": "Un forastero pregunta por tercera vez cómo llegar a la Herradura Silenciosa, cada vez dando un nombre distinto."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Silent Horseshoe",
+            "es": "la Herradura Silenciosa"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch is moving a beggar along, roughly, and looks round to see who objects.",
+            "es": "La guardia echa de mala manera a un mendigo y mira a ver quién protesta."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A drunk with a woodcutter's axe has decided that one of the characters owes him money.",
+            "es": "Un borracho con un hacha de leñador ha decidido que uno de los personajes le debe dinero."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A street seller cries Hamon's Tor peppery sardine ember-baked parcels and offers a taste to whoever looks undecided.",
+            "es": "Un vendedor ambulante pregona envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor y da a probar a quien parece indeciso."
+          },
+          "tie": "food",
+          "about": {
+            "en": "Hamon's Tor peppery sardine ember-baked parcels",
+            "es": "envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone offers fish at half the usual price and wants to be paid before sunset.",
+            "es": "Alguien ofrece pescado a mitad de lo habitual y quiere cobrar antes de que caiga el sol."
+          },
+          "tie": "good",
+          "about": {
+            "en": "fish",
+            "es": "pescado"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Alms are being shared at the temple door, and the queue takes the characters for latecomers.",
+            "es": "Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Brandel Prugren, old shepherd, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Brandel Prugren, viejo pastor, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Brandel Prugren",
+            "es": "Brandel Prugren"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “Carrying a picklock is itself a crime, whatever it was for.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «Llevar una ganzúa ya es delito, fuera para lo que fuera.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Carrying a picklock is itself a crime, whatever it was for.",
+            "es": "Llevar una ganzúa ya es delito, fuera para lo que fuera."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light moves inside the Generous Ladle, long after it closed.",
+            "es": "Una luz se mueve dentro del Cucharón Generoso, mucho después del cierre."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Generous Ladle",
+            "es": "el Cucharón Generoso"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A cellar door gives way underfoot, and something below is awake.",
+            "es": "Cede la trampilla de un sótano bajo sus pies, y abajo hay algo despierto."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A family is carrying everything it owns away before rent day and asks for a hand and silence.",
+            "es": "Una familia se lleva todo antes de que venza el alquiler y pide ayuda y silencio."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lantern moves along a field at the edge of the houses, and everyone indoors says they are all at home.",
+            "es": "Un farol recorre un campo al borde de las casas, y en todas juran que no falta nadie."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The tide cuts the coast path behind the group, faster than anyone warned.",
+            "es": "La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Silver Run will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para la Carrera de Plata y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Silver Run",
+            "es": "la Carrera de Plata"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Salt rakers ask for help to get the heaps covered before the weather turns.",
+            "es": "Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (autumn) are early: “A spring tide and a gale arrive together and the sea comes up into the lower houses.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (otoño): «Una marea viva coincide con el temporal y el mar entra en las casas bajas.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A spring tide and a gale arrive together and the sea comes up into the lower houses.",
+            "es": "Una marea viva coincide con el temporal y el mar entra en las casas bajas."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Tavric Corrimar, watch commander, is walking back to Hamon's Tor and is glad of company.",
+            "es": "Tavric Corrimar, comandante de la ronda, vuelve a pie hacia Hamon's Tor y agradece la compañía."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Tavric Corrimar",
+            "es": "Tavric Corrimar"
+          }
+        }
+      ]
+    }
+  }
 }

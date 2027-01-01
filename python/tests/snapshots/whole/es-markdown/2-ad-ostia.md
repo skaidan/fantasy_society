@@ -723,6 +723,77 @@ tags: [settlement, capital]
 - Un círculo de gente pudiente, muy de moda, consulta a una durmiente que habla. Se reúnen en el Santuario de Isarn.
 - Los del Libro Cerrado custodian un texto santo que ninguno ha abierto. Se reúnen en la trastienda de una casa particular.
 
+## ENCUENTROS
+
+### Calles de día (d20)
+
+- 1 (peligro): Un perro con espuma en la boca dobla la esquina al trote.
+- 2 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+- 3 (raro): Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan.
+- 4 (peligro): Sale humo de una ventana alta y dentro alguien sigue llamando.
+- 5 (tranquilo): Un barbero afeita a un cliente en plena calle y le cuenta la vida de todos los vecinos. ¿Se paran a escuchar?
+- 6 (raro): Un parroquiano de primera hora apuesta que nadie adivina qué lleva en el saco. El saco se mueve.
+- 7 (tranquilo): Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos.
+- 8 (tranquilo): Las gaviotas asaltan un puesto y el dueño contrata a quien las mantenga a raya hasta mediodía.
+- 9 (tranquilo): Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Se abrió un camino mejor hasta el mercado más cercano, y por él empezaron a irse los jóvenes.» Otra dice que no fue así.
+- 10 (problema): Un montón de leña ha menguado durante la noche y su dueño sospecha de la casa de enfrente.
+- 11 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+- 12 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+- 13 (tranquilo): Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo.
+- 14 (tranquilo): Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado.
+- 15 (raro): Pasa un entierro sin más compañía que los porteadores, que discuten sobre el peso.
+- 16 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+- 17 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+- 18 (tranquilo): Un guardia con un pie dolorido pide a los personajes que lleven un recado a su mujer.
+- 19 (problema): Isendra Tannor, forjadora de herramientas, discute a gritos y pone a los personajes por testigos.
+- 20 (raro): Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada.
+
+### Calles de noche (d20)
+
+- 1 (peligro): Un sonámbulo camina tan tranquilo hacia un pozo abierto.
+- 2 (problema): La ronda acusa a los personajes de saltarse esta norma: «Un herrero no puede copiar una llave a partir de un molde de cera o barro.» ¿Pagan, discuten o corren?
+- 3 (tranquilo): El sereno canta la hora, se equivoca y discute con una ventana.
+- 4 (tranquilo): Un matrimonio anciano sentado en un banco dice que lloverá antes del amanecer y se juega un chorizo.
+- 5 (raro): Alguien barre la calle con todo cuidado y no se detiene ante ningún saludo.
+- 6 (tranquilo): Dos faroleros riñen sobre a quién toca la calle y la dejan a oscuras por los dos lados.
+- 7 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+- 8 (problema): Un acreedor con dos amigos corpulentos se equivoca de puerta y empieza a echarla abajo.
+- 9 (tranquilo): Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina.
+- 10 (peligro): Un toro suelto se ha colado y resopla al final de la calle.
+- 11 (tranquilo): Unos carboneros llegan tarde con la cara negra y asustan a una niña a la que hay que convencer.
+- 12 (tranquilo): Quienes hornean de noche para el Día del Remiendo quieren un catador sincero.
+- 13 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+- 14 (raro): La luna descubre una figura sentada en un caballete de tejado, muy quieta, con un hato.
+- 15 (tranquilo): Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana.
+- 16 (tranquilo): Un puesto nocturno aún despacha budín de pichón al estilo Romian y fía a las caras honradas.
+- 17 (raro): Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla.
+- 18 (tranquilo): Una partera con prisa pide a los personajes que le lleven el bolso y no se queden atrás.
+- 19 (peligro): Algo grande ha volcado las basuras y sigue ahí, en la oscuridad.
+- 20 (raro): Una soga cuelga de la muralla y todavía se mece.
+
+### Caminos cercanos (d20)
+
+- 1 (peligro): Una balsa se deshace en los rápidos con gente encima.
+- 2 (problema): La nieve ha tapado las estacas que marcan la ruta, y dos viajeros no se ponen de acuerdo.
+- 3 (tranquilo): Una mujer con una vara ahorquillada busca agua y quiere que alguien señale el sitio.
+- 4 (raro): Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella.
+- 5 (tranquilo): Lasara Cressand, sacerdotisa caída en desgracia, vuelve a pie hacia Ad Ostia y agradece la compañía.
+- 6 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+- 7 (problema): Un carretero repite el aviso de la temporada (otoño): «El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado.» ¿Esperar o seguir?
+- 8 (raro): Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Ad Ostia.
+- 9 (problema): Un hombre gime al borde del camino. Puede que esté herido o puede que sea el cebo.
+- 10 (problema): Una carbonera está abandonada y el horno sigue humeando sin nadie que lo cuide.
+- 11 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+- 12 (tranquilo): Un buhonero remienda una correa y vende noticias de la próxima curva por un bocado de pan.
+- 13 (problema): Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto.
+- 14 (tranquilo): Un pescador que va tierra adentro con su nasa cambia pescado ahumado por indicaciones.
+- 15 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+- 16 (tranquilo): Una familia que se muda con todo encima pregunta cómo la recibirán en Ad Ostia.
+- 17 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+- 18 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+- 19 (tranquilo): Dos jóvenes que van en sentido contrario piden que nadie diga que los han visto.
+- 20 (problema): Un carromato de incienso ha volcado y la gente de los campos se sirve a manos llenas.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia

@@ -482,6 +482,14 @@ are `{"en", "es"}`. See [WEATHER.md](WEATHER.md).
 `clergy_text`, `mood`, `relations`, `signs`, `others` and, for the game master only, `secret` and
 `hook`. Texts are `{"en", "es"}`. See [FAITH.md](FAITH.md).
 
+### Encounters
+
+`encounters` has `day`, `night` and `road`, each with `die` (the faces) and `entries`, one for each
+face in order: `tone` (`harmless`, `odd`, `trouble` or `danger`), `text` (`{"en", "es"}`) and, only
+when they apply, `tie` (the kind of thing of the sheet it names) with `about` (the words that name
+it) and `district` (an index into `districts`). The players' copy has no `encounters`. See
+[ENCOUNTERS.md](ENCOUNTERS.md).
+
 ### People at a glance
 
 Every entry of `society.people`, of the `members` of each family and of each household of the census

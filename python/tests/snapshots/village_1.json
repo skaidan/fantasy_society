@@ -2407,5 +2407,178 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "An old man insists that the Night of Names will go badly this year, and says which sign told him.",
+            "es": "Un anciano asegura que la Noche de los Nombres saldrá mal este año y explica qué señal se lo ha dicho."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Night of Names",
+            "es": "la Noche de los Nombres"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.",
+            "es": "Dos mozos discuten quién dejó caer un cajón que ahora gotea algo dulce. Los dos quieren un testigo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A wedding party blocks the lane and will not let anyone pass without a toast.",
+            "es": "Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the mutton haunch from the iron pan from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como pierna de carnero a la sartén le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "mutton haunch from the iron pan",
+            "es": "pierna de carnero a la sartén"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.",
+            "es": "Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Two families pull at the same goat from both ends and want an outsider to judge.",
+            "es": "Dos familias tiran de la misma cabra, una de cada extremo, y quieren que juzgue alguien de fuera."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Masked figures rehearse in secret for the Day of Sweet Water, and one has one mask too many.",
+            "es": "Unos enmascarados ensayan en secreto para el Día del Agua Dulce y sobra una máscara."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of Sweet Water",
+            "es": "el Día del Agua Dulce"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman waiting up for her son describes him to every passer-by.",
+            "es": "Una mujer que espera despierta a su hijo se lo describe a todo el que pasa."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A fox is in the hen house and the owner hands out brooms.",
+            "es": "Hay un zorro en el gallinero y el dueño reparte escobas."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A cellar door gives way underfoot, and something below is awake.",
+            "es": "Cede la trampilla de un sótano bajo sus pies, y abajo hay algo despierto."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Felisenne Jedmond, matriarch, cannot sleep and invites whoever is about to share a jug.",
+            "es": "Felisenne Jedmond, matriarca, no puede dormir e invita a compartir una jarra a quien ande cerca."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Felisenne Jedmond",
+            "es": "Felisenne Jedmond"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A child in day clothes sits on a step and says she is waiting for the other one.",
+            "es": "Una niña vestida de calle espera en un escalón y dice que aguarda a la otra."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A saddled mule waits alone, its saddlebags still buckled.",
+            "es": "Una mula ensillada espera sola, con las alforjas aún cerradas."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "People of the Golden Compass are stopping travellers on the road and searching the loads.",
+            "es": "Gente del Compás Dorado para a los viajeros en el camino y registra la carga."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Golden Compass",
+            "es": "el Compás Dorado"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Orlan Hellbrek, wealthy merchant, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Orlan Hellbrek, rico mercader, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Orlan Hellbrek",
+            "es": "Orlan Hellbrek"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Ore wagons creep downhill and a driver wants someone to work the brake.",
+            "es": "Bajan despacio carros de mineral y un carretero busca quien lleve el freno."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A wall of sand rises in the distance, coming fast.",
+            "es": "A lo lejos se levanta un muro de arena que avanza deprisa."
+          }
+        }
+      ]
+    }
+  }
 }

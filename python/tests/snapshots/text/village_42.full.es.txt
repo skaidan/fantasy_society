@@ -304,6 +304,30 @@ LA FE
     Clero: Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirve aquí: Senna Fanmond (sacristana). Visten de gris, remendado donde se gasta, y no se disculpan por ello. No hay sueldo: las casas les dan de comer por turnos.
     La fe y la gente: A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo. El tejado de la casa de oración lleva dos años esperando una colecta. Las velas las encienden y las dejan quienes ya se están yendo. En público, la fe tiene quien la defienda: la Estrella Negra.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d6):
+    - 1 (problema): Un comprador jura que lo que le han vendido como ensalada de moras en salmuera le ha sentado mal, y la vendedora mira a los personajes.
+    - 2 (tranquilo): Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca.
+    - 3 (raro): Los vecinos discuten si cierto caso entra en la norma «Nadie puede interrumpir el discurso vespertino de quien guía el lugar, ni para darle la razón.» Quieren un juez sin primos en el lugar.
+    - 4 (tranquilo): Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado.
+    - 5 (tranquilo): Un maestro tira a la calle la pieza de un aprendiz. El muchacho pide a quien pasa que la juzgue.
+    - 6 (problema): Un predicador de una fe menor se burla del Trato Verde en una esquina y ya hay quien recoge piedras.
+    Calles de noche (d6):
+    - 1 (raro): Un farol recorre un campo al borde de las casas, y en todas juran que no falta nadie.
+    - 2 (raro): Alguien ha dejado en un cruce un plato tapado de gratinado de zanahorias al estilo de Ildrenwood con dos cucharas.
+    - 3 (problema): La ronda acusa a los personajes de saltarse esta norma: «Insultar al clero de la Estrella Negra se castiga como insultar al templo.» ¿Pagan, discuten o corren?
+    - 4 (tranquilo): Una nana se oye tras un postigo, se corta y una voz cansada pide relevo a quien ande fuera.
+    - 5 (raro): Se disuelve una reunión del Granero Dorado y alguien olvida un morral en un escalón.
+    - 6 (raro): Sale humo de la chimenea de una casa que lleva un año tapiada.
+    Caminos cercanos (d6):
+    - 1 (peligro): Una jabalina con crías carga desde la maleza.
+    - 2 (problema): Un grupo que salió a cumplir el anuncio «Se ruega un favor: lo que anda diciendo la gente» está en apuros y pide auxilio a voces.
+    - 3 (raro): Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.»
+    - 4 (raro): El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado.
+    - 5 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 6 (tranquilo): Los vecinos salen a recoger lo necesario para el Vestido del Árbol Viejo y reclutan a quien pasa.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -7
