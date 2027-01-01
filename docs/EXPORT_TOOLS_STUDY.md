@@ -114,7 +114,7 @@ The page offers "Obsidian vault (.zip)" and "Foundry VTT journal (.zip)" beside 
 zip writer, deterministic, no dependency) zips them, so the zip holds exactly the files
 `generate --format obsidian|foundry --output DIR` writes for the same options (the smoke test compares
 every file). For a burg of an Azgaar world the choice is (a): the burg alone as a settlement export
-(`web.export_world_files`, from `world_run.burg_settlement`), its ties with other towns as plain text.
+(`web.export_world_files`, from `world.run.burg_settlement`), its ties with other towns as plain text.
 Reason: option (b), the burg with its tie partners path-qualified, needs the world export's two passes
 on a subset plus a state note and an index that would link to towns not in the zip; (a) reuses
 `settlement_tree` and cannot leave a link dangling. The whole world stays with `world --format`.

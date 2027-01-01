@@ -2,7 +2,7 @@
 
 Every notable place of a settlement has a legend (what happened, what people say
 now and, for the game master, what is really so), built from six independent pieces. The pieces are
-in ``legend_pieces_*``, the choice in ``legends`` and ``legend_space``; the design and the guarantee
+in ``legend_pieces_*``, the choice in ``legends`` and ``legends.space``; the design and the guarantee
 of low repetition are in ``docs/LOCAL_LEGENDS.md``. Versions 1 to 18 give exactly what they gave: no
 key in the JSON, no section in the text.
 """
@@ -20,22 +20,22 @@ import pytest
 from support import SYSTEM, fresh, generate, profile_of
 
 from fantasy_lore import SettlementType
-from fantasy_lore import legend_space as space
-from fantasy_lore import legends as lg
 from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.export_foundry import foundry_files
-from fantasy_lore.export_obsidian import obsidian_files
-from fantasy_lore.faction_goals import ALL_KINDS
-from fantasy_lore.festivals import BIOME_TAGS, LOCATION_TAGS, TYPE_TAGS
+from fantasy_lore.export.foundry import foundry_files
+from fantasy_lore.export.obsidian import obsidian_files
+from fantasy_lore.factions.goals import ALL_KINDS
+from fantasy_lore.festivals.build import BIOME_TAGS, LOCATION_TAGS, TYPE_TAGS
 from fantasy_lore.formatting import settlement_full, settlement_report
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
+from fantasy_lore.legends import build as lg
+from fantasy_lore.legends import space
 from fantasy_lore.models import Faction
-from fantasy_lore.places import ENTRIES, family_of
-from fantasy_lore.world_run import Entry, Legends, burg_settlement, load_entries
-from fantasy_lore.world_run import generate as generate_burg
-from fantasy_lore.world_ties import make_plan, make_town
+from fantasy_lore.places.build import ENTRIES, family_of
+from fantasy_lore.world.run import Entry, Legends, burg_settlement, load_entries
+from fantasy_lore.world.run import generate as generate_burg
+from fantasy_lore.world.ties import make_plan, make_town
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES

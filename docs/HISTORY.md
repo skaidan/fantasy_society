@@ -2,8 +2,8 @@
 
 Every settlement has a section **A short history** / **Breve historia**, after "Laws and
 punishments": when and why it was founded and by whom, three to five events since and one or two
-lines on how its people remember them. The code is `history.py`, the pieces are
-`history_pieces.py` and `history_world_pieces.py`; all the text is original.
+lines on how its people remember them. The code is `history/build.py`, the pieces are
+`history/pieces.py` and `history/world_pieces.py`; all the text is original.
 
 ## The parts
 

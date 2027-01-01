@@ -2,13 +2,15 @@
 
 from ..i18n import Language
 from ..models import SettlementType
-from ..prose_en import (
+from ..prose import (
     TRADING_POST_ATTITUDE_EN,
+    TRADING_POST_ATTITUDE_ES,
     TRADING_POST_CONDITION_EN,
+    TRADING_POST_CONDITION_ES,
     TRADING_POST_VISITORS_EN,
+    TRADING_POST_VISITORS_ES,
+    phrase,
 )
-from ..prose_es import TRADING_POST_ATTITUDE_ES, TRADING_POST_CONDITION_ES, TRADING_POST_VISITORS_ES
-from ..prose_more import phrase
 from ..tables import (
     TRADING_POST_AGE,
     TRADING_POST_ATTITUDE,

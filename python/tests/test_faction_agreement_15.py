@@ -1,7 +1,7 @@
 """Spanish agreement with feminine and plural faction names.
 
 A faction has a Spanish gender and number, read from its name, and the texts that depend on it are
-read through ``faction_agreement.AGREEMENT_15``.
+read through ``factions.agreement.AGREEMENT_15``.
 """
 
 import re
@@ -9,20 +9,20 @@ import re
 import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
-from fantasy_lore import faction_agreement as fa
-from fantasy_lore import world_ties as wt
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.faction_goals import GOALS, METHODS
-from fantasy_lore.faction_lore import OPENINGS_ES, factions_master
-from fantasy_lore.faction_names import NAMES
+from fantasy_lore.factions import agreement as fa
+from fantasy_lore.factions.goals import GOALS, METHODS
+from fantasy_lore.factions.lore import OPENINGS_ES, factions_master
+from fantasy_lore.factions.names import NAMES
+from fantasy_lore.factions.relation_reasons import REASONS
+from fantasy_lore.factions.relation_render import render_reason
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.hook_society_catalog import TEMPLATES
-from fantasy_lore.hook_society_factions import FRAMES
+from fantasy_lore.hooks.society_catalog import TEMPLATES
+from fantasy_lore.hooks.society_factions import FRAMES
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
-from fantasy_lore.relation_reasons import REASONS
-from fantasy_lore.relation_render import render_reason
-from fantasy_lore.world_ties_text import COLOURS, SECRETS, WORDINGS
+from fantasy_lore.world import ties as wt
+from fantasy_lore.world.ties_text import COLOURS, SECRETS, WORDINGS
 
 SYSTEM = EnclaveGenerator()
 # The four faction names of every test: one of each gender and number
@@ -167,7 +167,7 @@ SLOTS = {
 
 
 def _lines(family: str) -> list[str]:
-    from fantasy_lore import agreement_texts_15 as texts
+    from fantasy_lore.factions import agreement_texts as texts
 
     block = getattr(texts, f"{family}_15")
     return [x.strip() for x in block.splitlines() if x.strip() and not x.startswith("#")]

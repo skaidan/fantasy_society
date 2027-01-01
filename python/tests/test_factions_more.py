@@ -7,13 +7,13 @@ import pytest
 from support import SYSTEM
 
 from fantasy_lore import SettlementType
-from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS, NEW_KINDS, PRIVATE
-from fantasy_lore.faction_lore import KIND_PHRASE
-from fantasy_lore.faction_names import NAMES
+from fantasy_lore.factions.goals import ALL_KINDS, GOALS, KINDS, METHODS, NEW_KINDS, PRIVATE
+from fantasy_lore.factions.lore import KIND_PHRASE
+from fantasy_lore.factions.names import NAMES
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.society_factions import COUNTS
-from fantasy_lore.society_factions_10 import ALWAYS_HIDDEN
+from fantasy_lore.society.faction_kinds import ALWAYS_HIDDEN
+from fantasy_lore.society.factions import COUNTS
 
 TYPES = list(SettlementType)
 THEMES = {"money", "land", "faith", "order", "secrets", "folk"}

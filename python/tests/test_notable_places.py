@@ -7,13 +7,15 @@ import re
 import pytest
 from support import generate, generate_uncached
 
-from fantasy_lore import EnclaveGenerator, SettlementType, places, tables
+from fantasy_lore import EnclaveGenerator, SettlementType, tables
 from fantasy_lore.dice import derived_rng, seed_from_text
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Settlement
-from fantasy_lore.places_names import NAMES
-from fantasy_lore.places_text import STORIES, TRAITS
+from fantasy_lore.places import build as places
+from fantasy_lore.places.names import NAMES
+from fantasy_lore.places.stories import STORIES
+from fantasy_lore.places.traits import TRAITS
 
 EN, ES = Language.EN, Language.ES
 SEEDS = range(1, 41)

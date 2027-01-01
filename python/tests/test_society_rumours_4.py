@@ -1,5 +1,5 @@
-"""The rumours about the society: the rules of the texts of the ``hook_society_*_4`` blocks, held
-to both languages.
+"""The rumours about the society: the rules of the texts of the rumour blocks of ``hooks.society_people``
+and ``hooks.society_factions``, held to both languages.
 """
 
 import itertools
@@ -8,17 +8,21 @@ import re
 import pytest
 
 from fantasy_lore import SettlementType
-from fantasy_lore.hook_society import fill
-from fantasy_lore.hook_society_catalog import TEMPLATES
-from fantasy_lore.hook_society_fac_4 import FACTIONS as FACTIONS_4
-from fantasy_lore.hook_society_hid_4 import HIDDEN as HIDDEN_4
-from fantasy_lore.hook_society_people import JOINS, RELATIONS, RELATIONS_B, ROLES
-from fantasy_lore.hook_society_rel_4 import RELATIONS as RELATIONS_4
-from fantasy_lore.hook_society_roles_4 import JOINS as JOINS_4
-from fantasy_lore.hook_society_roles_4 import ROLES as ROLES_4
+from fantasy_lore.factions.relation_reasons import KINDS as RELATION_KINDS
+from fantasy_lore.hooks.society_catalog import TEMPLATES
+from fantasy_lore.hooks.society_factions import FACTIONS_4, HIDDEN_4
+from fantasy_lore.hooks.society_people import (
+    JOINS,
+    JOINS_4,
+    RELATIONS,
+    RELATIONS_4,
+    RELATIONS_B,
+    ROLES,
+    ROLES_4,
+)
+from fantasy_lore.hooks.society_rumours import fill
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_rules import CLAIMS
-from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
+from fantasy_lore.maps.rules import CLAIMS
 
 ALL_NEW = [
     (f"{name}:{key}", text)
@@ -90,7 +94,7 @@ def test_the_catalogue_reaches_the_target_of_the_design():
 def test_every_kind_has_new_texts():
     assert set(RELATIONS_4) == set(RELATIONS) | {(k, False) for k in RELATIONS_B}
     assert set(ROLES_4) == set(ROLES) and set(JOINS_4) == set(JOINS)
-    from fantasy_lore.faction_goals import KINDS
+    from fantasy_lore.factions.goals import KINDS
 
     assert set(FACTIONS_4) == set(KINDS)
     assert {k for k, _ in RELATIONS_4} == set(RELATION_KINDS)
@@ -191,7 +195,7 @@ def test_a_spanish_text_has_no_english_leftovers(where, text):
 def test_no_text_is_a_near_duplicate_of_another():
     """Word-set similarity of the rumours and of the truths, against every other text of every
     list: the closest pair stays well apart."""
-    from fantasy_lore.hook_society_factions import FACTIONS, HIDDEN
+    from fantasy_lore.hooks.society_factions import FACTIONS, HIDDEN
 
     old = [
         t

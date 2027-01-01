@@ -11,7 +11,7 @@ import pytest
 from support import SYSTEM
 
 from fantasy_lore import SettlementType, cli
-from fantasy_lore.export_notes import build_notes
+from fantasy_lore.export.notes import build_notes
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import (
     Language,

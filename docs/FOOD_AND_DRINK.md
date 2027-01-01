@@ -1,9 +1,9 @@
 # Eating and drinking
 
 Every settlement says what people eat and drink, what its taverns and
-inns serve and what is done at table. The code is `python/fantasy_lore/food.py` (the choice and
-the section), `food_pieces.py` (ingredients, bases, ways of cooking, lines of the dishes) and
-`food_lines.py` (drinks, tavern names, crowds, customs).
+inns serve and what is done at table. The code is `python/fantasy_lore/food/build.py` (the choice and
+the section), `food/dishes.py` (ingredients, bases, ways of cooking, lines of the dishes) and
+`food/drinks.py` (drinks, tavern names, crowds, customs).
 
 ## Sources, in order of trust
 

@@ -1,7 +1,7 @@
 """The traits, wants and secrets of content versions 2 and 3: size, order and the rules of each text.
 
-The options are written in ``society_traits_2``, ``society_wants_2`` and ``society_secrets_2``
-(version 2) and in the same modules ending in ``_3`` (version 3). Versions 1 and 2 are untouched
+The options are written in ``society.traits``, ``society.wants`` and ``society.secrets``
+(versions 2 and 3). Versions 1 and 2 are untouched
 (their counts and their order are pinned here); every option of versions 2 and 3 is
 held to the rules that the code and the design put on a text of a person:
 
@@ -12,7 +12,7 @@ held to the rules that the code and the design put on a text of a person:
 * nothing that reads or writes in a trait or a want (a person with the secret "has never learned
   to read well" must not contradict it), and never the secret itself;
 * the words that other code reads keep their markers: grief, an illness or a silence carry the
-  words of ``relation_render.FORBIDDEN``, a hidden past carries the words of ``world_ties``, a
+  words of ``factions.relation_render.FORBIDDEN``, a hidden past carries the words of ``world.ties``, a
   creditor carries "bought up the debts";
 * no near-duplicate of another option, of version 1 or of version 2.
 """
@@ -25,10 +25,11 @@ from support import SYSTEM
 from support import generate as gen
 
 from fantasy_lore import SettlementType
-from fantasy_lore.relation_render import FORBIDDEN
-from fantasy_lore.society import ILLITERATE, UNSEEN_RULER, agree
-from fantasy_lore.society_traits import ROLE_TRAITS, TRAITS
-from fantasy_lore.society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRETS, SECRETS
+from fantasy_lore.factions.relation_render import FORBIDDEN
+from fantasy_lore.society.build import ILLITERATE, UNSEEN_RULER, agree
+from fantasy_lore.society.secrets import ROLE_SECRETS, SECRETS
+from fantasy_lore.society.traits import ROLE_TRAITS, TRAITS
+from fantasy_lore.society.wants import MOTIVATIONS, ROLE_MOTIVATIONS
 
 TAGS = ("ruler", "guard", "priest", "trader", "healer", "soldier")
 V1_COUNTS = {"traits": 61, "wants": 40, "secrets": 39}
@@ -337,7 +338,7 @@ def test_a_creditor_carries_the_words_that_rule_out_a_debt_with_a_source():
 
 
 def test_a_hidden_past_carries_the_words_that_rule_out_old_friends_and_kin():
-    """``world_ties`` reads "was somebody else in another place": such a person has no cousin
+    """``world.ties`` reads "was somebody else in another place": such a person has no cousin
     and no old friend in the next town."""
     marker = "was somebody else in another place"
     concept = re.compile(

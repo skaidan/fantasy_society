@@ -29,7 +29,7 @@ from fantasy_lore.coherence import (
     violations,
 )
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.map_rules import (
+from fantasy_lore.maps.rules import (
     LAW_TABLES,
     LEADERSHIP_TABLES,
     NO_LAW,

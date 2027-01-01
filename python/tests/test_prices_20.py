@@ -1,7 +1,7 @@
 """Content version 20: prices and market days.
 
 From version 20 every settlement has a price list, the money it counts in and the days its market is
-held. The catalogue is ``price_items``, the money ``coins``, the choice ``prices``; the design and
+held. The catalogue is ``trade.items``, the money ``coins``, the choice ``prices``; the design and
 the table of map variables are in ``docs/PRICES_AND_MARKETS.md``. Versions 1 to 19 give exactly what
 they gave: no key in the JSON, no section in the text.
 """
@@ -16,17 +16,17 @@ import pytest
 from support import SYSTEM, fresh, generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore import coins as cn
-from fantasy_lore import price_items as items
-from fantasy_lore import prices as pr
 from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.export_foundry import foundry_files
-from fantasy_lore.export_obsidian import obsidian_files
+from fantasy_lore.export.foundry import foundry_files
+from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import Entry
-from fantasy_lore.world_info import WorldError, WorldNearby, WorldState, parse_world
+from fantasy_lore.trade import coins as cn
+from fantasy_lore.trade import items
+from fantasy_lore.trade import prices as pr
+from fantasy_lore.world.info import WorldError, WorldNearby, WorldState, parse_world
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES

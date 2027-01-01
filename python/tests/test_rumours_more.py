@@ -8,8 +8,9 @@ from string import Formatter
 import pytest
 from support import SYSTEM
 
-from fantasy_lore import SettlementType, hooks
-from fantasy_lore.hook_types import HookTemplate
+from fantasy_lore import SettlementType
+from fantasy_lore.hooks import build as hooks
+from fantasy_lore.hooks.templates import HookTemplate
 from fantasy_lore.i18n import Language
 
 CATALOG = hooks.CATALOG
@@ -40,14 +41,12 @@ def allowed_slots(template: HookTemplate) -> set[str]:
 
 
 def test_the_counts_per_module():
-    from fantasy_lore import (
-        hook_diplomacy,
-        hook_general,
-        hook_notable,
-        hook_people,
-        hook_places,
-        hook_world,
-    )
+    from fantasy_lore.hooks import diplomacy as hook_diplomacy
+    from fantasy_lore.hooks import general as hook_general
+    from fantasy_lore.hooks import notable as hook_notable
+    from fantasy_lore.hooks import people as hook_people
+    from fantasy_lore.hooks import places as hook_places
+    from fantasy_lore.hooks import world as hook_world
 
     floor = {
         hook_general.GENERAL: 170,

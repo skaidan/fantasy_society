@@ -6,10 +6,11 @@ import re
 import pytest
 from support import profile_of, raw_profile
 
-from fantasy_lore import EnclaveGenerator, SettlementType, district_lore
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.city_profile import DISTRICT_TYPES, parse_city_profile
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import District
+from fantasy_lore.places import districts as district_lore
 from fantasy_lore.tables import (
     CITY_DISTRICT_CHARACTERS,
     CITY_DISTRICT_POPULATIONS,

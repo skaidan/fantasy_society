@@ -1,8 +1,8 @@
 # Trade goods
 
 Every settlement says what it makes and sells, what it buys, what passes
-through and who holds the trade. The code is `python/fantasy_lore/trade.py` (the choice and the
-section), `trade_goods.py` (the goods in both languages) and `trade_texts.py` (the lines).
+through and who holds the trade. The code is `python/fantasy_lore/trade/build.py` (the choice and the
+section), `trade/goods.py` (the goods in both languages) and `trade/texts.py` (the lines).
 
 ## Sources, in order of trust
 

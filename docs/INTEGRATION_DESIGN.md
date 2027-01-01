@@ -155,7 +155,7 @@ Python used the counts of temples, taverns and inns and the river and water flag
 the rest. It now keeps `features` and `buildings` in `Settlement.map` (absent from the JSON
 without a profile) and fits more fields under the same rule: the map wins over the dice, after
 the rolls and with no new dice. A constrained field keeps its roll when it fits; otherwise it
-takes the entry at the same position among the entries that fit (`map_rules.constrained_entry`),
+takes the entry at the same position among the entries that fit (`maps.rules.constrained_entry`),
 so every field the rules do not touch stays as it was. The profile contract does not change.
 
 | Map says | Rule | Where |
@@ -171,7 +171,7 @@ so every field the rules do not touch stays as it was. The profile contract does
 | administrative buildings | a capital lists at most that many government buildings | `details` |
 
 Decisions: a text that says "market", "gates" or the walls of a city is left out of the choice
-when the map has none (`map_rules.CLAIMS`, a pattern on the English source of each catalogue,
+when the map has none (`maps.rules.CLAIMS`, a pattern on the English source of each catalogue,
 checked by a test against every hook, goal, reason and notable place); noble standing needs an
 estate on the map, so the governments that are noble by definition are excluded without one; the
 profile's district types are the map's own words and are told as they are; the paragraph that
@@ -186,7 +186,7 @@ places are chosen and before the people are built, with its own stream
 (`derived_rng(seed, "map-places")`), so no other field moves. Without a profile, or with a
 profile that has no per-district counts, nothing is placed and the JSON is as before.
 
-Every kind of place has a rule (`map_places.py`, found by the family of the entry and, for a few
+Every kind of place has a rule (`maps/places.py`, found by the family of the entry and, for a few
 entries, by the label). The choice is weighted by the number of matching buildings in each
 district; when no district has any, by district type (twice as likely when its wealth suits).
 Labels are compared, never descriptions.

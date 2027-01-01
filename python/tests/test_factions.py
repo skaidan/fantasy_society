@@ -8,18 +8,19 @@ from collections import Counter
 import pytest
 from support import PROFILES, generate, generate_uncached, profile_of
 
-from fantasy_lore import EnclaveGenerator, SettlementType, faction_lore, tables
-from fantasy_lore import society_factions as sf
-from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS
-from fantasy_lore.faction_names import NAMES
-from fantasy_lore.festivals import festivals_section
-from fantasy_lore.hooks import lore_text
+from fantasy_lore import EnclaveGenerator, SettlementType, tables
+from fantasy_lore.factions import lore as faction_lore
+from fantasy_lore.factions.goals import ALL_KINDS, GOALS, KINDS, METHODS
+from fantasy_lore.factions.names import NAMES
+from fantasy_lore.factions.relation_reasons import ALWAYS_SECRET, PAIRS, REASONS
+from fantasy_lore.factions.relation_render import render_reason
+from fantasy_lore.festivals.build import festivals_section
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, LocalizedText, contract_es
 from fantasy_lore.models import Entry, Faction, Person, Settlement
-from fantasy_lore.relation_reasons import ALWAYS_SECRET, PAIRS, REASONS
-from fantasy_lore.relation_render import render_reason
-from fantasy_lore.society import agree
-from fantasy_lore.society_relations import HOSTILE_KINDS
+from fantasy_lore.society import factions as sf
+from fantasy_lore.society.build import agree
+from fantasy_lore.society.relations import HOSTILE_KINDS
 
 T = SettlementType
 
@@ -465,7 +466,7 @@ def test_spanish_agreement_marks_resolved():
 
 @pytest.mark.parametrize("t", list(T), ids=lambda t: t.name)
 def test_public_factions_state_only_presentable_goals(t):
-    from fantasy_lore.faction_goals import PRIVATE
+    from fantasy_lore.factions.goals import PRIVATE
 
     for sd in SEEDS:
         for f in generate(t, sd).society.factions:
@@ -475,7 +476,7 @@ def test_public_factions_state_only_presentable_goals(t):
 
 
 def test_every_private_goal_is_an_index_of_its_kind_and_enough_are_left():
-    from fantasy_lore.faction_goals import PRIVATE
+    from fantasy_lore.factions.goals import PRIVATE
 
     for kind, indexes in PRIVATE.items():
         assert all(0 <= i < len(GOALS[kind]) for i in indexes)

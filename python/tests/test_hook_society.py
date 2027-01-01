@@ -10,17 +10,17 @@ import pytest
 from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType
-from fantasy_lore import faction_agreement as fa
-from fantasy_lore.faction_goals import ALL_KINDS as FACTION_KINDS
-from fantasy_lore.faction_goals import NEW_KINDS
-from fantasy_lore.hook_society import Ctx, fill, neutral_key, slots_for
-from fantasy_lore.hook_society_catalog import TEMPLATES
-from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
+from fantasy_lore.factions import agreement as fa
+from fantasy_lore.factions.goals import ALL_KINDS as FACTION_KINDS
+from fantasy_lore.factions.goals import NEW_KINDS
+from fantasy_lore.factions.relation_reasons import KINDS as RELATION_KINDS
+from fantasy_lore.hooks.build import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hooks, lore_text
+from fantasy_lore.hooks.society_catalog import TEMPLATES
+from fantasy_lore.hooks.society_rumours import Ctx, fill, neutral_key, slots_for
 from fantasy_lore.i18n import LANGUAGES, Language, euphony_es
 from fantasy_lore.models import Settlement
-from fantasy_lore.places import family_of
-from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
-from fantasy_lore.society_roles import FAMILY_RULES  # noqa: F401 - roles come from step 1
+from fantasy_lore.places.build import family_of
+from fantasy_lore.society.roles import FAMILY_RULES  # noqa: F401 - roles come from step 1
 
 T = SettlementType
 SEEDS = range(1, 201)

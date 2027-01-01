@@ -3,7 +3,7 @@
 Every non-empty field of ``Settlement`` and of its ``details`` is checked, found by iterating
 the dataclass fields: a new field fails here until the lore tells it or it is excluded below
 with a reason. A value that the prose paraphrases is checked through the phrase dictionary of
-``prose_en`` / ``prose_es`` that the generator uses (so it cannot be dropped silently); any
+``prose.en`` / ``prose.es`` that the generator uses (so it cannot be dropped silently); any
 other value must appear as written (``label - description``, or the translated one).
 """
 
@@ -16,22 +16,19 @@ from typing import Any
 import pytest
 from support import PROFILES, generate
 
-from fantasy_lore import (
-    EnclaveGenerator,
-    SettlementType,
-    district_lore,
-    faction_lore,
-    prose_en,
-    prose_es,
-    prose_more,
-    society_lore,
-)
-from fantasy_lore import places as places_module
-from fantasy_lore.hooks import lore_text
+from fantasy_lore import EnclaveGenerator, SettlementType
+from fantasy_lore.factions import lore as faction_lore
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
-from fantasy_lore.map_lore import map_paragraph
+from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement
 from fantasy_lore.pickers import settlement_key
+from fantasy_lore.places import build as places_module
+from fantasy_lore.places import districts as district_lore
+from fantasy_lore.prose import en as prose_en
+from fantasy_lore.prose import es as prose_es
+from fantasy_lore.prose import variants as prose_more
+from fantasy_lore.society import lore as society_lore
 
 T = SettlementType
 
@@ -126,7 +123,7 @@ LIST_CONTEXT = {
 
 
 def _more_phrases(table, label: str, lang: Language) -> tuple[str, ...]:
-    """The phrases that ``prose_more`` adds to a label of one of the tables of the prose."""
+    """The phrases that ``prose.variants`` adds to a label of one of the tables of the prose."""
     found = prose_more._TABLES.get(id(table))
     if found is None:  # a table that only has its old phrases (city, capital, villa)
         return ()

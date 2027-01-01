@@ -20,7 +20,7 @@ here is built yet; section 11 proposes the next three roadmap items.
   (`FMG.Burgs.getPreview`). The app exposes itself as `window.FMG`
   (`src/app/fmg.ts:263 @ 65c74ff`). These files are kept outside the repository.
 - **Our side:** `typescript/src/watabou/url.ts` (`parseWatabouUrl`), `data/city_profiles/city-profile.schema.json`,
-  `python/fantasy_lore/models.py`, `map_rules.py`, `tables.py`.
+  `python/fantasy_lore/models.py`, `maps/rules.py`, `tables.py`.
 - Where something is a guess it says **unverified**.
 
 This is a different code base from the one most online descriptions of FMG talk about: it is a
@@ -461,10 +461,10 @@ decides). "New" = flavour with no field today. "Ignore" = not used. Our names ar
 | `walls` | `features.walls` | Already the watabou `walls` param; the MFCG map carries it. |
 | `river` (cell `r`), `port` / `haven` | `features.river`, `features.water`; `Settlement.location` | Same as the watabou params; the map rules pick river/coast locations. |
 | `temple` | `buildings.temple`, `worship_places` | Already from the MFCG map; Azgaar's flag would be a second source (and `0` can mean "no major temple"). |
-| `citadel`, `shanty`, `plaza` | `Castle/Fortress` landmark, shanty districts, market | Constrains: `plaza` means a market centre (`map_rules.MARKET_*`); `citadel` the castle landmark. |
+| `citadel`, `shanty`, `plaza` | `Castle/Fortress` landmark, shanty districts, market | Constrains: `plaza` means a market centre (`maps.rules.MARKET_*`); `citadel` the castle landmark. |
 | `state.form` (Monarchy, Republic, Union, Theocracy, Anarchy) | `Settlement.leadership` (CITY_GOVERNMENT, CAPITAL_GOVERNMENT) | Constrains: pick the table entry that matches the state's form. Needs a mapping table, e.g. Theocracy -> Theocracy, Monarchy -> Monarchy / Absolute Monarchy, Republic -> Republic, Anarchy -> none/informal. A `Union` has no entry. |
 | `state.name`, `fullName`, `formName`, capital | text (new) | New flavour: "a town of the Shas'nek Theocracy". Capital of its state vs province seat. |
-| `state.neighbors`, `diplomacy` | factions, relations, hooks | New: border towns, rival or allied states give faction and rumour material (`society_relations.py`, `hook_world.py`). |
+| `state.neighbors`, `diplomacy` | factions, relations, hooks | New: border towns, rival or allied states give faction and rumour material (`society/relations.py`, `hooks/world.py`). |
 | `state.military`, `alert` | `law_enforcement`, fortification garrison | Constrains / new (**unverified** fit). |
 | `province.fullName`, seat (`province.burg`) | text (new) | New flavour; the seat is an administrative centre (fits the `administrative` district type). |
 | `culture.name`, `base`, `type`, `ancestry` | names (`names.py`), `demographics` (new) | Constrains: culture base chooses name sets for people and families; `base` ids (`serpents`, `english`...) would need a map to our name tables. Without a match keep ours. |

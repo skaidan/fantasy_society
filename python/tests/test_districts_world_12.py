@@ -4,16 +4,13 @@ import re
 
 import pytest
 
-from fantasy_lore import (
-    EnclaveGenerator,
-    SettlementType,
-    district_lore,
-    map_lore,
-    world_lore,
-    world_more,
-)
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.i18n import Language
+from fantasy_lore.maps import lore as map_lore
 from fantasy_lore.models import District
+from fantasy_lore.places import districts as district_lore
+from fantasy_lore.world import lore as world_lore
+from fantasy_lore.world import wordings as world_more
 
 SYSTEM = EnclaveGenerator()
 EN, ES = Language.EN, Language.ES

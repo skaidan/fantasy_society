@@ -11,7 +11,7 @@ import pytest
 
 from fantasy_lore.cli import main
 from fantasy_lore.web import RenderError, export_files, export_world_files, load_world
-from fantasy_lore.world_run import burg_settlement
+from fantasy_lore.world.run import burg_settlement
 
 ROOT = Path(__file__).resolve().parents[2]
 PROFILES = ROOT / "data" / "city_profiles"
@@ -91,7 +91,7 @@ def _load() -> None:
 @pytest.mark.parametrize("lang", ["en", "es", "both"])
 def test_world_export_is_the_burg_as_a_settlement(fmt, lang):
     from fantasy_lore import web
-    from fantasy_lore.export import settlement_tree
+    from fantasy_lore.export.tree import settlement_tree
 
     _load()
     got = json.loads(export_world_files(3, fmt, lang, True))

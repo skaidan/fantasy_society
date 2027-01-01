@@ -14,10 +14,10 @@ import pytest
 from support import SYSTEM
 
 from fantasy_lore import SettlementType
-from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS, PRIVATE, public_goals
-from fantasy_lore.faction_lore import _clause_es, factions_master, factions_section
+from fantasy_lore.factions.goals import ALL_KINDS, GOALS, KINDS, METHODS, PRIVATE, public_goals
+from fantasy_lore.factions.lore import _clause_es, factions_master, factions_section
 from fantasy_lore.i18n import Language, LocalizedText
-from fantasy_lore.map_rules import CLAIMS
+from fantasy_lore.maps.rules import CLAIMS
 
 THEMES = {"money", "land", "faith", "order", "secrets", "folk"}
 OLD, NEW = 10, 50
@@ -221,7 +221,7 @@ def _index(pool, text: str, column: int) -> int:
 
 
 def test_the_theme_of_every_faction_is_found_and_rivals_share_one():
-    from fantasy_lore.society_relations import theme_of
+    from fantasy_lore.society.relations import theme_of
 
     rivals = 0
     for stype, seed in CASES:

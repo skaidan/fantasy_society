@@ -12,8 +12,8 @@ from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_lore import map_paragraph
-from fantasy_lore.map_rules import (
+from fantasy_lore.maps.lore import map_paragraph
+from fantasy_lore.maps.rules import (
     CLAIMS,
     LAW_TABLES,
     LEADERSHIP_TABLES,
@@ -121,7 +121,7 @@ def test_every_label_the_rules_name_is_in_its_table():
     assert set(tables.FORTIFICATION_MILITARY_FEATURES) >= WALL_FEATURES
     assert set(tables.CITY_DISTRICT_TYPES) >= MARKET_DISTRICTS
     assert set(tables.CAPITAL_GOVERNMENT_BUILDINGS) >= NOBLE_GOVERNMENT_BUILDINGS
-    from fantasy_lore.faction_goals import ALL_KINDS  # noqa: PLC0415
+    from fantasy_lore.factions.goals import ALL_KINDS  # noqa: PLC0415
 
     assert set(ALL_KINDS) >= NOBLE_FACTIONS
 
@@ -307,7 +307,7 @@ def test_the_claim_patterns_catch_what_the_catalogues_say():
 
 
 def test_a_template_that_only_speaks_of_a_market_is_unavailable_without_one():
-    from fantasy_lore.hooks import CATALOG  # noqa: PLC0415
+    from fantasy_lore.hooks.build import CATALOG  # noqa: PLC0415
 
     s = gen(T.VILLAGE, "no_market", 1)
     for template in CATALOG:

@@ -80,7 +80,7 @@ Python
 - [x] Bilingual lore (English and Spanish): every settlement and every place carries its complete lore in both languages, written from the same dice rolls; outputs show both by default (`--lang en|es|both`)
 - [x] City → enclave integration: `fantasy-lore generate --profile`, districts stored for every settlement type, end-to-end CI job
 - [x] Complete lore: the narrative of every settlement type tells every generated field in both languages (visitor flow, specialty, garrison, crime, wealth, full shop, service and worship lists, ...); the data for a given type and seed is unchanged, only the text; a coverage test iterates the dataclass fields
-- [x] Districts are narrated in every settlement type: one short paragraph per district, in English and Spanish, from its stored type, wealth and inhabitants (`district_lore.py`)
+- [x] Districts are narrated in every settlement type: one short paragraph per district, in English and Spanish, from its stored type, wealth and inhabitants (`places/districts.py`)
 
 ## Phase 5 — Living settlements
 
@@ -240,8 +240,9 @@ The lore has no versions: each item changes the lore that every seed reads.
 - [ ] A Spanish style guide (`docs/STYLE_ES.md`) and a check of every Spanish text against it (articles before faction names, agreement, accents, capitals)
 - [ ] `fantasy-lore diff`: what changes for a seed between two releases, to review a change quickly
 - [ ] A guide for adding content (a rumour, a festival, a faction kind) without breaking older versions
-- [ ] The content modules grouped by version in a subpackage, instead of 140 flat modules
+- [x] The content modules grouped by subject into packages, instead of about 165 flat modules ([PYTHON_LAYOUT.md](PYTHON_LAYOUT.md))
 - [ ] Python 3.14 in the CI matrix; dependency updates and code scanning turned on
+- [ ] Audit the Python test suite (about 8,800 tests): find tests that overlap or check the same thing twice (for example per-module coverage tests that the snapshots and the distinctness tests already cover), tests that no longer guard anything, and parametrized grids larger than they need to be; merge or remove them without losing a guarantee, and measure the count and the time before and after
 
 ## Phase 21 — At the table
 

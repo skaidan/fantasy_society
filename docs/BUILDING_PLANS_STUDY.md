@@ -33,7 +33,7 @@ no robots file, and no rule either way. A plain browser user agent was used and 
 Our side was read in `docs/ROADMAP.md`, `docs/AZGAAR_STUDY.md`, `docs/typescript-cities.md`,
 `docs/JSON_SCHEMA.md`, `typescript/src/watabou/` (`parseWatabouUrl`, `fetch`), `typescript/src/azgaar/links.ts`,
 `typescript/src/services/` (`CityAnalyzer`, `BuildingClassifier`, `PopulationDistributor`),
-`typescript/src/types/`, `python/fantasy_lore/models.py` and `map_places.py`, and the three sample cities.
+`typescript/src/types/`, `python/fantasy_lore/models.py` and `maps/places.py`, and the three sample cities.
 
 ## Summary
 
@@ -350,7 +350,7 @@ Floors: `floors` from the wealth and type (one to three) rather than leave it to
 **counts per district**, not building ids. The TypeScript `Household` has `buildingId`, but that is not in the profile. Two things are needed:
 
 1. **A concrete building for each place the lore names.** After the lore has placed a notable place in a district
-   (`map_places.place_in_districts`), pick the building: among the buildings of the matching type in that district,
+   (`maps.places.place_in_districts`), pick the building: among the buildings of the matching type in that district,
    the one whose `fnv1a(identity of the place)` falls first. To do that the profile needs, per district, the list of indexes of its
    public buildings (temple, tavern, inn, market, guardhouse, administrative: 89 in Underhill). This is a small, optional addition to the
    profile (schema version bump, absent = today's behaviour).
@@ -395,7 +395,7 @@ Steps 1 to 5 are built in `typescript/src/plans/` (see `typescript-cities.md`); 
 3. **Type table (done).** The table of 6.2 as data with tests per building type; plus floors.
 4. **Footprint to bit map (done).** `footprintToPlan(polygon, cellSize)`: oriented bounding rectangle, grid, half-cell rule, hexadecimal encoding, the 11 by 11 limit, entrance edge toward the nearest road. Tests with squares, an L, a rotated rectangle, and the three samples (fit rate at least 97 percent and mean overlap at least 0.85, as measured here).
 5. **Sidecar command (done).** `fantasy-city plans <map> [--profile P] [--only-public] --output FILE`; writes recipes for the public buildings and any index asked for. Schema and a committed small example (our own synthetic one, not a watabou export).
-6. **Profile and lore (done; households later).** Optional `publicBuildings` per district in the profile (`index`, `type`, `plan`), built by the same code as the `plans` command (`recipeOf`), so the two agree. Python (`map_plans.py`) gives each notable place that stands in a district a building of a matching type, chosen by the SHA-256 of the place's identity (`place:<seed>:<kind>:<English name>`) and the building's index (the lowest wins, no random draw), never the same building for two places; the place gains `building` and `plan` in the JSON and a "Plan:" / "Plano:" line (a link in Markdown and HTML). No list (an older profile, a dice-rolled map, a world): nothing changes. Households get no building yet: that is a later step. The output of the three committed profiles changes on purpose (their profile now carries the list).
+6. **Profile and lore (done; households later).** Optional `publicBuildings` per district in the profile (`index`, `type`, `plan`), built by the same code as the `plans` command (`recipeOf`), so the two agree. Python (`maps/plans.py`) gives each notable place that stands in a district a building of a matching type, chosen by the SHA-256 of the place's identity (`place:<seed>:<kind>:<English name>`) and the building's index (the lowest wins, no random draw), never the same building for two places; the place gains `building` and `plan` in the JSON and a "Plan:" / "Plano:" line (a link in Markdown and HTML). No list (an older profile, a dice-rolled map, a world): nothing changes. Households get no building yet: that is a later step. The output of the three committed profiles changes on purpose (their profile now carries the list).
 7. **Web page (done).** The page draws the map, so a click on any building (a transparent outline above the districts, one per classified building, numbered as the sidecar) opens a card: type, district, the notable place of the lore that stands there (read from the lore JSON `building` field), and "See the plan" / "Ver el plano" (`target="_blank"`, `rel="noopener noreferrer"`) with the credit line of decision 7. The URL comes from `recipeOf`, the same code as the sidecar and the profile; a market or any type with no tool shows the reason instead of a link. Esc or the close button closes it; buildings the lore names can be reached with the keyboard, the others by pointer. The lore in the report already carries its own plan links (step 6). Static, no new network call.
 8. **Optional later.** One Page Dungeon JSON by the headless browser for temples, with a live test behind an environment flag like `FANTASY_CITY_LIVE`; a Dwellings JSON path only if the author adds a URL parameter.
 9. **Check.** Before step 7 ships, a live test (flag-gated) opens a handful of recipe URLs and checks the page's console reports the same seed and tags, to catch a generator change.

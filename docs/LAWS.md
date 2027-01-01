@@ -1,8 +1,8 @@
 # Laws and punishments
 
 Every settlement says what is forbidden there, who judges and how, what a crime usually costs and
-how it really works. The code is `python/fantasy_lore/laws.py` (the choice and the section),
-`law_pieces.py` (laws, each with its own reasons) and `law_court_pieces.py` (courts, evidence, crimes,
+how it really works. The code is `python/fantasy_lore/laws/build.py` (the choice and the section),
+`laws/pieces.py` (laws, each with its own reasons) and `laws/courts.py` (courts, evidence, crimes,
 punishments and practice).
 
 ## Sources, in order of trust

@@ -6,11 +6,10 @@ from dataclasses import dataclass
 from typing import ClassVar
 
 from ..around import build_around
-from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
 from ..dice import DiceRoller
-from ..faction_lore import factions_section
+from ..factions import factions_section
 from ..festivals import build_traditions, festivals_section
 from ..food import build_food
 from ..glance import add_glances
@@ -19,24 +18,17 @@ from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
 from ..laws import build_laws
 from ..legends import build_legends
-from ..map_lore import map_paragraph
-from ..map_places import keep_households_at_home, place_in_districts
-from ..map_plans import place_buildings
+from ..maps import keep_households_at_home, map_paragraph, place_buildings, place_in_districts
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
 from ..notices import build_notices
 from ..pickers import settlement_key
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
-from ..prices import build_prices
 from ..profile_rules import apply_profile
-from ..society import build_society
-from ..society_census import build_census
-from ..society_factions import add_factions
-from ..society_lore import people_section
-from ..trade import build_trade
+from ..society import add_factions, build_census, build_society, census_section, people_section
+from ..trade import build_prices, build_trade
 from ..weather import build_weather
-from ..world_info import world_towns
-from ..world_lore import add_faith, world_paragraph
+from ..world import add_faith, world_paragraph, world_towns
 from .labels import label
 
 

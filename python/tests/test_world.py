@@ -18,19 +18,19 @@ from fantasy_lore import tables as dice_tables
 from fantasy_lore.city_profile import ProfileError, parse_city_profile
 from fantasy_lore.coherence import violations
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.export import settlement_markdown, settlements_html
+from fantasy_lore.export.tree import settlement_markdown, settlements_html
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_rules import denied, lacks
-from fantasy_lore.world_info import ProfileWorld, WorldError, parse_world
-from fantasy_lore.world_rules import (
+from fantasy_lore.maps.rules import denied, lacks
+from fantasy_lore.world.info import ProfileWorld, WorldError, parse_world
+from fantasy_lore.world.rules import (
     group_key,
     world_government,
     world_location,
     world_production,
     world_settlement_type,
 )
-from fantasy_lore.world_tables import (
+from fantasy_lore.world.tables import (
     COOPERATIVE,
     FOCUS_BY_GROUP,
     GOVERNMENT,

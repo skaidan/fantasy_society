@@ -1,8 +1,8 @@
 # The notice board
 
 Every settlement has a section **Notice board** / **Tablón de anuncios**, after "A short history":
-jobs, bounties and requests posted in the place. The code is `notices.py`, the kinds are in
-`notice_kinds.py` and the rest of the pieces in `notice_pieces.py`; all the text is original. It
+jobs, bounties and requests posted in the place. The code is `notices/build.py`, the kinds are in
+`notices/kinds.py` and the rest of the pieces in `notices/pieces.py`; all the text is original. It
 draws from `derived_rng(seed, "notices")`, after the history.
 
 ## A notice

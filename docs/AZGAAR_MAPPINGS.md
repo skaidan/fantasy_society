@@ -6,10 +6,10 @@ export by `fantasy-city world`, see [typescript-cities.md](typescript-cities.md)
 of the settlement that the generators otherwise roll.
 
 The rule is the one of the map: **the world wins over the dice**. The generators roll everything
-first, exactly as they do without a world, and `world_rules.apply_world` then overrides only the
+first, exactly as they do without a world, and `world.rules.apply_world` then overrides only the
 fields a table below names. A field the world says nothing about (a Minimal export has no biome,
 no height) keeps its roll. A profile without a `world` block gives the same output as before, byte
-for byte. The tables are data (`python/fantasy_lore/world_tables.py`), and `tests/test_world.py`
+for byte. The tables are data (`python/fantasy_lore/world/tables.py`), and `tests/test_world.py`
 has a test for each row.
 
 ## The `world` block of the profile
@@ -17,7 +17,7 @@ has a test for each row.
 Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it for every burg;
 `fantasy-city profile` and `--url` do not. The contract is
 [`city-profile.schema.json`](../data/city_profiles/city-profile.schema.json); the Python validation
-(`world_info.py`) gives the same verdict, which `tests/test_world.py` checks case by case.
+(`world/info.py`) gives the same verdict, which `tests/test_world.py` checks case by case.
 
 | Field | Meaning | Absent when |
 |---|---|---|
@@ -88,7 +88,7 @@ does not have keep the dice.
 Anarchy acts as a **cooperative**: "Cooperative" ("Cooperativa") is an entry of no dice table, so
 no seed without a world changes. It is the government of cities and capitals and the leadership
 of villas and villages under Anarchy, ruled by a council of stewards of the cooperative
-(`society_roles.LEADERSHIP`). Trading posts under Anarchy take their existing entry,
+(`society.roles.LEADERSHIP`). Trading posts under Anarchy take their existing entry,
 "Anarcho-syndicalist commune".
 
 ## 3. Location, by priority

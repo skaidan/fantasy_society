@@ -13,9 +13,9 @@ from support import generate as gen
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.cli import main
-from fantasy_lore.export import settlement_markdown, settlements_html
-from fantasy_lore.export_html import render_html
-from fantasy_lore.export_markdown import escape, front_matter, render_markdown, unescape, yaml_quote
+from fantasy_lore.export.html import render_html
+from fantasy_lore.export.markdown import escape, front_matter, render_markdown, unescape, yaml_quote
+from fantasy_lore.export.tree import settlement_markdown, settlements_html
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.i18n import Language
 from fantasy_lore.report import Fields, Items, Lore, Report, lore_groups, render_text

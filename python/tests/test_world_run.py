@@ -16,7 +16,7 @@ from support import check_golden
 
 from fantasy_lore.cli import main
 from fantasy_lore.i18n import Language
-from fantasy_lore.world_run import RunError, run_world, safe_stem
+from fantasy_lore.world.run import RunError, run_world, safe_stem
 
 DATA = Path(__file__).parent / "data" / "whole"
 GOLDEN = Path(__file__).parent / "snapshots" / "whole"

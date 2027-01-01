@@ -25,25 +25,25 @@ def _shared_settlements_stay_untouched():
 def first_wording(monkeypatch):
     """The first of the wordings of every sentence that has several (``stable_pick``), for the
     tests of what a sentence says."""
-    for module in ("world_more", "prose_more"):
+    for module in ("world.wordings", "prose.variants"):
         monkeypatch.setattr(f"fantasy_lore.{module}.stable_pick", lambda options, key: options[0])
 
 
 # The modules that choose by ``pickers.settlement_key``
 CHOSEN_BY_NAME = (
-    "faction_lore",
-    "festivals",
+    "factions.lore",
+    "festivals.build",
     "generators.base",
     "generators.city",
-    "legends",
-    "map_lore",
-    "prices",
-    "prose_more",
-    "society",
-    "society_census",
-    "society_lore",
-    "world_lore",
-    "world_sheet_lore",
+    "legends.build",
+    "maps.lore",
+    "trade.prices",
+    "prose.variants",
+    "society.build",
+    "society.census",
+    "society.lore",
+    "world.lore",
+    "world.sheet_lore",
 )
 
 

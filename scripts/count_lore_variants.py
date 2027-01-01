@@ -44,14 +44,14 @@ from typing import Any, ClassVar
 import fantasy_lore
 from fantasy_lore import dice, tables
 from fantasy_lore.city_profile import load_city_profile
-from fantasy_lore.district_lore import district_paragraphs
 from fantasy_lore.enclave import EnclaveGenerator
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_lore import map_paragraph
+from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Person, Settlement, SettlementType
-from fantasy_lore.world_lore import world_paragraph
-from fantasy_lore.world_ties import PlanEntry, Town, make_plan, make_town, ties_of
+from fantasy_lore.places.districts import district_paragraphs
+from fantasy_lore.world.lore import world_paragraph
+from fantasy_lore.world.ties import PlanEntry, Town, make_plan, make_town, ties_of
 
 HORIZON = 200  # a reader is followed for this many settlements at most
 WINDOW = 10  # "shown recently" means in the previous WINDOW settlements
@@ -82,7 +82,7 @@ def lore_modules() -> list[Any]:
 def pool_index() -> dict[int, str]:
     """``id`` of a list, tuple, dict or dataclass held by a module constant -> its name.
 
-    Only the module that writes a constant names it (``society_traits.TRAITS``, not the module
+    Only the module that writes a constant names it (``society.traits.TRAITS``, not the module
     that imports it). The keys of a dict become ``[*]``, so the pools of each role are one name.
     Strings are not indexed: pools share them.
     """
@@ -664,14 +664,14 @@ def pools() -> list[Pool]:
     # (``pickers.framed``), with no stream
     order = " (in the settlement's own order)"
     return [
-        Pool("society_traits", "TRAITS", soc, "any person"),
-        Pool("society_traits", "ROLE_TRAITS", role, "role of the person", "keyed"),
-        Pool("society_wants", "MOTIVATIONS", soc, "any person"),
-        Pool("society_wants", "ROLE_MOTIVATIONS", role, "role of the person", "keyed"),
-        Pool("society_wants", "SECRETS", soc, "what the person may not have"),
-        Pool("society_wants", "ROLE_SECRETS", role, "role of the person", "keyed"),
+        Pool("society.traits", "TRAITS", soc, "any person"),
+        Pool("society.traits", "ROLE_TRAITS", role, "role of the person", "keyed"),
+        Pool("society.wants", "MOTIVATIONS", soc, "any person"),
+        Pool("society.wants", "ROLE_MOTIVATIONS", role, "role of the person", "keyed"),
+        Pool("society.secrets", "SECRETS", soc, "what the person may not have"),
+        Pool("society.secrets", "ROLE_SECRETS", role, "role of the person", "keyed"),
         Pool(
-            "society_family",
+            "society.family",
             "ALONE_REASONS",
             "society stream",
             "age of the head",
@@ -680,35 +680,35 @@ def pools() -> list[Pool]:
             2,
         ),
         Pool(
-            "society_family",
+            "society.family",
             "FEMININE",
             "society stream; not repeated",
             "gender",
             "strings",
         ),
         Pool(
-            "society_family",
+            "society.family",
             "MASCULINE",
             "society stream; not repeated",
             "gender",
             "strings",
         ),
         Pool(
-            "society_family",
+            "society.family",
             "SURNAMES",
             "society stream; not repeated",
             "none",
             "strings",
         ),
         Pool(
-            "faction_names",
+            "factions.names",
             "NAMES",
             "factions stream",
             "kind; not used; not a place name",
             "keyed",
         ),
         Pool(
-            "faction_goals",
+            "factions.goals",
             "GOALS",
             "factions stream",
             "kind; public ones if public; map",
@@ -716,86 +716,86 @@ def pools() -> list[Pool]:
             1,
             2,
         ),
-        Pool("faction_goals", "METHODS", "factions stream", "kind; map", "keyed"),
+        Pool("factions.goals", "METHODS", "factions stream", "kind; map", "keyed"),
         Pool(
-            "relation_reasons",
+            "factions.relation_reasons",
             "REASONS",
             "factions stream",
             "kind of bond and its two ends",
             "keyed",
         ),
         Pool(
-            "hooks",
+            "hooks.build",
             "CATALOG",
             "hooks stream: template by weight, then variant",
             "type, fields, places, map",
             "hooks",
         ),
         Pool(
-            "hook_society_catalog",
+            "hooks.society_catalog",
             "TEMPLATES",
             "society-hooks stream",
             "people, factions, relations",
             "hooks",
         ),
         Pool(
-            "places_names",
+            "places.names",
             "NAMES",
             f"{own} 'places'",
             "family; not used; no shared word",
             "keyed",
         ),
-        Pool("places_text", "TRAITS", f"{own} 'places'", "family of the place", "keyed"),
-        Pool("places_text", "STORIES", f"{own} 'places'", "family of the place", "keyed"),
+        Pool("places.traits", "TRAITS", f"{own} 'places'", "family of the place", "keyed"),
+        Pool("places.stories", "STORIES", f"{own} 'places'", "family of the place", "keyed"),
         Pool(
-            "district_lore",
+            "places.districts",
             "BODIES",
             "counted: first unused",
             "kind and wealth of the district",
             "keyed",
         ),
-        Pool("places", "OPENING_EN", f"counted: place number{order}", "kind of place", "lists"),
+        Pool("places.build", "OPENING_EN", f"counted: place number{order}", "kind of place", "lists"),
         Pool(
-            "places",
+            "places.build",
             "NAMED_OPENING_EN",
             f"counted: place number{order}",
             "temples and shrines",
             "lists",
         ),
-        Pool("places", "WHERE_EN", f"counted: place number{order}", "has a district", "lists"),
-        Pool("society_lore", "OPENINGS_EN", f"counted: person number{order}", "none", "lists"),
-        Pool("society_lore", "TRAIT_EN", f"counted: person number{order}", "none", "lists"),
-        Pool("society_lore", "WANT_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("places.build", "WHERE_EN", f"counted: place number{order}", "has a district", "lists"),
+        Pool("society.lore", "OPENINGS_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society.lore", "TRAIT_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society.lore", "WANT_EN", f"counted: person number{order}", "none", "lists"),
         Pool(
-            "society_lore",
+            "society.lore",
             "HOME_EN",
             f"counted: person number{order}",
             "has a household",
             "lists",
         ),
         Pool(
-            "faction_lore",
+            "factions.lore",
             "OPENINGS_EN",
             f"counted: faction number{order}",
             "none",
             "lists",
         ),
-        Pool("faction_lore", "GOAL_EN", f"counted: faction number{order}", "none", "lists"),
+        Pool("factions.lore", "GOAL_EN", f"counted: faction number{order}", "none", "lists"),
         Pool(
-            "faction_lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
+            "factions.lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
         ),
-        Pool("society_lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
-        Pool("places", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
-        Pool("places", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
+        Pool("society.lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
+        Pool("places.build", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
+        Pool("places.build", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
         Pool(
-            "world_ties_text",
+            "world.ties_text",
             "WORDINGS",
             f"{own} per pair of towns",
             "kind of tie; some need states",
             "wordings",
         ),
         Pool(
-            "world_ties_text",
+            "world.ties_text",
             "SECRETS",
             f"{own} per pair of towns",
             "kind of tie",

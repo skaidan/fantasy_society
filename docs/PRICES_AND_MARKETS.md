@@ -5,8 +5,8 @@ the days its market is held. This page is for contributors: how a price is made,
 the settlement or of the Azgaar map moves which price and by how much, how a price is rounded and
 shown, where the money comes from and how the market days are chosen.
 
-The code is `python/fantasy_lore/prices.py` (the factors, the market and the section),
-`price_items.py` (the catalogue of things and their reasons) and `coins.py` (the money). The tests
+The code is `python/fantasy_lore/trade/prices.py` (the factors, the market and the section),
+`trade/items.py` (the catalogue of things and their reasons) and `trade/coins.py` (the money). The tests
 are `python/tests/test_prices_20.py`.
 
 Nothing is drawn. A price is the base price of the thing times the factors of the place, and every
@@ -83,7 +83,7 @@ burg, so those facts come from the map), and the map adds its own variables. The
 them in the `world` block (`currency`, `people`, `features`, `temperature`, `economy`,
 `culture.type`, and the existing `port`, `capitalOfState`, `biome`, `height`, `coast`, `river`,
 `island`, `state.form`, `nearby`); `fantasy-city world` writes them from the `.map` (or the JSON
-export) and the Python side reads them in `world_info`.
+export) and the Python side reads them in `world.info`.
 
 | Map variable | Where it comes from | Moves | By how much |
 |---|---|---|---|

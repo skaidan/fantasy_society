@@ -1,0 +1,34 @@
+"""Rumours about the society, written as blocks of text lines.
+
+A block is one variant a line: the rumour in English, the rumour in Spanish, the truth in English
+and the truth in Spanish, apart by `` || `` (for a faction, the truth is the stake that follows the
+frame of ``hooks.society_factions.FRAMES``). Blank lines and lines that start with ``#`` are skipped.
+The marks are those of ``hooks.society_rumours``. ``hooks.society_catalog`` builds the templates from the
+blocks of ``hooks.society_people``, ``hooks.society_people``, ``hooks.society_factions`` and
+``hooks.society_factions``; ``tests/test_society_rumours_4.py`` holds every line to the rules.
+"""
+
+Text = tuple[str, str, str, str]
+
+
+def block(text: str) -> list[Text]:
+    """The variants of a block."""
+    found = []
+    for number, line in enumerate(text.splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = [part.strip() for part in line.split(" || ")]
+        if len(parts) != 4 or not all(parts):
+            raise ValueError(f"line {number} is not four texts apart by ' || ': {line[:60]!r}")
+        found.append((parts[0], parts[1], parts[2], parts[3]))
+    return found
+
+
+def pieces(texts: list[Text], size: int = 4) -> list[list[Text]]:
+    """``texts`` split in the fewest pieces of at most ``size``, as even as possible."""
+    if not texts:
+        return []
+    count = -(-len(texts) // size)
+    each = -(-len(texts) // count)
+    return [texts[i : i + each] for i in range(0, len(texts), each)]

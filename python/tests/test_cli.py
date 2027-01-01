@@ -6,7 +6,7 @@ import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.cli import main
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.interactive import InteractiveSession
 from fantasy_lore.paths import PACKAGED_LORE_JSON

@@ -6,16 +6,10 @@ import re
 import pytest
 from support import generate
 
-from fantasy_lore import prose_more, tables
+from fantasy_lore import tables
 from fantasy_lore.enclave import EnclaveGenerator, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
-from fantasy_lore.i18n import (
-    Language,
-    LocalizedText,
-    entry_text,
-    join_es,
-    translate,
-)
+from fantasy_lore.i18n import Language, LocalizedText, entry_text, join_es, translate
 from fantasy_lore.models import (
     CapitalDetails,
     CityDetails,
@@ -25,8 +19,9 @@ from fantasy_lore.models import (
     SettlementType,
     VillageDetails,
 )
-from fantasy_lore.prose_es import adversity_phrase
-from fantasy_lore.society_names import FEMININE, MASCULINE, SURNAMES
+from fantasy_lore.prose import variants as prose_more
+from fantasy_lore.prose.es import adversity_phrase
+from fantasy_lore.society.names import FEMININE, MASCULINE, SURNAMES
 from fantasy_lore.translations_es import CATALOG, CONTEXTUAL
 
 SEEDS = range(1, 301)
@@ -372,7 +367,7 @@ def _labels(table: list) -> set[str]:
 
 
 def test_every_table_label_has_a_spanish_phrase() -> None:
-    from fantasy_lore import prose_es as p
+    from fantasy_lore.prose import es as p
 
     labelled = [
         (p.TRADING_POST_VISITORS_ES, tables.TRADING_POST_VISITOR_FLOW),
@@ -393,7 +388,7 @@ def test_every_table_label_has_a_spanish_phrase() -> None:
         (p.FORTIFICATION_MORALE_ES, tables.FORTIFICATION_MORALE),
         (p.FORTIFICATION_RELATIONS_ES, tables.FORTIFICATION_RELATIONS),
     ]
-    from fantasy_lore import prose_en as e
+    from fantasy_lore.prose import en as e
 
     labelled += [
         (p.FORTIFICATION_GARRISON_ES, tables.FORTIFICATION_GARRISON),

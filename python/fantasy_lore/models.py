@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 from enum import Enum
 
 from .i18n import LocalizedText
-from .world_info import ProfileWorld
+from .world import ProfileWorld
 
 
 class SettlementType(Enum):
@@ -773,7 +773,7 @@ class Settlement:
     # never move them. Not part of the exported data.
     world_set: list[str] = field(default_factory=list)
 
-    # Ties with neighbouring settlements: only a whole-world run adds them (see ``world_ties``)
+    # Ties with neighbouring settlements: only a whole-world run adds them (see ``world.ties``)
     ties: list[Tie] = field(default_factory=list)
 
     # Yearly festivals and everyday customs

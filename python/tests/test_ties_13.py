@@ -1,4 +1,4 @@
-"""The wordings, secrets and colours of the ties between towns (``world_ties_text`` and ``_13``)."""
+"""The wordings, secrets and colours of the ties between towns (``world.ties_text`` and ``_13``)."""
 
 import json
 import re
@@ -8,11 +8,17 @@ from pathlib import Path
 import pytest
 from test_world_run import DATA
 
-from fantasy_lore import world_ties
 from fantasy_lore.i18n import Language
-from fantasy_lore.world_ties import KINDS
-from fantasy_lore.world_ties_text import COLOURS, SECRETS, WORDINGS
-from fantasy_lore.world_ties_text_13 import COLOURS_13, SECRETS_13, WORDINGS_13
+from fantasy_lore.world import ties as world_ties
+from fantasy_lore.world.ties import KINDS
+from fantasy_lore.world.ties_text import (
+    COLOURS,
+    COLOURS_13,
+    SECRETS,
+    SECRETS_13,
+    WORDINGS,
+    WORDINGS_13,
+)
 
 LEFT_OVER = re.compile(r"[<>{}\[\]|]|\([^()]*\|")
 MARK = re.compile(r"<\w+>")
@@ -172,7 +178,7 @@ def _ties(out: Path) -> list[dict]:
 
 
 def test_in_many_worlds_every_mark_of_every_tie_is_filled_in_both_languages(tmp_path):
-    from fantasy_lore.world_run import run_world
+    from fantasy_lore.world.run import run_world
 
     seen = secrets = 0
     for number, folder in enumerate(_worlds(tmp_path, 12)):
@@ -190,7 +196,7 @@ def test_in_many_worlds_every_mark_of_every_tie_is_filled_in_both_languages(tmp_
 
 @pytest.mark.parametrize("language", [Language.EN, Language.ES])
 def test_the_markdown_of_a_world_leaves_no_mark_open(tmp_path, language):
-    from fantasy_lore.world_run import run_world
+    from fantasy_lore.world.run import run_world
 
     for number, folder in enumerate(_worlds(tmp_path, 3)):
         out = tmp_path / f"md{number}"

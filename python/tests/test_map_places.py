@@ -8,14 +8,10 @@ from support import PROFILES, generate_uncached, profile_of, raw_profile
 from support import generate as gen
 
 from fantasy_lore import SettlementType, tables
-from fantasy_lore.city_profile import (
-    BUILDING_TYPES,
-    DISTRICT_TYPES,
-    parse_city_profile,
-)
+from fantasy_lore.city_profile import BUILDING_TYPES, DISTRICT_TYPES, parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.i18n import Language, contract_es
-from fantasy_lore.map_places import (
+from fantasy_lore.maps.places import (
     FAMILY_RULES,
     GROUP_KEYS,
     KIND_RULES,
@@ -24,14 +20,14 @@ from fantasy_lore.map_places import (
     rule_for,
 )
 from fantasy_lore.pickers import settlement_key
-from fantasy_lore.places import (
+from fantasy_lore.places.build import (
     ENTRIES,
     NEVER_NOTABLE,
     districts_with_places,
     family_of,
     place_paragraphs,
 )
-from fantasy_lore.society_constraints import place_flags
+from fantasy_lore.society.constraints import place_flags
 
 T = SettlementType
 SEEDS = range(1, 61)

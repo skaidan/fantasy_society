@@ -14,7 +14,7 @@ from typing import Any
 
 from ._validate import boolean_of, integer_of, object_of, text_of
 from .models import PublicBuilding
-from .world_info import ProfileWorld, WorldError, parse_world
+from .world import ProfileWorld, WorldError, parse_world
 
 PROFILE_VERSION = 1
 
