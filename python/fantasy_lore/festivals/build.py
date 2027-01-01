@@ -18,7 +18,7 @@ import re
 from dataclasses import dataclass, field
 
 from ..dice import derived_rng
-from ..faction_agreement import agreed, grammar
+from ..factions import agreed, grammar
 from ..hook_notable import place_slots
 from ..i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, with_article_es
 from ..lore_blocks import pairs

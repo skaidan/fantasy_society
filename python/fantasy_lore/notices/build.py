@@ -21,7 +21,7 @@ from dataclasses import dataclass
 from functools import cache
 
 from ..dice import derived_rng
-from ..faction_lore import _clause_es
+from ..factions.lore import _clause_es
 from ..history import tags_of as history_tags
 from ..i18n import (
     LANGUAGES,

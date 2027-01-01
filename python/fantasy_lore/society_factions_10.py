@@ -1,6 +1,6 @@
 """The thirty-six other kinds of faction: where each can appear and who can lead it.
 
-Thirty-six kinds (``faction_goals.NEW_KINDS``) join the fourteen of the first versions (their texts are in ``faction_goals_10``,
+Thirty-six kinds (``factions.goals.NEW_KINDS``) join the fourteen of the first versions (their texts are in ``factions.new_kinds``,
 their names and phrases come with them). A kind has a predicate on the data of the settlement
 (``eligible``), a score for each person (``fit``: the leader is the person who fits best), a
 weight and a way to be public or hidden. Like the older kinds they read labels of the tables and

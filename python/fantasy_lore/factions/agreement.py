@@ -10,14 +10,14 @@ is not stored: it is read from the name, so a faction written by hand has one to
 the JSON of the settlement are exactly what they were.
 
 A text that names a faction, or that says something about it, is read through ``AGREEMENT_15``
-(``agreement_texts_15``): the text as it was written is the key and the value is the same text
+(``factions.agreement_texts``): the text as it was written is the key and the value is the same text
 with the words that depend on the faction marked. The tables hold no option of their own.
 
 Every sentence of the faction paragraph and of the lines of the game master whose subject or
 referent is the faction agrees with its name too, not with the kind: the strengths ("Tienen su
 peso en el lugar"), the goals ("No ocultan que quieren ..."), the members ("Cuentan con ...") and
 the pronouns ("Es fácil no reparar en ellas"), and the lines of a hidden faction ("Los Hermanos de
-la Mano Vacía (ocultos: ...), dirigidos por ..."). ``AGREEMENT_16`` (``agreement_texts_16``) maps
+la Mano Vacía (ocultos: ...), dirigidos por ..."). ``AGREEMENT_16`` (``factions.agreement_texts``) maps
 those texts to their marked text; a sentence that names the kind ("una liga de cazarratas") keeps
 
 The marks of a Spanish text::
@@ -39,12 +39,14 @@ whose slot is not a faction in the text is read as it was written. The English t
 import re
 from collections.abc import Mapping
 
-from . import agreement_texts_15 as texts
-from . import agreement_texts_16 as texts16
+from . import agreement_texts as texts
+from . import agreement_texts as texts16
 
 # "ms", "fs", "mp", "fp": gender and number, in the order of the four forms of a mark
 GRAMMARS = ("ms", "fs", "mp", "fp")
+
 _ARTICLES = {"el": "ms", "la": "fs", "los": "mp", "las": "fp"}
+
 # Nouns that are feminine and take "el" because they start with a stressed a
 _FEMININE_AFTER_EL = frozenset(
     {
@@ -62,6 +64,7 @@ _FEMININE_AFTER_EL = frozenset(
         "hada",
     }
 )
+
 MARK = re.compile(r"<([a-z_]+(?:\+[a-z_]+)?)(?:=(\d))?:([^<>]*)>")
 
 
@@ -110,7 +113,7 @@ def original(marked: str) -> str:
 
 
 def _chain(*blocks: str) -> dict[str, str]:
-    """The lines ``text => marked text`` of ``agreement_texts_16`` by their unmarked text."""
+    """The lines ``text => marked text`` of ``factions.agreement_texts`` by their unmarked text."""
     table: dict[str, str] = {}
     for block in blocks:
         for line in block.splitlines():
@@ -131,7 +134,7 @@ def _table(*blocks: str) -> dict[str, str]:
     return table
 
 
-# What each family of texts holds is in ``agreement_texts_15``
+# What each family of texts holds is in ``factions.agreement_texts``
 AGREEMENT_15 = _table(
     texts.REASONS_15,
     texts.HOOKS_15,
@@ -140,8 +143,10 @@ AGREEMENT_15 = _table(
     texts.METHODS_15,
     texts.OPENINGS_15,
 )
+
 # The sentences of the faction paragraph that follow its opening
 AGREEMENT_16 = _chain(texts16.STRENGTHS_16, texts16.GOALS_16, texts16.MEMBERS_16)
+
 # The frames that open the truth about a faction: a truth is a frame, then a text of AGREEMENT_15
 FRAMES_15 = _table(texts.FRAMES_15)
 

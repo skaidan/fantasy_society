@@ -6,9 +6,9 @@ Grey Ledger" / "El Libro Gris", "The Red Door" / "La Puerta Roja"). Pair ``k`` o
 the same name in both languages.
 """
 
-from .faction_goals_10 import NAMES_10
-from .places import Adj, Noun, adjective_names
-from .places.names import _a
+from ..places import Adj, Noun, adjective_names
+from ..places.names import _a
+from .new_kinds import NAMES_10
 
 ADJECTIVES: list[Adj] = [
     _a("Grey", "Gris"),

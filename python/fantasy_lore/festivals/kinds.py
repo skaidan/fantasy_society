@@ -28,7 +28,7 @@ Tokens: the tags of ``festivals.environment`` (terrain, climate, specialty, type
 government), ``fac:<kind>`` and ``role:<role>``, and ``place:<family>`` (a notable place of the
 family, see ``places.ENTRIES``). Marks inside the texts: ``<town>``, ``<patron>``, ``<patron_de>``
 (Spanish), ``<place>``, ``<place_de>``, ``<place_en>``, ``<place_a>``, ``<fac>``, ``<fac_de>``, ``<fac_a>``,
-``<deity>``; and the marks of ``faction_agreement`` with the slot ``f`` (the faction of the text)
+``<deity>``; and the marks of ``factions.agreement`` with the slot ``f`` (the faction of the text)
 or ``n`` (the festival itself, by the gender and number of its Spanish name).
 """
 
@@ -95,7 +95,7 @@ def _check_token(token: str, where: str) -> str:
     if not _TOKEN.match(token):
         raise ValueError(f"{where}: bad token {token!r}")
     if token.startswith("fac:"):
-        from ..faction_goals import ALL_KINDS  # noqa: PLC0415
+        from ..factions import ALL_KINDS  # noqa: PLC0415
 
         if token[4:] not in ALL_KINDS:
             raise ValueError(f"{where}: unknown faction kind in {token!r}")

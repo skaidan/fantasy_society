@@ -21,8 +21,8 @@ import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from .faction_agreement import grammar, said
-from .faction_lore import _clause_es, _gender
+from .factions import grammar, said
+from .factions.lore import _clause_es, _gender
 from .hook_notable import place_slots
 from .hook_types import ALL, Variant
 from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, with_article_es

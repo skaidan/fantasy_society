@@ -25,10 +25,9 @@ from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
 
 from ..dice import derived_rng
-from ..faction_agreement import grammar, said
+from ..factions import allows, grammar, said
 from ..i18n import Language, LocalizedText, euphony_es, using_towns, with_article_es
 from ..models import Faction, Family, Person, Settlement, Tie
-from ..relation_render import allows
 from ..society import ILLITERATE, agree
 from ..society_family import STANDING_RANK
 from ..society_relations import ADULT, theme_of

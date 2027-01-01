@@ -114,7 +114,7 @@ food_leftover_pot ## food ## - ## A pot of broth is kept on the fire all day for
 
 # Custom kinds, third block: the customs of the faith and of the public
 # factions that a settlement may have, and the superstitions about a notable place of it. Read
-# ``festivals.kinds`` for the format; the Spanish texts carry the marks of ``faction_agreement`` with
+# ``festivals.kinds`` for the format; the Spanish texts carry the marks of ``factions.agreement`` with
 # the slot ``f``, the faction of the custom.
 
 CUSTOMS_FAITH = """

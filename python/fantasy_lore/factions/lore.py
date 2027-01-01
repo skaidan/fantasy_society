@@ -12,18 +12,21 @@ by counting (the position of the faction, its influence), so neighbours do not r
 from collections import Counter
 from collections.abc import Sequence
 
-from .faction_agreement import GRAMMARS, grammar, plural, said
-from .faction_goals_10 import PHRASES_10
-from .i18n import Language, a_en, join_en, join_es
-from .models import Faction, Person, Relation, Settlement
-from .pickers import framed, framed_order, settlement_key
-from .report import Item, Items, Section
-from .society import agree
-from .world import faction_kind, using_towns_of
+from ..i18n import Language, a_en, join_en, join_es
+from ..models import Faction, Person, Relation, Settlement
+from ..pickers import framed, framed_order, settlement_key
+from ..report import Item, Items, Section
+from ..society import agree
+from ..world import faction_kind, using_towns_of
+from .agreement import GRAMMARS, grammar, plural, said
+from .new_kinds import PHRASES_10
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
+
 TIES_HEADING = {Language.EN: "TIES", Language.ES: "LAZOS"}
+
 SECRET_RELATIONS_HEADING = {Language.EN: "SECRET RELATIONS", Language.ES: "RELACIONES SECRETAS"}
+
 HIDDEN_HEADING = {Language.EN: "FACTIONS AT WORK", Language.ES: "FACCIONES EN ACCIÓN"}
 
 KIND_PHRASE = {
@@ -46,6 +49,7 @@ KIND_PHRASE = {
         "court": "un partido de la corte",
     },
 }  # fmt: skip
+
 # The phrase of each of the other kinds
 for _kind, (_en, _es) in PHRASES_10.items():
     KIND_PHRASE[Language.EN][_kind] = _en
@@ -78,6 +82,7 @@ OPENINGS_EN = [
     "The head of <name>, <kind>, is <leader>, <aprof>.",
     "<name> answers to <leader>, <aprof>. It is <kind>.",
 ]
+
 OPENINGS_ES = [
     "<name> es <kind> que dirige <leader>, <prof>.",
     "<leader>, <prof>, dirige <name>, <kind>.",
@@ -92,6 +97,7 @@ OPENINGS_ES = [
     "La cabeza de <name>, <kind>, es <leader>, <prof>.",
     "<name> responde ante <leader>, <prof>. Es <kind>.",
 ]
+
 STRENGTH_EN = {
     1: [
         "It hardly counts in the settlement.",
@@ -147,6 +153,7 @@ STRENGTH_EN = {
         "It holds more sway here than anyone else.",
     ],
 }
+
 STRENGTH_ES = {
     1: [
         "Apenas cuenta en el lugar.",
@@ -202,6 +209,7 @@ STRENGTH_ES = {
         "Tiene más peso aquí que nadie.",
     ],
 }
+
 GOAL_EN = [
     "It wants to <goal>.",
     "Its declared aim is to <goal>.",
@@ -217,6 +225,7 @@ GOAL_EN = [
     "In the open, it is trying to <goal>.",
     "These days it is busy trying to <goal>.",
 ]
+
 GOAL_ES = [
     "Quiere <goal>.",
     "Su objetivo declarado es <goal>.",
@@ -232,6 +241,7 @@ GOAL_ES = [
     "A las claras, intenta <goal>.",
     "Estos días se afana en <goal>.",
 ]
+
 MEMBERS_EN = [
     "Among its people are <list>.",
     "It counts <list> among its members.",
@@ -243,6 +253,7 @@ MEMBERS_EN = [
     "It has <list> among its own.",
     "It numbers <list> among its people.",
 ]
+
 MEMBERS_ONE_EN = [
     "<list> is one of its people.",
     "It counts <list> among its members.",
@@ -254,6 +265,7 @@ MEMBERS_ONE_EN = [
     "It has <list> among its own.",
     "It numbers <list> among its people.",
 ]
+
 MEMBERS_ES = [
     "Entre los suyos están <list>.",
     "Cuenta con <list> entre sus miembros.",
@@ -265,6 +277,7 @@ MEMBERS_ES = [
     "Tiene entre los suyos a <list>.",
     "Cuenta a <list> entre los suyos.",
 ]
+
 MEMBERS_ONE_ES = [
     "Entre los suyos está <list>.",
     "Cuenta con <list> entre sus miembros.",
@@ -276,6 +289,7 @@ MEMBERS_ONE_ES = [
     "Tiene entre los suyos a <list>.",
     "Cuenta a <list> entre los suyos.",
 ]
+
 # the order of the parts, so that neighbours differ in shape
 ORDERS = [
     ("strength", "goal", "members"),
@@ -541,7 +555,9 @@ FULL_HEADING = {
     Language.EN: ("FACTIONS", "KNOWN BONDS"),
     Language.ES: ("FACCIONES", "VÍNCULOS CONOCIDOS"),
 }
+
 LEADER_WORD = {Language.EN: "led by", Language.ES: "dirige"}
+
 INFLUENCE_WORD = {Language.EN: "influence {n} of 5", Language.ES: "influencia {n} de 5"}
 
 

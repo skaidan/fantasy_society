@@ -20,9 +20,7 @@ from dataclasses import dataclass
 
 from . import tables
 from .dice import derived_rng
-from .faction_agreement import grammar, said
-from .faction_goals import ALL_KINDS, GOALS, METHODS, NEW_KINDS, public_goals
-from .faction_names import NAMES
+from .factions import ALL_KINDS, GOALS, METHODS, NAMES, NEW_KINDS, grammar, public_goals, said
 from .i18n import LocalizedText
 from .maps import NOBLE_FACTIONS, allowed, lacks, noble_denied
 from .models import Entry, Faction, Person, Settlement, SettlementType

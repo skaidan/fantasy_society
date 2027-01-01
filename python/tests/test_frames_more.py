@@ -11,7 +11,8 @@ from types import SimpleNamespace
 import pytest
 from support import SYSTEM
 
-from fantasy_lore import SettlementType, faction_lore, society_lore
+from fantasy_lore import SettlementType, society_lore
+from fantasy_lore.factions import lore as faction_lore
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import NotablePlace

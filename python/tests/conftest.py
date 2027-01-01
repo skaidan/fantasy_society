@@ -31,7 +31,7 @@ def first_wording(monkeypatch):
 
 # The modules that choose by ``pickers.settlement_key``
 CHOSEN_BY_NAME = (
-    "faction_lore",
+    "factions.lore",
     "festivals.build",
     "generators.base",
     "generators.city",

@@ -701,14 +701,14 @@ def pools() -> list[Pool]:
             "strings",
         ),
         Pool(
-            "faction_names",
+            "factions.names",
             "NAMES",
             "factions stream",
             "kind; not used; not a place name",
             "keyed",
         ),
         Pool(
-            "faction_goals",
+            "factions.goals",
             "GOALS",
             "factions stream",
             "kind; public ones if public; map",
@@ -716,9 +716,9 @@ def pools() -> list[Pool]:
             1,
             2,
         ),
-        Pool("faction_goals", "METHODS", "factions stream", "kind; map", "keyed"),
+        Pool("factions.goals", "METHODS", "factions stream", "kind; map", "keyed"),
         Pool(
-            "relation_reasons",
+            "factions.relation_reasons",
             "REASONS",
             "factions stream",
             "kind of bond and its two ends",
@@ -774,15 +774,15 @@ def pools() -> list[Pool]:
             "lists",
         ),
         Pool(
-            "faction_lore",
+            "factions.lore",
             "OPENINGS_EN",
             f"counted: faction number{order}",
             "none",
             "lists",
         ),
-        Pool("faction_lore", "GOAL_EN", f"counted: faction number{order}", "none", "lists"),
+        Pool("factions.lore", "GOAL_EN", f"counted: faction number{order}", "none", "lists"),
         Pool(
-            "faction_lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
+            "factions.lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
         ),
         Pool("society_lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
         Pool("places.build", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),

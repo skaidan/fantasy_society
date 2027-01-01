@@ -1,5 +1,5 @@
 """The rest of the Spanish agreement with the faction names: the sentences of the paragraph and the
-lines of the game master (``faction_agreement.AGREEMENT_16``).
+lines of the game master (``factions.agreement.AGREEMENT_16``).
 """
 
 import re
@@ -8,9 +8,9 @@ from collections import Counter
 import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
-from fantasy_lore import faction_agreement as fa
-from fantasy_lore import faction_lore as fl
-from fantasy_lore.faction_lore import (
+from fantasy_lore.factions import agreement as fa
+from fantasy_lore.factions import lore as fl
+from fantasy_lore.factions.lore import (
     GOAL_ES,
     MEMBERS_ES,
     MEMBERS_ONE_ES,
@@ -111,7 +111,7 @@ FAMILIES = {
 
 
 def _lines(family: str) -> dict[str, str]:
-    from fantasy_lore import agreement_texts_16 as texts
+    from fantasy_lore.factions import agreement_texts as texts
 
     return fa._chain(getattr(texts, f"{family}_16"))
 

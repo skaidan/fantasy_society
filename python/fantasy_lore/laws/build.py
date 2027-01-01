@@ -18,7 +18,7 @@ from dataclasses import dataclass, replace
 from functools import cache
 
 from ..dice import derived_rng
-from ..faction_agreement import grammar
+from ..factions import grammar
 from ..festivals import Environment, environment
 from ..i18n import Language, LocalizedText, lower_first, upper_first, with_article_es
 from ..models import Faction, LawNote, LawRule, Laws, Penalty, Settlement, SettlementType

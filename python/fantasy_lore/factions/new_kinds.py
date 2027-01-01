@@ -1,4 +1,4 @@
-"""The texts of the other kinds of faction, read from ``faction_texts_10``.
+"""The texts of the other kinds of faction, read from ``texts_underworld``, ``texts_trades`` and ``texts_causes``.
 
 The text is in blocks that start with a header: ``[kind]`` for the goals (``theme | English ||
 Spanish``, a ``!`` before the theme marks a goal that only a hidden faction has), ``[kind
@@ -7,10 +7,13 @@ that tells what the faction is. English and Spanish are apart by `` || ``; ``#``
 comments.
 """
 
-from .faction_texts_10 import TEXT
+from .texts_causes import TEXT_CAUSES
+from .texts_trades import TEXT_TRADES
+from .texts_underworld import TEXT_UNDERWORLD
 
 # (private, theme, English, Spanish)
 NewGoal = tuple[bool, str, str, str]
+
 Pair = tuple[str, str]
 
 
@@ -40,7 +43,8 @@ def _goal(line: str) -> NewGoal:
     return head.startswith("!"), head.lstrip("!").strip(), english, spanish
 
 
-_BLOCKS = _split(TEXT)
+_BLOCKS = _split(TEXT_UNDERWORLD + TEXT_TRADES + TEXT_CAUSES)
+
 # The kinds in the order of ``docs`` (the order decides the order of the draws)
 ORDER = (
     "smugglers", "mercenaries", "cult", "rival_house", "artists", "beggars", "heretics",
@@ -50,9 +54,13 @@ ORDER = (
     "youth_gang", "debtors", "loyalists", "followers", "relic_dealers", "knights", "midwives",
     "watchmen", "letterwriters",
 )  # fmt: skip
+
 GOALS_10: dict[str, list[NewGoal]] = {
     k: [_goal(x) for x in _BLOCKS[k, "goals"]] for k in ORDER if (k, "goals") in _BLOCKS
 }
+
 METHODS_10: dict[str, list[Pair]] = {k: [_pair(x) for x in _BLOCKS[k, "methods"]] for k in GOALS_10}
+
 NAMES_10: dict[str, list[Pair]] = {k: [_pair(x) for x in _BLOCKS[k, "names"]] for k in GOALS_10}
+
 PHRASES_10: dict[str, Pair] = {k: _pair(_BLOCKS[k, "phrase"][0]) for k in GOALS_10}

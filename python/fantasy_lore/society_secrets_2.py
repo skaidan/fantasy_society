@@ -6,7 +6,7 @@ person ("Mara (baker): Has ..."). Each one gives the game master a hook: who els
 what happens when it comes out. ``{he|she}`` marks the words that depend on the gender of the
 person; they say nothing about the family or the place.
 
-The words that other code reads keep their markers: ``relation_render.FORBIDDEN`` (a secret that
+The words that other code reads keep their markers: ``factions.relation_render.FORBIDDEN`` (a secret that
 is grief, an illness or a silence carries the words that keep its owner out of a love bond or a
 shared secret), the hidden past that ``world.ties`` reads ("was somebody else in another place")
 and the debts of ``FORBIDDEN["debt"]``. ``tests/test_society_more.py`` holds them to these rules.

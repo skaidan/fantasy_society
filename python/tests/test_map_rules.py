@@ -121,7 +121,7 @@ def test_every_label_the_rules_name_is_in_its_table():
     assert set(tables.FORTIFICATION_MILITARY_FEATURES) >= WALL_FEATURES
     assert set(tables.CITY_DISTRICT_TYPES) >= MARKET_DISTRICTS
     assert set(tables.CAPITAL_GOVERNMENT_BUILDINGS) >= NOBLE_GOVERNMENT_BUILDINGS
-    from fantasy_lore.faction_goals import ALL_KINDS  # noqa: PLC0415
+    from fantasy_lore.factions.goals import ALL_KINDS  # noqa: PLC0415
 
     assert set(ALL_KINDS) >= NOBLE_FACTIONS
 

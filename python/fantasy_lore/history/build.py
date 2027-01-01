@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from functools import cache
 
 from ..dice import derived_rng
-from ..faction_agreement import agreed
+from ..factions import agreed
 from ..festivals import Environment, environment
 from ..i18n import (
     LANGUAGES,

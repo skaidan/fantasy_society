@@ -4,7 +4,7 @@ from typing import Any
 
 from .around import around_report_section
 from .census_lore import census_report_section
-from .faction_lore import faction_report_sections
+from .factions import faction_report_sections
 from .festivals import festivals_report_section
 from .food import food_report_section
 from .history import history_report_section

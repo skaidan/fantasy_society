@@ -30,7 +30,7 @@ Marks inside the texts, English and Spanish: ``<town>``, ``<place>`` (with its a
 case: "the Rusty Anvil"), ``<person>``, ``<person2>``, ``<ruler>``, ``<deity>``, ``<fac>``,
 ``<fac_l>``, ``<hid>``, ``<hid_l>``, ``<who>`` (the actor), ``<who_gm>`` (the actor as the game
 master knows it); in Spanish also ``<place_de>`` ("del Yunque"), ``<place_en>``, ``<place_a>``,
-``<fac_de>``, ``<fac_a>``, ``<who_de>``, ``<who_a>``, and the marks of ``faction_agreement`` with
+``<fac_de>``, ``<fac_a>``, ``<who_de>``, ``<who_a>``, and the marks of ``factions.agreement`` with
 the slots ``w`` (the actor), ``g`` (the actor for the game master), ``p`` (the place), ``f`` (the
 public faction) and ``h`` (the hidden faction).
 """
@@ -78,7 +78,7 @@ def check_token(token: str, where: str) -> str:
         return token
     head, _, tail = token.partition(":")
     if head in ("fac", "hid"):
-        from ..faction_goals import ALL_KINDS  # noqa: PLC0415
+        from ..factions import ALL_KINDS  # noqa: PLC0415
 
         if tail not in ALL_KINDS:
             raise ValueError(f"{where}: unknown faction kind in {token!r}")

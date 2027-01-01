@@ -12,7 +12,7 @@ held to the rules that the code and the design put on a text of a person:
 * nothing that reads or writes in a trait or a want (a person with the secret "has never learned
   to read well" must not contradict it), and never the secret itself;
 * the words that other code reads keep their markers: grief, an illness or a silence carry the
-  words of ``relation_render.FORBIDDEN``, a hidden past carries the words of ``world.ties``, a
+  words of ``factions.relation_render.FORBIDDEN``, a hidden past carries the words of ``world.ties``, a
   creditor carries "bought up the debts";
 * no near-duplicate of another option, of version 1 or of version 2.
 """
@@ -25,7 +25,7 @@ from support import SYSTEM
 from support import generate as gen
 
 from fantasy_lore import SettlementType
-from fantasy_lore.relation_render import FORBIDDEN
+from fantasy_lore.factions.relation_render import FORBIDDEN
 from fantasy_lore.society import ILLITERATE, UNSEEN_RULER, agree
 from fantasy_lore.society_traits import ROLE_TRAITS, TRAITS
 from fantasy_lore.society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRETS, SECRETS

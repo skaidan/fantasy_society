@@ -10,7 +10,7 @@ from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
 from ..dice import DiceRoller
-from ..faction_lore import factions_section
+from ..factions import factions_section
 from ..festivals import build_traditions, festivals_section
 from ..food import build_food
 from ..glance import add_glances

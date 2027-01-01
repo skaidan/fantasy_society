@@ -3,7 +3,7 @@
 Same format as ``hook_society_fac_4``: the rumour in English and in Spanish, then the stake, apart
 by `` || ``; the truth is a frame of ``hook_society_factions.FRAMES`` followed by the stake. A
 rumour about a hidden faction names neither the faction nor its leader. The Spanish marks are those
-of ``faction_agreement`` (``<f:ha|han>``, ``<f:lo|la|los|las>``): they are read from the name of
+of ``factions.agreement`` (``<f:ha|han>``, ``<f:lo|la|los|las>``): they are read from the name of
 the faction, never from its kind. Nothing here claims a market, gates or walls.
 """
 

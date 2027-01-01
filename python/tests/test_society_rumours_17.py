@@ -7,8 +7,8 @@ import re
 import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
-from fantasy_lore import faction_agreement as fa
-from fantasy_lore.faction_goals import KINDS, NEW_KINDS
+from fantasy_lore.factions import agreement as fa
+from fantasy_lore.factions.goals import KINDS, NEW_KINDS
 from fantasy_lore.hook_society import fill, neutral_key
 from fantasy_lore.hook_society_catalog import FACTION_TOPICS, TEMPLATES
 from fantasy_lore.hook_society_factions import FACTIONS, HIDDEN

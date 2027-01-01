@@ -8,6 +8,7 @@ import re
 import pytest
 
 from fantasy_lore import SettlementType
+from fantasy_lore.factions.relation_reasons import KINDS as RELATION_KINDS
 from fantasy_lore.hook_society import fill
 from fantasy_lore.hook_society_catalog import TEMPLATES
 from fantasy_lore.hook_society_fac_4 import FACTIONS as FACTIONS_4
@@ -18,7 +19,6 @@ from fantasy_lore.hook_society_roles_4 import JOINS as JOINS_4
 from fantasy_lore.hook_society_roles_4 import ROLES as ROLES_4
 from fantasy_lore.i18n import Language
 from fantasy_lore.maps.rules import CLAIMS
-from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
 
 ALL_NEW = [
     (f"{name}:{key}", text)
@@ -90,7 +90,7 @@ def test_the_catalogue_reaches_the_target_of_the_design():
 def test_every_kind_has_new_texts():
     assert set(RELATIONS_4) == set(RELATIONS) | {(k, False) for k in RELATIONS_B}
     assert set(ROLES_4) == set(ROLES) and set(JOINS_4) == set(JOINS)
-    from fantasy_lore.faction_goals import KINDS
+    from fantasy_lore.factions.goals import KINDS
 
     assert set(FACTIONS_4) == set(KINDS)
     assert {k for k, _ in RELATIONS_4} == set(RELATION_KINDS)

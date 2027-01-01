@@ -13,7 +13,7 @@ from fantasy_lore.cli import main
 from fantasy_lore.export.foundry import ALPHABET, ID_LENGTH, make_id
 from fantasy_lore.export.obsidian import file_stem
 from fantasy_lore.export.tree import settlement_tree, write_tree
-from fantasy_lore.faction_lore import public_factions
+from fantasy_lore.factions.lore import public_factions
 from fantasy_lore.i18n import Language
 
 T = SettlementType

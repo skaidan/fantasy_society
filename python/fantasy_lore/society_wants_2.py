@@ -4,7 +4,7 @@ One option a line, English and Spanish apart by `` || ``, written like those of 
 infinitive phrase read after "wants to" ("wants to master one difficult technique before the year
 is out"), with ``{he|she}`` marks for the gender of the person. They say nothing about the family
 or the place, nothing that reads or writes (a person may be one who never learned to), and the
-words that other code reads keep their markers (``relation_render.FORBIDDEN``).
+words that other code reads keep their markers (``factions.relation_render.FORBIDDEN``).
 ``society_wants`` appends them with ``added_pairs``; ``tests/test_society_more.py`` holds them to
 these rules.
 """

@@ -24,7 +24,7 @@ from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
-from fantasy_lore.faction_goals import ALL_KINDS
+from fantasy_lore.factions.goals import ALL_KINDS
 from fantasy_lore.festivals.build import BIOME_TAGS, LOCATION_TAGS, TYPE_TAGS
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.hooks import lore_text

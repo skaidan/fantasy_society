@@ -7,7 +7,7 @@ One piece a line, fields separated by `` || ``. The conditions are tokens of ``h
 
 The marks are ``{town}``, ``{deity}``, ``{fac}``, ``{family}``, ``{person}``; the Spanish also has
 ``{de_town}``, ``{a_town}``, ``{de_fac}`` and ``{a_fac}``. ``<f:one|many>`` agrees with the number
-of the founder and ``<f:m|f|mp|fp>`` with its gender and number (see ``faction_agreement``).
+of the founder and ``<f:m|f|mp|fp>`` with its gender and number (see ``factions.agreement``).
 """
 
 from __future__ import annotations

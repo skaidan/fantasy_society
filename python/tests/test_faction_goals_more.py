@@ -14,8 +14,8 @@ import pytest
 from support import SYSTEM
 
 from fantasy_lore import SettlementType
-from fantasy_lore.faction_goals import ALL_KINDS, GOALS, KINDS, METHODS, PRIVATE, public_goals
-from fantasy_lore.faction_lore import _clause_es, factions_master, factions_section
+from fantasy_lore.factions.goals import ALL_KINDS, GOALS, KINDS, METHODS, PRIVATE, public_goals
+from fantasy_lore.factions.lore import _clause_es, factions_master, factions_section
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.maps.rules import CLAIMS
 

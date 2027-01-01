@@ -3,7 +3,7 @@
 The same kind of list as ``society_wants_2``: one option a line, English and Spanish apart by
 `` || ``, an infinitive phrase read after "wants to", with ``{he|she}`` marks for the gender of
 the person; nothing about the family or the place, nothing that reads or writes, and the words
-that other code reads keep their markers (``relation_render.FORBIDDEN``). ``society_wants``
+that other code reads keep their markers (``factions.relation_render.FORBIDDEN``). ``society_wants``
 appends them with ``pairs(...)``; ``tests/test_society_more.py`` holds them to the rules.
 """
 

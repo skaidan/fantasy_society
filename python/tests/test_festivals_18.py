@@ -20,7 +20,7 @@ from support import SYSTEM, fresh, generate
 from fantasy_lore import SettlementType
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.tree import settlement_markdown, settlement_tree, settlements_html
-from fantasy_lore.faction_agreement import agreed, grammar
+from fantasy_lore.factions.agreement import agreed, grammar
 from fantasy_lore.festivals import build as fest
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.hooks import lore_text

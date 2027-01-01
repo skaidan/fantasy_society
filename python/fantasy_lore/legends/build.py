@@ -24,7 +24,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from ..dice import derived_rng
-from ..faction_agreement import agreed, grammar
+from ..factions import agreed, grammar
 from ..festivals import Environment, environment
 from ..hook_notable import place_slots
 from ..i18n import (

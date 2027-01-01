@@ -17,7 +17,7 @@ from random import Random
 from .around import MASTER_NOTE as AROUND_NOTE
 from .around import around_master
 from .dice import derived_rng
-from .faction_lore import master_blocks
+from .factions import master_blocks
 from .festivals import HOOKS_NOTE, festivals_master
 from .history import SECRET_NOTE as HISTORY_NOTE
 from .history import history_master

@@ -13,8 +13,8 @@ from dataclasses import dataclass, replace
 
 from ..around import HEADING as AROUND_HEADING
 from ..around import detail_lines
-from ..faction_lore import FULL_HEADING as FACTION_HEADING
-from ..faction_lore import (
+from ..factions import FULL_HEADING as FACTION_HEADING
+from ..factions import (
     KIND_LABEL,
     KIND_PHRASE,
     TIES_HEADING,

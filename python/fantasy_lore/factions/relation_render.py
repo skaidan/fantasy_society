@@ -7,11 +7,11 @@ builds the bonds between people and factions); neither imports the other for the
 
 import re
 
-from .faction_agreement import grammar, said
-from .i18n import LocalizedText, euphony_es, with_article_es
-from .models import Faction, Person
+from ..i18n import LocalizedText, euphony_es, with_article_es
+from ..models import Faction, Person
+from ..society import agree
+from .agreement import grammar, said
 from .relation_reasons import REASONS
-from .society import agree
 
 
 def _forms(name: LocalizedText) -> dict[str, dict[str, str]]:
