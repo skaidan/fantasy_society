@@ -2603,7 +2603,7 @@
         },
         "text": {
           "en": "Children choose an elder and wait on them all day. Afterwards there is Durnwatch smoked fish soup on the table.",
-          "es": "Los niños eligen a una persona mayor y la atienden todo el día. Después se sirve sopa de pescado ahumado al estilo de Durnwatch."
+          "es": "Los niños eligen a una persona mayor y la atienden todo el día. Después, a la mesa: sopa de pescado ahumado al estilo de Durnwatch."
         },
         "festival": "drowned_names"
       },
@@ -2625,7 +2625,7 @@
     ],
     "clergy_text": {
       "en": "The rites are a duty on the roster, and veterans lend a hand with them. Serving here: Halbren Skarmoor (chaplain). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.",
-      "es": "Los ritos figuran en el cuadrante como un servicio más, y los veteranos echan una mano. Sirven aquí: Halbren Skarmoor (capellán). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
+      "es": "Los ritos figuran en el cuadrante como un servicio más, y los veteranos echan una mano. Sirve aquí: Halbren Skarmoor (capellán). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
     },
     "mood": "court",
     "relations": {

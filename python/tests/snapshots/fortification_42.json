@@ -2599,7 +2599,7 @@
         },
         "text": {
           "en": "Little boats of bark carry off the sorrows of the year. Afterwards there is Skarnward goose egg omelette on the table.",
-          "es": "Barquitas de corteza se llevan las penas del año. Después se sirve tortilla de huevos de ganso al estilo de Skarnward."
+          "es": "Barquitas de corteza se llevan las penas del año. Después, a la mesa: tortilla de huevos de ganso al estilo de Skarnward."
         },
         "festival": "boats_blessing"
       },
@@ -2622,7 +2622,7 @@
     ],
     "clergy_text": {
       "en": "Serving the faith here means hearing soldiers out, writing their letters and burying them. Serving here: Nisarel Grenness (bell ringer). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.",
-      "es": "Servir aquí a la fe es escuchar a los soldados, escribirles las cartas y enterrarlos. Sirven aquí: Nisarel Grenness (campanera). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
+      "es": "Servir aquí a la fe es escuchar a los soldados, escribirles las cartas y enterrarlos. Sirve aquí: Nisarel Grenness (campanera). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
     },
     "mood": "resentful",
     "relations": {

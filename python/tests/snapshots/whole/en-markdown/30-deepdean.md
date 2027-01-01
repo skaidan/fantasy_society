@@ -429,7 +429,7 @@ tags: [settlement, village]
 - Say it to the face or do not say it.
 - Pay what you owe before you pray for more.
 
-- **Forbidden:** It forbids mocking anyone at their prayers, whatever they pray to.
+- **Forbidden:** Mocking anyone at their prayers, whatever they pray to.
 
 ### Holy days
 

@@ -706,7 +706,7 @@ tags: [settlement, capital]
 - The proud lamp gutters first.
 - Pay what you owe before you pray for more.
 
-- **Forbidden:** It forbids selling what was given as alms.
+- **Forbidden:** Selling what was given as alms.
 
 ### Holy days
 

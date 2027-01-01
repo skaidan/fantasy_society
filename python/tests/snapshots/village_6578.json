@@ -2560,7 +2560,7 @@
         },
         "text": {
           "en": "The names of the year's dead are read, with a pause after each. Afterwards there is quince sweetmeats on the table.",
-          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después se sirve dulces de membrillo."
+          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después, a la mesa: dulces de membrillo."
         },
         "festival": "cairn_day"
       },
@@ -2597,7 +2597,7 @@
     ],
     "clergy_text": {
       "en": "The rites rest on a lone servant of the faith who also has a trade or a plot to tend. Serving here: Karsa Ilmarek (deaconess). They are known by a short cape and a lamp token on the chest. They are paid in kind: eggs, firewood, a share of the baking.",
-      "es": "Los ritos recaen en una sola persona que además tiene oficio o huerto que atender. Sirven aquí: Karsa Ilmarek (diaconisa). Se les conoce por una capa corta y una lamparilla colgada al pecho. Cobran en especie: huevos, leña y una parte del horno."
+      "es": "Los ritos recaen en una sola persona que además tiene oficio o huerto que atender. Sirve aquí: Karsa Ilmarek (diaconisa). Se les conoce por una capa corta y una lamparilla colgada al pecho. Cobran en especie: huevos, leña y una parte del horno."
     },
     "mood": "split",
     "relations": {

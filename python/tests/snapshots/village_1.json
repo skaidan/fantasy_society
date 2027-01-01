@@ -2301,7 +2301,7 @@
         },
         "text": {
           "en": "The first of whatever the season gives is left on a flat stone. Afterwards there is Cindercot goat cheese on the table.",
-          "es": "Lo primero que da la estación se deja sobre una piedra plana. Después se sirve queso de cabra al estilo de Cindercot."
+          "es": "Lo primero que da la estación se deja sobre una piedra plana. Después, a la mesa: queso de cabra al estilo de Cindercot."
         },
         "festival": "mine_lost"
       },
@@ -2323,7 +2323,7 @@
     ],
     "clergy_text": {
       "en": "Serving the faith here means being woken at any hour for a birth or a death. Serving here: Fenna Selbrek (altar warden). They go bareheaded in every weather while serving. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
-      "es": "Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirven aquí: Fenna Selbrek (custodia del altar). Mientras sirven van sin cubrirse, haga el tiempo que haga. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+      "es": "Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirve aquí: Fenna Selbrek (custodia del altar). Mientras sirven van sin cubrirse, haga el tiempo que haga. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
     },
     "mood": "devout",
     "relations": {

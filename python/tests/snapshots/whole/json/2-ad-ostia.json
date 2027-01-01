@@ -4731,8 +4731,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids selling what was given as alms.",
-      "es": "Prohíbe vender lo recibido de limosna."
+      "en": "Selling what was given as alms.",
+      "es": "Vender lo recibido de limosna."
     },
     "holy_days": [
       {
@@ -4747,7 +4747,7 @@
         },
         "text": {
           "en": "Coins go into a bowl with a cloth over it, so no gift can be compared. Afterwards there is trout dumplings from the steam pot on the table.",
-          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después se sirve albóndigas de trucha al vapor."
+          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después, a la mesa: albóndigas de trucha al vapor."
         },
         "festival": "founders_day"
       },
@@ -4800,7 +4800,7 @@
     ],
     "clergy_text": {
       "en": "The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Zandrine Beslund (prelate). On great days the vestments are heavy with stitched thread that took years to finish. They draw a stipend from the treasury of the faith, larger the higher the rank.",
-      "es": "La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirven aquí: Zandrine Beslund (prelada). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+      "es": "La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirve aquí: Zandrine Beslund (prelada). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
     },
     "mood": "split",
     "relations": {

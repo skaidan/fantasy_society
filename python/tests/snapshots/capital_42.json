@@ -4716,8 +4716,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids starting a journey without greeting the threshold.",
-      "es": "Prohíbe salir de viaje sin saludar al umbral."
+      "en": "Starting a journey without greeting the threshold.",
+      "es": "Salir de viaje sin saludar al umbral."
     },
     "holy_days": [
       {
@@ -4732,7 +4732,7 @@
         },
         "text": {
           "en": "People sit with the sick and the lonely until morning. Afterwards there is Elsinalis rough-cut potted paste of beef on the table.",
-          "es": "La gente acompaña a enfermos y solitarios hasta la mañana. Después se sirve paté rústico de ternera al estilo de Elsinalis."
+          "es": "La gente acompaña a enfermos y solitarios hasta la mañana. Después, a la mesa: paté rústico de ternera al estilo de Elsinalis."
         },
         "festival": "boats_blessing"
       },
@@ -4771,7 +4771,7 @@
     ],
     "clergy_text": {
       "en": "A high seat rules the faith from here, with a council under it and letters going out to every province. Serving here: Enrel Cerdar (master of rites). Their one mark is a sash, taken off for ordinary work. They draw a stipend from the treasury of the faith, larger the higher the rank.",
-      "es": "Una sede suprema rige la fe desde aquí, con un consejo debajo y cartas a todas las provincias. Sirven aquí: Enrel Cerdar (maestro de ritos). Su única señal es una faja, que se quitan para el trabajo diario. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+      "es": "Una sede suprema rige la fe desde aquí, con un consejo debajo y cartas a todas las provincias. Sirve aquí: Enrel Cerdar (maestro de ritos). Su única señal es una faja, que se quitan para el trabajo diario. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
     },
     "mood": "lukewarm",
     "relations": {

@@ -2710,7 +2710,7 @@
         },
         "text": {
           "en": "Children choose an elder and wait on them all day. Afterwards there is stuffed maize griddle cakes on the table.",
-          "es": "Los niños eligen a una persona mayor y la atienden todo el día. Después se sirve tortas fritas rellenas de maíz."
+          "es": "Los niños eligen a una persona mayor y la atienden todo el día. Después, a la mesa: tortas fritas rellenas de maíz."
         },
         "festival": "apprentices_day"
       },
@@ -2749,7 +2749,7 @@
     ],
     "clergy_text": {
       "en": "Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Brenna Ilmarek (pilgrim guide). They go bareheaded in every weather while serving. There is no wage at all; households feed them by turns.",
-      "es": "Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Brenna Ilmarek (guía de peregrinos). Mientras sirven van sin cubrirse, haga el tiempo que haga. No hay sueldo: las casas les dan de comer por turnos."
+      "es": "Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Brenna Ilmarek (guía de peregrinos). Mientras sirven van sin cubrirse, haga el tiempo que haga. No hay sueldo: las casas les dan de comer por turnos."
     },
     "mood": "devout",
     "relations": {

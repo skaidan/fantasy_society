@@ -527,7 +527,7 @@ tags: [settlement, villa]
 - Mend it before you replace it.
 - When in doubt, do what leaves someone fed.
 
-- **Forbidden:** It forbids lending at interest to kin.
+- **Forbidden:** Lending at interest to kin.
 
 ### Holy days
 

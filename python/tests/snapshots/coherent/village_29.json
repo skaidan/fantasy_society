@@ -1939,8 +1939,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids marrying on a day of mourning.",
-      "es": "Prohíbe casarse en día de duelo."
+      "en": "Marrying on a day of mourning.",
+      "es": "Casarse en día de duelo."
     },
     "holy_days": [
       {
@@ -1977,7 +1977,7 @@
     ],
     "clergy_text": {
       "en": "One person does all of it: rites, burials, advice and the sweeping. Serving here: Berald Isenmond (acolyte of the altar). They are known by a short cape and a lamp token on the chest. An endowment of fields and rents keeps them, and the accounts are a sore point.",
-      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Berald Isenmond (acólito del altar). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
+      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirve aquí: Berald Isenmond (acólito del altar). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
     },
     "mood": "split",
     "relations": {

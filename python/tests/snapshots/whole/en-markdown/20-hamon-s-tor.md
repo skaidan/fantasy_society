@@ -393,7 +393,7 @@ tags: [settlement, village]
 - Teach what you know to one who cannot pay.
 - Plant one for every one you fell.
 
-- **Forbidden:** It forbids starting a journey without greeting the threshold.
+- **Forbidden:** Starting a journey without greeting the threshold.
 
 ### Holy days
 

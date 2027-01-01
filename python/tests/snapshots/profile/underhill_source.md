@@ -529,7 +529,7 @@ tags: [settlement, villa]
 - Mend it before you replace it.
 - When in doubt, do what leaves someone fed.
 
-- **Forbidden:** It forbids lending at interest to kin.
+- **Forbidden:** Lending at interest to kin.
 
 ### Holy days
 
@@ -1257,14 +1257,14 @@ SECRETS OF THE FAITH:
 - Remienda antes de cambiar.
 - En la duda, haz lo que deje a alguien comido.
 
-- **Lo prohibido:** Prohíbe prestar con interés a la familia.
+- **Lo prohibido:** Prestar con interés a la familia.
 
 ### Días santos
 
 - La Noche de las Máscaras (otoño): Del alba al ocaso los fieles solo toman agua. El ayuno se rompe con cazuela espesa de atún.
 - La Fiesta del Viejo Tamsin (invierno): Se leen los nombres de los muertos del año, con una pausa tras cada uno.
 
-- **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Berit Barsovan (custodia). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
+- **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Berit Barsovan (custodia). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
 - **La fe y la gente:** Aquí casi todos rezan de corazón, y se confían las riñas al clero. Las tiendas cierran en los días santos sin que nadie lo mande. Los niños juegan a celebrar ritos con mucha seriedad.
 
 ### Otras creencias

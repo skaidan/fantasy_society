@@ -513,11 +513,11 @@ tags: [settlement, villa]
 
 ### Días santos
 
-- La Bendición de las Barcas (primavera): Nadie habla desde la primera luz hasta la comida del mediodía. Después se sirve paté adobado de cordero.
+- La Bendición de las Barcas (primavera): Nadie habla desde la primera luz hasta la comida del mediodía. Después, a la mesa: paté adobado de cordero.
 - La Noche de los Nombres (otoño): Se remienda ropa en compañía y se alaba el mejor zurcido.
 - El Pan Partido (invierno): Unos pocos velan toda la noche para que no falte la llama.
 
-- **Clero:** Decide quien sirve junto con un banco de tres ancianos. Sirven aquí: Senna Gerrane (guardiana de las piedras antiguas). Del cuello cuelgan cosillas de la tierra: una semilla, una concha, una piedra agujereada. No hay sueldo: las casas les dan de comer por turnos.
+- **Clero:** Decide quien sirve junto con un banco de tres ancianos. Sirve aquí: Senna Gerrane (guardiana de las piedras antiguas). Del cuello cuelgan cosillas de la tierra: una semilla, una concha, una piedra agujereada. No hay sueldo: las casas les dan de comer por turnos.
 - **La fe y la gente:** La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. Los niños juegan a celebrar ritos con mucha seriedad.
 
 ## RELATO (LORE)

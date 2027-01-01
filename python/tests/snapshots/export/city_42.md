@@ -584,7 +584,7 @@ tags: [settlement, city]
 - The last loaf is the one you divide.
 - Do the dull work as if someone were watching.
 
-- **Forbidden:** It forbids leaving the dead unwashed overnight.
+- **Forbidden:** Leaving the dead unwashed overnight.
 
 ### Holy days
 

@@ -2556,8 +2556,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids mocking anyone at their prayers, whatever they pray to.",
-      "es": "Prohíbe burlarse de quien reza, rece a lo que rece."
+      "en": "Mocking anyone at their prayers, whatever they pray to.",
+      "es": "Burlarse de quien reza, rece a lo que rece."
     },
     "holy_days": [
       {
@@ -2594,7 +2594,7 @@
     ],
     "clergy_text": {
       "en": "One person does all of it: rites, burials, advice and the sweeping. Serving here: Joro Kendmoor (deacon). Their one mark is a sash, taken off for ordinary work. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
-      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Joro Kendmoor (diácono). Su única señal es una faja, que se quitan para el trabajo diario. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirve aquí: Joro Kendmoor (diácono). Su única señal es una faja, que se quitan para el trabajo diario. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
     },
     "mood": "split",
     "relations": {

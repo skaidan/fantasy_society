@@ -2434,7 +2434,7 @@
         },
         "text": {
           "en": "Debts of honour are written on slips and burned once settled. Afterwards there is golden barley cake on the table.",
-          "es": "Las deudas de honor se escriben en tiras y se queman una vez saldadas. Después se sirve bizcocho dorado de cebada."
+          "es": "Las deudas de honor se escriben en tiras y se queman una vez saldadas. Después, a la mesa: bizcocho dorado de cebada."
         },
         "festival": "boats_blessing"
       },
@@ -2457,7 +2457,7 @@
     ],
     "clergy_text": {
       "en": "Serving the faith here means being woken at any hour for a birth or a death. Serving here: Lalvan Lanbrek (cantor). They go bareheaded in every weather while serving. There is no wage at all; households feed them by turns.",
-      "es": "Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirven aquí: Lalvan Lanbrek (cantor). Mientras sirven van sin cubrirse, haga el tiempo que haga. No hay sueldo: las casas les dan de comer por turnos."
+      "es": "Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirve aquí: Lalvan Lanbrek (cantor). Mientras sirven van sin cubrirse, haga el tiempo que haga. No hay sueldo: las casas les dan de comer por turnos."
     },
     "mood": "resentful",
     "relations": {

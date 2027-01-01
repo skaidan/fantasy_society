@@ -2933,7 +2933,7 @@
         },
         "text": {
           "en": "A slow walk goes once around the edges of Vigdiszar, stopping at every way in. Afterwards there is Vigdiszar egg salad on the table.",
-          "es": "Un paseo lento rodea Vigdiszar una vez y se detiene en cada entrada. Después se sirve ensalada de huevos al estilo de Vigdiszar."
+          "es": "Un paseo lento rodea Vigdiszar una vez y se detiene en cada entrada. Después, a la mesa: ensalada de huevos al estilo de Vigdiszar."
         },
         "festival": "elder_tree"
       },
@@ -2971,7 +2971,7 @@
     ],
     "clergy_text": {
       "en": "Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Lavenne Tirdorn (warden). They dress in grey, patched where it wears, and make no apology for it. They live on fees for weddings, burials and blessings, posted on the door.",
-      "es": "Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Lavenne Tirdorn (custodia). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta."
+      "es": "Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Lavenne Tirdorn (custodia). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta."
     },
     "mood": "split",
     "relations": {

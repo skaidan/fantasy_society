@@ -4666,8 +4666,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids marrying on a day of mourning.",
-      "es": "Prohíbe casarse en día de duelo."
+      "en": "Marrying on a day of mourning.",
+      "es": "Casarse en día de duelo."
     },
     "holy_days": [
       {
@@ -4682,7 +4682,7 @@
         },
         "text": {
           "en": "Those who have means mend a roof or a wall for someone who has none. Afterwards there is thick cabbage broth on the table.",
-          "es": "Quien puede arregla un tejado o una pared a quien no puede. Después se sirve caldo espeso de col."
+          "es": "Quien puede arregla un tejado o una pared a quien no puede. Después, a la mesa: caldo espeso de col."
         }
       },
       {

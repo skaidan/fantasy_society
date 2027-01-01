@@ -2964,7 +2964,7 @@
         },
         "text": {
           "en": "The names of the year's dead are read, with a pause after each. Afterwards there is quince sweetmeats on the table.",
-          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después se sirve dulces de membrillo."
+          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después, a la mesa: dulces de membrillo."
         },
         "festival": "road_blessing"
       },
@@ -3003,7 +3003,7 @@
     ],
     "clergy_text": {
       "en": "Decisions are taken by the one who serves and a bench of three elders. Serving here: Yvanne Garrimar (keeper of the altar). On great days the vestments are heavy with stitched thread that took years to finish. Travellers' offerings make up most of their living, which rises and falls with the road.",
-      "es": "Decide quien sirve junto con un banco de tres ancianos. Sirven aquí: Yvanne Garrimar (guardiana del altar). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven sobre todo de las ofrendas de viajeros, que suben y bajan con el camino."
+      "es": "Decide quien sirve junto con un banco de tres ancianos. Sirve aquí: Yvanne Garrimar (guardiana del altar). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven sobre todo de las ofrendas de viajeros, que suben y bajan con el camino."
     },
     "mood": "resentful",
     "relations": {

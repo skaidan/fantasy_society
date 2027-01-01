@@ -462,10 +462,10 @@ tags: [settlement, fortification]
 
 ### Días santos
 
-- La Fiesta de los Nombres Nuevos (primavera): La marcha acaba en el agua, a la que se entrega un poco de pan. Después se sirve asado de chirivías a la sal.
+- La Fiesta de los Nombres Nuevos (primavera): La marcha acaba en el agua, a la que se entrega un poco de pan. Después, a la mesa: asado de chirivías a la sal.
 - El Ajuste de Cuentas (verano): Unos pocos velan toda la noche para que no falte la llama.
 
-- **Clero:** Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirven aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso.
+- **Clero:** Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirve aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso.
 - **La fe y la gente:** La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. La gente toca el marco de la puerta y murmura antes de salir. Las tiendas cierran en los días santos sin que nadie lo mande.
 
 ## RELATO (LORE)

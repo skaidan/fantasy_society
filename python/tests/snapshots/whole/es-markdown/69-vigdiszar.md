@@ -489,11 +489,11 @@ tags: [settlement, villa]
 
 ### Días santos
 
-- La Bendición de los Caminos (primavera): Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero. Después se sirve paté de jabalí al estilo de Vigdiszar.
+- La Bendición de los Caminos (primavera): Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero. Después, a la mesa: paté de jabalí al estilo de Vigdiszar.
 - La Noche de los Nombres (otoño): Nadie habla desde la primera luz hasta la comida del mediodía.
 - El Día de los Libros Abiertos (invierno): La gente acompaña a enfermos y solitarios hasta la mañana.
 
-- **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Lavenne Tirdorn (custodia). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Viven sobre todo de las ofrendas de viajeros, que suben y bajan con el camino.
+- **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Lavenne Tirdorn (custodia). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Viven sobre todo de las ofrendas de viajeros, que suben y bajan con el camino.
 - **La fe y la gente:** Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados. Unos saludan con la bendición antigua y otros, adrede, no.
 
 ### Otras creencias

@@ -429,14 +429,14 @@ tags: [settlement, village]
 - Dilo a la cara o no lo digas.
 - Paga lo que debes antes de pedir más.
 
-- **Lo prohibido:** Prohíbe burlarse de quien reza, rece a lo que rece.
+- **Lo prohibido:** Burlarse de quien reza, rece a lo que rece.
 
 ### Días santos
 
 - El Día de las Manos Vacías (primavera): Cada casa se salta una comida y la regala. El ayuno se rompe con paté de sardina de tinaja.
 - La Noche de los Nombres (otoño): Barquitas de corteza se llevan las penas del año.
 
-- **Clero:** Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Joro Kendmoor (diácono). Su única señal es una faja, que se quitan para el trabajo diario. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
+- **Clero:** Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirve aquí: Joro Kendmoor (diácono). Su única señal es una faja, que se quitan para el trabajo diario. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
 - **La fe y la gente:** Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado. Unos saludan con la bendición antigua y otros, adrede, no.
 
 ### Otras creencias

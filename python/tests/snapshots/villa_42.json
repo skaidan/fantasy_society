@@ -2774,8 +2774,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids marrying on a day of mourning.",
-      "es": "Prohíbe casarse en día de duelo."
+      "en": "Marrying on a day of mourning.",
+      "es": "Casarse en día de duelo."
     },
     "holy_days": [
       {
@@ -2790,7 +2790,7 @@
         },
         "text": {
           "en": "A few keep watch all night so that the flame does not fail. Afterwards there is hazelnut sweetmeats on the table.",
-          "es": "Unos pocos velan toda la noche para que no falte la llama. Después se sirve dulces de avellanas."
+          "es": "Unos pocos velan toda la noche para que no falte la llama. Después, a la mesa: dulces de avellanas."
         },
         "festival": "elder_tree"
       },
@@ -2828,7 +2828,7 @@
     ],
     "clergy_text": {
       "en": "One seat of the faith serves the villa and the farms about it, with long walks on feast days. Serving here: Dervisa Kasmoor (hermit). On great days the vestments are heavy with stitched thread that took years to finish. They are paid in kind: eggs, firewood, a share of the baking.",
-      "es": "Una sola sede de la fe atiende la villa y las alquerías, con largas caminatas en fiestas. Sirven aquí: Dervisa Kasmoor (ermitaña). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Cobran en especie: huevos, leña y una parte del horno."
+      "es": "Una sola sede de la fe atiende la villa y las alquerías, con largas caminatas en fiestas. Sirve aquí: Dervisa Kasmoor (ermitaña). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Cobran en especie: huevos, leña y una parte del horno."
     },
     "mood": "rival",
     "relations": {

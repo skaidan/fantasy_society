@@ -2300,8 +2300,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids leaving the dead unwashed overnight.",
-      "es": "Prohíbe dejar a un muerto sin lavar de un día para otro."
+      "en": "Leaving the dead unwashed overnight.",
+      "es": "Dejar a un muerto sin lavar de un día para otro."
     },
     "holy_days": [
       {
@@ -2316,7 +2316,7 @@
         },
         "text": {
           "en": "No one speaks from first light until the noon meal. Afterwards there is Quellweald truffle broth on the table.",
-          "es": "Nadie habla desde la primera luz hasta la comida del mediodía. Después se sirve caldo de trufas al estilo de Quellweald."
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía. Después, a la mesa: caldo de trufas al estilo de Quellweald."
         },
         "festival": "true_measures"
       },
@@ -2339,7 +2339,7 @@
     ],
     "clergy_text": {
       "en": "The office passes to whoever the last one taught, if the village agrees. Serving here: Ulvus Veltor (officiant). Their one mark is a sash, taken off for ordinary work. There is no wage at all; households feed them by turns.",
-      "es": "El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirven aquí: Ulvus Veltor (oficiante). Su única señal es una faja, que se quitan para el trabajo diario. No hay sueldo: las casas les dan de comer por turnos."
+      "es": "El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirve aquí: Ulvus Veltor (oficiante). Su única señal es una faja, que se quitan para el trabajo diario. No hay sueldo: las casas les dan de comer por turnos."
     },
     "mood": "devout",
     "relations": {

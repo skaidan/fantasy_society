@@ -706,16 +706,16 @@ tags: [settlement, capital]
 - La lámpara soberbia es la primera en ahogarse.
 - Paga lo que debes antes de pedir más.
 
-- **Lo prohibido:** Prohíbe vender lo recibido de limosna.
+- **Lo prohibido:** Vender lo recibido de limosna.
 
 ### Días santos
 
-- El Día de los Fundadores (primavera): Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después se sirve albóndigas de trucha al vapor.
+- El Día de los Fundadores (primavera): Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después, a la mesa: albóndigas de trucha al vapor.
 - El Día del Remiendo (verano): Esperan a oscuras la primera estrella y la saludan a la vez.
 - La Carrera de Plata (otoño): Barquitas de corteza se llevan las penas del año.
 - El Día de las Barcas que Vuelven (invierno): Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero.
 
-- **Clero:** La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirven aquí: Zandrine Beslund (prelada). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
+- **Clero:** La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirve aquí: Zandrine Beslund (prelada). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
 - **La fe y la gente:** Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados. Unos saludan con la bendición antigua y otros, adrede, no.
 
 ### Otras creencias

@@ -2236,8 +2236,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids starting a journey without greeting the threshold.",
-      "es": "Prohíbe salir de viaje sin saludar al umbral."
+      "en": "Starting a journey without greeting the threshold.",
+      "es": "Salir de viaje sin saludar al umbral."
     },
     "holy_days": [
       {
@@ -2252,7 +2252,7 @@
         },
         "text": {
           "en": "Bells, hammers and handmills all stay still for the day. Afterwards there is braised smoked fish chowder on the table.",
-          "es": "Campanas, martillos y molinillos descansan todo el día. Después se sirve cazuela guisada de pescado ahumado."
+          "es": "Campanas, martillos y molinillos descansan todo el día. Después, a la mesa: cazuela guisada de pescado ahumado."
         },
         "festival": "fish_run"
       },
@@ -2289,7 +2289,7 @@
     ],
     "clergy_text": {
       "en": "The office passes to whoever the last one taught, if the village agrees. Serving here: Ontara Prugren (steward). They are known by a short cape and a lamp token on the chest. An endowment of fields and rents keeps them, and the accounts are a sore point.",
-      "es": "El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirven aquí: Ontara Prugren (mayordoma). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
+      "es": "El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirve aquí: Ontara Prugren (mayordoma). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
     },
     "mood": "split",
     "relations": {

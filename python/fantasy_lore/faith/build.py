@@ -344,7 +344,7 @@ class _Writer:
                 else:
                     extra = self.text(
                         "Afterwards there is {x} on the table.",
-                        "Después se sirve {x}.",
+                        "Después, a la mesa: {x}.",
                         {"x": dish},
                     )
                 dished = True
@@ -360,7 +360,8 @@ class _Writer:
         if self.clergy and "home" not in self.tags:
             en = ", ".join(f"{p.name} ({p.profession.en})" for p in self.clergy)
             es = ", ".join(f"{p.name} ({p.profession.es})" for p in self.clergy)
-            parts.append(self.text("Serving here: {x}.", "Sirven aquí: {x}.", {"x": (en, es)}))
+            serve = "Sirve aquí: {x}." if len(self.clergy) == 1 else "Sirven aquí: {x}."
+            parts.append(self.text("Serving here: {x}.", serve, {"x": (en, es)}))
         parts.append(self.say(self.pick(rows(cl.WEAR))))
         parts.append(self.say(self.pick(rows(cl.PAY))))
         return LocalizedText(" ".join(p.en for p in parts), " ".join(p.es for p in parts))

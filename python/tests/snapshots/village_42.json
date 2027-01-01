@@ -1927,7 +1927,7 @@
         },
         "text": {
           "en": "A tree or a hedge is planted where something was taken. Afterwards there is Ildrenwood truffle broth on the table.",
-          "es": "Se planta un árbol o un seto donde se tomó algo. Después se sirve caldo de trufas al estilo de Ildrenwood."
+          "es": "Se planta un árbol o un seto donde se tomó algo. Después, a la mesa: caldo de trufas al estilo de Ildrenwood."
         },
         "festival": "elder_tree"
       },
@@ -1950,7 +1950,7 @@
     ],
     "clergy_text": {
       "en": "One person does all of it: rites, burials, advice and the sweeping. Serving here: Senna Fanmond (sexton). They dress in grey, patched where it wears, and make no apology for it. There is no wage at all; households feed them by turns.",
-      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Senna Fanmond (sacristana). Visten de gris, remendado donde se gasta, y no se disculpan por ello. No hay sueldo: las casas les dan de comer por turnos."
+      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirve aquí: Senna Fanmond (sacristana). Visten de gris, remendado donde se gasta, y no se disculpan por ello. No hay sueldo: las casas les dan de comer por turnos."
     },
     "mood": "lukewarm",
     "relations": {

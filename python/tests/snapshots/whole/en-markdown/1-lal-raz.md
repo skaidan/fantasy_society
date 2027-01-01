@@ -745,7 +745,7 @@ tags: [settlement, capital]
 - Pay what you owe before you pray for more.
 - Nothing sworn in anger holds.
 
-- **Forbidden:** It forbids marrying on a day of mourning.
+- **Forbidden:** Marrying on a day of mourning.
 
 ### Holy days
 

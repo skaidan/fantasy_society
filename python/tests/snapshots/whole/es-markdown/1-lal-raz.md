@@ -745,11 +745,11 @@ tags: [settlement, capital]
 - Paga lo que debes antes de pedir más.
 - Nada jurado con rabia obliga.
 
-- **Lo prohibido:** Prohíbe casarse en día de duelo.
+- **Lo prohibido:** Casarse en día de duelo.
 
 ### Días santos
 
-- El Día de las Barcas que Vuelven (verano): Quien puede arregla un tejado o una pared a quien no puede. Después se sirve caldo espeso de col.
+- El Día de las Barcas que Vuelven (verano): Quien puede arregla un tejado o una pared a quien no puede. Después, a la mesa: caldo espeso de col.
 - El Encendido de la Gran Fragua (otoño): Los más pequeños van delante con velas apagadas y los más viejos detrás con velas encendidas.
 - El Día de la Mano Abierta (invierno): Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos.
 

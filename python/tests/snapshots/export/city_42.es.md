@@ -584,15 +584,15 @@ tags: [settlement, city]
 - El último pan es el que se parte.
 - Haz la tarea gris como si alguien mirara.
 
-- **Lo prohibido:** Prohíbe dejar a un muerto sin lavar de un día para otro.
+- **Lo prohibido:** Dejar a un muerto sin lavar de un día para otro.
 
 ### Días santos
 
-- El Día de las Peticiones (primavera): Un paseo lento rodea Fernminster una vez y se detiene en cada entrada. Después se sirve buñuelos de setas al estilo de Fernminster.
+- El Día de las Peticiones (primavera): Un paseo lento rodea Fernminster una vez y se detiene en cada entrada. Después, a la mesa: buñuelos de setas al estilo de Fernminster.
 - El Día de la Primera Seta (otoño): Los vecinos reñidos se sientan juntos y no pueden levantarse hasta que les sirvan.
 - El Pan Partido (invierno): Esperan a oscuras la primera estrella y la saludan a la vez.
 
-- **Clero:** El cabildo tiene una voz principal, un tesorero y no poca gente esperando uno de los dos puestos. Sirven aquí: Gavrina Gorsel (tesorera). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
+- **Clero:** El cabildo tiene una voz principal, un tesorero y no poca gente esperando uno de los dos puestos. Sirve aquí: Gavrina Gorsel (tesorera). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
 - **La fe y la gente:** Aquí casi todos rezan de corazón, y se confían las riñas al clero. La gente toca el marco de la puerta y murmura antes de salir. En público, la fe tiene quien la defienda: la Puerta Vieja.
 
 ### Otras creencias

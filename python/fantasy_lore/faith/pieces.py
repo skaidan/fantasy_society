@@ -236,16 +236,16 @@ cult|heresy || Answer the question that was asked, and no more. || Responde a lo
 
 # What the faith forbids when no law of the sheet says it too
 FORBIDS = """
-- || It forbids turning away a guest after dark. || Prohíbe despedir a un huésped después de anochecer.
-- || It forbids selling what was given as alms. || Prohíbe vender lo recibido de limosna.
-- || It forbids marrying on a day of mourning. || Prohíbe casarse en día de duelo.
-- || It forbids mocking anyone at their prayers, whatever they pray to. || Prohíbe burlarse de quien reza, rece a lo que rece.
-- || It forbids lending at interest to kin. || Prohíbe prestar con interés a la familia.
-- || It forbids leaving the dead unwashed overnight. || Prohíbe dejar a un muerto sin lavar de un día para otro.
-- !underground || It forbids starting a journey without greeting the threshold. || Prohíbe salir de viaje sin saludar al umbral.
-underground || It forbids putting out a flame that another person lit. || Prohíbe apagar una llama que encendió otra persona.
-fort|war || It forbids dicing for the goods of a fallen comrade. || Prohíbe jugarse a los dados las cosas de un compañero caído.
-teaching || It forbids eating until sick, on any day. || Prohíbe comer hasta hartarse, sea el día que sea.
+- || Turning away a guest after dark. || Despedir a un huésped después de anochecer.
+- || Selling what was given as alms. || Vender lo recibido de limosna.
+- || Marrying on a day of mourning. || Casarse en día de duelo.
+- || Mocking anyone at their prayers, whatever they pray to. || Burlarse de quien reza, rece a lo que rece.
+- || Lending at interest to kin. || Prestar con interés a la familia.
+- || Leaving the dead unwashed overnight. || Dejar a un muerto sin lavar de un día para otro.
+- !underground || Starting a journey without greeting the threshold. || Salir de viaje sin saludar al umbral.
+underground || Putting out a flame that another person lit. || Apagar una llama que encendió otra persona.
+fort|war || Dicing for the goods of a fallen comrade. || Jugarse a los dados las cosas de un compañero caído.
+teaching || Eating until sick, on any day. || Comer hasta hartarse, sea el día que sea.
 """
 
 # What is done on a holy day; the first word is the kind (a fast is broken, the rest may feast)

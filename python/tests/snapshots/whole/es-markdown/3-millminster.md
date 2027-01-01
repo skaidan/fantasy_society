@@ -729,7 +729,7 @@ tags: [settlement, capital]
 - El Día del Remiendo (verano): La marcha acaba en el agua, a la que se entrega un poco de pan.
 - El Día de las Peticiones (otoño): Se mantiene una hoguera en lo más alto, con un palo de cada casa.
 
-- **Clero:** La sede suprema tiene enviados en la corte, y la corte nunca anda lejos de la sede. Sirven aquí: Korvan Lundmar (prelado). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta.
+- **Clero:** La sede suprema tiene enviados en la corte, y la corte nunca anda lejos de la sede. Sirve aquí: Korvan Lundmar (prelado). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta.
 - **La fe y la gente:** A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo. Las palabras santas las farfulla gente que solo se sabe el final. Las velas las encienden y las dejan quienes ya se están yendo. En público, la fe tiene quien la defienda: la Campana Callada.
 
 ### Otras creencias

@@ -3467,8 +3467,8 @@
       }
     ],
     "forbids": {
-      "en": "It forbids lending at interest to kin.",
-      "es": "Prohíbe prestar con interés a la familia."
+      "en": "Lending at interest to kin.",
+      "es": "Prestar con interés a la familia."
     },
     "holy_days": [
       {
@@ -3506,7 +3506,7 @@
     ],
     "clergy_text": {
       "en": "Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Berit Barsovan (warden). On great days the vestments are heavy with stitched thread that took years to finish. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
-      "es": "Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Berit Barsovan (custodia). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+      "es": "Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Berit Barsovan (custodia). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
     },
     "mood": "devout",
     "relations": {

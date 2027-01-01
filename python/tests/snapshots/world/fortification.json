@@ -2586,7 +2586,7 @@
         },
         "text": {
           "en": "The walk ends at the water, where a little bread is given to it. Afterwards there is parsnip roast in a salt crust on the table.",
-          "es": "La marcha acaba en el agua, a la que se entrega un poco de pan. Después se sirve asado de chirivías a la sal."
+          "es": "La marcha acaba en el agua, a la que se entrega un poco de pan. Después, a la mesa: asado de chirivías a la sal."
         },
         "festival": "naming_feast"
       },
@@ -2608,7 +2608,7 @@
     ],
     "clergy_text": {
       "en": "Rites are held at the change of guard so that every shift can attend one. Serving here: Ibarr Verdolan (bell ringer). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.",
-      "es": "Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirven aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
+      "es": "Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirve aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
     },
     "mood": "devout",
     "relations": {
