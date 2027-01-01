@@ -445,6 +445,29 @@ tags: [settlement, fortification]
   - Hard frosts whiten the roofs most mornings. Wild beasts come down looking for food and leave their prints by the middens.
   - What people do: Nets are tarred and sails patched while the sea is too rough to trust.
 
+## FAITH
+
+- **The faith here:** Colonese Religion. An organised faith of one god.
+- **Worshipped:** Flavia, The Pure
+- **What it is about:** It holds that one god made the world and still looks after the accounts of it. A good life is one that could be told aloud without shame.
+
+### Tenets
+
+- Give from the top of the sack, not the bottom.
+- The old are to be asked, not only fed.
+- Whoever asks the way is owed the true one.
+- The one beside you first, your own skin after.
+
+- **Forbidden:** The faith and the law agree here: “Swearing a false oath by anything holy is a crime, even over a trifle.”
+
+### Holy days
+
+- The Feast of New Names (spring): The walk ends at the water, where a little bread is given to it. Afterwards there is parsnip roast in a salt crust on the table.
+- The Settling of Accounts (summer): A few keep watch all night so that the flame does not fail.
+
+- **Clergy:** Rites are held at the change of guard so that every shift can attend one. Serving here: Ibarr Verdolan (bell ringer). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.
+- **Faith and people:** The faith is part of the day like bread: nobody remarks on it, and nobody skips it. People touch the doorframe and murmur before setting out. Shops shut for the holy days without being told.
+
 ## NARRATIVE (LORE)
 
 Fortification: Castrum Decimum - Newly constructed well-established fortification
@@ -519,7 +542,7 @@ RUMOURS:\
 2\. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\
 3\. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.\
 2\. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.\
@@ -575,6 +598,11 @@ WEATHER LORE:
 
 - Omen: A cat washing behind both ears is taken as a promise of bad weather.
 - Adventure in the worst season (spring): Two neighbours each claim the only dry, sheltered store, and by morning one of them has vanished.
+
+SECRETS OF THE FAITH:
+
+- Secret: Ibarr Verdolan was never properly ordained; the letter of appointment is forged.
+- Hook: A stranger claims to be the saint returned and is eating very well. Whoever answers the notice “Paid work: parcel to be carried” will stumble on it.
 
 ## Nearby towns in this world
 

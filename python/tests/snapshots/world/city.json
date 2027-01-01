@@ -3928,6 +3928,153 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Faith of the God of Time",
+      "es": "Faith of the God of Time"
+    },
+    "form": "organized",
+    "shape": "dual",
+    "kind": {
+      "en": "An organised faith of two powers",
+      "es": "Una fe organizada de dos potencias"
+    },
+    "worshipped": {
+      "en": "Swein, The Wise, and the power that opposes it",
+      "es": "Swein, The Wise y la potencia que se le opone"
+    },
+    "about": {
+      "en": "One power builds and the other wears away, and both are needed. The faithful thank the first and bargain with the second.",
+      "es": "Una potencia construye y la otra desgasta, y las dos hacen falta. Los fieles dan gracias a la primera y regatean con la segunda."
+    },
+    "tenets": [
+      {
+        "en": "Every day has its debtor and its lender.",
+        "es": "Cada día trae quien debe y quien presta."
+      },
+      {
+        "en": "Do the dull work as if someone were watching.",
+        "es": "Haz la tarea gris como si alguien mirara."
+      },
+      {
+        "en": "A crowd is made of people; greet one.",
+        "es": "La multitud está hecha de personas: saluda a una."
+      },
+      {
+        "en": "Leave the well fuller of goodwill than you found it.",
+        "es": "Deja el pozo con más concordia de la que había."
+      },
+      {
+        "en": "What is found is kept a year for its owner.",
+        "es": "Lo hallado se guarda un año para su dueño."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Long Watch",
+          "es": "La Larga Vela"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Quarrels are forbidden aloud, so they are settled by looks or left. Afterwards there is lentil casserole from the bread oven on the table.",
+          "es": "Se prohíbe reñir en voz alta, así que las disputas se arreglan con miradas o se dejan. Después se sirve cazuela de lentejas al horno de leña."
+        }
+      },
+      {
+        "name": {
+          "en": "The Day of the Apprentices",
+          "es": "El Día de los Aprendices"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "People sit with the sick and the lonely until morning.",
+          "es": "La gente acompaña a enfermos y solitarios hasta la mañana."
+        },
+        "festival": "apprentices_day"
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Quarrelling neighbours are seated together and may not rise until served.",
+          "es": "Los vecinos reñidos se sientan juntos y no pueden levantarse hasta que les sirvan."
+        },
+        "festival": "names_dead"
+      },
+      {
+        "name": {
+          "en": "The Day of Mending",
+          "es": "El Día del Remiendo"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year.",
+          "es": "Barquitas de corteza se llevan las penas del año."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Promotion goes by years served, which keeps the young ones restless. Serving here: Lovrek Drerin (master of rites). For the rites they wear an undyed robe with one coloured cord. They are paid in kind: eggs, firewood, a share of the baking.",
+      "es": "Se asciende por antigüedad, lo que tiene inquietos a los jóvenes. Sirven aquí: Lovrek Drerin (maestro de ritos). Para los ritos visten una túnica sin teñir con un cordón de color. Cobran en especie: huevos, leña y una parte del horno."
+    },
+    "mood": "resentful",
+    "relations": {
+      "en": "Hungry households see full storerooms behind the house of prayer, and they talk.",
+      "es": "Las casas con hambre ven llenos los almacenes de la casa de oración, y hablan."
+    },
+    "signs": [
+      {
+        "en": "The offering bowl holds buttons and clipped coins.",
+        "es": "En el cuenco de las ofrendas aparecen botones y monedas recortadas."
+      },
+      {
+        "en": "In public, the faith has a champion: the Red Candle.",
+        "es": "En público, la fe tiene quien la defienda: la Vela Roja."
+      }
+    ],
+    "others": [
+      {
+        "en": "Scholars meet to honour Doubt, with a candle and rather too much wine. They meet in the district of Administrative Center.",
+        "es": "Unos eruditos se juntan a honrar a la Duda con una vela y bastante vino. Se reúnen en el distrito de Centro administrativo."
+      }
+    ],
+    "secret": {
+      "en": "The oldest holy text has a page cut out, and the page is not lost.",
+      "es": "Al texto santo más antiguo le falta una hoja cortada, y la hoja no se ha perdido."
+    },
+    "hook": {
+      "en": "A child has begun reciting words that only the dead clergy knew. There is a faction with its eye on it: the Red Candle.",
+      "es": "Una criatura ha empezado a recitar palabras que solo sabía un clero ya muerto. Hay una facción pendiente del asunto: la Vela Roja."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "lovrek-drerin"
+    ]
+  },
   "details": {
     "landmarks": [
       "Gates",

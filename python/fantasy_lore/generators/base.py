@@ -10,6 +10,7 @@ from ..city_profile import CityProfile
 from ..coherence import apply_coherence
 from ..dice import DiceRoller
 from ..factions import factions_section
+from ..faith import build_faith
 from ..festivals import build_traditions, festivals_section
 from ..food import build_food
 from ..glance import add_glances
@@ -143,6 +144,7 @@ class SettlementGenerator(ABC):
         self.settlement.notices = build_notices(self.settlement)
         self.settlement.around = build_around(self.settlement)
         self.settlement.weather = build_weather(self.settlement)
+        self.settlement.faith = build_faith(self.settlement)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

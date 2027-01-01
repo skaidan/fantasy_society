@@ -1877,6 +1877,114 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Green Bargain",
+      "es": "El Trato Verde"
+    },
+    "form": "organized",
+    "shape": "spirits",
+    "kind": {
+      "en": "An organised faith of the spirits of the land",
+      "es": "Una fe organizada de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "The spirits of the ground, the water and the wind around Ildrenwood",
+      "es": "Los espíritus del suelo, del agua y del viento que rodean Ildrenwood"
+    },
+    "about": {
+      "en": "Nothing is taken from the land without a word of leave and something left behind. It is less a creed than a long habit of politeness.",
+      "es": "No se toma nada de la tierra sin pedir permiso y dejar algo a cambio. Más que un credo es una larga costumbre de cortesía."
+    },
+    "tenets": [
+      {
+        "en": "Mend it before you replace it.",
+        "es": "Remienda antes de cambiar."
+      },
+      {
+        "en": "Ask once; heaven is not deaf.",
+        "es": "Pide una vez, que el cielo no es sordo."
+      },
+      {
+        "en": "Knock before you cut.",
+        "es": "Llama antes de cortar."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Swearing a false oath by anything holy is a crime, even over a trifle.”",
+      "es": "Aquí la fe y la ley van de la mano: «Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Dressing of the Old Tree",
+          "es": "El Vestido del Árbol Viejo"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "A tree or a hedge is planted where something was taken. Afterwards there is Ildrenwood truffle broth on the table.",
+          "es": "Se planta un árbol o un seto donde se tomó algo. Después se sirve caldo de trufas al estilo de Ildrenwood."
+        },
+        "festival": "elder_tree"
+      },
+      {
+        "name": {
+          "en": "The Closing of the Hunt",
+          "es": "El Cierre de la Caza"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "No one speaks from first light until the noon meal.",
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía."
+        },
+        "festival": "hunt_end"
+      }
+    ],
+    "clergy_text": {
+      "en": "One person does all of it: rites, burials, advice and the sweeping. Serving here: Senna Fanmond (sexton). They dress in grey, patched where it wears, and make no apology for it. There is no wage at all; households feed them by turns.",
+      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Senna Fanmond (sacristana). Visten de gris, remendado donde se gasta, y no se disculpan por ello. No hay sueldo: las casas les dan de comer por turnos."
+    },
+    "mood": "lukewarm",
+    "relations": {
+      "en": "The faith is respected the way an old relative is: warmly, briefly and not too often.",
+      "es": "A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo."
+    },
+    "signs": [
+      {
+        "en": "The roof of the house of prayer has waited two years for a collection.",
+        "es": "El tejado de la casa de oración lleva dos años esperando una colecta."
+      },
+      {
+        "en": "Candles are lit and left by people already walking away.",
+        "es": "Las velas las encienden y las dejan quienes ya se están yendo."
+      },
+      {
+        "en": "In public, the faith has a champion: the Black Star.",
+        "es": "En público, la fe tiene quien la defienda: la Estrella Negra."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "A fugitive has slept behind the altar since the last holy day.",
+      "es": "Un prófugo duerme detrás del altar desde el último día santo."
+    },
+    "hook": {
+      "en": "A sign everybody saw last night will be argued over until someone explains it. Also meddling: the Black Star.",
+      "es": "La señal que todos vieron anoche se discutirá hasta que alguien la explique. También anda metiendo mano: la Estrella Negra."
+    },
+    "law": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+    "clergy": [
+      "senna-fanmond"
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Moderate)"

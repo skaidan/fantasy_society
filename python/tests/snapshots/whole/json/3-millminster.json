@@ -4878,6 +4878,142 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Faith of the God of Time",
+      "es": "Faith of the God of Time"
+    },
+    "form": "organized",
+    "shape": "pantheon",
+    "kind": {
+      "en": "An organised faith of many gods",
+      "es": "Una fe organizada de muchos dioses"
+    },
+    "worshipped": {
+      "en": "Swein, The Wise, first among many gods",
+      "es": "Swein, The Wise, a la cabeza de muchos dioses"
+    },
+    "about": {
+      "en": "It is a great structure of ranks among the gods, copied here below by ranks among those who serve them. Order is holy, and so is knowing one's turn.",
+      "es": "Es un gran edificio de rangos entre los dioses, copiado aquí abajo por los rangos de quienes los sirven. El orden es sagrado, y saber esperar turno también."
+    },
+    "tenets": [
+      {
+        "en": "Count your luck aloud and your losses quietly.",
+        "es": "Cuenta la suerte en voz alta y las pérdidas en voz baja."
+      },
+      {
+        "en": "A crowd is made of people; greet one.",
+        "es": "La multitud está hecha de personas: saluda a una."
+      },
+      {
+        "en": "Plant one for every one you fell.",
+        "es": "Planta uno por cada uno que derribes."
+      },
+      {
+        "en": "Never praise one god in another's doorway.",
+        "es": "No alabes a un dios en la puerta de otro."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Open Doors",
+          "es": "El Día de las Puertas Abiertas"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Each household skips one meal and gives it away. The fast is broken with thick lamb stew.",
+          "es": "Cada casa se salta una comida y la regala. El ayuno se rompe con guiso espeso de cordero."
+        },
+        "festival": "doors_open"
+      },
+      {
+        "name": {
+          "en": "The Day of Mending",
+          "es": "El Día del Remiendo"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "The walk ends at the water, where a little bread is given to it.",
+          "es": "La marcha acaba en el agua, a la que se entrega un poco de pan."
+        }
+      },
+      {
+        "name": {
+          "en": "The Day of Petitions",
+          "es": "El Día de las Peticiones"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "A fire is kept on the highest ground, fed by a stick from each house.",
+          "es": "Se mantiene una hoguera en lo más alto, con un palo de cada casa."
+        },
+        "festival": "petitions_day"
+      }
+    ],
+    "clergy_text": {
+      "en": "Envoys of the high seat sit at court, and envoys of the court are never far from the high seat. Serving here: Korvan Lundmar (prelate). On great days the vestments are heavy with stitched thread that took years to finish. They live on fees for weddings, burials and blessings, posted on the door.",
+      "es": "La sede suprema tiene enviados en la corte, y la corte nunca anda lejos de la sede. Sirven aquí: Korvan Lundmar (prelado). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta."
+    },
+    "mood": "lukewarm",
+    "relations": {
+      "en": "The faith is respected the way an old relative is: warmly, briefly and not too often.",
+      "es": "A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo."
+    },
+    "signs": [
+      {
+        "en": "The holy words are mumbled by people who plainly know only the ending.",
+        "es": "Las palabras santas las farfulla gente que solo se sabe el final."
+      },
+      {
+        "en": "Candles are lit and left by people already walking away.",
+        "es": "Las velas las encienden y las dejan quienes ya se están yendo."
+      },
+      {
+        "en": "In public, the faith has a champion: the Quiet Bell.",
+        "es": "En público, la fe tiene quien la defienda: la Campana Callada."
+      }
+    ],
+    "others": [
+      {
+        "en": "A small fellowship of widows keeps its own prayers and admits nobody else. They meet at the Sanctuary of the Hollow Beech.",
+        "es": "Una pequeña hermandad de viudas tiene sus rezos propios y no admite a nadie más. Se reúnen en el Santuario del Haya Hueca."
+      },
+      {
+        "en": "Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.",
+        "es": "Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "The healing water everyone praises makes the weak ill.",
+      "es": "El agua que cura, tan alabada, enferma a los débiles."
+    },
+    "hook": {
+      "en": "Someone must fetch a blessed flame from far away without letting it die. The old tale about the Quiet Whisper gives a clue.",
+      "es": "Alguien tiene que traer de lejos una llama bendita sin dejar que se apague. La vieja historia sobre el Susurro Callado da una pista."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "korvan-lundmar"
+    ]
+  },
   "details": {
     "regions_influenced": 5,
     "government_buildings": [

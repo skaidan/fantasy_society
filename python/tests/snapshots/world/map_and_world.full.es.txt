@@ -602,6 +602,28 @@ EL TIEMPO DEL AÑO
       La escarcha cae en las noches despejadas y a media mañana ya no queda. Las ramas desnudas abren vistas que las hojas tapaban todo el año.
       Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: Romian Beliefs. Una fe popular de los espíritus de la tierra.
+    A quién se venera: Lepidus, The Teal Antelope y los espíritus de la tierra
+    De qué va: Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar.
+    Preceptos:
+    - No ensucies el agua que bebe tu vecino río abajo.
+    - Dilo a la cara o no lo digas.
+    - Habla del ausente como si estuviera detrás de ti.
+    - Llama antes de cortar.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Nadie puede burlarse de Lepidus, The Teal Antelope, ni siquiera en una copla de taberna.»
+    Días santos:
+    - El Día de la Disputa (primavera): Del alba al ocaso los fieles solo toman agua. El ayuno se rompe con buñuelos de cangrejo a la piedra.
+    - La Pequeña Acción de Gracias (verano): Los más pequeños van delante con velas apagadas y los más viejos detrás con velas encendidas.
+    - La Noche del Fuego de Colores (otoño): Barquitas de corteza se llevan las penas del año.
+    - El Ajuste de Cuentas (invierno): Nadie habla desde la primera luz hasta la comida del mediodía.
+    Clero: Cofradías de seglares llevan las camas de enfermos y la sopa bajo la mirada del cabildo. Sirven aquí: Delric Skelmar (deán). Para los ritos visten una túnica sin teñir con un cordón de color. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
+    La fe y la gente: Los gobernantes pagan los grandes ritos y esperan que en ellos se les alabe. Los mejores sitios en los ritos se dan por rango y no por llegada. Una campana nueva lleva el nombre del donante en letras mayores que la bendición. En público, la fe tiene quien la defienda: la Estrella Vieja.
+    Otras creencias:
+    - Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en el distrito de Downkey Water.
+    - Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la trastienda de una casa particular.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Underhill
@@ -741,7 +763,7 @@ RUMORES:
 4. Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver.
 5. La Estrella Vieja envía cada noche a un hermano con una linterna a cierto cruce de caminos.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El suelo tiene una pendiente de una pulgada y las monedas ruedan hacia fuera. Un mendigo cojo espera en el callejón y las recoge. Lo hace desde hace años, y los visitantes están demasiado contentos con la historia para corregirla. Una pequeña tabla inclinada arreglaría la historia y el suelo.
 2. Un jinete rival los pintó como marca, para que sus amigos del camino reconocieran el caballo y detuvieran al viajero. El viajero lleva algo que el rival quiere. Cabe quitar la pintura y cambiar la ruta, o tender una trampa.
 3. No hay veneno: lo inventó un niño con una queja. Pero los panaderos, que fueron amigos, se han vuelto pendencieros, y su gremio ha tomado partido. Una ocasión compartida, una hogaza de fiesta, podría reconciliarlos si alguien lo organiza.
@@ -813,5 +835,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Si el primer pájaro de la estación canta por la izquierda, se aplazan los planes.
 - Aventura en la peor estación (primavera): En lo peor aparece una barca dada por perdida, navegando sin nadie al timón.
+
+SECRETOS DE LA FE:
+- Secreto: El agua que cura, tan alabada, enferma a los débiles.
+- Gancho: Delric Skelmar quiere escolta para una reunión de la que nadie debe enterarse. También anda metiendo mano: el Coro de la Sala sin Luz.
 
 ==========================================================================================

@@ -42,6 +42,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_notices(data, players)
     _tidy_around(data, players)
     _tidy_weather(data, players)
+    _tidy_faith(data, players)
     _tidy_glances(data, players)
     if not data["coherent"]:
         del data["coherent"]
@@ -298,6 +299,21 @@ def _tidy_weather(data: dict[str, Any], players: bool) -> None:
     if players:
         for key in ("omen", "adventure", "worst"):
             del weather[key]
+
+
+def _tidy_faith(data: dict[str, Any], players: bool) -> None:
+    """Empty fields are left out; the players' copy has no secret and no hook."""
+    faith = data["faith"]
+    if faith is None:
+        del data["faith"]
+        return
+    if not faith["law"]:
+        del faith["law"]
+    for day in faith["holy_days"]:
+        if not day["festival"]:
+            del day["festival"]
+    if players:
+        del faith["secret"], faith["hook"]
 
 
 def _without_none(value: Any) -> Any:

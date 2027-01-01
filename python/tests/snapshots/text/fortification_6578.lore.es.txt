@@ -65,7 +65,7 @@ RUMORES:
 2. Un clavo torcido del Crisol Rojo está clavado en la puerta de tres casas de aquí, y nadie dice quién lo puso.
 3. Han pedido a alguien imparcial que juzgue entre Elbren Brismar y Jadrek Marlane, y ya se ha excusado tres veces.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El herrero salda una gran deuda cumpliendo un contrato que crece cada vez que termina una pieza, y no puede permitirse parar. Su acreedor añade cláusulas a propósito. Un abogado que leyera el contrato descubriría la trampa y lo ayudaría a salir.
 2. Los clavos son marcas que deja una cuadrilla de ladrones en casas con una buena cerradura que merece la pena abrir. Su jefe eligió ese clavo porque cualquiera que conozca el sitio puede conseguir uno, y así la marca no prueba nada. Cabe avisar a las casas marcadas, o vigilar una y atrapar a los ladrones con las manos en la masa.
 3. El juez sabe de ambos algo que lo resolvería, y no puede decirlo sin arruinar a quien perdiera. Elbren Brismar y Jadrek Marlane lo intuyen y aprietan más. Si se presiona al juez, el secreto llegará a la calle antes que el veredicto.
@@ -110,3 +110,7 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Una cosecha abundante de bayas rojas anuncia un año duro.
 - Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
+
+SECRETOS DE LA FE:
+- Secreto: Aurelo Marlane nunca recibió las órdenes como es debido: la carta de nombramiento es falsa.
+- Gancho: Un peregrino dejó una caja sellada para que la recogieran, y han venido tres. Hay una facción pendiente del asunto: las Apuestas Arriesgadas.

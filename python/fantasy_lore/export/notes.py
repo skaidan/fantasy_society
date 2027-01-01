@@ -22,6 +22,10 @@ from ..factions import (
     known_relations,
     public_factions,
 )
+from ..faith import HEADING as FAITH_HEADING
+from ..faith import MASTER_HEADING as FAITH_MASTER
+from ..faith import faith_blocks
+from ..faith import master_lines as faith_master_lines
 from ..food import speciality_line
 from ..formatting import settlement_report
 from ..glance import glance_line, glance_lines
@@ -56,6 +60,10 @@ DISTRICT = "district"
 WEATHER = "weather"
 
 WEATHER_KEY = "weather"
+
+FAITH = "faith"
+
+FAITH_KEY = "faith"
 
 LABELS = {
     Language.EN: {
@@ -449,6 +457,19 @@ def _weather_note(s: Settlement, language: Language, players: bool) -> Note:
     return Note(WEATHER_KEY, WEATHER, title, tuple(blocks), ("weather",))
 
 
+def _faith_note(s: Settlement, language: Language, players: bool) -> Note:
+    """The faith of the place; its secret and hook are for the game master."""
+    blocks = [
+        Block(label, tuple(text_line(line, bullet=False) for line in lines))
+        for label, lines in faith_blocks(s, language)
+    ]
+    if not players:
+        lines = tuple(text_line(line) for line in faith_master_lines(s, language))
+        blocks.append(Block(FAITH_MASTER[language].capitalize(), lines, True))
+    title = FAITH_HEADING[language].capitalize()
+    return Note(FAITH_KEY, FAITH, title, tuple(blocks), ("faith",))
+
+
 # The building types of a city profile that maps.lore has no noun for
 MORE_NOUNS = {
     "common_house": Noun(
@@ -558,6 +579,9 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
             continue
         if section.title == WEATHER_HEADING[language]:
             blocks.append(Block(section.title, (text_line(Ref(WEATHER_KEY)),)))
+            continue
+        if section.title == FAITH_HEADING[language]:
+            blocks.append(Block(section.title, (text_line(Ref(FAITH_KEY)),)))
             continue
         if section.title in own:
             continue
@@ -699,6 +723,8 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
     notes += [_around_note(s, i, language, players) for i in range(len(s.around))]
     if s.weather is not None:
         notes.append(_weather_note(s, language, players))
+    if s.faith is not None:
+        notes.append(_faith_note(s, language, players))
     back = _fact(lab["settlement"], Ref("settlement"))
     notes = [notes[0]] + [
         replace(n, blocks=(replace(n.blocks[0], lines=(back, *n.blocks[0].lines)), *n.blocks[1:]))
@@ -730,6 +756,11 @@ def note_heads(
         *(
             [(WEATHER_KEY, WEATHER, WEATHER_HEADING[language].capitalize())]
             if s.weather is not None
+            else []
+        ),
+        *(
+            [(FAITH_KEY, FAITH, FAITH_HEADING[language].capitalize())]
+            if s.faith is not None
             else []
         ),
     )

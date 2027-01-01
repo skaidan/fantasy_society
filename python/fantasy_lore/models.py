@@ -714,6 +714,45 @@ class Weather:
     adventure: LocalizedText
 
 
+@dataclass
+class HolyDay:
+    """A day the faith keeps: ``when`` names its season and ``festival`` is the key of the festival
+    of the sheet it falls on, empty for a day of its own."""
+
+    name: LocalizedText
+    season: str
+    when: LocalizedText
+    text: LocalizedText
+    festival: str = ""
+
+
+@dataclass
+class Faith:
+    """The faith of a settlement (see ``faith``): ``form`` is folk, organized, cult or heresy,
+    ``shape`` what it worships, ``law`` the key of the law of the sheet it forbids with, ``clergy``
+    the ids of the people who serve it and ``mood`` how it gets along with the people. ``secret``
+    and ``hook`` are for the game master."""
+
+    name: LocalizedText
+    form: str
+    shape: str
+    kind: LocalizedText
+    worshipped: LocalizedText
+    about: LocalizedText
+    tenets: list[LocalizedText]
+    forbids: LocalizedText
+    holy_days: list[HolyDay]
+    clergy_text: LocalizedText
+    mood: str
+    relations: LocalizedText
+    signs: list[LocalizedText]
+    others: list[LocalizedText]
+    secret: LocalizedText
+    hook: LocalizedText
+    law: str = ""
+    clergy: list[str] = field(default_factory=list)
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -804,6 +843,8 @@ class Settlement:
     around: list[AroundPlace] = field(default_factory=list)
     # What each season brings and what people do about it
     weather: Weather | None = None
+    # Its gods, holy days, clergy and how the people take them
+    faith: Faith | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

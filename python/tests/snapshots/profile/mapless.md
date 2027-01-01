@@ -434,6 +434,30 @@ tags: [settlement, villa]
   - What people do: Carters carry chains and a spare plank for the soft stretches.
   - With the leaves down, the Field of the Black Tide shows from the road.
 
+## FAITH
+
+- **The faith here:** The Old Courtesy. An organised faith of the spirits of the land.
+- **Worshipped:** The spirits of the ground, the water and the wind around Ad Traiectum
+- **What it is about:** Nothing is taken from the land without a word of leave and something left behind. It is less a creed than a long habit of politeness.
+
+### Tenets
+
+- Bury your quarrel before you bury your dead.
+- Knock before you cut.
+- Whoever shelters once is sheltered twice.
+- Give from the top of the sack, not the bottom.
+
+- **Forbidden:** The faith and the law agree here: “Nothing is bought or sold on the holy day.”
+
+### Holy days
+
+- The Day of the Apprentices (summer): Children choose an elder and wait on them all day. Afterwards there is stuffed maize griddle cakes on the table.
+- The Feast of Master Awl (autumn): Little boats of bark carry off the sorrows of the year.
+- The Jubilee of Debtors (winter): People sit with the sick and the lonely until morning.
+
+- **Clergy:** Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Brenna Ilmarek (pilgrim guide). They go bareheaded in every weather while serving. There is no wage at all; households feed them by turns.
+- **Faith and people:** Most people here mean what they say at their prayers, and the clergy are trusted with quarrels. Shops shut for the holy days without being told. Children play at holding rites, with great seriousness.
+
 ## NARRATIVE (LORE)
 
 Villa: Ad Traiectum
@@ -512,7 +536,7 @@ RUMOURS:\
 2\. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\
 3\. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.\
 2\. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.\
@@ -574,6 +598,11 @@ WEATHER LORE:
 
 - Omen: A spider that mends its web in the evening promises a fair morning.
 - Adventure in the worst season (spring): A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.
+
+SECRETS OF THE FAITH:
+
+- Secret: The sacred flame went out last winter and was relit with kitchen embers.
+- Hook: A thief has taken sanctuary and will come out for one person only. The notice “Who will take it? Order at the Feast of Master Awl” may be the way in.
 
 # Ad Traiectum (español)
 
@@ -1001,6 +1030,30 @@ WEATHER LORE:
   - Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
   - Sin hojas en los árboles, el Campo de la Marea Negra se deja ver desde el camino.
 
+## LA FE
+
+- **La fe del lugar:** La Vieja Cortesía. Una fe organizada de los espíritus de la tierra.
+- **A quién se venera:** Los espíritus del suelo, del agua y del viento que rodean Ad Traiectum
+- **De qué va:** No se toma nada de la tierra sin pedir permiso y dejar algo a cambio. Más que un credo es una larga costumbre de cortesía.
+
+### Preceptos
+
+- Entierra la riña antes que al muerto.
+- Llama antes de cortar.
+- Quien cobija una vez, dos veces es cobijado.
+- Da de lo alto del saco, no del fondo.
+
+- **Lo prohibido:** Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»
+
+### Días santos
+
+- El Día de los Aprendices (verano): Los niños eligen a una persona mayor y la atienden todo el día. Después se sirve tortas fritas rellenas de maíz.
+- La Fiesta del Maestro Lezna (otoño): Barquitas de corteza se llevan las penas del año.
+- El Jubileo de los Deudores (invierno): La gente acompaña a enfermos y solitarios hasta la mañana.
+
+- **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Brenna Ilmarek (guía de peregrinos). Mientras sirven van sin cubrirse, haga el tiempo que haga. No hay sueldo: las casas les dan de comer por turnos.
+- **La fe y la gente:** Aquí casi todos rezan de corazón, y se confían las riñas al clero. Las tiendas cierran en los días santos sin que nadie lo mande. Los niños juegan a celebrar ritos con mucha seriedad.
+
 ## RELATO (LORE)
 
 Villa: Ad Traiectum
@@ -1079,7 +1132,7 @@ RUMORES:\
 2\. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\
 3\. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.\
 2\. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.\
@@ -1141,3 +1194,8 @@ SABER DEL TIEMPO:
 
 - Presagio: La araña que remienda su tela al atardecer promete una mañana buena.
 - Aventura en la peor estación (primavera): En lo peor aparece una barca dada por perdida, navegando sin nadie al timón.
+
+SECRETOS DE LA FE:
+
+- Secreto: La llama sagrada se apagó el invierno pasado y se volvió a encender con brasas de cocina.
+- Gancho: Un ladrón se ha acogido a sagrado y solo saldrá ante una persona. El anuncio «¿Quién se anima? Orden en «La Fiesta del Maestro Lezna»» puede ser la puerta de entrada.

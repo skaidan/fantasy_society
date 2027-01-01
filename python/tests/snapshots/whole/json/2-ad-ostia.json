@@ -4693,6 +4693,148 @@
       "es": "Por el agua baja un mensaje en una vasija lacrada que pide ayuda desde un sitio al que no lleva ningún camino."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Romian Beliefs",
+      "es": "Romian Beliefs"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "Lepidus, The Teal Antelope and the spirits of the land",
+      "es": "Lepidus, The Teal Antelope y los espíritus de la tierra"
+    },
+    "about": {
+      "en": "Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.",
+      "es": "Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar."
+    },
+    "tenets": [
+      {
+        "en": "Do not foul the water your neighbour drinks downstream.",
+        "es": "No ensucies el agua que bebe tu vecino río abajo."
+      },
+      {
+        "en": "Leave the last fruit on the branch.",
+        "es": "Deja en la rama el último fruto."
+      },
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "Pay what you owe before you pray for more.",
+        "es": "Paga lo que debes antes de pedir más."
+      }
+    ],
+    "forbids": {
+      "en": "It forbids selling what was given as alms.",
+      "es": "Prohíbe vender lo recibido de limosna."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of the Founders",
+          "es": "El Día de los Fundadores"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Coins go into a bowl with a cloth over it, so no gift can be compared. Afterwards there is trout dumplings from the steam pot on the table.",
+          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después se sirve albóndigas de trucha al vapor."
+        },
+        "festival": "founders_day"
+      },
+      {
+        "name": {
+          "en": "The Day of Mending",
+          "es": "El Día del Remiendo"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "They wait in the dark for the first star and greet it together.",
+          "es": "Esperan a oscuras la primera estrella y la saludan a la vez."
+        }
+      },
+      {
+        "name": {
+          "en": "The Silver Run",
+          "es": "La Carrera de Plata"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year.",
+          "es": "Barquitas de corteza se llevan las penas del año."
+        },
+        "festival": "fish_run"
+      },
+      {
+        "name": {
+          "en": "The Day of Boats Come Home",
+          "es": "El Día de las Barcas que Vuelven"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Whoever was wronged this year may ask for redress before all, and be heard out.",
+          "es": "Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Zandrine Beslund (prelate). On great days the vestments are heavy with stitched thread that took years to finish. They draw a stipend from the treasury of the faith, larger the higher the rank.",
+      "es": "La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirven aquí: Zandrine Beslund (prelada). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Half the people want the rites as they were and half as they are now, and they sit apart.",
+      "es": "Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados."
+    },
+    "signs": [
+      {
+        "en": "Some greet with the old blessing and some pointedly do not.",
+        "es": "Unos saludan con la bendición antigua y otros, adrede, no."
+      }
+    ],
+    "others": [
+      {
+        "en": "A fashionable circle of the well-off consults a sleeper who talks. They meet at Isarn's Sanctuary.",
+        "es": "Un círculo de gente pudiente, muy de moda, consulta a una durmiente que habla. Se reúnen en el Santuario de Isarn."
+      },
+      {
+        "en": "Those of the Closed Book keep one holy text that none of them has opened. They meet in the back room of a private house.",
+        "es": "Los del Libro Cerrado custodian un texto santo que ninguno ha abierto. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "Zandrine Beslund secretly keeps the rites of an older faith after the others leave.",
+      "es": "Zandrine Beslund celebra a escondidas los ritos de una fe anterior cuando los demás se van."
+    },
+    "hook": {
+      "en": "Two groups mean to hold the same rite in the same place at the same hour. The old tale about Altar of the Gentle Lantern gives a clue.",
+      "es": "Dos grupos piensan celebrar el mismo rito en el mismo sitio a la misma hora. La vieja historia sobre Altar de la Linterna Suave da una pista."
+    },
+    "clergy": [
+      "zandrine-beslund"
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

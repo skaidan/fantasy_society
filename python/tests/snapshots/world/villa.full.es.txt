@@ -412,6 +412,26 @@ EL TIEMPO DEL AÑO
       Peligro (temporal): Un temporal helador arranca paja y postigos y encierra a todos en casa.
       Estas son las semanas del Día de los Libros Abiertos, y nadie hace planes sin mirar antes al cielo.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: Colonese Religion. Una fe organizada de muchos dioses.
+    A quién se venera: Flavia, The Pure, a la cabeza de muchos dioses
+    De qué va: Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo.
+    Preceptos:
+    - Planta uno por cada uno que derribes.
+    - El último pan es el que se parte.
+    - Cada oficio tiene arriba quien le ayude.
+    - A los viejos hay que preguntarles, no solo darles de comer.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «No se puede trabajar a martillo mientras suena la campana del templo.»
+    Días santos:
+    - La Bendición de los Caminos (primavera): Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero. Después se sirve paté de jabalí al estilo de Vigdiszar.
+    - La Noche de los Nombres (otoño): Nadie habla desde la primera luz hasta la comida del mediodía.
+    - El Día de los Libros Abiertos (invierno): La gente acompaña a enfermos y solitarios hasta la mañana.
+    Clero: Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirven aquí: Lavenne Tirdorn (custodia). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Viven sobre todo de las ofrendas de viajeros, que suben y bajan con el camino.
+    La fe y la gente: Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados. Unos saludan con la bendición antigua y otros, adrede, no.
+    Otras creencias:
+    - Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Arboleda de Extramuros.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -490,7 +510,7 @@ RUMORES:
 2. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.
 3. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.
 3. Derric Zordell dirige El Cincel Blanco con un solo objetivo: recuperar la simpatía de la gente tras un escándalo de mala obra. Actúa subiendo de categoría a sus favoritos antes de que lo merezcan. El forastero es un agente de un gremio de otra población, en busca de un socio o de una víctima. El Cincel Blanco debe decidir antes de la próxima feria, y una mala respuesta le abriría las puertas.
@@ -546,5 +566,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Una cosecha abundante de bayas rojas anuncia un año duro.
 - Aventura en la peor estación (invierno): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
+
+SECRETOS DE LA FE:
+- Secreto: El suelo de la casa de oración nunca fue donado: la escritura nombra a otro dueño.
+- Gancho: Lavenne Tirdorn quiere escolta para una reunión de la que nadie debe enterarse. Quien responda al anuncio «Precio por la bestia de la fuente sin agua» se topará con ello.
 
 ==========================================================================================

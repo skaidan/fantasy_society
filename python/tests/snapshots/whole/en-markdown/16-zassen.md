@@ -496,6 +496,30 @@ tags: [settlement, villa]
   - What people do: Several households gather under one roof to save fuel.
   - This is the easiest time of year to reach the Den of the Black Tide.
 
+## FAITH
+
+- **The faith here:** Serpents Spirits. A folk faith of the spirits of the land.
+- **Worshipped:** The spirits of the ground, the water and the wind around Zassen
+- **What it is about:** The harvest is a loan from the spirits of the fields and woods. What is not returned to them in due time is taken back with interest.
+
+### Tenets
+
+- The old are to be asked, not only fed.
+- Ask once; heaven is not deaf.
+- Whatever the sea lends, she asks back; be ready.
+- Plant one for every one you fell.
+
+- **Forbidden:** The faith and the law agree here: “No work with a hammer may be done while the temple bell is sounding.”
+
+### Holy days
+
+- The Blessing of the Boats (spring): No one speaks from first light until the noon meal. Afterwards there is marinated potted paste of lamb on the table.
+- The Night of Names (autumn): Clothes are patched in company, and the best patch is praised.
+- The Shared Loaf (winter): A few keep watch all night so that the flame does not fail.
+
+- **Clergy:** Decisions are taken by the one who serves and a bench of three elders. Serving here: Senna Gerrane (keeper of the old stones). A string of small things from the land hangs at the neck: a seed, a shell, a pierced stone. There is no wage at all; households feed them by turns.
+- **Faith and people:** The faith is part of the day like bread: nobody remarks on it, and nobody skips it. Children play at holding rites, with great seriousness.
+
 ## NARRATIVE (LORE)
 
 Villa: Zassen
@@ -582,7 +606,7 @@ RUMOURS:\
 2\. Strangers from Runjord have been asking too many questions about who keeps the roads.\
 3\. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.\
 2\. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.\
@@ -641,6 +665,11 @@ WEATHER LORE:
 
 - Omen: A winter fox seen at noon is said to mean the thaw will be late.
 - Adventure in the worst season (spring): The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.
+
+SECRETS OF THE FAITH:
+
+- Secret: The famous miracle of the weeping stone is a cracked pipe.
+- Hook: Senna Gerrane asks for someone to find out who has been sending threats. There is a faction with its eye on it: the Followers of the Cracked Staff.
 
 ## Nearby towns in this world
 

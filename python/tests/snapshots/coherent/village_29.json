@@ -1905,6 +1905,109 @@
       "es": "La gente dice que la estación se ha torcido, y resulta que han dejado de hacer a escondidas una vieja ofrenda."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Round of Names",
+      "es": "La Ronda de los Nombres"
+    },
+    "form": "folk",
+    "shape": "pantheon",
+    "kind": {
+      "en": "A folk faith of many gods",
+      "es": "Una fe popular de muchos dioses"
+    },
+    "worshipped": {
+      "en": "A household of gods led by Oluna, the one who waits at the door",
+      "es": "Una familia de dioses que encabeza Oluna, quien aguarda en el umbral"
+    },
+    "about": {
+      "en": "Its gods quarrel and make peace like any family, and the faithful read their own troubles in those stories. Balance matters more than devotion.",
+      "es": "Sus dioses riñen y hacen las paces como cualquier familia, y los fieles leen sus propios apuros en esas historias. El equilibrio importa más que el fervor."
+    },
+    "tenets": [
+      {
+        "en": "The first cup is for whoever is not here.",
+        "es": "El primer vaso es para quien no está."
+      },
+      {
+        "en": "Whoever shelters once is sheltered twice.",
+        "es": "Quien cobija una vez, dos veces es cobijado."
+      },
+      {
+        "en": "A promise made tired is still a promise.",
+        "es": "La promesa hecha con cansancio sigue siendo promesa."
+      }
+    ],
+    "forbids": {
+      "en": "It forbids marrying on a day of mourning.",
+      "es": "Prohíbe casarse en día de duelo."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The First Furrow",
+          "es": "El Primer Surco"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "From dawn to dusk the faithful take only water. The fast is broken with marinated potted paste of oxtail.",
+          "es": "Del alba al ocaso los fieles solo toman agua. El ayuno se rompe con paté adobado de rabo de buey."
+        },
+        "festival": "plough_first"
+      },
+      {
+        "name": {
+          "en": "The Turning of the Sky",
+          "es": "La Vuelta del Cielo"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Old tools are laid down to be blessed or, if past mending, thanked and buried.",
+          "es": "Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "One person does all of it: rites, burials, advice and the sweeping. Serving here: Berald Isenmond (acolyte of the altar). They are known by a short cape and a lamp token on the chest. An endowment of fields and rents keeps them, and the accounts are a sore point.",
+      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Berald Isenmond (acólito del altar). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Old and young do not agree on what the faith asks, and meals have suffered for it.",
+      "es": "Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado."
+    },
+    "signs": [
+      {
+        "en": "A painted word on a wall has been scrubbed off and painted again.",
+        "es": "Una palabra pintada en un muro se ha borrado y se ha vuelto a pintar."
+      }
+    ],
+    "others": [
+      {
+        "en": "Charcoal burners honour a horned shadow they prefer not to describe. They meet at the Shrine of Crows.",
+        "es": "Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Ermita de los Cuervos."
+      }
+    ],
+    "secret": {
+      "en": "The relic honoured on holy days is a sheep bone, and one keeper knows it.",
+      "es": "La reliquia que se venera en los días santos es un hueso de oveja, y alguien que la guarda lo sabe."
+    },
+    "hook": {
+      "en": "Bones have turned up where a new wall was to go, and two faiths claim them. Some link it to the tale told about the Tall Maple.",
+      "es": "Han salido huesos donde iba un muro nuevo, y dos fes los reclaman. Hay quien lo une a lo que se cuenta del Arce Alto."
+    },
+    "clergy": [
+      "berald-isenmond"
+    ]
+  },
   "details": {
     "adversities": [
       "Plague - Disease outbreak (Minor)",

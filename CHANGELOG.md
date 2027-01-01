@@ -16,6 +16,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
+- Every settlement has a faith: its tenets, holy days tied to the festivals, clergy, how it gets along with the people and other faiths, with a secret and a hook for the game master ([docs/FAITH.md](docs/FAITH.md)) (#?)
 - A "Weather through the year" / "El tiempo del año" section: what each season brings here (sky, land, what people do, one or two hazards and ties to festivals, food, trade, places around and notices), from the biome, temperature, water, height and, new in the city profile, the map's precipitation (`world.precipitation`); an omen and an adventure for the game master ([docs/WEATHER.md](docs/WEATHER.md)) (#117)
 - An "Around the town" / "Alrededores" section: 4 to 8 lairs, ruins, shrines, haunted spots and other places within a day's travel, with their danger and, for the game master only, a secret; in an Azgaar world the map's markers and battles come first, carried in the city profile's `world.around` ([docs/AROUND.md](docs/AROUND.md)) (#116)
 - A "Notice board" / "Tablón de anuncios" section: 4 to 8 jobs, bounties, requests and odd notices as they are posted, with who posted them, a reward in the local money and, for the game master only, what is behind some of them ([docs/NOTICE_BOARD.md](docs/NOTICE_BOARD.md)); in the HTML report the notices are small cards (#115)

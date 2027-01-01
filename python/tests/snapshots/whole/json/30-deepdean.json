@@ -2522,6 +2522,109 @@
       "es": "Quien lee el tiempo en Deepdean ha anunciado un desastre, y alguien paga para que cambie el pronóstico."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Angshire Spirits",
+      "es": "Angshire Spirits"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "The spirits of the ground, the water and the wind around Deepdean",
+      "es": "Los espíritus del suelo, del agua y del viento que rodean Deepdean"
+    },
+    "about": {
+      "en": "Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.",
+      "es": "Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar."
+    },
+    "tenets": [
+      {
+        "en": "The clean hand is the one that shows its work.",
+        "es": "Mano limpia es la que enseña su faena."
+      },
+      {
+        "en": "Say it to the face or do not say it.",
+        "es": "Dilo a la cara o no lo digas."
+      },
+      {
+        "en": "Pay what you owe before you pray for more.",
+        "es": "Paga lo que debes antes de pedir más."
+      }
+    ],
+    "forbids": {
+      "en": "It forbids mocking anyone at their prayers, whatever they pray to.",
+      "es": "Prohíbe burlarse de quien reza, rece a lo que rece."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Empty Hands",
+          "es": "El Día de las Manos Vacías"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Each household skips one meal and gives it away. The fast is broken with potted paste of sardine from the crock.",
+          "es": "Cada casa se salta una comida y la regala. El ayuno se rompe con paté de sardina de tinaja."
+        }
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year.",
+          "es": "Barquitas de corteza se llevan las penas del año."
+        },
+        "festival": "names_dead"
+      }
+    ],
+    "clergy_text": {
+      "en": "One person does all of it: rites, burials, advice and the sweeping. Serving here: Joro Kendmoor (deacon). Their one mark is a sash, taken off for ordinary work. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
+      "es": "Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirven aquí: Joro Kendmoor (diácono). Su única señal es una faja, que se quitan para el trabajo diario. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Old and young do not agree on what the faith asks, and meals have suffered for it.",
+      "es": "Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado."
+    },
+    "signs": [
+      {
+        "en": "Some greet with the old blessing and some pointedly do not.",
+        "es": "Unos saludan con la bendición antigua y otros, adrede, no."
+      }
+    ],
+    "others": [
+      {
+        "en": "Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.",
+        "es": "Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "Letters from higher in the faith order the house closed, and they have not been opened in public.",
+      "es": "Unas cartas de más arriba ordenan cerrar la casa, y no se han leído en público."
+    },
+    "hook": {
+      "en": "Joro Kendmoor needs a witness from outside for something found in a wall. The old tale about the Sharp Loom gives a clue.",
+      "es": "Joro Kendmoor necesita un testigo de fuera para algo hallado en una pared. La vieja historia sobre el Telar Afilado da una pista."
+    },
+    "clergy": [
+      "joro-kendmoor"
+    ]
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Catastrophic)",

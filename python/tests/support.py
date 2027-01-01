@@ -204,6 +204,8 @@ def hide_festival_secrets(data):
         place.pop("note", None)
     for key in ("omen", "adventure", "worst"):  # nor the omen and the adventure
         data.get("weather", {}).pop(key, None)
+    for key in ("secret", "hook"):  # nor what the faith keeps quiet
+        data.get("faith", {}).pop(key, None)
     if "laws" in data:  # nor who is bought
         data["laws"]["practice"] = [n for n in data["laws"]["practice"] if not n.get("secret")]
 

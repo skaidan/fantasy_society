@@ -2091,6 +2091,128 @@
       "es": "La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Redwald Deities",
+      "es": "Redwald Deities"
+    },
+    "form": "organized",
+    "shape": "pantheon",
+    "kind": {
+      "en": "An organised faith of many gods",
+      "es": "Una fe organizada de muchos dioses"
+    },
+    "worshipped": {
+      "en": "Offa, The Friendly, first among many gods",
+      "es": "Offa, The Friendly, a la cabeza de muchos dioses"
+    },
+    "about": {
+      "en": "It welcomes a new god with little fuss, provided the old ones are still fed. The faith is mostly a calendar of whom to thank and when.",
+      "es": "Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo."
+    },
+    "tenets": [
+      {
+        "en": "Nothing sworn in anger holds.",
+        "es": "Nada jurado con rabia obliga."
+      },
+      {
+        "en": "Teach what you know to one who cannot pay.",
+        "es": "Enseña lo que sabes a uno que no pueda pagarlo."
+      },
+      {
+        "en": "Plant one for every one you fell.",
+        "es": "Planta uno por cada uno que derribes."
+      }
+    ],
+    "forbids": {
+      "en": "It forbids starting a journey without greeting the threshold.",
+      "es": "Prohíbe salir de viaje sin saludar al umbral."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Silver Run",
+          "es": "La Carrera de Plata"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Bells, hammers and handmills all stay still for the day. Afterwards there is braised smoked fish chowder on the table.",
+          "es": "Campanas, martillos y molinillos descansan todo el día. Después se sirve cazuela guisada de pescado ahumado."
+        },
+        "festival": "fish_run"
+      },
+      {
+        "name": {
+          "en": "The Turning of the Sky",
+          "es": "La Vuelta del Cielo"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "People sit with the sick and the lonely until morning.",
+          "es": "La gente acompaña a enfermos y solitarios hasta la mañana."
+        }
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Coins go into a bowl with a cloth over it, so no gift can be compared.",
+          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The office passes to whoever the last one taught, if the village agrees. Serving here: Ontara Prugren (steward). They are known by a short cape and a lamp token on the chest. An endowment of fields and rents keeps them, and the accounts are a sore point.",
+      "es": "El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirven aquí: Ontara Prugren (mayordoma). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Half the people want the rites as they were and half as they are now, and they sit apart.",
+      "es": "Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados."
+    },
+    "signs": [
+      {
+        "en": "Burials have become the place where the argument starts again.",
+        "es": "Los entierros se han vuelto el sitio donde la discusión vuelve a empezar."
+      },
+      {
+        "en": "A painted word on a wall has been scrubbed off and painted again.",
+        "es": "Una palabra pintada en un muro se ha borrado y se ha vuelto a pintar."
+      }
+    ],
+    "others": [
+      {
+        "en": "Charcoal burners honour a horned shadow they prefer not to describe. They meet at the Shrine of Crows.",
+        "es": "Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Ermita de los Cuervos."
+      }
+    ],
+    "secret": {
+      "en": "The founding vow included a yearly payment that has not been made in decades.",
+      "es": "El voto fundacional incluía un pago anual que lleva décadas sin hacerse."
+    },
+    "hook": {
+      "en": "Ontara Prugren has named no successor and three people are behaving oddly. Some link it to the tale told about the Silent Horseshoe.",
+      "es": "Ontara Prugren no ha nombrado sucesor y tres personas se comportan de forma rara. Hay quien lo une a lo que se cuenta de la Herradura Silenciosa."
+    },
+    "clergy": [
+      "ontara-prugren"
+    ]
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

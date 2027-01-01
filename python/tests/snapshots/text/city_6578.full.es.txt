@@ -519,6 +519,28 @@ EL TIEMPO DEL AÑO
       Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas.
       Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Senda de Olrin. Una fe organizada de los antepasados.
+    A quién se venera: Los muertos de Nethfork, nombrados uno a uno
+    De qué va: Cada casa guarda una balda para quienes vinieron antes, y se les cuentan las novedades. Las grandes decisiones esperan una noche por si contestan.
+    Preceptos:
+    - Lo hallado se guarda un año para su dueño.
+    - Un peso justo es una oración corta.
+    - Enseña lo que sabes a uno que no pueda pagarlo.
+    - Quien cobija una vez, dos veces es cobijado.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Está prohibido vender amuletos a la vista de la puerta del templo.»
+    Días santos:
+    - El Día de la Disputa (primavera): Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos. Después se sirve pasta para untar agria de requesón.
+    - La Noche de los Nombres (verano): Se leen los nombres de los muertos del año, con una pausa tras cada uno.
+    - Los Talleres Abiertos (otoño): Lo sagrado se lleva de puerta en puerta y cada casa lo toca.
+    - El Ajuste de Cuentas (invierno): Nadie habla desde la primera luz hasta la comida del mediodía.
+    Clero: Cada distrito tiene su casa de oración y su genio, y el cabildo intenta que canten igual. Sirven aquí: Drumil Armoor (guardián del santuario). Para los ritos visten una túnica sin teñir con un cordón de color. Cobran en especie: huevos, leña y una parte del horno.
+    La fe y la gente: Aquí casi todos rezan de corazón, y se confían las riñas al clero. El escalón de la casa de oración está hundido de tanto pisarlo y se barre a diario. En público, la fe tiene quien la defienda: la Lámpara Fiel.
+    Otras creencias:
+    - Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en el distrito de Barrio de artesanos.
+    - Unos observadores del cielo llevan la cuenta de las estrellas y leen en ella la suerte. Se reúnen en la Ermita de San Nadie.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Nethfork
@@ -631,7 +653,7 @@ RUMORES:
 4. Cada domingo Telvira Granmere, que dirige La Sociedad del Juego de Pies, envía a Kirsel Lanbrek una cesta de fruta, y la cesta vuelve vacía.
 5. Todos los miembros de la Orden de la Alacena Vacía llevaron ayer una cinta gris al templo, y los acreedores de los primeros bancos palidecieron.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. Un oficial que fue despedido las termina en secreto, porque el trabajo era diseño suyo y quiere verlo concluido. No pretende robar y firmaría la obra si se lo permitiesen. El taller quizá lo contrate si se le explica el asunto.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 3. Una sociedad secreta de eruditos usa la petición como señal, para concertar reuniones entre las estanterías. El libro es una palabra clave. Los bibliotecarios no forman parte de ella, y uno ha empezado a escuchar a escondidas. La sociedad solo quiere que la dejen en paz.
@@ -696,5 +718,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Se cree que las hormigas que suben con sus crías saben que viene una crecida.
 - Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
+
+SECRETOS DE LA FE:
+- Secreto: A una familia se le ha pagado siempre por hacer de señal del cielo.
+- Gancho: Alguien tiene que traer de lejos una llama bendita sin dejar que se apague. También anda metiendo mano: la Lámpara Fiel.
 
 ==========================================================================================

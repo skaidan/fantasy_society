@@ -379,6 +379,23 @@ EL TIEMPO DEL AÑO
       Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. La tierra descansa, y el único verde es el de las tapias viejas.
       Qué hace la gente: Se embrean redes y se remiendan velas mientras la mar no es de fiar.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: Colonese Religion. Una fe organizada de un solo dios.
+    A quién se venera: Flavia, The Pure
+    De qué va: Sostiene que un solo dios hizo el mundo y sigue llevando sus cuentas. Una buena vida es la que puede contarse en voz alta sin vergüenza.
+    Preceptos:
+    - Da de lo alto del saco, no del fondo.
+    - A los viejos hay que preguntarles, no solo darles de comer.
+    - A quien pregunta el camino se le debe el verdadero.
+    - Primero quien está a tu lado, después tu pellejo.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.»
+    Días santos:
+    - La Fiesta de los Nombres Nuevos (primavera): La marcha acaba en el agua, a la que se entrega un poco de pan. Después se sirve asado de chirivías a la sal.
+    - El Ajuste de Cuentas (verano): Unos pocos velan toda la noche para que no falte la llama.
+    Clero: Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirven aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso.
+    La fe y la gente: La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. La gente toca el marco de la puerta y murmura antes de salir. Las tiendas cierran en los días santos sin que nadie lo mande.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente
@@ -452,7 +469,7 @@ RUMORES:
 2. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.
 3. Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
 2. Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla.
 3. No es un edificio sino una tumba para alguien que aún vive: Lenvira Ferrovik quiere dejar arreglado el asunto de su propia memoria y de algo que desea y no dice. El cantero ha jurado callar y bebe más que antes.
@@ -498,5 +515,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Si el gato se lava detrás de las dos orejas, se da por seguro que vendrá mal tiempo.
 - Aventura en la peor estación (primavera): Dos vecinos reclaman el único almacén resguardado, y por la mañana uno de ellos ha desaparecido.
+
+SECRETOS DE LA FE:
+- Secreto: Ibarr Verdolan nunca recibió las órdenes como es debido: la carta de nombramiento es falsa.
+- Gancho: Un forastero asegura ser la figura santa que vuelve, y come estupendamente. Quien responda al anuncio «Razón dentro: orden en «El Recuerdo de los Caídos»» se topará con ello.
 
 ==========================================================================================

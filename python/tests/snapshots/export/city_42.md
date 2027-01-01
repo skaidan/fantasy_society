@@ -570,6 +570,36 @@ tags: [settlement, city]
   - Dull, damp days follow one another, with more drizzle than anything worse. The land rests, and the only green is what grows on old walls.
   - What people do: Spinning and mending bring people together in the evenings.
 
+## FAITH
+
+- **The faith here:** The Keeping of Lulun. An organised faith of two powers.
+- **Worshipped:** Lulun, the mender of what breaks, and Doveth, who undoes what Lulun does
+- **What it is about:** Its followers choose a side anew every morning, by what they do. Nobody is counted lost until the last evening.
+
+### Tenets
+
+- Every day has its debtor and its lender.
+- A crowd is made of people; greet one.
+- Thank first and complain after.
+- The last loaf is the one you divide.
+- Do the dull work as if someone were watching.
+
+- **Forbidden:** It forbids leaving the dead unwashed overnight.
+
+### Holy days
+
+- The Day of Petitions (spring): A slow walk goes once around the edges of Fernminster, stopping at every way in. Afterwards there is Fernminster mushroom fritters on the table.
+- The Day of the First Mushroom (autumn): Quarrelling neighbours are seated together and may not rise until served.
+- The Shared Loaf (winter): They wait in the dark for the first star and greet it together.
+
+- **Clergy:** The chapter has a senior voice, a treasurer and a good many people waiting for either post. Serving here: Gavrina Gorsel (treasurer). On great days the vestments are heavy with stitched thread that took years to finish. They draw a stipend from the treasury of the faith, larger the higher the rank.
+- **Faith and people:** Most people here mean what they say at their prayers, and the clergy are trusted with quarrels. People touch the doorframe and murmur before setting out. In public, the faith has a champion: the Old Door.
+
+### Other faiths
+
+- Scholars meet to honour Doubt, with a candle and rather too much wine. They meet in the district of Temple Quarter.
+- Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet in the back room of a private house.
+
 ## NARRATIVE (LORE)
 
 City: Fernminster
@@ -688,7 +718,7 @@ RUMOURS:\
 4\. Ennelle Prugarn gives way to Carvel Yensel on every narrow path, even on days when Carvel Yensel is plainly in the wrong.\
 5\. Dalmar Talkell has stopped buying new clothes, and wears the same patched coat everywhere.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. She is a former courier who has lost her post and now sells information to those who pay, collecting road news in return for tips on the best route. She is shrewd and kindly and has begun to be noticed by a band of outlaws who think she is a spy.\
 2\. A girl who cannot pay for treatment takes the coins to buy medicine for a sick brother, and believes the bowl is an offering left for the poor. It is meant to pay the healer. The healer sees and says nothing. A discreet friend could help the girl.\
@@ -764,3 +794,8 @@ WEATHER LORE:
 
 - Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
 - Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
+
+SECRETS OF THE FAITH:
+
+- Secret: The founding vow included a yearly payment that has not been made in decades.
+- Hook: A thief has taken sanctuary and will come out for one person only. The old tale about Temple of the Forgotten Lantern gives a clue.

@@ -3244,6 +3244,124 @@
       "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Serpents Spirits",
+      "es": "Serpents Spirits"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "The spirits of the ground, the water and the wind around Zassen",
+      "es": "Los espíritus del suelo, del agua y del viento que rodean Zassen"
+    },
+    "about": {
+      "en": "The harvest is a loan from the spirits of the fields and woods. What is not returned to them in due time is taken back with interest.",
+      "es": "La cosecha es un préstamo de los espíritus del campo y del bosque. Lo que no se les devuelve a tiempo lo cobran con intereses."
+    },
+    "tenets": [
+      {
+        "en": "The old are to be asked, not only fed.",
+        "es": "A los viejos hay que preguntarles, no solo darles de comer."
+      },
+      {
+        "en": "Ask once; heaven is not deaf.",
+        "es": "Pide una vez, que el cielo no es sordo."
+      },
+      {
+        "en": "Whatever the sea lends, she asks back; be ready.",
+        "es": "Lo que presta el mar lo reclama: estate a punto."
+      },
+      {
+        "en": "Plant one for every one you fell.",
+        "es": "Planta uno por cada uno que derribes."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No work with a hammer may be done while the temple bell is sounding.”",
+      "es": "Aquí la fe y la ley van de la mano: «No se puede trabajar a martillo mientras suena la campana del templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Blessing of the Boats",
+          "es": "La Bendición de las Barcas"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "No one speaks from first light until the noon meal. Afterwards there is marinated potted paste of lamb on the table.",
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía. Después se sirve paté adobado de cordero."
+        },
+        "festival": "boats_blessing"
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Clothes are patched in company, and the best patch is praised.",
+          "es": "Se remienda ropa en compañía y se alaba el mejor zurcido."
+        }
+      },
+      {
+        "name": {
+          "en": "The Shared Loaf",
+          "es": "El Pan Partido"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "A few keep watch all night so that the flame does not fail.",
+          "es": "Unos pocos velan toda la noche para que no falte la llama."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Decisions are taken by the one who serves and a bench of three elders. Serving here: Senna Gerrane (keeper of the old stones). A string of small things from the land hangs at the neck: a seed, a shell, a pierced stone. There is no wage at all; households feed them by turns.",
+      "es": "Decide quien sirve junto con un banco de tres ancianos. Sirven aquí: Senna Gerrane (guardiana de las piedras antiguas). Del cuello cuelgan cosillas de la tierra: una semilla, una concha, una piedra agujereada. No hay sueldo: las casas les dan de comer por turnos."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "The faith is part of the day like bread: nobody remarks on it, and nobody skips it.",
+      "es": "La fe forma parte del día como el pan: nadie la comenta y nadie se la salta."
+    },
+    "signs": [
+      {
+        "en": "Children play at holding rites, with great seriousness.",
+        "es": "Los niños juegan a celebrar ritos con mucha seriedad."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "The famous miracle of the weeping stone is a cracked pipe.",
+      "es": "El famoso milagro de la piedra que llora es una cañería rajada."
+    },
+    "hook": {
+      "en": "Senna Gerrane asks for someone to find out who has been sending threats. There is a faction with its eye on it: the Followers of the Cracked Staff.",
+      "es": "Senna Gerrane pide que alguien averigüe quién envía amenazas. Hay una facción pendiente del asunto: los Seguidores del Bastón Agrietado."
+    },
+    "law": "no_work_with_a_hammer_may_be_done_while_the_temp",
+    "clergy": [
+      "senna-gerrane"
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Villa: Zassen\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nZassen is part of the Blesian Empire. It sits in Osshishass County, and the land around it is temperate deciduous forest. Its people belong to the Aj'Snaga culture, and the faith here is Serpents Spirits. Blesia is on good terms with Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi. The nearest places are Lal'raz (110 km to the south-east, by road), Ad Ostia (312 km to the south-east) and Castrum Decimum (406 km to the south-east). The place bears arms blazoned or, an orle vert, a flamberge gules. Zassen is a name that means \"new bay\".\n\nNo wall closes the place in. There is no map of its streets and buildings, so the storyteller shapes them.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Poor\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Baker, Armor Smith, Butcher, Carpenter, Tailor, Alchemist, Leatherworker, Stables, Potter, Bank, Inn, Mason, Weaver, Tinker\nServices: Banking\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nVisitors will hear of The Careful Seal, a bank. The oldest customers have their own chair with a plaque, and no one else sits in it. The founder started with a single purse and a reputation for returning more than was lent, and the first ledger still lies open on the counter.\n\nA tinker's workshop is called The Patient Spindle. Offcuts of fabric, leather, wood and metal are kept in separate baskets, and nothing ever seems to be thrown away. The shop's most gifted newcomer is said to have left after one day, saying there was nothing more to learn, and has not been heard from since.\n\nThe Nine Stars, a sacred site, deserves a mention. Coins of every age are pressed into a crack that has been widened by the years into a smile. Whoever tries to count the pebbles at the base gets a different number every time, and the keeper says that this is the honest answer. Its keepers follow Serpents Spirits.\n\nPEOPLE:\nIrsenne Bolverin has seen 42 winters, and counts among the rulers of Zassen as an oligarch. She was born into the Bolverin family, merchants, and lives with her sister. One learns quickly that she keeps a plain wooden chair in the best room, \"to remember where all this began\". Sooner or later, she intends to go where the roads run out, and a little further.\n\nOrsela Bolverin, a woman in her early forties, helps to govern Zassen as a magnate. Everyone who deals with her learns that she keeps a small stone that \"knows when it will rain\" and consults it solemnly. She would like nothing better than to be known as somebody whose word is better than a contract. She is the sister of Irsenne Bolverin, who heads the Bolverin family.\n\nIt is worth asking after Sorrel Verdell, a woman in her early fifties, who has a say in how Zassen is governed, as a patrician. She wants to walk through the whole place unrecognised for one afternoon. She belongs to the Verdell family, merchants, and keeps a household with a 30-year-old daughter. She is the sort who keeps the best room for guests who never come.\n\nHere lives Basko Zildar, 42, who is the captain of the guard, in charge of keeping order in Zassen. He lives in hope of being able to make a habit of an evening walk and keep it up. It is said of him that he sets the day's work out in pebbles and moves them as the hours pass. He lives with his wife and three children, as part of the Zildar family, craftsfolk.\n\nAt 74, Senna Gerrane tends The Nine Stars and leads the worship there. She comes from the Gerrane family, common folk, and shares a home with her husband and a 33-year-old daughter. She dreams of the day she can make a gift worth more than her wage. Those who meet her notice that she sighs at the end of every tale, as though it were the last.\n\nGorella Zildar is the money changer of The Careful Seal. She is a woman in her late forties. She is the wife of Basko Zildar, who heads the Zildar family. She treats a regular customer as a friend and an occasional one as a mystery. She means to offer a gift to a neighbour on the very day it is needed.\n\nFiora Gunmark (66) runs The Patient Spindle as a knife grinder. What she wants most is to be a favourite stop on the road of every traveller. Her people, the Gunmark family, are merchants. At home she has a 26-year-old daughter. The first thing you notice is that she chalks a mark on every beam she approves.\n\nAmong those who matter here is Evanne Zormier, 55, who holds no title in Zassen, but as a street preacher is the one people listen to. There is one thing to know: she rings the bell by hand, and counts the strokes under her breath. She keeps her home with her husband, her father and a 23-year-old daughter. The Zormier family are common folk. She longs to find where the echo comes from in the long cave.\n\nNorvane Isennor is a woman in her late forties, and holds no rank in Zassen, but as an old beggar is heeded all the same. She has made up her mind to make a gift that is useful for twenty years. It is hard to miss that she carries a plumb line and checks the walls of every house she enters. She is one of the Isennor family, people of little means. She lives with two daughters.\n\nAlenne Melgarn wears no title in Zassen, yet as a disgraced priest speaks for many, and is 67 years old. She shares a roof with her husband, her mother and a 31-year-old son: the Melgarn family, people of little means. Nobody doubts that she hoards bottle stoppers, bone buttons and odd gloves. She is looking for a way to carry a blessing to the furthest farm and back before dark.\n\nFACTIONS:\nThe Motley Company is a company of players. At its head is Fiora Gunmark, a knife grinder. It is heard now and then, and seldom obeyed. It wants to claim a field at the edge of the place for the summer plays. The Daybreak Circle promised The Motley Company a favour in return for a loan, and the day to pay is near. Gorella Zildar spent a week in the cells rather than say where a member of The Motley Company was. The Motley Company and The Sisters of the Open Door still dispute which of them rightly owns a banner.\n\nThe Daybreak Circle is a party of reformers, led by Alenne Melgarn, a disgraced priest. It can count on Sorrel Verdell, Gorella Zildar and Orsela Bolverin. Its people are working to replace the old custom of judging by favour with written rules. It cannot be left out, though it does not take the lead.\n\nThe Sisters of the Open Door answers to Norvane Isennor, an old beggar. It is a circle of widows. It numbers Sorrel Verdell and Orsela Bolverin among its people. Few outside its own walls give it a thought. What it wants is to win back the strip of field that the family lost with a death. The Sisters of the Open Door pays The Steady Pantry a share every year and calls it a gift.\n\nThe head of The Steady Pantry, a circle of retainers, is Irsenne Bolverin, an oligarch. It hopes to have the saint of the house honoured on the saint's day. Its opinion is asked for more often than it is ignored. Also in its ranks are Senna Gerrane and Gorella Zildar.\n\nSome ties between neighbours are common knowledge. Irsenne Bolverin and Senna Gerrane trade seedlings every spring and swear that their orchards taste alike. Basko Zildar would lie to anyone for Fiora Gunmark, and has. Evanne Zormier has worked beside Sorrel Verdell for twenty years and never taken a day off without asking leave. Evanne Zormier and Fiora Gunmark trained under the same teacher, and each claims to have got more out of it.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Zassen is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Senna Gerrane (keeper of the old stones) leads the day.\n\nThe Day of the Low Tide (summer): On the lowest tide of the year the whole shore of Zassen is walked on foot, and everyone collects shells, stranded fish and whatever the sea has left. The strangest find is carried to the harbour and shown off until the water comes back. It is led by Norvane Isennor (old beggar).\n\nThe Reading of the Drowned (autumn): Wives, husbands and children of those who never came home gather on the shore at dusk. The names of the drowned are read aloud, and small boats with candles are pushed out on the water to drift as far as the light can follow them. On the day, the last word belongs to the members of The Sisters of the Open Door. This year the sea has been rough for weeks and more names than usual may be added to the list.\n\nCustoms:\n- When someone dies, every mirror in the house is covered with a cloth until the burial is over. People say the dead should not see themselves leave.\n- At midday a bell is struck in Zassen and everything stops for a count of ten: carts, hammers, voices. The only people who ignore it are children and officials, and the children are forgiven.\n\nRUMOURS:\n1. People say a rich stranger has been buying rags and scraps for good coin, and the poor are glad of the custom.\n2. Strangers from Runjord have been asking too many questions about who keeps the roads.\n3. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.",

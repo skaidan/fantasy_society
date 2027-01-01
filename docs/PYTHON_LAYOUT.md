@@ -14,6 +14,7 @@ In most packages `build.py` makes the choices and the report section, and `piece
 |---|---|
 | `around/` | `build` what lies around a settlement; `pieces` its texts |
 | `export/` | `tree` the files of a settlement; `markdown`, `html`, `obsidian`, `foundry` one per format; `notes` the linked notes behind the last two |
+| `faith/` | `build` the choices and the section; `pieces` names, tenets and holy days; `clergy` clergy and how the people take them; `minor` other faiths, secrets and hooks |
 | `factions/` | `lore` the sections; `goals`, `methods` what the first kinds want and how; `new_kinds` reads the other kinds from `texts_underworld`, `texts_trades`, `texts_causes`; `names`; `relation_reasons`, `relation_render`; `agreement` and `agreement_texts` Spanish agreement |
 | `festivals/` | `build` the choice and the sections; `kinds` the format and the festivals; `customs` the customs |
 | `food/` | `build` the choice and the section; `dishes`; `drinks` drinks, taverns and customs |

@@ -620,6 +620,27 @@ EL TIEMPO DEL AÑO
       Se suceden días apagados y húmedos, con más llovizna que otra cosa. Tras cada temporal la orilla amanece llena de algas y restos.
       Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Alta Corte del Cielo. Una fe organizada de muchos dioses.
+    A quién se venera: Neveth, Berwen y Olorn, cada cual con su cuidado
+    De qué va: Sus dioses riñen y hacen las paces como cualquier familia, y los fieles leen sus propios apuros en esas historias. El equilibrio importa más que el fervor.
+    Preceptos:
+    - Quien cobija una vez, dos veces es cobijado.
+    - Los dioses oyen lo segundo que dices.
+    - Primero gracias y luego quejas.
+    - El último pan es el que se parte.
+    Lo prohibido: Prohíbe salir de viaje sin saludar al umbral.
+    Días santos:
+    - La Bendición de las Barcas (primavera): La gente acompaña a enfermos y solitarios hasta la mañana. Después se sirve paté rústico de ternera al estilo de Elsinalis.
+    - La Noche del Fuego de Colores (verano): Lo sagrado se lleva de puerta en puerta y cada casa lo toca.
+    - La Noche del Gran Faro (invierno): Cada cual trae algo hecho por sus manos y se va sin decir cuál es.
+    Clero: Una sede suprema rige la fe desde aquí, con un consejo debajo y cartas a todas las provincias. Sirven aquí: Enrel Cerdar (maestro de ritos). Su única señal es una faja, que se quitan para el trabajo diario. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
+    La fe y la gente: A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo. El tejado de la casa de oración lleva dos años esperando una colecta. Las palabras santas las farfulla gente que solo se sabe el final.
+    Otras creencias:
+    - Un círculo de gente pudiente, muy de moda, consulta a una durmiente que habla. Se reúnen en la trastienda de una casa particular.
+    - Las parteras guardan para los partos unas palabras antiguas que el clero nunca aprobó. Se reúnen en un granero prestado por una tarde.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis
@@ -747,7 +768,7 @@ RUMORES:
 4. Serafel Fanness dejó libre a un ladrón conocido, y ahora el ladrón guía a la ronda por los callejones.
 5. Yarmila Kalbrek duerme ahora en Los Dos Cuervos, y ha vendido la casa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. La mayoría son huérfanos de verdad, pero unos pocos son niños entregados por parientes que no pueden mantenerlos, y la orden ha empezado a formarlos para el servicio. Un pariente ha venido a recuperar a un chico que ha mejorado, y la orden se resiste. Hace falta una audiencia justa.
 2. El emisor es un anciano que avisa a su hijo, un desertor escondido en el bosque, de que es seguro venir a por comida. El hijo se entregaría si creyera que lo perdonarían. Las autoridades no lo saben, y una palabra justa de la persona adecuada podría salvarlo.
 3. El visitante es descendiente del autor del documento y quiere ver la firma, y el archivero se negó por miedo a dañarlo. Es amable y persistente. El documento es una carta que concede a su familia un privilegio que él no sabe que posee.
@@ -832,5 +853,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
 - Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
+
+SECRETOS DE LA FE:
+- Secreto: Unas cartas de más arriba ordenan cerrar la casa, y no se han leído en público.
+- Gancho: Una criatura ha empezado a recitar palabras que solo sabía un clero ya muerto. El anuncio «SE BUSCA: un saqueador de corrales» puede ser la puerta de entrada.
 
 ==========================================================================================

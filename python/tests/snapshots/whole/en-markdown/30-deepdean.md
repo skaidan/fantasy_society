@@ -417,6 +417,32 @@ tags: [settlement, village]
   - What people do: Hedging, ditching and timber cutting fill the quiet months.
   - Curious folk pick these weeks to go and look at the Cave of the Two Keys.
 
+## FAITH
+
+- **The faith here:** Angshire Spirits. A folk faith of the spirits of the land.
+- **Worshipped:** The spirits of the ground, the water and the wind around Deepdean
+- **What it is about:** Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.
+
+### Tenets
+
+- The clean hand is the one that shows its work.
+- Say it to the face or do not say it.
+- Pay what you owe before you pray for more.
+
+- **Forbidden:** It forbids mocking anyone at their prayers, whatever they pray to.
+
+### Holy days
+
+- The Day of Empty Hands (spring): Each household skips one meal and gives it away. The fast is broken with potted paste of sardine from the crock.
+- The Night of Names (autumn): Little boats of bark carry off the sorrows of the year.
+
+- **Clergy:** One person does all of it: rites, burials, advice and the sweeping. Serving here: Joro Kendmoor (deacon). Their one mark is a sash, taken off for ordinary work. A tenth of the harvest or of the takings is theirs, and is seldom given in full.
+- **Faith and people:** Old and young do not agree on what the faith asks, and meals have suffered for it. Some greet with the old blessing and some pointedly do not.
+
+### Other faiths
+
+- Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.
+
 ## MODIFIERS
 
 - **density:** -20
@@ -497,7 +523,7 @@ RUMOURS:\
 2\. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\
 3\. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.\
 2\. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.\
@@ -550,6 +576,11 @@ WEATHER LORE:
 
 - Omen: A red dawn is answered by touching iron, which keeps the worst of the sky away.
 - Adventure in the worst season (summer): The weather-reader of Deepdean has foretold disaster, and somebody is paying to have the forecast changed.
+
+SECRETS OF THE FAITH:
+
+- Secret: Letters from higher in the faith order the house closed, and they have not been opened in public.
+- Hook: Joro Kendmoor needs a witness from outside for something found in a wall. The old tale about the Sharp Loom gives a clue.
 
 ## Nearby towns in this world
 

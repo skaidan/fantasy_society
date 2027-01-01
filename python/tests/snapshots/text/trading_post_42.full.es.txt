@@ -325,6 +325,26 @@ EL TIEMPO DEL AÑO
       Se suceden días apagados y húmedos, con más llovizna que otra cosa. La tierra descansa, y el único verde es el de las tapias viejas.
       Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Balanza. Una fe organizada de dos potencias.
+    A quién se venera: Vamora y Dossa, que se reparten el año y no se entienden
+    De qué va: Lo divide todo entre lo que guarda y lo que gasta. Sus predicadores pasan largas tardes decidiendo qué es cada cosa.
+    Preceptos:
+    - Alimenta lo bueno que llevas; lo otro, vigílalo.
+    - Habla del ausente como si estuviera detrás de ti.
+    - Lo hallado se guarda un año para su dueño.
+    - Entierra la riña antes que al muerto.
+    Lo prohibido: Prohíbe dejar a un muerto sin lavar de un día para otro.
+    Días santos:
+    - El Día de las Medidas Justas (primavera): Nadie habla desde la primera luz hasta la comida del mediodía. Después se sirve caldo de trufas al estilo de Quellweald.
+    - El Regreso de las Caravanas (otoño): Los mercaderes dan la décima parte de un día de ventas, según su propia cuenta.
+    Clero: El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirven aquí: Ulvus Veltor (oficiante). Su única señal es una faja, que se quitan para el trabajo diario. No hay sueldo: las casas les dan de comer por turnos.
+    La fe y la gente: Aquí casi todos rezan de corazón, y se confían las riñas al clero. Los niños juegan a celebrar ritos con mucha seriedad.
+    Otras creencias:
+    - Unas familias aún ponen un plato a sus muertos y dicen que eso no es religión. Se reúnen en la Ermita de los Helechos.
+    - Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -397,7 +417,7 @@ RUMORES:
 2. Los viajeros dicen que el guía que los llevó por el paso los dejó al pie con una sonrisa y una factura del doble de lo acordado.
 3. Un peregrino con los pies llagados llamó a medianoche a la puerta de los Hospederos de la Larga Caminata, y los anfitriones velaron con él hasta el alba.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El tío existe pero su fortuna es pequeña, y vino a poner a prueba la bondad de su familia antes de revelarla. Ya ha visto lo peor. La casa verdaderamente pobre es la que no reclamó nada, y todavía no la ha encontrado.
 2. El guía lo hacía para pagar un rescate: su hermana está retenida por un acreedor y él está desesperado. Ha cobrado de más según un patrón, y unos cuantos viajeros se han quejado a las autoridades. Si se le ayuda con el rescate, devolverá todo.
 3. Los Hospederos de la Larga Caminata, que dirige Ulvus Veltor, quieren descubrir quién entre los huéspedes es un ladrón que usa la peregrinación como tapadera. Actúan manteniendo al fuego una olla de sopa de más toda la noche. Recorre el camino santo en nombre de un moribundo y lleva sus últimas monedas al santuario. Los anfitriones le han prometido un guía para el último tramo. El camino es más largo de lo que puede andar, y no lo sabe.
@@ -434,5 +454,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
 - Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
+
+SECRETOS DE LA FE:
+- Secreto: La riña por los ritos la atiza una sola persona que gana con los dos bandos.
+- Gancho: Una criatura ha empezado a recitar palabras que solo sabía un clero ya muerto. Hay quien lo une a lo que se cuenta del Mojón Temprano.
 
 ==========================================================================================

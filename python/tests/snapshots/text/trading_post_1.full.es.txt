@@ -360,6 +360,25 @@ EL TIEMPO DEL AÑO
       Los días son claros y amables, los mejores del año para caminar a donde sea. En los llanos no se mueve más que el viento y lo que caza de noche.
       Qué hace la gente: Los pozos se ahondan mientras el aire permite dar con el pico.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Lámpara de Taldra. Una fe organizada de un solo dios.
+    A quién se venera: Un solo dios, Taldra, oyente de toda queja
+    De qué va: Sus fieles dicen que bajo cada azar corre una sola voluntad, y que se lee con paciencia. Piden poco y dan las gracias a menudo.
+    Preceptos:
+    - Lo hallado se guarda un año para su dueño.
+    - Deja el pozo con más concordia de la que había.
+    - Dilo a la cara o no lo digas.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»
+    Días santos:
+    - El Día de la Puerta Abierta (primavera): Los mercaderes dan la décima parte de un día de ventas, según su propia cuenta. Después se sirve cazuela dorada de lentejas al estilo de Amberstand.
+    - La Fiesta del Sembrador Dorado (invierno): Las deudas de honor se escriben en tiras y se queman una vez saldadas.
+    Clero: No hay jerarquía que valga: quien sirve responde primero ante los vecinos. Sirven aquí: Grevan Kildun (custodio). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Cobran en especie: huevos, leña y una parte del horno.
+    La fe y la gente: Los gobernantes pagan los grandes ritos y esperan que en ellos se les alabe. Los sermones coinciden últimamente muchísimo con el último bando. Se ve al clero salir de la casa de quien gobierna a horas raras. En público, la fe tiene quien la defienda: la Puerta Vieja.
+    Otras creencias:
+    - Algunos siguen al Durmiente del Pozo y no sacan agua a mediodía. Se reúnen en el Santuario del Mediodía.
+    - Carreteros de lejos honran a un espíritu del camino con una cinta en el eje. Se reúnen en la trastienda de una casa particular.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -431,7 +450,7 @@ RUMORES:
 2. Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave.
 3. Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es cierto, y Savrin Colgarn lo sabe: lleva años encauzando las decisiones de Delric Coldun, y a Delric Coldun le conviene que sea así. Si Savrin Colgarn se marchara o cambiase de bando, Delric Coldun se quedaría sin rumbo, y hay quien espera ese día.
@@ -483,5 +502,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
 - Aventura en la peor estación (verano): Quien lee el tiempo en Amberstand ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
+
+SECRETOS DE LA FE:
+- Secreto: El famoso milagro de la piedra que llora es una cañería rajada.
+- Gancho: Una sola mano ha acaparado la comida de la fiesta. El anuncio «Cosa de poca monta: un día de rogativas» puede ser la puerta de entrada.
 
 ==========================================================================================

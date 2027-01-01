@@ -381,6 +381,33 @@ tags: [settlement, village]
   - Peligro (temporal): Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles.
   - Los precios de pescado van subiendo hasta que pasa.
 
+## LA FE
+
+- **La fe del lugar:** Redwald Deities. Una fe organizada de muchos dioses.
+- **A quién se venera:** Offa, The Friendly, a la cabeza de muchos dioses
+- **De qué va:** Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo.
+
+### Preceptos
+
+- Nada jurado con rabia obliga.
+- Enseña lo que sabes a uno que no pueda pagarlo.
+- Planta uno por cada uno que derribes.
+
+- **Lo prohibido:** Prohíbe salir de viaje sin saludar al umbral.
+
+### Días santos
+
+- La Carrera de Plata (primavera): Campanas, martillos y molinillos descansan todo el día. Después se sirve cazuela guisada de pescado ahumado.
+- La Vuelta del Cielo (otoño): La gente acompaña a enfermos y solitarios hasta la mañana.
+- La Noche de los Nombres (invierno): Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare.
+
+- **Clero:** El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirven aquí: Ontara Prugren (mayordoma). Se les conoce por una capa corta y una lamparilla colgada al pecho. Los mantiene una dotación de campos y rentas, y las cuentas escuecen.
+- **La fe y la gente:** Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados. Los entierros se han vuelto el sitio donde la discusión vuelve a empezar. Una palabra pintada en un muro se ha borrado y se ha vuelto a pintar.
+
+### Otras creencias
+
+- Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Ermita de los Cuervos.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13
@@ -453,7 +480,7 @@ RUMORES:\
 2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
 3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
 2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
@@ -506,6 +533,11 @@ SABER DEL TIEMPO:
 
 - Presagio: Un zorro visto a mediodía en invierno significa, dicen, que el deshielo tardará.
 - Aventura en la peor estación (invierno): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.
+
+SECRETOS DE LA FE:
+
+- Secreto: El voto fundacional incluía un pago anual que lleva décadas sin hacerse.
+- Gancho: Ontara Prugren no ha nombrado sucesor y tres personas se comportan de forma rara. Hay quien lo une a lo que se cuenta de la Herradura Silenciosa.
 
 ## Poblaciones cercanas de este mundo
 

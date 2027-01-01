@@ -400,6 +400,24 @@ WEATHER THROUGH THE YEAR
       Salt spray flies over the front and crusts every window facing the water. The low ground is waterlogged and the ditches run full.
       What people do: Hedging, ditching and timber cutting fill the quiet months.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: Angshire Spirits. A folk faith of the spirits of the land.
+    Worshipped: The spirits of the ground, the water and the wind around Deepdean
+    What it is about: The harvest is a loan from the spirits of the fields and woods. What is not returned to them in due time is taken back with interest.
+    Tenets:
+    - What is found is kept a year for its owner.
+    - A door that knocks is a door that opens.
+    - Light a lamp for any boat, whoever sails it.
+    Forbidden: The faith and the law agree here: “Swearing a false oath by anything holy is a crime, even over a trifle.”
+    Holy days:
+    - The Day of the Wheel (summer): No salt and no meat pass anyone's lips until the lamps are lit. The fast is broken with potted paste of cod from the crock.
+    - The Night of Names (autumn): Quarrels are forbidden aloud, so they are settled by looks or left.
+    Clergy: The one who serves also keeps a bench and a blanket for travellers with nowhere to pray. Serving here: Torben Nelbrake (master of rites). A string of small things from the land hangs at the neck: a seed, a shell, a pierced stone. They are paid in kind: eggs, firewood, a share of the baking.
+    Faith and people: The faith is respected the way an old relative is: warmly, briefly and not too often. Candles are lit and left by people already walking away. The roof of the house of prayer has waited two years for a collection. In public, the faith has a champion: the Quiet Candle.
+    Other faiths:
+    - Carters from far off honour a road spirit with a ribbon on the axle. They meet in the back room of a private house.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +0
@@ -480,7 +498,7 @@ RUMOURS:
 2. Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.
 3. Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. The neighbouring court wants to learn the local recipes and cures, and is paying well for them. The invited are taking more than they should. Go with them to learn what is given away, or warn the elders.
 2. The owl has a hidden thread that someone pulls to make it blink, and the puller sits behind a curtain and judges honesty by instinct. The puller is a shrewd observer and takes a fee from those who want an honest partner. The trade is useful but a few people resent it.
 3. It is true, and Ardeva Calderin knows the money came from somewhere but not whence. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour. Vorkia Alverand asked the buyer to keep silence, and the buyer is a rival of Ardeva Calderin. Whoever buys it back for Vorkia Alverand will win a debt of gratitude from both.
@@ -528,5 +546,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: Ants carrying their young uphill are thought to know a flood is near.
 - Adventure in the worst season (summer): Two neighbours each claim the only dry, sheltered store, and by morning one of them has vanished.
+
+SECRETS OF THE FAITH:
+- Secret: The oldest holy text has a page cut out, and the page is not lost.
+- Hook: A convert needs safe passage away from a family that will not accept it. There is a faction with its eye on it: the Quiet Candle.
 
 ==========================================================================================

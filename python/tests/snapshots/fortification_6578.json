@@ -2455,6 +2455,129 @@
       "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Watch of Berssa",
+      "es": "La Guardia de Berssa"
+    },
+    "form": "folk",
+    "shape": "dual",
+    "kind": {
+      "en": "A folk faith of two powers",
+      "es": "Una fe popular de dos potencias"
+    },
+    "worshipped": {
+      "en": "Berssa and Bervane, who share the year and do not agree",
+      "es": "Berssa y Bervane, que se reparten el año y no se entienden"
+    },
+    "about": {
+      "en": "Its followers choose a side anew every morning, by what they do. Nobody is counted lost until the last evening.",
+      "es": "Sus fieles eligen bando cada mañana con sus actos. A nadie se da por perdido hasta la última tarde."
+    },
+    "tenets": [
+      {
+        "en": "Mend it before you replace it.",
+        "es": "Remienda antes de cambiar."
+      },
+      {
+        "en": "Whoever shelters once is sheltered twice.",
+        "es": "Quien cobija una vez, dos veces es cobijado."
+      },
+      {
+        "en": "Wake your relief gently and on time.",
+        "es": "Despierta al relevo con tiento y a su hora."
+      },
+      {
+        "en": "Give from the top of the sack, not the bottom.",
+        "es": "Da de lo alto del saco, no del fondo."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Quiet Day",
+          "es": "El Día Callado"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Quarrels are forbidden aloud, so they are settled by looks or left. Afterwards there is lamb roast in a salt crust on the table.",
+          "es": "Se prohíbe reñir en voz alta, así que las disputas se arreglan con miradas o se dejan. Después se sirve asado de cordero a la sal."
+        }
+      },
+      {
+        "name": {
+          "en": "The Feast of the Lamb of the Hills",
+          "es": "La Fiesta del Cordero de las Colinas"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Children choose an elder and wait on them all day.",
+          "es": "Los niños eligen a una persona mayor y la atienden todo el día."
+        },
+        "festival": "holy_feast"
+      },
+      {
+        "name": {
+          "en": "The Night of the Locked Gate",
+          "es": "La Noche de la Puerta Cerrada"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "The names of the year's dead are read, with a pause after each.",
+          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno."
+        },
+        "festival": "gate_locked"
+      }
+    ],
+    "clergy_text": {
+      "en": "Between chaplaincy and command there is a plain rule: one does not give the other's orders. Serving here: Aurelo Marlane (lay reader). Their one mark is a sash, taken off for ordinary work. They draw a soldier's pay and an extra measure of wine for burials.",
+      "es": "Entre capellanía y mando hay una regla clara: ninguno da las órdenes del otro. Sirven aquí: Aurelo Marlane (lector). Su única señal es una faja, que se quitan para el trabajo diario. Cobran paga de soldado y una ración más de vino por cada entierro."
+    },
+    "mood": "lukewarm",
+    "relations": {
+      "en": "The faith is respected the way an old relative is: warmly, briefly and not too often.",
+      "es": "A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo."
+    },
+    "signs": [
+      {
+        "en": "The holy words are mumbled by people who plainly know only the ending.",
+        "es": "Las palabras santas las farfulla gente que solo se sabe el final."
+      },
+      {
+        "en": "The roof of the house of prayer has waited two years for a collection.",
+        "es": "El tejado de la casa de oración lleva dos años esperando una colecta."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "Aurelo Marlane was never properly ordained; the letter of appointment is forged.",
+      "es": "Aurelo Marlane nunca recibió las órdenes como es debido: la carta de nombramiento es falsa."
+    },
+    "hook": {
+      "en": "A pilgrim left a sealed box to be collected, and three people have come for it. There is a faction with its eye on it: the Long Shots.",
+      "es": "Un peregrino dejó una caja sellada para que la recogieran, y han venido tres. Hay una facción pendiente del asunto: las Apuestas Arriesgadas."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "aurelo-marlane"
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Fortress",

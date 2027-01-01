@@ -5379,6 +5379,149 @@
       "es": "En lo peor aparece una barca dada por perdida, navegando sin nadie al timón."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Romian Beliefs",
+      "es": "Romian Beliefs"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "Lepidus, The Teal Antelope and the spirits of the land",
+      "es": "Lepidus, The Teal Antelope y los espíritus de la tierra"
+    },
+    "about": {
+      "en": "Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.",
+      "es": "Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar."
+    },
+    "tenets": [
+      {
+        "en": "Do not foul the water your neighbour drinks downstream.",
+        "es": "No ensucies el agua que bebe tu vecino río abajo."
+      },
+      {
+        "en": "Leave the last fruit on the branch.",
+        "es": "Deja en la rama el último fruto."
+      },
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "Pay what you owe before you pray for more.",
+        "es": "Paga lo que debes antes de pedir más."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Mending",
+          "es": "El Día de los Remiendos"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Coins go into a bowl with a cloth over it, so no gift can be compared. Afterwards there is slow-cooked salt fish broth on the table.",
+          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después se sirve caldo meloso de pescado en salazón."
+        },
+        "festival": "mending_day"
+      },
+      {
+        "name": {
+          "en": "The Day of Mending",
+          "es": "El Día del Remiendo"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "They wait in the dark for the first star and greet it together.",
+          "es": "Esperan a oscuras la primera estrella y la saludan a la vez."
+        }
+      },
+      {
+        "name": {
+          "en": "The Silver Run",
+          "es": "La Carrera de Plata"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year.",
+          "es": "Barquitas de corteza se llevan las penas del año."
+        },
+        "festival": "fish_run"
+      },
+      {
+        "name": {
+          "en": "The Day of Boats Come Home",
+          "es": "El Día de las Barcas que Vuelven"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Whoever was wronged this year may ask for redress before all, and be heard out.",
+          "es": "Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Milvana Ivodun (dean). On great days the vestments are heavy with stitched thread that took years to finish. They draw a stipend from the treasury of the faith, larger the higher the rank.",
+      "es": "La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirven aquí: Milvana Ivodun (deana). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Half the people want the rites as they were and half as they are now, and they sit apart.",
+      "es": "Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados."
+    },
+    "signs": [
+      {
+        "en": "Some greet with the old blessing and some pointedly do not.",
+        "es": "Unos saludan con la bendición antigua y otros, adrede, no."
+      }
+    ],
+    "others": [
+      {
+        "en": "Boat folk tip the first mouthful over the side for the Drowned Mother. They meet in the back room of a private house.",
+        "es": "La gente de las barcas echa el primer bocado por la borda para la Madre Ahogada. Se reúnen en la trastienda de una casa particular."
+      },
+      {
+        "en": "Exiles keep the feasts of a homeland most of them have never seen. They meet in a barn lent for the evening.",
+        "es": "Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en un granero prestado por una tarde."
+      }
+    ],
+    "secret": {
+      "en": "One family has always been paid to play the part of the sign from above.",
+      "es": "A una familia se le ha pagado siempre por hacer de señal del cielo."
+    },
+    "hook": {
+      "en": "A convert needs safe passage away from a family that will not accept it. Also meddling: the Believers of the Seventh Dawn.",
+      "es": "Alguien que ha cambiado de fe necesita salir a salvo de una familia que no lo admite. También anda metiendo mano: los Creyentes del Séptimo Amanecer."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "milvana-ivodun"
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

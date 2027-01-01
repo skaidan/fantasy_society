@@ -2262,6 +2262,118 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Balance",
+      "es": "La Balanza"
+    },
+    "form": "organized",
+    "shape": "dual",
+    "kind": {
+      "en": "An organised faith of two powers",
+      "es": "Una fe organizada de dos potencias"
+    },
+    "worshipped": {
+      "en": "Vamora and Dossa, who share the year and do not agree",
+      "es": "Vamora y Dossa, que se reparten el año y no se entienden"
+    },
+    "about": {
+      "en": "It divides everything into what keeps and what spends. Its preachers spend long evenings deciding which is which.",
+      "es": "Lo divide todo entre lo que guarda y lo que gasta. Sus predicadores pasan largas tardes decidiendo qué es cada cosa."
+    },
+    "tenets": [
+      {
+        "en": "Feed the good in you; only watch the other.",
+        "es": "Alimenta lo bueno que llevas; lo otro, vigílalo."
+      },
+      {
+        "en": "Speak of the absent as if they stood behind you.",
+        "es": "Habla del ausente como si estuviera detrás de ti."
+      },
+      {
+        "en": "What is found is kept a year for its owner.",
+        "es": "Lo hallado se guarda un año para su dueño."
+      },
+      {
+        "en": "Bury your quarrel before you bury your dead.",
+        "es": "Entierra la riña antes que al muerto."
+      }
+    ],
+    "forbids": {
+      "en": "It forbids leaving the dead unwashed overnight.",
+      "es": "Prohíbe dejar a un muerto sin lavar de un día para otro."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of True Measures",
+          "es": "El Día de las Medidas Justas"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "No one speaks from first light until the noon meal. Afterwards there is Quellweald truffle broth on the table.",
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía. Después se sirve caldo de trufas al estilo de Quellweald."
+        },
+        "festival": "true_measures"
+      },
+      {
+        "name": {
+          "en": "The Return of the Caravans",
+          "es": "El Regreso de las Caravanas"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Traders give a tenth of one day's takings, by their own count.",
+          "es": "Los mercaderes dan la décima parte de un día de ventas, según su propia cuenta."
+        },
+        "festival": "caravan_return"
+      }
+    ],
+    "clergy_text": {
+      "en": "The office passes to whoever the last one taught, if the village agrees. Serving here: Ulvus Veltor (officiant). Their one mark is a sash, taken off for ordinary work. There is no wage at all; households feed them by turns.",
+      "es": "El cargo pasa a quien enseñó la persona anterior, si el vecindario está conforme. Sirven aquí: Ulvus Veltor (oficiante). Su única señal es una faja, que se quitan para el trabajo diario. No hay sueldo: las casas les dan de comer por turnos."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "Most people here mean what they say at their prayers, and the clergy are trusted with quarrels.",
+      "es": "Aquí casi todos rezan de corazón, y se confían las riñas al clero."
+    },
+    "signs": [
+      {
+        "en": "Children play at holding rites, with great seriousness.",
+        "es": "Los niños juegan a celebrar ritos con mucha seriedad."
+      }
+    ],
+    "others": [
+      {
+        "en": "A few families still set a plate for their dead and call it no religion at all. They meet at the Shrine Among the Ferns.",
+        "es": "Unas familias aún ponen un plato a sus muertos y dicen que eso no es religión. Se reúnen en la Ermita de los Helechos."
+      },
+      {
+        "en": "Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.",
+        "es": "Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "The quarrel about the rites is fed by one person who gains from both sides.",
+      "es": "La riña por los ritos la atiza una sola persona que gana con los dos bandos."
+    },
+    "hook": {
+      "en": "A child has begun reciting words that only the dead clergy knew. Some link it to the tale told about the Early Milestone.",
+      "es": "Una criatura ha empezado a recitar palabras que solo sabía un clero ya muerto. Hay quien lo une a lo que se cuenta del Mojón Temprano."
+    },
+    "clergy": [
+      "ulvus-veltor"
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Quellweald\n\nLOCATION: Forest - Among dense trees\nAGE: Recent\nSPECIALTY: Unscrupulous contractors - Mercenaries\n\nThis small trading post serves as a meeting place for travelers, and strangers arrive nearly every day.\nThe settlement is dirty and run down, and its people are cold, wary and fearful.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Hereditary ruler\n- Law Enforcement: Overwhelming presence\n- Crime Rate: Scarce crime\n- Population Wealth: No resources\n\nESTABLISHMENTS:\nShops: Butcher, Alchemist, Jeweler, Leatherworker, Blacksmith, Tailor\nServices: Guides, Stables\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nAmong the places to know is The Early Milestone, a guides' lodge. Postcards, pressed leaves and scraps of foreign coin are pinned to every beam, sent back by travellers who left. Every new guide must walk a route blindfolded in the company of the oldest, and the oldest has never once said the route's name.\n\nThe Seven Bells, a cult site, deserves a mention. Coins of every age are pressed into a crack that has been widened by the years into a smile. A rumour holds that a coin left here at midnight is returned, transformed into something that its giver needs more.\n\nPEOPLE:\nGadrissa Brannel has seen 69 winters, and stands at the head of Quellweald as a countess. She wants to pay off the cost of the last building project. Everyone who deals with her learns that she mends every tear with a thread of a different colour, on purpose. She comes from the Brannel family, common folk, and shares a home with her wife and three children.\n\nPerric Veltor enforces the peace of Quellweald as a provost, and is 49 years old. He keeps his home with his husband and two daughters. The Veltor family are common folk. It is hard to miss that he gives each of his opinions a firm price, \"worth two coppers\" or \"worth nothing\". He is looking for a way to prove that an old suspicion was right.\n\nHere lives Ulvus Veltor, 53, who is the officiant of The Seven Bells, where he leads the worship. There is one thing to know: he sits on the edge of every chair, ready to leave. Sooner or later, he intends to bring two quarrelling congregations to the same rite. He is the husband of Perric Veltor, who heads the Veltor family.\n\nAmong those who matter here is Keldan Grenness, 63, who answers for The Early Milestone as a guide. The first thing you notice is that he leads the way and is always the first to ask whether anyone knows it. He is one of the Grenness family, common folk. He lives with his wife and three children. More than anything, he wants to make a gift that is useful for twenty years.\n\nHobrin Grenness (45) holds no title in Quellweald, but as a master craftsman is the one people listen to. He has made up his mind to carry a lantern through the snow to somebody who is waiting. He is the son of Keldan Grenness, who heads the Grenness family. He is someone who never sits before the most senior person in the room has chosen a seat.\n\nFACTIONS:\nPerric Veltor, a provost, is the head of The Old Lantern, a circle of the guard. Few have heard of it, and fewer take it seriously. It wants to clear the abandoned houses where the outlaws shelter. The Old Lantern bought the land that The Black Compass had saved for years to buy.\n\nThe Hosts of the Long Walk is a brotherhood of pilgrims' hosts run by Ulvus Veltor, an officiant. It is among the smallest voices here. For now it is working to find out who among the guests is a thief using the holy walk as cover. The Black Compass and The Hosts of the Long Walk trace themselves to one founder, and each says the other betrayed that founder's wishes.\n\nThe Black Compass is a league of caravan hands. Its head is Keldan Grenness, a guide. Hobrin Grenness and Gadrissa Brannel are among its members. What it wants is to pay for prayers for the safe return of the convoy. Its weight in the settlement is slight.\n\nSome ties between neighbours are common knowledge. A bad year brought Keldan Grenness and Perric Veltor together, and the arrangement has outlasted it.\n\nFESTIVALS AND CUSTOMS:\nThe Great Market (spring): For three days the stalls of Quellweald spill into every lane, and traders arrive from far along the roads with goods that are not seen the rest of the year. The ruler's measure is hung at the gate, and a bell opens and closes each day's trade. It is organised by The Black Compass.\n\nThe Day of True Measures (spring): All the scales, weights and measures of Quellweald are carried to the main square and checked against the standard by an official. Those found false are broken in public, and the honest ones receive a ribbon to hang on the stall. Gadrissa Brannel (countess), who rules Quellweald, opens it in person.\n\nThe Return of the Caravans (autumn): When the great caravans are sighted as dust on the horizon, a boy is sent running to ring the bell in Quellweald. Every household sets a plate for a stranger, and the first driver to arrive is given a gift of dates and a place at the fire. The order of the day is set by The Black Compass.\n\nCustoms:\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n- No axe is lifted after dusk, and tools are left leaning on the stump they were used on, so that the wood knows who works it. A felled tree is always replaced by an acorn.\n\nRUMOURS:\n1. They say a long-lost uncle has returned with a fortune and means to give it to the poorest house, and half the place is claiming kinship.\n2. Travellers say that the guide who led them over the pass left them at the foot with a smile and a bill for twice the agreed fee.\n3. A pilgrim with blistered feet knocked at the door of The Hosts of the Long Walk at midnight, and the hosts sat up with him till dawn.",

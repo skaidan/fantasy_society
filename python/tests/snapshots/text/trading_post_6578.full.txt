@@ -353,6 +353,25 @@ WEATHER THROUGH THE YEAR
       What people do: Nobody walks out alone, and a lamp burns in a window for whoever is late.
       Hazard (fever): A coughing fever goes from hearth to hearth, and there are fewer hands for every task.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The Lamp of Morssa. An organised faith of one god.
+    Worshipped: A single god, Morssa, the guest who pays fairly
+    What it is about: It looks for its god in the light that returns each morning. What is done in the dark is held to be seen all the same.
+    Tenets:
+    - Whoever shelters once is sheltered twice.
+    - The proud lamp gutters first.
+    - The first cup is for whoever is not here.
+    Forbidden: The faith and the law agree here: “Nothing is bought or sold on the holy day.”
+    Holy days:
+    - The Day of Empty Hands (spring): Children choose an elder and wait on them all day. Afterwards there is hare croquettes seared on a hot slate on the table.
+    - The Shared Loaf (autumn): Bells, hammers and handmills all stay still for the day.
+    Clergy: Serving the faith here means being woken at any hour for a birth or a death. Serving here: Osvel Lenbrake (keeper of the cult site). For the rites they wear an undyed robe with one coloured cord. An endowment of fields and rents keeps them, and the accounts are a sore point.
+    Faith and people: The faith is part of the day like bread: nobody remarks on it, and nobody skips it. People touch the doorframe and murmur before setting out. The step of the house of prayer is worn hollow and swept daily.
+    Other faiths:
+    - Exiles keep the feasts of a homeland most of them have never seen. They meet in the back room of a private house.
+    - Watchers of the sky keep a count of stars and read luck in it. They meet in a barn lent for the evening.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +2
@@ -425,7 +444,7 @@ RUMOURS:
 2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.
 3. A mule of The White Mule came back alone, still laden, with the harness cut.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. The thief was a former employee, sacked unfairly, who took what he was owed and no more. The cart's owner had refused to pay him. It is a robbery but also a debt, and a fair settlement would make it right. The driver does not mind.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. Under Kirsel Falgard, The White Mule exists for one thing: to train the younger drivers before they lose a wagon. It works by keeping a list of honest innkeepers along the road. There was a fight by the roadside over a stolen cargo, and the survivor is hiding. The White Mule wants the survivor found before the thieves do. The cargo is still on the mule and belongs to somebody important.
@@ -462,5 +481,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: Lights that dance in the night sky are greeted with silence, so they do not bring a worse freeze.
 - Adventure in the worst season (spring): A sledge carrying the winter's medicines is overdue somewhere under the snow, and its driver was not travelling alone.
+
+SECRETS OF THE FAITH:
+- Secret: Osvel Lenbrake was never properly ordained; the letter of appointment is forged.
+- Hook: A painting of the holy figure has acquired a face everyone recognises. There is a faction with its eye on it: the Penny and the Prayer.
 
 ==========================================================================================

@@ -708,6 +708,35 @@ tags: [settlement, capital]
   - The sun stays low and gives a short, welcome warmth at noon. The land rests, and the only green is what grows on old walls.
   - What people do: Hedging, ditching and timber cutting fill the quiet months.
 
+## FAITH
+
+- **The faith here:** Faith of the God of Time. An organised faith of many gods.
+- **Worshipped:** Swein, The Wise, first among many gods
+- **What it is about:** It is a great structure of ranks among the gods, copied here below by ranks among those who serve them. Order is holy, and so is knowing one's turn.
+
+### Tenets
+
+- Count your luck aloud and your losses quietly.
+- A crowd is made of people; greet one.
+- Plant one for every one you fell.
+- Never praise one god in another's doorway.
+
+- **Forbidden:** The faith and the law agree here: “Nothing is bought or sold on the holy day.”
+
+### Holy days
+
+- The Day of Open Doors (spring): Each household skips one meal and gives it away. The fast is broken with thick lamb stew.
+- The Day of Mending (summer): The walk ends at the water, where a little bread is given to it.
+- The Day of Petitions (autumn): A fire is kept on the highest ground, fed by a stick from each house.
+
+- **Clergy:** Envoys of the high seat sit at court, and envoys of the court are never far from the high seat. Serving here: Korvan Lundmar (prelate). On great days the vestments are heavy with stitched thread that took years to finish. They live on fees for weddings, burials and blessings, posted on the door.
+- **Faith and people:** The faith is respected the way an old relative is: warmly, briefly and not too often. The holy words are mumbled by people who plainly know only the ending. Candles are lit and left by people already walking away. In public, the faith has a champion: the Quiet Bell.
+
+### Other faiths
+
+- A small fellowship of widows keeps its own prayers and admits nobody else. They meet at the Sanctuary of the Hollow Beech.
+- Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.
+
 ## NARRATIVE (LORE)
 
 Capital: Millminster
@@ -843,7 +872,7 @@ RUMOURS:\
 4\. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.\
 5\. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.\
 2\. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.\
@@ -928,6 +957,11 @@ WEATHER LORE:
 
 - Omen: Gulls walking in the streets mean a blow is on its way from the sea.
 - Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
+
+SECRETS OF THE FAITH:
+
+- Secret: The healing water everyone praises makes the weak ill.
+- Hook: Someone must fetch a blessed flame from far away without letting it die. The old tale about the Quiet Whisper gives a clue.
 
 ## Nearby towns in this world
 

@@ -408,6 +408,26 @@ WEATHER THROUGH THE YEAR
       Hazard (storm): An ice-cold gale rips at thatch and shutters and keeps everyone indoors.
       It holds up every load of wood.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: Colonese Religion. An organised faith of many gods.
+    Worshipped: Flavia, The Pure, first among many gods
+    What it is about: It welcomes a new god with little fuss, provided the old ones are still fed. The faith is mostly a calendar of whom to thank and when.
+    Tenets:
+    - Never praise one god in another's doorway.
+    - Grief shared is grief that can be carried.
+    - Thank first and complain after.
+    - Sweep your own step, then help with the next.
+    Forbidden: The faith and the law agree here: “No work with a hammer may be done while the temple bell is sounding.”
+    Holy days:
+    - The Dressing of the Old Tree (spring): A slow walk goes once around the edges of Vigdiszar, stopping at every way in. Afterwards there is Vigdiszar egg salad on the table.
+    - The Day of Grandmother Ash (autumn): Debts of honour are written on slips and burned once settled.
+    - The Quiet Day (winter): Faces and doorsteps are washed with water drawn before sunrise.
+    Clergy: Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Lavenne Tirdorn (warden). They dress in grey, patched where it wears, and make no apology for it. They live on fees for weddings, burials and blessings, posted on the door.
+    Faith and people: Half the people want the rites as they were and half as they are now, and they sit apart. Some greet with the old blessing and some pointedly do not.
+    Other faiths:
+    - Midwives keep old words for a birth that the clergy have never approved. They meet at the Grove of the Charcoal Burners.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -486,7 +506,7 @@ RUMOURS:
 2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.
 3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
 2. It is a lonely night watchman who follows people to see them home safely, and who whistles so as not to startle them. He is painfully shy. He has also seen things on his rounds, and could name a thief if someone made him feel welcome.
 3. The notebook holds the small debts of everybody on the street, in order that Bonira Sarmark can arrange who owes whom. It is more kindness than threat. If the notebook is read, however, it will look like a threat.
@@ -543,5 +563,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: A cat washing behind both ears is taken as a promise of bad weather.
 - Adventure in the worst season (winter): The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.
+
+SECRETS OF THE FAITH:
+- Secret: The land under the house of prayer was never given; the deed names another owner.
+- Hook: Lavenne Tirdorn wants an escort to a meeting that must not be known about. Whoever answers the notice “A request: the truth of a tale” will stumble on it.
 
 ==========================================================================================

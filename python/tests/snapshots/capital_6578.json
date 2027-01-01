@@ -4707,6 +4707,148 @@
       "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Quiet Rule",
+      "es": "La Regla Serena"
+    },
+    "form": "organized",
+    "shape": "teaching",
+    "kind": {
+      "en": "An organised faith of a teaching without gods",
+      "es": "Una fe organizada de una enseñanza sin dioses"
+    },
+    "worshipped": {
+      "en": "No god: the teaching itself, and those who lived by it",
+      "es": "Ningún dios: la propia enseñanza y quienes vivieron según ella"
+    },
+    "about": {
+      "en": "It holds that most grief comes from wanting the wrong amount of things. Training the wanting is the work of a lifetime.",
+      "es": "Sostiene que casi toda pena viene de querer las cosas en la medida equivocada. Educar las ganas es tarea de toda la vida."
+    },
+    "tenets": [
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "Anger is a guest; do not give it a bed.",
+        "es": "La ira es huésped: no le hagas la cama."
+      },
+      {
+        "en": "A promise made tired is still a promise.",
+        "es": "La promesa hecha con cansancio sigue siendo promesa."
+      },
+      {
+        "en": "What is found is kept a year for its owner.",
+        "es": "Lo hallado se guarda un año para su dueño."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No work with a hammer may be done while the temple bell is sounding.”",
+      "es": "Aquí la fe y la ley van de la mano: «No se puede trabajar a martillo mientras suena la campana del templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of the Open Door",
+          "es": "El Día de la Puerta Abierta"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Whoever was wronged this year may ask for redress before all, and be heard out. Afterwards there is stuffed pigeon roast on the table.",
+          "es": "Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero. Después se sirve asado relleno de pichón."
+        }
+      },
+      {
+        "name": {
+          "en": "The Kindling",
+          "es": "El Encendido"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "An hour is sat in company without a word, and no one leaves early.",
+          "es": "Se pasa una hora en compañía sin decir palabra y nadie se va antes."
+        }
+      },
+      {
+        "name": {
+          "en": "The Day of Petitions",
+          "es": "El Día de las Peticiones"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "A few keep watch all night so that the flame does not fail.",
+          "es": "Unos pocos velan toda la noche para que no falte la llama."
+        },
+        "festival": "petitions_day"
+      },
+      {
+        "name": {
+          "en": "The Day of Empty Hands",
+          "es": "El Día de las Manos Vacías"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Coins go into a bowl with a cloth over it, so no gift can be compared.",
+          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "There are ranks within ranks, and a newcomer spends a year learning whom to bow to. Serving here: Emric Prubrand (canon). They go bareheaded in every weather while serving. They live on fees for weddings, burials and blessings, posted on the door.",
+      "es": "Hay rangos dentro de los rangos, y quien llega pasa un año aprendiendo a quién inclinarse. Sirven aquí: Emric Prubrand (canónigo). Mientras sirven van sin cubrirse, haga el tiempo que haga. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "Most people here mean what they say at their prayers, and the clergy are trusted with quarrels.",
+      "es": "Aquí casi todos rezan de corazón, y se confían las riñas al clero."
+    },
+    "signs": [
+      {
+        "en": "Children play at holding rites, with great seriousness.",
+        "es": "Los niños juegan a celebrar ritos con mucha seriedad."
+      },
+      {
+        "en": "In public, the faith has a champion: the Quiet Lamp.",
+        "es": "En público, la fe tiene quien la defienda: la Lámpara Callada."
+      }
+    ],
+    "others": [
+      {
+        "en": "A small fellowship of widows keeps its own prayers and admits nobody else. They meet at the Shrine of the Ferryman.",
+        "es": "Una pequeña hermandad de viudas tiene sus rezos propios y no admite a nadie más. Se reúnen en la Ermita del Barquero."
+      }
+    ],
+    "secret": {
+      "en": "The first teacher of the faith here fled a debt, not a persecution.",
+      "es": "Quien primero enseñó aquí la fe huía de una deuda y no de una persecución."
+    },
+    "hook": {
+      "en": "A stranger claims to be the saint returned and is eating very well. Whoever answers the notice “Errand: pulling down an old house” will stumble on it.",
+      "es": "Un forastero asegura ser la figura santa que vuelve, y come estupendamente. Quien responda al anuncio «Encargo: derribo de una casa vieja» se topará con ello."
+    },
+    "law": "no_work_with_a_hammer_may_be_done_while_the_temp",
+    "clergy": [
+      "emric-prubrand"
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

@@ -2380,6 +2380,117 @@
       "es": "Un trineo con las medicinas del invierno se ha perdido bajo la nieve, y quien lo guiaba no viajaba solo."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Lamp of Morssa",
+      "es": "La Lámpara de Morssa"
+    },
+    "form": "organized",
+    "shape": "one",
+    "kind": {
+      "en": "An organised faith of one god",
+      "es": "Una fe organizada de un solo dios"
+    },
+    "worshipped": {
+      "en": "A single god, Morssa, the guest who pays fairly",
+      "es": "Un solo dios, Morssa, el huésped que paga lo justo"
+    },
+    "about": {
+      "en": "It looks for its god in the light that returns each morning. What is done in the dark is held to be seen all the same.",
+      "es": "Busca a su dios en la luz que vuelve cada mañana. Se tiene por cierto que lo hecho a oscuras se ve igual."
+    },
+    "tenets": [
+      {
+        "en": "Whoever shelters once is sheltered twice.",
+        "es": "Quien cobija una vez, dos veces es cobijado."
+      },
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "The first cup is for whoever is not here.",
+        "es": "El primer vaso es para quien no está."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Empty Hands",
+          "es": "El Día de las Manos Vacías"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Children choose an elder and wait on them all day. Afterwards there is hare croquettes seared on a hot slate on the table.",
+          "es": "Los niños eligen a una persona mayor y la atienden todo el día. Después se sirve croquetas de liebre a la piedra."
+        }
+      },
+      {
+        "name": {
+          "en": "The Shared Loaf",
+          "es": "El Pan Partido"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Bells, hammers and handmills all stay still for the day.",
+          "es": "Campanas, martillos y molinillos descansan todo el día."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Serving the faith here means being woken at any hour for a birth or a death. Serving here: Osvel Lenbrake (keeper of the cult site). For the rites they wear an undyed robe with one coloured cord. An endowment of fields and rents keeps them, and the accounts are a sore point.",
+      "es": "Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirven aquí: Osvel Lenbrake (guardián del lugar de culto). Para los ritos visten una túnica sin teñir con un cordón de color. Los mantiene una dotación de campos y rentas, y las cuentas escuecen."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "The faith is part of the day like bread: nobody remarks on it, and nobody skips it.",
+      "es": "La fe forma parte del día como el pan: nadie la comenta y nadie se la salta."
+    },
+    "signs": [
+      {
+        "en": "People touch the doorframe and murmur before setting out.",
+        "es": "La gente toca el marco de la puerta y murmura antes de salir."
+      },
+      {
+        "en": "The step of the house of prayer is worn hollow and swept daily.",
+        "es": "El escalón de la casa de oración está hundido de tanto pisarlo y se barre a diario."
+      }
+    ],
+    "others": [
+      {
+        "en": "Exiles keep the feasts of a homeland most of them have never seen. They meet in the back room of a private house.",
+        "es": "Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en la trastienda de una casa particular."
+      },
+      {
+        "en": "Watchers of the sky keep a count of stars and read luck in it. They meet in a barn lent for the evening.",
+        "es": "Unos observadores del cielo llevan la cuenta de las estrellas y leen en ella la suerte. Se reúnen en un granero prestado por una tarde."
+      }
+    ],
+    "secret": {
+      "en": "Osvel Lenbrake was never properly ordained; the letter of appointment is forged.",
+      "es": "Osvel Lenbrake nunca recibió las órdenes como es debido: la carta de nombramiento es falsa."
+    },
+    "hook": {
+      "en": "A painting of the holy figure has acquired a face everyone recognises. There is a faction with its eye on it: the Penny and the Prayer.",
+      "es": "A una pintura de la figura santa le ha salido una cara que todos reconocen. Hay una facción pendiente del asunto: la Moneda y la Plegaria."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "osvel-lenbrake"
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Tarnwick\n\nLOCATION: Tundra - Very cold environment\nAGE: Old\nSPECIALTY: Information hub\n\nThis medium trading post serves as a meeting place for travelers, and only the odd small group stops by.\nThe settlement is a rundown wreck, close to collapse, and its people are aloof, though they can be agreeable.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Elected leader\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker\nServices: Inn, Caravan Master, Healer\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nThe Calm Poppy is a healer's house, and worth a visit. A midwife leaves a bag on the table while taking tea, and the keeper never touches it. An old rival of the keeper once came to be treated after a fall and left praising the house's care, and the two now correspond about remedies.\n\nNor should The Humble Candle, a cult site, be forgotten. The stone is the colour of dried blood in the morning and of pale milk at dusk. A pair of lovers met here every year for a lifetime and the two worn hollows in the grass are said to be where they stood.\n\nPEOPLE:\nIt is worth asking after Zandrine Berenik, a woman in her mid-fifties, who governs Tarnwick as a reeve. She is counted among the Berenik family, common folk. She lives alone since the children grew up and left. Those who meet her notice that she sleeps badly before a ruling and very well after it, whatever it was. She is looking for a way to put up every traveller stranded on the road by a gale.\n\nOsvel Lenbrake is a keeper of the cult site at The Humble Candle, and leads the worship there. He is an elderly man. Nobody doubts that he wears the same grey every day and is proud of the mending. He was born into the Lenbrake family, common folk. He sent the household away when trouble came and never called it back. He would give a great deal to mend the old altar cloth with the same pattern.\n\nAurelo Marlane is a midwife and runs The Calm Poppy. He has lived 57 years. He longs to cure a stubborn wound that three healers could not close. He is someone who gives a sweet to every patient and then forgets to take one. He shares a roof with his wife and three sons: the Marlane family, common folk.\n\nJadrek Marlane, 31, holds no rank in Tarnwick, but as a street preacher is heeded all the same. He is the son of Aurelo Marlane, who heads the Marlane family. Sooner or later, he intends to find the lost bell of the lead ewe. There is one thing to know: he sweeps the shrine at dawn before lighting anything, \"so the gods see it clean\".\n\nKirsel Falgard wears no title in Tarnwick, yet as a painter speaks for many, and is 53 years old. She lives in hope of being able to bite into a fruit that ripens only beyond the southern mountains. She comes of the Falgard family, common folk, and shares her table with a 36-year-old daughter. She is, above all, someone who speaks in proverbs when worried and in riddles when happy.\n\nAt 50, Isvard Versel holds no office in Tarnwick, though as a trapper he is often asked for advice. He lives with his mother, as part of the Versel family, people of little means. The first thing you notice is that he carries a lark's feather as a charm against the morning. He means to spend a day without telling anybody what he thinks.\n\nFACTIONS:\nThe Old Plane is a guild of craftsfolk run by Aurelo Marlane, a midwife. These days it is busy trying to win the right to cut timber for guild use at a low fee. It is easy to overlook. The Penny and the Prayer holds its meeting place on terms that The Old Plane set. Kirsel Falgard owes The Old Plane twelve days of work every year and no longer remembers the loan behind it. Jadrek Marlane won a lawsuit that cost The Old Plane a quarter of its land.\n\nOsvel Lenbrake, a keeper of the cult site, is the head of The Penny and the Prayer, a religious charity. Jadrek Marlane is among its members. What it wants is to outbid a rival charity for the gifts of the pilgrims. It is heard now and then, and seldom obeyed.\n\nKirsel Falgard, a painter, leads The White Mule, a league of caravan hands. It counts for little in the streets. For now it is working to train the younger drivers before they lose a wagon. It can count on Zandrine Berenik, Jadrek Marlane and Isvard Versel.\n\nSome ties between neighbours are common knowledge. Aurelo Marlane and Osvel Lenbrake brought in a neighbour's last sheaves by moonlight, and the only pay was thanks.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Tarnwick are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. The order of the day is set by The White Mule.\n\nThe Feast of Many Tongues (autumn): The foreign residents of Tarnwick cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. It is organised by The White Mule. This year old resentments between two of the foreign communities may flare on the day.\n\nCustoms:\n- When the snow lies heavy on the slope above Tarnwick, people speak softly and use hand signals in the high lanes. A bell is never rung on a day of heavy snow.\n- A coin is left under the lamp at the door of the post when a traveller arrives safely, and another when they leave. The coins pay for the oil, and nobody knows who counts them.\n\nRUMOURS:\n1. A cart of goods was stolen in broad daylight, and the driver says the thief waved to him pleasantly as he drove off.\n2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.\n3. A mule of The White Mule came back alone, still laden, with the harness cut.",

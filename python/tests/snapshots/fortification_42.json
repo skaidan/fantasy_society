@@ -2545,6 +2545,115 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The House of Berreth",
+      "es": "La Casa de Berreth"
+    },
+    "form": "folk",
+    "shape": "pantheon",
+    "kind": {
+      "en": "A folk faith of many gods",
+      "es": "Una fe popular de muchos dioses"
+    },
+    "worshipped": {
+      "en": "A household of gods led by Berreth, who holds the water to its bed",
+      "es": "Una familia de dioses que encabeza Berreth, quien sujeta el agua en su cauce"
+    },
+    "about": {
+      "en": "Its gods quarrel and make peace like any family, and the faithful read their own troubles in those stories. Balance matters more than devotion.",
+      "es": "Sus dioses riñen y hacen las paces como cualquier familia, y los fieles leen sus propios apuros en esas historias. El equilibrio importa más que el fervor."
+    },
+    "tenets": [
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "Mend it before you replace it.",
+        "es": "Remienda antes de cambiar."
+      },
+      {
+        "en": "Wash before you judge.",
+        "es": "Lávate antes de juzgar."
+      },
+      {
+        "en": "Wake your relief gently and on time.",
+        "es": "Despierta al relevo con tiento y a su hora."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Blessing of the Boats",
+          "es": "La Bendición de las Barcas"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year. Afterwards there is Skarnward goose egg omelette on the table.",
+          "es": "Barquitas de corteza se llevan las penas del año. Después se sirve tortilla de huevos de ganso al estilo de Skarnward."
+        },
+        "festival": "boats_blessing"
+      },
+      {
+        "name": {
+          "en": "The Parade of the Watch",
+          "es": "El Desfile de la Guardia"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "The walk ends at the water, where a little bread is given to it.",
+          "es": "La marcha acaba en el agua, a la que se entrega un poco de pan."
+        },
+        "festival": "watch_parade"
+      }
+    ],
+    "clergy_text": {
+      "en": "Serving the faith here means hearing soldiers out, writing their letters and burying them. Serving here: Nisarel Grenness (bell ringer). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.",
+      "es": "Servir aquí a la fe es escuchar a los soldados, escribirles las cartas y enterrarlos. Sirven aquí: Nisarel Grenness (campanera). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
+    },
+    "mood": "resentful",
+    "relations": {
+      "en": "The faithful still believe; it is the collectors they cannot abide.",
+      "es": "Los fieles siguen creyendo; a quienes no tragan es a los recaudadores."
+    },
+    "signs": [
+      {
+        "en": "Households hide a hen or two before the collector calls.",
+        "es": "Las casas esconden alguna gallina antes de que pase quien recauda."
+      }
+    ],
+    "others": [
+      {
+        "en": "Those of the Closed Book keep one holy text that none of them has opened. They meet in the back room of a private house.",
+        "es": "Los del Libro Cerrado custodian un texto santo que ninguno ha abierto. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "Nisarel Grenness sends money every month to a child nobody here knows about.",
+      "es": "Nisarel Grenness manda dinero cada mes a una criatura de la que aquí nadie sabe."
+    },
+    "hook": {
+      "en": "Nisarel Grenness needs a witness from outside for something found in a wall. Also meddling: the Grey Drum.",
+      "es": "Nisarel Grenness necesita un testigo de fuera para algo hallado en una pared. También anda metiendo mano: el Tambor Gris."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "nisarel-grenness"
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

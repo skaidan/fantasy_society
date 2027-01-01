@@ -381,6 +381,24 @@ EL TIEMPO DEL AÑO
       Se suceden días apagados y húmedos, con más llovizna que otra cosa. La tierra descansa, y el único verde es el de las tapias viejas.
       Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: Los Muchos Hogares. Una fe popular de muchos dioses.
+    A quién se venera: Una familia de dioses que encabeza Aunssa, guardián de la palabra dada
+    De qué va: Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo.
+    Preceptos:
+    - Barre tu umbral y luego ayuda con el de al lado.
+    - Quien cobija una vez, dos veces es cobijado.
+    - Lo hallado se guarda un año para su dueño.
+    - Mano limpia es la que enseña su faena.
+    Lo prohibido: Prohíbe casarse en día de duelo.
+    Días santos:
+    - El Vestido del Árbol Viejo (primavera): Unos pocos velan toda la noche para que no falte la llama. Después se sirve dulces de avellanas.
+    - La Noche de los Nombres (verano): Los niños eligen a una persona mayor y la atienden todo el día.
+    - La Fiesta del Primer Pastor (invierno): Cada cual trae algo hecho por sus manos y se va sin decir cuál es.
+    Clero: Una sola sede de la fe atiende la villa y las alquerías, con largas caminatas en fiestas. Sirven aquí: Dervisa Kasmoor (ermitaña). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Cobran en especie: huevos, leña y una parte del horno.
+    La fe y la gente: Otra enseñanza gana oyentes, y el clero ha empezado a dar nombres. A cada recién nacido se le ofrecen dos bendiciones, y las familias eligen en privado. En público, la fe tiene quien la defienda: el Libro Plateado.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Heddinholt
@@ -457,7 +475,7 @@ RUMORES:
 2. Un hombre llamado Beto ha sido visto en dos sitios a la vez, y cada uno dice no haber oído hablar del otro.
 3. Dervisa Kasmoor despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El amuleto es una baratija inofensiva, y la lluvia es una gotera de su tejado que no ha hallado. Pero ha empezado a acosar la tienda, y sus vecinos creen que el amuleto está maldito. Un tejador amigo acabaría con el asunto, y un reembolso tranquilizaría al cliente.
 2. Uno es el auténtico Hob y el otro un fugitivo que tomó su nombre de un aviso de defunción y lo usa para esconderse. El auténtico Hob es un solitario que no se ha enterado. Si se encuentran, el fugitivo tendrá que arreglárselas con él, de una manera u otra.
 3. Los novicios no tenían culpa: habían empezado a ver que Dervisa Kasmoor persigue un fin propio de formas que la fe no aprueba. Dervisa Kasmoor los despidió para protegerlos, y no lo dirá. Quien los encuentre podría hacerlos hablar.
@@ -505,5 +523,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
 - Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
+
+SECRETOS DE LA FE:
+- Secreto: Dervisa Kasmoor oyó en confesión un asesinato y no se lo ha contado a nadie.
+- Gancho: Un ladrón se ha acogido a sagrado y solo saldrá ante una persona. También anda metiendo mano: el Libro Plateado.
 
 ==========================================================================================

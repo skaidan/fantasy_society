@@ -353,6 +353,25 @@ EL TIEMPO DEL AÑO
       Qué hace la gente: Nadie sale solo, y en una ventana arde un candil para quien se retrasa.
       Peligro (fiebres): Una calentura con tos va de hogar en hogar, y faltan manos para todo.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Lámpara de Morssa. Una fe organizada de un solo dios.
+    A quién se venera: Un solo dios, Morssa, el huésped que paga lo justo
+    De qué va: Busca a su dios en la luz que vuelve cada mañana. Se tiene por cierto que lo hecho a oscuras se ve igual.
+    Preceptos:
+    - Quien cobija una vez, dos veces es cobijado.
+    - La lámpara soberbia es la primera en ahogarse.
+    - El primer vaso es para quien no está.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»
+    Días santos:
+    - El Día de las Manos Vacías (primavera): Los niños eligen a una persona mayor y la atienden todo el día. Después se sirve croquetas de liebre a la piedra.
+    - El Pan Partido (otoño): Campanas, martillos y molinillos descansan todo el día.
+    Clero: Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirven aquí: Osvel Lenbrake (guardián del lugar de culto). Para los ritos visten una túnica sin teñir con un cordón de color. Los mantiene una dotación de campos y rentas, y las cuentas escuecen.
+    La fe y la gente: La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. La gente toca el marco de la puerta y murmura antes de salir. El escalón de la casa de oración está hundido de tanto pisarlo y se barre a diario.
+    Otras creencias:
+    - Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en la trastienda de una casa particular.
+    - Unos observadores del cielo llevan la cuenta de las estrellas y leen en ella la suerte. Se reúnen en un granero prestado por una tarde.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +2
@@ -425,7 +444,7 @@ RUMORES:
 2. Entre las ofrendas que se dejan en La Vela Humilde aparece cada amanecer una nota doblada, y la ofrenda que está junto a ella ha desaparecido.
 3. Una mula de la Mula Blanca volvió sola, aún cargada, con el arnés cortado.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El ladrón era un antiguo empleado, despedido injustamente, que se llevó lo que se le debía y nada más. El dueño del carro se había negado a pagarle. Es un robo pero también una deuda, y un arreglo justo lo zanjaría. Al cochero no le importa.
 2. El santuario es un buzón secreto. Un testigo de un crimen, escondido, intercambia notas con un escribiente honrado de un magistrado, y las ofrendas pagan el pan del testigo. Un tercero ha empezado a leer las notas. Cabe proteger el intercambio, o encontrar antes al testigo.
 3. Bajo Kirsel Falgard, La Mula Blanca persigue un fin: formar a los conductores jóvenes antes de que pierdan un carro. Para ello actúa llevando una lista de posaderos honrados del camino. Hubo una pelea junto al camino por una carga robada, y el superviviente se esconde. La Mula Blanca quiere encontrarlo antes que los ladrones. La carga sigue en la mula y pertenece a alguien importante.
@@ -462,5 +481,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: A las luces que bailan en el cielo de noche se las recibe en silencio, para que no traigan una helada peor.
 - Aventura en la peor estación (primavera): Un trineo con las medicinas del invierno se ha perdido bajo la nieve, y quien lo guiaba no viajaba solo.
+
+SECRETOS DE LA FE:
+- Secreto: Osvel Lenbrake nunca recibió las órdenes como es debido: la carta de nombramiento es falsa.
+- Gancho: A una pintura de la figura santa le ha salido una cara que todos reconocen. Hay una facción pendiente del asunto: la Moneda y la Plegaria.
 
 ==========================================================================================
