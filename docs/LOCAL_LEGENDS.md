@@ -229,8 +229,8 @@ number straight after the place, and no "se dice" in a saying (it follows "Hoy s
 3. Say when it does not fit: a piece about water needs `river`, `coast` or `wet`; a piece about a
    forge needs `place:smith`; a piece that names `<fac>`, `<hid>`, `<ruler>` or `<deity>` must need
    `pubfac`, `hidfac`, `role:ruler` or `deity` (a test checks it).
-4. Run the tests. The count, the repetition tests and the goldens (`UPDATE_SNAPSHOTS=1` rewrites
-   `python/tests/snapshots`) tell what moved.
+4. Run the tests. The count, the repetition tests and the goldens (`python scripts/update_goldens.py`
+   rewrites them all) tell what moved.
 
 Appending pieces changes which skeleton a slot gets, so a seed's legends change when a table grows.
 That is fine: the lore has no versions.

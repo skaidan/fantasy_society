@@ -12,6 +12,7 @@ Every pull request adds its line here.
 
 ### Project health (phase 20)
 
+- `scripts/update_goldens.py` regenerates every golden of the Python tests at once (and the jest snapshots with `--typescript`), so a change in the lore no longer leaves one behind; the contributor guide asks for the full suite once, at the end of a change (#?)
 - The Python package is organised by subject: one package each for legends, hooks, society, factions, places, world and the rest, instead of about 165 flat modules and their numbered fragments; no output changes ([docs/PYTHON_LAYOUT.md](docs/PYTHON_LAYOUT.md)) (#118)
 
 ### Deeper lore (phase 16)
