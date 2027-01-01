@@ -24,7 +24,7 @@ from .faction_agreement import grammar, said
 from .faction_goals import ALL_KINDS, GOALS, METHODS, NEW_KINDS, public_goals
 from .faction_names import NAMES
 from .i18n import LocalizedText
-from .map_rules import NOBLE_FACTIONS, allowed, lacks, noble_denied
+from .maps import NOBLE_FACTIONS, allowed, lacks, noble_denied
 from .models import Entry, Faction, Person, Settlement, SettlementType
 from .places import family_of
 from .society_factions_10 import CRIME_KINDS, WEIGHT, is_public

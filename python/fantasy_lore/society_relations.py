@@ -14,7 +14,7 @@ from dataclasses import dataclass
 
 from .faction_goals import GOALS
 from .i18n import LocalizedText
-from .map_rules import allowed
+from .maps import allowed
 from .models import Faction, Person, Relation, Settlement
 from .relation_reasons import ALWAYS_SECRET, DIRECTED, PAIRS, REASONS
 from .relation_render import allows, render_reason

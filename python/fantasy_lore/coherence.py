@@ -10,7 +10,7 @@ Stage: after the rolls and after the map rules (``apply_profile``), before the n
 places, the rumours, the society and the lore, so everything written afterwards tells the
 corrected story.
 
-The world (``world_rules``) wins too: a field it fixed (the location, the leadership of a state's
+The world (``world.rules``) wins too: a field it fixed (the location, the leadership of a state's
 city, the specialty it sets) is never moved, and the rule that would move it is skipped.
 
 The map wins. The rules run after the map rules and never change what the map fixed (the
@@ -40,16 +40,16 @@ from collections.abc import Callable
 from dataclasses import dataclass
 
 from . import tables
-from .map_rules import (
+from .maps import (
     LAW_TABLES,
     LEADERSHIP_TABLES,
     NO_LAW,
     NOBLE_GOVERNMENTS,
     STRONGEST_LAW,
-    _entries,
     constrained_entry,
     noble_denied,
 )
+from .maps.rules import _entries
 from .models import CapitalDetails, Entry, Settlement, SettlementType
 from .profile_rules import RIVER_LOCATIONS, WATER_LOCATIONS
 

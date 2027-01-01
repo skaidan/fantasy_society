@@ -8,7 +8,7 @@ import pytest
 
 from fantasy_lore import web
 from fantasy_lore.i18n import Language
-from fantasy_lore.world_run import RunError, burg_page, load_entries, run_world
+from fantasy_lore.world.run import RunError, burg_page, load_entries, run_world
 
 DATA = Path(__file__).parent / "data" / "whole"
 EXTENSION = {"html": "html", "markdown": "md", "json": "json"}

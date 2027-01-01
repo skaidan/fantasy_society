@@ -1,6 +1,6 @@
 """More wordings for the sentences of the world and of the map.
 
-Every sentence slot of ``world_lore``, ``map_lore`` and ``world_sheet_lore`` has its first wording
+Every sentence slot of ``world.lore``, ``maps.lore`` and ``world.sheet_lore`` has its first wording
 and two more that say the same thing in other words (same placeholders,
 same grammar of the slot, the English and the Spanish on one line so that both stay on the same
 position). Which of the three a settlement uses is a stable hash of the settlement (or of the
@@ -11,13 +11,13 @@ One block a slot: ``[module:CONSTANT_OR_FUNCTION:n]``, then ``= old English || o
 the two new lines ``English || Español``. A fragment (no capital, no final stop) stays a fragment:
 the code that builds the sentence adds what comes before and after it. Skipped on purpose, because
 they are data and not a sentence: names, numbers and lists, the heraldry tables, headings and
-labels, ``BUILDING_NAMES``, the words of ``name_meaning`` and ``world_lore.faction_kind``.
+labels, ``BUILDING_NAMES``, the words of ``name_meaning`` and ``world.lore.faction_kind``.
 """
 
 from __future__ import annotations
 
-from .i18n import Language
-from .pickers import stable_pick
+from ..i18n import Language
+from ..pickers import stable_pick
 
 TEXT = """
 [world_lore:_state_sentence:1]

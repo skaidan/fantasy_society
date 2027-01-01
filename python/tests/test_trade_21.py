@@ -17,7 +17,7 @@ from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.world_run import run_world
+from fantasy_lore.world.run import run_world
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES

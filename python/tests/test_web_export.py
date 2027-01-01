@@ -11,7 +11,7 @@ import pytest
 
 from fantasy_lore.cli import main
 from fantasy_lore.web import RenderError, export_files, export_world_files, load_world
-from fantasy_lore.world_run import burg_settlement
+from fantasy_lore.world.run import burg_settlement
 
 ROOT = Path(__file__).resolve().parents[2]
 PROFILES = ROOT / "data" / "city_profiles"

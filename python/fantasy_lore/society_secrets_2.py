@@ -8,7 +8,7 @@ person; they say nothing about the family or the place.
 
 The words that other code reads keep their markers: ``relation_render.FORBIDDEN`` (a secret that
 is grief, an illness or a silence carries the words that keep its owner out of a love bond or a
-shared secret), the hidden past that ``world_ties`` reads ("was somebody else in another place")
+shared secret), the hidden past that ``world.ties`` reads ("was somebody else in another place")
 and the debts of ``FORBIDDEN["debt"]``. ``tests/test_society_more.py`` holds them to these rules.
 """
 

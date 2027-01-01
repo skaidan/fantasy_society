@@ -9,14 +9,19 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from ._validate import integer_of, object_of, text_of
+from .._validate import integer_of, object_of, text_of
 
 MAX_TEXT = 120
+
 MAX_EVENTS = 12
+
 MAX_STATES = 6
+
 MAX_TAGS = 6
+
 # What the burg's state is in an event (``first`` and ``other``: its place in a custom event)
 ROLES = ("attacker", "defender", "suzerain", "vassal", "ally", "first", "other")
+
 _TERM = re.compile(r"[a-z][a-z-]{0,29}")
 
 

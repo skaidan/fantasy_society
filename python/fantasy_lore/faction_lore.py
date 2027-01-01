@@ -19,8 +19,7 @@ from .models import Faction, Person, Relation, Settlement
 from .pickers import framed, framed_order, settlement_key
 from .report import Item, Items, Section
 from .society import agree
-from .world_info import using_towns_of
-from .world_lore import faction_kind
+from .world import faction_kind, using_towns_of
 
 HEADING = {Language.EN: "FACTIONS", Language.ES: "FACCIONES"}
 TIES_HEADING = {Language.EN: "TIES", Language.ES: "LAZOS"}

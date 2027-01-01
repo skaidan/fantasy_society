@@ -1,6 +1,6 @@
 """A coat of arms in words: a blazon in English or Spanish from the plain terms of the sheet.
 
-``azure, a drakkar or`` / ``de azur, un drakkar de oro``. The terms are Azgaar's (``world_sheet.Arms``);
+``azure, a drakkar or`` / ``de azur, un drakkar de oro``. The terms are Azgaar's (``world.sheet.Arms``);
 the words for them are in ``heraldry.tables`` and ``heraldry.charges``. A term without words (a
 charge, an ordinary, a line, a division) is left out, never shown as it came; without a readable
 field, or when nothing is left of what the arms had besides the field, there is no blazon and
@@ -11,7 +11,7 @@ import re
 from dataclasses import dataclass
 
 from ..i18n import Language
-from ..world_sheet import Arms, ArmsCharge, ArmsPart
+from ..world import Arms, ArmsCharge, ArmsPart
 from .charges import CHARGES, TONIC_A
 from .tables import (
     DIVISIONS,

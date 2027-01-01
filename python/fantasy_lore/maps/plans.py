@@ -8,15 +8,15 @@ the seed) and the building's index, so no other field of the settlement can move
 never share a building. A place with no matching building in its district gets none, and a
 profile without the list (an older one, a dice-rolled map, a world) changes nothing at all.
 
-The types that suit a place are the public types among those of its rule (``map_places.Rule``):
+The types that suit a place are the public types among those of its rule (``maps.places.Rule``):
 a temple or a shrine, a tavern, an inn or stables, a baker or butcher (the market), a library
 or scribe, guards or a quartermaster (the guardhouse). Households are not given a building yet.
 """
 
 import hashlib
 
-from .map_places import rule_for
-from .models import NotablePlace, PublicBuilding, Settlement
+from ..models import NotablePlace, PublicBuilding, Settlement
+from .places import rule_for
 
 PUBLIC_TYPES = frozenset({"temple", "tavern", "inn", "market", "guardhouse", "administrative"})
 

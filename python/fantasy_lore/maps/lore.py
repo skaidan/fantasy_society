@@ -9,7 +9,7 @@ without walls says so, and a capital with no noble estates has no palace in its 
 
 from dataclasses import dataclass
 
-from .i18n import (
+from ..i18n import (
     NUMBERS_EN,
     NUMBERS_ES,
     Language,
@@ -19,10 +19,10 @@ from .i18n import (
     translate,
     upper_first,
 )
-from .models import Settlement, SettlementType
-from .pickers import settlement_key
-from .report import Fields, Section, Source
-from .world_more import say
+from ..models import Settlement, SettlementType
+from ..pickers import settlement_key
+from ..report import Fields, Section, Source
+from ..world import say
 
 # Count per thousand inhabitants (administrative buildings: per thousand too) at which a kind of
 # building passes from "hardly any" to "a few", from "a few" to "a good many" and from "a good
@@ -69,6 +69,7 @@ PHRASES_EN: dict[str, tuple[str, str, str, str]] = {
     "craftsman_workshop": ("hardly a workshop to speak of", "a few workshops", "workshops in most streets", "workshops on every side"),
     "administrative": ("hardly an office of government", "a few offices of government", "a fair number of administrative buildings", "administrative buildings in every district"),
 }  # fmt: skip
+
 PHRASES_ES: dict[str, tuple[str, str, str, str]] = {
     "market": ("mercados muy escasos", "un puñado de mercados", "mercados en casi todos los barrios", "mercados por todas partes"),
     "guardhouse": ("apenas un puesto de guardia para su tamaño", "unos pocos puestos de guardia", "puestos de guardia en muchas esquinas", "un puesto de guardia a cada paso"),
@@ -151,13 +152,14 @@ def _population(s: Settlement) -> int:
 
 
 TRADE = ["market", "merchant_house", "craftsman_workshop"]
-RULE = ["guardhouse", "administrative", "noble_estate"]
 
+RULE = ["guardhouse", "administrative", "noble_estate"]
 
 NO_MAP_SENTENCE = {
     Language.EN: "No map of its streets and buildings exists, so they are left to the storyteller.",
     Language.ES: "No existe un mapa de sus calles y edificios, así que quedan en manos del narrador.",
 }
+
 NO_MAP_ROW = {
     Language.EN: ("City map", "none: the buildings are not known"),
     Language.ES: ("Mapa de la ciudad", "ninguno: no se conocen los edificios"),
@@ -193,7 +195,9 @@ def map_paragraph(s: Settlement, language: Language) -> str:
 # -- the full report ---------------------------------------------------------------------------
 
 HEADING = {Language.EN: "MAP", Language.ES: "MAPA"}
+
 SOURCE_LABEL = {Language.EN: "Source", Language.ES: "Fuente"}
+
 BUILDING_NAMES = {
     Language.EN: {
         "noble_estate": "Noble estates", "merchant_house": "Merchant houses",
@@ -208,10 +212,12 @@ BUILDING_NAMES = {
         "guardhouse": "Puestos de guardia", "administrative": "Edificios administrativos",
     },
 }  # fmt: skip
+
 FEATURE_NAMES = {
     Language.EN: {"walls": "Walls", "river": "River", "water": "Open water"},
     Language.ES: {"walls": "Murallas", "river": "Río", "water": "Agua abierta"},
 }
+
 YES_NO = {Language.EN: ("yes", "no"), Language.ES: ("sí", "no")}
 
 

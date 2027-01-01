@@ -412,7 +412,7 @@ Bajo <a>, <f> <f:persigue|persiguen> un fin: <goal>. Para ello <f:actúa|actúan
 <a> habla en nombre de <f>, que <f:quiere|quieren> <goal>. Lo <f:intenta|intentan> <method>.
 """
 
-# the ties between towns that are about two factions (``world_ties_text``), with ``me`` and ``you``
+# the ties between towns that are about two factions (``world.ties_text``), with ``me`` and ``you``
 TIES_15 = """
 <me> <me:manda|mandan> carretas <you_a>, en <town>, cada temporada, y <me+you=1:los dos|las dos> ajustan cuentas en la feria.
 <me> <me:compra|compran> y <me:vende|venden> con <you>, de <town>; casi nada de lo que se venden se encuentra más cerca.

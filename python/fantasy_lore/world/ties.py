@@ -1,6 +1,6 @@
 """Ties between neighbouring settlements: people and factions that exist in both.
 
-A whole-world run (``world_run``) generates every settlement exactly as it would alone (pass 1)
+A whole-world run (``world.run``) generates every settlement exactly as it would alone (pass 1)
 and then adds ties between neighbouring pairs (pass 2). Nothing here changes a settlement that is
 generated alone, and no draw is taken from a stream the settlements use: each unordered pair of
 towns has one stream of its own, ``derived_rng`` seeded with both seeds and both ids, so the same
@@ -11,7 +11,7 @@ made from the profiles alone, never from what was generated, so a run of one sta
 whole world agree. A pair has one or two ties and a town at most ``MAX_PER_TOWN``.
 
 A tie is told in both towns, from each side, with the right names and gender (see
-``world_ties_text``). Nothing it says contradicts the facts of the people: the ages decide who can
+``world.ties_text``). Nothing it says contradicts the facts of the people: the ages decide who can
 be a cousin, an uncle or a master, the words of the traits and secrets rule out a letter, a debt or
 a betrothal as they do for the relations of a settlement, and a person who can only have one
 (a betrothal, a place of birth, a master) has it with one town only. What is for the game master
@@ -24,25 +24,27 @@ import re
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
 
-from .dice import derived_rng
-from .faction_agreement import grammar, said
-from .i18n import Language, LocalizedText, euphony_es, using_towns, with_article_es
-from .models import Faction, Family, Person, Settlement, Tie
-from .relation_render import allows
-from .society import ILLITERATE, agree
-from .society_family import STANDING_RANK
-from .society_relations import ADULT, theme_of
-from .world_info import ProfileWorld
-from .world_ties_text import COLOURS, SECRETS, WORDINGS, Wording
+from ..dice import derived_rng
+from ..faction_agreement import grammar, said
+from ..i18n import Language, LocalizedText, euphony_es, using_towns, with_article_es
+from ..models import Faction, Family, Person, Settlement, Tie
+from ..relation_render import allows
+from ..society import ILLITERATE, agree
+from ..society_family import STANDING_RANK
+from ..society_relations import ADULT, theme_of
+from .info import ProfileWorld
+from .ties_text import COLOURS, SECRETS, WORDINGS, Wording
 
 MAX_PER_TOWN = 4
+
 # How the states of two towns stand to each other
 SAME, ALLIED, BOUND, HOSTILE, OTHER = "same", "allied", "bound", "hostile", "other"
 
 HOSTILE_RELATIONS = ("Suspicion", "Rival", "Enemy")
-ALLIED_RELATIONS = ("Ally", "Friendly")
-BOUND_RELATIONS = ("Vassal", "Suzerain")
 
+ALLIED_RELATIONS = ("Ally", "Friendly")
+
+BOUND_RELATIONS = ("Vassal", "Suzerain")
 
 # -- what pass 1 leaves for pass 2 -----------------------------------------------------------------
 
@@ -420,6 +422,7 @@ def _w(same: float, allied: float, bound: float, hostile: float, other: float) -
 
 
 MOODS = (SAME, ALLIED, BOUND, HOSTILE, OTHER)
+
 TRADERS = ("merchants", "caravaneers", "burghers", "guild", "farmers")
 
 KINDS: tuple[Kind, ...] = (
@@ -448,7 +451,9 @@ KINDS: tuple[Kind, ...] = (
     ),
     Kind("smuggling", _smugglers, _w(0, 0.3, 1, 6, 1), 1.0, True),
 )
+
 KIND_KEYS = tuple(k.key for k in KINDS)
+
 # The kinds a sentence about the two states can be added to, by mood: a quarrel between the states
 # says something about a letter or a debt, nothing about who taught whom a trade
 COLOURED = {
@@ -476,13 +481,15 @@ COLOURED = {
     ),
     BOUND: ("debt", "trade", "councils", "watch"),
 }
-EXCLUSIVE_KINDS = ("apprentice", "betrothed", "childhood")
 
+EXCLUSIVE_KINDS = ("apprentice", "betrothed", "childhood")
 
 # -- telling a tie ------------------------------------------------------------------------------------
 
 _MARK = re.compile(r"<(\w+)>")
+
 _OTHER_MARK = re.compile(r"\[([^|\[\]]*)\|([^|\[\]]*)\]")
+
 _BOTH_MARK = re.compile(r"\(([^|()]*)\|([^|()]*)\)")
 
 

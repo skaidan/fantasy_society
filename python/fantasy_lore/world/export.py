@@ -1,7 +1,7 @@
 """A whole world, or one state, as one Obsidian vault or one Foundry VTT journal.
 
 ``fantasy-lore world DIR --output OUT --format obsidian|foundry`` goes in the same two passes as
-the pages of ``world_run``: every settlement is generated alone and what the links need of it is
+the pages of ``world.run``: every settlement is generated alone and what the links need of it is
 kept (its people and factions for the ties, the titles of its notes for the links); each one is
 then generated again, given its ties, turned into notes and written at once, so the notes of the
 world are never all in memory.
@@ -22,7 +22,7 @@ Foundry layout: ``index.json`` (the folders and the entries of the index and the
 ``burgs/<id>-<slug>.json`` per town and ``import-macro.js``. The macro takes all of them at once.
 The ids come from the SHA-256 of the burg id, its seed, the kind and the index.
 
-The ties are those of ``world_ties``: a town links to the towns it is tied with and, where a tie
+The ties are those of ``world.ties``: a town links to the towns it is tied with and, where a tie
 names a person or a faction, that person links to the one at the other end.
 """
 
@@ -32,8 +32,8 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any, NamedTuple
 
-from .enclave import EnclaveGenerator
-from .export import (
+from ..enclave import EnclaveGenerator
+from ..export import (
     FOLDERS,
     SETTLEMENT,
     WEATHER,
@@ -52,11 +52,11 @@ from .export import (
     write_tree,
     yaml_quote,
 )
-from .export.foundry import _entry, _json
-from .i18n import Language
-from .models import Tie
-from .trade import partner_ids
-from .world_pages import (
+from ..export.foundry import _entry, _json
+from ..i18n import Language
+from ..models import Tie
+from ..trade import partner_ids
+from .pages import (
     TEXT,
     Link,
     Record,
@@ -67,7 +67,7 @@ from .world_pages import (
     partner_links,
     state_lines,
 )
-from .world_run import (
+from .run import (
     Entry,
     Result,
     RunError,
@@ -80,11 +80,14 @@ from .world_run import (
     record_of,
     state_names,
 )
-from .world_ties import Plan, Town, make_town, pair_ties
+from .ties import Plan, Town, make_town, pair_ties
 
 FORMATS = ("obsidian", "foundry")
+
 WORLD = "world"
+
 STATE = "state"
+
 LABELS = {
     Language.EN: {
         "index": "Index", "linked": "Linked towns", "ties": "Ties with other towns",
@@ -95,6 +98,7 @@ LABELS = {
         "states": "Estados", "state": "Estado",
     },
 }  # fmt: skip
+
 MACRO = """\
 // Import the world made by `fantasy-lore world --format foundry`.
 // Create a Script macro with this text, run it and choose index.json and every file of burgs/.

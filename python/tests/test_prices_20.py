@@ -26,7 +26,7 @@ from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import Entry
-from fantasy_lore.world_info import WorldError, WorldNearby, WorldState, parse_world
+from fantasy_lore.world.info import WorldError, WorldNearby, WorldState, parse_world
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES

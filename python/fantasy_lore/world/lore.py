@@ -6,14 +6,14 @@ given (it is never translated) and the renderers escape it. A part the world doe
 left out of the sentence. See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
-from .i18n import Language, join_en, join_es, upper_first
-from .models import NotablePlace, Settlement
-from .pickers import settlement_key
-from .report import Fields, Section
-from .world_info import ProfileWorld, WorldNearby
-from .world_more import say, world_key
-from .world_sheet_lore import sheet_rows, sheet_sentences
-from .world_tables import HOOK_BY_RELATION
+from ..i18n import Language, join_en, join_es, upper_first
+from ..models import NotablePlace, Settlement
+from ..pickers import settlement_key
+from ..report import Fields, Section
+from .info import ProfileWorld, WorldNearby
+from .sheet_lore import sheet_rows, sheet_sentences
+from .tables import HOOK_BY_RELATION
+from .wordings import say, world_key
 
 HEADING = {Language.EN: "WORLD", Language.ES: "MUNDO"}
 
@@ -26,6 +26,7 @@ BIOME_EN = {
     "Tropical rainforest": "tropical rainforest", "Temperate rainforest": "temperate rainforest",
     "Taiga": "taiga", "Tundra": "tundra", "Glacier": "glacier", "Wetland": "wetland",
 }  # fmt: skip
+
 BIOME_ES = {
     "Marine": "mar", "Hot desert": "desierto cálido", "Cold desert": "desierto frío",
     "Savanna": "sabana", "Grassland": "pradera",
@@ -34,11 +35,13 @@ BIOME_ES = {
     "Tropical rainforest": "selva tropical", "Temperate rainforest": "selva templada",
     "Taiga": "taiga", "Tundra": "tundra", "Glacier": "glaciar", "Wetland": "humedal",
 }  # fmt: skip
+
 # The forms of a state Azgaar has; any other word stays as given
 FORM_ES = {
     "Monarchy": "monarquía", "Republic": "república", "Union": "unión",
     "Theocracy": "teocracia", "Anarchy": "anarquía",
 }  # fmt: skip
+
 # Azgaar's default titles of a state and its words for a religion; one the user wrote stays as it is
 TITLE_ES = {
     "Duchy": "ducado", "Grand Duchy": "gran ducado", "Principality": "principado",
@@ -58,6 +61,7 @@ TITLE_ES = {
     "Free Territory": "territorio libre", "Council": "consejo", "Commune": "comuna",
     "Community": "comunidad",
 }  # fmt: skip
+
 RELIGION_ES = {
     "Folk": "popular", "Organized": "organizada", "Cult": "culto", "Heresy": "herejía",
     "Shamanism": "chamanismo", "Animism": "animismo", "Polytheism": "politeísmo",
@@ -66,50 +70,61 @@ RELIGION_ES = {
     "Pantheism": "panteísmo", "Non-theism": "no teísmo", "Dark Cult": "culto oscuro",
     "Sect": "secta", "Syncretism": "sincretismo", "Deism": "deísmo", "Henotheism": "henoteísmo",
 }  # fmt: skip
+
 # What the burg's state is to a neighbour (Azgaar's diplomacy), in the report
 RELATION_EN = {
     "Ally": "ally", "Friendly": "friendly", "Neutral": "neutral", "Suspicion": "suspicion",
     "Enemy": "enemy", "Unknown": "unknown", "Rival": "rival", "Vassal": "vassal of",
     "Suzerain": "suzerain of",
 }  # fmt: skip
+
 RELATION_ES = {
     "Ally": "alianza", "Friendly": "buenas relaciones", "Neutral": "neutralidad",
     "Suspicion": "recelo", "Enemy": "guerra", "Unknown": "sin trato", "Rival": "rivalidad",
     "Vassal": "vasallaje", "Suzerain": "señorío",
 }  # fmt: skip
+
 # The sentence about the neighbours of the lore, by relation: what the state does to them
 STATE_EN = {
     "Ally": "allied with", "Friendly": "on friendly terms with", "Suspicion": "wary of",
     "Rival": "a rival of", "Enemy": "at war with", "Vassal": "a vassal of",
     "Suzerain": "suzerain over",
 }  # fmt: skip
+
 STATE_ES = {
     "Ally": "mantiene una alianza con", "Friendly": "tiene buenas relaciones con",
     "Suspicion": "desconfía de", "Rival": "es rival de", "Enemy": "está en guerra con",
     "Vassal": "rinde vasallaje a", "Suzerain": "ejerce el señorío sobre",
 }  # fmt: skip
+
 # Where a nearby burg lies, as "to the ..." / "al ...", and what joins the two
 DIRECTION_EN = {
     "N": "north", "NE": "north-east", "E": "east", "SE": "south-east", "S": "south",
     "SW": "south-west", "W": "west", "NW": "north-west",
 }  # fmt: skip
+
 DIRECTION_ES = {
     "N": "norte", "NE": "noreste", "E": "este", "SE": "sureste", "S": "sur",
     "SW": "suroeste", "W": "oeste", "NW": "noroeste",
 }  # fmt: skip
+
 ROUTE_EN = {"road": "by road", "trail": "by a trail", "sea": "by sea"}
+
 ROUTE_ES = {"road": "por camino", "trail": "por un sendero", "sea": "por mar"}
+
 # The words of the burg groups of Azgaar; a group the user made stays as it is
 GROUP_EN = {
     "capital": "capital", "city": "city", "town": "town", "village": "village", "hamlet": "hamlet",
     "fort": "fort", "trading_post": "trading post", "caravanserai": "caravanserai",
     "monastery": "monastery",
 }  # fmt: skip
+
 GROUP_ES = {
     "capital": "capital", "city": "ciudad", "town": "villa", "village": "aldea", "hamlet": "caserío",
     "fort": "fuerte", "trading_post": "puesto comercial", "caravanserai": "caravasar",
     "monastery": "monasterio",
 }  # fmt: skip
+
 # How many nearby burgs the sentence of the lore names (the report row has them all)
 LORE_NEARBY = 3
 

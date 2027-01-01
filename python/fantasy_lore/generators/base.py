@@ -19,9 +19,7 @@ from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
 from ..laws import build_laws
 from ..legends import build_legends
-from ..map_lore import map_paragraph
-from ..map_places import keep_households_at_home, place_in_districts
-from ..map_plans import place_buildings
+from ..maps import keep_households_at_home, map_paragraph, place_buildings, place_in_districts
 from ..models import Entry, Settlement, SettlementType
 from ..names import generate_name
 from ..notices import build_notices
@@ -35,8 +33,7 @@ from ..society_factions import add_factions
 from ..society_lore import people_section
 from ..trade import build_trade
 from ..weather import build_weather
-from ..world_info import world_towns
-from ..world_lore import add_faith, world_paragraph
+from ..world import add_faith, world_paragraph, world_towns
 from .labels import label
 
 

@@ -12,7 +12,7 @@ held to the rules that the code and the design put on a text of a person:
 * nothing that reads or writes in a trait or a want (a person with the secret "has never learned
   to read well" must not contradict it), and never the secret itself;
 * the words that other code reads keep their markers: grief, an illness or a silence carry the
-  words of ``relation_render.FORBIDDEN``, a hidden past carries the words of ``world_ties``, a
+  words of ``relation_render.FORBIDDEN``, a hidden past carries the words of ``world.ties``, a
   creditor carries "bought up the debts";
 * no near-duplicate of another option, of version 1 or of version 2.
 """
@@ -337,7 +337,7 @@ def test_a_creditor_carries_the_words_that_rule_out_a_debt_with_a_source():
 
 
 def test_a_hidden_past_carries_the_words_that_rule_out_old_friends_and_kin():
-    """``world_ties`` reads "was somebody else in another place": such a person has no cousin
+    """``world.ties`` reads "was somebody else in another place": such a person has no cousin
     and no old friend in the next town."""
     marker = "was somebody else in another place"
     concept = re.compile(

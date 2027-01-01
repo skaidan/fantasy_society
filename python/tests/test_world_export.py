@@ -10,8 +10,8 @@ from support import check_golden
 from fantasy_lore.cli import main
 from fantasy_lore.export.notes import build_notes, note_heads
 from fantasy_lore.i18n import Language
-from fantasy_lore.world_export import export_world
-from fantasy_lore.world_run import RunError
+from fantasy_lore.world.export import export_world
+from fantasy_lore.world.run import RunError
 
 DATA = Path(__file__).parent / "data" / "whole"
 GOLDEN_DIR = Path(__file__).parent / "snapshots" / "export_tools"

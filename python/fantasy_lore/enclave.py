@@ -12,7 +12,7 @@ from .hooks import lore_text
 from .i18n import Language, both_languages
 from .models import Settlement, SettlementType
 from .society_census import check_request
-from .world_rules import world_settlement_type
+from .world import world_settlement_type
 
 
 def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict[str, Any]:

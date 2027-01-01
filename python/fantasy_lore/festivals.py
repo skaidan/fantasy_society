@@ -36,7 +36,7 @@ from .models import Custom, Faction, Festival, NotablePlace, Person, Settlement,
 from .pickers import framed, settlement_key, stable_pick
 from .places import family_of
 from .report import Item, Items, Section
-from .world_info import using_towns_of
+from .world import using_towns_of
 
 _SLOT = re.compile(r"<([a-z_]+)>")
 

@@ -8,12 +8,16 @@ on ``ProfileWorld``; nothing is generated from them yet.
 from dataclasses import dataclass
 from typing import Any
 
-from ._validate import boolean_of, integer_of, object_of, text_of
+from .._validate import boolean_of, integer_of, object_of, text_of
 
 MAX_TEXT = 120
+
 MAX_GOODS = 8
+
 MAX_TAGS = 12
+
 MAX_PRICED = 5
+
 MAX_FLOWS = 6
 
 

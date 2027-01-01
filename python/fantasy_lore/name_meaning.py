@@ -1,6 +1,6 @@
 """The meaning of a name in words: ``Lal'raz`` means "red meadow" / "prado rojo".
 
-Azgaar gives the words of the meaning in English (``world_sheet.Meaning``: a pattern and its
+Azgaar gives the words of the meaning in English (``world.sheet.Meaning``: a pattern and its
 plain words). English says them as they are. Spanish needs each word: ``TOKENS`` is the table of
 the words of the live world and the common ones of Azgaar's lexicon; a meaning that has a word
 this table does not know is not told in Spanish (and never half told). Nothing here draws dice.
@@ -10,7 +10,7 @@ from dataclasses import dataclass
 
 from .heraldry import plural_en, plural_es
 from .i18n import Language
-from .world_sheet import Meaning
+from .world import Meaning
 
 # word = Spanish ; kind ; gender
 #   kind: n (noun), a (adjective), d (a direction: "del norte"), u (a number)

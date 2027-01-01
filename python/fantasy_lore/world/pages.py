@@ -3,7 +3,7 @@
 The index groups the settlements by state and then by province, the capital first and then the
 most populous; a heading per state says its form of government and what it is to its neighbours,
 and a list of contents with a link to each state keeps a long index usable. Settlements with no
-state come last. Every file name is made by the run (``world_run``) and is safe by construction;
+state come last. Every file name is made by the run (``world.run``) and is safe by construction;
 every name written into a page is the user's own text and is escaped. The HTML pages are plain
 static files: no script and nothing loaded from outside.
 """
@@ -11,13 +11,14 @@ static files: no script and nothing loaded from outside.
 import json
 from dataclasses import dataclass, field
 
-from .export import STYLE, esc, escape, front_matter, html_article, markdown_body
-from .i18n import Language, upper_first
-from .report import Report
-from .world_info import ProfileWorld
-from .world_lore import form_name, nearby_where, relations_clauses, title_name
+from ..export import STYLE, esc, escape, front_matter, html_article, markdown_body
+from ..i18n import Language, upper_first
+from ..report import Report
+from .info import ProfileWorld
+from .lore import form_name, nearby_where, relations_clauses, title_name
 
 INDEX_STEM = "index"
+
 EXTENSION = {"html": "html", "markdown": "md", "json": "json"}
 
 TEXT = {

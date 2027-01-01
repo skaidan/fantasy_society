@@ -13,7 +13,7 @@ from .hook_more_diplomacy import extend
 from .hook_types import HookTemplate, Slots, hook, kinds, say
 from .i18n import Language
 from .models import Settlement, SettlementType
-from .world_lore import neighbours_of
+from .world import neighbours_of
 
 ALL_TYPES = kinds(*SettlementType)
 

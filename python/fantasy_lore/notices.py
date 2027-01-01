@@ -42,7 +42,7 @@ from .names import generate_name
 from .report import Item, Items, Section
 from .society_names import FEMININE, MASCULINE, SURNAMES
 from .trade import _article_en
-from .world_info import WorldNearby, using_towns_of
+from .world import WorldNearby, using_towns_of
 
 T = SettlementType
 

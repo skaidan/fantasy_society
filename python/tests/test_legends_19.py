@@ -33,9 +33,9 @@ from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
 from fantasy_lore.places import ENTRIES, family_of
-from fantasy_lore.world_run import Entry, Legends, burg_settlement, load_entries
-from fantasy_lore.world_run import generate as generate_burg
-from fantasy_lore.world_ties import make_plan, make_town
+from fantasy_lore.world.run import Entry, Legends, burg_settlement, load_entries
+from fantasy_lore.world.run import generate as generate_burg
+from fantasy_lore.world.ties import make_plan, make_town
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES

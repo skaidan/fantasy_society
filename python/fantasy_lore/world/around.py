@@ -10,12 +10,16 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from ._validate import integer_of, object_of, text_of
+from .._validate import integer_of, object_of, text_of
 
 MAX_AROUND = 10
+
 MAX_NOTE = 200
+
 DIRECTIONS = ("N", "NE", "E", "SE", "S", "SW", "W", "NW")
+
 ROUTES = ("road", "trail", "sea")
+
 _TYPE = re.compile(r"[a-z][a-z0-9-]{0,39}")
 
 

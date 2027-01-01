@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from random import Random
 
 from .i18n import Language
-from .map_rules import allowed
+from .maps import allowed
 from .models import Entry, Settlement, SettlementType
 from .places import family_of
 

@@ -35,7 +35,7 @@ from .i18n import (
 )
 from .models import Settlement, Weather, WeatherSeason
 from .report import Fields, Item, Items, Section
-from .world_info import using_towns_of, world_towns
+from .world import using_towns_of, world_towns
 
 HEADING = {Language.EN: "WEATHER THROUGH THE YEAR", Language.ES: "EL TIEMPO DEL AÑO"}
 MASTER_HEADING = {Language.EN: "WEATHER LORE", Language.ES: "SABER DEL TIEMPO"}

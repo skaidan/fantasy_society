@@ -22,9 +22,9 @@ from fantasy_lore.heraldry.arms import _CHARGES, blazon, plural_en, plural_es
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.name_meaning import TOKENS, gloss
-from fantasy_lore.world_info import WorldError, parse_world
-from fantasy_lore.world_sheet import Arms, ArmsCharge, ArmsPart, Meaning, parse_sheet
-from fantasy_lore.world_sheet_lore import MARKER_TYPES, sheet_rows
+from fantasy_lore.world.info import WorldError, parse_world
+from fantasy_lore.world.sheet import Arms, ArmsCharge, ArmsPart, Meaning, parse_sheet
+from fantasy_lore.world.sheet_lore import MARKER_TYPES, sheet_rows
 
 EN, ES = Language.EN, Language.ES
 ROOT = Path(__file__).resolve().parents[2]

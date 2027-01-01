@@ -29,7 +29,7 @@ from ..glance import glance_line, glance_lines
 from ..i18n import Language, district_name, translate
 from ..legends import HEADING as LEGENDS_HEADING
 from ..legends import SAYS, legend_of, legend_story
-from ..map_lore import NOUNS, Noun
+from ..maps import NOUNS, Noun
 from ..models import Faction, Notice, Person, Relation, Settlement
 from ..notices import HEADING as NOTICES_HEADING
 from ..notices import signed_line, text_of, where_line
@@ -42,7 +42,7 @@ from ..weather import HEADING as WEATHER_HEADING
 from ..weather import LABELS as WEATHER_LABELS
 from ..weather import MASTER_HEADING as WEATHER_MASTER
 from ..weather import master_lines, season_lines
-from ..world_info import using_towns_of
+from ..world import using_towns_of
 
 SETTLEMENT = "settlement"
 
@@ -450,7 +450,7 @@ def _weather_note(s: Settlement, language: Language, players: bool) -> Note:
     return Note(WEATHER_KEY, WEATHER, title, tuple(blocks), ("weather",))
 
 
-# The building types of a city profile that map_lore has no noun for
+# The building types of a city profile that maps.lore has no noun for
 MORE_NOUNS = {
     "common_house": Noun(
         "common house", "common houses", "casa corriente", "casas corrientes", True

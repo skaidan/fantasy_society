@@ -48,10 +48,10 @@ from fantasy_lore.district_lore import district_paragraphs
 from fantasy_lore.enclave import EnclaveGenerator
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_lore import map_paragraph
+from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Person, Settlement, SettlementType
-from fantasy_lore.world_lore import world_paragraph
-from fantasy_lore.world_ties import PlanEntry, Town, make_plan, make_town, ties_of
+from fantasy_lore.world.lore import world_paragraph
+from fantasy_lore.world.ties import PlanEntry, Town, make_plan, make_town, ties_of
 
 HORIZON = 200  # a reader is followed for this many settlements at most
 WINDOW = 10  # "shown recently" means in the previous WINDOW settlements
@@ -788,14 +788,14 @@ def pools() -> list[Pool]:
         Pool("places", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
         Pool("places", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
         Pool(
-            "world_ties_text",
+            "world.ties_text",
             "WORDINGS",
             f"{own} per pair of towns",
             "kind of tie; some need states",
             "wordings",
         ),
         Pool(
-            "world_ties_text",
+            "world.ties_text",
             "SECRETS",
             f"{own} per pair of towns",
             "kind of tie",

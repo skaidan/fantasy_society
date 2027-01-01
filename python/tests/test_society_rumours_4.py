@@ -17,7 +17,7 @@ from fantasy_lore.hook_society_rel_4 import RELATIONS as RELATIONS_4
 from fantasy_lore.hook_society_roles_4 import JOINS as JOINS_4
 from fantasy_lore.hook_society_roles_4 import ROLES as ROLES_4
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_rules import CLAIMS
+from fantasy_lore.maps.rules import CLAIMS
 from fantasy_lore.relation_reasons import KINDS as RELATION_KINDS
 
 ALL_NEW = [

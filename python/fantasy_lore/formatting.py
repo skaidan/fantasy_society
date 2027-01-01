@@ -12,8 +12,7 @@ from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
 from .laws import laws_report_section
 from .legends import legends_report_section
-from .map_lore import map_report_section
-from .map_places import GROUP_KEYS
+from .maps import GROUP_KEYS, map_report_section
 from .models import CapitalDetails, CityDetails, FortificationDetails, Settlement, VillageDetails
 from .notices import notices_report_section
 from .prices import prices_report_section
@@ -21,8 +20,7 @@ from .report import PAD, Block, Fields, Item, Items, Lore, Report, Section, rend
 from .society_lore import people_report_sections
 from .trade import trade_report_section
 from .weather import weather_report_section
-from .world_lore import world_report_section
-from .world_ties_report import ties_report_section
+from .world import ties_report_section, world_report_section
 
 _PAD = PAD
 

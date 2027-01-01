@@ -20,8 +20,17 @@ from .cli import main
 from .enclave import EnclaveGenerator
 from .export import settlement_tree
 from .i18n import Language
-from .world_export import Step, world_steps
-from .world_run import Entry, Result, RunError, burg_id_of, burg_page, burg_settlement, make_entries
+from .world import (
+    Entry,
+    Result,
+    RunError,
+    Step,
+    burg_id_of,
+    burg_page,
+    burg_settlement,
+    make_entries,
+    world_steps,
+)
 
 
 class RenderError(ValueError):
@@ -168,7 +177,7 @@ def render_world(
 
     The same text as the file the command writes for that burg, with its ties and its nearby
     burgs, and ``state`` is the command's ``--state``. Only the burg and the towns it has ties
-    with are generated (``world_run.burg_page``), so it takes about as long as one settlement.
+    with are generated (``world.run.burg_page``), so it takes about as long as one settlement.
     Raises ``RenderError`` with the command's message when it fails.
     """
     if not _world:

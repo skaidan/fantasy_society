@@ -29,8 +29,7 @@ from .notices import tags_of as notice_tags
 from .report import Item, Items, Section
 from .society_names import FEMININE, MASCULINE
 from .trade import _article_en
-from .world_around import WorldPlace
-from .world_info import using_towns_of
+from .world import WorldPlace, using_towns_of
 
 T = SettlementType
 

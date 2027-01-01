@@ -11,7 +11,7 @@ import random
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from .map_rules import lacks
+from .maps import lacks
 from .models import Settlement, SettlementType
 from .society_notables_10 import CALLING
 

@@ -12,8 +12,8 @@ from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_lore import map_paragraph
-from fantasy_lore.map_rules import (
+from fantasy_lore.maps.lore import map_paragraph
+from fantasy_lore.maps.rules import (
     CLAIMS,
     LAW_TABLES,
     LEADERSHIP_TABLES,

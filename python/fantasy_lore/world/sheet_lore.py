@@ -8,14 +8,14 @@ so they are written only into the game master's copy (``hooks.master_for``) and 
 has them removed (``enclave.settlement_to_dict``). See ``docs/AZGAAR_MAPPINGS.md``.
 """
 
-from .heraldry import blazon
-from .i18n import Language, join_en, join_es
-from .models import Settlement
-from .name_meaning import gloss
-from .pickers import settlement_key
-from .world_info import ProfileWorld
-from .world_more import say
-from .world_sheet import SheetMarker
+from ..heraldry import blazon
+from ..i18n import Language, join_en, join_es
+from ..models import Settlement
+from ..name_meaning import gloss
+from ..pickers import settlement_key
+from .info import ProfileWorld
+from .sheet import SheetMarker
+from .wordings import say
 
 # the kinds of marker that Azgaar generates -> (English, Spanish)
 MARKER_TYPES = {
@@ -62,6 +62,7 @@ MARKER_TYPES = {
 }
 
 NOTES_HEADING = {Language.EN: "From the notes of the world", Language.ES: "De las notas del mundo"}
+
 NOTES_NOTE = {
     Language.EN: "what the world's author wrote about this place, as written and never translated",
     Language.ES: "lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir",
@@ -77,6 +78,7 @@ LABELS = {
         "events": "Crónica",
     },
 }  # fmt: skip
+
 ABOUT = {
     Language.EN: {
         "burg": "About the burg", "province": "About the province", "state": "About the state",
@@ -88,6 +90,7 @@ ABOUT = {
         "culture": "Sobre la cultura", "religion": "Sobre la fe", "marker": "Sobre el marcador",
     },
 }  # fmt: skip
+
 QUOTES = {Language.EN: ("“", "”"), Language.ES: ("«", "»")}
 
 

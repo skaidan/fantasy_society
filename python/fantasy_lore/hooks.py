@@ -42,7 +42,7 @@ from .society_lore import secrets_section
 from .trade import SECRET_NOTE, trade_master
 from .weather import MASTER_NOTE as WEATHER_NOTE
 from .weather import weather_master
-from .world_sheet_lore import NOTES_NOTE, world_notes_block
+from .world import NOTES_NOTE, world_notes_block
 
 CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
 

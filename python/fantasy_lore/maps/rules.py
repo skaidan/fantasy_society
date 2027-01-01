@@ -23,8 +23,8 @@ holds. The society, the places and the rumours are built afterwards and follow t
 import re
 from collections.abc import Callable
 
-from . import tables
-from .models import (
+from .. import tables
+from ..models import (
     CapitalDetails,
     CityDetails,
     Entry,
@@ -57,6 +57,7 @@ LEADERSHIP_TABLES: dict[SettlementType, list] = {
     T.CAPITAL: tables.CAPITAL_GOVERNMENT,
     T.FORTIFICATION: tables.FORTIFICATION_COMMANDER_TYPE,
 }
+
 LAW_TABLES: dict[SettlementType, list] = {
     T.TRADING_POST: tables.TRADING_POST_LAW_ENFORCEMENT,
     T.VILLAGE: tables.VILLAGE_LAW_ENFORCEMENT,
@@ -70,6 +71,7 @@ NOBLE_GOVERNMENTS = frozenset({
     "Hereditary ruler", "Local lord/lady", "Monarchy", "Absolute Monarchy",
     "Constitutional Monarchy", "Empire", "Council of Houses", "Local Noble",
 })  # fmt: skip
+
 # The strongest entries of the law table of each type: they need a guardhouse
 STRONGEST_LAW: dict[SettlementType, frozenset[str]] = {
     T.TRADING_POST: frozenset({"Well-equipped guard", "Overwhelming presence"}),
@@ -78,14 +80,22 @@ STRONGEST_LAW: dict[SettlementType, frozenset[str]] = {
     T.CITY: frozenset({"Strong", "Overwhelming"}),
     T.CAPITAL: frozenset({"Elite guard", "Overwhelming military presence"}),
 }
+
 # The entry that says there is no law at all (the other types have none)
 NO_LAW = "None"
+
 WALL_LANDMARKS = frozenset({"Gates"})
+
 WALL_FEATURES = frozenset({"Walls", "Gates"})
+
 MARKET_LANDMARKS = frozenset({"Market Hall"})
+
 MARKET_DISTRICTS = frozenset({"Market Square"})
+
 NOBLE_LANDMARKS = frozenset({"Castle/Fortress", "Grand Palace"})
+
 NOBLE_GOVERNMENT_BUILDINGS = frozenset({"Royal Palace"})
+
 # Kinds of faction that need a noble house (and the court and the household of one)
 NOBLE_FACTIONS = frozenset({"noble", "court", "household", "rival_house"})
 

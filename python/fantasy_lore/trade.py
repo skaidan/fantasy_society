@@ -30,8 +30,8 @@ from .models import District, Settlement, SettlementType, Trade, TradeGood, Trad
 from .prices import CRIME, price_tags
 from .report import Item, Items, Section
 from .trade_goods import GoodName, good_name
-from .world_economy import WorldFlow
-from .world_info import WorldNearby, WorldTrade
+from .world import WorldFlow, WorldNearby
+from .world.info import WorldTrade
 
 HEADING = {Language.EN: "TRADE", Language.ES: "COMERCIO"}
 LABELS = {

@@ -1,9 +1,9 @@
 """The section of the report that lists the ties of a settlement with its neighbours."""
 
-from .i18n import Language
-from .models import Settlement
-from .report import Item, Items, Section
-from .world_ties_text import HEADING, SECRET_LABEL
+from ..i18n import Language
+from ..models import Settlement
+from ..report import Item, Items, Section
+from .ties_text import HEADING, SECRET_LABEL
 
 
 def ties_report_section(

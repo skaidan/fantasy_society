@@ -5,16 +5,16 @@ rolls on a stream of its own, ``derived_rng(seed, "world-government")``): the ge
 everything first and ``apply_world`` overrides the fields the world decides, and only those. A
 field the world says nothing about (a Minimal export has no biome, no height) keeps its roll.
 
-The tables are in ``world_tables`` and are explained in ``docs/AZGAAR_MAPPINGS.md``. The fields
+The tables are in ``world.tables`` and are explained in ``docs/AZGAAR_MAPPINGS.md``. The fields
 the world fixes are listed in ``Settlement.world_set``, so the coherence rules, which run
 afterwards, never move them.
 """
 
-from . import tables
-from .dice import derived_rng
-from .models import Entry, Settlement, SettlementType
-from .world_info import ProfileWorld
-from .world_tables import (
+from .. import tables
+from ..dice import derived_rng
+from ..models import Entry, Settlement, SettlementType
+from .info import ProfileWorld
+from .tables import (
     CITY_TERRAIN,
     COMMUNE,
     COOPERATIVE,
@@ -42,6 +42,7 @@ _LOCATION_TABLES: dict[SettlementType, list] = {
     T.CAPITAL: tables.CAPITAL_LOCATION,
     T.FORTIFICATION: tables.FORTIFICATION_LOCATION,
 }
+
 _LEADERSHIP_TABLES: dict[SettlementType, list] = {
     T.TRADING_POST: tables.TRADING_POST_LEADERSHIP,
     T.VILLAGE: tables.VILLAGE_LEADERSHIP,
@@ -176,7 +177,7 @@ def world_government(kind: SettlementType, world: ProfileWorld, seed: int | None
 
 
 def apply_world(settlement: Settlement, world: ProfileWorld) -> None:
-    """Override ``settlement`` with what the world says (in place); see ``world_tables``."""
+    """Override ``settlement`` with what the world says (in place); see ``world.tables``."""
     settlement.world = world
     kind = settlement.settlement_type
     fixed: list[str] = []

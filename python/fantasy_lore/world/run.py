@@ -10,7 +10,7 @@ one finished page in memory:
    neighbours that are in the run are added, and its page is written to disk.
 
 The ties come from a plan made from the profiles alone, so one state and the whole world give the
-same ties for a pair of towns that are in both runs (``world_ties``). A profile that does not read
+same ties for a pair of towns that are in both runs (``world.ties``). A profile that does not read
 or does not generate is reported and skipped, and the run ends with status 1.
 
 Safety: a file name is the profile's own ``<id>-<slug>`` when that is safe, or one made here from
@@ -26,14 +26,14 @@ from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
-from .city_profile import CityProfile, ProfileError, load_city_profile
-from .enclave import EnclaveGenerator, settlement_to_dict
-from .formatting import settlement_report
-from .i18n import Language, translate
-from .legends import WanderEntry, using_world, wander, wanderers, world_key
-from .models import Settlement
-from .trade import partner_ids
-from .world_pages import (
+from ..city_profile import CityProfile, ProfileError, load_city_profile
+from ..enclave import EnclaveGenerator, settlement_to_dict
+from ..formatting import settlement_report
+from ..i18n import Language, translate
+from ..legends import WanderEntry, using_world, wander, wanderers, world_key
+from ..models import Settlement
+from ..trade import partner_ids
+from .pages import (
     INDEX_STEM,
     Link,
     Record,
@@ -48,11 +48,13 @@ from .world_pages import (
     nearby_links,
     partner_links,
 )
-from .world_ties import Plan, PlanEntry, Town, make_plan, make_town, ties_of
+from .ties import Plan, PlanEntry, Town, make_plan, make_town, ties_of
 
 FORMATS = ("html", "markdown", "json")
+
 # The shape of a safe file name: the burg's id, then ASCII words joined by hyphens
 SAFE_STEM = re.compile(r"[0-9]{1,9}(?:-[a-z0-9]+)+")
+
 MAX_STEM = 60
 
 

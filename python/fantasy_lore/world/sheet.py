@@ -11,25 +11,37 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from ._validate import integer_of, object_of, text_of
+from .._validate import integer_of, object_of, text_of
 
 MAX_TEXT = 120
+
 MAX_NOTE = 1500
+
 MAX_MARKER_NOTE = 400
+
 MAX_ORDINARIES = 3
+
 MAX_CHARGES = 6
+
 MAX_CHARGE_COUNT = 16
+
 MAX_NOTES = 5
+
 MAX_MARKERS = 3
+
 MAX_EVENTS = 5
+
 MAX_YEAR = 999_999_999
 
 NOTE_ABOUT = ("burg", "province", "state", "culture", "religion")
+
 MEANING_PATTERNS = {"modifier-generic": 2, "compound": 3, "feature": 1}
 
 # A heraldic term as Azgaar writes it: azure, perFess, chequy-or-purpure, semy_of_estoile-...
 _TERM = re.compile(r"[A-Za-zÀ-ÿ][A-Za-z0-9_À-ÿ-]{0,79}")
+
 _MARKER_TYPE = re.compile(r"[a-z][a-z0-9-]{0,39}")
+
 _MEANING_WORD = re.compile(r"[a-z][a-z' -]{0,29}")
 
 

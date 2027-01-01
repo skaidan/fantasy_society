@@ -27,7 +27,7 @@ from fantasy_lore.hooks import CATALOG, HOOK_COUNT, generate_hooks, lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import District, Entry, Hook, Settlement
 from fantasy_lore.profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATIONS
-from fantasy_lore.world_info import RELATIONS, ProfileWorld, WorldNeighbour
+from fantasy_lore.world.info import RELATIONS, ProfileWorld, WorldNeighbour
 
 T = SettlementType
 PROFILES = ("underhill", "moonlight", "greenway_wharf")

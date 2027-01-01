@@ -17,7 +17,7 @@ from . import coins as cn
 from .coins import currency_of, nice, rate_line, show_both
 from .festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
 from .i18n import Language, LocalizedText, district_name, upper_first
-from .map_rules import lacks
+from .maps import lacks
 from .models import Currency, District, Market, Price, Prices, Settlement, SettlementType
 from .pickers import settlement_key, stable_pick
 from .price_items import (

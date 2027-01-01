@@ -4,7 +4,7 @@ The same kind of list as ``society_secrets_2``: one option a line, English and S
 `` || ``, a verb phrase in the third person read after the name and the trade of the person, with
 ``{he|she}`` marks for the gender of the person. Each one gives the game master a hook. The words
 that other code reads keep their markers (``relation_render.FORBIDDEN``, the hidden past of
-``world_ties``, the debts). ``society_wants`` appends them with ``pairs(...)``;
+``world.ties``, the debts). ``society_wants`` appends them with ``pairs(...)``;
 ``tests/test_society_more.py`` holds them to the rules.
 """
 

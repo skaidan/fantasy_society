@@ -12,7 +12,7 @@ import pytest
 
 from fantasy_lore import SettlementType
 from fantasy_lore.i18n import LocalizedText
-from fantasy_lore.map_rules import CLAIMS
+from fantasy_lore.maps.rules import CLAIMS
 from fantasy_lore.models import Faction, Person
 from fantasy_lore.relation_reasons import PAIRS, REASONS
 from fantasy_lore.relation_render import render_reason

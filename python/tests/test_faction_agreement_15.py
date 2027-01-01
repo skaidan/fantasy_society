@@ -10,7 +10,6 @@ import pytest
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore import faction_agreement as fa
-from fantasy_lore import world_ties as wt
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.faction_goals import GOALS, METHODS
 from fantasy_lore.faction_lore import OPENINGS_ES, factions_master
@@ -22,7 +21,8 @@ from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
 from fantasy_lore.relation_reasons import REASONS
 from fantasy_lore.relation_render import render_reason
-from fantasy_lore.world_ties_text import COLOURS, SECRETS, WORDINGS
+from fantasy_lore.world import ties as wt
+from fantasy_lore.world.ties_text import COLOURS, SECRETS, WORDINGS
 
 SYSTEM = EnclaveGenerator()
 # The four faction names of every test: one of each gender and number

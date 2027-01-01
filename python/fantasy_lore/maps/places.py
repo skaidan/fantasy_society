@@ -40,10 +40,10 @@ tables are compared, never their descriptions. Entries that are an area or peopl
 
 from dataclasses import dataclass
 
-from .dice import derived_rng
-from .models import District, Settlement
-from .places import ENTRIES, family_of
-from .society_constraints import place_flags
+from ..dice import derived_rng
+from ..models import District, Settlement
+from ..places import ENTRIES, family_of
+from ..society_constraints import place_flags
 
 
 @dataclass(frozen=True)

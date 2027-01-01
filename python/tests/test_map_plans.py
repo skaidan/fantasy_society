@@ -13,8 +13,8 @@ from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.tree import settlement_markdown, settlements_html
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.map_places import rule_for
-from fantasy_lore.map_plans import PUBLIC_TYPES, identity, place_buildings
+from fantasy_lore.maps.places import rule_for
+from fantasy_lore.maps.plans import PUBLIC_TYPES, identity, place_buildings
 
 T = SettlementType
 NAMES = ["underhill", "greenway_wharf", "moonlight"]

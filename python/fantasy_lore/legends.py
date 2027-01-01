@@ -43,7 +43,7 @@ from .models import Legend, NotablePlace, Settlement
 from .pickers import settlement_key, stable_pick
 from .places import family_of
 from .report import Item, Items, Section
-from .world_info import using_towns_of
+from .world import using_towns_of
 
 PLACE_SLOTS = 6  # the most notable places of a settlement (a capital): slots of a burg
 WANDER_SHARE = 0.03  # at most this share of the burgs of a world tell a wandering legend

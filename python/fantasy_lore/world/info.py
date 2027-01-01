@@ -12,10 +12,10 @@ from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, Any
 
-from ._validate import boolean_of, integer_of, object_of, text_of
-from .i18n import using_towns
-from .world_around import AroundError, WorldPlace, parse_around
-from .world_economy import (
+from .._validate import boolean_of, integer_of, object_of, text_of
+from ..i18n import using_towns
+from .around import AroundError, WorldPlace, parse_around
+from .economy import (
     EconomyError,
     WorldGood,
     WorldMarket,
@@ -24,23 +24,27 @@ from .world_economy import (
     parse_market,
     parse_trade,
 )
-from .world_history import HistoryError, WorldCalendar, WorldEvent, parse_calendar, parse_history
-from .world_sheet import SheetError, WorldSheet, parse_sheet
+from .history import HistoryError, WorldCalendar, WorldEvent, parse_calendar, parse_history
+from .sheet import SheetError, WorldSheet, parse_sheet
 
 if TYPE_CHECKING:  # models imports this module
-    from .models import Settlement
+    from ..models import Settlement
 
 # The longest text of any field of the block (the schema says the same)
 MAX_TEXT = 120
+
 MAX_NEIGHBOURS = 12
+
 MAX_NEARBY = 5
 
 # The eight compass points of a nearby burg, and the routes that can join two burgs
 DIRECTIONS = ("N", "NE", "E", "SE", "S", "SW", "W", "NW")
+
 ROUTES = ("road", "trail", "sea")
 
 # The buildings of a burg that the world block tells, and the economy figures it may carry
 FEATURES = ("walls", "citadel", "plaza", "temple", "shanty")
+
 ECONOMY_KEYS = ("product", "treasury", "salesTax")
 
 # What Azgaar says between two states (the diplomacy table), as the profile carries it
@@ -166,7 +170,7 @@ class ProfileWorld:
     product: float | None = None
     treasury: float | None = None
     sales_tax: float | None = None
-    # What the burg produces, its market and its trade (see ``world_economy``)
+    # What the burg produces, its market and its trade (see ``world.economy``)
     goods: tuple[WorldGood, ...] | None = None
     market: WorldMarket | None = None
     trade: WorldTrade | None = None

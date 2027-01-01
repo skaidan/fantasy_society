@@ -11,7 +11,7 @@ from .hook_growth import Growth
 from .hook_types import HookTemplate, Slots, kinds
 from .i18n import Language
 from .models import Settlement, SettlementType
-from .world_lore import neighbours_of
+from .world import neighbours_of
 
 TEXT = """
 == world_friendship
