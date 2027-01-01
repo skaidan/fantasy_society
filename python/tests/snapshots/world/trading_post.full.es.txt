@@ -400,6 +400,24 @@ EL TIEMPO DEL AÑO
       El agua salada salta por encima del frente y encostra las ventanas que dan al mar. Las tierras bajas se encharcan y las acequias van llenas.
       Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: Angshire Spirits. Una fe popular de los espíritus de la tierra.
+    A quién se venera: Los espíritus del suelo, del agua y del viento que rodean Deepdean
+    De qué va: La cosecha es un préstamo de los espíritus del campo y del bosque. Lo que no se les devuelve a tiempo lo cobran con intereses.
+    Preceptos:
+    - Lo hallado se guarda un año para su dueño.
+    - Puerta que llaman, puerta que se abre.
+    - Enciende una luz por toda barca, navegue quien navegue.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.»
+    Días santos:
+    - El Día de la Rueda (verano): Nadie prueba sal ni carne hasta que se encienden las luces. El ayuno se rompe con paté de bacalao de tinaja.
+    - La Noche de los Nombres (otoño): Se prohíbe reñir en voz alta, así que las disputas se arreglan con miradas o se dejan.
+    Clero: Quien sirve guarda además un banco y una manta para viajeros sin dónde rezar. Sirve aquí: Torben Nelbrake (maestro de ritos). Del cuello cuelgan cosillas de la tierra: una semilla, una concha, una piedra agujereada. Cobran en especie: huevos, leña y una parte del horno.
+    La fe y la gente: A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo. Las velas las encienden y las dejan quienes ya se están yendo. El tejado de la casa de oración lleva dos años esperando una colecta. En público, la fe tiene quien la defienda: la Vela Callada.
+    Otras creencias:
+    - Carreteros de lejos honran a un espíritu del camino con una cinta en el eje. Se reúnen en la trastienda de una casa particular.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +0
@@ -480,7 +498,7 @@ RUMORES:
 2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
 3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
 2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
 3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
@@ -528,5 +546,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Se cree que las hormigas que suben con sus crías saben que viene una crecida.
 - Aventura en la peor estación (verano): Dos vecinos reclaman el único almacén resguardado, y por la mañana uno de ellos ha desaparecido.
+
+SECRETOS DE LA FE:
+- Secreto: Al texto santo más antiguo le falta una hoja cortada, y la hoja no se ha perdido.
+- Gancho: Alguien que ha cambiado de fe necesita salir a salvo de una familia que no lo admite. Hay una facción pendiente del asunto: la Vela Callada.
 
 ==========================================================================================

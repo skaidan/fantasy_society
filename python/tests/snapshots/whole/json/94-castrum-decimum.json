@@ -2648,6 +2648,113 @@
       "es": "Dos vecinos reclaman el único almacén resguardado, y por la mañana uno de ellos ha desaparecido."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Colonese Religion",
+      "es": "Colonese Religion"
+    },
+    "form": "organized",
+    "shape": "one",
+    "kind": {
+      "en": "An organised faith of one god",
+      "es": "Una fe organizada de un solo dios"
+    },
+    "worshipped": {
+      "en": "Flavia, The Pure",
+      "es": "Flavia, The Pure"
+    },
+    "about": {
+      "en": "It holds that one god made the world and still looks after the accounts of it. A good life is one that could be told aloud without shame.",
+      "es": "Sostiene que un solo dios hizo el mundo y sigue llevando sus cuentas. Una buena vida es la que puede contarse en voz alta sin vergüenza."
+    },
+    "tenets": [
+      {
+        "en": "Give from the top of the sack, not the bottom.",
+        "es": "Da de lo alto del saco, no del fondo."
+      },
+      {
+        "en": "The old are to be asked, not only fed.",
+        "es": "A los viejos hay que preguntarles, no solo darles de comer."
+      },
+      {
+        "en": "Whoever asks the way is owed the true one.",
+        "es": "A quien pregunta el camino se le debe el verdadero."
+      },
+      {
+        "en": "The one beside you first, your own skin after.",
+        "es": "Primero quien está a tu lado, después tu pellejo."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Swearing a false oath by anything holy is a crime, even over a trifle.”",
+      "es": "Aquí la fe y la ley van de la mano: «Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Feast of New Names",
+          "es": "La Fiesta de los Nombres Nuevos"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "The walk ends at the water, where a little bread is given to it. Afterwards there is parsnip roast in a salt crust on the table.",
+          "es": "La marcha acaba en el agua, a la que se entrega un poco de pan. Después, a la mesa: asado de chirivías a la sal."
+        },
+        "festival": "naming_feast"
+      },
+      {
+        "name": {
+          "en": "The Settling of Accounts",
+          "es": "El Ajuste de Cuentas"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "A few keep watch all night so that the flame does not fail.",
+          "es": "Unos pocos velan toda la noche para que no falte la llama."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Rites are held at the change of guard so that every shift can attend one. Serving here: Ibarr Verdolan (bell ringer). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.",
+      "es": "Los ritos se celebran en el relevo para que cada turno asista a alguno. Sirve aquí: Ibarr Verdolan (campanero). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "The faith is part of the day like bread: nobody remarks on it, and nobody skips it.",
+      "es": "La fe forma parte del día como el pan: nadie la comenta y nadie se la salta."
+    },
+    "signs": [
+      {
+        "en": "People touch the doorframe and murmur before setting out.",
+        "es": "La gente toca el marco de la puerta y murmura antes de salir."
+      },
+      {
+        "en": "Shops shut for the holy days without being told.",
+        "es": "Las tiendas cierran en los días santos sin que nadie lo mande."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "Ibarr Verdolan was never properly ordained; the letter of appointment is forged.",
+      "es": "Ibarr Verdolan nunca recibió las órdenes como es debido: la carta de nombramiento es falsa."
+    },
+    "hook": {
+      "en": "A stranger claims to be the saint returned and is eating very well. Whoever answers the notice “Paid work: parcel to be carried” will stumble on it.",
+      "es": "Un forastero asegura ser la figura santa que vuelve, y come estupendamente. Quien responda al anuncio «Trabajo pagado: paquete que hay que llevar» se topará con ello."
+    },
+    "law": "swearing_a_false_oath_by_anything_holy_is_a_crim",
+    "clergy": [
+      "ibarr-verdolan"
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

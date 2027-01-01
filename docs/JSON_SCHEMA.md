@@ -473,6 +473,15 @@ season has `season`, `title`, `sky`, `doing` and, only when they apply, `hazard`
 `hazard_text` and `tie` (`festival`, `food`, `good`, `place` or `notice`) with `tie_text`. Texts
 are `{"en", "es"}`. See [WEATHER.md](WEATHER.md).
 
+### Faith
+
+`faith` has `name`, `form` (`folk`, `organized`, `cult` or `heresy`), `shape` (`one`, `pantheon`,
+`dual`, `ancestors`, `spirits`, `saint` or `teaching`), `kind`, `worshipped`, `about`, `tenets`,
+`forbids` (and `law`, the key of the law it repeats, when it does), `holy_days` (`name`, `season`,
+`when`, `text` and, on a festival of the sheet, `festival`, its key), `clergy` (ids of people),
+`clergy_text`, `mood`, `relations`, `signs`, `others` and, for the game master only, `secret` and
+`hook`. Texts are `{"en", "es"}`. See [FAITH.md](FAITH.md).
+
 ### People at a glance
 
 Every entry of `society.people`, of the `members` of each family and of each household of the census

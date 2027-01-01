@@ -18,6 +18,8 @@ from ..around import MASTER_NOTE as AROUND_NOTE
 from ..around import around_master
 from ..dice import derived_rng
 from ..factions import master_blocks
+from ..faith import MASTER_NOTE as FAITH_NOTE
+from ..faith import faith_master
 from ..festivals import HOOKS_NOTE, festivals_master
 from ..history import SECRET_NOTE as HISTORY_NOTE
 from ..history import history_master
@@ -270,6 +272,7 @@ def master_section(
     notice_secrets: str = "",
     around_secrets: str = "",
     weather_lore: str = "",
+    faith_lore: str = "",
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
@@ -288,6 +291,7 @@ def master_section(
         notice_secrets,
         around_secrets,
         weather_lore,
+        faith_lore,
     )
     if not hooks and not any(extras):
         return ""
@@ -310,6 +314,8 @@ def master_section(
         notes.append(AROUND_NOTE[language])
     if weather_lore:
         notes.append(WEATHER_NOTE[language])
+    if faith_lore:
+        notes.append(FAITH_NOTE[language])
     if world_notes:
         notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
@@ -331,6 +337,8 @@ def master_section(
         body.append(around_secrets)
     if weather_lore:
         body.append(weather_lore)
+    if faith_lore:
+        body.append(faith_lore)
     if world_notes:
         body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
@@ -365,6 +373,7 @@ def master_for(settlement: Settlement, language: Language) -> str:
         notices_master(settlement, language),
         around_master(settlement, language),
         weather_master(settlement, language),
+        faith_master(settlement, language),
     )
 
 

@@ -406,6 +406,26 @@ WEATHER THROUGH THE YEAR
       Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.
       What people do: Hedging, ditching and timber cutting fill the quiet months.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The Faithful of Mordash. An organised faith of one god.
+    Worshipped: Mordash, the guest who pays fairly
+    What it is about: Its followers say that one will runs under every chance, and that patience is how it is read. They ask for little and give thanks often.
+    Tenets:
+    - The stranger's coin and the neighbour's weigh the same.
+    - Whoever shelters once is sheltered twice.
+    - The last loaf is the one you divide.
+    - Bury your quarrel before you bury your dead.
+    Forbidden: The faith and the law agree here: “Selling charms within sight of the temple door is forbidden.”
+    Holy days:
+    - The Blessing of the Roads (spring): The names of the year's dead are read, with a pause after each. Afterwards there is quince sweetmeats on the table.
+    - The Day of the Wheel (summer): Old tools are laid down to be blessed or, if past mending, thanked and buried.
+    - The Falling of the Leaves (autumn): The devout eat nothing and say less until evening.
+    Clergy: Decisions are taken by the one who serves and a bench of three elders. Serving here: Yvanne Garrimar (keeper of the altar). On great days the vestments are heavy with stitched thread that took years to finish. Travellers' offerings make up most of their living, which rises and falls with the road.
+    Faith and people: People grumble at what the clergy collect and pay it late, short or in bruised fruit. Households hide a hen or two before the collector calls.
+    Other faiths:
+    - Followers of a wandering healer keep a stick and a bowl as relics. They meet at the Spring Outside the Walls.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -490,7 +510,7 @@ RUMOURS:
 2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.
 3. Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. The father is alive, with a broken leg, sheltered in a cave, and the client left the guide to die and walked on with the fee. A search party would find the father and shame the client. The client's name is known.
 2. He is a courier for a ransom: the dice are code, and the drinks he wins are receipts for the keep of a kidnapped child held nearby. Some of the regulars he plays with are the captors. Find the child before the courier is missed.
 3. The stranger was wanted elsewhere for something that Torolf Tannor thinks unjust, and Torolf Tannor is pursuing a goal of his own, so the law bends. If the stranger is caught, Torolf Tannor will have to explain. A pursuer asking at the road will learn the truth.
@@ -539,5 +559,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: Ants carrying their young uphill are thought to know a flood is near.
 - Adventure in the worst season (spring): The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.
+
+SECRETS OF THE FAITH:
+- Secret: Part of the offerings pays off a band that threatened to burn the house down.
+- Hook: The clergy ask for discreet help with a blessing that went wrong. Also meddling: the Brothers of the Shared Loaf.
 
 ==========================================================================================

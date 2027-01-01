@@ -708,6 +708,35 @@ tags: [settlement, capital]
   - El sol anda bajo y regala al mediodía un calor corto que se agradece. La tierra descansa, y el único verde es el de las tapias viejas.
   - Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
 
+## LA FE
+
+- **La fe del lugar:** Faith of the God of Time. Una fe organizada de muchos dioses.
+- **A quién se venera:** Swein, The Wise, a la cabeza de muchos dioses
+- **De qué va:** Es un gran edificio de rangos entre los dioses, copiado aquí abajo por los rangos de quienes los sirven. El orden es sagrado, y saber esperar turno también.
+
+### Preceptos
+
+- Cuenta la suerte en voz alta y las pérdidas en voz baja.
+- La multitud está hecha de personas: saluda a una.
+- Planta uno por cada uno que derribes.
+- No alabes a un dios en la puerta de otro.
+
+- **Lo prohibido:** Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»
+
+### Días santos
+
+- El Día de las Puertas Abiertas (primavera): Cada casa se salta una comida y la regala. El ayuno se rompe con guiso espeso de cordero.
+- El Día del Remiendo (verano): La marcha acaba en el agua, a la que se entrega un poco de pan.
+- El Día de las Peticiones (otoño): Se mantiene una hoguera en lo más alto, con un palo de cada casa.
+
+- **Clero:** La sede suprema tiene enviados en la corte, y la corte nunca anda lejos de la sede. Sirve aquí: Korvan Lundmar (prelado). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta.
+- **La fe y la gente:** A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo. Las palabras santas las farfulla gente que solo se sabe el final. Las velas las encienden y las dejan quienes ya se están yendo. En público, la fe tiene quien la defienda: la Campana Callada.
+
+### Otras creencias
+
+- Una pequeña hermandad de viudas tiene sus rezos propios y no admite a nadie más. Se reúnen en el Santuario del Haya Hueca.
+- Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular.
+
 ## RELATO (LORE)
 
 Capital: Millminster
@@ -843,7 +872,7 @@ RUMORES:\
 4\. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.\
 5\. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.\
 2\. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.\
@@ -928,6 +957,11 @@ SABER DEL TIEMPO:
 
 - Presagio: Si las gaviotas pasean por las calles, viene temporal del mar.
 - Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
+
+SECRETOS DE LA FE:
+
+- Secreto: El agua que cura, tan alabada, enferma a los débiles.
+- Gancho: Alguien tiene que traer de lejos una llama bendita sin dejar que se apague. La vieja historia sobre el Susurro Callado da una pista.
 
 ## Poblaciones cercanas de este mundo
 

@@ -693,6 +693,36 @@ tags: [settlement, capital]
   - Qué hace la gente: La lana se viste en capas y las botas se engrasan cada noche.
   - Peligro (fiebres): Una calentura con tos va de hogar en hogar, y faltan manos para todo.
 
+## LA FE
+
+- **La fe del lugar:** Romian Beliefs. Una fe popular de los espíritus de la tierra.
+- **A quién se venera:** Lepidus, The Teal Antelope y los espíritus de la tierra
+- **De qué va:** Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar.
+
+### Preceptos
+
+- No ensucies el agua que bebe tu vecino río abajo.
+- Deja en la rama el último fruto.
+- La lámpara soberbia es la primera en ahogarse.
+- Paga lo que debes antes de pedir más.
+
+- **Lo prohibido:** Vender lo recibido de limosna.
+
+### Días santos
+
+- El Día de los Fundadores (primavera): Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare. Después, a la mesa: albóndigas de trucha al vapor.
+- El Día del Remiendo (verano): Esperan a oscuras la primera estrella y la saludan a la vez.
+- La Carrera de Plata (otoño): Barquitas de corteza se llevan las penas del año.
+- El Día de las Barcas que Vuelven (invierno): Quien sufrió un agravio este año puede pedir reparo ante todos y se le escucha entero.
+
+- **Clero:** La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirve aquí: Zandrine Beslund (prelada). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango.
+- **La fe y la gente:** Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados. Unos saludan con la bendición antigua y otros, adrede, no.
+
+### Otras creencias
+
+- Un círculo de gente pudiente, muy de moda, consulta a una durmiente que habla. Se reúnen en el Santuario de Isarn.
+- Los del Libro Cerrado custodian un texto santo que ninguno ha abierto. Se reúnen en la trastienda de una casa particular.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia
@@ -826,7 +856,7 @@ RUMORES:\
 4\. Miembros de la Página Siguiente se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado.\
 5\. Dicen que tres familias siguen los consejos de Calvise Gunmark sobre cuándo sembrar, casarse o vender.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.\
 2\. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.\
@@ -913,6 +943,11 @@ SABER DEL TIEMPO:
 
 - Presagio: Un cerco en la luna significa que conviene recoger la colada y a los niños.
 - Aventura en la peor estación (otoño): Por el agua baja un mensaje en una vasija lacrada que pide ayuda desde un sitio al que no lleva ningún camino.
+
+SECRETOS DE LA FE:
+
+- Secreto: Zandrine Beslund celebra a escondidas los ritos de una fe anterior cuando los demás se van.
+- Gancho: Dos grupos piensan celebrar el mismo rito en el mismo sitio a la misma hora. La vieja historia sobre Altar de la Linterna Suave da una pista.
 
 ## Poblaciones cercanas de este mundo
 

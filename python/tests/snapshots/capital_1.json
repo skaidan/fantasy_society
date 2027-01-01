@@ -4842,6 +4842,134 @@
       "es": "De la niebla no dejan de llegar caminantes que dicen haber salido hace años."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Table of the Gods",
+      "es": "La Mesa de los Dioses"
+    },
+    "form": "organized",
+    "shape": "pantheon",
+    "kind": {
+      "en": "An organised faith of many gods",
+      "es": "Una fe organizada de muchos dioses"
+    },
+    "worshipped": {
+      "en": "Sabdash, Talorn and Caeorn, each with a care of their own",
+      "es": "Sabdash, Talorn y Caeorn, cada cual con su cuidado"
+    },
+    "about": {
+      "en": "It is a great structure of ranks among the gods, copied here below by ranks among those who serve them. Order is holy, and so is knowing one's turn.",
+      "es": "Es un gran edificio de rangos entre los dioses, copiado aquí abajo por los rangos de quienes los sirven. El orden es sagrado, y saber esperar turno también."
+    },
+    "tenets": [
+      {
+        "en": "Light a lamp for any boat, whoever sails it.",
+        "es": "Enciende una luz por toda barca, navegue quien navegue."
+      },
+      {
+        "en": "Wash before you judge.",
+        "es": "Lávate antes de juzgar."
+      },
+      {
+        "en": "Every name on the roll is said aloud.",
+        "es": "Cada nombre de la lista se dice en voz alta."
+      },
+      {
+        "en": "Listen twice before you repeat it once.",
+        "es": "Escucha dos veces antes de contarlo una."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No one may eat or haggle on the steps of a temple.”",
+      "es": "Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of the Blunt Blades",
+          "es": "El Día de las Hojas sin Filo"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year. Afterwards there is Svarora stuffed split pea pancakes on the table.",
+          "es": "Barquitas de corteza se llevan las penas del año. Después, a la mesa: tortitas rellenas de guisantes secos al estilo de Svarora."
+        },
+        "festival": "blunt_blades"
+      },
+      {
+        "name": {
+          "en": "The Open Workshops",
+          "es": "Los Talleres Abiertos"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "Children choose an elder and wait on them all day.",
+          "es": "Los niños eligen a una persona mayor y la atienden todo el día."
+        },
+        "festival": "open_workshops"
+      },
+      {
+        "name": {
+          "en": "The Day of the Open Door",
+          "es": "El Día de la Puerta Abierta"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Old tools are laid down to be blessed or, if past mending, thanked and buried.",
+          "es": "Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Osvel Talgarn (archdeacon). Their one mark is a sash, taken off for ordinary work. They live on fees for weddings, burials and blessings, posted on the door.",
+      "es": "La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirve aquí: Osvel Talgarn (arcediano). Su única señal es una faja, que se quitan para el trabajo diario. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Old and young do not agree on what the faith asks, and meals have suffered for it.",
+      "es": "Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado."
+    },
+    "signs": [
+      {
+        "en": "Feast days are kept twice, a week apart, by people who share a wall.",
+        "es": "Las fiestas se celebran dos veces, con una semana de diferencia, entre gente que comparte tabique."
+      },
+      {
+        "en": "In public, the faith has a champion: the Silver Bell.",
+        "es": "En público, la fe tiene quien la defienda: la Campana Plateada."
+      }
+    ],
+    "others": [
+      {
+        "en": "Scholars meet to honour Doubt, with a candle and rather too much wine. They meet at the Sanctuary of the Black Tide.",
+        "es": "Unos eruditos se juntan a honrar a la Duda con una vela y bastante vino. Se reúnen en el Santuario de la Marea Negra."
+      }
+    ],
+    "secret": {
+      "en": "Osvel Talgarn no longer believes a word and goes on because people need it said.",
+      "es": "Osvel Talgarn ya no cree ni una palabra y sigue porque la gente necesita oírlo."
+    },
+    "hook": {
+      "en": "Osvel Talgarn has named no successor and three people are behaving oddly. The notice “By the way: a complaint” may be the way in.",
+      "es": "Osvel Talgarn no ha nombrado sucesor y tres personas se comportan de forma rara. El anuncio «Por cierto: una queja» puede ser la puerta de entrada."
+    },
+    "law": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
+    "clergy": [
+      "osvel-talgarn"
+    ]
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

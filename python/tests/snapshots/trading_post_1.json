@@ -2478,6 +2478,122 @@
       "es": "Quien lee el tiempo en Amberstand ha anunciado un desastre, y alguien paga para que cambie el pronóstico."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Lamp of Taldra",
+      "es": "La Lámpara de Taldra"
+    },
+    "form": "organized",
+    "shape": "one",
+    "kind": {
+      "en": "An organised faith of one god",
+      "es": "Una fe organizada de un solo dios"
+    },
+    "worshipped": {
+      "en": "A single god, Taldra, the patient hearer",
+      "es": "Un solo dios, Taldra, oyente de toda queja"
+    },
+    "about": {
+      "en": "Its followers say that one will runs under every chance, and that patience is how it is read. They ask for little and give thanks often.",
+      "es": "Sus fieles dicen que bajo cada azar corre una sola voluntad, y que se lee con paciencia. Piden poco y dan las gracias a menudo."
+    },
+    "tenets": [
+      {
+        "en": "What is found is kept a year for its owner.",
+        "es": "Lo hallado se guarda un año para su dueño."
+      },
+      {
+        "en": "Leave the well fuller of goodwill than you found it.",
+        "es": "Deja el pozo con más concordia de la que había."
+      },
+      {
+        "en": "Say it to the face or do not say it.",
+        "es": "Dilo a la cara o no lo digas."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No one may eat or haggle on the steps of a temple.”",
+      "es": "Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of the Open Door",
+          "es": "El Día de la Puerta Abierta"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Traders give a tenth of one day's takings, by their own count. Afterwards there is Amberstand golden lentil casserole on the table.",
+          "es": "Los mercaderes dan la décima parte de un día de ventas, según su propia cuenta. Después, a la mesa: cazuela dorada de lentejas al estilo de Amberstand."
+        }
+      },
+      {
+        "name": {
+          "en": "The Feast of the Golden Sower",
+          "es": "La Fiesta del Sembrador Dorado"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Debts of honour are written on slips and burned once settled.",
+          "es": "Las deudas de honor se escriben en tiras y se queman una vez saldadas."
+        },
+        "festival": "holy_feast"
+      }
+    ],
+    "clergy_text": {
+      "en": "There is no hierarchy to speak of; whoever serves answers to the neighbours first. Serving here: Grevan Kildun (warden). They dress in grey, patched where it wears, and make no apology for it. They are paid in kind: eggs, firewood, a share of the baking.",
+      "es": "No hay jerarquía que valga: quien sirve responde primero ante los vecinos. Sirve aquí: Grevan Kildun (custodio). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Cobran en especie: huevos, leña y una parte del horno."
+    },
+    "mood": "court",
+    "relations": {
+      "en": "The rulers pay for the great rites and expect to be praised in them.",
+      "es": "Los gobernantes pagan los grandes ritos y esperan que en ellos se les alabe."
+    },
+    "signs": [
+      {
+        "en": "Sermons have lately agreed very closely with the latest decree.",
+        "es": "Los sermones coinciden últimamente muchísimo con el último bando."
+      },
+      {
+        "en": "Clergy are seen leaving the ruler's door at odd hours.",
+        "es": "Se ve al clero salir de la casa de quien gobierna a horas raras."
+      },
+      {
+        "en": "In public, the faith has a champion: the Old Door.",
+        "es": "En público, la fe tiene quien la defienda: la Puerta Vieja."
+      }
+    ],
+    "others": [
+      {
+        "en": "Some follow the Well Sleeper and will not draw water at noon. They meet at the Sanctuary of Noon.",
+        "es": "Algunos siguen al Durmiente del Pozo y no sacan agua a mediodía. Se reúnen en el Santuario del Mediodía."
+      },
+      {
+        "en": "Carters from far off honour a road spirit with a ribbon on the axle. They meet in the back room of a private house.",
+        "es": "Carreteros de lejos honran a un espíritu del camino con una cinta en el eje. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "The famous miracle of the weeping stone is a cracked pipe.",
+      "es": "El famoso milagro de la piedra que llora es una cañería rajada."
+    },
+    "hook": {
+      "en": "The food for the feast has been bought up by a single hand. The notice “Of no great weight: a day of prayer” may be the way in.",
+      "es": "Una sola mano ha acaparado la comida de la fiesta. El anuncio «Cosa de poca monta: un día de rogativas» puede ser la puerta de entrada."
+    },
+    "law": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
+    "clergy": [
+      "grevan-kildun"
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Amberstand\n\nLOCATION: Desert - Arid, dry environment\nAGE: Recent\nSPECIALTY: Hospitality - Quality inn\n\nThis large trading post serves as a meeting place for travelers, and only small groups drop by now and then.\nThe settlement is well kept, and its people keep their distance, though they can be kind.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Wide distribution - 20% primary, rest mixed\n- Population Density: Balanced\n- Leadership: Hereditary ruler\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Habitual crime\n- Population Wealth: Prosperous\n\nESTABLISHMENTS:\nShops: Weaver, Blacksmith, Tavern, Tailor, Jeweler, Armor Smith, Baker, Herbalist, Potter, Bank, Artist, Leatherworker, Mason, Carpenter, Mage's Tower, Scribe\nServices: Inn, Healer, Stables, Hired Blades\nWorship: Shrine, Altar\n\nNOTABLE PLACES:\nHere is The Cold File, an armorer's forge. Candle ends stuck on a ledge light the dark corners, because the smith distrusts anything brighter than the fire. A ring made here for a wedding was never collected, and it is said that whoever tries it on feels a pull toward a person they have not yet met.\n\nThe Patient Thimble, a mason's yard, deserves a mention. A chorus of ticking, tapping and filing is audible long before the shop comes into sight. A promise was made here to carve a gift for someone who never came back, and the gift has been remade every year in the hope.\n\nPEOPLE:\nHere lives Merrin Holdorn, 53, who holds the rule of Amberstand as a countess. Those who meet her notice that she keeps a cup of cold tea on the table to prove the meeting was long. She hopes to take the advice that is hardest to hear. She is counted among the Holdorn family, merchants. She is the last of her line here and keeps the old house open.\n\nAmong those who matter here is Delric Coldun, 51, who is the guard lieutenant, in charge of keeping order in Amberstand. He wants to carve one figure that looks truly alive. He belongs to the Coldun family, common folk, and keeps a household with a 35-year-old son. It is hard to miss that he bows to a thief caught in the act and thanks him for the exercise.\n\nAt 60, Grevan Kildun is a warden in charge of the worship of Amberstand. The Kildun family, common folk, is his own. He has outlived everyone he ever shared a roof with. He has made up his mind to hear one honest confession that needs no absolution. Nobody doubts that he paints one fingernail a different colour from the rest.\n\nFurvina Nidmere is a woman in her mid-fifties, and is the plate smith of The Cold File. She comes of the Nidmere family, craftsfolk, and shares her table with her husband, her father and a 10-year-old son. One learns quickly that she leaves the shutters half open at night, \"for the ones who come late\". She means to pickle enough cabbages to last until spring.\n\nKovrin Baldmar has seen 42 winters, and has charge of The Patient Thimble as a tiler. People say that he sits down rarely, and never when there is a chair. He lives with a 20-year-old son, as part of the Baldmar family, craftsfolk. He would like nothing better than to sell the slow stock to somebody who really needs it.\n\nSavrin Colgarn, 39, holds no office in Amberstand, though as a wealthy merchant he is often asked for advice. He is someone who keeps a small scale and a large conscience, and uses the scale more. What he wants most is to stock something so rare that people travel to see it. He belongs to the Colgarn family, merchants. He likes the quiet and says so to anyone who offers company.\n\nIlmara Darberg (60) has no office in Amberstand, yet as a scion of an old house is the one people turn to. The Darberg family, of noble stock, is her own, and she has her father under her roof. She dreams of the day she can take the old salt road at least once in a lifetime. It is said of her that she clears her throat before every truth and every lie alike.\n\nFACTIONS:\nGrevan Kildun, a warden, is the head of The Old Door, a religious order. It matters here without ruling here. Its declared aim is to stop the lord from taking a share of the offerings. The Old Door mends Kovrin Baldmar's tools without charge, and Kovrin Baldmar praises the work at every door. The Old Door refused to admit Furvina Nidmere, who now teaches the same craft to other people.\n\nThe Golden Wheel is a league of caravan hands. Its head is Merrin Holdorn, a countess. It numbers Furvina Nidmere among its people. Its people are working to have the customs officials agree on a single list of fees. It is one of the strongest voices in the settlement.\n\nSome ties between neighbours are common knowledge. Grevan Kildun and Ilmara Darberg keep a pressed flower from the day they met. Delric Coldun and Savrin Colgarn were both passed over for the same post and agreed that it would not happen again.\n\nFESTIVALS AND CUSTOMS:\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Amberstand is opened, and every cup in the place is filled free of charge for the sake of the Dust Prophet. Disputes over water rights are brought to the rim of the well and settled there before sunset. Merrin Holdorn (countess), who rules Amberstand, opens it in person.\n\nThe Feast of the Golden Sower (winter): The faithful of Amberstand gather in the great hall of the temple for a long procession of banners and incense in honour of the Golden Sower. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. It falls to The Old Door to see that nothing is missing.\n\nCustoms:\n- No bargain is struck after sundown at the post: a night is the time for talking, not for signing. Any deal made in the dark is reviewed in the morning, and its maker is entitled to change his mind.\n\nRUMOURS:\n1. A traveller says the healer cured her by singing, and that she cannot remember the tune.\n2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.\n3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.",

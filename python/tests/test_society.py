@@ -83,6 +83,7 @@ def test_no_other_field_depends_on_the_society(stype, name, part, monkeypatch):
                 "notices",
                 "around",
                 "weather",
+                "faith",
             ):
                 assert getattr(a, f.name) == getattr(b, f.name), (stype, a.seed, f.name)
 

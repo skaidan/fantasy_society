@@ -732,6 +732,34 @@ tags: [settlement, capital]
   - What people do: Wool is worn in layers and boots are greased each night.
   - Hazard (fever): A coughing fever goes from hearth to hearth, and there are fewer hands for every task.
 
+## FAITH
+
+- **The faith here:** Lal'raz Faith. An organised faith of many gods.
+- **Worshipped:** Kassesh, The White Transcendent, first among many gods
+- **What it is about:** It welcomes a new god with little fuss, provided the old ones are still fed. The faith is mostly a calendar of whom to thank and when.
+
+### Tenets
+
+- Leave the well fuller of goodwill than you found it.
+- Speak of the absent as if they stood behind you.
+- Pay what you owe before you pray for more.
+- Nothing sworn in anger holds.
+
+- **Forbidden:** Marrying on a day of mourning.
+
+### Holy days
+
+- The Day of Boats Come Home (summer): Those who have means mend a roof or a wall for someone who has none. Afterwards there is thick cabbage broth on the table.
+- The Lighting of the Great Forge (autumn): The youngest walk first with unlit candles and the oldest last with lit ones.
+- The Day of the Open Hand (winter): Old tools are laid down to be blessed or, if past mending, thanked and buried.
+
+- **Clergy:** The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Adrel Beslund (oracle), Lorna Besmarch (canon). They dress in grey, patched where it wears, and make no apology for it. A tenth of the harvest or of the takings is theirs, and is seldom given in full.
+- **Faith and people:** Another teaching is winning listeners, and the clergy have begun to name names. Two blessings are offered for every newborn, and families choose in private.
+
+### Other faiths
+
+- Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet at the Shrine of the Black Tide.
+
 ## NARRATIVE (LORE)
 
 Capital: Lal'raz
@@ -867,7 +895,7 @@ RUMOURS:\
 4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
 5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
 2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
@@ -959,6 +987,11 @@ WEATHER LORE:
 
 - Omen: A ring round the moon means that someone should fetch in the washing and the children.
 - Adventure in the worst season (winter): The cure grows in one place only, and this year something has made its home there.
+
+SECRETS OF THE FAITH:
+
+- Secret: Lorna Besmarch secretly keeps the rites of an older faith after the others leave.
+- Hook: Lorna Besmarch has named no successor and three people are behaving oddly. The old tale about the Patient Saddle gives a clue.
 
 ## Nearby towns in this world
 

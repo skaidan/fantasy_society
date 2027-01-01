@@ -519,6 +519,28 @@ WEATHER THROUGH THE YEAR
       Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.
       What people do: Hedging, ditching and timber cutting fill the quiet months.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The Way of Olrin. An organised faith of the forebears.
+    Worshipped: The dead of Nethfork, named one by one
+    What it is about: Every house keeps a shelf for those who came before, and they are told the news. Big decisions wait until they have had a night to answer.
+    Tenets:
+    - What is found is kept a year for its owner.
+    - A fair weight is a short prayer.
+    - Teach what you know to one who cannot pay.
+    - Whoever shelters once is sheltered twice.
+    Forbidden: The faith and the law agree here: “Selling charms within sight of the temple door is forbidden.”
+    Holy days:
+    - The Day of Disputation (spring): Old tools are laid down to be blessed or, if past mending, thanked and buried. Afterwards there is sour curd cheese spread on the table.
+    - The Night of Names (summer): The names of the year's dead are read, with a pause after each.
+    - The Open Workshops (autumn): The sacred things are carried from door to door, and each house touches them.
+    - The Settling of Accounts (winter): No one speaks from first light until the noon meal.
+    Clergy: Each district has its own house of prayer and its own temper; the chapter tries to make them sing alike. Serving here: Drumil Armoor (keeper of the shrine). For the rites they wear an undyed robe with one coloured cord. They are paid in kind: eggs, firewood, a share of the baking.
+    Faith and people: Most people here mean what they say at their prayers, and the clergy are trusted with quarrels. The step of the house of prayer is worn hollow and swept daily. In public, the faith has a champion: the Faithful Lamp.
+    Other faiths:
+    - Exiles keep the feasts of a homeland most of them have never seen. They meet in the district of Craftsman District.
+    - Watchers of the sky keep a count of stars and read luck in it. They meet at the Shrine of Saint Nobody.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Nethfork
@@ -631,7 +653,7 @@ RUMOURS:
 4. Every Sunday Telvira Granmere, who leads The Footwork Society, sends Kirsel Lanbrek a basket of fruit, and the basket comes back empty.
 5. Every member of The Bare Cupboard Order wore a small grey ribbon to the temple yesterday, and the creditors in the front pews turned pale.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. A journeyman who was dismissed finishes them in secret, because the work was an own design and the wish is to see it complete. No theft is meant and the work would be signed if allowed. The workshop might take the journeyman back if the matter is explained.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. A secret society of scholars uses the request as a signal, to arrange meetings in the stacks. The book itself is a code word. The librarians are not part of it, and one of them has begun to eavesdrop. The society wants only to be left alone.
@@ -696,5 +718,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: Ants carrying their young uphill are thought to know a flood is near.
 - Adventure in the worst season (spring): The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.
+
+SECRETS OF THE FAITH:
+- Secret: One family has always been paid to play the part of the sign from above.
+- Hook: Someone must fetch a blessed flame from far away without letting it die. Also meddling: the Faithful Lamp.
 
 ==========================================================================================

@@ -2553,6 +2553,109 @@
       "es": "De la niebla no dejan de llegar caminantes que dicen haber salido hace años."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Last Post",
+      "es": "El Último Puesto"
+    },
+    "form": "organized",
+    "shape": "teaching",
+    "kind": {
+      "en": "An organised faith of a teaching without gods",
+      "es": "Una fe organizada de una enseñanza sin dioses"
+    },
+    "worshipped": {
+      "en": "No god: the teaching itself, and those who lived by it",
+      "es": "Ningún dios: la propia enseñanza y quienes vivieron según ella"
+    },
+    "about": {
+      "en": "There is nobody to pray to, only a way of paying attention. People sit quietly together and then argue about what they noticed.",
+      "es": "No hay a quién rezar, solo una manera de prestar atención. La gente se sienta en silencio y luego discute lo que ha notado."
+    },
+    "tenets": [
+      {
+        "en": "Teach what you know to one who cannot pay.",
+        "es": "Enseña lo que sabes a uno que no pueda pagarlo."
+      },
+      {
+        "en": "Finish the bowl you filled.",
+        "es": "Acaba el plato que te serviste."
+      },
+      {
+        "en": "Strike no one who has put down the blade.",
+        "es": "No hieras a quien soltó el arma."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Reading of the Drowned",
+          "es": "La Lectura de los Ahogados"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Children choose an elder and wait on them all day. Afterwards there is Durnwatch smoked fish soup on the table.",
+          "es": "Los niños eligen a una persona mayor y la atienden todo el día. Después, a la mesa: sopa de pescado ahumado al estilo de Durnwatch."
+        },
+        "festival": "drowned_names"
+      },
+      {
+        "name": {
+          "en": "The Day of Empty Hands",
+          "es": "El Día de las Manos Vacías"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "No one speaks from first light until the noon meal.",
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The rites are a duty on the roster, and veterans lend a hand with them. Serving here: Halbren Skarmoor (chaplain). Over the mail goes a plain white band, and that is all the vestment there is. Their pay comes with the garrison's, and as late.",
+      "es": "Los ritos figuran en el cuadrante como un servicio más, y los veteranos echan una mano. Sirve aquí: Halbren Skarmoor (capellán). Sobre la cota va una banda blanca lisa, y no hay más vestidura. La paga les llega con la de la guarnición y con el mismo retraso."
+    },
+    "mood": "court",
+    "relations": {
+      "en": "Those who govern lean on the faith: decrees are read from its doorstep.",
+      "es": "Quien gobierna se apoya en la fe: los bandos se leen desde su umbral."
+    },
+    "signs": [
+      {
+        "en": "A new bell bears the donor's name in larger letters than the blessing.",
+        "es": "Una campana nueva lleva el nombre del donante en letras mayores que la bendición."
+      },
+      {
+        "en": "The best seats at the rites go by rank and not by who arrives first.",
+        "es": "Los mejores sitios en los ritos se dan por rango y no por llegada."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "Letters from higher in the faith order the house closed, and they have not been opened in public.",
+      "es": "Unas cartas de más arriba ordenan cerrar la casa, y no se han leído en público."
+    },
+    "hook": {
+      "en": "Halbren Skarmoor wants an escort to a meeting that must not be known about. Some link it to the tale told about the Red Bellows.",
+      "es": "Halbren Skarmoor quiere escolta para una reunión de la que nadie debe enterarse. Hay quien lo une a lo que se cuenta del Fuelle Rojo."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "halbren-skarmoor"
+    ]
+  },
   "details": {
     "fortification_type": {
       "label": "Castle",

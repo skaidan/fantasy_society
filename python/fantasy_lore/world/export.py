@@ -34,6 +34,7 @@ from typing import Any, NamedTuple
 
 from ..enclave import EnclaveGenerator
 from ..export import (
+    FAITH,
     FOLDERS,
     SETTLEMENT,
     WEATHER,
@@ -197,7 +198,7 @@ def obsidian_paths(burg_dir: str, heads: Heads, language: Language) -> dict[str,
     folders = FOLDERS[language]
     return {
         n.key: f"{burg_dir}/{names[n.key]}"
-        if n.kind in (SETTLEMENT, WEATHER)
+        if n.kind in (SETTLEMENT, WEATHER, FAITH)
         else f"{burg_dir}/{folders[n.kind]}/{names[n.key]}"
         for n in notes
     }

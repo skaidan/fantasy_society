@@ -325,6 +325,26 @@ WEATHER THROUGH THE YEAR
       Dull, damp days follow one another, with more drizzle than anything worse. The land rests, and the only green is what grows on old walls.
       What people do: Spinning and mending bring people together in the evenings.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The Balance. An organised faith of two powers.
+    Worshipped: Vamora and Dossa, who share the year and do not agree
+    What it is about: It divides everything into what keeps and what spends. Its preachers spend long evenings deciding which is which.
+    Tenets:
+    - Feed the good in you; only watch the other.
+    - Speak of the absent as if they stood behind you.
+    - What is found is kept a year for its owner.
+    - Bury your quarrel before you bury your dead.
+    Forbidden: Leaving the dead unwashed overnight.
+    Holy days:
+    - The Day of True Measures (spring): No one speaks from first light until the noon meal. Afterwards there is Quellweald truffle broth on the table.
+    - The Return of the Caravans (autumn): Traders give a tenth of one day's takings, by their own count.
+    Clergy: The office passes to whoever the last one taught, if the village agrees. Serving here: Ulvus Veltor (officiant). Their one mark is a sash, taken off for ordinary work. There is no wage at all; households feed them by turns.
+    Faith and people: Most people here mean what they say at their prayers, and the clergy are trusted with quarrels. Children play at holding rites, with great seriousness.
+    Other faiths:
+    - A few families still set a plate for their dead and call it no religion at all. They meet at the Shrine Among the Ferns.
+    - Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1
@@ -397,7 +417,7 @@ RUMOURS:
 2. Travellers say that the guide who led them over the pass left them at the foot with a smile and a bill for twice the agreed fee.
 3. A pilgrim with blistered feet knocked at the door of The Hosts of the Long Walk at midnight, and the hosts sat up with him till dawn.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. The uncle is real but his fortune is small, and he came to test the kindness of his family before revealing it. He has already seen the worst of it. The truly poor house is the one that did not claim anything, and he has not found it yet.
 2. The guide was doing it to pay for a ransom: his sister is held by a creditor and he is desperate. He has been overcharging in a pattern, and a few travellers have complained to the authorities. If he is helped with the ransom, he will repay all.
 3. The Hosts of the Long Walk, led by Ulvus Veltor, wants to find out who among the guests is a thief using the holy walk as cover, and it goes about it by keeping an extra pot of soup on the fire all night. He walks the holy road in the name of a dying man, and he carries the man's last coins to the shrine. The hosts have promised him a guide for the last stage. The road is longer than he can walk, and he does not know it.
@@ -434,5 +454,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
 - Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
+
+SECRETS OF THE FAITH:
+- Secret: The quarrel about the rites is fed by one person who gains from both sides.
+- Hook: A child has begun reciting words that only the dead clergy knew. Some link it to the tale told about the Early Milestone.
 
 ==========================================================================================

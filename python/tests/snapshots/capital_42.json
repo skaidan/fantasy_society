@@ -4678,6 +4678,138 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The High Court of Heaven",
+      "es": "La Alta Corte del Cielo"
+    },
+    "form": "organized",
+    "shape": "pantheon",
+    "kind": {
+      "en": "An organised faith of many gods",
+      "es": "Una fe organizada de muchos dioses"
+    },
+    "worshipped": {
+      "en": "Neveth, Berwen and Olorn, each with a care of their own",
+      "es": "Neveth, Berwen y Olorn, cada cual con su cuidado"
+    },
+    "about": {
+      "en": "Its gods quarrel and make peace like any family, and the faithful read their own troubles in those stories. Balance matters more than devotion.",
+      "es": "Sus dioses riñen y hacen las paces como cualquier familia, y los fieles leen sus propios apuros en esas historias. El equilibrio importa más que el fervor."
+    },
+    "tenets": [
+      {
+        "en": "Whoever shelters once is sheltered twice.",
+        "es": "Quien cobija una vez, dos veces es cobijado."
+      },
+      {
+        "en": "The gods hear the second thing you say.",
+        "es": "Los dioses oyen lo segundo que dices."
+      },
+      {
+        "en": "Thank first and complain after.",
+        "es": "Primero gracias y luego quejas."
+      },
+      {
+        "en": "The last loaf is the one you divide.",
+        "es": "El último pan es el que se parte."
+      }
+    ],
+    "forbids": {
+      "en": "Starting a journey without greeting the threshold.",
+      "es": "Salir de viaje sin saludar al umbral."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Blessing of the Boats",
+          "es": "La Bendición de las Barcas"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "People sit with the sick and the lonely until morning. Afterwards there is Elsinalis rough-cut potted paste of beef on the table.",
+          "es": "La gente acompaña a enfermos y solitarios hasta la mañana. Después, a la mesa: paté rústico de ternera al estilo de Elsinalis."
+        },
+        "festival": "boats_blessing"
+      },
+      {
+        "name": {
+          "en": "The Night of Coloured Fire",
+          "es": "La Noche del Fuego de Colores"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "The sacred things are carried from door to door, and each house touches them.",
+          "es": "Lo sagrado se lleva de puerta en puerta y cada casa lo toca."
+        },
+        "festival": "colour_fire"
+      },
+      {
+        "name": {
+          "en": "The Night of the Great Light",
+          "es": "La Noche del Gran Faro"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Everyone brings something made by their own hands and leaves without naming it.",
+          "es": "Cada cual trae algo hecho por sus manos y se va sin decir cuál es."
+        },
+        "festival": "light_house"
+      }
+    ],
+    "clergy_text": {
+      "en": "A high seat rules the faith from here, with a council under it and letters going out to every province. Serving here: Enrel Cerdar (master of rites). Their one mark is a sash, taken off for ordinary work. They draw a stipend from the treasury of the faith, larger the higher the rank.",
+      "es": "Una sede suprema rige la fe desde aquí, con un consejo debajo y cartas a todas las provincias. Sirve aquí: Enrel Cerdar (maestro de ritos). Su única señal es una faja, que se quitan para el trabajo diario. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+    },
+    "mood": "lukewarm",
+    "relations": {
+      "en": "The faith is respected the way an old relative is: warmly, briefly and not too often.",
+      "es": "A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo."
+    },
+    "signs": [
+      {
+        "en": "The roof of the house of prayer has waited two years for a collection.",
+        "es": "El tejado de la casa de oración lleva dos años esperando una colecta."
+      },
+      {
+        "en": "The holy words are mumbled by people who plainly know only the ending.",
+        "es": "Las palabras santas las farfulla gente que solo se sabe el final."
+      }
+    ],
+    "others": [
+      {
+        "en": "A fashionable circle of the well-off consults a sleeper who talks. They meet in the back room of a private house.",
+        "es": "Un círculo de gente pudiente, muy de moda, consulta a una durmiente que habla. Se reúnen en la trastienda de una casa particular."
+      },
+      {
+        "en": "Midwives keep old words for a birth that the clergy have never approved. They meet in a barn lent for the evening.",
+        "es": "Las parteras guardan para los partos unas palabras antiguas que el clero nunca aprobó. Se reúnen en un granero prestado por una tarde."
+      }
+    ],
+    "secret": {
+      "en": "Letters from higher in the faith order the house closed, and they have not been opened in public.",
+      "es": "Unas cartas de más arriba ordenan cerrar la casa, y no se han leído en público."
+    },
+    "hook": {
+      "en": "A child has begun reciting words that only the dead clergy knew. The notice “WANTED: a raider of yards” may be the way in.",
+      "es": "Una criatura ha empezado a recitar palabras que solo sabía un clero ya muerto. El anuncio «SE BUSCA: un saqueador de corrales» puede ser la puerta de entrada."
+    },
+    "clergy": [
+      "enrel-cerdar"
+    ]
+  },
   "details": {
     "regions_influenced": 4,
     "government_buildings": [

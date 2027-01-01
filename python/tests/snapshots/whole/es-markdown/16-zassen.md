@@ -496,6 +496,30 @@ tags: [settlement, villa]
   - Qué hace la gente: Varias familias se juntan bajo un mismo techo para ahorrar leña.
   - Es la época del año en que se llega más fácil hasta la Guarida de la Marea Negra.
 
+## LA FE
+
+- **La fe del lugar:** Serpents Spirits. Una fe popular de los espíritus de la tierra.
+- **A quién se venera:** Los espíritus del suelo, del agua y del viento que rodean Zassen
+- **De qué va:** La cosecha es un préstamo de los espíritus del campo y del bosque. Lo que no se les devuelve a tiempo lo cobran con intereses.
+
+### Preceptos
+
+- A los viejos hay que preguntarles, no solo darles de comer.
+- Pide una vez, que el cielo no es sordo.
+- Lo que presta el mar lo reclama: estate a punto.
+- Planta uno por cada uno que derribes.
+
+- **Lo prohibido:** Aquí la fe y la ley van de la mano: «No se puede trabajar a martillo mientras suena la campana del templo.»
+
+### Días santos
+
+- La Bendición de las Barcas (primavera): Nadie habla desde la primera luz hasta la comida del mediodía. Después, a la mesa: paté adobado de cordero.
+- La Noche de los Nombres (otoño): Se remienda ropa en compañía y se alaba el mejor zurcido.
+- El Pan Partido (invierno): Unos pocos velan toda la noche para que no falte la llama.
+
+- **Clero:** Decide quien sirve junto con un banco de tres ancianos. Sirve aquí: Senna Gerrane (guardiana de las piedras antiguas). Del cuello cuelgan cosillas de la tierra: una semilla, una concha, una piedra agujereada. No hay sueldo: las casas les dan de comer por turnos.
+- **La fe y la gente:** La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. Los niños juegan a celebrar ritos con mucha seriedad.
+
 ## RELATO (LORE)
 
 Villa: Zassen
@@ -582,7 +606,7 @@ RUMORES:\
 2\. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\
 3\. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.\
 2\. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.\
@@ -641,6 +665,11 @@ SABER DEL TIEMPO:
 
 - Presagio: Un zorro visto a mediodía en invierno significa, dicen, que el deshielo tardará.
 - Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
+
+SECRETOS DE LA FE:
+
+- Secreto: El famoso milagro de la piedra que llora es una cañería rajada.
+- Gancho: Senna Gerrane pide que alguien averigüe quién envía amenazas. Hay una facción pendiente del asunto: los Seguidores del Bastón Agrietado.
 
 ## Poblaciones cercanas de este mundo
 

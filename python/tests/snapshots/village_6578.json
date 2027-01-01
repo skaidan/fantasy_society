@@ -2506,6 +2506,124 @@
       "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Field Courtesy",
+      "es": "La Cortesía del Surco"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "The spirits of the ground, the water and the wind around Dorrinworth",
+      "es": "Los espíritus del suelo, del agua y del viento que rodean Dorrinworth"
+    },
+    "about": {
+      "en": "The harvest is a loan from the spirits of the fields and woods. What is not returned to them in due time is taken back with interest.",
+      "es": "La cosecha es un préstamo de los espíritus del campo y del bosque. Lo que no se les devuelve a tiempo lo cobran con intereses."
+    },
+    "tenets": [
+      {
+        "en": "Lend your ox before you are asked.",
+        "es": "Presta el buey antes de que te lo pidan."
+      },
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "The old are to be asked, not only fed.",
+        "es": "A los viejos hay que preguntarles, no solo darles de comer."
+      },
+      {
+        "en": "A gift announced is a debt, not a gift.",
+        "es": "Regalo pregonado es deuda y no regalo."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No one may eat or haggle on the steps of a temple.”",
+      "es": "Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of the Cairns",
+          "es": "El Día de los Mojones"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "The names of the year's dead are read, with a pause after each. Afterwards there is quince sweetmeats on the table.",
+          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después, a la mesa: dulces de membrillo."
+        },
+        "festival": "cairn_day"
+      },
+      {
+        "name": {
+          "en": "The Day of Empty Hands",
+          "es": "El Día de las Manos Vacías"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Faces and doorsteps are washed with water drawn before sunrise.",
+          "es": "Se lavan caras y umbrales con agua sacada antes del amanecer."
+        }
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Old tools are laid down to be blessed or, if past mending, thanked and buried.",
+          "es": "Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The rites rest on a lone servant of the faith who also has a trade or a plot to tend. Serving here: Karsa Ilmarek (deaconess). They are known by a short cape and a lamp token on the chest. They are paid in kind: eggs, firewood, a share of the baking.",
+      "es": "Los ritos recaen en una sola persona que además tiene oficio o huerto que atender. Sirve aquí: Karsa Ilmarek (diaconisa). Se les conoce por una capa corta y una lamparilla colgada al pecho. Cobran en especie: huevos, leña y una parte del horno."
+    },
+    "mood": "split",
+    "relations": {
+      "en": "Old and young do not agree on what the faith asks, and meals have suffered for it.",
+      "es": "Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado."
+    },
+    "signs": [
+      {
+        "en": "Feast days are kept twice, a week apart, by people who share a wall.",
+        "es": "Las fiestas se celebran dos veces, con una semana de diferencia, entre gente que comparte tabique."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "Karsa Ilmarek heard a confession of murder and has told no one.",
+      "es": "Karsa Ilmarek oyó en confesión un asesinato y no se lo ha contado a nadie."
+    },
+    "hook": {
+      "en": "Two groups mean to hold the same rite in the same place at the same hour. The old tale about the Full Sack gives a clue.",
+      "es": "Dos grupos piensan celebrar el mismo rito en el mismo sitio a la misma hora. La vieja historia sobre el Saco Lleno da una pista."
+    },
+    "law": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
+    "clergy": [
+      "karsa-ilmarek"
+    ]
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

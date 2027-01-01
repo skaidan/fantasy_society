@@ -4565,6 +4565,157 @@
       "es": "En lo peor aparece una barca dada por perdida, navegando sin nadie al timón."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Romian Beliefs",
+      "es": "Romian Beliefs"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "Lepidus, The Teal Antelope and the spirits of the land",
+      "es": "Lepidus, The Teal Antelope y los espíritus de la tierra"
+    },
+    "about": {
+      "en": "Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.",
+      "es": "Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar."
+    },
+    "tenets": [
+      {
+        "en": "Do not foul the water your neighbour drinks downstream.",
+        "es": "No ensucies el agua que bebe tu vecino río abajo."
+      },
+      {
+        "en": "Say it to the face or do not say it.",
+        "es": "Dilo a la cara o no lo digas."
+      },
+      {
+        "en": "Speak of the absent as if they stood behind you.",
+        "es": "Habla del ausente como si estuviera detrás de ti."
+      },
+      {
+        "en": "Knock before you cut.",
+        "es": "Llama antes de cortar."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nobody may mock Lepidus, The Teal Antelope, not even in a song at the tavern.”",
+      "es": "Aquí la fe y la ley van de la mano: «Nadie puede burlarse de Lepidus, The Teal Antelope, ni siquiera en una copla de taberna.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Disputation",
+          "es": "El Día de la Disputa"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "From dawn to dusk the faithful take only water. The fast is broken with crab fritters seared on a hot slate.",
+          "es": "Del alba al ocaso los fieles solo toman agua. El ayuno se rompe con buñuelos de cangrejo a la piedra."
+        },
+        "festival": "disputation_day"
+      },
+      {
+        "name": {
+          "en": "The Small Thanksgiving",
+          "es": "La Pequeña Acción de Gracias"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "The youngest walk first with unlit candles and the oldest last with lit ones.",
+          "es": "Los más pequeños van delante con velas apagadas y los más viejos detrás con velas encendidas."
+        }
+      },
+      {
+        "name": {
+          "en": "The Night of Coloured Fire",
+          "es": "La Noche del Fuego de Colores"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Little boats of bark carry off the sorrows of the year.",
+          "es": "Barquitas de corteza se llevan las penas del año."
+        },
+        "festival": "colour_fire"
+      },
+      {
+        "name": {
+          "en": "The Settling of Accounts",
+          "es": "El Ajuste de Cuentas"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "No one speaks from first light until the noon meal.",
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Orders of lay brothers and sisters run the sickbeds and the soup, under the chapter's eye. Serving here: Delric Skelmar (dean). For the rites they wear an undyed robe with one coloured cord. They draw a stipend from the treasury of the faith, larger the higher the rank.",
+      "es": "Cofradías de seglares llevan las camas de enfermos y la sopa bajo la mirada del cabildo. Sirve aquí: Delric Skelmar (deán). Para los ritos visten una túnica sin teñir con un cordón de color. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+    },
+    "mood": "court",
+    "relations": {
+      "en": "The rulers pay for the great rites and expect to be praised in them.",
+      "es": "Los gobernantes pagan los grandes ritos y esperan que en ellos se les alabe."
+    },
+    "signs": [
+      {
+        "en": "The best seats at the rites go by rank and not by who arrives first.",
+        "es": "Los mejores sitios en los ritos se dan por rango y no por llegada."
+      },
+      {
+        "en": "A new bell bears the donor's name in larger letters than the blessing.",
+        "es": "Una campana nueva lleva el nombre del donante en letras mayores que la bendición."
+      },
+      {
+        "en": "In public, the faith has a champion: the Old Star.",
+        "es": "En público, la fe tiene quien la defienda: la Estrella Vieja."
+      }
+    ],
+    "others": [
+      {
+        "en": "Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet in the district of Downkey Water.",
+        "es": "Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en el distrito de Downkey Water."
+      },
+      {
+        "en": "Charcoal burners honour a horned shadow they prefer not to describe. They meet in the back room of a private house.",
+        "es": "Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "The healing water everyone praises makes the weak ill.",
+      "es": "El agua que cura, tan alabada, enferma a los débiles."
+    },
+    "hook": {
+      "en": "Delric Skelmar wants an escort to a meeting that must not be known about. Also meddling: the Chorus of the Unlit Room.",
+      "es": "Delric Skelmar quiere escolta para una reunión de la que nadie debe enterarse. También anda metiendo mano: el Coro de la Sala sin Luz."
+    },
+    "law": "nobody_may_mock_deity_not_even_in_a_song_at_the_",
+    "clergy": [
+      "delric-skelmar"
+    ]
+  },
   "details": {
     "landmarks": [
       "Market Hall",

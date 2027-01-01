@@ -732,6 +732,34 @@ tags: [settlement, capital]
   - Qué hace la gente: La lana se viste en capas y las botas se engrasan cada noche.
   - Peligro (fiebres): Una calentura con tos va de hogar en hogar, y faltan manos para todo.
 
+## LA FE
+
+- **La fe del lugar:** Lal'raz Faith. Una fe organizada de muchos dioses.
+- **A quién se venera:** Kassesh, The White Transcendent, a la cabeza de muchos dioses
+- **De qué va:** Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo.
+
+### Preceptos
+
+- Deja el pozo con más concordia de la que había.
+- Habla del ausente como si estuviera detrás de ti.
+- Paga lo que debes antes de pedir más.
+- Nada jurado con rabia obliga.
+
+- **Lo prohibido:** Casarse en día de duelo.
+
+### Días santos
+
+- El Día de las Barcas que Vuelven (verano): Quien puede arregla un tejado o una pared a quien no puede. Después, a la mesa: caldo espeso de col.
+- El Encendido de la Gran Fragua (otoño): Los más pequeños van delante con velas apagadas y los más viejos detrás con velas encendidas.
+- El Día de la Mano Abierta (invierno): Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos.
+
+- **Clero:** La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirven aquí: Adrel Beslund (oráculo), Lorna Besmarch (canonesa). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
+- **La fe y la gente:** Otra enseñanza gana oyentes, y el clero ha empezado a dar nombres. A cada recién nacido se le ofrecen dos bendiciones, y las familias eligen en privado.
+
+### Otras creencias
+
+- Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en la Ermita de la Marea Negra.
+
 ## RELATO (LORE)
 
 Capital: Lal'raz
@@ -867,7 +895,7 @@ RUMORES:\
 4\. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.\
 5\. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.\
 2\. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.\
@@ -959,6 +987,11 @@ SABER DEL TIEMPO:
 
 - Presagio: Un cerco en la luna significa que conviene recoger la colada y a los niños.
 - Aventura en la peor estación (invierno): El remedio solo crece en un sitio, y este año algo ha anidado allí.
+
+SECRETOS DE LA FE:
+
+- Secreto: Lorna Besmarch celebra a escondidas los ritos de una fe anterior cuando los demás se van.
+- Gancho: Lorna Besmarch no ha nombrado sucesor y tres personas se comportan de forma rara. La vieja historia sobre la Silla Paciente da una pista.
 
 ## Poblaciones cercanas de este mundo
 

@@ -2251,6 +2251,113 @@
       "es": "Quien lee el tiempo en Cindercot ha anunciado un desastre, y alguien paga para que cambie el pronóstico."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Neighbours Unseen",
+      "es": "Los Vecinos Invisibles"
+    },
+    "form": "folk",
+    "shape": "spirits",
+    "kind": {
+      "en": "A folk faith of the spirits of the land",
+      "es": "Una fe popular de los espíritus de la tierra"
+    },
+    "worshipped": {
+      "en": "The spirits of the ground, the water and the wind around Cindercot",
+      "es": "Los espíritus del suelo, del agua y del viento que rodean Cindercot"
+    },
+    "about": {
+      "en": "Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.",
+      "es": "Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar."
+    },
+    "tenets": [
+      {
+        "en": "What is found is kept a year for its owner.",
+        "es": "Lo hallado se guarda un año para su dueño."
+      },
+      {
+        "en": "What you give the poor is already on the altar.",
+        "es": "Lo que das al pobre ya está en el altar."
+      },
+      {
+        "en": "Never whistle at a place that has not greeted you.",
+        "es": "No silbes en sitio que aún no te ha saludado."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No one may eat or haggle on the steps of a temple.”",
+      "es": "Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of the Lost Lamps",
+          "es": "El Día de las Lámparas Perdidas"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "The first of whatever the season gives is left on a flat stone. Afterwards there is Cindercot goat cheese on the table.",
+          "es": "Lo primero que da la estación se deja sobre una piedra plana. Después, a la mesa: queso de cabra al estilo de Cindercot."
+        },
+        "festival": "mine_lost"
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Those who have means mend a roof or a wall for someone who has none.",
+          "es": "Quien puede arregla un tejado o una pared a quien no puede."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Serving the faith here means being woken at any hour for a birth or a death. Serving here: Fenna Selbrek (altar warden). They go bareheaded in every weather while serving. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
+      "es": "Servir aquí a la fe significa que te despierten a cualquier hora por un parto o una muerte. Sirve aquí: Fenna Selbrek (custodia del altar). Mientras sirven van sin cubrirse, haga el tiempo que haga. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "The faith is part of the day like bread: nobody remarks on it, and nobody skips it.",
+      "es": "La fe forma parte del día como el pan: nadie la comenta y nadie se la salta."
+    },
+    "signs": [
+      {
+        "en": "Shops shut for the holy days without being told.",
+        "es": "Las tiendas cierran en los días santos sin que nadie lo mande."
+      },
+      {
+        "en": "Children play at holding rites, with great seriousness.",
+        "es": "Los niños juegan a celebrar ritos con mucha seriedad."
+      },
+      {
+        "en": "In public, the faith has a champion: the White Bell.",
+        "es": "En público, la fe tiene quien la defienda: la Campana Blanca."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "The oldest holy text has a page cut out, and the page is not lost.",
+      "es": "Al texto santo más antiguo le falta una hoja cortada, y la hoja no se ha perdido."
+    },
+    "hook": {
+      "en": "An envoy of the faith is due to inspect, and something must be put right before then. There is a faction with its eye on it: the White Bell.",
+      "es": "Va a llegar un visitador de la fe y hay algo que arreglar antes. Hay una facción pendiente del asunto: la Campana Blanca."
+    },
+    "law": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
+    "clergy": [
+      "fenna-selbrek"
+    ]
+  },
   "details": {
     "adversities": [],
     "adversities_count": 0

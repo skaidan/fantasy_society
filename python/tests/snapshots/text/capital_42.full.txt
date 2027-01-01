@@ -620,6 +620,27 @@ WEATHER THROUGH THE YEAR
       Dull, damp days follow one another, with more drizzle than anything worse. Weed and wreckage pile up on the shore after every blow.
       What people do: Carters carry chains and a spare plank for the soft stretches.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The High Court of Heaven. An organised faith of many gods.
+    Worshipped: Neveth, Berwen and Olorn, each with a care of their own
+    What it is about: Its gods quarrel and make peace like any family, and the faithful read their own troubles in those stories. Balance matters more than devotion.
+    Tenets:
+    - Whoever shelters once is sheltered twice.
+    - The gods hear the second thing you say.
+    - Thank first and complain after.
+    - The last loaf is the one you divide.
+    Forbidden: Starting a journey without greeting the threshold.
+    Holy days:
+    - The Blessing of the Boats (spring): People sit with the sick and the lonely until morning. Afterwards there is Elsinalis rough-cut potted paste of beef on the table.
+    - The Night of Coloured Fire (summer): The sacred things are carried from door to door, and each house touches them.
+    - The Night of the Great Light (winter): Everyone brings something made by their own hands and leaves without naming it.
+    Clergy: A high seat rules the faith from here, with a council under it and letters going out to every province. Serving here: Enrel Cerdar (master of rites). Their one mark is a sash, taken off for ordinary work. They draw a stipend from the treasury of the faith, larger the higher the rank.
+    Faith and people: The faith is respected the way an old relative is: warmly, briefly and not too often. The roof of the house of prayer has waited two years for a collection. The holy words are mumbled by people who plainly know only the ending.
+    Other faiths:
+    - A fashionable circle of the well-off consults a sleeper who talks. They meet in the back room of a private house.
+    - Midwives keep old words for a birth that the clergy have never approved. They meet in a barn lent for the evening.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis
@@ -747,7 +768,7 @@ RUMOURS:
 4. Serafel Fanness let a known thief walk free, and the thief now guides the watch through the back lanes.
 5. Yarmila Kalbrek sleeps in The Two Crows now, and has sold the house.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. Most are genuine orphans, but a few are children placed by relatives who cannot afford them, and the order has begun to train them for service. A relative has come to take back a boy who has improved, and the order is reluctant. A fair hearing is needed.
 2. The sender is an old man who signals to his son, a deserter hiding in the woods, to say that it is safe to come for food. The son would turn himself in if he thought he would be spared. The authorities do not know, and a fair word from the right person could save him.
 3. The visitor is a descendant of the document's author, who wants to see the signature, and the archivist refused for fear of damaging it. He is gentle and persistent. The document is a charter that grants a family privilege he does not know he holds.
@@ -832,5 +853,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
 - Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
+
+SECRETS OF THE FAITH:
+- Secret: Letters from higher in the faith order the house closed, and they have not been opened in public.
+- Hook: A child has begun reciting words that only the dead clergy knew. The notice “WANTED: a raider of yards” may be the way in.
 
 ==========================================================================================

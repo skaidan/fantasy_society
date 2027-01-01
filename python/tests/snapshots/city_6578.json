@@ -3756,6 +3756,153 @@
       "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Way of Olrin",
+      "es": "La Senda de Olrin"
+    },
+    "form": "organized",
+    "shape": "ancestors",
+    "kind": {
+      "en": "An organised faith of the forebears",
+      "es": "Una fe organizada de los antepasados"
+    },
+    "worshipped": {
+      "en": "The dead of Nethfork, named one by one",
+      "es": "Los muertos de Nethfork, nombrados uno a uno"
+    },
+    "about": {
+      "en": "Every house keeps a shelf for those who came before, and they are told the news. Big decisions wait until they have had a night to answer.",
+      "es": "Cada casa guarda una balda para quienes vinieron antes, y se les cuentan las novedades. Las grandes decisiones esperan una noche por si contestan."
+    },
+    "tenets": [
+      {
+        "en": "What is found is kept a year for its owner.",
+        "es": "Lo hallado se guarda un año para su dueño."
+      },
+      {
+        "en": "A fair weight is a short prayer.",
+        "es": "Un peso justo es una oración corta."
+      },
+      {
+        "en": "Teach what you know to one who cannot pay.",
+        "es": "Enseña lo que sabes a uno que no pueda pagarlo."
+      },
+      {
+        "en": "Whoever shelters once is sheltered twice.",
+        "es": "Quien cobija una vez, dos veces es cobijado."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Selling charms within sight of the temple door is forbidden.”",
+      "es": "Aquí la fe y la ley van de la mano: «Está prohibido vender amuletos a la vista de la puerta del templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Disputation",
+          "es": "El Día de la Disputa"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Old tools are laid down to be blessed or, if past mending, thanked and buried. Afterwards there is sour curd cheese spread on the table.",
+          "es": "Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos. Después, a la mesa: pasta para untar agria de requesón."
+        },
+        "festival": "disputation_day"
+      },
+      {
+        "name": {
+          "en": "The Night of Names",
+          "es": "La Noche de los Nombres"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "The names of the year's dead are read, with a pause after each.",
+          "es": "Se leen los nombres de los muertos del año, con una pausa tras cada uno."
+        }
+      },
+      {
+        "name": {
+          "en": "The Open Workshops",
+          "es": "Los Talleres Abiertos"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "The sacred things are carried from door to door, and each house touches them.",
+          "es": "Lo sagrado se lleva de puerta en puerta y cada casa lo toca."
+        },
+        "festival": "open_workshops"
+      },
+      {
+        "name": {
+          "en": "The Settling of Accounts",
+          "es": "El Ajuste de Cuentas"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "No one speaks from first light until the noon meal.",
+          "es": "Nadie habla desde la primera luz hasta la comida del mediodía."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "Each district has its own house of prayer and its own temper; the chapter tries to make them sing alike. Serving here: Drumil Armoor (keeper of the shrine). For the rites they wear an undyed robe with one coloured cord. They are paid in kind: eggs, firewood, a share of the baking.",
+      "es": "Cada distrito tiene su casa de oración y su genio, y el cabildo intenta que canten igual. Sirve aquí: Drumil Armoor (guardián del santuario). Para los ritos visten una túnica sin teñir con un cordón de color. Cobran en especie: huevos, leña y una parte del horno."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "Most people here mean what they say at their prayers, and the clergy are trusted with quarrels.",
+      "es": "Aquí casi todos rezan de corazón, y se confían las riñas al clero."
+    },
+    "signs": [
+      {
+        "en": "The step of the house of prayer is worn hollow and swept daily.",
+        "es": "El escalón de la casa de oración está hundido de tanto pisarlo y se barre a diario."
+      },
+      {
+        "en": "In public, the faith has a champion: the Faithful Lamp.",
+        "es": "En público, la fe tiene quien la defienda: la Lámpara Fiel."
+      }
+    ],
+    "others": [
+      {
+        "en": "Exiles keep the feasts of a homeland most of them have never seen. They meet in the district of Craftsman District.",
+        "es": "Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en el distrito de Barrio de artesanos."
+      },
+      {
+        "en": "Watchers of the sky keep a count of stars and read luck in it. They meet at the Shrine of Saint Nobody.",
+        "es": "Unos observadores del cielo llevan la cuenta de las estrellas y leen en ella la suerte. Se reúnen en la Ermita de San Nadie."
+      }
+    ],
+    "secret": {
+      "en": "One family has always been paid to play the part of the sign from above.",
+      "es": "A una familia se le ha pagado siempre por hacer de señal del cielo."
+    },
+    "hook": {
+      "en": "Someone must fetch a blessed flame from far away without letting it die. Also meddling: the Faithful Lamp.",
+      "es": "Alguien tiene que traer de lejos una llama bendita sin dejar que se apague. También anda metiendo mano: la Lámpara Fiel."
+    },
+    "law": "selling_charms_within_sight_of_the_temple_door_i",
+    "clergy": [
+      "drumil-armoor"
+    ]
+  },
   "details": {
     "landmarks": [
       "Gates",

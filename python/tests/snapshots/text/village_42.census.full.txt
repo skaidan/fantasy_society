@@ -288,6 +288,22 @@ WEATHER THROUGH THE YEAR
       Dull, damp days follow one another, with more drizzle than anything worse. The land rests, and the only green is what grows on old walls.
       What people do: Spinning and mending bring people together in the evenings.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The Green Bargain. An organised faith of the spirits of the land.
+    Worshipped: The spirits of the ground, the water and the wind around Ildrenwood
+    What it is about: Nothing is taken from the land without a word of leave and something left behind. It is less a creed than a long habit of politeness.
+    Tenets:
+    - Mend it before you replace it.
+    - Ask once; heaven is not deaf.
+    - Knock before you cut.
+    Forbidden: The faith and the law agree here: “Swearing a false oath by anything holy is a crime, even over a trifle.”
+    Holy days:
+    - The Dressing of the Old Tree (spring): A tree or a hedge is planted where something was taken. Afterwards there is Ildrenwood truffle broth on the table.
+    - The Closing of the Hunt (autumn): No one speaks from first light until the noon meal.
+    Clergy: One person does all of it: rites, burials, advice and the sweeping. Serving here: Senna Fanmond (sexton). They dress in grey, patched where it wears, and make no apology for it. There is no wage at all; households feed them by turns.
+    Faith and people: The faith is respected the way an old relative is: warmly, briefly and not too often. The roof of the house of prayer has waited two years for a collection. Candles are lit and left by people already walking away. In public, the faith has a champion: the Black Star.
+
 CENSUS
 ------------------------------------------------------------------------------------------
     People: 87    Households: 25
@@ -574,7 +590,7 @@ RUMOURS:
 2. A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price.
 3. Berkina Isenvald was seen sharing a bench with a person of whom she claims to have no opinion.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. The sprigs are cut from a particular tree on private land, and the landholder has begun to find a tree stripped. The reason is not known. A simple request to the landholder would allow the custom to continue lawfully.
 2. The jars hold the same plain herbal broth, and she knows it, but it does little harm and she gives the poor some free. What she is hiding is a stolen formula for a true medicine that she cannot make. The apothecary it was stolen from is two days behind.
 3. The person is Tandrelle Isensel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. Berkina Isenvald and Tandrelle Isensel watched a duel that officially never took place. If they ever disagree openly, the secret will leak through the gap.
@@ -606,5 +622,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
 - Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
+
+SECRETS OF THE FAITH:
+- Secret: A fugitive has slept behind the altar since the last holy day.
+- Hook: A sign everybody saw last night will be argued over until someone explains it. Also meddling: the Black Star.
 
 ==========================================================================================

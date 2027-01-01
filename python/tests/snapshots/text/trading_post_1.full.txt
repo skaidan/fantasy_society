@@ -360,6 +360,25 @@ WEATHER THROUGH THE YEAR
       The days are bright and kind, the best of the year for walking anywhere. Nothing stirs on the flats but the wind and the things that hunt by night.
       What people do: Wells are dug deeper while the air is cool enough to swing a pick.
 
+FAITH
+------------------------------------------------------------------------------------------
+    The faith here: The Lamp of Taldra. An organised faith of one god.
+    Worshipped: A single god, Taldra, the patient hearer
+    What it is about: Its followers say that one will runs under every chance, and that patience is how it is read. They ask for little and give thanks often.
+    Tenets:
+    - What is found is kept a year for its owner.
+    - Leave the well fuller of goodwill than you found it.
+    - Say it to the face or do not say it.
+    Forbidden: The faith and the law agree here: “No one may eat or haggle on the steps of a temple.”
+    Holy days:
+    - The Day of the Open Door (spring): Traders give a tenth of one day's takings, by their own count. Afterwards there is Amberstand golden lentil casserole on the table.
+    - The Feast of the Golden Sower (winter): Debts of honour are written on slips and burned once settled.
+    Clergy: There is no hierarchy to speak of; whoever serves answers to the neighbours first. Serving here: Grevan Kildun (warden). They dress in grey, patched where it wears, and make no apology for it. They are paid in kind: eggs, firewood, a share of the baking.
+    Faith and people: The rulers pay for the great rites and expect to be praised in them. Sermons have lately agreed very closely with the latest decree. Clergy are seen leaving the ruler's door at odd hours. In public, the faith has a champion: the Old Door.
+    Other faiths:
+    - Some follow the Well Sleeper and will not draw water at noon. They meet at the Sanctuary of Noon.
+    - Carters from far off honour a road spirit with a ribbon on the axle. They meet in the back room of a private house.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1
@@ -431,7 +450,7 @@ RUMOURS:
 2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.
 3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 1. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
 2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 3. It is true, and Savrin Colgarn knows it: he has steered Delric Coldun's decisions for years and Delric Coldun prefers it so. If Savrin Colgarn leaves or changes sides, Delric Coldun will be lost, and several people are waiting for that day.
@@ -483,5 +502,9 @@ WHAT IS REALLY OUT THERE:
 WEATHER LORE:
 - Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
 - Adventure in the worst season (summer): The weather-reader of Amberstand has foretold disaster, and somebody is paying to have the forecast changed.
+
+SECRETS OF THE FAITH:
+- Secret: The famous miracle of the weeping stone is a cracked pipe.
+- Hook: The food for the feast has been bought up by a single hand. The notice “Of no great weight: a day of prayer” may be the way in.
 
 ==========================================================================================

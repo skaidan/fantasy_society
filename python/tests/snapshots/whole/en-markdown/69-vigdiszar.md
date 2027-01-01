@@ -472,6 +472,34 @@ tags: [settlement, villa]
   - Hazard (storm): An ice-cold gale rips at thatch and shutters and keeps everyone indoors.
   - These are the weeks of the Day of Open Ledgers, and nobody plans anything without looking at the sky first.
 
+## FAITH
+
+- **The faith here:** Colonese Religion. An organised faith of many gods.
+- **Worshipped:** Flavia, The Pure, first among many gods
+- **What it is about:** It welcomes a new god with little fuss, provided the old ones are still fed. The faith is mostly a calendar of whom to thank and when.
+
+### Tenets
+
+- Plant one for every one you fell.
+- The last loaf is the one you divide.
+- Every trade has a friend above.
+- The old are to be asked, not only fed.
+
+- **Forbidden:** The faith and the law agree here: “No work with a hammer may be done while the temple bell is sounding.”
+
+### Holy days
+
+- The Blessing of the Roads (spring): Whoever was wronged this year may ask for redress before all, and be heard out. Afterwards there is Vigdiszar potted paste of wild boar on the table.
+- The Night of Names (autumn): No one speaks from first light until the noon meal.
+- The Day of Open Ledgers (winter): People sit with the sick and the lonely until morning.
+
+- **Clergy:** Two or three families take it in turns to sponsor the rites, and expect to be consulted. Serving here: Lavenne Tirdorn (warden). They dress in grey, patched where it wears, and make no apology for it. Travellers' offerings make up most of their living, which rises and falls with the road.
+- **Faith and people:** Half the people want the rites as they were and half as they are now, and they sit apart. Some greet with the old blessing and some pointedly do not.
+
+### Other faiths
+
+- Charcoal burners honour a horned shadow they prefer not to describe. They meet at the Shrine of the Charcoal Burners.
+
 ## NARRATIVE (LORE)
 
 Villa: Vigdiszar
@@ -552,7 +580,7 @@ RUMOURS:\
 2\. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\
 3\. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.\
 2\. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.\
@@ -620,6 +648,11 @@ WEATHER LORE:
 
 - Omen: A heavy crop of red berries foretells a hard year to come.
 - Adventure in the worst season (winter): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
+
+SECRETS OF THE FAITH:
+
+- Secret: The land under the house of prayer was never given; the deed names another owner.
+- Hook: Lavenne Tirdorn wants an escort to a meeting that must not be known about. Whoever answers the notice “A request: the truth of a tale” will stumble on it.
 
 ## Nearby towns in this world
 

@@ -406,6 +406,26 @@ EL TIEMPO DEL AÑO
       Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas.
       Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Fidelidad a Mordash. Una fe organizada de un solo dios.
+    A quién se venera: Mordash, el huésped que paga lo justo
+    De qué va: Sus fieles dicen que bajo cada azar corre una sola voluntad, y que se lee con paciencia. Piden poco y dan las gracias a menudo.
+    Preceptos:
+    - La moneda del forastero pesa lo que la del vecino.
+    - Quien cobija una vez, dos veces es cobijado.
+    - El último pan es el que se parte.
+    - Entierra la riña antes que al muerto.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Está prohibido vender amuletos a la vista de la puerta del templo.»
+    Días santos:
+    - La Bendición de los Caminos (primavera): Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después, a la mesa: dulces de membrillo.
+    - El Día de la Rueda (verano): Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos.
+    - La Caída de las Hojas (otoño): Los devotos no comen nada y hablan aún menos hasta la tarde.
+    Clero: Decide quien sirve junto con un banco de tres ancianos. Sirve aquí: Yvanne Garrimar (guardiana del altar). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Viven sobre todo de las ofrendas de viajeros, que suben y bajan con el camino.
+    La fe y la gente: La gente rezonga por lo que recauda el clero y paga tarde, de menos o con fruta golpeada. Las casas esconden alguna gallina antes de que pase quien recauda.
+    Otras creencias:
+    - Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la Fuente de Extramuros.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden
@@ -490,7 +510,7 @@ RUMORES:
 2. Los parroquianos de la taberna dicen que el forastero que juega a los dados nunca pierde, y que nunca gana más que una copa.
 3. Vieron a Torolf Tannor poner a un forastero en el camino de noche con una bolsa de provisiones.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. El padre está vivo. Se rompió una pierna y se refugió en una cueva, y el cliente lo dejó morir y siguió con la paga. Una partida de búsqueda hallaría al padre y avergonzaría al cliente. Se conoce el nombre del cliente.
 2. Es el mensajero de un rescate: los dados son un código, y las copas que gana son recibos de la manutención de un niño secuestrado que está cerca. Algunos de los parroquianos con quienes juega son los captores. Hay que hallar al niño antes de que echen en falta al mensajero.
 3. Reclamaban al forastero en otra parte por algo que Torolf Tannor juzga injusto, y Torolf Tannor tiene una agenda propia, de modo que la ley se dobla. Si lo atrapan, Torolf Tannor tendrá que dar explicaciones. Un perseguidor que pregunte en el camino sabrá la verdad.
@@ -539,5 +559,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Se cree que las hormigas que suben con sus crías saben que viene una crecida.
 - Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
+
+SECRETOS DE LA FE:
+- Secreto: Parte de las ofrendas paga a una cuadrilla que amenazó con quemar la casa.
+- Gancho: El clero pide ayuda discreta con una bendición que salió mal. También anda metiendo mano: los Hermanos del Pan Compartido.
 
 ==========================================================================================

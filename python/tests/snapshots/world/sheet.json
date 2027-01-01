@@ -5017,6 +5017,130 @@
       "es": "El remedio solo crece en un sitio, y este año algo ha anidado allí."
     }
   },
+  "faith": {
+    "name": {
+      "en": "Lal'raz Faith",
+      "es": "Lal'raz Faith"
+    },
+    "form": "organized",
+    "shape": "pantheon",
+    "kind": {
+      "en": "An organised faith of many gods",
+      "es": "Una fe organizada de muchos dioses"
+    },
+    "worshipped": {
+      "en": "Kassesh, The White Transcendent, first among many gods",
+      "es": "Kassesh, The White Transcendent, a la cabeza de muchos dioses"
+    },
+    "about": {
+      "en": "It welcomes a new god with little fuss, provided the old ones are still fed. The faith is mostly a calendar of whom to thank and when.",
+      "es": "Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo."
+    },
+    "tenets": [
+      {
+        "en": "Leave the well fuller of goodwill than you found it.",
+        "es": "Deja el pozo con más concordia de la que había."
+      },
+      {
+        "en": "Speak of the absent as if they stood behind you.",
+        "es": "Habla del ausente como si estuviera detrás de ti."
+      },
+      {
+        "en": "Pay what you owe before you pray for more.",
+        "es": "Paga lo que debes antes de pedir más."
+      },
+      {
+        "en": "Nothing sworn in anger holds.",
+        "es": "Nada jurado con rabia obliga."
+      }
+    ],
+    "forbids": {
+      "en": "Marrying on a day of mourning.",
+      "es": "Casarse en día de duelo."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Boats Come Home",
+          "es": "El Día de las Barcas que Vuelven"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "Those who have means mend a roof or a wall for someone who has none. Afterwards there is thick cabbage broth on the table.",
+          "es": "Quien puede arregla un tejado o una pared a quien no puede. Después, a la mesa: caldo espeso de col."
+        }
+      },
+      {
+        "name": {
+          "en": "The Lighting of the Great Forge",
+          "es": "El Encendido de la Gran Fragua"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "The youngest walk first with unlit candles and the oldest last with lit ones.",
+          "es": "Los más pequeños van delante con velas apagadas y los más viejos detrás con velas encendidas."
+        },
+        "festival": "forge_lighting"
+      },
+      {
+        "name": {
+          "en": "The Day of the Open Hand",
+          "es": "El Día de la Mano Abierta"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Old tools are laid down to be blessed or, if past mending, thanked and buried.",
+          "es": "Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos."
+        },
+        "festival": "open_hand"
+      }
+    ],
+    "clergy_text": {
+      "en": "The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Adrel Beslund (oracle), Lorna Besmarch (canon). They dress in grey, patched where it wears, and make no apology for it. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
+      "es": "La sede suprema nombra, juzga a los suyos y guarda un archivo que pocos pueden leer. Sirven aquí: Adrel Beslund (oráculo), Lorna Besmarch (canonesa). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+    },
+    "mood": "rival",
+    "relations": {
+      "en": "Another teaching is winning listeners, and the clergy have begun to name names.",
+      "es": "Otra enseñanza gana oyentes, y el clero ha empezado a dar nombres."
+    },
+    "signs": [
+      {
+        "en": "Two blessings are offered for every newborn, and families choose in private.",
+        "es": "A cada recién nacido se le ofrecen dos bendiciones, y las familias eligen en privado."
+      }
+    ],
+    "others": [
+      {
+        "en": "Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet at the Spring of the Hollow Beech.",
+        "es": "Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en la Fuente del Haya Hueca."
+      }
+    ],
+    "secret": {
+      "en": "Lorna Besmarch secretly keeps the rites of an older faith after the others leave.",
+      "es": "Lorna Besmarch celebra a escondidas los ritos de una fe anterior cuando los demás se van."
+    },
+    "hook": {
+      "en": "Lorna Besmarch has named no successor and three people are behaving oddly. The old tale about the Patient Saddle gives a clue.",
+      "es": "Lorna Besmarch no ha nombrado sucesor y tres personas se comportan de forma rara. La vieja historia sobre la Silla Paciente da una pista."
+    },
+    "clergy": [
+      "adrel-beslund",
+      "lorna-besmarch"
+    ]
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

@@ -408,6 +408,26 @@ EL TIEMPO DEL AÑO
       Peligro (temporal): Un temporal helador arranca paja y postigos y encierra a todos en casa.
       Deja en espera cualquier carga de madera.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: Colonese Religion. Una fe organizada de muchos dioses.
+    A quién se venera: Flavia, The Pure, a la cabeza de muchos dioses
+    De qué va: Admite un dios nuevo sin mucho alboroto, siempre que se siga atendiendo a los viejos. La fe es sobre todo un calendario de a quién dar las gracias y cuándo.
+    Preceptos:
+    - No alabes a un dios en la puerta de otro.
+    - La pena repartida se puede llevar.
+    - Primero gracias y luego quejas.
+    - Barre tu umbral y luego ayuda con el de al lado.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «No se puede trabajar a martillo mientras suena la campana del templo.»
+    Días santos:
+    - El Vestido del Árbol Viejo (primavera): Un paseo lento rodea Vigdiszar una vez y se detiene en cada entrada. Después, a la mesa: ensalada de huevos al estilo de Vigdiszar.
+    - El Día de la Abuela Ceniza (otoño): Las deudas de honor se escriben en tiras y se queman una vez saldadas.
+    - El Día Callado (invierno): Se lavan caras y umbrales con agua sacada antes del amanecer.
+    Clero: Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Lavenne Tirdorn (custodia). Visten de gris, remendado donde se gasta, y no se disculpan por ello. Viven de las tarifas por bodas, entierros y bendiciones, clavadas en la puerta.
+    La fe y la gente: Medio pueblo quiere los ritos de antes y medio los de ahora, y se sientan separados. Unos saludan con la bendición antigua y otros, adrede, no.
+    Otras creencias:
+    - Las parteras guardan para los partos unas palabras antiguas que el clero nunca aprobó. Se reúnen en la Arboleda de los Carboneros.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -486,7 +506,7 @@ RUMORES:
 2. Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina.
 3. Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. Es un vigilante nocturno solitario que acompaña a la gente para verla llegar sana a casa, y silba para no asustarla. Es extremadamente tímido. También ha visto cosas en sus rondas, y podría dar el nombre de un ladrón si alguien le hiciera sentirse bienvenido.
 3. La libreta recoge las pequeñas deudas de todos en la calle, para que Bonira Sarmark pueda organizar quién debe a quién. Es más amabilidad que amenaza. Pero si la leen, parecerá una amenaza.
@@ -543,5 +563,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Si el gato se lava detrás de las dos orejas, se da por seguro que vendrá mal tiempo.
 - Aventura en la peor estación (invierno): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.
+
+SECRETOS DE LA FE:
+- Secreto: El suelo de la casa de oración nunca fue donado: la escritura nombra a otro dueño.
+- Gancho: Lavenne Tirdorn quiere escolta para una reunión de la que nadie debe enterarse. Quien responda al anuncio «Ruego: la verdad de un cuento» se topará con ello.
 
 ==========================================================================================

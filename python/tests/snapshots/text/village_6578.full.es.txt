@@ -362,6 +362,24 @@ EL TIEMPO DEL AÑO
       Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas.
       Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
 
+LA FE
+------------------------------------------------------------------------------------------
+    La fe del lugar: La Cortesía del Surco. Una fe popular de los espíritus de la tierra.
+    A quién se venera: Los espíritus del suelo, del agua y del viento que rodean Dorrinworth
+    De qué va: La cosecha es un préstamo de los espíritus del campo y del bosque. Lo que no se les devuelve a tiempo lo cobran con intereses.
+    Preceptos:
+    - Presta el buey antes de que te lo pidan.
+    - La lámpara soberbia es la primera en ahogarse.
+    - A los viejos hay que preguntarles, no solo darles de comer.
+    - Regalo pregonado es deuda y no regalo.
+    Lo prohibido: Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»
+    Días santos:
+    - El Día de los Mojones (verano): Se leen los nombres de los muertos del año, con una pausa tras cada uno. Después, a la mesa: dulces de membrillo.
+    - El Día de las Manos Vacías (otoño): Se lavan caras y umbrales con agua sacada antes del amanecer.
+    - La Noche de los Nombres (invierno): Los aperos viejos se presentan para bendecirlos o, si ya no tienen arreglo, darles las gracias y enterrarlos.
+    Clero: Los ritos recaen en una sola persona que además tiene oficio o huerto que atender. Sirve aquí: Karsa Ilmarek (diaconisa). Se les conoce por una capa corta y una lamparilla colgada al pecho. Cobran en especie: huevos, leña y una parte del horno.
+    La fe y la gente: Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado. Las fiestas se celebran dos veces, con una semana de diferencia, entre gente que comparte tabique.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: +0
@@ -434,7 +452,7 @@ RUMORES:
 2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 3. Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 1. La justicia la impone un árbitro severo que ha prohibido el favoritismo, y la gente lo lleva mal. Es obstinado e incorruptible y se ha ganado enemigos. Una facción quiere apartarlo y pagaría bien por librarse de él.
 2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 3. Cada uno espera que el otro cierre antes el hueco. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. El hueco ya es un sendero, y lo usa gente que no debería. Quien lo cierre por ellos oirá de las dos casas que ha elegido bando.
@@ -480,5 +498,9 @@ LO QUE HAY ALLÍ DE VERDAD:
 SABER DEL TIEMPO:
 - Presagio: Una cosecha abundante de bayas rojas anuncia un año duro.
 - Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
+
+SECRETOS DE LA FE:
+- Secreto: Karsa Ilmarek oyó en confesión un asesinato y no se lo ha contado a nadie.
+- Gancho: Dos grupos piensan celebrar el mismo rito en el mismo sitio a la misma hora. La vieja historia sobre el Saco Lleno da una pista.
 
 ==========================================================================================

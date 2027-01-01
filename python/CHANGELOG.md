@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added: religion in depth (`faith`, docs/FAITH.md): `Settlement.faith` (`models.Faith`), a JSON field `faith`, a section after the weather in every format, one note in Obsidian and Foundry and a secret and a hook in the game master's part only. The text of the reports changes (#119)
 - Changed (breaking): the modules are grouped by subject into packages (`legends`, `hooks`, `society`, `factions`, `places`, `world`, `maps`, `export`, ...), the numbered and lettered fragments are merged and no old module name is kept; the output is the same (docs/PYTHON_LAYOUT.md) (#118)
 - Added: weather through the year (`weather`, `weather_pieces`, docs/WEATHER.md): `Settlement.weather` (`models.Weather`), a JSON field `weather`, a section after the places around in every format, one note in Obsidian and Foundry and an omen and an adventure in the game master's part only. The profile's `world` block may carry `precipitation` (#117)
 - Added: dangers and places around the settlement (`around`, `around_pieces`, `world_around`, docs/AROUND.md): `Settlement.around` (`models.AroundPlace`), a JSON field `around`, a section after the notice board in every format, a note per place in Obsidian and Foundry and "WHAT IS REALLY OUT THERE" in the game master's part only. The profile's `world` block may carry `around`. A notice may say which place it leads to (`Notice.place`). The text of the reports changes (#116)

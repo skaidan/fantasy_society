@@ -61,6 +61,7 @@ DERIVED = {
     "notices",
     "around",
     "weather",
+    "faith",
 }
 
 

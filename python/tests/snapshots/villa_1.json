@@ -2787,6 +2787,121 @@
       "es": "Quien lee el tiempo en Drethwaste ha anunciado un desastre, y alguien paga para que cambie el pronóstico."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Wakeful",
+      "es": "Los Desvelados"
+    },
+    "form": "cult",
+    "shape": "teaching",
+    "kind": {
+      "en": "A cult of a teaching without gods",
+      "es": "Un culto de una enseñanza sin dioses"
+    },
+    "worshipped": {
+      "en": "No god: the teaching itself, and those who lived by it",
+      "es": "Ningún dios: la propia enseñanza y quienes vivieron según ella"
+    },
+    "about": {
+      "en": "It is a discipline more than a worship: eat what is needed, say what is true, finish what was begun. Its elders answer questions with other questions.",
+      "es": "Es más disciplina que culto: comer lo necesario, decir lo cierto, acabar lo empezado. Sus mayores contestan las preguntas con otras preguntas."
+    },
+    "tenets": [
+      {
+        "en": "Put your mark only on work you would give your mother.",
+        "es": "Pon tu marca solo en obra que darías a tu madre."
+      },
+      {
+        "en": "The proud lamp gutters first.",
+        "es": "La lámpara soberbia es la primera en ahogarse."
+      },
+      {
+        "en": "Bury your quarrel before you bury your dead.",
+        "es": "Entierra la riña antes que al muerto."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “Nothing is bought or sold on the holy day.”",
+      "es": "Aquí la fe y la ley van de la mano: «En el día sagrado no se compra ni se vende.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Commons' Day",
+          "es": "El Día del Común"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Debts of honour are written on slips and burned once settled. Afterwards there is slow-cooked chicken casserole on the table.",
+          "es": "Las deudas de honor se escriben en tiras y se queman una vez saldadas. Después, a la mesa: cazuela melosa de pollo."
+        },
+        "festival": "commons_day"
+      },
+      {
+        "name": {
+          "en": "The Day of the Apprentices",
+          "es": "El Día de los Aprendices"
+        },
+        "season": "summer",
+        "when": {
+          "en": "summer",
+          "es": "verano"
+        },
+        "text": {
+          "en": "People sit with the sick and the lonely until morning.",
+          "es": "La gente acompaña a enfermos y solitarios hasta la mañana."
+        },
+        "festival": "apprentices_day"
+      },
+      {
+        "name": {
+          "en": "The Turning of the Sky",
+          "es": "La Vuelta del Cielo"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Coins go into a bowl with a cloth over it, so no gift can be compared.",
+          "es": "Las monedas caen en un cuenco cubierto con un paño, para que ningún donativo se compare."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "A small household serves the faith: one who leads and a few neighbours who help by turns. Serving here: Kessa Gungarn (deaconess). On great days the vestments are heavy with stitched thread that took years to finish. They are paid in kind: eggs, firewood, a share of the baking.",
+      "es": "Sirve a la fe una casa pequeña: alguien que dirige y unos vecinos que ayudan por turnos. Sirve aquí: Kessa Gungarn (diaconisa). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Cobran en especie: huevos, leña y una parte del horno."
+    },
+    "mood": "lukewarm",
+    "relations": {
+      "en": "People turn up for births, burials and feasts, and have other things to do otherwise.",
+      "es": "La gente acude a nacimientos, entierros y fiestas; el resto del tiempo tiene otras cosas."
+    },
+    "signs": [
+      {
+        "en": "Candles are lit and left by people already walking away.",
+        "es": "Las velas las encienden y las dejan quienes ya se están yendo."
+      }
+    ],
+    "others": [],
+    "secret": {
+      "en": "Kessa Gungarn heard a confession of murder and has told no one.",
+      "es": "Kessa Gungarn oyó en confesión un asesinato y no se lo ha contado a nadie."
+    },
+    "hook": {
+      "en": "An heir wants a dead parent's gift to the faith back, and the papers are missing. The notice “Help sought: the truth of a tale” may be the way in.",
+      "es": "Quien hereda quiere recuperar el donativo de un difunto a la fe, y faltan los papeles. El anuncio «Se pide ayuda: la verdad de un cuento» puede ser la puerta de entrada."
+    },
+    "law": "holy_day",
+    "clergy": [
+      "kessa-gungarn"
+    ]
+  },
   "details": null,
   "lore": {
     "en": "Villa: Drethwaste\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: High - Constant stream\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple\n\nNOTABLE PLACES:\nVisitors will hear of The Silent Horseshoe, a smithy. An old leather apron hangs on a hook and is never worn, because it is said to belong to the forge. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.\n\nAnother place worth knowing is The Steady Thimble, a leatherworker's workshop. A bright hand-painted board by the door announces what the maker is willing to make, and a fainter one underneath lists what they refuse. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nAnother place of worship is the Temple of the Patient Candle. A stone bench along the wall is kept free for the weary, and no one is asked why they are there. A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.\n\nPEOPLE:\nAt 53, Oldrek Ebbrake is the reeve who rules Drethwaste. He comes of the Ebbrake family, merchants, and shares his table with two children. People say that he has a favourite door in the house, and uses all the others to confuse visitors. He has made up his mind to plant a row of lavender that scents the whole lane.\n\nFerrisa Fanmond (43) answers for the order of Drethwaste as a guard corporal. She is looking for a way to put one dangerous person where they can do no harm. Those who meet her notice that she keeps a worn coin for \"settling\" whatever cannot be settled otherwise. She belongs to the Fanmond family, craftsfolk, and keeps a household with her sister.\n\nKessa Gungarn is a deaconess who looks after the Temple of the Patient Candle and its worship, and is 48 years old. She shares a roof with her husband and three children: the Gungarn family, people of little means. She hopes to swear an oath and keep it for life. Nobody doubts that she dreads being the first to arrive and the last to leave.\n\nKovela Fanmond is a woman in her early fifties, and works as a farrier at The Silent Horseshoe. She lives in hope of being able to stir a kettle for a whole day and not let it catch. She is the sister of Ferrisa Fanmond, who heads the Fanmond family. She is the sort who makes room on the bench for anyone, then complains of the crowding.\n\nAmong those who matter here is Mirana Ebbrake, 29, who looks after The Steady Thimble as a bootmaker. One learns quickly that she makes a gift of a story and expects one in return. She is the daughter of Oldrek Ebbrake, who heads the Ebbrake family. She would give a great deal to set up a stall that is the first sight of the fair.\n\nRikena Dredren, 44, has no official say in Drethwaste, but as a wealthy merchant her word carries. She was born into the Dredren family, merchants, and lives with her wife and three children. Everyone who deals with her learns that she never sells to a customer who has not first admired the shop. She dreams of the day she can ship a load of goods by river and have it arrive dry.\n\nLeofric Balkor has no office in Drethwaste, yet as a scion of an old house is the one people turn to. He is a man in his mid-thirties. He lives with his wife and two sons, as part of the Balkor family, of noble stock. He means to make a stand over something small and win. The first thing you notice is that he hums while working, always a little flat, and never stops when told.\n\nIt is worth asking after Isolf Zildar, an elderly man, who wears no title in Drethwaste, yet as a physician speaks for many. He is, above all, someone who tells a lie about the weather to calm the anxious, and a truth about the body. He would like nothing better than to get through the wood in the dark by sound alone. He comes from the Zildar family, craftsfolk, and shares a home with his wife and a 27-year-old daughter.\n\nFACTIONS:\nThe Patient Lion, a noble house, takes its lead from Leofric Balkor, a scion of an old house. It has little weight, though some listen to it. Its stated purpose is to settle the boundary with the next estate before the spring ploughing.\n\nIsolf Zildar, a physician, is the head of The Third Meal, a religious charity. In the open, it is trying to pay off the debts of a family before it loses its home. A few doors open to it, and a few stay shut. The Third Meal told the authorities where The Black Fist kept its stores.\n\nThe Black Fist, a popular movement, is headed by Rikena Dredren, a wealthy merchant. What it wants is to free a debtor who is rotting in the jail. It counts for little in the streets. Its ranks include Mirana Ebbrake.\n\nOldrek Ebbrake, a reeve, speaks for The Steady Broom, a circle of retainers. It numbers Mirana Ebbrake among its people. Its people are working to find out what the visitors say when they think the servants are deaf. It holds more sway here than anyone else.\n\nSome ties between neighbours are common knowledge. Kessa Gungarn spoke up for Kovela Fanmond when nobody else would, and she has returned the favour more than once. Mirana Ebbrake and Rikena Dredren share out work that neither could carry alone, and each speaks well of the other. Ferrisa Fanmond borrowed the cost of a wedding feast from Isolf Zildar and pays it back a coin at a time.\n\nFESTIVALS AND CUSTOMS:\nThe Commons' Day (spring): The ordinary people of Drethwaste meet in the square and speak, one after another, on whatever they think the authorities have got wrong. Each speaker has the time of one candle, and the ruler's herald writes down every word so that it may be answered. It opens with a ceremony of The Black Fist.\n\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Drethwaste is opened, and every cup in the place is filled free of charge for the sake of the Silver Heron. Disputes over water rights are brought to the rim of the well and settled there before sunset. Oldrek Ebbrake (reeve), who rules Drethwaste, opens it in person.\n\nThe Day of the Apprentices (summer): For one day the apprentices of Drethwaste give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.\n\nCustoms:\n- In a dust wind everyone covers their face and nobody greets by name until it has passed, for fear of swallowing one. When the air clears, the first person to see the sun calls out and the whole place answers.\n- The gate of the great house of The Patient Lion stands open for a single hour each evening, so that anyone with a grievance may leave a written note on the porter's table. The notes are read at breakfast, or so it is said.\n\nRUMOURS:\n1. Newcomers say the locals have been polite but cold for a month, and that a family that arrived last spring has been shunned outright.\n2. It is said that a merchant buried his entire fortune under a dune and died before he could mark the place, and the dune has since moved a mile.\n3. A cart of The Black Fist was stopped on the road and found to contain only copied rhymes.",

@@ -381,6 +381,33 @@ tags: [settlement, village]
   - Hazard (storm): A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.
   - Prices for fish creep up until it is over.
 
+## FAITH
+
+- **The faith here:** Redwald Deities. An organised faith of many gods.
+- **Worshipped:** Offa, The Friendly, first among many gods
+- **What it is about:** It welcomes a new god with little fuss, provided the old ones are still fed. The faith is mostly a calendar of whom to thank and when.
+
+### Tenets
+
+- Nothing sworn in anger holds.
+- Teach what you know to one who cannot pay.
+- Plant one for every one you fell.
+
+- **Forbidden:** Starting a journey without greeting the threshold.
+
+### Holy days
+
+- The Silver Run (spring): Bells, hammers and handmills all stay still for the day. Afterwards there is braised smoked fish chowder on the table.
+- The Turning of the Sky (autumn): People sit with the sick and the lonely until morning.
+- The Night of Names (winter): Coins go into a bowl with a cloth over it, so no gift can be compared.
+
+- **Clergy:** The office passes to whoever the last one taught, if the village agrees. Serving here: Ontara Prugren (steward). They are known by a short cape and a lamp token on the chest. An endowment of fields and rents keeps them, and the accounts are a sore point.
+- **Faith and people:** Half the people want the rites as they were and half as they are now, and they sit apart. Burials have become the place where the argument starts again. A painted word on a wall has been scrubbed off and painted again.
+
+### Other faiths
+
+- Charcoal burners honour a horned shadow they prefer not to describe. They meet at the Shrine of Crows.
+
 ## MODIFIERS
 
 - **density:** -13
@@ -453,7 +480,7 @@ RUMOURS:\
 2\. They say a bride was seen crying in the dress shop, and that it was happiness.\
 3\. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.\
 2\. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.\
@@ -506,6 +533,11 @@ WEATHER LORE:
 
 - Omen: A winter fox seen at noon is said to mean the thaw will be late.
 - Adventure in the worst season (winter): The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.
+
+SECRETS OF THE FAITH:
+
+- Secret: The founding vow included a yearly payment that has not been made in decades.
+- Hook: Ontara Prugren has named no successor and three people are behaving oddly. Some link it to the tale told about the Silent Horseshoe.
 
 ## Nearby towns in this world
 

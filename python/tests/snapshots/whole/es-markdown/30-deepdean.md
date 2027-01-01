@@ -417,6 +417,32 @@ tags: [settlement, village]
   - Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
   - Los curiosos aprovechan estas semanas para acercarse a ver la Cueva de las Dos Llaves.
 
+## LA FE
+
+- **La fe del lugar:** Angshire Spirits. Una fe popular de los espíritus de la tierra.
+- **A quién se venera:** Los espíritus del suelo, del agua y del viento que rodean Deepdean
+- **De qué va:** Se piensa que en cada fuente, roca y portal viejo vive alguien. Los buenos modales con ellos conservan la suerte del lugar.
+
+### Preceptos
+
+- Mano limpia es la que enseña su faena.
+- Dilo a la cara o no lo digas.
+- Paga lo que debes antes de pedir más.
+
+- **Lo prohibido:** Burlarse de quien reza, rece a lo que rece.
+
+### Días santos
+
+- El Día de las Manos Vacías (primavera): Cada casa se salta una comida y la regala. El ayuno se rompe con paté de sardina de tinaja.
+- La Noche de los Nombres (otoño): Barquitas de corteza se llevan las penas del año.
+
+- **Clero:** Una sola persona lo hace todo: ritos, entierros, consejos y la escoba. Sirve aquí: Joro Kendmoor (diácono). Su única señal es una faja, que se quitan para el trabajo diario. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
+- **La fe y la gente:** Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado. Unos saludan con la bendición antigua y otros, adrede, no.
+
+### Otras creencias
+
+- Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular.
+
 ## MODIFICADORES
 
 - **densidad de población:** -20
@@ -497,7 +523,7 @@ RUMORES:\
 2\. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\
 3\. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.\
 2\. Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada.\
@@ -550,6 +576,11 @@ SABER DEL TIEMPO:
 
 - Presagio: Ante un amanecer rojo se toca hierro, que aleja lo peor del cielo.
 - Aventura en la peor estación (verano): Quien lee el tiempo en Deepdean ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
+
+SECRETOS DE LA FE:
+
+- Secreto: Unas cartas de más arriba ordenan cerrar la casa, y no se han leído en público.
+- Gancho: Joro Kendmoor necesita un testigo de fuera para algo hallado en una pared. La vieja historia sobre el Telar Afilado da una pista.
 
 ## Poblaciones cercanas de este mundo
 

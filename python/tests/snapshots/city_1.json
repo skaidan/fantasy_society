@@ -3974,6 +3974,137 @@
       "es": "De la niebla no dejan de llegar caminantes que dicen haber salido hace años."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Keeping of Aununa",
+      "es": "La Guarda de Aununa"
+    },
+    "form": "folk",
+    "shape": "one",
+    "kind": {
+      "en": "A folk faith of one god",
+      "es": "Una fe popular de un solo dios"
+    },
+    "worshipped": {
+      "en": "A single god, Aununa, who counts every soul home",
+      "es": "Un solo dios, Aununa, quien cuenta que todos vuelvan a casa"
+    },
+    "about": {
+      "en": "It looks for its god in the light that returns each morning. What is done in the dark is held to be seen all the same.",
+      "es": "Busca a su dios en la luz que vuelve cada mañana. Se tiene por cierto que lo hecho a oscuras se ve igual."
+    },
+    "tenets": [
+      {
+        "en": "Nothing sworn in anger holds.",
+        "es": "Nada jurado con rabia obliga."
+      },
+      {
+        "en": "Do the dull work as if someone were watching.",
+        "es": "Haz la tarea gris como si alguien mirara."
+      },
+      {
+        "en": "Rank is a load, not a chair.",
+        "es": "El rango es una carga y no un sillón."
+      },
+      {
+        "en": "The first cup is for whoever is not here.",
+        "es": "El primer vaso es para quien no está."
+      },
+      {
+        "en": "Whoever shelters once is sheltered twice.",
+        "es": "Quien cobija una vez, dos veces es cobijado."
+      }
+    ],
+    "forbids": {
+      "en": "The faith and the law agree here: “No one may eat or haggle on the steps of a temple.”",
+      "es": "Aquí la fe y la ley van de la mano: «Nadie puede comer ni regatear en las escaleras de un templo.»"
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Mending",
+          "es": "El Día del Remiendo"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "Every hearth is put out and lit again from a single flame. Afterwards there is Midcourt carrot soup on the table.",
+          "es": "Se apagan todos los hogares y se vuelven a encender de una sola llama. Después, a la mesa: sopa de zanahorias al estilo de Midcourt."
+        }
+      },
+      {
+        "name": {
+          "en": "The Kindling",
+          "es": "El Encendido"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "The sacred things are carried from door to door, and each house touches them.",
+          "es": "Lo sagrado se lleva de puerta en puerta y cada casa lo toca."
+        }
+      },
+      {
+        "name": {
+          "en": "The Stranger's Table",
+          "es": "La Mesa del Forastero"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "Everyone brings something made by their own hands and leaves without naming it.",
+          "es": "Cada cual trae algo hecho por sus manos y se va sin decir cuál es."
+        },
+        "festival": "stranger_table"
+      }
+    ],
+    "clergy_text": {
+      "en": "Promotion goes by years served, which keeps the young ones restless. Serving here: Prisenne Yarrin (keeper of the shrine). On great days the vestments are heavy with stitched thread that took years to finish. A tenth of the harvest or of the takings is theirs, and is seldom given in full.",
+      "es": "Se asciende por antigüedad, lo que tiene inquietos a los jóvenes. Sirve aquí: Prisenne Yarrin (guardiana del santuario). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero."
+    },
+    "mood": "lukewarm",
+    "relations": {
+      "en": "The faith is respected the way an old relative is: warmly, briefly and not too often.",
+      "es": "A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo."
+    },
+    "signs": [
+      {
+        "en": "The market does its best trade on the quietest holy day.",
+        "es": "El mercado vende más que nunca en el día santo más callado."
+      },
+      {
+        "en": "In public, the faith has a champion: the Quiet Flame.",
+        "es": "En público, la fe tiene quien la defienda: la Llama Callada."
+      }
+    ],
+    "others": [
+      {
+        "en": "The Barefoot own nothing they cannot carry and preach on corners. They meet in the district of Administrative Center.",
+        "es": "Los Descalzos no tienen nada que no puedan cargar y predican en las esquinas. Se reúnen en el distrito de Centro administrativo."
+      }
+    ],
+    "secret": {
+      "en": "Prisenne Yarrin has pawned one of the sacred vessels and put a copy in its place.",
+      "es": "Prisenne Yarrin ha empeñado uno de los vasos sagrados y ha puesto una copia."
+    },
+    "hook": {
+      "en": "An heir wants a dead parent's gift to the faith back, and the papers are missing. The old tale about the Sure Hoof gives a clue.",
+      "es": "Quien hereda quiere recuperar el donativo de un difunto a la fe, y faltan los papeles. La vieja historia sobre el Casco Seguro da una pista."
+    },
+    "law": "no_one_may_eat_or_haggle_on_the_steps_of_a_templ",
+    "clergy": [
+      "prisenne-yarrin"
+    ]
+  },
   "details": {
     "landmarks": [
       "Monuments",

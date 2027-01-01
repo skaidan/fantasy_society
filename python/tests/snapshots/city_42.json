@@ -3652,6 +3652,141 @@
       "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
     }
   },
+  "faith": {
+    "name": {
+      "en": "The Keeping of Lulun",
+      "es": "La Guarda de Lulun"
+    },
+    "form": "organized",
+    "shape": "dual",
+    "kind": {
+      "en": "An organised faith of two powers",
+      "es": "Una fe organizada de dos potencias"
+    },
+    "worshipped": {
+      "en": "Lulun, the mender of what breaks, and Doveth, who undoes what Lulun does",
+      "es": "Lulun, quien remienda lo roto, y Doveth, que deshace lo que hace Lulun"
+    },
+    "about": {
+      "en": "Its followers choose a side anew every morning, by what they do. Nobody is counted lost until the last evening.",
+      "es": "Sus fieles eligen bando cada mañana con sus actos. A nadie se da por perdido hasta la última tarde."
+    },
+    "tenets": [
+      {
+        "en": "Every day has its debtor and its lender.",
+        "es": "Cada día trae quien debe y quien presta."
+      },
+      {
+        "en": "A crowd is made of people; greet one.",
+        "es": "La multitud está hecha de personas: saluda a una."
+      },
+      {
+        "en": "Thank first and complain after.",
+        "es": "Primero gracias y luego quejas."
+      },
+      {
+        "en": "The last loaf is the one you divide.",
+        "es": "El último pan es el que se parte."
+      },
+      {
+        "en": "Do the dull work as if someone were watching.",
+        "es": "Haz la tarea gris como si alguien mirara."
+      }
+    ],
+    "forbids": {
+      "en": "Leaving the dead unwashed overnight.",
+      "es": "Dejar a un muerto sin lavar de un día para otro."
+    },
+    "holy_days": [
+      {
+        "name": {
+          "en": "The Day of Petitions",
+          "es": "El Día de las Peticiones"
+        },
+        "season": "spring",
+        "when": {
+          "en": "spring",
+          "es": "primavera"
+        },
+        "text": {
+          "en": "A slow walk goes once around the edges of Fernminster, stopping at every way in. Afterwards there is Fernminster mushroom fritters on the table.",
+          "es": "Un paseo lento rodea Fernminster una vez y se detiene en cada entrada. Después, a la mesa: buñuelos de setas al estilo de Fernminster."
+        },
+        "festival": "petitions_day"
+      },
+      {
+        "name": {
+          "en": "The Day of the First Mushroom",
+          "es": "El Día de la Primera Seta"
+        },
+        "season": "autumn",
+        "when": {
+          "en": "autumn",
+          "es": "otoño"
+        },
+        "text": {
+          "en": "Quarrelling neighbours are seated together and may not rise until served.",
+          "es": "Los vecinos reñidos se sientan juntos y no pueden levantarse hasta que les sirvan."
+        },
+        "festival": "first_mushroom"
+      },
+      {
+        "name": {
+          "en": "The Shared Loaf",
+          "es": "El Pan Partido"
+        },
+        "season": "winter",
+        "when": {
+          "en": "winter",
+          "es": "invierno"
+        },
+        "text": {
+          "en": "They wait in the dark for the first star and greet it together.",
+          "es": "Esperan a oscuras la primera estrella y la saludan a la vez."
+        }
+      }
+    ],
+    "clergy_text": {
+      "en": "The chapter has a senior voice, a treasurer and a good many people waiting for either post. Serving here: Gavrina Gorsel (treasurer). On great days the vestments are heavy with stitched thread that took years to finish. They draw a stipend from the treasury of the faith, larger the higher the rank.",
+      "es": "El cabildo tiene una voz principal, un tesorero y no poca gente esperando uno de los dos puestos. Sirve aquí: Gavrina Gorsel (tesorera). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Perciben una asignación del tesoro de la fe, mayor cuanto más alto el rango."
+    },
+    "mood": "devout",
+    "relations": {
+      "en": "Most people here mean what they say at their prayers, and the clergy are trusted with quarrels.",
+      "es": "Aquí casi todos rezan de corazón, y se confían las riñas al clero."
+    },
+    "signs": [
+      {
+        "en": "People touch the doorframe and murmur before setting out.",
+        "es": "La gente toca el marco de la puerta y murmura antes de salir."
+      },
+      {
+        "en": "In public, the faith has a champion: the Old Door.",
+        "es": "En público, la fe tiene quien la defienda: la Puerta Vieja."
+      }
+    ],
+    "others": [
+      {
+        "en": "Scholars meet to honour Doubt, with a candle and rather too much wine. They meet in the district of Temple Quarter.",
+        "es": "Unos eruditos se juntan a honrar a la Duda con una vela y bastante vino. Se reúnen en el distrito de Barrio de los templos."
+      },
+      {
+        "en": "Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet in the back room of a private house.",
+        "es": "Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en la trastienda de una casa particular."
+      }
+    ],
+    "secret": {
+      "en": "The founding vow included a yearly payment that has not been made in decades.",
+      "es": "El voto fundacional incluía un pago anual que lleva décadas sin hacerse."
+    },
+    "hook": {
+      "en": "A thief has taken sanctuary and will come out for one person only. The old tale about Temple of the Forgotten Lantern gives a clue.",
+      "es": "Un ladrón se ha acogido a sagrado y solo saldrá ante una persona. La vieja historia sobre Templo de la Linterna Olvidada da una pista."
+    },
+    "clergy": [
+      "gavrina-gorsel"
+    ]
+  },
   "details": {
     "landmarks": [
       "Bridges",

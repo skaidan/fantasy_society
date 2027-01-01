@@ -693,6 +693,36 @@ tags: [settlement, capital]
   - What people do: Wool is worn in layers and boots are greased each night.
   - Hazard (fever): A coughing fever goes from hearth to hearth, and there are fewer hands for every task.
 
+## FAITH
+
+- **The faith here:** Romian Beliefs. A folk faith of the spirits of the land.
+- **Worshipped:** Lepidus, The Teal Antelope and the spirits of the land
+- **What it is about:** Every spring, rock and old doorway is thought to have someone living in it. Good manners towards them keep the luck of the place.
+
+### Tenets
+
+- Do not foul the water your neighbour drinks downstream.
+- Leave the last fruit on the branch.
+- The proud lamp gutters first.
+- Pay what you owe before you pray for more.
+
+- **Forbidden:** Selling what was given as alms.
+
+### Holy days
+
+- The Day of the Founders (spring): Coins go into a bowl with a cloth over it, so no gift can be compared. Afterwards there is trout dumplings from the steam pot on the table.
+- The Day of Mending (summer): They wait in the dark for the first star and greet it together.
+- The Silver Run (autumn): Little boats of bark carry off the sorrows of the year.
+- The Day of Boats Come Home (winter): Whoever was wronged this year may ask for redress before all, and be heard out.
+
+- **Clergy:** The high seat appoints, judges its own and keeps an archive that few are allowed to read. Serving here: Zandrine Beslund (prelate). On great days the vestments are heavy with stitched thread that took years to finish. They draw a stipend from the treasury of the faith, larger the higher the rank.
+- **Faith and people:** Half the people want the rites as they were and half as they are now, and they sit apart. Some greet with the old blessing and some pointedly do not.
+
+### Other faiths
+
+- A fashionable circle of the well-off consults a sleeper who talks. They meet at Isarn's Sanctuary.
+- Those of the Closed Book keep one holy text that none of them has opened. They meet in the back room of a private house.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia
@@ -826,7 +856,7 @@ RUMOURS:\
 4\. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.\
 5\. Three households are said to follow Calvise Gunmark's advice on when to plant, to marry or to sell.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring; and what the faith keeps quiet):
 
 1\. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.\
 2\. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.\
@@ -913,6 +943,11 @@ WEATHER LORE:
 
 - Omen: A ring round the moon means that someone should fetch in the washing and the children.
 - Adventure in the worst season (autumn): A message in a sealed jar comes down the water asking for help from a place that is not on any path.
+
+SECRETS OF THE FAITH:
+
+- Secret: Zandrine Beslund secretly keeps the rites of an older faith after the others leave.
+- Hook: Two groups mean to hold the same rite in the same place at the same hour. The old tale about Altar of the Gentle Lantern gives a clue.
 
 ## Nearby towns in this world
 

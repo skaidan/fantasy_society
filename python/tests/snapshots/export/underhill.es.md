@@ -515,6 +515,32 @@ tags: [settlement, villa]
   - Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. La tierra descansa, y el único verde es el de las tapias viejas.
   - Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
 
+## LA FE
+
+- **La fe del lugar:** La Puerta Oculta de Seiel. Una herejía que sigue a una figura santa.
+- **A quién se venera:** La memoria de Seiel, quien sujeta el agua en su cauce
+- **De qué va:** Todas sus historias tratan de una sola vida santa, y cada apuro tiene un episodio que lo responde. Se discute cuál.
+
+### Preceptos
+
+- Cuenta la suerte en voz alta y las pérdidas en voz baja.
+- Remienda antes de cambiar.
+- En la duda, haz lo que deje a alguien comido.
+
+- **Lo prohibido:** Prestar con interés a la familia.
+
+### Días santos
+
+- La Noche de las Máscaras (otoño): Del alba al ocaso los fieles solo toman agua. El ayuno se rompe con cazuela espesa de atún.
+- La Fiesta del Viejo Tamsin (invierno): Se leen los nombres de los muertos del año, con una pausa tras cada uno.
+
+- **Clero:** Dos o tres familias se turnan para costear los ritos y esperan que se les consulte. Sirve aquí: Berit Barsovan (custodia). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Les toca un diezmo de la cosecha o de las ventas, que rara vez llega entero.
+- **La fe y la gente:** Aquí casi todos rezan de corazón, y se confían las riñas al clero. Las tiendas cierran en los días santos sin que nadie lo mande. Los niños juegan a celebrar ritos con mucha seriedad.
+
+### Otras creencias
+
+- Quienes anudan atan un hilo por cada deseo y nunca dicen cuál. Se reúnen en el distrito de The Forge.
+
 ## RELATO (LORE)
 
 Villa: Underhill
@@ -632,7 +658,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; y lo que calla la fe):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -702,3 +728,8 @@ SABER DEL TIEMPO:
 
 - Presagio: Dicen que, cuando el humo se arrastra por el suelo, el tiempo cambia en dos días.
 - Aventura en la peor estación (otoño): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.
+
+SECRETOS DE LA FE:
+
+- Secreto: Berit Barsovan ya no cree ni una palabra y sigue porque la gente necesita oírlo.
+- Gancho: Un forastero asegura ser la figura santa que vuelve, y come estupendamente. Quien responda al anuncio «Con reserva: un cuchicheo incómodo» se topará con ello.
