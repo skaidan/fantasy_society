@@ -96,12 +96,12 @@ Change the lore directly: add, edit or remove options in the pools, then regener
 ### The sheet of a burg from an Azgaar world
 
 `world.sheet` of a profile (coat of arms, meaning of the name, notes, markers, events) is told in
-both languages by `heraldry.py` (with its tables `heraldry_tables.py` and `heraldry_charges.py`),
-`name_meaning.py` and `world_sheet_lore.py`. The vocabulary is held here, not in the TypeScript
+both languages by `heraldry/arms.py` (with its tables `heraldry/tables.py` and `heraldry/charges.py`),
+`name_meaning.py` and `world/sheet_lore.py`. The vocabulary is held here, not in the TypeScript
 package: a term with no translation is left out of that language, never shown raw. The notes are
 the game master's: they are in the master block of the full report and never in a copy for the
 players. See [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#the-burgs-own-sheet-worldsheet). To add a
-charge, add one line to `heraldry_charges.py` (`key = english ; spanish ; gender`).
+charge, add one line to `heraldry/charges.py` (`key = english ; spanish ; gender`).
 
 ### A whole world (`world`)
 
@@ -113,9 +113,9 @@ fantasy-lore world DIR --output OUT [--format html|markdown|json|obsidian|foundr
 `DIR` holds the profiles `fantasy-city world --profiles` wrote. One file per burg and an index
 (`index.html`, `index.md` or `index.json`) go to `OUT`, which must be empty (or `--force`, which
 never deletes). The pages tell the nearest burgs (`world.nearby`) with links, and each pair of
-neighbouring towns gets ties between their people and factions. Modules: `world_run` (the run),
-`world_pages` (pages and index), `world_ties` (the plan and the ties), `world_ties_text` (the
-wordings) and `world_ties_report` (the section). See
+neighbouring towns gets ties between their people and factions. Modules: `world.run` (the run),
+`world.pages` (pages and index), `world.ties` (the plan and the ties), `world.ties_text` (the
+wordings) and `world.ties_report` (the section). See
 [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#ties-with-other-towns). The live world of 637 burgs takes
 about 10 seconds and 51 MiB at most.
 
@@ -123,7 +123,7 @@ about 10 seconds and 51 MiB at most.
 journal: see [the export to Obsidian and Foundry VTT](#export-to-obsidian-and-foundry-vtt). `--lang
 both` is only for those two.
 
-The web page needs one burg at a time: `world_run.burg_page(entries, burg_id, state=...)` returns the
+The web page needs one burg at a time: `world.run.burg_page(entries, burg_id, state=...)` returns the
 text of the file the run writes for that burg, byte for byte, generating only the burg and the towns
 it has ties with (the plan is made from every profile, as in a run). `fantasy_lore.web.load_world`
 and `render_world` are its bridge ([web/README.md](../web/README.md#an-azgaar-world)).
@@ -148,7 +148,7 @@ and `render_world` are its bridge ([web/README.md](../web/README.md#an-azgaar-wo
    `_lore_en` needs its `_lore_es`) and must not put a table value where it has to agree with
    a noun: use a neutral slot (`Al mando: {leadership}`, a list after a colon) or one phrase per
    value. The prose of the settlements
-   uses the per-label phrase dictionaries of `prose_es.py` (and `prose_en.py` for English); a test checks that each covers
+   uses the per-label phrase dictionaries of `prose/es.py` (and `prose/en.py` for English); a test checks that each covers
    every label of its table.
 6. Regenerate the Spanish goldens with `UPDATE_SNAPSHOTS=1 python -m pytest
    tests/test_text_snapshots.py`; this only rewrites `*.es.txt` (the English goldens are
@@ -198,7 +198,7 @@ modify crime.
 
 When the city profile lists the public buildings of a district (`publicBuildings`, written by
 `fantasy-city profile`), each notable place that stands in a district gets a building of a type
-that suits it and the link to its plan (`map_plans.py`, phase 12). The types are the public ones of
+that suits it and the link to its plan (`maps/plans.py`, phase 12). The types are the public ones of
 the place's rule: temple or shrine, tavern, inn or stables, baker or butcher (the market),
 library or scribe (administrative), guards or quartermaster (guardhouse). The building is the one
 with the lowest SHA-256 of `place:<seed>:<kind>:<English name>:<building index>` among those of
@@ -269,7 +269,7 @@ fantasy-lore world DIR --output journal --format foundry
   so they are unique in the world.
 - `--players` hides every secret as in a settlement; the ties' text and links are the same.
   Towns are written one by one, so the world is never all in memory (the module is
-  `world_export`).
+  `world.export`).
 
 ### Library
 

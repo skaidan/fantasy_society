@@ -5,9 +5,8 @@ it now and, for the game master only, what is really so. This page is for contri
 a legend is built, how the system keeps legends from repeating, how to add pieces, and how big the
 system is today and where it is going.
 
-The code is `python/fantasy_lore/legends.py` (the choice and the words), `legend_space.py` (the
-arithmetic of the space of legends), `legend_pieces.py` (the format of a piece) and
-`legend_pieces_a.py` to `_c.py` (the pieces). The tests are `python/tests/test_legends_19.py`.
+The code is `python/fantasy_lore/legends/build.py` (the choice and the words), `legends/space.py` (the
+arithmetic of the space of legends), `legends/pieces.py` (the format of a piece and the pieces). The tests are `python/tests/test_legends_19.py`.
 
 ## Where the ideas come from
 
@@ -48,11 +47,11 @@ legend belongs to, with its article in lower case: "the Rusty Anvil", "el Yunque
 `<person>` and `<person2>` (adults of the settlement), `<ruler>`, `<deity>`, `<fac>` and `<hid>` (a
 public and a hidden faction), `<who>` (the actor) and `<who_gm>`. The Spanish has the contracted
 forms (`<place_de>` "del Yunque", `<place_a>` "al Yunque", `<place_en>`, `<who_de>`, `<who_a>`) and the
-agreement marks of `faction_agreement` (`<w:fue el único|fue la única|fueron los únicos|fueron
+agreement marks of `factions.agreement` (`<w:fue el único|fue la única|fueron los únicos|fueron
 las únicas>`), read with the gender and number of the actor (`w`), the place (`p`), the public
 faction (`f`) and the hidden faction (`h`). English texts never conjugate with `<who>`: they use the
 past tense, which does not change with the number. The full list is at the top of
-`legend_pieces.py`.
+`legends/pieces.py`.
 
 A hidden faction is never named in the public text. The actor `hidden_faction` is told as "a
 brotherhood that nobody names aloud" and the truth `real_culprit` names the real one.
@@ -140,7 +139,7 @@ agree.
   uses the index of the place only, with its own key (its seed and its name).
 * The key of a world is the id and the seed of its lowest burg, so a run of one state, a run of the
   whole world and the page of one burg are one world.
-* `legend_space.Permutation` is a seeded bijection of the whole space (a Feistel network with cycle
+* `legends.space.Permutation` is a seeded bijection of the whole space (a Feistel network with cycle
   walking). A bijection never sends two numbers to the same one, whatever the key. The network
   works on pairs of numbers below `n = ceil(sqrt(size))` (a round adds a keyed hash of one half to
   the other modulo `n`), so the pairs number `n * n`, within a few parts in a hundred thousand of
@@ -222,8 +221,8 @@ number straight after the place, and no "se dice" in a saying (it follows "Hoy s
 
 ## Adding pieces
 
-1. Write the lines in `legend_pieces_a.py` to `_c.py` (or a new block, `_d`, and add it to the
-   table in `legends.py`). The lore has no versions: add, edit or remove pieces directly.
+1. Write the lines in `legends/pieces.py` (or a new block, and add it to the
+   table in `legends/build.py`). The lore has no versions: add, edit or remove pieces directly.
 2. Write original text, in English and in Spanish, as a whole sentence that reads well after any
    other piece of the table. Check the Spanish with the four grammars (`ms`, `fs`, `mp`, `fp`):
    the tests do, and a failing mark says which piece.

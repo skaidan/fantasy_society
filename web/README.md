@@ -65,7 +65,7 @@ The page makes the profile of every burg with the same code as `fantasy-city wor
 `fantasy-lore world DIR --output OUT [--state S]` writes for the burg, with its ties and its
 nearby burgs, byte for byte (the smoke test compares them). It does not run the whole world: the plan
 of the ties is made from every profile, and only the burg and the towns it has ties with (four at
-most) are generated (`world_run.burg_page`), so a burg of a world of 637 takes about as long as one
+most) are generated (`world.run.burg_page`), so a burg of a world of 637 takes about as long as one
 settlement. The page shows a copy without the links to the other files (there is no folder), while
 the downloads are the bytes the command writes. The seed, name and population of a burg are the
 world's: the fields of a city are hidden.
@@ -119,7 +119,7 @@ chosen they hold every burg; with a state chosen, that state only (the line abov
 which, and burgs with no state cannot be downloaded alone). The zip holds exactly the files that
 `fantasy-lore world DIR --output OUT --format obsidian|foundry [--state S] [--players]` writes for the
 same world, byte for byte (the page's language is `en` or `es`, so no `en/` and `es/` folders; the
-Python test uses `--lang both` too). It is the command's own code: `world_export.world_steps` is the
+Python test uses `--lang both` too). It is the command's own code: `world.export.world_steps` is the
 command's run cut into steps (one per burg in each of its two passes, and one for the index), and
 `export_world` just takes them all and writes to disk.
 

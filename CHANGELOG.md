@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Project health (phase 20)
+
+- The Python package is organised by subject: one package each for legends, hooks, society, factions, places, world and the rest, instead of about 165 flat modules and their numbered fragments; no output changes ([docs/PYTHON_LAYOUT.md](docs/PYTHON_LAYOUT.md)) (#?)
+
 ### Deeper lore (phase 16)
 
 - A "Weather through the year" / "El tiempo del año" section: what each season brings here (sky, land, what people do, one or two hazards and ties to festivals, food, trade, places around and notices), from the biome, temperature, water, height and, new in the city profile, the map's precipitation (`world.precipitation`); an omen and an adventure for the game master ([docs/WEATHER.md](docs/WEATHER.md)) (#117)

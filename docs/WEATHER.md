@@ -1,14 +1,14 @@
 # Weather through the year
 
 Every settlement has a section **Weather through the year** / **El tiempo del año**, after "Around
-the town": what each season brings here and what people do about it. The code is `weather.py`,
-the pieces are in `weather_pieces.py`; all the text is original. It draws from
+the town": what each season brings here and what people do about it. The code is `weather/build.py`,
+the pieces are in `weather/pieces.py`; all the text is original. It draws from
 `derived_rng(seed, "weather")`, after the places around.
 
 ## A year
 
 - **The year**: wet, dry or neither.
-- **Four seasons**, those of the [festivals](../python/fantasy_lore/festival_kinds.py). Each has
+- **Four seasons**, those of the [festivals](../python/fantasy_lore/festivals/kinds.py). Each has
   two sentences (what the sky does, what the land does), one thing people do about it (work,
   clothes, food, roads, building), for one or two seasons a **hazard** with what it does to the
   town, and sometimes a tie.
@@ -37,7 +37,7 @@ hundreds of millimetres), read from a Full JSON or a `.map`.
 ## Underground
 
 A settlement under the ground has a family of pieces of its own (`Climate.family`: the `UNDER_*`
-blocks of `weather_pieces.py`) and takes no row from the surface ones: sky, land, what people do,
+blocks of `weather/pieces.py`) and takes no row from the surface ones: sky, land, what people do,
 hazards, omens, adventures and the ties that speak of the sky. Every row is written for life below
 (damp, seeping water, vents, cold, what is seen from the entrances) or says that it happens above
 ("Above, ..." / "Arriba, ..."). The climate conditions above ground still apply.

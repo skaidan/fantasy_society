@@ -1,5 +1,5 @@
-"""The rumours about the society: the rules of the texts of the ``hook_society_*_4`` blocks, held
-to both languages.
+"""The rumours about the society: the rules of the texts of the rumour blocks of ``hooks.society_people``
+and ``hooks.society_factions``, held to both languages.
 """
 
 import itertools

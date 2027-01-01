@@ -54,34 +54,34 @@ runs, which is what the filters leave (median, and the range).
 
 | What | File and symbol | Options | Filter | Left | Drawn per settlement | Chosen how |
 |---|---|---:|---|---|---|---|
-| Traits | `society_traits.TRAITS`, `ROLE_TRAITS` | 61 + 6 for each of 6 roles | role; not used in this settlement | 60 (51 to 61); 6 (2 to 12) | 6.6 people, one each | `society` stream; half the draws take the role's list |
-| Wants | `society_wants.MOTIVATIONS`, `ROLE_MOTIVATIONS` | 40 + 5 for each role | the same | 39 (31 to 40); 5 | 6.6 | `society` |
-| Secrets (game master) | `society_wants.SECRETS`, `ROLE_SECRETS` | 39 + 5 for each role | what the person may not have | 37 (29 to 39); 5 | 6.6 | `society` |
-| Professions | `society_roles.LEADERSHIP`, `LAW`, `KEEPERS`, `WORSHIP`; `society_work` | 33 + 19 + 17 rules with 1 to 3 professions each, and 61 places with one; 103 seen in 3000 | the government, the law, the place the person keeps | 1 to 2 | 6.6 | `society`; mostly fixed by the place |
-| Given names | `society_family.FEMININE`, `MASCULINE` | 131 + 127 | gender; not repeated | 127 (105 to 200 with surnames) | 20 draws for names and surnames | `society` |
-| Surnames | `society_family.SURNAMES` | 200 | not repeated | 200 | 5.6 families | `society` |
-| Why a head lives alone | `society_family.ALONE_REASONS` | 6 | age | 5 | 1.2 (in 34%) | `society` |
-| Faction names | `faction_names.NAMES` (12 adjectives times 7 nouns) | 84 for each of 14 kinds | kind; not used; not the name of a place | 84 (82 to 84) | 2.7 | `factions` |
-| Faction goals | `faction_goals.GOALS` | 10 for each of 14 kinds | kind; public ones for a public faction; the map must allow it | 9 (6 to 10) | 2.7 (2.5 public) | `factions` |
-| Faction methods (game master) | `faction_goals.METHODS` | 10 for each kind | kind; the map | 10 | 2.7 | `factions` |
-| Relation reasons | `relation_reasons.REASONS` | 8 for each of 18 (bond, ends) pairs | bond and who is in it | 8 | 6.6 (4.0 known, 2.6 secret) | `factions` |
-| Rumours | `hook_general`, `hook_people`, `hook_world`, `hook_places`, `hook_notable`, `hook_diplomacy` (`hooks.CATALOG`) | 104 templates, 127 variants (1 to 3 each) | type, fields, notable places, the map | 20 to 26 templates (5 to 40); 1 variant | 2.3 (2 for small types, 3 for cities) | `hooks`: template by weight, then variant |
-| Rumours about people | `hook_society_catalog.TEMPLATES` | 56 templates, 112 variants (2 each) | the people, factions and relations that exist | 14 templates (2 to 28); 2 variants | 1.3 (1 or 2) | `society-hooks` |
-| Notable place names | `places_names.NAMES` | 63 to 136 for each of 18 families | family; not used; no word shared with another place | 70 (36 to 136) | 3.3 | `places` |
-| Notable place traits and stories | `places_text.TRAITS`, `STORIES` | 8 to 12 for each family (168 in all) | family | 8 to 12 | 3.3 each | `places` |
-| District paragraphs | `district_lore.BODIES` | 3 for most of 30 (kind, wealth), 4, 6 and 10 for four | kind and wealth | 3 | 4.5, in 17% of settlements (cities) | counted: the first unused |
+| Traits | `society.traits.TRAITS`, `ROLE_TRAITS` | 61 + 6 for each of 6 roles | role; not used in this settlement | 60 (51 to 61); 6 (2 to 12) | 6.6 people, one each | `society` stream; half the draws take the role's list |
+| Wants | `society.wants.MOTIVATIONS`, `ROLE_MOTIVATIONS` | 40 + 5 for each role | the same | 39 (31 to 40); 5 | 6.6 | `society` |
+| Secrets (game master) | `society.secrets.SECRETS`, `ROLE_SECRETS` | 39 + 5 for each role | what the person may not have | 37 (29 to 39); 5 | 6.6 | `society` |
+| Professions | `society.roles.LEADERSHIP`, `LAW`, `KEEPERS`, `WORSHIP`; `society.work` | 33 + 19 + 17 rules with 1 to 3 professions each, and 61 places with one; 103 seen in 3000 | the government, the law, the place the person keeps | 1 to 2 | 6.6 | `society`; mostly fixed by the place |
+| Given names | `society.family.FEMININE`, `MASCULINE` | 131 + 127 | gender; not repeated | 127 (105 to 200 with surnames) | 20 draws for names and surnames | `society` |
+| Surnames | `society.family.SURNAMES` | 200 | not repeated | 200 | 5.6 families | `society` |
+| Why a head lives alone | `society.family.ALONE_REASONS` | 6 | age | 5 | 1.2 (in 34%) | `society` |
+| Faction names | `factions.names.NAMES` (12 adjectives times 7 nouns) | 84 for each of 14 kinds | kind; not used; not the name of a place | 84 (82 to 84) | 2.7 | `factions` |
+| Faction goals | `factions.goals.GOALS` | 10 for each of 14 kinds | kind; public ones for a public faction; the map must allow it | 9 (6 to 10) | 2.7 (2.5 public) | `factions` |
+| Faction methods (game master) | `factions.goals.METHODS` | 10 for each kind | kind; the map | 10 | 2.7 | `factions` |
+| Relation reasons | `factions.relation_reasons.REASONS` | 8 for each of 18 (bond, ends) pairs | bond and who is in it | 8 | 6.6 (4.0 known, 2.6 secret) | `factions` |
+| Rumours | `hooks.general`, `hooks.people`, `hooks.world`, `hooks.places`, `hooks.notable`, `hooks.diplomacy` (`hooks.CATALOG`) | 104 templates, 127 variants (1 to 3 each) | type, fields, notable places, the map | 20 to 26 templates (5 to 40); 1 variant | 2.3 (2 for small types, 3 for cities) | `hooks`: template by weight, then variant |
+| Rumours about people | `hooks.society_catalog.TEMPLATES` | 56 templates, 112 variants (2 each) | the people, factions and relations that exist | 14 templates (2 to 28); 2 variants | 1.3 (1 or 2) | `society-hooks` |
+| Notable place names | `places.names.NAMES` | 63 to 136 for each of 18 families | family; not used; no word shared with another place | 70 (36 to 136) | 3.3 | `places` |
+| Notable place traits and stories | `places.traits.TRAITS`, `STORIES` | 8 to 12 for each family (168 in all) | family | 8 to 12 | 3.3 each | `places` |
+| District paragraphs | `places.districts.BODIES` | 3 for most of 30 (kind, wealth), 4, 6 and 10 for four | kind and wealth | 3 | 4.5, in 17% of settlements (cities) | counted: the first unused |
 | Place openings, "it stands in", "stands here" | `places.OPENING_EN` and the NAMED, WHERE, STAND, ALSO lists | 5, 5, 4, 4, 3 | temple or not; has a district | the whole list | 3.3 places | counted (place number, shifted by a sum of the first name) |
-| People paragraph frames | `society_lore.OPENINGS_EN` 5, `TRAIT_EN` 4, `WANT_EN` 5, `HOME_EN` 3, `ALONE_EN` 3, and the sentences inside `_pred` | 3 to 5 each | none | the whole list | 6.6 people | counted (person number, hard-coded `% 5`, `% 4`) |
-| Faction paragraph frames | `faction_lore.OPENINGS_EN` 3, `GOAL_EN` 3, `ORDERS` 4, five strengths of 4 | 3 to 4 | influence | the whole list | 2.7 | counted (faction number) |
-| Ties between towns | `world_ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods (15, 8 to 11 and 13 from version 13) | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
-| Festivals and customs (version 18) | `festival_kinds_a` to `_d`, `custom_kinds_a` to `_c`, `festivals.PATRONS`, `LEAD_*` | 97 festivals (2 or 3 sentences, a season list, a hook), 149 customs, 49 patrons, 6 + 6 + 4 leader sentences | type, terrain and climate, specialty, faith, government, public factions, people, notable places | tens of kinds | 2 to 4 festivals and 1 to 3 customs | `festivals` stream; weighted choice, patron and leader by stable hash |
-| Local legends (version 19) | `legend_pieces_a` to `_c` | 56 origins, 33 actors, 60 objects, 30 outcomes, 45 sayings, 35 truths (1 to 3 sentences each) | kind of place, terrain and climate, faith, factions, ruler, wars of the burg, the other pieces | about 2 % of the 5.2 billion skeletons fit a place | one for each notable place | slot of the burg and the place, through a bijection of the space (no stream) |
+| People paragraph frames | `society.lore.OPENINGS_EN` 5, `TRAIT_EN` 4, `WANT_EN` 5, `HOME_EN` 3, `ALONE_EN` 3, and the sentences inside `_pred` | 3 to 5 each | none | the whole list | 6.6 people | counted (person number, hard-coded `% 5`, `% 4`) |
+| Faction paragraph frames | `factions.lore.OPENINGS_EN` 3, `GOAL_EN` 3, `ORDERS` 4, five strengths of 4 | 3 to 4 | influence | the whole list | 2.7 | counted (faction number) |
+| Ties between towns | `world.ties_text.WORDINGS`, `SECRETS`, `COLOURS` | 3 for each of 17 kinds; 1 to 3 secrets for 11; 3 for each of 3 moods (15, 8 to 11 and 13 from version 13) | kind; some need both states | 3 | 3.7 per burg in a world | `ties:<pair>` stream |
+| Festivals and customs (version 18) | `festivals.kinds`, `festivals.customs`, `festivals.PATRONS`, `LEAD_*` | 97 festivals (2 or 3 sentences, a season list, a hook), 149 customs, 49 patrons, 6 + 6 + 4 leader sentences | type, terrain and climate, specialty, faith, government, public factions, people, notable places | tens of kinds | 2 to 4 festivals and 1 to 3 customs | `festivals` stream; weighted choice, patron and leader by stable hash |
+| Local legends (version 19) | `legends.pieces` | 56 origins, 33 actors, 60 objects, 30 outcomes, 45 sayings, 35 truths (1 to 3 sentences each) | kind of place, terrain and climate, faith, factions, ruler, wars of the burg, the other pieces | about 2 % of the 5.2 billion skeletons fit a place | one for each notable place | slot of the burg and the place, through a bijection of the space (no stream) |
 | Settlement names | `names` (169 stems, 14 neutral words, 18 themes with 6 to 10 prefixes and 5 to 8 suffixes, 3 to 5 patterns by type) | 1700 to 2500 names for one type and location | type and location; a seam that reads badly is refused | | 1 | `names:<type>` |
-| World, map and label prose | `prose_en`, `world_lore`, `map_lore`, `world_sheet_lore`, `name_meaning`, `heraldry*` | one phrase for each label or building count | the dice results and the map | | many | by label: no choice at all |
+| World, map and label prose | `prose.en`, `world.lore`, `maps.lore`, `world.sheet_lore`, `name_meaning`, `heraldry` | one phrase for each label or building count | the dice results and the map | | many | by label: no choice at all |
 | Dice tables | `tables.py` | 70 tables, 367 entries (4 to 10 each; the die is written in the generator, not in the table) | type | | about 15 rolls | dice |
 | Shops, services, worship | `tables.*_SHOPS`, `_SERVICES`, `_WORSHIP_PLACES` | 4 to 20 | type | the whole list | 3 to 20 | `rng.sample` on the dice stream |
 
-The census (`census_lore`, `society_census`) is optional and for villages only; it is not measured.
+The census (`society.census_lore`, `society.census`) is optional and for villages only; it is not measured.
 
 Two things hide in the table.
 
@@ -221,8 +221,8 @@ every later draw of the same stream moves too.
 | `names.STEMS` +1 | 3 | settlement name only |
 | `names.STEMS` ten times | 638 (71%) | settlement name only |
 | notable-place openings, a sixth one (counted) | 431 (48%) | text only; no data changes |
-| `society_lore.TRAIT_EN` +1, nothing else changed (counted, `% 4` hard-coded) | 0 | the new option is never used |
-| `district_lore.BODIES[mixed, Moderate]` +1 (counted) | 0 of 300 | never reached: the first unused option comes first |
+| `society.lore.TRAIT_EN` +1, nothing else changed (counted, `% 4` hard-coded) | 0 | the new option is never used |
+| `places.districts.BODIES[mixed, Moderate]` +1 (counted) | 0 of 300 | never reached: the first unused option comes first |
 | a tie wording for kind `cousins` +1 (637 burgs) | 211 burgs of 637 | tie texts; 18 ties changed kind or partner; nothing else of the settlement |
 
 What this shows:
@@ -389,7 +389,7 @@ post is offered fewer than a city. The truths are tied to their variant, so they
 ### Step 3 results (content version 4): the rumours about the people
 
 Step 3 has two parts that do not touch each other: the general catalogue `hooks.CATALOG` (rumours
-about the place and the world) and `hook_society_catalog.TEMPLATES` (rumours about the people,
+about the place and the world) and `hooks.society_catalog.TEMPLATES` (rumours about the people,
 factions and relations that exist). Version 4 appends 396 variants to the second, in 78 new
 templates and as extra variants of the 56 old ones, in English and Spanish, each with its truth for
 the game master (sometimes true, half true or false). Every relation, kind of faction, role and
@@ -416,9 +416,9 @@ them (1.3 on average), so the size of the pool, more than the draw, is what sets
 
 ### Step 4a results (content version 5, the relation reasons)
 
-Version 5 appends 32 reasons to each of the 18 lists of `relation_reasons.REASONS` (a kind of bond
+Version 5 appends 32 reasons to each of the 18 lists of `factions.relation_reasons.REASONS` (a kind of bond
 and the two ends it can join), from 8 to 40: 576 new reasons, in English and Spanish, in
-`relation_reasons_5.py`. Each is a whole sentence about both ends, true whether the relation is
+`factions/relation_reasons.py`. Each is a whole sentence about both ends, true whether the relation is
 known or secret, with the gender marks of the person at either end, and none says anything about a
 trait, a want or a secret of its own. The themes are work and trade, family and weddings, a fire or
 a hard winter, a trial, money and land, faith, a feud. Nothing of versions 1 to 4 was edited,
@@ -447,9 +447,9 @@ reasons would need about twice as many again.
 
 ### Step 4b results (content version 6, the faction goals and methods)
 
-Version 6 appends 50 goals and 50 methods to each of the 14 kinds of faction (`faction_goals.GOALS`
+Version 6 appends 50 goals and 50 methods to each of the 14 kinds of faction (`factions.goals.GOALS`
 and `METHODS`, from 10 to 60 each): 700 new goals and 700 new methods, in English and Spanish, in
-`faction_goals_6.py`. A goal is something that can be won or lost soon, an infinitive that reads
+`factions/goals.py`. A goal is something that can be won or lost soon, an infinitive that reads
 after "wants to", "Its declared aim is to" and "For now it is working to"; a method is a gerund
 that reads after "works by" and "it goes about it by", often a little shady, for the game master.
 Every goal has a theme (money, land, faith, order, secrets or folk), each theme at least four
@@ -480,7 +480,7 @@ can draw any of the 60 and a public one any of the 46 to 59 that are not private
 
 ### Step 4c results (content version 7, why a head lives alone)
 
-Version 7 appends 24 reasons to `society_family.ALONE_REASONS` (from 6 to 30), in English and
+Version 7 appends 24 reasons to `society.family.ALONE_REASONS` (from 6 to 30), in English and
 Spanish: 21 for anyone and 3 more for a head whose vocation is worship. Each has the youngest age
 at which it reads naturally (18 to 60); the reasons that speak of a spouse or of children ask for
 34 or more, as the old ones do, and none contradicts the household (the head lives alone in every
@@ -502,7 +502,7 @@ would need about 80 reasons to reach it, and the table of section 5 asked for 30
 
 ### Step 5 results (content version 8, the traits and stories of the notable places)
 
-Version 8 appends 997 traits and 871 stories to `places_text.TRAITS` and `STORIES`, in English and
+Version 8 appends 997 traits and 871 stories to `places.traits.TRAITS` and `STORIES`, in English and
 Spanish, over the 18 families of notable places. The six common families (tavern, inn, smith,
 healer, temple, shrine) had 12 traits and 12 stories each and now have 53 to 80 traits and 49 to 84
 stories; the other twelve had 8 each and now have 45 to 79 traits and 36 to 74 stories. The target
@@ -549,7 +549,7 @@ traits). Version 9 changes the rule and adds frames:
   and two settlements get different orders. A place section never opens with a frame that goes on
   from a previous one ("Then there is...", "Another place worth knowing is..."): the first opening
   is the first of the order that may begin the section (this replaces `FIRST_OPENINGS` in
-  version 9). The district paragraphs of `district_lore` are not part of this step.
+  version 9). The district paragraphs of `places.districts` are not part of this step.
 * **The frames** (English and Spanish, appended with `added(9, ...)`; before, after, per slot):
   openings of a person 5 to 13, trait 4 to 13, want 5 to 14, home (with relatives) 3 to 12, alone 3
   to 10; the sentence about what a person is (`_pred`) 1 to 3 a role and place before, 6 to 11
@@ -584,7 +584,7 @@ Until version 9 a settlement had 0 to 1 factions (village) up to 5 to 6 (capital
 kinds, so a reader who read a few cities met the same guilds, merchants and temples again and again,
 and almost every district of a map read "moderate". Version 10 changes four things:
 
-* **How many factions.** `society_factions.COUNTS_10`: village 1 to 3, trading post and
+* **How many factions.** `society.factions.COUNTS_10`: village 1 to 3, trading post and
   fortification 2 to 4, villa 4 to 6, city 6 to 9, capital 10 to 14. The mean number over 150
   seeds of each type, version 9 against version 10: village 0.5 and 2.0, trading post 1.5 and 3.0,
   fortification 1.5 and 3.1, villa 2.5 and 5.0, city 3.5 and 7.5, capital 5.5 and 12.0. The old
@@ -592,7 +592,7 @@ and almost every district of a map read "moderate". Version 10 changes four thin
 * **Who leads them.** A faction needs a leader who leads no other, and a person may belong to two
   at most. A capital of version 9 had 8 to 13 named people; with 14 factions that is too few, so
   version 10 adds well-known residents with no office, drawn after every other key character
-  (`society_notables_10`, 23 callings: a master craftsman, a moneychanger, an old campaigner, a
+  (`society.notables`, 23 callings: a master craftsman, a moneychanger, an old campaigner, a
   street preacher, a physician, an advocate, a carter, a fixer, a minstrel, a trapper, an old beggar,
   a foreign trader, the head of an old family...): village 0 to 2, trading post and fortification 1
   to 3, villa 2 to 4, city 5 to 8, capital 9 to 13. The means: village 5.2 to 6.1 people, trading
@@ -610,7 +610,7 @@ and almost every district of a map read "moderate". Version 10 changes four thin
   drawn only once a noble house is. With 50 kinds, 63% to 66% of the factions of a city or a capital
   are of a new kind, and each of the 36 is drawn somewhere.
 * **Wealth.** The text of a district names its wealth only when it is rich or poor. A moderate
-  district reads 4 to 12 sentences of its own that say what it does (`district_lore_10`), the
+  district reads 4 to 12 sentences of its own that say what it does (`places.districts`), the
   empty-district description drops the "of modest means", and the list of districts of the report
   prints "name: population" without the character. On maps with dice-rolled districts 34% of the
   districts are moderate (148 of 437 in 200 cities and capitals) and on the three sample profiles
@@ -639,11 +639,11 @@ every settlement type, villages with their census: 27351 people), and most roles
 (the keeper of a smithy was always a smith), while every label of the tables of the village,
 trading post and fortification texts had one phrase. Version 11 changes both.
 
-* **Professions.** The weighted pools of `society_work` grow by appending, with `added(11, ...)`:
+* **Professions.** The weighted pools of `society.work` grow by appending, with `added(11, ...)`:
   52 jobs of the work of a place (4 to 6 a location, each in the location that says so: no coast job
   inland, no ferry job away from a river), 18 of what a village produces (3 to 4 a specialty), 30
   crafts, 12 trades of merchants, 5 of the nobles, 11 of the poor, 8 of the common folk and 9 of the
-  young. The roles that had one profession get a list of others in `society_prof_more`: 187 for the
+  young. The roles that had one profession get a list of others in `society.roles`: 187 for the
   keepers of 61 kinds of shop, service and place (3 or 4 each), 50 for the heads of worship, 54 for
   the law (18 labels), 85 for the leadership of 33 forms of government, and 5 for the officers of a
   fortification; the old profession stays one of the options. A person's profession is
@@ -651,10 +651,10 @@ trading post and fortification texts had one phrase. Version 11 changes both.
   person (`content.stable_pick`, no random stream): the dice of the society are the same, so names,
   ages and families of a seed do not move (a test checks it). Everything is in both genders and both
   languages, and the Spanish feminine forms are checked by a test.
-* **The label prose.** Each label of the 26 tables of `prose_en` and `prose_es` (110 English and
+* **The label prose.** Each label of the 26 tables of `prose.en` and `prose.es` (110 English and
   130 Spanish labels; the Spanish fortification features and provisions have no English table) has
   its old phrase and two more that fill the same slot with the same meaning: 220 new English and 260
-  new Spanish phrases, in `prose_more.py`, one `Label | English || Español` line each. From version
+  new Spanish phrases, in `prose/variants.py`, one `Label | English || Español` line each. From version
   11 the phrase is one of the three, by a stable hash of the settlement and the table, so one table
   uses one position in a settlement for every label and in both languages (the Spanish
   fortification names a shop that is also a service once, and a test checks it).
@@ -672,14 +672,14 @@ the branch of version 10).
 
 ### Step 8 results (content version 12, the districts and the world and map sentences)
 
-Until version 11 each (flavour, rich) and (flavour, poor) pool of `district_lore.BODIES` had 3
+Until version 11 each (flavour, rich) and (flavour, poor) pool of `places.districts.BODIES` had 3
 sentences, each pool of moderate districts of version 10 had 6 (8 for residential, 12 for mixed),
-and every sentence of `world_lore`, `map_lore` and `world_sheet_lore` had one wording (`map_lore`
+and every sentence of `world.lore`, `maps.lore` and `world.sheet_lore` had one wording (`maps.lore`
 rotated the walls and the "besides" a little by the seed). Version 12 changes both.
 
 * **Districts.** 20 rich and poor pools grow from 3 to 12 sentences (+180, in both languages) and
-  the 9 moderate pools of `district_lore_10` that were not yet 12 grow to 12 (+52: 8 pools of 6 and
-  residential of 8); mixed already had 12. They are in `district_lore_12.py`, one
+  the 9 moderate pools of `places.districts` that were not yet 12 grow to 12 (+52: 8 pools of 6 and
+  residential of 8); mixed already had 12. They are in `places/districts.py`, one
   `English || Español` line each, appended with `added(12, ...)`. A moderate sentence never names
   wealth or means; a rich or poor one says it in other words; nothing a map could deny (no river,
   harbour, walls, market or temple, unless the flavour is that one). The Moderate pools of the first
@@ -688,15 +688,15 @@ rotated the walls and the "besides" a little by the seed). Version 12 changes bo
   names of the districts of the settlement and the pool: until then the first district of a kind
   always read the first sentence of its pool, so a new sentence would only have shown from the
   fourth district of one kind.
-* **The world and the map.** 60 sentence slots (19 of `world_lore`, 36 of `map_lore`, 5 of
-  `world_sheet_lore`) have their old wording and two more, 120 new wordings in each language, in
-  `world_more.py`. The slots are whole sentences, fragments that the code joins ("It lies in X, and
+* **The world and the map.** 60 sentence slots (19 of `world.lore`, 36 of `maps.lore`, 5 of
+  `world.sheet_lore`) have their old wording and two more, 120 new wordings in each language, in
+  `world/wordings.py`. The slots are whole sentences, fragments that the code joins ("It lies in X, and
   the country around it is Y") and the 24 phrases of the levels of a count of buildings. The wording
   is a stable hash of the settlement (or of the burg of its world) and of the slot, so a settlement
   keeps one position for a slot and both languages stay aligned. Skipped because they are data and
   not a sentence: names, numbers and lists, the heraldry tables, headings and labels,
   `BUILDING_NAMES`, the words of `name_meaning` (it builds phrases from a table of words, not a
-  sentence) and `world_lore.faction_kind`.
+  sentence) and `world.lore.faction_kind`.
 
 A run of 300 cities and 300 capitals with rolled districts (1347 district paragraphs, numbers
 masked) shows 321 distinct paragraphs in version 11 and 1038 in version 12.
@@ -708,9 +708,9 @@ for each version), against the branch of version 11.
 
 ### Step 9 results (content version 13, the ties between towns)
 
-Until version 12 each of the 17 kinds of tie of `world_ties_text.WORDINGS` had 3 wordings, the 11
+Until version 12 each of the 17 kinds of tie of `world.ties_text.WORDINGS` had 3 wordings, the 11
 kinds that can have a secret had 1 to 3 secrets (21 in all) and each of the three moods that colour
-a tie had 3 colours. Version 13 appends, in `world_ties_text_13.py`, with `added(13, ...)`:
+a tie had 3 colours. Version 13 appends, in `world/ties_text.py`, with `added(13, ...)`:
 
 * 12 wordings to every kind (15 each, 255 in all), told from both sides with the same marks and
   helpers (`same`, `sides`, `one_way`) as the old ones, with the agreement marks `{m|f}`, `[m|f]`
@@ -722,7 +722,7 @@ a tie had 3 colours. Version 13 appends, in `world_ties_text_13.py`, with `added
 
 Nothing promises a travel time and nothing is said that a map could deny (no river, sea, road
 kind or mountain unless the old wordings of the kind already do). The draws are the same ones as
-before, from the stream of the pair of towns: `world_ties._usable` reads each list through
+before, from the stream of the pair of towns: `world.ties._usable` reads each list through
 `visible`, so a world of version 12 or below draws from lists of the same length as before and
 gives the same ties, byte for byte.
 
@@ -749,17 +749,17 @@ is one list read through `visible`.
 
 ### Step 10 results (content version 14, given names and surnames)
 
-Until version 13 the pools of `society_names` held 131 feminine and 127 masculine given names and
+Until version 13 the pools of `society.names` held 131 feminine and 127 masculine given names and
 200 surnames. A name is a plain string and cannot carry `added(...)`, so version 14 adds three
 tuples of its own, in the same module: `FEMININE_14` (171), `MASCULINE_14` (171) and `SURNAMES_14`
 (400). That makes 302 feminine and 298 masculine given names (600 together) and 600 surnames.
 `pool_for(old, new, version)` gives the pool a version sees: the old tuple itself below 14, and the
-old tuple followed by the new one from 14. `society_family.NamePool._pick` draws from it, with
+old tuple followed by the new one from 14. `society.family.NamePool._pick` draws from it, with
 the same stream and the same rule (a name does not repeat in a settlement while some remain), so
 a settlement of version 13 or below draws from lists of the same length and order as before and
 gets the same names, byte for byte.
 
-The new names follow the rules of the old ones (`society_names`): invented, short, easy to say in
+The new names follow the rules of the old ones (`society.names`): invented, short, easy to say in
 English and Spanish, no `w`, `th`, `sh`, `ph`, `gh`, `ck` or `kn`, no accent, nothing of `REJECTED`
 inside, not a known character, famous person or word. A new name is also at least two letters away
 from every other given name and surname, old or new, and no name stands in two pools; a test
@@ -820,7 +820,7 @@ option that names a faction or is said about one and corrected 449: 202 reasons 
 between towns, 12 goals, 17 methods and 7 openings of the faction paragraph. The strength and goal
 sentences of the paragraph, which followed the kind ("un gremio ... ella") until version 16, and
 the English text are left as they are in version 15. A text that is correct for every faction has no mark. The marks are explained in
-`docs/python-lore.md`; the table is `agreement_texts_15.py`, and a test checks that each key is an
+`docs/python-lore.md`; the table is `factions/agreement_texts.py`, and a test checks that each key is an
 existing option that differs from its marked text only by the marks.
 
 Version 16 does the rest. In the faction paragraph the sentences after the opening kept the gender
@@ -832,7 +832,7 @@ whose subject or referent is the faction agrees with the name; a sentence whose 
 kind ("una liga de cazarratas") keeps the kind's agreement within that phrase. The audit read 200
 or more paragraphs of each grammar (`ms`, `fs`, `mp`, `fp`) and corrected 44 texts: 31 strengths,
 9 goal sentences ("Quiere", "Pretende", "No oculta que quiere", ...) and 4 members sentences
-("Cuenta con ...", "Puede contar con ..."), in `agreement_texts_16.py` keyed by the text that
+("Cuenta con ...", "Puede contar con ..."), in `factions/agreement_texts.py` keyed by the text that
 version 15 gives. Where a sentence reads well either way it has no mark. The checker of
 `tests/test_faction_agreement_16.py` reads the whole rendered paragraph and master lines of
 generated settlements, with every option of the strength, the goal and the members for each
@@ -840,8 +840,7 @@ grammar, and finds no verb, pronoun or participle that disagrees with the name.
 
 ### Rumours of the newer kinds of faction (content version 17)
 
-Content version 10 added 36 kinds of faction, but the rumours about factions (`hook_society_factions`
-and `hook_society_fac_4`) were written for the 14 first kinds: a faction of a newer kind was found by
+Content version 10 added 36 kinds of faction, but the rumours about factions (`hooks.society_factions`) were written for the 14 first kinds: a faction of a newer kind was found by
 no template of its own kind, and only the general rumours (a faction and the ruler, a faction and
 the place that a member keeps) could name it. Version 17 adds 244 rumours of their own kind in the
 format of version 4 (rumour, rumour in Spanish, stake, stake in Spanish): 186 for a public faction
@@ -849,18 +848,18 @@ format of version 4 (rumour, rumour in Spanish, stake, stake in Spanish): 186 fo
 are always hidden and 4 for each of the 7 that may be either), built into 86 templates with the
 topics of the kinds that touch a field of the settlement. Each is a hook a game master can run: a
 concrete sign, the truth behind it and a way in. The Spanish agrees with the name of the faction
-through the marks of `faction_agreement`.
+through the marks of `factions.agreement`.
 
 ### Festivals and customs (content version 18)
 
 Until version 17 a settlement had no festival, feast day or custom of its own. Version 18 adds a section
 that every settlement has: 2 to 4 yearly festivals and 1 to 3 local customs. The pools are written one
-kind a line, so each can be read and checked (`festival_kinds.py` has the format):
+kind a line, so each can be read and checked (`festivals/kinds.py` has the format):
 
 | Pool | Size | What a kind holds |
 |---|---:|---|
-| Festivals (`festival_kinds_a` to `_d`) | 97 | key, seasons, conditions, who may lead it, English and Spanish name, text (2 or 3 sentences), hook (public or for the game master) |
-| Customs (`custom_kinds_a` to `_c`) | 149 | key, conditions, English and Spanish text (a greeting, a taboo, a way to settle a quarrel, a superstition about a place) |
+| Festivals (`festivals.kinds`) | 97 | key, seasons, conditions, who may lead it, English and Spanish name, text (2 or 3 sentences), hook (public or for the game master) |
+| Customs (`festivals.customs`) | 149 | key, conditions, English and Spanish text (a greeting, a taboo, a way to settle a quarrel, a superstition about a place) |
 | Patrons (`festivals.PATRONS`) | 49 | the name of a patron that a festival may bear (the deity of the world when it is a holy day and the world has one) |
 | Who leads it (`festivals.LEAD_*`) | 6 + 6 + 4 | a person, a public faction, or the ruler of the settlement |
 
@@ -883,12 +882,12 @@ one a legend built from six independent pieces (see [LOCAL_LEGENDS.md](LOCAL_LEG
 
 | Table | Size | What a piece holds |
 |---|---:|---|
-| Origins (`legend_pieces_a`) | 56 | what happened: a theft, a miracle, a betrayal, a flood, a plague, a pact, a founding, a curse... |
-| Actors (`legend_pieces_a`) | 33 | who did it: an ancestor of a named person, a public or a hidden faction, the deity, a stranger, a creature of the biome |
-| Objects (`legend_pieces_b`) | 60 | what remains: a bell, a well, a sword, an anvil, a grave, a mirror, a key... |
-| Outcomes (`legend_pieces_b`) | 30 | how it ended |
-| Sayings (`legend_pieces_c`) | 45 | what people say now: a superstition, a custom, a warning, a proverb, a song |
-| Truths (`legend_pieces_c`) | 35 | what is really so, for the game master: a fraud, half true, still going on, a hook |
+| Origins (`legends.pieces`) | 56 | what happened: a theft, a miracle, a betrayal, a flood, a plague, a pact, a founding, a curse... |
+| Actors (`legends.pieces`) | 33 | who did it: an ancestor of a named person, a public or a hidden faction, the deity, a stranger, a creature of the biome |
+| Objects (`legends.pieces`) | 60 | what remains: a bell, a well, a sword, an anvil, a grave, a mirror, a key... |
+| Outcomes (`legends.pieces`) | 30 | how it ended |
+| Sayings (`legends.pieces`) | 45 | what people say now: a superstition, a custom, a warning, a proverb, a song |
+| Truths (`legends.pieces`) | 35 | what is really so, for the game master: a fraud, half true, still going on, a hook |
 
 These multiply into 5,239,080,000 skeletons (the product of the sizes), of which about 2 % fit a given
 place, so two legends rarely meet; the design asked for at least 2.7 billion. Every text is original, in
@@ -907,4 +906,4 @@ A name may start with its article ("El Club", "Las Máscaras", "El Paso"). Two r
 
 `i18n.contract_es` applies the second rule to hand-written sentences. It cannot tell a town from a
 faction by the text, so code that builds Spanish text which may hold a town name runs inside
-`i18n.using_towns` (or `world_info.using_towns_of` for a finished settlement).
+`i18n.using_towns` (or `world.info.using_towns_of` for a finished settlement).

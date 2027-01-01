@@ -1,7 +1,7 @@
 """The traits, wants and secrets of content versions 2 and 3: size, order and the rules of each text.
 
 The options are written in ``society.traits``, ``society.wants`` and ``society.secrets``
-(version 2) and in the same modules ending in ``_3`` (version 3). Versions 1 and 2 are untouched
+(versions 2 and 3). Versions 1 and 2 are untouched
 (their counts and their order are pinned here); every option of versions 2 and 3 is
 held to the rules that the code and the design put on a text of a person:
 

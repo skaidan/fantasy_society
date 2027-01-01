@@ -1,8 +1,8 @@
 # Around the town
 
 Every settlement has a section **Around the town** / **Alrededores**, after the notice board: the
-dangers and places within a day's travel. The code is `around.py`, the pieces are in
-`around_pieces.py`; all the text is original. It draws from `derived_rng(seed, "around")`, after
+dangers and places within a day's travel. The code is `around/build.py`, the pieces are in
+`around/pieces.py`; all the text is original. It draws from `derived_rng(seed, "around")`, after
 the notice board.
 
 ## A place

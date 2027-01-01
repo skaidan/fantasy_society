@@ -1,8 +1,8 @@
 # People at a glance
 
 Every living named person of a settlement has a **look**, a **voice** and a **habit**, so a game
-master can play them on the spot. The code is `fantasy_lore/glance.py` and the pieces are in
-`fantasy_lore/glance_pieces.py`.
+master can play them on the spot. The code is `fantasy_lore/glance/build.py` and the pieces are in
+`fantasy_lore/glance/pieces.py`.
 
 ## Who
 
