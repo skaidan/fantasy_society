@@ -18,12 +18,12 @@ from support import (
 )
 
 from fantasy_lore import EnclaveGenerator, SettlementType, tables
-from fantasy_lore import hooks as hooks_module
 from fantasy_lore.cli import main
 from fantasy_lore.dice import derived_rng
 from fantasy_lore.enclave import _hide_factions, settlement_to_dict
-from fantasy_lore.hook_types import HookTemplate
-from fantasy_lore.hooks import CATALOG, HOOK_COUNT, generate_hooks, lore_text
+from fantasy_lore.hooks import build as hooks_module
+from fantasy_lore.hooks.build import CATALOG, HOOK_COUNT, generate_hooks, lore_text
+from fantasy_lore.hooks.templates import HookTemplate
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import District, Entry, Hook, Settlement
 from fantasy_lore.profile_rules import INN_LIKE, RIVER_LOCATIONS, WATER_LOCATIONS

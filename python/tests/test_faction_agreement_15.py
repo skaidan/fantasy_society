@@ -17,8 +17,8 @@ from fantasy_lore.factions.names import NAMES
 from fantasy_lore.factions.relation_reasons import REASONS
 from fantasy_lore.factions.relation_render import render_reason
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.hook_society_catalog import TEMPLATES
-from fantasy_lore.hook_society_factions import FRAMES
+from fantasy_lore.hooks.society_catalog import TEMPLATES
+from fantasy_lore.hooks.society_factions import FRAMES
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
 from fantasy_lore.world import ties as wt

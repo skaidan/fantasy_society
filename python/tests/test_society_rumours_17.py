@@ -1,4 +1,4 @@
-"""Rumours about the factions of the newer kinds (``hook_society_new``): each of the thirty-six
+"""Rumours about the factions of the newer kinds (``hooks.society_factions``): each of the thirty-six
 kinds has rumours of its own, whole in both languages.
 """
 
@@ -9,11 +9,9 @@ import pytest
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.factions import agreement as fa
 from fantasy_lore.factions.goals import KINDS, NEW_KINDS
-from fantasy_lore.hook_society import fill, neutral_key
-from fantasy_lore.hook_society_catalog import FACTION_TOPICS, TEMPLATES
-from fantasy_lore.hook_society_factions import FACTIONS, HIDDEN
-from fantasy_lore.hook_society_new import FACTIONS as FACTIONS_17
-from fantasy_lore.hook_society_new import HIDDEN as HIDDEN_17
+from fantasy_lore.hooks.society_catalog import FACTION_TOPICS, TEMPLATES
+from fantasy_lore.hooks.society_factions import FACTIONS, FACTIONS_17, HIDDEN, HIDDEN_17
+from fantasy_lore.hooks.society_rumours import fill, neutral_key
 from fantasy_lore.i18n import Language
 from fantasy_lore.maps.rules import CLAIMS
 from fantasy_lore.society.faction_kinds import ALWAYS_HIDDEN, HIDDEN_CHANCE
@@ -173,8 +171,7 @@ def test_the_spanish_never_uses_a_verb_of_the_faction_the_marks_do_not_cover():
 
 
 def test_no_text_is_a_near_duplicate_of_another():
-    from fantasy_lore.hook_society_fac_4 import FACTIONS as FACTIONS_4
-    from fantasy_lore.hook_society_hid_4 import HIDDEN as HIDDEN_4
+    from fantasy_lore.hooks.society_factions import FACTIONS_4, HIDDEN_4
 
     old = [
         t for table in (FACTIONS, HIDDEN, FACTIONS_4, HIDDEN_4) for ts in table.values() for t in ts

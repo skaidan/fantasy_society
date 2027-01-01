@@ -9,14 +9,18 @@ import pytest
 
 from fantasy_lore import SettlementType
 from fantasy_lore.factions.relation_reasons import KINDS as RELATION_KINDS
-from fantasy_lore.hook_society import fill
-from fantasy_lore.hook_society_catalog import TEMPLATES
-from fantasy_lore.hook_society_fac_4 import FACTIONS as FACTIONS_4
-from fantasy_lore.hook_society_hid_4 import HIDDEN as HIDDEN_4
-from fantasy_lore.hook_society_people import JOINS, RELATIONS, RELATIONS_B, ROLES
-from fantasy_lore.hook_society_rel_4 import RELATIONS as RELATIONS_4
-from fantasy_lore.hook_society_roles_4 import JOINS as JOINS_4
-from fantasy_lore.hook_society_roles_4 import ROLES as ROLES_4
+from fantasy_lore.hooks.society_catalog import TEMPLATES
+from fantasy_lore.hooks.society_factions import FACTIONS_4, HIDDEN_4
+from fantasy_lore.hooks.society_people import (
+    JOINS,
+    JOINS_4,
+    RELATIONS,
+    RELATIONS_4,
+    RELATIONS_B,
+    ROLES,
+    ROLES_4,
+)
+from fantasy_lore.hooks.society_rumours import fill
 from fantasy_lore.i18n import Language
 from fantasy_lore.maps.rules import CLAIMS
 
@@ -191,7 +195,7 @@ def test_a_spanish_text_has_no_english_leftovers(where, text):
 def test_no_text_is_a_near_duplicate_of_another():
     """Word-set similarity of the rumours and of the truths, against every other text of every
     list: the closest pair stays well apart."""
-    from fantasy_lore.hook_society_factions import FACTIONS, HIDDEN
+    from fantasy_lore.hooks.society_factions import FACTIONS, HIDDEN
 
     old = [
         t

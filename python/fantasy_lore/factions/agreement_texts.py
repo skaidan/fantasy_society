@@ -215,7 +215,7 @@ A <a> todavía <a:le|les> escuece que <b> hospedara a sus rivales durante toda u
 <a> <a:culpa|culpan> a <b> de un rumor que <a:le|les> costó tres buenos miembros.
 """
 
-# the rumours and truths about the factions (``hook_society``), with ``f`` and ``g`` for the factions; a truth that follows a frame is here without the frame
+# the rumours and truths about the factions (``hooks.society_rumours``), with ``f`` and ``g`` for the factions; a truth that follows a frame is here without the frame
 HOOKS_15 = """
 Lo que <f:quiera|quieran> <f> decide quién puede abrir taller aquí. Si nadie interviene, los talleres pequeños se comprarán o cerrarán esta misma temporada.
 Alguien vende obra barata con su marca. Los compradores empiezan a dudar de cada herramienta, y <f> <f:debe|deben> encontrar al falsificador antes de que la duda <f:le|les> cueste el nombre. Un falsificador atrapado puede ser obligado a delatar a su proveedor.
@@ -403,7 +403,7 @@ Es cierto y <a> está inquiet{o|a}: la deuda se pagó a cambio de lealtad, y <f>
 El forastero trae una oferta para <f>, que <f:quiere|quieren> <goal>, y confía en <a> como intermediari{o|a}. La espera será larga, porque <f> <f:quiere|quieren> ver quién viene con él. Quien lo reciba primero sabrá cuál es la oferta.
 """
 
-# the frames that open the truth about a faction (``hook_society_factions.FRAMES``)
+# the frames that open the truth about a faction (``hooks.society_factions.FRAMES``)
 FRAMES_15 = """
 <f>, que dirige <a>, <f:quiere|quieren> <goal>. <f:Actúa|Actúan> <method>.
 <a> dirige <f> con un solo objetivo: <goal>. <f:Actúa|Actúan> <method>.

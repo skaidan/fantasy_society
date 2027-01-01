@@ -307,7 +307,7 @@ def test_the_claim_patterns_catch_what_the_catalogues_say():
 
 
 def test_a_template_that_only_speaks_of_a_market_is_unavailable_without_one():
-    from fantasy_lore.hooks import CATALOG  # noqa: PLC0415
+    from fantasy_lore.hooks.build import CATALOG  # noqa: PLC0415
 
     s = gen(T.VILLAGE, "no_market", 1)
     for template in CATALOG:

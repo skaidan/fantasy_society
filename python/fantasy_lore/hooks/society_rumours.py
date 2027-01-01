@@ -21,15 +21,17 @@ import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from .factions import grammar, said
-from .factions.lore import _clause_es, _gender
-from .hook_notable import place_slots
-from .hook_types import ALL, Variant
-from .i18n import LANGUAGES, Language, LocalizedText, euphony_es, with_article_es
-from .models import Faction, Hook, Person, Relation, Settlement
+from ..factions import grammar, said
+from ..factions.lore import _clause_es, _gender
+from ..i18n import LANGUAGES, Language, LocalizedText, euphony_es, with_article_es
+from ..models import Faction, Hook, Person, Relation, Settlement
+from .notable import place_slots
+from .templates import ALL, Variant
 
 ADULT = 18
+
 HOSTILE = ("rivalry", "old_grudge", "blackmail")
+
 SECRET_ONLY = ("blackmail", "shared_secret")
 
 
@@ -208,9 +210,13 @@ def find_two_families(c: Ctx) -> list[Subject]:
 # -- rendering -----------------------------------------------------------------------------------
 
 _SLOT = re.compile(r"<([a-z_]+)>")
+
 _A = re.compile(r"\{([^|{}]*)\|([^|{}]*)\}")
+
 _B = re.compile(r"\[([^|\[\]]*)\|([^|\[\]]*)\]")
+
 _PAIR = re.compile(r"\(\(([^|()]*)\|([^|()]*)\)\)")
+
 _F = re.compile(r"<<([^|<>]*)\|([^|<>]*)>>")
 
 

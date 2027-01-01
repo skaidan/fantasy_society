@@ -27,7 +27,7 @@ from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.factions.goals import ALL_KINDS
 from fantasy_lore.festivals.build import BIOME_TAGS, LOCATION_TAGS, TYPE_TAGS
 from fantasy_lore.formatting import settlement_full, settlement_report
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.legends import build as lg
 from fantasy_lore.legends import space

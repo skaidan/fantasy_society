@@ -13,7 +13,7 @@ from support import SYSTEM
 
 from fantasy_lore import SettlementType
 from fantasy_lore.factions import lore as faction_lore
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import NotablePlace
 from fantasy_lore.pickers import framed, framed_order, settlement_key

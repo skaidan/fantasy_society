@@ -11,7 +11,7 @@ from fantasy_lore import SettlementType
 from fantasy_lore.cli import main
 from fantasy_lore.enclave import _hide_factions, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.places.stories import STORIES
 from fantasy_lore.places.traits import TRAITS

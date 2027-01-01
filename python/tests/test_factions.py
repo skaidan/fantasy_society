@@ -15,7 +15,7 @@ from fantasy_lore.factions.names import NAMES
 from fantasy_lore.factions.relation_reasons import ALWAYS_SECRET, PAIRS, REASONS
 from fantasy_lore.factions.relation_render import render_reason
 from fantasy_lore.festivals.build import festivals_section
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, LocalizedText, contract_es
 from fantasy_lore.models import Entry, Faction, Person, Settlement
 from fantasy_lore.society import factions as sf

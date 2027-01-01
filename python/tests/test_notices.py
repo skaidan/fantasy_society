@@ -15,7 +15,7 @@ from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.notices import build as nt
 from fantasy_lore.notices import pieces as np

@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 
 from ..dice import derived_rng
 from ..factions import agreed, grammar
-from ..hook_notable import place_slots
+from ..hooks import place_slots
 from ..i18n import LANGUAGES, Language, LocalizedText, euphony_es, upper_first, with_article_es
 from ..lore_blocks import pairs
 from ..models import Custom, Faction, Festival, NotablePlace, Person, Settlement, SettlementType

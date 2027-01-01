@@ -15,7 +15,7 @@ from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.festivals.kinds import SEASONS
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.weather import build as we
 from fantasy_lore.weather import pieces as wp

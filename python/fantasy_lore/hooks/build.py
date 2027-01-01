@@ -2,8 +2,8 @@
 
 ``generate_hooks`` runs once all fields are final (after the city profile) with a random stream
 of its own, ``derived_rng(seed, "hooks")``, so it moves no other field. A hook is available
-only when the conditions of its template hold (see ``hook_types``); the catalogue lives in
-``hook_general``, ``hook_people``, ``hook_world`` and ``hook_places``.
+only when the conditions of its template hold (see ``hooks.templates``); the catalogue lives in
+``hooks.general``, ``hooks.people``, ``hooks.world`` and ``hooks.places``.
 
 The rumours are part of ``Settlement.lore``. The truths are not: they live in ``Hook.truth`` and
 ``master_section`` renders them for the game master, so a copy for the players is simply the
@@ -14,35 +14,35 @@ import hashlib
 from functools import cache
 from random import Random
 
-from .around import MASTER_NOTE as AROUND_NOTE
-from .around import around_master
-from .dice import derived_rng
-from .factions import master_blocks
-from .festivals import HOOKS_NOTE, festivals_master
-from .history import SECRET_NOTE as HISTORY_NOTE
-from .history import history_master
-from .hook_diplomacy import DIPLOMACY
-from .hook_general import GENERAL
-from .hook_notable import NOTABLE
-from .hook_people import PEOPLE
-from .hook_places import PLACES
-from .hook_society import Ctx, SocietyTemplate, render
-from .hook_society_catalog import TEMPLATES as SOCIETY_CATALOG
-from .hook_types import HookTemplate, Slots, Variant, usable_variants
-from .hook_world import WORLD
-from .i18n import LANGUAGES, Language, LocalizedText
-from .laws import SECRET_NOTE as LAW_NOTE
-from .laws import laws_master
-from .legends import TRUTH_NOTE, legends_master
-from .models import Hook, Settlement, SettlementType
-from .notices import MASTER_NOTE as NOTICE_NOTE
-from .notices import notices_master
-from .places import family_of
-from .society import secrets_section
-from .trade import SECRET_NOTE, trade_master
-from .weather import MASTER_NOTE as WEATHER_NOTE
-from .weather import weather_master
-from .world import NOTES_NOTE, world_notes_block
+from ..around import MASTER_NOTE as AROUND_NOTE
+from ..around import around_master
+from ..dice import derived_rng
+from ..factions import master_blocks
+from ..festivals import HOOKS_NOTE, festivals_master
+from ..history import SECRET_NOTE as HISTORY_NOTE
+from ..history import history_master
+from ..i18n import LANGUAGES, Language, LocalizedText
+from ..laws import SECRET_NOTE as LAW_NOTE
+from ..laws import laws_master
+from ..legends import TRUTH_NOTE, legends_master
+from ..models import Hook, Settlement, SettlementType
+from ..notices import MASTER_NOTE as NOTICE_NOTE
+from ..notices import notices_master
+from ..places import family_of
+from ..society import secrets_section
+from ..trade import SECRET_NOTE, trade_master
+from ..weather import MASTER_NOTE as WEATHER_NOTE
+from ..weather import weather_master
+from ..world import NOTES_NOTE, world_notes_block
+from .diplomacy import DIPLOMACY
+from .general import GENERAL
+from .notable import NOTABLE
+from .people import PEOPLE
+from .places import PLACES
+from .society_catalog import TEMPLATES as SOCIETY_CATALOG
+from .society_rumours import Ctx, SocietyTemplate, render
+from .templates import HookTemplate, Slots, Variant, usable_variants
+from .world import WORLD
 
 CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
 
@@ -69,6 +69,7 @@ PLACE_LIMIT = {
     SettlementType.CITY: 2,
     SettlementType.CAPITAL: 2,
 }
+
 PLACE_WEIGHT = 25
 
 # Rumours about the society, after the others
@@ -82,7 +83,9 @@ SOCIETY_HOOK_COUNT = {
 }
 
 RUMOURS_HEADING = {Language.EN: "RUMOURS", Language.ES: "RUMORES"}
+
 MASTER_HEADING = {Language.EN: "FOR THE GAME MASTER", Language.ES: "PARA EL MÁSTER"}
+
 MASTER_NOTE = {
     Language.EN: "the truth behind each rumour, with the same number",
     Language.ES: "la verdad tras cada rumor, con el mismo número",

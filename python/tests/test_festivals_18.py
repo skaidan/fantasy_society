@@ -23,7 +23,7 @@ from fantasy_lore.export.tree import settlement_markdown, settlement_tree, settl
 from fantasy_lore.factions.agreement import agreed, grammar
 from fantasy_lore.festivals import build as fest
 from fantasy_lore.formatting import settlement_full, settlement_report
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, LocalizedText, with_article_es
 
 T = SettlementType

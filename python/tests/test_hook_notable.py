@@ -6,8 +6,8 @@ import pytest
 from support import generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore.hook_notable import NOTABLE, place_of, place_slots
-from fantasy_lore.hooks import CATALOG, PLACE_LIMIT, generate_hooks
+from fantasy_lore.hooks.build import CATALOG, PLACE_LIMIT, generate_hooks
+from fantasy_lore.hooks.notable import NOTABLE, place_of, place_slots
 from fantasy_lore.i18n import Language, LocalizedText, with_article_es
 from fantasy_lore.models import NotablePlace
 from fantasy_lore.places.build import ENTRIES, PREFIXES, _name_pair, family_of

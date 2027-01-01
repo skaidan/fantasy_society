@@ -11,10 +11,10 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from random import Random
 
-from .i18n import Language
-from .maps import allowed
-from .models import Entry, Settlement, SettlementType
-from .places import family_of
+from ..i18n import Language
+from ..maps import allowed
+from ..models import Entry, Settlement, SettlementType
+from ..places import family_of
 
 ALL = frozenset(SettlementType)
 

@@ -18,7 +18,7 @@ from fantasy_lore.formatting import settlement_full
 from fantasy_lore.history import build as hy
 from fantasy_lore.history import pieces as hp
 from fantasy_lore.history import world_pieces as wp
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
 
 T = SettlementType

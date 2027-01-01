@@ -18,7 +18,7 @@ from support import PROFILES, generate
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.factions import lore as faction_lore
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
 from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Entry, Settlement

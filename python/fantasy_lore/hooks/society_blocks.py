@@ -2,10 +2,10 @@
 
 A block is one variant a line: the rumour in English, the rumour in Spanish, the truth in English
 and the truth in Spanish, apart by `` || `` (for a faction, the truth is the stake that follows the
-frame of ``hook_society_factions.FRAMES``). Blank lines and lines that start with ``#`` are skipped.
-The marks are those of ``hook_society``. ``hook_society_catalog`` builds the templates from the
-blocks of ``hook_society_rel_4``, ``hook_society_roles_4``, ``hook_society_fac_4`` and
-``hook_society_hid_4``; ``tests/test_society_rumours_4.py`` holds every line to the rules.
+frame of ``hooks.society_factions.FRAMES``). Blank lines and lines that start with ``#`` are skipped.
+The marks are those of ``hooks.society_rumours``. ``hooks.society_catalog`` builds the templates from the
+blocks of ``hooks.society_people``, ``hooks.society_people``, ``hooks.society_factions`` and
+``hooks.society_factions``; ``tests/test_society_rumours_4.py`` holds every line to the rules.
 """
 
 Text = tuple[str, str, str, str]

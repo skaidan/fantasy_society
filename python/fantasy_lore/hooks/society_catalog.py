@@ -1,8 +1,11 @@
-"""The catalogue of the rumours about the society, built from the texts (see ``hook_society``)."""
+"""The catalogue of the rumours about the society, built from the texts (see ``hooks.society_rumours``)."""
 
 import dataclasses
 
-from .hook_society import (
+from .society_blocks import pieces
+from .society_factions import FACTIONS, FACTIONS_4, FACTIONS_17, FRAMES, HIDDEN, HIDDEN_4, HIDDEN_17
+from .society_people import JOINS, JOINS_4, RELATIONS, RELATIONS_4, RELATIONS_B, ROLES, ROLES_4
+from .society_rumours import (
     SECRET_ONLY,
     SocietyTemplate,
     faction_finder,
@@ -12,17 +15,7 @@ from .hook_society import (
     relation_finder,
     role_finder,
 )
-from .hook_society_blocks import pieces
-from .hook_society_fac_4 import FACTIONS as FACTIONS_4
-from .hook_society_factions import FACTIONS, FRAMES, HIDDEN
-from .hook_society_hid_4 import HIDDEN as HIDDEN_4
-from .hook_society_new import FACTIONS as FACTIONS_17
-from .hook_society_new import HIDDEN as HIDDEN_17
-from .hook_society_people import JOINS, RELATIONS, RELATIONS_B, ROLES
-from .hook_society_rel_4 import RELATIONS as RELATIONS_4
-from .hook_society_roles_4 import JOINS as JOINS_4
-from .hook_society_roles_4 import ROLES as ROLES_4
-from .hook_types import Variant, say
+from .templates import Variant, say
 
 # Fields of the settlement that a template speaks of, to keep clear of an existing rumour
 FACTION_TOPICS = {
@@ -48,12 +41,14 @@ FACTION_TOPICS = {
     "beggars": ("wealth",),
     "debtors": ("wealth",),
 }
+
 ROLE_TOPICS = {
     "ruler": ("leadership",),
     "councillor": ("leadership",),
     "law": ("law_enforcement",),
     "worship": ("worship_places",),
 }
+
 # The end that a secret relation's rumour speaks of (the symptom belongs to this person)
 NAMED_SECRET = {"blackmail": "target"}
 
@@ -86,7 +81,7 @@ def _more(template: SocietyTemplate, texts, label: str, framed: bool = False):
 
 
 def _newest(public: bool) -> list[SocietyTemplate]:
-    """The rumours of the other kinds of faction (``hook_society_new``). Each
+    """The rumours of the other kinds of faction (``hooks.society_factions``). Each
     kind has its texts in pieces of at most three, each a template of its own."""
     out = []
     for kind, texts in (FACTIONS_17 if public else HIDDEN_17).items():

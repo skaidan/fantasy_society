@@ -45,7 +45,7 @@ import fantasy_lore
 from fantasy_lore import dice, tables
 from fantasy_lore.city_profile import load_city_profile
 from fantasy_lore.enclave import EnclaveGenerator
-from fantasy_lore.hooks import lore_text
+from fantasy_lore.hooks.build import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.maps.lore import map_paragraph
 from fantasy_lore.models import Person, Settlement, SettlementType
@@ -725,14 +725,14 @@ def pools() -> list[Pool]:
             "keyed",
         ),
         Pool(
-            "hooks",
+            "hooks.build",
             "CATALOG",
             "hooks stream: template by weight, then variant",
             "type, fields, places, map",
             "hooks",
         ),
         Pool(
-            "hook_society_catalog",
+            "hooks.society_catalog",
             "TEMPLATES",
             "society-hooks stream",
             "people, factions, relations",

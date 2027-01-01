@@ -14,8 +14,8 @@ import dataclasses
 from collections.abc import Callable
 from random import Random
 
-from .hook_types import Cond, HookTemplate, Variant, hook
-from .models import Settlement, SettlementType
+from ..models import Settlement, SettlementType
+from .templates import Cond, HookTemplate, Variant, hook
 
 SEPARATOR = " || "
 
