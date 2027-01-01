@@ -2619,6 +2619,10 @@
         "seal": {
           "en": "Posted with the leave of the temple.",
           "es": "Colgado con licencia del templo."
+        },
+        "place": {
+          "en": "The Cave of Crows",
+          "es": "La Cueva de los Cuervos"
         }
       },
       {
@@ -2659,6 +2663,136 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "bear_cave",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Cave of Crows",
+        "es": "La Cueva de los Cuervos"
+      },
+      "where": {
+        "en": "Half a day south-west, through the woods",
+        "es": "A media jornada al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that a rabid dog has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un perro rabioso."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "SW",
+      "hours": 5,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"A price on the beast of the dry fountain\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Precio por la bestia de la fuente sin agua»."
+      },
+      "secret": {
+        "en": "Nothing lives there now: a family keeps the tracks fresh to guard what they hid.",
+        "es": "Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió."
+      }
+    },
+    {
+      "key": "grove",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Grove Outside the Walls",
+        "es": "La Arboleda de Extramuros"
+      },
+      "where": {
+        "en": "An hour south, through the woods",
+        "es": "A una hora al sur, a través del bosque"
+      },
+      "what": {
+        "en": "A ring of old trunks where no axe is taken and voices drop by themselves. On the last day of the month the path is swept.",
+        "es": "Un corro de troncos viejos donde no entra un hacha y la voz se baja sola. El último día del mes alguien barre el sendero."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "S",
+      "hours": 1
+    },
+    {
+      "key": "woodcamp",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Clearing of the Hollow Beech",
+        "es": "El Claro del Haya Hueca"
+      },
+      "where": {
+        "en": "Half a day east, through the woods",
+        "es": "A media jornada al este, a través del bosque"
+      },
+      "what": {
+        "en": "Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.",
+        "es": "Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros."
+      },
+      "danger": {
+        "en": "The usual knocks of honest work.",
+        "es": "Los golpes corrientes del oficio."
+      },
+      "direction": "E",
+      "hours": 4
+    },
+    {
+      "key": "barrow",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Barrow of the Lame Man",
+        "es": "El Túmulo del Cojo"
+      },
+      "where": {
+        "en": "Two hours north, through the woods",
+        "es": "A dos horas al norte, a través del bosque"
+      },
+      "what": {
+        "en": "A long green mound with a stone door half sunk in the turf. Stone robbers have taken the good blocks and left the carved ones.",
+        "es": "Un montículo verde y alargado con una puerta de piedra medio hundida en la hierba. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados."
+      },
+      "danger": {
+        "en": "A wall comes down every winter, and not always an empty corner.",
+        "es": "Cada invierno cae un muro, y no siempre en un rincón vacío."
+      },
+      "direction": "N",
+      "hours": 2,
+      "secret": {
+        "en": "It is stored with grain bought cheap and waiting for a hungry month.",
+        "es": "Se guarda grano comprado barato a la espera de un mes de hambre."
+      }
+    },
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of Small Mercies",
+        "es": "El Revolcadero de las Ánimas"
+      },
+      "where": {
+        "en": "Half a day south-east, through the woods",
+        "es": "A media jornada al sudeste, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company. No bird sings within a bowshot.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. No canta un pájaro a un tiro de arco."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "SE",
+      "hours": 4
+    }
+  ],
   "details": null,
   "lore": {
     "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Commerce - Trading focus\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar is part of the Vician Theocracy. It is found in Vigdiszar Parish, and the country around it is temperate deciduous forest. The folk here are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. In its dealings with its neighbours, Vicia is suspicious of Blesia and Runjord.\n\nIt has no walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nNot to be missed is The Patient Lock, a bank. Papers are never thrown away but folded into boats and stacked in the cellar. A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.\n\nThe Dusty Wheel is a guides' lodge. A journey is not sold until the traveller has walked once round the building, to test their boots. An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.\n\nThe Temple of the Gentle Lamp deserves a mention. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nIvrisa Danovik is the burgomaster who answers for Vigdiszar. She has lived 52 years. One learns quickly that she plays chess with a servant on the first day of each season and always loses on purpose. She would like nothing better than to be given a hint about a decision that cannot be made by reason. The Danovik family, craftsfolk, is her own, and she has her husband and a 16-year-old daughter under her roof.\n\nAt 36, Karsa Zordell watches over the order of Vigdiszar as a gate captain. She comes of the Zordell family, craftsfolk, and shares her table with her husband and three children. She is determined to see her name carved on something that will last. Nobody doubts that she wears a whistle on a cord and has been heard to blow it only once.\n\nLavenne Tirdorn, a woman in her early thirties, leads the worship of Vigdiszar as a warden. She lives in hope of being able to build a drum so deep that it can be felt in the ground. It is hard to miss that she sits very long in silence, and nobody dares ask if she sleeps. She is the head of the Tirdorn family, of noble stock, and has her father at home.\n\nAmong those who matter here is Corbin Tirdorn, 60, who runs The Patient Lock as a ledger keeper. He is the father of Lavenne Tirdorn, who heads the Tirdorn family. People say that he runs from bees, wasps and honest compliments. He hopes to ship a load of goods by river and have it arrive dry.\n\nKalvira Yarrin has seen 40 winters, and looks after The Dusty Wheel as a tracker. She wants to be paid in full for a job that was done years ago. She leads the Yarrin family, merchants, and lives with her sister. The first thing you notice is that she owns a very good knife and a very bad story about how she got it.\n\nDerric Zordell (37) is in charge of the Temple of the Gentle Lamp as a steward. There is one thing to know: he scatters grain on the steps for sparrows, as a sacrament of its own. He dreams of the day he can teach by example for a whole year and never preach once. He is the husband of Karsa Zordell, who heads the Zordell family.\n\nNeresse Uskovel is a woman in her early forties, and holds no title in Vigdiszar, but as a minstrel is the one people listen to. She would give a great deal to find the first wild strawberries of the summer. She is the sort who keeps a dish of small coins by the door, for whoever needs one. She belongs to the Uskovel family, people of little means, and keeps a household with her husband.\n\nBonira Sarmark wears no title in Vigdiszar, yet as a sellsword captain speaks for many. She is a woman in her early fifties. It is said of her that she never lets a younger recruit carry the heavier pack. She keeps her home with her mother. The Sarmark family are common folk. She longs to find out what a sealed letter says.\n\nMirana Gorkell, 39, holds no office in Vigdiszar, though as a carter she is often asked for advice. Her people, the Gorkell family, are people of little means. At home she has her husband and two children. She asks every visitor to tell of their home road and compares it to ours, unfavourably. She means to give a stranger the best seat by the fire.\n\nFACTIONS:\nThe Hands That Catch, a circle of midwives and wise women, takes its lead from Lavenne Tirdorn, a warden. It makes itself heard in a small way. For now it is working to keep the secrets of every family whose children the circle has delivered. The Hands That Catch promised The White Chisel a share of any inheritance it receives, and a will has just been read.\n\nThe White Chisel answers to Derric Zordell, a steward. It is a guild of craftsfolk. Its stated purpose is to win the goodwill of the townsfolk after a scandal of bad work. It is a force to be reckoned with in the settlement.\n\nSome ties between neighbours are common knowledge. Karsa Zordell has worked beside Kalvira Yarrin for twenty years and never taken a day off without asking leave. Mirana Gorkell has volunteered for every job that Neresse Uskovel disliked giving out. Derric Zordell and Lavenne Tirdorn both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Corbin Tirdorn walked to the next valley to fetch a healer for a child of Kalvira Yarrin. Derric Zordell and Neresse Uskovel keep orchards on either side of a hedge and compete for the first ripe fruit of the year.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Vigdiszar are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. Lavenne Tirdorn (warden) opens it and keeps order.\n\nThe Day of Crowns (summer): Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair. It is organised by The Hands That Catch.\n\nThe Day of Open Ledgers (winter): The shopkeepers and lenders of Vigdiszar set their account books on tables in the street, and anyone may read what they owe. Small debts are forgiven in public with a stamp and a cheer, and the large ones are promised a fair hearing.\n\nCustoms:\n- When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.\n- Whenever a child is born, a young tree is planted at the edge of Vigdiszar, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.\n\nRUMOURS:\n1. The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.\n2. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\n3. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.",

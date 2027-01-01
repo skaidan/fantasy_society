@@ -3401,6 +3401,159 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet of the White Hand",
+        "es": "La Aldea de la Mano Blanca"
+      },
+      "where": {
+        "en": "Three hours south-east, by the old road",
+        "es": "A tres horas al sudeste, por el camino viejo"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo."
+      },
+      "danger": {
+        "en": "Squatters take badly to visitors.",
+        "es": "Quien se ha instalado allí no recibe bien las visitas."
+      },
+      "direction": "SE",
+      "hours": 3,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Patient Inkwell began here.",
+        "es": "Dicen que la vieja historia del Tintero Paciente empezó aquí."
+      }
+    },
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of the Night Watch",
+        "es": "El Revolcadero de la Ronda"
+      },
+      "where": {
+        "en": "Two hours north, through the woods",
+        "es": "A dos horas al norte, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "N",
+      "hours": 2,
+      "secret": {
+        "en": "Under the bedding of bones lies a courier's satchel, still sealed.",
+        "es": "Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada."
+      }
+    },
+    {
+      "key": "wolf_den",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Den of the Black Firs",
+        "es": "La Guarida de los Abetos Negros"
+      },
+      "where": {
+        "en": "Two hours south-west, through the woods",
+        "es": "A dos horas al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.",
+        "es": "Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "SW",
+      "hours": 2,
+      "secret": {
+        "en": "The beast is real, but the last two it is blamed for were killed by a person.",
+        "es": "La bestia existe, pero a los dos últimos que se le achacan los mató una persona."
+      }
+    },
+    {
+      "key": "hermit_cell",
+      "category": "hermit",
+      "level": "safe",
+      "name": {
+        "en": "The Cell of the Last Candle",
+        "es": "La Celda de la Última Vela"
+      },
+      "where": {
+        "en": "Two hours north-west, through the woods",
+        "es": "A dos horas al noroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A hut against a rock where someone lives on what is left at the door. Visitors leave their weapons at a post by the path.",
+        "es": "Una choza contra una roca donde alguien vive de lo que le dejan en la puerta. Las visitas dejan las armas en un poste junto a la senda."
+      },
+      "danger": {
+        "en": "None; though the advice may sting.",
+        "es": "Ninguno, aunque los consejos pueden escocer."
+      },
+      "direction": "NW",
+      "hours": 2
+    },
+    {
+      "key": "woodcamp",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Clearing of the Fallen Banner",
+        "es": "El Claro del Pendón Caído"
+      },
+      "where": {
+        "en": "Two hours west, through the woods",
+        "es": "A dos horas al oeste, a través del bosque"
+      },
+      "what": {
+        "en": "Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.",
+        "es": "Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros."
+      },
+      "danger": {
+        "en": "The usual knocks of honest work.",
+        "es": "Los golpes corrientes del oficio."
+      },
+      "direction": "W",
+      "hours": 2
+    },
+    {
+      "key": "waterfall",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Falls Among the Ferns",
+        "es": "La Cascada de los Helechos"
+      },
+      "where": {
+        "en": "Three hours north-east, by the old road",
+        "es": "A tres horas al nordeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A fall loud enough to drown talk, with a dry ledge behind it.",
+        "es": "Un salto de agua que ahoga las voces, con una repisa seca detrás."
+      },
+      "danger": {
+        "en": "Nothing worse than a turned ankle.",
+        "es": "Nada peor que un tobillo torcido."
+      },
+      "direction": "NE",
+      "hours": 3
+    }
+  ],
   "details": {
     "landmarks": [
       "Bridges",

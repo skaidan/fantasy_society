@@ -602,7 +602,7 @@ NOTICE BOARD
       Posted by: Lorna Besmarch, canon · Reward: 1 throne and 2 sceptres
     - Danger! A den to be cleared
       On behalf of the Grey Mirror: A great reward for the end of an old bear. Those who went before are not to be asked about. Nobody who helps the Grey Mirror goes unpaid. Posted with the leave of the temple.
-      Posted by: The Grey Mirror · Reward: 32 thrones
+      Posted by: The Grey Mirror · Reward: 32 thrones · Leads to: The Wallow of the Lost Anchor
     - Hands wanted: woodcutters
       Posted on market day. A fallen giant lies across the track and someone must saw it up. Payment on completion. Posted with the leave of the temple.
       Posted by: Quenara Pruholt, sexton · Reward: a pair of hand-knit socks
@@ -612,6 +612,41 @@ NOTICE BOARD
     - Small ad: a wondrous tonic
       Business, not charity. Learn to sleep soundly in three lessons. The first is free and very dull. Bring references or a strong handshake. Posted with the leave of the temple.
       Posted by: Kesara Edelmarch · Terms: Or never mind.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Wallow of the Lost Anchor
+      Two hours north, through the woods.
+      Fresh tracks and dragged fleeces show that an old bear has been lying up here. This is where the notice "Danger! A den to be cleared" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - Old Madrin's Oak
+      Two hours south-east, by the old road.
+      A lone tree with one low limb, worn smooth; dogs will not pass under it. A knot of rowan has been nailed there, then nailed again. They say the old story of the Patient Saddle began here.
+      Danger: be wary. Those who sleep there dream the same dream for a week.
+    - The Hut of the Black Tide
+      Two hours north-east, along the shore.
+      A turf-roofed hut with snares drying by the door and no questions asked.
+      Danger: safe. Friendly enough to those who saw nothing.
+    - The Cove Among the Ferns
+      Half a day south, along the shore.
+      A shingle cove scattered with split shells the size of shields; something very broad moves under the weed. Shepherds count their flocks twice after passing.
+      Danger: deadly. It has killed grown people, and more than once.
+    - The Deep Outside the Walls
+      An hour east, along the shore.
+      A bell is heard under the water before bad weather. Carters whistle while they pass.
+      Danger: be wary. It is easy to lose half a day without noticing.
+    - The Camp of the Silent Child
+      Three hours west, through the woods.
+      Cold ash pits, lean-tos and a lookout tree with footholds nailed to it.
+      Danger: deadly. They rob first and leave no witness who can name them.
+    - The Kiln of the Three Sisters
+      An hour south-west.
+      A cold kiln big enough to sleep in, with ash that is not quite old. Nettles stand where the floor was.
+      Danger: safe. Loose stones are the only danger.
+    - The Spring of the Hollow Beech
+      Half a day north-west, through the woods.
+      A clear spring with ribbons tied above it by people asking for children or rain. A coin left here is never taken by anyone local.
+      Danger: safe. Pilgrims are left alone there by old custom.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------

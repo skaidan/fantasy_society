@@ -602,7 +602,7 @@ TABLÓN DE ANUNCIOS
       Firma: Lorna Besmarch, canonesa · Recompensa: 1 trono y 2 cetros
     - ¡Peligro! Una guarida que limpiar
       De parte del Espejo Gris: Gran recompensa por acabar con un oso viejo. Más vale no preguntar por los que lo intentaron antes. Nadie que ayude al Espejo Gris se queda sin cobrar. Colgado con licencia del templo.
-      Firma: El Espejo Gris · Recompensa: 32 tronos
+      Firma: El Espejo Gris · Recompensa: 32 tronos · Lleva a: El Revolcadero del Ancla Perdida
     - Se necesita gente: leñadores
       Puesto en día de mercado. Un árbol enorme ha caído sobre la senda y alguien tiene que serrarlo. Se paga al terminar. Colgado con licencia del templo.
       Firma: Quenara Pruholt, sacristana · Recompensa: un par de calcetines de punto
@@ -612,6 +612,41 @@ TABLÓN DE ANUNCIOS
     - Anuncio breve: un tónico prodigioso
       Negocio, que no caridad. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos. Colgado con licencia del templo.
       Firma: Kesara Edelmarch · Condiciones: O déjenlo, da igual.
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Revolcadero del Ancla Perdida
+      A dos horas al norte, a través del bosque.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un oso viejo. Hasta aquí lleva el anuncio «¡Peligro! Una guarida que limpiar».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Encina del viejo Madrin
+      A dos horas al sudeste, por el camino viejo.
+      Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Alguien clavó allí una rama de serbal, y otra vez encima. Dicen que la vieja historia de la Silla Paciente empezó aquí.
+      Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
+    - La Cabaña de la Marea Negra
+      A dos horas al nordeste, por la orilla del mar.
+      Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas.
+      Peligro: seguro. Amables con quien no ha visto nada.
+    - La Cala de los Helechos
+      A media jornada al sur, por la orilla del mar.
+      Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas. Los pastores cuentan el rebaño dos veces después de pasar.
+      Peligro: mortal. Ha matado a gente adulta, y más de una vez.
+    - El Hondón de Extramuros
+      A una hora al este, por la orilla del mar.
+      Se oye una campana bajo el agua antes del mal tiempo. Los carreteros silban al pasar.
+      Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+    - El Campamento del Niño Callado
+      A tres horas al oeste, a través del bosque.
+      Hogueras apagadas, chamizos y un árbol vigía con tacos clavados para subir.
+      Peligro: mortal. Roban primero y no dejan a nadie que pueda nombrarlos.
+    - El Horno de las Tres Hermanas
+      A una hora al suroeste.
+      Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja. Las ortigas ocupan lo que fue el suelo.
+      Peligro: seguro. El único peligro son las piedras sueltas.
+    - La Fuente del Haya Hueca
+      A media jornada al noroeste, a través del bosque.
+      Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. Nadie de la zona se lleva una moneda dejada allí.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------

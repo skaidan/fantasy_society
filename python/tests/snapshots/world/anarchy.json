@@ -4979,6 +4979,10 @@
         "deadline": {
           "en": "Ask before the gates close.",
           "es": "Pregunten antes de que cierren las puertas."
+        },
+        "place": {
+          "en": "Isarn's Claypit",
+          "es": "El Barrero de Isarn"
         }
       },
       {
@@ -5123,6 +5127,160 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "dog_quarry",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "Isarn's Claypit",
+        "es": "El Barrero de Isarn"
+      },
+      "where": {
+        "en": "A full day north, by the old road",
+        "es": "A una jornada al norte, por el camino viejo"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that an old bear has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un oso viejo."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "N",
+      "hours": 7,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"A price on a den to be cleared\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Precio por una guarida que limpiar»."
+      },
+      "secret": {
+        "en": "Nothing lives there now: a family keeps the tracks fresh to guard what they hid.",
+        "es": "Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió."
+      }
+    },
+    {
+      "key": "waterfall",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Falls of the Gulls",
+        "es": "La Cascada de las Gaviotas"
+      },
+      "where": {
+        "en": "Half a day north-east, following the river",
+        "es": "A media jornada al nordeste, siguiendo el río"
+      },
+      "what": {
+        "en": "A fall loud enough to drown talk, with a dry ledge behind it. Lovers and tax dodgers both know the way.",
+        "es": "Un salto de agua que ahoga las voces, con una repisa seca detrás. Se saben el camino los enamorados y los que no pagan tributo."
+      },
+      "danger": {
+        "en": "Quiet; the sort of place where bargains are struck.",
+        "es": "Tranquilo; de esos sitios donde se cierran tratos."
+      },
+      "direction": "NE",
+      "hours": 5,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Steady Shuttle began here.",
+        "es": "Dicen que la vieja historia de la Lanzadera Firme empezó aquí."
+      }
+    },
+    {
+      "key": "herbalist",
+      "category": "hermit",
+      "level": "safe",
+      "name": {
+        "en": "The Cottage of Crows",
+        "es": "La Casilla de los Cuervos"
+      },
+      "where": {
+        "en": "Three hours west, through the woods",
+        "es": "A tres horas al oeste, a través del bosque"
+      },
+      "what": {
+        "en": "A low house hung with bunches of roots, whose owner trades cures for flour.",
+        "es": "Una casa baja llena de manojos de raíces cuya dueña cambia remedios por harina."
+      },
+      "danger": {
+        "en": "The dog barks more than it bites.",
+        "es": "El perro ladra más que muerde."
+      },
+      "direction": "W",
+      "hours": 3
+    },
+    {
+      "key": "old_field",
+      "category": "battlefield",
+      "level": "wary",
+      "name": {
+        "en": "The Field Outside the Walls",
+        "es": "El Campo de Extramuros"
+      },
+      "where": {
+        "en": "Half a day south, by the old road",
+        "es": "A media jornada al sur, por el camino viejo"
+      },
+      "what": {
+        "en": "Ground where the plough still turns up buckles and arrowheads.",
+        "es": "Un terreno donde el arado todavía saca hebillas y puntas de flecha."
+      },
+      "danger": {
+        "en": "Scavengers dig there and do not like to be seen.",
+        "es": "Allí escarban rapiñadores que no quieren ser vistos."
+      },
+      "direction": "S",
+      "hours": 4
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak of Saint Nobody",
+        "es": "La Encina de San Nadie"
+      },
+      "where": {
+        "en": "Two hours east",
+        "es": "A dos horas al este"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it. Carters whistle while they pass.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Los carreteros silban al pasar."
+      },
+      "danger": {
+        "en": "People come back shaken and unable to say why.",
+        "es": "La gente vuelve temblando y sin saber explicar por qué."
+      },
+      "direction": "E",
+      "hours": 2
+    },
+    {
+      "key": "great_tree",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Tree of the Pilgrim",
+        "es": "El Árbol del Peregrino"
+      },
+      "where": {
+        "en": "Three hours south-west, through the woods",
+        "es": "A tres horas al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.",
+        "es": "Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo."
+      },
+      "danger": {
+        "en": "Nothing worse than a turned ankle.",
+        "es": "Nada peor que un tobillo torcido."
+      },
+      "direction": "SW",
+      "hours": 3
+    }
+  ],
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

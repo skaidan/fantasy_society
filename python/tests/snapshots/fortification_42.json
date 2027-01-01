@@ -2344,6 +2344,109 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet of the Broken Wheel",
+        "es": "La Aldea de la Rueda Partida"
+      },
+      "where": {
+        "en": "Three hours south-east, by the old road",
+        "es": "A tres horas al sudeste, por el camino viejo"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo."
+      },
+      "danger": {
+        "en": "Squatters take badly to visitors.",
+        "es": "Quien se ha instalado allí no recibe bien las visitas."
+      },
+      "direction": "SE",
+      "hours": 3,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Red Flame began here.",
+        "es": "Dicen que la vieja historia de la Llama Roja empezó aquí."
+      },
+      "secret": {
+        "en": "A stair behind the fallen chimney goes much deeper than the building ever stood high.",
+        "es": "Una escalera tras la chimenea caída baja mucho más de lo que subió nunca el edificio."
+      }
+    },
+    {
+      "key": "eel_pool",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Pool at the Boundary Stone",
+        "es": "La Poza del Mojón"
+      },
+      "where": {
+        "en": "Two hours north, following the river",
+        "es": "A dos horas al norte, siguiendo el río"
+      },
+      "what": {
+        "en": "A slow black pool where lines come up bitten through.",
+        "es": "Una poza negra y lenta de la que los sedales salen cortados a mordiscos."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "N",
+      "hours": 2
+    },
+    {
+      "key": "dog_quarry",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Claypit by the Willows",
+        "es": "El Barrero de los Sauces"
+      },
+      "where": {
+        "en": "Two hours south-west",
+        "es": "A dos horas al suroeste"
+      },
+      "what": {
+        "en": "An old clay pit where strays have gone wild and hunt together.",
+        "es": "Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "SW",
+      "hours": 2
+    },
+    {
+      "key": "crying_well",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Well of the White Hand",
+        "es": "El Pozo de la Mano Blanca"
+      },
+      "where": {
+        "en": "Two hours north-west, following the river",
+        "es": "A dos horas al noroeste, siguiendo el río"
+      },
+      "what": {
+        "en": "A boarded well from which somebody calls by name after dark. Children are told not to go, and go.",
+        "es": "Un pozo tapado con tablas desde el que alguien llama por el nombre cuando anochece. A los niños se les prohíbe ir, y van."
+      },
+      "danger": {
+        "en": "People come back shaken and unable to say why.",
+        "es": "La gente vuelve temblando y sin saber explicar por qué."
+      },
+      "direction": "NW",
+      "hours": 2
+    }
+  ],
   "details": {
     "fortification_type": {
       "label": "Tower",

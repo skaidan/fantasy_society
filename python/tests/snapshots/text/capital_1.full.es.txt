@@ -588,7 +588,7 @@ TABLÓN DE ANUNCIOS
       Firma: Yorric Falgard, vástago de una casa antigua
     - RECOMPENSA: lo que acecha en el agua
       Puesto en día de mercado. Redes rotas, un perro desaparecido y un tiburón a la vista cerca del último amarradero. Se presta la barca. Razón en el piso de encima de la cerería.
-      Firma: Osvel Talgarn, arcediano · Recompensa: 27 monedas de oro
+      Firma: Osvel Talgarn, arcediano · Recompensa: 27 monedas de oro · Lleva a: El Arrecife del Ancla Perdida
     - Se necesita: un encargo discreto
       Quien quiera quedar bien con La Casa de las Muchas Lenguas que siga leyendo. Se busca por poco tiempo a alguien que sepa leer un mapa y olvidarlo después. Abstenerse los de la casa.
       Firma: La Casa de las Muchas Lenguas · Recompensa: 1 moneda de oro y 4 de plata
@@ -598,6 +598,37 @@ TABLÓN DE ANUNCIOS
     - Mozos de carga en el muelle: léase
       Hacen falta manos a la Campana Plateada. Hay que vaciar un barco entre dos mareas. Toda espalda cuenta. Se valora la discreción.
       Firma: La Campana Plateada · Recompensa: 1 moneda de oro
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Arrecife del Ancla Perdida
+      A una hora al noroeste.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un tiburón. Hasta aquí lleva el anuncio «RECOMPENSA: lo que acecha en el agua».
+      Peligro: mortal. Ha matado a gente adulta, y más de una vez.
+    - La Trinchera de la Mano Blanca
+      A media jornada al sur, por el camino viejo.
+      Taludes y zanjas cubiertos de hierba que miran a la población, obra de quien esperó fuera. Es el terreno de los combates que el pueblo todavía recuerda (hace 43 años).
+      Peligro: seguro. Nada más que tobillos torcidos en las zanjas.
+    - El Refugio del Cojo
+      A una hora al suroeste.
+      Un veterano cría aquí abejas y guarda una pica afilada tras la puerta.
+      Peligro: seguro. El perro ladra más que muerde.
+    - El Oratorio de Nerval
+      A media jornada al oeste, por la orilla del mar.
+      Una casita de rezo en el cabo, llena de barcos en miniatura de quienes volvieron.
+      Peligro: seguro. Solo la caminata.
+    - La Cala de las Tres Hermanas
+      A dos horas al este, por la orilla del mar.
+      Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas. No canta un pájaro a un tiro de arco.
+      Peligro: mortal. Los que fueron a acabar con ello volvieron menos.
+    - El Santuario de la Marea Negra
+      A media jornada al norte, por el camino viejo.
+      Un recinto cercado y siempre barrido donde una lámpara no se deja apagar.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+    - El Arenal de los Siete
+      A dos horas al nordeste, por la orilla del mar.
+      Un atajo por la arena que el mar cierra dos veces al día.
+      Peligro: precaución. Todos los años se pierde allí algún carro.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -734,7 +765,7 @@ RUMORES:
 4. El Roble Paciente ha acogido a un pupilo de padres desconocidos, y todo el mundo tiene su teoría.
 5. Los banquetes de la Pluma Vieja se alargan, y los invitados salen más callados.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Un hurón domesticado, adiestrado por un aprendiz, lleva mensajes a una casa cercana, y el aprendiz está enamorado de alguien de allí. El hurón es rápido y obediente. Los mensajes avergonzarían a varias personas. Una palabra amable podría librar al aprendiz del escándalo.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es mudo a causa de una herida y es un criado fiel que busca al hijo de su difunto amo, enviado a criarse aquí en secreto. El hijo es ya adulto y no lo sabe. El criado lleva una herencia y el aviso de que un pariente quiere muerto al heredero.
@@ -807,5 +838,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Se ruega un favor: una muerte que llaman accidente: Quien lo firma lo negará todo si pregunta la guardia.
 - Se necesita: un encargo discreto: El dinero sale de la Casa de las Muchas Lenguas. Lo que se busca es guardar las viejas fiestas aunque caigan en día de trabajo, y a quien acepte no se lo dirán.
 - Atención: cierto rumor: Lee antes la verdad del rumor 5: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Cala de las Tres Hermanas: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
 
 ==========================================================================================

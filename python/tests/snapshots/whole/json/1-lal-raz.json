@@ -4814,6 +4814,206 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "old_field",
+      "category": "battlefield",
+      "level": "wary",
+      "name": {
+        "en": "The Field of the Pilgrim",
+        "es": "El Campo del Peregrino"
+      },
+      "where": {
+        "en": "Two hours east",
+        "es": "A dos horas al este"
+      },
+      "what": {
+        "en": "Ground where the plough still turns up buckles and arrowheads. The grass grows thicker in long straight lines.",
+        "es": "Un terreno donde el arado todavía saca hebillas y puntas de flecha. La hierba crece más espesa en largas líneas rectas."
+      },
+      "danger": {
+        "en": "Scavengers dig there and do not like to be seen.",
+        "es": "Allí escarban rapiñadores que no quieren ser vistos."
+      },
+      "direction": "E",
+      "hours": 2,
+      "tie": "history",
+      "tie_text": {
+        "en": "It is the ground of the fighting that the town still tells of (117 years ago).",
+        "es": "Es el terreno de los combates que el pueblo todavía recuerda (hace 117 años)."
+      }
+    },
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of the Black Tide",
+        "es": "La Ermita de la Marea Negra"
+      },
+      "where": {
+        "en": "Two hours south-east, through the woods",
+        "es": "A dos horas al sudeste, a través del bosque"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "SE",
+      "hours": 2,
+      "tie": "faith",
+      "tie_text": {
+        "en": "It is held sacred to Kassesh, The White Transcendent, and the faithful of the town walk out to it on feast days.",
+        "es": "Está consagrado a Kassesh, The White Transcendent, y los fieles del pueblo peregrinan hasta allí en las fiestas."
+      }
+    },
+    {
+      "key": "crab_cove",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Cove of the Lost Anchor",
+        "es": "La Cala del Ancla Perdida"
+      },
+      "where": {
+        "en": "Two hours north, along the shore",
+        "es": "A dos horas al norte, por la orilla del mar"
+      },
+      "what": {
+        "en": "A shingle cove scattered with split shells the size of shields; something very broad moves under the weed.",
+        "es": "Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas."
+      },
+      "danger": {
+        "en": "Spears alone will not stop it.",
+        "es": "Las lanzas solas no lo detienen."
+      },
+      "direction": "N",
+      "hours": 2
+    },
+    {
+      "key": "bear_cave",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Cave Among the Ferns",
+        "es": "La Cueva de los Helechos"
+      },
+      "where": {
+        "en": "Half a day south, through the woods",
+        "es": "A media jornada al sur, a través del bosque"
+      },
+      "what": {
+        "en": "A dry cave with claw marks higher than a man on the doorposts of rock. Shepherds count their flocks twice after passing.",
+        "es": "Una cueva seca con zarpazos en la roca más altos que una persona. Los pastores cuentan el rebaño dos veces después de pasar."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "S",
+      "hours": 4
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak Outside the Walls",
+        "es": "La Encina de Extramuros"
+      },
+      "where": {
+        "en": "An hour south-west, by the old road",
+        "es": "A una hora al suroeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "SW",
+      "hours": 1
+    },
+    {
+      "key": "drowned_bell",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Deep of the Magpie",
+        "es": "El Hondón de la Urraca"
+      },
+      "where": {
+        "en": "A full day west, along the shore",
+        "es": "A una jornada al oeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A bell is heard under the water before bad weather. Carters whistle while they pass.",
+        "es": "Se oye una campana bajo el agua antes del mal tiempo. Los carreteros silban al pasar."
+      },
+      "danger": {
+        "en": "People come back shaken and unable to say why.",
+        "es": "La gente vuelve temblando y sin saber explicar por qué."
+      },
+      "direction": "W",
+      "hours": 7
+    },
+    {
+      "key": "great_tree",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Tree of the Three Sisters",
+        "es": "El Árbol de las Tres Hermanas"
+      },
+      "where": {
+        "en": "An hour north-east",
+        "es": "A una hora al nordeste"
+      },
+      "what": {
+        "en": "A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.",
+        "es": "Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo."
+      },
+      "danger": {
+        "en": "Nothing worse than a turned ankle.",
+        "es": "Nada peor que un tobillo torcido."
+      },
+      "direction": "NE",
+      "hours": 1
+    },
+    {
+      "key": "barrow",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Barrow of the Hollow Beech",
+        "es": "El Túmulo del Haya Hueca"
+      },
+      "where": {
+        "en": "Half a day north-west, through the woods",
+        "es": "A media jornada al noroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A long green mound with a stone door half sunk in the turf. Someone has been digging by the north corner.",
+        "es": "Un montículo verde y alargado con una puerta de piedra medio hundida en la hierba. Alguien ha estado cavando en la esquina norte."
+      },
+      "danger": {
+        "en": "A wall comes down every winter, and not always an empty corner.",
+        "es": "Cada invierno cae un muro, y no siempre en un rincón vacío."
+      },
+      "direction": "NW",
+      "hours": 4,
+      "secret": {
+        "en": "It is stored with grain bought cheap and waiting for a hungry month.",
+        "es": "Se guarda grano comprado barato a la espera de un mes de hambre."
+      }
+    }
+  ],
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

@@ -363,7 +363,30 @@ NOTICE BOARD
       Posted by: Lavenne Tirdorn, warden · Reward: 1 lamp · Terms: Before the first of the month.
     - Bounty posted: a den to be cleared
       Hands are wanted by the White Chisel. A rabid dog has its den beyond the alley of the tanners and two travellers have not come home. Only serious hunters. Nobody who helps the White Chisel goes unpaid. Posted with the leave of the temple.
-      Posted by: The White Chisel · Reward: 70 lamps · Terms: Within a month, not a day more.
+      Posted by: The White Chisel · Reward: 70 lamps · Terms: Within a month, not a day more. · Leads to: The Cave of Crows
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Cave of Crows
+      Half a day south-west, through the woods.
+      Fresh tracks and dragged fleeces show that a rabid dog has been lying up here. This is where the notice "Bounty posted: a den to be cleared" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Grove of the Charcoal Burners
+      An hour south, through the woods.
+      A ring of old trunks where no axe is taken and voices drop by themselves. On the last day of the month the path is swept.
+      Danger: safe. None, so long as nothing is taken.
+    - The Clearing Among the Ferns
+      Half a day east, through the woods.
+      Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.
+      Danger: safe. The usual knocks of honest work.
+    - The Barrow of the Lame Man
+      Two hours north, through the woods.
+      A long green mound with a stone door half sunk in the turf. Stone robbers have taken the good blocks and left the carved ones.
+      Danger: be wary. A wall comes down every winter, and not always an empty corner.
+    - The Wallow of the Red Thread
+      Half a day south-east, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company. No bird sings within a bowshot.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -443,7 +466,7 @@ RUMOURS:
 2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.
 3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.
 2. It is a lonely night watchman who follows people to see them home safely, and who whistles so as not to startle them. He is painfully shy. He has also seen things on his rounds, and could name a thief if someone made him feel welcome.
 3. The notebook holds the small debts of everybody on the street, in order that Bonira Sarmark can arrange who owes whom. It is more kindness than threat. If the notebook is read, however, it will look like a threat.
@@ -492,5 +515,9 @@ BEHIND THE NOTICES:
 - In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.
 - A request: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
 - Bounty posted: a den to be cleared: The reward will be paid to the first and disputed by the second, who has friends.
+
+WHAT IS REALLY OUT THERE:
+- The Cave of Crows: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
+- The Barrow of the Lame Man: It is stored with grain bought cheap and waiting for a hungry month.
 
 ==========================================================================================

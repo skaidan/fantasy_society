@@ -317,13 +317,36 @@ TABLÓN DE ANUNCIOS
       Firma: Isolf Fracoll, almacenero · Recompensa: 4 monedas de plata · Condiciones: Ni una gota hasta acabar.
     - Aviso a cazadores: lo que acecha en el agua
       Léase una vez, que no se repite. Redes rotas, un perro desaparecido y una tortuga mordedora como una rueda de carro a la vista cerca de los lavaderos. Se presta la barca. Razón: Doresse Calderin, en el cuartillo de la puerta.
-      Firma: Doresse Calderin, rica mercader · Recompensa: 39 monedas de oro · Condiciones: Para el próximo día de mercado.
+      Firma: Doresse Calderin, rica mercader · Recompensa: 39 monedas de oro · Condiciones: Para el próximo día de mercado. · Lleva a: La Poza del Recodo
     - Una cara nueva: léase
       Hacen falta manos al Muro Firme. Se buscan dos o tres caras honradas que hagan las preguntas que nadie de aquí puede hacer. Nadie que ayude al Muro Firme se queda sin cobrar.
       Firma: El Muro Firme · Recompensa: 2 monedas de oro
     - Aviso: la comidilla del lugar
       Para la crónica de Durnwatch. Habrán oído lo que se cuenta: «Un grupo de viajeros acampó fuera del puesto la semana pasada y dejó un montón de huesos extraños que los soldados no quieren tocar». Se paga por hechos, no por más habladurías. Se agradecerá toda fuente.
       Firma: Furvina Balkor · Recompensa: 7 monedas de plata y 5 de cobre
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Poza del Recodo
+      A una hora al noroeste.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando una tortuga mordedora como una rueda de carro. Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Trinchera de la Mano Blanca
+      A media jornada al sur, por el camino viejo.
+      Taludes y zanjas cubiertos de hierba que miran a la población, obra de quien esperó fuera. Es el terreno de los combates que el pueblo todavía recuerda (el año pasado).
+      Peligro: seguro. Nada más que tobillos torcidos en las zanjas.
+    - El Barrero del Cojo
+      A una hora al suroeste.
+      Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos.
+      Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+    - La Fuente de Nerval
+      A media jornada al oeste, siguiendo el río.
+      Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia.
+      Peligro: seguro. Solo la caminata.
+    - La Casona de las Tres Hermanas
+      A dos horas al este.
+      Los muros de una casa grande sin tejado donde los pastores guardan corderos. Alguien ha estado cavando en la esquina norte.
+      Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -391,7 +414,7 @@ RUMORES:
 2. La gente dice que un carro sin cochero pasa por el borde del lugar al cambiar cada mes, y las ruedas no dejan huellas.
 3. Oyeron reír a Merrin Holdorn por primera vez en un año, y los criados dicen que fue por una carta.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Los huesos son de una bestia grande, y los viajeros eran cazadores que dejaron los restos como cortesía para el cocinero del puesto. La superstición de los soldados ha convertido una comida en una montaña. La bestia era un oso que aterrorizaba una granja cercana, y los cazadores merecen agradecimiento.
 2. Las ruedas van envueltas en fieltro y el cochero va tumbado bajo la lona, así que el carro parece no tener conductor. Es un evasor de impuestos que mueve carga sin declarar, y el fieltro es un truco ingenioso. Su caballo es viejo y el truco fallará pronto. Quizá pague un soborno por el silencio.
 3. La carta es buena noticia para quien comparta ese propósito, pero viene de alguien a quien Merrin Holdorn no ha perdonado. Se rió porque ya era tarde para que importara. Una respuesta reabriría una puerta que Merrin Holdorn creía cerrada.
@@ -436,5 +459,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Cosa de poca monta: una queja: La queja esconde algo mucho peor en la casa de al lado, que quien escribe conoce y no se atreve a nombrar.
 - Una cara nueva: léase: Detrás está la mano del Muro Firme: la intención es despejar las casas abandonadas donde se refugian los forajidos, y este encargo es un paso para lograrlo.
 - Aviso: la comidilla del lugar: Esto va del rumor 1: quien paga quiere enterarse antes que nadie, y no es neutral.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Poza del Recodo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 
 ==========================================================================================

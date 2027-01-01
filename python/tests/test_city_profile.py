@@ -370,6 +370,7 @@ FOLLOW_THE_MAP = {
     "laws",
     "history",
     "notices",
+    "around",
     "customs",
 }
 # The parts of ``details`` that the map constrains

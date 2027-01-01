@@ -283,6 +283,29 @@ TABLÓN DE ANUNCIOS
       Pueden reírse, pero lean hasta el final. Hay dinero para quien sepa contar algo más que esto: «Dicen que una pandilla de críos opera en las callejas desde hace una temporada, y los más listos tienen su propio sello». Pregunten por Sildan Isenvald.
       Firma: Sildan Isenvald, tratante de caballos · Recompensa: 4 monedas de plata y 5 de cobre
 
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Ermita de los Siete
+      A una hora al noroeste, por el camino viejo.
+      Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes. Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.
+      Peligro: seguro. Ninguno, mientras no se coja nada.
+    - La Mina del Palo Torcido
+      A media jornada al sur, por el camino viejo.
+      Bocas entibadas, escombreras y un torno que solo trabaja con luz. De aquí sale el género con el que comercia el pueblo: mineral.
+      Peligro: precaución. Desprendimientos y aire malo en las galerías bajas.
+    - El Pedregal del Cojo
+      A tres horas al nordeste, cruzando las arenas.
+      Piedras planas que guardan el calor, y lo que viene a tumbarse encima. En el barro de la entrada hay un cencerro.
+      Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+    - El Mojón de Nerval
+      A media jornada al oeste, cruzando las arenas.
+      Un montón de piedras al que cada viajero añade una y deja un trago de agua.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+    - El Barranco de la Viuda
+      A dos horas al sudeste, cruzando las arenas.
+      Un barranco seco que apesta a carne vieja; de noche se oyen risas. No canta un pájaro a un tiro de arco.
+      Peligro: precaución. Huye de un grupo, no de una persona sola.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5
@@ -352,7 +375,7 @@ RUMORES:
 2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.
 3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.
 3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
@@ -393,5 +416,8 @@ LO QUE PASÓ DE VERDAD:
 
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Se pide ayuda: la verdad de un cuento: Quien lo cuelga se cree una versión falsa del rumor 1 y actuará conforme a ella si nadie le lleva la verdad.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Pedregal del Cojo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 
 ==========================================================================================

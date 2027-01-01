@@ -363,7 +363,30 @@ TABLÓN DE ANUNCIOS
       Firma: Lavenne Tirdorn, custodia · Recompensa: 1 lámpara · Condiciones: Antes del día primero.
     - Cartel de recompensa: una guarida que limpiar
       Hacen falta manos al Cincel Blanco. Un perro rabioso tiene su guarida más allá del callejón de los curtidores y dos caminantes no han vuelto. Solo cazadores de verdad. Nadie que ayude al Cincel Blanco se queda sin cobrar. Colgado con licencia del templo.
-      Firma: El Cincel Blanco · Recompensa: 70 lámparas · Condiciones: En un mes, ni un día más.
+      Firma: El Cincel Blanco · Recompensa: 70 lámparas · Condiciones: En un mes, ni un día más. · Lleva a: La Cueva de los Cuervos
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Cueva de los Cuervos
+      A media jornada al suroeste, a través del bosque.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un perro rabioso. Hasta aquí lleva el anuncio «Cartel de recompensa: una guarida que limpiar».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Arboleda de los Carboneros
+      A una hora al sur, a través del bosque.
+      Un corro de troncos viejos donde no entra un hacha y la voz se baja sola. El último día del mes alguien barre el sendero.
+      Peligro: seguro. Ninguno, mientras no se coja nada.
+    - El Claro de los Helechos
+      A media jornada al este, a través del bosque.
+      Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros.
+      Peligro: seguro. Los golpes corrientes del oficio.
+    - El Túmulo del Cojo
+      A dos horas al norte, a través del bosque.
+      Un montículo verde y alargado con una puerta de piedra medio hundida en la hierba. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados.
+      Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+    - El Revolcadero del Hilo Rojo
+      A media jornada al sudeste, a través del bosque.
+      Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. No canta un pájaro a un tiro de arco.
+      Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -443,7 +466,7 @@ RUMORES:
 2. Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina.
 3. Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. Es un vigilante nocturno solitario que acompaña a la gente para verla llegar sana a casa, y silba para no asustarla. Es extremadamente tímido. También ha visto cosas en sus rondas, y podría dar el nombre de un ladrón si alguien le hiciera sentirse bienvenido.
 3. La libreta recoge las pequeñas deudas de todos en la calle, para que Bonira Sarmark pueda organizar quién debe a quién. Es más amabilidad que amenaza. Pero si la leen, parecerá una amenaza.
@@ -492,5 +515,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Con reserva: una tarea poco corriente: Quien lo haga ayuda al Doble Fondo a sobornar a un funcionario de aduanas que ha empezado a contar con demasiado cuidado, y el bando contrario no lo olvidará.
 - Ruego: la verdad de un cuento: El dinero por el rumor 2 sale del lado que más tiene que ocultar: quiere saber quién más pregunta.
 - Cartel de recompensa: una guarida que limpiar: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Cueva de los Cuervos: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
+- El Túmulo del Cojo: Se guarda grano comprado barato a la espera de un mes de hambre.
 
 ==========================================================================================

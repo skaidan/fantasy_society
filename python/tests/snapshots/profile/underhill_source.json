@@ -3166,6 +3166,10 @@
         "reward_text": {
           "en": "24 gold",
           "es": "24 monedas de oro"
+        },
+        "place": {
+          "en": "The Cove of the Black Tide",
+          "es": "La Cala de la Marea Negra"
         }
       },
       {
@@ -3196,6 +3200,141 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "crab_cove",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Cove of the Black Tide",
+        "es": "La Cala de la Marea Negra"
+      },
+      "where": {
+        "en": "Two hours west, along the shore",
+        "es": "A dos horas al oeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that a bull seal has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un lobo marino."
+      },
+      "danger": {
+        "en": "Those who went to finish it came back fewer.",
+        "es": "Los que fueron a acabar con ello volvieron menos."
+      },
+      "direction": "W",
+      "hours": 2,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"Hunters take note: what lurks in the water\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua»."
+      }
+    },
+    {
+      "key": "sunken_temple",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Vault of the Lost Anchor",
+        "es": "La Bóveda del Ancla Perdida"
+      },
+      "where": {
+        "en": "An hour east, along the shore",
+        "es": "A una hora al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "Carved arches that the water covers and uncovers with the season.",
+        "es": "Arcos labrados que el agua tapa y destapa según la estación."
+      },
+      "danger": {
+        "en": "A wall comes down every winter, and not always an empty corner.",
+        "es": "Cada invierno cae un muro, y no siempre en un rincón vacío."
+      },
+      "direction": "E",
+      "hours": 1,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Dusty Horseshoe began here.",
+        "es": "Dicen que la vieja historia de la Herradura Polvorienta empezó aquí."
+      }
+    },
+    {
+      "key": "drowned_reef",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Reef of the Crooked Stick",
+        "es": "El Arrecife del Palo Torcido"
+      },
+      "where": {
+        "en": "Half a day north-east, along the shore",
+        "es": "A media jornada al nordeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A reef that shows only at low water, with more masts around it than it has any right to.",
+        "es": "Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería."
+      },
+      "danger": {
+        "en": "It has killed grown people, and more than once.",
+        "es": "Ha matado a gente adulta, y más de una vez."
+      },
+      "direction": "NE",
+      "hours": 4
+    },
+    {
+      "key": "crying_well",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Well of Noon",
+        "es": "El Pozo del Mediodía"
+      },
+      "where": {
+        "en": "Three hours south-east",
+        "es": "A tres horas al sudeste"
+      },
+      "what": {
+        "en": "A boarded well from which somebody calls by name after dark.",
+        "es": "Un pozo tapado con tablas desde el que alguien llama por el nombre cuando anochece."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "SE",
+      "hours": 3,
+      "secret": {
+        "en": "Bad air from the ground makes people see what they fear.",
+        "es": "Un aire malsano que sale de la tierra hace ver a cada uno lo que teme."
+      }
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak Outside the Walls",
+        "es": "La Encina de Extramuros"
+      },
+      "where": {
+        "en": "Half a day north",
+        "es": "A media jornada al norte"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo."
+      },
+      "danger": {
+        "en": "Those who sleep there dream the same dream for a week.",
+        "es": "Quien duerme allí sueña lo mismo toda la semana."
+      },
+      "direction": "N",
+      "hours": 4,
+      "secret": {
+        "en": "The dead there guard a child's grave that somebody means to move.",
+        "es": "Los muertos guardan la tumba de una criatura que alguien pretende trasladar."
+      }
+    }
+  ],
   "details": null,
   "lore": {
     "en": "Villa: Underhill\n\nLOCATION: Coast\nAGE: Established\nSPECIALTY: Craft - Artisan production\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nUnderhill lies behind a wall. It holds markets in most quarters, merchant houses on the busier streets and workshops on every side. Besides, it holds a good many guardhouses, a fair number of administrative buildings and quite a few noble estates.\n\nDISTRICTS:\nGreen Mire, with 174 inhabitants, buzzes with every sort of work, and everyone lives well. The Shrine of the Gentle Star stands here.\n\nFortress has the best-paid scribes in the land; it has 5 inhabitants.\n\nIron Court, with 545 inhabitants, wears its wealth in silk, gilt and good horses. Here you will come upon The Careful Mallet.\n\nDownkey Water offers a bit of everything, and plenty of coin passes through its streets; 513 people live there.\n\nWine Shade, with 667 inhabitants, is busy at every hour, with all sorts of people passing. Here stands The Dusty Horseshoe.\n\nCherry Fair turns on the price of things and the word of those who set it; it is home to 20 people.\n\nLow Pass, with 133 inhabitants, has shacks beside shops and nothing to spare in either.\n\nGreyway Road is hard to describe in a word; it has 485 inhabitants.\n\nWest Underhill, with 689 inhabitants, swaps goods and favours because coin is scarce.\n\nNorth Docks keeps its ledgers and its secrets in the same drawers; 83 people live there.\n\nDeep Docks, with 47 inhabitants, is loud with haggling from morning to dusk.\n\nThe Forge swaps tools and tricks of the trade over fences; it is home to 184 people.\n\nA second district called North Docks, with 431 inhabitants, marks its prices low and its debts high.\n\nNoon Docks lays out its wares at dawn and packs most of them away again at dusk; it has 185 inhabitants.\n\nBlue Bank, with 804 inhabitants, is where trades, homes and taverns share a wall.\n\nCOMMUNITY:\n- Visitor Flow: Low - Occasional visitors\n- Demographics: Diverse\n- Population Density: Dense\n- Leadership: Council\n- Law Enforcement: Professional guard\n- Crime Rate: Low\n- Wealth: Prosperous\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Weaver, Carpenter, Potter, Bank, Jeweler, Tinker, Healer, Leatherworker, Tailor, Tavern\nServices: Stables\nWorship: Shrine\n\nNOTABLE PLACES:\nNot to be missed is The Careful Mallet, a jeweler's workshop. Its place is in Iron Court. A pot of tea goes cold on the bench each afternoon because the maker always forgets it, and a new one is brought each morning. The founder's masterpiece was sold on the day it was finished to a buyer who paid in cash and never gave a name, and the founder has been trying to make another like it ever since.\n\nVisitors will hear of The Dusty Horseshoe, a stable. It stands in Wine Shade. A pair of old boots stands by the door, always polished, never claimed. A grey ghost horse is said to walk the yard on the last night of autumn, and the other horses make room.\n\nThe faithful gather at the Shrine of the Gentle Star. Green Mire is where it is. A rope barrier made of braided grass encircles it, and it is renewed at the turn of each season. The first offering was a single wild flower laid by someone nobody knew, who was seen to smile as if hearing a joke; ever since, only wild flowers are placed here.\n\nPEOPLE:\nAldrine Nelmont shares in the government of Underhill as a councillor, and is 55 years old. She wants to shorten the long meetings by one hour, then another. She comes of the Nelmont family, craftsfolk, and shares her table in The Forge with a 31-year-old daughter. It is hard to miss that she gives the same reply to praise and to insult: a polite nod.\n\nAt 39, Visella Cergate counts among the rulers of Underhill as a guild representative. She would give a great deal to find the perfect spot for an evening of stars and cold meat. It is said of her that she cannot stand silence and fills it with a tapping foot. Her people, the Cergate family, are common folk. She likes the quiet and says so to anyone who offers company.\n\nNodrik Yenmark has a say in how Underhill is governed, as a councillor. He has lived 35 years. His people, the Yenmark family, are craftsfolk. At home in Low Pass he has his wife. Sooner or later, he intends to find a trustworthy steward and leave the day-to-day work to him. The first thing you notice is that he keeps a jar of nails for repairs that have not yet broken.\n\nLasara Yenmark, aged 37, sits among the rulers of Underhill as a guild representative. She is the wife of Nodrik Yenmark, who heads the Yenmark family. One learns quickly that she speaks very slowly to those she does not trust and very fast to those she does. She is looking for a way to keep the peace for one more year.\n\nMoldrina Nelmont enforces the peace of Underhill as a captain of the guard. She is a woman in her early thirties. There is one thing to know: she cries easily at weddings, harvests and a well-told lie. She hopes to find a dress or coat in the very colour of the dawn. She is the daughter of Aldrine Nelmont, who heads the Nelmont family.\n\nIt is worth asking after Berit Barsovan, a woman in her early fifties, who watches over the Shrine of the Gentle Star and the worship held there. She lives in hope of being able to repair the old altar with the original stones. She shares a roof with her husband: the Barsovan family, common folk. Those who meet her notice that she listens with the whole body, leaning forward and nodding too much.\n\nFenna Grenness has seen 49 winters, and manages The Careful Mallet as a goldsmith. She was born into the Grenness family, craftsfolk, and lives in Low Pass with her husband. More than anything, she wants to find the right word for a friend who needs to hear it. She is the sort who changes her mind in the middle of a sentence and finishes both.\n\nIsolf Drerin, a man in his late fifties, is in charge of The Dusty Horseshoe as a stable master. He drums on any hollow thing, including a stranger's belly. He is the head of the Drerin family, common folk, and has his mother at home. He is determined to sell something to a person who swore never to buy from him.\n\nCaldra Indrovel, 43, holds no title in Underhill, but as a younger daughter of a great house is the one people listen to. She is one of the Indrovel family, of noble stock. She lives in Deep Docks with her husband. She is someone who whistles to keep the dark away on any road after sunset. What she wants most is to cut a stack of firewood that will last through the longest winter.\n\nBelorra Urdmoor is a woman in her mid-fifties, and has no office in Underhill, yet as an advocate is the one people turn to. She dreams of the day she can earn a name for one thing only, and for it to be good. The Urdmoor family, craftsfolk, is her own, and she has a 20-year-old daughter under her roof. Everyone who deals with her learns that she says thank you to doors, tools and horses.\n\nAmong those who matter here is Imbar Hammerin, 57, who has no official say in Underhill, but as a disgraced priest his word carries. He has made up his mind to carry a blessing to the furthest farm and back before dark. He is, above all, someone who smells of incense and candle wax even far from any altar. He leads the Hammerin family, people of little means, and lives in Noon Docks with his wife, his mother and a 15-year-old son.\n\nHere lives Tolvard Zilvard, 64, who wears no title in Underhill, yet as a moneychanger speaks for many. He belongs to the Zilvard family, merchants, and keeps a household with his husband. He would like nothing better than to hold the last tone until the room goes quiet. Nobody doubts that he keeps the accounts in a book full of little drawn animals instead of figures.\n\nFACTIONS:\nThe Carters of the Long Haul is a fellowship of carters, and its leader is Isolf Drerin, a stable master. Its declared aim is to agree on who gives way when two carts meet on a narrow road. It has a little influence, enough to be noticed. The Carters of the Long Haul and The Golden Key are named in the same generous will, and share its bequest equally.\n\nThe Grey Well is a league of farmers. Its head is Nodrik Yenmark, a councillor. It has the last word on most things that matter. Its stated purpose is to have a stolen village bell brought home. It can count on Fenna Grenness and Caldra Indrovel.\n\nThe Golden Key is a circle of retainers, led by Lasara Yenmark, a guild representative. Its people are working to have a priest called to bless the new-born child of the house. It is neither the loudest voice nor the quietest.\n\nSome ties between neighbours are common knowledge. Berit Barsovan spoke at the burial of Belorra Urdmoor's father, and Belorra Urdmoor remembers every word. Moldrina Nelmont promised Fenna Grenness a share of whatever the old farm fetched, and Fenna Grenness is still waiting for it. Visella Cergate owes Nodrik Yenmark for the labour of rebuilding a garden wall that the cart of Visella Cergate knocked down. Aldrine Nelmont thinks Tolvard Zilvard should have left the settlement long ago, and the feeling is mutual. Imbar Hammerin owes Lasara Yenmark three bushels of barley, kept on a notched stick of which each holds half. Fenna Grenness paid for the cart that brought the family of Visella Cergate here, and the sum is still unsettled. Berit Barsovan and Lasara Yenmark were equals until one of them prospered, and they have not been since.\n\nFESTIVALS AND CUSTOMS:\nThe Day of the Wheel (summer): The carters of Underhill bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. It is organised by The Carters of the Long Haul. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Night of Masks (autumn): Everyone wears a mask and a borrowed name, and for one night debts, rank and old quarrels are left at the door. At midnight the masks come off one by one, and the last to be recognised is given a prize by the crowd.\n\nThe Feast of Old Tamsin (winter): The faithful of Underhill gather in the great hall of the temple for a long procession of banners and incense in honour of Old Tamsin. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Berit Barsovan (warden) opens it and keeps order.\n\nCustoms:\n- Children are never counted out loud in front of strangers. If a visitor asks how many there are, the parents say \"enough to keep the house warm\".\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n\nRUMOURS:\n1. They say the two districts called \"North Docks\" hold a joint festival each year, and nobody remembers which one is the original.\n2. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\n3. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.",

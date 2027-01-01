@@ -1857,6 +1857,137 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of Crows",
+        "es": "La Ermita de los Cuervos"
+      },
+      "where": {
+        "en": "Half a day south, through the woods",
+        "es": "A media jornada al sur, a través del bosque"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "S",
+      "hours": 4,
+      "tie": "faith",
+      "tie_text": {
+        "en": "It is held sacred to Offa, The Friendly, and the faithful of the town walk out to it on feast days.",
+        "es": "Está consagrado a Offa, The Friendly, y los fieles del pueblo peregrinan hasta allí en las fiestas."
+      }
+    },
+    {
+      "key": "fog_hollow",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Hollow Among the Ferns",
+        "es": "La Hondonada de los Helechos"
+      },
+      "where": {
+        "en": "Three hours east, along the shore",
+        "es": "A tres horas al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "A dip where the mist stays past noon and sounds come from the wrong side.",
+        "es": "Una vaguada donde la niebla aguanta hasta pasado el mediodía y los ruidos llegan por el lado que no es."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "E",
+      "hours": 3,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Silent Horseshoe began here.",
+        "es": "Dicen que la vieja historia de la Herradura Silenciosa empezó aquí."
+      },
+      "secret": {
+        "en": "The dead there guard a child's grave that somebody means to move.",
+        "es": "Los muertos guardan la tumba de una criatura que alguien pretende trasladar."
+      }
+    },
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of the Charcoal Burners",
+        "es": "El Revolcadero de los Carboneros"
+      },
+      "where": {
+        "en": "Half a day south-west, through the woods",
+        "es": "A media jornada al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "SW",
+      "hours": 5
+    },
+    {
+      "key": "woodcamp",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Clearing of the Silent Child",
+        "es": "El Claro del Niño Callado"
+      },
+      "where": {
+        "en": "Three hours north, through the woods",
+        "es": "A tres horas al norte, a través del bosque"
+      },
+      "what": {
+        "en": "Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.",
+        "es": "Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros."
+      },
+      "danger": {
+        "en": "Foremen dislike idle visitors.",
+        "es": "A los capataces no les gustan los mirones."
+      },
+      "direction": "N",
+      "hours": 3
+    },
+    {
+      "key": "great_tree",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Tree of Saint Nobody",
+        "es": "El Árbol de San Nadie"
+      },
+      "where": {
+        "en": "An hour north-east, through the woods",
+        "es": "A una hora al nordeste, a través del bosque"
+      },
+      "what": {
+        "en": "A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.",
+        "es": "Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo."
+      },
+      "danger": {
+        "en": "Nothing worse than a turned ankle.",
+        "es": "Nada peor que un tobillo torcido."
+      },
+      "direction": "NE",
+      "hours": 1
+    }
+  ],
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

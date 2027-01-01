@@ -40,6 +40,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_laws(data, players)
     _tidy_history(data, players)
     _tidy_notices(data, players)
+    _tidy_around(data, players)
     _tidy_glances(data, players)
     if not data["coherent"]:
         del data["coherent"]
@@ -108,7 +109,7 @@ def _tidy_world(data: dict[str, Any], players: bool) -> None:
         return
     data["world"] = _without_none(data["world"])
     # carried from the profile; nothing is generated from the economy yet
-    for key in ("goods", "market", "trade", "calendar", "history"):
+    for key in ("goods", "market", "trade", "calendar", "history", "around"):
         data["world"].pop(key, None)
     if not data["world"]["nearby"]:
         del data["world"]["nearby"]
@@ -255,7 +256,7 @@ def _tidy_notices(data: dict[str, Any], players: bool) -> None:
         del data["notices"]
         return
     for notice in board["items"]:
-        for key in ("reward_text", "deadline", "truth", "seal"):
+        for key in ("reward_text", "deadline", "truth", "seal", "place"):
             if not notice[key]["en"]:
                 del notice[key]
         for key in ("poster_id", "reward", "town", "route", "tie"):
@@ -264,6 +265,20 @@ def _tidy_notices(data: dict[str, Any], players: bool) -> None:
         if players:
             notice.pop("truth", None)
             notice.pop("tie", None)
+
+
+def _tidy_around(data: dict[str, Any], players: bool) -> None:
+    """Empty fields are left out; the players' copy has no secret and no note of the map."""
+    for place in data["around"]:
+        for key in ("hours", "distance", "unit", "marker", "tie", "note"):
+            if not place[key]:
+                del place[key]
+        for key in ("tie_text", "secret"):
+            if not place[key]["en"]:
+                del place[key]
+        if players:
+            place.pop("secret", None)
+            place.pop("note", None)
 
 
 def _without_none(value: Any) -> Any:

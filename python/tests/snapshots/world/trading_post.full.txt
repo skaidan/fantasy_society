@@ -347,7 +347,7 @@ NOTICE BOARD
       Posted by: The Quiet Candle · Reward: 2 towers and 5 bridges · Terms: While there is still hope.
     - Hunters take note: a raider of yards
       Good neighbours, we ask your help. A one-eared stray dog comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Ask quietly for Enrel Alverand.
-      Posted by: Enrel Alverand · Reward: 2 towers · Terms: Before the first of the month.
+      Posted by: Enrel Alverand · Reward: 2 towers · Terms: Before the first of the month. · Leads to: The Cave of the Silent Child
     - Concerning a day of prayer
       Children of this house of prayer: All are asked to come and pray for good weather. Those who prayed for rain last time are asked to agree first. Ask in the side chapel, or wherever Torben Nelbrake may be.
       Posted by: Torben Nelbrake, master of rites
@@ -360,6 +360,25 @@ NOTICE BOARD
     - Work offered: hands for the next caravan
       Posted on market day. The caravan leaves when it is full. Loaders, cooks and one good liar for the tolls. Apply to the Steady Ledger, early.
       Posted by: The Steady Ledger · Reward: 3 towers · Terms: Starts at dawn the day after tomorrow.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Cave of the Silent Child
+      Two hours south-west, through the woods.
+      A dry cave with claw marks higher than a man on the doorposts of rock. Shepherds count their flocks twice after passing. This is where the notice "Hunters take note: a raider of yards" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Clearing of the Black Firs
+      Two hours south-east, through the woods.
+      Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs. This is where the town's trade in wood begins.
+      Danger: safe. Foremen dislike idle visitors.
+    - The Wallow of the Widow
+      Half a day north, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company. Fur and feathers catch on the branches round it.
+      Danger: be wary. It runs from a crowd and not from one person.
+    - The Inn of the Charcoal Burners
+      Two hours west.
+      A closed roadside house with smoke from the chimney on some nights.
+      Danger: be wary. People come back shaken and unable to say why.
 
 MODIFIERS
 ------------------------------------------------------------------------------------------
@@ -441,7 +460,7 @@ RUMOURS:
 2. Visitors say a stuffed owl at The Silver Prism blinks at those who tell lies, and that two merchants have walked out after meeting its eye.
 3. Vorkia Alverand quietly sold a prized possession to pay a fine of Ardeva Calderin's.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. The neighbouring court wants to learn the local recipes and cures, and is paying well for them. The invited are taking more than they should. Go with them to learn what is given away, or warn the elders.
 2. The owl has a hidden thread that someone pulls to make it blink, and the puller sits behind a curtain and judges honesty by instinct. The puller is a shrewd observer and takes a fee from those who want an honest partner. The trade is useful but a few people resent it.
 3. It is true, and Ardeva Calderin knows the money came from somewhere but not whence. Vorkia Alverand carries the errands of Ardeva Calderin to anyone at any hour. Vorkia Alverand asked the buyer to keep silence, and the buyer is a rival of Ardeva Calderin. Whoever buys it back for Vorkia Alverand will win a debt of gratitude from both.
@@ -482,5 +501,8 @@ WHAT REALLY HAPPENED:
 BEHIND THE NOTICES:
 - Urgent: a few days' work: The errand serves a plan of the Quiet Candle to win a garden where the herbs for the sick can be grown, carried out by blessing the fields of those who give a tenth, and only those.
 - Help sought: a letter that must not be seen: The poster will deny everything if the watch asks.
+
+WHAT IS REALLY OUT THERE:
+- The Cave of the Silent Child: Under the bedding of bones lies a courier's satchel, still sealed.
 
 ==========================================================================================

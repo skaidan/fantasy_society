@@ -2319,6 +2319,10 @@
         "seal": {
           "en": "Posted with the leave of the temple.",
           "es": "Colgado con licencia del templo."
+        },
+        "place": {
+          "en": "The Wallow of the Two Keys",
+          "es": "El Revolcadero de las Dos Llaves"
         }
       },
       {
@@ -2415,6 +2419,137 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of the Two Keys",
+        "es": "El Revolcadero de las Dos Llaves"
+      },
+      "where": {
+        "en": "An hour west, through the woods",
+        "es": "A una hora al oeste, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company. Fur and feathers catch on the branches round it.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Hay pelo y plumas enganchados en las ramas de alrededor."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "W",
+      "hours": 1,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"Reward offered for a raider of yards\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Se ofrece recompensa por un saqueador de corrales»."
+      },
+      "secret": {
+        "en": "The beast is real, but the last two it is blamed for were killed by a person.",
+        "es": "La bestia existe, pero a los dos últimos que se le achacan los mató una persona."
+      }
+    },
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of the Charcoal Burners",
+        "es": "La Ermita de los Carboneros"
+      },
+      "where": {
+        "en": "Two hours north, by the old road",
+        "es": "A dos horas al norte, por el camino viejo"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "N",
+      "hours": 2,
+      "tie": "faith",
+      "tie_text": {
+        "en": "It is held sacred to Flavia, The Pure, and the faithful of the town walk out to it on feast days.",
+        "es": "Está consagrado a Flavia, The Pure, y los fieles del pueblo peregrinan hasta allí en las fiestas."
+      }
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak of the Fallen Banner",
+        "es": "La Encina del Pendón Caído"
+      },
+      "where": {
+        "en": "A full day east, through the woods",
+        "es": "A una jornada al este, a través del bosque"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it. Carters whistle while they pass.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Los carreteros silban al pasar."
+      },
+      "danger": {
+        "en": "Those who sleep there dream the same dream for a week.",
+        "es": "Quien duerme allí sueña lo mismo toda la semana."
+      },
+      "direction": "E",
+      "hours": 7
+    },
+    {
+      "key": "poachers_hut",
+      "category": "hideout",
+      "level": "safe",
+      "name": {
+        "en": "The Hut of the Gulls",
+        "es": "La Cabaña de las Gaviotas"
+      },
+      "where": {
+        "en": "An hour north-east, through the woods",
+        "es": "A una hora al nordeste, a través del bosque"
+      },
+      "what": {
+        "en": "A turf-roofed hut with snares drying by the door and no questions asked. The nearest farm sells more bread than its family could eat.",
+        "es": "Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas. La granja más cercana vende más pan del que su familia podría comer."
+      },
+      "danger": {
+        "en": "Friendly enough to those who saw nothing.",
+        "es": "Amables con quien no ha visto nada."
+      },
+      "direction": "NE",
+      "hours": 1
+    },
+    {
+      "key": "fishing",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Fishery of the Black Tide",
+        "es": "La Pesquera de la Marea Negra"
+      },
+      "where": {
+        "en": "Half a day south, along the shore",
+        "es": "A media jornada al sur, por la orilla del mar"
+      },
+      "what": {
+        "en": "Stakes, weirs and drying racks, with a shed where the gear is kept. A tally board shows whose turn it is.",
+        "es": "Estacas, azudes y secaderos, con un cobertizo para los aparejos. Una tabla de muescas dice a quién le toca."
+      },
+      "danger": {
+        "en": "The usual knocks of honest work.",
+        "es": "Los golpes corrientes del oficio."
+      },
+      "direction": "S",
+      "hours": 4
+    }
+  ],
   "details": {
     "fortification_type": {
       "label": "Tower",

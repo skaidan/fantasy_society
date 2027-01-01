@@ -515,6 +515,37 @@ NOTICE BOARD
       To anyone on this street or the next. To those who repeat it: "Drivers say the same red-painted wagon has left The Dusty Signpost on the first day of every month for a year, always empty, and never comes back". Bring proof or hold your tongues. Come after work.
       Posted by: Talvine Ostrand, tapestry weaver · Reward: 7 bridges · Terms: Before it is too late.
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Sanctuary of the Charcoal Burners
+      Two hours north, by the old road.
+      A walled precinct kept swept, where a lamp is never let go out. It is held sacred to Swein, The Wise, and the faithful of the town walk out to it on feast days.
+      Danger: safe. Only the walk.
+    - The Reef of Saint Nobody
+      An hour east, along the shore.
+      A reef that shows only at low water, with more masts around it than it has any right to. Fur and feathers catch on the branches round it.
+      Danger: deadly. Spears alone will not stop it.
+    - The Hut of Bitter Salt
+      A full day north-east, following the river.
+      A turf-roofed hut with snares drying by the door and no questions asked.
+      Danger: safe. Friendly enough to those who saw nothing.
+    - The Hamlet of the Last Candle
+      Three hours west, following the river.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was.
+      Danger: be wary. A wall comes down every winter, and not always an empty corner.
+    - The Falls of the Black Firs
+      Two hours south-west, following the river.
+      A fall loud enough to drown talk, with a dry ledge behind it.
+      Danger: safe. Quiet; the sort of place where bargains are struck.
+    - The Gallows of the Two Keys
+      An hour north-west, along the shore.
+      A frame on a bare rise where the road can see it, and the crows that wait there.
+      Danger: safe. None but the smell and the company of those who come to look.
+    - The Saltpans of the Widow
+      Two hours south, following the river.
+      Shallow squares that whiten in the sun, raked by families in turn. A tally board shows whose turn it is.
+      Danger: safe. The usual knocks of honest work.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Millminster
@@ -636,7 +667,7 @@ RUMOURS:
 4. The Silver Nails has stopped paying a certain levy, and Enora Kerrmoor has let it pass.
 5. Calrek Siltor and Melchor Hulmond have planted the same row of flowers on both sides of the fence between their yards.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 1. Each wagon is a different one, repainted. They carry a single passenger hidden under the boards: debtors who are being smuggled out by someone who hates the creditors. Only a little is asked for the passage. Join the scheme, or tell the creditors.
 2. The sack contains the ledgers, which are being copied and hidden in case of an audit or a raid. The banker is prudent, not guilty, and has learned of a rival who plans to accuse him falsely. He would welcome a witness of good name.
 3. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.
@@ -689,5 +720,9 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - Errand: someone to sit with the sick: The work is a cover: what is wanted is a pair of strangers who can be blamed.
 - A favour asked: the truth of a tale: This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.
+
+WHAT IS REALLY OUT THERE:
+- The Reef of Saint Nobody: It is old and nearly blind; it can be driven off with noise and fire.
+- The Hamlet of the Last Candle: The locked part was opened from inside not long ago.
 
 ==========================================================================================

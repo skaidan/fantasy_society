@@ -11,7 +11,7 @@
 
 import { t, word, type Lang } from './i18n';
 import type { MapModel } from './mapModel';
-import type { BurgDot } from './worldMap';
+import type { BurgDot, PlaceDot } from './worldMap';
 
 const NS = 'http://www.w3.org/2000/svg';
 /** Layers drawn twice, a wider line under (the casing: roads' edge, the shore of a river). */
@@ -131,6 +131,8 @@ export interface WorldView {
   /** The address of the image of Azgaar's SVG; without it the dots are the map. */
   image?: string;
   dots: readonly BurgDot[];
+  /** The places within a day's travel of the chosen burg. */
+  places?: readonly PlaceDot[];
   /** The chosen burg. */
   marker?: { x: number; y: number; name: string };
 }
@@ -166,6 +168,15 @@ export function drawWorld(view: WorldView, lang: Lang): SVGSVGElement {
         r: String((view.image === undefined ? 3.5 : 2.5) * (dot.capital ? 1.6 : 1)),
       })
     );
+    svg.append(node);
+  }
+  for (const place of view.places ?? []) {
+    const node = pin(place.x, place.y, 'around-pin');
+    node.append(el('circle', { class: 'around-dot', r: '5' }));
+    // the name is the file's own: set as text, never as markup
+    const title = el('title', {});
+    title.textContent = place.name;
+    node.append(title);
     svg.append(node);
   }
   if (view.marker !== undefined) {

@@ -3700,6 +3700,187 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "faith_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Sanctuary of the Broken Wheel",
+        "es": "El Santuario de la Rueda Partida"
+      },
+      "where": {
+        "en": "Half a day south",
+        "es": "A media jornada al sur"
+      },
+      "what": {
+        "en": "A walled precinct kept swept, where a lamp is never let go out.",
+        "es": "Un recinto cercado y siempre barrido donde una lámpara no se deja apagar."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "S",
+      "hours": 4,
+      "tie": "faith",
+      "tie_text": {
+        "en": "The clergy of the town look after it and lead a procession out once a year.",
+        "es": "Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año."
+      }
+    },
+    {
+      "key": "empty_inn",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Inn of the Two Keys",
+        "es": "La Venta de las Dos Llaves"
+      },
+      "where": {
+        "en": "Half a day west, by the old road",
+        "es": "A media jornada al oeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A closed roadside house with smoke from the chimney on some nights. A knot of rowan has been nailed there, then nailed again.",
+        "es": "Una venta cerrada de cuya chimenea sale humo algunas noches. Alguien clavó allí una rama de serbal, y otra vez encima."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "W",
+      "hours": 4,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Sure Hoof began here.",
+        "es": "Dicen que la vieja historia del Casco Seguro empezó aquí."
+      }
+    },
+    {
+      "key": "dog_quarry",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Claypit of the Last Candle",
+        "es": "El Barrero de la Última Vela"
+      },
+      "where": {
+        "en": "An hour north",
+        "es": "A una hora al norte"
+      },
+      "what": {
+        "en": "An old clay pit where strays have gone wild and hunt together. No bird sings within a bowshot.",
+        "es": "Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos. No canta un pájaro a un tiro de arco."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "N",
+      "hours": 1,
+      "secret": {
+        "en": "Under the bedding of bones lies a courier's satchel, still sealed.",
+        "es": "Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada."
+      }
+    },
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet of the Magpie",
+        "es": "La Aldea de la Urraca"
+      },
+      "where": {
+        "en": "An hour north-east, by the old road",
+        "es": "A una hora al nordeste, por el camino viejo"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Someone has been digging by the north corner.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Alguien ha estado cavando en la esquina norte."
+      },
+      "danger": {
+        "en": "The floors are rotten over deep cellars.",
+        "es": "Los suelos están podridos sobre sótanos hondos."
+      },
+      "direction": "NE",
+      "hours": 1,
+      "secret": {
+        "en": "A stair behind the fallen chimney goes much deeper than the building ever stood high.",
+        "es": "Una escalera tras la chimenea caída baja mucho más de lo que subió nunca el edificio."
+      }
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak of the Three Sisters",
+        "es": "La Encina de las Tres Hermanas"
+      },
+      "where": {
+        "en": "Two hours south-west",
+        "es": "A dos horas al suroeste"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it. Children are told not to go, and go.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. A los niños se les prohíbe ir, y van."
+      },
+      "danger": {
+        "en": "Those who sleep there dream the same dream for a week.",
+        "es": "Quien duerme allí sueña lo mismo toda la semana."
+      },
+      "direction": "SW",
+      "hours": 2
+    },
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of the Silent Child",
+        "es": "La Ermita del Niño Callado"
+      },
+      "where": {
+        "en": "Three hours north-west",
+        "es": "A tres horas al noroeste"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill. A coin left here is never taken by anyone local.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. Nadie de la zona se lleva una moneda dejada allí."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "NW",
+      "hours": 3
+    },
+    {
+      "key": "hermit_cell",
+      "category": "hermit",
+      "level": "safe",
+      "name": {
+        "en": "The Cell of the Pilgrim",
+        "es": "La Celda del Peregrino"
+      },
+      "where": {
+        "en": "Two hours east, by the old road",
+        "es": "A dos horas al este, por el camino viejo"
+      },
+      "what": {
+        "en": "A hut against a rock where someone lives on what is left at the door. Visitors leave their weapons at a post by the path.",
+        "es": "Una choza contra una roca donde alguien vive de lo que le dejan en la puerta. Las visitas dejan las armas en un poste junto a la senda."
+      },
+      "danger": {
+        "en": "The dog barks more than it bites.",
+        "es": "El perro ladra más que muerde."
+      },
+      "direction": "E",
+      "hours": 2
+    }
+  ],
   "details": {
     "landmarks": [
       "Monuments",

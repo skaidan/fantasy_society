@@ -317,13 +317,36 @@ NOTICE BOARD
       Posted by: Isolf Fracoll, storekeeper · Reward: 4 silver · Terms: No drink until the work is done.
     - Hunters take note: what lurks in the water
       Read once, I will not repeat it. Nets torn, a dog gone, and a snapping turtle like a cartwheel seen near the washing steps. Boat provided. Ask for Doresse Calderin at the little room by the gate.
-      Posted by: Doresse Calderin, wealthy merchant · Reward: 39 gold · Terms: By next market day.
+      Posted by: Doresse Calderin, wealthy merchant · Reward: 39 gold · Terms: By next market day. · Leads to: The Pool at the Bend
     - A new face: read this
       Hands are wanted by the Steady Wall. Two or three with honest faces wanted to ask questions that residents cannot ask. Nobody who helps the Steady Wall goes unpaid.
       Posted by: The Steady Wall · Reward: 2 gold
     - Notice: the talk of the town
       For the records of Durnwatch. You will have heard what people say: "A group of travellers camped outside the post last week and left a pile of strange bones that the soldiers will not touch". Paid for facts, not for more talk. All sources will be thanked.
       Posted by: Furvina Balkor · Reward: 7 silver and 5 copper
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Pool at the Bend
+      An hour north-west.
+      Fresh tracks and dragged fleeces show that a snapping turtle like a cartwheel has been lying up here. This is where the notice "Hunters take note: what lurks in the water" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Earthworks of the White Hand
+      Half a day south, by the old road.
+      Grassed banks and ditches facing the town, left by someone who waited outside it. It is the ground of the fighting that the town still tells of (last year).
+      Danger: safe. Nothing but twisted ankles in old ditches.
+    - The Claypit of the Lame Man
+      An hour south-west.
+      An old clay pit where strays have gone wild and hunt together.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - Nerval's Spring
+      Half a day west, following the river.
+      A clear spring with ribbons tied above it by people asking for children or rain.
+      Danger: safe. Only the walk.
+    - The Hall of the Three Sisters
+      Two hours east.
+      The walls of a great house with no roof, where shepherds keep their lambs. Someone has been digging by the north corner.
+      Danger: safe. Safe by day; watch where you put your feet.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -391,7 +414,7 @@ RUMOURS:
 2. Folk say a cart with no driver rolls by the edge of the place at the turn of each month, and the wheels leave no tracks.
 3. Merrin Holdorn was heard laughing for the first time in a year, and servants say it came from a letter.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. The bones are from a large beast, and the travellers were hunters who left the remains as a courtesy to the post's cook. The soldiers' superstition has made a mountain of a meal. The beast was a bear that had been terrorising a nearby holding, and the hunters deserve thanks.
 2. The wheels are wrapped in felt and the driver lies flat under the canvas, so the cart looks driverless. He is a tax evader moving untaxed cargo, and the felt is a clever trick. His horse is old and the trick will fail soon. He may pay a bribe for silence.
 3. The letter is good news for those who share that aim, but it is from somebody Merrin Holdorn has not forgiven. She laughed because it was too late to matter. A reply would reopen a door that Merrin Holdorn thought shut.
@@ -436,5 +459,8 @@ BEHIND THE NOTICES:
 - Of no great weight: a complaint: The complaint hides something far worse next door, which the writer knows and dares not name.
 - A new face: read this: Behind it is the Steady Wall, with a plan to clear the abandoned houses where the outlaws shelter; this errand is one step towards it.
 - Notice: the talk of the town: This is about rumour 1: whoever pays wants to hear it before anyone else does, and is not neutral.
+
+WHAT IS REALLY OUT THERE:
+- The Pool at the Bend: It is old and nearly blind; it can be driven off with noise and fire.
 
 ==========================================================================================

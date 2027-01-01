@@ -8,6 +8,7 @@
 
 import type { CityProfileFlow, CityProfileWorld, WorldRelation } from '../services/CityProfile';
 import { calendarOf, historyOf } from './history';
+import { aroundOf } from './around';
 import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
 import { cleanText } from './text';
@@ -183,5 +184,7 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (calendar !== undefined) block.calendar = calendar;
   const history = historyOf(world, burg);
   if (history.length > 0) block.history = history;
+  const around = aroundOf(world, burg);
+  if (around.length > 0) block.around = around;
   return block as CityProfileWorld;
 }

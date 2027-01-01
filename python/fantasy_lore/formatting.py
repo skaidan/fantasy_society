@@ -2,6 +2,7 @@
 
 from typing import Any
 
+from .around import around_report_section
 from .census_lore import census_report_section
 from .faction_lore import faction_report_sections
 from .festivals import festivals_report_section
@@ -336,6 +337,7 @@ def settlement_report(
         laws_report_section(s, language),
         history_report_section(s, language),
         notices_report_section(s, language),
+        around_report_section(s, language, players=players),
         census_report_section(s, language, players=players),
         _modifiers_section(v),
         _lore_section(v, players),

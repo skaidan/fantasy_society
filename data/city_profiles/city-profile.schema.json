@@ -799,6 +799,89 @@
             }
           }
         },
+        "around": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "description": "Optional. The markers of the map and the battles of the Chronicle within a day's travel (48 km) of the burg, nearest first; what stands on the burg's own cell is in sheet. Said only when the map gives the unit and the scale of its distances. See docs/AZGAAR_MAPPINGS.md.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "type",
+              "name",
+              "direction",
+              "distance",
+              "unit"
+            ],
+            "properties": {
+              "type": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]{0,39}$",
+                "description": "The marker's type, or battle for a battle of the Chronicle."
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                },
+                "description": "The first sentence of the marker's note, as plain text."
+              },
+              "year": {
+                "type": "integer"
+              },
+              "war": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              },
+              "direction": {
+                "enum": [
+                  "N",
+                  "NE",
+                  "E",
+                  "SE",
+                  "S",
+                  "SW",
+                  "W",
+                  "NW"
+                ]
+              },
+              "distance": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "not": {
+                  "pattern": "[\\u0000-\\u001f\\u007f]"
+                }
+              },
+              "by": {
+                "enum": [
+                  "road",
+                  "trail",
+                  "sea"
+                ]
+              }
+            }
+          }
+        },
         "history": {
           "type": "array",
           "minItems": 1,

@@ -390,7 +390,7 @@ tags: [settlement, fortification]
   - Posted by: Zandrine Unvarel · Reward: 9 candles · Terms: Tell no one.
 - Reward offered for a raider of yards
   - Posted on market day. A cunning fox comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Good pay for good work. Posted with the leave of the temple.
-  - Posted by: Pondrine Grenkell · Reward: 2 lamps
+  - Posted by: Pondrine Grenkell · Reward: 2 lamps · Leads to: The Wallow of the Two Keys
 - A request: a matter between friends
   - By agreement of the Birthing Stool Sisters: Help wanted to set right something that has been wrong too long. Discretion is valued. Posted with the leave of the temple.
   - Posted by: The Birthing Stool Sisters · Reward: 1 lamp and 6 candles · Terms: Ask before the gates close.
@@ -400,6 +400,29 @@ tags: [settlement, fortification]
 - Paid work: parcel to be carried
   - In the interest of knowledge. Someone quick on foot is wanted to take a ship's glass to Fenna Calvern and bring back a signed line. Write or call on Yavrek Unvarel. Posted with the leave of the temple.
   - Posted by: Yavrek Unvarel, painter · Reward: 6 candles and 5 wicks · Terms: By next market day.
+
+## AROUND THE TOWN
+
+- The Wallow of the Two Keys
+  - An hour west, through the woods.
+  - A churned hollow of mud and broken saplings; the big boar that made it does not like company. Fur and feathers catch on the branches round it. This is where the notice "Reward offered for a raider of yards" leads.
+  - Danger: be wary. It hunts at dusk; by noon the place is quiet.
+- The Shrine of the Charcoal Burners
+  - Two hours north, by the old road.
+  - A niche with a worn figure, fresh flowers and a cup that travellers fill. It is held sacred to Flavia, The Pure, and the faithful of the town walk out to it on feast days.
+  - Danger: safe. Pilgrims are left alone there by old custom.
+- The Oak of the Fallen Banner
+  - A full day east, through the woods.
+  - A lone tree with one low limb, worn smooth; dogs will not pass under it. Carters whistle while they pass.
+  - Danger: be wary. Those who sleep there dream the same dream for a week.
+- The Hut of the Gulls
+  - An hour north-east, through the woods.
+  - A turf-roofed hut with snares drying by the door and no questions asked. The nearest farm sells more bread than its family could eat.
+  - Danger: safe. Friendly enough to those who saw nothing.
+- The Fishery of the Black Tide
+  - Half a day south, along the shore.
+  - Stakes, weirs and drying racks, with a shed where the gear is kept. A tally board shows whose turn it is.
+  - Danger: safe. The usual knocks of honest work.
 
 ## NARRATIVE (LORE)
 
@@ -475,7 +498,7 @@ RUMOURS:\
 2\. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\
 3\. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 
 1\. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.\
 2\. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.\
@@ -522,6 +545,10 @@ BEHIND THE NOTICES:
 
 - A favour asked: what people are saying: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
 - A request: a matter between friends: The errand serves a plan of the Birthing Stool Sisters to resist the physicians who want every birth under their own orders, carried out by guiding frightened young women quietly to a safe room.
+
+WHAT IS REALLY OUT THERE:
+
+- The Wallow of the Two Keys: The beast is real, but the last two it is blamed for were killed by a person.
 
 ## Nearby towns in this world
 

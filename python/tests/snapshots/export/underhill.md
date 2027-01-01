@@ -466,10 +466,33 @@ tags: [settlement, villa]
   - Posted by: Unsigned
 - Hunters take note: what lurks in the water
   - To anyone on this street or the next. Nets torn, a dog gone, and a bull seal seen near the old landing stage. Boat provided. Thank you, truly.
-  - Posted by: Belorra Urdmoor, advocate · Reward: 24 gold
+  - Posted by: Belorra Urdmoor, advocate · Reward: 24 gold · Leads to: The Cove of the Black Tide
 - Who can help? A go-between
   - On behalf of the Carters of the Long Haul: Tactful person sought to deliver a gift to Nyrbay and report how it is received. Discretion is valued.
   - Posted by: The Carters of the Long Haul · Reward: 2 gold and 5 silver
+
+## AROUND THE TOWN
+
+- The Cove of the Black Tide
+  - Two hours west, along the shore.
+  - Fresh tracks and dragged fleeces show that a bull seal has been lying up here. This is where the notice "Hunters take note: what lurks in the water" leads.
+  - Danger: deadly. Those who went to finish it came back fewer.
+- The Vault of the Lost Anchor
+  - An hour east, along the shore.
+  - Carved arches that the water covers and uncovers with the season. They say the old story of the Dusty Horseshoe began here.
+  - Danger: be wary. A wall comes down every winter, and not always an empty corner.
+- The Reef of the Crooked Stick
+  - Half a day north-east, along the shore.
+  - A reef that shows only at low water, with more masts around it than it has any right to.
+  - Danger: deadly. It has killed grown people, and more than once.
+- The Well of Noon
+  - Three hours south-east.
+  - A boarded well from which somebody calls by name after dark.
+  - Danger: be wary. It is easy to lose half a day without noticing.
+- The Oak Outside the Walls
+  - Half a day north.
+  - A lone tree with one low limb, worn smooth; dogs will not pass under it.
+  - Danger: be wary. Those who sleep there dream the same dream for a week.
 
 ## NARRATIVE (LORE)
 
@@ -588,7 +611,7 @@ RUMOURS:\
 2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
 3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 
 1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
 2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
@@ -648,3 +671,8 @@ BEHIND THE NOTICES:
 
 - In confidence: an awkward whisper: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
 - Wanted: a few days' work: Whoever does this helps the True Copyists to stop the priests from selling pardons that the old teaching forbids, and will be remembered by the other side.
+
+WHAT IS REALLY OUT THERE:
+
+- The Well of Noon: Bad air from the ground makes people see what they fear.
+- The Oak Outside the Walls: The dead there guard a child's grave that somebody means to move.

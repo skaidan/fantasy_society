@@ -2285,6 +2285,10 @@
         "deadline": {
           "en": "The sum falls by half after ten days.",
           "es": "Pasados diez días, la suma se reduce a la mitad."
+        },
+        "place": {
+          "en": "The Cave of the Two Keys",
+          "es": "La Cueva de las Dos Llaves"
         }
       },
       {
@@ -2308,6 +2312,118 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "bear_cave",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Cave of the Two Keys",
+        "es": "La Cueva de las Dos Llaves"
+      },
+      "where": {
+        "en": "Two hours south-west, through the woods",
+        "es": "A dos horas al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that a great boar has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un jabalí enorme."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "SW",
+      "hours": 2,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"WANTED: a den to be cleared\" leads.",
+        "es": "Hasta aquí lleva el anuncio «SE BUSCA: una guarida que limpiar»."
+      },
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "fishing",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Fishery Among the Ferns",
+        "es": "La Pesquera de los Helechos"
+      },
+      "where": {
+        "en": "Two hours south-east, along the shore",
+        "es": "A dos horas al sudeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "Stakes, weirs and drying racks, with a shed where the gear is kept. On rest days it is left to the dogs.",
+        "es": "Estacas, azudes y secaderos, con un cobertizo para los aparejos. Los días de descanso queda para los perros."
+      },
+      "danger": {
+        "en": "Foremen dislike idle visitors.",
+        "es": "A los capataces no les gustan los mirones."
+      },
+      "direction": "SE",
+      "hours": 2,
+      "tie": "trade",
+      "tie_text": {
+        "en": "This is where the town's trade in fish begins.",
+        "es": "De aquí sale el género con el que comercia el pueblo: pescado."
+      }
+    },
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "Dorvan's Wallow",
+        "es": "El Revolcadero de Dorvan"
+      },
+      "where": {
+        "en": "Half a day north, through the woods",
+        "es": "A media jornada al norte, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company. Fur and feathers catch on the branches round it.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Hay pelo y plumas enganchados en las ramas de alrededor."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "N",
+      "hours": 4
+    },
+    {
+      "key": "drowned_bell",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Deep of the Black Tide",
+        "es": "El Hondón de la Marea Negra"
+      },
+      "where": {
+        "en": "Half a day west, along the shore",
+        "es": "A media jornada al oeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A bell is heard under the water before bad weather. Children are told not to go, and go.",
+        "es": "Se oye una campana bajo el agua antes del mal tiempo. A los niños se les prohíbe ir, y van."
+      },
+      "danger": {
+        "en": "Those who sleep there dream the same dream for a week.",
+        "es": "Quien duerme allí sueña lo mismo toda la semana."
+      },
+      "direction": "W",
+      "hours": 4,
+      "secret": {
+        "en": "Bad air from the ground makes people see what they fear.",
+        "es": "Un aire malsano que sale de la tierra hace ver a cada uno lo que teme."
+      }
+    }
+  ],
   "details": {
     "adversities": [
       "Incursion - External attack (Catastrophic)",

@@ -677,6 +677,41 @@ tags: [settlement, capital]
   - Léase una vez, que no se repite. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos. Colgado con licencia del templo.
   - Firma: Ralvik Edelmarch · Condiciones: O déjenlo, da igual.
 
+## ALREDEDORES
+
+- El Campo del Peregrino
+  - A dos horas al este.
+  - Un terreno donde el arado todavía saca hebillas y puntas de flecha. La hierba crece más espesa en largas líneas rectas. Es el terreno de los combates que el pueblo todavía recuerda (hace 117 años).
+  - Peligro: precaución. Allí escarban rapiñadores que no quieren ser vistos.
+- La Ermita de la Marea Negra
+  - A dos horas al sudeste, a través del bosque.
+  - Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes. Está consagrado a Kassesh, The White Transcendent, y los fieles del pueblo peregrinan hasta allí en las fiestas.
+  - Peligro: seguro. Ninguno, mientras no se coja nada.
+- La Cala del Ancla Perdida
+  - A dos horas al norte, por la orilla del mar.
+  - Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas.
+  - Peligro: mortal. Las lanzas solas no lo detienen.
+- La Cueva de los Helechos
+  - A media jornada al sur, a través del bosque.
+  - Una cueva seca con zarpazos en la roca más altos que una persona. Los pastores cuentan el rebaño dos veces después de pasar.
+  - Peligro: precaución. Lo que vive allí defiende a sus crías.
+- La Encina de Extramuros
+  - A una hora al suroeste, por el camino viejo.
+  - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo.
+  - Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+- El Hondón de la Urraca
+  - A una jornada al oeste, por la orilla del mar.
+  - Se oye una campana bajo el agua antes del mal tiempo. Los carreteros silban al pasar.
+  - Peligro: precaución. La gente vuelve temblando y sin saber explicar por qué.
+- El Árbol de las Tres Hermanas
+  - A una hora al nordeste.
+  - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
+  - Peligro: seguro. Nada peor que un tobillo torcido.
+- El Túmulo del Haya Hueca
+  - A media jornada al noroeste, a través del bosque.
+  - Un montículo verde y alargado con una puerta de piedra medio hundida en la hierba. Alguien ha estado cavando en la esquina norte.
+  - Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+
 ## RELATO (LORE)
 
 Capital: Lal'raz
@@ -812,7 +847,7 @@ RUMORES:\
 4\. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.\
 5\. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.\
 2\. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.\
@@ -895,6 +930,10 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Unos días de trabajo: léase: Quien lo haga ayuda a la Escalera Larga a sustituir la vieja costumbre de juzgar por favor con reglas escritas, y el bando contrario no lo olvidará.
 - Guía para salir al monte: se paga bien: Antes se lo ofrecieron a alguien de aquí, que dijo que no y cuenta por qué a cambio de un trago.
 - Precio por salteadores del camino: La recompensa se le pagará al primero y la discutirá el segundo, que tiene amigos.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Túmulo del Haya Hueca: Se guarda grano comprado barato a la espera de un mes de hambre.
 
 ## Poblaciones cercanas de este mundo
 

@@ -645,6 +645,33 @@ tags: [settlement, capital]
   - To anyone on this street or the next. If you see a brown dog who is afraid of hats, please bring him. He is all we have to play with. I am Yurena Derivant; you know where to find me.
   - Posted by: Yurena Derivant · Reward: bed and board for a month · Terms: Whenever you like.
 
+## AROUND THE TOWN
+
+- Isarn's Sanctuary
+  - A full day north, by the old road.
+  - A walled precinct kept swept, where a lamp is never let go out. They say the old story of the Steady Shuttle began here.
+  - Danger: safe. None, so long as nothing is taken.
+- The Clearing by the Willows
+  - Two hours north-west, through the woods.
+  - Sawpits, stacked timber and a cook fire that the woodcutters keep alive. A tally board shows whose turn it is. This is where the town's trade in wood begins.
+  - Danger: safe. Foremen dislike idle visitors.
+- The Cave of Crows
+  - Two hours east, through the woods.
+  - A dry cave with claw marks higher than a man on the doorposts of rock. Shepherds count their flocks twice after passing.
+  - Danger: be wary. It hunts at dusk; by noon the place is quiet.
+- The Field Outside the Walls
+  - Half a day south, by the old road.
+  - Ground where the plough still turns up buckles and arrowheads.
+  - Danger: be wary. Scavengers dig there and do not like to be seen.
+- The Oak of Saint Nobody
+  - Two hours north-east.
+  - A lone tree with one low limb, worn smooth; dogs will not pass under it. Carters whistle while they pass.
+  - Danger: be wary. People come back shaken and unable to say why.
+- The Tree of the Pilgrim
+  - Three hours south-west, through the woods.
+  - A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
+  - Danger: safe. Nothing worse than a turned ankle.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia
@@ -778,7 +805,7 @@ RUMOURS:\
 4\. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.\
 5\. Three households are said to follow Calvise Gunmark's advice on when to plant, to marry or to sell.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 
 1\. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.\
 2\. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.\
@@ -856,6 +883,10 @@ BEHIND THE NOTICES:
 
 - Urgent: an unusual task: The money comes from the Sons of the Malt House. The aim is to agree on the days when no brewing is allowed during a drought, and whoever takes the work will not be told.
 - A word about some verses: The first letters of the verses hung this month spell a meeting place and a night.
+
+WHAT IS REALLY OUT THERE:
+
+- The Cave of Crows: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
 
 ## Nearby towns in this world
 

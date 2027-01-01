@@ -602,7 +602,7 @@ TABLÓN DE ANUNCIOS
       Firma: Lorna Besmarch, canonesa · Recompensa: 1 trono y 2 cetros
     - ¡Peligro! Una guarida que limpiar
       De parte del Espejo Gris: Gran recompensa por acabar con un oso viejo. Más vale no preguntar por los que lo intentaron antes. Nadie que ayude al Espejo Gris se queda sin cobrar. Colgado con licencia del templo.
-      Firma: El Espejo Gris · Recompensa: 32 tronos
+      Firma: El Espejo Gris · Recompensa: 32 tronos · Lleva a: El Revolcadero del Ancla Perdida
     - Se necesita gente: leñadores
       Puesto en día de mercado. Un árbol enorme ha caído sobre la senda y alguien tiene que serrarlo. Se paga al terminar. Colgado con licencia del templo.
       Firma: Quenara Pruholt, sacristana · Recompensa: un par de calcetines de punto
@@ -612,6 +612,41 @@ TABLÓN DE ANUNCIOS
     - Anuncio breve: un tónico prodigioso
       Negocio, que no caridad. Aprenda a dormir de un tirón en tres lecciones. La primera es gratis y aburridísima. Traigan referencias o un buen apretón de manos. Colgado con licencia del templo.
       Firma: Kesara Edelmarch · Condiciones: O déjenlo, da igual.
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Revolcadero del Ancla Perdida
+      A dos horas al norte, a través del bosque.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un oso viejo. Hasta aquí lleva el anuncio «¡Peligro! Una guarida que limpiar».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Encina del viejo Madrin
+      A dos horas al sudeste, por el camino viejo.
+      Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Alguien clavó allí una rama de serbal, y otra vez encima. Dicen que la vieja historia de la Silla Paciente empezó aquí.
+      Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
+    - La Cabaña de la Marea Negra
+      A dos horas al nordeste, por la orilla del mar.
+      Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas.
+      Peligro: seguro. Amables con quien no ha visto nada.
+    - La Cala de los Helechos
+      A media jornada al sur, por la orilla del mar.
+      Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas. Los pastores cuentan el rebaño dos veces después de pasar.
+      Peligro: mortal. Ha matado a gente adulta, y más de una vez.
+    - El Hondón de Extramuros
+      A una hora al este, por la orilla del mar.
+      Se oye una campana bajo el agua antes del mal tiempo. Los carreteros silban al pasar.
+      Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+    - El Campamento del Niño Callado
+      A tres horas al oeste, a través del bosque.
+      Hogueras apagadas, chamizos y un árbol vigía con tacos clavados para subir.
+      Peligro: mortal. Roban primero y no dejan a nadie que pueda nombrarlos.
+    - El Horno de las Tres Hermanas
+      A una hora al suroeste.
+      Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja. Las ortigas ocupan lo que fue el suelo.
+      Peligro: seguro. El único peligro son las piedras sueltas.
+    - La Fuente del Haya Hueca
+      A media jornada al noroeste, a través del bosque.
+      Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. Nadie de la zona se lleva una moneda dejada allí.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -746,7 +781,7 @@ RUMORES:
 4. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.
 5. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir):
 1. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.
 2. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.
 3. Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento.
@@ -817,6 +852,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Unos días de trabajo: léase: Quien lo haga ayuda a la Escalera Larga a sustituir la vieja costumbre de juzgar por favor con reglas escritas, y el bando contrario no lo olvidará.
 - Alguien que vele a un enfermo: se paga bien: Antes se lo ofrecieron a alguien de aquí, que dijo que no y cuenta por qué a cambio de un trago.
 - ¡Peligro! Una guarida que limpiar: A los caminantes no los mató ningún animal: los asaltaron, y el cuento de la guarida aleja a la gente de ese sendero.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Encina del viejo Madrin: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
 
 De las notas del mundo:
 Sobre el burgo: «Founding

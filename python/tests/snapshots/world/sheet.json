@@ -4634,6 +4634,10 @@
         "seal": {
           "en": "Posted with the leave of the temple.",
           "es": "Colgado con licencia del templo."
+        },
+        "place": {
+          "en": "The Wallow of the Lost Anchor",
+          "es": "El Revolcadero del Ancla Perdida"
         }
       },
       {
@@ -4720,6 +4724,206 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of the Lost Anchor",
+        "es": "El Revolcadero del Ancla Perdida"
+      },
+      "where": {
+        "en": "Two hours north, through the woods",
+        "es": "A dos horas al norte, a través del bosque"
+      },
+      "what": {
+        "en": "Fresh tracks and dragged fleeces show that an old bear has been lying up here.",
+        "es": "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un oso viejo."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "N",
+      "hours": 2,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"Danger! A den to be cleared\" leads.",
+        "es": "Hasta aquí lleva el anuncio «¡Peligro! Una guarida que limpiar»."
+      }
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "Old Madrin's Oak",
+        "es": "La Encina del viejo Madrin"
+      },
+      "where": {
+        "en": "Two hours south-east, by the old road",
+        "es": "A dos horas al sudeste, por el camino viejo"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it. A knot of rowan has been nailed there, then nailed again.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Alguien clavó allí una rama de serbal, y otra vez encima."
+      },
+      "danger": {
+        "en": "Those who sleep there dream the same dream for a week.",
+        "es": "Quien duerme allí sueña lo mismo toda la semana."
+      },
+      "direction": "SE",
+      "hours": 2,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Patient Saddle began here.",
+        "es": "Dicen que la vieja historia de la Silla Paciente empezó aquí."
+      },
+      "secret": {
+        "en": "Bad air from the ground makes people see what they fear.",
+        "es": "Un aire malsano que sale de la tierra hace ver a cada uno lo que teme."
+      }
+    },
+    {
+      "key": "poachers_hut",
+      "category": "hideout",
+      "level": "safe",
+      "name": {
+        "en": "The Hut of the Black Tide",
+        "es": "La Cabaña de la Marea Negra"
+      },
+      "where": {
+        "en": "Two hours north-east, along the shore",
+        "es": "A dos horas al nordeste, por la orilla del mar"
+      },
+      "what": {
+        "en": "A turf-roofed hut with snares drying by the door and no questions asked.",
+        "es": "Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas."
+      },
+      "danger": {
+        "en": "Friendly enough to those who saw nothing.",
+        "es": "Amables con quien no ha visto nada."
+      },
+      "direction": "NE",
+      "hours": 2
+    },
+    {
+      "key": "crab_cove",
+      "category": "lair",
+      "level": "deadly",
+      "name": {
+        "en": "The Cove Among the Ferns",
+        "es": "La Cala de los Helechos"
+      },
+      "where": {
+        "en": "Half a day south, along the shore",
+        "es": "A media jornada al sur, por la orilla del mar"
+      },
+      "what": {
+        "en": "A shingle cove scattered with split shells the size of shields; something very broad moves under the weed. Shepherds count their flocks twice after passing.",
+        "es": "Una cala de guijarros sembrada de caparazones partidos grandes como escudos; algo muy ancho se mueve bajo las algas. Los pastores cuentan el rebaño dos veces después de pasar."
+      },
+      "danger": {
+        "en": "It has killed grown people, and more than once.",
+        "es": "Ha matado a gente adulta, y más de una vez."
+      },
+      "direction": "S",
+      "hours": 4
+    },
+    {
+      "key": "drowned_bell",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Deep Outside the Walls",
+        "es": "El Hondón de Extramuros"
+      },
+      "where": {
+        "en": "An hour east, along the shore",
+        "es": "A una hora al este, por la orilla del mar"
+      },
+      "what": {
+        "en": "A bell is heard under the water before bad weather. Carters whistle while they pass.",
+        "es": "Se oye una campana bajo el agua antes del mal tiempo. Los carreteros silban al pasar."
+      },
+      "danger": {
+        "en": "It is easy to lose half a day without noticing.",
+        "es": "Es fácil perder media jornada sin darse cuenta."
+      },
+      "direction": "E",
+      "hours": 1
+    },
+    {
+      "key": "outlaw_camp",
+      "category": "hideout",
+      "level": "deadly",
+      "name": {
+        "en": "The Camp of the Silent Child",
+        "es": "El Campamento del Niño Callado"
+      },
+      "where": {
+        "en": "Three hours west, through the woods",
+        "es": "A tres horas al oeste, a través del bosque"
+      },
+      "what": {
+        "en": "Cold ash pits, lean-tos and a lookout tree with footholds nailed to it.",
+        "es": "Hogueras apagadas, chamizos y un árbol vigía con tacos clavados para subir."
+      },
+      "danger": {
+        "en": "They rob first and leave no witness who can name them.",
+        "es": "Roban primero y no dejan a nadie que pueda nombrarlos."
+      },
+      "direction": "W",
+      "hours": 3
+    },
+    {
+      "key": "old_kiln",
+      "category": "ruin",
+      "level": "safe",
+      "name": {
+        "en": "The Kiln of the Three Sisters",
+        "es": "El Horno de las Tres Hermanas"
+      },
+      "where": {
+        "en": "An hour south-west",
+        "es": "A una hora al suroeste"
+      },
+      "what": {
+        "en": "A cold kiln big enough to sleep in, with ash that is not quite old. Nettles stand where the floor was.",
+        "es": "Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja. Las ortigas ocupan lo que fue el suelo."
+      },
+      "danger": {
+        "en": "Loose stones are the only danger.",
+        "es": "El único peligro son las piedras sueltas."
+      },
+      "direction": "SW",
+      "hours": 1
+    },
+    {
+      "key": "spring_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Spring of the Hollow Beech",
+        "es": "La Fuente del Haya Hueca"
+      },
+      "where": {
+        "en": "Half a day north-west, through the woods",
+        "es": "A media jornada al noroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A clear spring with ribbons tied above it by people asking for children or rain. A coin left here is never taken by anyone local.",
+        "es": "Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. Nadie de la zona se lleva una moneda dejada allí."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "NW",
+      "hours": 4
+    }
+  ],
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

@@ -106,6 +106,9 @@ export interface WorldMarker {
   type?: string;
   /** The cell the marker stands on. */
   cell: number;
+  /** Its point on the map. */
+  x?: number;
+  y?: number;
   /** HTML, raw and untouched. */
   note?: string;
 }
@@ -120,6 +123,8 @@ export interface WorldEvent {
   year: number;
   /** The year of its end; absent while it goes on (and for what happens at one time). */
   end?: number;
+  /** The event this one is part of, as a battle of its war. */
+  parent?: number;
   /** The place of a battle: its cell and its point on the map. */
   cell?: number;
   x?: number;

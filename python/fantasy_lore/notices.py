@@ -55,9 +55,11 @@ MASTER_NOTE = {
 LABELS = {
     Language.EN: {
         "where": "Where", "signed": "Posted by", "reward": "Reward", "until": "Terms",
+        "place": "Leads to",
     },
     Language.ES: {
         "where": "Dónde", "signed": "Firma", "reward": "Recompensa", "until": "Condiciones",
+        "place": "Lleva a",
     },
 }  # fmt: skip
 CATEGORIES = ("job", "bounty", "request", "odd")
@@ -894,6 +896,8 @@ def signed_line(n: Notice, language: Language) -> str:
         parts.append(f"{lab['reward']}: {n.reward_text.get(language)}")
     if n.deadline.get(language):
         parts.append(f"{lab['until']}: {n.deadline.get(language)}")
+    if n.place.get(language):
+        parts.append(f"{lab['place']}: {n.place.get(language)}")
     return " · ".join(parts)
 
 

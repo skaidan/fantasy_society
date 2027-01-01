@@ -470,6 +470,33 @@ NOTICE BOARD
       In the interest of knowledge. Heard at the leaning oak and everywhere since: "They say that a plan to raise a new monument has split the leading families, and that the sculptor has received threats". First-hand accounts wanted. Exaggerations will be noted as such.
       Posted by: Ennelle Prugarn, scribe · Reward: 5 silver · Terms: Tonight if possible.
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Hamlet of the White Hand
+      Three hours south-east, by the old road.
+      Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was. They say the old story of the Patient Inkwell began here.
+      Danger: be wary. Squatters take badly to visitors.
+    - The Wallow of the Night Watch
+      Two hours north, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Den of the Black Firs
+      Two hours south-west, through the woods.
+      A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.
+      Danger: be wary. It runs from a crowd and not from one person.
+    - The Cell of the Last Candle
+      Two hours north-west, through the woods.
+      A hut against a rock where someone lives on what is left at the door. Visitors leave their weapons at a post by the path.
+      Danger: safe. None; though the advice may sting.
+    - The Clearing of the Fallen Banner
+      Two hours west, through the woods.
+      Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.
+      Danger: safe. The usual knocks of honest work.
+    - The Falls Among the Ferns
+      Three hours north-east, by the old road.
+      A fall loud enough to drown talk, with a dry ledge behind it.
+      Danger: safe. Nothing worse than a turned ankle.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Fernminster
@@ -586,7 +613,7 @@ RUMOURS:
 4. Ennelle Prugarn gives way to Carvel Yensel on every narrow path, even on days when Carvel Yensel is plainly in the wrong.
 5. Dalmar Talkell has stopped buying new clothes, and wears the same patched coat everywhere.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 1. She is a former courier who has lost her post and now sells information to those who pay, collecting road news in return for tips on the best route. She is shrewd and kindly and has begun to be noticed by a band of outlaws who think she is a spy.
 2. A girl who cannot pay for treatment takes the coins to buy medicine for a sick brother, and believes the bowl is an offering left for the poor. It is meant to pay the healer. The healer sees and says nothing. A discreet friend could help the girl.
 3. The dispute is over whom the monument should honour, and the sculptor wants only to be left to work. The threats come from a hothead and are empty. The sculptor would welcome an escort and a neutral committee to decide. The funds are ample.
@@ -645,5 +672,9 @@ BEHIND THE NOTICES:
 - Notice: a complaint: The complaint hides something far worse next door, which the writer knows and dares not name.
 - Personal: a lost dog: It is exactly what it says, and the writer will talk for hours about anything else in town.
 - Has anyone news? An awkward whisper: The poster believes a false version of rumour 3 and will act on it unless someone brings the truth.
+
+WHAT IS REALLY OUT THERE:
+- The Wallow of the Night Watch: Under the bedding of bones lies a courier's satchel, still sealed.
+- The Den of the Black Firs: The beast is real, but the last two it is blamed for were killed by a person.
 
 ==========================================================================================

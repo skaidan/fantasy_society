@@ -6,7 +6,7 @@
  * so a simple one is made from the burgs.
  */
 
-import type { World } from './lib';
+import { aroundSpots, type World } from './lib';
 
 /** How many state colours there are (`tone-0`... in style.css). */
 const TONES = 6;
@@ -48,6 +48,20 @@ export function burgDots(world: World): BurgDot[] {
       capital: burg.capital,
     }))
     .sort((a, b) => Number(a.capital) - Number(b.capital));
+}
+
+/** A place within a day's travel of a burg, to mark on the world map. */
+export interface PlaceDot {
+  x: number;
+  y: number;
+  name: string;
+}
+
+/** The places around a burg (`world.around` of its profile), with their points. */
+export function placeDots(world: World, id: number): PlaceDot[] {
+  const burg = world.burgs.find((entry) => entry.id === id);
+  if (burg === undefined) return [];
+  return aroundSpots(world, burg).map(({ x, y, place }) => ({ x, y, name: place.name }));
 }
 
 /** The burg nearest to a point, no further than `radius` (map units); only the ids `allowed`. */

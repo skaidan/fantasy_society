@@ -277,6 +277,29 @@ NOTICE BOARD
       Posted on market day. An owl in the loft, and the family will not go up. A firm hand wanted. Bring references or a strong handshake.
       Posted by: Cedrin Fantor, farrier · Reward: 3 bridges and 5 bricks · Terms: Before the spring tides.
 
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Shrine of Crows
+      Half a day south, through the woods.
+      A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first. It is held sacred to Offa, The Friendly, and the faithful of the town walk out to it on feast days.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - The Hollow Among the Ferns
+      Three hours east, along the shore.
+      A dip where the mist stays past noon and sounds come from the wrong side. They say the old story of the Silent Horseshoe began here.
+      Danger: be wary. It is easy to lose half a day without noticing.
+    - The Wallow of the Charcoal Burners
+      Half a day south-west, through the woods.
+      A churned hollow of mud and broken saplings; the big boar that made it does not like company.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - The Clearing of the Silent Child
+      Three hours north, through the woods.
+      Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.
+      Danger: safe. Foremen dislike idle visitors.
+    - The Tree of Saint Nobody
+      An hour north-east, through the woods.
+      A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
+      Danger: safe. Nothing worse than a turned ankle.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -13
@@ -347,7 +370,7 @@ RUMOURS:
 2. They say a bride was seen crying in the dress shop, and that it was happiness.
 3. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 1. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 2. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.
 3. The letter is about what Cedrin Fantor and Ontara Prugren share, and it holds a proposal that neither family has heard. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. The wrong house has read it and has begun to make plans. A quick visit could still save the proposal.
@@ -379,5 +402,8 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - Pending matter: a few days' work: The errand serves a plan of the Patient Raven to smuggle in a load of untaxed wine before the roads are watched, carried out by renting out hiding places by the night.
 - A favour asked: the talk of the town: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
+
+WHAT IS REALLY OUT THERE:
+- The Hollow Among the Ferns: The dead there guard a child's grave that somebody means to move.
 
 ==========================================================================================

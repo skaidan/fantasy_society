@@ -318,10 +318,29 @@ TABLÓN DE ANUNCIOS
       Firma: El Arado Firme · Recompensa: 9 monedas de plata y 5 de cobre
     - Un saqueador de corrales
       Nuestra casa pasa un mal trance. Las trampas no han podido con un perro vagabundo de una sola oreja. Se busca a alguien más listo que una trampa. No lo olvidaremos.
-      Firma: Calder Ivosel · Recompensa: 1 moneda de oro y 4 de plata
+      Firma: Calder Ivosel · Recompensa: 1 moneda de oro y 4 de plata · Lleva a: El Barrero de la Era
     - Cosa de poca monta: unos versos
       Lean y callen. «Pisa despacio, lector del tablón: / la luna es gratis, el pan no». Quien sepa algo sabrá dónde encontrarme.
       Firma: Sin firma
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Barrero de la Era
+      A dos horas al oeste.
+      Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos. En el barro de la entrada hay un cencerro. Hasta aquí lleva el anuncio «Un saqueador de corrales».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - El Círculo de la Cabecera
+      A una jornada al suroeste, más allá de los últimos campos.
+      Piedras hincadas, una de ellas caída, con ofrendas en el hueco de la del centro. El templo lo reclama, pero la gente del campo llegó antes. Dicen que la vieja historia del Hilo Afilado empezó aquí.
+      Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+    - La Fuente del Peregrino
+      A dos horas al sudeste, más allá de los últimos campos.
+      Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia.
+      Peligro: seguro. Solo la caminata.
+    - La Aldea del Mojón
+      A una hora al sur, más allá de los últimos campos.
+      Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados.
+      Peligro: precaución. Los suelos están podridos sobre sótanos hondos.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -395,7 +414,7 @@ RUMORES:
 2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 3. Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. La justicia la impone un árbitro severo que ha prohibido el favoritismo, y la gente lo lleva mal. Es obstinado e incorruptible y se ha ganado enemigos. Una facción quiere apartarlo y pagaría bien por librarse de él.
 2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 3. Cada uno espera que el otro cierre antes el hueco. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. El hueco ya es un sendero, y lo usa gente que no debería. Quien lo cierre por ellos oirá de las dos casas que ha elegido bando.
@@ -434,5 +453,8 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Se ruega un favor: la verdad de un cuento: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Con reserva: un encargo discreto: Parte de lo que se averigüe irá derecho al Arado Firme, con un solo fin: que se vuelva a cumplir la vieja ley sobre el ganado extraviado.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Barrero de la Era: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 
 ==========================================================================================

@@ -320,7 +320,7 @@ NOTICE BOARD
       Posted by: Ferrisa Fanmond, guard corporal · Reward: 2 gold and 1 silver · Terms: Two may share it; no quarrels over the split.
     - A raider of yards: read this
       Just so you know. A stoat with no shame comes by night and leaves feathers and tears. Whoever ends it eats at our table besides. Ask at the bench outside the temple.
-      Posted by: Isolf Zildar, physician · Reward: 2 gold and 6 silver · Terms: Proof required before payment.
+      Posted by: Isolf Zildar, physician · Reward: 2 gold and 6 silver · Terms: Proof required before payment. · Leads to: The Claypit of the Lame Man
     - Now hiring: order at the Day of the Apprentices
       A small matter, or so I hope. Cool heads wanted to stand about during the Day of the Apprentices and stop quarrels before the benches fly. Come after work.
       Posted by: Mirana Ebbrake, bootmaker · Reward: 1 gold · Terms: Before the first of the month.
@@ -330,6 +330,33 @@ NOTICE BOARD
     - Help sought: the truth of a tale
       You may laugh, but read to the end. Money for whoever can tell me more than this: "Newcomers say the locals have been polite but cold for a month, and that a family that arrived last spring has been shunned outright". Ask for Sigrun Dredren.
       Posted by: Sigrun Dredren · Reward: 1 gold · Terms: By next market day.
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Claypit of the Lame Man
+      Three hours south-east, over the sands.
+      An old clay pit where strays have gone wild and hunt together. Shepherds count their flocks twice after passing. This is where the notice "A raider of yards: read this" leads.
+      Danger: be wary. Whatever lives there defends its young.
+    - The Sanctuary of Noon
+      A full day west.
+      A walled precinct kept swept, where a lamp is never let go out. The clergy of the town look after it and lead a procession out once a year.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - Old Bertan's Gully
+      Half a day north, over the sands.
+      A dry gully that stinks of old meat; laughter carries from it at night. No bird sings within a bowshot.
+      Danger: be wary. It hunts at dusk; by noon the place is quiet.
+    - The Tower of Saint Nobody
+      Half a day north-east, by the old road.
+      A tower burnt hollow long ago; the stair goes up to nothing and down to a locked hatch. Someone has been digging by the north corner.
+      Danger: be wary. The floors are rotten over deep cellars.
+    - The Well of the Three Sisters
+      Two hours south-west.
+      A boarded well from which somebody calls by name after dark. Carters whistle while they pass.
+      Danger: be wary. It is easy to lose half a day without noticing.
+    - The Cairn of the Dry Palm
+      Half a day east, over the sands.
+      A heap of stones where each passer adds one and leaves a mouthful of water. The temple claims it, and the country folk were there first.
+      Danger: safe. Only the walk.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -407,7 +434,7 @@ RUMOURS:
 2. It is said that a merchant buried his entire fortune under a dune and died before he could mark the place, and the dune has since moved a mile.
 3. A cart of The Black Fist was stopped on the road and found to contain only copied rhymes.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
 1. The family is accused of causing a death, wrongly, since the dead man's heart gave out. His kin spread the claim to get compensation, and the locals half believe it. A fair inquiry would lift the suspicion, if anyone dares to ask.
 2. The fortune is not under any dune but in the merchant's house, in a false partition, and his heirs have not looked because they believe the story. A clever visitor who inspected the house might find it. The heirs would share it with whoever helped.
 3. Rikena Dredren leads The Black Fist with a single aim: to free a debtor who is rotting in the jail. It works by writing its demands on the walls at night. The rhymes name a landlord, and the copyists are children of the quarter who work for a penny. The landlord has been told and wants the copyists named. A kind word to the children would be valued.
@@ -449,5 +476,9 @@ WHO IS BOUGHT:
 
 BEHIND THE NOTICES:
 - Help sought: the truth of a tale: The poster believes a false version of rumour 1 and will act on it unless someone brings the truth.
+
+WHAT IS REALLY OUT THERE:
+- The Tower of Saint Nobody: The locked part was opened from inside not long ago.
+- The Well of the Three Sisters: The dead there guard a child's grave that somebody means to move.
 
 ==========================================================================================

@@ -4441,6 +4441,160 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "faith_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "Isarn's Sanctuary",
+        "es": "El Santuario de Isarn"
+      },
+      "where": {
+        "en": "A full day north, by the old road",
+        "es": "A una jornada al norte, por el camino viejo"
+      },
+      "what": {
+        "en": "A walled precinct kept swept, where a lamp is never let go out.",
+        "es": "Un recinto cercado y siempre barrido donde una lámpara no se deja apagar."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "N",
+      "hours": 7,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Steady Shuttle began here.",
+        "es": "Dicen que la vieja historia de la Lanzadera Firme empezó aquí."
+      }
+    },
+    {
+      "key": "woodcamp",
+      "category": "work",
+      "level": "safe",
+      "name": {
+        "en": "The Clearing by the Willows",
+        "es": "El Claro de los Sauces"
+      },
+      "where": {
+        "en": "Two hours north-west, through the woods",
+        "es": "A dos horas al noroeste, a través del bosque"
+      },
+      "what": {
+        "en": "Sawpits, stacked timber and a cook fire that the woodcutters keep alive. A tally board shows whose turn it is.",
+        "es": "Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Una tabla de muescas dice a quién le toca."
+      },
+      "danger": {
+        "en": "Foremen dislike idle visitors.",
+        "es": "A los capataces no les gustan los mirones."
+      },
+      "direction": "NW",
+      "hours": 2,
+      "tie": "trade",
+      "tie_text": {
+        "en": "This is where the town's trade in wood begins.",
+        "es": "De aquí sale el género con el que comercia el pueblo: madera."
+      }
+    },
+    {
+      "key": "bear_cave",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Cave of Crows",
+        "es": "La Cueva de los Cuervos"
+      },
+      "where": {
+        "en": "Two hours east, through the woods",
+        "es": "A dos horas al este, a través del bosque"
+      },
+      "what": {
+        "en": "A dry cave with claw marks higher than a man on the doorposts of rock. Shepherds count their flocks twice after passing.",
+        "es": "Una cueva seca con zarpazos en la roca más altos que una persona. Los pastores cuentan el rebaño dos veces después de pasar."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "E",
+      "hours": 2,
+      "secret": {
+        "en": "Nothing lives there now: a family keeps the tracks fresh to guard what they hid.",
+        "es": "Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió."
+      }
+    },
+    {
+      "key": "old_field",
+      "category": "battlefield",
+      "level": "wary",
+      "name": {
+        "en": "The Field Outside the Walls",
+        "es": "El Campo de Extramuros"
+      },
+      "where": {
+        "en": "Half a day south, by the old road",
+        "es": "A media jornada al sur, por el camino viejo"
+      },
+      "what": {
+        "en": "Ground where the plough still turns up buckles and arrowheads.",
+        "es": "Un terreno donde el arado todavía saca hebillas y puntas de flecha."
+      },
+      "danger": {
+        "en": "Scavengers dig there and do not like to be seen.",
+        "es": "Allí escarban rapiñadores que no quieren ser vistos."
+      },
+      "direction": "S",
+      "hours": 4
+    },
+    {
+      "key": "hanged_oak",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Oak of Saint Nobody",
+        "es": "La Encina de San Nadie"
+      },
+      "where": {
+        "en": "Two hours north-east",
+        "es": "A dos horas al nordeste"
+      },
+      "what": {
+        "en": "A lone tree with one low limb, worn smooth; dogs will not pass under it. Carters whistle while they pass.",
+        "es": "Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Los carreteros silban al pasar."
+      },
+      "danger": {
+        "en": "People come back shaken and unable to say why.",
+        "es": "La gente vuelve temblando y sin saber explicar por qué."
+      },
+      "direction": "NE",
+      "hours": 2
+    },
+    {
+      "key": "great_tree",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Tree of the Pilgrim",
+        "es": "El Árbol del Peregrino"
+      },
+      "where": {
+        "en": "Three hours south-west, through the woods",
+        "es": "A tres horas al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.",
+        "es": "Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo."
+      },
+      "danger": {
+        "en": "Nothing worse than a turned ankle.",
+        "es": "Nada peor que un tobillo torcido."
+      },
+      "direction": "SW",
+      "hours": 3
+    }
+  ],
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

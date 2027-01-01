@@ -62,7 +62,7 @@ RUMORES:
 2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 3. Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. La justicia la impone un árbitro severo que ha prohibido el favoritismo, y la gente lo lleva mal. Es obstinado e incorruptible y se ha ganado enemigos. Una facción quiere apartarlo y pagaría bien por librarse de él.
 2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 3. Cada uno espera que el otro cierre antes el hueco. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. El hueco ya es un sendero, y lo usa gente que no debería. Quien lo cierre por ellos oirá de las dos casas que ha elegido bando.
@@ -101,3 +101,6 @@ QUIÉN ESTÁ COMPRADO:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Se ruega un favor: la verdad de un cuento: Lee antes la verdad del rumor 3: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Con reserva: un encargo discreto: Parte de lo que se averigüe irá derecho al Arado Firme, con un solo fin: que se vuelva a cumplir la vieja ley sobre el ganado extraviado.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Barrero de la Era: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.

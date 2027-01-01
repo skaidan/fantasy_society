@@ -14,6 +14,8 @@ import hashlib
 from functools import cache
 from random import Random
 
+from .around import MASTER_NOTE as AROUND_NOTE
+from .around import around_master
 from .dice import derived_rng
 from .faction_lore import master_blocks
 from .festivals import HOOKS_NOTE, festivals_master
@@ -261,6 +263,7 @@ def master_section(
     law_secrets: str = "",
     history_secrets: str = "",
     notice_secrets: str = "",
+    around_secrets: str = "",
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
@@ -277,6 +280,7 @@ def master_section(
         law_secrets,
         history_secrets,
         notice_secrets,
+        around_secrets,
     )
     if not hooks and not any(extras):
         return ""
@@ -295,6 +299,8 @@ def master_section(
         notes.append(HISTORY_NOTE[language])
     if notice_secrets:
         notes.append(NOTICE_NOTE[language])
+    if around_secrets:
+        notes.append(AROUND_NOTE[language])
     if world_notes:
         notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
@@ -312,6 +318,8 @@ def master_section(
         body.append(history_secrets)
     if notice_secrets:
         body.append(notice_secrets)
+    if around_secrets:
+        body.append(around_secrets)
     if world_notes:
         body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
@@ -344,6 +352,7 @@ def master_for(settlement: Settlement, language: Language) -> str:
         laws_master(settlement, language),
         history_master(settlement, language),
         notices_master(settlement, language),
+        around_master(settlement, language),
     )
 
 

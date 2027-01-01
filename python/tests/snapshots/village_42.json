@@ -1672,6 +1672,113 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet of the White Hand",
+        "es": "La Aldea de la Mano Blanca"
+      },
+      "where": {
+        "en": "Three hours south-east, by the old road",
+        "es": "A tres horas al sudeste, por el camino viejo"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Nettles stand where the floor was.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Las ortigas ocupan lo que fue el suelo."
+      },
+      "danger": {
+        "en": "Squatters take badly to visitors.",
+        "es": "Quien se ha instalado allí no recibe bien las visitas."
+      },
+      "direction": "SE",
+      "hours": 3,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Proud Spindle began here.",
+        "es": "Dicen que la vieja historia del Huso Orgulloso empezó aquí."
+      },
+      "secret": {
+        "en": "The locked part was opened from inside not long ago.",
+        "es": "La parte cerrada se abrió desde dentro no hace mucho."
+      }
+    },
+    {
+      "key": "boar_wallow",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Wallow of the Night Watch",
+        "es": "El Revolcadero de la Ronda"
+      },
+      "where": {
+        "en": "Two hours north, through the woods",
+        "es": "A dos horas al norte, a través del bosque"
+      },
+      "what": {
+        "en": "A churned hollow of mud and broken saplings; the big boar that made it does not like company.",
+        "es": "Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "N",
+      "hours": 2,
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "wolf_den",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Den of the Black Firs",
+        "es": "La Guarida de los Abetos Negros"
+      },
+      "where": {
+        "en": "Two hours south-west, through the woods",
+        "es": "A dos horas al suroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.",
+        "es": "Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría."
+      },
+      "danger": {
+        "en": "It runs from a crowd and not from one person.",
+        "es": "Huye de un grupo, no de una persona sola."
+      },
+      "direction": "SW",
+      "hours": 2
+    },
+    {
+      "key": "poachers_hut",
+      "category": "hideout",
+      "level": "safe",
+      "name": {
+        "en": "The Hut Without a Name",
+        "es": "La Cabaña sin Nombre"
+      },
+      "where": {
+        "en": "Two hours north-west, through the woods",
+        "es": "A dos horas al noroeste, a través del bosque"
+      },
+      "what": {
+        "en": "A turf-roofed hut with snares drying by the door and no questions asked. A thread tied across the path tells whether someone came.",
+        "es": "Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas. Un hilo tendido en el sendero avisa de si ha pasado alguien."
+      },
+      "danger": {
+        "en": "Friendly enough to those who saw nothing.",
+        "es": "Amables con quien no ha visto nada."
+      },
+      "direction": "NW",
+      "hours": 2
+    }
+  ],
   "details": {
     "adversities": [
       "Incursion - External attack (Moderate)"

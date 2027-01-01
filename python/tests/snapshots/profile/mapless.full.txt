@@ -328,7 +328,7 @@ NOTICE BOARD
     - Where: On the wall of the guardhouse
     - Hunters take note: what lurks in the water
       The council has resolved as follows. Nets torn, a dog gone, and a shark seen near the end of the breakwater. Boat provided. False claims will be punished.
-      Posted by: Ilvarra Silmont, reeve · Reward: 18 gold and 5 silver
+      Posted by: Ilvarra Silmont, reeve · Reward: 18 gold and 5 silver · Leads to: The Pool of the Gulls
     - A go-between: read this
       Hands are wanted by the Bare Cupboard Order. A talk with people from Bervinham has stalled. Someone neither side knows is wanted to carry offers. Members are not to apply.
       Posted by: The Bare Cupboard Order · Reward: 9 silver · Terms: Before it is too late.
@@ -341,6 +341,29 @@ NOTICE BOARD
     - By the way: a wondrous tonic
       Written in a careful, disguised hand. Learn to sleep soundly in three lessons. The first is free and very dull. Answer under this same nail.
       Posted by: Unsigned
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Pool of the Gulls
+      Two hours north-west, past the last fields.
+      Fresh tracks and dragged fleeces show that a shark has been lying up here. This is where the notice "Hunters take note: what lurks in the water" leads.
+      Danger: be wary. It runs from a crowd and not from one person.
+    - The Field of the Black Tide
+      An hour south-west.
+      Ground where the plough still turns up buckles and arrowheads. The grass grows thicker in long straight lines. It is the ground of the fighting that the town still tells of (12 years ago).
+      Danger: be wary. Rusted points lie just under the turf.
+    - The Spring of Bitter Salt
+      Half a day north-east, past the last fields.
+      A clear spring with ribbons tied above it by people asking for children or rain. The temple claims it, and the country folk were there first.
+      Danger: safe. None, so long as nothing is taken.
+    - The Fishery of the Seven
+      Half a day west, along the shore.
+      Stakes, weirs and drying racks, with a shed where the gear is kept.
+      Danger: safe. Foremen dislike idle visitors.
+    - The Kiln at the Boundary Stone
+      Three hours north, past the last fields.
+      A cold kiln big enough to sleep in, with ash that is not quite old.
+      Danger: safe. Safe by day; watch where you put your feet.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -418,7 +441,7 @@ RUMOURS:
 2. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.
 3. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
 1. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.
 2. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.
 3. The rearranging was Brenna Ilmarek's and Ulmero Edelkell's work, and it has annoyed others who lost their seats. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. The annoyed would be glad of a reason to make the seating public.
@@ -462,5 +485,8 @@ WHO IS BOUGHT:
 BEHIND THE NOTICES:
 - Hunters take note: what lurks in the water: Somebody feeds it, to keep strangers away from what is buried there.
 - Attend: a story going round: Whoever answers about rumour 1 is followed afterwards to see who else they talk to.
+
+WHAT IS REALLY OUT THERE:
+- The Pool of the Gulls: The beast is real, but the last two it is blamed for were killed by a person.
 
 ==========================================================================================

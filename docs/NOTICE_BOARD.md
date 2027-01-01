@@ -84,3 +84,8 @@ with no route to a neighbour posts no escort.
 
 The section is in the text report, HTML (as small cards), Markdown, Obsidian, Foundry and the pages
 of a world. The JSON field is `notices` (see [JSON_SCHEMA.md](JSON_SCHEMA.md)).
+
+## Where they lead
+
+The beast of a bounty and some things to be looked into have their place among those around the
+town (see [AROUND.md](AROUND.md)): the notice says "Leads to" with the name of the place.

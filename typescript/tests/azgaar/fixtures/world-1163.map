@@ -33,9 +33,9 @@
 []
 
 
-[]
+[{"i":0,"type":"ruins","x":24,"y":5,"cell":6,"name":"Old Hall","note":"<p>A <b>hall</b> with no roof. Nobody sleeps there.</p><script>x()</script>"},{"i":1,"type":"volcanoes","x":14,"y":1,"cell":5,"name":"Mount Smoke","note":"An active volcano."},{"i":2,"type":"dungeons","x":60,"y":5,"cell":7,"name":"Far Deep"},{"i":3,"type":"inns","x":14,"y":5,"cell":0,"name":"The Home Inn"},{"i":4,"type":"party","x":16,"y":5,"cell":8,"name":"The Party"},{"i":5,"type":"mines","x":16,"y":7,"cell":9,"name":"  "},{"i":6,"type":"sacred-forests","x":14,"y":15,"cell":4,"name":"Green Wood"}]
 {}
-[]
+[{"i":0,"group":"roads","points":[[24,5,6],[30,5,7]]}]
 
 
 

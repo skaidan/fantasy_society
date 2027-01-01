@@ -645,6 +645,8 @@ class Notice:
     tie: str = ""
     truth: LocalizedText = field(default_factory=LocalizedText)
     seal: LocalizedText = field(default_factory=LocalizedText)
+    # the name of the place around the town that it leads to, when it does (see ``around``)
+    place: LocalizedText = field(default_factory=LocalizedText)
 
 
 @dataclass
@@ -655,6 +657,32 @@ class NoticeBoard:
     written: bool
     where: LocalizedText
     items: list[Notice]
+
+
+@dataclass
+class AroundPlace:
+    """A place within a day's travel (see ``around``): ``key`` is its kind, or the type of a marker
+    of the map (``marker``); ``level`` is safe, wary or deadly; ``hours`` of walking for an
+    invented place, ``distance`` and ``unit`` for one of the map; ``note`` is the first sentence
+    of the marker's note (the author's text) and ``secret`` is for the game master. ``tie`` says
+    what of the lore it belongs to (notice, legend, history, faith or trade)."""
+
+    key: str
+    category: str
+    level: str
+    name: LocalizedText
+    where: LocalizedText
+    what: LocalizedText
+    danger: LocalizedText
+    direction: str
+    hours: int = 0
+    distance: float = 0
+    unit: str = ""
+    marker: bool = False
+    tie: str = ""
+    tie_text: LocalizedText = field(default_factory=LocalizedText)
+    note: str = ""
+    secret: LocalizedText = field(default_factory=LocalizedText)
 
 
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
@@ -743,6 +771,8 @@ class Settlement:
 
     # The notice board: jobs, bounties and requests
     notices: NoticeBoard | None = None
+    # The dangers and places within a day's travel
+    around: list[AroundPlace] = field(default_factory=list)
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

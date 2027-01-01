@@ -468,10 +468,33 @@ tags: [settlement, villa]
   - Posted by: Unsigned
 - Hunters take note: what lurks in the water
   - To anyone on this street or the next. Nets torn, a dog gone, and a bull seal seen near the old landing stage. Boat provided. Thank you, truly.
-  - Posted by: Belorra Urdmoor, advocate · Reward: 24 gold
+  - Posted by: Belorra Urdmoor, advocate · Reward: 24 gold · Leads to: The Cove of the Black Tide
 - Who can help? A go-between
   - On behalf of the Carters of the Long Haul: Tactful person sought to deliver a gift to Nyrbay and report how it is received. Discretion is valued.
   - Posted by: The Carters of the Long Haul · Reward: 2 gold and 5 silver
+
+## AROUND THE TOWN
+
+- The Cove of the Black Tide
+  - Two hours west, along the shore.
+  - Fresh tracks and dragged fleeces show that a bull seal has been lying up here. This is where the notice "Hunters take note: what lurks in the water" leads.
+  - Danger: deadly. Those who went to finish it came back fewer.
+- The Vault of the Lost Anchor
+  - An hour east, along the shore.
+  - Carved arches that the water covers and uncovers with the season. They say the old story of the Dusty Horseshoe began here.
+  - Danger: be wary. A wall comes down every winter, and not always an empty corner.
+- The Reef of the Crooked Stick
+  - Half a day north-east, along the shore.
+  - A reef that shows only at low water, with more masts around it than it has any right to.
+  - Danger: deadly. It has killed grown people, and more than once.
+- The Well of Noon
+  - Three hours south-east.
+  - A boarded well from which somebody calls by name after dark.
+  - Danger: be wary. It is easy to lose half a day without noticing.
+- The Oak Outside the Walls
+  - Half a day north.
+  - A lone tree with one low limb, worn smooth; dogs will not pass under it.
+  - Danger: be wary. Those who sleep there dream the same dream for a week.
 
 ## NARRATIVE (LORE)
 
@@ -590,7 +613,7 @@ RUMOURS:\
 2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
 3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 
 1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
 2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
@@ -650,6 +673,11 @@ BEHIND THE NOTICES:
 
 - In confidence: an awkward whisper: Read the truth of rumour 2 first: the poster has a stake in it and will buy silence as readily as news.
 - Wanted: a few days' work: Whoever does this helps the True Copyists to stop the priests from selling pardons that the old teaching forbids, and will be remembered by the other side.
+
+WHAT IS REALLY OUT THERE:
+
+- The Well of Noon: Bad air from the ground makes people see what they fear.
+- The Oak Outside the Walls: The dead there guard a child's grave that somebody means to move.
 
 # Underhill (español)
 
@@ -1111,10 +1139,33 @@ BEHIND THE NOTICES:
   - Firma: Sin firma
 - Aviso a cazadores: lo que acecha en el agua
   - A cualquiera de esta calle o de la de al lado. Redes rotas, un perro desaparecido y un lobo marino a la vista cerca del viejo atracadero. Se presta la barca. Gracias de verdad.
-  - Firma: Belorra Urdmoor, abogada · Recompensa: 24 monedas de oro
+  - Firma: Belorra Urdmoor, abogada · Recompensa: 24 monedas de oro · Lleva a: La Cala de la Marea Negra
 - ¿Quién puede ayudar? Un intermediario
   - De parte de los Carreteros del Largo Acarreo: Se busca persona con tacto que entregue un regalo en Nyrbay y cuente cómo lo reciben. Se valora la discreción.
   - Firma: Los Carreteros del Largo Acarreo · Recompensa: 2 monedas de oro y 5 de plata
+
+## ALREDEDORES
+
+- La Cala de la Marea Negra
+  - A dos horas al oeste, por la orilla del mar.
+  - Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un lobo marino. Hasta aquí lleva el anuncio «Aviso a cazadores: lo que acecha en el agua».
+  - Peligro: mortal. Los que fueron a acabar con ello volvieron menos.
+- La Bóveda del Ancla Perdida
+  - A una hora al este, por la orilla del mar.
+  - Arcos labrados que el agua tapa y destapa según la estación. Dicen que la vieja historia de la Herradura Polvorienta empezó aquí.
+  - Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
+- El Arrecife del Palo Torcido
+  - A media jornada al nordeste, por la orilla del mar.
+  - Un arrecife que solo asoma con la bajamar, con más mástiles alrededor de los que debería.
+  - Peligro: mortal. Ha matado a gente adulta, y más de una vez.
+- El Pozo del Mediodía
+  - A tres horas al sudeste.
+  - Un pozo tapado con tablas desde el que alguien llama por el nombre cuando anochece.
+  - Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+- La Encina de Extramuros
+  - A media jornada al norte.
+  - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo.
+  - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
 ## RELATO (LORE)
 
@@ -1233,7 +1284,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -1293,3 +1344,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Con reserva: un cuchicheo incómodo: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Se necesita: unos días de trabajo: Quien lo haga ayuda a los Copistas Verdaderos a impedir que los sacerdotes vendan perdones que la vieja enseñanza prohíbe, y el bando contrario no lo olvidará.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Pozo del Mediodía: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
+- La Encina de Extramuros: Los muertos guardan la tumba de una criatura que alguien pretende trasladar.

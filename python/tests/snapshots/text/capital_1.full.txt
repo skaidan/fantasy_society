@@ -588,7 +588,7 @@ NOTICE BOARD
       Posted by: Yorric Falgard, scion of an old house
     - REWARD: what lurks in the water
       Posted on market day. Nets torn, a dog gone, and a shark seen near the last mooring post. Boat provided. Enquiries at the second floor over the chandler's.
-      Posted by: Osvel Talgarn, archdeacon · Reward: 27 gold
+      Posted by: Osvel Talgarn, archdeacon · Reward: 27 gold · Leads to: The Reef of the Lost Anchor
     - Wanted: a discreet errand
       Those who wish to be remembered well by the House of Many Tongues should read on. Wanted for a short while: somebody who can read a map and forget it afterwards. Members are not to apply.
       Posted by: The House of Many Tongues · Reward: 1 gold and 4 silver
@@ -598,6 +598,37 @@ NOTICE BOARD
     - Porters on the quay: read this
       Hands are wanted by the Silver Bell. A ship must be emptied between two tides. Every back counts. Discretion is valued.
       Posted by: The Silver Bell · Reward: 1 gold
+
+AROUND THE TOWN
+------------------------------------------------------------------------------------------
+    - The Reef of the Lost Anchor
+      An hour north-west.
+      Fresh tracks and dragged fleeces show that a shark has been lying up here. This is where the notice "REWARD: what lurks in the water" leads.
+      Danger: deadly. It has killed grown people, and more than once.
+    - The Earthworks of the White Hand
+      Half a day south, by the old road.
+      Grassed banks and ditches facing the town, left by someone who waited outside it. It is the ground of the fighting that the town still tells of (43 years ago).
+      Danger: safe. Nothing but twisted ankles in old ditches.
+    - The Lodge of the Lame Man
+      An hour south-west.
+      A veteran keeps bees here and a sharpened pike behind the door.
+      Danger: safe. The dog barks more than it bites.
+    - Nerval's Oratory
+      Half a day west, along the shore.
+      A little house of prayer on the headland, hung with models of boats that came home.
+      Danger: safe. Only the walk.
+    - The Cove of the Three Sisters
+      Two hours east, along the shore.
+      A shingle cove scattered with split shells the size of shields; something very broad moves under the weed. No bird sings within a bowshot.
+      Danger: deadly. Those who went to finish it came back fewer.
+    - The Sanctuary of the Black Tide
+      Half a day north, by the old road.
+      A walled precinct kept swept, where a lamp is never let go out.
+      Danger: safe. Pilgrims are left alone there by old custom.
+    - The Strand of the Seven
+      Two hours north-east, along the shore.
+      A short way across the sand that the sea shuts twice a day.
+      Danger: be wary. Carts are lost there every year.
 
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
@@ -734,7 +765,7 @@ RUMOURS:
 4. The Patient Oak has taken in a ward of unknown parents, and everybody has a theory.
 5. The banquets of The Old Plume have grown longer, and the guests leave quieter.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 1. A tame ferret trained by an apprentice runs messages to a nearby house, and the apprentice is in love with someone there. The ferret is quick and well behaved. The messages would embarrass several people. A friendly word could save the apprentice from scandal.
 2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 3. He is mute from a wound and is a loyal servant looking for the child of his late master, who was sent to be fostered here secretly. The child is now grown and does not know. The servant carries a legacy and a warning that a relative wants the child dead.
@@ -807,5 +838,8 @@ BEHIND THE NOTICES:
 - A favour asked: a death that was called an accident: The poster will deny everything if the watch asks.
 - Wanted: a discreet errand: The money comes from the House of Many Tongues. The aim is to keep the old feast days even when they fall on a working day, and whoever takes the work will not be told.
 - Attend: a certain rumour: Read the truth of rumour 5 first: the poster has a stake in it and will buy silence as readily as news.
+
+WHAT IS REALLY OUT THERE:
+- The Cove of the Three Sisters: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
 
 ==========================================================================================

@@ -4,6 +4,7 @@
 
 Added:
 
+- The `world` block of a burg gains `around`: at most 10 markers and Chronicle battles within a day's travel (48 km), nearest first, with type, name, the first sentence of the note, direction, distance, unit and route; new `aroundOf` and `aroundSpots` (`azgaar/around.ts`), `WorldMarker.x`/`y` and `WorldEvent.parent` (#116)
 - The `world` block of a burg gains `calendar` (the current year and the era of the map) and `history` (at most 12 events of the Chronicle that touch the burg: the wars, alliances and vassalages of its state, the battles near it, the acts and other events that name its state or cell). `World.events` now holds every event with a type and a start year, with its end, place and states, and `WorldSettings.calendar` is new (#113)
 - `World.notices`: the warnings of `readWorld` as data, one `WorldNotice` (`{ code, params, text }`) for each entry of `World.warnings`, in the same order, so a caller can say them in its own words; the codes are `version` (`version`, `tested`), `mapNoCells`, `minimalNoCells`, `approximateCells`, `noGridPoints` and `burgsLeftOut` (`limit`, `skipped`). `warnings` and what `fantasy-city world` prints do not change (#110).
 - `mapSvgOf`: the SVG drawing a `.map` holds, as text (untrusted: show it only as an image) (#108).

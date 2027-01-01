@@ -2274,6 +2274,10 @@
         "reward_text": {
           "en": "1 gold and 4 silver",
           "es": "1 moneda de oro y 4 de plata"
+        },
+        "place": {
+          "en": "The Claypit Beyond the Threshing Floor",
+          "es": "El Barrero de la Era"
         }
       },
       {
@@ -2296,6 +2300,114 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "dog_quarry",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Claypit Beyond the Threshing Floor",
+        "es": "El Barrero de la Era"
+      },
+      "where": {
+        "en": "Two hours west",
+        "es": "A dos horas al oeste"
+      },
+      "what": {
+        "en": "An old clay pit where strays have gone wild and hunt together. A goat bell lies in the mud at the entrance.",
+        "es": "Un viejo pozo de arcilla donde los perros abandonados se han asilvestrado y cazan juntos. En el barro de la entrada hay un cencerro."
+      },
+      "danger": {
+        "en": "Whatever lives there defends its young.",
+        "es": "Lo que vive allí defiende a sus crías."
+      },
+      "direction": "W",
+      "hours": 2,
+      "tie": "notice",
+      "tie_text": {
+        "en": "This is where the notice \"A raider of yards\" leads.",
+        "es": "Hasta aquí lleva el anuncio «Un saqueador de corrales»."
+      },
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "stone_ring",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Ring at the Valley Head",
+        "es": "El Círculo de la Cabecera"
+      },
+      "where": {
+        "en": "A full day south-west, past the last fields",
+        "es": "A una jornada al suroeste, más allá de los últimos campos"
+      },
+      "what": {
+        "en": "Standing stones, one fallen, with offerings left in the hollow of the middle one. The temple claims it, and the country folk were there first.",
+        "es": "Piedras hincadas, una de ellas caída, con ofrendas en el hueco de la del centro. El templo lo reclama, pero la gente del campo llegó antes."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "SW",
+      "hours": 7,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Sharp Thread began here.",
+        "es": "Dicen que la vieja historia del Hilo Afilado empezó aquí."
+      }
+    },
+    {
+      "key": "spring_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Spring of the Pilgrim",
+        "es": "La Fuente del Peregrino"
+      },
+      "where": {
+        "en": "Two hours south-east, past the last fields",
+        "es": "A dos horas al sudeste, más allá de los últimos campos"
+      },
+      "what": {
+        "en": "A clear spring with ribbons tied above it by people asking for children or rain.",
+        "es": "Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia."
+      },
+      "danger": {
+        "en": "Only the walk.",
+        "es": "Solo la caminata."
+      },
+      "direction": "SE",
+      "hours": 2
+    },
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet at the Boundary Stone",
+        "es": "La Aldea del Mojón"
+      },
+      "where": {
+        "en": "An hour south, past the last fields",
+        "es": "A una hora al sur, más allá de los últimos campos"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Stone robbers have taken the good blocks and left the carved ones.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados."
+      },
+      "danger": {
+        "en": "The floors are rotten over deep cellars.",
+        "es": "Los suelos están podridos sobre sótanos hondos."
+      },
+      "direction": "S",
+      "hours": 1
+    }
+  ],
   "details": {
     "adversities": [],
     "adversities_count": 0

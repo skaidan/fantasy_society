@@ -1649,6 +1649,164 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of Crows",
+        "es": "La Ermita de los Cuervos"
+      },
+      "where": {
+        "en": "Two hours north-east",
+        "es": "A dos horas al nordeste"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill. The temple claims it, and the country folk were there first.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El templo lo reclama, pero la gente del campo llegó antes."
+      },
+      "danger": {
+        "en": "Only the walk.",
+        "es": "Solo la caminata."
+      },
+      "direction": "NE",
+      "hours": 2,
+      "tie": "faith",
+      "tie_text": {
+        "en": "The clergy of the town look after it and lead a procession out once a year.",
+        "es": "Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año."
+      }
+    },
+    {
+      "key": "old_hall",
+      "category": "ruin",
+      "level": "safe",
+      "name": {
+        "en": "The Hall of the Crooked Stick",
+        "es": "La Casona del Palo Torcido"
+      },
+      "where": {
+        "en": "Three hours east",
+        "es": "A tres horas al este"
+      },
+      "what": {
+        "en": "The walls of a great house with no roof, where shepherds keep their lambs.",
+        "es": "Los muros de una casa grande sin tejado donde los pastores guardan corderos."
+      },
+      "danger": {
+        "en": "Safe by day; watch where you put your feet.",
+        "es": "Seguro de día; cuidado con dónde se pisa."
+      },
+      "direction": "E",
+      "hours": 3,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the place called Altar of the Gentle Hand began here.",
+        "es": "Dicen que la vieja historia del lugar que llaman Altar de la Mano Suave empezó aquí."
+      }
+    },
+    {
+      "key": "bear_cave",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Cave of the Two Keys",
+        "es": "La Cueva de las Dos Llaves"
+      },
+      "where": {
+        "en": "Half a day south-east, through the woods",
+        "es": "A media jornada al sudeste, a través del bosque"
+      },
+      "what": {
+        "en": "A dry cave with claw marks higher than a man on the doorposts of rock.",
+        "es": "Una cueva seca con zarpazos en la roca más altos que una persona."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "SE",
+      "hours": 4,
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "fog_hollow",
+      "category": "haunted",
+      "level": "wary",
+      "name": {
+        "en": "The Hollow of Saint Nobody",
+        "es": "La Hondonada de San Nadie"
+      },
+      "where": {
+        "en": "Two hours west, through the woods",
+        "es": "A dos horas al oeste, a través del bosque"
+      },
+      "what": {
+        "en": "A dip where the mist stays past noon and sounds come from the wrong side.",
+        "es": "Una vaguada donde la niebla aguanta hasta pasado el mediodía y los ruidos llegan por el lado que no es."
+      },
+      "danger": {
+        "en": "People come back shaken and unable to say why.",
+        "es": "La gente vuelve temblando y sin saber explicar por qué."
+      },
+      "direction": "W",
+      "hours": 2,
+      "secret": {
+        "en": "It is a true ghost, and it asks only for one name to be said aloud.",
+        "es": "Es un fantasma de verdad y solo pide que se diga un nombre en voz alta."
+      }
+    },
+    {
+      "key": "great_tree",
+      "category": "nature",
+      "level": "safe",
+      "name": {
+        "en": "The Burnt Tree",
+        "es": "El Árbol Quemado"
+      },
+      "where": {
+        "en": "An hour south, through the woods",
+        "es": "A una hora al sur, a través del bosque"
+      },
+      "what": {
+        "en": "A tree so wide that the whole of a wedding party has sheltered under it.",
+        "es": "Un árbol tan ancho que una boda entera se ha refugiado debajo."
+      },
+      "danger": {
+        "en": "Nothing worse than a turned ankle.",
+        "es": "Nada peor que un tobillo torcido."
+      },
+      "direction": "S",
+      "hours": 1
+    },
+    {
+      "key": "spring_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Spring of the Charcoal Burners",
+        "es": "La Fuente de los Carboneros"
+      },
+      "where": {
+        "en": "Half a day south-west, past the last fields",
+        "es": "A media jornada al suroeste, más allá de los últimos campos"
+      },
+      "what": {
+        "en": "A clear spring with ribbons tied above it by people asking for children or rain. On the last day of the month the path is swept.",
+        "es": "Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. El último día del mes alguien barre el sendero."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "SW",
+      "hours": 5
+    }
+  ],
   "details": {
     "adversities": [
       "Plague - Disease outbreak (Minor)",

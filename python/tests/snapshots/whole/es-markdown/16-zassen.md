@@ -450,6 +450,33 @@ tags: [settlement, villa]
   - El consejo ha acordado lo siguiente. Benric Kolvane no ha comparecido por una acusación (la piratería o provocar naufragios). Se pagará a quien lo entregue sin daño. Firmado y sellado.
   - Firma: Orsela Bolverin, magnate · Recompensa: 7 torres · Condiciones: Sin prisa, pero no para el año que viene.
 
+## ALREDEDORES
+
+- La Ermita de las Dos Llaves
+  - A dos horas al suroeste, a través del bosque.
+  - Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El último día del mes alguien barre el sendero. Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.
+  - Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+- El Hondón de la Mano Blanca
+  - A tres horas al norte, a través del bosque.
+  - Se oye una campana bajo el agua antes del mal tiempo. Dicen que la vieja historia del Huso Paciente empezó aquí.
+  - Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
+- La Guarida de la Marea Negra
+  - A media jornada al oeste, a través del bosque.
+  - Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría.
+  - Peligro: precaución. Huye de un grupo, no de una persona sola.
+- El Horno del Mojón
+  - A media jornada al sur, a través del bosque.
+  - Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja. Alguien ha estado cavando en la esquina norte.
+  - Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
+- La Cabaña de las Tres Hermanas
+  - A dos horas al nordeste, a través del bosque.
+  - Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas. Un hilo tendido en el sendero avisa de si ha pasado alguien.
+  - Peligro: seguro. Amables con quien no ha visto nada.
+- La Cascada de los Abetos Negros
+  - A media jornada al sudeste, a través del bosque.
+  - Un salto de agua que ahoga las voces, con una repisa seca detrás. Se saben el camino los enamorados y los que no pagan tributo.
+  - Peligro: seguro. Nada peor que un tobillo torcido.
+
 ## RELATO (LORE)
 
 Villa: Zassen
@@ -536,7 +563,7 @@ RUMORES:\
 2\. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\
 3\. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.\
 2\. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.\
@@ -585,6 +612,11 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Se pide ayuda: una cara nueva: Quien lo haga ayuda a la Despensa Firme a que se honre al santo de la casa en su día, y el bando contrario no lo olvidará.
 - Para quien quiera: un día de rogativas: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
 - Unas palabras sobre Benric Kolvane: La persona buscada sabe algo de alguien poderoso, a quien le convendría más muerta.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Hondón de la Mano Blanca: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
+- La Guarida de la Marea Negra: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 
 ## Poblaciones cercanas de este mundo
 

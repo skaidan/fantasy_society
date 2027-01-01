@@ -640,7 +640,7 @@ TABLÓN DE ANUNCIOS
       Firma: Anessa Melmarch
     - Precio por una guarida que limpiar
       Pregonado en las cuatro esquinas y aquí escrito. Un oso viejo tiene su guarida más allá del haya hueca y dos caminantes no han vuelto. Solo cazadores de verdad. Las reclamaciones falsas se castigarán.
-      Firma: Rolan Julberg, gestor de la cooperativa · Recompensa: 63 torres · Condiciones: Pregunten antes de que cierren las puertas.
+      Firma: Rolan Julberg, gestor de la cooperativa · Recompensa: 63 torres · Condiciones: Pregunten antes de que cierren las puertas. · Lleva a: El Barrero de Isarn
     - Empieza pronto: alguien que nade bien
       Puesto en día de mercado. Un bastón con puño de hueso cayó al agua cerca del callejón de los curtidores. Se busca quien bucee antes de que se lo trague el fango. Razón en el banco de la entrada del templo.
       Firma: Tavric Roslane · Recompensa: 1 torre y 6 puentes
@@ -656,6 +656,33 @@ TABLÓN DE ANUNCIOS
     - Se pide ayuda: una hija que no ha vuelto
       Pueden reírse, pero lean hasta el final. ¿Alguien ha visto a una hija de esta casa? Falta hace nueve noches y se reconoce por una quemadura en el dorso de la mano. Soy Nardin Branmarch; ya saben dónde encontrarme.
       Firma: Nardin Branmarch · Recompensa: 3 torres y 1 puente · Condiciones: Antes de que sea tarde.
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - El Barrero de Isarn
+      A una jornada al norte, por el camino viejo.
+      Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando un oso viejo. Hasta aquí lleva el anuncio «Precio por una guarida que limpiar».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - La Cascada de las Gaviotas
+      A media jornada al nordeste, siguiendo el río.
+      Un salto de agua que ahoga las voces, con una repisa seca detrás. Se saben el camino los enamorados y los que no pagan tributo. Dicen que la vieja historia de la Lanzadera Firme empezó aquí.
+      Peligro: seguro. Tranquilo; de esos sitios donde se cierran tratos.
+    - La Casilla de los Cuervos
+      A tres horas al oeste, a través del bosque.
+      Una casa baja llena de manojos de raíces cuya dueña cambia remedios por harina.
+      Peligro: seguro. El perro ladra más que muerde.
+    - El Campo de Extramuros
+      A media jornada al sur, por el camino viejo.
+      Un terreno donde el arado todavía saca hebillas y puntas de flecha.
+      Peligro: precaución. Allí escarban rapiñadores que no quieren ser vistos.
+    - La Encina de San Nadie
+      A dos horas al este.
+      Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Los carreteros silban al pasar.
+      Peligro: precaución. La gente vuelve temblando y sin saber explicar por qué.
+    - El Árbol del Peregrino
+      A tres horas al suroeste, a través del bosque.
+      Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
+      Peligro: seguro. Nada peor que un tobillo torcido.
 
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
@@ -798,7 +825,7 @@ RUMORES:
 4. Rolan Julberg ha dejado de sentarse junto a un viejo aliado en la mesa del consejo.
 5. Lurina Fanmond ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Lavrissa Talkell.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.
 2. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.
 3. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
@@ -874,5 +901,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 - Un perro perdido: léase: Es justo lo que parece, y quien lo escribe habla durante horas de cualquier otra cosa del lugar.
 - ¿Quién se anima? Mozos de carga en el muelle: El trabajo es una tapadera: lo que se quiere son dos forasteros a quienes echar la culpa.
 - Urgente: una tarea poco corriente: El dinero sale de la Pobre Parroquia del Pavimento. Lo que se busca es asegurar un trozo de tierra donde cultivar habas y coles, y a quien acepte no se lo dirán.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- El Barrero de Isarn: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
 
 ==========================================================================================

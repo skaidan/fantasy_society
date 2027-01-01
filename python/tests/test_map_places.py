@@ -211,7 +211,16 @@ def test_the_counts_do_not_change_the_rest_of_the_settlement():
                     place.pop("building", None)
                     place.pop("plan", None)
             for key in a:
-                if key in ("lore", "society", "hooks", "prices", "food", "laws", "notices"):
+                if key in (
+                    "lore",
+                    "society",
+                    "hooks",
+                    "prices",
+                    "food",
+                    "laws",
+                    "notices",
+                    "around",
+                ):
                     continue  # the homes of the keepers can follow their places; the text tells it
                 assert a[key] == b[key], (name, stype, key)
 

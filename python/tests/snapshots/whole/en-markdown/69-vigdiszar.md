@@ -428,6 +428,29 @@ tags: [settlement, villa]
   - Terms clear, no haggling. Armed people wait by the alley of the tanners and take what passes. A purse for each one stopped. Payment on completion. Posted with the leave of the temple.
   - Posted by: Kalvira Yarrin, tracker · Reward: 82 lamps · Terms: Before more harm is done.
 
+## AROUND THE TOWN
+
+- The Shrine of the Charcoal Burners
+  - Half a day south-west, through the woods.
+  - A niche with a worn figure, fresh flowers and a cup that travellers fill. A coin left here is never taken by anyone local. It is held sacred to Flavia, The Pure, and the faithful of the town walk out to it on feast days.
+  - Danger: safe. None, so long as nothing is taken.
+- The Cave of the Last Candle
+  - Two hours north-west, through the woods.
+  - A dry cave with claw marks higher than a man on the doorposts of rock. No bird sings within a bowshot.
+  - Danger: be wary. Whatever lives there defends its young.
+- The Clearing of the Hollow Beech
+  - Half a day east, through the woods.
+  - Sawpits, stacked timber and a cook fire that the woodcutters keep alive. On rest days it is left to the dogs.
+  - Danger: safe. The usual knocks of honest work.
+- The Barrow of the Three Sisters
+  - Two hours north, through the woods.
+  - A long green mound with a stone door half sunk in the turf. Stone robbers have taken the good blocks and left the carved ones.
+  - Danger: be wary. A wall comes down every winter, and not always an empty corner.
+- The Wallow of Small Mercies
+  - Half a day south-east, through the woods.
+  - A churned hollow of mud and broken saplings; the big boar that made it does not like company. Shepherds count their flocks twice after passing.
+  - Danger: be wary. It hunts at dusk; by noon the place is quiet.
+
 ## NARRATIVE (LORE)
 
 Villa: Vigdiszar
@@ -508,7 +531,7 @@ RUMOURS:\
 2\. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\
 3\. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
 
 1\. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.\
 2\. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.\
@@ -566,6 +589,11 @@ BEHIND THE NOTICES:
 - In confidence: an unusual task: Whoever does this helps the False Bottom to bribe a customs officer who has begun to count too carefully, and will be remembered by the other side.
 - A request: the truth of a tale: The money for rumour 2 comes from the side with most to hide; it wants to know who else is asking.
 - Bounty posted: robbers on the road: The reward will be paid to the first and disputed by the second, who has friends.
+
+WHAT IS REALLY OUT THERE:
+
+- The Cave of the Last Candle: Under the bedding of bones lies a courier's satchel, still sealed.
+- The Barrow of the Three Sisters: A stair behind the fallen chimney goes much deeper than the building ever stood high.
 
 ## Nearby towns in this world
 

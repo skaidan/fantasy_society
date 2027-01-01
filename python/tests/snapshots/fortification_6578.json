@@ -2249,6 +2249,114 @@
       }
     ]
   },
+  "around": [
+    {
+      "key": "way_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Shrine of the Ninth Milestone",
+        "es": "La Ermita de la Novena Piedra"
+      },
+      "where": {
+        "en": "An hour south",
+        "es": "A una hora al sur"
+      },
+      "what": {
+        "en": "A niche with a worn figure, fresh flowers and a cup that travellers fill. On the last day of the month the path is swept.",
+        "es": "Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. El último día del mes alguien barre el sendero."
+      },
+      "danger": {
+        "en": "None, so long as nothing is taken.",
+        "es": "Ninguno, mientras no se coja nada."
+      },
+      "direction": "S",
+      "hours": 1,
+      "tie": "legend",
+      "tie_text": {
+        "en": "They say the old story of the Red Crucible began here.",
+        "es": "Dicen que la vieja historia del Crisol Rojo empezó aquí."
+      }
+    },
+    {
+      "key": "faith_shrine",
+      "category": "shrine",
+      "level": "safe",
+      "name": {
+        "en": "The Sanctuary Outside the Walls",
+        "es": "El Santuario de Extramuros"
+      },
+      "where": {
+        "en": "An hour south-east",
+        "es": "A una hora al sudeste"
+      },
+      "what": {
+        "en": "A walled precinct kept swept, where a lamp is never let go out.",
+        "es": "Un recinto cercado y siempre barrido donde una lámpara no se deja apagar."
+      },
+      "danger": {
+        "en": "Pilgrims are left alone there by old custom.",
+        "es": "Por vieja costumbre, allí no se molesta a nadie."
+      },
+      "direction": "SE",
+      "hours": 1,
+      "tie": "faith",
+      "tie_text": {
+        "en": "The clergy of the town look after it and lead a procession out once a year.",
+        "es": "Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año."
+      }
+    },
+    {
+      "key": "wolf_den",
+      "category": "lair",
+      "level": "wary",
+      "name": {
+        "en": "The Den of the Lonely Elm",
+        "es": "La Guarida del Olmo Solo"
+      },
+      "where": {
+        "en": "Two hours south-west, across the open fields",
+        "es": "A dos horas al suroeste, a campo abierto"
+      },
+      "what": {
+        "en": "A cleft among roots and stones, trodden bare at the mouth, where a pack raises its young.",
+        "es": "Una grieta entre raíces y piedras, con la entrada pisoteada, donde una manada cría."
+      },
+      "danger": {
+        "en": "It hunts at dusk; by noon the place is quiet.",
+        "es": "Caza al atardecer; a mediodía el sitio está tranquilo."
+      },
+      "direction": "SW",
+      "hours": 2,
+      "secret": {
+        "en": "It is old and nearly blind; it can be driven off with noise and fire.",
+        "es": "Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego."
+      }
+    },
+    {
+      "key": "dead_village",
+      "category": "ruin",
+      "level": "wary",
+      "name": {
+        "en": "The Hamlet of the Night Watch",
+        "es": "La Aldea de la Ronda"
+      },
+      "where": {
+        "en": "An hour west, across the open fields",
+        "es": "A una hora al oeste, a campo abierto"
+      },
+      "what": {
+        "en": "Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Stone robbers have taken the good blocks and left the carved ones.",
+        "es": "Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados."
+      },
+      "danger": {
+        "en": "The floors are rotten over deep cellars.",
+        "es": "Los suelos están podridos sobre sótanos hondos."
+      },
+      "direction": "W",
+      "hours": 1
+    }
+  ],
   "details": {
     "fortification_type": {
       "label": "Fortress",

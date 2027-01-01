@@ -347,7 +347,7 @@ TABLÓN DE ANUNCIOS
       Firma: La Vela Callada · Recompensa: 2 torres y 5 puentes · Condiciones: Mientras quede esperanza.
     - Aviso a cazadores: un saqueador de corrales
       Buena gente, pedimos ayuda. Un perro vagabundo de una sola oreja viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Pregunten sin ruido por Enrel Alverand.
-      Firma: Enrel Alverand · Recompensa: 2 torres · Condiciones: Antes del día primero.
+      Firma: Enrel Alverand · Recompensa: 2 torres · Condiciones: Antes del día primero. · Lleva a: La Cueva del Niño Callado
     - Sobre un día de rogativas
       Hijos de esta casa de oración: Se pide a todos que acudan a rogar por buen tiempo. A quienes pidieron lluvia la otra vez se les ruega que antes se pongan de acuerdo. Pregunten en la capilla o donde esté Torben Nelbrake.
       Firma: Torben Nelbrake, maestro de ritos
@@ -360,6 +360,25 @@ TABLÓN DE ANUNCIOS
     - Se ofrece trabajo: gente para la próxima caravana
       Puesto en día de mercado. La caravana sale cuando esté completa. Hacen falta cargadores, cocineros y alguien que mienta bien en los peajes. Preguntar por El Libro Firme, temprano.
       Firma: El Libro Firme · Recompensa: 3 torres · Condiciones: Se empieza pasado mañana al alba.
+
+ALREDEDORES
+------------------------------------------------------------------------------------------
+    - La Cueva del Niño Callado
+      A dos horas al suroeste, a través del bosque.
+      Una cueva seca con zarpazos en la roca más altos que una persona. Los pastores cuentan el rebaño dos veces después de pasar. Hasta aquí lleva el anuncio «Aviso a cazadores: un saqueador de corrales».
+      Peligro: precaución. Lo que vive allí defiende a sus crías.
+    - El Claro de los Abetos Negros
+      A dos horas al sudeste, a través del bosque.
+      Fosos de aserrar, pilas de madera y un fuego de rancho que los leñadores no dejan morir. Los días de descanso queda para los perros. De aquí sale el género con el que comercia el pueblo: madera.
+      Peligro: seguro. A los capataces no les gustan los mirones.
+    - El Revolcadero de la Viuda
+      A media jornada al norte, a través del bosque.
+      Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Hay pelo y plumas enganchados en las ramas de alrededor.
+      Peligro: precaución. Huye de un grupo, no de una persona sola.
+    - La Venta de los Carboneros
+      A dos horas al oeste.
+      Una venta cerrada de cuya chimenea sale humo algunas noches.
+      Peligro: precaución. La gente vuelve temblando y sin saber explicar por qué.
 
 MODIFICADORES
 ------------------------------------------------------------------------------------------
@@ -441,7 +460,7 @@ RUMORES:
 2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
 3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
 2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
 3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
@@ -482,5 +501,8 @@ LO QUE PASÓ DE VERDAD:
 LO QUE HAY TRAS LOS ANUNCIOS:
 - Urgente: unos días de trabajo: El encargo sirve a un plan de la Vela Callada para conseguir un huerto donde cultivar las hierbas para los enfermos, que se lleva a cabo bendiciendo los campos de quienes dan el diezmo, y solo esos.
 - Se pide ayuda: una carta que nadie debe ver: Quien lo firma lo negará todo si pregunta la guardia.
+
+LO QUE HAY ALLÍ DE VERDAD:
+- La Cueva del Niño Callado: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
 
 ==========================================================================================

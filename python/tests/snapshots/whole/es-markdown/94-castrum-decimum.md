@@ -390,7 +390,7 @@ tags: [settlement, fortification]
   - Firma: Zandrine Unvarel · Recompensa: 9 velas · Condiciones: Sin contárselo a nadie.
 - Se ofrece recompensa por un saqueador de corrales
   - Puesto en día de mercado. Un zorro muy astuto viene de noche y deja plumas y llantos. Quien acabe con esto, además, come en nuestra mesa. Se paga bien el trabajo bien hecho. Colgado con licencia del templo.
-  - Firma: Pondrine Grenkell · Recompensa: 2 lámparas
+  - Firma: Pondrine Grenkell · Recompensa: 2 lámparas · Lleva a: El Revolcadero de las Dos Llaves
 - Ruego: un asunto entre amigos
   - Por acuerdo de las Hermanas de la Silla de Parir: Se pide ayuda para arreglar algo que lleva demasiado tiempo torcido. Se valora la discreción. Colgado con licencia del templo.
   - Firma: Las Hermanas de la Silla de Parir · Recompensa: 1 lámpara y 6 velas · Condiciones: Pregunten antes de que cierren las puertas.
@@ -400,6 +400,29 @@ tags: [settlement, fortification]
 - Trabajo pagado: paquete que hay que llevar
   - En interés del saber. Se busca a alguien de pie ligero que lleve un catalejo de barco a Fenna Calvern y vuelva con dos líneas firmadas. Escriban o visiten a Yavrek Unvarel. Colgado con licencia del templo.
   - Firma: Yavrek Unvarel, pintor · Recompensa: 6 velas y 5 mechas · Condiciones: Para el próximo día de mercado.
+
+## ALREDEDORES
+
+- El Revolcadero de las Dos Llaves
+  - A una hora al oeste, a través del bosque.
+  - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Hay pelo y plumas enganchados en las ramas de alrededor. Hasta aquí lleva el anuncio «Se ofrece recompensa por un saqueador de corrales».
+  - Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
+- La Ermita de los Carboneros
+  - A dos horas al norte, por el camino viejo.
+  - Una hornacina con una figura gastada, flores frescas y un vaso que llenan los caminantes. Está consagrado a Flavia, The Pure, y los fieles del pueblo peregrinan hasta allí en las fiestas.
+  - Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
+- La Encina del Pendón Caído
+  - A una jornada al este, a través del bosque.
+  - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo. Los carreteros silban al pasar.
+  - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
+- La Cabaña de las Gaviotas
+  - A una hora al nordeste, a través del bosque.
+  - Una choza de techo de tepes con lazos secándose junto a la puerta, donde no se hacen preguntas. La granja más cercana vende más pan del que su familia podría comer.
+  - Peligro: seguro. Amables con quien no ha visto nada.
+- La Pesquera de la Marea Negra
+  - A media jornada al sur, por la orilla del mar.
+  - Estacas, azudes y secaderos, con un cobertizo para los aparejos. Una tabla de muescas dice a quién le toca.
+  - Peligro: seguro. Los golpes corrientes del oficio.
 
 ## RELATO (LORE)
 
@@ -475,7 +498,7 @@ RUMORES:\
 2\. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.\
 3\. Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
 
 1\. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.\
 2\. Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla.\
@@ -522,6 +545,10 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 - Se ruega un favor: lo que anda diciendo la gente: Lee antes la verdad del rumor 2: quien firma tiene interés en el asunto y comprará tanto silencio como noticias.
 - Ruego: un asunto entre amigos: El encargo sirve a un plan de las Hermanas de la Silla de Parir para resistir a los médicos que quieren todos los partos bajo sus órdenes, que se lleva a cabo guiando discretamente a jóvenes asustadas y sin nadie hacia una habitación segura.
+
+LO QUE HAY ALLÍ DE VERDAD:
+
+- El Revolcadero de las Dos Llaves: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
 
 ## Poblaciones cercanas de este mundo
 
