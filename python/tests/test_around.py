@@ -9,8 +9,8 @@ import pytest
 from support import SYSTEM, generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore import around as ar
-from fantasy_lore import around_pieces as ap
+from fantasy_lore.around import build as ar
+from fantasy_lore.around import pieces as ap
 from fantasy_lore.city_profile import ProfileError, parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.foundry import foundry_files

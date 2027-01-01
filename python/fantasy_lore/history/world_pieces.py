@@ -1,7 +1,7 @@
 """How a town tells the events of its world's Chronicle: original texts in English and Spanish.
 
 One line, ``case conditions || English || Spanish``; the conditions are those of
-``history_pieces``. The case says what happened to the town's state (or near the town). The marks
+``history.pieces``. The case says what happened to the town's state (or near the town). The marks
 are ``{town}``, ``{state}`` (the state of the town), ``{foe}`` (the other states), ``{allies}``,
 ``{name}`` (the name the Chronicle gives the event, in quotes) and, in ``PEACE``, ``{end}`` (the
 year or how long ago).

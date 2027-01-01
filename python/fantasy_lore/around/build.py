@@ -6,7 +6,7 @@ biome, coast, river, height and cold), its crime, faith and laws. In an Azgaar w
 and battles of the map (``world.around``) come first. One or two places tie to the rest of the
 lore (the notice board, a legend, the history, the faith, a good the town sells) and one or two
 have a secret for the game master. ``docs/AROUND.md`` has the design; the pieces are in
-``around_pieces``. All of it is original.
+``around.pieces``. All of it is original.
 
 Everything random comes from ``derived_rng(seed, "around")``, after the notice board.
 """
@@ -19,57 +19,72 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from functools import cache
 
-from . import around_pieces as ap
-from . import notice_pieces as np
-from .dice import derived_rng
-from .history import kinds as history_kinds
-from .i18n import Language, LocalizedText, contract_es, euphony_es, upper_first, with_article_es
-from .models import AroundPlace, Notice, Settlement, SettlementType
-from .notices import tags_of as notice_tags
-from .report import Item, Items, Section
-from .society_names import FEMININE, MASCULINE
-from .trade.build import _article_en
-from .world import WorldPlace, using_towns_of
+from ..dice import derived_rng
+from ..history import kinds as history_kinds
+from ..i18n import Language, LocalizedText, contract_es, euphony_es, upper_first, with_article_es
+from ..models import AroundPlace, Notice, Settlement, SettlementType
+from ..notices import pieces as np
+from ..notices import tags_of as notice_tags
+from ..report import Item, Items, Section
+from ..society_names import FEMININE, MASCULINE
+from ..trade.build import _article_en
+from ..world import WorldPlace, using_towns_of
+from . import pieces as ap
 
 T = SettlementType
 
 HEADING = {Language.EN: "AROUND THE TOWN", Language.ES: "ALREDEDORES"}
+
 MASTER_HEADING = {
     Language.EN: "WHAT IS REALLY OUT THERE",
     Language.ES: "LO QUE HAY ALLÍ DE VERDAD",
 }
+
 MASTER_NOTE = {
     Language.EN: "and what is really out there",
     Language.ES: "y lo que hay de verdad ahí fuera",
 }
+
 DANGER = {
     Language.EN: {"safe": "safe", "wary": "be wary", "deadly": "deadly"},
     Language.ES: {"safe": "seguro", "wary": "precaución", "deadly": "mortal"},
 }
+
 DANGER_LABEL = {Language.EN: "Danger", Language.ES: "Peligro"}
+
 SAID = {
     Language.EN: 'Those who know it say: "{note}"',
     Language.ES: "Quien lo conoce dice: «{note}»",
 }
+
 # (least, most) places of a settlement, by type
 COUNT = {
     T.VILLAGE: (4, 6), T.TRADING_POST: (4, 6), T.VILLA: (5, 7), T.CITY: (6, 8),
     T.CAPITAL: (6, 8), T.FORTIFICATION: (4, 6),
 }  # fmt: skip
+
 CATEGORY_WEIGHT = {
     "lair": 5, "ruin": 4, "shrine": 3, "haunted": 3, "hideout": 2, "hermit": 1, "battlefield": 1,
     "work": 2, "crossing": 1, "gallows": 1, "nature": 2,
 }  # fmt: skip
+
 CATEGORY_MOST = 2
+
 LEVELS = ("safe", "wary", "deadly")
+
 SECOND_TIE_CHANCE = 0.7
+
 EXTRA_CHANCE = 0.55
+
 SECOND_SECRET_CHANCE = 0.5
+
 LAWLESS = frozenset({"High", "Very High", "Constant crime", "Habitual crime"})
+
 # The kinds of the water, for the beast of the water of the notice board
 WATER_LAIRS = frozenset(
     {"crab_cove", "seal_rocks", "drowned_reef", "eel_pool", "croc_shallows", "marsh_nest"}
 )
+
 # The goods that come out of a place, by the kind of that place
 GOOD_KINDS = {
     "mine": ("Iron", "Copper", "Tin", "Silver", "Gold", "Coal", "Ore", "Gemstones"),
@@ -78,37 +93,46 @@ GOOD_KINDS = {
     "salt_pans": ("Salt",),
     "woodcamp": ("Wood", "Charcoal", "Mahogany"),
 }
+
 LEGEND_CATEGORIES = ("ruin", "shrine", "haunted", "nature")
+
 # Hours of walking of an invented place (one day is eight) and how often each
 HOURS = (1, 2, 3, 4, 5, 7)
+
 HOUR_WEIGHTS = (3, 4, 3, 3, 2, 1)
+
 _HOURS_TEXT = {
     1: ("An hour", "A una hora"), 2: ("Two hours", "A dos horas"),
     3: ("Three hours", "A tres horas"), 4: ("Half a day", "A media jornada"),
     5: ("Half a day", "A media jornada"), 7: ("A full day", "A una jornada"),
 }  # fmt: skip
+
 # The farthest, in kilometres, that each of these words for a marker's distance is said
 _KM_TEXT = (
     (4, "Under an hour", "A menos de una hora"), (7, "An hour", "A una hora"),
     (12, "Two hours", "A dos horas"), (18, "Three hours", "A tres horas"),
     (30, "Half a day", "A media jornada"), (float("inf"), "A full day", "A una jornada"),
 )  # fmt: skip
+
 # Kilometres in a unit of the map (see the reader's ``around.ts``)
 _KM = {
     "km": 1.0, "mi": 1.609, "lg": 4.828, "league": 4.828, "leagues": 4.828, "vr": 1.067,
     "nmi": 1.852, "nlg": 5.556,
 }  # fmt: skip
+
 DIRECTIONS = {
     "N": ("north", "al norte"), "NE": ("north-east", "al nordeste"), "E": ("east", "al este"),
     "SE": ("south-east", "al sudeste"), "S": ("south", "al sur"),
     "SW": ("south-west", "al suroeste"), "W": ("west", "al oeste"),
     "NW": ("north-west", "al noroeste"),
 }  # fmt: skip
+
 _BY = {
     "road": (", by the road", ", por el camino"),
     "trail": (", by the trail", ", por la senda"),
     "sea": (", by sea", ", por mar"),
 }
+
 # The way to an invented place: (the land it needs, English, Spanish)
 _WAYS = (
     ("coast", ", along the shore", ", por la orilla del mar"),
@@ -121,7 +145,9 @@ _WAYS = (
     ("farm", ", past the last fields", ", más allá de los últimos campos"),
     ("", ", by the old road", ", por el camino viejo"),
 )
+
 _SLOT = re.compile(r"\{([A-Za-z_]+)\}")
+
 _AGREE = re.compile(r"\[([^|\[\]]*)\|([^|\[\]]*)\]")
 
 

@@ -5,7 +5,7 @@ three traits once, after all of them exist; a person listed in several places ca
 ``Glance``. Each person draws from a random stream of their own (seed and identity) and never
 repeats a look, a voice or a habit already given in the settlement: when the plain voices or habits
 run out (a village census) a second part is added. The dead (founders, people of legends and of
-the history) get none. The pieces are in ``glance_pieces``; see docs/PEOPLE_AT_A_GLANCE.md.
+the history) get none. The pieces are in ``glance.pieces``; see docs/PEOPLE_AT_A_GLANCE.md.
 
 A habit that betrays a secret is kept with a harmless one for the players' copy.
 """
@@ -17,18 +17,22 @@ from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from functools import cache
 
-from . import glance_pieces as gp
-from .dice import derived_rng
-from .festivals import environment
-from .i18n import LANGUAGES, Language, LocalizedText
-from .models import Family, Glance, Settlement
+from ..dice import derived_rng
+from ..festivals import environment
+from ..i18n import LANGUAGES, Language, LocalizedText
+from ..models import Family, Glance, Settlement
+from . import pieces as gp
 
 LABELS = {Language.EN: ("Look", "Voice", "Habit"), Language.ES: ("Aspecto", "Voz", "Manía")}
+
 QUOTES = {Language.EN: ("“", "”"), Language.ES: ("«", "»")}
 
 SAYING_CHANCE = 1 / 3
+
 TELL_CHANCE = 0.3  # of an adult key character, who always has a secret
+
 FITTING_WEIGHT = 3  # a piece that speaks of the person counts more than one that fits anybody
+
 TRIES = 40  # draws of a voice or a habit before a second part is added
 
 # The words of an occupation that say which trade it is (English, either gender)
@@ -51,10 +55,13 @@ TRADES: dict[str, str] = {
     "servant": r"servant|scullion|page|errand|labourer|water carrier|water fetcher|launderer|sweep|ragpicker|rat catcher|steward",
     "thief": r"thief|thieves|smuggler|fence|fixer|gang|crime|den keeper|beggar|go-between|information",
 }
+
 _TRADES = {name: re.compile(rf"\b(?:{words})") for name, words in TRADES.items()}
+
 _MARK = re.compile(r"\{([^|{}]*)\|([^|{}]*)\}")
 
 RICH_STANDING = ("noble", "merchant")
+
 LIFE_CULTURES = ("naval", "nomadic", "highland", "river", "hunting", "lake")
 
 
@@ -74,7 +81,7 @@ class Piece:
 
 @cache
 def pieces(name: str) -> tuple[Piece, ...]:
-    """The pieces of a block of ``glance_pieces``."""
+    """The pieces of a block of ``glance.pieces``."""
     found = []
     for line in getattr(gp, name).strip().splitlines():
         head, _, body = line.removeprefix("- ").rpartition("## ")

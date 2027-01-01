@@ -9,15 +9,15 @@ import pytest
 from support import SYSTEM, generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore import history as hy
-from fantasy_lore import history_pieces as hp
-from fantasy_lore import history_world_pieces as wp
 from fantasy_lore.city_profile import ProfileError, parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.festival_kinds import TAGS
 from fantasy_lore.formatting import settlement_full
+from fantasy_lore.history import build as hy
+from fantasy_lore.history import pieces as hp
+from fantasy_lore.history import world_pieces as wp
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
 

@@ -17,12 +17,10 @@ from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from functools import cache
 
-from . import history_pieces as hp
-from . import history_world_pieces as wp
-from .dice import derived_rng
-from .faction_agreement import agreed
-from .festivals import Environment, environment
-from .i18n import (
+from ..dice import derived_rng
+from ..faction_agreement import agreed
+from ..festivals import Environment, environment
+from ..i18n import (
     LANGUAGES,
     Language,
     LocalizedText,
@@ -34,16 +32,19 @@ from .i18n import (
     upper_first,
     with_article_es,
 )
-from .laws import law_tags
-from .laws import laws as law_pieces
-from .models import History, HistoryEntry, Settlement, SettlementType
-from .names import generate_name
-from .report import Item, Items, Section
-from .society_names import FEMININE, MASCULINE, SURNAMES
-from .trade.build import _article_en
-from .world import WorldEvent, using_towns_of
+from ..laws import law_tags
+from ..laws import laws as law_pieces
+from ..models import History, HistoryEntry, Settlement, SettlementType
+from ..names import generate_name
+from ..report import Item, Items, Section
+from ..society_names import FEMININE, MASCULINE, SURNAMES
+from ..trade.build import _article_en
+from ..world import WorldEvent, using_towns_of
+from . import pieces as hp
+from . import world_pieces as wp
 
 HEADING = {Language.EN: "A SHORT HISTORY", Language.ES: "BREVE HISTORIA"}
+
 LABELS = {
     Language.EN: {
         "founding": "The founding", "since": "Since then", "memory": "How it is remembered",
@@ -52,7 +53,9 @@ LABELS = {
         "founding": "La fundación", "since": "Desde entonces", "memory": "Cómo se recuerda",
     },
 }  # fmt: skip
+
 SECRET_HEADING = {Language.EN: "WHAT REALLY HAPPENED", Language.ES: "LO QUE PASÓ DE VERDAD"}
+
 SECRET_NOTE = {Language.EN: "and what really happened", Language.ES: "y lo que pasó de verdad"}
 
 # The bands of the age of a place and the years since its founding (least, most)
@@ -60,15 +63,21 @@ AGES = {
     "young": (8, 45), "settled": (60, 160), "long": (170, 380), "ancient": (420, 950),
     "unknown": (150, 600),
 }  # fmt: skip
+
 BANDS = {
     "Recent": "young", "Young": "young", "Founded": "young", "Established": "settled",
     "Settled": "settled", "Mature": "settled", "Long-lived": "long", "Old": "long",
     "Historic": "long", "Ancient": "ancient", "Unknown": "unknown",
 }  # fmt: skip
+
 MAX_EVENTS = 5
+
 FIRST_CHANCE = 0.6  # the founding has a second line
+
 GRUDGE_CHANCE = 0.55  # the memory has a second line
+
 TRUTH_CHANCE = 0.6
+
 # The festivals that can keep the memory of a theme, by key
 FEASTS: dict[str, tuple[str, ...]] = {
     "founding": ("founders_day",),
@@ -93,6 +102,7 @@ FEASTS: dict[str, tuple[str, ...]] = {
     "court": ("open_council", "petitions_day", "ruler_round"),
     "homage": ("old_banner", "ruler_round"),
 }
+
 # The themes of the laws that an event of a theme can explain
 LAW_THEMES: dict[str, tuple[str, ...]] = {
     "fire": ("fire",), "flood": ("water",), "water": ("water",), "war": ("war", "blade"),
@@ -101,7 +111,9 @@ LAW_THEMES: dict[str, tuple[str, ...]] = {
     "sea": ("sea", "quay"), "harbour": ("sea", "quay"), "mine": ("land",), "famine": ("land",), "bridge": ("dues",),
     "road": ("dues", "guests"), "loss": ("dead",),
 }  # fmt: skip
+
 _QUOTES = {Language.EN: ('"', '"'), Language.ES: ("«", "»")}
+
 _SLOT = re.compile(r"\{([A-Za-z_]+)\}")
 
 

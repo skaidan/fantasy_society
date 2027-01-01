@@ -5,8 +5,8 @@ import json
 import pytest
 
 from fantasy_lore import EnclaveGenerator, Language, SettlementType
-from fantasy_lore import glance as gl
 from fantasy_lore.formatting import settlement_full
+from fantasy_lore.glance import build as gl
 from fantasy_lore.i18n import LANGUAGES
 
 SIZES = {

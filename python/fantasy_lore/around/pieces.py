@@ -323,35 +323,43 @@ NOTICE_LAIR = (
     "Fresh tracks and dragged fleeces show that {beast} has been lying up here.",
     "Huellas frescas y vellones arrastrados delatan que aquí se ha estado echando {beast}.",
 )
+
 # How a place ties to the rest of the lore
 TIE_NOTICE = (
     'This is where the notice "{title}" leads.',
     "Hasta aquí lleva el anuncio «{title}».",
 )
+
 TIE_LEGEND = (
     "They say the old story of {place} began here.",
     "Dicen que la vieja historia {de_place} empezó aquí.",
 )
+
 TIE_HISTORY = (
     "It is the ground of the fighting that the town still tells of {when}.",
     "Es el terreno de los combates que el pueblo todavía recuerda {when}.",
 )
+
 TIE_BATTLE = (
     "Here was fought {name}, in the year {year}.",
     "Aquí se libró la batalla que llaman {name}, en el año {year}.",
 )
+
 TIE_WAR = (
     "Here was fought {name}, in the year {year}, during {war}.",
     "Aquí se libró la batalla que llaman {name}, en el año {year}, durante la contienda {war}.",
 )
+
 TIE_DEITY = (
     "It is held sacred to {deity}, and the faithful of the town walk out to it on feast days.",
     "Está consagrado a {deity}, y los fieles del pueblo peregrinan hasta allí en las fiestas.",
 )
+
 TIE_FAITH = (
     "The clergy of the town look after it and lead a procession out once a year.",
     "Lo cuida el clero del pueblo, que sale en procesión hasta allí una vez al año.",
 )
+
 TIE_GOOD = (
     "This is where the town's trade in {good} begins.",
     "De aquí sale el género con el que comercia el pueblo: {good}.",

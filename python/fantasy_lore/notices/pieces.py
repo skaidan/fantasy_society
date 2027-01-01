@@ -3,7 +3,7 @@
 One piece a line, ``head conditions || English || Spanish``: the head of an opening or a closing is
 the voice, that of a title or a deadline a category (``*`` for any), that of a truth the categories
 it may sit under. ``[m|f]`` agrees with who posts, ``<m|f>`` with who is looked for. The conditions
-are those of ``notices.tags_of`` (``-`` means always). The kinds of notice are in ``notice_kinds``.
+are those of ``notices.tags_of`` (``-`` means always). The kinds of notice are in ``notices.kinds``.
 """
 
 from __future__ import annotations
@@ -328,6 +328,7 @@ ERRAND_SUBJECTS = """
 * - || an unusual task || una tarea poco corriente
 * - || a new face || una cara nueva
 """
+
 ASKING_SUBJECTS = """
 * - || what people are saying || lo que anda diciendo la gente
 * - || a certain rumour || cierto rumor

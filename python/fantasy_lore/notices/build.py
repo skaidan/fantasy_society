@@ -6,7 +6,7 @@ its people and factions, its laws (a bounty is for a crime they name), its price
 them and what the poster can pay), its trade, taverns, festivals and legends, its hooks and the
 aims of its factions and, in an Azgaar world, the burgs around it and the wars of its state. What
 is really behind some of them is for the game master. ``docs/NOTICE_BOARD.md`` has the design;
-the kinds are in ``notice_kinds`` and everything else in ``notice_pieces``. All of it is original.
+the kinds are in ``notices.kinds`` and everything else in ``notices.pieces``. All of it is original.
 
 Everything random comes from ``derived_rng(seed, "notices")``, after the history.
 """
@@ -20,12 +20,10 @@ from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from functools import cache
 
-from . import notice_kinds as nk
-from . import notice_pieces as np
-from .dice import derived_rng
-from .faction_lore import _clause_es
-from .history import tags_of as history_tags
-from .i18n import (
+from ..dice import derived_rng
+from ..faction_lore import _clause_es
+from ..history import tags_of as history_tags
+from ..i18n import (
     LANGUAGES,
     Language,
     LocalizedText,
@@ -36,22 +34,27 @@ from .i18n import (
     upper_first,
     with_article_es,
 )
-from .models import Faction, Notice, NoticeBoard, Settlement, SettlementType
-from .names import generate_name
-from .report import Item, Items, Section
-from .society_names import FEMININE, MASCULINE, SURNAMES
-from .trade import nice, show_both
-from .trade.build import _article_en
-from .world import WorldNearby, using_towns_of
+from ..models import Faction, Notice, NoticeBoard, Settlement, SettlementType
+from ..names import generate_name
+from ..report import Item, Items, Section
+from ..society_names import FEMININE, MASCULINE, SURNAMES
+from ..trade import nice, show_both
+from ..trade.build import _article_en
+from ..world import WorldNearby, using_towns_of
+from . import kinds as nk
+from . import pieces as np
 
 T = SettlementType
 
 HEADING = {Language.EN: "NOTICE BOARD", Language.ES: "TABLÓN DE ANUNCIOS"}
+
 MASTER_HEADING = {Language.EN: "BEHIND THE NOTICES", Language.ES: "LO QUE HAY TRAS LOS ANUNCIOS"}
+
 MASTER_NOTE = {
     Language.EN: "and what is behind the notices",
     Language.ES: "y lo que hay tras los anuncios",
 }
+
 LABELS = {
     Language.EN: {
         "where": "Where", "signed": "Posted by", "reward": "Reward", "until": "Terms",
@@ -62,14 +65,19 @@ LABELS = {
         "place": "Lleva a",
     },
 }  # fmt: skip
+
 CATEGORIES = ("job", "bounty", "request", "odd")
+
 # (least, most) notices of a settlement, by type
 COUNT = {
     T.VILLAGE: (4, 5), T.TRADING_POST: (4, 6), T.VILLA: (5, 6), T.CITY: (6, 8),
     T.CAPITAL: (6, 8), T.FORTIFICATION: (4, 6),
 }  # fmt: skip
+
 CATEGORY_WEIGHT = {"job": 4, "bounty": 2, "request": 3, "odd": 2}
+
 CATEGORY_MOST = {"job": 4, "bounty": 2, "request": 3, "odd": 2}
+
 # The reward of a pay class, as days of wage ("w") or horses ("h"): (unit, least, most)
 PAY: dict[str, tuple[str, float, float]] = {
     "errand": ("w", 1, 2),
@@ -78,29 +86,42 @@ PAY: dict[str, tuple[str, float, float]] = {
     "danger": ("h", 0.25, 0.7),
     "great": ("h", 0.7, 1.5),
 }
+
 # Who cannot pay at least this much of a class does not post it
 LEAST: dict[str, tuple[str, float]] = {
     "errand": ("w", 1), "small": ("w", 2), "job": ("w", 4), "danger": ("h", 0.15),
     "great": ("h", 0.4), "fine": ("w", 10),
 }  # fmt: skip
+
 DEFAULT_WAGE, DEFAULT_HORSE = 20, 7500
+
 RICH_FACTIONS = frozenset(
     {"merchants", "noble", "guild", "temple", "court", "burghers", "rival_house", "relic_dealers"}
 )
+
 POOR_FACTIONS = frozenset({"popular", "farmers", "beggars", "debtors", "youth_gang", "charity"})
+
 GOAL_CHANCE = 0.6  # the first tie is a faction's aim (else a rumour)
+
 SECOND_TIE_CHANCE = 0.35
+
 TRUTH_CHANCE = 0.2
+
 DEADLINE_CHANCE = 0.65
 
 # The kinds that may ask for a weapon, and the odd ones that are a text somebody wrote
 ARMED = ("escort_road", "escort_sea", "guard_", "recruit_", "beast_", "outlaws")
+
 WRITTEN = frozenset({"poem", "lonely_heart"})
 
 _SLOT = re.compile(r"\{([A-Za-z_]+)\}")
+
 _POSTER = re.compile(r"\[([^|\[\]]*)\|([^|\[\]]*)\]")
+
 _TARGET = re.compile(r"<([^|<>]*)\|([^|<>]*)>")
+
 _SENTENCE = re.compile(r"([.!?]\s+)([a-záéíóúñ])")
+
 _EL = re.compile(r"\b(de|a) el\b")
 
 

@@ -5,7 +5,7 @@ rains and two dry ones) with what the sky and the land do, what people do, one o
 one to three ties to the rest of the lore (a festival, a dish, a good of trade, a place around, a
 notice of the board). For the game master, an omen and an adventure for the worst season. The
 climate comes from the biome, the temperature, the water, the height and the precipitation of the
-map. ``docs/WEATHER.md`` has the design; the pieces are in ``weather_pieces``. All of it is
+map. ``docs/WEATHER.md`` has the design; the pieces are in ``weather.pieces``. All of it is
 original.
 
 Everything random comes from ``derived_rng(seed, "weather")``, after the places around.
@@ -19,12 +19,11 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from functools import cache
 
-from . import weather_pieces as wp
-from .around import tags_of as around_tags
-from .dice import derived_rng
-from .festival_kinds import SEASONS
-from .festivals import SEASON_NAME
-from .i18n import (
+from ..around import tags_of as around_tags
+from ..dice import derived_rng
+from ..festival_kinds import SEASONS
+from ..festivals import SEASON_NAME
+from ..i18n import (
     Language,
     LocalizedText,
     contract_es,
@@ -33,16 +32,20 @@ from .i18n import (
     upper_first,
     with_article_es,
 )
-from .models import Settlement, Weather, WeatherSeason
-from .report import Fields, Item, Items, Section
-from .world import using_towns_of, world_towns
+from ..models import Settlement, Weather, WeatherSeason
+from ..report import Fields, Item, Items, Section
+from ..world import using_towns_of, world_towns
+from . import pieces as wp
 
 HEADING = {Language.EN: "WEATHER THROUGH THE YEAR", Language.ES: "EL TIEMPO DEL AÑO"}
+
 MASTER_HEADING = {Language.EN: "WEATHER LORE", Language.ES: "SABER DEL TIEMPO"}
+
 MASTER_NOTE = {
     Language.EN: "and what the weather may bring",
     Language.ES: "y lo que puede traer el tiempo",
 }
+
 LABELS = {
     Language.EN: {
         "year": "The year", "doing": "What people do", "hazard": "Hazard", "omen": "Omen",
@@ -53,17 +56,21 @@ LABELS = {
         "adventure": "Aventura en la peor estación",
     },
 }  # fmt: skip
+
 # The two families of pieces: a settlement under the ground takes none of the surface rows
 SURFACE = {
     "sky": wp.SKY, "land": wp.LAND, "doing": wp.DOING, "hazards": wp.HAZARDS, "omens": wp.OMENS,
     "adventures": wp.ADVENTURES, "festival": wp.TIE_FESTIVAL, "seen": wp.TIE_PLACE_SEEN,
 }  # fmt: skip
+
 UNDERGROUND = {
     "sky": wp.UNDER_SKY, "land": wp.UNDER_LAND, "doing": wp.UNDER_DOING,
     "hazards": wp.UNDER_HAZARDS, "omens": wp.UNDER_OMENS, "adventures": wp.UNDER_ADVENTURES,
     "festival": wp.UNDER_TIE_FESTIVAL, "seen": wp.UNDER_TIE_PLACE_SEEN,
 }  # fmt: skip
+
 EVERY_SEASON = (*SEASONS, "rains", "drys")
+
 UNDER_YEARS = {
     "wet": (
         "Above, every sign points to a wet year.",
@@ -75,6 +82,7 @@ UNDER_YEARS = {
         "Arriba nada anuncia un año lluvioso ni uno seco.",
     ),
 }
+
 YEARS = {
     "wet": ("By every sign this will be a wet year.", "Todo apunta a un año lluvioso."),
     "dry": ("By every sign this will be a dry year.", "Todo apunta a un año seco."),
@@ -83,12 +91,14 @@ YEARS = {
         "Nada anuncia un año lluvioso ni uno seco.",
     ),
 }
+
 # Mean yearly temperature of a biome, in degrees Celsius, when the map does not give one
 BIOME_TEMPERATURE = {
     "Marine": 14, "Hot desert": 26, "Cold desert": 6, "Savanna": 24, "Grassland": 11,
     "Tropical seasonal forest": 25, "Temperate deciduous forest": 11, "Tropical rainforest": 26,
     "Temperate rainforest": 9, "Taiga": 1, "Tundra": -6, "Glacier": -15, "Wetland": 12,
 }  # fmt: skip
+
 BIOME_LAND = {
     "Hot desert": ("desert",), "Cold desert": ("desert",), "Savanna": ("grass",),
     "Grassland": ("grass", "plains"), "Tropical seasonal forest": ("forest",),
@@ -96,17 +106,23 @@ BIOME_LAND = {
     "Temperate rainforest": ("forest",), "Taiga": ("forest",), "Tundra": ("tundra",),
     "Glacier": ("tundra",), "Wetland": ("swamp",),
 }  # fmt: skip
+
 TROPICAL = frozenset({"Savanna", "Tropical seasonal forest", "Tropical rainforest"})
+
 WET_BIOMES = frozenset({"Tropical rainforest", "Temperate rainforest", "Wetland"})
+
 # Yearly precipitation of Azgaar (hundreds of millimetres) that makes a year dry or wet
 DRY_PRECIPITATION, WET_PRECIPITATION = 5, 12
+
 TROPICAL_SEASONS = {"spring": "drys", "summer": "rains", "autumn": "rains", "winter": "drys"}
+
 TROPICAL_TITLES = {
     "spring": ("the end of the dry season", "el final de la estación seca"),
     "summer": ("the rains", "las lluvias"),
     "autumn": ("the last rains", "las últimas lluvias"),
     "winter": ("the dry season", "la estación seca"),
 }
+
 # How likely each season is to carry the hazard, by the band of temperature (or the tropics)
 HAZARD_WEIGHTS = {
     "frozen": {"spring": 2, "summer": 1, "autumn": 2, "winter": 6},
@@ -115,8 +131,11 @@ HAZARD_WEIGHTS = {
     "hot": {"spring": 2, "summer": 6, "autumn": 2, "winter": 1},
     "tropic": {"spring": 2, "summer": 5, "autumn": 5, "winter": 2},
 }
+
 SECOND_HAZARD_CHANCE = 0.55
+
 TIE_COUNT = ((1, 2, 3), (3, 5, 2))
+
 # The hazards that cut roads: they stop trade and close the way to a place
 ROAD_HAZARDS = frozenset(
     {
@@ -132,6 +151,7 @@ ROAD_HAZARDS = frozenset(
         "rockfall",
     }
 )
+
 # The notices of the board that a hazard gives a hurry to
 NOTICE_HELP = {
     "frost": ("labour_timber", "labour_harvest"),
@@ -139,11 +159,13 @@ NOTICE_HELP = {
     "drought": ("labour_well", "delivery_beasts"),
     "fire": ("labour_timber",),
 }
+
 # An errand on the road is better done before a road hazard
 ERRANDS = (
     "escort_road", "delivery_parcel", "delivery_news", "delivery_beasts", "escort_pilgrim",
     "guide", "caravan_hands", "lost_caravan",
 )  # fmt: skip
+
 NOTICE_HELP.update(
     {
         "snow": (*ERRANDS, "labour_timber", "labour_harvest"),
@@ -155,6 +177,7 @@ NOTICE_HELP.update(
         },
     }
 )
+
 _SLOT = re.compile(r"\{([A-Za-z_]+)\}")
 
 
