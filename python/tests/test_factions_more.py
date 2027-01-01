@@ -12,8 +12,8 @@ from fantasy_lore.factions.lore import KIND_PHRASE
 from fantasy_lore.factions.names import NAMES
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
-from fantasy_lore.society_factions import COUNTS
-from fantasy_lore.society_factions_10 import ALWAYS_HIDDEN
+from fantasy_lore.society.faction_kinds import ALWAYS_HIDDEN
+from fantasy_lore.society.factions import COUNTS
 
 TYPES = list(SettlementType)
 THEMES = {"money", "land", "faith", "order", "secrets", "folk"}

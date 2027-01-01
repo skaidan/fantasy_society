@@ -11,20 +11,23 @@ import random
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from .maps import lacks
-from .models import Settlement, SettlementType
-from .society_notables_10 import CALLING
+from ..maps import lacks
+from ..models import Settlement, SettlementType
+from .notables import CALLING
 
 T = SettlementType
 
 # Kinds that are always hidden, and the chance that each of the others is
 ALWAYS_HIDDEN = frozenset({"smugglers", "cult", "heretics", "spies", "relic_dealers"})
+
 HIDDEN_CHANCE = {
     "gamblers": 0.7, "forbidden": 0.7, "beggars": 0.25, "gravediggers": 0.3, "youth_gang": 0.4,
     "loyalists": 0.5, "followers": 0.4,
 }  # fmt: skip
+
 # Kinds that follow the crime rate of the settlement, like a band of criminals
 CRIME_KINDS = frozenset({"smugglers", "gamblers"})
+
 # The weight of the kinds that do not follow the crime rate (the common ones weigh 2 to 3)
 WEIGHT = {
     "mercenaries": 1.5, "cult": 1, "rival_house": 2, "artists": 1.5, "beggars": 1.5,
@@ -37,18 +40,28 @@ WEIGHT = {
 }  # fmt: skip
 
 HEALER_STOCK = frozenset({"Herbalist", "Healer", "Healers", "Master Healers"})
+
 DRINK_STOCK = frozenset({"Tavern", "Inn", "Grand Inns", "Lodging"})
+
 GUARD_STOCK = frozenset({"Hired Blades", "Guard Hire", "Guard Companies"})
+
 MONEY_STOCK = frozenset({"Bank", "Banking", "Banking Houses", "Moneylender", "Caravan Master"})
+
 MONEY_SPECIALTIES = frozenset({"Trade Hub", "Commercial Hub"})
+
 SCHOLAR_STOCK = frozenset({
     "Library", "Scribe", "Mage's Tower", "Mage Shop", "Mages Guild", "Scholars", "Alchemist",
     "Artificer",
 })  # fmt: skip
+
 SCHOLAR_SPECIALTIES = frozenset({"Academic Center", "Cultural Center"})
+
 ROAD_STOCK = frozenset({"Caravan Master", "Guides", "Stable", "Stables"})
+
 FOOD_STOCK = frozenset({"Baker", "Tavern", "Miller", "Inn"})
+
 MAGE_STOCK = frozenset({"Alchemist", "Mage Shop", "Mage's Tower", "Mages Guild", "Artificer"})
+
 SMALL = (T.VILLAGE, T.TRADING_POST, T.FORTIFICATION, T.VILLA)
 
 
@@ -268,8 +281,10 @@ RULES: dict[str, Rule] = {
     "watchmen": Rule({"law": 5, "officer": 5}, {"guards": 5}, {}, {}),
     "letterwriters": Rule({}, {"scribe": 6, "library": 4}, {"scholar": 5, "law": 3}, {}),
 }
+
 # People that no new kind takes: the ruler leads none of them
 BARRED = frozenset({"ruler"})
+
 # Roles that a floor never reaches: the people of the order and of the altar have their own work
 NO_FLOOR = frozenset({"ruler", "law", "officer", "worship"})
 

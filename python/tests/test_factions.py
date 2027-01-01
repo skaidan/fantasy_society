@@ -9,7 +9,6 @@ import pytest
 from support import PROFILES, generate, generate_uncached, profile_of
 
 from fantasy_lore import EnclaveGenerator, SettlementType, tables
-from fantasy_lore import society_factions as sf
 from fantasy_lore.factions import lore as faction_lore
 from fantasy_lore.factions.goals import ALL_KINDS, GOALS, KINDS, METHODS
 from fantasy_lore.factions.names import NAMES
@@ -19,8 +18,9 @@ from fantasy_lore.festivals.build import festivals_section
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, LocalizedText, contract_es
 from fantasy_lore.models import Entry, Faction, Person, Settlement
-from fantasy_lore.society import agree
-from fantasy_lore.society_relations import HOSTILE_KINDS
+from fantasy_lore.society import factions as sf
+from fantasy_lore.society.build import agree
+from fantasy_lore.society.relations import HOSTILE_KINDS
 
 T = SettlementType
 

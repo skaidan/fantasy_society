@@ -16,7 +16,7 @@ from fantasy_lore.hook_society_new import FACTIONS as FACTIONS_17
 from fantasy_lore.hook_society_new import HIDDEN as HIDDEN_17
 from fantasy_lore.i18n import Language
 from fantasy_lore.maps.rules import CLAIMS
-from fantasy_lore.society_factions_10 import ALWAYS_HIDDEN, HIDDEN_CHANCE
+from fantasy_lore.society.faction_kinds import ALWAYS_HIDDEN, HIDDEN_CHANCE
 
 SYSTEM = EnclaveGenerator()
 ALL_NEW = [

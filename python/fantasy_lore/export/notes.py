@@ -35,8 +35,8 @@ from ..notices import signed_line, text_of, where_line
 from ..pickers import settlement_key
 from ..places import KIND_EN, KIND_ES, districts_with_places, flavour_of
 from ..report import Fields, Items, Lore, Source, lore_groups, master_parts
-from ..society_lore import FULL_HEADING as PEOPLE_HEADING
-from ..society_lore import KINSHIP_WORD, ROLE_NAME, STANDING_NAME, person_paragraph
+from ..society import FULL_HEADING as PEOPLE_HEADING
+from ..society import KINSHIP_WORD, ROLE_NAME, STANDING_NAME, person_paragraph
 from ..weather import HEADING as WEATHER_HEADING
 from ..weather import LABELS as WEATHER_LABELS
 from ..weather import MASTER_HEADING as WEATHER_MASTER

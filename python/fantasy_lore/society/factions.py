@@ -18,18 +18,18 @@ import random
 import re
 from dataclasses import dataclass
 
-from . import tables
-from .dice import derived_rng
-from .factions import ALL_KINDS, GOALS, METHODS, NAMES, NEW_KINDS, grammar, public_goals, said
-from .i18n import LocalizedText
-from .maps import NOBLE_FACTIONS, allowed, lacks, noble_denied
-from .models import Entry, Faction, Person, Settlement, SettlementType
-from .places import family_of
-from .society_factions_10 import CRIME_KINDS, WEIGHT, is_public
-from .society_factions_10 import eligible as eligible_10
-from .society_factions_10 import fit as fit_10
-from .society_family import WEALTH_TIER
-from .society_relations import build_relations
+from .. import tables
+from ..dice import derived_rng
+from ..factions import ALL_KINDS, GOALS, METHODS, NAMES, NEW_KINDS, grammar, public_goals, said
+from ..i18n import LocalizedText
+from ..maps import NOBLE_FACTIONS, allowed, lacks, noble_denied
+from ..models import Entry, Faction, Person, Settlement, SettlementType
+from ..places import family_of
+from .faction_kinds import CRIME_KINDS, WEIGHT, is_public
+from .faction_kinds import eligible as eligible_10
+from .faction_kinds import fit as fit_10
+from .family import WEALTH_TIER
+from .relations import build_relations
 
 T = SettlementType
 
@@ -42,6 +42,7 @@ COUNTS: dict[SettlementType, tuple[int, int]] = {
     T.CITY: (6, 9),
     T.CAPITAL: (10, 14),
 }
+
 # The kind that is typical of each type: it is always eligible, so the minimum can be filled
 TYPICALS: dict[SettlementType, tuple[str, ...]] = {
     T.VILLAGE: ("farmers",),
@@ -51,7 +52,9 @@ TYPICALS: dict[SettlementType, tuple[str, ...]] = {
     T.CITY: ("burghers",),
     T.CAPITAL: ("court", "burghers"),
 }
+
 TYPICAL = {t: kinds[0] for t, kinds in TYPICALS.items()}
+
 SIZE_RANK = {
     T.VILLAGE: 0,
     T.TRADING_POST: 1,
@@ -98,21 +101,29 @@ CRAFT_TRADES = frozenset({
     "Weaver", "Tailor", "Leatherworker", "Baker", "Butcher", "Cooper", "Jeweler", "Tinker",
     "Artist", "Miller",
 })  # fmt: skip
+
 MONEY_TRADES = frozenset({
     "Bank", "Banking", "Banking Houses", "Moneylender", "Caravan Master",
 })  # fmt: skip
+
 MONEY_SPECIALTIES = frozenset({"Trade Hub", "Commercial Hub"})
+
 SCHOLAR_TRADES = frozenset({
     "Library", "Scribe", "Mage's Tower", "Mage Shop", "Mages Guild", "Scholars", "Alchemist",
     "Artificer",
 })  # fmt: skip
+
 SCHOLAR_SPECIALTIES = frozenset({"Academic Center", "Cultural Center"})
+
 GUARD_SERVICES = frozenset({"Hired Blades", "Guard Hire", "Guard Companies"})
+
 NOBLE_RULERS = frozenset({
     "Hereditary ruler", "Hereditary elder", "Local lord/lady", "Monarchy", "Absolute Monarchy",
     "Constitutional Monarchy", "Empire", "Council of Houses", "Local Noble", "Royal Officer",
 })  # fmt: skip
+
 HOSTILE = frozenset({"Hostile", "Unfriendly", "Cold"})
+
 UNDERWORLD = "Criminal/Underworld"
 
 
@@ -354,7 +365,9 @@ KIND_WEIGHT = {
     "guild": 3, "merchants": 3, "noble": 2, "temple": 3, "criminal": 0, "guard": 2,
     "scholars": 2, "popular": 2,
 }  # fmt: skip
+
 CRIME_WEIGHT = (0, 1, 3, 5, 9)
+
 MAX_MEMBERSHIPS = 2
 
 

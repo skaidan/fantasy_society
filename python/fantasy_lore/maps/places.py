@@ -43,7 +43,7 @@ from dataclasses import dataclass
 from ..dice import derived_rng
 from ..models import District, Settlement
 from ..places import ENTRIES, family_of
-from ..society_constraints import place_flags
+from ..society import place_flags
 
 
 @dataclass(frozen=True)

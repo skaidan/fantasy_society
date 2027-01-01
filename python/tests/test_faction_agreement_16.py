@@ -19,7 +19,7 @@ from fantasy_lore.factions.lore import (
 )
 from fantasy_lore.i18n import Language, LocalizedText
 from fantasy_lore.models import Faction
-from fantasy_lore.society import agree
+from fantasy_lore.society.build import agree
 
 SYSTEM = EnclaveGenerator()
 NAMES = {

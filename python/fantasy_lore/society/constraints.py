@@ -12,8 +12,8 @@ Gender is never constrained: the Spanish texts say "quien lleva la posada" inste
 that would pick a gender (see the rewordings in ``places.traits``).
 """
 
-from .models import NotablePlace
-from .places import STORIES, TRAITS, family_of
+from ..models import NotablePlace
+from ..places import STORIES, TRAITS, family_of
 
 # (family, "story" or "trait", start of the English text) -> flag
 CONSTRAINTS: dict[tuple[str, str, str], str] = {

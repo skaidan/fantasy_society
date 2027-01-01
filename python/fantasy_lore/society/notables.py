@@ -3,21 +3,21 @@
 With many factions a settlement needs more people who can lead one. A
 settlement has, besides the holders of the offices and the keepers of its notable places, a few
 well-known residents with no office: each is an informal leader (somebody people listen to), with
-a calling that tells what kind of faction they can lead (``society_factions_10``). They are drawn
+a calling that tells what kind of faction they can lead (``society.faction_kinds``). They are drawn
 at the end of the list of key characters, so everything before them is built as it was.
 """
 
 import random
 
-from .models import SettlementType
-from .society_roles import Prof, p, p2
+from ..models import SettlementType
+from .roles import Prof, p, p2
 
 T = SettlementType
 
 
 class Notable:
     """A well-known resident: the profession, the standings of the family, the ages, the pool of
-    texts (a tag of ``society_roles``) and the calling."""
+    texts (a tag of ``society.roles``) and the calling."""
 
     def __init__(
         self,

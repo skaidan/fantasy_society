@@ -37,7 +37,7 @@ from ..i18n import (
 from ..models import Faction, Notice, NoticeBoard, Settlement, SettlementType
 from ..names import generate_name
 from ..report import Item, Items, Section
-from ..society_names import FEMININE, MASCULINE, SURNAMES
+from ..society import FEMININE, MASCULINE, SURNAMES
 from ..trade import nice, show_both
 from ..trade.build import _article_en
 from ..world import WorldNearby, using_towns_of

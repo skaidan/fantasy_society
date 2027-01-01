@@ -20,7 +20,7 @@ from fantasy_lore.hooks import CATALOG, SOCIETY_HOOK_COUNT, generate_society_hoo
 from fantasy_lore.i18n import LANGUAGES, Language, euphony_es
 from fantasy_lore.models import Settlement
 from fantasy_lore.places.build import family_of
-from fantasy_lore.society_roles import FAMILY_RULES  # noqa: F401 - roles come from step 1
+from fantasy_lore.society.roles import FAMILY_RULES  # noqa: F401 - roles come from step 1
 
 T = SettlementType
 SEEDS = range(1, 201)

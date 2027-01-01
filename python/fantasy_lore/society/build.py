@@ -3,8 +3,8 @@
 ``build_society`` runs once the notable places are chosen, with a random stream of its own
 (``derived_rng(seed, "society")``), so it moves no other field, and before the lore, which
 writes from the stored data and draws nothing. Who holds each role comes from the fields the
-settlement already has (``society_roles``); the family of each key character comes from
-``society_family``; the texts of each person from ``society_traits`` and ``society_wants``.
+settlement already has (``society.roles``); the family of each key character comes from
+``society.family``; the texts of each person from ``society.traits`` and ``society.wants``.
 
 Every key character holds exactly one role. With a city profile no district without
 inhabitants is ever a home, and the number of people never exceeds the inhabitants of a
@@ -15,14 +15,14 @@ import random
 import re
 from dataclasses import dataclass, field
 
-from .dice import derived_rng
-from .i18n import LocalizedText
-from .maps import NOBLE_ROLES, noble_chance
-from .models import Family, FamilyMember, NotablePlace, Person, Settlement, SettlementType, Society
-from .pickers import settlement_key
-from .places import ENTRIES, family_of
-from .society_constraints import place_flags
-from .society_family import (
+from ..dice import derived_rng
+from ..i18n import LocalizedText
+from ..maps import NOBLE_ROLES, noble_chance
+from ..models import Family, FamilyMember, NotablePlace, Person, Settlement, SettlementType, Society
+from ..pickers import settlement_key
+from ..places import ENTRIES, family_of
+from .constraints import place_flags
+from .family import (
     MAX_MEMBERS,
     STANDING_RANK,
     NamePool,
@@ -34,31 +34,30 @@ from .society_family import (
     slug,
     sort_members,
 )
-from .society_notables_10 import pick_notables
-from .society_prof_more import (
-    FORTIFICATION_COUNCIL_ALTS,
-    KEEPER_ALTS,
-    LAW_ALTS,
-    LEADERSHIP_ALTS,
-    OFFICER_ALTS,
-    WORSHIP_ALTS,
-    alternative,
-)
-from .society_roles import (
+from .notables import pick_notables
+from .roles import (
     FAMILY_RULES,
     FORTIFICATION_COUNCIL,
+    FORTIFICATION_COUNCIL_ALTS,
     FORTIFICATION_OFFICER,
+    KEEPER_ALTS,
     KEEPERS,
     LAW,
+    LAW_ALTS,
     LEADERSHIP,
+    LEADERSHIP_ALTS,
+    OFFICER_ALTS,
     WORSHIP,
     WORSHIP_AGES,
+    WORSHIP_ALTS,
     WORSHIP_STANDINGS,
     Prof,
     Rule,
+    alternative,
 )
-from .society_traits import ROLE_TRAITS, TRAITS
-from .society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRETS, SECRETS
+from .secrets import ROLE_SECRETS, SECRETS
+from .traits import ROLE_TRAITS, TRAITS
+from .wants import MOTIVATIONS, ROLE_MOTIVATIONS
 
 # Chance that a key character shares the family of another one instead of founding their own
 SHARE_CHANCE = {
@@ -69,6 +68,7 @@ SHARE_CHANCE = {
     SettlementType.CITY: 0.12,
     SettlementType.CAPITAL: 0.08,
 }
+
 # Chance that a person with a trait of their role takes it from the pool of that role
 ROLE_TEXT_CHANCE = 0.5
 
@@ -190,8 +190,11 @@ def _worship_place(s: Settlement) -> int | None:
 
 # Secrets that a job that reads and writes rules out
 ILLITERATE = "has never learned to read well"
+
 READING_ROLES = ("ruler", "councillor", "law", "officer", "worship")
+
 READING_FAMILIES = ("scribe", "library", "bank", "mage", "temple")
+
 # Habits that a ruler nobody has seen in public cannot have (hook leader_crown)
 UNSEEN_RULER = ("receives petitioners standing", "goes out alone at dawn")
 

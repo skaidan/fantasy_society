@@ -1,6 +1,6 @@
 """The traits, wants and secrets of content versions 2 and 3: size, order and the rules of each text.
 
-The options are written in ``society_traits_2``, ``society_wants_2`` and ``society_secrets_2``
+The options are written in ``society.traits``, ``society.wants`` and ``society.secrets``
 (version 2) and in the same modules ending in ``_3`` (version 3). Versions 1 and 2 are untouched
 (their counts and their order are pinned here); every option of versions 2 and 3 is
 held to the rules that the code and the design put on a text of a person:
@@ -26,9 +26,10 @@ from support import generate as gen
 
 from fantasy_lore import SettlementType
 from fantasy_lore.factions.relation_render import FORBIDDEN
-from fantasy_lore.society import ILLITERATE, UNSEEN_RULER, agree
-from fantasy_lore.society_traits import ROLE_TRAITS, TRAITS
-from fantasy_lore.society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRETS, SECRETS
+from fantasy_lore.society.build import ILLITERATE, UNSEEN_RULER, agree
+from fantasy_lore.society.secrets import ROLE_SECRETS, SECRETS
+from fantasy_lore.society.traits import ROLE_TRAITS, TRAITS
+from fantasy_lore.society.wants import MOTIVATIONS, ROLE_MOTIVATIONS
 
 TAGS = ("ruler", "guard", "priest", "trader", "healer", "soldier")
 V1_COUNTS = {"traits": 61, "wants": 40, "secrets": 39}

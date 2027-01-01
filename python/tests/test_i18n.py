@@ -21,7 +21,7 @@ from fantasy_lore.models import (
 )
 from fantasy_lore.prose import variants as prose_more
 from fantasy_lore.prose.es import adversity_phrase
-from fantasy_lore.society_names import FEMININE, MASCULINE, SURNAMES
+from fantasy_lore.society.names import FEMININE, MASCULINE, SURNAMES
 from fantasy_lore.translations_es import CATALOG, CONTEXTUAL
 
 SEEDS = range(1, 301)

@@ -7,7 +7,7 @@ import pytest
 from support import generate as gen
 from support import hide_festival_secrets, hide_tells
 
-from fantasy_lore import SettlementType, society_names
+from fantasy_lore import SettlementType
 from fantasy_lore.cli import main
 from fantasy_lore.enclave import _hide_factions, settlement_to_dict
 from fantasy_lore.formatting import settlement_full, settlement_summary
@@ -15,13 +15,15 @@ from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.places.stories import STORIES
 from fantasy_lore.places.traits import TRAITS
-from fantasy_lore.society import agree
-from fantasy_lore.society_constraints import CONSTRAINTS, constrained_texts
-from fantasy_lore.society_family import ALONE_REASONS
-from fantasy_lore.society_lore import people_section, secrets_section
-from fantasy_lore.society_traits import ROLE_TRAITS
-from fantasy_lore.society_traits import TRAITS as PERSON_TRAITS
-from fantasy_lore.society_wants import MOTIVATIONS, ROLE_MOTIVATIONS, ROLE_SECRETS, SECRETS
+from fantasy_lore.society import names as society_names
+from fantasy_lore.society.build import agree
+from fantasy_lore.society.constraints import CONSTRAINTS, constrained_texts
+from fantasy_lore.society.family import ALONE_REASONS
+from fantasy_lore.society.lore import people_section, secrets_section
+from fantasy_lore.society.secrets import ROLE_SECRETS, SECRETS
+from fantasy_lore.society.traits import ROLE_TRAITS
+from fantasy_lore.society.traits import TRAITS as PERSON_TRAITS
+from fantasy_lore.society.wants import MOTIVATIONS, ROLE_MOTIVATIONS
 
 T = SettlementType
 TAGS = ("ruler", "guard", "priest", "trader", "healer", "soldier")

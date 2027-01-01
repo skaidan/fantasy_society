@@ -18,7 +18,7 @@ from .interactive import InteractiveSession
 from .lore_library import LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import lore_json
-from .society_census import CensusError
+from .society import CensusError
 from .world import RunError, export_world, run_world
 
 FORMATS = ("summary", "full", "json", "lore", "markdown", "html")

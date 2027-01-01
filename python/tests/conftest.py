@@ -39,9 +39,9 @@ CHOSEN_BY_NAME = (
     "maps.lore",
     "trade.prices",
     "prose.variants",
-    "society",
-    "society_census",
-    "society_lore",
+    "society.build",
+    "society.census",
+    "society.lore",
     "world.lore",
     "world.sheet_lore",
 )

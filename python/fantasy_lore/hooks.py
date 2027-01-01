@@ -38,7 +38,7 @@ from .models import Hook, Settlement, SettlementType
 from .notices import MASTER_NOTE as NOTICE_NOTE
 from .notices import notices_master
 from .places import family_of
-from .society_lore import secrets_section
+from .society import secrets_section
 from .trade import SECRET_NOTE, trade_master
 from .weather import MASTER_NOTE as WEATHER_NOTE
 from .weather import weather_master

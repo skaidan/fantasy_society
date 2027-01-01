@@ -174,7 +174,6 @@ SURNAMES_14: tuple[str, ...] = (
     "Zilberg", "Zildar", "Zillag", "Zilvard", "Zordell", "Zormier", "Zorvandel",
 )  # fmt: skip
 
-
 # Substrings a name must never contain: coarse or ridiculous in Spanish or English
 REJECTED: tuple[str, ...] = (
     "puta", "puto", "mierd", "cago", "culo", "cojo", "polla", "verga", "pene", "coño",

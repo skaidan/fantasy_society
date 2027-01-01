@@ -12,9 +12,9 @@ from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.dice import derived_rng
 from fantasy_lore.models import Settlement, Society
 from fantasy_lore.places.build import ENTRIES, family_of
-from fantasy_lore.society_constraints import place_flags
-from fantasy_lore.society_family import MAX_MEMBERS, MIN_PARENT_GAP, STANDING_RANK, standing_cap
-from fantasy_lore.society_roles import (
+from fantasy_lore.society.constraints import place_flags
+from fantasy_lore.society.family import MAX_MEMBERS, MIN_PARENT_GAP, STANDING_RANK, standing_cap
+from fantasy_lore.society.roles import (
     FAMILY_RULES,
     FORTIFICATION_COUNCIL,
     KEEPERS,

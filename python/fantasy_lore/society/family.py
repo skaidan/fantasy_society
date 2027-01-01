@@ -8,14 +8,16 @@ are within a few years of each other, siblings within a dozen.
 import random
 from dataclasses import dataclass
 
-from .i18n import LocalizedText
-from .maps import noble_denied
-from .models import District, FamilyMember, Settlement
-from .places import districts as district_lore
-from .society_names import FEMININE, FEMININE_14, MASCULINE, MASCULINE_14, SURNAMES, SURNAMES_14
+from ..i18n import LocalizedText
+from ..maps import noble_denied
+from ..models import District, FamilyMember, Settlement
+from ..places import districts as district_lore
+from .names import FEMININE, FEMININE_14, MASCULINE, MASCULINE_14, SURNAMES, SURNAMES_14
 
 MAX_MEMBERS = 6
+
 MIN_PARENT_GAP = 16
+
 MAX_AGE = 92
 
 STANDING_RANK = {"poor": 0, "common": 1, "craft": 2, "merchant": 3, "noble": 4}

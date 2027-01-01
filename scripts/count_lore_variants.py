@@ -82,7 +82,7 @@ def lore_modules() -> list[Any]:
 def pool_index() -> dict[int, str]:
     """``id`` of a list, tuple, dict or dataclass held by a module constant -> its name.
 
-    Only the module that writes a constant names it (``society_traits.TRAITS``, not the module
+    Only the module that writes a constant names it (``society.traits.TRAITS``, not the module
     that imports it). The keys of a dict become ``[*]``, so the pools of each role are one name.
     Strings are not indexed: pools share them.
     """
@@ -664,14 +664,14 @@ def pools() -> list[Pool]:
     # (``pickers.framed``), with no stream
     order = " (in the settlement's own order)"
     return [
-        Pool("society_traits", "TRAITS", soc, "any person"),
-        Pool("society_traits", "ROLE_TRAITS", role, "role of the person", "keyed"),
-        Pool("society_wants", "MOTIVATIONS", soc, "any person"),
-        Pool("society_wants", "ROLE_MOTIVATIONS", role, "role of the person", "keyed"),
-        Pool("society_wants", "SECRETS", soc, "what the person may not have"),
-        Pool("society_wants", "ROLE_SECRETS", role, "role of the person", "keyed"),
+        Pool("society.traits", "TRAITS", soc, "any person"),
+        Pool("society.traits", "ROLE_TRAITS", role, "role of the person", "keyed"),
+        Pool("society.wants", "MOTIVATIONS", soc, "any person"),
+        Pool("society.wants", "ROLE_MOTIVATIONS", role, "role of the person", "keyed"),
+        Pool("society.secrets", "SECRETS", soc, "what the person may not have"),
+        Pool("society.secrets", "ROLE_SECRETS", role, "role of the person", "keyed"),
         Pool(
-            "society_family",
+            "society.family",
             "ALONE_REASONS",
             "society stream",
             "age of the head",
@@ -680,21 +680,21 @@ def pools() -> list[Pool]:
             2,
         ),
         Pool(
-            "society_family",
+            "society.family",
             "FEMININE",
             "society stream; not repeated",
             "gender",
             "strings",
         ),
         Pool(
-            "society_family",
+            "society.family",
             "MASCULINE",
             "society stream; not repeated",
             "gender",
             "strings",
         ),
         Pool(
-            "society_family",
+            "society.family",
             "SURNAMES",
             "society stream; not repeated",
             "none",
@@ -763,11 +763,11 @@ def pools() -> list[Pool]:
             "lists",
         ),
         Pool("places.build", "WHERE_EN", f"counted: place number{order}", "has a district", "lists"),
-        Pool("society_lore", "OPENINGS_EN", f"counted: person number{order}", "none", "lists"),
-        Pool("society_lore", "TRAIT_EN", f"counted: person number{order}", "none", "lists"),
-        Pool("society_lore", "WANT_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society.lore", "OPENINGS_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society.lore", "TRAIT_EN", f"counted: person number{order}", "none", "lists"),
+        Pool("society.lore", "WANT_EN", f"counted: person number{order}", "none", "lists"),
         Pool(
-            "society_lore",
+            "society.lore",
             "HOME_EN",
             f"counted: person number{order}",
             "has a household",
@@ -784,7 +784,7 @@ def pools() -> list[Pool]:
         Pool(
             "factions.lore", "MEMBERS_EN", f"counted: faction number{order}", "has members", "lists"
         ),
-        Pool("society_lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
+        Pool("society.lore", "ALONE_EN", f"counted: person number{order}", "lives alone", "lists"),
         Pool("places.build", "STAND_EN", f"counted: district number{order}", "has a place", "lists"),
         Pool("places.build", "ALSO_EN", f"counted: district number{order}", "has two places", "lists"),
         Pool(

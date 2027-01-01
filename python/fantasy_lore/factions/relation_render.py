@@ -1,7 +1,7 @@
 """How a relation reason is told: the forms of a faction's name in a sentence, the words that
 rule a person out of a bond, and the rendering of a reason for two actors.
 
-Shared by ``society_factions`` (which builds the factions) and ``society_relations`` (which
+Shared by ``society.factions`` (which builds the factions) and ``society.relations`` (which
 builds the bonds between people and factions); neither imports the other for these.
 """
 

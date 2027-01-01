@@ -16,7 +16,7 @@ from typing import Any
 import pytest
 from support import PROFILES, generate
 
-from fantasy_lore import EnclaveGenerator, SettlementType, society_lore
+from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.factions import lore as faction_lore
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language, contract_es, district_name, entry_text, translate
@@ -28,6 +28,7 @@ from fantasy_lore.places import districts as district_lore
 from fantasy_lore.prose import en as prose_en
 from fantasy_lore.prose import es as prose_es
 from fantasy_lore.prose import variants as prose_more
+from fantasy_lore.society import lore as society_lore
 
 T = SettlementType
 

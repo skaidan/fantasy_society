@@ -21,10 +21,9 @@ from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import Settlement
-from fantasy_lore.society_census import MAX_POPULATION, POPULATION_RANGES, CensusError, build_census
-from fantasy_lore.society_family import MAX_MOTHER_AGE, MIN_PARENT_GAP
-from fantasy_lore.society_prof_more import KEEPER_ALTS
-from fantasy_lore.society_roles import KEEPERS
+from fantasy_lore.society.census import MAX_POPULATION, POPULATION_RANGES, CensusError, build_census
+from fantasy_lore.society.family import MAX_MOTHER_AGE, MIN_PARENT_GAP
+from fantasy_lore.society.roles import KEEPER_ALTS, KEEPERS
 
 T = SettlementType
 SEEDS = range(1, 61)

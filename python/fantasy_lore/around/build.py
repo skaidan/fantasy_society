@@ -26,7 +26,7 @@ from ..models import AroundPlace, Notice, Settlement, SettlementType
 from ..notices import pieces as np
 from ..notices import tags_of as notice_tags
 from ..report import Item, Items, Section
-from ..society_names import FEMININE, MASCULINE
+from ..society import FEMININE, MASCULINE
 from ..trade.build import _article_en
 from ..world import WorldPlace, using_towns_of
 from . import pieces as ap

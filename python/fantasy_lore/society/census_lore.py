@@ -7,12 +7,14 @@ and the players.
 from collections import Counter
 from functools import cache
 
-from . import society_prof_more, society_roles, society_work
-from .glance import glance_line
-from .i18n import Language, district_name
-from .models import Settlement
-from .report import Fields, Item, Items, Section
-from .society_lore import KINSHIP_WORD, STANDING_NAME
+from ..glance import glance_line
+from ..i18n import Language, district_name
+from ..models import Settlement
+from ..report import Fields, Item, Items, Section
+from . import roles as society_prof_more
+from . import roles as society_roles
+from . import work as society_work
+from .lore import KINSHIP_WORD, STANDING_NAME
 
 HEADING = {Language.EN: "CENSUS", Language.ES: "CENSO"}
 

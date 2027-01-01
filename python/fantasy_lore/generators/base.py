@@ -6,7 +6,6 @@ from dataclasses import dataclass
 from typing import ClassVar
 
 from ..around import build_around
-from ..census_lore import census_section
 from ..city_profile import CityProfile
 from ..coherence import apply_coherence
 from ..dice import DiceRoller
@@ -26,10 +25,7 @@ from ..notices import build_notices
 from ..pickers import settlement_key
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
 from ..profile_rules import apply_profile
-from ..society import build_society
-from ..society_census import build_census
-from ..society_factions import add_factions
-from ..society_lore import people_section
+from ..society import add_factions, build_census, build_society, census_section, people_section
 from ..trade import build_prices, build_trade
 from ..weather import build_weather
 from ..world import add_faith, world_paragraph, world_towns

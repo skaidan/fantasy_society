@@ -1,7 +1,7 @@
 """The many more given names and surnames (``docs/LORE_VARIANTS.md``).
 
 ``FEMININE_14``, ``MASCULINE_14`` and ``SURNAMES_14`` follow the rules of a name
-(``society_names``); on top of them each is at least two letters away from every other name.
+(``society.names``); on top of them each is at least two letters away from every other name.
 """
 
 import itertools
@@ -10,7 +10,7 @@ import re
 from test_society_text import KNOWN, SHAPE
 
 from fantasy_lore import EnclaveGenerator, SettlementType, names
-from fantasy_lore.society_names import (
+from fantasy_lore.society.names import (
     FEMININE,
     FEMININE_14,
     MASCULINE,

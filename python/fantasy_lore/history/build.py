@@ -37,7 +37,7 @@ from ..laws import laws as law_pieces
 from ..models import History, HistoryEntry, Settlement, SettlementType
 from ..names import generate_name
 from ..report import Item, Items, Section
-from ..society_names import FEMININE, MASCULINE, SURNAMES
+from ..society import FEMININE, MASCULINE, SURNAMES
 from ..trade.build import _article_en
 from ..world import WorldEvent, using_towns_of
 from . import pieces as hp

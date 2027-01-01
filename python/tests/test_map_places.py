@@ -27,7 +27,7 @@ from fantasy_lore.places.build import (
     family_of,
     place_paragraphs,
 )
-from fantasy_lore.society_constraints import place_flags
+from fantasy_lore.society.constraints import place_flags
 
 T = SettlementType
 SEEDS = range(1, 61)

@@ -221,7 +221,7 @@ def _index(pool, text: str, column: int) -> int:
 
 
 def test_the_theme_of_every_faction_is_found_and_rivals_share_one():
-    from fantasy_lore.society_relations import theme_of
+    from fantasy_lore.society.relations import theme_of
 
     rivals = 0
     for stype, seed in CASES:

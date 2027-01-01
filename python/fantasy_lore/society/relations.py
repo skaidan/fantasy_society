@@ -12,18 +12,21 @@ import math
 import random
 from dataclasses import dataclass
 
-from .factions import ALWAYS_SECRET, DIRECTED, GOALS, PAIRS, REASONS, allows, render_reason
-from .i18n import LocalizedText
-from .maps import allowed
-from .models import Faction, Person, Relation, Settlement
+from ..factions import ALWAYS_SECRET, DIRECTED, GOALS, PAIRS, REASONS, allows, render_reason
+from ..i18n import LocalizedText
+from ..maps import allowed
+from ..models import Faction, Person, Relation, Settlement
 
 # The kinds that need the texts of the people to allow them, see ``factions.relation_render.FORBIDDEN``
 KIND_WEIGHT = {
     "alliance": 3.0, "debt": 3.0, "rivalry": 3.0, "old_grudge": 2.0, "loyalty": 2.0,
     "love": 1.2, "blackmail": 1.0, "shared_secret": 1.0,
 }  # fmt: skip
+
 HOSTILE_KINDS = ("rivalry", "old_grudge", "blackmail")
+
 ADULT = 18
+
 PERSON, FACTION = "person", "faction"
 
 

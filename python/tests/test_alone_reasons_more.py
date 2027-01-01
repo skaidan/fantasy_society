@@ -1,4 +1,4 @@
-"""The reasons for a head of household who lives alone (``society_family.ALONE_REASONS``).
+"""The reasons for a head of household who lives alone (``society.family.ALONE_REASONS``).
 
 The rules that every reason keeps (both languages, gender marks, family words only at an age that
 fits) are those of ``tests/test_society_text.py``, which reads the whole list.
@@ -6,8 +6,8 @@ fits) are those of ``tests/test_society_text.py``, which reads the whole list.
 
 import pytest
 
-from fantasy_lore.society import agree_pair
-from fantasy_lore.society_family import ALONE_REASONS
+from fantasy_lore.society.build import agree_pair
+from fantasy_lore.society.family import ALONE_REASONS
 
 
 def test_there_are_thirty_reasons():

@@ -9,12 +9,12 @@ from its size (``POPULATION_RANGES``), or the sum of the inhabitants of the dist
 
 from dataclasses import dataclass
 
-from .city_profile import CityProfile
-from .dice import derived_rng
-from .i18n import LocalizedText
-from .models import Household, Resident, Settlement, SettlementType
-from .pickers import settlement_key
-from .society_family import (
+from ..city_profile import CityProfile
+from ..dice import derived_rng
+from ..i18n import LocalizedText
+from ..models import Household, Resident, Settlement, SettlementType
+from ..pickers import settlement_key
+from .family import (
     KIN_ORDER,
     MAX_MEMBERS,
     MAX_MOTHER_AGE,
@@ -27,9 +27,8 @@ from .society_family import (
     settlement_cap,
     sort_members,
 )
-from .society_prof_more import KEEPER_ALTS, alternative
-from .society_roles import KEEPERS, Prof
-from .society_work import RETIRED, YOUTH, choose, pool_for, youth_job
+from .roles import KEEPER_ALTS, KEEPERS, Prof, alternative
+from .work import RETIRED, YOUTH, choose, pool_for, youth_job
 
 MAX_POPULATION = 1000
 
@@ -45,11 +44,15 @@ POPULATION_RANGES: dict[str, tuple[int, int]] = {
 
 # Chance that a new household shares the surname of one that exists (relatives)
 RELATED_CHANCE = 0.3
+
 # Size that a new household asks for, and how likely each is
 HOUSEHOLD_SIZES = (1, 2, 3, 4, 5, 6)
+
 HOUSEHOLD_WEIGHTS = (3, 8, 12, 20, 25, 32)
+
 # Ages of the head of a new household, as (lowest, highest, weight)
 HEAD_AGES = ((18, 29, 17), (30, 44, 35), (45, 59, 28), (60, 74, 16), (75, 82, 4))
+
 # How likely each standing is, by the tier of the wealth of the village (0 destitute ... 4 rich)
 STANDING_WEIGHTS: dict[int, dict[str, int]] = {
     0: {"poor": 60, "common": 36, "craft": 4},
@@ -58,18 +61,28 @@ STANDING_WEIGHTS: dict[int, dict[str, int]] = {
     3: {"poor": 16, "common": 46, "craft": 24, "merchant": 11, "noble": 3},
     4: {"poor": 12, "common": 42, "craft": 26, "merchant": 14, "noble": 6},
 }
+
 # Who takes a job at a shop, a service or a place of worship, by standing
 POST_WEIGHTS = {"craft": 5, "merchant": 3, "common": 3, "poor": 1, "noble": 0}
+
 WORSHIP_POST_WEIGHTS = {"craft": 2, "merchant": 2, "common": 3, "poor": 2, "noble": 2}
+
 RETIRE_CHANCE = 0.35  # from 65; from 75 on, nearly everybody
+
 RETIRE_CHANCE_OLD = 0.9
+
 # Chance that a head of a household up to this age has children in it, so that the village
 # has the children a pre-industrial village has
 RAISING_UNTIL = 56
+
 MORE_CHILDREN_UNTIL = 46
+
 RAISING_CHANCE = 0.9
+
 CHILD_AGE = 12  # younger than this has no occupation
+
 YOUTH_AGE = 16  # from here on, a full job
+
 OLD_AGE = 65
 
 

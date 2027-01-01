@@ -7,8 +7,8 @@ def pairs(block: str) -> list[tuple[str, str]]:
     """The English and Spanish options of a block of text.
 
     One option a line, the English text and the Spanish text apart by `` || ``; blank lines and
-    lines that start with ``#`` are skipped. The long lists of the people (``society_traits_2``,
-    ``society_wants_2``) are written this way, so that each option is one line to read and to check.
+    lines that start with ``#`` are skipped. The long lists of the people (``society.traits``,
+    ``society.wants``) are written this way, so that each option is one line to read and to check.
     """
     found = []
     for number, line in enumerate(block.splitlines(), 1):

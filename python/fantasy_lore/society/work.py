@@ -1,6 +1,6 @@
 """What the inhabitants of a village do for a living (step 4 of the society).
 
-The trades of the shops, services and places of worship come from ``society_roles``; here are
+The trades of the shops, services and places of worship come from ``society.roles``; here are
 the rest: the work of the land, by location and by what the village produces, the crafts, trade
 and the humbler jobs, each in both genders and both languages. Everything draws from the
 ``random.Random`` it is given.
@@ -8,21 +8,33 @@ and the humbler jobs, each in both genders and both languages. Everything draws 
 
 import random
 
-from .pickers import stable_pick
-from .society_roles import Prof, p, p2
+from ..pickers import stable_pick
+from .roles import Prof, p, p2
 
 LABOURER = p2("labourer", "labourer", "peón", "peona")
+
 FARM_HAND = p2("farm hand", "farm hand", "jornalero", "jornalera")
+
 SERVANT = p2("servant", "servant", "criado", "criada")
+
 FORAGER = p2("forager", "forager", "recolector", "recolectora")
+
 FARMER = p2("farmer", "farmer", "labrador", "labradora")
+
 CARTER = p2("carter", "carter", "carretero", "carretera")
+
 HERDER = p2("herder", "herder", "pastor", "pastora")
+
 APPRENTICE = p("apprentice", "aprendiz")
+
 MERCHANT = p("merchant", "comerciante")
+
 PEDDLER = p2("peddler", "peddler", "buhonero", "buhonera")
+
 GRAIN_DEALER = p("grain dealer", "tratante de grano")
+
 LANDOWNER = p("landowner", "terrateniente")
+
 RETIRED = p2("retired", "retired", "retirado", "retirada")
 
 WorkPool = list[tuple[Prof, int]]
@@ -204,6 +216,7 @@ _MORE_LOCATION: dict[str, WorkPool] = {
         _w(p("water carrier", "aguador", "aguadora"), 2),
     ],
 }
+
 for _place, _jobs in _MORE_LOCATION.items():
     BY_LOCATION[_place].extend(_jobs)
 
@@ -275,6 +288,7 @@ _MORE_CRAFTS: tuple[Prof, ...] = tuple(
         p("fletcher", "fabricante de flechas"),
     )
 )
+
 CRAFTS += _MORE_CRAFTS
 
 _MORE_MERCHANT: WorkPool = [
@@ -291,6 +305,7 @@ _MORE_MERCHANT: WorkPool = [
     _w(p("tax farmer", "recaudador de impuestos", "recaudadora de impuestos"), 1),
     _w(p("market stallholder", "puestero", "puestera"), 2),
 ]
+
 _MORE_NOBLE: WorkPool = [
     _w(p2("knight", "dame", "caballero", "dama"), 1),
     _w(p("landed gentry", "hidalgo", "hidalga"), 1),
@@ -298,6 +313,7 @@ _MORE_NOBLE: WorkPool = [
     _w(p2("retired knight", "retired dame", "caballero retirado", "dama retirada"), 1),
     _w(p("heir to the estate", "heredero", "heredera"), 1),
 ]
+
 _MORE_POOR: WorkPool = [
     _w(p("beggar", "mendigo", "mendiga"), 2),
     _w(p("ragpicker", "trapero", "trapera"), 2),
@@ -311,6 +327,7 @@ _MORE_POOR: WorkPool = [
     _w(p("rat catcher", "cazador de ratas", "cazadora de ratas"), 1),
     _w(p("street singer", "cantor callejero", "cantora callejera"), 1),
 ]
+
 _MORE_COMMON: WorkPool = [
     _w(p("thresher", "trillador", "trilladora"), 1),
     _w(p("hedger", "podador de setos", "podadora de setos"), 1),

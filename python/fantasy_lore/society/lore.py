@@ -7,8 +7,8 @@ Templates use ``<name>``-style slots and ``{masculine|feminine}`` marks for what
 gender of the person (English pronouns, Spanish articles and clitics).
 """
 
-from .glance import glance_line, glance_lines
-from .i18n import (
+from ..glance import glance_line, glance_lines
+from ..i18n import (
     NUMBERS_EN,
     NUMBERS_ES,
     Language,
@@ -18,23 +18,26 @@ from .i18n import (
     join_list,
     upper_first,
 )
-from .models import Family, FamilyMember, Person, Settlement
-from .pickers import framed, settlement_key
-from .places import ROLLED, place_ref
-from .report import Item, Items, Section
-from .society import agree
+from ..models import Family, FamilyMember, Person, Settlement
+from ..pickers import framed, settlement_key
+from ..places import ROLLED, place_ref
+from ..report import Item, Items, Section
+from .build import agree
 
 HEADING = {Language.EN: "PEOPLE", Language.ES: "GENTE"}
+
 SECRETS_HEADING = {Language.EN: "SECRETS", Language.ES: "SECRETOS"}
 
 STANDING_EN = {
     "noble": "of noble stock", "merchant": "merchants", "craft": "craftsfolk",
     "common": "common folk", "poor": "people of little means",
 }  # fmt: skip
+
 STANDING_ES = {
     "noble": "de sangre noble", "merchant": "mercaderes", "craft": "gente de oficio",
     "common": "gente corriente", "poor": "gente de pocos recursos",
 }  # fmt: skip
+
 STANDING_WORD = {
     Language.EN: {"noble": "noble", "merchant": "merchant", "craft": "craft", "common": "common", "poor": "poor"},
     Language.ES: {"noble": "noble", "merchant": "mercantil", "craft": "artesana", "common": "corriente", "poor": "pobre"},
@@ -52,7 +55,6 @@ KINSHIP_WORD = {
         "head": ("cabeza de familia", "cabeza de familia"),
     },
 }  # fmt: skip
-
 
 TENDED = {"Shrine", "Shrines", "Altar", "Altars", "Sacred Grove", "Sacred Site", "Sacred Sites"}
 
@@ -153,6 +155,7 @@ HOME_EN = [
     "{He|She} shares a roof<at> with <list>: the <surname> family, <standing>.",
     "{He|She} keeps {his|her} home<at> with <list>. The <surname> family are <standing>.",
 ]
+
 HOME_ES = [
     "Es de la familia <surname>, <standing>, y comparte casa<at> con <list>.",
     "Los <surname>, su familia, son <standing>. En su casa<at> tiene a <list>.",
@@ -167,6 +170,7 @@ HOME_ES = [
     "Comparte techo<at> con <list>: la familia <surname>, <standing>.",
     "Su hogar<at> lo comparte con <list>. Los <surname> son <standing>.",
 ]
+
 # Somebody with no relatives at home: a note about it follows.
 ALONE_EN = [
     "{He|She} comes from the <surname> family, <standing>.",
@@ -180,6 +184,7 @@ ALONE_EN = [
     "{His|Her} family name is <surname>, and they are <standing>.",
     "{He|She} is counted among the <surname> family, <standing>.",
 ]
+
 ALONE_ES = [
     "Es de la familia <surname>, <standing>.",
     "Los <surname>, su familia, son <standing>.",
@@ -192,6 +197,7 @@ ALONE_ES = [
     "Su apellido es <surname>, y los suyos son <standing>.",
     "Se cuenta entre los <surname>, <standing>.",
 ]
+
 OPENINGS_EN = [
     "<name>, <age>, <pred>.",
     "<name>, <stage>, <pred>.",
@@ -207,6 +213,7 @@ OPENINGS_EN = [
     "<name> (<age>) <pred>.",
     "Among those who matter here is <name>, <age>, who <pred>.",
 ]
+
 OPENINGS_ES = [
     "<name>, de <age> años, <pred>.",
     "<name>, <stage>, <pred>.",
@@ -222,6 +229,7 @@ OPENINGS_ES = [
     "<name> (<age>) <pred>.",
     "Entre quienes cuentan aquí está <name>, de <age> años, que <pred>.",
 ]
+
 TRAIT_EN = [
     "{He|She} is someone who <trait>.",
     "Those who meet {him|her} notice that {he|she} <trait>.",
@@ -237,6 +245,7 @@ TRAIT_EN = [
     "{He|She} is, above all, someone who <trait>.",
     "Nobody doubts that {he|she} <trait>.",
 ]
+
 TRAIT_ES = [
     "Es alguien que <trait>.",
     "Quien {lo|la} conoce nota que <trait>.",
@@ -252,6 +261,7 @@ TRAIT_ES = [
     "Es, sobre todo, alguien que <trait>.",
     "Nadie duda de que <trait>.",
 ]
+
 WANT_EN = [
     "{He|She} wants to <want>.",
     "What {he|she} wants most is to <want>.",
@@ -268,6 +278,7 @@ WANT_EN = [
     "{He|She} has made up {his|her} mind to <want>.",
     "{He|She} is looking for a way to <want>.",
 ]
+
 WANT_ES = [
     "Quiere <want>.",
     "Lo que más desea es <want>.",
@@ -657,10 +668,12 @@ def secrets_section(s: Settlement, language: Language) -> str:
 
 
 FULL_HEADING = {Language.EN: ("PEOPLE", "FAMILIES"), Language.ES: ("GENTE", "FAMILIAS")}
+
 STANDING_NAME = {
     Language.EN: {"noble": "noble", "merchant": "merchant", "craft": "craft", "common": "common", "poor": "poor"},
     Language.ES: {"noble": "noble", "merchant": "mercantil", "craft": "artesana", "common": "corriente", "poor": "pobre"},
 }  # fmt: skip
+
 ROLE_NAME = {
     Language.EN: {
         "ruler": "rules", "councillor": "sits on the council", "informal_leader": "informal leader",

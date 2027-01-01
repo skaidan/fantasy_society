@@ -2,7 +2,7 @@
 
 The fourteen first kinds have their texts in ``hook_society_factions``; the texts of the others are
 in ``hook_society_new_a`` to ``hook_society_new_e``, in the format of ``hook_society_fac_4``, and
-``hook_society_catalog`` builds their templates. A kind that is always hidden (``society_factions_10.
+``hook_society_catalog`` builds their templates. A kind that is always hidden (``society.faction_kinds.
 ALWAYS_HIDDEN``) has only hidden rumours; a kind that may be either has both.
 """
 

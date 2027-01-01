@@ -28,9 +28,7 @@ from ..dice import derived_rng
 from ..factions import allows, grammar, said
 from ..i18n import Language, LocalizedText, euphony_es, using_towns, with_article_es
 from ..models import Faction, Family, Person, Settlement, Tie
-from ..society import ILLITERATE, agree
-from ..society_family import STANDING_RANK
-from ..society_relations import ADULT, theme_of
+from ..society import ADULT, ILLITERATE, STANDING_RANK, agree, theme_of
 from .info import ProfileWorld
 from .ties_text import COLOURS, SECRETS, WORDINGS, Wording
 
