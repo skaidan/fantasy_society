@@ -20,10 +20,11 @@ import hashlib
 from collections.abc import Sequence
 from dataclasses import dataclass
 
-from .i18n import Language, LocalizedText, join_en, join_es
-from .models import Coin, Currency, Settlement
+from ..i18n import Language, LocalizedText, join_en, join_es
+from ..models import Coin, Currency, Settlement
 
 GOLD, SILVER, COPPER = 100, 10, 1
+
 KINDS = (("gold", GOLD), ("silver", SILVER), ("copper", COPPER))
 
 
@@ -82,6 +83,7 @@ NEUTRAL = (
     Word("silver", "silver", "moneda de plata", "monedas de plata", "f"),
     Word("copper", "copper", "moneda de cobre", "monedas de cobre", "f"),
 )
+
 # After the first coin of a price the neutral Spanish coins are short: "2 monedas de oro y 3 de plata"
 NEUTRAL_SHORT = ("de oro", "de plata", "de cobre")
 

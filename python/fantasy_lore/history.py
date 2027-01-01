@@ -40,7 +40,7 @@ from .models import History, HistoryEntry, Settlement, SettlementType
 from .names import generate_name
 from .report import Item, Items, Section
 from .society_names import FEMININE, MASCULINE, SURNAMES
-from .trade import _article_en
+from .trade.build import _article_en
 from .world import WorldEvent, using_towns_of
 
 HEADING = {Language.EN: "A SHORT HISTORY", Language.ES: "BREVE HISTORIA"}

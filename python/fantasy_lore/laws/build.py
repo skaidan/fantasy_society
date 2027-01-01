@@ -17,19 +17,19 @@ from collections.abc import Sequence
 from dataclasses import dataclass, replace
 from functools import cache
 
-from . import law_court_pieces as cp
-from . import law_pieces as lp
-from .coins import nice, show_both
-from .dice import derived_rng
-from .faction_agreement import grammar
-from .festivals import Environment, environment
-from .i18n import Language, LocalizedText, lower_first, upper_first, with_article_es
-from .models import Faction, LawNote, LawRule, Laws, Penalty, Settlement, SettlementType
-from .prices import CRIME, WEALTH, price_tags
-from .report import Item, Items, Section
-from .trade import _article_en
+from ..dice import derived_rng
+from ..faction_agreement import grammar
+from ..festivals import Environment, environment
+from ..i18n import Language, LocalizedText, lower_first, upper_first, with_article_es
+from ..models import Faction, LawNote, LawRule, Laws, Penalty, Settlement, SettlementType
+from ..report import Item, Items, Section
+from ..trade import CRIME, WEALTH, nice, price_tags, show_both
+from ..trade.build import _article_en
+from . import courts as cp
+from . import pieces as lp
 
 HEADING = {Language.EN: "LAWS AND PUNISHMENTS", Language.ES: "LEYES Y CASTIGOS"}
+
 LABELS = {
     Language.EN: {
         "rules": "What is forbidden here", "justice": "Who judges, and how",
@@ -40,22 +40,27 @@ LABELS = {
         "penalties": "Multas y castigos", "practice": "Cómo funciona de verdad",
     },
 }  # fmt: skip
+
 SECRET_HEADING = {Language.EN: "WHO IS BOUGHT", Language.ES: "QUIÉN ESTÁ COMPRADO"}
+
 SECRET_NOTE = {
     Language.EN: "and who is bought",
     Language.ES: "y quién está comprado",
 }
 
 T = SettlementType
+
 # (least, most) laws and penalties of a settlement, by type
 RULES = {
     T.VILLAGE: (3, 4), T.TRADING_POST: (3, 4), T.FORTIFICATION: (3, 5), T.VILLA: (3, 5),
     T.CITY: (4, 6), T.CAPITAL: (4, 6),
 }  # fmt: skip
+
 PENALTIES = {
     T.VILLAGE: (4, 6), T.TRADING_POST: (4, 6), T.FORTIFICATION: (4, 6), T.VILLA: (4, 7),
     T.CITY: (5, 8), T.CAPITAL: (6, 8),
 }  # fmt: skip
+
 # What the leadership of a place makes of its government
 GOVERNMENTS: dict[str, str] = {
     "Monarchy": "crown", "Absolute Monarchy": "crown", "Constitutional Monarchy": "crown",
@@ -72,23 +77,30 @@ GOVERNMENTS: dict[str, str] = {
     "Charismatic leader": "charismatic", "Autocracy": "autocracy",
     "Military Commander": "military", "Mercenary Captain": "military",
 }  # fmt: skip
+
 STATE_FORMS = {
     "monarchy": "crown", "republic": "republic", "theocracy": "theocracy", "union": "council",
     "anarchy": "anarchy",
 }  # fmt: skip
+
 STRONG_ENFORCEMENT = frozenset(
     {"Strong", "Overwhelming", "Overwhelming presence", "Well-equipped guard", "Elite guard",
      "Army garrison", "Extensive guard", "Overwhelming military presence"}
 )  # fmt: skip
+
 GOVERNMENT_TOKENS = frozenset(
     {"crown", "lord", "council", "republic", "theocracy", "anarchy", "leaderless", "underworld",
      "merchant", "charismatic", "autocracy", "military"}
 )  # fmt: skip
+
 # Days of work a fine is worth, by severity (capital crimes are not paid)
 FINE_DAYS = {1: (1, 3), 2: (5, 12), 3: (30, 70)}
+
 # Crimes whose fine is the price of a beast, and how many of them
 BEASTS = {"horse": ("horse", (1.0, 1.5, 2.0)), "cattle": ("mule", (2.0, 3.0))}
+
 FINE_CAP = 2.5  # no fine is worth more than this many horses
+
 DEFAULT_WAGE, DEFAULT_HORSE = 20, 7500
 
 

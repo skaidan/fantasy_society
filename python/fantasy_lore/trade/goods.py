@@ -5,7 +5,7 @@ The names on the left are the ones of the catalogue of the Fantasy Map Generator
 trader would say, with its gender and number for the words that have to agree with it. A good that
 is not here (one the author of a map made up) keeps its own name in both languages.
 
-``family`` says which lines can describe the good (``trade_texts.MAKE``). The last rows are not in
+``family`` says which lines can describe the good (``trade.texts.MAKE``). The last rows are not in
 Azgaar's catalogue: they are what a settlement with no economy of a map can still sell.
 """
 
@@ -107,6 +107,7 @@ Relics*|reliquias|fp|craft
 
 # a plural English name has a "*" after it, a plural Spanish one a "p" after its gender
 GOODS: dict[str, GoodName] = {}
+
 for _line in _ROWS.strip().splitlines():
     _en, _es, _gender, _family = _line.split("|")
     _key = _en.rstrip("*")

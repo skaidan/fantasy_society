@@ -319,14 +319,17 @@ CAPTIVE_SEND = _lines("""
  || dealers {from_} come to buy || vienen tratantes {from_} a comprar
  || the sales are agreed beforehand with buyers {from_} || las ventas se apalabran de antemano con compradores {from_}
 """)
+
 CAPTIVE_OWN = _lines("""
  || they are sold in {square}, in front of anyone who cares to look || se venden en {square}, a la vista de quien quiera mirar
  || the sales are held in a corner of {square} || las ventas se hacen en un rincón de {square}
 """)
+
 CAPTIVE_BUY = _lines("""
  || they are brought in chains {from_} || llegan encadenad{o}s {from_}
  || dealers {from_} bring them under guard || los tratantes {from_} {lo} traen con escolta
 """)
+
 CAPTIVE_BUY_OWN = _lines("""
  || they are bought at auction in {square} || se compran en subasta en {square}
  || those who want labour buy {it} in {square}, and few ask where {it} came from || quien busca brazos {lo} compra en {square}, y pocos preguntan de dónde viene{n}
@@ -477,6 +480,7 @@ SECRET = _lines("""
  || Whoever informs on the night trade does not stay healthy long. || Quien delata el trajín nocturno no conserva la salud mucho tiempo.
  || A respected dealer is the main buyer of stolen loads. || Un tratante muy respetado es el principal comprador de cargas robadas.
 """)
+
 HIDDEN = _lines("""
  || Behind the honest stalls, the real hand on the trade is that {of}. || Tras los puestos honrados, quien de verdad mueve el comercio es la gente {of}.
  || Prices are settled in private by people {of} before the market opens. || Los precios se pactan en privado entre gente {of} antes de que abra el mercado.
@@ -512,19 +516,23 @@ DEAR_CHEAP = _lines("""
  || Buyers at the market of {market} complain about the price of {dear} and take cheap {cheap} for granted. || En el mercado de {market} todo el mundo se queja de los precios de {dear}, y nadie agradece lo baratos que salen los de {cheap}.
  || The market of {market} is a good place to sell {dear} and to buy {cheap}. || El mercado de {market} es buen sitio para vender {dear} y para comprar {cheap}.
 """)
+
 DEAR_ONLY = _lines("""
  || At the market of {market}, prices run high for {dear}. || En el mercado de {market} los precios de {dear} andan por las nubes.
  || Whoever brings {dear} to the market of {market} goes home content. || Quien lleva {dear} al mercado de {market} vuelve contento.
 """)
+
 CHEAP_ONLY = _lines("""
  || At the market of {market}, prices run low for {cheap}. || En el mercado de {market} los precios de {cheap} andan por los suelos.
  || The market of {market} is so full of {cheap} that sellers quarrel over buyers. || El mercado de {market} está tan lleno de {cheap} que los vendedores se disputan a los compradores.
 """)
+
 TAX = _lines("""
  || The state takes a sales tax of {tax} on every deal. || El Estado se queda un {tax} de cada venta.
  || Every sale pays the state {tax}, and the clerks are diligent. || Cada venta paga al Estado un {tax}, y los recaudadores no descuidan ni una.
  || A tax of {tax} on sales goes to the coffers of the state. || Un impuesto del {tax} sobre las ventas va a las arcas del Estado.
 """)
+
 NO_TAX = _lines("""
  || No sales tax is levied here. || Aquí las ventas no pagan impuesto.
 """)

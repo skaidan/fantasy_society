@@ -340,6 +340,7 @@ def _method(line: str) -> Method:
 
 
 METHODS = tuple(_method(x) for x in _METHODS.strip().splitlines())
+
 # the goods a way of cooking needs: one of these tags, or a bought good
 METHOD_NEEDS = {
     "alebraise": ("cerveza",),
@@ -347,6 +348,7 @@ METHOD_NEEDS = {
     "milk": ("milk",),
     "peat": ("swamp", "wet", "tundra", "highland"),
 }
+
 # The meats that come in a whole leg or a chop, and the fish that can be cut into fillets
 BIG_CUTS = frozenset(
     [
@@ -363,6 +365,7 @@ BIG_CUTS = frozenset(
         "bear",
     ]
 )
+
 FILLET_FISH = frozenset(
     [
         "perch",
@@ -378,9 +381,11 @@ FILLET_FISH = frozenset(
         "herring",
     ]
 )
+
 NOT_ON_FIRE = frozenset(
     ["tripe", "marrow", "oxtail", "snail", "frog", "locust", "grub", "saltfish", "smoked_fish"]
 )
+
 # The main things a base takes, when not every one of its categories will do
 BASE_MAINS: dict[str, frozenset[str]] = {
     "mess": frozenset(
@@ -412,6 +417,7 @@ BASE_MAINS: dict[str, frozenset[str]] = {
     "jerky": BIG_CUTS | {"cod", "tuna", "mackerel", "herring", "pike", "salmon"},
     "sausage": BIG_CUTS | {"bacon", "duck", "pike", "cod", "salmon", "trout"},
 }
+
 FIRE_BASES = frozenset({"roast", "skewer"})
 
 
@@ -430,7 +436,9 @@ METHOD_SKIPS = {"smoked": ("smoked_fish",), "peat": ("smoked_fish",), "cured_sal
 
 # What goes with the main thing: the categories of a savoury dish and of a sweet one
 SAVOURY_SIDES = ("root", "veg", "herb", "spice", "fat", "fungus", "pulse")
+
 SWEET_SIDES = ("sweet", "nut", "spice", "fat", "fruit")
+
 SWEET_SPICES = ("cinnamon", "saffron")
 
 

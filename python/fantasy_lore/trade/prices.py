@@ -13,14 +13,16 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass, field
 
+from ..festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
+from ..i18n import Language, LocalizedText, district_name, upper_first
+from ..maps import lacks
+from ..models import Currency, District, Market, Price, Prices, Settlement, SettlementType
+from ..pickers import settlement_key, stable_pick
+from ..report import Fields, Items, Section
+from ..report import Item as ReportItem
 from . import coins as cn
 from .coins import currency_of, nice, rate_line, show_both
-from .festivals import SEASON_NAME, SPECIALTY_TAGS, _hamlet, environment
-from .i18n import Language, LocalizedText, district_name, upper_first
-from .maps import lacks
-from .models import Currency, District, Market, Price, Prices, Settlement, SettlementType
-from .pickers import settlement_key, stable_pick
-from .price_items import (
+from .items import (
     DEFAULT_SELLS,
     GROUP_NAMES,
     GROUPS,
@@ -32,10 +34,9 @@ from .price_items import (
     WEALTH_POWER,
     Item,
 )
-from .report import Fields, Items, Section
-from .report import Item as ReportItem
 
 HEADING = {Language.EN: "PRICES AND MARKET", Language.ES: "PRECIOS Y MERCADO"}
+
 LABELS = {
     Language.EN: {
         "coins": "Coins", "when": "Market days", "where": "Where", "sells": "Sold most",
@@ -56,46 +57,66 @@ TYPE_LEVEL = {
     T.CAPITAL: 1.25, T.CITY: 1.15, T.VILLA: 1.05, T.TRADING_POST: 1.1, T.FORTIFICATION: 1.0,
     T.VILLAGE: 0.9,
 }  # fmt: skip
+
 # The wealth labels of the tables, as a factor on the price of a common thing
 WEALTH = {
     "No resources": 0.75, "Impoverished": 0.8, "Poor": 0.88, "Fair": 0.95, "Average": 1.0,
     "Moderate": 1.0, "Good": 1.05, "Prosperous": 1.12, "Excellent": 1.15, "Wealthy": 1.2,
     "Rich": 1.2, "Very Wealthy": 1.3, "Extremely Wealthy": 1.4, "Fabulously Rich": 1.5,
 }  # fmt: skip
+
 # The crime labels of the tables, as a factor on what runs a risk
 CRIME = {
     "Constant crime": 1.3, "Very High": 1.25, "Habitual crime": 1.15, "High": 1.15,
     "Average crime": 1.0, "Moderate": 1.0, "Infrequent crime": 0.97, "Low": 0.97,
     "Scarce crime": 0.95, "Very Low": 0.95,
 }  # fmt: skip
+
 # Azgaar's sales tax by the form of the state (the default of the app, ``state.economy.salesTax``)
 FORM_TAX = {"monarchy": 0.08, "union": 0.10, "theocracy": 0.05, "republic": 0.05, "anarchy": 0.0}
+
 # The tax of a settlement with no world: by the words of its government
 TAX_WORDS = (
     (0.08, ("monarch", "empire", "lord", "lady", "noble", "hereditary", "royal", "absolute",
             "autocra", "prince", "military", "officer", "commander", "captain")),
     (0.0, ("anarch", "commune", "no leader", "no formal", "criminal", "underworld", "autonomous")),
 )  # fmt: skip
+
 BASE_TAX = 0.05  # the tax every base price already holds
+
 CHEAP, DEAR = 0.72, 1.35
+
 DESERT_WATER = 1.8
+
 LOW, HIGH = 0.45, 2.6
+
 NOTE_AT = 1.15  # a price this far from the base price gets a note
+
 NOTE_LOW = 0.87
 
 Driver = tuple[float, str, str]
+
 FEW_VISITORS = ("Very Low", "Desert", "Low")
+
 MANY_VISITORS = ("Very High", "Extreme", "Masses", "Crowds")
+
 SMITHS = frozenset({"Blacksmith", "Blacksmiths", "Armor Smith", "Weaponsmith", "Armorer"})
+
 HEALERS = frozenset({"Herbalist", "Healer", "Healers", "Master Healers"})
+
 SCRIBES = frozenset({"Scribe", "Library"})
+
 GUARDS = frozenset({"Guard Companies", "Guard Hire", "Hired Blades"})
+
 GUIDES = frozenset({"Guides", "Caravan Master"})
+
 STABLES = frozenset({"Stable", "Stables"})
+
 CULTURE_TAGS = {
     "naval": ("seafaring",), "nomadic": ("nomad",), "highland": ("highland",),
     "hunting": ("hunter",), "river": ("riverfolk",), "lake": ("lakefolk",),
 }  # fmt: skip
+
 TO_KM = {"km": 1.0, "kilometer": 1.0, "kilometers": 1.0, "mi": 1.6, "mile": 1.6, "miles": 1.6,
          "league": 4.8, "leagues": 4.8}  # fmt: skip
 
@@ -441,20 +462,27 @@ def _why(note: Driver | None, language: Language) -> str:
 # -- the market --------------------------------------------------------------------------------
 
 NONE, MONTHLY, WEEKLY, DAILY = 0, 1, 2, 3
+
 RULES = ("none", "monthly", "weekly", "daily")
+
 ORDINAL_EN = ("first", "second", "third", "fourth", "fifth", "sixth", "seventh")
+
 ORDINAL_ES = ("primer", "segundo", "tercer", "cuarto", "quinto", "sexto", "séptimo")
+
 MOONS = (
     ("at the new moon", "con la luna nueva"),
     ("at the full moon", "con la luna llena"),
     ("on the first day of the month", "el primer día del mes"),
 )
+
 # The festivals that are also a great fair, in order of priority
 FAIR_FESTIVALS = (
     "market_great", "caravan_return", "shearing_fair", "flock_drive", "harvest_last_sheaf",
     "fish_run", "guild_patron", "open_workshops", "true_measures", "horse_race", "ore_first",
 )  # fmt: skip
+
 GREAT_FAIR_TYPES = (T.CAPITAL, T.CITY, T.VILLA, T.TRADING_POST)
+
 WHERE = {
     T.CAPITAL: ("in the main square", "en la plaza mayor"),
     T.CITY: ("in the main square", "en la plaza mayor"),

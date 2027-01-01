@@ -22,7 +22,6 @@ from functools import cache
 
 from . import notice_kinds as nk
 from . import notice_pieces as np
-from .coins import nice, show_both
 from .dice import derived_rng
 from .faction_lore import _clause_es
 from .history import tags_of as history_tags
@@ -41,7 +40,8 @@ from .models import Faction, Notice, NoticeBoard, Settlement, SettlementType
 from .names import generate_name
 from .report import Item, Items, Section
 from .society_names import FEMININE, MASCULINE, SURNAMES
-from .trade import _article_en
+from .trade import nice, show_both
+from .trade.build import _article_en
 from .world import WorldNearby, using_towns_of
 
 T = SettlementType

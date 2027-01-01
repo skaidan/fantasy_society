@@ -20,6 +20,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 GROUPS = ("food", "lodging", "travel", "gear", "services", "local")
+
 GROUP_NAMES = {
     "food": ("Food and drink", "Comida y bebida"),
     "lodging": ("Lodging", "Alojamiento"),
@@ -28,6 +29,7 @@ GROUP_NAMES = {
     "services": ("Services", "Servicios"),
     "local": ("Made here", "Hecho aquí"),
 }
+
 # How much the cost of living of the place (its size) moves each group
 SENSITIVITY = {
     "food": 0.7,
@@ -37,6 +39,7 @@ SENSITIVITY = {
     "services": 1.0,
     "local": 0.2,
 }
+
 WEALTH_POWER = {"s": 0.5, "c": 1.0, "l": 1.5}
 
 Reason = tuple[str, str, str]
@@ -731,4 +734,5 @@ SELLS: tuple[tuple[str, str, str], ...] = (
     ("valley", "wine and fruit", "vino y fruta"),
     ("crime", "things nobody asks about", "cosas sobre las que nadie pregunta"),
 )
+
 DEFAULT_SELLS = ("everyday goods", "artículos de todos los días")

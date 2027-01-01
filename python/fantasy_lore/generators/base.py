@@ -25,13 +25,12 @@ from ..names import generate_name
 from ..notices import build_notices
 from ..pickers import settlement_key
 from ..places import HEADING, choose_places, districts_with_places, place_paragraphs
-from ..prices import build_prices
 from ..profile_rules import apply_profile
 from ..society import build_society
 from ..society_census import build_census
 from ..society_factions import add_factions
 from ..society_lore import people_section
-from ..trade import build_trade
+from ..trade import build_prices, build_trade
 from ..weather import build_weather
 from ..world import add_faith, world_paragraph, world_towns
 from .labels import label

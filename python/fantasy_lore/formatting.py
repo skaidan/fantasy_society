@@ -15,10 +15,9 @@ from .legends import legends_report_section
 from .maps import GROUP_KEYS, map_report_section
 from .models import CapitalDetails, CityDetails, FortificationDetails, Settlement, VillageDetails
 from .notices import notices_report_section
-from .prices import prices_report_section
 from .report import PAD, Block, Fields, Item, Items, Lore, Report, Section, render_text
 from .society_lore import people_report_sections
-from .trade import trade_report_section
+from .trade import prices_report_section, trade_report_section
 from .weather import weather_report_section
 from .world import ties_report_section, world_report_section
 

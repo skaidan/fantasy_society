@@ -1,6 +1,6 @@
 """Who judges, how crimes are punished and how it really works: original pieces.
 
-The formats are those of ``law_pieces``. ``COURTS`` and ``EXTRA_COURTS`` and ``EVIDENCE`` and the
+The formats are those of ``laws.pieces``. ``COURTS`` and ``EXTRA_COURTS`` and ``EVIDENCE`` and the
 practice lines are ``conditions || English || Spanish``. ``CRIMES`` is ``severity tags
 conditions || English || Spanish`` and ``PUNISHMENTS`` is ``severities conditions || English ||
 Spanish`` (the ``{fine}`` mark is the money; ``crime:x`` asks for a crime with the tag ``x``). The

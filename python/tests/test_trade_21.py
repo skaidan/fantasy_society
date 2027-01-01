@@ -8,15 +8,15 @@ import pytest
 from support import SYSTEM, generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore import trade as tr
-from fantasy_lore import trade_goods as tg
-from fantasy_lore import trade_texts as tx
 from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
+from fantasy_lore.trade import build as tr
+from fantasy_lore.trade import goods as tg
+from fantasy_lore.trade import texts as tx
 from fantasy_lore.world.run import run_world
 
 T = SettlementType

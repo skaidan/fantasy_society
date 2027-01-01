@@ -37,7 +37,7 @@ CHOSEN_BY_NAME = (
     "generators.city",
     "legends",
     "maps.lore",
-    "prices",
+    "trade.prices",
     "prose.variants",
     "society",
     "society_census",

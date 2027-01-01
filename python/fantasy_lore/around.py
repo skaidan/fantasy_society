@@ -28,7 +28,7 @@ from .models import AroundPlace, Notice, Settlement, SettlementType
 from .notices import tags_of as notice_tags
 from .report import Item, Items, Section
 from .society_names import FEMININE, MASCULINE
-from .trade import _article_en
+from .trade.build import _article_en
 from .world import WorldPlace, using_towns_of
 
 T = SettlementType

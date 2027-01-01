@@ -15,12 +15,9 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import TypeVar
 
-from . import food_lines as fl
-from . import food_pieces as fp
-from .coins import nice, show_both
-from .dice import derived_rng
-from .i18n import Language, LocalizedText, town_es, upper_first, with_article_es
-from .models import (
+from ..dice import derived_rng
+from ..i18n import Language, LocalizedText, town_es, upper_first, with_article_es
+from ..models import (
     Dish,
     District,
     DrinkServed,
@@ -30,12 +27,15 @@ from .models import (
     Settlement,
     SettlementType,
 )
-from .places import family_of, place_ref
-from .prices import CRIME, WEALTH, price_tags
-from .report import Item, Items, Section
-from .trade import _the_district
+from ..places import family_of, place_ref
+from ..report import Item, Items, Section
+from ..trade import CRIME, WEALTH, nice, price_tags, show_both
+from ..trade.build import _the_district
+from . import dishes as fp
+from . import drinks as fl
 
 HEADING = {Language.EN: "EATING AND DRINKING", Language.ES: "COMER Y BEBER"}
+
 LABELS = {
     Language.EN: {
         "dishes": "What people eat here", "drinks": "What people drink",
@@ -50,43 +50,61 @@ LABELS = {
         "bottle": "La botella cuesta", "in": "en",
     },
 }  # fmt: skip
+
 T = SettlementType
+
 # (least, most) dishes and drinks of a settlement, by type
 DISHES = {
     T.VILLAGE: (3, 4), T.TRADING_POST: (3, 4), T.FORTIFICATION: (3, 4), T.VILLA: (3, 5),
     T.CITY: (4, 6), T.CAPITAL: (5, 6),
 }  # fmt: skip
+
 DRINK_COUNT = {
     T.VILLAGE: (2, 3), T.TRADING_POST: (2, 3), T.FORTIFICATION: (2, 3), T.VILLA: (2, 3),
     T.CITY: (3, 4), T.CAPITAL: (3, 4),
 }  # fmt: skip
+
 MOST_MADE_UP = 3  # taverns and inns with a made-up name
+
 MOST_PLACES = 6
+
 EATERIES = ("tavern", "inn")
+
 SEA = frozenset({"coast", "port", "island"})
+
 FRESH = frozenset({"river", "riverfolk", "lakefolk", "swamp", "wet"})
+
 DISTRICT_MEAL = {"Rich": 1.5, "Poor": 0.75}
+
 NAME_METHOD, NAME_LOCAL = 0.75, 0.35  # the chance of a way of cooking, of a place name
+
 NAME_PLAIN = 0.15  # the chance that a dish may go by the bare name of what it is
+
 SPECIALITY_DISH = 0.7
+
 # The festivals that are about one thing to eat
 FESTIVAL_FOOD = {
     "harvest_last_sheaf": "grain", "bread_share": "grain", "fish_run": "fish",
     "ice_fishing": "fish", "first_mushroom": "fungus", "orchard_blossom": "fruit",
 }  # fmt: skip
+
 SWEET_METHODS = frozenset(
     {"spiced", "golden", "toasted", "crisp", "slow", "glazed", "winebraise", "milk", "embers",
      "steam", "oven", "clay", "thick"}
 )  # fmt: skip
+
 ONLY_FOR = {"aged": ("cheese", "sausage"), "fresh": ("cheese", "sausage", "salad", "spread")}
+
 # Drinks no house would boast of
 PLAIN_DRINKS = frozenset(
     {"small_beer", "watered", "buttermilk", "barley_water", "vinegar_water",
      "apple_must", "honey_water", "moss_tea", "cactus_water", "herb_tea", "mint_tea", "pine_tea",
      "smoke_tea"}
 )  # fmt: skip
+
 # A base whose English name goes before the main thing ("cured strips of mutton")
 BEFORE = frozenset({"mess", "cured", "terrine", "jerky"})
+
 SWEET_SIDE_FATS = frozenset({"butter"})
 
 _X = TypeVar("_X")

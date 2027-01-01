@@ -9,16 +9,16 @@ import pytest
 from support import SYSTEM, generate
 
 from fantasy_lore import SettlementType
-from fantasy_lore import food as fd
-from fantasy_lore import food_lines as fl
-from fantasy_lore import food_pieces as fp
 from fantasy_lore.city_profile import parse_city_profile
-from fantasy_lore.coins import nice, show_both
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.export.foundry import foundry_files
 from fantasy_lore.export.obsidian import obsidian_files
+from fantasy_lore.food import build as fd
+from fantasy_lore.food import dishes as fp
+from fantasy_lore.food import drinks as fl
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
+from fantasy_lore.trade.coins import nice, show_both
 
 T = SettlementType
 EN, ES = Language.EN, Language.ES

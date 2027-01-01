@@ -11,10 +11,9 @@ from __future__ import annotations
 import random
 from dataclasses import dataclass
 
-from . import trade_texts as tx
-from .dice import derived_rng
-from .festivals import environment
-from .i18n import (
+from ..dice import derived_rng
+from ..festivals import environment
+from ..i18n import (
     Language,
     LocalizedText,
     contract_es,
@@ -26,14 +25,16 @@ from .i18n import (
     upper_first,
     with_article_es,
 )
-from .models import District, Settlement, SettlementType, Trade, TradeGood, TradeNote, TradePartner
+from ..models import District, Settlement, SettlementType, Trade, TradeGood, TradeNote, TradePartner
+from ..report import Item, Items, Section
+from ..world import WorldFlow, WorldNearby
+from ..world.info import WorldTrade
+from . import texts as tx
+from .goods import GoodName, good_name
 from .prices import CRIME, price_tags
-from .report import Item, Items, Section
-from .trade_goods import GoodName, good_name
-from .world import WorldFlow, WorldNearby
-from .world.info import WorldTrade
 
 HEADING = {Language.EN: "TRADE", Language.ES: "COMERCIO"}
+
 LABELS = {
     Language.EN: {"sells": "Makes and sells", "buys": "Buys", "through": "Passes through",
                   "notes": "Trade note"},
@@ -42,13 +43,17 @@ LABELS = {
 }  # fmt: skip
 
 T = SettlementType
+
 MOST = 5  # goods sold, and goods bought
+
 LEAST = 2
+
 COUNT = {
     T.VILLAGE: (2, 3), T.TRADING_POST: (2, 4), T.VILLA: (2, 4), T.CITY: (3, 5),
     T.CAPITAL: (3, 5), T.FORTIFICATION: (2, 3),
 }  # fmt: skip
-# The goods the price list makes here (``price_items.LOCAL_ITEMS``): the place sells them
+
+# The goods the price list makes here (``trade.items.LOCAL_ITEMS``): the place sells them
 PRICED_LOCAL = {
     "local_farm": "Grain", "local_herd": "Wool", "local_fish": "Fish", "local_mine": "Ore",
     "local_wood": "Wood", "local_craft": "Tools", "local_faith": "Candles",
@@ -56,6 +61,7 @@ PRICED_LOCAL = {
     "local_art": "Paintings", "local_food": "Beer", "local_inn": "Beer", "local_coast": "Salt",
     "local_cold": "Furs",
 }  # fmt: skip
+
 # Imported things of the price list: dear here means the place has to buy them
 PRICED_IMPORT = {
     "wine": "Wine", "fine_wine": "Wine", "dagger": "Arms", "sword": "Arms", "shield": "Arms",
@@ -93,6 +99,7 @@ MAKES: dict[str, tuple[tuple[str, ...], tuple[str, ...]]] = {
     "post": (("Tack", "Preserved food"), ()),
     "fort": (("Tack", "Leather"), ()),
 }  # fmt: skip
+
 STRONG = (
     "farm",
     "herd",
@@ -107,6 +114,7 @@ STRONG = (
     "art",
     "food",
 )  # what a settlement lives from weighs twice as much as its land
+
 ANYWHERE = ("Cloth", "Ceramics", "Leather", "Tools", "Beer")
 
 # What a place lacks: (good, tags that call for it: any, or none for everywhere, tags that forbid)
@@ -142,8 +150,10 @@ NEEDS: tuple[tuple[str, tuple[str, ...], tuple[str, ...]], ...] = (
     ("Candles", ("temple", "underground", "urban"), ("faith",)),
     ("Cheese", ("urban", "war"), ("farm", "herd", "village")),
 )  # fmt: skip
+
 PASSING = ("Spices", "Silk", "Salt", "Dyes", "Wine", "Furs", "Amber", "Incense", "Tin", "Wool",
            "Cloth", "Tea", "Iron", "Sugar")  # fmt: skip
+
 CROSSINGS = frozenset({"port", "post", "crossroads", "capital", "capital_state"})
 
 # Where a settlement with no market of its own trades: English, Spanish (a feminine noun)
@@ -155,7 +165,6 @@ SQUARE = {
     T.FORTIFICATION: ("the main yard", "la explanada principal"),
     T.VILLAGE: ("the village square", "la plaza del pueblo"),
 }
-
 
 # the own square or market, when the section has named it already: English, Spanish (feminine)
 _AGAIN = (
@@ -695,6 +704,7 @@ def partner_ids(trade: Trade | None) -> list[int]:
 
 
 SECRET_HEADING = {Language.EN: "TRADE SECRETS", Language.ES: "LO QUE NO CUENTA EL COMERCIO"}
+
 # What the heading of the game master's part adds when there is one
 SECRET_NOTE = {
     Language.EN: "and what goes on behind the trade",

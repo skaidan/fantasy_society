@@ -1,12 +1,12 @@
 """The drinks, the names of the taverns, who drinks in them and the customs at table (content
-eating and drinking). Conditions are as in ``food_pieces``; all text is original.
+eating and drinking). Conditions are as in ``food.dishes``; all text is original.
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass
 
-from .food_pieces import Line, lines
+from .dishes import Line, lines
 
 
 def _words(text: str) -> tuple[str, ...]:
@@ -219,9 +219,13 @@ OWNERS = (
 )  # fmt: skip
 
 _nouns = [tuple(x.split("|")) for x in _NOUNS.strip().splitlines()]
+
 NOUNS = tuple(_nouns)
+
 ADJECTIVES = tuple(tuple(x.split("|")) for x in _ADJECTIVES.strip().splitlines())
+
 HOUSES = tuple(tuple(x.split("|")) for x in _HOUSES.strip().splitlines())
+
 NUMBERS = (("Two", "Dos"), ("Three", "Tres"), ("Four", "Cuatro"), ("Five", "Cinco"),
            ("Seven", "Siete"), ("Nine", "Nueve"))  # fmt: skip
 
@@ -272,6 +276,7 @@ The {N}'s Lantern || El Farol {deN}
 The {N}'s Ladle || El Cucharón {deN}
 The {A} {H} of {O} || {elH} {H} {aH} de {O}
 """
+
 PATTERNS = tuple(tuple(x.split(" || ")) for x in _PATTERNS.strip().splitlines())
 
 # -- who drinks there --------------------------------------------------------------------------
@@ -352,5 +357,6 @@ CUSTOMS = lines(
  court || At formal meals, cups are raised only after the highest guest has drunk || En las comidas de gala, las copas se alzan solo cuando ha bebido el invitado principal
 """
 )
+
 __all__ = ["ADJECTIVES", "CROWD", "CUSTOMS", "DRINKS", "DRINK_WHEN", "HOUSES", "IMPORTED",
            "Line", "NOUNS", "NUMBERS", "OWNERS", "PATTERNS"]  # fmt: skip
