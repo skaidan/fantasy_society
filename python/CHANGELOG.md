@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added: encounter tables (`encounters`, docs/ENCOUNTERS.md): `Settlement.encounters` (`models.Encounters`), a JSON field `encounters`, a section after the faith in every format and one note in Obsidian and Foundry; the players' copy has none. The text of the reports changes (#?)
+- Added: encounter tables (`encounters`, docs/ENCOUNTERS.md): `Settlement.encounters` (`models.Encounters`), a JSON field `encounters`, a section after the faith in every format and one note in Obsidian and Foundry; the players' copy has none. The text of the reports changes (#121)
 - Added: religion in depth (`faith`, docs/FAITH.md): `Settlement.faith` (`models.Faith`), a JSON field `faith`, a section after the weather in every format, one note in Obsidian and Foundry and a secret and a hook in the game master's part only. The text of the reports changes (#119)
 - Changed (breaking): the modules are grouped by subject into packages (`legends`, `hooks`, `society`, `factions`, `places`, `world`, `maps`, `export`, ...), the numbered and lettered fragments are merged and no old module name is kept; the output is the same (docs/PYTHON_LAYOUT.md) (#118)
 - Added: weather through the year (`weather`, `weather_pieces`, docs/WEATHER.md): `Settlement.weather` (`models.Weather`), a JSON field `weather`, a section after the places around in every format, one note in Obsidian and Foundry and an omen and an adventure in the game master's part only. The profile's `world` block may carry `precipitation` (#117)
