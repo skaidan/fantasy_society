@@ -689,6 +689,25 @@ tags: [settlement, capital]
   - Balsas cuadradas que blanquean al sol, rastrilladas por familias por turnos. Una tabla de muescas dice a quién le toca.
   - Peligro: seguro. Los golpes corrientes del oficio.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año seco.
+
+- Primavera
+  - Los días templados se rompen con vueltas de frío que pillan a los confiados. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas.
+  - Qué hace la gente: Se prueba la maroma del paso y se marca un poste para medir la altura del agua.
+- Verano
+  - Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
+  - Qué hace la gente: El agua se acarrea temprano y lo más pesado se hace antes del mediodía.
+- Otoño
+  - Los vientos se envalentonan y el tiempo cambia dos veces en un día. Brotan setas en cada hondonada umbrosa.
+  - Qué hace la gente: En cada cocina se seca, se encurte o se cuece la fruta.
+  - Peligro (temporal): El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado.
+  - Hasta que pasa, nadie se pone en marcha hacia la Horca de San Nadie.
+- Invierno
+  - El sol anda bajo y regala al mediodía un calor corto que se agradece. La tierra descansa, y el único verde es el de las tapias viejas.
+  - Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
+
 ## RELATO (LORE)
 
 Capital: Millminster
@@ -824,7 +843,7 @@ RUMORES:\
 4\. La Campana Callada envía cada noche a un hermano con una linterna a cierto cruce de caminos.\
 5\. Se vio a un escribano de la Compañía de la Pluma Fina en su mesa a oscuras, escribiendo a tientas, y al preguntarle dijo que el cliente era ciego.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Realiza un experimento que requiere toda su atención y no quiere interrupciones. No es peligroso, solo absorbente. Pero un acreedor pierde la paciencia y piensa en embargarle las herramientas. Un préstamo discreto le permitiría terminar.\
 2\. El nombre es el de un niño que una familia declaró muerto para quedarse con una herencia. Los criados de la casa encienden la vela por remordimiento, uno cada vez, y el niño vive en un orfanato lejano con otro nombre. Hay que encontrar al niño antes de que la familia sepa de las velas, o denunciar a la familia.\
@@ -904,6 +923,11 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - El Arrecife de las Dos Llaves: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 - La Aldea de la Mano Blanca: La parte cerrada se abrió desde dentro no hace mucho.
+
+SABER DEL TIEMPO:
+
+- Presagio: Si las gaviotas pasean por las calles, viene temporal del mar.
+- Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
 
 ## Poblaciones cercanas de este mundo
 

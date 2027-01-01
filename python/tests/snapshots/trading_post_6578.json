@@ -2282,6 +2282,104 @@
       "hours": 1
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "The sun comes back slowly and hangs low over Tarnwick, bright and without much warmth. The ground stays hard a hand below the surface and only the top turns to mire.",
+          "es": "El sol vuelve despacio y se queda bajo sobre Tarnwick, brillante y sin apenas calor. La tierra sigue dura a un palmo de la superficie y solo la capa de arriba se vuelve cieno."
+        },
+        "doing": {
+          "en": "The last of the salted stores is eaten up before it turns.",
+          "es": "Se acaba lo que queda de las conservas en sal antes de que se estropee."
+        },
+        "hazard": "snow",
+        "hazard_text": {
+          "en": "A white storm blows for three days, and people go between houses holding a rope.",
+          "es": "Una ventisca sopla tres días y la gente va de casa en casa agarrada a una cuerda."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for tack creep up until it is over.",
+          "es": "Los precios de arreos van subiendo hasta que pasa."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Even at its kindest the wind keeps an edge, and nobody leaves the house without wool. Moss and small flowers cover the open land in a rush of colour.",
+          "es": "Hasta en su mejor cara el viento corta, y nadie sale de casa sin lana. Musgo y florecillas cubren el campo abierto en un estallido de color."
+        },
+        "doing": {
+          "en": "Smoky fires are kept by the doors to hold off the flies.",
+          "es": "Junto a las puertas se mantienen fuegos humeantes para espantar las moscas."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Iron-grey skies settle in, and the days shorten by the width of a hand each week. The bogs freeze solid and open up routes that were closed all summer.",
+          "es": "Se instalan cielos de color hierro, y cada semana los días encogen un palmo. Las turberas se hielan y abren rutas que estuvieron cerradas todo el verano."
+        },
+        "doing": {
+          "en": "Stakes are set along the road so that it can still be followed under snow.",
+          "es": "Se clavan estacas a lo largo del camino para poder seguirlo bajo la nieve."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "So much rain has fallen on the Feast of Many Tongues that a cover for the tables is part of the custom.",
+          "es": "Tanto ha llovido sobre la Fiesta de las Mil Lenguas que poner toldo a las mesas ya es parte de la costumbre."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Blowing snow fills the air on windy days until the far end of a street disappears. Lakes and streams are stone hard, and sledges go where boats once did.",
+          "es": "En los días de viento la nieve arrastrada llena el aire y borra el final de la calle. Lagos y arroyos están duros como piedra, y los trineos van por donde antes iban las barcas."
+        },
+        "doing": {
+          "en": "Nobody walks out alone, and a lamp burns in a window for whoever is late.",
+          "es": "Nadie sale solo, y en una ventana arde un candil para quien se retrasa."
+        },
+        "hazard": "fever",
+        "hazard_text": {
+          "en": "A coughing fever goes from hearth to hearth, and there are fewer hands for every task.",
+          "es": "Una calentura con tos va de hogar en hogar, y faltan manos para todo."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Lights that dance in the night sky are greeted with silence, so they do not bring a worse freeze.",
+      "es": "A las luces que bailan en el cielo de noche se las recibe en silencio, para que no traigan una helada peor."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "A sledge carrying the winter's medicines is overdue somewhere under the snow, and its driver was not travelling alone.",
+      "es": "Un trineo con las medicinas del invierno se ha perdido bajo la nieve, y quien lo guiaba no viajaba solo."
+    }
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Tarnwick\n\nLOCATION: Tundra - Very cold environment\nAGE: Old\nSPECIALTY: Information hub\n\nThis medium trading post serves as a meeting place for travelers, and only the odd small group stops by.\nThe settlement is a rundown wreck, close to collapse, and its people are aloof, though they can be agreeable.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Single race - 100%\n- Population Density: Congested\n- Leadership: Elected leader\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Tavern, Butcher, Healer, Weaver, Carpenter, Mage's Tower, Bank, Scribe, Armor Smith, Mason, Jeweler, Leatherworker\nServices: Inn, Caravan Master, Healer\nWorship: Cult Location, Temple\n\nNOTABLE PLACES:\nThe Calm Poppy is a healer's house, and worth a visit. A midwife leaves a bag on the table while taking tea, and the keeper never touches it. An old rival of the keeper once came to be treated after a fall and left praising the house's care, and the two now correspond about remedies.\n\nNor should The Humble Candle, a cult site, be forgotten. The stone is the colour of dried blood in the morning and of pale milk at dusk. A pair of lovers met here every year for a lifetime and the two worn hollows in the grass are said to be where they stood.\n\nPEOPLE:\nIt is worth asking after Zandrine Berenik, a woman in her mid-fifties, who governs Tarnwick as a reeve. She is counted among the Berenik family, common folk. She lives alone since the children grew up and left. Those who meet her notice that she sleeps badly before a ruling and very well after it, whatever it was. She is looking for a way to put up every traveller stranded on the road by a gale.\n\nOsvel Lenbrake is a keeper of the cult site at The Humble Candle, and leads the worship there. He is an elderly man. Nobody doubts that he wears the same grey every day and is proud of the mending. He was born into the Lenbrake family, common folk. He sent the household away when trouble came and never called it back. He would give a great deal to mend the old altar cloth with the same pattern.\n\nAurelo Marlane is a midwife and runs The Calm Poppy. He has lived 57 years. He longs to cure a stubborn wound that three healers could not close. He is someone who gives a sweet to every patient and then forgets to take one. He shares a roof with his wife and three sons: the Marlane family, common folk.\n\nJadrek Marlane, 31, holds no rank in Tarnwick, but as a street preacher is heeded all the same. He is the son of Aurelo Marlane, who heads the Marlane family. Sooner or later, he intends to find the lost bell of the lead ewe. There is one thing to know: he sweeps the shrine at dawn before lighting anything, \"so the gods see it clean\".\n\nKirsel Falgard wears no title in Tarnwick, yet as a painter speaks for many, and is 53 years old. She lives in hope of being able to bite into a fruit that ripens only beyond the southern mountains. She comes of the Falgard family, common folk, and shares her table with a 36-year-old daughter. She is, above all, someone who speaks in proverbs when worried and in riddles when happy.\n\nAt 50, Isvard Versel holds no office in Tarnwick, though as a trapper he is often asked for advice. He lives with his mother, as part of the Versel family, people of little means. The first thing you notice is that he carries a lark's feather as a charm against the morning. He means to spend a day without telling anybody what he thinks.\n\nFACTIONS:\nThe Old Plane is a guild of craftsfolk run by Aurelo Marlane, a midwife. These days it is busy trying to win the right to cut timber for guild use at a low fee. It is easy to overlook. The Penny and the Prayer holds its meeting place on terms that The Old Plane set. Kirsel Falgard owes The Old Plane twelve days of work every year and no longer remembers the loan behind it. Jadrek Marlane won a lawsuit that cost The Old Plane a quarter of its land.\n\nOsvel Lenbrake, a keeper of the cult site, is the head of The Penny and the Prayer, a religious charity. Jadrek Marlane is among its members. What it wants is to outbid a rival charity for the gifts of the pilgrims. It is heard now and then, and seldom obeyed.\n\nKirsel Falgard, a painter, leads The White Mule, a league of caravan hands. It counts for little in the streets. For now it is working to train the younger drivers before they lose a wagon. It can count on Zandrine Berenik, Jadrek Marlane and Isvard Versel.\n\nSome ties between neighbours are common knowledge. Aurelo Marlane and Osvel Lenbrake brought in a neighbour's last sheaves by moonlight, and the only pay was thanks.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Tarnwick are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. The order of the day is set by The White Mule.\n\nThe Feast of Many Tongues (autumn): The foreign residents of Tarnwick cook the dishes of their homelands in the open street and teach the locals greetings in their own speech. A choir sings the same short song in every language known in the place, and the visitors are asked to teach the choir a new one. It is organised by The White Mule. This year old resentments between two of the foreign communities may flare on the day.\n\nCustoms:\n- When the snow lies heavy on the slope above Tarnwick, people speak softly and use hand signals in the high lanes. A bell is never rung on a day of heavy snow.\n- A coin is left under the lamp at the door of the post when a traveller arrives safely, and another when they leave. The coins pay for the oil, and nobody knows who counts them.\n\nRUMOURS:\n1. A cart of goods was stolen in broad daylight, and the driver says the thief waved to him pleasantly as he drove off.\n2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.\n3. A mule of The White Mule came back alone, still laden, with the harness cut.",

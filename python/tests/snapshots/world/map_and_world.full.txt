@@ -583,6 +583,25 @@ AROUND THE TOWN
       Ground where the plough still turns up buckles and arrowheads.
       Danger: be wary. Scavengers dig there and do not like to be seen.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      Quick showers cross the sky one after another, with clear spells between them. The woods close in with new leaf and paths vanish under bracken.
+      What people do: Sowing starts as soon as a clod crumbles in the hand.
+      Hazard (mud): The roads turn to a trough of mud that swallows wheels to the hub.
+      It cuts the way to the Oak Outside the Walls.
+    - Summer
+      A sea breeze springs up before noon and saves the afternoons. Fish come close inshore and the gulls follow them in.
+      What people do: Every hand that can be spared goes to the fields, and shops open late.
+      Hazard (storm): A thunderstorm with hail flattens the gardens and breaks tiles across the town.
+    - Autumn
+      Big tides and hard winds off the sea set the boats tugging at their ropes. Orchards and fields give up the last of the year and stubble takes their place.
+      What people do: Firewood is stacked under every eave and counted twice.
+    - Winter
+      The frost comes on clear nights and is gone by the middle of the morning. Bare branches open views that the leaves hid all year.
+      What people do: Carters carry chains and a spare plank for the soft stretches.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Underhill
@@ -722,7 +741,7 @@ RUMOURS:
 4. A well-known gambler paid every debt in one night and has not been seen since.
 5. The Old Star sends a brother out each night with a lantern to a certain crossroads.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The floor slopes by an inch and the coins roll out. A lame beggar waits in the lane and collects them. The beggar has done so for years, and the visitors are too pleased with the story to correct it. A little tilt-board would fix the story and the floor.
 2. A rival rider painted them as a marker, so allies on the road would recognise the horse and stop the traveller. The traveller is carrying something that rival wants. Wash off the paint and change the route, or lay a trap.
 3. There is no poison: a child with a grievance spread the story. But the bakers, who were friends once, have grown quarrelsome, and their guild has taken sides. A shared occasion, a festival loaf, might bring them back together if somebody arranges it.
@@ -790,5 +809,9 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 - The Den of the Ferryman: There are young in there, and someone in town would pay well for one alive.
 - The Oak Outside the Walls: Bad air from the ground makes people see what they fear.
+
+WEATHER LORE:
+- Omen: If the first bird heard on the turn of the season calls from the left, plans are put off.
+- Adventure in the worst season (spring): A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.
 
 ==========================================================================================

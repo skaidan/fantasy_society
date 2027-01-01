@@ -40,6 +40,8 @@ from .notices import notices_master
 from .places import family_of
 from .society_lore import secrets_section
 from .trade import SECRET_NOTE, trade_master
+from .weather import MASTER_NOTE as WEATHER_NOTE
+from .weather import weather_master
 from .world_sheet_lore import NOTES_NOTE, world_notes_block
 
 CATALOG: tuple[HookTemplate, ...] = (*GENERAL, *PEOPLE, *WORLD, *PLACES, *NOTABLE, *DIPLOMACY)
@@ -264,6 +266,7 @@ def master_section(
     history_secrets: str = "",
     notice_secrets: str = "",
     around_secrets: str = "",
+    weather_lore: str = "",
 ) -> str:
     """The truths for the game master, numbered like the rumours, then ``secrets`` (the
     people's, already under their own subheading), ``festival_hooks`` (what may go wrong at the
@@ -281,6 +284,7 @@ def master_section(
         history_secrets,
         notice_secrets,
         around_secrets,
+        weather_lore,
     )
     if not hooks and not any(extras):
         return ""
@@ -301,6 +305,8 @@ def master_section(
         notes.append(NOTICE_NOTE[language])
     if around_secrets:
         notes.append(AROUND_NOTE[language])
+    if weather_lore:
+        notes.append(WEATHER_NOTE[language])
     if world_notes:
         notes.append(NOTES_NOTE[language])
     body = [_numbered([h.truth.get(language) for h in hooks])] if hooks else []
@@ -320,6 +326,8 @@ def master_section(
         body.append(notice_secrets)
     if around_secrets:
         body.append(around_secrets)
+    if weather_lore:
+        body.append(weather_lore)
     if world_notes:
         body.append(world_notes)
     return f"{MASTER_HEADING[language]} ({'; '.join(notes)}):\n" + "\n\n".join(body)
@@ -353,6 +361,7 @@ def master_for(settlement: Settlement, language: Language) -> str:
         history_master(settlement, language),
         notices_master(settlement, language),
         around_master(settlement, language),
+        weather_master(settlement, language),
     )
 
 

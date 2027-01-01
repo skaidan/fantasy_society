@@ -4609,6 +4609,104 @@
       }
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Quick showers cross the sky one after another, with clear spells between them. The hedges and verges turn green almost overnight.",
+          "es": "Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. Setos y cunetas verdean casi de un día para otro."
+        },
+        "doing": {
+          "en": "Winter cloaks are washed, patched and put away with sprigs against moth.",
+          "es": "Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla."
+        },
+        "hazard": "frost",
+        "hazard_text": {
+          "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+          "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "The sun is strong by late morning, and the shade is where people talk. Insects drone over every puddle and the evenings are loud with frogs.",
+          "es": "A media mañana el sol ya aprieta, y la gente conversa a la sombra. Los insectos zumban sobre cada charco y las tardes se llenan de ranas."
+        },
+        "doing": {
+          "en": "Fire buckets are filled and set by the doors.",
+          "es": "Se llenan cubos contra incendios y se dejan junto a las puertas."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "So much rain has fallen on the Innkeepers' Race that a cover for the tables is part of the custom.",
+          "es": "Tanto ha llovido sobre la Carrera de los Posaderos que poner toldo a las mesas ya es parte de la costumbre."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Thatch and tiles are made tight before the long wet spells.",
+          "es": "Se aseguran paja y tejas antes de las largas rachas de lluvia."
+        },
+        "hazard": "fog",
+        "hazard_text": {
+          "en": "A fog comes down that lasts for days, and carts, boats and travellers lose their way in it.",
+          "es": "Baja una niebla que dura días, y en ella se pierden carros, barcas y caminantes."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for cloth creep up until it is over.",
+          "es": "Los precios de paño van subiendo hasta que pasa."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.",
+          "es": "Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas."
+        },
+        "doing": {
+          "en": "Hedging, ditching and timber cutting fill the quiet months.",
+          "es": "Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera."
+        }
+      }
+    ],
+    "omen": {
+      "en": "When eels lie belly up in the shallows, the river is said to be about to change its mind.",
+      "es": "Cuando las anguilas flotan panza arriba en los remansos, dicen que el río va a cambiar de humor."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.",
+      "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
+    }
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

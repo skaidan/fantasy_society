@@ -341,6 +341,25 @@ AROUND THE TOWN
       A closed roadside house with smoke from the chimney on some nights.
       Danger: be wary. It is easy to lose half a day without noticing.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a dry year.
+    - Spring
+      The sky is a hard blue, with only a rare high cloud to look at. What green the season brought is already turning pale.
+      What people do: Walls get a fresh coat of lime or clay to throw back the sun.
+    - Summer
+      Whirls of dust walk across the flats in the worst of the afternoon. The grass is straw and a dropped spark would travel fast.
+      What people do: Awnings are strung from wall to wall over the busiest lanes.
+      Hazard (sandstorm): A wall of sand hides the sun for a day and fills wells, lungs and stores.
+      More years than not, the sky is clear for the Day of Sweet Water.
+    - Autumn
+      The worst of the heat breaks at last, and the nights become pleasant again. Dates, gourds or whatever the land bears come ripe all at once.
+      What people do: The markets stay open late into the pleasant evenings.
+      What people ask for in these weeks: spiced rock lizard pie.
+    - Winter
+      The days are bright and kind, the best of the year for walking anywhere. Nothing stirs on the flats but the wind and the things that hunt by night.
+      What people do: Wells are dug deeper while the air is cool enough to swing a pick.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1
@@ -412,7 +431,7 @@ RUMOURS:
 2. A rider leaves a package at The Cold File every month, and the work it asks for is always a lock without a key.
 3. People say Delric Coldun never signs anything without hearing Savrin Colgarn first.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.
 2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 3. It is true, and Savrin Colgarn knows it: he has steered Delric Coldun's decisions for years and Delric Coldun prefers it so. If Savrin Colgarn leaves or changes sides, Delric Coldun will be lost, and several people are waiting for that day.
@@ -460,5 +479,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - The Claypit of the Last Candle: It is old and nearly blind; it can be driven off with noise and fire.
+
+WEATHER LORE:
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (summer): The weather-reader of Amberstand has foretold disaster, and somebody is paying to have the forecast changed.
 
 ==========================================================================================

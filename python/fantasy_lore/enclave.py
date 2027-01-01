@@ -41,6 +41,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_history(data, players)
     _tidy_notices(data, players)
     _tidy_around(data, players)
+    _tidy_weather(data, players)
     _tidy_glances(data, players)
     if not data["coherent"]:
         del data["coherent"]
@@ -279,6 +280,24 @@ def _tidy_around(data: dict[str, Any], players: bool) -> None:
         if players:
             place.pop("secret", None)
             place.pop("note", None)
+
+
+def _tidy_weather(data: dict[str, Any], players: bool) -> None:
+    """Empty fields are left out; the players' copy has no omen and no adventure."""
+    weather = data["weather"]
+    if weather is None:
+        del data["weather"]
+        return
+    for entry in weather["seasons"]:
+        for key in ("hazard", "tie"):
+            if not entry[key]:
+                del entry[key]
+        for key in ("hazard_text", "tie_text"):
+            if not entry[key]["en"]:
+                del entry[key]
+    if players:
+        for key in ("omen", "adventure", "worst"):
+            del weather[key]
 
 
 def _without_none(value: Any) -> Any:

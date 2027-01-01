@@ -333,6 +333,26 @@ AROUND THE TOWN
       The walls of a great house with no roof, where shepherds keep their lambs. Stone robbers have taken the good blocks and left the carved ones.
       Danger: safe. Loose stones are the only danger.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      The sun comes back slowly and hangs low over Tarnwick, bright and without much warmth. The ground stays hard a hand below the surface and only the top turns to mire.
+      What people do: The last of the salted stores is eaten up before it turns.
+      Hazard (snow): A white storm blows for three days, and people go between houses holding a rope.
+      Prices for tack creep up until it is over.
+    - Summer
+      Even at its kindest the wind keeps an edge, and nobody leaves the house without wool. Moss and small flowers cover the open land in a rush of colour.
+      What people do: Smoky fires are kept by the doors to hold off the flies.
+    - Autumn
+      Iron-grey skies settle in, and the days shorten by the width of a hand each week. The bogs freeze solid and open up routes that were closed all summer.
+      What people do: Stakes are set along the road so that it can still be followed under snow.
+      So much rain has fallen on the Feast of Many Tongues that a cover for the tables is part of the custom.
+    - Winter
+      Blowing snow fills the air on windy days until the far end of a street disappears. Lakes and streams are stone hard, and sledges go where boats once did.
+      What people do: Nobody walks out alone, and a lamp burns in a window for whoever is late.
+      Hazard (fever): A coughing fever goes from hearth to hearth, and there are fewer hands for every task.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +2
@@ -405,7 +425,7 @@ RUMOURS:
 2. Among the offerings left at The Humble Candle, a folded note is found each dawn, and the offering beside it is gone.
 3. A mule of The White Mule came back alone, still laden, with the harness cut.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The thief was a former employee, sacked unfairly, who took what he was owed and no more. The cart's owner had refused to pay him. It is a robbery but also a debt, and a fair settlement would make it right. The driver does not mind.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. Under Kirsel Falgard, The White Mule exists for one thing: to train the younger drivers before they lose a wagon. It works by keeping a list of honest innkeepers along the road. There was a fight by the roadside over a stolen cargo, and the survivor is hiding. The White Mule wants the survivor found before the thieves do. The cargo is still on the mule and belongs to somebody important.
@@ -438,5 +458,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - The Barrow of the Pilgrim: The last owners' deed is still there, and it would unsettle a good family in town.
+
+WEATHER LORE:
+- Omen: Lights that dance in the night sky are greeted with silence, so they do not bring a worse freeze.
+- Adventure in the worst season (spring): A sledge carrying the winter's medicines is overdue somewhere under the snow, and its driver was not travelling alone.
 
 ==========================================================================================

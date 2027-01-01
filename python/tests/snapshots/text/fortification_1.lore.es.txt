@@ -62,7 +62,7 @@ RUMORES:
 2. La gente dice que un carro sin cochero pasa por el borde del lugar al cambiar cada mes, y las ruedas no dejan huellas.
 3. Oyeron reír a Merrin Holdorn por primera vez en un año, y los criados dicen que fue por una carta.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. Los huesos son de una bestia grande, y los viajeros eran cazadores que dejaron los restos como cortesía para el cocinero del puesto. La superstición de los soldados ha convertido una comida en una montaña. La bestia era un oso que aterrorizaba una granja cercana, y los cazadores merecen agradecimiento.
 2. Las ruedas van envueltas en fieltro y el cochero va tumbado bajo la lona, así que el carro parece no tener conductor. Es un evasor de impuestos que mueve carga sin declarar, y el fieltro es un truco ingenioso. Su caballo es viejo y el truco fallará pronto. Quizá pague un soborno por el silencio.
 3. La carta es buena noticia para quien comparta ese propósito, pero viene de alguien a quien Merrin Holdorn no ha perdonado. Se rió porque ya era tarde para que importara. Una respuesta reabriría una puerta que Merrin Holdorn creía cerrada.
@@ -110,3 +110,7 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - La Poza del Recodo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+
+SABER DEL TIEMPO:
+- Presagio: Ante un amanecer rojo se toca hierro, que aleja lo peor del cielo.
+- Aventura en la peor estación (otoño): De la niebla no dejan de llegar caminantes que dicen haber salido hace años.

@@ -361,6 +361,26 @@ ALREDEDORES
       Un árbol tan ancho que una boda entera se ha refugiado debajo.
       Peligro: seguro. Nada peor que un tobillo torcido.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. Setos y cunetas verdean casi de un día para otro.
+      Qué hace la gente: Los carreteros esperan unos días tras las lluvias fuertes antes de fiarse de los caminos.
+    - Verano
+      Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Las mieses están altas y los caminos se estrechan entre ellas.
+      Qué hace la gente: Se llenan cubos contra incendios y se dejan junto a las puertas.
+      Peligro (calor extremo): Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.
+      Lo que se pide en estas semanas: sidra.
+    - Otoño
+      Los días grises y suaves dan paso a rachas de lluvia constante. Brotan setas en cada hondonada umbrosa.
+      Qué hace la gente: Los carboneros vigilan sus pilas día y noche y apartan a los forasteros.
+      Peligro (temporal): El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado.
+      Quien vaya hacia el Revolcadero del Mojón tiene que esperar.
+    - Invierno
+      Se suceden días apagados y húmedos, con más llovizna que otra cosa. La tierra descansa, y el único verde es el de las tapias viejas.
+      Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Heddinholt
@@ -437,7 +457,7 @@ RUMORES:
 2. Un hombre llamado Beto ha sido visto en dos sitios a la vez, y cada uno dice no haber oído hablar del otro.
 3. Dervisa Kasmoor despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. El amuleto es una baratija inofensiva, y la lluvia es una gotera de su tejado que no ha hallado. Pero ha empezado a acosar la tienda, y sus vecinos creen que el amuleto está maldito. Un tejador amigo acabaría con el asunto, y un reembolso tranquilizaría al cliente.
 2. Uno es el auténtico Hob y el otro un fugitivo que tomó su nombre de un aviso de defunción y lo usa para esconderse. El auténtico Hob es un solitario que no se ha enterado. Si se encuentran, el fugitivo tendrá que arreglárselas con él, de una manera u otra.
 3. Los novicios no tenían culpa: habían empezado a ver que Dervisa Kasmoor persigue un fin propio de formas que la fe no aprueba. Dervisa Kasmoor los despidió para protegerlos, y no lo dirá. Quien los encuentre podría hacerlos hablar.
@@ -481,5 +501,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 - El Revolcadero del Mojón: Dentro hay crías, y alguien en el pueblo pagaría bien por una viva.
 - La Guarida de los Abetos Negros: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
+
+SABER DEL TIEMPO:
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
 
 ==========================================================================================

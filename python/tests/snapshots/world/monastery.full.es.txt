@@ -388,6 +388,26 @@ ALREDEDORES
       Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. No canta un pájaro a un tiro de arco.
       Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Nada anuncia un año lluvioso ni uno seco.
+    - Primavera
+      Los días templados se rompen con vueltas de frío que pillan a los confiados. La flor sale de golpe y las abejas trabajan desde el alba.
+      Qué hace la gente: Se manda a los niños a recoger los primeros brotes para el puchero.
+    - Verano
+      Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado.
+      Qué hace la gente: Toda mano libre va al campo, y las tiendas abren tarde.
+      Es la época del año en que se llega más fácil hasta el Claro de los Helechos.
+    - Otoño
+      Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+      Qué hace la gente: En cada cocina se seca, se encurte o se cuece la fruta.
+      Estas son las semanas del Día de la Abuela Ceniza, y nadie hace planes sin mirar antes al cielo.
+    - Invierno
+      La escarcha cae en las noches despejadas y a media mañana ya no queda. La tierra descansa, y el único verde es el de las tapias viejas.
+      Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+      Peligro (temporal): Un temporal helador arranca paja y postigos y encierra a todos en casa.
+      Deja en espera cualquier carga de madera.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar
@@ -466,7 +486,7 @@ RUMORES:
 2. Dicen que el silbido viene de una figura al borde de la luz de las lámparas que acompaña el paso de quien camina solo, y siempre se detiene en la segunda esquina.
 3. Bonira Sarmark ha empezado a llevar una libreta, y la calle no sabe si sentirse halagada o asustada.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.
 2. Es un vigilante nocturno solitario que acompaña a la gente para verla llegar sana a casa, y silba para no asustarla. Es extremadamente tímido. También ha visto cosas en sus rondas, y podría dar el nombre de un ladrón si alguien le hiciera sentirse bienvenido.
 3. La libreta recoge las pequeñas deudas de todos en la calle, para que Bonira Sarmark pueda organizar quién debe a quién. Es más amabilidad que amenaza. Pero si la leen, parecerá una amenaza.
@@ -519,5 +539,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 - La Cueva de los Cuervos: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
 - El Túmulo del Cojo: Se guarda grano comprado barato a la espera de un mes de hambre.
+
+SABER DEL TIEMPO:
+- Presagio: Si el gato se lava detrás de las dos orejas, se da por seguro que vendrá mal tiempo.
+- Aventura en la peor estación (invierno): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.
 
 ==========================================================================================

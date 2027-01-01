@@ -358,6 +358,25 @@ AROUND THE TOWN
       A heap of stones where each passer adds one and leaves a mouthful of water. The temple claims it, and the country folk were there first.
       Danger: safe. Only the walk.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a dry year.
+    - Spring
+      The sky is a hard blue, with only a rare high cloud to look at. What green the season brought is already turning pale.
+      What people do: Walls get a fresh coat of lime or clay to throw back the sun.
+      More years than not, the sky is clear for the Commons' Day.
+    - Summer
+      Whirls of dust walk across the flats in the worst of the afternoon. The grass is straw and a dropped spark would travel fast.
+      What people do: Awnings are strung from wall to wall over the busiest lanes.
+      Hazard (sandstorm): A wall of sand hides the sun for a day and fills wells, lungs and stores.
+    - Autumn
+      The worst of the heat breaks at last, and the nights become pleasant again. Dates, gourds or whatever the land bears come ripe all at once.
+      What people do: The markets stay open late into the pleasant evenings.
+      What people ask for in these weeks: spiced pigeon pie.
+    - Winter
+      The days are bright and kind, the best of the year for walking anywhere. Nothing stirs on the flats but the wind and the things that hunt by night.
+      What people do: Wells are dug deeper while the air is cool enough to swing a pick.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Drethwaste
@@ -434,7 +453,7 @@ RUMOURS:
 2. It is said that a merchant buried his entire fortune under a dune and died before he could mark the place, and the dune has since moved a mile.
 3. A cart of The Black Fist was stopped on the road and found to contain only copied rhymes.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The family is accused of causing a death, wrongly, since the dead man's heart gave out. His kin spread the claim to get compensation, and the locals half believe it. A fair inquiry would lift the suspicion, if anyone dares to ask.
 2. The fortune is not under any dune but in the merchant's house, in a false partition, and his heirs have not looked because they believe the story. A clever visitor who inspected the house might find it. The heirs would share it with whoever helped.
 3. Rikena Dredren leads The Black Fist with a single aim: to free a debtor who is rotting in the jail. It works by writing its demands on the walls at night. The rhymes name a landlord, and the copyists are children of the quarter who work for a penny. The landlord has been told and wants the copyists named. A kind word to the children would be valued.
@@ -480,5 +499,9 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 - The Tower of Saint Nobody: The locked part was opened from inside not long ago.
 - The Well of the Three Sisters: The dead there guard a child's grave that somebody means to move.
+
+WEATHER LORE:
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (summer): The weather-reader of Drethwaste has foretold disaster, and somebody is paying to have the forecast changed.
 
 ==========================================================================================

@@ -38,6 +38,7 @@ from .export_foundry import _entry, _json, make_id
 from .export_markdown import yaml_quote
 from .export_notes import (
     SETTLEMENT,
+    WEATHER,
     Block,
     Line,
     Note,
@@ -188,7 +189,7 @@ def obsidian_paths(burg_dir: str, heads: Heads, language: Language) -> dict[str,
     folders = FOLDERS[language]
     return {
         n.key: f"{burg_dir}/{names[n.key]}"
-        if n.kind == SETTLEMENT
+        if n.kind in (SETTLEMENT, WEATHER)
         else f"{burg_dir}/{folders[n.kind]}/{names[n.key]}"
         for n in notes
     }

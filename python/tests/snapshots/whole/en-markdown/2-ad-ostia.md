@@ -672,6 +672,27 @@ tags: [settlement, capital]
   - A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a wet year.
+
+- Spring
+  - The frost holds on in the shaded corners long after the sunny side has dried. Buds swell late and the first green shows on the sunny slopes.
+  - What people do: Charcoal burners watch their mounds day and night and warn strangers off.
+  - This is the easiest time of year to reach the Clearing by the Willows.
+- Summer
+  - Clear spells last for days, and the nights stay cool enough for a blanket. The meadows grow thick and the hay is cut as fast as hands can manage.
+  - What people do: Fuel for the next winter is cut and stacked while the days are long.
+- Autumn
+  - Gusts strip the branches and send the smoke from every chimney sideways. Leaves turn and fall thick, and the woods smell of fungus.
+  - What people do: Roots go into straw and cellars, and apples are laid out so that none touch.
+  - Hazard (storm): The wind brings down old trees across the paths and now and then onto a roof.
+  - Prices for wood creep up until it is over.
+- Winter
+  - Salt spray flies over the front and crusts every window facing the water. The river skins over at the edges and thickens toward the middle.
+  - What people do: Wool is worn in layers and boots are greased each night.
+  - Hazard (fever): A coughing fever goes from hearth to hearth, and there are fewer hands for every task.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia
@@ -805,7 +826,7 @@ RUMOURS:\
 4\. Members of The Next Page stood at the door of the council hall and read the names of the councillors who had voted, one by one.\
 5\. Three households are said to follow Calvise Gunmark's advice on when to plant, to marry or to sell.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.\
 2\. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.\
@@ -887,6 +908,11 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 
 - The Cave of Crows: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
+
+WEATHER LORE:
+
+- Omen: A ring round the moon means that someone should fetch in the washing and the children.
+- Adventure in the worst season (autumn): A message in a sealed jar comes down the water asking for help from a place that is not on any path.
 
 ## Nearby towns in this world
 

@@ -36,6 +36,7 @@ from .report import (
 )
 from .society_lore import people_report_sections
 from .trade import trade_report_section
+from .weather import weather_report_section
 from .world_lore import world_report_section
 from .world_ties_report import ties_report_section
 
@@ -338,6 +339,7 @@ def settlement_report(
         history_report_section(s, language),
         notices_report_section(s, language),
         around_report_section(s, language, players=players),
+        weather_report_section(s, language),
         census_report_section(s, language, players=players),
         _modifiers_section(v),
         _lore_section(v, players),

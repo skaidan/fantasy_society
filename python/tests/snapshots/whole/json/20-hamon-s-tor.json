@@ -2099,6 +2099,109 @@
       "hours": 1
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Steam rises off the trees after each downpour and hides the tops. Fish come close inshore and the gulls follow them in.",
+          "es": "Después de cada aguacero los árboles echan vapor y las copas desaparecen. Los peces se acercan a la costa y las gaviotas van detrás."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "The taste of the season here: Hamon's Tor peppery sardine ember-baked parcels.",
+          "es": "El sabor de la estación aquí: envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Short thunderstorms build up in the heat of the day and break before supper. Berries ripen in the woods and along every wall.",
+          "es": "Tormentas cortas se forman con el calor del día y descargan antes de la cena. Las bayas maduran en el monte y junto a cada tapia."
+        },
+        "doing": {
+          "en": "Fish and meat are hung to dry in every breeze.",
+          "es": "El pescado y la carne se cuelgan a secar donde corra el aire."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Fog lies in the low places each morning and lifts late, if at all. Ice skins the puddles by morning and the ground begins to ring underfoot.",
+          "es": "La niebla se tumba cada mañana en las hondonadas y tarda en levantar, si levanta. Por la mañana los charcos tienen una piel de hielo y el suelo ya suena al pisar."
+        },
+        "doing": {
+          "en": "Stakes are set along the road so that it can still be followed under snow.",
+          "es": "Se clavan estacas a lo largo del camino para poder seguirlo bajo la nieve."
+        },
+        "hazard": "flood",
+        "hazard_text": {
+          "en": "A spring tide and a gale arrive together and the sea comes up into the lower houses.",
+          "es": "Una marea viva coincide con el temporal y el mar entra en las casas bajas."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "It cuts the way to the Tree of Saint Nobody.",
+          "es": "Corta el paso hacia el Árbol de San Nadie."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Hard frosts whiten the roofs most mornings. Wild beasts come down looking for food and leave their prints by the middens.",
+          "es": "Casi todas las mañanas una helada fuerte blanquea los tejados. Las fieras bajan a buscar comida y dejan sus huellas junto a los estercoleros."
+        },
+        "doing": {
+          "en": "Wool is worn in layers and boots are greased each night.",
+          "es": "La lana se viste en capas y las botas se engrasan cada noche."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.",
+          "es": "Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for fish creep up until it is over.",
+          "es": "Los precios de pescado van subiendo hasta que pasa."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A winter fox seen at noon is said to mean the thaw will be late.",
+      "es": "Un zorro visto a mediodía en invierno significa, dicen, que el deshielo tardará."
+    },
+    "worst": "winter",
+    "adventure": {
+      "en": "The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.",
+      "es": "La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así."
+    }
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

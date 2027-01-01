@@ -365,6 +365,26 @@ AROUND THE TOWN
       A cold kiln big enough to sleep in, with ash that is not quite old.
       Danger: safe. Safe by day; watch where you put your feet.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            Nothing points to a wet year or a dry one.
+    - Spring
+      Warm days are broken by sudden cold snaps that catch the careless. The hedges and verges turn green almost overnight.
+      What people do: Winter cloaks are washed, patched and put away with sprigs against moth.
+      Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+      No table goes without its turn of mead now.
+    - Summer
+      Long, warm days run one into another, with the evenings the best part. Insects drone over every puddle and the evenings are loud with frogs.
+      What people do: Boats stay out from before dawn to make the most of the calm.
+      Dealers in grain make their plans by this weather.
+    - Autumn
+      Big tides and hard winds off the sea set the boats tugging at their ropes. Weed and wreckage pile up on the shore after every blow.
+      What people do: Firewood is stacked under every eave and counted twice.
+    - Winter
+      Dull, damp days follow one another, with more drizzle than anything worse. The low ground is waterlogged and the ditches run full.
+      What people do: Carters carry chains and a spare plank for the soft stretches.
+      With the leaves down, the Field of the Black Tide shows from the road.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Ad Traiectum
@@ -441,7 +461,7 @@ RUMOURS:
 2. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.
 3. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.
 2. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.
 3. The rearranging was Brenna Ilmarek's and Ulmero Edelkell's work, and it has annoyed others who lost their seats. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. The annoyed would be glad of a reason to make the seating public.
@@ -488,5 +508,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - The Pool of the Gulls: The beast is real, but the last two it is blamed for were killed by a person.
+
+WEATHER LORE:
+- Omen: A spider that mends its web in the evening promises a fair morning.
+- Adventure in the worst season (spring): A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.
 
 ==========================================================================================

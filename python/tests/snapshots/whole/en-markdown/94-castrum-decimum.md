@@ -424,6 +424,27 @@ tags: [settlement, fortification]
   - Stakes, weirs and drying racks, with a shed where the gear is kept. A tally board shows whose turn it is.
   - Danger: safe. The usual knocks of honest work.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a wet year.
+
+- Spring
+  - Bright mornings turn to grey, raw evenings with little notice. Animals come out thin and hungry and roam nearer the houses than usual.
+  - What people do: Boats are hauled higher up the shore and lashed two by two.
+  - Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+  - If the wind off the sea gets up, everything to do with the Feast of New Names moves indoors.
+- Summer
+  - Steam rises off the trees after each downpour and hides the tops. The woods close in with new leaf and paths vanish under bracken.
+  - What people do: Building and repairs are crammed into these weeks, and hammering lasts until late.
+  - Hazard (storm): A cloudburst turns the main street into a torrent and washes out the road beyond.
+  - It cuts the way to the Wallow of the Two Keys.
+- Autumn
+  - Cold rain settles over Castrum Decimum for days together, thin and stubborn. Ice skins the puddles by morning and the ground begins to ring underfoot.
+  - What people do: Charcoal burners watch their mounds day and night and warn strangers off.
+- Winter
+  - Hard frosts whiten the roofs most mornings. Wild beasts come down looking for food and leave their prints by the middens.
+  - What people do: Nets are tarred and sails patched while the sea is too rough to trust.
+
 ## NARRATIVE (LORE)
 
 Fortification: Castrum Decimum - Newly constructed well-established fortification
@@ -498,7 +519,7 @@ RUMOURS:\
 2\. The soldiers say they have not been so well fed in years, and a few suspect that someone is paying for it who does not want it known.\
 3\. Lenvira Ferrovik has sent for a mason, and nobody knows what is to be built.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The healer used a mild sleeping draught and a lullaby to calm the traveller, whose fever broke in the night. The song is nothing special, but the traveller believes in it, and a story is spreading that may bring many sick people with false hopes.\
 2\. A rich widow in the nearby lands is sending supplies in memory of her son, who died at the fort, and has asked for no thanks. The commander has guessed and has kept it quiet to respect her wishes. The soldiers would like to honour her.\
@@ -549,6 +570,11 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 
 - The Wallow of the Two Keys: The beast is real, but the last two it is blamed for were killed by a person.
+
+WEATHER LORE:
+
+- Omen: A cat washing behind both ears is taken as a promise of bad weather.
+- Adventure in the worst season (spring): Two neighbours each claim the only dry, sheltered store, and by morning one of them has vanished.
 
 ## Nearby towns in this world
 

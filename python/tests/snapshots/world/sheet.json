@@ -4924,6 +4924,99 @@
       "hours": 4
     }
   ],
+  "weather": {
+    "year_key": "ordinary",
+    "year": {
+      "en": "Nothing points to a wet year or a dry one.",
+      "es": "Nada anuncia un año lluvioso ni uno seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "The frost holds on in the shaded corners long after the sunny side has dried. Buds swell late and the first green shows on the sunny slopes.",
+          "es": "La escarcha aguanta en los rincones de sombra mucho después de secarse la solana. Las yemas tardan en hincharse y el primer verde asoma en la solana."
+        },
+        "doing": {
+          "en": "Roofs are checked for what the weight of winter broke.",
+          "es": "Se revisan los tejados para ver qué rompió el peso del invierno."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "No table goes without its turn of slow-cooked bitter orange cream pudding now.",
+          "es": "En estas fechas no hay mesa donde no aparezca natillas melosas de naranja amarga."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "The days are long and mild, with showers that come and go over an afternoon. Berries ripen in the woods and along every wall.",
+          "es": "Los días son largos y suaves, con lluvias que van y vienen en una tarde. Las bayas maduran en el monte y junto a cada tapia."
+        },
+        "doing": {
+          "en": "Fuel for the next winter is cut and stacked while the days are long.",
+          "es": "Se corta y apila la leña del invierno próximo mientras los días son largos."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "This is the easiest time of year to reach the Deep Outside the Walls.",
+          "es": "Es la época del año en que se llega más fácil hasta el Hondón de Extramuros."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Cold rain settles over Lal'raz for days together, thin and stubborn. Ice skins the puddles by morning and the ground begins to ring underfoot.",
+          "es": "La lluvia fría se instala sobre Lal'raz durante días, fina y tozuda. Por la mañana los charcos tienen una piel de hielo y el suelo ya suena al pisar."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "A biting wind finds every gap in doors and coats alike. Wild beasts come down looking for food and leave their prints by the middens.",
+          "es": "Un viento cortante encuentra todas las rendijas, en las puertas y en los abrigos. Las fieras bajan a buscar comida y dejan sus huellas junto a los estercoleros."
+        },
+        "doing": {
+          "en": "Wool is worn in layers and boots are greased each night.",
+          "es": "La lana se viste en capas y las botas se engrasan cada noche."
+        },
+        "hazard": "fever",
+        "hazard_text": {
+          "en": "A coughing fever goes from hearth to hearth, and there are fewer hands for every task.",
+          "es": "Una calentura con tos va de hogar en hogar, y faltan manos para todo."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A ring round the moon means that someone should fetch in the washing and the children.",
+      "es": "Un cerco en la luna significa que conviene recoger la colada y a los niños."
+    },
+    "worst": "winter",
+    "adventure": {
+      "en": "The cure grows in one place only, and this year something has made its home there.",
+      "es": "El remedio solo crece en un sitio, y este año algo ha anidado allí."
+    }
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

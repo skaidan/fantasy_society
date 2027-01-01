@@ -300,6 +300,27 @@ AROUND THE TOWN
       A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
       Danger: safe. Nothing worse than a turned ankle.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      Steam rises off the trees after each downpour and hides the tops. Fish come close inshore and the gulls follow them in.
+      What people do: Boats are hauled higher up the shore and lashed two by two.
+      The taste of the season here: Hamon's Tor peppery sardine ember-baked parcels.
+    - Summer
+      The sun is strong by late morning, and the shade is where people talk. Insects drone over every puddle and the evenings are loud with frogs.
+      What people do: Meals move outdoors, and neighbours share a table in the evening air.
+    - Autumn
+      Soft grey days give way to spells of steady rain. Orchards and fields give up the last of the year and stubble takes their place.
+      What people do: Thatch and tiles are made tight before the long wet spells.
+      Hazard (flood): A spring tide and a gale arrive together and the sea comes up into the lower houses.
+      It cuts the way to the Tree of Saint Nobody.
+    - Winter
+      Blustery spells bring rain sideways, then leave a pale and quiet sky. The land rests, and the only green is what grows on old walls.
+      What people do: Carters carry chains and a spare plank for the soft stretches.
+      Hazard (storm): The wind brings down old trees across the paths and now and then onto a roof.
+      Prices for fish creep up until it is over.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: -13
@@ -370,7 +391,7 @@ RUMOURS:
 2. They say a bride was seen crying in the dress shop, and that it was happiness.
 3. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 2. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.
 3. The letter is about what Cedrin Fantor and Ontara Prugren share, and it holds a proposal that neither family has heard. A bell paid for by Cedrin Fantor and Ontara Prugren hangs in the shrine, and each insists on paying half of every repair. The wrong house has read it and has begun to make plans. A quick visit could still save the proposal.
@@ -405,5 +426,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - The Hollow Among the Ferns: The dead there guard a child's grave that somebody means to move.
+
+WEATHER LORE:
+- Omen: Onions with thick skins are laid on the table as proof that a rough season is on its way.
+- Adventure in the worst season (winter): The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.
 
 ==========================================================================================

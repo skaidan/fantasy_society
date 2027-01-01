@@ -167,6 +167,8 @@ class ProfileWorld:
     people: int | None = None
     features: tuple[str, ...] = ()
     temperature: int | None = None
+    # the yearly precipitation of the cell as Azgaar keeps it (hundreds of millimetres)
+    precipitation: int | None = None
     product: float | None = None
     treasury: float | None = None
     sales_tax: float | None = None
@@ -290,7 +292,7 @@ def parse_world(value: Any) -> ProfileWorld:
     keys = (
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
-        "id", "nearby", "currency", "people", "features", "temperature", "economy",
+        "id", "nearby", "currency", "people", "features", "temperature", "precipitation", "economy",
         "goods", "market", "trade", "calendar", "history", "around",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
@@ -385,6 +387,12 @@ def parse_world(value: Any) -> ProfileWorld:
         if not -100 <= temperature <= 100:
             raise WorldError("world.temperature: must be between -100 and 100")
 
+    precipitation = None
+    if "precipitation" in root:
+        precipitation = integer_of(WorldError, root["precipitation"], "world.precipitation")
+        if not 0 <= precipitation <= 255:
+            raise WorldError("world.precipitation: must be between 0 and 255")
+
     return ProfileWorld(
         generator="azgaar",
         version=_text(root["version"], "world.version"),
@@ -409,6 +417,7 @@ def parse_world(value: Any) -> ProfileWorld:
         people=people,
         features=features,
         temperature=temperature,
+        precipitation=precipitation,
         product=economy.get("product"),
         treasury=economy.get("treasury"),
         sales_tax=economy.get("salesTax"),

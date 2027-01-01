@@ -2286,6 +2286,104 @@
       "hours": 3
     }
   ],
+  "weather": {
+    "year_key": "dry",
+    "year": {
+      "en": "By every sign this will be a dry year.",
+      "es": "Todo apunta a un año seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Gales off the sea alternate with mornings of flat, shining water. Fish come close inshore and the gulls follow them in.",
+          "es": "Los temporales del mar se alternan con mañanas de agua lisa y brillante. Los peces se acercan a la costa y las gaviotas van detrás."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        },
+        "hazard": "frost",
+        "hazard_text": {
+          "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+          "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "This is the season of the Blessing of the Boats, weather permitting or not.",
+          "es": "Es la estación de la Bendición de las Barcas, lo permita el tiempo o no."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Mild winds keep the heat bearable, except for a few still, sticky days. The crops stand high and the lanes are narrow between them.",
+          "es": "Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Las mieses están altas y los caminos se estrechan entre ellas."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        },
+        "hazard": "drought",
+        "hazard_text": {
+          "en": "No rain comes, the wells sink, and neighbours quarrel over every bucket.",
+          "es": "No llueve, los pozos bajan y los vecinos riñen por cada cubo."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Big tides and hard winds off the sea set the boats tugging at their ropes. Mushrooms push up in every shady hollow.",
+          "es": "Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Brotan setas en cada hondonada umbrosa."
+        },
+        "doing": {
+          "en": "The harvest is carried in and the gleaners are let onto the stubble.",
+          "es": "Se recoge la cosecha y se deja entrar a los espigadores en el rastrojo."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "With the ground bare, the Piers of the Two Keys can be made out from much farther off.",
+          "es": "Con el terreno pelado, el Pilar de las Dos Llaves se distingue desde mucho más lejos."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Salt spray flies over the front and crusts every window facing the water. Bare branches open views that the leaves hid all year.",
+          "es": "El agua salada salta por encima del frente y encostra las ventanas que dan al mar. Las ramas desnudas abren vistas que las hojas tapaban todo el año."
+        },
+        "doing": {
+          "en": "Spinning and mending bring people together in the evenings.",
+          "es": "El hilado y los remiendos reúnen a la gente por las noches."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Gulls walking in the streets mean a blow is on its way from the sea.",
+      "es": "Si las gaviotas pasean por las calles, viene temporal del mar."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "People say the season has turned unnatural, and an old offering that used to be made has been quietly stopped.",
+      "es": "La gente dice que la estación se ha torcido, y resulta que han dejado de hacer a escondidas una vieja ofrenda."
+    }
+  },
   "details": null,
   "lore": {
     "en": "Trading Post: Packmart\n\nLOCATION: Coast - Near water and maritime trade\nAGE: Recent\nSPECIALTY: Unusual shipping methods\n\nThis medium trading post serves as a meeting place for travelers, and strangers arrive nearly every day.\nThe settlement is grimy and in bad repair, and its people are frank and rejoice when visitors arrive.\n\nPOPULATION & GOVERNANCE:\n- Demographics: Two races - 60/40\n- Population Density: Balanced\n- Leadership: Anarcho-syndicalist commune\n- Law Enforcement: None\n- Crime Rate: Average crime\n- Population Wealth: Impoverished\n\nESTABLISHMENTS:\nShops: Mage's Tower, Leatherworker, Tavern, Tailor, Potter, Blacksmith, Scribe, Herbalist, Mason, Alchemist, Healer, Cooper\nServices: Moneylender, Stables\nWorship: Temple\n\nNOTABLE PLACES:\nHere is The Quiet Raven, a scribe's office. A faded map of imaginary lands hangs on the wall, drawn in idle moments by whoever works here. A will that contradicted itself on every line was framed here, and visitors are invited to find the legal way out.\n\nThe Curious Comet is a name worth knowing: an alchemist's workshop. Shadows in the corners do not quite match the objects that cast them, and one of them waves. The oldest spell on record here is a recipe for a soufflé, which is thought to have gone wrong in an interesting way.\n\nPEOPLE:\nGerrin Elmoor holds no title in Packmart, but as a moderator of the commune is the one people listen to. He is an elderly man. He belongs to the Elmoor family, people of little means, and keeps a household with his wife. He is looking for a way to master a game of knucklebones. Those who meet him notice that he never turns his back on an open door.\n\nLalvan Lanbrek is a man in his early fifties, and is a cantor who leads the worship of Packmart. He keeps his home with a 24-year-old daughter. The Lanbrek family are common folk. People say that he prays facing a different direction each day of the week, and will not explain why. He hopes to make up with a friend after a bitter argument over nothing.\n\nNadrine Olvald, 59, keeps The Quiet Raven as a clerk. She would like nothing better than to gather the old people's sayings before they are lost. It is hard to miss that she leaves the last candle lit for \"whoever is out late\". She is the head of the Olvald family, common folk, and has her husband at home.\n\nAtrel Aldermir has seen 39 winters, and manages The Curious Comet as a natural philosopher. She is determined to meet the stranger who has been sending kind words. She is one of the Aldermir family, common folk. She lives with her husband and two sons. She is the sort who treats every headache with a cold cloth and a long story.\n\nHere lives Ralvik Mirmont, 38, who holds no rank in Packmart, but as a painter is heeded all the same. There is one thing to know: he cannot stomach the smell of tallow, and yet burns it. The Mirmont family, common folk, is his own, and he has his wife under his roof. He wants to nurse back to life a tree that was struck by lightning.\n\nFACTIONS:\nLalvan Lanbrek, a cantor, leads The Orphans' Table, a religious charity. It hopes to mend and give out the clothes of the dead to those in need. Few fear it, and a few rely on it.\n\nThe Fair Copy Society is a fellowship of public scribes run by Nadrine Olvald, a clerk. Its aim is to teach the children of the lane to read the signs of the street. Few have heard of it, and fewer take it seriously. The Fair Copy Society lost a lawsuit against The Faithful Mule that its members still call a theft.\n\nThe Faithful Mule answers to Atrel Aldermir, a natural philosopher. It is a league of caravan hands. It counts for little in the streets. It has Ralvik Mirmont among its own. Its declared aim is to be paid fairly for the last three shipments.\n\nSome ties between neighbours are common knowledge. Atrel Aldermir vouched for Ralvik Mirmont when he arrived with nothing, and mentions it now and then. Gerrin Elmoor let Atrel Aldermir face the magistrate without company. Gerrin Elmoor reports Lalvan Lanbrek to the watch whenever the lantern at Lalvan Lanbrek's door is unlit.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Boats (spring): Every boat of Packmart is hauled up on the bank, scraped, painted and given a new name-ribbon, and a priest or an elder splashes each hull with water. Then the whole fleet is launched together, and the family whose boat touches the water last pays for the evening. Lalvan Lanbrek (cantor) opens it and keeps order.\n\nThe Sharing of Bread (autumn): The bakers of Packmart work through the night, and at dawn the whole batch is set out in baskets at the crossroads. Anyone may take a loaf, no questions asked, and those who can pay leave a coin in the jar for those who cannot. It falls to The Orphans' Table to see that nothing is missing. This year flour is dear this year and the bakers may bake fewer loaves than the crowd expects.\n\nCustoms:\n- A cup of water is left on the doorstep of the hall of The Faithful Mule for every caravan that is expected, and the cup is not touched until the caravan has come. A cup found dry means a caravan has been lost.\n\nRUMOURS:\n1. The poorest families have begun to receive bread from a door that is never opened, and the baker says he did not bake it.\n2. They say the few who should keep order are afraid of one family, and that the family quietly runs everything.\n3. A strongbox was delivered to The Quiet Raven at night, with the seal of The Fair Copy Society filed off.",

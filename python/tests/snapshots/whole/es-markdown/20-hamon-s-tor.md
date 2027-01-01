@@ -359,6 +359,28 @@ tags: [settlement, village]
   - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - Después de cada aguacero los árboles echan vapor y las copas desaparecen. Los peces se acercan a la costa y las gaviotas van detrás.
+  - Qué hace la gente: Las barcas se suben más arriba en la orilla y se amarran de dos en dos.
+  - El sabor de la estación aquí: envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor.
+- Verano
+  - Tormentas cortas se forman con el calor del día y descargan antes de la cena. Las bayas maduran en el monte y junto a cada tapia.
+  - Qué hace la gente: El pescado y la carne se cuelgan a secar donde corra el aire.
+- Otoño
+  - La niebla se tumba cada mañana en las hondonadas y tarda en levantar, si levanta. Por la mañana los charcos tienen una piel de hielo y el suelo ya suena al pisar.
+  - Qué hace la gente: Se clavan estacas a lo largo del camino para poder seguirlo bajo la nieve.
+  - Peligro (riada): Una marea viva coincide con el temporal y el mar entra en las casas bajas.
+  - Corta el paso hacia el Árbol de San Nadie.
+- Invierno
+  - Casi todas las mañanas una helada fuerte blanquea los tejados. Las fieras bajan a buscar comida y dejan sus huellas junto a los estercoleros.
+  - Qué hace la gente: La lana se viste en capas y las botas se engrasan cada noche.
+  - Peligro (temporal): Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles.
+  - Los precios de pescado van subiendo hasta que pasa.
+
 ## MODIFICADORES
 
 - **densidad de población:** -13
@@ -431,7 +453,7 @@ RUMORES:\
 2\. Dicen que una novia fue vista llorando en la sastrería, y que era de felicidad.\
 3\. Una carta dirigida a la vez a las familias Fantor y Prugren fue entregada en la casa equivocada.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.\
 2\. No era felicidad. La han prometido a un viudo mucho mayor que ella a cambio de saldar las deudas de su familia, y quiere huir. Su hermano lo sabe y duda entre ayudarla o mantener la paz. Quizá le alegre que la rescaten.\
@@ -479,6 +501,11 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 
 - La Hondonada de los Helechos: Los muertos guardan la tumba de una criatura que alguien pretende trasladar.
+
+SABER DEL TIEMPO:
+
+- Presagio: Un zorro visto a mediodía en invierno significa, dicen, que el deshielo tardará.
+- Aventura en la peor estación (invierno): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.
 
 ## Poblaciones cercanas de este mundo
 

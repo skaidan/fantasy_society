@@ -113,3 +113,44 @@ describe('a 1.163 .map', () => {
     }
   });
 });
+
+describe('the yearly precipitation of a burg', () => {
+  const cells = RECORDS[7]!.split(',').length;
+  const wet = edit(8, new Array<number>(cells).fill(14).join(','));
+
+  it('is read from the grid of a .map', () => {
+    expect(block(1, wet).precipitation).toBe(14);
+    expect(block(2, wet).precipitation).toBe(14);
+  });
+
+  it('is left out when the .map has none, or one that does not fit the grid', () => {
+    expect(block(1)).not.toHaveProperty('precipitation');
+    expect(block(1, edit(8, '14,14'))).not.toHaveProperty('precipitation');
+  });
+
+  it('is read from the grid cells of a Full JSON export and passes the schema', () => {
+    const settings = JSON.parse(RECORDS[1] as string);
+    const json = readWorld(
+      JSON.stringify({
+        info: { version: '1.163.2', seed: '42' },
+        settings: { options: { map: settings } },
+        grid: { cells: [{ i: 0, temp: 11, prec: 3 }] },
+        pack: {
+          cells: [{ i: 0, g: 0, biome: 1, f: 2, t: 1, h: 30 }],
+          burgs: JSON.parse(RECORDS[15] as string),
+          biomes: settings.biomes,
+        },
+      })
+    );
+    expect(block(1, json).precipitation).toBe(3);
+    const schema = JSON.parse(
+      fs.readFileSync(
+        path.join(__dirname, '../../../data/city_profiles/city-profile.schema.json'),
+        'utf-8'
+      )
+    ) as object;
+    const validate = new Ajv2020({ strict: false }).compile(schema);
+    const burg = json.burgs.find((b) => b.id === 1)!;
+    expect(validate(maplessProfile(burg, json))).toBe(true);
+  });
+});

@@ -3881,6 +3881,99 @@
       "hours": 2
     }
   ],
+  "weather": {
+    "year_key": "ordinary",
+    "year": {
+      "en": "Nothing points to a wet year or a dry one.",
+      "es": "Nada anuncia un año lluvioso ni uno seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Quick showers cross the sky one after another, with clear spells between them. The ground is soft and dark, ready for seed and hard on cart wheels.",
+          "es": "Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas."
+        },
+        "doing": {
+          "en": "Children are sent to gather the first greens for the pot.",
+          "es": "Se manda a los niños a recoger los primeros brotes para el puchero."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Mild winds keep the heat bearable, except for a few still, sticky days. Insects drone over every puddle and the evenings are loud with frogs.",
+          "es": "Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Los insectos zumban sobre cada charco y las tardes se llenan de ranas."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Soft grey days give way to spells of steady rain. Flocks of birds gather on the roofs and leave all together.",
+          "es": "Los días grises y suaves dan paso a rachas de lluvia constante. Las bandadas se juntan en los tejados y se marchan a la vez."
+        },
+        "doing": {
+          "en": "The harvest is carried in and the gleaners are let onto the stubble.",
+          "es": "Se recoge la cosecha y se deja entrar a los espigadores en el rastrojo."
+        },
+        "hazard": "fog",
+        "hazard_text": {
+          "en": "Thick fog sits on the country until the bell has to be rung to bring people home.",
+          "es": "Una niebla espesa se asienta en los contornos hasta que hay que tocar la campana para guiar a la gente."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "While it lasts, the soap trade of Midcourt stands still.",
+          "es": "Mientras dura, el comercio de jabón de Midcourt se detiene."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "The sun stays low and gives a short, welcome warmth at noon. The land rests, and the only green is what grows on old walls.",
+          "es": "El sol anda bajo y regala al mediodía un calor corto que se agradece. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Carters carry chains and a spare plank for the soft stretches.",
+          "es": "Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "People count on the Stranger's Table to mark the middle of the season.",
+          "es": "Se cuenta con la Mesa del Forastero para señalar la mitad de la estación."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Whoever dreams of a dry bucket is sent to say so at the well.",
+      "es": "Quien sueña con un cubo seco tiene que ir a contarlo al pozo."
+    },
+    "worst": "autumn",
+    "adventure": {
+      "en": "Travellers keep arriving out of the fog who say they set out years ago.",
+      "es": "De la niebla no dejan de llegar caminantes que dicen haber salido hace años."
+    }
+  },
   "details": {
     "landmarks": [
       "Monuments",

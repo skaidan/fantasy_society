@@ -597,6 +597,26 @@ ALREDEDORES
       Una torre vaciada por un fuego antiguo; la escalera sube a ninguna parte y baja hasta una trampilla cerrada.
       Peligro: precaución. Cada invierno cae un muro, y no siempre en un rincón vacío.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. Setos y cunetas verdean casi de un día para otro.
+      Qué hace la gente: Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla.
+      Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+    - Verano
+      A media mañana el sol ya aprieta, y la gente conversa a la sombra. Los insectos zumban sobre cada charco y las tardes se llenan de ranas.
+      Qué hace la gente: Se llenan cubos contra incendios y se dejan junto a las puertas.
+      Tanto ha llovido sobre la Carrera de los Posaderos que poner toldo a las mesas ya es parte de la costumbre.
+    - Otoño
+      Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+      Qué hace la gente: Se aseguran paja y tejas antes de las largas rachas de lluvia.
+      Peligro (niebla): Baja una niebla que dura días, y en ella se pierden carros, barcas y caminantes.
+      Los precios de paño van subiendo hasta que pasa.
+    - Invierno
+      Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas.
+      Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Narvbourne
@@ -726,7 +746,7 @@ RUMORES:
 4. A Emric Prubrand se le ve volver a casa por el camino largo, con una sonrisa que no explica.
 5. Han visto a Kolvar Pardovan entrar tres tardes este mes por la puerta trasera de una casa que no es la suya.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. Un donante paga la nota grave: un hombre cuya hija se perdió un día así y que desea que se la recuerden. La donación es enorme. Los encargados del templo han empezado a competir por quién tocará las campanas esos días. Cabe recordar al donante, o preguntar por la hija.
 2. Las marcas son obra del chico de un cobrador de alquileres, al que mandaron señalar las casas cuyos ocupantes se han retrasado. Los hogares lo adivinan y temen el desahucio. El cobrador solo pretende apretar para que paguen, y una petición conjunta podría ablandarlo.
 3. Al juez lo chantajean por una vieja indiscreción de juventud. Es un hombre decente en una posición difícil, y detesta lo que hace. Si se identifica y se detiene al chantajista, el juez enmendará lo hecho.
@@ -810,5 +830,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 - La Poza del Hilo Rojo: Dentro hay crías, y alguien en el pueblo pagaría bien por una viva.
 - La Torre de la Rueda Partida: Allí sigue la escritura de los últimos dueños, que inquietaría a una buena familia del lugar.
+
+SABER DEL TIEMPO:
+- Presagio: Cuando las anguilas flotan panza arriba en los remansos, dicen que el río va a cambiar de humor.
+- Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
 
 ==========================================================================================

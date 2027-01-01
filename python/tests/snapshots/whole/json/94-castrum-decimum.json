@@ -2550,6 +2550,104 @@
       "hours": 4
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Bright mornings turn to grey, raw evenings with little notice. Animals come out thin and hungry and roam nearer the houses than usual.",
+          "es": "Las mañanas claras se tuercen sin aviso en tardes grises y crudas. Los animales salen flacos y hambrientos y se acercan a las casas más de lo normal."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        },
+        "hazard": "frost",
+        "hazard_text": {
+          "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+          "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "If the wind off the sea gets up, everything to do with the Feast of New Names moves indoors.",
+          "es": "Si arrecia el viento del mar, se mete bajo techo todo lo de la Fiesta de los Nombres Nuevos."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Steam rises off the trees after each downpour and hides the tops. The woods close in with new leaf and paths vanish under bracken.",
+          "es": "Después de cada aguacero los árboles echan vapor y las copas desaparecen. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos."
+        },
+        "doing": {
+          "en": "Building and repairs are crammed into these weeks, and hammering lasts until late.",
+          "es": "Las obras y los arreglos se apretujan en estas semanas, y se martillea hasta tarde."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A cloudburst turns the main street into a torrent and washes out the road beyond.",
+          "es": "Un aguacero convierte la calle principal en torrente y se lleva el camino de salida."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "It cuts the way to the Wallow of the Two Keys.",
+          "es": "Corta el paso hacia el Revolcadero de las Dos Llaves."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Cold rain settles over Castrum Decimum for days together, thin and stubborn. Ice skins the puddles by morning and the ground begins to ring underfoot.",
+          "es": "La lluvia fría se instala sobre Castrum Decimum durante días, fina y tozuda. Por la mañana los charcos tienen una piel de hielo y el suelo ya suena al pisar."
+        },
+        "doing": {
+          "en": "Charcoal burners watch their mounds day and night and warn strangers off.",
+          "es": "Los carboneros vigilan sus pilas día y noche y apartan a los forasteros."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Hard frosts whiten the roofs most mornings. Wild beasts come down looking for food and leave their prints by the middens.",
+          "es": "Casi todas las mañanas una helada fuerte blanquea los tejados. Las fieras bajan a buscar comida y dejan sus huellas junto a los estercoleros."
+        },
+        "doing": {
+          "en": "Nets are tarred and sails patched while the sea is too rough to trust.",
+          "es": "Se embrean redes y se remiendan velas mientras la mar no es de fiar."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A cat washing behind both ears is taken as a promise of bad weather.",
+      "es": "Si el gato se lava detrás de las dos orejas, se da por seguro que vendrá mal tiempo."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "Two neighbours each claim the only dry, sheltered store, and by morning one of them has vanished.",
+      "es": "Dos vecinos reclaman el único almacén resguardado, y por la mañana uno de ellos ha desaparecido."
+    }
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

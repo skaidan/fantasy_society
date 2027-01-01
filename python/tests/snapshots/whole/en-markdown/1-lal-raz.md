@@ -712,6 +712,26 @@ tags: [settlement, capital]
   - A long green mound with a stone door half sunk in the turf. Someone has been digging by the north corner.
   - Danger: be wary. A wall comes down every winter, and not always an empty corner.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** Nothing points to a wet year or a dry one.
+
+- Spring
+  - The frost holds on in the shaded corners long after the sunny side has dried. Buds swell late and the first green shows on the sunny slopes.
+  - What people do: Roofs are checked for what the weight of winter broke.
+  - No table goes without its turn of slow-cooked bitter orange cream pudding now.
+- Summer
+  - The days are long and mild, with showers that come and go over an afternoon. Berries ripen in the woods and along every wall.
+  - What people do: Fuel for the next winter is cut and stacked while the days are long.
+  - This is the easiest time of year to reach the Oak Outside the Walls.
+- Autumn
+  - Cold rain settles over Lal'raz for days together, thin and stubborn. Ice skins the puddles by morning and the ground begins to ring underfoot.
+  - What people do: Boats are hauled higher up the shore and lashed two by two.
+- Winter
+  - A biting wind finds every gap in doors and coats alike. Wild beasts come down looking for food and leave their prints by the middens.
+  - What people do: Wool is worn in layers and boots are greased each night.
+  - Hazard (fever): A coughing fever goes from hearth to hearth, and there are fewer hands for every task.
+
 ## NARRATIVE (LORE)
 
 Capital: Lal'raz
@@ -847,7 +867,7 @@ RUMOURS:\
 4\. The Grey Mirror has stopped paying a certain levy, and Adrel Beslund has let it pass.\
 5\. Lorna Besmarch sent three novices away without a word of explanation.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The letter is from a steward kept prisoner by a noble, asking the reader to carry a message to an ally. Two earlier readers handed it to the wrong person, a rival who intercepts it and has not yet learned who wrote it. Deliver the message to the ally before the rival does, or free the steward.\
 2\. The two visitors are rivals in love for the same woman, and are using the place for messages. The woman does not know. The woman would be surprised, and prefers a third person altogether. The rivals could be brought to see sense.\
@@ -934,6 +954,11 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 
 - The Barrow of the Hollow Beech: It is stored with grain bought cheap and waiting for a hungry month.
+
+WEATHER LORE:
+
+- Omen: A ring round the moon means that someone should fetch in the washing and the children.
+- Adventure in the worst season (winter): The cure grows in one place only, and this year something has made its home there.
 
 ## Nearby towns in this world
 

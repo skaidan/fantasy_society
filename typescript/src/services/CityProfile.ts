@@ -248,6 +248,8 @@ export interface CityProfileWorld {
   features?: ('walls' | 'citadel' | 'plaza' | 'temple' | 'shanty')[];
   /** Mean yearly temperature of the burg's cell in degrees Celsius, rounded. */
   temperature?: number;
+  /** Yearly precipitation of the burg's cell as Azgaar keeps it (hundreds of millimetres). */
+  precipitation?: number;
   /** The economy fields of Azgaar 1.163 and later, when the file has them. */
   economy?: { product?: number; treasury?: number; salesTax?: number };
   /** At most 8: what the burg produces, the largest first. */

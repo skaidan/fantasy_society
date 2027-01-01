@@ -241,6 +241,10 @@ Where: On a plank nailed by the well
 - [[Nerval's Cairn]], Half a day west, over the sands
 - [[The Gully of the Widow]], Two hours south-east, over the sands
 
+## WEATHER THROUGH THE YEAR
+
+- [[Weather through the year]]
+
 ## MODIFIERS
 
 - density: -5
@@ -333,7 +337,7 @@ RUMOURS:\
 
 ## For the game master
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there)
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring)
 
 1\. The children are taught and fed by a former burglar who is too old to climb and shares the proceeds fairly. They steal only from the unkind. The ringleader is a girl of twelve with remarkable judgement. Someone could offer her better work before a cruel recruiter finds her.\
 2. The barrel was empty and he left it by the road; the lad was recruited by a smuggling crew that promised him a share. He regrets it already. The cooper says nothing because the barrels he makes are what the crew uses. Everyone around is in some measure complicit.\
@@ -388,6 +392,11 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 
 - The Stones of the Lame Man: It is old and nearly blind; it can be driven off with noise and fire.
+
+WEATHER LORE:
+
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (summer): The weather-reader of Cindercot has foretold disaster, and somebody is paying to have the forecast changed.
 === en/Factions/The Golden Compass.md
 ---
 name: "The Golden Compass"
@@ -877,6 +886,58 @@ Danger: be wary. It hunts at dusk; by noon the place is quiet.
 ### What is really out there
 
 It is old and nearly blind; it can be driven off with noise and fire.
+=== en/Weather through the year.md
+---
+name: "Weather through the year"
+type: "weather"
+seed: 1
+language: "en"
+tags: [weather]
+aliases: []
+---
+
+# Weather through the year
+
+- Settlement: [[Cindercot]]
+
+The year: By every sign this will be a dry year.
+
+## Spring
+
+The sky is a hard blue, with only a rare high cloud to look at. What green the season brought is already turning pale.
+
+What people do: Walls get a fresh coat of lime or clay to throw back the sun.
+
+## Summer
+
+Whirls of dust walk across the flats in the worst of the afternoon. The grass is straw and a dropped spark would travel fast.
+
+What people do: Awnings are strung from wall to wall over the busiest lanes.
+
+Hazard (sandstorm): A wall of sand hides the sun for a day and fills wells, lungs and stores.
+
+More years than not, the sky is clear for the Day of Sweet Water.
+
+## Autumn
+
+The worst of the heat breaks at last, and the nights become pleasant again. Dates, gourds or whatever the land bears come ripe all at once.
+
+What people do: The markets stay open late into the pleasant evenings.
+
+What people ask for in these weeks: mutton haunch from the iron pan.
+
+## Winter
+
+The days are bright and kind, the best of the year for walking anywhere. Nothing stirs on the flats but the wind and the things that hunt by night.
+
+What people do: Wells are dug deeper while the air is cool enough to swing a pick.
+
+## For the game master
+
+### Weather lore
+
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (summer): The weather-reader of Cindercot has foretold disaster, and somebody is paying to have the forecast changed.
 === es/Cindercot.md
 ---
 name: "Cindercot"
@@ -1120,6 +1181,10 @@ Dónde: En una tabla clavada junto al pozo
 - [[El Mojón de Nerval]], A media jornada al oeste, cruzando las arenas
 - [[El Barranco de la Viuda]], A dos horas al sudeste, cruzando las arenas
 
+## EL TIEMPO DEL AÑO
+
+- [[El tiempo del año]]
+
 ## MODIFICADORES
 
 - densidad de población: -5
@@ -1212,7 +1277,7 @@ RUMORES:\
 
 ## Para el máster
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera)
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo)
 
 1\. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.\
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.\
@@ -1267,6 +1332,63 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 
 - El Pedregal del Cojo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+
+SABER DEL TIEMPO:
+
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (verano): Quien lee el tiempo en Cindercot ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
+=== es/El tiempo del año.md
+---
+name: "El tiempo del año"
+type: "weather"
+seed: 1
+language: "es"
+tags: [weather]
+aliases: []
+---
+
+# El tiempo del año
+
+- Asentamiento: [[Cindercot]]
+
+El año: Todo apunta a un año seco.
+
+## Primavera
+
+El cielo es de un azul duro, y apenas alguna nube alta que mirar. El verde que trajo la estación ya empieza a palidecer.
+
+Qué hace la gente: Las paredes reciben una mano de cal o barro para rechazar el sol.
+
+## Verano
+
+En lo peor de la tarde caminan remolinos de polvo por los llanos. La hierba es paja y una chispa caída correría deprisa.
+
+Qué hace la gente: Se tienden toldos de pared a pared sobre las calles más concurridas.
+
+Peligro (tormenta de arena): Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas.
+
+Casi todos los años el cielo está raso para el Día del Agua Dulce.
+
+## Otoño
+
+Por fin afloja lo peor del calor, y las noches vuelven a ser agradables. Dátiles, calabazas o lo que dé la tierra maduran todos a la vez.
+
+Qué hace la gente: Los mercados siguen abiertos hasta bien entrada la tarde fresca.
+
+Lo que se pide en estas semanas: pierna de carnero a la sartén.
+
+## Invierno
+
+Los días son claros y amables, los mejores del año para caminar a donde sea. En los llanos no se mueve más que el viento y lo que caza de noche.
+
+Qué hace la gente: Los pozos se ahondan mientras el aire permite dar con el pico.
+
+## Para el máster
+
+### Saber del tiempo
+
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (verano): Quien lee el tiempo en Cindercot ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
 === es/Facciones/El Buey Plateado.md
 ---
 name: "El Buey Plateado"

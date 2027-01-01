@@ -465,6 +465,14 @@ place), `distance`, `unit` and `marker` (a place of the map), `tie` (`notice`, `
 no `note` and no `secret`. A notice may carry `place`, the name of the place it leads to. The
 `world.around` of a profile is read but not repeated in `world`. See [AROUND.md](AROUND.md).
 
+### Weather through the year
+
+`weather` has `year_key` (`wet`, `dry` or `ordinary`), `year`, `seasons` (four, spring to winter) and,
+for the game master only, `omen`, `adventure` and `worst` (the season of the adventure). Each
+season has `season`, `title`, `sky`, `doing` and, only when they apply, `hazard` (its kind) with
+`hazard_text` and `tie` (`festival`, `food`, `good`, `place` or `notice`) with `tie_text`. Texts
+are `{"en", "es"}`. See [WEATHER.md](WEATHER.md).
+
 ### People at a glance
 
 Every entry of `society.people`, of the `members` of each family and of each household of the census

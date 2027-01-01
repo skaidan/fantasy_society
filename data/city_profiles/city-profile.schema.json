@@ -418,6 +418,12 @@
           "maximum": 100,
           "description": "Optional. Mean yearly temperature of the burg's cell in degrees Celsius."
         },
+        "precipitation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "description": "Optional. Yearly precipitation of the burg's cell as Azgaar keeps it, in hundreds of millimetres."
+        },
         "economy": {
           "type": "object",
           "additionalProperties": false,

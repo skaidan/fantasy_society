@@ -600,6 +600,26 @@ AROUND THE TOWN
       A mill that grinds nothing and has a man always at the upper window.
       Danger: be wary. Strangers are followed home.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      The air smells of wet earth, and rainbows are common enough to go unremarked. The hedges and verges turn green almost overnight.
+      What people do: Carters wait a few days after heavy rain before trusting the roads.
+    - Summer
+      Mild winds keep the heat bearable, except for a few still, sticky days. The crops stand high and the lanes are narrow between them.
+      What people do: Fire buckets are filled and set by the doors.
+      Hazard (heat): A spell of heavy heat spoils the meat and milk and shortens every temper.
+      What people ask for in these weeks: red wine.
+    - Autumn
+      Soft grey days give way to spells of steady rain. Mushrooms push up in every shady hollow.
+      What people do: Boats are hauled higher up the shore and lashed two by two.
+      Hazard (storm): A cloudburst turns the main street into a torrent and washes out the road beyond.
+      Anyone bound for the Reef of the Lost Anchor has to wait.
+    - Winter
+      Dull, damp days follow one another, with more drizzle than anything worse. Weed and wreckage pile up on the shore after every blow.
+      What people do: Carters carry chains and a spare plank for the soft stretches.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis
@@ -727,7 +747,7 @@ RUMOURS:
 4. Serafel Fanness let a known thief walk free, and the thief now guides the watch through the back lanes.
 5. Yarmila Kalbrek sleeps in The Two Crows now, and has sold the house.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. Most are genuine orphans, but a few are children placed by relatives who cannot afford them, and the order has begun to train them for service. A relative has come to take back a boy who has improved, and the order is reluctant. A fair hearing is needed.
 2. The sender is an old man who signals to his son, a deserter hiding in the woods, to say that it is safe to come for food. The son would turn himself in if he thought he would be spared. The authorities do not know, and a fair word from the right person could save him.
 3. The visitor is a descendant of the document's author, who wants to see the signature, and the archivist refused for fear of damaging it. He is gentle and persistent. The document is a charter that grants a family privilege he does not know he holds.
@@ -808,5 +828,9 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 - The Well of the Seven: The voices are two living people who want the place left alone.
 - The Mill of the Red Thread: What they move is medicine, and half the town depends on it.
+
+WEATHER LORE:
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
 
 ==========================================================================================

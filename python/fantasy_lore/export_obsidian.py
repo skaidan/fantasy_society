@@ -18,6 +18,7 @@ from .export_notes import (
     PERSON,
     PLACE,
     SETTLEMENT,
+    WEATHER,
     Block,
     Line,
     Note,
@@ -41,6 +42,7 @@ TAG_KIND = {
     FACTION: "faction",
     PLACE: "place",
     DISTRICT: "district",
+    WEATHER: "weather",
 }
 
 
@@ -147,7 +149,9 @@ def vault_files(notes: NoteSet, seed: int | None, prefix: str = "") -> dict[str,
     titles = {n.key: n.title for n in notes.notes}
     files: dict[str, str] = {}
     for note in notes.notes:
-        folder = "" if note.kind == SETTLEMENT else FOLDERS[notes.language][note.kind] + "/"
+        folder = (
+            "" if note.kind in (SETTLEMENT, WEATHER) else FOLDERS[notes.language][note.kind] + "/"
+        )
         files[f"{prefix}{folder}{names[note.key]}.md"] = render_note(
             note, notes, names, titles, seed
         )

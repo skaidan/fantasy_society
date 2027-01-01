@@ -684,6 +684,26 @@ ALREDEDORES
       Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
       Peligro: seguro. Nada peor que un tobillo torcido.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas.
+      Qué hace la gente: Los carboneros vigilan sus pilas día y noche y apartan a los forasteros.
+    - Verano
+      Por las tardes se amontonan nubes pesadas que de vez en cuando revientan de golpe. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado.
+      Qué hace la gente: Toda mano libre va al campo, y las tiendas abren tarde.
+      Peligro (temporal): Un aguacero convierte la calle principal en torrente y se lleva el camino de salida.
+      Los precios de madera van subiendo hasta que pasa.
+    - Otoño
+      Los vientos se envalentonan y el tiempo cambia dos veces en un día. Brotan setas en cada hondonada umbrosa.
+      Qué hace la gente: En cada cocina se seca, se encurte o se cuece la fruta.
+      Peligro (riada): Una marea viva coincide con el temporal y el mar entra en las casas bajas.
+      Hasta que pasa, nadie se pone en marcha hacia la Cascada de las Gaviotas.
+    - Invierno
+      El agua salada salta por encima del frente y encostra las ventanas que dan al mar. La tierra descansa, y el único verde es el de las tapias viejas.
+      Qué hace la gente: Se embrean redes y se remiendan velas mientras la mar no es de fiar.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Ad Ostia
@@ -825,7 +845,7 @@ RUMORES:
 4. Rolan Julberg ha dejado de sentarse junto a un viejo aliado en la mesa del consejo.
 5. Lurina Fanmond ha recibido ofertas de fuera y las rechaza una tras otra por no dejar a Lavrissa Talkell.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.
 2. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.
 3. Las monedas son pagos de un deudor a un acreedor a través del cepillo, una manera de pagar sin encontrarse. Los dos hombres son hermanos enemistados que no pueden hablarse. La caja de ofrendas es su correo. Una mano amable podría reunirlos.
@@ -904,5 +924,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - El Barrero de Isarn: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
+
+SABER DEL TIEMPO:
+- Presagio: Cuando las anguilas flotan panza arriba en los remansos, dicen que el río va a cambiar de humor.
+- Aventura en la peor estación (verano): En lo peor aparece una barca dada por perdida, navegando sin nadie al timón.
 
 ==========================================================================================

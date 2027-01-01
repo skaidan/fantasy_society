@@ -424,6 +424,27 @@ tags: [settlement, fortification]
   - Estacas, azudes y secaderos, con un cobertizo para los aparejos. Una tabla de muescas dice a quién le toca.
   - Peligro: seguro. Los golpes corrientes del oficio.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - Las mañanas claras se tuercen sin aviso en tardes grises y crudas. Los animales salen flacos y hambrientos y se acercan a las casas más de lo normal.
+  - Qué hace la gente: Las barcas se suben más arriba en la orilla y se amarran de dos en dos.
+  - Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+  - Si arrecia el viento del mar, se mete bajo techo todo lo de la Fiesta de los Nombres Nuevos.
+- Verano
+  - Después de cada aguacero los árboles echan vapor y las copas desaparecen. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
+  - Qué hace la gente: Las obras y los arreglos se apretujan en estas semanas, y se martillea hasta tarde.
+  - Peligro (temporal): Un aguacero convierte la calle principal en torrente y se lleva el camino de salida.
+  - Corta el paso hacia el Revolcadero de las Dos Llaves.
+- Otoño
+  - La lluvia fría se instala sobre Castrum Decimum durante días, fina y tozuda. Por la mañana los charcos tienen una piel de hielo y el suelo ya suena al pisar.
+  - Qué hace la gente: Los carboneros vigilan sus pilas día y noche y apartan a los forasteros.
+- Invierno
+  - Casi todas las mañanas una helada fuerte blanquea los tejados. Las fieras bajan a buscar comida y dejan sus huellas junto a los estercoleros.
+  - Qué hace la gente: Se embrean redes y se remiendan velas mientras la mar no es de fiar.
+
 ## RELATO (LORE)
 
 Fortificación: Castrum Decimum - Fortificación consolidada de construcción reciente
@@ -498,7 +519,7 @@ RUMORES:\
 2\. Los soldados dicen que no han comido tan bien en años, y unos cuantos sospechan que alguien lo paga sin querer que se sepa.\
 3\. Lenvira Ferrovik ha mandado llamar a un cantero, y nadie sabe qué se va a construir.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.\
 2\. Una rica viuda de las tierras cercanas envía provisiones en memoria de su hijo, que murió en el fuerte, y no ha pedido agradecimiento. El comandante lo ha adivinado y lo ha callado para respetar sus deseos. A los soldados les gustaría honrarla.\
@@ -549,6 +570,11 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 
 - El Revolcadero de las Dos Llaves: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
+
+SABER DEL TIEMPO:
+
+- Presagio: Si el gato se lava detrás de las dos orejas, se da por seguro que vendrá mal tiempo.
+- Aventura en la peor estación (primavera): Dos vecinos reclaman el único almacén resguardado, y por la mañana uno de ellos ha desaparecido.
 
 ## Poblaciones cercanas de este mundo
 

@@ -454,6 +454,7 @@ def test_the_hooks_move_no_other_field(monkeypatch):
             "history",
             "notices",
             "around",
+            "weather",
         ):
             da.pop(key)
             db.pop(key)

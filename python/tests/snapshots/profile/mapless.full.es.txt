@@ -365,6 +365,26 @@ ALREDEDORES
       Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja.
       Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Nada anuncia un año lluvioso ni uno seco.
+    - Primavera
+      Los días templados se rompen con vueltas de frío que pillan a los confiados. Setos y cunetas verdean casi de un día para otro.
+      Qué hace la gente: Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla.
+      Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+      En estas fechas no hay mesa donde no aparezca hidromiel.
+    - Verano
+      Los días largos y cálidos se encadenan, y lo mejor llega al atardecer. Los insectos zumban sobre cada charco y las tardes se llenan de ranas.
+      Qué hace la gente: Las barcas salen antes del alba para aprovechar la calma.
+      Los tratantes de grano hacen sus cuentas según este tiempo.
+    - Otoño
+      Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Tras cada temporal la orilla amanece llena de algas y restos.
+      Qué hace la gente: La leña se apila bajo cada alero y se cuenta dos veces.
+    - Invierno
+      Se suceden días apagados y húmedos, con más llovizna que otra cosa. Las tierras bajas se encharcan y las acequias van llenas.
+      Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+      Sin hojas en los árboles, el Campo de la Marea Negra se deja ver desde el camino.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Ad Traiectum
@@ -441,7 +461,7 @@ RUMORES:
 2. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.
 3. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.
 2. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.
 3. El reordenamiento fue obra de Brenna Ilmarek y Ulmero Edelkell, y ha molestado a otras familias que perdieron sus asientos. Brenna Ilmarek debe a Ulmero Edelkell tres fanegas de cebada, anotadas en una vara con muescas de la que cada cual guarda una mitad. A los molestos les alegraría tener un motivo para hacer público el reparto.
@@ -488,5 +508,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - La Poza de las Gaviotas: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
+
+SABER DEL TIEMPO:
+- Presagio: La araña que remienda su tela al atardecer promete una mañana buena.
+- Aventura en la peor estación (primavera): En lo peor aparece una barca dada por perdida, navegando sin nadie al timón.
 
 ==========================================================================================

@@ -341,6 +341,25 @@ ALREDEDORES
       Una venta cerrada de cuya chimenea sale humo algunas noches.
       Peligro: precaución. Es fácil perder media jornada sin darse cuenta.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año seco.
+    - Primavera
+      El cielo es de un azul duro, y apenas alguna nube alta que mirar. El verde que trajo la estación ya empieza a palidecer.
+      Qué hace la gente: Las paredes reciben una mano de cal o barro para rechazar el sol.
+    - Verano
+      En lo peor de la tarde caminan remolinos de polvo por los llanos. La hierba es paja y una chispa caída correría deprisa.
+      Qué hace la gente: Se tienden toldos de pared a pared sobre las calles más concurridas.
+      Peligro (tormenta de arena): Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas.
+      Casi todos los años el cielo está raso para el Día del Agua Dulce.
+    - Otoño
+      Por fin afloja lo peor del calor, y las noches vuelven a ser agradables. Dátiles, calabazas o lo que dé la tierra maduran todos a la vez.
+      Qué hace la gente: Los mercados siguen abiertos hasta bien entrada la tarde fresca.
+      Lo que se pide en estas semanas: empanada especiada de lagarto.
+    - Invierno
+      Los días son claros y amables, los mejores del año para caminar a donde sea. En los llanos no se mueve más que el viento y lo que caza de noche.
+      Qué hace la gente: Los pozos se ahondan mientras el aire permite dar con el pico.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1
@@ -412,7 +431,7 @@ RUMORES:
 2. Un jinete deja un paquete en La Lima Fría cada mes, y el trabajo que pide es siempre una cerradura sin llave.
 3. Dicen que Delric Coldun no firma nada sin consultarlo antes con Savrin Colgarn.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. El curandero usó un somnífero suave y una nana para calmar a la viajera, cuya fiebre cedió por la noche. La canción no tiene nada de especial, pero la viajera cree en ella, y se extiende una historia que puede traer a muchos enfermos con falsas esperanzas.
 2. Las cerraduras son para las celdas de una cárcel privada que dirige un señor que retiene a deudores, y el trabajo lo paga por adelantado un agente. La fragua no lo sabe. La familia de un deudor ha empezado a preguntar por las cerraduras. Cabe hallar las celdas, o vender al señor la próxima cerradura.
 3. Es cierto, y Savrin Colgarn lo sabe: lleva años encauzando las decisiones de Delric Coldun, y a Delric Coldun le conviene que sea así. Si Savrin Colgarn se marchara o cambiase de bando, Delric Coldun se quedaría sin rumbo, y hay quien espera ese día.
@@ -460,5 +479,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - El Barrero de la Última Vela: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+
+SABER DEL TIEMPO:
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (verano): Quien lee el tiempo en Amberstand ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
 
 ==========================================================================================

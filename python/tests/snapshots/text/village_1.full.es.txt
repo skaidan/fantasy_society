@@ -306,6 +306,25 @@ ALREDEDORES
       Un barranco seco que apesta a carne vieja; de noche se oyen risas. No canta un pájaro a un tiro de arco.
       Peligro: precaución. Huye de un grupo, no de una persona sola.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año seco.
+    - Primavera
+      El cielo es de un azul duro, y apenas alguna nube alta que mirar. El verde que trajo la estación ya empieza a palidecer.
+      Qué hace la gente: Las paredes reciben una mano de cal o barro para rechazar el sol.
+    - Verano
+      En lo peor de la tarde caminan remolinos de polvo por los llanos. La hierba es paja y una chispa caída correría deprisa.
+      Qué hace la gente: Se tienden toldos de pared a pared sobre las calles más concurridas.
+      Peligro (tormenta de arena): Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas.
+      Casi todos los años el cielo está raso para el Día del Agua Dulce.
+    - Otoño
+      Por fin afloja lo peor del calor, y las noches vuelven a ser agradables. Dátiles, calabazas o lo que dé la tierra maduran todos a la vez.
+      Qué hace la gente: Los mercados siguen abiertos hasta bien entrada la tarde fresca.
+      Lo que se pide en estas semanas: pierna de carnero a la sartén.
+    - Invierno
+      Los días son claros y amables, los mejores del año para caminar a donde sea. En los llanos no se mueve más que el viento y lo que caza de noche.
+      Qué hace la gente: Los pozos se ahondan mientras el aire permite dar con el pico.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -5
@@ -375,7 +394,7 @@ RUMORES:
 2. Todos vieron al aprendiz del tonelero salir del taller con un barril a cuestas y no volver a entrar.
 3. La Campana Blanca ha empezado a dar de comer a los hambrientos en su puerta y no pide nada a cambio.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. A los niños los enseña y alimenta un antiguo ladrón demasiado viejo para trepar, que reparte el botín con justicia. Solo roban a los desabridos. La cabecilla es una niña de doce años con un criterio notable. Alguien podría ofrecerle mejor trabajo antes de que la encuentre un reclutador cruel.
 2. El barril estaba vacío y el chico lo dejó junto al camino; lo reclutó una banda de contrabandistas que le prometió una parte. Ya se arrepiente. El tonelero calla porque los barriles que hace son los que usa la banda. Todos en torno son en alguna medida cómplices.
 3. Bajo Fenna Selbrek, La Campana Blanca persigue un fin: atraer peregrinos al santuario con la promesa de una curación. Para ello actúa velando por las costumbres funerarias que le dan ingresos y respeto. Todavía no. Está acumulando una deuda de gratitud que reclamará cuando necesite a la calle. Un templo rival tratará de superarla, y los pobres irán donde el pan sea mejor.
@@ -419,5 +438,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - El Pedregal del Cojo: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+
+SABER DEL TIEMPO:
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (verano): Quien lee el tiempo en Cindercot ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
 
 ==========================================================================================

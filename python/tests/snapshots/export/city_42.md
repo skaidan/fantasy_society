@@ -549,6 +549,27 @@ tags: [settlement, city]
   - A fall loud enough to drown talk, with a dry ledge behind it.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a wet year.
+
+- Spring
+  - The air smells of wet earth, and rainbows are common enough to go unremarked. The hedges and verges turn green almost overnight.
+  - What people do: Carters wait a few days after heavy rain before trusting the roads.
+- Summer
+  - Mild winds keep the heat bearable, except for a few still, sticky days. The crops stand high and the lanes are narrow between them.
+  - What people do: Fire buckets are filled and set by the doors.
+  - Hazard (heat): A spell of heavy heat spoils the meat and milk and shortens every temper.
+  - What people ask for in these weeks: honey water.
+- Autumn
+  - Soft grey days give way to spells of steady rain. Mushrooms push up in every shady hollow.
+  - What people do: Charcoal burners watch their mounds day and night and warn strangers off.
+  - Hazard (storm): The wind brings down old trees across the paths and now and then onto a roof.
+  - Anyone bound for the Wallow of the Night Watch has to wait.
+- Winter
+  - Dull, damp days follow one another, with more drizzle than anything worse. The land rests, and the only green is what grows on old walls.
+  - What people do: Spinning and mending bring people together in the evenings.
+
 ## NARRATIVE (LORE)
 
 City: Fernminster
@@ -667,7 +688,7 @@ RUMOURS:\
 4\. Ennelle Prugarn gives way to Carvel Yensel on every narrow path, even on days when Carvel Yensel is plainly in the wrong.\
 5\. Dalmar Talkell has stopped buying new clothes, and wears the same patched coat everywhere.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. She is a former courier who has lost her post and now sells information to those who pay, collecting road news in return for tips on the best route. She is shrewd and kindly and has begun to be noticed by a band of outlaws who think she is a spy.\
 2\. A girl who cannot pay for treatment takes the coins to buy medicine for a sick brother, and believes the bowl is an offering left for the poor. It is meant to pay the healer. The healer sees and says nothing. A discreet friend could help the girl.\
@@ -738,3 +759,8 @@ WHAT IS REALLY OUT THERE:
 
 - The Wallow of the Night Watch: Under the bedding of bones lies a courier's satchel, still sealed.
 - The Den of the Black Firs: The beast is real, but the last two it is blamed for were killed by a person.
+
+WEATHER LORE:
+
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.

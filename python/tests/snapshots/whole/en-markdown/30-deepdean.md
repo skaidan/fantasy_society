@@ -396,6 +396,27 @@ tags: [settlement, village]
   - A bell is heard under the water before bad weather. Children are told not to go, and go.
   - Danger: be wary. Those who sleep there dream the same dream for a week.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a wet year.
+
+- Spring
+  - Gales off the sea alternate with mornings of flat, shining water. The woods close in with new leaf and paths vanish under bracken.
+  - What people do: Doors are left open to air the houses and the smoke of the winter.
+- Summer
+  - Heavy clouds pile up in the afternoons and now and then burst all at once. Wells drop a little and the ground cracks where the cattle tread.
+  - What people do: Meals move outdoors, and neighbours share a table in the evening air.
+  - Hazard (storm): A thunderstorm with hail flattens the gardens and breaks tiles across the town.
+  - While it lasts, the wine trade of Deepdean stands still.
+- Autumn
+  - Big tides and hard winds off the sea set the boats tugging at their ropes. Weed and wreckage pile up on the shore after every blow.
+  - What people do: Fruit is dried, brined or boiled down in every kitchen.
+  - These are the weeks of the Feast of Many Tongues, and nobody plans anything without looking at the sky first.
+- Winter
+  - Salt spray flies over the front and crusts every window facing the water. The low ground is waterlogged and the ditches run full.
+  - What people do: Hedging, ditching and timber cutting fill the quiet months.
+  - Curious folk pick these weeks to go and look at the Cave of the Two Keys.
+
 ## MODIFIERS
 
 - **density:** -20
@@ -476,7 +497,7 @@ RUMOURS:\
 2\. They say strangers who give a false name are welcomed back after three days, and those who give a true one never are.\
 3\. Lindrava Kelmoor has stopped going to the place she used to visit every week, and no one has been told why.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The golden nail is a message in a bundle: a noble is sending a signal to an ally that a plot has support. The customer is the ally and fears being linked. The nail may be returned, melted down or used as bait.\
 2\. The locals once hosted a man who used his real name and cheated them blind, and they have decided that honest names are a trap. It is a poor logic but a deep one. A newcomer who gives a false name is likely to be taken in by the wrong people.\
@@ -524,6 +545,11 @@ WHAT IS REALLY OUT THERE:
 
 - The Cave of the Two Keys: It is old and nearly blind; it can be driven off with noise and fire.
 - The Deep of the Black Tide: Bad air from the ground makes people see what they fear.
+
+WEATHER LORE:
+
+- Omen: A red dawn is answered by touching iron, which keeps the worst of the sky away.
+- Adventure in the worst season (summer): The weather-reader of Deepdean has foretold disaster, and somebody is paying to have the forecast changed.
 
 ## Nearby towns in this world
 

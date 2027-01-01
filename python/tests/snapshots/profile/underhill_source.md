@@ -496,6 +496,27 @@ tags: [settlement, villa]
   - A lone tree with one low limb, worn smooth; dogs will not pass under it.
   - Danger: be wary. Those who sleep there dream the same dream for a week.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a wet year.
+
+- Spring
+  - Gales off the sea alternate with mornings of flat, shining water. The hedges and verges turn green almost overnight.
+  - What people do: Children are sent to gather the first greens for the pot.
+  - Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+- Summer
+  - A sea breeze springs up before noon and saves the afternoons. The crops stand high and the lanes are narrow between them.
+  - What people do: Boats stay out from before dawn to make the most of the calm.
+  - So much rain has fallen on the Day of the Wheel that a cover for the tables is part of the custom.
+- Autumn
+  - Soft grey days give way to spells of steady rain. Orchards and fields give up the last of the year and stubble takes their place.
+  - What people do: Firewood is stacked under every eave and counted twice.
+  - Hazard (storm): A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.
+  - It cuts the way to the Oak Outside the Walls.
+- Winter
+  - Blustery spells bring rain sideways, then leave a pale and quiet sky. The land rests, and the only green is what grows on old walls.
+  - What people do: Spinning and mending bring people together in the evenings.
+
 ## NARRATIVE (LORE)
 
 Villa: Underhill
@@ -613,7 +634,7 @@ RUMOURS:\
 2\. A man claims he is owed a toll for the use of the road, and he has a very old and very convincing paper.\
 3\. Aldrine Nelmont was seen sharing a bench with a person of whom she claims to have no opinion.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The festival is a recent invention by a showman who wants to bring crowds, and the "ancient custom" is a hoax. The two districts have grown fond of it and quarrel over who should lead. A neutral organiser could earn the thanks of both.\
 2\. The paper is a forgery, but a clever one, made by a master-forger who is now in his employ. The man is a fraud who has done this elsewhere. His forger is unhappy and half wants to be caught. The paper's flaws are subtle, and need an expert eye.\
@@ -678,6 +699,11 @@ WHAT IS REALLY OUT THERE:
 
 - The Well of Noon: Bad air from the ground makes people see what they fear.
 - The Oak Outside the Walls: The dead there guard a child's grave that somebody means to move.
+
+WEATHER LORE:
+
+- Omen: When the smoke creeps along the ground, they say, a change is coming within two days.
+- Adventure in the worst season (autumn): The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.
 
 # Underhill (español)
 
@@ -1167,6 +1193,27 @@ WHAT IS REALLY OUT THERE:
   - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo.
   - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - Los temporales del mar se alternan con mañanas de agua lisa y brillante. Setos y cunetas verdean casi de un día para otro.
+  - Qué hace la gente: Se manda a los niños a recoger los primeros brotes para el puchero.
+  - Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+- Verano
+  - Antes del mediodía se levanta la brisa del mar y salva las tardes. Las mieses están altas y los caminos se estrechan entre ellas.
+  - Qué hace la gente: Las barcas salen antes del alba para aprovechar la calma.
+  - Tanto ha llovido sobre el Día de la Rueda que poner toldo a las mesas ya es parte de la costumbre.
+- Otoño
+  - Los días grises y suaves dan paso a rachas de lluvia constante. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+  - Qué hace la gente: La leña se apila bajo cada alero y se cuenta dos veces.
+  - Peligro (temporal): Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles.
+  - Corta el paso hacia la Encina de Extramuros.
+- Invierno
+  - Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. La tierra descansa, y el único verde es el de las tapias viejas.
+  - Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
+
 ## RELATO (LORE)
 
 Villa: Underhill
@@ -1284,7 +1331,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -1349,3 +1396,8 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - El Pozo del Mediodía: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
 - La Encina de Extramuros: Los muertos guardan la tumba de una criatura que alguien pretende trasladar.
+
+SABER DEL TIEMPO:
+
+- Presagio: Dicen que, cuando el humo se arrastra por el suelo, el tiempo cambia en dos días.
+- Aventura en la peor estación (otoño): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.

@@ -413,6 +413,27 @@ tags: [settlement, villa]
   - A cold kiln big enough to sleep in, with ash that is not quite old.
   - Danger: safe. Safe by day; watch where you put your feet.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** Nothing points to a wet year or a dry one.
+
+- Spring
+  - Warm days are broken by sudden cold snaps that catch the careless. The hedges and verges turn green almost overnight.
+  - What people do: Winter cloaks are washed, patched and put away with sprigs against moth.
+  - Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+  - No table goes without its turn of mead now.
+- Summer
+  - Long, warm days run one into another, with the evenings the best part. Insects drone over every puddle and the evenings are loud with frogs.
+  - What people do: Boats stay out from before dawn to make the most of the calm.
+  - Dealers in grain make their plans by this weather.
+- Autumn
+  - Big tides and hard winds off the sea set the boats tugging at their ropes. Weed and wreckage pile up on the shore after every blow.
+  - What people do: Firewood is stacked under every eave and counted twice.
+- Winter
+  - Dull, damp days follow one another, with more drizzle than anything worse. The low ground is waterlogged and the ditches run full.
+  - What people do: Carters carry chains and a spare plank for the soft stretches.
+  - With the leaves down, the Field of the Black Tide shows from the road.
+
 ## NARRATIVE (LORE)
 
 Villa: Ad Traiectum
@@ -491,7 +512,7 @@ RUMOURS:\
 2\. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\
 3\. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The tools were made from a batch of poor iron bought from a trader who sold the same iron to others, and they snap in the cold. The trader has gone, and the buyers are angry. Track the trader, or demand that the forge make good.\
 2\. The mark was used by a band of thieves who worked here fifty years ago, and the old man was one of them. A former partner has returned and wants his share. The old man has a reformed life and a family who know nothing. He must decide to run, fight or confess.\
@@ -548,6 +569,11 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 
 - The Pool of the Gulls: The beast is real, but the last two it is blamed for were killed by a person.
+
+WEATHER LORE:
+
+- Omen: A spider that mends its web in the evening promises a fair morning.
+- Adventure in the worst season (spring): A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.
 
 # Ad Traiectum (español)
 
@@ -954,6 +980,27 @@ WHAT IS REALLY OUT THERE:
   - Un horno apagado tan grande que se puede dormir dentro, con ceniza no del todo vieja.
   - Peligro: seguro. Seguro de día; cuidado con dónde se pisa.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Nada anuncia un año lluvioso ni uno seco.
+
+- Primavera
+  - Los días templados se rompen con vueltas de frío que pillan a los confiados. Setos y cunetas verdean casi de un día para otro.
+  - Qué hace la gente: Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla.
+  - Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+  - En estas fechas no hay mesa donde no aparezca hidromiel.
+- Verano
+  - Los días largos y cálidos se encadenan, y lo mejor llega al atardecer. Los insectos zumban sobre cada charco y las tardes se llenan de ranas.
+  - Qué hace la gente: Las barcas salen antes del alba para aprovechar la calma.
+  - Los tratantes de grano hacen sus cuentas según este tiempo.
+- Otoño
+  - Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Tras cada temporal la orilla amanece llena de algas y restos.
+  - Qué hace la gente: La leña se apila bajo cada alero y se cuenta dos veces.
+- Invierno
+  - Se suceden días apagados y húmedos, con más llovizna que otra cosa. Las tierras bajas se encharcan y las acequias van llenas.
+  - Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+  - Sin hojas en los árboles, el Campo de la Marea Negra se deja ver desde el camino.
+
 ## RELATO (LORE)
 
 Villa: Ad Traiectum
@@ -1032,7 +1079,7 @@ RUMORES:\
 2\. Un círculo con tres puntos apareció rayado en el marco de la casa más vieja, y el anciano que vive allí se rio y luego palideció.\
 3\. Las familias Ilmarek y Edelkell se sientan ahora en la misma fila en todos los actos públicos, y han reordenado las filas para ellas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Las herramientas se hicieron con un lote de hierro malo comprado a un tratante que vendió el mismo hierro a otros, y se parten con el frío. El tratante se ha ido, y los compradores están furiosos. Cabe rastrearlo, o exigir que la fragua lo repare.\
 2\. La marca la usaba una banda de ladrones que trabajó aquí hace cincuenta años, y el anciano era uno de ellos. Un antiguo socio ha regresado y quiere su parte. El anciano lleva una vida enmendada y una familia que no sabe nada. Debe decidir si huir, pelear o confesar.\
@@ -1089,3 +1136,8 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 
 - La Poza de las Gaviotas: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
+
+SABER DEL TIEMPO:
+
+- Presagio: La araña que remienda su tela al atardecer promete una mañana buena.
+- Aventura en la peor estación (primavera): En lo peor aparece una barca dada por perdida, navegando sin nadie al timón.

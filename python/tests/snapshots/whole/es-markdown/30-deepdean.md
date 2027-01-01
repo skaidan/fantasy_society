@@ -396,6 +396,27 @@ tags: [settlement, village]
   - Se oye una campana bajo el agua antes del mal tiempo. A los niños se les prohíbe ir, y van.
   - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - Los temporales del mar se alternan con mañanas de agua lisa y brillante. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
+  - Qué hace la gente: Las puertas se quedan abiertas para ventilar el humo del invierno.
+- Verano
+  - Por las tardes se amontonan nubes pesadas que de vez en cuando revientan de golpe. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado.
+  - Qué hace la gente: Las comidas salen a la calle y los vecinos comparten mesa al fresco.
+  - Peligro (temporal): Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.
+  - Mientras dura, el comercio de vino de Deepdean se detiene.
+- Otoño
+  - Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Tras cada temporal la orilla amanece llena de algas y restos.
+  - Qué hace la gente: En cada cocina se seca, se encurte o se cuece la fruta.
+  - Estas son las semanas de la Fiesta de las Mil Lenguas, y nadie hace planes sin mirar antes al cielo.
+- Invierno
+  - El agua salada salta por encima del frente y encostra las ventanas que dan al mar. Las tierras bajas se encharcan y las acequias van llenas.
+  - Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
+  - Los curiosos aprovechan estas semanas para acercarse a ver la Cueva de las Dos Llaves.
+
 ## MODIFICADORES
 
 - **densidad de población:** -20
@@ -476,7 +497,7 @@ RUMORES:\
 2\. Dicen que a los forasteros que dan un nombre falso se les recibe de nuevo a los tres días, y a quienes dan el verdadero nunca.\
 3\. Lindrava Kelmoor ha dejado de ir al sitio que visitaba cada semana, y a nadie le han dicho por qué.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. El clavo de oro es un mensaje en un fardo: un noble envía una señal a un aliado de que está dispuesto a unirse a una conjura. El cliente es el aliado y teme que lo relacionen. El clavo puede devolverse, fundirse o usarse como cebo.\
 2\. Los vecinos acogieron una vez a un hombre que usaba su nombre real y los estafó sin piedad, y han decidido que los nombres honrados son una trampa. Es una lógica pobre pero profunda. Un recién llegado que da un nombre falso probablemente acabe acogido por la gente equivocada.\
@@ -524,6 +545,11 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - La Cueva de las Dos Llaves: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 - El Hondón de la Marea Negra: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
+
+SABER DEL TIEMPO:
+
+- Presagio: Ante un amanecer rojo se toca hierro, que aleja lo peor del cielo.
+- Aventura en la peor estación (verano): Quien lee el tiempo en Deepdean ha anunciado un desastre, y alguien paga para que cambie el pronóstico.
 
 ## Poblaciones cercanas de este mundo
 

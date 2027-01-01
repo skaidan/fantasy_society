@@ -1988,6 +1988,109 @@
       "hours": 1
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Steam rises off the trees after each downpour and hides the tops. Fish come close inshore and the gulls follow them in.",
+          "es": "Después de cada aguacero los árboles echan vapor y las copas desaparecen. Los peces se acercan a la costa y las gaviotas van detrás."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "The taste of the season here: Hamon's Tor peppery sardine ember-baked parcels.",
+          "es": "El sabor de la estación aquí: envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "The sun is strong by late morning, and the shade is where people talk. Insects drone over every puddle and the evenings are loud with frogs.",
+          "es": "A media mañana el sol ya aprieta, y la gente conversa a la sombra. Los insectos zumban sobre cada charco y las tardes se llenan de ranas."
+        },
+        "doing": {
+          "en": "Meals move outdoors, and neighbours share a table in the evening air.",
+          "es": "Las comidas salen a la calle y los vecinos comparten mesa al fresco."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Soft grey days give way to spells of steady rain. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Los días grises y suaves dan paso a rachas de lluvia constante. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Thatch and tiles are made tight before the long wet spells.",
+          "es": "Se aseguran paja y tejas antes de las largas rachas de lluvia."
+        },
+        "hazard": "flood",
+        "hazard_text": {
+          "en": "A spring tide and a gale arrive together and the sea comes up into the lower houses.",
+          "es": "Una marea viva coincide con el temporal y el mar entra en las casas bajas."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "It cuts the way to the Tree of Saint Nobody.",
+          "es": "Corta el paso hacia el Árbol de San Nadie."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Blustery spells bring rain sideways, then leave a pale and quiet sky. The land rests, and the only green is what grows on old walls.",
+          "es": "Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Carters carry chains and a spare plank for the soft stretches.",
+          "es": "Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "The wind brings down old trees across the paths and now and then onto a roof.",
+          "es": "El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for fish creep up until it is over.",
+          "es": "Los precios de pescado van subiendo hasta que pasa."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Onions with thick skins are laid on the table as proof that a rough season is on its way.",
+      "es": "Las cebollas de piel gruesa se ponen en la mesa como prueba de que viene una mala temporada."
+    },
+    "worst": "winter",
+    "adventure": {
+      "en": "The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.",
+      "es": "La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así."
+    }
+  },
   "details": {
     "adversities": [
       "Famine - Food shortage (Catastrophic)",

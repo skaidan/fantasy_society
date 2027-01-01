@@ -685,6 +685,35 @@ class AroundPlace:
     secret: LocalizedText = field(default_factory=LocalizedText)
 
 
+@dataclass
+class WeatherSeason:
+    """What one season brings (see ``weather``): ``sky`` is what the sky and the land do, ``hazard``
+    the kind of danger of the season (empty for none) and ``tie`` what of the lore it belongs to
+    (festival, food, good, place or notice)."""
+
+    season: str
+    title: LocalizedText
+    sky: LocalizedText
+    doing: LocalizedText
+    hazard: str = ""
+    hazard_text: LocalizedText = field(default_factory=LocalizedText)
+    tie: str = ""
+    tie_text: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
+class Weather:
+    """The weather through the year: ``year_key`` is wet, dry or ordinary; ``omen`` and ``adventure``
+    (of the ``worst`` season) are for the game master."""
+
+    year_key: str
+    year: LocalizedText
+    seasons: list[WeatherSeason]
+    omen: LocalizedText
+    worst: str
+    adventure: LocalizedText
+
+
 Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
@@ -773,6 +802,8 @@ class Settlement:
     notices: NoticeBoard | None = None
     # The dangers and places within a day's travel
     around: list[AroundPlace] = field(default_factory=list)
+    # What each season brings and what people do about it
+    weather: Weather | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

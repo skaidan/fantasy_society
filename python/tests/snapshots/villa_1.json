@@ -2694,6 +2694,99 @@
       "hours": 4
     }
   ],
+  "weather": {
+    "year_key": "dry",
+    "year": {
+      "en": "By every sign this will be a dry year.",
+      "es": "Todo apunta a un año seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "The sky is a hard blue, with only a rare high cloud to look at. What green the season brought is already turning pale.",
+          "es": "El cielo es de un azul duro, y apenas alguna nube alta que mirar. El verde que trajo la estación ya empieza a palidecer."
+        },
+        "doing": {
+          "en": "Walls get a fresh coat of lime or clay to throw back the sun.",
+          "es": "Las paredes reciben una mano de cal o barro para rechazar el sol."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "More years than not, the sky is clear for the Commons' Day.",
+          "es": "Casi todos los años el cielo está raso para el Día del Común."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Whirls of dust walk across the flats in the worst of the afternoon. The grass is straw and a dropped spark would travel fast.",
+          "es": "En lo peor de la tarde caminan remolinos de polvo por los llanos. La hierba es paja y una chispa caída correría deprisa."
+        },
+        "doing": {
+          "en": "Awnings are strung from wall to wall over the busiest lanes.",
+          "es": "Se tienden toldos de pared a pared sobre las calles más concurridas."
+        },
+        "hazard": "sandstorm",
+        "hazard_text": {
+          "en": "A wall of sand hides the sun for a day and fills wells, lungs and stores.",
+          "es": "Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "The worst of the heat breaks at last, and the nights become pleasant again. Dates, gourds or whatever the land bears come ripe all at once.",
+          "es": "Por fin afloja lo peor del calor, y las noches vuelven a ser agradables. Dátiles, calabazas o lo que dé la tierra maduran todos a la vez."
+        },
+        "doing": {
+          "en": "The markets stay open late into the pleasant evenings.",
+          "es": "Los mercados siguen abiertos hasta bien entrada la tarde fresca."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "What people ask for in these weeks: spiced pigeon pie.",
+          "es": "Lo que se pide en estas semanas: empanada especiada de pichón."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "The days are bright and kind, the best of the year for walking anywhere. Nothing stirs on the flats but the wind and the things that hunt by night.",
+          "es": "Los días son claros y amables, los mejores del año para caminar a donde sea. En los llanos no se mueve más que el viento y lo que caza de noche."
+        },
+        "doing": {
+          "en": "Wells are dug deeper while the air is cool enough to swing a pick.",
+          "es": "Los pozos se ahondan mientras el aire permite dar con el pico."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.",
+      "es": "El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación."
+    },
+    "worst": "summer",
+    "adventure": {
+      "en": "The weather-reader of Drethwaste has foretold disaster, and somebody is paying to have the forecast changed.",
+      "es": "Quien lee el tiempo en Drethwaste ha anunciado un desastre, y alguien paga para que cambie el pronóstico."
+    }
+  },
   "details": null,
   "lore": {
     "en": "Villa: Drethwaste\n\nLOCATION: Desert\nAGE: Recent\nSPECIALTY: Craft - Artisan production\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: High - Constant stream\n- Demographics: Mixed\n- Population Density: Very Dense\n- Leadership: Elected leader\n- Law Enforcement: Local guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Stables, Armor Smith, Tailor, Jeweler, Potter, Scribe, Blacksmith, Leatherworker\nServices: Healer\nWorship: Temple\n\nNOTABLE PLACES:\nVisitors will hear of The Silent Horseshoe, a smithy. An old leather apron hangs on a hook and is never worn, because it is said to belong to the forge. A stranger left an unfinished sword on the anvil and promised to return; the smith has oiled it every season since and refuses to touch the blade's edge.\n\nAnother place worth knowing is The Steady Thimble, a leatherworker's workshop. A bright hand-painted board by the door announces what the maker is willing to make, and a fainter one underneath lists what they refuse. It is said that a piece made here and lost long ago turns up in different places, and each time its owner swears they bought it new.\n\nAnother place of worship is the Temple of the Patient Candle. A stone bench along the wall is kept free for the weary, and no one is asked why they are there. A dispute over the right order of a hymn was settled by letting a sparrow pick the verse, and the sparrow has since been given a tiny perch.\n\nPEOPLE:\nAt 53, Oldrek Ebbrake is the reeve who rules Drethwaste. He comes of the Ebbrake family, merchants, and shares his table with two children. People say that he has a favourite door in the house, and uses all the others to confuse visitors. He has made up his mind to plant a row of lavender that scents the whole lane.\n\nFerrisa Fanmond (43) answers for the order of Drethwaste as a guard corporal. She is looking for a way to put one dangerous person where they can do no harm. Those who meet her notice that she keeps a worn coin for \"settling\" whatever cannot be settled otherwise. She belongs to the Fanmond family, craftsfolk, and keeps a household with her sister.\n\nKessa Gungarn is a deaconess who looks after the Temple of the Patient Candle and its worship, and is 48 years old. She shares a roof with her husband and three children: the Gungarn family, people of little means. She hopes to swear an oath and keep it for life. Nobody doubts that she dreads being the first to arrive and the last to leave.\n\nKovela Fanmond is a woman in her early fifties, and works as a farrier at The Silent Horseshoe. She lives in hope of being able to stir a kettle for a whole day and not let it catch. She is the sister of Ferrisa Fanmond, who heads the Fanmond family. She is the sort who makes room on the bench for anyone, then complains of the crowding.\n\nAmong those who matter here is Mirana Ebbrake, 29, who looks after The Steady Thimble as a bootmaker. One learns quickly that she makes a gift of a story and expects one in return. She is the daughter of Oldrek Ebbrake, who heads the Ebbrake family. She would give a great deal to set up a stall that is the first sight of the fair.\n\nRikena Dredren, 44, has no official say in Drethwaste, but as a wealthy merchant her word carries. She was born into the Dredren family, merchants, and lives with her wife and three children. Everyone who deals with her learns that she never sells to a customer who has not first admired the shop. She dreams of the day she can ship a load of goods by river and have it arrive dry.\n\nLeofric Balkor has no office in Drethwaste, yet as a scion of an old house is the one people turn to. He is a man in his mid-thirties. He lives with his wife and two sons, as part of the Balkor family, of noble stock. He means to make a stand over something small and win. The first thing you notice is that he hums while working, always a little flat, and never stops when told.\n\nIt is worth asking after Isolf Zildar, an elderly man, who wears no title in Drethwaste, yet as a physician speaks for many. He is, above all, someone who tells a lie about the weather to calm the anxious, and a truth about the body. He would like nothing better than to get through the wood in the dark by sound alone. He comes from the Zildar family, craftsfolk, and shares a home with his wife and a 27-year-old daughter.\n\nFACTIONS:\nThe Patient Lion, a noble house, takes its lead from Leofric Balkor, a scion of an old house. It has little weight, though some listen to it. Its stated purpose is to settle the boundary with the next estate before the spring ploughing.\n\nIsolf Zildar, a physician, is the head of The Third Meal, a religious charity. In the open, it is trying to pay off the debts of a family before it loses its home. A few doors open to it, and a few stay shut. The Third Meal told the authorities where The Black Fist kept its stores.\n\nThe Black Fist, a popular movement, is headed by Rikena Dredren, a wealthy merchant. What it wants is to free a debtor who is rotting in the jail. It counts for little in the streets. Its ranks include Mirana Ebbrake.\n\nOldrek Ebbrake, a reeve, speaks for The Steady Broom, a circle of retainers. It numbers Mirana Ebbrake among its people. Its people are working to find out what the visitors say when they think the servants are deaf. It holds more sway here than anyone else.\n\nSome ties between neighbours are common knowledge. Kessa Gungarn spoke up for Kovela Fanmond when nobody else would, and she has returned the favour more than once. Mirana Ebbrake and Rikena Dredren share out work that neither could carry alone, and each speaks well of the other. Ferrisa Fanmond borrowed the cost of a wedding feast from Isolf Zildar and pays it back a coin at a time.\n\nFESTIVALS AND CUSTOMS:\nThe Commons' Day (spring): The ordinary people of Drethwaste meet in the square and speak, one after another, on whatever they think the authorities have got wrong. Each speaker has the time of one candle, and the ruler's herald writes down every word so that it may be answered. It opens with a ceremony of The Black Fist.\n\nThe Day of Sweet Water (summer): Before the heat of the day the main well of Drethwaste is opened, and every cup in the place is filled free of charge for the sake of the Silver Heron. Disputes over water rights are brought to the rim of the well and settled there before sunset. Oldrek Ebbrake (reeve), who rules Drethwaste, opens it in person.\n\nThe Day of the Apprentices (summer): For one day the apprentices of Drethwaste give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.\n\nCustoms:\n- In a dust wind everyone covers their face and nobody greets by name until it has passed, for fear of swallowing one. When the air clears, the first person to see the sun calls out and the whole place answers.\n- The gate of the great house of The Patient Lion stands open for a single hour each evening, so that anyone with a grievance may leave a written note on the porter's table. The notes are read at breakfast, or so it is said.\n\nRUMOURS:\n1. Newcomers say the locals have been polite but cold for a month, and that a family that arrived last spring has been shunned outright.\n2. It is said that a merchant buried his entire fortune under a dune and died before he could mark the place, and the dune has since moved a mile.\n3. A cart of The Black Fist was stopped on the road and found to contain only copied rhymes.",

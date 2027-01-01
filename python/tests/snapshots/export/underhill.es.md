@@ -494,6 +494,27 @@ tags: [settlement, villa]
   - Un árbol solo con una rama baja y pulida por el roce; los perros no pasan por debajo.
   - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - Los temporales del mar se alternan con mañanas de agua lisa y brillante. Setos y cunetas verdean casi de un día para otro.
+  - Qué hace la gente: Se manda a los niños a recoger los primeros brotes para el puchero.
+  - Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+- Verano
+  - Antes del mediodía se levanta la brisa del mar y salva las tardes. Las mieses están altas y los caminos se estrechan entre ellas.
+  - Qué hace la gente: Las barcas salen antes del alba para aprovechar la calma.
+  - Tanto ha llovido sobre el Día de la Rueda que poner toldo a las mesas ya es parte de la costumbre.
+- Otoño
+  - Los días grises y suaves dan paso a rachas de lluvia constante. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+  - Qué hace la gente: La leña se apila bajo cada alero y se cuenta dos veces.
+  - Peligro (temporal): Un gran temporal de mar destroza barcas, arranca tejados y mete la playa en las calles.
+  - Corta el paso hacia la Encina de Extramuros.
+- Invierno
+  - Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. La tierra descansa, y el único verde es el de las tapias viejas.
+  - Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
+
 ## RELATO (LORE)
 
 Villa: Underhill
@@ -611,7 +632,7 @@ RUMORES:\
 2\. Un hombre afirma que se le debe un peaje por el uso del camino, y tiene un papel muy viejo y muy convincente.\
 3\. Vieron a Aldrine Nelmont compartir un banco con alguien de quien dice no tener opinión.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. La fiesta es un invento reciente de un feriante que quiere atraer multitudes, y la «antigua costumbre» es una invención. Los dos distritos le han tomado cariño y discuten por quién debe dirigirla. Un organizador neutral ganaría el agradecimiento de ambos.\
 2\. El papel es una falsificación, pero hábil, hecha por un maestro falsificador que ahora está a su servicio. El hombre es un embaucador que ya lo ha hecho en otros lugares. Su falsificador está descontento y en parte desea que lo descubran. Los defectos del papel son sutiles y requieren ojo de experto.\
@@ -676,3 +697,8 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - El Pozo del Mediodía: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
 - La Encina de Extramuros: Los muertos guardan la tumba de una criatura que alguien pretende trasladar.
+
+SABER DEL TIEMPO:
+
+- Presagio: Dicen que, cuando el humo se arrastra por el suelo, el tiempo cambia en dos días.
+- Aventura en la peor estación (otoño): La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así.

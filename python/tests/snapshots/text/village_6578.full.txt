@@ -342,6 +342,26 @@ AROUND THE TOWN
       Doorsteps, a well and hearthstones: people left in a hurry and nobody came back. Stone robbers have taken the good blocks and left the carved ones.
       Danger: be wary. The floors are rotten over deep cellars.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      Quick showers cross the sky one after another, with clear spells between them. The hedges and verges turn green almost overnight.
+      What people do: Winter cloaks are washed, patched and put away with sprigs against moth.
+      Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+    - Summer
+      The sun is strong by late morning, and the shade is where people talk. Wells drop a little and the ground cracks where the cattle tread.
+      What people do: Fire buckets are filled and set by the doors.
+      So much rain has fallen on the Day of the Cairns that a cover for the tables is part of the custom.
+    - Autumn
+      Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.
+      What people do: Thatch and tiles are made tight before the long wet spells.
+      Hazard (storm): A thunderstorm with hail flattens the gardens and breaks tiles across the town.
+      Prices for wine creep up until it is over.
+    - Winter
+      Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.
+      What people do: Hedging, ditching and timber cutting fill the quiet months.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: +0
@@ -414,7 +434,7 @@ RUMOURS:
 2. The healer has been seen burying jars at night, far from any garden.
 3. When the wall between the lands of Jevran Versel and Kovela Dalmerin fell down, each rebuilt a half and left a gap.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The fairness is enforced by a stern arbiter who has forbidden favouritism, and the people resent it. He is stubborn and incorruptible and has made enemies. A faction wants him removed and would pay handsomely to be rid of him.
 2. The jars hold seeds of a rare herb that the healer tries to grow in secret, with money from a dying patron. The herb is running out nearby, and a rival wants the patch. Guard the buried stock, or reveal where the herb grows.
 3. Each is waiting for the other to close the gap first. Kovela Dalmerin laughed when Jevran Versel forgot the words of a song at a feast, and the laughter spread. The gap is now a path, and the path is used by people who should not be using it. Close it for them and both houses will say you have chosen a side.
@@ -456,5 +476,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - The Claypit Beyond the Threshing Floor: It is old and nearly blind; it can be driven off with noise and fire.
+
+WEATHER LORE:
+- Omen: A heavy crop of red berries foretells a hard year to come.
+- Adventure in the worst season (spring): The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.
 
 ==========================================================================================
