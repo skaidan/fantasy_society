@@ -1,6 +1,6 @@
 """More phrases for the labels of the tables of the generators.
 
-Every label of a table of ``prose_en`` / ``prose_es`` has its first phrase and two more that say
+Every label of a table of ``prose.en`` / ``prose.es`` has its first phrase and two more that say
 of the sentence, the same grammar). Which of the three a settlement uses is a stable hash of the
 settlement and of the name of the table, so it is the same for every label of a table in one
 settlement (the Spanish fortification texts rely on it to name a shop that is also a service
@@ -15,8 +15,9 @@ from __future__ import annotations
 
 from collections.abc import Mapping
 
-from . import prose_en, prose_es
-from .pickers import settlement_key, stable_pick
+from ..pickers import settlement_key, stable_pick
+from . import en as prose_en
+from . import es as prose_es
 
 _BLOCKS = """
 [TRADING_POST_VISITORS]
@@ -378,7 +379,7 @@ _TABLES = _registry()
 def phrase(
     table: Mapping[str, str], label: str, settlement: object | None, *, key: str | None = None
 ) -> str:
-    """The phrase of ``label`` in ``table``, one of the tables of ``prose_en`` or ``prose_es``.
+    """The phrase of ``label`` in ``table``, one of the tables of ``prose.en`` or ``prose.es``.
 
     It is the phrase of the table or one of the two more, by a stable hash
     the table: every label of a table uses the same position, whatever the list it is in.

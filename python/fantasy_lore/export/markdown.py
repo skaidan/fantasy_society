@@ -10,13 +10,16 @@ file (``front_matter``): written by hand, every string double-quoted, so no YAML
 import re
 from collections.abc import Sequence
 
-from .i18n import Language
-from .report import Fields, Items, Lore, Report, Source, lore_groups, master_parts
+from ..i18n import Language
+from ..report import Fields, Items, Lore, Report, Source, lore_groups, master_parts
 
 # Characters that mean something inside a line of Markdown
 _SPECIAL = re.compile(r"([\\`*_\[\]<>|~&])")
+
 _LINE_START = re.compile(r"^(\s*)(#(?=#{0,5}(?:\s|$))|[-+](?=\s|-{2})|=(?==*$))")
+
 _ORDERED = re.compile(r"^(\s*\d+)([.)])(?=\s|$)")
+
 _UNESCAPE = re.compile(r"\\([\\`*_\[\]<>|~&#+\-.)=])")
 
 BOTH_SUFFIX = {Language.EN: "", Language.ES: " (español)"}

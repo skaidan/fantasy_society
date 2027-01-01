@@ -24,13 +24,7 @@ from .world_economy import (
     parse_market,
     parse_trade,
 )
-from .world_history import (
-    HistoryError,
-    WorldCalendar,
-    WorldEvent,
-    parse_calendar,
-    parse_history,
-)
+from .world_history import HistoryError, WorldCalendar, WorldEvent, parse_calendar, parse_history
 from .world_sheet import SheetError, WorldSheet, parse_sheet
 
 if TYPE_CHECKING:  # models imports this module

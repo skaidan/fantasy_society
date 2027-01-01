@@ -16,9 +16,9 @@ import pytest
 from fantasy_lore import EnclaveGenerator
 from fantasy_lore.city_profile import ProfileError, parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.export import settlement_markdown, settlements_html
+from fantasy_lore.export.tree import settlement_markdown, settlements_html
 from fantasy_lore.formatting import settlement_full
-from fantasy_lore.heraldry import _CHARGES, blazon, plural_en, plural_es
+from fantasy_lore.heraldry.arms import _CHARGES, blazon, plural_en, plural_es
 from fantasy_lore.hooks import lore_text
 from fantasy_lore.i18n import Language
 from fantasy_lore.name_meaning import TOKENS, gloss

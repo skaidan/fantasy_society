@@ -2,23 +2,21 @@
 
 from ..i18n import Language, join_en, join_es
 from ..models import SettlementType, VillageDetails
-from ..prose_en import (
+from ..prose import (
     VILLAGE_ATTITUDE_EN,
-    VILLAGE_DEMOGRAPHICS_EN,
-    VILLAGE_DENSITY_EN,
-    VILLAGE_PRODUCTION_EN,
-    VILLAGE_WEALTH_EN,
-    adversity_phrase_en,
-)
-from ..prose_es import (
     VILLAGE_ATTITUDE_ES,
+    VILLAGE_DEMOGRAPHICS_EN,
     VILLAGE_DEMOGRAPHICS_ES,
+    VILLAGE_DENSITY_EN,
     VILLAGE_DENSITY_ES,
+    VILLAGE_PRODUCTION_EN,
     VILLAGE_PRODUCTION_ES,
+    VILLAGE_WEALTH_EN,
     VILLAGE_WEALTH_ES,
     adversity_phrase,
+    adversity_phrase_en,
+    phrase,
 )
-from ..prose_more import phrase
 from ..tables import (
     VILLAGE_ADVERSITY_COUNT,
     VILLAGE_ADVERSITY_KINDS,

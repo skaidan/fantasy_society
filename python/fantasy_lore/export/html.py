@@ -10,7 +10,7 @@ is its own ``<section class="master">``. Every piece of generated text goes thro
 from collections.abc import Sequence
 from html import escape as _escape
 
-from .report import Fields, Item, Items, Lore, Report, Source, lore_groups, master_parts
+from ..report import Fields, Item, Items, Lore, Report, Source, lore_groups, master_parts
 
 STYLE = """\
 body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; color: #222;

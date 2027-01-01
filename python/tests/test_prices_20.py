@@ -21,8 +21,8 @@ from fantasy_lore import price_items as items
 from fantasy_lore import prices as pr
 from fantasy_lore.city_profile import parse_city_profile
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.export_foundry import foundry_files
-from fantasy_lore.export_obsidian import obsidian_files
+from fantasy_lore.export.foundry import foundry_files
+from fantasy_lore.export.obsidian import obsidian_files
 from fantasy_lore.formatting import settlement_full, settlement_report
 from fantasy_lore.i18n import Language
 from fantasy_lore.models import Entry

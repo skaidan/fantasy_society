@@ -11,8 +11,7 @@ static files: no script and nothing loaded from outside.
 import json
 from dataclasses import dataclass, field
 
-from .export_html import STYLE, esc, html_article
-from .export_markdown import escape, front_matter, markdown_body
+from .export import STYLE, esc, escape, front_matter, html_article, markdown_body
 from .i18n import Language, upper_first
 from .report import Report
 from .world_info import ProfileWorld

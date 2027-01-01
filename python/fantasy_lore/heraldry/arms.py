@@ -1,7 +1,7 @@
 """A coat of arms in words: a blazon in English or Spanish from the plain terms of the sheet.
 
 ``azure, a drakkar or`` / ``de azur, un drakkar de oro``. The terms are Azgaar's (``world_sheet.Arms``);
-the words for them are in ``heraldry_tables`` and ``heraldry_charges``. A term without words (a
+the words for them are in ``heraldry.tables`` and ``heraldry.charges``. A term without words (a
 charge, an ordinary, a line, a division) is left out, never shown as it came; without a readable
 field, or when nothing is left of what the arms had besides the field, there is no blazon and
 the arms are not told in that language. Nothing here draws dice.
@@ -10,8 +10,10 @@ the arms are not told in that language. Nothing here draws dice.
 import re
 from dataclasses import dataclass
 
-from .heraldry_charges import CHARGES, TONIC_A
-from .heraldry_tables import (
+from ..i18n import Language
+from ..world_sheet import Arms, ArmsCharge, ArmsPart
+from .charges import CHARGES, TONIC_A
+from .tables import (
     DIVISIONS,
     LINES,
     NUMBERS_EN,
@@ -21,11 +23,11 @@ from .heraldry_tables import (
     PATTERNS,
     TINCTURES,
 )
-from .i18n import Language
-from .world_sheet import Arms, ArmsCharge, ArmsPart
 
 _BRACE = re.compile(r"\{([^}]*)\}")
+
 _VOWELS = "aeiouáéíóú"
+
 _ACCENT_OFF = str.maketrans("áéíóú", "aeiou")
 
 

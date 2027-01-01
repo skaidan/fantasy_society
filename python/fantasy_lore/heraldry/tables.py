@@ -1,5 +1,5 @@
 """The words of heraldry, in English and Spanish: tinctures, field patterns, divisions, lines of
-division and ordinaries (see ``heraldry_charges`` for the charges).
+division and ordinaries (see ``heraldry.charges`` for the charges).
 
 Every key is Azgaar's own name for the thing (``docs/AZGAAR_STUDY.md``, section 4). A name that
 is not here has no words and is left out by ``heraldry``.
@@ -56,6 +56,7 @@ PATTERNS: dict[str, tuple[str, str | None]] = {
     "maily": ("maily", "mallado"),
     "honeycombed": ("honeycombed", "en panal"),
 }
+
 # the size words Azgaar adds to a pattern (`-small`), which say nothing the blazon keeps
 PATTERN_SIZES = ("smallest", "smaller", "small", "big", "bigger", "biggest")
 
@@ -136,6 +137,7 @@ NUMBERS_EN = (
     "", "a", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven",
     "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
 )  # fmt: skip
+
 NUMBERS_ES = (
     "", "un", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "once",
     "doce", "trece", "catorce", "quince", "dieciséis",

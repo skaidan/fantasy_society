@@ -18,7 +18,7 @@ from fantasy_lore import tables as dice_tables
 from fantasy_lore.city_profile import ProfileError, parse_city_profile
 from fantasy_lore.coherence import violations
 from fantasy_lore.enclave import settlement_to_dict
-from fantasy_lore.export import settlement_markdown, settlements_html
+from fantasy_lore.export.tree import settlement_markdown, settlements_html
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
 from fantasy_lore.map_rules import denied, lacks

@@ -10,8 +10,10 @@ only for the game master sit under their own heading and are never built for a p
 import re
 from collections.abc import Sequence
 
-from .export_markdown import escape, yaml_quote
-from .export_notes import (
+from ..i18n import Language
+from ..models import Settlement
+from .markdown import escape, yaml_quote
+from .notes import (
     DISTRICT,
     FACTION,
     LABELS,
@@ -27,15 +29,15 @@ from .export_notes import (
     Url,
     build_notes,
 )
-from .i18n import Language
-from .models import Settlement
 
 # Characters that a note name cannot hold or that break a link (and the "%%" comment mark)
 _FORBIDDEN = re.compile(r'[*"\\/<>:|?#^\[\]]|%%')
+
 FOLDERS = {
     Language.EN: {PERSON: "People", FACTION: "Factions", PLACE: "Places", DISTRICT: "Districts"},
     Language.ES: {PERSON: "Gente", FACTION: "Facciones", PLACE: "Lugares", DISTRICT: "Distritos"},
 }
+
 TAG_KIND = {
     SETTLEMENT: "settlement",
     PERSON: "person",

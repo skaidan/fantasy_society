@@ -9,7 +9,7 @@ from test_world_run import DATA, run
 
 from fantasy_lore import EnclaveGenerator, world_ties
 from fantasy_lore.city_profile import parse_city_profile
-from fantasy_lore.export import settlement_markdown
+from fantasy_lore.export.tree import settlement_markdown
 from fantasy_lore.formatting import settlement_full
 from fantasy_lore.i18n import Language
 from fantasy_lore.world_info import WorldNearby

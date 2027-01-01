@@ -8,7 +8,7 @@ import pytest
 from support import check_golden
 
 from fantasy_lore.cli import main
-from fantasy_lore.export_notes import build_notes, note_heads
+from fantasy_lore.export.notes import build_notes, note_heads
 from fantasy_lore.i18n import Language
 from fantasy_lore.world_export import export_world
 from fantasy_lore.world_run import RunError

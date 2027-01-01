@@ -4,11 +4,7 @@ from .dice import DiceRoller, seed_from_text
 from .enclave import EnclaveGenerator
 from .generators import GENERATORS, SettlementGenerator
 from .i18n import Language, LocalizedList, LocalizedText, translate
-from .lore_library import (
-    LoreLibrary,
-    Place,
-    PlaceType,
-)
+from .lore_library import LoreLibrary, Place, PlaceType
 from .models import (
     CapitalDetails,
     CityDetails,

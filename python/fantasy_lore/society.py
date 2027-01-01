@@ -18,15 +18,7 @@ from dataclasses import dataclass, field
 from .dice import derived_rng
 from .i18n import LocalizedText
 from .map_rules import NOBLE_ROLES, noble_chance
-from .models import (
-    Family,
-    FamilyMember,
-    NotablePlace,
-    Person,
-    Settlement,
-    SettlementType,
-    Society,
-)
+from .models import Family, FamilyMember, NotablePlace, Person, Settlement, SettlementType, Society
 from .pickers import settlement_key
 from .places import ENTRIES, family_of
 from .society_constraints import place_flags

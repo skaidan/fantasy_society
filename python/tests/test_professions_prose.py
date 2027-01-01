@@ -7,15 +7,15 @@ import json
 from fantasy_lore import (
     EnclaveGenerator,
     SettlementType,
-    prose_en,
-    prose_es,
-    prose_more,
     society_prof_more,
     society_roles,
     society_work,
 )
 from fantasy_lore.enclave import settlement_to_dict
 from fantasy_lore.i18n import Language
+from fantasy_lore.prose import en as prose_en
+from fantasy_lore.prose import es as prose_es
+from fantasy_lore.prose import variants as prose_more
 from fantasy_lore.society_notables_10 import CALLING
 from fantasy_lore.society_roles import Prof
 

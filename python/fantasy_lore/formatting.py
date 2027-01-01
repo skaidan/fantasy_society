@@ -14,26 +14,10 @@ from .laws import laws_report_section
 from .legends import legends_report_section
 from .map_lore import map_report_section
 from .map_places import GROUP_KEYS
-from .models import (
-    CapitalDetails,
-    CityDetails,
-    FortificationDetails,
-    Settlement,
-    VillageDetails,
-)
+from .models import CapitalDetails, CityDetails, FortificationDetails, Settlement, VillageDetails
 from .notices import notices_report_section
 from .prices import prices_report_section
-from .report import (
-    PAD,
-    Block,
-    Fields,
-    Item,
-    Items,
-    Lore,
-    Report,
-    Section,
-    render_text,
-)
+from .report import PAD, Block, Fields, Item, Items, Lore, Report, Section, render_text
 from .society_lore import people_report_sections
 from .trade import trade_report_section
 from .weather import weather_report_section

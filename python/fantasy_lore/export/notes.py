@@ -11,11 +11,11 @@ copy cannot leak them.
 from collections import Counter
 from dataclasses import dataclass, replace
 
-from .around import HEADING as AROUND_HEADING
-from .around import detail_lines
-from .district_lore import KIND_EN, KIND_ES, flavour_of
-from .faction_lore import FULL_HEADING as FACTION_HEADING
-from .faction_lore import (
+from ..around import HEADING as AROUND_HEADING
+from ..around import detail_lines
+from ..district_lore import KIND_EN, KIND_ES, flavour_of
+from ..faction_lore import FULL_HEADING as FACTION_HEADING
+from ..faction_lore import (
     KIND_LABEL,
     KIND_PHRASE,
     TIES_HEADING,
@@ -23,40 +23,39 @@ from .faction_lore import (
     known_relations,
     public_factions,
 )
-from .food import speciality_line
-from .formatting import settlement_report
-from .glance import glance_line, glance_lines
-from .i18n import Language, district_name, translate
-from .legends import HEADING as LEGENDS_HEADING
-from .legends import SAYS, legend_of, legend_story
-from .map_lore import NOUNS, Noun
-from .models import Faction, Notice, Person, Relation, Settlement
-from .notices import HEADING as NOTICES_HEADING
-from .notices import signed_line, text_of, where_line
-from .pickers import settlement_key
-from .places import districts_with_places
-from .report import Fields, Items, Lore, Source, lore_groups, master_parts
-from .society_lore import (
-    FULL_HEADING as PEOPLE_HEADING,
-)
-from .society_lore import (
-    KINSHIP_WORD,
-    ROLE_NAME,
-    STANDING_NAME,
-    person_paragraph,
-)
-from .weather import HEADING as WEATHER_HEADING
-from .weather import LABELS as WEATHER_LABELS
-from .weather import MASTER_HEADING as WEATHER_MASTER
-from .weather import master_lines, season_lines
-from .world_info import using_towns_of
+from ..food import speciality_line
+from ..formatting import settlement_report
+from ..glance import glance_line, glance_lines
+from ..i18n import Language, district_name, translate
+from ..legends import HEADING as LEGENDS_HEADING
+from ..legends import SAYS, legend_of, legend_story
+from ..map_lore import NOUNS, Noun
+from ..models import Faction, Notice, Person, Relation, Settlement
+from ..notices import HEADING as NOTICES_HEADING
+from ..notices import signed_line, text_of, where_line
+from ..pickers import settlement_key
+from ..places import districts_with_places
+from ..report import Fields, Items, Lore, Source, lore_groups, master_parts
+from ..society_lore import FULL_HEADING as PEOPLE_HEADING
+from ..society_lore import KINSHIP_WORD, ROLE_NAME, STANDING_NAME, person_paragraph
+from ..weather import HEADING as WEATHER_HEADING
+from ..weather import LABELS as WEATHER_LABELS
+from ..weather import MASTER_HEADING as WEATHER_MASTER
+from ..weather import master_lines, season_lines
+from ..world_info import using_towns_of
 
 SETTLEMENT = "settlement"
+
 PERSON = "person"
+
 FACTION = "faction"
+
 PLACE = "place"
+
 DISTRICT = "district"
+
 WEATHER = "weather"
+
 WEATHER_KEY = "weather"
 
 LABELS = {

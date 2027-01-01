@@ -18,15 +18,19 @@ import unicodedata
 from collections.abc import Sequence
 from typing import Any
 
-from .export_notes import DISTRICT, LABELS, SETTLEMENT, Line, Note, NoteSet, Ref, Url, build_notes
-from .i18n import Language
-from .models import Settlement
+from ..i18n import Language
+from ..models import Settlement
+from .notes import DISTRICT, LABELS, SETTLEMENT, Line, Note, NoteSet, Ref, Url, build_notes
 
 ALPHABET = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
 ID_LENGTH = 16
+
 # Document ownership levels of Foundry: NONE hides it from players, OBSERVER lets them read it
 OWNERSHIP_GM = 0
+
 OWNERSHIP_PLAYERS = 2
+
 _FILE = re.compile(r"[^a-z0-9]+")
 
 MACRO = """\

@@ -91,7 +91,7 @@ def _load() -> None:
 @pytest.mark.parametrize("lang", ["en", "es", "both"])
 def test_world_export_is_the_burg_as_a_settlement(fmt, lang):
     from fantasy_lore import web
-    from fantasy_lore.export import settlement_tree
+    from fantasy_lore.export.tree import settlement_tree
 
     _load()
     got = json.loads(export_world_files(3, fmt, lang, True))

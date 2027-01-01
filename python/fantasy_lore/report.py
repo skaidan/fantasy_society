@@ -3,7 +3,7 @@
 The content of the full report is built once (``formatting.settlement_report``) as a ``Report``:
 sections made of key-value rows (``Fields``), lists (``Items``) and the lore (``Lore``). Three
 renderers write it: ``render_text`` (here, the layout the full report has always had, byte for
-byte), ``export_markdown.render_markdown`` and ``export_html.render_html``. They only differ in
+byte), ``export.markdown.render_markdown`` and ``export.html.render_html``. They only differ in
 presentation: nothing is added or dropped by any of them.
 """
 

@@ -21,15 +21,7 @@ from .enclave import EnclaveGenerator
 from .export import settlement_tree
 from .i18n import Language
 from .world_export import Step, world_steps
-from .world_run import (
-    Entry,
-    Result,
-    RunError,
-    burg_id_of,
-    burg_page,
-    burg_settlement,
-    make_entries,
-)
+from .world_run import Entry, Result, RunError, burg_id_of, burg_page, burg_settlement, make_entries
 
 
 class RenderError(ValueError):

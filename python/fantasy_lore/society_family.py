@@ -12,14 +12,7 @@ from . import district_lore
 from .i18n import LocalizedText
 from .map_rules import noble_denied
 from .models import District, FamilyMember, Settlement
-from .society_names import (
-    FEMININE,
-    FEMININE_14,
-    MASCULINE,
-    MASCULINE_14,
-    SURNAMES,
-    SURNAMES_14,
-)
+from .society_names import FEMININE, FEMININE_14, MASCULINE, MASCULINE_14, SURNAMES, SURNAMES_14
 
 MAX_MEMBERS = 6
 MIN_PARENT_GAP = 16

@@ -751,7 +751,7 @@ def test_the_full_report_shows_the_source_in_both_languages():
 
 
 def test_markdown_and_html_show_the_source():
-    from fantasy_lore.export import settlement_markdown, settlements_html
+    from fantasy_lore.export.tree import settlement_markdown, settlements_html
 
     s = _settlement(SOURCE)
     markdown = settlement_markdown(s)
@@ -768,7 +768,7 @@ def test_markdown_and_html_show_the_source():
 
 
 def test_the_source_url_is_escaped_in_html():
-    from fantasy_lore.export import settlements_html
+    from fantasy_lore.export.tree import settlements_html
 
     url = "https://watabou.github.io/city-generator/?name=A&seed=1&size=9"
     page = settlements_html([_settlement({**SOURCE, "url": url})])
@@ -780,7 +780,7 @@ SOURCE_GOLDEN_DIR = Path(__file__).parent / "snapshots" / "profile"
 
 
 def test_underhill_with_source_goldens():
-    from fantasy_lore.export import settlement_markdown, settlements_html
+    from fantasy_lore.export.tree import settlement_markdown, settlements_html
 
     system = EnclaveGenerator()
     s = system.generate_settlement(profile=parse_city_profile(with_source(SOURCE)))
@@ -835,7 +835,7 @@ def test_mapless_profiles_without_buildings_are_valid_too():
 
 
 def test_ad_traiectum_mapless_goldens():
-    from fantasy_lore.export import settlement_markdown, settlements_html
+    from fantasy_lore.export.tree import settlement_markdown, settlements_html
 
     system = EnclaveGenerator()
     s = system.generate_settlement(profile=parse_city_profile(MAPLESS))

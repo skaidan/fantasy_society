@@ -10,9 +10,9 @@ from support import generate as gen
 
 from fantasy_lore import SettlementType
 from fantasy_lore.cli import main
-from fantasy_lore.export import settlement_tree, write_tree
-from fantasy_lore.export_foundry import ALPHABET, ID_LENGTH, make_id
-from fantasy_lore.export_obsidian import file_stem
+from fantasy_lore.export.foundry import ALPHABET, ID_LENGTH, make_id
+from fantasy_lore.export.obsidian import file_stem
+from fantasy_lore.export.tree import settlement_tree, write_tree
 from fantasy_lore.faction_lore import public_factions
 from fantasy_lore.i18n import Language
 
@@ -277,7 +277,7 @@ def test_obsidian_district_note_says_what_the_model_says():
     assert "Buildings (" in text and "Kind:" in text and "Population:" in text
     assert "Edificios (" in next(iter(notes_es.values()))
     # a faction is on a district's note only when its leader or a member lives or works there
-    from fantasy_lore.export_notes import faction_districts
+    from fantasy_lore.export.notes import faction_districts
 
     blob = "\n".join(notes.values())
     for f in public_factions(s):

@@ -23,14 +23,7 @@ from . import around_pieces as ap
 from . import notice_pieces as np
 from .dice import derived_rng
 from .history import kinds as history_kinds
-from .i18n import (
-    Language,
-    LocalizedText,
-    contract_es,
-    euphony_es,
-    upper_first,
-    with_article_es,
-)
+from .i18n import Language, LocalizedText, contract_es, euphony_es, upper_first, with_article_es
 from .models import AroundPlace, Notice, Settlement, SettlementType
 from .notices import tags_of as notice_tags
 from .report import Item, Items, Section

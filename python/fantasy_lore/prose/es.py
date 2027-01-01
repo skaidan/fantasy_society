@@ -103,7 +103,7 @@ def adversity_phrase(adversity: str, settlement: object | None = None) -> str:
     if settlement is None:  # the first phrases
         phrase = VILLAGE_ADVERSITY_KINDS_ES[kind]
         return f"{phrase} de gravedad {VILLAGE_ADVERSITY_SEVERITY_ES[severity]}"
-    from .prose_more import phrase as more  # here: prose_more reads this module
+    from .variants import phrase as more  # here: prose.variants reads this module
 
     kind_text = more(VILLAGE_ADVERSITY_KINDS_ES, kind, settlement)
     return f"{kind_text} de gravedad {more(VILLAGE_ADVERSITY_SEVERITY_ES, severity, settlement)}"

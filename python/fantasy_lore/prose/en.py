@@ -1,6 +1,6 @@
 """English phrases for the narrative of the settlements, keyed by the table label.
 
-The counterpart of ``prose_es``: a value that appears inside a sentence has its own phrase so
+The counterpart of ``prose.es``: a value that appears inside a sentence has its own phrase so
 the text reads as prose ("hardly anyone visits it") instead of pasting ``label - description``
 ("hub for desert - no visitors"). Every dictionary is indexed directly and the tests check
 that it covers every label of its table.
@@ -104,7 +104,7 @@ def adversity_phrase_en(adversity: str, settlement: object | None = None) -> str
         return VILLAGE_ADVERSITY_KINDS_EN[kind].format(
             severity=VILLAGE_ADVERSITY_SEVERITY_EN[severity]
         )
-    from .prose_more import phrase  # here: prose_more reads this module
+    from .variants import phrase  # here: prose.variants reads this module
 
     return phrase(VILLAGE_ADVERSITY_KINDS_EN, kind, settlement).format(
         severity=phrase(VILLAGE_ADVERSITY_SEVERITY_EN, severity, settlement)
