@@ -15,6 +15,7 @@ from support import (
     hide_festival_secrets,
     hide_tells,
     profile_of,
+    without_encounters,
 )
 
 from fantasy_lore import EnclaveGenerator, SettlementType, tables
@@ -456,6 +457,7 @@ def test_the_hooks_move_no_other_field(monkeypatch):
             "around",
             "weather",
             "faith",
+            "encounters",
         ):
             da.pop(key)
             db.pop(key)
@@ -532,6 +534,7 @@ def test_players_leaves_no_truth_in_any_format(capsys, stype, fmt, lang):
             section = hooks_module.master_for(s, language)
             cut = cut.replace("\n\n" + section, "")
             cut = harmless_habits(cut, s, language)
+            cut = without_encounters(cut, language)
         assert cut == players
 
 

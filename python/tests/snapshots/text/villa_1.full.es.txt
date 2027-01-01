@@ -394,6 +394,42 @@ LA FE
     Clero: Sirve a la fe una casa pequeña: alguien que dirige y unos vecinos que ayudan por turnos. Sirve aquí: Kessa Gungarn (diaconisa). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Cobran en especie: huevos, leña y una parte del horno.
     La fe y la gente: La gente acude a nacimientos, entierros y fiestas; el resto del tiempo tiene otras cosas. Las velas las encienden y las dejan quienes ya se están yendo.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d10):
+    - 1 (peligro): Un caballo espantado se desboca por una calle estrecha con un carro en el que va un niño.
+    - 2 (problema): La guardia echa de mala manera a un mendigo y mira a ver quién protesta.
+    - 3 (peligro): Un perro con espuma en la boca dobla la esquina al trote.
+    - 4 (tranquilo): Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca.
+    - 5 (tranquilo): Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos.
+    - 6 (problema): Ha desaparecido lo recaudado para el Día de los Aprendices y los vecinos miran mal a los de fuera.
+    - 7 (tranquilo): Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia.
+    - 8 (raro): Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto.
+    - 9 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+    - 10 (raro): Un anciano asegura que la Vuelta del Cielo saldrá mal este año y explica qué señal se lo ha dicho.
+    Calles de noche (d10):
+    - 1 (problema): Un recadero entrega una nota a un personaje, dice que quieren respuesta antes del alba y echa a correr.
+    - 2 (raro): Una niña vestida de calle espera en un escalón y dice que aguarda a la otra.
+    - 3 (raro): Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave.
+    - 4 (problema): Alguien fuerza un postigo por detrás del Dedal Firme y ofrece parte por el silencio.
+    - 5 (peligro): Algo grande ha volcado las basuras y sigue ahí, en la oscuridad.
+    - 6 (problema): Mueven a oscuras carretillas de toneles, y quienes las empujan no quieren que nadie las cuente.
+    - 7 (tranquilo): El calor retiene a la gente fuera: colchones en la calle y chismes de cama a cama.
+    - 8 (tranquilo): Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina.
+    - 9 (raro): Hay una fila de zapatos bien puestos a la puerta de una casa donde vive una sola persona.
+    - 10 (raro): Unas huellas mojadas llegan hasta una puerta, ninguna se va y nadie contesta.
+    Caminos cercanos (d10):
+    - 1 (peligro): Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida.
+    - 2 (raro): Los cuervos siguen al grupo de poste en poste, como quien espera algo.
+    - 3 (problema): Un carromato de armas ha volcado y la gente de los campos se sirve a manos llenas.
+    - 4 (raro): Unos peregrinos que vuelven del Mojón de la Palmera Seca ya no se ponen de acuerdo sobre lo que vieron.
+    - 5 (tranquilo): Un calderero acampa junto a un manantial y arregla lo que sea por comida y compañía.
+    - 6 (raro): Un mojón tiene flores frescas y un plato de comida, sin tumba a la vista.
+    - 7 (tranquilo): Una pareja con una carretilla llena de quesos, trastos y una abuela pide un empujón en la cuesta.
+    - 8 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+    - 9 (peligro): En la vereda que lleva al Barranco del viejo Bertan hay huellas recientes y un fardo destripado.
+    - 10 (raro): Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Drethwaste

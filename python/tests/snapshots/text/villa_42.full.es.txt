@@ -399,6 +399,42 @@ LA FE
     Clero: Una sola sede de la fe atiende la villa y las alquerías, con largas caminatas en fiestas. Sirve aquí: Dervisa Kasmoor (ermitaña). En los grandes días las vestiduras pesan de tanto bordado, que llevó años. Cobran en especie: huevos, leña y una parte del horno.
     La fe y la gente: Otra enseñanza gana oyentes, y el clero ha empezado a dar nombres. A cada recién nacido se le ofrecen dos bendiciones, y las familias eligen en privado. En público, la fe tiene quien la defienda: el Libro Plateado.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d10):
+    - 1 (problema): La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado.
+    - 2 (tranquilo): Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas.
+    - 3 (raro): Alguien ofrece paño a mitad de lo habitual y quiere cobrar antes de que caiga el sol.
+    - 4 (problema): Dervisa Kasmoor, ermitaña, discute a gritos y pone a los personajes por testigos.
+    - 5 (raro): Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta.
+    - 6 (peligro): Sale humo de una ventana alta y dentro alguien sigue llamando.
+    - 7 (tranquilo): Un chaparrón mete a una docena de desconocidos bajo el mismo toldo, y uno de ellos habla demasiado.
+    - 8 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+    - 9 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    - 10 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+    Calles de noche (d10):
+    - 1 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 2 (tranquilo): Una vecina deja sopa en el alféizar para quien ande fuera a esas horas y lo llama para que se acerque.
+    - 3 (tranquilo): Unos carboneros llegan tarde con la cara negra y asustan a una niña a la que hay que convencer.
+    - 4 (tranquilo): Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave.
+    - 5 (problema): La cita de esta noche por el anuncio «Se pide ayuda: unos días de trabajo» se ha torcido y una de las partes huye hacia aquí.
+    - 6 (tranquilo): Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave.
+    - 7 (problema): Una discusión al otro lado de la pared se corta de golpe con un ruido sordo.
+    - 8 (raro): Una voz desde un sumidero pregunta con educación qué calle es esta.
+    - 9 (tranquilo): Una partera con prisa pide a los personajes que le lleven el bolso y no se queden atrás.
+    - 10 (raro): Derana Bramvik, curandera, pasa con un farol tapado y pide que nadie diga haber coincidido.
+    Caminos cercanos (d10):
+    - 1 (tranquilo): Unos niños salen a buen trecho del lugar y preguntan si traen un violinista.
+    - 2 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+    - 3 (raro): Junto al camino ha aparecido una hilera de montoncitos de piedra, uno más en cada curva.
+    - 4 (raro): Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.»
+    - 5 (peligro): Una jabalina con crías carga desde la maleza.
+    - 6 (raro): Se cruzan con Larkin Denholt, filósofo natural, sin recado que lo explique, y la excusa es floja.
+    - 7 (problema): El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido.
+    - 8 (tranquilo): Una familia que se muda con todo encima pregunta cómo la recibirán en Heddinholt.
+    - 9 (tranquilo): Una partida del Cepillo Gris comparte su fuego y tantea a los personajes.
+    - 10 (raro): El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Heddinholt

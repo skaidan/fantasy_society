@@ -4187,5 +4187,329 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Noble Quarter, a lady's small dog escapes with a ring on its collar, and the reward is shouted twice.",
+            "es": "En el Barrio noble, el perrillo de una dama escapa con un anillo al cuello y la recompensa se pregona dos veces."
+          },
+          "district": 5
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger asks the way to the Steady Plane for the third time this morning, each time with another name.",
+            "es": "Un forastero pregunta por tercera vez cómo llegar al Cepillo Firme, cada vez dando un nombre distinto."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Steady Plane",
+            "es": "el Cepillo Firme"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Garlands are going up for the Day of Letters, and whoever is tall is put to work.",
+            "es": "Cuelgan adornos para el Día de las Cartas y ponen a trabajar a quien sea alto."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of Letters",
+            "es": "el Día de las Cartas"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "An old wall bulges and cracks beside a line of people waiting their turn.",
+            "es": "Una pared vieja se comba y cruje junto a una fila de gente que espera turno."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Small coins lie along the gutter in a trail that ends at a closed cellar.",
+            "es": "Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Military Quarter, off-duty soldiers want a stranger to referee an arm wrestle with money on it.",
+            "es": "En el Barrio militar, unos soldados de permiso quieren un árbitro de fuera para un pulso con dinero en juego."
+          },
+          "district": 1
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.",
+            "es": "Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Washerwomen call the group over to settle which of two stories about last night is true.",
+            "es": "Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Slums, a quarrel between floors has reached the stage of emptying pots from above.",
+            "es": "En los Barrios bajos, una riña entre pisos ha llegado ya a vaciar orinales desde arriba."
+          },
+          "district": 0
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Military Quarter, one pot feeds a whole yard, and whoever adds an onion gets a bowl.",
+            "es": "En el Barrio militar, una sola olla da de comer a todo un patio, y quien pone una cebolla se lleva un cuenco."
+          },
+          "district": 1
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A juggler drops a knife at the characters' feet and asks, with a bow, for an assistant.",
+            "es": "Un malabarista deja caer un cuchillo a los pies de los personajes y pide, con una reverencia, un ayudante."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Administrative Center, a clerk refuses a paper for lack of a seal, and its bearer looks ready to make one.",
+            "es": "En el Centro administrativo, un oficial rechaza un papel por falta de sello y el interesado parece dispuesto a fabricarlo."
+          },
+          "district": 3
+        }
+      ]
+    },
+    "night": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Administrative Center, a storyteller works a cold yard for crusts and stops at the best part.",
+            "es": "En el Centro administrativo, una cuentacuentos entretiene un patio frío por mendrugos y se calla en lo mejor."
+          },
+          "district": 3
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A young watchman on his first night asks the characters to walk the dark stretch with him.",
+            "es": "Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Military Quarter, a homesick sentry asks a stranger to read him a letter by his lamp.",
+            "es": "En el Barrio militar, un centinela con morriña pide a un forastero que le lea una carta a la luz de su farol."
+          },
+          "district": 1
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night stall still ladles thick bitter orange compote and gives credit to honest faces.",
+            "es": "Un puesto nocturno aún despacha compota espesa de naranja amarga y fía a las caras honradas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "thick bitter orange compote",
+            "es": "compota espesa de naranja amarga"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Slums, neighbours sit up on the stairs with a crying baby and take it in turns.",
+            "es": "En los Barrios bajos, los vecinos velan por turnos en la escalera a un crío que no deja de llorar."
+          },
+          "district": 0
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A sedan of curtains stops, and a voice inside offers money to have someone followed.",
+            "es": "Una silla de manos se detiene y una voz tras las cortinas ofrece dinero por seguir a alguien."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "On the eve of the Kindling, lamps are set out on the sills, and one keeps being put out.",
+            "es": "En la víspera del Encendido ponen candiles en los alféizares, y uno se apaga una y otra vez."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Kindling",
+            "es": "el Encendido"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Merchant District, private guards hired for one door decide that the whole street is theirs.",
+            "es": "En el Distrito mercantil, unos guardias pagados para una puerta deciden que la calle entera es suya."
+          },
+          "district": 4
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Lavenne Quivenar, carter, hammers on doors looking for help and will not say for what until inside.",
+            "es": "Lavenne Quivenar, carretera, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Lavenne Quivenar",
+            "es": "Lavenne Quivenar"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night watcher at the shrine offers shelter and asks only that the flame not go out.",
+            "es": "Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In the Administrative Center, one window of the record house is lit on the night of rest.",
+            "es": "En el Centro administrativo, hay luz en una ventana del archivo en la noche de descanso."
+          },
+          "district": 3
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.",
+            "es": "Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Stranger's Table will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para la Mesa del Forastero y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Stranger's Table",
+            "es": "la Mesa del Forastero"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The ground gives way at the edge of the road and takes a fellow traveller with it.",
+            "es": "El borde del camino se hunde y arrastra a un compañero de viaje."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A wagon of leather lies overturned, and people from the fields are helping themselves.",
+            "es": "Un carromato de cuero ha volcado y la gente de los campos se sirve a manos llenas."
+          },
+          "tie": "good",
+          "about": {
+            "en": "leather",
+            "es": "cuero"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A traveller asks how long the characters have been walking, and insists it has been a day longer.",
+            "es": "Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A single good boot stands in the middle of the way, laced and warm.",
+            "es": "Una sola bota, atada y aún tibia, está en mitad del camino."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A small band of the Tea and Tincture Circle shares a fire and sounds the characters out.",
+            "es": "Una partida del Corro del Té y la Tintura comparte su fuego y tantea a los personajes."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Tea and Tincture Circle",
+            "es": "el Corro del Té y la Tintura"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "At a fork, a crowd of travellers swaps warnings, and no two agree.",
+            "es": "En una bifurcación, varios viajeros cambian advertencias y no hay dos que coincidan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger walks the same way as the characters, always the same distance behind.",
+            "es": "Un desconocido sigue el mismo rumbo que los personajes, siempre a la misma distancia."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Toll clerks on the approach open every sack, including one that its owner would rather keep shut.",
+            "es": "Los cobradores abren todos los sacos a la entrada, incluido uno que su dueño prefiere cerrado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims bound for the Sanctuary of the Broken Wheel ask the characters to guard their bundles while they pray at a way stone.",
+            "es": "Unos peregrinos que van al Santuario de la Rueda Partida piden que les guarden los hatos mientras rezan ante un mojón."
+          },
+          "tie": "shrine",
+          "about": {
+            "en": "the Sanctuary of the Broken Wheel",
+            "es": "el Santuario de la Rueda Partida"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        }
+      ]
+    }
+  }
 }

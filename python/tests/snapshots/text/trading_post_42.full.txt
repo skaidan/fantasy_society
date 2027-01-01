@@ -345,6 +345,36 @@ FAITH
     - A few families still set a plate for their dead and call it no religion at all. They meet at the Shrine Among the Ferns.
     - Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d8):
+    - 1 (harmless): A wedding party blocks the lane and will not let anyone pass without a toast.
+    - 2 (harmless): A woman with an armful of firewood offers a coin to whoever carries half of it home.
+    - 3 (harmless): Children sell bundles of kindling and know every short cut in exchange for a crust.
+    - 4 (harmless): Washerwomen call the group over to settle which of two stories about last night is true.
+    - 5 (odd): A worshipper leaves the same offering for the third time and it comes back to her door each night.
+    - 6 (harmless): A delivery for the Early Milestone has spilled across the way, and the porter wants help before it is noticed.
+    - 7 (harmless): A collector for the Balance works the street and blesses even those who give nothing.
+    - 8 (danger): An old wall bulges and cracks beside a line of people waiting their turn.
+    Streets by night (d8):
+    - 1 (odd): Gadrissa Brannel, countess, slips by with a covered lamp and asks not to have been seen.
+    - 2 (trouble): Handcarts of spices are being moved in the dark, and the men pushing them do not want to be counted.
+    - 3 (trouble): A creditor with two large friends mistakes the door and begins to break it.
+    - 4 (harmless): A householder leaves soup on the sill for whoever is out late and calls them to it.
+    - 5 (odd): A meeting of the Black Compass breaks up, and one member leaves a satchel on a step.
+    - 6 (odd): A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.
+    - 7 (odd): A goat wearing somebody's hat walks the empty street with great purpose.
+    - 8 (danger): A house fire takes hold while the street sleeps, and only the characters have seen it.
+    Roads around (d8):
+    - 1 (harmless): A caravan carrying honey offers a seat and supper to anyone who will stand a watch.
+    - 2 (trouble): Someone hurrying away from Kelver's Sanctuary begs the characters not to go there today.
+    - 3 (harmless): A small band of the Old Lantern shares a fire and sounds the characters out.
+    - 4 (danger): Whatever troubles the Wallow of the Ninth Milestone has come down to the road at dusk.
+    - 5 (odd): A scarecrow far from any field wears a coat much too fine.
+    - 6 (odd): A saddled mule waits alone, its saddlebags still buckled.
+    - 7 (harmless): Shepherds share a fire and ask for a song or a story in return.
+    - 8 (harmless): A messenger with blistered feet begs someone else to carry his letter the last stretch.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: -1

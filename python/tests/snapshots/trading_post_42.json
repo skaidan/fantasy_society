@@ -2422,5 +2422,235 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A wedding party blocks the lane and will not let anyone pass without a toast.",
+            "es": "Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman with an armful of firewood offers a coin to whoever carries half of it home.",
+            "es": "Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Children sell bundles of kindling and know every short cut in exchange for a crust.",
+            "es": "Unos niños venden astillas y por un mendrugo enseñan todos los atajos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Washerwomen call the group over to settle which of two stories about last night is true.",
+            "es": "Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A worshipper leaves the same offering for the third time and it comes back to her door each night.",
+            "es": "Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A delivery for the Early Milestone has spilled across the way, and the porter wants help before it is noticed.",
+            "es": "Un porte para el Mojón Temprano se ha desparramado por la calle y el mozo quiere ayuda antes de que se enteren."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Early Milestone",
+            "es": "el Mojón Temprano"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A collector for the Balance works the street and blesses even those who give nothing.",
+            "es": "Un limosnero de la Balanza recorre la calle y bendice hasta a quien no da nada."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Balance",
+            "es": "la Balanza"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "An old wall bulges and cracks beside a line of people waiting their turn.",
+            "es": "Una pared vieja se comba y cruje junto a una fila de gente que espera turno."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Gadrissa Brannel, countess, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Gadrissa Brannel, condesa, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Gadrissa Brannel",
+            "es": "Gadrissa Brannel"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Handcarts of spices are being moved in the dark, and the men pushing them do not want to be counted.",
+            "es": "Mueven a oscuras carretillas de especias, y quienes las empujan no quieren que nadie las cuente."
+          },
+          "tie": "good",
+          "about": {
+            "en": "spices",
+            "es": "especias"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A creditor with two large friends mistakes the door and begins to break it.",
+            "es": "Un acreedor con dos amigos corpulentos se equivoca de puerta y empieza a echarla abajo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A householder leaves soup on the sill for whoever is out late and calls them to it.",
+            "es": "Una vecina deja sopa en el alféizar para quien ande fuera a esas horas y lo llama para que se acerque."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A meeting of the Black Compass breaks up, and one member leaves a satchel on a step.",
+            "es": "Se disuelve una reunión de la Brújula Negra y alguien olvida un morral en un escalón."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Black Compass",
+            "es": "la Brújula Negra"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.",
+            "es": "Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A goat wearing somebody's hat walks the empty street with great purpose.",
+            "es": "Una cabra con el sombrero de alguien recorre la calle vacía con mucha decisión."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A house fire takes hold while the street sleeps, and only the characters have seen it.",
+            "es": "Prende una casa mientras la calle duerme y solo los personajes lo han visto."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying honey offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta miel ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "honey",
+            "es": "miel"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone hurrying away from Kelver's Sanctuary begs the characters not to go there today.",
+            "es": "Alguien que huye del Santuario de Kelver ruega a los personajes que hoy no vayan allí."
+          },
+          "tie": "around",
+          "about": {
+            "en": "Kelver's Sanctuary",
+            "es": "el Santuario de Kelver"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A small band of the Old Lantern shares a fire and sounds the characters out.",
+            "es": "Una partida de la Linterna Vieja comparte su fuego y tantea a los personajes."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Old Lantern",
+            "es": "la Linterna Vieja"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Whatever troubles the Wallow of the Ninth Milestone has come down to the road at dusk.",
+            "es": "Lo que ronda el Revolcadero de la Novena Piedra ha bajado al camino con el crepúsculo."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Wallow of the Ninth Milestone",
+            "es": "el Revolcadero de la Novena Piedra"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A saddled mule waits alone, its saddlebags still buckled.",
+            "es": "Una mula ensillada espera sola, con las alforjas aún cerradas."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A messenger with blistered feet begs someone else to carry his letter the last stretch.",
+            "es": "Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho."
+          }
+        }
+      ]
+    }
+  }
 }

@@ -380,6 +380,30 @@ FAITH
     Clergy: The rites rest on a lone servant of the faith who also has a trade or a plot to tend. Serving here: Karsa Ilmarek (deaconess). They are known by a short cape and a lamp token on the chest. They are paid in kind: eggs, firewood, a share of the baking.
     Faith and people: Old and young do not agree on what the faith asks, and meals have suffered for it. Feast days are kept twice, a week apart, by people who share a wall.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d6):
+    - 1 (odd): A worshipper leaves the same offering for the third time and it comes back to her door each night.
+    - 2 (harmless): A street seller cries golden chard scramble and offers a taste to whoever looks undecided.
+    - 3 (harmless): Women shelling beans on a doorstep ask each stranger who their mother was.
+    - 4 (odd): An old man insists that the Night of Names will go badly this year, and says which sign told him.
+    - 5 (harmless): An old woman tells a ring of children what happened long ago: “A ruler passed through, slept one night and left a debt that is still remembered.” Another says it was not so.
+    - 6 (harmless): Harvest carts clog the way and a driver offers a ride to whoever helps unload.
+    Streets by night (d6):
+    - 1 (odd): Someone is plainly breaking the rule “No one may be arrested while the Day of the Open Council is being kept, unless blood has been spilt.” under cover of dark and asks the characters to keep watch.
+    - 2 (trouble): A fence sets out wares on a blanket and snatches them up at every footstep.
+    - 3 (trouble): A lookout of the Steady Plough takes the characters for spies and whistles for company.
+    - 4 (harmless): Every dog in the place barks at once until somebody walks out to see the cause.
+    - 5 (odd): Followers of the Field Courtesy walk barefoot in silence and beckon the characters to join.
+    - 6 (danger): Three hooded shapes close the ends of an alley and ask politely for everything.
+    Roads around (d6):
+    - 1 (trouble): A farmer with a fork accuses passers-by of trampling his seedlings.
+    - 2 (harmless): Shepherds share a fire and ask for a song or a story in return.
+    - 3 (trouble): A party out to answer the notice “Of no great weight: some verses” has got into difficulty and shouts for help.
+    - 4 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+    - 5 (harmless): An old soldier walking home asks to travel along as far as the next roof.
+    - 6 (odd): Pilgrims coming back from the Spring of the Pilgrim no longer agree on what they saw.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   density: +0

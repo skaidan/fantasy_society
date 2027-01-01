@@ -425,6 +425,7 @@ def test_only_the_constrained_fields_differ_from_a_run_without_the_map_rules(sty
                     "around",
                     "weather",
                     "faith",
+                    "encounters",
                 ):
                     assert a[key] == b[key], (stype, name, key)
             assert "map" not in b

@@ -428,6 +428,42 @@ FAITH
     Other faiths:
     - Midwives keep old words for a birth that the clergy have never approved. They meet at the Grove of the Charcoal Burners.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d10):
+    - 1 (odd): Small coins lie along the gutter in a trail that ends at a closed cellar.
+    - 2 (harmless): A lost traveller with a useless map asks for directions to a house that burned years ago.
+    - 3 (harmless): Lavenne Tirdorn, warden, is in the street asking after a lost dog and will remember who helped.
+    - 4 (harmless): A woman with an armful of firewood offers a coin to whoever carries half of it home.
+    - 5 (harmless): A procession rehearses for the Quiet Day and needs two more to carry the litter.
+    - 6 (harmless): A wedding party blocks the lane and will not let anyone pass without a toast.
+    - 7 (odd): Someone of the White Chisel offers a coin to learn whom the characters spoke with this morning.
+    - 8 (trouble): The money gathered for the Day of Grandmother Ash has gone missing, and neighbours look hard at outsiders.
+    - 9 (harmless): Foragers spread their baskets and ask someone to tell the good mushrooms from the bad.
+    - 10 (trouble): Boys upset a stall on purpose while their friend empties the takings. Catch which one?
+    Streets by night (d10):
+    - 1 (harmless): A woman waiting up for her son describes him to every passer-by.
+    - 2 (harmless): Bell ringers practising softly ask whether the low bell can be heard from here.
+    - 3 (trouble): Kalvira Yarrin, tracker, hammers on doors looking for help and will not say for what until inside.
+    - 4 (harmless): A young man practises a serenade under the wrong window and wants an honest opinion first.
+    - 5 (danger): Three hooded shapes close the ends of an alley and ask politely for everything.
+    - 6 (odd): Through a tavern shutter comes a toast to somebody who was buried last month.
+    - 7 (trouble): Burglars on a low roof whisper to the passers-by to keep walking, with a coin thrown down.
+    - 8 (odd): A light moves inside the Dusty Wheel, long after it closed.
+    - 9 (harmless): A watcher over a load of arms pays a stranger to sit up while he dozes.
+    - 10 (trouble): The night watch accuses the characters of breaking this rule: “No stranger may sell retail without the leave of the White Chisel.” Pay, argue or run?
+    Roads around (d10):
+    - 1 (odd): Neresse Uskovel, minstrel, is met far from any errand and offers a poor reason for being there.
+    - 2 (odd): A traveller asks how long the characters have been walking, and insists it has been a day longer.
+    - 3 (odd): Ravens follow the group from post to post as if they expect something.
+    - 4 (danger): Fresh tracks and a broken pack lie on the side path that leads to the Wallow of the Red Thread.
+    - 5 (odd): A scarecrow far from any field wears a coat much too fine.
+    - 6 (danger): Wolves keep pace among the trunks and grow bolder toward evening.
+    - 7 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+    - 8 (odd): A way stone has been turned so that both its arrows point back to Vigdiszar.
+    - 9 (trouble): A wagon of candles lies overturned, and people from the fields are helping themselves.
+    - 10 (odd): A stranger on the road already knows of the notice “Not urgent: something found” and offers more to leave it alone.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Vigdiszar

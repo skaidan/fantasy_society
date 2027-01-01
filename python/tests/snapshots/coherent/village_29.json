@@ -2065,5 +2065,178 @@
       ]
     }
   ],
-  "coherent": true
+  "coherent": true,
+  "encounters": {
+    "day": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.",
+            "es": "Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Washerwomen call the group over to settle which of two stories about last night is true.",
+            "es": "Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A man threatens a boy for repeating the word about town, “By the way: a day of prayer”.",
+            "es": "Un hombre amenaza a un muchacho por repetir lo que se comenta: «Por cierto: un día de rogativas»."
+          },
+          "tie": "word",
+          "about": {
+            "en": "By the way: a day of prayer",
+            "es": "Por cierto: un día de rogativas"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A blind singer asks what colour the characters are wearing and puts them into the next verse.",
+            "es": "Un cantor ciego pregunta de qué color van vestidos los personajes y los mete en la siguiente estrofa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Women shelling beans on a doorstep ask each stranger who their mother was.",
+            "es": "Unas mujeres que desgranan judías en un umbral preguntan a cada forastero quién fue su madre."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone offers wood at half the usual price and wants to be paid before sunset.",
+            "es": "Alguien ofrece madera a mitad de lo habitual y quiere cobrar antes de que caiga el sol."
+          },
+          "tie": "good",
+          "about": {
+            "en": "wood",
+            "es": "madera"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two sisters cannot agree which of them locked the house, and neither has a key.",
+            "es": "Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A family sits up with a sick cow and welcomes any company and any advice.",
+            "es": "Una familia vela a una vaca enferma y agradece cualquier compañía y cualquier consejo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A fence sets out wares on a blanket and snatches them up at every footstep.",
+            "es": "Un perista extiende su género sobre una manta y lo recoge a cada paso que oye."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone is forcing a shutter at the back of Altar of the Gentle Hand and offers a share for silence.",
+            "es": "Alguien fuerza un postigo por detrás de Altar de la Mano Suave y ofrece parte por el silencio."
+          },
+          "tie": "place",
+          "about": {
+            "en": "Altar of the Gentle Hand",
+            "es": "Altar de la Mano Suave"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Somebody has left a covered dish of marinated egg salad at a crossing of lanes, with two spoons.",
+            "es": "Alguien ha dejado en un cruce un plato tapado de ensalada adobada de huevos con dos cucharas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "marinated egg salad",
+            "es": "ensalada adobada de huevos"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Three hooded shapes close the ends of an alley and ask politely for everything.",
+            "es": "Tres encapuchados cierran las salidas de un callejón y piden amablemente todo lo que lleven."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 6,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (winter) are early: “An ice-cold gale rips at thatch and shutters and keeps everyone indoors.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (invierno): «Un temporal helador arranca paja y postigos y encierra a todos en casa.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "An ice-cold gale rips at thatch and shutters and keeps everyone indoors.",
+            "es": "Un temporal helador arranca paja y postigos y encierra a todos en casa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman gathering herbs names what the characters should not have touched.",
+            "es": "Una mujer que recoge hierbas les dice qué es lo que no debían haber tocado."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A charcoal burner's clearing is deserted, with the stack still smoking and in need of care.",
+            "es": "Una carbonera está abandonada y el horno sigue humeando sin nadie que lo cuide."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Woodcutters warn which side a great tree will fall and ask for hands on the rope.",
+            "es": "Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Night of Masks will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para la Noche de las Máscaras y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Night of Masks",
+            "es": "la Noche de las Máscaras"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sow with young charges out of the undergrowth.",
+            "es": "Una jabalina con crías carga desde la maleza."
+          }
+        }
+      ]
+    }
+  }
 }

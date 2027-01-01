@@ -2732,5 +2732,235 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A watchman with a sore foot asks the characters to take a message to his wife.",
+            "es": "Un guardia con un pie dolorido pide a los personajes que lleven un recado a su mujer."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The river has left a carved chair on the bank, dry and in good repair.",
+            "es": "El río ha dejado en la orilla una silla tallada, seca y entera."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Cooks of the garrison sell yesterday's bread at the side gate, against orders.",
+            "es": "Los cocineros de la guarnición venden el pan de ayer por la poterna, contra las órdenes."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A seller offers a locked box at a low price and swears he has never opened it.",
+            "es": "Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Apprentices carry a long beam round a corner and call for someone to stop the traffic.",
+            "es": "Unos aprendices doblan una esquina con una viga larga y piden a alguien que detenga el paso."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone is giving away kittens from a basket and will not take no for an answer.",
+            "es": "Alguien regala gatitos de una cesta y no acepta un no."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the cow's milk cheese from the crock from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como queso de vaca de tinaja le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "cow's milk cheese from the crock",
+            "es": "queso de vaca de tinaja"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher of a minor faith mocks the House of Berreth at a corner, and stones are being picked up.",
+            "es": "Un predicador de una fe menor se burla de la Casa de Berreth en una esquina y ya hay quien recoge piedras."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the House of Berreth",
+            "es": "la Casa de Berreth"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Naldo Rangard, mail maker, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Naldo Rangard, fabricante de cotas de malla, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Naldo Rangard",
+            "es": "Naldo Rangard"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night watcher at the shrine offers shelter and asks only that the flame not go out.",
+            "es": "Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Old friends saying goodbye for the fifth time ask the characters to settle where each one lives.",
+            "es": "Dos viejos amigos que se despiden por quinta vez piden que alguien decida dónde vive cada cual."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A lamp is knocked over in a straw store and the flames find the roof.",
+            "es": "Un candil volcado en un pajar prende la paja y las llamas buscan el techo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone is plainly breaking the rule “Nothing is bought or sold on the holy day.” under cover of dark and asks the characters to keep watch.",
+            "es": "Alguien se salta sin disimulo la norma «En el día sagrado no se compra ni se vende.» amparado en la oscuridad y pide que vigilen."
+          },
+          "tie": "law",
+          "about": {
+            "en": "Nothing is bought or sold on the holy day.",
+            "es": "En el día sagrado no se compra ni se vende."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A meeting set for tonight about the notice “Of no great weight: a player for a game” has gone wrong, and one side runs this way.",
+            "es": "La cita de esta noche por el anuncio «Cosa de poca monta: alguien para jugar» se ha torcido y una de las partes huye hacia aquí."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Of no great weight: a player for a game",
+            "es": "Cosa de poca monta: alguien para jugar"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The water is rising against the lower doors, and the people there are still asleep.",
+            "es": "El agua sube contra las puertas bajas y sus habitantes siguen dormidos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two sisters cannot agree which of them locked the house, and neither has a key.",
+            "es": "Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Armed strangers ask for a toll on a stretch that has never had one.",
+            "es": "Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart has lost a wheel, and its owner will share the load's value with whoever helps.",
+            "es": "Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two young people walking the other way ask the characters not to say they saw them.",
+            "es": "Dos jóvenes que van en sentido contrario piden que nadie diga que los han visto."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Keldan Grenness, lieutenant, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Keldan Grenness, teniente, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Keldan Grenness",
+            "es": "Keldan Grenness"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "People of the Grey Drum are stopping travellers on the road and searching the loads.",
+            "es": "Gente del Tambor Gris para a los viajeros en el camino y registra la carga."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Grey Drum",
+            "es": "el Tambor Gris"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A traveller who has just come from the Well of the White Hand tells what is new there, for a price in food.",
+            "es": "Un caminante que viene del Pozo de la Mano Blanca cuenta las novedades a cambio de algo de comer."
+          },
+          "tie": "around",
+          "about": {
+            "en": "the Well of the White Hand",
+            "es": "el Pozo de la Mano Blanca"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A party out to answer the notice “Help sought: work for quiet people” has got into difficulty and shouts for help.",
+            "es": "Un grupo que salió a cumplir el anuncio «Se pide ayuda: trabajo para gente callada» está en apuros y pide auxilio a voces."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Help sought: work for quiet people",
+            "es": "Se pide ayuda: trabajo para gente callada"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A beekeeper moving hives asks everyone to pass slowly and quietly.",
+            "es": "Un colmenero que traslada sus colmenas pide que pasen despacio y en silencio."
+          }
+        }
+      ]
+    }
+  }
 }

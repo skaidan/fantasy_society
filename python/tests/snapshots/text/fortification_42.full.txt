@@ -395,6 +395,36 @@ FAITH
     Other faiths:
     - Those of the Closed Book keep one holy text that none of them has opened. They meet in the back room of a private house.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d8):
+    - 1 (harmless): A watchman with a sore foot asks the characters to take a message to his wife.
+    - 2 (odd): The river has left a carved chair on the bank, dry and in good repair.
+    - 3 (harmless): Cooks of the garrison sell yesterday's bread at the side gate, against orders.
+    - 4 (odd): A seller offers a locked box at a low price and swears he has never opened it.
+    - 5 (harmless): Apprentices carry a long beam round a corner and call for someone to stop the traffic.
+    - 6 (harmless): Someone is giving away kittens from a basket and will not take no for an answer.
+    - 7 (trouble): A buyer swears the cow's milk cheese from the crock from a stall has made him ill, and the seller looks to the characters.
+    - 8 (trouble): A preacher of a minor faith mocks the House of Berreth at a corner, and stones are being picked up.
+    Streets by night (d8):
+    - 1 (odd): Naldo Rangard, mail maker, slips by with a covered lamp and asks not to have been seen.
+    - 2 (harmless): A night watcher at the shrine offers shelter and asks only that the flame not go out.
+    - 3 (harmless): Old friends saying goodbye for the fifth time ask the characters to settle where each one lives.
+    - 4 (danger): A lamp is knocked over in a straw store and the flames find the roof.
+    - 5 (odd): Someone is plainly breaking the rule “Nothing is bought or sold on the holy day.” under cover of dark and asks the characters to keep watch.
+    - 6 (trouble): A meeting set for tonight about the notice “Of no great weight: a player for a game” has gone wrong, and one side runs this way.
+    - 7 (danger): The water is rising against the lower doors, and the people there are still asleep.
+    - 8 (harmless): Two sisters cannot agree which of them locked the house, and neither has a key.
+    Roads around (d8):
+    - 1 (trouble): Armed strangers ask for a toll on a stretch that has never had one.
+    - 2 (harmless): A cart has lost a wheel, and its owner will share the load's value with whoever helps.
+    - 3 (harmless): Two young people walking the other way ask the characters not to say they saw them.
+    - 4 (odd): Keldan Grenness, lieutenant, is met far from any errand and offers a poor reason for being there.
+    - 5 (trouble): People of the Grey Drum are stopping travellers on the road and searching the loads.
+    - 6 (harmless): A traveller who has just come from the Well of the White Hand tells what is new there, for a price in food.
+    - 7 (trouble): A party out to answer the notice “Help sought: work for quiet people” has got into difficulty and shouts for help.
+    - 8 (harmless): A beekeeper moving hives asks everyone to pass slowly and quietly.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Fortification: Skarnward - Enduring well-established fortification

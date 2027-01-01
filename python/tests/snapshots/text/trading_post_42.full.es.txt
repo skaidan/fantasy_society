@@ -345,6 +345,36 @@ LA FE
     - Unas familias aún ponen un plato a sus muertos y dicen que eso no es religión. Se reúnen en la Ermita de los Helechos.
     - Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+    - 2 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+    - 3 (tranquilo): Unos niños venden astillas y por un mendrugo enseñan todos los atajos.
+    - 4 (tranquilo): Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena.
+    - 5 (raro): Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta.
+    - 6 (tranquilo): Un porte para el Mojón Temprano se ha desparramado por la calle y el mozo quiere ayuda antes de que se enteren.
+    - 7 (tranquilo): Un limosnero de la Balanza recorre la calle y bendice hasta a quien no da nada.
+    - 8 (peligro): Una pared vieja se comba y cruje junto a una fila de gente que espera turno.
+    Calles de noche (d8):
+    - 1 (raro): Gadrissa Brannel, condesa, pasa con un farol tapado y pide que nadie diga haber coincidido.
+    - 2 (problema): Mueven a oscuras carretillas de especias, y quienes las empujan no quieren que nadie las cuente.
+    - 3 (problema): Un acreedor con dos amigos corpulentos se equivoca de puerta y empieza a echarla abajo.
+    - 4 (tranquilo): Una vecina deja sopa en el alféizar para quien ande fuera a esas horas y lo llama para que se acerque.
+    - 5 (raro): Se disuelve una reunión de la Brújula Negra y alguien olvida un morral en un escalón.
+    - 6 (raro): Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave.
+    - 7 (raro): Una cabra con el sombrero de alguien recorre la calle vacía con mucha decisión.
+    - 8 (peligro): Prende una casa mientras la calle duerme y solo los personajes lo han visto.
+    Caminos cercanos (d8):
+    - 1 (tranquilo): Una caravana que transporta miel ofrece asiento y cena a quien haga una guardia.
+    - 2 (problema): Alguien que huye del Santuario de Kelver ruega a los personajes que hoy no vayan allí.
+    - 3 (tranquilo): Una partida de la Linterna Vieja comparte su fuego y tantea a los personajes.
+    - 4 (peligro): Lo que ronda el Revolcadero de la Novena Piedra ha bajado al camino con el crepúsculo.
+    - 5 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 6 (raro): Una mula ensillada espera sola, con las alforjas aún cerradas.
+    - 7 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 8 (tranquilo): Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1

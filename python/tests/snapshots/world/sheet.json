@@ -5235,5 +5235,492 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 20,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Garlands are going up for the Day of the Open Hand, and whoever is tall is put to work.",
+            "es": "Cuelgan adornos para el Día de la Mano Abierta y ponen a trabajar a quien sea alto."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Open Hand",
+            "es": "el Día de la Mano Abierta"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours clear snow from the doors and recruit every idle hand.",
+            "es": "Los vecinos quitan nieve de las puertas y reclutan a todo el que está ocioso."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman with an armful of firewood offers a coin to whoever carries half of it home.",
+            "es": "Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A water carrier offers a ladle and warns against one particular well.",
+            "es": "Una aguadora ofrece un cazo y previene contra cierto pozo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Doors stand open, and an old man sleeps beside a full purse that nobody touches.",
+            "es": "Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Foragers spread their baskets and ask someone to tell the good mushrooms from the bad.",
+            "es": "Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A drunk with a woodcutter's axe has decided that one of the characters owes him money.",
+            "es": "Un borracho con un hacha de leñador ha decidido que uno de los personajes le debe dinero."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old scribe offers to write a letter for half price, if the characters tell him something worth writing down.",
+            "es": "Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.",
+            "es": "Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Apprentices carry a long beam round a corner and call for someone to stop the traffic.",
+            "es": "Unos aprendices doblan una esquina con una viga larga y piden a alguien que detenga el paso."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A blind singer asks what colour the characters are wearing and puts them into the next verse.",
+            "es": "Un cantor ciego pregunta de qué color van vestidos los personajes y los mete en la siguiente estrofa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old woman tells a ring of children what happened long ago: “A fire in the night burned the oldest quarter to the sills, and it was rebuilt wider.” Another says it was not so.",
+            "es": "Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Un fuego nocturno dejó el barrio más viejo en los cimientos, y se rehízo con calles más anchas.» Otra dice que no fue así."
+          },
+          "tie": "history",
+          "about": {
+            "en": "A fire in the night burned the oldest quarter to the sills, and it was rebuilt wider.",
+            "es": "Un fuego nocturno dejó el barrio más viejo en los cimientos, y se rehízo con calles más anchas."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A scale at a stall is a thumb short, and only the characters seem to have noticed.",
+            "es": "La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An innkeeper rolls a barrel uphill and offers a free jug for help.",
+            "es": "Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "An angry customer stands outside the Steady Abacus telling everyone not to go in.",
+            "es": "Un cliente furioso, plantado ante el Ábaco Firme, dice a todos que no entren."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Steady Abacus",
+            "es": "el Ábaco Firme"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A seller offers a locked box at a low price and swears he has never opened it.",
+            "es": "Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A procession rehearses for the Day of Boats Come Home and needs two more to carry the litter.",
+            "es": "Ensayan la procesión para el Día de las Barcas que Vuelven y faltan dos que carguen las andas."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Day of Boats Come Home",
+            "es": "el Día de las Barcas que Vuelven"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A woodpile has shrunk in the night and its owner suspects the house opposite.",
+            "es": "Un montón de leña ha menguado durante la noche y su dueño sospecha de la casa de enfrente."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone is giving away kittens from a basket and will not take no for an answer.",
+            "es": "Alguien regala gatitos de una cesta y no acepta un no."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.",
+            "es": "Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 20,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Posters go up by night, and by the time the paste dries someone is tearing them down.",
+            "es": "De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The street is so still that a single snore carries from end to end, and a neighbour asks for help waking its author.",
+            "es": "La calle está tan callada que un ronquido la cruza entera, y un vecino pide ayuda para despertar a su autor."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A brazier at a corner gathers all who cannot sleep for the cold, with room for a few more.",
+            "es": "Un brasero en una esquina reúne a quienes no duermen de frío, y aún caben algunos."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A rope hangs from the wall, still swaying.",
+            "es": "Una soga cuelga de la muralla y todavía se mece."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone has daubed an insult to Lal'raz Faith on a wall, and the paint is on a passer-by's hands.",
+            "es": "Han pintado en un muro un insulto contra Lal'raz Faith, y quien pasa tiene las manos manchadas."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "Lal'raz Faith",
+            "es": "Lal'raz Faith"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone locked out in a nightshirt asks for a leg up to a window.",
+            "es": "Alguien que se ha quedado fuera en camisón pide que le aúpen hasta una ventana."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A householder leaves soup on the sill for whoever is out late and calls them to it.",
+            "es": "Una vecina deja sopa en el alféizar para quien ande fuera a esas horas y lo llama para que se acerque."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A man asleep in a drift will not wake, and the nearest door is not keen to open.",
+            "es": "Un hombre dormido en la nieve no despierta, y la puerta más cercana no quiere abrirse."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Through a tavern shutter comes a toast to somebody who was buried last month.",
+            "es": "Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A tavern brawl bursts through the door, benches first.",
+            "es": "Una pelea de taberna revienta la puerta, con los bancos por delante."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cat cries from inside a wall. Its owner will wake the whole street unless someone helps.",
+            "es": "Un gato maúlla dentro de una pared. Su dueña despertará a toda la calle si nadie la ayuda."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light out on the water blinks three times, and someone ashore answers.",
+            "es": "Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night watcher at the shrine offers shelter and asks only that the flame not go out.",
+            "es": "Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Something large has knocked over the refuse and is still there in the dark.",
+            "es": "Algo grande ha volcado las basuras y sigue ahí, en la oscuridad."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The night watch calls the hour, gets it wrong and argues with a window about it.",
+            "es": "El sereno canta la hora, se equivoca y discute con una ventana."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “No innkeeper may keep a traveller's baggage against a debt for more than a week.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No innkeeper may keep a traveller's baggage against a debt for more than a week.",
+            "es": "Ningún posadero puede retener el equipaje de un viajero por una deuda más de una semana."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night stall still ladles peppery cow's milk cheese and gives credit to honest faces.",
+            "es": "Un puesto nocturno aún despacha queso picante de vaca y fía a las caras honradas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "peppery cow's milk cheese",
+            "es": "queso picante de vaca"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch wants to know why strangers are out, and the answer had better agree.",
+            "es": "La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A landlord pushes out his last guest and asks the characters to see him home.",
+            "es": "Un tabernero echa al último parroquiano y pide a los personajes que lo acompañen a casa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A late feast sends out leftovers by the basket to whoever waits at the kitchen door.",
+            "es": "Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 20,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A trapper offers a fur in exchange for help checking a long line of snares.",
+            "es": "Un trampero ofrece una piel a cambio de ayuda para revisar sus lazos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Snow has buried the marker poles, and two travellers disagree about the way.",
+            "es": "La nieve ha tapado las estacas que marcan la ruta, y dos viajeros no se ponen de acuerdo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying tools offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta herramientas ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "tools",
+            "es": "herramientas"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.",
+            "es": "Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A way stone has been turned so that both its arrows point back to Lal'raz.",
+            "es": "Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Lal'raz."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A messenger with blistered feet begs someone else to carry his letter the last stretch.",
+            "es": "Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.",
+            "es": "Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Pilgrims coming back from the Spring of the Hollow Beech no longer agree on what they saw.",
+            "es": "Unos peregrinos que vuelven de la Fuente del Haya Hueca ya no se ponen de acuerdo sobre lo que vieron."
+          },
+          "tie": "shrine",
+          "about": {
+            "en": "the Spring of the Hollow Beech",
+            "es": "la Fuente del Haya Hueca"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.",
+            "es": "El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman gathering herbs names what the characters should not have touched.",
+            "es": "Una mujer que recoge hierbas les dice qué es lo que no debían haber tocado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The path goes round a tree that the map, and the characters' memory, put on the other side.",
+            "es": "El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A starving bear has followed the smell of supper.",
+            "es": "Un oso hambriento ha seguido el olor de la cena."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Wreckers argue over a chest the tide left, and want a fourth to make the vote.",
+            "es": "Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wolves keep pace among the trunks and grow bolder toward evening.",
+            "es": "Los lobos caminan a la par entre los troncos y se envalentonan al atardecer."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Ardeva Silsel, scholar without a chair, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Ardeva Silsel, estudiosa sin cátedra, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Ardeva Silsel",
+            "es": "Ardeva Silsel"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The tide cuts the coast path behind the group, faster than anyone warned.",
+            "es": "La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Armed strangers ask for a toll on a stretch that has never had one.",
+            "es": "Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A sudden hailstorm sends everyone to the one shelter, which is already taken.",
+            "es": "Un granizo repentino manda a todo el mundo al único refugio, que ya está ocupado."
+          }
+        }
+      ]
+    }
+  }
 }

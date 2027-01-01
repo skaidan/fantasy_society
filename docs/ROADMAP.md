@@ -201,7 +201,7 @@ The lore has no versions: each item changes the lore that every seed reads.
 - [x] Dangers and places around it: lairs, ruins, shrines and haunted spots within a day's travel, from the biome and, in a world, from Azgaar's markers (volcanoes, ruins, dungeons...). Done: a section "Around the town" with 4 to 8 places, each with a name, where it lies, what is there and how dangerous it is, tied to the notices, legends, history, faith and trade, with a secret for the game master; the map's markers and battles within a day come first; the design is in [docs/AROUND.md](AROUND.md)
 - [x] Weather through the year: each season with what the sky and land do, what people do and its hazards, from the biome, temperature, water, height and precipitation, tied to festivals, food, trade, places and notices ([WEATHER.md](WEATHER.md))
 - [x] Religion in depth: a section "Faith" with the faith's tenets, holy days tied to the festivals, clergy, how it gets along with the people, minor faiths and a secret and a hook for the game master ([FAITH.md](FAITH.md))
-- [ ] Encounter tables: what can be met in the streets by day and by night, and on the roads around, by district wealth, crime and biome
+- [x] Encounter tables: a section "Encounters" for the game master with the streets by day and by night and the roads around on a d6 to d20, by district, wealth, crime, siting and biome, with entries that name things of the sheet ([ENCOUNTERS.md](ENCOUNTERS.md))
 - [ ] Time passes: the same settlement a season or a year later, with births, deaths, marriages, faction gains and losses and the hooks that played out, from the same seed
 
 ## Phase 17 — More of the world

@@ -146,7 +146,9 @@ def test_the_players_copy_has_what_the_full_one_has_but_the_master():
     s = gen(T.CITY, 42)
     full = settlement_report(s, Language.EN)
     players = settlement_report(s, Language.EN, players=True)
-    told = [json.dumps([asdict(x) for x in r.sections[:-1]]) for r in (full, players)]
+    # the encounter tables are a section of the game master's copy only
+    own = [x for x in full.sections[:-1] if x.title != "ENCOUNTERS"]
+    told = [json.dumps([asdict(x) for x in found]) for found in (own, players.sections[:-1])]
     assert harmless_habits(told[0], s, Language.EN) == told[1]
     full_lore, players_lore = full.lore(), players.lore()
     assert full_lore is not None and players_lore is not None

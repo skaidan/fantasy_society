@@ -2715,5 +2715,245 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart loaded with wood is stuck in the way, and its owner pays for shoulders.",
+            "es": "Un carro cargado de madera está atascado en mitad del paso y su dueño paga por hombros."
+          },
+          "tie": "good",
+          "about": {
+            "en": "wood",
+            "es": "madera"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch has stopped a visitor under this rule: “No one may sell arms to a stranger without a written permit.” The visitor begs the characters to speak up.",
+            "es": "La guardia ha parado a un forastero por esta norma: «Nadie puede vender armas a un forastero sin permiso escrito.» El hombre suplica a los personajes que hablen por él."
+          },
+          "tie": "law",
+          "about": {
+            "en": "No one may sell arms to a stranger without a written permit.",
+            "es": "Nadie puede vender armas a un forastero sin permiso escrito."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Cooks of the garrison sell yesterday's bread at the side gate, against orders.",
+            "es": "Los cocineros de la guarnición venden el pan de ayer por la poterna, contra las órdenes."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A man pays a stranger to stand on one spot until noon and say nothing of it.",
+            "es": "Un hombre paga a un desconocido por quedarse quieto en un sitio hasta mediodía y no decir nada."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A soldier is searching every pack for a missing buckle that seems far too important.",
+            "es": "Un soldado registra todos los bultos en busca de una hebilla perdida que parece demasiado importante."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the parsnip roast in a salt crust from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como asado de chirivías a la sal le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "parsnip roast in a salt crust",
+            "es": "asado de chirivías a la sal"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Doors stand open, and an old man sleeps beside a full purse that nobody touches.",
+            "es": "Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A man tears down the notice “A favour asked: what people are saying” and hurries off with it. Who wants it unread?",
+            "es": "Un hombre arranca el anuncio «Se ruega un favor: lo que anda diciendo la gente» y se marcha a toda prisa. ¿Quién no quiere que se lea?"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "A favour asked: what people are saying",
+            "es": "Se ruega un favor: lo que anda diciendo la gente"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “Swearing a false oath by anything holy is a crime, even over a trifle.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «Jurar en falso por algo sagrado es delito, aunque sea por una menudencia.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "Swearing a false oath by anything holy is a crime, even over a trifle.",
+            "es": "Jurar en falso por algo sagrado es delito, aunque sea por una menudencia."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The street is so still that a single snore carries from end to end, and a neighbour asks for help waking its author.",
+            "es": "La calle está tan callada que un ronquido la cruza entera, y un vecino pide ayuda para despertar a su autor."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A baker works by one lamp and trades a warm crust for help with the sacks.",
+            "es": "Un panadero trabaja a la luz de un candil y cambia un currusco caliente por ayuda con los sacos."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The gates are barred, and a voice outside swears it is a neighbour caught late.",
+            "es": "Las puertas están atrancadas y una voz desde fuera jura ser un vecino que llega tarde."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night watcher at the shrine offers shelter and asks only that the flame not go out.",
+            "es": "Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Somebody has left a covered dish of romian salt pork dumplings at a crossing of lanes, with two spoons.",
+            "es": "Alguien ha dejado en un cruce un plato tapado de albóndigas de tocino al estilo Romian con dos cucharas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "romian salt pork dumplings",
+            "es": "albóndigas de tocino al estilo Romian"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Through a tavern shutter comes a toast to somebody who was buried last month.",
+            "es": "Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Women baking for the Settling of Accounts through the night want somebody to taste and be blunt.",
+            "es": "Quienes hornean de noche para el Ajuste de Cuentas quieren un catador sincero."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Settling of Accounts",
+            "es": "el Ajuste de Cuentas"
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wolves keep pace among the trunks and grow bolder toward evening.",
+            "es": "Los lobos caminan a la par entre los troncos y se envalentonan al atardecer."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A carter repeats the warning for the season (spring): “A late frost blackens the blossom in one night, and the year's fruit with it.” Wait, or push on?",
+            "es": "Un carretero repite el aviso de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.» ¿Esperar o seguir?"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+            "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A charcoal burner's clearing is deserted, with the stack still smoking and in need of care.",
+            "es": "Una carbonera está abandonada y el horno sigue humeando sin nadie que lo cuide."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Dervon Drerin, gate officer, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Dervon Drerin, oficial de puertas, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Dervon Drerin",
+            "es": "Dervon Drerin"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lone penitent drags a bell along the road and begs nobody to help.",
+            "es": "Un penitente arrastra una campana por el camino y ruega que nadie le ayude."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Fresh tracks and a broken pack lie on the side path that leads to the Oak of the Fallen Banner.",
+            "es": "En la vereda que lleva a la Encina del Pendón Caído hay huellas recientes y un fardo destripado."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Oak of the Fallen Banner",
+            "es": "la Encina del Pendón Caído"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Remembrance of the Fallen will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para el Recuerdo de los Caídos y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Remembrance of the Fallen",
+            "es": "el Recuerdo de los Caídos"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        }
+      ]
+    }
+  }
 }

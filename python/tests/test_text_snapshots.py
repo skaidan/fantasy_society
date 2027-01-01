@@ -74,6 +74,7 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("around", None)  # the places around: their own tests
     data.pop("weather", None)  # the weather through the year: its own tests
     data.pop("faith", None)  # the faith: its own tests
+    data.pop("encounters", None)  # the encounter tables: their own tests
     data.pop("coherent", None)  # the coherence option (phase 8) is off here: no change in the data
     details = data.pop("details", None)
     if details is not None:

@@ -13,6 +13,8 @@ from dataclasses import dataclass, replace
 
 from ..around import HEADING as AROUND_HEADING
 from ..around import detail_lines
+from ..encounters import HEADING as ENCOUNTERS_HEADING
+from ..encounters import encounter_tables
 from ..factions import FULL_HEADING as FACTION_HEADING
 from ..factions import (
     KIND_LABEL,
@@ -64,6 +66,10 @@ WEATHER_KEY = "weather"
 FAITH = "faith"
 
 FAITH_KEY = "faith"
+
+ENCOUNTERS = "encounters"
+
+ENCOUNTERS_KEY = "encounters"
 
 LABELS = {
     Language.EN: {
@@ -470,6 +476,16 @@ def _faith_note(s: Settlement, language: Language, players: bool) -> Note:
     return Note(FAITH_KEY, FAITH, title, tuple(blocks), ("faith",))
 
 
+def _encounters_note(s: Settlement, language: Language) -> Note:
+    """The three encounter tables; a players' copy has no such note."""
+    blocks = [
+        Block(label, tuple(text_line(line) for line in lines))
+        for label, lines in encounter_tables(s, language)
+    ]
+    title = ENCOUNTERS_HEADING[language].capitalize()
+    return Note(ENCOUNTERS_KEY, ENCOUNTERS, title, tuple(blocks), ("encounters",))
+
+
 # The building types of a city profile that maps.lore has no noun for
 MORE_NOUNS = {
     "common_house": Noun(
@@ -582,6 +598,9 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
             continue
         if section.title == FAITH_HEADING[language]:
             blocks.append(Block(section.title, (text_line(Ref(FAITH_KEY)),)))
+            continue
+        if section.title == ENCOUNTERS_HEADING[language]:
+            blocks.append(Block(section.title, (text_line(Ref(ENCOUNTERS_KEY)),)))
             continue
         if section.title in own:
             continue
@@ -725,6 +744,8 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
         notes.append(_weather_note(s, language, players))
     if s.faith is not None:
         notes.append(_faith_note(s, language, players))
+    if s.encounters is not None and not players:
+        notes.append(_encounters_note(s, language))
     back = _fact(lab["settlement"], Ref("settlement"))
     notes = [notes[0]] + [
         replace(n, blocks=(replace(n.blocks[0], lines=(back, *n.blocks[0].lines)), *n.blocks[1:]))
@@ -761,6 +782,11 @@ def note_heads(
         *(
             [(FAITH_KEY, FAITH, FAITH_HEADING[language].capitalize())]
             if s.faith is not None
+            else []
+        ),
+        *(
+            [(ENCOUNTERS_KEY, ENCOUNTERS, ENCOUNTERS_HEADING[language].capitalize())]
+            if s.encounters is not None and not players
             else []
         ),
     )

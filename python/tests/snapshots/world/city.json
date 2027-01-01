@@ -4161,5 +4161,308 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch is moving a beggar along, roughly, and looks round to see who objects.",
+            "es": "La guardia echa de mala manera a un mendigo y mira a ver quién protesta."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A very old woman says she remembers the characters from her girlhood, and describes their clothes.",
+            "es": "Una mujer muy anciana dice recordar a los personajes de su niñez y describe la ropa que llevan."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A buyer swears the kentian marinated monkfish spread from a stall has made him ill, and the seller looks to the characters.",
+            "es": "Un comprador jura que lo que le han vendido como pasta para untar adobada de rape al estilo Kentian le ha sentado mal, y la vendedora mira a los personajes."
+          },
+          "tie": "food",
+          "about": {
+            "en": "kentian marinated monkfish spread",
+            "es": "pasta para untar adobada de rape al estilo Kentian"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A child slips off the landing stage where the current runs fastest.",
+            "es": "Un niño resbala del embarcadero donde más tira la corriente."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.",
+            "es": "Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A servant in fine livery asks where to buy one particular ribbon before his mistress loses patience.",
+            "es": "Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A funeral passes with only the bearers, and they are arguing about the weight.",
+            "es": "Pasa un entierro sin más compañía que los porteadores, que discuten sobre el peso."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Slums, a grandmother shouts down from a window for someone to catch her key and feed the cat.",
+            "es": "En los Barrios bajos, una abuela pide desde la ventana que alguien atrape su llave y dé de comer al gato."
+          },
+          "district": 3
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A scale at a stall is a thumb short, and only the characters seem to have noticed.",
+            "es": "La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Merchant District, a ruined trader sells his stock for nothing while his creditors run to stop him.",
+            "es": "En el Distrito mercantil, un mercader arruinado liquida su género por nada mientras los acreedores corren a impedirlo."
+          },
+          "district": 4
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A market crier has lost his voice and pays someone with good lungs to shout the prices.",
+            "es": "Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone of the Fellowship of the Long Sleep offers a coin to learn whom the characters spoke with this morning.",
+            "es": "Alguien de la Cofradía del Sueño Largo ofrece una moneda por saber con quién han hablado los personajes esta mañana."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Fellowship of the Long Sleep",
+            "es": "la Cofradía del Sueño Largo"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Merchant District, a watch dog is silent, a warehouse door is ajar and the owner's clerk says not to worry.",
+            "es": "En el Distrito mercantil, el perro no ladra, un almacén está entornado y el empleado dice que no hay de qué preocuparse."
+          },
+          "district": 4
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The night watch calls the hour, gets it wrong and argues with a window about it.",
+            "es": "El sereno canta la hora, se equivoca y discute con una ventana."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In the Common District, someone has left bread on every step, and the hungry are afraid to touch it.",
+            "es": "En el Barrio popular, alguien ha dejado pan en cada escalón y los hambrientos no se atreven a tocarlo."
+          },
+          "district": 0
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Lamplighters quarrel over whose street this is, leaving both sides dark.",
+            "es": "Dos faroleros riñen sobre a quién toca la calle y la dejan a oscuras por los dos lados."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Somebody has left a covered dish of marinated sheep's milk cheese at a crossing of lanes, with two spoons.",
+            "es": "Alguien ha dejado en un cruce un plato tapado de queso adobado de oveja con dos cucharas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "marinated sheep's milk cheese",
+            "es": "queso adobado de oveja"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A young watchman on his first night asks the characters to walk the dark stretch with him.",
+            "es": "Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A tavern brawl bursts through the door, benches first.",
+            "es": "Una pelea de taberna revienta la puerta, con los bancos por delante."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The gates are barred, and a voice outside swears it is a neighbour caught late.",
+            "es": "Las puertas están atrancadas y una voz desde fuera jura ser un vecino que llega tarde."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A rope hangs from the wall, still swaying.",
+            "es": "Una soga cuelga de la muralla y todavía se mece."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Sailors on their last night ashore want company, and will not hear of going to bed.",
+            "es": "Unos marineros en su última noche en tierra quieren compañía y no aceptan irse a dormir."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Melchor Hulmond, wealthy merchant, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Melchor Hulmond, rico mercader, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Melchor Hulmond",
+            "es": "Melchor Hulmond"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Goods move by night past the place where tolls are paid, and a porter asks the characters to look elsewhere.",
+            "es": "Unos fardos esquivan de noche el puesto del peaje y un porteador pide a los personajes que miren a otro lado."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A pedlar sits mending a strap and sells news of the next bend for a bite of bread.",
+            "es": "Un buhonero remienda una correa y vende noticias de la próxima curva por un bocado de pan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A wagon of hemp lies overturned, and people from the fields are helping themselves.",
+            "es": "Un carromato de cáñamo ha volcado y la gente de los campos se sirve a manos llenas."
+          },
+          "tie": "good",
+          "about": {
+            "en": "hemp",
+            "es": "cáñamo"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart has lost a wheel, and its owner will share the load's value with whoever helps.",
+            "es": "Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone hurrying away from the Hamlet of the Last Candle begs the characters not to go there today.",
+            "es": "Alguien que huye de la Aldea de la Última Vela ruega a los personajes que hoy no vayan allí."
+          },
+          "tie": "around",
+          "about": {
+            "en": "the Hamlet of the Last Candle",
+            "es": "la Aldea de la Última Vela"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Wreckers argue over a chest the tide left, and want a fourth to make the vote.",
+            "es": "Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A footbridge keeper will not lower the plank until someone settles a wager he has lost.",
+            "es": "El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A traveller asks how long the characters have been walking, and insists it has been a day longer.",
+            "es": "Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.",
+            "es": "Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Woodcutters warn which side a great tree will fall and ask for hands on the rope.",
+            "es": "Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.",
+            "es": "El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The tide cuts the coast path behind the group, faster than anyone warned.",
+            "es": "La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó."
+          }
+        }
+      ]
+    }
+  }
 }

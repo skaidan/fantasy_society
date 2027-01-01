@@ -3870,5 +3870,329 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch is moving a beggar along, roughly, and looks round to see who objects.",
+            "es": "La guardia echa de mala manera a un mendigo y mira a ver quién protesta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Common District, a grandmother shouts down from a window for someone to catch her key and feed the cat.",
+            "es": "En el Barrio popular, una abuela pide desde la ventana que alguien atrape su llave y dé de comer al gato."
+          },
+          "district": 0
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Garlands are going up for the Day of Petitions, and whoever is tall is put to work.",
+            "es": "Cuelgan adornos para el Día de las Peticiones y ponen a trabajar a quien sea alto."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of Petitions",
+            "es": "el Día de las Peticiones"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A collector for the Keeping of Lulun works the street and blesses even those who give nothing.",
+            "es": "Un limosnero de la Guarda de Lulun recorre la calle y bendice hasta a quien no da nada."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Keeping of Lulun",
+            "es": "la Guarda de Lulun"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Common District, a quarrel between floors has reached the stage of emptying pots from above.",
+            "es": "En el Barrio popular, una riña entre pisos ha llegado ya a vaciar orinales desde arriba."
+          },
+          "district": 0
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A drinker at a morning table bets that nobody can guess what is in his bag. The bag moves.",
+            "es": "Un parroquiano de primera hora apuesta que nadie adivina qué lleva en el saco. El saco se mueve."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart loaded with tools is stuck in the way, and its owner pays for shoulders.",
+            "es": "Un carro cargado de herramientas está atascado en mitad del paso y su dueño paga por hombros."
+          },
+          "tie": "good",
+          "about": {
+            "en": "tools",
+            "es": "herramientas"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A man tears down the notice “Reward offered for Melvina Tarnmoor” and hurries off with it. Who wants it unread?",
+            "es": "Un hombre arranca el anuncio «Se ofrece recompensa por Melvina Tarnmoor» y se marcha a toda prisa. ¿Quién no quiere que se lea?"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Reward offered for Melvina Tarnmoor",
+            "es": "Se ofrece recompensa por Melvina Tarnmoor"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.",
+            "es": "Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.",
+            "es": "Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In the Merchant District, a ruined trader sells his stock for nothing while his creditors run to stop him.",
+            "es": "En el Distrito mercantil, un mercader arruinado liquida su género por nada mientras los acreedores corren a impedirlo."
+          },
+          "district": 1
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Administrative Center, a petitioner who has queued three days sells his place to the highest bidder.",
+            "es": "En el Centro administrativo, un solicitante que lleva tres días en la cola vende su turno al mejor postor."
+          },
+          "district": 2
+        }
+      ]
+    },
+    "night": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A dice game on a barrel turns sour, and each side wants the characters to swear what fell.",
+            "es": "Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night stall still ladles pork pie from the bread oven and gives credit to honest faces.",
+            "es": "Un puesto nocturno aún despacha empanada de cerdo al horno de leña y fía a las caras honradas."
+          },
+          "tie": "food",
+          "about": {
+            "en": "pork pie from the bread oven",
+            "es": "empanada de cerdo al horno de leña"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A house fire takes hold while the street sleeps, and only the characters have seen it.",
+            "es": "Prende una casa mientras la calle duerme y solo los personajes lo han visto."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Masked figures rehearse in secret for the Day of the Apprentices, and one has one mask too many.",
+            "es": "Unos enmascarados ensayan en secreto para el Día de los Aprendices y sobra una máscara."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Apprentices",
+            "es": "el Día de los Aprendices"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.",
+            "es": "Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman waiting up for her son describes him to every passer-by.",
+            "es": "Una mujer que espera despierta a su hijo se lo describe a todo el que pasa."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light moves inside the Careful Spindle, long after it closed.",
+            "es": "Una luz se mueve dentro del Huso Cuidadoso, mucho después del cierre."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Careful Spindle",
+            "es": "el Huso Cuidadoso"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Charcoal men come in late with black faces and frighten a child, who needs convincing.",
+            "es": "Unos carboneros llegan tarde con la cara negra y asustan a una niña a la que hay que convencer."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A baker works by one lamp and trades a warm crust for help with the sacks.",
+            "es": "Un panadero trabaja a la luz de un candil y cambia un currusco caliente por ayuda con los sacos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In the Temple Quarter, a sister ladles broth to the sleepless and asks for help with the pot.",
+            "es": "En el Barrio de los templos, una hermana reparte caldo a los desvelados y pide ayuda con el caldero."
+          },
+          "district": 3
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "By candlelight someone is writing an answer under the notice “Errand: company for a vow”",
+            "es": "A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Encargo: compañía para cumplir un voto»"
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Errand: company for a vow",
+            "es": "Encargo: compañía para cumplir un voto"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old man with a jar of glowing coals asks to borrow kindling to save his fire.",
+            "es": "Un anciano con un puchero de brasas pide algo de leña menuda para que no se le apague."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sow with young charges out of the undergrowth.",
+            "es": "Una jabalina con crías carga desde la maleza."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A messenger with blistered feet begs someone else to carry his letter the last stretch.",
+            "es": "Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Woodcutters warn which side a great tree will fall and ask for hands on the rope.",
+            "es": "Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old soldier walking home asks to travel along as far as the next roof.",
+            "es": "Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wolves keep pace among the trunks and grow bolder toward evening.",
+            "es": "Los lobos caminan a la par entre los troncos y se envalentonan al atardecer."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A cart has lost a wheel, and its owner will share the load's value with whoever helps.",
+            "es": "Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.",
+            "es": "El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Mirana Cerness, magnate, is walking back to Fernminster and is glad of company.",
+            "es": "Mirana Cerness, magnate, vuelve a pie hacia Fernminster y agradece la compañía."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Mirana Cerness",
+            "es": "Mirana Cerness"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A carter repeats the warning for the season (summer): “A spell of heavy heat spoils the meat and milk and shortens every temper.” Wait, or push on?",
+            "es": "Un carretero repite el aviso de la temporada (verano): «Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.» ¿Esperar o seguir?"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A spell of heavy heat spoils the meat and milk and shortens every temper.",
+            "es": "Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A tinker sets up by a spring and mends anything for a meal and company.",
+            "es": "Un calderero acampa junto a un manantial y arregla lo que sea por comida y compañía."
+          }
+        }
+      ]
+    }
+  }
 }

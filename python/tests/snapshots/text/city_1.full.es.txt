@@ -564,6 +564,48 @@ LA FE
     Otras creencias:
     - Los Descalzos no tienen nada que no puedan cargar y predican en las esquinas. Se reúnen en el distrito de Centro administrativo.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d12):
+    - 1 (tranquilo): En el Barrio noble, el perrillo de una dama escapa con un anillo al cuello y la recompensa se pregona dos veces.
+    - 2 (raro): Un forastero pregunta por tercera vez cómo llegar al Cepillo Firme, cada vez dando un nombre distinto.
+    - 3 (tranquilo): Cuelgan adornos para el Día de las Cartas y ponen a trabajar a quien sea alto.
+    - 4 (peligro): Una pared vieja se comba y cruje junto a una fila de gente que espera turno.
+    - 5 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+    - 6 (tranquilo): En el Barrio militar, unos soldados de permiso quieren un árbitro de fuera para un pulso con dinero en juego.
+    - 7 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+    - 8 (tranquilo): Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena.
+    - 9 (problema): En los Barrios bajos, una riña entre pisos ha llegado ya a vaciar orinales desde arriba.
+    - 10 (tranquilo): En el Barrio militar, una sola olla da de comer a todo un patio, y quien pone una cebolla se lleva un cuenco.
+    - 11 (tranquilo): Un malabarista deja caer un cuchillo a los pies de los personajes y pide, con una reverencia, un ayudante.
+    - 12 (problema): En el Centro administrativo, un oficial rechaza un papel por falta de sello y el interesado parece dispuesto a fabricarlo.
+    Calles de noche (d12):
+    - 1 (tranquilo): En el Centro administrativo, una cuentacuentos entretiene un patio frío por mendrugos y se calla en lo mejor.
+    - 2 (tranquilo): Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro.
+    - 3 (tranquilo): En el Barrio militar, un centinela con morriña pide a un forastero que le lea una carta a la luz de su farol.
+    - 4 (tranquilo): Un puesto nocturno aún despacha compota espesa de naranja amarga y fía a las caras honradas.
+    - 5 (tranquilo): En los Barrios bajos, los vecinos velan por turnos en la escalera a un crío que no deja de llorar.
+    - 6 (problema): Una silla de manos se detiene y una voz tras las cortinas ofrece dinero por seguir a alguien.
+    - 7 (raro): En la víspera del Encendido ponen candiles en los alféizares, y uno se apaga una y otra vez.
+    - 8 (problema): En el Distrito mercantil, unos guardias pagados para una puerta deciden que la calle entera es suya.
+    - 9 (problema): Lavenne Quivenar, carretera, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo.
+    - 10 (tranquilo): Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama.
+    - 11 (raro): En el Centro administrativo, hay luz en una ventana del archivo en la noche de descanso.
+    - 12 (raro): Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave.
+    Caminos cercanos (d12):
+    - 1 (tranquilo): Los vecinos salen a recoger lo necesario para la Mesa del Forastero y reclutan a quien pasa.
+    - 2 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+    - 3 (peligro): El borde del camino se hunde y arrastra a un compañero de viaje.
+    - 4 (problema): Un carromato de cuero ha volcado y la gente de los campos se sirve a manos llenas.
+    - 5 (raro): Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más.
+    - 6 (raro): Una sola bota, atada y aún tibia, está en mitad del camino.
+    - 7 (tranquilo): Una partida del Corro del Té y la Tintura comparte su fuego y tantea a los personajes.
+    - 8 (tranquilo): En una bifurcación, varios viajeros cambian advertencias y no hay dos que coincidan.
+    - 9 (raro): Un desconocido sigue el mismo rumbo que los personajes, siempre a la misma distancia.
+    - 10 (problema): Los cobradores abren todos los sacos a la entrada, incluido uno que su dueño prefiere cerrado.
+    - 11 (tranquilo): Unos peregrinos que van al Santuario de la Rueda Partida piden que les guarden los hatos mientras rezan ante un mojón.
+    - 12 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Midcourt

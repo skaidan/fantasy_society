@@ -426,6 +426,42 @@ LA FE
     Otras creencias:
     - Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la Fuente de Extramuros.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d10):
+    - 1 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+    - 2 (problema): Un comprador jura que lo que le han vendido como dulces de membrillo le ha sentado mal, y la vendedora mira a los personajes.
+    - 3 (tranquilo): Un carro cargado de cuero está atascado en mitad del paso y su dueño paga por hombros.
+    - 4 (tranquilo): Alguien ha colgado en un poste un guante perdido con una nota que invita a su dueño a tomar sopa.
+    - 5 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+    - 6 (tranquilo): La gente discute sobre el anuncio «Trabajo pagado: compañía para cumplir un voto». Alguien dice saber más de lo que pone.
+    - 7 (tranquilo): Cuelgan adornos para la Caída de las Hojas y ponen a trabajar a quien sea alto.
+    - 8 (tranquilo): Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana.
+    - 9 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+    - 10 (tranquilo): Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito.
+    Calles de noche (d10):
+    - 1 (problema): Unos fardos esquivan de noche el puesto del peaje y un porteador pide a los personajes que miren a otro lado.
+    - 2 (raro): Un desconocido bien vestido pregunta el día, luego el año, y la respuesta lo altera.
+    - 3 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 4 (tranquilo): Una mujer mira las estrellas desde un taburete y pide a alguien con mejor vista que le cuente un grupo.
+    - 5 (raro): Alguien llama a las puertas, pregunta por quien nunca vivió allí y apunta algo.
+    - 6 (raro): Una luz se mueve dentro de la Cadena Honrada, mucho después del cierre.
+    - 7 (raro): Se disuelve una reunión de los Veteranos de la Ronda y alguien olvida un morral en un escalón.
+    - 8 (peligro): Un celoso con un cuchillo ha tomado a un personaje por su rival.
+    - 9 (tranquilo): Un tabernero echa al último parroquiano y pide a los personajes que lo acompañen a casa.
+    - 10 (raro): De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando.
+    Caminos cercanos (d10):
+    - 1 (tranquilo): Una caravana que transporta vidrio ofrece asiento y cena a quien haga una guardia.
+    - 2 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 3 (peligro): Lo que ronda el Barrero del Peregrino ha bajado al camino con el crepúsculo.
+    - 4 (problema): Un hombre gime al borde del camino. Puede que esté herido o puede que sea el cebo.
+    - 5 (problema): Alguien que huye del Barrero del Peregrino ruega a los personajes que hoy no vayan allí.
+    - 6 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+    - 7 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 8 (problema): Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo.
+    - 9 (problema): El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido.
+    - 10 (raro): Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.»
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Villa: Fairden

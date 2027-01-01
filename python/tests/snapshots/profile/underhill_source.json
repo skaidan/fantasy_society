@@ -3587,5 +3587,277 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “No one may be buried inside the walls.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «No se puede enterrar a nadie dentro de las murallas.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No one may be buried inside the walls.",
+            "es": "No se puede enterrar a nadie dentro de las murallas."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A stray dog adopts the group and follows them from door to door. Someone may be looking for it.",
+            "es": "Un perro sin dueño adopta al grupo y lo sigue de puerta en puerta. Puede que alguien lo esté buscando."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A funeral passes with only the bearers, and they are arguing about the weight.",
+            "es": "Pasa un entierro sin más compañía que los porteadores, que discuten sobre el peso."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In Iron Court, a house displays its portraits in the street for airing, and one looks like a character.",
+            "es": "En Iron Court, una casa saca sus retratos a orear y uno se parece a un personaje."
+          },
+          "district": 2
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In Downkey Water, a lady's small dog escapes with a ring on its collar, and the reward is shouted twice.",
+            "es": "En Downkey Water, el perrillo de una dama escapa con un anillo al cuello y la recompensa se pregona dos veces."
+          },
+          "district": 3
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher of a minor faith mocks the Hidden Door of Seiel at a corner, and stones are being picked up.",
+            "es": "Un predicador de una fe menor se burla de la Puerta Oculta de Seiel en una esquina y ya hay quien recoge piedras."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Hidden Door of Seiel",
+            "es": "la Puerta Oculta de Seiel"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "People of the Golden Key are handing out bread and asking nothing yet in return.",
+            "es": "Gente de la Llave Dorada reparte pan y, de momento, no pide nada a cambio."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Golden Key",
+            "es": "la Llave Dorada"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An old scribe offers to write a letter for half price, if the characters tell him something worth writing down.",
+            "es": "Un viejo escribiente ofrece redactar una carta a mitad de precio si los personajes le cuentan algo que merezca quedar por escrito."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sexton needs two people to steady a ladder while a bell rope is changed.",
+            "es": "Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Garlands are going up for the Day of the Wheel, and whoever is tall is put to work.",
+            "es": "Cuelgan adornos para el Día de la Rueda y ponen a trabajar a quien sea alto."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Wheel",
+            "es": "el Día de la Rueda"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Bell ringers practising softly ask whether the low bell can be heard from here.",
+            "es": "Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Masked figures rehearse in secret for the Night of Masks, and one has one mask too many.",
+            "es": "Unos enmascarados ensayan en secreto para la Noche de las Máscaras y sobra una máscara."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Night of Masks",
+            "es": "la Noche de las Máscaras"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch wants to know why strangers are out, and the answer had better agree.",
+            "es": "La guardia quiere saber qué hacen fuera unos forasteros, y más vale que las respuestas coincidan."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In North Docks, a watch dog is silent, a warehouse door is ajar and the owner's clerk says not to worry.",
+            "es": "En North Docks, el perro no ladra, un almacén está entornado y el empleado dice que no hay de qué preocuparse."
+          },
+          "district": 12
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A baker works by one lamp and trades a warm crust for help with the sacks.",
+            "es": "Un panadero trabaja a la luz de un candil y cambia un currusco caliente por ayuda con los sacos."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Smoke rises from the chimney of a house that has been boarded up for a year.",
+            "es": "Sale humo de la chimenea de una casa que lleva un año tapiada."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "In Fortress, a clerk sneaks out with rolls under his cloak and drops one.",
+            "es": "En Fortress, un escribano sale a escondidas con rollos bajo la capa y se le cae uno."
+          },
+          "district": 1
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “No one may be arrested while the Day of the Wheel is being kept, unless blood has been spilt.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «No se puede detener a nadie mientras se celebra el Día de la Rueda, salvo que haya habido sangre.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No one may be arrested while the Day of the Wheel is being kept, unless blood has been spilt.",
+            "es": "No se puede detener a nadie mientras se celebra el Día de la Rueda, salvo que haya habido sangre."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In North Docks, a trader who cannot sleep pays for someone to check her sums aloud.",
+            "es": "En North Docks, una mercader desvelada paga a quien le repase las cuentas en voz alta."
+          },
+          "district": 9
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A lantern bearer offers to light the way and knows which streets to skip.",
+            "es": "Un farolero se ofrece a alumbrar el camino y sabe qué calles evitar."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone hurrying away from the Well of Noon begs the characters not to go there today.",
+            "es": "Alguien que huye del Pozo del Mediodía ruega a los personajes que hoy no vayan allí."
+          },
+          "tie": "around",
+          "about": {
+            "en": "the Well of Noon",
+            "es": "el Pozo del Mediodía"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman with a forked stick is looking for water and wants someone to mark the spot.",
+            "es": "Una mujer con una vara ahorquillada busca agua y quiere que alguien señale el sitio."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.",
+            "es": "El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Children run a good way out to meet the characters and ask if they bring a fiddler.",
+            "es": "Unos niños salen a buen trecho del lugar y preguntan si traen un violinista."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (spring) are early: “A late frost blackens the blossom in one night, and the year's fruit with it.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+            "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Players on their way to a festival rehearse in the road and need someone to be the villain.",
+            "es": "Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.",
+            "es": "Una barca varada en los guijarros tiene los remos recogidos, la comida a medias y ni una huella."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A scarecrow far from any field wears a coat much too fine.",
+            "es": "Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A line of small cairns has appeared beside the way, one more at each bend.",
+            "es": "Junto al camino ha aparecido una hilera de montoncitos de piedra, uno más en cada curva."
+          }
+        }
+      ]
+    }
+  }
 }

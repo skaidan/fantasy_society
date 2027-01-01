@@ -15,6 +15,7 @@ from ..models import Settlement
 from .markdown import escape, yaml_quote
 from .notes import (
     DISTRICT,
+    ENCOUNTERS,
     FACTION,
     FAITH,
     LABELS,
@@ -47,6 +48,7 @@ TAG_KIND = {
     DISTRICT: "district",
     WEATHER: "weather",
     FAITH: "faith",
+    ENCOUNTERS: "encounters",
 }
 
 
@@ -155,7 +157,7 @@ def vault_files(notes: NoteSet, seed: int | None, prefix: str = "") -> dict[str,
     for note in notes.notes:
         folder = (
             ""
-            if note.kind in (SETTLEMENT, WEATHER, FAITH)
+            if note.kind in (SETTLEMENT, WEATHER, FAITH, ENCOUNTERS)
             else FOLDERS[notes.language][note.kind] + "/"
         )
         files[f"{prefix}{folder}{names[note.key]}.md"] = render_note(

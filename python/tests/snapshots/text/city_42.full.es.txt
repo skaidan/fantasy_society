@@ -539,6 +539,48 @@ LA FE
     - Unos eruditos se juntan a honrar a la Duda con una vela y bastante vino. Se reúnen en el distrito de Barrio de los templos.
     - Algunos soldados juran por un sargento con suerte muerto hace mucho y llevan botones suyos. Se reúnen en la trastienda de una casa particular.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d12):
+    - 1 (problema): La guardia echa de mala manera a un mendigo y mira a ver quién protesta.
+    - 2 (tranquilo): En el Barrio popular, una abuela pide desde la ventana que alguien atrape su llave y dé de comer al gato.
+    - 3 (tranquilo): Cuelgan adornos para el Día de las Peticiones y ponen a trabajar a quien sea alto.
+    - 4 (tranquilo): Un limosnero de la Guarda de Lulun recorre la calle y bendice hasta a quien no da nada.
+    - 5 (problema): En el Barrio popular, una riña entre pisos ha llegado ya a vaciar orinales desde arriba.
+    - 6 (raro): Un parroquiano de primera hora apuesta que nadie adivina qué lleva en el saco. El saco se mueve.
+    - 7 (tranquilo): Un carro cargado de herramientas está atascado en mitad del paso y su dueño paga por hombros.
+    - 8 (problema): Un hombre arranca el anuncio «Se ofrece recompensa por Melvina Tarnmoor» y se marcha a toda prisa. ¿Quién no quiere que se lea?
+    - 9 (tranquilo): Dos tenderos venden el mismo puchero y se rebajan el precio moneda a moneda. Un comprador paciente se lo lleva casi regalado.
+    - 10 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+    - 11 (problema): En el Distrito mercantil, un mercader arruinado liquida su género por nada mientras los acreedores corren a impedirlo.
+    - 12 (tranquilo): En el Centro administrativo, un solicitante que lleva tres días en la cola vende su turno al mejor postor.
+    Calles de noche (d12):
+    - 1 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+    - 2 (tranquilo): Un puesto nocturno aún despacha empanada de cerdo al horno de leña y fía a las caras honradas.
+    - 3 (peligro): Prende una casa mientras la calle duerme y solo los personajes lo han visto.
+    - 4 (raro): Unos enmascarados ensayan en secreto para el Día de los Aprendices y sobra una máscara.
+    - 5 (raro): Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave.
+    - 6 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+    - 7 (raro): Una luz se mueve dentro del Huso Cuidadoso, mucho después del cierre.
+    - 8 (tranquilo): Unos carboneros llegan tarde con la cara negra y asustan a una niña a la que hay que convencer.
+    - 9 (tranquilo): Un panadero trabaja a la luz de un candil y cambia un currusco caliente por ayuda con los sacos.
+    - 10 (tranquilo): En el Barrio de los templos, una hermana reparte caldo a los desvelados y pide ayuda con el caldero.
+    - 11 (raro): A la luz de una vela, alguien escribe una respuesta bajo el anuncio «Encargo: compañía para cumplir un voto»
+    - 12 (tranquilo): Un anciano con un puchero de brasas pide algo de leña menuda para que no se le apague.
+    Caminos cercanos (d12):
+    - 1 (peligro): Una jabalina con crías carga desde la maleza.
+    - 2 (tranquilo): Un mensajero con los pies llagados suplica que otro lleve su carta el último trecho.
+    - 3 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+    - 4 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+    - 5 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+    - 6 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+    - 7 (tranquilo): Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude.
+    - 8 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+    - 9 (raro): Un espantapájaros lejos de todo campo lleva un abrigo demasiado bueno.
+    - 10 (tranquilo): Mirana Cerness, magnate, vuelve a pie hacia Fernminster y agradece la compañía.
+    - 11 (problema): Un carretero repite el aviso de la temporada (verano): «Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.» ¿Esperar o seguir?
+    - 12 (tranquilo): Un calderero acampa junto a un manantial y arregla lo que sea por comida y compañía.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Fernminster

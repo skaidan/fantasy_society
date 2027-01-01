@@ -5,6 +5,7 @@ from __future__ import annotations
 import copy
 import json
 import os
+import re
 from collections.abc import Callable
 from functools import cache
 from pathlib import Path
@@ -12,6 +13,7 @@ from typing import Any
 
 from fantasy_lore import EnclaveGenerator, SettlementType
 from fantasy_lore.city_profile import CityProfile, load_city_profile, parse_city_profile
+from fantasy_lore.encounters import HEADING as ENCOUNTERS_HEADING
 from fantasy_lore.models import Settlement
 
 PROFILE_DIR = Path(__file__).resolve().parents[2] / "data" / "city_profiles"
@@ -206,6 +208,7 @@ def hide_festival_secrets(data):
         data.get("weather", {}).pop(key, None)
     for key in ("secret", "hook"):  # nor what the faith keeps quiet
         data.get("faith", {}).pop(key, None)
+    data.pop("encounters", None)  # the tables are the game master's
     if "laws" in data:  # nor who is bought
         data["laws"]["practice"] = [n for n in data["laws"]["practice"] if not n.get("secret")]
 
@@ -216,6 +219,12 @@ def harmless_habits(text: str, settlement, language) -> str:
         if p.glance.plain:
             text = text.replace(p.glance.habit.get(language), p.glance.plain.get(language))
     return text
+
+
+def without_encounters(text: str, language) -> str:
+    """The full text report without the section of the encounter tables (the game master's)."""
+    heading = ENCOUNTERS_HEADING[language]
+    return re.sub(rf"\n\n{heading}\n-{{90}}\n.*?(?=\n\n[^\n]+\n-{{90}}\n)", "", text, flags=re.S)
 
 
 def hide_tells(data: dict, settlement) -> None:

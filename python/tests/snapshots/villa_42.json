@@ -2904,5 +2904,267 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A scale at a stall is a thumb short, and only the characters seem to have noticed.",
+            "es": "La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Foragers spread their baskets and ask someone to tell the good mushrooms from the bad.",
+            "es": "Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone offers cloth at half the usual price and wants to be paid before sunset.",
+            "es": "Alguien ofrece paño a mitad de lo habitual y quiere cobrar antes de que caiga el sol."
+          },
+          "tie": "good",
+          "about": {
+            "en": "cloth",
+            "es": "paño"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Dervisa Kasmoor, hermit, is in a loud quarrel and calls on the characters as witnesses.",
+            "es": "Dervisa Kasmoor, ermitaña, discute a gritos y pone a los personajes por testigos."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Dervisa Kasmoor",
+            "es": "Dervisa Kasmoor"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A worshipper leaves the same offering for the third time and it comes back to her door each night.",
+            "es": "Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Smoke pours from an upper window and someone inside is still calling.",
+            "es": "Sale humo de una ventana alta y dentro alguien sigue llamando."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sudden shower drives a dozen strangers under one awning, and one of them talks too much.",
+            "es": "Un chaparrón mete a una docena de desconocidos bajo el mismo toldo, y uno de ellos habla demasiado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Small coins lie along the gutter in a trail that ends at a closed cellar.",
+            "es": "Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sexton needs two people to steady a ladder while a bell rope is changed.",
+            "es": "Un sacristán necesita a dos personas que sujeten la escalera mientras cambia la cuerda de la campana."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.",
+            "es": "Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A dice game on a barrel turns sour, and each side wants the characters to swear what fell.",
+            "es": "Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A householder leaves soup on the sill for whoever is out late and calls them to it.",
+            "es": "Una vecina deja sopa en el alféizar para quien ande fuera a esas horas y lo llama para que se acerque."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Charcoal men come in late with black faces and frighten a child, who needs convincing.",
+            "es": "Unos carboneros llegan tarde con la cara negra y asustan a una niña a la que hay que convencer."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Two sisters cannot agree which of them locked the house, and neither has a key.",
+            "es": "Dos hermanas no se ponen de acuerdo en quién cerró la casa, y ninguna tiene llave."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A meeting set for tonight about the notice “Help sought: a few days' work” has gone wrong, and one side runs this way.",
+            "es": "La cita de esta noche por el anuncio «Se pide ayuda: unos días de trabajo» se ha torcido y una de las partes huye hacia aquí."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Help sought: a few days' work",
+            "es": "Se pide ayuda: unos días de trabajo"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Bell ringers practising softly ask whether the low bell can be heard from here.",
+            "es": "Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A quarrel through a wall stops very suddenly with a thud.",
+            "es": "Una discusión al otro lado de la pared se corta de golpe con un ruido sordo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A voice from a drain asks politely what street this is.",
+            "es": "Una voz desde un sumidero pregunta con educación qué calle es esta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A midwife in a hurry asks the characters to carry her bag and keep pace.",
+            "es": "Una partera con prisa pide a los personajes que le lleven el bolso y no se queden atrás."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Derana Bramvik, healer, slips by with a covered lamp and asks not to have been seen.",
+            "es": "Derana Bramvik, curandera, pasa con un farol tapado y pide que nadie diga haber coincidido."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Derana Bramvik",
+            "es": "Derana Bramvik"
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Children run a good way out to meet the characters and ask if they bring a fiddler.",
+            "es": "Unos niños salen a buen trecho del lugar y preguntan si traen un violinista."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Woodcutters warn which side a great tree will fall and ask for hands on the rope.",
+            "es": "Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A line of small cairns has appeared beside the way, one more at each bend.",
+            "es": "Junto al camino ha aparecido una hilera de montoncitos de piedra, uno más en cada curva."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A hermit by the road insists the signs for the season (summer) are early: “A spell of heavy heat spoils the meat and milk and shortens every temper.”",
+            "es": "Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.»"
+          },
+          "tie": "weather",
+          "about": {
+            "en": "A spell of heavy heat spoils the meat and milk and shortens every temper.",
+            "es": "Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sow with young charges out of the undergrowth.",
+            "es": "Una jabalina con crías carga desde la maleza."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Larkin Denholt, natural philosopher, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Larkin Denholt, filósofo natural, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Larkin Denholt",
+            "es": "Larkin Denholt"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A footbridge keeper will not lower the plank until someone settles a wager he has lost.",
+            "es": "El guarda de una pasarela no baja el tablón hasta que alguien le arregle una apuesta que ha perdido."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A family on the move with all their goods asks how they will be received in Heddinholt.",
+            "es": "Una familia que se muda con todo encima pregunta cómo la recibirán en Heddinholt."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A small band of the Grey Plane shares a fire and sounds the characters out.",
+            "es": "Una partida del Cepillo Gris comparte su fuego y tantea a los personajes."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the Grey Plane",
+            "es": "el Cepillo Gris"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The path goes round a tree that the map, and the characters' memory, put on the other side.",
+            "es": "El sendero rodea un árbol que el mapa, y la memoria, ponían al otro lado."
+          }
+        }
+      ]
+    }
+  }
 }

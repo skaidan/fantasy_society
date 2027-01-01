@@ -129,7 +129,7 @@ def test_foundry_json_ids_and_links(case, language):
         + len(s.notable_places)
         + len(s.districts)
         + len(s.around)
-        + 3  # the settlement, its weather and its faith
+        + 4  # the settlement, its weather, its faith and its encounters
     )
     hidden = len(s.society.factions) - len(public_factions(s))
     assert len(entries) == kinds + hidden

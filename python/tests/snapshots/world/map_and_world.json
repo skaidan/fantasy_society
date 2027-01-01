@@ -4797,5 +4797,323 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A water carrier offers a ladle and warns against one particular well.",
+            "es": "Una aguadora ofrece un cazo y previene contra cierto pozo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "An old man insists that the Settling of Accounts will go badly this year, and says which sign told him.",
+            "es": "Un anciano asegura que el Ajuste de Cuentas saldrá mal este año y explica qué señal se lo ha dicho."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Settling of Accounts",
+            "es": "el Ajuste de Cuentas"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A sailor offers a caged creature for the price of a passage home.",
+            "es": "Un marinero ofrece un bicho enjaulado por lo que cuesta un pasaje a casa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Alms are being shared at the temple door, and the queue takes the characters for latecomers.",
+            "es": "Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A worshipper leaves the same offering for the third time and it comes back to her door each night.",
+            "es": "Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In The Forge, two workshops compete to hang the larger sign and ask which can be read from farther off.",
+            "es": "En The Forge, dos talleres compiten por el rótulo más grande y preguntan cuál se lee desde más lejos."
+          },
+          "district": 11
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A scale at a stall is a thumb short, and only the characters seem to have noticed.",
+            "es": "La balanza de un puesto pesa de menos y solo los personajes parecen haberlo notado."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A woman asks the characters to answer the notice “Small ad: a player for a game” in her name and split the gain.",
+            "es": "Una mujer pide a los personajes que respondan en su nombre al anuncio «Anuncio breve: alguien para jugar» y repartan la ganancia."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Small ad: a player for a game",
+            "es": "Anuncio breve: alguien para jugar"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A stranger asks the way to Altar of the Bright Rain for the third time this morning, each time with another name.",
+            "es": "Un forastero pregunta por tercera vez cómo llegar a Altar de la Lluvia Luminosa, cada vez dando un nombre distinto."
+          },
+          "tie": "place",
+          "about": {
+            "en": "Altar of the Bright Rain",
+            "es": "Altar de la Lluvia Luminosa"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "An innkeeper rolls a barrel uphill and offers a free jug for help.",
+            "es": "Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours raise a new roof beam together and shout for one more pair of arms.",
+            "es": "Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A lost traveller with a useless map asks for directions to a house that burned years ago.",
+            "es": "Un viajero perdido, con un plano inútil, pregunta por una casa que ardió hace años."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "In Iron Court, every window of one great house is lit and no sound comes from it.",
+            "es": "En Iron Court, una casa grande tiene todas las ventanas encendidas y no sale de ella ni un ruido."
+          },
+          "district": 2
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Vumarra Valvard, marshal of the guard, cannot sleep and invites whoever is about to share a jug.",
+            "es": "Vumarra Valvard, mariscal de la guardia, no puede dormir e invita a compartir una jarra a quien ande cerca."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Vumarra Valvard",
+            "es": "Vumarra Valvard"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light out on the water blinks three times, and someone ashore answers.",
+            "es": "Una luz sobre el agua parpadea tres veces y alguien contesta desde la orilla."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A wake spills into the street, and the mourners press a cup on every passer-by.",
+            "es": "Un velatorio se desborda a la calle y los dolientes ponen un vaso en la mano a quien pasa."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone knocks at doors, asks for a person who never lived there and writes something down.",
+            "es": "Alguien llama a las puertas, pregunta por quien nunca vivió allí y apunta algo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A night watcher at the shrine offers shelter and asks only that the flame not go out.",
+            "es": "Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The people of the Proud Mule are shutting up late and offer leftovers for help with the benches.",
+            "es": "En la Mula Orgullosa están cerrando tarde y ofrecen las sobras a quien ayude con los bancos."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Proud Mule",
+            "es": "la Mula Orgullosa"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The moon shows a figure on a ridge tile, sitting quite still with a bundle.",
+            "es": "La luna descubre una figura sentada en un caballete de tejado, muy quieta, con un hato."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In The Forge, journeymen celebrate a finished masterpiece and want it admired at once.",
+            "es": "En The Forge, unos oficiales celebran una obra maestra terminada y exigen que la admiren ya."
+          },
+          "district": 11
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone has daubed an insult to Romian Beliefs on a wall, and the paint is on a passer-by's hands.",
+            "es": "Han pintado en un muro un insulto contra Romian Beliefs, y quien pasa tiene las manos manchadas."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "Romian Beliefs",
+            "es": "Romian Beliefs"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "In West Underhill, the cobbler, the cook and the lodger above share one brazier and make room.",
+            "es": "En West Underhill, el zapatero, la cocinera y el huésped de arriba comparten brasero y hacen sitio."
+          },
+          "district": 8
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A young watchman on his first night asks the characters to walk the dark stretch with him.",
+            "es": "Un guardia en su primera noche pide a los personajes que recorran con él el tramo oscuro."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 12,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A family on the move with all their goods asks how they will be received in Underhill.",
+            "es": "Una familia que se muda con todo encima pregunta cómo la recibirán en Underhill."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Bandits have felled a barrier ahead and another behind.",
+            "es": "Unos bandoleros cortan el paso por delante y por detrás."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "The ground gives way at the edge of the road and takes a fellow traveller with it.",
+            "es": "El borde del camino se hunde y arrastra a un compañero de viaje."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wolves keep pace among the trunks and grow bolder toward evening.",
+            "es": "Los lobos caminan a la par entre los troncos y se envalentonan al atardecer."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Leeches and deep leaf litter slow everyone, and a porter sits down and refuses to go on.",
+            "es": "Las sanguijuelas y la hojarasca honda frenan a todos, y un porteador se sienta y no quiere seguir."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours are out gathering what the Night of Coloured Fire will need, and recruit passing hands.",
+            "es": "Los vecinos salen a recoger lo necesario para la Noche del Fuego de Colores y reclutan a quien pasa."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Night of Coloured Fire",
+            "es": "la Noche del Fuego de Colores"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Toll clerks on the approach open every sack, including one that its owner would rather keep shut.",
+            "es": "Los cobradores abren todos los sacos a la entrada, incluido uno que su dueño prefiere cerrado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A traveller who has just come from the Mill of the Hollow Beech tells what is new there, for a price in food.",
+            "es": "Un caminante que viene del Molino del Haya Hueca cuenta las novedades a cambio de algo de comer."
+          },
+          "tie": "around",
+          "about": {
+            "en": "the Mill of the Hollow Beech",
+            "es": "el Molino del Haya Hueca"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A friendly guide offers a short cut with rather too much enthusiasm.",
+            "es": "Un guía muy amable ofrece un atajo con demasiado entusiasmo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Delric Skelmar, dean, is walking back to Underhill and is glad of company.",
+            "es": "Delric Skelmar, deán, vuelve a pie hacia Underhill y agradece la compañía."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Delric Skelmar",
+            "es": "Delric Skelmar"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Ravens follow the group from post to post as if they expect something.",
+            "es": "Los cuervos siguen al grupo de poste en poste, como quien espera algo."
+          }
+        }
+      ]
+    }
+  }
 }

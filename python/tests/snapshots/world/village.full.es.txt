@@ -340,6 +340,30 @@ LA FE
     Otras creencias:
     - Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Ermita de los Cuervos.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d6):
+    - 1 (raro): Un forastero pregunta por tercera vez cómo llegar a la Herradura Silenciosa, cada vez dando un nombre distinto.
+    - 2 (problema): La guardia echa de mala manera a un mendigo y mira a ver quién protesta.
+    - 3 (peligro): Un borracho con un hacha de leñador ha decidido que uno de los personajes le debe dinero.
+    - 4 (tranquilo): Un vendedor ambulante pregona envueltos a la ceniza picantes de sardina al estilo de Hamon's Tor y da a probar a quien parece indeciso.
+    - 5 (raro): Alguien ofrece pescado a mitad de lo habitual y quiere cobrar antes de que caiga el sol.
+    - 6 (tranquilo): Reparten limosna a la puerta del templo y la cola toma a los personajes por rezagados.
+    Calles de noche (d6):
+    - 1 (raro): Brandel Prugren, viejo pastor, pasa con un farol tapado y pide que nadie diga haber coincidido.
+    - 2 (problema): La ronda acusa a los personajes de saltarse esta norma: «Llevar una ganzúa ya es delito, fuera para lo que fuera.» ¿Pagan, discuten o corren?
+    - 3 (raro): Una luz se mueve dentro del Cucharón Generoso, mucho después del cierre.
+    - 4 (peligro): Cede la trampilla de un sótano bajo sus pies, y abajo hay algo despierto.
+    - 5 (problema): Una familia se lleva todo antes de que venza el alquiler y pide ayuda y silencio.
+    - 6 (raro): Un farol recorre un campo al borde de las casas, y en todas juran que no falta nadie.
+    Caminos cercanos (d6):
+    - 1 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+    - 2 (tranquilo): Los vecinos salen a recoger lo necesario para la Carrera de Plata y reclutan a quien pasa.
+    - 3 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 4 (tranquilo): Unos salineros piden ayuda para cubrir los montones antes de que cambie el tiempo.
+    - 5 (raro): Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (otoño): «Una marea viva coincide con el temporal y el mar entra en las casas bajas.»
+    - 6 (tranquilo): Tavric Corrimar, comandante de la ronda, vuelve a pie hacia Hamon's Tor y agradece la compañía.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: -13

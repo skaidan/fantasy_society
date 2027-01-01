@@ -737,6 +737,77 @@ tags: [settlement, capital]
 - A small fellowship of widows keeps its own prayers and admits nobody else. They meet at the Sanctuary of the Hollow Beech.
 - Followers of a wandering healer keep a stick and a bowl as relics. They meet in the back room of a private house.
 
+## ENCOUNTERS
+
+### Streets by day (d20)
+
+- 1 (danger): A child slips off the landing stage where the current runs fastest.
+- 2 (odd): Isdor Fanmond, scholar without a chair, asks the characters quietly whether anyone has been watching the door.
+- 3 (odd): Small coins lie along the gutter in a trail that ends at a closed cellar.
+- 4 (odd): A man pays a stranger to stand on one spot until noon and say nothing of it.
+- 5 (odd): A seller offers a locked box at a low price and swears he has never opened it.
+- 6 (danger): A loose slate and then a whole gutter come down over the crowd. Who is quick enough?
+- 7 (harmless): Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.
+- 8 (danger): A drunk with a woodcutter's axe has decided that one of the characters owes him money.
+- 9 (trouble): A man tears down the notice “Errand: guide into the wild” and hurries off with it. Who wants it unread?
+- 10 (harmless): A street seller cries kentian toasted partridge pie and offers a taste to whoever looks undecided.
+- 11 (harmless): A barber shaves a customer in the open and tells him every neighbour's business. Do they stop to listen?
+- 12 (danger): A frightened horse bolts with a cart down a narrow street, with a child in the back.
+- 13 (harmless): Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.
+- 14 (odd): A very old woman says she remembers the characters from her girlhood, and describes their clothes.
+- 15 (harmless): A cart loaded with hemp is stuck in the way, and its owner pays for shoulders.
+- 16 (trouble): The watch is moving a beggar along, roughly, and looks round to see who objects.
+- 17 (harmless): A servant in fine livery asks where to buy one particular ribbon before his mistress loses patience.
+- 18 (odd): A sailor offers a caged creature for the price of a passage home.
+- 19 (harmless): A sexton needs two people to steady a ladder while a bell rope is changed.
+- 20 (trouble): A preacher nobody invited names one passer-by a sinner. The crowd waits to see the answer.
+
+### Streets by night (d20)
+
+- 1 (harmless): Someone has left a ladder against a lit window, and a voice inside asks for it to be moved, quietly.
+- 2 (danger): A tavern brawl bursts through the door, benches first.
+- 3 (harmless): The night watch calls the hour, gets it wrong and argues with a window about it.
+- 4 (trouble): The watch wants to know why strangers are out, and the answer had better agree.
+- 5 (odd): A child in day clothes sits on a step and says she is waiting for the other one.
+- 6 (harmless): Old friends saying goodbye for the fifth time ask the characters to settle where each one lives.
+- 7 (harmless): A late feast sends out leftovers by the basket to whoever waits at the kitchen door.
+- 8 (harmless): Charcoal men come in late with black faces and frighten a child, who needs convincing.
+- 9 (trouble): A meeting set for tonight about the notice “Pending matter: what the old tale of The Seven Mugs left behind” has gone wrong, and one side runs this way.
+- 10 (harmless): A landlord pushes out his last guest and asks the characters to see him home.
+- 11 (harmless): Two sisters cannot agree which of them locked the house, and neither has a key.
+- 12 (odd): Smoke rises from the chimney of a house that has been boarded up for a year.
+- 13 (odd): The moon shows a figure on a ridge tile, sitting quite still with a bundle.
+- 14 (odd): Someone knocks at doors, asks for a person who never lived there and writes something down.
+- 15 (harmless): A cat cries from inside a wall. Its owner will wake the whole street unless someone helps.
+- 16 (danger): A jealous man with a blade has mistaken one of the characters for a rival.
+- 17 (trouble): A messenger hands a character a note, says the reply is wanted by dawn and runs.
+- 18 (odd): Mondrin Velmoor, money changer, slips by with a covered lamp and asks not to have been seen.
+- 19 (danger): The watch charges down the street after a running figure and does not look closely at who it grabs.
+- 20 (odd): The same tune is whistled from one end of the street and answered from the other.
+
+### Roads around (d20)
+
+- 1 (harmless): A woman with a forked stick is looking for water and wants someone to mark the spot.
+- 2 (harmless): Salt rakers ask for help to get the heaps covered before the weather turns.
+- 3 (trouble): The ford is higher than it looks, and a merchant offers pay to get her bales over dry.
+- 4 (odd): The path goes round a tree that the map, and the characters' memory, put on the other side.
+- 5 (odd): A lone penitent drags a bell along the road and begs nobody to help.
+- 6 (harmless): Neighbours are out gathering what the Day of True Measures will need, and recruit passing hands.
+- 7 (danger): A sow with young charges out of the undergrowth.
+- 8 (odd): A single good boot stands in the middle of the way, laced and warm.
+- 9 (harmless): Pilgrims walking barefoot ask for water and offer to pray for a name.
+- 10 (danger): Wild dogs or something larger howl on both sides as the light goes.
+- 11 (danger): The tide cuts the coast path behind the group, faster than anyone warned.
+- 12 (harmless): A messenger with blistered feet begs someone else to carry his letter the last stretch.
+- 13 (harmless): A caravan carrying wine offers a seat and supper to anyone who will stand a watch.
+- 14 (danger): Whatever troubles the Hamlet of the White Hand has come down to the road at dusk.
+- 15 (harmless): Players on their way to a festival rehearse in the road and need someone to be the villain.
+- 16 (harmless): Shepherds share a fire and ask for a song or a story in return.
+- 17 (harmless): A couple with a handcart of beehives, cheeses and one grandmother ask for a push up the slope.
+- 18 (harmless): A cart has lost a wheel, and its owner will share the load's value with whoever helps.
+- 19 (odd): A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.
+- 20 (danger): A raft breaks up in the rapids with people still aboard.
+
 ## NARRATIVE (LORE)
 
 Capital: Millminster

@@ -3063,5 +3063,292 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Small coins lie along the gutter in a trail that ends at a closed cellar.",
+            "es": "Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours raise a new roof beam together and shout for one more pair of arms.",
+            "es": "Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Lavenne Tirdorn, warden, is in the street asking after a lost dog and will remember who helped.",
+            "es": "Lavenne Tirdorn, custodia, anda por la calle preguntando por un perro perdido y se acordará de quien ayude."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Lavenne Tirdorn",
+            "es": "Lavenne Tirdorn"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A wedding party blocks the lane and will not let anyone pass without a toast.",
+            "es": "Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A procession rehearses for the Night of Names and needs two more to carry the litter.",
+            "es": "Ensayan la procesión para la Noche de los Nombres y faltan dos que carguen las andas."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Night of Names",
+            "es": "la Noche de los Nombres"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman with an armful of firewood offers a coin to whoever carries half of it home.",
+            "es": "Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone of the White Chisel offers a coin to learn whom the characters spoke with this morning.",
+            "es": "Alguien del Cincel Blanco ofrece una moneda por saber con quién han hablado los personajes esta mañana."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the White Chisel",
+            "es": "el Cincel Blanco"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The money gathered for the Day of Open Ledgers has gone missing, and neighbours look hard at outsiders.",
+            "es": "Ha desaparecido lo recaudado para el Día de los Libros Abiertos y los vecinos miran mal a los de fuera."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of Open Ledgers",
+            "es": "el Día de los Libros Abiertos"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Foragers spread their baskets and ask someone to tell the good mushrooms from the bad.",
+            "es": "Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Boys upset a stall on purpose while their friend empties the takings. Catch which one?",
+            "es": "Unos chavales vuelcan un puesto a propósito mientras un compinche se lleva la recaudación. ¿A cuál atrapan?"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A woman waiting up for her son describes him to every passer-by.",
+            "es": "Una mujer que espera despierta a su hijo se lo describe a todo el que pasa."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Bell ringers practising softly ask whether the low bell can be heard from here.",
+            "es": "Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Kalvira Yarrin, tracker, hammers on doors looking for help and will not say for what until inside.",
+            "es": "Kalvira Yarrin, rastreadora, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Kalvira Yarrin",
+            "es": "Kalvira Yarrin"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A young man practises a serenade under the wrong window and wants an honest opinion first.",
+            "es": "Un joven ensaya una serenata bajo la ventana equivocada y pide antes una opinión sincera."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Burglars on a low roof whisper to the passers-by to keep walking, with a coin thrown down.",
+            "es": "Unos ladrones en un tejado bajo susurran a quien pasa que siga andando, y le tiran una moneda."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A dice game on a barrel turns sour, and each side wants the characters to swear what fell.",
+            "es": "Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Three hooded shapes close the ends of an alley and ask politely for everything.",
+            "es": "Tres encapuchados cierran las salidas de un callejón y piden amablemente todo lo que lleven."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A light moves inside the Dusty Wheel, long after it closed.",
+            "es": "Una luz se mueve dentro de la Rueda Polvorienta, mucho después del cierre."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Dusty Wheel",
+            "es": "la Rueda Polvorienta"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A watcher over a load of grain pays a stranger to sit up while he dozes.",
+            "es": "El que vela una carga de grano paga a un forastero para que vigile mientras da una cabezada."
+          },
+          "tie": "good",
+          "about": {
+            "en": "grain",
+            "es": "grano"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The night watch accuses the characters of breaking this rule: “No one may sleep in a doorway that is not their own.” Pay, argue or run?",
+            "es": "La ronda acusa a los personajes de saltarse esta norma: «Nadie puede dormir en un portal que no sea suyo.» ¿Pagan, discuten o corren?"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No one may sleep in a doorway that is not their own.",
+            "es": "Nadie puede dormir en un portal que no sea suyo."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Corbin Tirdorn, ledger keeper, is met far from any errand and offers a poor reason for being there.",
+            "es": "Se cruzan con Corbin Tirdorn, llevador de cuentas, sin recado que lo explique, y la excusa es floja."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Corbin Tirdorn",
+            "es": "Corbin Tirdorn"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Pilgrims walking barefoot ask for water and offer to pray for a name.",
+            "es": "Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A way stone has been turned so that both its arrows point back to Vigdiszar.",
+            "es": "Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Vigdiszar."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Woodcutters warn which side a great tree will fall and ask for hands on the rope.",
+            "es": "Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A sow with young charges out of the undergrowth.",
+            "es": "Una jabalina con crías carga desde la maleza."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying wool offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta lana ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "wool",
+            "es": "lana"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A party out to answer the notice “Not urgent: something found” has got into difficulty and shouts for help.",
+            "es": "Un grupo que salió a cumplir el anuncio «Sin prisa: un hallazgo» está en apuros y pide auxilio a voces."
+          },
+          "tie": "notice",
+          "about": {
+            "en": "Not urgent: something found",
+            "es": "Sin prisa: un hallazgo"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Children run a good way out to meet the characters and ask if they bring a fiddler.",
+            "es": "Unos niños salen a buen trecho del lugar y preguntan si traen un violinista."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Fresh tracks and a broken pack lie on the side path that leads to the Wallow of Small Mercies.",
+            "es": "En la vereda que lleva al Revolcadero de las Ánimas hay huellas recientes y un fardo destripado."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Wallow of Small Mercies",
+            "es": "el Revolcadero de las Ánimas"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A line of small cairns has appeared beside the way, one more at each bend.",
+            "es": "Junto al camino ha aparecido una hilera de montoncitos de piedra, uno más en cada curva."
+          }
+        }
+      ]
+    }
+  }
 }

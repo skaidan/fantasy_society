@@ -520,6 +520,47 @@ tags: [settlement, villa]
 - **Clero:** Decide quien sirve junto con un banco de tres ancianos. Sirve aquí: Senna Gerrane (guardiana de las piedras antiguas). Del cuello cuelgan cosillas de la tierra: una semilla, una concha, una piedra agujereada. No hay sueldo: las casas les dan de comer por turnos.
 - **La fe y la gente:** La fe forma parte del día como el pan: nadie la comenta y nadie se la salta. Los niños juegan a celebrar ritos con mucha seriedad.
 
+## ENCUENTROS
+
+### Calles de día (d10)
+
+- 1 (raro): Alguien saluda con cariño a un personaje por un nombre que no es el suyo y le entrega un paquete.
+- 2 (tranquilo): Los vecinos quitan nieve de las puertas y reclutan a todo el que está ocioso.
+- 3 (problema): Un montón de leña ha menguado durante la noche y su dueño sospecha de la casa de enfrente.
+- 4 (tranquilo): Alguien ha colgado en un poste un guante perdido con una nota que invita a su dueño a tomar sopa.
+- 5 (tranquilo): Un carro cargado de madera está atascado en mitad del paso y su dueño paga por hombros.
+- 6 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+- 7 (problema): Un predicador al que nadie llamó señala a un transeúnte como pecador. El corro espera la respuesta.
+- 8 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+- 9 (tranquilo): Cuelgan adornos para la Bendición de las Barcas y ponen a trabajar a quien sea alto.
+- 10 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+
+### Calles de noche (d10)
+
+- 1 (tranquilo): Un puesto nocturno aún despacha paté adobado de cordero y fía a las caras honradas.
+- 2 (raro): Una luz se mueve dentro del Sello Cuidadoso, mucho después del cierre.
+- 3 (tranquilo): Quien vela el santuario ofrece cobijo y solo pide que no se apague la llama.
+- 4 (raro): De noche pegan carteles y antes de que seque el engrudo alguien los está arrancando.
+- 5 (tranquilo): Dos faroleros riñen sobre a quién toca la calle y la dejan a oscuras por los dos lados.
+- 6 (raro): Un desconocido bien vestido pregunta el día, luego el año, y la respuesta lo altera.
+- 7 (peligro): Una pelea de taberna revienta la puerta, con los bancos por delante.
+- 8 (raro): Alguien silba una tonada en un extremo de la calle y le contestan desde el otro.
+- 9 (raro): En la víspera de la Noche de los Nombres ponen candiles en los alféizares, y uno se apaga una y otra vez.
+- 10 (problema): La cita de esta noche por el anuncio «¿Quién se anima? Maestro con paciencia» se ha torcido y una de las partes huye hacia aquí.
+
+### Caminos cercanos (d10)
+
+- 1 (problema): Unos raqueros discuten por un cofre que dejó la marea y quieren un cuarto voto.
+- 2 (tranquilo): Una caravana que transporta grano ofrece asiento y cena a quien haga una guardia.
+- 3 (peligro): Los lobos caminan a la par entre los troncos y se envalentonan al atardecer.
+- 4 (raro): Un mojón tiene flores frescas y un plato de comida, sin tumba a la vista.
+- 5 (raro): Se cruzan con Basko Zildar, capitán de la guardia, sin recado que lo explique, y la excusa es floja.
+- 6 (raro): Una mula ensillada espera sola, con las alforjas aún cerradas.
+- 7 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+- 8 (raro): Un pastor avisa de que el camino a la Ermita de las Dos Llaves está distinto últimamente y no sabe explicar cómo.
+- 9 (tranquilo): Una mujer que recoge hierbas les dice qué es lo que no debían haber tocado.
+- 10 (problema): Un carretero repite el aviso de la temporada (primavera): «Una helada tardía quema la flor en una noche, y con ella la fruta del año.» ¿Esperar o seguir?
+
 ## RELATO (LORE)
 
 Villa: Zassen

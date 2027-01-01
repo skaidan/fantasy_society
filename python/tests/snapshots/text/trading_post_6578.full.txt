@@ -372,6 +372,36 @@ FAITH
     - Exiles keep the feasts of a homeland most of them have never seen. They meet in the back room of a private house.
     - Watchers of the sky keep a count of stars and read luck in it. They meet in a barn lent for the evening.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d8):
+    - 1 (harmless): An innkeeper rolls a barrel uphill and offers a free jug for help.
+    - 2 (harmless): A market crier has lost his voice and pays someone with good lungs to shout the prices.
+    - 3 (trouble): The money gathered for the Blessing of the Roads has gone missing, and neighbours look hard at outsiders.
+    - 4 (trouble): A preacher of a minor faith mocks the Lamp of Morssa at a corner, and stones are being picked up.
+    - 5 (odd): Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.
+    - 6 (harmless): A factor counts bales aloud, loses his place and offers pay for a second pair of eyes.
+    - 7 (harmless): Someone kindly warns the characters, as newcomers, of one rule: “Throwing slops from a window without calling out first is forbidden.”
+    - 8 (trouble): A buyer swears the golden leek scramble from a stall has made him ill, and the seller looks to the characters.
+    Streets by night (d8):
+    - 1 (trouble): Handcarts of spices are being moved in the dark, and the men pushing them do not want to be counted.
+    - 2 (odd): A goat wearing somebody's hat walks the empty street with great purpose.
+    - 3 (odd): Someone is sweeping the street with great care and will not stop at any greeting.
+    - 4 (odd): A voice from a drain asks politely what street this is.
+    - 5 (trouble): Neighbours keep their own rounds with sticks and stop the characters for a good look.
+    - 6 (trouble): A guest is slipping out of a stable with a horse that may not be his.
+    - 7 (odd): Someone is plainly breaking the rule “Nothing is bought or sold on the holy day.” under cover of dark and asks the characters to keep watch.
+    - 8 (harmless): A woman waiting up for her son describes him to every passer-by.
+    Roads around (d8):
+    - 1 (harmless): Children run a good way out to meet the characters and ask if they bring a fiddler.
+    - 2 (odd): A lone penitent drags a bell along the road and begs nobody to help.
+    - 3 (danger): A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.
+    - 4 (harmless): An old soldier walking home asks to travel along as far as the next roof.
+    - 5 (odd): A stranger on the road already knows of the notice “A raider of yards” and offers more to leave it alone.
+    - 6 (harmless): A family on the move with all their goods asks how they will be received in Tarnwick.
+    - 7 (danger): Fresh tracks and a broken pack lie on the side path that leads to the Claypit of the North Wind.
+    - 8 (harmless): Players on their way to a festival rehearse in the road and need someone to be the villain.
+
 MODIFIERS
 ------------------------------------------------------------------------------------------
   visitor_flow: +2

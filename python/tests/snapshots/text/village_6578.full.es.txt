@@ -380,6 +380,30 @@ LA FE
     Clero: Los ritos recaen en una sola persona que además tiene oficio o huerto que atender. Sirve aquí: Karsa Ilmarek (diaconisa). Se les conoce por una capa corta y una lamparilla colgada al pecho. Cobran en especie: huevos, leña y una parte del horno.
     La fe y la gente: Mayores y jóvenes no se ponen de acuerdo en lo que pide la fe, y las comidas lo han notado. Las fiestas se celebran dos veces, con una semana de diferencia, entre gente que comparte tabique.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d6):
+    - 1 (raro): Una devota deja por tercera vez la misma ofrenda, que cada noche vuelve a su puerta.
+    - 2 (tranquilo): Un vendedor ambulante pregona revuelto dorado de acelgas y da a probar a quien parece indeciso.
+    - 3 (tranquilo): Unas mujeres que desgranan judías en un umbral preguntan a cada forastero quién fue su madre.
+    - 4 (raro): Un anciano asegura que la Noche de los Nombres saldrá mal este año y explica qué señal se lo ha dicho.
+    - 5 (tranquilo): Una anciana cuenta a un corro de niños lo que pasó hace mucho: «Un soberano pasó por aquí, durmió una noche y dejó una deuda que aún se recuerda.» Otra dice que no fue así.
+    - 6 (tranquilo): Los carros de la cosecha atascan el paso y un carretero ofrece llevar a quien le ayude a descargar.
+    Calles de noche (d6):
+    - 1 (raro): Alguien se salta sin disimulo la norma «No se puede detener a nadie mientras se celebra el Día del Consejo Abierto, salvo que haya habido sangre.» amparado en la oscuridad y pide que vigilen.
+    - 2 (problema): Un perista extiende su género sobre una manta y lo recoge a cada paso que oye.
+    - 3 (problema): Un vigía del Arado Firme toma a los personajes por espías y silba pidiendo compañía.
+    - 4 (tranquilo): Todos los perros del lugar ladran a la vez hasta que alguien sale a ver el motivo.
+    - 5 (raro): Fieles de la Cortesía del Surco caminan descalzos en silencio y hacen señas a los personajes para que se unan.
+    - 6 (peligro): Tres encapuchados cierran las salidas de un callejón y piden amablemente todo lo que lleven.
+    Caminos cercanos (d6):
+    - 1 (problema): Un labrador con la horca en la mano acusa a quien pasa de pisarle los brotes.
+    - 2 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 3 (problema): Un grupo que salió a cumplir el anuncio «Cosa de poca monta: unos versos» está en apuros y pide auxilio a voces.
+    - 4 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+    - 5 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+    - 6 (raro): Unos peregrinos que vuelven de la Fuente del Peregrino ya no se ponen de acuerdo sobre lo que vieron.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: +0

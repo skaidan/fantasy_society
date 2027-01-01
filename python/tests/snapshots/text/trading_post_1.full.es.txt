@@ -379,6 +379,36 @@ LA FE
     - Algunos siguen al Durmiente del Pozo y no sacan agua a mediodía. Se reúnen en el Santuario del Mediodía.
     - Carreteros de lejos honran a un espíritu del camino con una cinta en el eje. Se reúnen en la trastienda de una casa particular.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (problema): Un comprador jura que lo que le han vendido como cazuela dorada de lentejas al estilo de Amberstand le ha sentado mal, y la vendedora mira a los personajes.
+    - 2 (tranquilo): Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena.
+    - 3 (raro): Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación.
+    - 4 (tranquilo): Un malabarista deja caer un cuchillo a los pies de los personajes y pide, con una reverencia, un ayudante.
+    - 5 (problema): Un cliente furioso, plantado ante el Dedal Paciente, dice a todos que no entren.
+    - 6 (problema): Un hombre arranca el anuncio «Una cara nueva: léase» y se marcha a toda prisa. ¿Quién no quiere que se lea?
+    - 7 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+    - 8 (tranquilo): Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido trabajar por un jornal durante el Día del Agua Dulce.»
+    Calles de noche (d8):
+    - 1 (raro): Grevan Kildun, custodio, pasa con un farol tapado y pide que nadie diga haber coincidido.
+    - 2 (tranquilo): Unos viajeros rezagados aporrean una posada llena y comparten su cena a cambio de un rincón.
+    - 3 (peligro): Una cuerda tensada a la altura de la espinilla aguarda en el tramo más oscuro, y no está sola.
+    - 4 (peligro): Un escorpión del color de la arena entra en un portal concurrido subido a un zapato.
+    - 5 (tranquilo): Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina.
+    - 6 (tranquilo): Una niñera entretiene a un crío desvelado con la vieja historia: «Una disputa sobre el rito partió a los fieles, y durante años sonaron dos campanas a horas distintas.»
+    - 7 (problema): Una cuadrilla rival se dispone a estropear lo que se ha montado para la Fiesta del Sembrador Dorado.
+    - 8 (problema): La cita de esta noche por el anuncio «Cosa de poca monta: un día de rogativas» se ha torcido y una de las partes huye hacia aquí.
+    Caminos cercanos (d8):
+    - 1 (raro): Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Un muro de arena tapa el sol un día entero y ciega pozos, pulmones y despensas.»
+    - 2 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+    - 3 (peligro): Unos bandoleros cortan el paso por delante y por detrás.
+    - 4 (tranquilo): Una mujer con una vara ahorquillada busca agua y quiere que alguien señale el sitio.
+    - 5 (tranquilo): Los vecinos salen a recoger lo necesario para el Día del Agua Dulce y reclutan a quien pasa.
+    - 6 (tranquilo): Unos niños salen a buen trecho del lugar y preguntan si traen un violinista.
+    - 7 (problema): El ganado de un arriero llena el camino, y el hombre no tiene prisa ni ganas de que lo adelanten.
+    - 8 (peligro): Aúllan perros salvajes, o algo mayor, a ambos lados según cae la luz.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: -1

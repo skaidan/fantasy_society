@@ -500,6 +500,47 @@ tags: [settlement, villa]
 
 - Los carboneros honran a una sombra con cuernos que prefieren no describir. Se reúnen en la Ermita de los Carboneros.
 
+## ENCUENTROS
+
+### Calles de día (d10)
+
+- 1 (raro): Un reguero de calderilla por la cuneta acaba ante la puerta cerrada de un sótano.
+- 2 (tranquilo): Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos.
+- 3 (tranquilo): Lavenne Tirdorn, custodia, anda por la calle preguntando por un perro perdido y se acordará de quien ayude.
+- 4 (tranquilo): Un cortejo de boda corta el paso y no deja cruzar a nadie sin brindar.
+- 5 (tranquilo): Ensayan la procesión para la Noche de los Nombres y faltan dos que carguen las andas.
+- 6 (tranquilo): Una mujer cargada de leña ofrece una moneda a quien le lleve la mitad a casa.
+- 7 (raro): Alguien del Cincel Blanco ofrece una moneda por saber con quién han hablado los personajes esta mañana.
+- 8 (problema): Ha desaparecido lo recaudado para el Día de los Libros Abiertos y los vecinos miran mal a los de fuera.
+- 9 (tranquilo): Unos recolectores extienden sus cestas y piden que alguien separe las setas buenas de las malas.
+- 10 (problema): Unos chavales vuelcan un puesto a propósito mientras un compinche se lleva la recaudación. ¿A cuál atrapan?
+
+### Calles de noche (d10)
+
+- 1 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+- 2 (tranquilo): Unos campaneros que ensayan en sordina preguntan si desde aquí se oye la campana grave.
+- 3 (problema): Kalvira Yarrin, rastreadora, aporrea puertas buscando ayuda y no dice para qué hasta estar bajo techo.
+- 4 (tranquilo): Un joven ensaya una serenata bajo la ventana equivocada y pide antes una opinión sincera.
+- 5 (problema): Unos ladrones en un tejado bajo susurran a quien pasa que siga andando, y le tiran una moneda.
+- 6 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+- 7 (peligro): Tres encapuchados cierran las salidas de un callejón y piden amablemente todo lo que lleven.
+- 8 (raro): Una luz se mueve dentro de la Rueda Polvorienta, mucho después del cierre.
+- 9 (tranquilo): El que vela una carga de armas paga a un forastero para que vigile mientras da una cabezada.
+- 10 (problema): La ronda acusa a los personajes de saltarse esta norma: «Ningún forastero puede vender al menudeo sin licencia del Cincel Blanco.» ¿Pagan, discuten o corren?
+
+### Caminos cercanos (d10)
+
+- 1 (raro): Se cruzan con Corbin Tirdorn, llevador de cuentas, sin recado que lo explique, y la excusa es floja.
+- 2 (tranquilo): Unos peregrinos descalzos piden agua y ofrecen rezar por quien les digan.
+- 3 (raro): Han girado una piedra miliar y sus dos flechas señalan de vuelta hacia Vigdiszar.
+- 4 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+- 5 (peligro): Una jabalina con crías carga desde la maleza.
+- 6 (tranquilo): Una caravana que transporta grano ofrece asiento y cena a quien haga una guardia.
+- 7 (problema): Un grupo que salió a cumplir el anuncio «Con reserva: una tarea poco corriente» está en apuros y pide auxilio a voces.
+- 8 (tranquilo): Unos niños salen a buen trecho del lugar y preguntan si traen un violinista.
+- 9 (peligro): En la vereda que lleva al Revolcadero de las Ánimas hay huellas recientes y un fardo destripado.
+- 10 (raro): Junto al camino ha aparecido una hilera de montoncitos de piedra, uno más en cada curva.
+
 ## RELATO (LORE)
 
 Villa: Vigdiszar

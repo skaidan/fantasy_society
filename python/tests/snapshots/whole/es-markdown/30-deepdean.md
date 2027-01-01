@@ -443,6 +443,35 @@ tags: [settlement, village]
 
 - Los seguidores de una curandera errante guardan como reliquias un palo y un cuenco. Se reúnen en la trastienda de una casa particular.
 
+## ENCUENTROS
+
+### Calles de día (d6)
+
+- 1 (tranquilo): Unas lavanderas llaman al grupo para decidir cuál de dos versiones sobre anoche es la buena.
+- 2 (raro): Un anciano asegura que el Día de las Manos Vacías saldrá mal este año y explica qué señal se lo ha dicho.
+- 3 (problema): La guardia ha parado a un forastero por esta norma: «No se puede reclamar ninguna deuda durante la Noche de los Nombres.» El hombre suplica a los personajes que hablen por él.
+- 4 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+- 5 (tranquilo): Una aguadora ofrece un cazo y previene contra cierto pozo.
+- 6 (raro): Un cavador desentierra un objeto que relaciona con la vieja historia: «En una trastienda, un puñado de gente con un agravio común dio origen a la Torre Plateada.» Quiere que se lo tasen.
+
+### Calles de noche (d6)
+
+- 1 (raro): Un bebedor sentado en un umbral jura que su familia sabe la verdad sobre aquello de «Se consiguió el derecho a vender sal tras un largo viaje para pedirlo.»
+- 2 (problema): Una partida de dados sobre un barril se tuerce y cada bando quiere que los personajes juren lo que salió.
+- 3 (tranquilo): Las barcas salen con faroles y a una tripulación le falta un remero.
+- 4 (tranquilo): El que vela una carga de pescado paga a un forastero para que vigile mientras da una cabezada.
+- 5 (peligro): Un toro suelto se ha colado y resopla al final de la calle.
+- 6 (raro): Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave.
+
+### Caminos cercanos (d6)
+
+- 1 (tranquilo): Un carro ha perdido una rueda y su dueño ofrece parte de la carga a quien le ayude.
+- 2 (tranquilo): Unos leñadores avisan hacia dónde caerá un árbol enorme y piden manos para la soga.
+- 3 (peligro): La marea corta por detrás el paso de la costa, más deprisa de lo que nadie avisó.
+- 4 (tranquilo): Un caminante que viene del Revolcadero de Dorvan cuenta las novedades a cambio de algo de comer.
+- 5 (raro): Un ermitaño al borde del camino insiste en que este año se adelanta lo de la temporada (verano): «Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.»
+- 6 (tranquilo): Un calderero acampa junto a un manantial y arregla lo que sea por comida y compañía.
+
 ## MODIFICADORES
 
 - **densidad de población:** -20

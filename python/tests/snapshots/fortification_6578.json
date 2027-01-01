@@ -2659,5 +2659,230 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone is giving away kittens from a basket and will not take no for an answer.",
+            "es": "Alguien regala gatitos de una cesta y no acepta un no."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A sudden shower drives a dozen strangers under one awning, and one of them talks too much.",
+            "es": "Un chaparrón mete a una docena de desconocidos bajo el mismo toldo, y uno de ellos habla demasiado."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Two buyers each hold a receipt for the same load. One receipt is forged.",
+            "es": "Dos compradores tienen un recibo cada uno por la misma carga. Uno de los dos es falso."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A bailiff's men carry a family's bed into the street while the neighbours gather.",
+            "es": "Los hombres de un alguacil sacan a la calle la cama de una familia mientras se juntan los vecinos."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone of the White Shuttle offers a coin to learn whom the characters spoke with this morning.",
+            "es": "Alguien de la Lanzadera Blanca ofrece una moneda por saber con quién han hablado los personajes esta mañana."
+          },
+          "tie": "faction",
+          "about": {
+            "en": "the White Shuttle",
+            "es": "la Lanzadera Blanca"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Recruits drill badly in the yard while a sergeant looks for volunteers to show them how.",
+            "es": "Unos reclutas hacen mal la instrucción en el patio y un sargento busca voluntarios que les enseñen."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Someone offers grain at half the usual price and wants to be paid before sunset.",
+            "es": "Alguien ofrece grano a mitad de lo habitual y quiere cobrar antes de que caiga el sol."
+          },
+          "tie": "good",
+          "about": {
+            "en": "grain",
+            "es": "grano"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Someone kindly warns the characters, as newcomers, of one rule: “No stranger may sell retail without the leave of the White Shuttle.”",
+            "es": "Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Ningún forastero puede vender al menudeo sin licencia de la Lanzadera Blanca.»"
+          },
+          "tie": "law",
+          "about": {
+            "en": "No stranger may sell retail without the leave of the White Shuttle.",
+            "es": "Ningún forastero puede vender al menudeo sin licencia de la Lanzadera Blanca."
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A family is carrying everything it owns away before rent day and asks for a hand and silence.",
+            "es": "Una familia se lleva todo antes de que venza el alquiler y pide ayuda y silencio."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A midwife in a hurry asks the characters to carry her bag and keep pace.",
+            "es": "Una partera con prisa pide a los personajes que le lleven el bolso y no se queden atrás."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "The moon shows a figure on a ridge tile, sitting quite still with a bundle.",
+            "es": "La luna descubre una figura sentada en un caballete de tejado, muy quieta, con un hato."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Through a tavern shutter comes a toast to somebody who was buried last month.",
+            "es": "Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A lantern bearer offers to light the way and knows which streets to skip.",
+            "es": "Un farolero se ofrece a alumbrar el camino y sabe qué calles evitar."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Followers of the Watch of Berssa walk barefoot in silence and beckon the characters to join.",
+            "es": "Fieles de la Guardia de Berssa caminan descalzos en silencio y hacen señas a los personajes para que se unan."
+          },
+          "tie": "faith",
+          "about": {
+            "en": "the Watch of Berssa",
+            "es": "la Guardia de Berssa"
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A quarrel through a wall stops very suddenly with a thud.",
+            "es": "Una discusión al otro lado de la pared se corta de golpe con un ruido sordo."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The people of the Red Crucible are shutting up late and offer leftovers for help with the benches.",
+            "es": "En el Crisol Rojo están cerrando tarde y ofrecen las sobras a quien ayude con los bancos."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Red Crucible",
+            "es": "el Crisol Rojo"
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 8,
+      "entries": [
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Shepherds share a fire and ask for a song or a story in return.",
+            "es": "Unos pastores comparten el fuego y piden a cambio una canción o un cuento."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Wild dogs or something larger howl on both sides as the light goes.",
+            "es": "Aúllan perros salvajes, o algo mayor, a ambos lados según cae la luz."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A caravan carrying arms offers a seat and supper to anyone who will stand a watch.",
+            "es": "Una caravana que transporta armas ofrece asiento y cena a quien haga una guardia."
+          },
+          "tie": "good",
+          "about": {
+            "en": "arms",
+            "es": "armas"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Fresh tracks and a broken pack lie on the side path that leads to the Den of the Lonely Elm.",
+            "es": "En la vereda que lleva a la Guarida del Olmo Solo hay huellas recientes y un fardo destripado."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "the Den of the Lonely Elm",
+            "es": "la Guarida del Olmo Solo"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A patrol of the garrison asks to see what the characters carry and then asks for a light.",
+            "es": "Una patrulla de la guarnición pide ver lo que llevan los personajes y luego pide lumbre."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Armed strangers ask for a toll on a stretch that has never had one.",
+            "es": "Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A traveller asks how long the characters have been walking, and insists it has been a day longer.",
+            "es": "Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Elbren Brismar, painter, is walking back to Hayburg and is glad of company.",
+            "es": "Elbren Brismar, pintor, vuelve a pie hacia Hayburg y agradece la compañía."
+          },
+          "tie": "person",
+          "about": {
+            "en": "Elbren Brismar",
+            "es": "Elbren Brismar"
+          }
+        }
+      ]
+    }
+  }
 }

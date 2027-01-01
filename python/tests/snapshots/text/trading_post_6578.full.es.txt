@@ -372,6 +372,36 @@ LA FE
     - Unos exiliados guardan las fiestas de una patria que casi ninguno ha visto. Se reúnen en la trastienda de una casa particular.
     - Unos observadores del cielo llevan la cuenta de las estrellas y leen en ella la suerte. Se reúnen en un granero prestado por una tarde.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (tranquilo): Un tabernero empuja un barril cuesta arriba y ofrece una jarra gratis a quien le ayude.
+    - 2 (tranquilo): Un pregonero del mercado se ha quedado sin voz y paga a quien tenga buenos pulmones para cantar los precios.
+    - 3 (problema): Ha desaparecido lo recaudado para la Bendición de los Caminos y los vecinos miran mal a los de fuera.
+    - 4 (problema): Un predicador de una fe menor se burla de la Lámpara de Morssa en una esquina y ya hay quien recoge piedras.
+    - 5 (raro): Una de cada tres puertas de la calle tiene una marca de tiza reciente. Un vecino pregunta qué significa.
+    - 6 (tranquilo): Un factor cuenta fardos en voz alta, pierde la cuenta y ofrece paga a unos segundos ojos.
+    - 7 (tranquilo): Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Está prohibido arrojar aguas sucias por la ventana sin avisar a voces.»
+    - 8 (problema): Un comprador jura que lo que le han vendido como revuelto dorado de puerros le ha sentado mal, y la vendedora mira a los personajes.
+    Calles de noche (d8):
+    - 1 (problema): Mueven a oscuras carretillas de especias, y quienes las empujan no quieren que nadie las cuente.
+    - 2 (raro): Una cabra con el sombrero de alguien recorre la calle vacía con mucha decisión.
+    - 3 (raro): Alguien barre la calle con todo cuidado y no se detiene ante ningún saludo.
+    - 4 (raro): Una voz desde un sumidero pregunta con educación qué calle es esta.
+    - 5 (problema): Los vecinos hacen sus propias rondas con garrotes y paran a los personajes para verles bien la cara.
+    - 6 (problema): Un huésped saca a hurtadillas de la cuadra un caballo que quizá no sea suyo.
+    - 7 (raro): Alguien se salta sin disimulo la norma «En el día sagrado no se compra ni se vende.» amparado en la oscuridad y pide que vigilen.
+    - 8 (tranquilo): Una mujer que espera despierta a su hijo se lo describe a todo el que pasa.
+    Caminos cercanos (d8):
+    - 1 (tranquilo): Unos niños salen a buen trecho del lugar y preguntan si traen un violinista.
+    - 2 (raro): Un penitente arrastra una campana por el camino y ruega que nadie le ayude.
+    - 3 (peligro): Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida.
+    - 4 (tranquilo): Un soldado viejo que vuelve a casa pide acompañarlos hasta el próximo techo.
+    - 5 (raro): Un desconocido del camino ya sabe del anuncio «Un saqueador de corrales» y ofrece más por dejarlo estar.
+    - 6 (tranquilo): Una familia que se muda con todo encima pregunta cómo la recibirán en Tarnwick.
+    - 7 (peligro): En la vereda que lleva al Barrero del Cierzo hay huellas recientes y un fardo destripado.
+    - 8 (tranquilo): Unos cómicos camino de una fiesta ensayan en mitad de la vía y necesitan un villano.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +2

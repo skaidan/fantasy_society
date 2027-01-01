@@ -723,6 +723,77 @@ tags: [settlement, capital]
 - A fashionable circle of the well-off consults a sleeper who talks. They meet at Isarn's Sanctuary.
 - Those of the Closed Book keep one holy text that none of them has opened. They meet in the back room of a private house.
 
+## ENCOUNTERS
+
+### Streets by day (d20)
+
+- 1 (danger): A dog with a frothing mouth comes trotting round the corner.
+- 2 (odd): Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.
+- 3 (odd): A very old woman says she remembers the characters from her girlhood, and describes their clothes.
+- 4 (danger): Smoke pours from an upper window and someone inside is still calling.
+- 5 (harmless): A barber shaves a customer in the open and tells him every neighbour's business. Do they stop to listen?
+- 6 (odd): A drinker at a morning table bets that nobody can guess what is in his bag. The bag moves.
+- 7 (harmless): Neighbours raise a new roof beam together and shout for one more pair of arms.
+- 8 (harmless): Gulls rob a stall and the seller hires anyone who can keep them off until noon.
+- 9 (harmless): An old woman tells a ring of children what happened long ago: “A better road was laid to the nearest market, and the young began to leave by it.” Another says it was not so.
+- 10 (trouble): A woodpile has shrunk in the night and its owner suspects the house opposite.
+- 11 (odd): Small coins lie along the gutter in a trail that ends at a closed cellar.
+- 12 (harmless): A water carrier offers a ladle and warns against one particular well.
+- 13 (harmless): Two porters argue over who dropped a crate that now leaks something sweet. Both want a witness.
+- 14 (harmless): Two stallholders sell the same pot and undercut each other coin by coin. A patient buyer gets it almost free.
+- 15 (odd): A funeral passes with only the bearers, and they are arguing about the weight.
+- 16 (odd): Every third doorpost along the street has a fresh chalk mark. A householder asks what it means.
+- 17 (trouble): A scale at a stall is a thumb short, and only the characters seem to have noticed.
+- 18 (harmless): A watchman with a sore foot asks the characters to take a message to his wife.
+- 19 (trouble): Isendra Tannor, toolsmith, is in a loud quarrel and calls on the characters as witnesses.
+- 20 (odd): A man pays a stranger to stand on one spot until noon and say nothing of it.
+
+### Streets by night (d20)
+
+- 1 (danger): A sleepwalker steps calmly toward an open well.
+- 2 (trouble): The night watch accuses the characters of breaking this rule: “A smith may not copy a key from a print in wax or clay.” Pay, argue or run?
+- 3 (harmless): The night watch calls the hour, gets it wrong and argues with a window about it.
+- 4 (harmless): An old couple on a bench say it will rain before morning and bet a sausage on it.
+- 5 (odd): Someone is sweeping the street with great care and will not stop at any greeting.
+- 6 (harmless): Lamplighters quarrel over whose street this is, leaving both sides dark.
+- 7 (harmless): A woman waiting up for her son describes him to every passer-by.
+- 8 (trouble): A creditor with two large friends mistakes the door and begins to break it.
+- 9 (harmless): A late feast sends out leftovers by the basket to whoever waits at the kitchen door.
+- 10 (danger): A loose bull has found its way in and stands breathing at the end of the street.
+- 11 (harmless): Charcoal men come in late with black faces and frighten a child, who needs convincing.
+- 12 (harmless): Women baking for the Day of Mending through the night want somebody to taste and be blunt.
+- 13 (trouble): A dice game on a barrel turns sour, and each side wants the characters to swear what fell.
+- 14 (odd): The moon shows a figure on a ridge tile, sitting quite still with a bundle.
+- 15 (harmless): Someone locked out in a nightshirt asks for a leg up to a window.
+- 16 (harmless): A night stall still ladles romian pigeon pudding and gives credit to honest faces.
+- 17 (odd): A light out on the water blinks three times, and someone ashore answers.
+- 18 (harmless): A midwife in a hurry asks the characters to carry her bag and keep pace.
+- 19 (danger): Something large has knocked over the refuse and is still there in the dark.
+- 20 (odd): A rope hangs from the wall, still swaying.
+
+### Roads around (d20)
+
+- 1 (danger): A raft breaks up in the rapids with people still aboard.
+- 2 (trouble): Snow has buried the marker poles, and two travellers disagree about the way.
+- 3 (harmless): A woman with a forked stick is looking for water and wants someone to mark the spot.
+- 4 (odd): A boat lies on the shingle with oars shipped, a meal half eaten and no footprints.
+- 5 (harmless): Lasara Cressand, disgraced priest, is walking back to Ad Ostia and is glad of company.
+- 6 (harmless): Players on their way to a festival rehearse in the road and need someone to be the villain.
+- 7 (trouble): A carter repeats the warning for the season (autumn): “The wind brings down old trees across the paths and now and then onto a roof.” Wait, or push on?
+- 8 (odd): A way stone has been turned so that both its arrows point back to Ad Ostia.
+- 9 (trouble): A man lies groaning by the way. He may be hurt, or he may be the bait.
+- 10 (trouble): A charcoal burner's clearing is deserted, with the stack still smoking and in need of care.
+- 11 (danger): Wolves keep pace among the trunks and grow bolder toward evening.
+- 12 (harmless): A pedlar sits mending a strap and sells news of the next bend for a bite of bread.
+- 13 (trouble): Wreckers argue over a chest the tide left, and want a fourth to make the vote.
+- 14 (harmless): A fisher walking inland with a creel trades a meal of smoked fish for directions.
+- 15 (trouble): A drover's beasts fill the road, and their owner is in no hurry and no mood to be passed.
+- 16 (harmless): A family on the move with all their goods asks how they will be received in Ad Ostia.
+- 17 (odd): Ravens follow the group from post to post as if they expect something.
+- 18 (harmless): Woodcutters warn which side a great tree will fall and ask for hands on the rope.
+- 19 (harmless): Two young people walking the other way ask the characters not to say they saw them.
+- 20 (trouble): A wagon of incense lies overturned, and people from the fields are helping themselves.
+
 ## NARRATIVE (LORE)
 
 Capital: Ad Ostia

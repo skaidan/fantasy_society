@@ -2950,5 +2950,267 @@
         "society"
       ]
     }
-  ]
+  ],
+  "encounters": {
+    "day": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A frightened horse bolts with a cart down a narrow street, with a child in the back.",
+            "es": "Un caballo espantado se desboca por una calle estrecha con un carro en el que va un niño."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The watch is moving a beggar along, roughly, and looks round to see who objects.",
+            "es": "La guardia echa de mala manera a un mendigo y mira a ver quién protesta."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A dog with a frothing mouth comes trotting round the corner.",
+            "es": "Un perro con espuma en la boca dobla la esquina al trote."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Doors stand open, and an old man sleeps beside a full purse that nobody touches.",
+            "es": "Las puertas están abiertas y un anciano duerme junto a una bolsa llena que nadie toca."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "Neighbours raise a new roof beam together and shout for one more pair of arms.",
+            "es": "Los vecinos levantan entre todos la viga de un tejado y piden a gritos otro par de brazos."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "The money gathered for the Day of the Apprentices has gone missing, and neighbours look hard at outsiders.",
+            "es": "Ha desaparecido lo recaudado para el Día de los Aprendices y los vecinos miran mal a los de fuera."
+          },
+          "tie": "festival",
+          "about": {
+            "en": "the Day of the Apprentices",
+            "es": "el Día de los Aprendices"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A servant in fine livery asks where to buy one particular ribbon before his mistress loses patience.",
+            "es": "Un criado de buena librea pregunta dónde comprar cierta cinta antes de que su señora pierda la paciencia."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A seller offers a locked box at a low price and swears he has never opened it.",
+            "es": "Un vendedor ofrece barata una caja cerrada y jura que nunca la ha abierto."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Birds settle in a ring on one roof and will not be shooed. The owner wants them explained.",
+            "es": "Los pájaros se posan en círculo en un tejado y no hay quien los espante. El dueño quiere una explicación."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "An old man insists that the Turning of the Sky will go badly this year, and says which sign told him.",
+            "es": "Un anciano asegura que la Vuelta del Cielo saldrá mal este año y explica qué señal se lo ha dicho."
+          },
+          "tie": "holyday",
+          "about": {
+            "en": "the Turning of the Sky",
+            "es": "la Vuelta del Cielo"
+          }
+        }
+      ]
+    },
+    "night": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A messenger hands a character a note, says the reply is wanted by dawn and runs.",
+            "es": "Un recadero entrega una nota a un personaje, dice que quieren respuesta antes del alba y echa a correr."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A child in day clothes sits on a step and says she is waiting for the other one.",
+            "es": "Una niña vestida de calle espera en un escalón y dice que aguarda a la otra."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lamp burns in the closed house of worship, and the keeper says nobody has the key but him.",
+            "es": "Arde una luz en el templo cerrado y el guardián asegura que solo él tiene la llave."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Someone is forcing a shutter at the back of the Steady Thimble and offers a share for silence.",
+            "es": "Alguien fuerza un postigo por detrás del Dedal Firme y ofrece parte por el silencio."
+          },
+          "tie": "place",
+          "about": {
+            "en": "the Steady Thimble",
+            "es": "el Dedal Firme"
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Something large has knocked over the refuse and is still there in the dark.",
+            "es": "Algo grande ha volcado las basuras y sigue ahí, en la oscuridad."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "Handcarts of barrels are being moved in the dark, and the men pushing them do not want to be counted.",
+            "es": "Mueven a oscuras carretillas de toneles, y quienes las empujan no quieren que nadie las cuente."
+          },
+          "tie": "good",
+          "about": {
+            "en": "barrels",
+            "es": "toneles"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "The heat keeps people out late, with mattresses in the street and gossip from bed to bed.",
+            "es": "El calor retiene a la gente fuera: colchones en la calle y chismes de cama a cama."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A late feast sends out leftovers by the basket to whoever waits at the kitchen door.",
+            "es": "Un banquete tardío saca las sobras en cestas a quien aguarde en la puerta de la cocina."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A row of shoes stands neatly outside a house where one person lives.",
+            "es": "Hay una fila de zapatos bien puestos a la puerta de una casa donde vive una sola persona."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Wet footprints lead up to a door and none lead away, though nobody answers.",
+            "es": "Unas huellas mojadas llegan hasta una puerta, ninguna se va y nadie contesta."
+          }
+        }
+      ]
+    },
+    "road": {
+      "die": 10,
+      "entries": [
+        {
+          "tone": "danger",
+          "text": {
+            "en": "A pack of feral dogs, thin and unafraid, closes in on anyone carrying food.",
+            "es": "Una jauría de perros asilvestrados, flacos y sin miedo, cerca a quien lleve comida."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Ravens follow the group from post to post as if they expect something.",
+            "es": "Los cuervos siguen al grupo de poste en poste, como quien espera algo."
+          }
+        },
+        {
+          "tone": "trouble",
+          "text": {
+            "en": "A wagon of arms lies overturned, and people from the fields are helping themselves.",
+            "es": "Un carromato de armas ha volcado y la gente de los campos se sirve a manos llenas."
+          },
+          "tie": "good",
+          "about": {
+            "en": "arms",
+            "es": "armas"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "Pilgrims coming back from the Cairn of the Dry Palm no longer agree on what they saw.",
+            "es": "Unos peregrinos que vuelven del Mojón de la Palmera Seca ya no se ponen de acuerdo sobre lo que vieron."
+          },
+          "tie": "shrine",
+          "about": {
+            "en": "the Cairn of the Dry Palm",
+            "es": "el Mojón de la Palmera Seca"
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A tinker sets up by a spring and mends anything for a meal and company.",
+            "es": "Un calderero acampa junto a un manantial y arregla lo que sea por comida y compañía."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A milestone has fresh flowers and a plate of food, and no grave in sight.",
+            "es": "Un mojón tiene flores frescas y un plato de comida, sin tumba a la vista."
+          }
+        },
+        {
+          "tone": "harmless",
+          "text": {
+            "en": "A couple with a handcart of beehives, cheeses and one grandmother ask for a push up the slope.",
+            "es": "Una pareja con una carretilla llena de quesos, trastos y una abuela pide un empujón en la cuesta."
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A lone penitent drags a bell along the road and begs nobody to help.",
+            "es": "Un penitente arrastra una campana por el camino y ruega que nadie le ayude."
+          }
+        },
+        {
+          "tone": "danger",
+          "text": {
+            "en": "Fresh tracks and a broken pack lie on the side path that leads to Old Bertan's Gully.",
+            "es": "En la vereda que lleva al Barranco del viejo Bertan hay huellas recientes y un fardo destripado."
+          },
+          "tie": "danger",
+          "about": {
+            "en": "Old Bertan's Gully",
+            "es": "el Barranco del viejo Bertan"
+          }
+        },
+        {
+          "tone": "odd",
+          "text": {
+            "en": "A traveller asks how long the characters have been walking, and insists it has been a day longer.",
+            "es": "Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más."
+          }
+        }
+      ]
+    }
+  }
 }

@@ -624,6 +624,48 @@ FAITH
     - Some soldiers swear by a lucky sergeant long dead and carry his buttons. They meet in the district of Downkey Water.
     - Charcoal burners honour a horned shadow they prefer not to describe. They meet in the back room of a private house.
 
+ENCOUNTERS
+------------------------------------------------------------------------------------------
+    Streets by day (d12):
+    - 1 (harmless): A water carrier offers a ladle and warns against one particular well.
+    - 2 (odd): An old man insists that the Settling of Accounts will go badly this year, and says which sign told him.
+    - 3 (odd): A sailor offers a caged creature for the price of a passage home.
+    - 4 (harmless): Alms are being shared at the temple door, and the queue takes the characters for latecomers.
+    - 5 (odd): A worshipper leaves the same offering for the third time and it comes back to her door each night.
+    - 6 (harmless): In The Forge, two workshops compete to hang the larger sign and ask which can be read from farther off.
+    - 7 (trouble): A scale at a stall is a thumb short, and only the characters seem to have noticed.
+    - 8 (odd): A woman asks the characters to answer the notice “Small ad: a player for a game” in her name and split the gain.
+    - 9 (odd): A stranger asks the way to Altar of the Bright Rain for the third time this morning, each time with another name.
+    - 10 (harmless): An innkeeper rolls a barrel uphill and offers a free jug for help.
+    - 11 (harmless): Neighbours raise a new roof beam together and shout for one more pair of arms.
+    - 12 (harmless): A lost traveller with a useless map asks for directions to a house that burned years ago.
+    Streets by night (d12):
+    - 1 (odd): In Iron Court, every window of one great house is lit and no sound comes from it.
+    - 2 (harmless): Vumarra Valvard, marshal of the guard, cannot sleep and invites whoever is about to share a jug.
+    - 3 (odd): A light out on the water blinks three times, and someone ashore answers.
+    - 4 (harmless): A wake spills into the street, and the mourners press a cup on every passer-by.
+    - 5 (odd): Someone knocks at doors, asks for a person who never lived there and writes something down.
+    - 6 (harmless): A night watcher at the shrine offers shelter and asks only that the flame not go out.
+    - 7 (harmless): The people of the Proud Mule are shutting up late and offer leftovers for help with the benches.
+    - 8 (odd): The moon shows a figure on a ridge tile, sitting quite still with a bundle.
+    - 9 (harmless): In The Forge, journeymen celebrate a finished masterpiece and want it admired at once.
+    - 10 (trouble): Someone has daubed an insult to Romian Beliefs on a wall, and the paint is on a passer-by's hands.
+    - 11 (harmless): In West Underhill, the cobbler, the cook and the lodger above share one brazier and make room.
+    - 12 (harmless): A young watchman on his first night asks the characters to walk the dark stretch with him.
+    Roads around (d12):
+    - 1 (harmless): A family on the move with all their goods asks how they will be received in Underhill.
+    - 2 (danger): Bandits have felled a barrier ahead and another behind.
+    - 3 (danger): The ground gives way at the edge of the road and takes a fellow traveller with it.
+    - 4 (danger): Wolves keep pace among the trunks and grow bolder toward evening.
+    - 5 (trouble): Leeches and deep leaf litter slow everyone, and a porter sits down and refuses to go on.
+    - 6 (harmless): Neighbours are out gathering what the Night of Coloured Fire will need, and recruit passing hands.
+    - 7 (trouble): Toll clerks on the approach open every sack, including one that its owner would rather keep shut.
+    - 8 (harmless): A traveller who has just come from the Mill of the Hollow Beech tells what is new there, for a price in food.
+    - 9 (trouble): A friendly guide offers a short cut with rather too much enthusiasm.
+    - 10 (harmless): Shepherds share a fire and ask for a song or a story in return.
+    - 11 (harmless): Delric Skelmar, dean, is walking back to Underhill and is glad of company.
+    - 12 (odd): Ravens follow the group from post to post as if they expect something.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Underhill

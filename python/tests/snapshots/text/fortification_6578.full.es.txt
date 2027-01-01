@@ -391,6 +391,36 @@ LA FE
     Clero: Entre capellanía y mando hay una regla clara: ninguno da las órdenes del otro. Sirve aquí: Aurelo Marlane (lector). Su única señal es una faja, que se quitan para el trabajo diario. Cobran paga de soldado y una ración más de vino por cada entierro.
     La fe y la gente: A la fe se la respeta como a un pariente viejo: con cariño, un rato y no muy a menudo. Las palabras santas las farfulla gente que solo se sabe el final. El tejado de la casa de oración lleva dos años esperando una colecta.
 
+ENCUENTROS
+------------------------------------------------------------------------------------------
+    Calles de día (d8):
+    - 1 (tranquilo): Alguien regala gatitos de una cesta y no acepta un no.
+    - 2 (tranquilo): Un chaparrón mete a una docena de desconocidos bajo el mismo toldo, y uno de ellos habla demasiado.
+    - 3 (problema): Dos compradores tienen un recibo cada uno por la misma carga. Uno de los dos es falso.
+    - 4 (problema): Los hombres de un alguacil sacan a la calle la cama de una familia mientras se juntan los vecinos.
+    - 5 (raro): Alguien de la Lanzadera Blanca ofrece una moneda por saber con quién han hablado los personajes esta mañana.
+    - 6 (tranquilo): Unos reclutas hacen mal la instrucción en el patio y un sargento busca voluntarios que les enseñen.
+    - 7 (raro): Alguien ofrece grano a mitad de lo habitual y quiere cobrar antes de que caiga el sol.
+    - 8 (tranquilo): Alguien advierte amablemente a los personajes, que son de fuera, de una norma: «Ningún forastero puede vender al menudeo sin licencia de la Lanzadera Blanca.»
+    Calles de noche (d8):
+    - 1 (problema): Una familia se lleva todo antes de que venza el alquiler y pide ayuda y silencio.
+    - 2 (tranquilo): Una partera con prisa pide a los personajes que le lleven el bolso y no se queden atrás.
+    - 3 (raro): La luna descubre una figura sentada en un caballete de tejado, muy quieta, con un hato.
+    - 4 (raro): Por el postigo de una taberna llega un brindis por alguien que enterraron el mes pasado.
+    - 5 (tranquilo): Un farolero se ofrece a alumbrar el camino y sabe qué calles evitar.
+    - 6 (raro): Fieles de la Guardia de Berssa caminan descalzos en silencio y hacen señas a los personajes para que se unan.
+    - 7 (problema): Una discusión al otro lado de la pared se corta de golpe con un ruido sordo.
+    - 8 (tranquilo): En el Crisol Rojo están cerrando tarde y ofrecen las sobras a quien ayude con los bancos.
+    Caminos cercanos (d8):
+    - 1 (tranquilo): Unos pastores comparten el fuego y piden a cambio una canción o un cuento.
+    - 2 (peligro): Aúllan perros salvajes, o algo mayor, a ambos lados según cae la luz.
+    - 3 (tranquilo): Una caravana que transporta armas ofrece asiento y cena a quien haga una guardia.
+    - 4 (peligro): En la vereda que lleva a la Guarida del Olmo Solo hay huellas recientes y un fardo destripado.
+    - 5 (tranquilo): Una patrulla de la guarnición pide ver lo que llevan los personajes y luego pide lumbre.
+    - 6 (problema): Unos desconocidos armados cobran peaje en un tramo que nunca lo tuvo.
+    - 7 (raro): Un caminante pregunta cuánto llevan andando e insiste en que ha sido un día más.
+    - 8 (tranquilo): Elbren Brismar, pintor, vuelve a pie hacia Hayburg y agradece la compañía.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Hayburg - Pequeño fuerte de reciente creación
