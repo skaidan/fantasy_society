@@ -4,8 +4,8 @@ The plan of the whole project: first bringing both subprojects to a maintainable
 to 4), then the features (phases 5 onwards). Phases are done in order, one branch and PR each, and
 every merged change is written down in [CHANGELOG.md](../CHANGELOG.md). Rule for every phase: **generator output must not
 change unless the phase says so** — the seed-based snapshot tests
-(`python/tests/test_snapshots.py`) are the guard. Regenerate goldens with
-`UPDATE_SNAPSHOTS=1 pytest` only when a change in output is intended.
+(`python/tests/test_snapshots.py`) are the guard. Regenerate all the goldens with
+`python scripts/update_goldens.py` only when a change in output is intended.
 
 Status legend: `[x]` done, `[ ]` pending.
 

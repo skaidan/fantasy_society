@@ -80,8 +80,16 @@ other people and other texts; keep the exported text of a settlement you want to
 
 ### Growing the lore (for contributors)
 
-Change the lore directly: add, edit or remove options in the pools, then regenerate the goldens with
-`UPDATE_SNAPSHOTS=1 pytest` and read what moved. Keep in mind:
+Change the lore directly: add, edit or remove options in the pools, then regenerate every golden at
+once with `python scripts/update_goldens.py` (from the repository root) and read what moved. The
+goldens live in about ten test files (snapshots, text snapshots, census, city profiles, exports,
+worlds); the script finds them all, so none is left stale.
+
+While you work, run only the tests of the package you change and the goldens; run the full suite
+(`cd python && python -m pytest -n auto`) once, at the end, before you push. The CI runs it again
+on every pull request.
+
+Keep in mind:
 
 1. **Both languages together.** A counted frame has an English and a Spanish list (`OPENINGS_EN`,
    `OPENINGS_ES`): change both, in the same position.
