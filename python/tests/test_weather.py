@@ -145,6 +145,83 @@ def test_there_is_no_sea_inland():
             assert not re.search(SEA_WORDS, texts(s, EN), re.I), texts(s, EN)
 
 
+BELOW = {
+    EN: r"\b(above|below|under\w*|caves?|cavern\w*|rock\w*|gall?er\w*|shafts?|vents?|passages?|"
+    r"chambers?|walls?|roofs?|tunnels?|stairs?|entrances?|lamps?|drip\w*|seeps?|deep\w*)\b",
+    ES: r"\b(arriba|abajo|bajo|subterr\w+|cuevas?|roca|galer[ií]as?|pozos?|respiraderos?|salas?|"
+    r"paredes|techo|túneles|escaleras?|entradas?|candil\w*|got\w+|filtraciones|chimeneas|hond\w+)\b",
+}
+UNDER_BLOCKS = (
+    ("sky", "s"), ("land", "s"), ("doing", "s"), ("hazards", "sk"),
+)  # fmt: skip
+
+
+def underground(stype: T):
+    """The settlements of a type that lie under the ground."""
+    found = [
+        s
+        for seed in range(1, 31)
+        if "underground" in we.climate_of(s := generate(stype, seed)).tags
+    ]
+    assert found, stype
+    return found
+
+
+def test_every_underground_piece_is_of_life_below_or_says_above():
+    for name, heads in UNDER_BLOCKS:
+        for line in we.lines(we.UNDERGROUND[name], heads):
+            assert re.search(BELOW[EN], line.en, re.I), line.en
+            assert re.search(BELOW[ES], line.es, re.I), line.es
+
+
+def test_no_surface_piece_reaches_an_underground_settlement():
+    surface = {
+        line.en
+        for name, heads in (*UNDER_BLOCKS, ("omens", ""), ("adventures", "k"))
+        for line in we.lines(we.SURFACE[name], heads)
+    }
+    own = {
+        name: [line.en for line in we.lines(we.UNDERGROUND[name], heads)]
+        for name, heads in (*UNDER_BLOCKS, ("omens", ""), ("adventures", "k"))
+    }
+    assert not surface & {x for found in own.values() for x in found}
+
+    def told(text: str, name: str, town: str) -> bool:
+        filled = (x.replace("{town}", town).replace("{de_town}", f"of {town}") for x in own[name])
+        return any(text == x for x in filled)
+
+    for stype in (T.VILLAGE, T.TRADING_POST, T.VILLA):
+        for s in underground(stype):
+            w = s.weather
+            assert w.year.en.startswith("Above, ")
+            for e in w.seasons:
+                sky = [x.replace("{town}", s.name) for x in own["sky"]]
+                first = next(x for x in sky if e.sky.en.startswith(x))
+                assert told(e.sky.en[len(first) + 1 :], "land", s.name), e.sky.en
+                assert told(e.doing.en, "doing", s.name), e.doing.en
+                if e.hazard:
+                    assert told(e.hazard_text.en, "hazards", s.name), e.hazard_text.en
+            assert told(w.omen.en, "omens", s.name)
+            assert told(w.adventure.en, "adventures", s.name)
+
+
+@pytest.mark.parametrize("biome", ["Hot desert", "Tropical rainforest", "Tundra", "Grassland"])
+def test_every_climate_has_underground_words(biome):
+    land = we.BIOME_LAND[biome]
+    band = {"Hot desert": "hot", "Tropical rainforest": "hot", "Tundra": "frozen"}.get(
+        biome, "mild"
+    )
+    extra = {"snowy"} if band == "frozen" else set()
+    for year in ("wet", "dry"):
+        for key in we.EVERY_SEASON:
+            here = frozenset({band, year, key, "underground", *land, *extra})
+            for name, heads in UNDER_BLOCKS:
+                assert any(
+                    key in p.head and we.fits(p, here)
+                    for p in we.lines(we.UNDERGROUND[name], heads)
+                ), (biome, year, key, name)
+
+
 def test_the_precipitation_chooses_the_year():
     for seed in range(1, 7):
         assert made(seed, precipitation=2).weather.year_key == "dry"

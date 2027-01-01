@@ -34,6 +34,14 @@ drought and an inland town no storm off the sea.
 `world.precipitation` is Azgaar's yearly precipitation of the grid cell (`grid.cells.prec`, in
 hundreds of millimetres), read from a Full JSON or a `.map`.
 
+## Underground
+
+A settlement under the ground has a family of pieces of its own (`Climate.family`: the `UNDER_*`
+blocks of `weather_pieces.py`) and takes no row from the surface ones: sky, land, what people do,
+hazards, omens, adventures and the ties that speak of the sky. Every row is written for life below
+(damp, seeping water, vents, cold, what is seen from the entrances) or says that it happens above
+("Above, ..." / "Arriba, ..."). The climate conditions above ground still apply.
+
 ## Ties
 
 One to three per settlement, at most one a season, all to things the settlement really has:

@@ -53,6 +53,28 @@ LABELS = {
         "adventure": "Aventura en la peor estación",
     },
 }  # fmt: skip
+# The two families of pieces: a settlement under the ground takes none of the surface rows
+SURFACE = {
+    "sky": wp.SKY, "land": wp.LAND, "doing": wp.DOING, "hazards": wp.HAZARDS, "omens": wp.OMENS,
+    "adventures": wp.ADVENTURES, "festival": wp.TIE_FESTIVAL, "seen": wp.TIE_PLACE_SEEN,
+}  # fmt: skip
+UNDERGROUND = {
+    "sky": wp.UNDER_SKY, "land": wp.UNDER_LAND, "doing": wp.UNDER_DOING,
+    "hazards": wp.UNDER_HAZARDS, "omens": wp.UNDER_OMENS, "adventures": wp.UNDER_ADVENTURES,
+    "festival": wp.UNDER_TIE_FESTIVAL, "seen": wp.UNDER_TIE_PLACE_SEEN,
+}  # fmt: skip
+EVERY_SEASON = (*SEASONS, "rains", "drys")
+UNDER_YEARS = {
+    "wet": (
+        "Above, every sign points to a wet year.",
+        "Arriba todo apunta a un año lluvioso.",
+    ),
+    "dry": ("Above, every sign points to a dry year.", "Arriba todo apunta a un año seco."),
+    "ordinary": (
+        "Above, nothing points to a wet year or a dry one.",
+        "Arriba nada anuncia un año lluvioso ni uno seco.",
+    ),
+}
 YEARS = {
     "wet": ("By every sign this will be a wet year.", "Todo apunta a un año lluvioso."),
     "dry": ("By every sign this will be a dry year.", "Todo apunta a un año seco."),
@@ -97,7 +119,18 @@ SECOND_HAZARD_CHANCE = 0.55
 TIE_COUNT = ((1, 2, 3), (3, 5, 2))
 # The hazards that cut roads: they stop trade and close the way to a place
 ROAD_HAZARDS = frozenset(
-    {"snow", "flood", "mud", "storm", "avalanche", "landslide", "fog", "sandstorm", "ice"}
+    {
+        "snow",
+        "flood",
+        "mud",
+        "storm",
+        "avalanche",
+        "landslide",
+        "fog",
+        "sandstorm",
+        "ice",
+        "rockfall",
+    }
 )
 # The notices of the board that a hazard gives a hurry to
 NOTICE_HELP = {
@@ -116,7 +149,10 @@ NOTICE_HELP.update(
         "snow": (*ERRANDS, "labour_timber", "labour_harvest"),
         "flood": (*ERRANDS, "labour_wall", "labour_well"),
         "storm": (*ERRANDS, "escort_sea", "labour_wall", "labour_harvest", "labour_timber"),
-        **{key: ERRANDS for key in ("mud", "avalanche", "landslide", "fog", "sandstorm", "ice")},
+        **{
+            key: ERRANDS
+            for key in ("mud", "avalanche", "landslide", "fog", "sandstorm", "ice", "rockfall")
+        },
     }
 )
 _SLOT = re.compile(r"\{([A-Za-z_]+)\}")
@@ -141,6 +177,8 @@ def lines(block: str, heads: str = "") -> tuple[Line, ...]:
         first, en, es = (part.strip() for part in row.split(" || "))
         tokens = first.split()
         head = tuple(tokens.pop(0).split(",")) if "s" in heads else ()
+        if head == ("all",):
+            head = EVERY_SEASON
         kind = tokens.pop(0) if "k" in heads else ""
         need = tuple(tuple(t.split("|")) for t in tokens if t != "-" and not t.startswith("!"))
         avoid = tuple(t[1:] for t in tokens if t.startswith("!"))
@@ -162,6 +200,15 @@ class Climate:
     band: str  # frozen, cold, mild or hot
     tropical: bool
     year: str | None  # "wet" or "dry" when the land or the precipitation fixes it
+
+    @property
+    def underground(self) -> bool:
+        return "underground" in self.tags
+
+    @property
+    def family(self) -> dict[str, str]:
+        """The blocks of pieces the weather of this settlement is written with."""
+        return UNDERGROUND if self.underground else SURFACE
 
 
 def climate_of(s: Settlement) -> Climate:
@@ -235,6 +282,7 @@ class _Writer:
         self.s = s
         self.rng = derived_rng(s.seed if s.seed is not None else 0, "weather")
         self.climate = climate_of(s)
+        self.blocks = self.climate.family
         self.year = _pick_year(self.climate, s, self.rng)
         year = () if self.year == "ordinary" else (self.year,)
         self.tags = self.climate.tags | frozenset(year)
@@ -278,9 +326,9 @@ class _Writer:
         return [p for p in lines(block, "s") if key in p.head and fits(p, tags)]
 
     def season(self, season: str) -> WeatherSeason:
-        sky = self.text(self.pick(self.season_lines(wp.SKY, season)))
-        land = self.text(self.pick(self.season_lines(wp.LAND, season)))
-        doing = self.text(self.pick(self.season_lines(wp.DOING, season)))
+        sky = self.text(self.pick(self.season_lines(self.blocks["sky"], season)))
+        land = self.text(self.pick(self.season_lines(self.blocks["land"], season)))
+        doing = self.text(self.pick(self.season_lines(self.blocks["doing"], season)))
         title = [upper_first(SEASON_NAME[lang][season]) for lang in (Language.EN, Language.ES)]
         if self.climate.tropical:
             title = [f"{t} ({TROPICAL_TITLES[season][i]})" for i, t in enumerate(title)]
@@ -305,7 +353,7 @@ class _Writer:
                 tags = self.season_tags(entry.season)
                 pool = [
                     p
-                    for p in lines(wp.HAZARDS, "sk")
+                    for p in lines(self.blocks["hazards"], "sk")
                     if self.key(entry.season) in p.head and p.kind not in taken and fits(p, tags)
                 ]
                 if pool:
@@ -344,7 +392,7 @@ class _Writer:
                     es = self.in_sentence(festival.name.es)
                     of = town_es("de", es) if self.names_a_town(es) else with_article_es("de", es)
                     extra = {"F_lower": (en, es), "de_F": ("", of)}
-                    self.tie(entry, kind, wp.TIE_FESTIVAL, extra)
+                    self.tie(entry, kind, self.blocks["festival"], extra)
                     wanted -= 1
             elif kind == "food" and s.food is not None and free:
                 served = [d.name for d in s.food.dishes] + [d.name for d in s.food.drinks]
@@ -377,7 +425,7 @@ class _Writer:
                     self.tie(closed[0], kind, wp.TIE_PLACE_CLOSED, extra)
                     wanted -= 1
                 elif open_:
-                    self.tie(self.rng.choice(open_), kind, wp.TIE_PLACE_SEEN, extra)
+                    self.tie(self.rng.choice(open_), kind, self.blocks["seen"], extra)
                     wanted -= 1
             elif kind == "notice" and s.notices is not None:
                 helps = [
@@ -400,11 +448,11 @@ class _Writer:
         entries = [self.season(season) for season in SEASONS]
         hazardous = self.hazards(entries)
         self.ties(entries, hazardous)
-        omen = self.text(self.pick([p for p in lines(wp.OMENS) if fits(p, self.tags)]))
+        omen = self.text(self.pick([p for p in lines(self.blocks["omens"]) if fits(p, self.tags)]))
         worst = hazardous[0]
         pool = [
             p
-            for p in lines(wp.ADVENTURES, "k")
+            for p in lines(self.blocks["adventures"], "k")
             if (p.kind == "any" or worst.hazard in p.kind.split(",")) and fits(p, self.tags)
         ]
         # what is written for the hazard itself is told more often than what suits any
@@ -412,7 +460,7 @@ class _Writer:
         adventure = self.text(self.pick(pool))
         return Weather(
             year_key=self.year,
-            year=LocalizedText(*YEARS[self.year]),
+            year=LocalizedText(*(UNDER_YEARS if self.climate.underground else YEARS)[self.year]),
             seasons=entries,
             omen=omen,
             worst=worst.season,

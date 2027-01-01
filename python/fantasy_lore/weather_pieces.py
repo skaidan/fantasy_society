@@ -164,7 +164,6 @@ spring,summer coast || Fish come close inshore and the gulls follow them in. || 
 spring,summer forest !hot || The woods close in with new leaf and paths vanish under bracken. || El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
 spring,autumn swamp !hot || The marsh swallows the old stakes that mark the safe way. || El pantano se traga las estacas que marcan el paso seguro.
 summer,autumn grass dry !hot || The grass goes pale and rustles like paper. || La hierba palidece y cruje como papel.
-spring,summer,autumn,winter underground || Below ground the air hardly changes, but the walls sweat more or less with what happens above. || Bajo tierra el aire apenas cambia, pero las paredes sudan más o menos según lo que pase arriba.
 rains || Every path is a stream and the low ground goes under water. || Cada sendero es un arroyo y las tierras bajas quedan anegadas.
 rains || Things grow while you watch, and the clearings close again within weeks. || Todo crece a ojos vistas, y los claros vuelven a cerrarse en semanas.
 rains || Frogs, mosquitoes and leeches take over every wet corner. || Ranas, mosquitos y sanguijuelas se adueñan de cada rincón mojado.
@@ -236,7 +235,6 @@ spring,autumn,winter mountain !hot || Flocks and herders move down or up the slo
 summer mountain !hot || The high pastures fill with herds and with the huts of those who mind them. || Los pastos altos se llenan de rebaños y de las cabañas de quienes los cuidan.
 spring,summer,autumn forest || Charcoal burners watch their mounds day and night and warn strangers off. || Los carboneros vigilan sus pilas día y noche y apartan a los forasteros.
 spring,summer,autumn swamp || Smudge pots are lit at dusk and beds are hung with cloth against the bites. || Al anochecer se encienden sahumerios y las camas se cubren con telas contra las picaduras.
-spring,summer,autumn,winter underground || Doors and shafts to the surface are opened or shut by rota to keep the air sweet. || Las puertas y chimeneas que dan arriba se abren o cierran por turnos para renovar el aire.
 rains || Houses stand their stores on shelves and stilts, well above the floor. || Las provisiones se guardan en baldas y zancos, bien lejos del suelo.
 rains || People go barefoot or in wooden soles and hang a dry shirt by the fire. || La gente anda descalza o con suelas de madera y tiene una camisa seca junto al fuego.
 rains || Heavy carriage waits, and what has to travel goes by canoe or on someone's back. || Las cargas pesadas esperan, y lo que tiene que viajar va en canoa o a la espalda.
@@ -321,6 +319,8 @@ HAZARD_NAMES = {
     "sandstorm": ("Sandstorm", "Tormenta de arena"),
     "wind": ("Dust wind", "Viento de polvo"),
     "dust": ("Dust", "Polvareda"),
+    "rockfall": ("Rockfall", "Derrumbes"),
+    "badair": ("Foul air", "Aire viciado"),
 }
 
 # conditions || English || Spanish
@@ -357,7 +357,6 @@ OMENS = """
 - forest || When the oldest trees creak on a still day, the woodcutters go home early. || Cuando los árboles viejos crujen sin viento, los leñadores vuelven pronto a casa.
 - swamp || A marsh light seen before the moon rises is taken to mean a season of fevers. || Un fuego del pantano visto antes de que salga la luna anuncia temporada de fiebres.
 - grass|plains || A horse that will not turn its tail to the wind is said to smell lightning. || Del caballo que no quiere dar la grupa al viento se dice que huele el rayo.
-- underground || When the lamps burn blue below, they say the sky above is about to turn. || Cuando abajo los candiles arden azules, dicen que arriba va a cambiar el cielo.
 - farm|village || The first furrow is always cut crooked, so that the hail cannot find the field. || El primer surco se traza siempre torcido, para que el granizo no encuentre el campo.
 - worship || A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come. || El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
 - tundra || The herds turning south early are believed to have been told something that people were not. || Si las manadas tiran al sur antes de tiempo, se cree que alguien les ha dicho algo que a la gente no.
@@ -449,4 +448,129 @@ TIE_NOTICE = """
 
 TIE_WORD = """
 - || Word goes round for hands: "{title}", and soon. || Corre de boca en boca que hacen falta manos para «{title}», y pronto.
+"""
+
+# -- underground: a family of its own -------------------------------------------------------------
+# A settlement under the ground takes every row from these blocks and none from the surface ones.
+# A row is written for life below, or says that it happens above ("Above, ..." / "Arriba, ...").
+# ``all`` stands for every season, temperate and tropical.
+
+UNDER_SKY = """
+all || The air in the deep chambers holds the same weight all season, and people judge the weather by their lamps. || El aire de las salas hondas pesa igual toda la estación, y la gente juzga el tiempo por los candiles.
+all || Draughts run down the shafts and change direction whenever the weather above does. || Las corrientes bajan por los pozos y cambian de sentido cada vez que cambia el tiempo arriba.
+all wet|rains || Above, rain falls often, and below the air grows so damp that bread turns soft in a day. || Arriba llueve a menudo, y abajo el aire se carga tanto de humedad que el pan se ablanda en un día.
+all dry|drys || Above, not a drop falls for weeks, and below the dust hangs in the passages. || Arriba no cae una gota en semanas, y abajo el polvo se queda flotando en las galerías.
+spring || Above, the days grow longer, and the light at the cave mouths reaches a little farther in. || Arriba los días alargan, y la luz de las bocas de la cueva llega un poco más adentro.
+spring frozen|cold || The cold stored in the rock all winter is slow to leave the passages. || El frío que la roca guardó todo el invierno tarda en irse de las galerías.
+spring mild|hot || The upper passages warm first, and a smell of green drifts down the entrance stairs. || Las galerías altas se templan primero, y por las escaleras de la entrada baja un olor a verde.
+rains || Above, it pours every afternoon, and the roar of it comes down the shafts. || Arriba diluvia cada tarde, y el estruendo baja por los pozos.
+drys || Above, the sky stays clear and the ground bakes, while below the shade holds. || Arriba el cielo sigue raso y la tierra se cuece, mientras abajo aguanta la sombra.
+summer frozen|cold || Below it stays cool, and the entrances are the only warm places anyone knows. || Abajo hace fresco, y las entradas son los únicos sitios templados que se conocen.
+summer mild || Above, summer is at its height, but the deep chambers still ask for a shawl. || Arriba es pleno verano, pero las salas hondas siguen pidiendo un chal.
+summer hot || Above, the heat is fierce, and the cool of the lower galleries is worth more than coin. || Arriba el calor aprieta con saña, y el fresco de las galerías bajas vale más que el dinero.
+autumn || Above, the evenings close in, and the lamps at the entrances are lit earlier. || Arriba anochece antes, y los faroles de las entradas se encienden más temprano.
+autumn frozen|cold || A sharp draught finds its way down the shafts and reaches the sleeping chambers. || Una corriente afilada se cuela por los pozos y llega hasta las alcobas.
+autumn mild|hot || The rock still gives back the warmth of summer, most of all near the vents. || La roca todavía devuelve el calor del verano, sobre todo junto a los respiraderos.
+winter frozen|cold || Above, the cold is bitter, and below the deep chambers feel almost kind by comparison. || Arriba el frío es cruel, y en comparación las salas hondas de abajo resultan casi amables.
+winter mild || Above, the days are short and grey, and few bother to climb up and look. || Arriba los días son cortos y grises, y pocos se molestan en subir a verlos.
+winter hot || Above, the kindest weeks of the year have come, and the entrances are crowded at dusk. || Arriba llegan las semanas más amables del año, y al anochecer las entradas se llenan.
+"""
+
+UNDER_LAND = """
+all || The walls sweat more or less with what happens above, and the old marks on the rock tell how much. || Las paredes sudan más o menos según lo que pase arriba, y las marcas viejas en la roca dicen cuánto.
+all || Pale fungus and moss spread wherever a lamp burns near damp stone. || Hongos pálidos y musgo se extienden allí donde arde un candil junto a la piedra húmeda.
+spring snowy || Meltwater from above seeps through the cracks and drips without rest into every basin. || El agua del deshielo de arriba se cuela por las grietas y gotea sin descanso en cada pila.
+spring,summer !frozen || Bats wake and pour out of the upper shafts at dusk. || Los murciélagos despiertan y salen en tropel por los pozos altos al anochecer.
+spring,autumn wet || The underground streams rise and grow loud behind the walls. || Los arroyos subterráneos crecen y se oyen con fuerza tras las paredes.
+spring mild|hot !desert || Roots push through the roof of the shallow tunnels. || Las raíces se abren paso por el techo de los túneles someros.
+spring frozen|cold || Loose stone cracked by the winter drops from the roof of the outer passages. || La piedra suelta que rajó el invierno cae del techo de las galerías de fuera.
+rains || Water runs down every stair and the lowest galleries fill to the ankle. || El agua baja por todas las escaleras y las galerías más hondas se llenan hasta el tobillo.
+drys || The drip pools shrink, each leaving a white ring on the rock. || Las pozas de goteo menguan y van dejando cercos blancos en la roca.
+summer dry || The seeps slow to a bead of water now and then on the stone. || Las filtraciones se quedan en una gota de vez en cuando sobre la piedra.
+summer frozen|cold || Above, the ground has softened, and mud is tracked down every stair. || Arriba el suelo se ha ablandado, y el barro baja pegado a cada escalera.
+summer mild|hot !desert !tundra || Above, the grass stands dry or high according to the year, and its seed drifts down the shafts. || Arriba la hierba está seca o crecida según el año, y sus semillas bajan por los pozos.
+autumn !desert !tundra || Dead leaves blow in through the entrances and rot in drifts on the top steps. || Las hojas secas se cuelan por las entradas y se pudren a montones en los primeros escalones.
+autumn wet || New trickles find their way through the roof in places that were dry all summer. || Nuevos hilos de agua se abren camino por el techo donde todo el verano estuvo seco.
+autumn frozen|cold || Creatures from above creep into the outer caves to sleep out the cold. || Los animales de arriba se meten en las cuevas de fuera para pasar el frío dormidos.
+winter frozen|cold || Icicles close in around the cave mouths like teeth. || Los carámbanos van cerrando las bocas de la cueva como dientes.
+winter snowy || Above, snow buries the vents, and small holes must be kept open through it. || Arriba la nieve entierra los respiraderos, y hay que mantener abiertos pequeños huecos.
+winter mild|hot || The rock gives off a faint warmth, and beetles and crickets gather on it. || La roca desprende un calor leve, y en ella se juntan grillos y escarabajos.
+winter,autumn coast || The sea booms somewhere under the floor when the big swells come in. || El mar retumba bajo el suelo cuando llega el oleaje grande.
+spring,summer river || The river that runs past the entrances can be heard through the rock. || El río que pasa junto a las entradas se oye a través de la roca.
+"""
+
+UNDER_DOING = """
+all || Doors and shafts to the surface are opened or shut by rota to keep the air sweet. || Las puertas y chimeneas que dan arriba se abren o cierran por turnos para renovar el aire.
+all || Lamp oil and wicks are counted with care, since nothing below can be done without them. || El aceite y las mechas se cuentan con cuidado, porque abajo nada se hace sin ellos.
+spring || The gutters cut into the floor are cleared before the water from above finds them blocked. || Se limpian las canaletas del suelo antes de que el agua de arriba las encuentre atascadas.
+spring || Masons walk every passage tapping the roof and listening for a hollow note. || Los canteros recorren cada galería golpeando el techo para oír si suena a hueco.
+spring,summer mild|hot || Bedding is carried up to the entrances to air in the sun. || La ropa de cama se sube a las entradas para orearla al sol.
+rains || Stores are moved to the upper shelves cut in the rock. || Las provisiones se suben a las repisas altas talladas en la roca.
+rains || Everyone takes a turn at the pumps and buckets in the lowest galleries. || Todos hacen turno con bombas y cubos en las galerías más hondas.
+drys || Drip water is caught in every jar and shared out by measure. || El agua de goteo se recoge en cada tinaja y se reparte con medida.
+drys || The dry weeks are used to dig new chambers and haul the rubble up. || Las semanas secas se aprovechan para excavar salas nuevas y subir los escombros.
+summer || Those who work above go up at first light and come down with what they gathered. || Quienes trabajan arriba suben al alba y bajan con lo que han recogido.
+summer hot || Whoever can stays in the lower galleries until the sun has left the entrances. || Quien puede se queda en las galerías bajas hasta que el sol deja las entradas.
+summer frozen|cold || Fuel for the winter is lowered down the shafts while the ways above are open. || La leña del invierno se baja por los pozos mientras arriba los caminos están abiertos.
+summer,autumn || Mushroom beds are turned and fed in the dark chambers. || Se remueven y abonan los criaderos de setas en las salas oscuras.
+autumn || Food from above is bargained for and stacked in the coldest chambers. || La comida de arriba se regatea y se apila en las salas más frías.
+autumn frozen|cold || Hides and heavy curtains are hung across the passages that lead out. || Se cuelgan pieles y cortinas gruesas en las galerías que dan afuera.
+autumn wet|dry|mild|hot || Vent shafts are swept of leaves and nests before they choke. || Se limpian de hojas y nidos las chimeneas de ventilación antes de que se cieguen.
+winter || People gather in the deepest chambers and pass the evenings with work by the lamps. || La gente se junta en las salas más hondas y pasa las veladas trabajando junto a los candiles.
+winter snowy || A crew climbs each morning to knock the ice and snow out of the vents. || Una cuadrilla sube cada mañana a quitar el hielo y la nieve de los respiraderos.
+winter mild|hot || Trade is done at the cave mouths while the weather above allows. || Se comercia en las bocas de la cueva mientras arriba el tiempo lo permite.
+winter frozen|cold || Every household in the deep chambers takes in a neighbour from the draughty upper ones. || Cada casa de las salas hondas acoge a algún vecino de las altas, donde se cuela el aire.
+"""
+
+UNDER_HAZARDS = """
+spring flood snowy || The thaw above pours down through the rock and floods the lowest chambers of {town}. || El deshielo de arriba se filtra por la roca e inunda las salas más hondas {de_town}.
+spring,autumn flood wet || Long rain above swells the hidden streams until whole galleries have to be abandoned. || Las largas lluvias de arriba hinchan los arroyos ocultos hasta que hay que abandonar galerías enteras.
+rains flood - || The downpours come in through shafts and stairs, and the lower town moves up in a night. || Los aguaceros entran por pozos y escaleras, y la parte baja se muda arriba en una noche.
+summer,autumn flood dry|desert|drys || A sudden cloudburst above sends water racing down the entrance stairs with no warning. || Un aguacero repentino arriba lanza el agua escaleras abajo sin aviso.
+spring rockfall - || Rock loosened by the water comes away from the roof and seals a passage. || La roca que aflojó el agua se desprende del techo y ciega una galería.
+summer,autumn,winter,drys rockfall - || The rock shifts without warning, and a fall of stone cuts one part of {town} from the rest. || La roca se mueve sin avisar, y un derrumbe aísla una parte {de_town} del resto.
+summer,autumn badair - || The air stops moving in the vents, and lamps gutter in the deep chambers. || El aire se detiene en los respiraderos y los candiles se ahogan en las salas hondas.
+drys,rains badair - || Foul air pools in the low galleries, and nobody may sleep down there until it clears. || El aire viciado se estanca en las galerías bajas, y nadie puede dormir allí hasta que se va.
+winter snow cold|frozen || Above, snow buries the entrances, and {town} lives on its stores until they are dug out. || Arriba la nieve sepulta las entradas, y {town} vive de lo guardado hasta que se despejan.
+winter frost cold|frozen || Ice sheathes the entrance stairs, and nothing heavy can be brought down without a fall. || El hielo forra las escaleras de entrada, y no se puede bajar nada pesado sin una caída.
+winter fever - || A damp fever passes from chamber to chamber where the air hardly moves. || Una calentura de humedad pasa de sala en sala allí donde el aire apenas se mueve.
+autumn,rains fever wet|rains || Mould spreads over walls and stores, and a hard cough follows it through every household. || El moho cubre paredes y despensas, y tras él una tos recia recorre todas las casas.
+summer drought dry !wet || The seeps die one after another, and water must be carried down from far off. || Las filtraciones se secan una tras otra, y hay que bajar el agua desde muy lejos.
+drys drought dry !wet || The cistern under the rock drops to mud, and water is guarded day and night. || El aljibe de la roca baja hasta el barro, y el agua se vigila día y noche.
+summer heat hot || Above, the heat is so great that hot air sinks into the upper galleries and drives people deeper. || Arriba hace tanto calor que el aire ardiente se cuela en las galerías altas y empuja a la gente más abajo.
+autumn,winter storm - || Above, a great storm rages, and it sends water, branches and rubble down the shafts. || Arriba ruge un gran temporal que arroja agua, ramas y cascotes por los pozos.
+"""
+
+UNDER_OMENS = """
+- || When the lamps burn blue below, they say the sky above is about to turn. || Cuando abajo los candiles arden azules, dicen que arriba va a cambiar el cielo.
+- || A drip that changes its rhythm is taken to announce a change of season. || Si una gotera cambia de compás, se da por hecho que cambia la estación.
+- || Crickets that climb toward the entrances are said to know that water is coming from above. || Dicen que, si los grillos suben hacia las entradas, es que viene agua de arriba.
+- || Nobody in {town} whistles in the deep galleries, for fear the rock will answer. || En {town} nadie silba en las galerías hondas, por miedo a que la roca conteste.
+- || A lamp that goes out with no draught means that someone should count who is still below. || Un candil que se apaga sin corriente avisa de que hay que contar quién sigue abajo.
+- || The old say that rock which groans three nights running means a lean season. || Los viejos dicen que tres noches seguidas de quejidos en la roca anuncian una mala temporada.
+- || If the bats leave early, the entrances are shored up before anyone argues. || Si los murciélagos se van antes de tiempo, se apuntalan las entradas sin discutir.
+"""
+
+UNDER_ADVENTURES = """
+flood - || The water has drained from a flooded gallery and left a sealed door that no map shows. || El agua se ha retirado de una galería inundada y ha dejado a la vista una puerta sellada que no sale en ningún plano.
+rockfall - || Knocking comes from behind the fallen rock, in a passage where nobody is missing. || Se oyen golpes tras el derrumbe, en una galería donde no falta nadie.
+badair - || Something has stopped up the oldest vent from inside, and the air has days left. || Algo ha tapado desde dentro el respiradero más viejo, y queda aire para pocos días.
+snow,frost - || The entrances are blocked from outside, and the marks on the ice were not made by weather. || Las entradas están cegadas desde fuera, y las marcas en el hielo no las ha hecho el tiempo.
+fever - || The mould that brings the sickness grows from one chamber that was walled up for a reason. || El moho que trae la enfermedad sale de una sala que alguien tapió por algún motivo.
+drought - || The water has gone, and fresh digging shows that someone below is leading it elsewhere. || El agua ha desaparecido, y unas excavaciones recientes muestran que alguien la desvía bajo tierra.
+heat - || The people driven deeper by the heat have reached chambers that were already furnished. || Quienes bajaron huyendo del calor han llegado a salas que ya estaban amuebladas.
+storm - || The storm has washed down a shaft something that the people above are now looking for. || El temporal ha arrastrado por un pozo algo que ahora los de arriba andan buscando.
+any - || A lamp-lighter has not come back from the round, and the lamps beyond are still being lit. || Quien enciende los candiles no ha vuelto de la ronda, y los candiles de más allá siguen encendiéndose.
+any - || Someone is selling a map of passages under {town} that its builders never dug. || Alguien vende un plano de galerías bajo {town} que sus constructores nunca excavaron.
+"""
+
+UNDER_TIE_FESTIVAL = """
+- || These are the weeks of {F_lower}, and nobody plans anything without asking what it is doing above. || Estas son las semanas {de_F}, y nadie hace planes sin preguntar qué tiempo hace arriba.
+- || This is the season of {F_lower}, whatever happens above. || Es la estación {de_F}, pase arriba lo que pase.
+- || People count on {F_lower} to mark the middle of the season, which is hard to tell below. || Se cuenta con {F_lower} para señalar la mitad de la estación, que abajo cuesta distinguir.
+"""
+
+UNDER_TIE_PLACE_SEEN = """
+- || This is the easiest time of year to go up and make for {place}. || Es la época del año en que resulta más fácil subir y llegarse hasta {place}.
+- || Curious folk pick these weeks to climb out and go to look at {place}. || Los curiosos aprovechan estas semanas para salir arriba y acercarse a ver {place}.
 """
