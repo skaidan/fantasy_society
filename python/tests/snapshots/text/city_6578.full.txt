@@ -499,6 +499,26 @@ AROUND THE TOWN
       Ground where the plough still turns up buckles and arrowheads. The grass grows thicker in long straight lines.
       Danger: be wary. Rusted points lie just under the turf.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      Quick showers cross the sky one after another, with clear spells between them. The hedges and verges turn green almost overnight.
+      What people do: Winter cloaks are washed, patched and put away with sprigs against moth.
+      Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+      So much rain has fallen on the Day of Disputation that a cover for the tables is part of the custom.
+    - Summer
+      The sun is strong by late morning, and the shade is where people talk. Wells drop a little and the ground cracks where the cattle tread.
+      What people do: Fire buckets are filled and set by the doors.
+    - Autumn
+      Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.
+      What people do: Thatch and tiles are made tight before the long wet spells.
+      Hazard (storm): A thunderstorm with hail flattens the gardens and breaks tiles across the town.
+      Prices for cloth creep up until it is over.
+    - Winter
+      Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.
+      What people do: Hedging, ditching and timber cutting fill the quiet months.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 City: Nethfork
@@ -611,7 +631,7 @@ RUMOURS:
 4. Every Sunday Telvira Granmere, who leads The Footwork Society, sends Kirsel Lanbrek a basket of fruit, and the basket comes back empty.
 5. Every member of The Bare Cupboard Order wore a small grey ribbon to the temple yesterday, and the creditors in the front pews turned pale.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. A journeyman who was dismissed finishes them in secret, because the work was an own design and the wish is to see it complete. No theft is meant and the work would be signed if allowed. The workshop might take the journeyman back if the matter is explained.
 2. The shrine is a dead drop. A witness of a crime, in hiding, trades notes with a magistrate's honest clerk, and the offerings pay for the witness's bread. A third party has begun to read the notes. Guard the exchange, or find the witness first.
 3. A secret society of scholars uses the request as a signal, to arrange meetings in the stacks. The book itself is a code word. The librarians are not part of it, and one of them has begun to eavesdrop. The society wants only to be left alone.
@@ -672,5 +692,9 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 - The Hamlet of the Widow: A stair behind the fallen chimney goes much deeper than the building ever stood high.
 - The Field of the Seven: The pay chest of the beaten side was never recovered and lies a few paces off the stone.
+
+WEATHER LORE:
+- Omen: Ants carrying their young uphill are thought to know a flood is near.
+- Adventure in the worst season (spring): The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.
 
 ==========================================================================================

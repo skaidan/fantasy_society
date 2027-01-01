@@ -630,6 +630,25 @@ AROUND THE TOWN
       A short way across the sand that the sea shuts twice a day.
       Danger: be wary. Carts are lost there every year.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            Nothing points to a wet year or a dry one.
+    - Spring
+      The mornings are cool and soft, and by noon a coat is too much. The ground is soft and dark, ready for seed and hard on cart wheels.
+      What people do: Boats are hauled higher up the shore and lashed two by two.
+    - Summer
+      A sea breeze springs up before noon and saves the afternoons. Fish come close inshore and the gulls follow them in.
+      What people do: Every hand that can be spared goes to the fields, and shops open late.
+      If the wind off the sea gets up, everything to do with the Day of the Apprentices moves indoors.
+    - Autumn
+      Soft grey days give way to spells of steady rain. Weed and wreckage pile up on the shore after every blow.
+      What people do: The harvest is carried in and the gleaners are let onto the stubble.
+      Hazard (fog): A fog comes down that lasts for days, and carts, boats and travellers lose their way in it.
+      While it lasts, the wine trade of Svarora stands still.
+    - Winter
+      Salt spray flies over the front and crusts every window facing the water. The land rests, and the only green is what grows on old walls.
+      What people do: Nets are tarred and sails patched while the sea is too rough to trust.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Svarora
@@ -765,7 +784,7 @@ RUMOURS:
 4. The Patient Oak has taken in a ward of unknown parents, and everybody has a theory.
 5. The banquets of The Old Plume have grown longer, and the guests leave quieter.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. A tame ferret trained by an apprentice runs messages to a nearby house, and the apprentice is in love with someone there. The ferret is quick and well behaved. The messages would embarrass several people. A friendly word could save the apprentice from scandal.
 2. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.
 3. He is mute from a wound and is a loyal servant looking for the child of his late master, who was sent to be fostered here secretly. The child is now grown and does not know. The servant carries a legacy and a warning that a relative wants the child dead.
@@ -841,5 +860,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - The Cove of the Three Sisters: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
+
+WEATHER LORE:
+- Omen: Ants carrying their young uphill are thought to know a flood is near.
+- Adventure in the worst season (autumn): Travellers keep arriving out of the fog who say they set out years ago.
 
 ==========================================================================================

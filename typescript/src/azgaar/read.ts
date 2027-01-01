@@ -51,6 +51,8 @@ interface RawCells extends LinkCells {
   /** The cell is on an island, an isle or a lake island (not on the continent). */
   isIsland(cell: number): boolean | undefined;
   height(cell: number): number | undefined;
+  /** Yearly precipitation of the grid cell under a pack cell. */
+  precipitation(cell: number): number | undefined;
   /** The market of the cell (0 for none), when the file says. */
   market(cell: number): number | undefined;
   /** Facts read at a point of the map, for a file whose cells have none (a `.map`). */
@@ -63,6 +65,7 @@ interface RawCells extends LinkCells {
 interface CellFacts {
   height?: number;
   temperature?: number;
+  precipitation?: number;
   coast?: boolean;
 }
 
@@ -305,6 +308,10 @@ function jsonCells(pack: unknown, grid: unknown): RawCells | undefined {
       const g = read(cell, 'g');
       return g === undefined ? undefined : num(gridCells.get(g), 'temp');
     },
+    precipitation: (cell) => {
+      const g = read(cell, 'g');
+      return g === undefined ? undefined : num(gridCells.get(g), 'prec');
+    },
     featureCells: sizeOf,
     religion: (cell) => read(cell, 'religion'),
     province: (cell) => read(cell, 'province'),
@@ -337,6 +344,8 @@ interface MapGrid {
   points: unknown[];
   heights: number[];
   temps: number[];
+  /** Yearly precipitation of each grid cell (record 8), when the save has it and it fits. */
+  precipitation?: number[];
   /** Feature id of each grid cell (record 9), when the save has it and it fits. */
   features?: number[];
   /** Distance of each grid cell to the coast (record 10): 1 is land next to water. */
@@ -366,6 +375,7 @@ function readMapGrid(records: string[]): MapGrid | undefined {
   ) {
     return undefined;
   }
+  const precipitation = numberList(records[8]);
   const features = numberList(records[9]);
   const coasts = numberList(records[10]);
   return {
@@ -375,6 +385,7 @@ function readMapGrid(records: string[]): MapGrid | undefined {
     points,
     heights,
     temps,
+    ...(precipitation?.length === points.length && { precipitation }),
     ...(features?.length === points.length && { features }),
     ...(coasts?.length === points.length && { coasts }),
   };
@@ -440,17 +451,19 @@ function landCell(grid: MapGrid, x: number, y: number): number | undefined {
   return found;
 }
 
-/** The height, temperature and coast of the land at a point, by the grid of a `.map`. */
+/** The height, temperature, precipitation and coast of the land at a point of a `.map`. */
 function factsAt(grid: MapGrid): (x: number, y: number) => CellFacts {
   return (x, y) => {
     const cell = landCell(grid, x, y);
     if (cell === undefined) return {};
     const height = grid.heights[cell];
     const temperature = grid.temps[cell];
+    const precipitation = grid.precipitation?.[cell];
     const coast = grid.coasts?.[cell];
     return {
       ...(height !== undefined && Number.isFinite(height) && { height }),
       ...(temperature !== undefined && Number.isFinite(temperature) && { temperature }),
+      ...(precipitation !== undefined && Number.isFinite(precipitation) && { precipitation }),
       ...(coast !== undefined && Number.isFinite(coast) && { coast: coast === 1 }),
     };
   };
@@ -511,6 +524,7 @@ function mapCells(records: string[], routes: unknown[], features: unknown[]): Ra
     haven: () => 0,
     point: () => undefined,
     temperature: () => undefined,
+    precipitation: () => undefined,
     featureCells: featureSizes(features),
     religion: (cell) => religion?.[cell],
     province: (cell) => province?.[cell],
@@ -870,13 +884,16 @@ function addCellFacts(
   if (height !== undefined) burg.height = height;
   const temperature = cells.temperature(cell);
   if (temperature !== undefined) burg.temperature = temperature;
+  const precipitation = cells.precipitation(cell);
+  if (precipitation !== undefined) burg.precipitation = precipitation;
 }
 
 /** The facts a `.map` gives by the burg's place and feature, where its cells give none. */
 function addMapFacts(burg: WorldBurg, item: unknown, cells: RawCells): void {
-  const { height, temperature, coast } = cells.at?.(burg.x, burg.y) ?? {};
+  const { height, temperature, precipitation, coast } = cells.at?.(burg.x, burg.y) ?? {};
   if (height !== undefined) burg.height ??= height;
   if (temperature !== undefined) burg.temperature ??= temperature;
+  if (precipitation !== undefined) burg.precipitation ??= precipitation;
   if (coast !== undefined) burg.coast ??= coast;
   const feature = num(item, 'feature');
   const island = feature === undefined ? undefined : cells.isIslandFeature?.(feature);

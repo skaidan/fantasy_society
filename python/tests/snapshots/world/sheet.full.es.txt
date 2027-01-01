@@ -648,6 +648,25 @@ ALREDEDORES
       Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. Nadie de la zona se lleva una moneda dejada allí.
       Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Nada anuncia un año lluvioso ni uno seco.
+    - Primavera
+      La escarcha aguanta en los rincones de sombra mucho después de secarse la solana. Las yemas tardan en hincharse y el primer verde asoma en la solana.
+      Qué hace la gente: Se revisan los tejados para ver qué rompió el peso del invierno.
+      En estas fechas no hay mesa donde no aparezca natillas melosas de naranja amarga.
+    - Verano
+      Los días son largos y suaves, con lluvias que van y vienen en una tarde. Las bayas maduran en el monte y junto a cada tapia.
+      Qué hace la gente: Se corta y apila la leña del invierno próximo mientras los días son largos.
+      Es la época del año en que se llega más fácil hasta el Hondón de Extramuros.
+    - Otoño
+      La lluvia fría se instala sobre Lal'raz durante días, fina y tozuda. Por la mañana los charcos tienen una piel de hielo y el suelo ya suena al pisar.
+      Qué hace la gente: Las barcas se suben más arriba en la orilla y se amarran de dos en dos.
+    - Invierno
+      Un viento cortante encuentra todas las rendijas, en las puertas y en los abrigos. Las fieras bajan a buscar comida y dejan sus huellas junto a los estercoleros.
+      Qué hace la gente: La lana se viste en capas y las botas se engrasan cada noche.
+      Peligro (fiebres): Una calentura con tos va de hogar en hogar, y faltan manos para todo.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Lal'raz
@@ -781,7 +800,7 @@ RUMORES:
 4. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.
 5. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo; lo que el autor del mundo escribió sobre este lugar, tal cual y sin traducir):
 1. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.
 2. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.
 3. Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento.
@@ -855,6 +874,10 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - La Encina del viejo Madrin: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
+
+SABER DEL TIEMPO:
+- Presagio: Un cerco en la luna significa que conviene recoger la colada y a los niños.
+- Aventura en la peor estación (invierno): El remedio solo crece en un sitio, y este año algo ha anidado allí.
 
 De las notas del mundo:
 Sobre el burgo: «Founding

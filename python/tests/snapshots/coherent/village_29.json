@@ -1807,6 +1807,104 @@
       "hours": 5
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "A restless wind changes its mind twice a day. The woods close in with new leaf and paths vanish under bracken.",
+          "es": "Un viento inquieto cambia de opinión dos veces al día. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos."
+        },
+        "doing": {
+          "en": "Carters wait a few days after heavy rain before trusting the roads.",
+          "es": "Los carreteros esperan unos días tras las lluvias fuertes antes de fiarse de los caminos."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "Curious folk pick these weeks to go and look at the Spring of the Charcoal Burners.",
+          "es": "Los curiosos aprovechan estas semanas para acercarse a ver la Fuente de los Carboneros."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Mild winds keep the heat bearable, except for a few still, sticky days. Insects drone over every puddle and the evenings are loud with frogs.",
+          "es": "Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Los insectos zumban sobre cada charco y las tardes se llenan de ranas."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        },
+        "hazard": "heat",
+        "hazard_text": {
+          "en": "A spell of heavy heat spoils the meat and milk and shortens every temper.",
+          "es": "Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "The winds grow bolder and the weather turns twice in a day. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Los vientos se envalentonan y el tiempo cambia dos veces en un día. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Fruit is dried, brined or boiled down in every kitchen.",
+          "es": "En cada cocina se seca, se encurte o se cuece la fruta."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Blustery spells bring rain sideways, then leave a pale and quiet sky. The land rests, and the only green is what grows on old walls.",
+          "es": "Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Hedging, ditching and timber cutting fill the quiet months.",
+          "es": "Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "An ice-cold gale rips at thatch and shutters and keeps everyone indoors.",
+          "es": "Un temporal helador arranca paja y postigos y encierra a todos en casa."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "It holds up every load of cloth.",
+          "es": "Deja en espera cualquier carga de paño."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Whoever dreams of a dry bucket is sent to say so at the well.",
+      "es": "Quien sueña con un cubo seco tiene que ir a contarlo al pozo."
+    },
+    "worst": "winter",
+    "adventure": {
+      "en": "People say the season has turned unnatural, and an old offering that used to be made has been quietly stopped.",
+      "es": "La gente dice que la estación se ha torcido, y resulta que han dejado de hacer a escondidas una vieja ofrenda."
+    }
+  },
   "details": {
     "adversities": [
       "Plague - Disease outbreak (Minor)",

@@ -689,6 +689,25 @@ tags: [settlement, capital]
   - Shallow squares that whiten in the sun, raked by families in turn. A tally board shows whose turn it is.
   - Danger: safe. The usual knocks of honest work.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a dry year.
+
+- Spring
+  - Warm days are broken by sudden cold snaps that catch the careless. The ground is soft and dark, ready for seed and hard on cart wheels.
+  - What people do: The ferry rope is tested and a pole is marked to read the height of the water.
+- Summer
+  - Mild winds keep the heat bearable, except for a few still, sticky days. The woods close in with new leaf and paths vanish under bracken.
+  - What people do: Water is fetched early and the heaviest work is done before noon.
+- Autumn
+  - The winds grow bolder and the weather turns twice in a day. Mushrooms push up in every shady hollow.
+  - What people do: Fruit is dried, brined or boiled down in every kitchen.
+  - Hazard (storm): The wind brings down old trees across the paths and now and then onto a roof.
+  - Until it passes, nobody sets out for the Gallows of Saint Nobody.
+- Winter
+  - The sun stays low and gives a short, welcome warmth at noon. The land rests, and the only green is what grows on old walls.
+  - What people do: Hedging, ditching and timber cutting fill the quiet months.
+
 ## NARRATIVE (LORE)
 
 Capital: Millminster
@@ -824,7 +843,7 @@ RUMOURS:\
 4\. The Quiet Bell sends a brother out each night with a lantern to a certain crossroads.\
 5\. A scribe of The Thin Quill Company was seen at his desk in the dark, writing by feel, and when asked he said that the client was blind.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. He is conducting an experiment that needs his full attention and does not want interruptions. It is not dangerous, only absorbing. But a creditor is losing patience and is thinking of seizing his tools. A quiet loan would allow him to finish.\
 2\. The name is that of a child declared dead by a family to keep an inheritance. The servants of the house light the candle out of guilt, one at a time, and the child lives in a distant orphanage under another name. Find the child before the family hears of the candles, or expose the family.\
@@ -904,6 +923,11 @@ WHAT IS REALLY OUT THERE:
 
 - The Reef of the Two Keys: It is old and nearly blind; it can be driven off with noise and fire.
 - The Hamlet of the White Hand: The locked part was opened from inside not long ago.
+
+WEATHER LORE:
+
+- Omen: Gulls walking in the streets mean a blow is on its way from the sea.
+- Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
 
 ## Nearby towns in this world
 

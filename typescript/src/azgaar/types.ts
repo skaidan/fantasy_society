@@ -257,6 +257,8 @@ export interface WorldBurg {
   height?: number;
   /** Mean yearly temperature in degrees Celsius. */
   temperature?: number;
+  /** Yearly precipitation as Azgaar keeps it (hundreds of millimetres). */
+  precipitation?: number;
   /** The coat of arms, as it is in the file. */
   coa?: unknown;
   /** The user's note: HTML, raw and untouched. Nothing here renders it. */

@@ -268,6 +268,26 @@ AROUND THE TOWN
       A turf-roofed hut with snares drying by the door and no questions asked. A thread tied across the path tells whether someone came.
       Danger: safe. Friendly enough to those who saw nothing.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      The air smells of wet earth, and rainbows are common enough to go unremarked. The hedges and verges turn green almost overnight.
+      What people do: Carters wait a few days after heavy rain before trusting the roads.
+    - Summer
+      Mild winds keep the heat bearable, except for a few still, sticky days. The crops stand high and the lanes are narrow between them.
+      What people do: Fire buckets are filled and set by the doors.
+      Hazard (heat): A spell of heavy heat spoils the meat and milk and shortens every temper.
+      What people ask for in these weeks: berry cordial.
+    - Autumn
+      Soft grey days give way to spells of steady rain. Mushrooms push up in every shady hollow.
+      What people do: Charcoal burners watch their mounds day and night and warn strangers off.
+      Hazard (storm): The wind brings down old trees across the paths and now and then onto a roof.
+      Anyone bound for the Wallow of the Night Watch has to wait.
+    - Winter
+      Dull, damp days follow one another, with more drizzle than anything worse. The land rests, and the only green is what grows on old walls.
+      What people do: Spinning and mending bring people together in the evenings.
+
 CENSUS
 ------------------------------------------------------------------------------------------
     People: 87    Households: 25
@@ -554,7 +574,7 @@ RUMOURS:
 2. A seller of remedies has set up in the lane with a cart of jars, and she says every one cures a different ill, and all are the same price.
 3. Berkina Isenvald was seen sharing a bench with a person of whom she claims to have no opinion.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. The sprigs are cut from a particular tree on private land, and the landholder has begun to find a tree stripped. The reason is not known. A simple request to the landholder would allow the custom to continue lawfully.
 2. The jars hold the same plain herbal broth, and she knows it, but it does little harm and she gives the poor some free. What she is hiding is a stolen formula for a true medicine that she cannot make. The apothecary it was stolen from is two days behind.
 3. The person is Tandrelle Isensel, and the claim is a lie. They meet to compare what each remembers, and the stories have begun to differ. Berkina Isenvald and Tandrelle Isensel watched a duel that officially never took place. If they ever disagree openly, the secret will leak through the gap.
@@ -582,5 +602,9 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 - The Hamlet of the White Hand: The locked part was opened from inside not long ago.
 - The Wallow of the Night Watch: It is old and nearly blind; it can be driven off with noise and fire.
+
+WEATHER LORE:
+- Omen: A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.
+- Adventure in the worst season (autumn): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
 
 ==========================================================================================

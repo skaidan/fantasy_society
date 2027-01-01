@@ -356,6 +356,26 @@ ALREDEDORES
       Un pozo tapado con tablas desde el que alguien llama por el nombre cuando anochece. A los niños se les prohíbe ir, y van.
       Peligro: precaución. La gente vuelve temblando y sin saber explicar por qué.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      Un viento inquieto cambia de opinión dos veces al día. Setos y cunetas verdean casi de un día para otro.
+      Qué hace la gente: Los carreteros esperan unos días tras las lluvias fuertes antes de fiarse de los caminos.
+      Peligro (riada): Días de lluvia hinchan el río hasta que se pierden los pasos y hay que vaciar las casas bajas.
+    - Verano
+      A media mañana el sol ya aprieta, y la gente conversa a la sombra. Las mieses están altas y los caminos se estrechan entre ellas.
+      Qué hace la gente: Se llenan cubos contra incendios y se dejan junto a las puertas.
+      Lo que se pide en estas semanas: agua con vinagre.
+    - Otoño
+      Los días grises y suaves dan paso a rachas de lluvia constante. Brotan setas en cada hondonada umbrosa.
+      Qué hace la gente: Se prueba la maroma del paso y se marca un poste para medir la altura del agua.
+      Peligro (temporal): Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.
+      Quien vaya hacia la Poza del Mojón tiene que esperar.
+    - Invierno
+      Se suceden días apagados y húmedos, con más llovizna que otra cosa. La tierra descansa, y el único verde es el de las tapias viejas.
+      Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Fortificación: Skarnward - Fortificación consolidada de larga data
@@ -426,7 +446,7 @@ RUMORES:
 2. El fuerte no responde ante nadie cercano, y los soldados empiezan a preguntarse quién les pagará el año que viene.
 3. Todo mensaje que se deja en La Llama Roja llega al Tambor Gris antes que a la persona a quien va dirigido.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 2. Quien manda ha dejado de enviar el informe que justifica la financiación del fuerte y falsea las cifras para aparentar una guarnición mayor. Se espera a un inspector. Cabe llenar las filas con hombres contratados para engañarlo, o revelarle la estafa.
 3. Naldo Rangard lee lo que dejan los clientes, pues El Tambor Gris quiere asentar a los veteranos en un tramo de tierra en barbecho y el saber es parte de los medios. Los mensajes se entregan después, sin que falte nada. Un mensaje cifrado desconcertaría a Naldo Rangard y se quedaría guardado.
@@ -460,5 +480,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - La Aldea de la Rueda Partida: Una escalera tras la chimenea caída baja mucho más de lo que subió nunca el edificio.
+
+SABER DEL TIEMPO:
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
 
 ==========================================================================================

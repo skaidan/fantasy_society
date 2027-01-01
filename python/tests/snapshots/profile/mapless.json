@@ -2558,6 +2558,104 @@
       "hours": 3
     }
   ],
+  "weather": {
+    "year_key": "ordinary",
+    "year": {
+      "en": "Nothing points to a wet year or a dry one.",
+      "es": "Nada anuncia un año lluvioso ni uno seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Warm days are broken by sudden cold snaps that catch the careless. The hedges and verges turn green almost overnight.",
+          "es": "Los días templados se rompen con vueltas de frío que pillan a los confiados. Setos y cunetas verdean casi de un día para otro."
+        },
+        "doing": {
+          "en": "Winter cloaks are washed, patched and put away with sprigs against moth.",
+          "es": "Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla."
+        },
+        "hazard": "frost",
+        "hazard_text": {
+          "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+          "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "No table goes without its turn of mead now.",
+          "es": "En estas fechas no hay mesa donde no aparezca hidromiel."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Long, warm days run one into another, with the evenings the best part. Insects drone over every puddle and the evenings are loud with frogs.",
+          "es": "Los días largos y cálidos se encadenan, y lo mejor llega al atardecer. Los insectos zumban sobre cada charco y las tardes se llenan de ranas."
+        },
+        "doing": {
+          "en": "Boats stay out from before dawn to make the most of the calm.",
+          "es": "Las barcas salen antes del alba para aprovechar la calma."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Dealers in grain make their plans by this weather.",
+          "es": "Los tratantes de grano hacen sus cuentas según este tiempo."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Big tides and hard winds off the sea set the boats tugging at their ropes. Weed and wreckage pile up on the shore after every blow.",
+          "es": "Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Tras cada temporal la orilla amanece llena de algas y restos."
+        },
+        "doing": {
+          "en": "Firewood is stacked under every eave and counted twice.",
+          "es": "La leña se apila bajo cada alero y se cuenta dos veces."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Dull, damp days follow one another, with more drizzle than anything worse. The low ground is waterlogged and the ditches run full.",
+          "es": "Se suceden días apagados y húmedos, con más llovizna que otra cosa. Las tierras bajas se encharcan y las acequias van llenas."
+        },
+        "doing": {
+          "en": "Carters carry chains and a spare plank for the soft stretches.",
+          "es": "Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "With the leaves down, the Field of the Black Tide shows from the road.",
+          "es": "Sin hojas en los árboles, el Campo de la Marea Negra se deja ver desde el camino."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A spider that mends its web in the evening promises a fair morning.",
+      "es": "La araña que remienda su tela al atardecer promete una mañana buena."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.",
+      "es": "En lo peor aparece una barca dada por perdida, navegando sin nadie al timón."
+    }
+  },
   "details": null,
   "lore": {
     "en": "Villa: Ad Traiectum\n\nLOCATION: Coast\nAGE: Recent\nSPECIALTY: Agriculture - Community farming\n\nThis medium villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nNo wall closes the place in. It has no market, merchant house or workshop. As for the rest, it has no guardhouse, administrative building or noble estate.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Militia\n- Crime Rate: Very High\n- Wealth: Poor\n- Attitude: Unfriendly\n\nESTABLISHMENTS:\nShops: Tinker, Bank, Carpenter, Leatherworker, Scribe, Blacksmith, Butcher, Mason, Baker, Tailor, Weaver, Stables, Healer\nServices: none\nWorship: Sacred Site\n\nNOTABLE PLACES:\nNot to be missed is The Stubborn Spark, a smithy. The air smells of hot iron and burnt hair, because horse hooves are trimmed at the door. Two swords forged here for people who share a birthday are said to cut only when held together, and those two have never been seen apart.\n\nA healer's house is called The Seven Herbs. A low hum comes from the back room, where something is always being ground in a mortar. Two jars of salve are kept sealed in the cellar, and the instruction on the lid reads: open only if the other fails.\n\nThen there is The Forgotten Hand, a sacred site. Everything near it is covered in a fine moss the colour of old copper, even the stones that have been moved. It is said that the shrine was raised on the spot where a lost wanderer found water after three days, and that a cup is always left there out of gratitude.\n\nPEOPLE:\nIlvarra Silmont (41) stands at the head of Ad Traiectum as a reeve. She lives in hope of being able to make the lantern that wins the evening of lights. She is the head of the Silmont family, craftsfolk, and has a 23-year-old daughter at home. Those who meet her notice that she catches the eye of the one person in a room who is trying not to be noticed.\n\nUlmero Edelkell, aged 39, is the militia captain, who sees that the rules of Ad Traiectum are kept. He comes from the Edelkell family, common folk, and shares a home with his father. He would give a great deal to spend a whole day on foot with no thought of arriving. People say that he prefers to talk a quarrel out and hates to be thanked for it.\n\nBrenna Ilmarek, an elderly woman, keeps The Forgotten Hand and leads the prayers there. She keeps her home with a 51-year-old daughter and a granddaughter. The Ilmarek family are people of little means. She is someone who does not set a hat on a bed or a loaf upside down. She has made up her mind to be believed by somebody who has not believed anything for years.\n\nBrivane Fradorn works as a nailsmith at The Stubborn Spark, and is 55 years old. She is the sort who never throws away a bent nail, a scrap of leather or a broken wheel. More than anything, she wants to find out why the old oak never loses its leaves in autumn. She leads the Fradorn family, craftsfolk, and lives with two daughters.\n\nUlmira Tarnmoor has seen 53 winters, and has charge of The Seven Herbs as an infirmarian. She hopes to keep a patient's secret and be trusted with another. The first thing you notice is that she prefers an honest groan to a false cure. She belongs to the Tarnmoor family, craftsfolk, and keeps a household with her wife.\n\nAt 55, Lanrin Edelkell wears no title in Ad Traiectum, yet as an old campaigner speaks for many. What he wants most is to make a soldier of somebody who has never held a blade. He is the father of Ulmero Edelkell, who heads the Edelkell family. One learns quickly that he dislikes a feather bed, a soft chair and a long speech.\n\nIt is worth asking after Quentar Hendrake, a man in his early forties, who has no official say in Ad Traiectum, but as a wealthy merchant his word carries. His people, the Hendrake family, are merchants. At home he has his wife and a 1-year-old son. There is one thing to know: he saves every nail, scrap and offcut \"for later\", and never finds a later. He would like nothing better than to have enough stock for the feast and nothing left after.\n\nAmong those who matter here is Carine Marskoven, 42, who holds no title in Ad Traiectum, but as a sellsword captain is the one people listen to. It is hard to miss that she eats last and eats fast. She comes of the Marskoven family, people of little means, and shares her table with her husband and a 24-year-old son. She means to lose the weight of a heavy habit.\n\nFACTIONS:\nThe Grey Shield, a circle of the guard, takes its lead from Ulmero Edelkell, a militia captain. Its people are working to take the families of the jailed under its protection until the trial. Some listen when it speaks, though most do not. The Grey Shield sheltered the family of Brivane Fradorn through a hard winter, and Brivane Fradorn speaks of The Grey Shield as family. The Grey Shield and Ulmira Tarnmoor each claim the same bequest, left for the good of the place.\n\nCarine Marskoven, a sellsword captain, leads The Bare Cupboard Order, a league of debtors. It can count on Ulmira Tarnmoor and Lanrin Edelkell. Its opinion is asked for more often than it is ignored. It wants to hire a good advocate to speak for the poorest debtors before the court. The Friends of the Forgotten Dead has not yet paid The Bare Cupboard Order for the tools lent to rebuild after the fire.\n\nQuentar Hendrake, a wealthy merchant, speaks for The Friends of the Forgotten Dead, a brotherhood of gravediggers. It barely makes itself felt here. It has Ulmira Tarnmoor and Lanrin Edelkell among its own. Its aim is to win the plain thanks of the people for work that nobody wants.\n\nSome ties between neighbours are common knowledge. Brenna Ilmarek owes Ulmero Edelkell three bushels of barley, kept on a notched stick of which each holds half. Lanrin Edelkell borrowed the cost of a wedding feast from Ilvarra Silmont and pays it back a coin at a time. Quentar Hendrake sold Carine Marskoven a sick ox and never apologised. Brivane Fradorn and Carine Marskoven compete every year to lay the best table at the same feast.\n\nFESTIVALS AND CUSTOMS:\nThe Day of the Apprentices (summer): For one day the apprentices of Ad Traiectum give the orders, and the masters carry the tools and fetch the water. The orders are mostly foolish and wonderfully generous, and the day ends with a feast the apprentices have cooked themselves. This year a master has refused to lend his tools, and the apprentices are in a sulk.\n\nThe Feast of Master Awl (autumn): The faithful of Ad Traiectum gather in the great hall of the temple for a long procession of banners and incense in honour of Master Awl. The temple's keepers give out blessed bread, and the sick are brought to the door to be touched with sacred oil. Brenna Ilmarek (pilgrim guide) is the one who gives the signal to begin.\n\nThe Jubilee of Debtors (winter): The league of debtors marches to the market cross with a long list and a drum, and the lenders of Ad Traiectum are asked to cancel the oldest debt on it. Those who agree are given a garland, and the others must hear their names read loudly. On the day, the last word belongs to the members of The Bare Cupboard Order. This year a lender has sworn to refuse, and the crowd has sworn to wait outside his door.\n\nCustoms:\n- Anyone cured at The Seven Herbs leaves a plant for its garden when they are well, and the beds are said to have more varieties than all the books. The healers know every plant by the name of its giver.\n- Whenever a child is born, a young tree is planted at the edge of Ad Traiectum, and the child is taken to see it each birthday. A tree that withers is never spoken of in the family's hearing.\n\nRUMOURS:\n1. A customer returned a tool to The Stubborn Spark saying it was cursed, and since then three more have come back with the same complaint.\n2. A circle with three dots was scratched into the doorpost of the oldest house, and the old man living there laughed and then went white.\n3. The Ilmarek and Edelkell families now sit in the same row at every public event, and the rows have been rearranged for them.",

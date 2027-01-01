@@ -2357,6 +2357,104 @@
       "hours": 1
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Quick showers cross the sky one after another, with clear spells between them. The hedges and verges turn green almost overnight.",
+          "es": "Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. Setos y cunetas verdean casi de un día para otro."
+        },
+        "doing": {
+          "en": "Winter cloaks are washed, patched and put away with sprigs against moth.",
+          "es": "Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla."
+        },
+        "hazard": "frost",
+        "hazard_text": {
+          "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+          "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Mild winds keep the heat bearable, except for a few still, sticky days. Wells drop a little and the ground cracks where the cattle tread.",
+          "es": "Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado."
+        },
+        "doing": {
+          "en": "Fire buckets are filled and set by the doors.",
+          "es": "Se llenan cubos contra incendios y se dejan junto a las puertas."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Thatch and tiles are made tight before the long wet spells.",
+          "es": "Se aseguran paja y tejas antes de las largas rachas de lluvia."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A gale with nothing to stop it unroofs barns and topples carts on the road.",
+          "es": "Un vendaval sin freno destecha graneros y vuelca carros en el camino."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for cattle creep up until it is over.",
+          "es": "Los precios de ganado van subiendo hasta que pasa."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.",
+          "es": "Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas."
+        },
+        "doing": {
+          "en": "Hedging, ditching and timber cutting fill the quiet months.",
+          "es": "Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "So much rain has fallen on the Night of the Locked Gate that a cover for the tables is part of the custom.",
+          "es": "Tanto ha llovido sobre la Noche de la Puerta Cerrada que poner toldo a las mesas ya es parte de la costumbre."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A heavy crop of red berries foretells a hard year to come.",
+      "es": "Una cosecha abundante de bayas rojas anuncia un año duro."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.",
+      "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
+    }
+  },
   "details": {
     "fortification_type": {
       "label": "Fortress",

@@ -477,6 +477,25 @@ tags: [settlement, villa]
   - Un salto de agua que ahoga las voces, con una repisa seca detrás. Se saben el camino los enamorados y los que no pagan tributo.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Nada anuncia un año lluvioso ni uno seco.
+
+- Primavera
+  - Las mañanas claras se tuercen sin aviso en tardes grises y crudas. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
+  - Qué hace la gente: Se tienden tablones sobre lo peor del barro para poder cruzar la calle.
+  - Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+- Verano
+  - Antes del mediodía se levanta la brisa del mar y salva las tardes. Los pasos altos quedan por fin despejados y todo lo que tiene que moverse se mueve ahora.
+  - Qué hace la gente: Se corta y apila la leña del invierno próximo mientras los días son largos.
+- Otoño
+  - Las rachas desnudan las ramas y tumban el humo de todas las chimeneas. Por donde pasan los carros las sendas se vuelven barro hondo.
+  - Qué hace la gente: Las barcas se suben más arriba en la orilla y se amarran de dos en dos.
+- Invierno
+  - El agua salada salta por encima del frente y encostra las ventanas que dan al mar. La ventisca amontona nieve contra las paredes del norte y entierra los postigos bajos.
+  - Qué hace la gente: Varias familias se juntan bajo un mismo techo para ahorrar leña.
+  - Es la época del año en que se llega más fácil hasta la Guarida de la Marea Negra.
+
 ## RELATO (LORE)
 
 Villa: Zassen
@@ -563,7 +582,7 @@ RUMORES:\
 2\. Unos forasteros de Runjord han hecho demasiadas preguntas sobre quién vigila los caminos.\
 3\. Alguien ha empezado a copiar el modo de hablar de Alenne Melgarn, hasta las pausas.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Los retales son la materia prima de un molino de papel que el forastero monta en secreto, y lo primero que hará cuando prospere será reclamar el arroyo, arruinando a las familias que lavan allí la ropa. Una palabra a tiempo permitiría a las familias negociar.\
 2\. Son exploradores de Runjord que cuentan a los defensores para una disputa que los gobernantes de ambos lados preferirían callar. Se les puede comprar, seguirlos hasta su campamento o darles cifras falsas.\
@@ -617,6 +636,11 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - El Hondón de la Mano Blanca: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
 - La Guarida de la Marea Negra: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+
+SABER DEL TIEMPO:
+
+- Presagio: Un zorro visto a mediodía en invierno significa, dicen, que el deshielo tardará.
+- Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
 
 ## Poblaciones cercanas de este mundo
 

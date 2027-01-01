@@ -101,6 +101,9 @@ function tradeFacts(world: World, burg: WorldBurg): Partial<CityProfileWorld> {
   if (burg.temperature !== undefined && Number.isFinite(burg.temperature)) {
     block.temperature = Math.round(burg.temperature);
   }
+  if (burg.precipitation !== undefined && Number.isFinite(burg.precipitation)) {
+    block.precipitation = Math.min(255, Math.max(0, Math.round(burg.precipitation)));
+  }
   const economy: NonNullable<CityProfileWorld['economy']> = {};
   const finite = (n: number | undefined): n is number => n !== undefined && Number.isFinite(n);
   if (finite(burg.product)) economy.product = burg.product;

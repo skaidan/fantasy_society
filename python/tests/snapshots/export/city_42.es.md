@@ -549,6 +549,27 @@ tags: [settlement, city]
   - Un salto de agua que ahoga las voces, con una repisa seca detrás.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. Setos y cunetas verdean casi de un día para otro.
+  - Qué hace la gente: Los carreteros esperan unos días tras las lluvias fuertes antes de fiarse de los caminos.
+- Verano
+  - Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Las mieses están altas y los caminos se estrechan entre ellas.
+  - Qué hace la gente: Se llenan cubos contra incendios y se dejan junto a las puertas.
+  - Peligro (calor extremo): Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.
+  - Lo que se pide en estas semanas: aguamiel.
+- Otoño
+  - Los días grises y suaves dan paso a rachas de lluvia constante. Brotan setas en cada hondonada umbrosa.
+  - Qué hace la gente: Los carboneros vigilan sus pilas día y noche y apartan a los forasteros.
+  - Peligro (temporal): El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado.
+  - Quien vaya hacia el Revolcadero de la Ronda tiene que esperar.
+- Invierno
+  - Se suceden días apagados y húmedos, con más llovizna que otra cosa. La tierra descansa, y el único verde es el de las tapias viejas.
+  - Qué hace la gente: El hilado y los remiendos reúnen a la gente por las noches.
+
 ## RELATO (LORE)
 
 Ciudad: Fernminster
@@ -667,7 +688,7 @@ RUMORES:\
 4\. Ennelle Prugarn cede el paso a Carvel Yensel en todos los senderos estrechos, incluso los días en que Carvel Yensel no lleva razón.\
 5\. Dalmar Talkell ha dejado de comprar ropa nueva y lleva a todas partes el mismo abrigo remendado.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Es una antigua mensajera que perdió su empleo y ahora vende información a quien paga, recogiendo noticias del camino a cambio de consejos sobre la mejor ruta. Es astuta y amable y ha empezado a llamar la atención de una banda de forajidos que cree que es espía.\
 2\. Una niña que no puede pagar un tratamiento coge las monedas para comprar medicina para su hermano, y cree que el cuenco es una ofrenda dejada para los pobres. Está pensado para pagar a la curandera. La curandera lo ve y no dice nada. Un amigo discreto podría ayudar a la niña.\
@@ -738,3 +759,8 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - El Revolcadero de la Ronda: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
 - La Guarida de los Abetos Negros: La bestia existe, pero a los dos últimos que se le achacan los mató una persona.
+
+SABER DEL TIEMPO:
+
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.

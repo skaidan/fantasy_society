@@ -380,6 +380,26 @@ ALREDEDORES
       Una venta cerrada de cuya chimenea sale humo algunas noches.
       Peligro: precaución. La gente vuelve temblando y sin saber explicar por qué.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      Los temporales del mar se alternan con mañanas de agua lisa y brillante. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
+      Qué hace la gente: Las puertas se quedan abiertas para ventilar el humo del invierno.
+      Es la estación de la Bendición de las Barcas, lo permita el tiempo o no.
+    - Verano
+      Por las tardes se amontonan nubes pesadas que de vez en cuando revientan de golpe. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado.
+      Qué hace la gente: Las comidas salen a la calle y los vecinos comparten mesa al fresco.
+      Peligro (temporal): Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.
+      Deja en espera cualquier carga de cáñamo.
+    - Otoño
+      Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Tras cada temporal la orilla amanece llena de algas y restos.
+      Qué hace la gente: En cada cocina se seca, se encurte o se cuece la fruta.
+      Los curiosos aprovechan estas semanas para acercarse a ver la Cueva del Niño Callado.
+    - Invierno
+      El agua salada salta por encima del frente y encostra las ventanas que dan al mar. Las tierras bajas se encharcan y las acequias van llenas.
+      Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   afluencia de visitantes: +0
@@ -460,7 +480,7 @@ RUMORES:
 2. Los visitantes dicen que un búho disecado en El Prisma Plateado parpadea ante quienes mienten, y que dos mercaderes se han ido tras cruzar su mirada.
 3. Vorkia Alverand vendió en silencio una posesión muy querida para pagar una multa de Ardeva Calderin.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. La corte vecina quiere aprender las recetas y remedios de aquí, y los paga bien. Los invitados se llevan más de lo que deberían. Cabe ir con ellos para ver qué se entrega, o avisar a los ancianos.
 2. El búho tiene un hilo oculto que alguien tira para hacerlo parpadear, y quien tira se sienta tras una cortina y juzga la honradez por instinto. Es un observador astuto y cobra una tarifa a quienes buscan un socio honrado. Su oficio es útil pero a unos cuantos les molesta.
 3. Es cierto, y Ardeva Calderin sabe que el dinero salió de algún sitio, pero no de dónde. Vorkia Alverand lleva los recados de Ardeva Calderin a cualquier persona y a cualquier hora. Vorkia Alverand pidió al comprador que callara, y el comprador es un rival de Ardeva Calderin. Quien se lo recompre a Vorkia Alverand ganará la gratitud de las dos.
@@ -504,5 +524,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - La Cueva del Niño Callado: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
+
+SABER DEL TIEMPO:
+- Presagio: Se cree que las hormigas que suben con sus crías saben que viene una crecida.
+- Aventura en la peor estación (verano): Dos vecinos reclaman el único almacén resguardado, y por la mañana uno de ellos ha desaparecido.
 
 ==========================================================================================

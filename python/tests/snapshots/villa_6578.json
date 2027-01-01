@@ -2812,6 +2812,104 @@
       "hours": 1
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Quick showers cross the sky one after another, with clear spells between them. The hedges and verges turn green almost overnight.",
+          "es": "Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. Setos y cunetas verdean casi de un día para otro."
+        },
+        "doing": {
+          "en": "Winter cloaks are washed, patched and put away with sprigs against moth.",
+          "es": "Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla."
+        },
+        "hazard": "frost",
+        "hazard_text": {
+          "en": "A late frost blackens the blossom in one night, and the year's fruit with it.",
+          "es": "Una helada tardía quema la flor en una noche, y con ella la fruta del año."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "So much rain has fallen on the Blessing of the Roads that a cover for the tables is part of the custom.",
+          "es": "Tanto ha llovido sobre la Bendición de los Caminos que poner toldo a las mesas ya es parte de la costumbre."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "The sun is strong by late morning, and the shade is where people talk. Wells drop a little and the ground cracks where the cattle tread.",
+          "es": "A media mañana el sol ya aprieta, y la gente conversa a la sombra. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado."
+        },
+        "doing": {
+          "en": "Fire buckets are filled and set by the doors.",
+          "es": "Se llenan cubos contra incendios y se dejan junto a las puertas."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Thatch and tiles are made tight before the long wet spells.",
+          "es": "Se aseguran paja y tejas antes de las largas rachas de lluvia."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A thunderstorm with hail flattens the gardens and breaks tiles across the town.",
+          "es": "Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for wine creep up until it is over.",
+          "es": "Los precios de vino van subiendo hasta que pasa."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Blustery spells bring rain sideways, then leave a pale and quiet sky. The low ground is waterlogged and the ditches run full.",
+          "es": "Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas."
+        },
+        "doing": {
+          "en": "Hedging, ditching and timber cutting fill the quiet months.",
+          "es": "Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Ants carrying their young uphill are thought to know a flood is near.",
+      "es": "Se cree que las hormigas que suben con sus crías saben que viene una crecida."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.",
+      "es": "La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro."
+    }
+  },
   "details": null,
   "lore": {
     "en": "Villa: Fairden\n\nLOCATION: Valley\nAGE: Long-lived\nSPECIALTY: Commerce - Trading focus\n\nThis small villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Homogeneous\n- Population Density: Moderate\n- Leadership: Oligarchy\n- Law Enforcement: Well-equipped guard\n- Crime Rate: Low\n- Wealth: Wealthy\n- Attitude: Neutral\n\nESTABLISHMENTS:\nShops: Tailor, Bank, Tavern, Alchemist, Baker, Scribe, Potter\nServices: Blacksmith, Stables, Guides\nWorship: Altar, Sacred Site\n\nNOTABLE PLACES:\nNot to be missed is The Honest Chain, a smithy. Customers wait outside until the smith nods, and nobody crosses the threshold before. A merchant tried to haggle a bar of iron down to nothing; the smith agreed if the merchant could lift it, and the bar is still where it fell.\n\nAmong the places to know is The Dusty Compass, a guides' lodge. A broad table is kept clear for spreading maps, and the corners are held down by a mismatched set of smooth stones. The oldest guide here is said never to have lost a traveller, though a few have chosen to stay behind on the way.\n\nWorshippers know the Altar of the Two Bells. A single iron ring is set into the base, and the faithful press their palm to it for a moment before leaving. A feud between two families was ended when each found the other's offering at the foot of the shrine on the same morning.\n\nPEOPLE:\nZandrine Berenik, aged 58, counts among the rulers of Fairden as an oligarch. She was born into the Berenik family, merchants. She lives alone since the children grew up and left. She dreams of the day she can put up every traveller stranded on the road by a gale. There is one thing to know: she sleeps badly before a ruling and very well after it, whatever it was.\n\nHere lives Aldren Quindorn, 46, who has a seat among those who govern Fairden, as a patrician. It is said of him that he walks the corridors at night to check the lamps, and nobody dares mention it. The Quindorn family, merchants, is his own, and he has his husband and an 8-year-old daughter under his roof. He longs to make the roads safe from one end of the land to the other.\n\nCarine Tirmarch shares in the government of Fairden as a magnate. She has lived 36 years. She means to open the granaries in a hard year and see no one go hungry. She shares a roof with her sister: the Tirmarch family, merchants. She is the sort who carries a small stone that was a gift from a rival and keeps it in plain view.\n\nAt 47, Isaura Tarravin is among those who decide matters in Fairden, as a magnate. She keeps her home with a 4-year-old son. The Tarravin family are merchants. It is hard to miss that she keeps the shutters of the great hall half closed, so that visitors cannot judge the mood by the light on her face. She is determined to find out which friends are friends of the office alone.\n\nNelvar Garrimar has a say in how Fairden is governed, as a patrician, and is 53 years old. Everyone who deals with him learns that he never finishes a drink in the presence of a guest, in case of being found wanting. He would give a great deal to skate across the frozen lake from shore to shore. He comes from the Garrimar family, craftsfolk, and shares a home with his wife.\n\nTorolf Tannor has seen 47 winters, and answers for the order of Fairden as a gate captain. He was born into the Tannor family, common folk, and lives with his wife. More than anything, he wants to bring a boat through a narrow gap in the rocks. People say that he has a tireless, unhurried voice for an order and a very quiet one for a request.\n\nAmong those who matter here is Yvanne Garrimar, 57, who looks after the Altar of the Two Bells and leads those who worship there. She wants to fast for a season without being praised for it. She is the wife of Nelvar Garrimar, who heads the Garrimar family. She is, above all, someone who answers every request with \"we shall see what the gods say\" and then says it.\n\nIsvard Versel, a young man, has charge of The Honest Chain as a toolsmith. Sooner or later, he intends to sell something to a person who swore never to buy from him. Nobody doubts that he keeps a straight face through the funniest tales and laughs alone later. He comes of the Versel family, craftsfolk, and shares his table with his wife and a 10-year-old son.\n\nZelvenne Fradorn (31) looks after The Dusty Compass as a scout. She is one of the Fradorn family, merchants. She lives with a 3-year-old daughter. She is someone who suffers a different ache each day and lists them, in order, to anyone. She would like nothing better than to be forgiven by an old friend for something that was never her fault.\n\nRilda Tannor wears no title in Fairden, yet as a minstrel speaks for many. She is a woman in her early fifties. She is the wife of Torolf Tannor, who heads the Tannor family. What she wants most is to find the source of the strange noise in the walls. Those who meet her notice that she draws a small mark in the air with one finger and denies it.\n\nQuirsa Varmont is a woman in her early forties, and holds no office in Fairden, though as a painter she is often asked for advice. One learns quickly that she mixes two drinks nobody else would mix and swears by the result. She belongs to the Varmont family, craftsfolk, and keeps a household with her mother. She has made up her mind to float down the river to the place where it meets the sea.\n\nFACTIONS:\nThe Brothers of the Shared Loaf is a religious charity run by Yvanne Garrimar, a keeper of the altar. Its stated purpose is to stop the idle from taking the bread meant for the truly needy. It cannot be left out, though it does not take the lead. The Brothers of the Shared Loaf and The Old Hands of the Watch have met under one roof since a single fire took both their halls, and neither has looked for another.\n\nThe head of The Grey Awl, a guild of craftsfolk, is Isvard Versel, a toolsmith. Its people are working to force the merchants to pay the old price for finished work. Little is decided here without hearing it. Nelvar Garrimar is among its members. The Grey Awl and The Moderate Voice speak well of each other to strangers, and the strangers have noticed.\n\nThe Moderate Voice is a party of reformers. Its head is Quirsa Varmont, a painter. It carries some weight in the settlement. It numbers Rilda Tannor among its people. In the open, it is trying to set a fixed term for the offices that are now held for life.\n\nThe Red Candlestick, a circle of retainers, is headed by Aldren Quindorn, a patrician. Few dare to cross it openly. Its declared aim is to win the right to live in the cottage at the end of the garden. Also in its ranks is Nelvar Garrimar.\n\nThe Old Hands of the Watch, a brotherhood of watchmen, takes its lead from Torolf Tannor, a gate captain. It has a little influence, enough to be noticed. It wants to help lost children find the way back to their parents in the night.\n\nSome ties between neighbours are common knowledge. Aldren Quindorn and Rilda Tannor have stalls side by side at the fair, and each minds the other's when one is called away. Quirsa Varmont and Torolf Tannor pooled their savings to buy an ox, and the ox has outlived two quarrels. Isvard Versel redeemed an heirloom that Torolf Tannor had pawned, and keeps it on a shelf until Torolf Tannor pays. Yvanne Garrimar refuses to buy from anyone who has cheated Rilda Tannor.\n\nFESTIVALS AND CUSTOMS:\nThe Blessing of the Roads (spring): All the roads that meet at Fairden are walked in turn by a procession that sprinkles each with water and wine and sweeps the stones free of thorns. A coin is buried at every milestone, and travellers who arrive that day are fed without question. Yvanne Garrimar (keeper of the altar) takes charge of it every year.\n\nThe Day of the Wheel (summer): The carters of Fairden bring out their carts and wagons, newly painted and greased, and drive them in a long line to the market gate. A great cartwheel is rolled down the hill and the cart that stops it wins the right to carry the first load of the year. This year the roads are rutted and an axle may break in front of the whole crowd.\n\nThe Falling of the Leaves (autumn): When the first great drift of leaves comes down, children bury each other in the piles and the elders choose the best leaf of the year. It is pressed in the town book, with the date and the name of whoever found it. Rilda Tannor (minstrel) opens it and keeps order. This year a blight has touched the oldest trees, and the leaves may fall early.\n\nCustoms:\n- People carry a smooth pebble in a pocket and rub it before a hard talk or a long road. A pebble given by a friend is worth more than one found, and one given in anger is thrown into the river.\n- The last cart through the gate of Fairden each evening is greeted with a cheer, and its driver gets a free cup at the nearest tavern. The gate is shut only when the bell has rung twice after it.\n\nRUMOURS:\n1. A boy from The Dusty Compass came home in tears saying that the father, a guide, had walked into the hills with a client and not come out.\n2. The regulars at the tavern say the stranger who plays dice there never loses, and never wins more than a drink.\n3. Torolf Tannor was seen putting a stranger on the road at night with a bag of provisions.",

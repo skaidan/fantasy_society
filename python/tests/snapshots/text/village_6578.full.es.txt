@@ -342,6 +342,26 @@ ALREDEDORES
       Umbrales, un pozo y piedras de hogar: la gente se fue deprisa y nadie volvió. Los ladrones de piedra se llevaron los sillares buenos y dejaron los labrados.
       Peligro: precaución. Los suelos están podridos sobre sótanos hondos.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. Setos y cunetas verdean casi de un día para otro.
+      Qué hace la gente: Se lavan y remiendan las capas de invierno y se guardan con hierbas contra la polilla.
+      Peligro (helada): Una helada tardía quema la flor en una noche, y con ella la fruta del año.
+    - Verano
+      A media mañana el sol ya aprieta, y la gente conversa a la sombra. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado.
+      Qué hace la gente: Se llenan cubos contra incendios y se dejan junto a las puertas.
+      Tanto ha llovido sobre el Día de los Mojones que poner toldo a las mesas ya es parte de la costumbre.
+    - Otoño
+      Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+      Qué hace la gente: Se aseguran paja y tejas antes de las largas rachas de lluvia.
+      Peligro (temporal): Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.
+      Los precios de vino van subiendo hasta que pasa.
+    - Invierno
+      Las rachas traen la lluvia de costado y dejan después un cielo pálido y en calma. Las tierras bajas se encharcan y las acequias van llenas.
+      Qué hace la gente: Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera.
+
 MODIFICADORES
 ------------------------------------------------------------------------------------------
   densidad de población: +0
@@ -414,7 +434,7 @@ RUMORES:
 2. Han visto enterrar tarros de noche, lejos de cualquier huerto, a quien se ocupa de curar.
 3. Cuando se cayó el muro entre las tierras de Jevran Versel y de Kovela Dalmerin, cada cual reconstruyó una mitad y dejó un hueco.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. La justicia la impone un árbitro severo que ha prohibido el favoritismo, y la gente lo lleva mal. Es obstinado e incorruptible y se ha ganado enemigos. Una facción quiere apartarlo y pagaría bien por librarse de él.
 2. Los tarros contienen semillas de una hierba rara que esa persona intenta cultivar en secreto, con el dinero de un paciente moribundo. La hierba escasea por la zona, y un rival quiere el sitio. Se puede vigilar lo enterrado, o revelar dónde crece la hierba.
 3. Cada uno espera que el otro cierre antes el hueco. Kovela Dalmerin se rio cuando Jevran Versel olvidó la letra de una canción en una fiesta, y la risa se contagió. El hueco ya es un sendero, y lo usa gente que no debería. Quien lo cierre por ellos oirá de las dos casas que ha elegido bando.
@@ -456,5 +476,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 
 LO QUE HAY ALLÍ DE VERDAD:
 - El Barrero de la Era: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
+
+SABER DEL TIEMPO:
+- Presagio: Una cosecha abundante de bayas rojas anuncia un año duro.
+- Aventura en la peor estación (primavera): La leña de todo el barrio desaparece de noche, y las huellas en la nieve salen hacia fuera, no hacia dentro.
 
 ==========================================================================================

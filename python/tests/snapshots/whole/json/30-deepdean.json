@@ -2424,6 +2424,104 @@
       }
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Gales off the sea alternate with mornings of flat, shining water. The woods close in with new leaf and paths vanish under bracken.",
+          "es": "Los temporales del mar se alternan con mañanas de agua lisa y brillante. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos."
+        },
+        "doing": {
+          "en": "Doors are left open to air the houses and the smoke of the winter.",
+          "es": "Las puertas se quedan abiertas para ventilar el humo del invierno."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Heavy clouds pile up in the afternoons and now and then burst all at once. Wells drop a little and the ground cracks where the cattle tread.",
+          "es": "Por las tardes se amontonan nubes pesadas que de vez en cuando revientan de golpe. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado."
+        },
+        "doing": {
+          "en": "Meals move outdoors, and neighbours share a table in the evening air.",
+          "es": "Las comidas salen a la calle y los vecinos comparten mesa al fresco."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A thunderstorm with hail flattens the gardens and breaks tiles across the town.",
+          "es": "Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "While it lasts, the wine trade of Deepdean stands still.",
+          "es": "Mientras dura, el comercio de vino de Deepdean se detiene."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Big tides and hard winds off the sea set the boats tugging at their ropes. Weed and wreckage pile up on the shore after every blow.",
+          "es": "Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Tras cada temporal la orilla amanece llena de algas y restos."
+        },
+        "doing": {
+          "en": "Fruit is dried, brined or boiled down in every kitchen.",
+          "es": "En cada cocina se seca, se encurte o se cuece la fruta."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "These are the weeks of the Feast of Many Tongues, and nobody plans anything without looking at the sky first.",
+          "es": "Estas son las semanas de la Fiesta de las Mil Lenguas, y nadie hace planes sin mirar antes al cielo."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Salt spray flies over the front and crusts every window facing the water. The low ground is waterlogged and the ditches run full.",
+          "es": "El agua salada salta por encima del frente y encostra las ventanas que dan al mar. Las tierras bajas se encharcan y las acequias van llenas."
+        },
+        "doing": {
+          "en": "Hedging, ditching and timber cutting fill the quiet months.",
+          "es": "Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "Curious folk pick these weeks to go and look at the Cave of the Two Keys.",
+          "es": "Los curiosos aprovechan estas semanas para acercarse a ver la Cueva de las Dos Llaves."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A red dawn is answered by touching iron, which keeps the worst of the sky away.",
+      "es": "Ante un amanecer rojo se toca hierro, que aleja lo peor del cielo."
+    },
+    "worst": "summer",
+    "adventure": {
+      "en": "The weather-reader of Deepdean has foretold disaster, and somebody is paying to have the forecast changed.",
+      "es": "Quien lee el tiempo en Deepdean ha anunciado un desastre, y alguien paga para que cambie el pronóstico."
+    }
+  },
   "details": {
     "adversities": [
       "Incursion - External attack (Catastrophic)",

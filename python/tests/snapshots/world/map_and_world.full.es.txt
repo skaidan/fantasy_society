@@ -583,6 +583,25 @@ ALREDEDORES
       Un terreno donde el arado todavía saca hebillas y puntas de flecha.
       Peligro: precaución. Allí escarban rapiñadores que no quieren ser vistos.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos.
+      Qué hace la gente: La siembra empieza en cuanto un terrón se deshace en la mano.
+      Peligro (barrizales): Los caminos se vuelven una artesa de barro que traga las ruedas hasta el cubo.
+      Corta el paso hacia la Encina de Extramuros.
+    - Verano
+      Antes del mediodía se levanta la brisa del mar y salva las tardes. Los peces se acercan a la costa y las gaviotas van detrás.
+      Qué hace la gente: Toda mano libre va al campo, y las tiendas abren tarde.
+      Peligro (temporal): Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo.
+    - Otoño
+      Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+      Qué hace la gente: La leña se apila bajo cada alero y se cuenta dos veces.
+    - Invierno
+      La escarcha cae en las noches despejadas y a media mañana ya no queda. Las ramas desnudas abren vistas que las hojas tapaban todo el año.
+      Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Ciudad: Underhill
@@ -722,7 +741,7 @@ RUMORES:
 4. Un conocido jugador pagó todas sus deudas en una noche y no se le ha vuelto a ver.
 5. La Estrella Vieja envía cada noche a un hermano con una linterna a cierto cruce de caminos.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. El suelo tiene una pendiente de una pulgada y las monedas ruedan hacia fuera. Un mendigo cojo espera en el callejón y las recoge. Lo hace desde hace años, y los visitantes están demasiado contentos con la historia para corregirla. Una pequeña tabla inclinada arreglaría la historia y el suelo.
 2. Un jinete rival los pintó como marca, para que sus amigos del camino reconocieran el caballo y detuvieran al viajero. El viajero lleva algo que el rival quiere. Cabe quitar la pintura y cambiar la ruta, o tender una trampa.
 3. No hay veneno: lo inventó un niño con una queja. Pero los panaderos, que fueron amigos, se han vuelto pendencieros, y su gremio ha tomado partido. Una ocasión compartida, una hogaza de fiesta, podría reconciliarlos si alguien lo organiza.
@@ -790,5 +809,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 - La Guarida del Barquero: Dentro hay crías, y alguien en el pueblo pagaría bien por una viva.
 - La Encina de Extramuros: Un aire malsano que sale de la tierra hace ver a cada uno lo que teme.
+
+SABER DEL TIEMPO:
+- Presagio: Si el primer pájaro de la estación canta por la izquierda, se aplazan los planes.
+- Aventura en la peor estación (primavera): En lo peor aparece una barca dada por perdida, navegando sin nadie al timón.
 
 ==========================================================================================

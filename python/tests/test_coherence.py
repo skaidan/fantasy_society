@@ -60,6 +60,7 @@ DERIVED = {
     "history",
     "notices",
     "around",
+    "weather",
 }
 
 

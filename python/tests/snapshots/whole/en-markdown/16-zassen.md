@@ -477,6 +477,25 @@ tags: [settlement, villa]
   - A fall loud enough to drown talk, with a dry ledge behind it. Lovers and tax dodgers both know the way.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** Nothing points to a wet year or a dry one.
+
+- Spring
+  - Bright mornings turn to grey, raw evenings with little notice. The woods close in with new leaf and paths vanish under bracken.
+  - What people do: Planks are laid over the worst of the mud so that people can cross the street.
+  - Hazard (hard frost): A late frost blackens the blossom in one night, and the year's fruit with it.
+- Summer
+  - A sea breeze springs up before noon and saves the afternoons. The high tracks are at last clear and everything that has to move, moves now.
+  - What people do: Fuel for the next winter is cut and stacked while the days are long.
+- Autumn
+  - Gusts strip the branches and send the smoke from every chimney sideways. The tracks turn to deep mud where the carts pass.
+  - What people do: Boats are hauled higher up the shore and lashed two by two.
+- Winter
+  - Salt spray flies over the front and crusts every window facing the water. Drifts pile against the north walls and bury the lower shutters.
+  - What people do: Several households gather under one roof to save fuel.
+  - This is the easiest time of year to reach the Den of the Black Tide.
+
 ## NARRATIVE (LORE)
 
 Villa: Zassen
@@ -563,7 +582,7 @@ RUMOURS:\
 2\. Strangers from Runjord have been asking too many questions about who keeps the roads.\
 3\. Somebody has begun to copy Alenne Melgarn's way of speaking, down to the pauses.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The scraps are the raw stuff for a paper mill that the stranger is setting up secretly, and the first thing he will do when it prospers is claim the stream, ruining the families who wash cloth there. A word to the families in time would let them bargain.\
 2\. They are scouts of Runjord, counting the defenders for a quarrel that the rulers of both sides would rather keep quiet. They can be bought off, followed to their camp, or fed false numbers.\
@@ -617,6 +636,11 @@ WHAT IS REALLY OUT THERE:
 
 - The Deep of the White Hand: Bad air from the ground makes people see what they fear.
 - The Den of the Black Tide: It is old and nearly blind; it can be driven off with noise and fire.
+
+WEATHER LORE:
+
+- Omen: A winter fox seen at noon is said to mean the thaw will be late.
+- Adventure in the worst season (spring): The woodpile of the whole quarter is vanishing by night, and the tracks in the white lead out, not in.
 
 ## Nearby towns in this world
 

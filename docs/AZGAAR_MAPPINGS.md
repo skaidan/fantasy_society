@@ -34,6 +34,7 @@ Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it fo
 | `people` | the burg's people (population points times the map's rate and urbanization) | the burg has none |
 | `features` | the buildings the burg has: `walls`, `citadel`, `plaza` (a market centre), `temple`, `shanty` | the burg has none |
 | `temperature` | mean yearly temperature of the cell, rounded, in Celsius | a Minimal JSON, or a `.map` with no grid points |
+| `precipitation` | yearly precipitation of the cell (`grid.cells.prec`, hundreds of millimetres), 0 to 255 | a Minimal JSON, or a `.map` with no grid points |
 | `economy` | `product` and `treasury` of the burg and `salesTax` of its state (Azgaar 1.163 and the later economy), only those the file has | the file has none |
 | `culture.type` | Azgaar's culture type (Generic, Naval, Nomadic, Highland, Lake, River, Hunting) | the culture has none |
 | `coast` | the cell touches water | a Minimal JSON, or a `.map` without grid points or coast distances |
@@ -394,7 +395,7 @@ deprecated and empty in both.
 
 A `.map` keeps no pack cell geometry: on load Azgaar rebuilds the cells from the grid
 (`pack-generator.ts`). So there are no pack `h` or `t` records to read. The reader takes a burg's
-height, temperature and coast from the nearest land point of the grid around the burg (a burg's
+height, temperature, precipitation and coast from the nearest land point of the grid around the burg (a burg's
 cell is made from such a point), and `island` from the feature of the burg (`burg.feature`,
 record 12, `subtype`). A river port whose grid cell is not next to water has `coast: false`.
 

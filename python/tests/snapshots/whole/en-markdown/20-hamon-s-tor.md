@@ -359,6 +359,28 @@ tags: [settlement, village]
   - A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** By every sign this will be a wet year.
+
+- Spring
+  - Steam rises off the trees after each downpour and hides the tops. Fish come close inshore and the gulls follow them in.
+  - What people do: Boats are hauled higher up the shore and lashed two by two.
+  - The taste of the season here: Hamon's Tor peppery sardine ember-baked parcels.
+- Summer
+  - Short thunderstorms build up in the heat of the day and break before supper. Berries ripen in the woods and along every wall.
+  - What people do: Fish and meat are hung to dry in every breeze.
+- Autumn
+  - Fog lies in the low places each morning and lifts late, if at all. Ice skins the puddles by morning and the ground begins to ring underfoot.
+  - What people do: Stakes are set along the road so that it can still be followed under snow.
+  - Hazard (flood): A spring tide and a gale arrive together and the sea comes up into the lower houses.
+  - It cuts the way to the Tree of Saint Nobody.
+- Winter
+  - Hard frosts whiten the roofs most mornings. Wild beasts come down looking for food and leave their prints by the middens.
+  - What people do: Wool is worn in layers and boots are greased each night.
+  - Hazard (storm): A great gale off the sea stoves in boats, strips roofs and throws the shore into the streets.
+  - Prices for fish creep up until it is over.
+
 ## MODIFIERS
 
 - **density:** -13
@@ -431,7 +453,7 @@ RUMOURS:\
 2\. They say a bride was seen crying in the dress shop, and that it was happiness.\
 3\. A letter addressed jointly to the Fantor and Prugren families was delivered to the wrong house.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. The locks are for the cells of a private prison run by a lord who holds debtors, and the work is paid in advance by an agent. The forge does not know. A debtor's family has begun to ask about the locks. Find the cells, or sell the lord the next lock.\
 2\. It was not happiness. She has been promised to a widower much older than herself in exchange for settling her family's debts, and she wants to run. Her brother knows and is deciding whether to help her or keep the peace. She may be glad to be rescued.\
@@ -479,6 +501,11 @@ BEHIND THE NOTICES:
 WHAT IS REALLY OUT THERE:
 
 - The Hollow Among the Ferns: The dead there guard a child's grave that somebody means to move.
+
+WEATHER LORE:
+
+- Omen: A winter fox seen at noon is said to mean the thaw will be late.
+- Adventure in the worst season (winter): The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.
 
 ## Nearby towns in this world
 

@@ -4472,6 +4472,99 @@
       "hours": 7
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Quick showers cross the sky one after another, with clear spells between them. The woods close in with new leaf and paths vanish under bracken.",
+          "es": "Chubascos rápidos cruzan el cielo uno tras otro, con claros entre medias. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos."
+        },
+        "doing": {
+          "en": "Sowing starts as soon as a clod crumbles in the hand.",
+          "es": "La siembra empieza en cuanto un terrón se deshace en la mano."
+        },
+        "hazard": "mud",
+        "hazard_text": {
+          "en": "The roads turn to a trough of mud that swallows wheels to the hub.",
+          "es": "Los caminos se vuelven una artesa de barro que traga las ruedas hasta el cubo."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "It cuts the way to the Oak Outside the Walls.",
+          "es": "Corta el paso hacia la Encina de Extramuros."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "A sea breeze springs up before noon and saves the afternoons. Fish come close inshore and the gulls follow them in.",
+          "es": "Antes del mediodía se levanta la brisa del mar y salva las tardes. Los peces se acercan a la costa y las gaviotas van detrás."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A thunderstorm with hail flattens the gardens and breaks tiles across the town.",
+          "es": "Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Big tides and hard winds off the sea set the boats tugging at their ropes. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Las mareas vivas y el viento de mar hacen que las barcas tiren de las amarras. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Firewood is stacked under every eave and counted twice.",
+          "es": "La leña se apila bajo cada alero y se cuenta dos veces."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "The frost comes on clear nights and is gone by the middle of the morning. Bare branches open views that the leaves hid all year.",
+          "es": "La escarcha cae en las noches despejadas y a media mañana ya no queda. Las ramas desnudas abren vistas que las hojas tapaban todo el año."
+        },
+        "doing": {
+          "en": "Carters carry chains and a spare plank for the soft stretches.",
+          "es": "Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos."
+        }
+      }
+    ],
+    "omen": {
+      "en": "If the first bird heard on the turn of the season calls from the left, plans are put off.",
+      "es": "Si el primer pájaro de la estación canta por la izquierda, se aplazan los planes."
+    },
+    "worst": "spring",
+    "adventure": {
+      "en": "A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.",
+      "es": "En lo peor aparece una barca dada por perdida, navegando sin nadie al timón."
+    }
+  },
   "details": {
     "landmarks": [
       "Market Hall",

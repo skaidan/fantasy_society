@@ -600,6 +600,26 @@ ALREDEDORES
       Un molino que no muele nada y siempre tiene a alguien en la ventana alta.
       Peligro: precaución. A los forasteros se les sigue hasta casa.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Todo apunta a un año lluvioso.
+    - Primavera
+      El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. Setos y cunetas verdean casi de un día para otro.
+      Qué hace la gente: Los carreteros esperan unos días tras las lluvias fuertes antes de fiarse de los caminos.
+    - Verano
+      Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Las mieses están altas y los caminos se estrechan entre ellas.
+      Qué hace la gente: Se llenan cubos contra incendios y se dejan junto a las puertas.
+      Peligro (calor extremo): Unos días de bochorno echan a perder carne y leche y acortan la paciencia de todos.
+      Lo que se pide en estas semanas: vino tinto.
+    - Otoño
+      Los días grises y suaves dan paso a rachas de lluvia constante. Brotan setas en cada hondonada umbrosa.
+      Qué hace la gente: Las barcas se suben más arriba en la orilla y se amarran de dos en dos.
+      Peligro (temporal): Un aguacero convierte la calle principal en torrente y se lleva el camino de salida.
+      Quien vaya hacia el Arrecife del Ancla Perdida tiene que esperar.
+    - Invierno
+      Se suceden días apagados y húmedos, con más llovizna que otra cosa. Tras cada temporal la orilla amanece llena de algas y restos.
+      Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Elsinalis
@@ -727,7 +747,7 @@ RUMORES:
 4. Serafel Fanness dejó libre a un ladrón conocido, y ahora el ladrón guía a la ronda por los callejones.
 5. Yarmila Kalbrek duerme ahora en Los Dos Cuervos, y ha vendido la casa.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. La mayoría son huérfanos de verdad, pero unos pocos son niños entregados por parientes que no pueden mantenerlos, y la orden ha empezado a formarlos para el servicio. Un pariente ha venido a recuperar a un chico que ha mejorado, y la orden se resiste. Hace falta una audiencia justa.
 2. El emisor es un anciano que avisa a su hijo, un desertor escondido en el bosque, de que es seguro venir a por comida. El hijo se entregaría si creyera que lo perdonarían. Las autoridades no lo saben, y una palabra justa de la persona adecuada podría salvarlo.
 3. El visitante es descendiente del autor del documento y quiere ver la firma, y el archivero se negó por miedo a dañarlo. Es amable y persistente. El documento es una carta que concede a su familia un privilegio que él no sabe que posee.
@@ -808,5 +828,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 - El Pozo de los Siete: Las voces son dos personas vivas que quieren que nadie se acerque.
 - El Molino del Hilo Rojo: Lo que mueven son remedios, y medio pueblo depende de ello.
+
+SABER DEL TIEMPO:
+- Presagio: El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación.
+- Aventura en la peor estación (otoño): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
 
 ==========================================================================================

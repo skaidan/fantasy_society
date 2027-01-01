@@ -2781,6 +2781,104 @@
       "hours": 4
     }
   ],
+  "weather": {
+    "year_key": "ordinary",
+    "year": {
+      "en": "Nothing points to a wet year or a dry one.",
+      "es": "Nada anuncia un año lluvioso ni uno seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Warm days are broken by sudden cold snaps that catch the careless. Blossom comes out in a rush and the bees are busy from dawn.",
+          "es": "Los días templados se rompen con vueltas de frío que pillan a los confiados. La flor sale de golpe y las abejas trabajan desde el alba."
+        },
+        "doing": {
+          "en": "Children are sent to gather the first greens for the pot.",
+          "es": "Se manda a los niños a recoger los primeros brotes para el puchero."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Mild winds keep the heat bearable, except for a few still, sticky days. Wells drop a little and the ground cracks where the cattle tread.",
+          "es": "Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "This is the easiest time of year to reach the Clearing Among the Ferns.",
+          "es": "Es la época del año en que se llega más fácil hasta el Claro de los Helechos."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Fruit is dried, brined or boiled down in every kitchen.",
+          "es": "En cada cocina se seca, se encurte o se cuece la fruta."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "These are the weeks of the Day of Grandmother Ash, and nobody plans anything without looking at the sky first.",
+          "es": "Estas son las semanas del Día de la Abuela Ceniza, y nadie hace planes sin mirar antes al cielo."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "The frost comes on clear nights and is gone by the middle of the morning. The land rests, and the only green is what grows on old walls.",
+          "es": "La escarcha cae en las noches despejadas y a media mañana ya no queda. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Carters carry chains and a spare plank for the soft stretches.",
+          "es": "Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "An ice-cold gale rips at thatch and shutters and keeps everyone indoors.",
+          "es": "Un temporal helador arranca paja y postigos y encierra a todos en casa."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "It holds up every load of wood.",
+          "es": "Deja en espera cualquier carga de madera."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A cat washing behind both ears is taken as a promise of bad weather.",
+      "es": "Si el gato se lava detrás de las dos orejas, se da por seguro que vendrá mal tiempo."
+    },
+    "worst": "winter",
+    "adventure": {
+      "en": "The way out is cut with an important guest on the wrong side of it, and someone wants it to stay cut.",
+      "es": "La salida está cortada con un huésped importante al otro lado, y alguien quiere que siga así."
+    }
+  },
   "details": null,
   "lore": {
     "en": "Villa: Vigdiszar\n\nLOCATION: Forest\nAGE: Established\nSPECIALTY: Religious - Spiritual center\n\nThis large villa combines commerce and community. The settlement features both merchant activity and established community structures.\n\nVigdiszar is part of the Vician Theocracy. It is found in Vigdiszar Parish, and the country around it is temperate deciduous forest. The folk here are of the Durinn culture, and the faith here is Colonese Religion, which honours Flavia, The Pure. In its dealings with its neighbours, Vicia is suspicious of Blesia and Runjord.\n\nIt has no walls. Its streets and buildings have no map, so they are left to the storyteller.\n\nCOMMUNITY:\n- Visitor Flow: Moderate - Regular flow\n- Demographics: Mostly Homogeneous\n- Population Density: Sparse\n- Leadership: Elected leader\n- Law Enforcement: Well-equipped guard\n- Crime Rate: High\n- Wealth: Wealthy\n- Attitude: Friendly\n\nESTABLISHMENTS:\nShops: Bank, Weaver, Baker, Tailor, Carpenter, Tinker, Tavern, Stables, Mason, Leatherworker, Inn, Butcher, Armor Smith, Jeweler, Potter, Scribe\nServices: Guides\nWorship: Shrine, Temple\n\nNOTABLE PLACES:\nNot to be missed is The Patient Lock, a bank. Papers are never thrown away but folded into boats and stacked in the cellar. A wizard once asked for a loan in exchange for a promise of wind, and received a polite refusal and an umbrella.\n\nThe Dusty Wheel is a guides' lodge. A journey is not sold until the traveller has walked once round the building, to test their boots. An old guide's last journal was found to hold only blank pages, and the firm still opens it to read aloud on the anniversary.\n\nThe Temple of the Gentle Lamp deserves a mention. Candles are lit in rows, one for each person the congregation has promised to remember, and the rows grow longer each year. Someone who baked bread used to leave a loaf on the step each morning, and after they died the loaf kept appearing, still warm, for another year. Its keepers follow Colonese Religion, in which Flavia, The Pure is honoured.\n\nPEOPLE:\nIvrisa Danovik is the burgomaster who answers for Vigdiszar. She has lived 52 years. One learns quickly that she plays chess with a servant on the first day of each season and always loses on purpose. She would like nothing better than to be given a hint about a decision that cannot be made by reason. The Danovik family, craftsfolk, is her own, and she has her husband and a 16-year-old daughter under her roof.\n\nAt 36, Karsa Zordell watches over the order of Vigdiszar as a gate captain. She comes of the Zordell family, craftsfolk, and shares her table with her husband and three children. She is determined to see her name carved on something that will last. Nobody doubts that she wears a whistle on a cord and has been heard to blow it only once.\n\nLavenne Tirdorn, a woman in her early thirties, leads the worship of Vigdiszar as a warden. She lives in hope of being able to build a drum so deep that it can be felt in the ground. It is hard to miss that she sits very long in silence, and nobody dares ask if she sleeps. She is the head of the Tirdorn family, of noble stock, and has her father at home.\n\nAmong those who matter here is Corbin Tirdorn, 60, who runs The Patient Lock as a ledger keeper. He is the father of Lavenne Tirdorn, who heads the Tirdorn family. People say that he runs from bees, wasps and honest compliments. He hopes to ship a load of goods by river and have it arrive dry.\n\nKalvira Yarrin has seen 40 winters, and looks after The Dusty Wheel as a tracker. She wants to be paid in full for a job that was done years ago. She leads the Yarrin family, merchants, and lives with her sister. The first thing you notice is that she owns a very good knife and a very bad story about how she got it.\n\nDerric Zordell (37) is in charge of the Temple of the Gentle Lamp as a steward. There is one thing to know: he scatters grain on the steps for sparrows, as a sacrament of its own. He dreams of the day he can teach by example for a whole year and never preach once. He is the husband of Karsa Zordell, who heads the Zordell family.\n\nNeresse Uskovel is a woman in her early forties, and holds no title in Vigdiszar, but as a minstrel is the one people listen to. She would give a great deal to find the first wild strawberries of the summer. She is the sort who keeps a dish of small coins by the door, for whoever needs one. She belongs to the Uskovel family, people of little means, and keeps a household with her husband.\n\nBonira Sarmark wears no title in Vigdiszar, yet as a sellsword captain speaks for many. She is a woman in her early fifties. It is said of her that she never lets a younger recruit carry the heavier pack. She keeps her home with her mother. The Sarmark family are common folk. She longs to find out what a sealed letter says.\n\nMirana Gorkell, 39, holds no office in Vigdiszar, though as a carter she is often asked for advice. Her people, the Gorkell family, are people of little means. At home she has her husband and two children. She asks every visitor to tell of their home road and compares it to ours, unfavourably. She means to give a stranger the best seat by the fire.\n\nFACTIONS:\nThe Hands That Catch, a circle of midwives and wise women, takes its lead from Lavenne Tirdorn, a warden. It makes itself heard in a small way. For now it is working to keep the secrets of every family whose children the circle has delivered. The Hands That Catch promised The White Chisel a share of any inheritance it receives, and a will has just been read.\n\nThe White Chisel answers to Derric Zordell, a steward. It is a guild of craftsfolk. Its stated purpose is to win the goodwill of the townsfolk after a scandal of bad work. It is a force to be reckoned with in the settlement.\n\nSome ties between neighbours are common knowledge. Karsa Zordell has worked beside Kalvira Yarrin for twenty years and never taken a day off without asking leave. Mirana Gorkell has volunteered for every job that Neresse Uskovel disliked giving out. Derric Zordell and Lavenne Tirdorn both claim the same turn on the festival stage, and the programme cannot begin until one gives way. Corbin Tirdorn walked to the next valley to fetch a healer for a child of Kalvira Yarrin. Derric Zordell and Neresse Uskovel keep orchards on either side of a hedge and compete for the first ripe fruit of the year.\n\nFESTIVALS AND CUSTOMS:\nThe Dressing of the Old Tree (spring): The oldest tree near Vigdiszar is dressed in ribbons, one for each child born since last spring. The people eat in its shade and tell it the news of the year, and anyone with a wish ties a thread to a low branch. Lavenne Tirdorn (warden) opens it and keeps order.\n\nThe Day of Crowns (summer): Everyone makes a crown of flowers or green leaves and wears it all day, from the youngest child to the strictest official. The finest crown is chosen by lot, not by beauty, and its maker is carried round Vigdiszar on a chair. It is organised by The Hands That Catch.\n\nThe Day of Grandmother Ash (autumn): The guild of Vigdiszar parades its banner and its tools behind a figure of its patron, Grandmother Ash, and ends the day with a banquet in its hall. New masters are presented to the people, and the best piece of work of the year is shown in the square. On the day, the last word belongs to the members of The White Chisel.\n\nCustoms:\n- When a call goes out to The Hands That Catch for a birth, a small bell is rung at the door, and every neighbour who hears it lights a candle until the child has cried. It is said to be bad luck to let one go out.\n- Nobody whistles indoors, for it is said to call the wind into the house. A child who whistles is made to blow out three candles to send it away.\n\nRUMOURS:\n1. The guides of The Dusty Wheel have begun to ask every traveller the same question: \"Which way did you come?\" and write down the answer.\n2. They say the whistling comes from a shape at the edge of the lamplight that keeps pace with anyone who walks alone, and always stops at the second corner.\n3. Bonira Sarmark has started to carry a notebook, and the street is unsure whether to be flattered or afraid.",

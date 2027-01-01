@@ -644,6 +644,25 @@ ALREDEDORES
       Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. El último día del mes alguien barre el sendero.
       Peligro: seguro. Ninguno, mientras no se coja nada.
 
+EL TIEMPO DEL AÑO
+------------------------------------------------------------------------------------------
+  El año:                    Nada anuncia un año lluvioso ni uno seco.
+    - Primavera
+      El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas.
+      Qué hace la gente: Las puertas se quedan abiertas para ventilar el humo del invierno.
+      Lo que se pide en estas semanas: tarta tostada de nueces.
+    - Verano
+      Los días largos y cálidos se encadenan, y lo mejor llega al atardecer. Los insectos zumban sobre cada charco y las tardes se llenan de ranas.
+      Qué hace la gente: Toda mano libre va al campo, y las tiendas abren tarde.
+    - Otoño
+      Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+      Qué hace la gente: Las barcas se suben más arriba en la orilla y se amarran de dos en dos.
+      Peligro (niebla): Baja una niebla que dura días, y en ella se pierden carros, barcas y caminantes.
+      Hasta que pasa, nadie se pone en marcha hacia la Torre del Haya Hueca.
+    - Invierno
+      El sol anda bajo y regala al mediodía un calor corto que se agradece. La tierra descansa, y el único verde es el de las tapias viejas.
+      Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+
 RELATO (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Lal'raz
@@ -777,7 +796,7 @@ RUMORES:
 4. El Espejo Gris ha dejado de pagar cierta cuota, y Adrel Beslund lo ha dejado pasar.
 5. Lorna Besmarch despidió a tres novicios sin una palabra de explicación.
 
-PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 1. La carta es de un mayordomo que un noble tiene preso, y pide a quien la lea que lleve un mensaje a un aliado. Dos lectores anteriores se la dieron a la persona equivocada, un rival que la intercepta y aún no sabe quién la escribió. Hay que entregar el mensaje al aliado antes que el rival, o liberar al mayordomo.
 2. Los dos visitantes son rivales en amores por la misma mujer, y usan el lugar para enviarse mensajes. Ella no lo sabe. Se sorprendería, y prefiere a una tercera persona. Se podría hacer entrar en razón a los rivales.
 3. Son tasadores de un nuevo gravamen que aún no se ha anunciado, y les han ordenado no hablar. Un soborno amistoso podría convencer a uno de insinuar la suma. El gravamen es alto, y un arreglo discreto entre los hogares podría rebajar el recuento.
@@ -855,5 +874,9 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 - El Revolcadero del Peregrino: Es un animal viejo y casi ciego; se le puede espantar con ruido y fuego.
 - La Bóveda de las Dos Llaves: Se guarda grano comprado barato a la espera de un mes de hambre.
+
+SABER DEL TIEMPO:
+- Presagio: En Lal'raz nadie silba después del anochecer, por miedo a llamar al viento.
+- Aventura en la peor estación (otoño): Bestias expulsadas de sus querencias por el tiempo han empezado a rondar las casas apartadas.
 
 ==========================================================================================

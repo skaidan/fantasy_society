@@ -4790,6 +4790,94 @@
       "hours": 2
     }
   ],
+  "weather": {
+    "year_key": "dry",
+    "year": {
+      "en": "By every sign this will be a dry year.",
+      "es": "Todo apunta a un año seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "Warm days are broken by sudden cold snaps that catch the careless. The ground is soft and dark, ready for seed and hard on cart wheels.",
+          "es": "Los días templados se rompen con vueltas de frío que pillan a los confiados. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas."
+        },
+        "doing": {
+          "en": "The ferry rope is tested and a pole is marked to read the height of the water.",
+          "es": "Se prueba la maroma del paso y se marca un poste para medir la altura del agua."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Mild winds keep the heat bearable, except for a few still, sticky days. The woods close in with new leaf and paths vanish under bracken.",
+          "es": "Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. El bosque se cierra de hoja nueva y los senderos desaparecen bajo los helechos."
+        },
+        "doing": {
+          "en": "Water is fetched early and the heaviest work is done before noon.",
+          "es": "El agua se acarrea temprano y lo más pesado se hace antes del mediodía."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "The winds grow bolder and the weather turns twice in a day. Mushrooms push up in every shady hollow.",
+          "es": "Los vientos se envalentonan y el tiempo cambia dos veces en un día. Brotan setas en cada hondonada umbrosa."
+        },
+        "doing": {
+          "en": "Fruit is dried, brined or boiled down in every kitchen.",
+          "es": "En cada cocina se seca, se encurte o se cuece la fruta."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "The wind brings down old trees across the paths and now and then onto a roof.",
+          "es": "El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "Until it passes, nobody sets out for the Gallows of Saint Nobody.",
+          "es": "Hasta que pasa, nadie se pone en marcha hacia la Horca de San Nadie."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "The sun stays low and gives a short, welcome warmth at noon. The land rests, and the only green is what grows on old walls.",
+          "es": "El sol anda bajo y regala al mediodía un calor corto que se agradece. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Hedging, ditching and timber cutting fill the quiet months.",
+          "es": "Los meses tranquilos se van en podar setos, abrir zanjas y cortar madera."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Gulls walking in the streets mean a blow is on its way from the sea.",
+      "es": "Si las gaviotas pasean por las calles, viene temporal del mar."
+    },
+    "worst": "autumn",
+    "adventure": {
+      "en": "After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.",
+      "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
+    }
+  },
   "details": {
     "regions_influenced": 5,
     "government_buildings": [

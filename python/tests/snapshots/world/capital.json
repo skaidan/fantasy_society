@@ -4878,6 +4878,99 @@
       "hours": 2
     }
   ],
+  "weather": {
+    "year_key": "ordinary",
+    "year": {
+      "en": "Nothing points to a wet year or a dry one.",
+      "es": "Nada anuncia un año lluvioso ni uno seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "The air smells of wet earth, and rainbows are common enough to go unremarked. The ground is soft and dark, ready for seed and hard on cart wheels.",
+          "es": "El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas."
+        },
+        "doing": {
+          "en": "Doors are left open to air the houses and the smoke of the winter.",
+          "es": "Las puertas se quedan abiertas para ventilar el humo del invierno."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "What people ask for in these weeks: toasted walnut tart.",
+          "es": "Lo que se pide en estas semanas: tarta tostada de nueces."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Long, warm days run one into another, with the evenings the best part. Insects drone over every puddle and the evenings are loud with frogs.",
+          "es": "Los días largos y cálidos se encadenan, y lo mejor llega al atardecer. Los insectos zumban sobre cada charco y las tardes se llenan de ranas."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.",
+          "es": "Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        },
+        "hazard": "fog",
+        "hazard_text": {
+          "en": "A fog comes down that lasts for days, and carts, boats and travellers lose their way in it.",
+          "es": "Baja una niebla que dura días, y en ella se pierden carros, barcas y caminantes."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "Until it passes, nobody sets out for the Tower of the Hollow Beech.",
+          "es": "Hasta que pasa, nadie se pone en marcha hacia la Torre del Haya Hueca."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "The sun stays low and gives a short, welcome warmth at noon. The land rests, and the only green is what grows on old walls.",
+          "es": "El sol anda bajo y regala al mediodía un calor corto que se agradece. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Carters carry chains and a spare plank for the soft stretches.",
+          "es": "Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Nobody in Lal'raz whistles after dusk, for fear of calling up the wind.",
+      "es": "En Lal'raz nadie silba después del anochecer, por miedo a llamar al viento."
+    },
+    "worst": "autumn",
+    "adventure": {
+      "en": "Beasts driven from their usual ground by the weather have taken to hunting the outlying houses.",
+      "es": "Bestias expulsadas de sus querencias por el tiempo han empezado a rondar las casas apartadas."
+    }
+  },
   "details": {
     "regions_influenced": 3,
     "government_buildings": [

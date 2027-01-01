@@ -451,6 +451,27 @@ tags: [settlement, villa]
   - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Los pastores cuentan el rebaño dos veces después de pasar.
   - Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Nada anuncia un año lluvioso ni uno seco.
+
+- Primavera
+  - Los días templados se rompen con vueltas de frío que pillan a los confiados. La flor sale de golpe y las abejas trabajan desde el alba.
+  - Qué hace la gente: Se manda a los niños a recoger los primeros brotes para el puchero.
+  - Los curiosos aprovechan estas semanas para acercarse a ver el Claro del Haya Hueca.
+- Verano
+  - Los vientos suaves hacen llevadero el calor, salvo unos pocos días quietos y pegajosos. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado.
+  - Qué hace la gente: Toda mano libre va al campo, y las tiendas abren tarde.
+- Otoño
+  - Las tardes doradas se alargan, y las noches vuelven a pedir lumbre. Huertos y campos entregan lo último del año y el rastrojo ocupa su sitio.
+  - Qué hace la gente: En cada cocina se seca, se encurte o se cuece la fruta.
+  - Los tratantes de miel hacen sus cuentas según este tiempo.
+- Invierno
+  - La escarcha cae en las noches despejadas y a media mañana ya no queda. La tierra descansa, y el único verde es el de las tapias viejas.
+  - Qué hace la gente: Los carreteros llevan cadenas y un tablón de repuesto para los tramos blandos.
+  - Peligro (temporal): Un temporal helador arranca paja y postigos y encierra a todos en casa.
+  - Estas son las semanas del Día de los Libros Abiertos, y nadie hace planes sin mirar antes al cielo.
+
 ## RELATO (LORE)
 
 Villa: Vigdiszar
@@ -531,7 +552,7 @@ RUMORES:\
 2\. Dicen que hay en la torre una campana que nunca se ha tañido, y que en la última noche del año se oye de todos modos.\
 3\. Un forastero preguntó en el mercado quién fija lo que vale un día de trabajo, y lo mandaron al Cincel Blanco.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que pasó de verdad; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Están anotando qué caminos están vigilados, porque una compañía rival planea quitarles el negocio emboscando a los viajeros en los más transitados. Un guía amigo del rival vende las notas. Cabe encontrarlo, o avisar a quienes usan los caminos.\
 2\. La campana está rajada, y cuando el viento del norte atraviesa las celosías zumba una nota grave, solo una vez al año por el ángulo del viento. Los ancianos le atribuyen un significado, y un joven ha empezado a cobrar por las explicaciones.\
@@ -594,6 +615,11 @@ LO QUE HAY ALLÍ DE VERDAD:
 
 - La Cueva de la Última Vela: Bajo el lecho de huesos hay la bolsa de un mensajero, todavía lacrada.
 - El Túmulo de las Tres Hermanas: Una escalera tras la chimenea caída baja mucho más de lo que subió nunca el edificio.
+
+SABER DEL TIEMPO:
+
+- Presagio: Una cosecha abundante de bayas rojas anuncia un año duro.
+- Aventura en la peor estación (invierno): Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece.
 
 ## Poblaciones cercanas de este mundo
 

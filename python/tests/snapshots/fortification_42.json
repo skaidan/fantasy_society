@@ -2447,6 +2447,104 @@
       "hours": 2
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "A restless wind changes its mind twice a day. The hedges and verges turn green almost overnight.",
+          "es": "Un viento inquieto cambia de opinión dos veces al día. Setos y cunetas verdean casi de un día para otro."
+        },
+        "doing": {
+          "en": "Carters wait a few days after heavy rain before trusting the roads.",
+          "es": "Los carreteros esperan unos días tras las lluvias fuertes antes de fiarse de los caminos."
+        },
+        "hazard": "flood",
+        "hazard_text": {
+          "en": "Days of rain lift the river until the crossings are lost and the low houses are emptied.",
+          "es": "Días de lluvia hinchan el río hasta que se pierden los pasos y hay que vaciar las casas bajas."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "The sun is strong by late morning, and the shade is where people talk. The crops stand high and the lanes are narrow between them.",
+          "es": "A media mañana el sol ya aprieta, y la gente conversa a la sombra. Las mieses están altas y los caminos se estrechan entre ellas."
+        },
+        "doing": {
+          "en": "Fire buckets are filled and set by the doors.",
+          "es": "Se llenan cubos contra incendios y se dejan junto a las puertas."
+        },
+        "tie": "food",
+        "tie_text": {
+          "en": "What people ask for in these weeks: vinegar water.",
+          "es": "Lo que se pide en estas semanas: agua con vinagre."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Soft grey days give way to spells of steady rain. Mushrooms push up in every shady hollow.",
+          "es": "Los días grises y suaves dan paso a rachas de lluvia constante. Brotan setas en cada hondonada umbrosa."
+        },
+        "doing": {
+          "en": "The ferry rope is tested and a pole is marked to read the height of the water.",
+          "es": "Se prueba la maroma del paso y se marca un poste para medir la altura del agua."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A thunderstorm with hail flattens the gardens and breaks tiles across the town.",
+          "es": "Una tormenta con granizo aplasta los huertos y rompe tejas por todo el pueblo."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "Anyone bound for the Pool at the Boundary Stone has to wait.",
+          "es": "Quien vaya hacia la Poza del Mojón tiene que esperar."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Dull, damp days follow one another, with more drizzle than anything worse. The land rests, and the only green is what grows on old walls.",
+          "es": "Se suceden días apagados y húmedos, con más llovizna que otra cosa. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Spinning and mending bring people together in the evenings.",
+          "es": "El hilado y los remiendos reúnen a la gente por las noches."
+        }
+      }
+    ],
+    "omen": {
+      "en": "A candle that gutters in the temple with the doors shut is read by the clergy as word of the season to come.",
+      "es": "El clero lee en una vela que tiembla en el templo a puerta cerrada lo que traerá la estación."
+    },
+    "worst": "autumn",
+    "adventure": {
+      "en": "After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.",
+      "es": "Tras el temporal hay un naufragio a la vista con su carga, y su tripulación no está tan muerta como parece."
+    }
+  },
   "details": {
     "fortification_type": {
       "label": "Tower",

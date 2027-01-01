@@ -672,6 +672,27 @@ tags: [settlement, capital]
   - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## EL TIEMPO DEL AÑO
+
+- **El año:** Todo apunta a un año lluvioso.
+
+- Primavera
+  - La escarcha aguanta en los rincones de sombra mucho después de secarse la solana. Las yemas tardan en hincharse y el primer verde asoma en la solana.
+  - Qué hace la gente: Los carboneros vigilan sus pilas día y noche y apartan a los forasteros.
+  - Es la época del año en que se llega más fácil hasta el Claro de los Sauces.
+- Verano
+  - Los claros duran días, y las noches siguen pidiendo manta. Los prados se espesan y el heno se siega tan deprisa como dan las manos.
+  - Qué hace la gente: Se corta y apila la leña del invierno próximo mientras los días son largos.
+- Otoño
+  - Las rachas desnudan las ramas y tumban el humo de todas las chimeneas. Las hojas cambian y caen en abundancia, y el monte huele a setas.
+  - Qué hace la gente: Las raíces van a la paja y a las bodegas, y las manzanas se colocan sin que se toquen.
+  - Peligro (temporal): El viento tumba árboles viejos sobre las sendas y de vez en cuando sobre algún tejado.
+  - Los precios de madera van subiendo hasta que pasa.
+- Invierno
+  - El agua salada salta por encima del frente y encostra las ventanas que dan al mar. El río se cierra por las orillas y el hielo avanza hacia el centro.
+  - Qué hace la gente: La lana se viste en capas y las botas se engrasan cada noche.
+  - Peligro (fiebres): Una calentura con tos va de hogar en hogar, y faltan manos para todo.
+
 ## RELATO (LORE)
 
 Capital: Ad Ostia
@@ -805,7 +826,7 @@ RUMORES:\
 4\. Miembros de la Página Siguiente se pusieron en la puerta de la sala del consejo y leyeron uno a uno los nombres de los consejeros que habían votado.\
 5\. Dicen que tres familias siguen los consejos de Calvise Gunmark sobre cuándo sembrar, casarse o vender.
 
-### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera):
+### PARA EL MÁSTER (la verdad tras cada rumor, con el mismo número; los secretos de la gente, con su nombre, y cómo actúan las facciones y qué las une; lo que puede torcerse en las fiestas este año; lo que hay de verdad tras las leyendas locales; y lo que hay detrás del comercio; y quién está comprado; y lo que hay tras los anuncios; y lo que hay de verdad ahí fuera; y lo que puede traer el tiempo):
 
 1\. Una antigua clienta que prosperó tras recibir una comida gratis hace años devuelve el favor. Es una comerciante acomodada que viene con velo. Está sola y le gustaría que la conocieran, pero teme ser una carga. Un encuentro amistoso le agradaría.\
 2\. La melodía era una marcha de una compañía que se perdió en un desastre, y los supervivientes no la soportan. El músico que la toca lo hace a propósito, para provocar a un hombre de la sala que dio la orden que los condenó. Cabe avisar al hombre, o dejar que el asunto siga su curso.\
@@ -887,6 +908,11 @@ LO QUE HAY TRAS LOS ANUNCIOS:
 LO QUE HAY ALLÍ DE VERDAD:
 
 - La Cueva de los Cuervos: Ahí ya no vive nada: una familia renueva las huellas para guardar lo que escondió.
+
+SABER DEL TIEMPO:
+
+- Presagio: Un cerco en la luna significa que conviene recoger la colada y a los niños.
+- Aventura en la peor estación (otoño): Por el agua baja un mensaje en una vasija lacrada que pide ayuda desde un sitio al que no lleva ningún camino.
 
 ## Poblaciones cercanas de este mundo
 

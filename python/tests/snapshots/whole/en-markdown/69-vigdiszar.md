@@ -451,6 +451,27 @@ tags: [settlement, villa]
   - A churned hollow of mud and broken saplings; the big boar that made it does not like company. Shepherds count their flocks twice after passing.
   - Danger: be wary. It hunts at dusk; by noon the place is quiet.
 
+## WEATHER THROUGH THE YEAR
+
+- **The year:** Nothing points to a wet year or a dry one.
+
+- Spring
+  - Warm days are broken by sudden cold snaps that catch the careless. Blossom comes out in a rush and the bees are busy from dawn.
+  - What people do: Children are sent to gather the first greens for the pot.
+  - Curious folk pick these weeks to go and look at the Clearing of the Hollow Beech.
+- Summer
+  - Mild winds keep the heat bearable, except for a few still, sticky days. Wells drop a little and the ground cracks where the cattle tread.
+  - What people do: Every hand that can be spared goes to the fields, and shops open late.
+- Autumn
+  - Golden afternoons linger, and the evenings ask for a fire again. Orchards and fields give up the last of the year and stubble takes their place.
+  - What people do: Fruit is dried, brined or boiled down in every kitchen.
+  - Dealers in honey make their plans by this weather.
+- Winter
+  - The frost comes on clear nights and is gone by the middle of the morning. The land rests, and the only green is what grows on old walls.
+  - What people do: Carters carry chains and a spare plank for the soft stretches.
+  - Hazard (storm): An ice-cold gale rips at thatch and shutters and keeps everyone indoors.
+  - These are the weeks of the Day of Open Ledgers, and nobody plans anything without looking at the sky first.
+
 ## NARRATIVE (LORE)
 
 Villa: Vigdiszar
@@ -531,7 +552,7 @@ RUMOURS:\
 2\. They say there is a bell in the tower that has never been rung, and that on the last night of the year it is heard anyway.\
 3\. A stranger asked in the market who decides what a day's work is worth, and was sent to The White Chisel.
 
-### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there):
+### FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what may go wrong at the festivals this year; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what really happened; and what is behind the notices; and what is really out there; and what the weather may bring):
 
 1\. They are mapping which roads are watched, because a rival company is planning to take their trade by ambushing travellers on the busiest ones. A guide who is friendly with the rival is selling the notes. Find that guide, or warn the roads' users.\
 2\. The bell is cracked, and when the north wind blows through the louvres it hums a low note, only once a year because of the angle of the wind. The old people attach a meaning to it, and a young person has started to charge for explanations.\
@@ -594,6 +615,11 @@ WHAT IS REALLY OUT THERE:
 
 - The Cave of the Last Candle: Under the bedding of bones lies a courier's satchel, still sealed.
 - The Barrow of the Three Sisters: A stair behind the fallen chimney goes much deeper than the building ever stood high.
+
+WEATHER LORE:
+
+- Omen: A heavy crop of red berries foretells a hard year to come.
+- Adventure in the worst season (winter): After the storm a wreck lies in the open with its cargo, and its crew is not as dead as it looks.
 
 ## Nearby towns in this world
 

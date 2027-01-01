@@ -45,6 +45,10 @@ from .society_lore import (
     STANDING_NAME,
     person_paragraph,
 )
+from .weather import HEADING as WEATHER_HEADING
+from .weather import LABELS as WEATHER_LABELS
+from .weather import MASTER_HEADING as WEATHER_MASTER
+from .weather import master_lines, season_lines
 from .world_info import using_towns_of
 
 SETTLEMENT = "settlement"
@@ -52,6 +56,8 @@ PERSON = "person"
 FACTION = "faction"
 PLACE = "place"
 DISTRICT = "district"
+WEATHER = "weather"
+WEATHER_KEY = "weather"
 
 LABELS = {
     Language.EN: {
@@ -425,6 +431,26 @@ def _around_note(s: Settlement, index: int, language: Language, players: bool) -
     )
 
 
+def _weather_note(s: Settlement, language: Language, players: bool) -> Note:
+    """The weather of the whole year; the omen and the adventure are for the game master."""
+    weather = s.weather
+    assert weather is not None
+    year = _fact(WEATHER_LABELS[language]["year"], weather.year.get(language))
+    blocks = [Block("", (replace(year, bullet=False),))]
+    blocks += [
+        Block(
+            entry.title.get(language),
+            tuple(text_line(line, bullet=False) for line in season_lines(entry, language)),
+        )
+        for entry in weather.seasons
+    ]
+    if not players:
+        lines = tuple(text_line(line) for line in master_lines(s, language))
+        blocks.append(Block(WEATHER_MASTER[language].capitalize(), lines, True))
+    title = WEATHER_HEADING[language].capitalize()
+    return Note(WEATHER_KEY, WEATHER, title, tuple(blocks), ("weather",))
+
+
 # The building types of a city profile that map_lore has no noun for
 MORE_NOUNS = {
     "common_house": Noun(
@@ -531,6 +557,9 @@ def _report_blocks(s: Settlement, language: Language, players: bool) -> list[Blo
                 for i, p in enumerate(s.around)
             )
             blocks.append(Block(section.title, links))
+            continue
+        if section.title == WEATHER_HEADING[language]:
+            blocks.append(Block(section.title, (text_line(Ref(WEATHER_KEY)),)))
             continue
         if section.title in own:
             continue
@@ -670,6 +699,8 @@ def build_notes(settlement: Settlement, language: Language, *, players: bool = F
     notes += [_faction_note(s, f, 0, language, known, used) for f in hidden]
     notes += [_place_note(s, i, language, players) for i in range(len(s.notable_places))]
     notes += [_around_note(s, i, language, players) for i in range(len(s.around))]
+    if s.weather is not None:
+        notes.append(_weather_note(s, language, players))
     back = _fact(lab["settlement"], Ref("settlement"))
     notes = [notes[0]] + [
         replace(n, blocks=(replace(n.blocks[0], lines=(back, *n.blocks[0].lines)), *n.blocks[1:]))
@@ -698,4 +729,9 @@ def note_heads(
         *((faction_key(f), FACTION, f.name.get(language)) for f in (*public, *hidden)),
         *((place_key(i), PLACE, p.name.get(language)) for i, p in enumerate(s.notable_places)),
         *((around_key(i), PLACE, p.name.get(language)) for i, p in enumerate(s.around)),
+        *(
+            [(WEATHER_KEY, WEATHER, WEATHER_HEADING[language].capitalize())]
+            if s.weather is not None
+            else []
+        ),
     )

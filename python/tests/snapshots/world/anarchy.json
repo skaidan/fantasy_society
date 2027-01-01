@@ -5281,6 +5281,104 @@
       "hours": 3
     }
   ],
+  "weather": {
+    "year_key": "wet",
+    "year": {
+      "en": "By every sign this will be a wet year.",
+      "es": "Todo apunta a un año lluvioso."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "The air smells of wet earth, and rainbows are common enough to go unremarked. The ground is soft and dark, ready for seed and hard on cart wheels.",
+          "es": "El aire huele a tierra mojada, y los arcoíris son tan corrientes que nadie los comenta. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas."
+        },
+        "doing": {
+          "en": "Charcoal burners watch their mounds day and night and warn strangers off.",
+          "es": "Los carboneros vigilan sus pilas día y noche y apartan a los forasteros."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "Heavy clouds pile up in the afternoons and now and then burst all at once. Wells drop a little and the ground cracks where the cattle tread.",
+          "es": "Por las tardes se amontonan nubes pesadas que de vez en cuando revientan de golpe. Los pozos bajan algo y la tierra se agrieta donde pisa el ganado."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        },
+        "hazard": "storm",
+        "hazard_text": {
+          "en": "A cloudburst turns the main street into a torrent and washes out the road beyond.",
+          "es": "Un aguacero convierte la calle principal en torrente y se lleva el camino de salida."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "Prices for wood creep up until it is over.",
+          "es": "Los precios de madera van subiendo hasta que pasa."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "The winds grow bolder and the weather turns twice in a day. Mushrooms push up in every shady hollow.",
+          "es": "Los vientos se envalentonan y el tiempo cambia dos veces en un día. Brotan setas en cada hondonada umbrosa."
+        },
+        "doing": {
+          "en": "Fruit is dried, brined or boiled down in every kitchen.",
+          "es": "En cada cocina se seca, se encurte o se cuece la fruta."
+        },
+        "hazard": "flood",
+        "hazard_text": {
+          "en": "A spring tide and a gale arrive together and the sea comes up into the lower houses.",
+          "es": "Una marea viva coincide con el temporal y el mar entra en las casas bajas."
+        },
+        "tie": "place",
+        "tie_text": {
+          "en": "Until it passes, nobody sets out for the Falls of the Gulls.",
+          "es": "Hasta que pasa, nadie se pone en marcha hacia la Cascada de las Gaviotas."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Salt spray flies over the front and crusts every window facing the water. The land rests, and the only green is what grows on old walls.",
+          "es": "El agua salada salta por encima del frente y encostra las ventanas que dan al mar. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Nets are tarred and sails patched while the sea is too rough to trust.",
+          "es": "Se embrean redes y se remiendan velas mientras la mar no es de fiar."
+        }
+      }
+    ],
+    "omen": {
+      "en": "When eels lie belly up in the shallows, the river is said to be about to change its mind.",
+      "es": "Cuando las anguilas flotan panza arriba en los remansos, dicen que el río va a cambiar de humor."
+    },
+    "worst": "summer",
+    "adventure": {
+      "en": "A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.",
+      "es": "En lo peor aparece una barca dada por perdida, navegando sin nadie al timón."
+    }
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [

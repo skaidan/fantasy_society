@@ -684,6 +684,26 @@ AROUND THE TOWN
       A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
       Danger: safe. Nothing worse than a turned ankle.
 
+WEATHER THROUGH THE YEAR
+------------------------------------------------------------------------------------------
+  The year:            By every sign this will be a wet year.
+    - Spring
+      The air smells of wet earth, and rainbows are common enough to go unremarked. The ground is soft and dark, ready for seed and hard on cart wheels.
+      What people do: Charcoal burners watch their mounds day and night and warn strangers off.
+    - Summer
+      Heavy clouds pile up in the afternoons and now and then burst all at once. Wells drop a little and the ground cracks where the cattle tread.
+      What people do: Every hand that can be spared goes to the fields, and shops open late.
+      Hazard (storm): A cloudburst turns the main street into a torrent and washes out the road beyond.
+      Prices for wood creep up until it is over.
+    - Autumn
+      The winds grow bolder and the weather turns twice in a day. Mushrooms push up in every shady hollow.
+      What people do: Fruit is dried, brined or boiled down in every kitchen.
+      Hazard (flood): A spring tide and a gale arrive together and the sea comes up into the lower houses.
+      Until it passes, nobody sets out for the Falls of the Gulls.
+    - Winter
+      Salt spray flies over the front and crusts every window facing the water. The land rests, and the only green is what grows on old walls.
+      What people do: Nets are tarred and sails patched while the sea is too rough to trust.
+
 NARRATIVE (LORE)
 ------------------------------------------------------------------------------------------
 Capital: Ad Ostia
@@ -825,7 +845,7 @@ RUMOURS:
 4. Rolan Julberg has stopped sitting beside an old ally at the council table.
 5. Offers have come to Lurina Fanmond from elsewhere, and Lurina Fanmond keeps refusing them for Lavrissa Talkell's sake.
 
-FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there):
+FOR THE GAME MASTER (the truth behind each rumour, with the same number; the secrets of the people, by name, and how the factions work and what ties them; what is really behind the local legends; and what goes on behind the trade; and who is bought; and what is behind the notices; and what is really out there; and what the weather may bring):
 1. A former guest who prospered after receiving a free meal years ago is repaying the favour. The giver is a trader of means who comes in a veil, lonely and wishing to be known but afraid of being a burden. A friendly meeting would please the giver.
 2. The tune was a marching song of a company that was lost in a disaster, and those who survived cannot bear it. The musician who plays it does so on purpose, to provoke a man in the room who gave the order that doomed them. Warn the man, or let the matter play out.
 3. The coins are payments from a debtor to a creditor through the offering-plate, a way of paying without meeting. The two men are estranged brothers who cannot speak. The offering box is their post. A kind hand could bring them together.
@@ -904,5 +924,9 @@ BEHIND THE NOTICES:
 
 WHAT IS REALLY OUT THERE:
 - Isarn's Claypit: Nothing lives there now: a family keeps the tracks fresh to guard what they hid.
+
+WEATHER LORE:
+- Omen: When eels lie belly up in the shallows, the river is said to be about to change its mind.
+- Adventure in the worst season (summer): A boat that was given up for lost appears in the worst of it, sailing with no hand at the helm.
 
 ==========================================================================================

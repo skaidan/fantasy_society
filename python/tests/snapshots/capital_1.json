@@ -4749,6 +4749,99 @@
       "hours": 2
     }
   ],
+  "weather": {
+    "year_key": "ordinary",
+    "year": {
+      "en": "Nothing points to a wet year or a dry one.",
+      "es": "Nada anuncia un año lluvioso ni uno seco."
+    },
+    "seasons": [
+      {
+        "season": "spring",
+        "title": {
+          "en": "Spring",
+          "es": "Primavera"
+        },
+        "sky": {
+          "en": "The mornings are cool and soft, and by noon a coat is too much. The ground is soft and dark, ready for seed and hard on cart wheels.",
+          "es": "Las mañanas son frescas y suaves, y a mediodía ya sobra el abrigo. La tierra está blanda y oscura, buena para la siembra y mala para las ruedas."
+        },
+        "doing": {
+          "en": "Boats are hauled higher up the shore and lashed two by two.",
+          "es": "Las barcas se suben más arriba en la orilla y se amarran de dos en dos."
+        }
+      },
+      {
+        "season": "summer",
+        "title": {
+          "en": "Summer",
+          "es": "Verano"
+        },
+        "sky": {
+          "en": "A sea breeze springs up before noon and saves the afternoons. Fish come close inshore and the gulls follow them in.",
+          "es": "Antes del mediodía se levanta la brisa del mar y salva las tardes. Los peces se acercan a la costa y las gaviotas van detrás."
+        },
+        "doing": {
+          "en": "Every hand that can be spared goes to the fields, and shops open late.",
+          "es": "Toda mano libre va al campo, y las tiendas abren tarde."
+        },
+        "tie": "festival",
+        "tie_text": {
+          "en": "If the wind off the sea gets up, everything to do with the Day of the Apprentices moves indoors.",
+          "es": "Si arrecia el viento del mar, se mete bajo techo todo lo del Día de los Aprendices."
+        }
+      },
+      {
+        "season": "autumn",
+        "title": {
+          "en": "Autumn",
+          "es": "Otoño"
+        },
+        "sky": {
+          "en": "Soft grey days give way to spells of steady rain. Weed and wreckage pile up on the shore after every blow.",
+          "es": "Los días grises y suaves dan paso a rachas de lluvia constante. Tras cada temporal la orilla amanece llena de algas y restos."
+        },
+        "doing": {
+          "en": "The harvest is carried in and the gleaners are let onto the stubble.",
+          "es": "Se recoge la cosecha y se deja entrar a los espigadores en el rastrojo."
+        },
+        "hazard": "fog",
+        "hazard_text": {
+          "en": "A fog comes down that lasts for days, and carts, boats and travellers lose their way in it.",
+          "es": "Baja una niebla que dura días, y en ella se pierden carros, barcas y caminantes."
+        },
+        "tie": "good",
+        "tie_text": {
+          "en": "While it lasts, the wine trade of Svarora stands still.",
+          "es": "Mientras dura, el comercio de vino de Svarora se detiene."
+        }
+      },
+      {
+        "season": "winter",
+        "title": {
+          "en": "Winter",
+          "es": "Invierno"
+        },
+        "sky": {
+          "en": "Salt spray flies over the front and crusts every window facing the water. The land rests, and the only green is what grows on old walls.",
+          "es": "El agua salada salta por encima del frente y encostra las ventanas que dan al mar. La tierra descansa, y el único verde es el de las tapias viejas."
+        },
+        "doing": {
+          "en": "Nets are tarred and sails patched while the sea is too rough to trust.",
+          "es": "Se embrean redes y se remiendan velas mientras la mar no es de fiar."
+        }
+      }
+    ],
+    "omen": {
+      "en": "Ants carrying their young uphill are thought to know a flood is near.",
+      "es": "Se cree que las hormigas que suben con sus crías saben que viene una crecida."
+    },
+    "worst": "autumn",
+    "adventure": {
+      "en": "Travellers keep arriving out of the fog who say they set out years ago.",
+      "es": "De la niebla no dejan de llegar caminantes que dicen haber salido hace años."
+    }
+  },
   "details": {
     "regions_influenced": 6,
     "government_buildings": [
