@@ -43,9 +43,13 @@ There is goodwill between Blesia and Flubuz, so far.
 
 ## Condica
 
+[[Blesia/Provinces/Condica|Condica]]
+
 - [[Blesia/Ad Ostia/Ad Ostia|Ad Ostia]], Capital, 17,564 people
 
 ## Osshishass
+
+[[Blesia/Provinces/Osshishass|Osshishass]]
 
 - [[Blesia/Zassen/Zassen|Zassen]], Villa, 5,579 people
 === en/Index.md
@@ -128,9 +132,13 @@ Rivalry with Rhaesh Titi shapes half the decisions of Launland.
 
 ## Houndshire
 
+[[Launland/Provinces/Houndshire|Houndshire]]
+
 - [[Launland/Hamon's Tor/Hamon's Tor|Hamon's Tor]], Village, 1,105 people
 
 ## Millminster
+
+[[Launland/Provinces/Millminster|Millminster]]
 
 - [[Launland/Millminster/Millminster|Millminster]], Capital, 13,751 people
 === en/Shas'nek/Shas'nek.md
@@ -170,6 +178,8 @@ Shas'nek looks on Blesia with suspicion.
 
 ## Lal'raz
 
+[[Shas'nek/Provinces/Lal'raz|Lal'raz]]
+
 - [[Shas'nek/Lal'raz/Lal'raz|Lal'raz]], Capital, 3,903 people
 === en/Thornland/Thornland.md
 ---
@@ -202,6 +212,8 @@ Carts from Runjord cross into Thornland with little fuss.
 - A pretender says the government of Thornland rightfully belongs to another family.
 
 ## Edredia
+
+[[Thornland/Provinces/Edredia|Edredia]]
 
 - [[Thornland/Deepdean/Deepdean|Deepdean]], Village, 1,439 people
 === en/Vicia/Vicia.md
@@ -238,9 +250,13 @@ Vicia doubles the guard on the side that faces Runjord.
 
 ## Humile Forum
 
+[[Vicia/Provinces/Humile Forum|Humile Forum]]
+
 - [[Vicia/Castrum Decimum/Castrum Decimum|Castrum Decimum]], Fortification, 954 people
 
 ## Vigdiszar
+
+[[Vicia/Provinces/Vigdiszar|Vigdiszar]]
 
 - [[Vicia/Vigdiszar/Vigdiszar|Vigdiszar]], Villa, 4,279 people
 === es/Blesia/Blesia.md
@@ -288,9 +304,13 @@ Entre Blesia y Flubuz hay buena voluntad, por ahora.
 
 ## Condica
 
+[[Blesia/Provincias/Condica|Condica]]
+
 - [[Blesia/Ad Ostia/Ad Ostia|Ad Ostia]], Capital, 17.564 personas
 
 ## Osshishass
+
+[[Blesia/Provincias/Osshishass|Osshishass]]
 
 - [[Blesia/Zassen/Zassen|Zassen]], Villa, 5.579 personas
 === es/Launland/Launland.md
@@ -331,9 +351,13 @@ La rivalidad con Rhaesh Titi pesa en la mitad de las decisiones de Launland.
 
 ## Houndshire
 
+[[Launland/Provincias/Houndshire|Houndshire]]
+
 - [[Launland/Hamon's Tor/Hamon's Tor|Hamon's Tor]], Pueblo, 1.105 personas
 
 ## Millminster
+
+[[Launland/Provincias/Millminster|Millminster]]
 
 - [[Launland/Millminster/Millminster|Millminster]], Capital, 13.751 personas
 === es/Shas'nek/Shas'nek.md
@@ -373,6 +397,8 @@ Shas'nek mira a Blesia con recelo.
 
 ## Lal'raz
 
+[[Shas'nek/Provincias/Lal'raz|Lal'raz]]
+
 - [[Shas'nek/Lal'raz/Lal'raz|Lal'raz]], Capital, 3.903 personas
 === es/Thornland/Thornland.md
 ---
@@ -405,6 +431,8 @@ Los carros de Runjord entran en Thornland sin mayores trámites.
 - Un pretendiente asegura que el gobierno de Thornland pertenece por derecho a otra familia.
 
 ## Edredia
+
+[[Thornland/Provincias/Edredia|Edredia]]
 
 - [[Thornland/Deepdean/Deepdean|Deepdean]], Pueblo, 1.439 personas
 === es/Vicia/Vicia.md
@@ -441,9 +469,13 @@ Vicia dobla la guardia en el lado que mira a Runjord.
 
 ## Humile Forum
 
+[[Vicia/Provincias/Humile Forum|Humile Forum]]
+
 - [[Vicia/Castrum Decimum/Castrum Decimum|Castrum Decimum]], Fortificación, 954 personas
 
 ## Vigdiszar
+
+[[Vicia/Provincias/Vigdiszar|Vigdiszar]]
 
 - [[Vicia/Vigdiszar/Vigdiszar|Vigdiszar]], Villa, 4.279 personas
 === es/Índice.md

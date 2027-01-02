@@ -1,0 +1,46 @@
+{
+  "name": "Humile Forum",
+  "fullName": "Humile Forum Parish",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Vicia",
+    "file": "state-vicia.json"
+  },
+  "people": 954,
+  "seat": 94,
+  "introduction": [
+    "Humile Forum is a small province with a single town of any note.",
+    "Humile Forum lies in temperate rainforest, which decides what is sown, cut or hunted.",
+    "Feast days in Humile Forum follow Colonese Religion, and work stops accordingly."
+  ],
+  "governor": {
+    "name": "Edrina Varravin",
+    "invented": true,
+    "text": "The affairs of Humile Forum pass across the desk of Edrina Varravin, governor, in Castrum Decimum."
+  },
+  "towns": [
+    {
+      "id": 94,
+      "name": "Castrum Decimum",
+      "type": "fortification",
+      "people": 954,
+      "file": "94-castrum-decimum.json",
+      "text": "Castrum Decimum is the seat, where the province keeps its records and its gallows."
+    }
+  ],
+  "mood": {
+    "key": "neglected",
+    "lines": [
+      "Promises made to Humile Forum by Vicia have become a local joke.",
+      "The school of Castrum Decimum closed when the last stipend failed to arrive."
+    ]
+  },
+  "hooks": [
+    "Someone is buying up every mill lease in Humile Forum through borrowed names.",
+    "The physician of Edrina Varravin has fled Humile Forum and wants an escort and no questions."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

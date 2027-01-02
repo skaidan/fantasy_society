@@ -6,6 +6,11 @@
 
 Todo lo que pesa en Blesia se hace en nombre de su soberano. Blesia es un territorio pequeño, de pocas poblaciones y problemas a poca distancia unos de otros. El nombre de Lepidus, The Teal Antelope está grabado sobre muchas puertas de Blesia.
 
+## Sus provincias
+
+- [Condica County](province-blesia-condica.md)
+- [Osshishass County](province-blesia-osshishass.md)
+
 ## Sus poblaciones
 
 - [Ad Ostia](2-ad-ostia.md)

@@ -6,6 +6,10 @@
 
 A monarch rules Thornland, and the court is where quarrels are won. What Thornland lacks in size it makes up in stubbornness. Feast days in Thornland follow the rites of Angshire Spirits.
 
+## Its provinces
+
+- [Edredia County](province-thornland-edredia.md)
+
 ## Its towns
 
 - [Deepdean](30-deepdean.md)

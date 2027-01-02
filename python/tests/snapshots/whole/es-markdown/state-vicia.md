@@ -6,6 +6,11 @@
 
 En Vicia, fe y ley son un mismo negocio. Se puede cruzar Vicia entero antes de que las noticias envejezcan. La mayoría de los templos de Vicia son de Colonese Religion, y los demás lo saben.
 
+## Sus provincias
+
+- [Humile Forum Parish](province-vicia-humile-forum.md)
+- [Vigdiszar Parish](province-vicia-vigdiszar.md)
+
 ## Sus poblaciones
 
 - [Vigdiszar](69-vigdiszar.md)

@@ -6,6 +6,11 @@
 
 Launland answers to a throne, and the throne answers to few. The whole of Launland can be crossed before the news gets old. The faith of Faith of the God of Time is the one most heard in Launland.
 
+## Its provinces
+
+- [Houndshire County](province-launland-houndshire.md)
+- [Millminster County](province-launland-millminster.md)
+
 ## Its towns
 
 - [Millminster](3-millminster.md)

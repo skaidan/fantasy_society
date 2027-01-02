@@ -69,6 +69,7 @@ from .pages import (
     partner_links,
     state_lines,
 )
+from .province_pages import ProvinceView, province_blocks, province_views
 from .run import (
     Entry,
     Result,
@@ -91,14 +92,16 @@ WORLD = "world"
 
 STATE = "state"
 
+PROVINCE = "province"
+
 LABELS = {
     Language.EN: {
         "index": "Index", "linked": "Linked towns", "ties": "Ties with other towns",
-        "states": "States", "state": "State",
+        "states": "States", "state": "State", "provinces": "Provinces",
     },
     Language.ES: {
         "index": "Índice", "linked": "Poblaciones vinculadas", "ties": "Vínculos con otras poblaciones",
-        "states": "Estados", "state": "Estado",
+        "states": "Estados", "state": "Estado", "provinces": "Provincias",
     },
 }  # fmt: skip
 
@@ -184,6 +187,28 @@ class Layout:
                 key = (state, base.casefold())
             used.add(key)
             self.burg_dirs[e.id] = f"{self.state_dirs[state]}/{base}"
+
+        self.provinces: list[tuple[str, str]] = sorted(
+            {
+                (w.state.name, w.province.name)
+                for w in (e.profile.world for e in entries)
+                if w is not None and w.state is not None and w.province is not None
+            }
+        )
+        self.province_paths: dict[int, str] = {}
+        folder = LABELS[language]["provinces"]
+        stems_taken: set[str] = set()
+        for index, (state, province) in enumerate(self.provinces):
+            base = f"{self.state_dirs[state]}/{folder}/{file_stem(province, 'province')}"
+            path, n = base, 1
+            while path.casefold() in stems_taken:
+                n += 1
+                path = f"{base} ({n})"
+            stems_taken.add(path.casefold())
+            self.province_paths[index] = path
+
+    def province_key(self, state: str, name: str) -> str:
+        return f"{PROVINCE}:{self.provinces.index((state, name))}"
 
     def state_key(self, name: str | None) -> str:
         return f"{STATE}:{self.states.index(name)}"
@@ -315,6 +340,7 @@ def index_notes(
     language: Language,
     layout: Layout,
     views: Mapping[str, StateView],
+    provinces: Mapping[tuple[str, str], ProvinceView],
     players: bool,
 ) -> list[Note]:
     """The index of the world and a note for each state that has a town in the run."""
@@ -343,13 +369,17 @@ def index_notes(
             )
         state_blocks = [Block("", tuple(facts))]
         for province in group.provinces:
+            lines = [
+                text_line(Ref(f"burg:{r.id}"), f", {entry_text(r, language)}")
+                for r in province.records
+            ]
+            key = (group.name or "", province.name or "")
+            if key in provinces:
+                lines.insert(0, text_line(Ref(layout.province_key(*key)), bullet=False))
             state_blocks.append(
                 Block(
                     province.name if province.name is not None else text["no_province"],
-                    tuple(
-                        text_line(Ref(f"burg:{r.id}"), f", {entry_text(r, language)}")
-                        for r in province.records
-                    ),
+                    tuple(lines),
                 )
             )
         view = views.get(group.name or "")
@@ -358,6 +388,10 @@ def index_notes(
         notes.append(
             Note(layout.state_key(group.name), STATE, heading, tuple(state_blocks), ("state",))
         )
+    for (state, name), view_ in provinces.items():
+        found = province_blocks(view_, language, players, layout.state_key(state), WORLD)
+        key_ = layout.province_key(state, name)
+        notes.append(Note(key_, PROVINCE, view_.page.full_name, tuple(found), ("province",)))
     return [Note(WORLD, WORLD, lab["index"], tuple(blocks), ("world",)), *notes]
 
 
@@ -429,6 +463,9 @@ class ObsidianWriter(Writer):
             return self.layout.state_path(index), name if name is not None else TEXT[self.language][
                 "no_state"
             ]
+        if key.startswith(f"{PROVINCE}:"):
+            index = int(key.split(":")[1])
+            return self.layout.province_paths[index], self.layout.provinces[index][1]
         burg, local = split_key(key)
         burg = own if burg is None else burg
         assert burg is not None
@@ -482,6 +519,12 @@ class FoundryWriter(Writer):
                 make_id(None, "w-state", index, self.language, "world"),
                 name if name is not None else TEXT[self.language]["no_state"],
             )
+        if key.startswith(f"{PROVINCE}:"):
+            index = int(key.split(":")[1])
+            return (
+                make_id(None, "w-province", index, self.language, "world"),
+                self.layout.provinces[index][1],
+            )
         burg, local = split_key(key)
         burg = own if burg is None else burg
         assert burg is not None
@@ -521,15 +564,20 @@ class FoundryWriter(Writer):
                     )
                 )
         pages = {
-            n.key: make_id(None, "w-page", self.slot(n.key), self.language, "world") for n in notes
+            n.key: make_id(None, f"w-{n.kind}-page", i, self.language, "world")
+            if n.kind == PROVINCE
+            else make_id(None, "w-page", self.slot(n.key), self.language, "world")
+            for i, n in enumerate(notes)
         }
         entries = []
         for i, note in enumerate(notes):
-            where = (
-                world_folder
-                if note.key == WORLD
-                else self.folder_id("state", int(note.key.split(":")[1]))
-            )
+            if note.key == WORLD:
+                where = world_folder
+            else:
+                index = int(note.key.split(":")[1])
+                if note.kind == PROVINCE:
+                    index = self.layout.states.index(self.layout.provinces[index][0])
+                where = self.folder_id("state", index)
             entries.append(_entry(note, ctx, ids, pages, titles, where, (i + 1) * 100000))
         return {
             f"{self.prefix}index.json": _json({"folders": folders, "entries": entries}),
@@ -672,7 +720,8 @@ def _steps(
             recs = [records[lang][i] for i in done]
             groups = group_records(recs)
             views = state_views(groups, entries, lang)
-            index = index_notes(groups, lang, writer.layout, views, players)
+            provinces = province_views(groups, entries, lang, views)
+            index = index_notes(groups, lang, writer.layout, views, provinces, players)
             if isinstance(writer, ObsidianWriter):
                 writer.write(writer.index_files(index))
             else:

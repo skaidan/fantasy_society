@@ -34,7 +34,7 @@ In most packages `build.py` makes the choices and the report section, and `piece
 | `trade/` | `build`; `goods`; `texts`; `prices` market and prices; `items`; `coins` |
 | `travel/` | `build` the days, the price and the section; `pieces` |
 | `weather/` | `build`; `pieces` |
-| `world/` | the Azgaar world: `info`, `economy`, `history`, `around`, `sheet` read the profile; `rules`, `tables` apply it; `lore`, `wordings`, `sheet_lore` tell it; `travel` the journeys of the profile; `run`, `pages`, `state_pages`, `travel_pages`, `export` whole-world runs; `ties`, `ties_text`, `ties_report` ties between towns |
+| `world/` | the Azgaar world: `info`, `economy`, `history`, `around`, `sheet` read the profile; `rules`, `tables` apply it; `lore`, `wordings`, `sheet_lore` tell it; `travel` the journeys of the profile; `run`, `pages`, `state_pages`, `travel_pages`, `export` whole-world runs; `provinces`, `province_texts`, `province_pages` the page of a province; `ties`, `ties_text`, `ties_report` ties between towns |
 | `generators/` | one generator for each settlement type |
 
 ## Top level

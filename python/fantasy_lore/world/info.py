@@ -84,6 +84,9 @@ class WorldState:
 class WorldProvince:
     name: str
     full_name: str | None = None
+    form_name: str | None = None
+    # the id of the burg that heads it
+    seat: int | None = None
 
 
 @dataclass(frozen=True)
@@ -323,10 +326,14 @@ def parse_world(value: Any) -> ProfileWorld:
             _optional_text(raw, "formName", "world.state"),
         )
     if "province" in root:
-        raw = _object(root["province"], "world.province", ("name",), ("name", "fullName"))
+        raw = _object(
+            root["province"], "world.province", ("name",), ("name", "fullName", "formName", "seat")
+        )
         province = WorldProvince(
             _text(raw["name"], "world.province.name"),
             _optional_text(raw, "fullName", "world.province"),
+            _optional_text(raw, "formName", "world.province"),
+            _burg_id(raw["seat"], "world.province.seat") if "seat" in raw else None,
         )
     if "culture" in root:
         raw = _object(root["culture"], "world.culture", ("name",), ("name", "type"))

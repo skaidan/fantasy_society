@@ -1,0 +1,46 @@
+{
+  "name": "Condica",
+  "fullName": "Condica County",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Blesia",
+    "file": "state-blesia.json"
+  },
+  "people": 17564,
+  "seat": 2,
+  "introduction": [
+    "Everything that matters in Condica happens within sight of one set of roofs.",
+    "Condica looks to the sea, and salt gets into everything, prices included.",
+    "Speech and table in Condica are Romian through and through."
+  ],
+  "governor": {
+    "name": "Neresse Pelsel",
+    "invented": false,
+    "text": "Neresse Pelsel, high queen, runs Condica out of an office in Ad Ostia full of ledgers."
+  },
+  "towns": [
+    {
+      "id": 2,
+      "name": "Ad Ostia",
+      "type": "capital",
+      "people": 17564,
+      "file": "2-ad-ostia.json",
+      "text": "Anyone with a grievance ends up on a bench in Ad Ostia."
+    }
+  ],
+  "mood": {
+    "key": "prosperous",
+    "lines": [
+      "Business is good in Condica; Neresse Pelsel is wise enough not to touch it.",
+      "Weddings in Ad Ostia now last three days."
+    ]
+  },
+  "hooks": [
+    "Carts leave Ad Ostia loaded and reach the edge of Condica empty, with unbroken seals.",
+    "Blesia means to move the seat of Condica, and two towns are ready to fight for it."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

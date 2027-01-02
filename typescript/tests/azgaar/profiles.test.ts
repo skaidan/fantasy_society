@@ -268,7 +268,7 @@ describe('the world block', () => {
         form: 'Theocracy',
         formName: 'Theocracy',
       },
-      province: { name: "Lal'raz", fullName: "Lal'raz Parish" },
+      province: { name: "Lal'raz", fullName: "Lal'raz Parish", seat: 1 },
       culture: { name: "Aj'Snaga", type: 'Nomadic' },
       religion: {
         name: "Lal'raz Faith",
@@ -542,6 +542,8 @@ describe('the profiles the Python tests read', () => {
         delete profile.world?.[key];
       }
       if (profile.world?.culture !== undefined) delete profile.world.culture.type;
+      delete profile.world?.province?.formName;
+      delete profile.world?.province?.seat;
       expect(serializeCityProfile(profile)).toBe(committed);
     }
   });

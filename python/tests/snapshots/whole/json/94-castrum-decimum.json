@@ -1035,7 +1035,8 @@
     },
     "province": {
       "name": "Humile Forum",
-      "full_name": "Humile Forum Parish"
+      "full_name": "Humile Forum Parish",
+      "seat": 65
     },
     "culture": "Romian",
     "religion": {

@@ -6,6 +6,11 @@
 
 Everything of weight in Blesia is done in the name of its sovereign. Blesia is a small realm, with few towns and short distances between its troubles. The name of Lepidus, The Teal Antelope is cut over many doors in Blesia.
 
+## Its provinces
+
+- [Condica County](province-blesia-condica.md)
+- [Osshishass County](province-blesia-osshishass.md)
+
 ## Its towns
 
 - [Ad Ostia](2-ad-ostia.md)

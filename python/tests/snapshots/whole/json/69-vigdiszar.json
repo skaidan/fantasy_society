@@ -1227,7 +1227,8 @@
     },
     "province": {
       "name": "Vigdiszar",
-      "full_name": "Vigdiszar Parish"
+      "full_name": "Vigdiszar Parish",
+      "seat": 69
     },
     "culture": "Durinn",
     "religion": {

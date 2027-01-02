@@ -2,7 +2,8 @@
 
 import json
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from typing import Protocol
 
 from ..export import Block, Ref, esc, escape, text_line
 from ..history import BurgFacts, StatePage, StateTeller
@@ -26,16 +27,22 @@ from .travel_pages import NEIGHBOURS, Way, neighbour_ways
 
 LABELS = {
     Language.EN: {
-        "history": "History", "towns": "Its towns", "today": "Today",
+        "history": "History", "provinces": "Its provinces", "towns": "Its towns", "today": "Today",
         "hooks": "Hooks for the game master", "line": "History of the state",
         "founded": "founded in {year}", "unrecorded": "founding not recorded",
     },
     Language.ES: {
-        "history": "Historia", "towns": "Sus poblaciones", "today": "Hoy",
+        "history": "Historia", "provinces": "Sus provincias", "towns": "Sus poblaciones", "today": "Hoy",
         "hooks": "Ganchos para quien dirige", "line": "Historia del estado",
         "founded": "fundado en {year}", "unrecorded": "sin fecha de fundación",
     },
 }  # fmt: skip
+
+
+class Linked(Protocol):
+    """A page whose sentences link to burgs."""
+
+    records: dict[int, Record]
 
 
 @dataclass
@@ -49,6 +56,8 @@ class StateView:
     # the ways from its capital to those of its neighbours, and every record of the run
     ways: list[Way]
     everyone: dict[int, Record]
+    # the pages of its provinces (name, stem), as ``province_views`` fills it
+    provinces: list[tuple[str, str]] = field(default_factory=list)
 
 
 def chronicles(entries: Sequence) -> dict[str, WorldChronicle]:
@@ -132,7 +141,7 @@ def index_links(views: dict[str, StateView], language: Language) -> dict[str, Hi
 # -- the formats -----------------------------------------------------------------------------------
 
 
-def _html(sentence: Sentence, view: StateView) -> str:
+def _html(sentence: Sentence, view: Linked) -> str:
     return "".join(
         esc(part)
         if isinstance(part, str)
@@ -142,7 +151,7 @@ def _html(sentence: Sentence, view: StateView) -> str:
     )
 
 
-def _markdown(sentence: Sentence, view: StateView) -> str:
+def _markdown(sentence: Sentence, view: Linked) -> str:
     return "".join(
         escape(part)
         if isinstance(part, str)
@@ -152,11 +161,11 @@ def _markdown(sentence: Sentence, view: StateView) -> str:
     )
 
 
-def _plain(sentence: Sentence, view: StateView) -> str:
+def _plain(sentence: Sentence, view: Linked) -> str:
     return "".join(p if isinstance(p, str) else view.records[p].name for p in sentence)
 
 
-def _join(sentences: Sequence[Sentence], view: StateView, write) -> str:
+def _join(sentences: Sequence[Sentence], view: Linked, write) -> str:
     return " ".join(write(s, view) for s in sentences)
 
 
@@ -181,6 +190,12 @@ def _html_page(view: StateView, language: Language, players: bool) -> str:
                 for m in moments
             ]
             body.append("</ul>")
+    if view.provinces:
+        items = "".join(
+            f'<li><a href="{file_name(stem, "html")}">{esc(name)}</a></li>'
+            for name, stem in view.provinces
+        )
+        body.append(f'<h2>{esc(text["provinces"])}</h2><ul class="index">{items}</ul>')
     body.append(f'<h2>{esc(text["towns"])}</h2><ul class="index">')
     body += [f"<li>{_html((t.id,), view)}</li>" for t in page.towns]
     body.append("</ul>")
@@ -216,6 +231,12 @@ def _markdown_page(view: StateView, language: Language, players: bool) -> str:
                 f"- **{escape(m.when)}:** {_join(m.sentences, view, _markdown)}" for m in moments
             ]
             out.append("")
+    if view.provinces:
+        out += [f"## {escape(text['provinces'])}", ""]
+        out += [
+            f"- [{escape(name)}]({file_name(stem, 'markdown')})" for name, stem in view.provinces
+        ]
+        out.append("")
     out += [f"## {escape(text['towns'])}", ""]
     out += [f"- {_markdown((t.id,), view)}" for t in page.towns]
     out += ["", f"## {escape(text['today'])}", ""]
@@ -254,6 +275,10 @@ def _json_page(view: StateView, language: Language, players: bool) -> str:
         {"id": t.id, "name": t.name, "file": file_name(view.records[t.id].stem, "json")}
         for t in page.towns
     ]
+    if view.provinces:
+        data["provinces"] = [
+            {"name": name, "file": file_name(stem, "json")} for name, stem in view.provinces
+        ]
     data["today"] = [_plain(s, view) for s in page.now]
     if view.ways:
         data["travel"] = json_ways(view.ways, False)

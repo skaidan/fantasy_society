@@ -20,6 +20,16 @@
       "file": "94-castrum-decimum.json"
     }
   ],
+  "provinces": [
+    {
+      "name": "Humile Forum Parish",
+      "file": "province-vicia-humile-forum.json"
+    },
+    {
+      "name": "Vigdiszar Parish",
+      "file": "province-vicia-vigdiszar.json"
+    }
+  ],
   "today": [
     "Spies of Blesia are said to be counted nightly in Vicia.",
     "Vicia doubles the guard on the side that faces Runjord."

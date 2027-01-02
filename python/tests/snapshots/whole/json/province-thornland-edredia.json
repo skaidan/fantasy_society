@@ -1,0 +1,46 @@
+{
+  "name": "Edredia",
+  "fullName": "Edredia County",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Thornland",
+    "file": "state-thornland.json"
+  },
+  "people": 1439,
+  "seat": 30,
+  "introduction": [
+    "To ride through Edredia is to pass one town and a great deal of weather.",
+    "Most of Edredia is temperate rainforest; the old people read the year in it.",
+    "Between Angshire habit and the rites of Angshire Spirits, the year in Edredia is well filled."
+  ],
+  "governor": {
+    "name": "Elmar Seldrake",
+    "invented": true,
+    "text": "Elmar Seldrake, governor, answers to the capital for every road and granary of Edredia."
+  },
+  "towns": [
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "type": "village",
+      "people": 1439,
+      "file": "30-deepdean.json",
+      "text": "Deepdean sets the weights and measures that its neighbours dispute."
+    }
+  ],
+  "mood": {
+    "key": "neglected",
+    "lines": [
+      "Edredia feels forgotten: Thornland remembers it when the levy is due.",
+      "Weeds grow in the toll house of Deepdean, and nobody claims the post."
+    ]
+  },
+  "hooks": [
+    "The bell of Deepdean rings on nights when somebody important in Edredia is about to fall.",
+    "Elmar Seldrake has not been seen for nine days, yet orders still go out across Edredia."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

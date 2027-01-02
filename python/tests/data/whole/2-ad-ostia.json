@@ -26,7 +26,8 @@
     },
     "province": {
       "name": "Condica",
-      "fullName": "Condica County"
+      "fullName": "Condica County",
+      "seat": 2
     },
     "culture": {
       "name": "Romian",

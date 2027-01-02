@@ -660,6 +660,7 @@ function provinces(items: unknown[]): WorldProvince[] {
       id: num(p, 'i') ?? index,
       name: str(p, 'name') ?? '',
       ...(str(p, 'fullName') !== undefined && { fullName: str(p, 'fullName') }),
+      ...(str(p, 'formName') !== undefined && { formName: str(p, 'formName') }),
       ...(num(p, 'state') !== undefined && { state: num(p, 'state') }),
       ...(num(p, 'burg') !== undefined && { burg: num(p, 'burg') }),
       ...(str(p, 'note') !== undefined && { note: str(p, 'note') }),

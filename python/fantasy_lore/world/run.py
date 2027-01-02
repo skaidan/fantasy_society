@@ -48,6 +48,8 @@ from .pages import (
     nearby_links,
     partner_links,
 )
+from .province_pages import province_page, province_stems, province_views
+from .provinces import RULERS, Civic, Ruler
 from .state_pages import index_links, state_page, state_views
 from .ties import Plan, PlanEntry, Town, make_plan, make_town, ties_of
 
@@ -278,7 +280,19 @@ def record_of(entry: Entry, settlement: Settlement, language: Language) -> Recor
         entry.profile.population,
         settlement.world,
         settlement.history.founded_year if settlement.history is not None else None,
+        civic_of(settlement),
     )
+
+
+def civic_of(settlement: Settlement) -> Civic:
+    """What the page of a province reads of a sheet: wealth, crime and who rules."""
+    ruler = None
+    for role in RULERS:
+        found = next((p for p in settlement.society.people if p.role == role), None)
+        if found is not None:
+            ruler = Ruler(found.name, found.gender, found.profession)
+            break
+    return Civic(settlement.wealth.label, settlement.crime_rate.label, ruler)
 
 
 def run_world(
@@ -360,10 +374,14 @@ def run_world(
     if done:
         groups = group_records(done)
         views = state_views(groups, entries, language)
+        pages = province_views(groups, entries, language, views)
+        for province in pages.values():
+            text = province_page(province, fmt, language, players)
+            write_file(out, file_name(province.stem, fmt), text)
         for view in views.values():
             write_file(out, file_name(view.stem, fmt), state_page(view, fmt, language, players))
         index = {"html": html_index, "markdown": markdown_index, "json": json_index}[fmt]
-        text = index(groups, language, state, index_links(views, language))
+        text = index(groups, language, state, index_links(views, language), province_stems(pages))
         write_file(out, file_name(INDEX_STEM, fmt), text)
     say(
         f"{result.written} settlements written to {out} with {result.ties} ties"

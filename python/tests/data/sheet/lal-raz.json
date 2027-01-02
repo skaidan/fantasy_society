@@ -23,7 +23,8 @@
     },
     "province": {
       "name": "Lal'raz",
-      "fullName": "Lal'raz Parish"
+      "fullName": "Lal'raz Parish",
+      "seat": 1
     },
     "culture": {
       "name": "Aj'Snaga",

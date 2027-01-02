@@ -6,6 +6,10 @@
 
 Un monarca gobierna Thornland, y en la corte es donde se ganan los pleitos. Lo que a Thornland le falta en tamaño lo pone en terquedad. Las fiestas de Thornland siguen los ritos de Angshire Spirits.
 
+## Sus provincias
+
+- [Edredia County](province-thornland-edredia.md)
+
 ## Sus poblaciones
 
 - [Deepdean](30-deepdean.md)

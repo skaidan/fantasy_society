@@ -267,7 +267,8 @@ export interface CityProfileWorld {
   /** The burg group: capital, city, town, village, hamlet, fort... */
   group?: string;
   state?: { name: string; fullName?: string; form?: string; formName?: string };
-  province?: { name: string; fullName?: string };
+  /** `formName`: County, Duchy...; `seat`: the id of the burg that heads the province. */
+  province?: { name: string; fullName?: string; formName?: string; seat?: number };
   culture?: { name: string; type?: string };
   religion?: { name: string; type?: string; form?: string; deity?: string };
   biome?: string;

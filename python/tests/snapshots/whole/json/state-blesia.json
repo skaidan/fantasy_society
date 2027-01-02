@@ -20,6 +20,16 @@
       "file": "16-zassen.json"
     }
   ],
+  "provinces": [
+    {
+      "name": "Condica County",
+      "file": "province-blesia-condica.json"
+    },
+    {
+      "name": "Osshishass County",
+      "file": "province-blesia-osshishass.json"
+    }
+  ],
   "today": [
     "The seat of Blesia is Ad Ostia, and petitions end up there.",
     "The border between Blesia and Rhaesh Mahrisi is a place to avoid.",

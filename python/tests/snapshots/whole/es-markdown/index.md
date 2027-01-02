@@ -32,11 +32,11 @@
 
 [Historia del estado: Blesia](state-blesia.md) (sin fecha de fundación)
 
-### Condica
+### [Condica](province-blesia-condica.md)
 
 - [Ad Ostia](2-ad-ostia.md) (Capital, 17.564 personas)
 
-### Osshishass
+### [Osshishass](province-blesia-osshishass.md)
 
 - [Zassen](16-zassen.md) (Villa, 5.579 personas)
 
@@ -49,11 +49,11 @@
 
 [Historia del estado: Launland](state-launland.md) (sin fecha de fundación)
 
-### Houndshire
+### [Houndshire](province-launland-houndshire.md)
 
 - [Hamon's Tor](20-hamon-s-tor.md) (Pueblo, 1.105 personas)
 
-### Millminster
+### [Millminster](province-launland-millminster.md)
 
 - [Millminster](3-millminster.md) (Capital, 13.751 personas)
 
@@ -66,7 +66,7 @@
 
 [Historia del estado: Shas'nek](state-shas-nek.md) (sin fecha de fundación)
 
-### Lal'raz
+### [Lal'raz](province-shas-nek-lal-raz.md)
 
 - [Lal'raz](1-lal-raz.md) (Capital, 3.903 personas)
 
@@ -79,7 +79,7 @@
 
 [Historia del estado: Thornland](state-thornland.md) (sin fecha de fundación)
 
-### Edredia
+### [Edredia](province-thornland-edredia.md)
 
 - [Deepdean](30-deepdean.md) (Pueblo, 1.439 personas)
 
@@ -92,10 +92,10 @@
 
 [Historia del estado: Vicia](state-vicia.md) (sin fecha de fundación)
 
-### Humile Forum
+### [Humile Forum](province-vicia-humile-forum.md)
 
 - [Castrum Decimum](94-castrum-decimum.md) (Fortificación, 954 personas)
 
-### Vigdiszar
+### [Vigdiszar](province-vicia-vigdiszar.md)
 
 - [Vigdiszar](69-vigdiszar.md) (Villa, 4.279 personas)

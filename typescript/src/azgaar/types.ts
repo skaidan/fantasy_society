@@ -76,6 +76,8 @@ export interface WorldProvince {
   id: number;
   name: string;
   fullName?: string;
+  /** The title of the province: County, Duchy, March... */
+  formName?: string;
   state?: number;
   /** The burg that is the seat of the province. */
   burg?: number;

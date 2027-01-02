@@ -24,7 +24,7 @@ Optional, `profileVersion` stays 1. `fantasy-city world --profiles` writes it fo
 | `generator`, `version` | `azgaar` and the version that wrote the export | never |
 | `group` | the burg group (`capital`, `city`, `town`, `village`, `hamlet`, `fort`, `trading_post`, `caravanserai`, `monastery`, or one the user made) | the burg has none |
 | `state` | `name`, `fullName`, `form` (Monarchy, Republic, Union, Theocracy, Anarchy), `formName` (Kingdom, Empire...) | neutral lands (state 0) |
-| `province` | `name`, `fullName` | no province, or the file has no cells |
+| `province` | `name`, `fullName`, `formName` (County, Duchy...), `seat` (the id of its head burg) | no province, or the file has no cells |
 | `culture` | `name` | the default culture (0) |
 | `religion` | `name`, `type`, `form`, `deity` | the file has no cells |
 | `biome` | Azgaar's name of the biome | the file has no cells |

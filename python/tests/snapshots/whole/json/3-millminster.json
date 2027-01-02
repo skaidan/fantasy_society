@@ -2733,7 +2733,8 @@
     },
     "province": {
       "name": "Millminster",
-      "full_name": "Millminster County"
+      "full_name": "Millminster County",
+      "seat": 3
     },
     "culture": "Kentian",
     "religion": {

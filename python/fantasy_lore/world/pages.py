@@ -17,6 +17,7 @@ from ..i18n import Language, upper_first
 from ..report import Report
 from .info import ProfileWorld
 from .lore import form_name, nearby_where, relations_clauses, title_name
+from .provinces import Civic
 from .travel_pages import COLUMNS, Way, hub_ways
 
 INDEX_STEM = "index"
@@ -82,6 +83,8 @@ class Record:
     world: ProfileWorld | None
     # the year of its own history's founding, in a world with a calendar
     founded: int | None = None
+    # what the page of its province reads of its sheet
+    civic: Civic | None = None
 
     @property
     def state(self) -> str | None:
@@ -118,6 +121,10 @@ class History:
     title: str
     note: str  # when it was founded
     founded: int | None = None
+
+
+# the stem of the page of each province, by the names of its state and its own
+ProvinceStems = Mapping[tuple[str | None, str | None], str]
 
 
 @dataclass
@@ -382,6 +389,7 @@ def html_index(
     language: Language,
     state: str | None,
     histories: Mapping[str, History] | None = None,
+    provinces: ProvinceStems | None = None,
 ) -> str:
     text = TEXT[language]
     title = title_of(language, state)
@@ -414,7 +422,11 @@ def html_index(
             )
         for province in group.provinces:
             heading = province.name if province.name is not None else text["no_province"]
-            body.append(f"<h3>{esc(heading)}</h3>")
+            stem = (provinces or {}).get((group.name, province.name))
+            linked = esc(heading)
+            if stem is not None:
+                linked = f'<a href="{file_name(stem, "html")}">{linked}</a>'
+            body.append(f"<h3>{linked}</h3>")
             body.append('<ul class="index">')
             for r in province.records:
                 body.append(
@@ -431,6 +443,7 @@ def markdown_index(
     language: Language,
     state: str | None,
     histories: Mapping[str, History] | None = None,
+    provinces: ProvinceStems | None = None,
 ) -> str:
     text = TEXT[language]
     out = [f"# {escape(title_of(language, state))}", ""]
@@ -458,7 +471,11 @@ def markdown_index(
             out += [f"{link} ({escape(history.note)})", ""]
         for province in group.provinces:
             heading = province.name if province.name is not None else text["no_province"]
-            out += [f"### {escape(heading)}", ""]
+            stem = (provinces or {}).get((group.name, province.name))
+            linked = escape(heading)
+            if stem is not None:
+                linked = f"[{linked}]({file_name(stem, 'markdown')})"
+            out += [f"### {linked}", ""]
             out += [
                 f"- [{escape(r.name)}]({file_name(r.stem, 'markdown')}) "
                 f"({escape(entry_text(r, language))})"
@@ -473,6 +490,7 @@ def json_index(
     language: Language,
     state: str | None,
     histories: Mapping[str, History] | None = None,
+    provinces: ProvinceStems | None = None,
 ) -> str:
     def record(r: Record) -> dict:
         return {
@@ -502,9 +520,13 @@ def json_index(
             item["history"] = {"file": file_name(history.stem, "json")}
             if history.founded is not None:
                 item["history"]["founded"] = history.founded
-        item["provinces"] = [
-            {"name": p.name, "settlements": [record(r) for r in p.records]} for p in group.provinces
-        ]
+        item["provinces"] = []
+        for p in group.provinces:
+            entry: dict = {"name": p.name, "settlements": [record(r) for r in p.records]}
+            stem = (provinces or {}).get((group.name, p.name))
+            if stem is not None:
+                entry["file"] = file_name(stem, "json")
+            item["provinces"].append(entry)
         states.append(item)
     data = {"title": title_of(language, state), "language": language.value, "states": states}
     ways = hub_ways(groups, language)[1]

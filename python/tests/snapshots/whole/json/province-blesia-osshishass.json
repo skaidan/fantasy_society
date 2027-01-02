@@ -1,0 +1,57 @@
+{
+  "name": "Osshishass",
+  "fullName": "Osshishass County",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Blesia",
+    "file": "state-blesia.json"
+  },
+  "people": 5579,
+  "seat": 16,
+  "introduction": [
+    "To ride through Osshishass is to pass one town and a great deal of weather.",
+    "Boats matter in Osshishass as much as carts do.",
+    "Osshishass keeps Aj'Snaga customs and honours Serpents Spirits."
+  ],
+  "governor": {
+    "name": "Irsenne Bolverin",
+    "invented": false,
+    "text": "The affairs of Osshishass pass across the desk of Irsenne Bolverin, oligarch, in Zassen."
+  },
+  "towns": [
+    {
+      "id": 16,
+      "name": "Zassen",
+      "type": "villa",
+      "people": 5579,
+      "file": "16-zassen.json",
+      "text": "Zassen is the seat, where the province keeps its records and its gallows."
+    }
+  ],
+  "mood": {
+    "key": "neglected",
+    "lines": [
+      "In Osshishass it is said that Irsenne Bolverin has seen the province mostly from a window.",
+      "The milestones near Zassen have been reused as doorsteps.",
+      "Zassen keeps a feast that appears on no calendar of the capital."
+    ]
+  },
+  "travel": [
+    {
+      "to": 2,
+      "name": "Ad Ostia",
+      "distance": "314 km",
+      "onFoot": "10 and a half days",
+      "onHorse": "5 days",
+      "byShip": "-"
+    }
+  ],
+  "hooks": [
+    "A stranger in Osshishass claims to be the rightful holder of the office of Irsenne Bolverin.",
+    "Every magistrate sent by Osshishass to Zassen resigns within a month."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

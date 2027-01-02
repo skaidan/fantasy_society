@@ -618,7 +618,8 @@
     },
     "province": {
       "name": "Houndshire",
-      "full_name": "Houndshire County"
+      "full_name": "Houndshire County",
+      "seat": 315
     },
     "culture": "Kentian",
     "religion": {

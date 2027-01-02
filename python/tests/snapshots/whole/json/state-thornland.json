@@ -15,6 +15,12 @@
       "file": "30-deepdean.json"
     }
   ],
+  "provinces": [
+    {
+      "name": "Edredia County",
+      "file": "province-thornland-edredia.json"
+    }
+  ],
   "today": [
     "Carts from Runjord cross into Thornland with little fuss."
   ],

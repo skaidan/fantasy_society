@@ -26,7 +26,8 @@
     },
     "province": {
       "name": "Millminster",
-      "fullName": "Millminster County"
+      "fullName": "Millminster County",
+      "seat": 3
     },
     "culture": {
       "name": "Kentian",

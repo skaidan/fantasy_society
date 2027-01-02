@@ -24,7 +24,8 @@
     },
     "province": {
       "name": "Edredia",
-      "fullName": "Edredia County"
+      "fullName": "Edredia County",
+      "seat": 139
     },
     "culture": {
       "name": "Angshire",

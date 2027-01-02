@@ -6,6 +6,11 @@
 
 Launland obedece a un trono, y el trono obedece a pocos. Se puede cruzar Launland entero antes de que las noticias envejezcan. La fe de Faith of the God of Time es la que más se oye en Launland.
 
+## Sus provincias
+
+- [Houndshire County](province-launland-houndshire.md)
+- [Millminster County](province-launland-millminster.md)
+
 ## Sus poblaciones
 
 - [Millminster](3-millminster.md)

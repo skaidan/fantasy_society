@@ -45,7 +45,8 @@
               "people": 17564,
               "capital": true
             }
-          ]
+          ],
+          "file": "province-blesia-condica.json"
         },
         {
           "name": "Osshishass",
@@ -58,7 +59,8 @@
               "people": 5579,
               "capital": false
             }
-          ]
+          ],
+          "file": "province-blesia-osshishass.json"
         }
       ]
     },
@@ -97,7 +99,8 @@
               "people": 1105,
               "capital": false
             }
-          ]
+          ],
+          "file": "province-launland-houndshire.json"
         },
         {
           "name": "Millminster",
@@ -110,7 +113,8 @@
               "people": 13751,
               "capital": true
             }
-          ]
+          ],
+          "file": "province-launland-millminster.json"
         }
       ]
     },
@@ -141,7 +145,8 @@
               "people": 3903,
               "capital": true
             }
-          ]
+          ],
+          "file": "province-shas-nek-lal-raz.json"
         }
       ]
     },
@@ -172,7 +177,8 @@
               "people": 1439,
               "capital": false
             }
-          ]
+          ],
+          "file": "province-thornland-edredia.json"
         }
       ]
     },
@@ -207,7 +213,8 @@
               "people": 954,
               "capital": false
             }
-          ]
+          ],
+          "file": "province-vicia-humile-forum.json"
         },
         {
           "name": "Vigdiszar",
@@ -220,7 +227,8 @@
               "people": 4279,
               "capital": false
             }
-          ]
+          ],
+          "file": "province-vicia-vigdiszar.json"
         }
       ]
     }

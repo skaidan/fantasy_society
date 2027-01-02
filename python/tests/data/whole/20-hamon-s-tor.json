@@ -24,7 +24,8 @@
     },
     "province": {
       "name": "Houndshire",
-      "fullName": "Houndshire County"
+      "fullName": "Houndshire County",
+      "seat": 315
     },
     "culture": {
       "name": "Kentian",

@@ -24,7 +24,8 @@
     },
     "province": {
       "name": "Osshishass",
-      "fullName": "Osshishass County"
+      "fullName": "Osshishass County",
+      "seat": 16
     },
     "culture": {
       "name": "Aj'Snaga",

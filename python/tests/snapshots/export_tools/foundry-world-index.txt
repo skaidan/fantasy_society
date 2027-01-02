@@ -158,7 +158,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Empire)</li><li>Relations: Friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi.</li></ul><p>Everything of weight in Blesia is done in the name of its sovereign. Blesia is a small realm, with few towns and short distances between its troubles. The name of Lepidus, The Teal Antelope is cut over many doors in Blesia.</p><h2>Today</h2><p>The seat of Blesia is @UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, and petitions end up there.</p><p>The border between Blesia and Rhaesh Mahrisi is a place to avoid.</p><p>Whatever Runjord gains, Blesia counts as a loss.</p><p>Spies of Shas'nek are said to be counted nightly in Blesia.</p><p>Blesia doubles the guard on the side that faces Vicia.</p><p>There is goodwill between Blesia and Flubuz, so far.</p><h2>Ways to the neighbouring capitals</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}: 204 km; on foot 7 days, on horse 3 and a half days</li></ul><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A messenger of Blesia was found alive and remembering nothing.</li><li>Refugees from Rhaesh Mahrisi fill the roads of Blesia, and one of them is not what they seem.</li></ul></section><h2>Condica</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, Capital, 17,564 people</li></ul><h2>Osshishass</h2><ul><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}, Villa, 5,579 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Empire)</li><li>Relations: Friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi.</li></ul><p>Everything of weight in Blesia is done in the name of its sovereign. Blesia is a small realm, with few towns and short distances between its troubles. The name of Lepidus, The Teal Antelope is cut over many doors in Blesia.</p><h2>Today</h2><p>The seat of Blesia is @UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, and petitions end up there.</p><p>The border between Blesia and Rhaesh Mahrisi is a place to avoid.</p><p>Whatever Runjord gains, Blesia counts as a loss.</p><p>Spies of Shas'nek are said to be counted nightly in Blesia.</p><p>Blesia doubles the guard on the side that faces Vicia.</p><p>There is goodwill between Blesia and Flubuz, so far.</p><h2>Ways to the neighbouring capitals</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}: 204 km; on foot 7 days, on horse 3 and a half days</li></ul><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A messenger of Blesia was found alive and remembering nothing.</li><li>Refugees from Rhaesh Mahrisi fill the roads of Blesia, and one of them is not what they seem.</li></ul></section><h2>Condica</h2><p>@UUID[JournalEntry.JixIDZpin95qWiYD]{Condica}</p><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, Capital, 17,564 people</li></ul><h2>Osshishass</h2><p>@UUID[JournalEntry.8WwIuV03IGtbTyD0]{Osshishass}</p><ul><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}, Villa, 5,579 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -188,7 +188,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Kingdom)</li><li>Relations: Vying with Rhaesh Titi and the overlord of Jimarhaesh and Oxshire.</li></ul><p>Launland answers to a throne, and the throne answers to few. The whole of Launland can be crossed before the news gets old. The faith of Faith of the God of Time is the one most heard in Launland.</p><h2>Today</h2><p>The banner of Launland flies over @UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}.</p><p>The protection of Launland covers Jimarhaesh, at a price.</p><p>Oxshire sends Launland its tribute and its complaints.</p><p>Rivalry with Rhaesh Titi shapes half the decisions of Launland.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A bounty has been posted by Launland on a man who was declared dead last year.</li><li>The same mercenary company is taking money from Launland and from Oxshire.</li><li>The heraldry of Launland is being changed, and someone does not want it finished.</li></ul></section><h2>Houndshire</h2><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}, Village, 1,105 people</li></ul><h2>Millminster</h2><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}, Capital, 13,751 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Kingdom)</li><li>Relations: Vying with Rhaesh Titi and the overlord of Jimarhaesh and Oxshire.</li></ul><p>Launland answers to a throne, and the throne answers to few. The whole of Launland can be crossed before the news gets old. The faith of Faith of the God of Time is the one most heard in Launland.</p><h2>Today</h2><p>The banner of Launland flies over @UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}.</p><p>The protection of Launland covers Jimarhaesh, at a price.</p><p>Oxshire sends Launland its tribute and its complaints.</p><p>Rivalry with Rhaesh Titi shapes half the decisions of Launland.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A bounty has been posted by Launland on a man who was declared dead last year.</li><li>The same mercenary company is taking money from Launland and from Oxshire.</li><li>The heraldry of Launland is being changed, and someone does not want it finished.</li></ul></section><h2>Houndshire</h2><p>@UUID[JournalEntry.NdRMmD8gpTDJWsHz]{Houndshire}</p><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}, Village, 1,105 people</li></ul><h2>Millminster</h2><p>@UUID[JournalEntry.nwZCdfp3ewRYhXwG]{Millminster}</p><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}, Capital, 13,751 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -218,7 +218,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Wary of Blesia.</li></ul><p>The clergy hold the keys of Shas'nek, the granaries included. What Shas'nek lacks in size it makes up in stubbornness. Shas'nek keeps Kassesh, The White Transcendent close, above all in bad harvests.</p><h2>Today</h2><p>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz} is where Shas'nek is governed from today.</p><p>Shas'nek looks on Blesia with suspicion.</p><h2>Ways to the neighbouring capitals</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}: 204 km; on foot 7 days, on horse 3 and a half days</li></ul><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>An envoy from Blesia disappeared on the soil of Shas'nek.</li><li>The rulers of Shas'nek want an old boundary stone moved, quietly, before the surveyors come.</li></ul></section><h2>Lal'raz</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}, Capital, 3,903 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Wary of Blesia.</li></ul><p>The clergy hold the keys of Shas'nek, the granaries included. What Shas'nek lacks in size it makes up in stubbornness. Shas'nek keeps Kassesh, The White Transcendent close, above all in bad harvests.</p><h2>Today</h2><p>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz} is where Shas'nek is governed from today.</p><p>Shas'nek looks on Blesia with suspicion.</p><h2>Ways to the neighbouring capitals</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}: 204 km; on foot 7 days, on horse 3 and a half days</li></ul><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>An envoy from Blesia disappeared on the soil of Shas'nek.</li><li>The rulers of Shas'nek want an old boundary stone moved, quietly, before the surveyors come.</li></ul></section><h2>Lal'raz</h2><p>@UUID[JournalEntry.MKIE1wf36y4pavO3]{Lal'raz}</p><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}, Capital, 3,903 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -248,7 +248,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Principality)</li><li>Relations: On friendly terms with Runjord.</li></ul><p>A monarch rules Thornland, and the court is where quarrels are won. What Thornland lacks in size it makes up in stubbornness. Feast days in Thornland follow the rites of Angshire Spirits.</p><h2>Today</h2><p>Carts from Runjord cross into Thornland with little fuss.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>Maps in Thornland and in Runjord disagree about a pass, and somebody profits.</li><li>The tax rolls of Thornland do not add up, and an auditor pays well for a discreet escort.</li><li>A pretender says the government of Thornland rightfully belongs to another family.</li></ul></section><h2>Edredia</h2><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, Village, 1,439 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Principality)</li><li>Relations: On friendly terms with Runjord.</li></ul><p>A monarch rules Thornland, and the court is where quarrels are won. What Thornland lacks in size it makes up in stubbornness. Feast days in Thornland follow the rites of Angshire Spirits.</p><h2>Today</h2><p>Carts from Runjord cross into Thornland with little fuss.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>Maps in Thornland and in Runjord disagree about a pass, and somebody profits.</li><li>The tax rolls of Thornland do not add up, and an auditor pays well for a discreet escort.</li><li>A pretender says the government of Thornland rightfully belongs to another family.</li></ul></section><h2>Edredia</h2><p>@UUID[JournalEntry.MVo4vmaUbFNn0Pqo]{Edredia}</p><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, Village, 1,439 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -278,7 +278,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Distrustful of Blesia and Runjord.</li></ul><p>Faith and law are one business in Vicia. The whole of Vicia can be crossed before the news gets old. Most temples of Vicia belong to Colonese Religion, and the rest know it.</p><h2>Today</h2><p>Spies of Blesia are said to be counted nightly in Vicia.</p><p>Vicia doubles the guard on the side that faces Runjord.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>The roads of Vicia have a new toll that no office admits to levying.</li><li>A marriage between Vicia and Runjord is being arranged, and the bride has fled.</li><li>Someone is selling forged seals of Vicia along the roads.</li></ul></section><h2>Humile Forum</h2><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}, Fortification, 954 people</li></ul><h2>Vigdiszar</h2><ul><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}, Villa, 4,279 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Distrustful of Blesia and Runjord.</li></ul><p>Faith and law are one business in Vicia. The whole of Vicia can be crossed before the news gets old. Most temples of Vicia belong to Colonese Religion, and the rest know it.</p><h2>Today</h2><p>Spies of Blesia are said to be counted nightly in Vicia.</p><p>Vicia doubles the guard on the side that faces Runjord.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>The roads of Vicia have a new toll that no office admits to levying.</li><li>A marriage between Vicia and Runjord is being arranged, and the bride has fled.</li><li>Someone is selling forged seals of Vicia along the roads.</li></ul></section><h2>Humile Forum</h2><p>@UUID[JournalEntry.gg2tmWvCJoomBtj2]{Humile Forum}</p><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}, Fortification, 954 people</li></ul><h2>Vigdiszar</h2><p>@UUID[JournalEntry.akkHqt0PymULfv6l]{Vigdiszar}</p><ul><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}, Villa, 4,279 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -289,6 +289,246 @@
       ],
       "folder": "kHYQDVJk8IOjHMVB",
       "sort": 600000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "JixIDZpin95qWiYD",
+      "name": "Condica County",
+      "pages": [
+        {
+          "_id": "aSJwSDFmpOfLwBop",
+          "name": "Condica County",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.Ju2ibBPpaP1TJs3B]{Blesia}</li><li>Seat: @UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}</li></ul><p>Everything that matters in Condica happens within sight of one set of roofs. Condica looks to the sea, and salt gets into everything, prices included. Speech and table in Condica are Romian through and through.</p><h2>The governor</h2><p>Neresse Pelsel, high queen, runs Condica out of an office in Ad Ostia full of ledgers.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia} (Capital, 17,564 people). Anyone with a grievance ends up on a bench in Ad Ostia.</li></ul><h2>The mood</h2><p>Business is good in Condica; Neresse Pelsel is wise enough not to touch it.</p><p>Weddings in @UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia} now last three days.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>Carts leave @UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia} loaded and reach the edge of Condica empty, with unbroken seals.</li><li>Blesia means to move the seat of Condica, and two towns are ready to fight for it.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "cvMxNG6Nxzl0wXsS",
+      "sort": 700000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "8WwIuV03IGtbTyD0",
+      "name": "Osshishass County",
+      "pages": [
+        {
+          "_id": "bEI1drJ8IWhqH56k",
+          "name": "Osshishass County",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.Ju2ibBPpaP1TJs3B]{Blesia}</li><li>Seat: @UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}</li></ul><p>To ride through Osshishass is to pass one town and a great deal of weather. Boats matter in Osshishass as much as carts do. Osshishass keeps Aj'Snaga customs and honours Serpents Spirits.</p><h2>The governor</h2><p>The affairs of Osshishass pass across the desk of Irsenne Bolverin, oligarch, in Zassen.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen} (Villa, 5,579 people). Zassen is the seat, where the province keeps its records and its gallows.</li></ul><h2>The mood</h2><p>In Osshishass it is said that Irsenne Bolverin has seen the province mostly from a window.</p><p>The milestones near @UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen} have been reused as doorsteps.</p><p>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen} keeps a feast that appears on no calendar of the capital.</p><h2>The way to the state capital</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}: 314 km; on foot 10 and a half days, on horse 5 days</li></ul><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A stranger in Osshishass claims to be the rightful holder of the office of Irsenne Bolverin.</li><li>Every magistrate sent by Osshishass to @UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen} resigns within a month.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "cvMxNG6Nxzl0wXsS",
+      "sort": 800000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "NdRMmD8gpTDJWsHz",
+      "name": "Houndshire County",
+      "pages": [
+        {
+          "_id": "NF6FdhVo62uitzs4",
+          "name": "Houndshire County",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.F0bGPj2elHxRZJhD]{Launland}</li><li>Seat: @UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}</li></ul><p>On the rolls of the realm Houndshire is one town and the fields that feed it. The coast gives Houndshire its fish, its strangers and its storms. Between Kentian habit and the rites of Redwald Deities, the year in Houndshire is well filled.</p><h2>The governor</h2><p>Houndshire is administered by Merric Tellmar, governor, who keeps a clerk awake at Hamon's Tor.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor} (Village, 1,105 people). Hamon's Tor sets the weights and measures that its neighbours dispute.</li></ul><h2>The mood</h2><p>Crime has taught Houndshire to expect little from Merric Tellmar.</p><p>Merchants leaving @UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor} pool their coin to pay for guards.</p><p>At @UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor} they barter, since little coin comes that way.</p><h2>The way to the state capital</h2><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}: 336 km; on foot 14 days, on horse 7 and a half days</li></ul><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>Merric Tellmar offers a pardon to anyone who clears the bandits from Houndshire, and means to break it.</li><li>At @UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor} a locked chest holds the proof of who really owns a third of Houndshire.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "UMwRhKygBgwjUNhC",
+      "sort": 900000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "nwZCdfp3ewRYhXwG",
+      "name": "Millminster County",
+      "pages": [
+        {
+          "_id": "qrItiW8EkAlITaNk",
+          "name": "Millminster County",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.F0bGPj2elHxRZJhD]{Launland}</li><li>Seat: @UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}</li></ul><p>Millminster is a small province with a single town of any note. Maps show Millminster as temperate deciduous forest, and for once the maps are right. A child born in Millminster learns Kentian manners and the prayers of Faith of the God of Time.</p><h2>The governor</h2><p>In Millminster, Enora Kerrmoor, constitutional queen, signs the orders that Millminster then argues about.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster} (Capital, 13,751 people). Millminster is the seat, where the province keeps its records and its gallows.</li></ul><h2>The mood</h2><p>Millminster is doing well and credits itself, not Launland.</p><p>The inns of @UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster} turn travellers away for lack of beds.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>The accounts of Enora Kerrmoor for Millminster are short by a sum that would buy a ship.</li><li>A levy for Launland is due from Millminster, and the money has vanished on the way.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "UMwRhKygBgwjUNhC",
+      "sort": 1000000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "MKIE1wf36y4pavO3",
+      "name": "Lal'raz Parish",
+      "pages": [
+        {
+          "_id": "LAn2wiBgeo8T81MR",
+          "name": "Lal'raz Parish",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.wo3bYB5K6wDkQyzG]{Shas'nek}</li><li>Seat: @UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}</li></ul><p>Travellers cross Lal'raz and remember a single place to sleep. Boats matter in Lal'raz as much as carts do. The shrines of Lal'raz are kept for Lal'raz Faith.</p><h2>The governor</h2><p>Twice a year Adrel Beslund, oracle, reads the accounts of Lal'raz aloud in Lal'raz.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz} (Capital, 3,903 people). Anyone with a grievance ends up on a bench in Lal'raz.</li></ul><h2>The mood</h2><p>Lal'raz grumbles about the taxes of Shas'nek from behind full tables.</p><p>Apprentices in @UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz} can choose between three masters.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>The elders of @UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz} want to leave Lal'raz and have begun to bargain with outsiders.</li><li>Adrel Beslund will pay well to learn who in Lal'raz writes the unsigned letters.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "2J5sMiw6dolASo3Z",
+      "sort": 1100000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "MVo4vmaUbFNn0Pqo",
+      "name": "Edredia County",
+      "pages": [
+        {
+          "_id": "sK2tJS06Y462vgae",
+          "name": "Edredia County",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.BJDVMSlzvH5vSN8P]{Thornland}</li><li>Seat: @UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}</li></ul><p>To ride through Edredia is to pass one town and a great deal of weather. Most of Edredia is temperate rainforest; the old people read the year in it. Between Angshire habit and the rites of Angshire Spirits, the year in Edredia is well filled.</p><h2>The governor</h2><p>Elmar Seldrake, governor, answers to the capital for every road and granary of Edredia.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean} (Village, 1,439 people). Deepdean sets the weights and measures that its neighbours dispute.</li></ul><h2>The mood</h2><p>Edredia feels forgotten: Thornland remembers it when the levy is due.</p><p>Weeds grow in the toll house of @UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, and nobody claims the post.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>The bell of @UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean} rings on nights when somebody important in Edredia is about to fall.</li><li>Elmar Seldrake has not been seen for nine days, yet orders still go out across Edredia.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "yfFx1K5tPl4qWywl",
+      "sort": 1200000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "gg2tmWvCJoomBtj2",
+      "name": "Humile Forum Parish",
+      "pages": [
+        {
+          "_id": "g3C8KQWPn65zjH67",
+          "name": "Humile Forum Parish",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.R1SP87427Tgg3hB5]{Vicia}</li><li>Seat: @UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}</li></ul><p>Humile Forum is a small province with a single town of any note. Humile Forum lies in temperate rainforest, which decides what is sown, cut or hunted. Feast days in Humile Forum follow Colonese Religion, and work stops accordingly.</p><h2>The governor</h2><p>The affairs of Humile Forum pass across the desk of Edrina Varravin, governor, in Castrum Decimum.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum} (Fortification, 954 people). Castrum Decimum is the seat, where the province keeps its records and its gallows.</li></ul><h2>The mood</h2><p>Promises made to Humile Forum by Vicia have become a local joke.</p><p>The school of @UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum} closed when the last stipend failed to arrive.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>Someone is buying up every mill lease in Humile Forum through borrowed names.</li><li>The physician of Edrina Varravin has fled Humile Forum and wants an escort and no questions.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "kHYQDVJk8IOjHMVB",
+      "sort": 1300000,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "akkHqt0PymULfv6l",
+      "name": "Vigdiszar Parish",
+      "pages": [
+        {
+          "_id": "iitNN1Qz4fVH6O8M",
+          "name": "Vigdiszar Parish",
+          "type": "text",
+          "title": {
+            "show": false,
+            "level": 1
+          },
+          "text": {
+            "format": 1,
+            "content": "<ul><li>State: @UUID[JournalEntry.R1SP87427Tgg3hB5]{Vicia}</li><li>Seat: @UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}</li></ul><p>On the rolls of the realm Vigdiszar is one town and the fields that feed it. The temperate deciduous forest of Vigdiszar gives a living, though not a generous one every year. The Durinn way of doing things sets the calendar in Vigdiszar.</p><h2>The governor</h2><p>Ivrisa Danovik, burgomaster, answers to the capital for every road and granary of Vigdiszar.</p><h2>Its towns</h2><ul><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar} (Villa, 4,279 people). Vigdiszar sets the weights and measures that its neighbours dispute.</li></ul><h2>The mood</h2><p>Contentment in Vigdiszar is solid: it has much to lose, and Ivrisa Danovik reminds it.</p><p>New tiles shine on half the roofs of @UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A fever at @UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar} is being hidden so that the markets of Vigdiszar stay open.</li><li>The capital has sent an inspector to Vigdiszar who travels under a false trade.</li></ul></section>"
+          },
+          "sort": 0,
+          "ownership": {
+            "default": -1
+          },
+          "flags": {}
+        }
+      ],
+      "folder": "kHYQDVJk8IOjHMVB",
+      "sort": 1400000,
       "ownership": {
         "default": 0
       },

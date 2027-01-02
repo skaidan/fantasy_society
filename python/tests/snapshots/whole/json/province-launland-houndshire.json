@@ -1,0 +1,57 @@
+{
+  "name": "Houndshire",
+  "fullName": "Houndshire County",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Launland",
+    "file": "state-launland.json"
+  },
+  "people": 1105,
+  "seat": 20,
+  "introduction": [
+    "On the rolls of the realm Houndshire is one town and the fields that feed it.",
+    "The coast gives Houndshire its fish, its strangers and its storms.",
+    "Between Kentian habit and the rites of Redwald Deities, the year in Houndshire is well filled."
+  ],
+  "governor": {
+    "name": "Merric Tellmar",
+    "invented": true,
+    "text": "Houndshire is administered by Merric Tellmar, governor, who keeps a clerk awake at Hamon's Tor."
+  },
+  "towns": [
+    {
+      "id": 20,
+      "name": "Hamon's Tor",
+      "type": "village",
+      "people": 1105,
+      "file": "20-hamon-s-tor.json",
+      "text": "Hamon's Tor sets the weights and measures that its neighbours dispute."
+    }
+  ],
+  "mood": {
+    "key": "fearful",
+    "lines": [
+      "Crime has taught Houndshire to expect little from Merric Tellmar.",
+      "Merchants leaving Hamon's Tor pool their coin to pay for guards.",
+      "At Hamon's Tor they barter, since little coin comes that way."
+    ]
+  },
+  "travel": [
+    {
+      "to": 3,
+      "name": "Millminster",
+      "distance": "336 km",
+      "onFoot": "14 days",
+      "onHorse": "7 and a half days",
+      "byShip": "-"
+    }
+  ],
+  "hooks": [
+    "Merric Tellmar offers a pardon to anyone who clears the bandits from Houndshire, and means to break it.",
+    "At Hamon's Tor a locked chest holds the proof of who really owns a third of Houndshire."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

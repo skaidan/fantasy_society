@@ -2683,7 +2683,8 @@
     },
     "province": {
       "name": "Lal'raz",
-      "full_name": "Lal'raz Parish"
+      "full_name": "Lal'raz Parish",
+      "seat": 1
     },
     "culture": "Aj'Snaga",
     "religion": {

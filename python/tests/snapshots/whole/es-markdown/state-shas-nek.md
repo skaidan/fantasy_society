@@ -6,6 +6,10 @@
 
 El clero tiene las llaves de Shas'nek, también las de los graneros. Lo que a Shas'nek le falta en tamaño lo pone en terquedad. Shas'nek tiene muy presente a Kassesh, The White Transcendent, sobre todo en las malas cosechas.
 
+## Sus provincias
+
+- [Lal'raz Parish](province-shas-nek-lal-raz.md)
+
 ## Sus poblaciones
 
 - [Lal'raz](1-lal-raz.md)

@@ -24,7 +24,8 @@
     },
     "province": {
       "name": "Vigdiszar",
-      "fullName": "Vigdiszar Parish"
+      "fullName": "Vigdiszar Parish",
+      "seat": 69
     },
     "culture": {
       "name": "Durinn",

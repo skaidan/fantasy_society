@@ -1,0 +1,46 @@
+{
+  "name": "Vigdiszar",
+  "fullName": "Vigdiszar Parish",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Vicia",
+    "file": "state-vicia.json"
+  },
+  "people": 4279,
+  "seat": 69,
+  "introduction": [
+    "On the rolls of the realm Vigdiszar is one town and the fields that feed it.",
+    "The temperate deciduous forest of Vigdiszar gives a living, though not a generous one every year.",
+    "The Durinn way of doing things sets the calendar in Vigdiszar."
+  ],
+  "governor": {
+    "name": "Ivrisa Danovik",
+    "invented": false,
+    "text": "Ivrisa Danovik, burgomaster, answers to the capital for every road and granary of Vigdiszar."
+  },
+  "towns": [
+    {
+      "id": 69,
+      "name": "Vigdiszar",
+      "type": "villa",
+      "people": 4279,
+      "file": "69-vigdiszar.json",
+      "text": "Vigdiszar sets the weights and measures that its neighbours dispute."
+    }
+  ],
+  "mood": {
+    "key": "prosperous",
+    "lines": [
+      "Contentment in Vigdiszar is solid: it has much to lose, and Ivrisa Danovik reminds it.",
+      "New tiles shine on half the roofs of Vigdiszar."
+    ]
+  },
+  "hooks": [
+    "A fever at Vigdiszar is being hidden so that the markets of Vigdiszar stay open.",
+    "The capital has sent an inspector to Vigdiszar who travels under a false trade."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

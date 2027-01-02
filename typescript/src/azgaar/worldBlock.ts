@@ -170,8 +170,11 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
 
   const state = namedPart(burg.state, ['fullName', 'form', 'formName'] as const);
   if (state !== undefined) block.state = state;
-  const province = namedPart(burg.province, ['fullName'] as const);
-  if (province !== undefined) block.province = province;
+  const province = namedPart(burg.province, ['fullName', 'formName'] as const);
+  if (province !== undefined) {
+    const seat = burg.province?.burg;
+    block.province = seat !== undefined && seat > 0 ? { ...province, seat } : province;
+  }
   const culture = namedPart(burg.culture, ['type'] as const);
   if (culture !== undefined) block.culture = culture;
   const religion = namedPart(burg.religion, ['type', 'form', 'deity'] as const);

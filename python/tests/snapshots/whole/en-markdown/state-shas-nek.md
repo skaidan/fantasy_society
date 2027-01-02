@@ -6,6 +6,10 @@
 
 The clergy hold the keys of Shas'nek, the granaries included. What Shas'nek lacks in size it makes up in stubbornness. Shas'nek keeps Kassesh, The White Transcendent close, above all in bad harvests.
 
+## Its provinces
+
+- [Lal'raz Parish](province-shas-nek-lal-raz.md)
+
 ## Its towns
 
 - [Lal'raz](1-lal-raz.md)

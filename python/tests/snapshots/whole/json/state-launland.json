@@ -20,6 +20,16 @@
       "file": "20-hamon-s-tor.json"
     }
   ],
+  "provinces": [
+    {
+      "name": "Houndshire County",
+      "file": "province-launland-houndshire.json"
+    },
+    {
+      "name": "Millminster County",
+      "file": "province-launland-millminster.json"
+    }
+  ],
   "today": [
     "The banner of Launland flies over Millminster.",
     "The protection of Launland covers Jimarhaesh, at a price.",

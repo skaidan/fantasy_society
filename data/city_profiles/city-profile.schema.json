@@ -281,6 +281,20 @@
               "not": {
                 "pattern": "[\\u0000-\\u001f\\u007f]"
               }
+            },
+            "formName": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "not": {
+                "pattern": "[\\u0000-\\u001f\\u007f]"
+              },
+              "description": "County, Duchy, March..."
+            },
+            "seat": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "The id of the burg that heads the province."
             }
           }
         },

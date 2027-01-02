@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Provinces (phase 17)
+
+- A page for each province in a world run and in the Obsidian and Foundry world exports: its towns, its governor, its mood, the way to the capital and hooks, linked from the state page and the index; the `world.province` block gains `formName` and `seat` ([docs/PROVINCES.md](docs/PROVINCES.md)) (#?)
+
 ### Travel (phase 17)
 
 - Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, with the price and the road's colour, in each burg's page; a table of the capitals in the world index and the neighbouring capitals on the state pages ([docs/TRAVEL.md](docs/TRAVEL.md)) (#124)

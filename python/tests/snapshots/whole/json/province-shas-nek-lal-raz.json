@@ -1,0 +1,46 @@
+{
+  "name": "Lal'raz",
+  "fullName": "Lal'raz Parish",
+  "language": "en",
+  "form": "",
+  "state": {
+    "name": "Shas'nek",
+    "file": "state-shas-nek.json"
+  },
+  "people": 3903,
+  "seat": 1,
+  "introduction": [
+    "Travellers cross Lal'raz and remember a single place to sleep.",
+    "Boats matter in Lal'raz as much as carts do.",
+    "The shrines of Lal'raz are kept for Lal'raz Faith."
+  ],
+  "governor": {
+    "name": "Adrel Beslund",
+    "invented": false,
+    "text": "Twice a year Adrel Beslund, oracle, reads the accounts of Lal'raz aloud in Lal'raz."
+  },
+  "towns": [
+    {
+      "id": 1,
+      "name": "Lal'raz",
+      "type": "capital",
+      "people": 3903,
+      "file": "1-lal-raz.json",
+      "text": "Anyone with a grievance ends up on a bench in Lal'raz."
+    }
+  ],
+  "mood": {
+    "key": "prosperous",
+    "lines": [
+      "Lal'raz grumbles about the taxes of Shas'nek from behind full tables.",
+      "Apprentices in Lal'raz can choose between three masters."
+    ]
+  },
+  "hooks": [
+    "The elders of Lal'raz want to leave Lal'raz and have begun to bargain with outsiders.",
+    "Adrel Beslund will pay well to learn who in Lal'raz writes the unsigned letters."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

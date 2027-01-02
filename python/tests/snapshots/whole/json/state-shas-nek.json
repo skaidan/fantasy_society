@@ -15,6 +15,12 @@
       "file": "1-lal-raz.json"
     }
   ],
+  "provinces": [
+    {
+      "name": "Lal'raz Parish",
+      "file": "province-shas-nek-lal-raz.json"
+    }
+  ],
   "today": [
     "Lal'raz is where Shas'nek is governed from today.",
     "Shas'nek looks on Blesia with suspicion."

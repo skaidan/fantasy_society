@@ -6,6 +6,11 @@
 
 Faith and law are one business in Vicia. The whole of Vicia can be crossed before the news gets old. Most temples of Vicia belong to Colonese Religion, and the rest know it.
 
+## Its provinces
+
+- [Humile Forum Parish](province-vicia-humile-forum.md)
+- [Vigdiszar Parish](province-vicia-vigdiszar.md)
+
 ## Its towns
 
 - [Vigdiszar](69-vigdiszar.md)

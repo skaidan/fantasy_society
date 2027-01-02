@@ -12,6 +12,7 @@ import {
 } from '../../src/azgaar';
 import { parseWatabouUrl } from '../../src/watabou/url';
 import { parseVillageUrl } from '../../src/watabou/village';
+import { worldBlock } from '../../src/azgaar/worldBlock';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Json = any;
@@ -641,5 +642,18 @@ describe('notices', () => {
     expect(readWorld(text).notices).toContainEqual(
       expect.objectContaining({ code: 'burgsLeftOut', params: { limit: MAX_BURGS, skipped: 5 } })
     );
+  });
+});
+
+describe('the form of a province', () => {
+  it('is read and written to the world block, with its seat', () => {
+    const raw = JSON.parse(fs.readFileSync(path.join(FIXTURES, 'world-full.json'), 'utf-8'));
+    raw.pack.provinces[1].formName = '  March\u0007 ';
+    const world = readWorld(JSON.stringify(raw));
+    const burg = world.burgs.find((b) => b.province?.id === raw.pack.provinces[1].i)!;
+    expect(worldBlock(world, burg).province).toMatchObject({
+      formName: 'March',
+      seat: raw.pack.provinces[1].burg,
+    });
   });
 });
