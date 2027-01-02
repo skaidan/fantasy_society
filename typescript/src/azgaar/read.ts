@@ -788,6 +788,7 @@ function events(items: unknown[]): WorldEvent[] {
     const [cell, x, y] = [num(item, 'cell'), num(item, 'x'), num(item, 'y')];
     const [suzerain, vassal] = [num(item, 'suzerain'), num(item, 'vassal')];
     const parent = num(item, 'parent');
+    const winner = str(item, 'winner');
     out.push({
       id: num(item, 'i') ?? index,
       type,
@@ -802,6 +803,7 @@ function events(items: unknown[]): WorldEvent[] {
       states: numbers(item, 'states'),
       ...(suzerain !== undefined && { suzerain }),
       ...(vassal !== undefined && { vassal }),
+      ...((winner === 'attackers' || winner === 'defenders') && { winner }),
       tags: strings(item, 'tags'),
     });
   });

@@ -137,6 +137,8 @@ export interface WorldEvent {
   /** The two states of a vassalage. */
   suzerain?: number;
   vassal?: number;
+  /** The side that won a battle, when it says one. */
+  winner?: 'attackers' | 'defenders';
   /** The tags: a custom event of the app has one (`independence`, `cession`, `capital`...). */
   tags: string[];
 }

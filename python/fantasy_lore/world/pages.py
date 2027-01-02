@@ -9,6 +9,7 @@ static files: no script and nothing loaded from outside.
 """
 
 import json
+from collections.abc import Mapping
 from dataclasses import dataclass, field
 
 from ..export import STYLE, esc, escape, front_matter, html_article, markdown_body
@@ -76,6 +77,8 @@ class Record:
     kind_name: str  # the type in the language of the run, "City"
     people: int
     world: ProfileWorld | None
+    # the year of its own history's founding, in a world with a calendar
+    founded: int | None = None
 
     @property
     def state(self) -> str | None:
@@ -102,6 +105,16 @@ class Link:
     where: str
     # a trade partner of the burg, listed apart from the nearby towns
     partner: bool = False
+
+
+@dataclass(frozen=True)
+class History:
+    """The link of the index to the page of a state."""
+
+    stem: str
+    title: str
+    note: str  # when it was founded
+    founded: int | None = None
 
 
 @dataclass
@@ -299,7 +312,12 @@ def _contents_label(group: StateGroup, language: Language) -> str:
     return f"{_state_heading(group, language)} ({group.count})"
 
 
-def html_index(groups: list[StateGroup], language: Language, state: str | None) -> str:
+def html_index(
+    groups: list[StateGroup],
+    language: Language,
+    state: str | None,
+    histories: Mapping[str, History] | None = None,
+) -> str:
     text = TEXT[language]
     title = title_of(language, state)
     body = [f"<h1>{esc(title)}</h1>"]
@@ -320,6 +338,12 @@ def html_index(groups: list[StateGroup], language: Language, state: str | None) 
             rows.append(f"<dt>{esc(text['relations'])}</dt><dd>{esc(upper_first(relations))}.</dd>")
         if rows:
             body.append(f"<dl>{''.join(rows)}</dl>")
+        history = (histories or {}).get(group.name or "")
+        if history is not None:
+            body.append(
+                f'<p class="history"><a href="{file_name(history.stem, "html")}">'
+                f"{esc(history.title)}</a> ({esc(history.note)})</p>"
+            )
         for province in group.provinces:
             heading = province.name if province.name is not None else text["no_province"]
             body.append(f"<h3>{esc(heading)}</h3>")
@@ -334,7 +358,12 @@ def html_index(groups: list[StateGroup], language: Language, state: str | None) 
     return _document(title, language, "\n".join(body))
 
 
-def markdown_index(groups: list[StateGroup], language: Language, state: str | None) -> str:
+def markdown_index(
+    groups: list[StateGroup],
+    language: Language,
+    state: str | None,
+    histories: Mapping[str, History] | None = None,
+) -> str:
     text = TEXT[language]
     out = [f"# {escape(title_of(language, state))}", ""]
     if len(groups) > 1:
@@ -352,6 +381,10 @@ def markdown_index(groups: list[StateGroup], language: Language, state: str | No
             out.append(f"- **{escape(text['relations'])}:** {escape(upper_first(relations))}.")
         if form or relations:
             out.append("")
+        history = (histories or {}).get(group.name or "")
+        if history is not None:
+            link = f"[{escape(history.title)}]({file_name(history.stem, 'markdown')})"
+            out += [f"{link} ({escape(history.note)})", ""]
         for province in group.provinces:
             heading = province.name if province.name is not None else text["no_province"]
             out += [f"### {escape(heading)}", ""]
@@ -364,7 +397,12 @@ def markdown_index(groups: list[StateGroup], language: Language, state: str | No
     return "\n".join(out).rstrip("\n") + "\n"
 
 
-def json_index(groups: list[StateGroup], language: Language, state: str | None) -> str:
+def json_index(
+    groups: list[StateGroup],
+    language: Language,
+    state: str | None,
+    histories: Mapping[str, History] | None = None,
+) -> str:
     def record(r: Record) -> dict:
         return {
             "id": r.id,
@@ -388,6 +426,11 @@ def json_index(groups: list[StateGroup], language: Language, state: str | None) 
             if w.state.form_name:
                 item["formName"] = w.state.form_name
             item["relations"] = [{"name": n.name, "relation": n.relation} for n in w.neighbours]
+        history = (histories or {}).get(group.name or "")
+        if history is not None:
+            item["history"] = {"file": file_name(history.stem, "json")}
+            if history.founded is not None:
+                item["history"]["founded"] = history.founded
         item["provinces"] = [
             {"name": p.name, "settlements": [record(r) for r in p.records]} for p in group.provinces
         ]

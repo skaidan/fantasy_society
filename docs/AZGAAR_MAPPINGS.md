@@ -250,6 +250,32 @@ A state that the map no longer has is left out of the names; an event with no na
 one that starts after the current year too. When more than 12 touch the burg, those still going on
 stay, then the newest. A province or a burg is named by no event other than by `cell`.
 
+## The chronicle of a state (`world.chronicle`)
+
+Optional. `{founded, events}` for the state of the burg, in one profile per state only: the
+capital's, else that of the first burg of the state. A run over a folder of profiles reads it for
+the [state pages](HISTORY.md#the-pages-of-the-states). The state's name and form are `world.state`
+and its capital is the burg with `capitalOfState`.
+
+- `events`: every event of the Chronicle that names the state, at any year up to the current one,
+  by year, each as in `history` plus two fields. At most 200; when there are more, the battles go
+  first and then the oldest. An event that only happened near a burg, without naming the state, is
+  not here.
+- `near`: at most 3 ids of burgs of the state the event happened by (its cell, or for a battle the
+  reach of `history`).
+- `result` (`won` or `lost`, for the state): a battle's `winner`; for a war that ended, the side
+  that won more of its battles (`parent`), else a vassalage between the two sides begun in the year
+  it ended or the next. Absent when the file says neither.
+- `founded`: the year of the `independence` act whose first state is this one. Azgaar keeps no
+  other founding year, so it is absent for the other states.
+
+Names are cleaned as everywhere; notes are not read. Checked against Azgaar 1.165.0's
+`model/story/events.ts` and `model/political/states-generator.ts`, which write the acts
+`independence` (new state, old one), `cession` (giver, receiver), `capital` and `annexation`
+(ruler, then the merged). Azgaar writes no act for a change of government or of ruling family: the
+pages tell them only when the user tags an event `form` (or `government`, `reform`) or `dynasty`
+(or `succession`).
+
 ## The places around (`world.around`)
 
 At most 10 markers of the map and battles of its Chronicle within a day's travel of the burg

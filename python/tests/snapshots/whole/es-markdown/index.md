@@ -15,6 +15,8 @@
 - **Forma de gobierno:** monarquía (imperio)
 - **Relaciones:** Mantiene un trato cordial con Flubuz, no se fía de Shas'nek y Vicia, es rival de Runjord y hace la guerra a Rhaesh Mahrisi.
 
+[Historia del estado: Blesia](state-blesia.md) (sin fecha de fundación)
+
 ### Condica
 
 - [Ad Ostia](2-ad-ostia.md) (Capital, 17.564 personas)
@@ -29,6 +31,8 @@
 
 - **Forma de gobierno:** monarquía (reino)
 - **Relaciones:** Compite con Rhaesh Titi y tiene bajo su señorío a Jimarhaesh y Oxshire.
+
+[Historia del estado: Launland](state-launland.md) (sin fecha de fundación)
 
 ### Houndshire
 
@@ -45,6 +49,8 @@
 - **Forma de gobierno:** teocracia
 - **Relaciones:** Desconfía de Blesia.
 
+[Historia del estado: Shas'nek](state-shas-nek.md) (sin fecha de fundación)
+
 ### Lal'raz
 
 - [Lal'raz](1-lal-raz.md) (Capital, 3.903 personas)
@@ -56,6 +62,8 @@
 - **Forma de gobierno:** monarquía (principado)
 - **Relaciones:** Tiene buenas relaciones con Runjord.
 
+[Historia del estado: Thornland](state-thornland.md) (sin fecha de fundación)
+
 ### Edredia
 
 - [Deepdean](30-deepdean.md) (Pueblo, 1.439 personas)
@@ -66,6 +74,8 @@
 
 - **Forma de gobierno:** teocracia
 - **Relaciones:** Recela de Blesia y Runjord.
+
+[Historia del estado: Vicia](state-vicia.md) (sin fecha de fundación)
 
 ### Humile Forum
 

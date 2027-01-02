@@ -15,6 +15,12 @@ MAX_TEXT = 120
 
 MAX_EVENTS = 12
 
+MAX_CHRONICLE = 200
+
+MAX_NEAR = 3
+
+RESULTS = ("won", "lost")
+
 MAX_STATES = 6
 
 MAX_TAGS = 6
@@ -55,6 +61,17 @@ class WorldEvent:
     states: tuple[str, ...] = ()
     allies: tuple[str, ...] = ()
     tags: tuple[str, ...] = ()
+    # only in a state's chronicle: how it ended for the state, and its burgs it happened by
+    result: str | None = None
+    near: tuple[int, ...] = ()
+
+
+@dataclass(frozen=True)
+class WorldChronicle:
+    """The history of a state: every event that names it, and the year it was founded."""
+
+    events: tuple[WorldEvent, ...] = ()
+    founded: int | None = None
 
 
 def _text(value: Any, path: str) -> str:
@@ -88,34 +105,59 @@ def _term(value: Any, path: str) -> str:
     return value
 
 
+EVENT_KEYS = ("type", "name", "year", "end", "role", "states", "allies", "tags")
+
+
+def _event(item: Any, where: str, keys: tuple[str, ...]) -> WorldEvent:
+    raw = object_of(HistoryError, item, where, ("type", "name", "year"), keys)
+    role = raw.get("role")
+    if "role" in raw and (not isinstance(role, str) or role not in ROLES):
+        raise HistoryError(f"{where}.role: must be one of {', '.join(ROLES)}")
+    names: dict[str, tuple[str, ...]] = {}
+    for key in ("states", "allies"):
+        if key in raw:
+            found = _list(raw[key], f"{where}.{key}", MAX_STATES)
+            names[key] = tuple(_text(n, f"{where}.{key}[{j}]") for j, n in enumerate(found))
+    tags: tuple[str, ...] = ()
+    if "tags" in raw:
+        found = _list(raw["tags"], f"{where}.tags", MAX_TAGS)
+        tags = tuple(_term(t, f"{where}.tags[{j}]") for j, t in enumerate(found))
+    result = raw.get("result")
+    if "result" in raw and (not isinstance(result, str) or result not in RESULTS):
+        raise HistoryError(f"{where}.result: must be one of {', '.join(RESULTS)}")
+    near: tuple[int, ...] = ()
+    if "near" in raw:
+        found = _list(raw["near"], f"{where}.near", MAX_NEAR)
+        near = tuple(_year(n, f"{where}.near[{j}]") for j, n in enumerate(found))
+        if any(n < 1 for n in near):
+            raise HistoryError(f"{where}.near: burg ids start at 1")
+    return WorldEvent(
+        type=_term(raw["type"], f"{where}.type"),
+        name=_text(raw["name"], f"{where}.name"),
+        year=_year(raw["year"], f"{where}.year"),
+        end=_year(raw["end"], f"{where}.end") if "end" in raw else None,
+        role=role,
+        states=names.get("states", ()),
+        allies=names.get("allies", ()),
+        tags=tags,
+        result=result,
+        near=near,
+    )
+
+
 def parse_history(value: Any) -> tuple[WorldEvent, ...]:
-    events = []
-    keys = ("type", "name", "year", "end", "role", "states", "allies", "tags")
-    for i, item in enumerate(_list(value, "world.history", MAX_EVENTS)):
-        where = f"world.history[{i}]"
-        raw = object_of(HistoryError, item, where, ("type", "name", "year"), keys)
-        role = raw.get("role")
-        if "role" in raw and (not isinstance(role, str) or role not in ROLES):
-            raise HistoryError(f"{where}.role: must be one of {', '.join(ROLES)}")
-        names: dict[str, tuple[str, ...]] = {}
-        for key in ("states", "allies"):
-            if key in raw:
-                found = _list(raw[key], f"{where}.{key}", MAX_STATES)
-                names[key] = tuple(_text(n, f"{where}.{key}[{j}]") for j, n in enumerate(found))
-        tags: tuple[str, ...] = ()
-        if "tags" in raw:
-            found = _list(raw["tags"], f"{where}.tags", MAX_TAGS)
-            tags = tuple(_term(t, f"{where}.tags[{j}]") for j, t in enumerate(found))
-        events.append(
-            WorldEvent(
-                type=_term(raw["type"], f"{where}.type"),
-                name=_text(raw["name"], f"{where}.name"),
-                year=_year(raw["year"], f"{where}.year"),
-                end=_year(raw["end"], f"{where}.end") if "end" in raw else None,
-                role=role,
-                states=names.get("states", ()),
-                allies=names.get("allies", ()),
-                tags=tags,
-            )
-        )
-    return tuple(events)
+    items = _list(value, "world.history", MAX_EVENTS)
+    return tuple(_event(item, f"world.history[{i}]", EVENT_KEYS) for i, item in enumerate(items))
+
+
+def parse_chronicle(value: Any) -> WorldChronicle:
+    where = "world.chronicle"
+    raw = object_of(HistoryError, value, where, ("events",), ("founded", "events"))
+    items = raw["events"]
+    if not isinstance(items, list) or len(items) > MAX_CHRONICLE:
+        raise HistoryError(f"{where}.events: a list of at most {MAX_CHRONICLE} items")
+    keys = (*EVENT_KEYS, "result", "near")
+    return WorldChronicle(
+        tuple(_event(item, f"{where}.events[{i}]", keys) for i, item in enumerate(items)),
+        _year(raw["founded"], f"{where}.founded") if "founded" in raw else None,
+    )

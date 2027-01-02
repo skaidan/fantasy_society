@@ -1,0 +1,29 @@
+{
+  "name": "Shas'nek",
+  "language": "en",
+  "form": "Theocracy",
+  "introduction": [
+    "The clergy hold the keys of Shas'nek, the granaries included.",
+    "What Shas'nek lacks in size it makes up in stubbornness.",
+    "Shas'nek keeps Kassesh, The White Transcendent close, above all in bad harvests."
+  ],
+  "history": [],
+  "towns": [
+    {
+      "id": 1,
+      "name": "Lal'raz",
+      "file": "1-lal-raz.json"
+    }
+  ],
+  "today": [
+    "Lal'raz is where Shas'nek is governed from today.",
+    "Shas'nek looks on Blesia with suspicion."
+  ],
+  "hooks": [
+    "An envoy from Blesia disappeared on the soil of Shas'nek.",
+    "The rulers of Shas'nek want an old boundary stone moved, quietly, before the surveyors come."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

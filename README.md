@@ -62,7 +62,7 @@ npm test
 
 A whole Azgaar world: `fantasy-city world map.json --profiles dir` writes one profile per burg (with
 its nearest burgs; `--state` keeps one state), and `fantasy-lore world dir --output out` turns them
-into one page per settlement, ties between neighbouring towns and an index
+into one page per settlement and per state (with its history), ties between neighbouring towns and an index
 ([docs/AZGAAR_MAPPINGS.md](docs/AZGAAR_MAPPINGS.md)).
 
 Guide: [docs/typescript-cities.md](docs/typescript-cities.md). Export format:

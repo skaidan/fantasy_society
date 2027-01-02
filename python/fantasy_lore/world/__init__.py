@@ -11,11 +11,12 @@ if TYPE_CHECKING:
     from .around import WorldPlace
     from .economy import WorldFlow
     from .export import Step, export_world, world_steps
-    from .history import WorldEvent
+    from .history import WorldChronicle, WorldEvent
     from .info import (
         ProfileWorld,
         WorldError,
         WorldNearby,
+        WorldNeighbour,
         parse_world,
         using_towns_of,
         world_towns,
@@ -47,11 +48,12 @@ else:
                 "export_world",
                 "world_steps",
             ),
-            "history": ("WorldEvent",),
+            "history": ("WorldChronicle", "WorldEvent"),
             "info": (
                 "ProfileWorld",
                 "WorldError",
                 "WorldNearby",
+                "WorldNeighbour",
                 "parse_world",
                 "using_towns_of",
                 "world_towns",
@@ -103,10 +105,12 @@ __all__ = [
     "Result",
     "RunError",
     "Step",
+    "WorldChronicle",
     "WorldError",
     "WorldEvent",
     "WorldFlow",
     "WorldNearby",
+    "WorldNeighbour",
     "WorldPlace",
     "add_faith",
     "apply_world",

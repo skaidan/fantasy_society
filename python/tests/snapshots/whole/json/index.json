@@ -30,6 +30,9 @@
           "relation": "Suspicion"
         }
       ],
+      "history": {
+        "file": "state-blesia.json"
+      },
       "provinces": [
         {
           "name": "Condica",
@@ -79,6 +82,9 @@
           "relation": "Suzerain"
         }
       ],
+      "history": {
+        "file": "state-launland.json"
+      },
       "provinces": [
         {
           "name": "Houndshire",
@@ -120,6 +126,9 @@
           "relation": "Suspicion"
         }
       ],
+      "history": {
+        "file": "state-shas-nek.json"
+      },
       "provinces": [
         {
           "name": "Lal'raz",
@@ -148,6 +157,9 @@
           "relation": "Friendly"
         }
       ],
+      "history": {
+        "file": "state-thornland.json"
+      },
       "provinces": [
         {
           "name": "Edredia",
@@ -180,6 +192,9 @@
           "relation": "Suspicion"
         }
       ],
+      "history": {
+        "file": "state-vicia.json"
+      },
       "provinces": [
         {
           "name": "Humile Forum",

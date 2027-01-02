@@ -153,6 +153,20 @@
         "name": "Not a battle",
         "year": 800
       }
-    ]
+    ],
+    "chronicle": {
+      "events": [
+        {
+          "type": "war",
+          "name": "A War",
+          "year": 10,
+          "end": 12,
+          "role": "attacker",
+          "states": [
+            "Blesia"
+          ]
+        }
+      ]
+    }
   }
 }

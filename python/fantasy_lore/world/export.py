@@ -82,6 +82,7 @@ from .run import (
     record_of,
     state_names,
 )
+from .state_pages import StateView, note_blocks, state_views
 from .ties import Plan, Town, make_town, pair_ties
 
 FORMATS = ("obsidian", "foundry")
@@ -309,7 +310,13 @@ def with_links(
     return replace(notes, notes=tuple(out))
 
 
-def index_notes(groups: Sequence[StateGroup], language: Language, layout: Layout) -> list[Note]:
+def index_notes(
+    groups: Sequence[StateGroup],
+    language: Language,
+    layout: Layout,
+    views: Mapping[str, StateView],
+    players: bool,
+) -> list[Note]:
     """The index of the world and a note for each state that has a town in the run."""
     lab, text = LABELS[language], TEXT[language]
     notes: list[Note] = []
@@ -345,6 +352,9 @@ def index_notes(groups: Sequence[StateGroup], language: Language, layout: Layout
                     ),
                 )
             )
+        view = views.get(group.name or "")
+        if view is not None:
+            state_blocks[1:1] = note_blocks(view, language, players)
         notes.append(
             Note(layout.state_key(group.name), STATE, heading, tuple(state_blocks), ("state",))
         )
@@ -660,7 +670,9 @@ def _steps(
         for lang in languages:
             writer = writers[lang]
             recs = [records[lang][i] for i in done]
-            index = index_notes(group_records(recs), lang, writer.layout)
+            groups = group_records(recs)
+            views = state_views(groups, entries, lang)
+            index = index_notes(groups, lang, writer.layout, views, players)
             if isinstance(writer, ObsidianWriter):
                 writer.write(writer.index_files(index))
             else:

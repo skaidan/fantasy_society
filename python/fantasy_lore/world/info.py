@@ -24,7 +24,15 @@ from .economy import (
     parse_market,
     parse_trade,
 )
-from .history import HistoryError, WorldCalendar, WorldEvent, parse_calendar, parse_history
+from .history import (
+    HistoryError,
+    WorldCalendar,
+    WorldChronicle,
+    WorldEvent,
+    parse_calendar,
+    parse_chronicle,
+    parse_history,
+)
 from .sheet import SheetError, WorldSheet, parse_sheet
 
 if TYPE_CHECKING:  # models imports this module
@@ -177,6 +185,8 @@ class ProfileWorld:
     # The current year of the map and the events of its Chronicle that touch the burg
     calendar: WorldCalendar | None = None
     history: tuple[WorldEvent, ...] = ()
+    # The history of the burg's state, in the profile of one burg of the state
+    chronicle: WorldChronicle | None = None
     # The markers and battles within a day's travel of the burg, nearest first
     around: tuple[WorldPlace, ...] = ()
 
@@ -291,7 +301,7 @@ def parse_world(value: Any) -> ProfileWorld:
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
         "id", "nearby", "currency", "people", "features", "temperature", "precipitation", "economy",
-        "goods", "market", "trade", "calendar", "history", "around",
+        "goods", "market", "trade", "calendar", "history", "around", "chronicle",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -368,6 +378,7 @@ def parse_world(value: Any) -> ProfileWorld:
     try:
         calendar = parse_calendar(root["calendar"]) if "calendar" in root else None
         history = parse_history(root["history"]) if "history" in root else ()
+        chronicle = parse_chronicle(root["chronicle"]) if "chronicle" in root else None
     except HistoryError as error:
         raise WorldError(str(error)) from None
     try:
@@ -424,5 +435,6 @@ def parse_world(value: Any) -> ProfileWorld:
         trade=trade,
         calendar=calendar,
         history=history,
+        chronicle=chronicle,
         around=around,
     )

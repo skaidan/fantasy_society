@@ -1,0 +1,35 @@
+{
+  "name": "Vicia",
+  "language": "en",
+  "form": "Theocracy",
+  "introduction": [
+    "Faith and law are one business in Vicia.",
+    "The whole of Vicia can be crossed before the news gets old.",
+    "Most temples of Vicia belong to Colonese Religion, and the rest know it."
+  ],
+  "history": [],
+  "towns": [
+    {
+      "id": 69,
+      "name": "Vigdiszar",
+      "file": "69-vigdiszar.json"
+    },
+    {
+      "id": 94,
+      "name": "Castrum Decimum",
+      "file": "94-castrum-decimum.json"
+    }
+  ],
+  "today": [
+    "Spies of Blesia are said to be counted nightly in Vicia.",
+    "Vicia doubles the guard on the side that faces Runjord."
+  ],
+  "hooks": [
+    "The roads of Vicia have a new toll that no office admits to levying.",
+    "A marriage between Vicia and Runjord is being arranged, and the bride has fled.",
+    "Someone is selling forged seals of Vicia along the roads."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

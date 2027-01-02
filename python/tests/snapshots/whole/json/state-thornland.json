@@ -1,0 +1,29 @@
+{
+  "name": "Thornland",
+  "language": "en",
+  "form": "Monarchy (Principality)",
+  "introduction": [
+    "A monarch rules Thornland, and the court is where quarrels are won.",
+    "What Thornland lacks in size it makes up in stubbornness.",
+    "Feast days in Thornland follow the rites of Angshire Spirits."
+  ],
+  "history": [],
+  "towns": [
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "file": "30-deepdean.json"
+    }
+  ],
+  "today": [
+    "Carts from Runjord cross into Thornland with little fuss."
+  ],
+  "hooks": [
+    "Maps in Thornland and in Runjord disagree about a pass, and somebody profits.",
+    "The tax rolls of Thornland do not add up, and an auditor pays well for a discreet escort.",
+    "A pretender says the government of Thornland rightfully belongs to another family."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

@@ -54,3 +54,30 @@ Names of events that the Chronicle wrote ("Battle of the Ford") are quoted as th
 
 The section is in the text report, HTML, Markdown, Obsidian, Foundry and the pages of a world. The
 JSON field is `history` (see [JSON_SCHEMA.md](JSON_SCHEMA.md)); a players' copy has no `truth`.
+
+## The pages of the states
+
+`fantasy-lore world` writes one page per state of the run, `state-<name>.html|md|json`, linked from
+the index under the state's heading with the year of its founding (or "founding not recorded").
+In an Obsidian vault and a Foundry journal it is told in the note of the state. The code is
+`history/state.py` (the texts are `history/state_pieces.py`) and `world/state_pages.py`.
+
+- **Introduction**: 2 or 3 sentences, from the form of government, the number of towns of the run
+  and the culture, faith or deity of the capital.
+- **History**: the events of `world.chronicle` (see
+  [AZGAAR_MAPPINGS.md](AZGAAR_MAPPINGS.md#the-chronicle-of-a-state-worldchronicle)), by century,
+  each in one or two sentences: founding and split, union and absorption, land won and lost, a new
+  capital, a change of government or of ruling family, wars (with who came out on top, when the
+  file says), campaigns, rebellions, battles, vassalages taken and thrown off, alliances made and
+  ended, and any other. Nothing is invented: a state with no events has no history on its page.
+- **The towns**: linked where an event happened by them or before they were founded ("before X was
+  founded"). A town's founding year is that of its own page, so both agree. At most two events name
+  one town.
+- **Its towns**, **Today** (the capital and how it gets on with each neighbour, from Azgaar's
+  diplomacy, at most 5) and, for the game master, 2 or 3 **hooks** (a players' copy has none).
+
+There are 95 lines for the events, 13 for how a war ended, 8 about the towns, 51 for the
+introduction, 35 for today and 30 hooks, in both languages. One run uses every line of a kind before
+it repeats one, and every line names its state, so no sentence is on two pages. The choice is fixed
+by the world and the states of the run, not by the language.
+

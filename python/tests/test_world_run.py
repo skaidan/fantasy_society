@@ -53,7 +53,9 @@ def ties_of(folder: Path, stem: str) -> list[dict]:
 def test_one_page_per_burg_and_an_index(tmp_path, fmt):
     result = run(tmp_path / "out", fmt=fmt)
     ext = EXTENSION[fmt]
-    expected = sorted([f"index.{ext}"] + [f"{p.stem}.{ext}" for p in DATA.glob("*.json")])
+    states = ("blesia", "launland", "shas-nek", "thornland", "vicia")
+    expected = [f"index.{ext}"] + [f"{p.stem}.{ext}" for p in DATA.glob("*.json")]
+    expected = sorted(expected + [f"state-{s}.{ext}" for s in states])
     assert names(tmp_path / "out") == expected
     assert (result.written, result.errors, result.skipped) == (8, 0, 0)
 
@@ -322,7 +324,9 @@ def test_hostile_names_are_escaped_and_never_become_file_names(tmp_path, fmt):
     run_world(folder, out, fmt=fmt, say=quiet)
     assert not (tmp_path / "evil").exists()
     for page in out.iterdir():
-        assert re.fullmatch(r"[0-9]+(-[a-z0-9]+)*\.(html|md|json)|index\.(html|md|json)", page.name)
+        assert re.fullmatch(
+            r"([0-9]+|state)(-[a-z0-9]+)*\.(html|md|json)|index\.(html|md|json)", page.name
+        )
     index = (out / f"index.{EXTENSION[fmt]}").read_text(encoding="utf-8")
     pages = "\n".join(p.read_text(encoding="utf-8") for p in out.iterdir())
     if fmt == "html":
@@ -356,7 +360,7 @@ def test_a_broken_profile_is_reported_and_skipped_with_exit_code_one(tmp_path, c
     assert code == 1
     assert "99-broken" in captured.err
     assert (tmp_path / "out" / "index.json").exists()
-    assert len(names(tmp_path / "out")) == 9
+    assert len(names(tmp_path / "out")) == 14  # the burgs, the states and the index
 
 
 def test_cli_exit_codes_and_progress_on_stderr(tmp_path, capsys):

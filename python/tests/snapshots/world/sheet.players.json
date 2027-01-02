@@ -2761,7 +2761,24 @@
     ],
     "temperature": 4,
     "product": 61.89,
-    "treasury": 19.74
+    "treasury": 19.74,
+    "chronicle": {
+      "events": [
+        {
+          "type": "war",
+          "name": "A War",
+          "year": 10,
+          "end": 12,
+          "role": "attacker",
+          "states": [
+            "Blesia"
+          ],
+          "allies": [],
+          "tags": [],
+          "near": []
+        }
+      ]
+    }
   },
   "festivals": [
     {

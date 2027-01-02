@@ -158,7 +158,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Empire)</li><li>Relations: Friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi.</li></ul><h2>Condica</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, Capital, 17,564 people</li></ul><h2>Osshishass</h2><ul><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}, Villa, 5,579 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Empire)</li><li>Relations: Friendly toward Flubuz, suspicious of Shas'nek and Vicia, a rival of Runjord and waging war on Rhaesh Mahrisi.</li></ul><p>Everything of weight in Blesia is done in the name of its sovereign. Blesia is a small realm, with few towns and short distances between its troubles. The name of Lepidus, The Teal Antelope is cut over many doors in Blesia.</p><h2>Today</h2><p>The seat of Blesia is @UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, and petitions end up there.</p><p>The border between Blesia and Rhaesh Mahrisi is a place to avoid.</p><p>Whatever Runjord gains, Blesia counts as a loss.</p><p>Spies of Shas'nek are said to be counted nightly in Blesia.</p><p>Blesia doubles the guard on the side that faces Vicia.</p><p>There is goodwill between Blesia and Flubuz, so far.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A messenger of Blesia was found alive and remembering nothing.</li><li>Refugees from Rhaesh Mahrisi fill the roads of Blesia, and one of them is not what they seem.</li></ul></section><h2>Condica</h2><ul><li>@UUID[JournalEntry.rtI4FpmiuEoErFkM]{Ad Ostia}, Capital, 17,564 people</li></ul><h2>Osshishass</h2><ul><li>@UUID[JournalEntry.L5v4q8BNamWp9v66]{Zassen}, Villa, 5,579 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -188,7 +188,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Kingdom)</li><li>Relations: Vying with Rhaesh Titi and the overlord of Jimarhaesh and Oxshire.</li></ul><h2>Houndshire</h2><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}, Village, 1,105 people</li></ul><h2>Millminster</h2><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}, Capital, 13,751 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Kingdom)</li><li>Relations: Vying with Rhaesh Titi and the overlord of Jimarhaesh and Oxshire.</li></ul><p>Launland answers to a throne, and the throne answers to few. The whole of Launland can be crossed before the news gets old. The faith of Faith of the God of Time is the one most heard in Launland.</p><h2>Today</h2><p>The banner of Launland flies over @UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}.</p><p>The protection of Launland covers Jimarhaesh, at a price.</p><p>Oxshire sends Launland its tribute and its complaints.</p><p>Rivalry with Rhaesh Titi shapes half the decisions of Launland.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>A bounty has been posted by Launland on a man who was declared dead last year.</li><li>The same mercenary company is taking money from Launland and from Oxshire.</li><li>The heraldry of Launland is being changed, and someone does not want it finished.</li></ul></section><h2>Houndshire</h2><ul><li>@UUID[JournalEntry.VITuDyhTu3BLd5PK]{Hamon's Tor}, Village, 1,105 people</li></ul><h2>Millminster</h2><ul><li>@UUID[JournalEntry.kHK50SxH7bR3yOh3]{Millminster}, Capital, 13,751 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -218,7 +218,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Wary of Blesia.</li></ul><h2>Lal'raz</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}, Capital, 3,903 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Wary of Blesia.</li></ul><p>The clergy hold the keys of Shas'nek, the granaries included. What Shas'nek lacks in size it makes up in stubbornness. Shas'nek keeps Kassesh, The White Transcendent close, above all in bad harvests.</p><h2>Today</h2><p>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz} is where Shas'nek is governed from today.</p><p>Shas'nek looks on Blesia with suspicion.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>An envoy from Blesia disappeared on the soil of Shas'nek.</li><li>The rulers of Shas'nek want an old boundary stone moved, quietly, before the surveyors come.</li></ul></section><h2>Lal'raz</h2><ul><li>@UUID[JournalEntry.2zri7vpcaDg4rznt]{Lal'raz}, Capital, 3,903 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -248,7 +248,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Principality)</li><li>Relations: On friendly terms with Runjord.</li></ul><h2>Edredia</h2><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, Village, 1,439 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: monarchy (Principality)</li><li>Relations: On friendly terms with Runjord.</li></ul><p>A monarch rules Thornland, and the court is where quarrels are won. What Thornland lacks in size it makes up in stubbornness. Feast days in Thornland follow the rites of Angshire Spirits.</p><h2>Today</h2><p>Carts from Runjord cross into Thornland with little fuss.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>Maps in Thornland and in Runjord disagree about a pass, and somebody profits.</li><li>The tax rolls of Thornland do not add up, and an auditor pays well for a discreet escort.</li><li>A pretender says the government of Thornland rightfully belongs to another family.</li></ul></section><h2>Edredia</h2><ul><li>@UUID[JournalEntry.wCLSoipBXA4oKEMf]{Deepdean}, Village, 1,439 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
@@ -278,7 +278,7 @@
           },
           "text": {
             "format": 1,
-            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Distrustful of Blesia and Runjord.</li></ul><h2>Humile Forum</h2><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}, Fortification, 954 people</li></ul><h2>Vigdiszar</h2><ul><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}, Villa, 4,279 people</li></ul>"
+            "content": "<ul><li>Index: @UUID[JournalEntry.MqXXgcntkse0Do59]{Index}</li><li>Form of government: theocracy</li><li>Relations: Distrustful of Blesia and Runjord.</li></ul><p>Faith and law are one business in Vicia. The whole of Vicia can be crossed before the news gets old. Most temples of Vicia belong to Colonese Religion, and the rest know it.</p><h2>Today</h2><p>Spies of Blesia are said to be counted nightly in Vicia.</p><p>Vicia doubles the guard on the side that faces Runjord.</p><section class=\"secret\"><h2>For the game master</h2><h3>Hooks for the game master</h3><ul><li>The roads of Vicia have a new toll that no office admits to levying.</li><li>A marriage between Vicia and Runjord is being arranged, and the bride has fled.</li><li>Someone is selling forged seals of Vicia along the roads.</li></ul></section><h2>Humile Forum</h2><ul><li>@UUID[JournalEntry.gbZSdHaa3o4Zw9Kk]{Castrum Decimum}, Fortification, 954 people</li></ul><h2>Vigdiszar</h2><ul><li>@UUID[JournalEntry.nxZbHcXhsnNLxdiD]{Vigdiszar}, Villa, 4,279 people</li></ul>"
           },
           "sort": 0,
           "ownership": {
