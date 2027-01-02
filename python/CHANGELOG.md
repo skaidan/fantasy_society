@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added: time passes (`later`, docs/TIME_PASSES.md): `generate --after N`, `after=` in `generate_settlement`, `generate_multiple`, `web.render` and `web.export_files`; `Settlement.later` (`models.Later`), a JSON field `later`, a section "Since then" after the basic information and "SINCE THEN, BEHIND IT" in the game master's part; without the option the output does not change (#?)
 - Added: encounter tables (`encounters`, docs/ENCOUNTERS.md): `Settlement.encounters` (`models.Encounters`), a JSON field `encounters`, a section after the faith in every format and one note in Obsidian and Foundry; the players' copy has none. The text of the reports changes (#121)
 - Added: religion in depth (`faith`, docs/FAITH.md): `Settlement.faith` (`models.Faith`), a JSON field `faith`, a section after the weather in every format, one note in Obsidian and Foundry and a secret and a hook in the game master's part only. The text of the reports changes (#119)
 - Changed (breaking): the modules are grouped by subject into packages (`legends`, `hooks`, `society`, `factions`, `places`, `world`, `maps`, `export`, ...), the numbered and lettered fragments are merged and no old module name is kept; the output is the same (docs/PYTHON_LAYOUT.md) (#118)

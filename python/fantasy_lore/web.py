@@ -43,12 +43,14 @@ def render(
     lang: str,
     players: bool = False,
     coherent: bool = False,
+    after: int = 0,
 ) -> str:
     """The settlement of a city profile, formatted like ``fantasy-lore generate --profile -``.
 
     ``fmt`` is one of the CLI formats (``html``, ``markdown``, ``json`` ...) and ``lang`` is
     ``en``, ``es`` or ``both``. The text ends with a newline, as the command's output does.
-    ``players`` and ``coherent`` are the command's ``--players`` and ``--coherent``.
+    ``players``, ``coherent`` and ``after`` are the command's ``--players``, ``--coherent`` and
+    ``--after``.
     Raises ``RenderError`` with the command's error message when it fails.
     """
     argv = ["generate", "--profile", "-", "--format", fmt, "--lang", lang]
@@ -56,6 +58,8 @@ def render(
         argv.append("--players")
     if coherent:
         argv.append("--coherent")
+    if after:
+        argv += ["--after", str(after)]
     stdin = io.TextIOWrapper(io.BytesIO(profile_json.encode("utf-8")), encoding="utf-8")
     stdout = io.StringIO()
     stderr = io.StringIO()
@@ -93,6 +97,7 @@ def export_files(
     lang: str,
     players: bool = False,
     coherent: bool = False,
+    after: int = 0,
 ) -> str:
     """The files of ``fantasy-lore generate --profile - --format obsidian|foundry --output DIR``,
     as JSON ``{relative path: text}`` (what ``export.settlement_tree`` gives, which the command
@@ -104,7 +109,9 @@ def export_files(
     languages = _languages(lang)
     try:
         profile = read_city_profile(profile_json, "the profile")
-        settlement = EnclaveGenerator().generate_settlement(profile=profile, coherent=coherent)
+        settlement = EnclaveGenerator().generate_settlement(
+            profile=profile, coherent=coherent, after=after
+        )
     except ProfileError as exc:
         raise RenderError(f"invalid city profile: {exc}") from exc
     return _files_json(settlement_tree(settlement, fmt, languages, players=players))

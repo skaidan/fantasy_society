@@ -60,6 +60,7 @@ def _vars_dump(settlement: Settlement) -> str:
     data.pop("society", None)  # the society came later, with its own tests
     data.pop("map", None)  # so did the map (phase 6): its own tests, and None without a profile
     data.pop("place_districts", None)  # and where the places stand (phase 6, step 2)
+    assert data.pop("later", None) is None  # only with --after (test_later)
     data.pop("world", None)  # the world around a burg (phase 9): None without a profile, own tests
     data.pop("world_set", None)  # and the fields it fixed
     data.pop("ties", None)  # the ties with other towns (phase 9): empty outside a world run

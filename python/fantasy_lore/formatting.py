@@ -11,6 +11,7 @@ from .food import food_report_section
 from .history import history_report_section
 from .hooks import master_for
 from .i18n import Language, district_name, entry_text, translate, translate_adversity
+from .later import later_report_section
 from .laws import laws_report_section
 from .legends import legends_report_section
 from .maps import GROUP_KEYS, map_report_section
@@ -302,7 +303,11 @@ def settlement_report(
         map_report_section(s, language),
         world_report_section(s, language),
     )
-    sections: list[Section] = [_basic_section(v), _details_section(v), _community_section(v)]
+    sections: list[Section] = [_basic_section(v)]
+    since = later_report_section(s, language)
+    if since is not None:
+        sections.append(since)
+    sections += [_details_section(v), _community_section(v)]
     sections += [section for section in optional if section is not None]
     sections.append(_establishments_section(v))
     notable = _notable_places_section(v)

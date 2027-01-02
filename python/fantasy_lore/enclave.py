@@ -45,6 +45,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_faith(data, players)
     _tidy_encounters(data, players)
     _tidy_glances(data, players)
+    _tidy_later(data, players)
     if not data["coherent"]:
         del data["coherent"]
     if not data["society"]["census"]:
@@ -331,6 +332,23 @@ def _tidy_encounters(data: dict[str, Any], players: bool) -> None:
     data["encounters"] = tables
 
 
+def _tidy_later(data: dict[str, Any], players: bool) -> None:
+    """Only with ``--after``; the players' copy has no secret and nothing nobody knows."""
+    later = data["later"]
+    if later is None:
+        del data["later"]
+        return
+    if later["year"] is None:
+        del later["year"]
+    if not later["era"]:
+        del later["era"]
+    if players:
+        later["events"] = [e for e in later["events"] if e["text"]["en"]]
+    for event in later["events"]:
+        if players or not event["secret"]["en"]:
+            del event["secret"]
+
+
 def _without_none(value: Any) -> Any:
     """A decoded block without its ``None`` values (a field the world does not carry)."""
     if isinstance(value, dict):
@@ -399,6 +417,7 @@ class EnclaveGenerator:
         profile: CityProfile | None = None,
         census: bool = False,
         coherent: bool = False,
+        after: int = 0,
     ) -> Settlement:
         """Generate a settlement of given type.
 
@@ -411,6 +430,9 @@ class EnclaveGenerator:
 
         ``census`` adds every inhabitant of a village, in households, to its society; it raises
         ``CensusError`` (a ``ValueError``) for any other type and above 1,000 inhabitants.
+
+        ``after`` gives the same settlement that many seasons later, 1 to 8 (4 is a year; see
+        ``later``).
         """
         if profile is not None:
             name = name or profile.name
@@ -436,7 +458,9 @@ class EnclaveGenerator:
         generator_class = self.generators[settlement_type]
         generator = generator_class(roller)
 
-        return generator.generate(name=name, profile=profile, census=census, coherent=coherent)
+        return generator.generate(
+            name=name, profile=profile, census=census, coherent=coherent, after=after
+        )
 
     def generate_multiple(
         self,
@@ -445,6 +469,7 @@ class EnclaveGenerator:
         seed: int | None = None,
         census: bool = False,
         coherent: bool = False,
+        after: int = 0,
     ) -> list[Settlement]:
         """Generate multiple settlements.
 
@@ -458,6 +483,7 @@ class EnclaveGenerator:
                 seed=None if seed is None else seed + i,
                 census=census,
                 coherent=coherent,
+                after=after,
             )
             for i in range(count)
         ]

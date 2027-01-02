@@ -15,6 +15,7 @@ from .formatting import settlement_full, settlement_summary
 from .hooks import lore_text
 from .i18n import Language, both_languages
 from .interactive import InteractiveSession
+from .later import MAX_SEASONS
 from .lore_library import LoreLibrary, Place, PlaceType, place_to_dict
 from .models import Settlement, SettlementType
 from .paths import lore_json
@@ -140,6 +141,13 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="fix odd combinations (a poor town with a bank, a fishing village in the desert...): "
         "the same rolls, a few fields change; the map still wins",
+    )
+    gen.add_argument(
+        "--after",
+        metavar="N",
+        type=int,
+        help="the same settlement N seasons later, 1 to 8 (4 is a year): births, deaths, "
+        "marriages, factions, rumours and notices that moved on, and a section that tells it",
     )
     gen.add_argument(
         "--output",
@@ -305,6 +313,8 @@ def _read_stdin() -> str:
 def _check_generate_args(args: argparse.Namespace) -> None:
     if args.count < 1:
         raise CliError("--count must be at least 1", 2)
+    if args.after is not None and not 1 <= args.after <= MAX_SEASONS:
+        raise CliError(f"--after must be from 1 to {MAX_SEASONS} seasons", 2)
     if args.name and args.count > 1:
         raise CliError("--name can only be used with a single settlement", 2)
 
@@ -341,6 +351,7 @@ def _generate_settlements(
                     profile=profile,
                     census=args.census,
                     coherent=args.coherent,
+                    after=args.after or 0,
                 )
             ]
         return generator.generate_multiple(
@@ -349,6 +360,7 @@ def _generate_settlements(
             seed=seed,
             census=args.census,
             coherent=args.coherent,
+            after=args.after or 0,
         )
     except CensusError as exc:
         raise CliError(f"--census: {exc}", 2) from exc

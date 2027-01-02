@@ -10,6 +10,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
+from functools import cache
 
 from ..i18n import LocalizedText
 from ..pickers import stable_pick
@@ -1172,3 +1173,21 @@ assert set(LAW_ALTS) <= set(LAW)
 assert set(KEEPER_ALTS) <= set(KEEPERS)
 
 assert set(WORSHIP_ALTS) <= set(WORSHIP) | set(KEEPERS)
+
+
+@cache
+def professions() -> tuple[Prof, ...]:
+    """Every profession of this module, to find the other gender of one that a person has."""
+    found: list[Prof] = []
+    todo: list[object] = list(globals().values())
+    while todo:
+        value = todo.pop(0)
+        if isinstance(value, Prof):
+            found.append(value)
+        elif isinstance(value, Rule):
+            todo.extend(value.professions)
+        elif isinstance(value, dict):
+            todo.extend(value.values())
+        elif isinstance(value, (list, tuple)):
+            todo.extend(value)
+    return tuple(dict.fromkeys(found))
