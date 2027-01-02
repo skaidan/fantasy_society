@@ -18,6 +18,7 @@ from ..glance import add_glances
 from ..history import build_history
 from ..hooks import generate_hooks, generate_society_hooks, with_rumours
 from ..i18n import Language, LocalizedText, entry_text, lower_first, translate, using_towns
+from ..later import advance
 from ..laws import build_laws
 from ..legends import build_legends
 from ..maps import keep_households_at_home, map_paragraph, place_buildings, place_in_districts
@@ -71,6 +72,7 @@ class SettlementGenerator(ABC):
         profile: CityProfile | None = None,
         census: bool = False,
         coherent: bool = False,
+        after: int = 0,
     ) -> Settlement:
         """Generate a complete settlement.
 
@@ -80,14 +82,21 @@ class SettlementGenerator(ABC):
 
         With ``coherent`` the coherence rules then fix the fields that contradict each other
         (no new dice; after the map, which still wins; see ``coherence``).
+
+        With ``after`` the finished settlement is then moved that many seasons on (see ``later``).
         """
         world = profile.world if profile is not None else None
         # The Spanish texts keep the article of a town's name ("de El Paso")
         with using_towns([name or "", *world_towns(world)]):
-            return self._build(name, profile, census, coherent)
+            return self._build(name, profile, census, coherent, after)
 
     def _build(
-        self, name: str | None, profile: CityProfile | None, census: bool, coherent: bool
+        self,
+        name: str | None,
+        profile: CityProfile | None,
+        census: bool,
+        coherent: bool,
+        after: int,
     ) -> Settlement:
         # The number that used to name the settlement is still drawn (and thrown away), so every
         # later roll stays where it was; the name comes from its own stream, once fields are final.
@@ -147,6 +156,8 @@ class SettlementGenerator(ABC):
         self.settlement.weather = build_weather(self.settlement)
         self.settlement.faith = build_faith(self.settlement)
         self.settlement.encounters = build_encounters(self.settlement)
+        if after:
+            advance(self.settlement, after)
         lore = LocalizedText(en=self._lore_en(), es=self._lore_es())
         self.settlement.lore = with_rumours(lore, self.settlement.hooks)
 

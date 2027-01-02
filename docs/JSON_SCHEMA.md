@@ -490,6 +490,14 @@ when they apply, `tie` (the kind of thing of the sheet it names) with `about` (t
 it) and `district` (an index into `districts`). The players' copy has no `encounters`. See
 [ENCOUNTERS.md](ENCOUNTERS.md).
 
+### Time passed
+
+Only with `--after N` (see [TIME_PASSES.md](TIME_PASSES.md)): `later` has `seasons` (N), `season`
+(the season it is now), `year` and `era` (only in a world with a calendar) and `events`, each with
+`season` (1 to N), `season_of_year`, `kind`, `text` (`en`, `es`) and `secret` (game master only; an
+event nobody knows of has an empty `text`). The players' copy has no `secret` and no such event.
+The rest of the document is the settlement as it is after those seasons.
+
 ### People at a glance
 
 Every entry of `society.people`, of the `members` of each family and of each household of the census

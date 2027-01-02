@@ -31,6 +31,9 @@ fantasy-city profile city.json --name Underhill --population 5000 --seed 12345 |
 `--coherent` fixes odd combinations (a poor town with a bank); `--players` leaves the secrets
 out of a copy for the players.
 
+`--after N` gives the same settlement N seasons later (1 to 8; 4 is a year), with a section "Since
+then" that tells what happened: births, deaths, marriages, factions, rumours and notices.
+
 The same seed gives the same settlement; a new release of the lore may give another.
 
 ## The lore commands

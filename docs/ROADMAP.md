@@ -202,7 +202,7 @@ The lore has no versions: each item changes the lore that every seed reads.
 - [x] Weather through the year: each season with what the sky and land do, what people do and its hazards, from the biome, temperature, water, height and precipitation, tied to festivals, food, trade, places and notices ([WEATHER.md](WEATHER.md))
 - [x] Religion in depth: a section "Faith" with the faith's tenets, holy days tied to the festivals, clergy, how it gets along with the people, minor faiths and a secret and a hook for the game master ([FAITH.md](FAITH.md))
 - [x] Encounter tables: a section "Encounters" for the game master with the streets by day and by night and the roads around on a d6 to d20, by district, wealth, crime, siting and biome, with entries that name things of the sheet ([ENCOUNTERS.md](ENCOUNTERS.md))
-- [ ] Time passes: the same settlement a season or a year later, with births, deaths, marriages, faction gains and losses and the hooks that played out, from the same seed
+- [x] Time passes: the same settlement a season or a year later, with births, deaths, marriages, faction gains and losses and the hooks that played out, from the same seed. Done: `--after N` (1 to 8 seasons) and a section "Since then"; the rest of the sheet follows the changes; whole-world runs and the web page do not offer it yet ([docs/TIME_PASSES.md](TIME_PASSES.md))
 
 ## Phase 17 — More of the world
 

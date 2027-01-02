@@ -17,6 +17,7 @@ Every pull request adds its line here.
 
 ### Deeper lore (phase 16)
 
+- Time passes: `fantasy-lore generate --after N` gives the same settlement N seasons later, with births, deaths, marriages, factions, rumours and notices that moved on and a section "Since then" ([docs/TIME_PASSES.md](docs/TIME_PASSES.md)) (#122)
 - Every settlement has encounter tables for the game master: the streets by day and by night and the roads around, on a die that fits its size, by district, wealth, crime, siting and biome, naming things of the sheet ([docs/ENCOUNTERS.md](docs/ENCOUNTERS.md)) (#121)
 - Every settlement has a faith: its tenets, holy days tied to the festivals, clergy, how it gets along with the people and other faiths, with a secret and a hook for the game master ([docs/FAITH.md](docs/FAITH.md)) (#119)
 - A "Weather through the year" / "El tiempo del año" section: what each season brings here (sky, land, what people do, one or two hazards and ties to festivals, food, trade, places around and notices), from the biome, temperature, water, height and, new in the city profile, the map's precipitation (`world.precipitation`); an omen and an adventure for the game master ([docs/WEATHER.md](docs/WEATHER.md)) (#117)

@@ -787,6 +787,31 @@ Details = VillageDetails | CityDetails | CapitalDetails | FortificationDetails
 
 
 @dataclass
+class LaterEvent:
+    """Something that happened as the seasons passed (see ``later``). ``season`` counts from 1,
+    ``season_of_year`` is ``spring`` to ``winter``, ``text`` is what everybody knows (empty when
+    nobody does) and ``secret`` is for the game master only."""
+
+    season: int
+    season_of_year: str
+    kind: str
+    text: LocalizedText
+    secret: LocalizedText = field(default_factory=LocalizedText)
+
+
+@dataclass
+class Later:
+    """The settlement ``seasons`` seasons later: the season it is now, the year of the world's
+    calendar when there is one, and what happened."""
+
+    seasons: int
+    season: str
+    year: int | None
+    era: str
+    events: list[LaterEvent] = field(default_factory=list)
+
+
+@dataclass
 class Settlement:
     """Complete settlement data"""
 
@@ -877,6 +902,8 @@ class Settlement:
     faith: Faith | None = None
     # What can be met in the streets and on the roads, for the game master
     encounters: Encounters | None = None
+    # Only with ``--after``: the seasons that have passed
+    later: Later | None = None
 
     # Type-specific section (None for trading posts and villas)
     details: Details | None = None

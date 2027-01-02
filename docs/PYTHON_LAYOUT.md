@@ -23,6 +23,7 @@ In most packages `build.py` makes the choices and the report section, and `piece
 | `heraldry/` | `arms` blazons; `tables`; `charges` |
 | `history/` | `build`; `pieces`; `world_pieces` texts for the events of a world |
 | `hooks/` | `build` all rumours of a settlement; `templates` what a template is; `growth` variants added as text; `general`, `people`, `places`, `notable`, `world`, `diplomacy` rumours by topic; `society_rumours` the engine of the rumours about people, with `society_catalog`, `society_blocks`, `society_people`, `society_factions` |
+| `later/` | `--after`: `timeline` moves a settlement on; `people`, `affairs`, `place` the events; `state`, `lines`; `section` what it tells; texts in `texts_people`, `texts_affairs`, `texts_place` |
 | `laws/` | `build`; `pieces` laws; `courts` courts, crimes and penalties |
 | `legends/` | `build`; `pieces` the format and the six tables; `space` the arithmetic of the skeletons |
 | `maps/` | what a map says: `rules`, `places` (households and places in districts), `plans` (buildings), `lore` (prose) |
