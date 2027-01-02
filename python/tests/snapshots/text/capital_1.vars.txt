@@ -20,6 +20,7 @@ settlement_type = 'CAPITAL'
 shops = ['Armor Smith', 'Baker', 'Bank', 'Blacksmith', 'Butcher', 'Carpenter', 'Herbalist', 'Inn', 'Jeweler', 'Leatherworker', 'Library', 'Mason', 'Potter', 'Scribe', 'Stables', 'Tailor', 'Tavern', 'Tinker', 'Weaver', 'Alchemist', 'Mage Shop', 'Artificer']
 size = 'Huge'
 specialty = 'Military Capital - Defense focus'
+travel = []
 visitor_flow = 'Extreme - International pilgrimage'
 wealth = 'Prosperous'
 worship_places = ['Grand Cathedral', 'Temple District', 'Sacred Temples', 'Shrines', 'Altars', 'Monastic Communities', 'Holy Orders']

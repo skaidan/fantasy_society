@@ -207,7 +207,7 @@ The lore has no versions: each item changes the lore that every seed reads.
 ## Phase 17 — More of the world
 
 - [x] Azgaar's history in the lore: the wars, rebellions, conquests and vassalages of the file, told in the states and the burgs they touched. The burg part is done ([docs/HISTORY.md](HISTORY.md)): each burg's page tells what touched it and its state since its founding. Done: each state has its own page in a world run, linked from the index, with its whole Chronicle by century (also what happened before its burgs were founded), its towns, today and hooks ([docs/HISTORY.md](HISTORY.md#the-pages-of-the-states))
-- [ ] Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, in the burg's page and in the world index
+- [x] Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, in the burg's page and in the world index. Done: the eight nearest burgs by route in each burg's page, the capitals' table in the index and the neighbours' capitals on the state pages ([docs/TRAVEL.md](TRAVEL.md))
 - [ ] Provinces as regions: a short page per province (its towns, its governor, its mood)
 - [ ] Azgaar's economy (1.163): treasury, taxes and production per burg, used for the burg's wealth and its trade
 - [ ] People's names from the burg's culture: Azgaar's name bases for the culture of each burg, so a town of one culture sounds like it

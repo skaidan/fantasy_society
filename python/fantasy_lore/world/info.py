@@ -34,6 +34,7 @@ from .history import (
     parse_history,
 )
 from .sheet import SheetError, WorldSheet, parse_sheet
+from .travel import MAX_HUBS, MAX_TRAVEL, TravelError, WorldTravel, parse_travel
 
 if TYPE_CHECKING:  # models imports this module
     from ..models import Settlement
@@ -189,6 +190,9 @@ class ProfileWorld:
     chronicle: WorldChronicle | None = None
     # The markers and battles within a day's travel of the burg, nearest first
     around: tuple[WorldPlace, ...] = ()
+    # The burgs nearest along the routes, and (for a state capital) the other capitals
+    travel: tuple[WorldTravel, ...] = ()
+    hubs: tuple[WorldTravel, ...] = ()
 
 
 class WorldError(ValueError):
@@ -301,7 +305,7 @@ def parse_world(value: Any) -> ProfileWorld:
         "generator", "version", "group", "state", "province", "culture", "religion", "biome",
         "height", "port", "coast", "river", "island", "capitalOfState", "neighbours", "sheet",
         "id", "nearby", "currency", "people", "features", "temperature", "precipitation", "economy",
-        "goods", "market", "trade", "calendar", "history", "around", "chronicle",
+        "goods", "market", "trade", "calendar", "history", "around", "chronicle", "travel", "hubs",
     )  # fmt: skip
     root = _object(value, "world", ("generator", "version", "port", "capitalOfState"), keys)
     if root["generator"] != "azgaar":
@@ -385,6 +389,11 @@ def parse_world(value: Any) -> ProfileWorld:
         around = parse_around(root["around"]) if "around" in root else ()
     except AroundError as error:
         raise WorldError(str(error)) from None
+    try:
+        travel = parse_travel(root["travel"], "travel", MAX_TRAVEL) if "travel" in root else ()
+        hubs = parse_travel(root["hubs"], "hubs", MAX_HUBS) if "hubs" in root else ()
+    except TravelError as error:
+        raise WorldError(str(error)) from None
     people = None
     if "people" in root:
         people = integer_of(WorldError, root["people"], "world.people")
@@ -437,4 +446,6 @@ def parse_world(value: Any) -> ProfileWorld:
         history=history,
         chronicle=chronicle,
         around=around,
+        travel=travel,
+        hubs=hubs,
     )

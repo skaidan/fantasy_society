@@ -4595,6 +4595,148 @@
       "hours": 3
     }
   ],
+  "travel": [
+    {
+      "id": 94,
+      "name": "Castrum Decimum",
+      "distance": 98.2,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 4.0,
+      "horse_days": 2.0,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "3 bridges and 5 bricks",
+        "es": "3 puentes y 5 ladrillos"
+      },
+      "lines": [
+        {
+          "en": "Boundary stones are the only company for long stretches.",
+          "es": "Durante largos tramos no hay más compañía que las piedras de deslinde."
+        },
+        {
+          "en": "A painted post shows where the law of Vicia begins.",
+          "es": "Un poste pintado indica dónde empieza la ley de Vicia."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Lal'raz",
+      "distance": 204.4,
+      "unit": "km",
+      "by": [
+        "road"
+      ],
+      "border": true,
+      "foot_days": 7.0,
+      "horse_days": 3.5,
+      "ship_days": 0.0,
+      "state": "Shas'nek",
+      "lodging": {
+        "en": "1 tower and 1 bridge",
+        "es": "1 torre y 1 puente"
+      },
+      "lines": [
+        {
+          "en": "Old paving shows through the earth in places, worn smooth and slippery when wet.",
+          "es": "El viejo empedrado asoma a trozos, pulido y resbaladizo cuando llueve."
+        },
+        {
+          "en": "The first inn past the line serves the dishes of Shas'nek, not those of home.",
+          "es": "La primera venta pasada la raya sirve los platos de Shas'nek, no los de casa."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Vigdiszar",
+      "distance": 252.2,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 10.5,
+      "horse_days": 5.5,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "1 tower and 8 bridges",
+        "es": "1 torre y 8 puentes"
+      },
+      "lines": [
+        {
+          "en": "Drovers use it more than anyone, and it shows underfoot.",
+          "es": "La usan sobre todo los pastores, y se nota al pisar."
+        },
+        {
+          "en": "Bales bound for Vicia are opened and prodded at the line.",
+          "es": "Los fardos con destino a tierras de Vicia se abren y se tantean en la raya."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Zassen",
+      "distance": 314.4,
+      "unit": "km",
+      "by": [
+        "road"
+      ],
+      "border": true,
+      "foot_days": 10.5,
+      "horse_days": 5.0,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "1 tower and 5 bridges",
+        "es": "1 torre y 5 puentes"
+      },
+      "lines": [
+        {
+          "en": "Poplars mark the way, and the dust hangs long behind every rider.",
+          "es": "Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete."
+        },
+        {
+          "en": "Families on both sides of the line are cousins and do not care who rules.",
+          "es": "Las familias de un lado y otro de la raya son parientes y les da igual quién mande."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "distance": 631.8,
+      "unit": "km",
+      "by": [
+        "sea"
+      ],
+      "border": true,
+      "foot_days": 0.0,
+      "horse_days": 0.0,
+      "ship_days": 4.0,
+      "state": "Thornland",
+      "passage": {
+        "en": "7 bridges and 5 bricks",
+        "es": "7 puentes y 5 ladrillos"
+      },
+      "lines": [
+        {
+          "en": "Coasting boats hug the shore and put in whenever the sky looks doubtful.",
+          "es": "Los barcos de cabotaje no pierden de vista la costa y atracan en cuanto el cielo se tuerce."
+        },
+        {
+          "en": "Patrols of Thornland ride the last stretch and like to see papers.",
+          "es": "Las patrullas de Thornland recorren el último tramo y gustan de ver papeles."
+        }
+      ]
+    }
+  ],
   "weather": {
     "year_key": "wet",
     "year": {

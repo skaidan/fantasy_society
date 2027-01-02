@@ -19,6 +19,7 @@ settlement_type = 'VILLAGE'
 shops = ['Healer', 'Tailor']
 size = 'Tiny'
 specialty = 'Crafting - Artisan goods'
+travel = []
 visitor_flow = 'Very Low - Remote isolation'
 wealth = 'Impoverished'
 worship_places = ['Altar']

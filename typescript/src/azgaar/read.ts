@@ -27,6 +27,7 @@ import {
   type WorldMarker,
   type WorldNotice,
   type WorldNoticeCode,
+  type RouteGround,
   type WorldProvince,
   type WorldReligion,
   type WorldRoute,
@@ -810,21 +811,61 @@ function events(items: unknown[]): WorldEvent[] {
   return out;
 }
 
+/** Azgaar's heights run from 0 to 100; from here up a road is a mountain road. */
+const MOUNTAIN_HEIGHT = 70;
+
+/** The kind of land of a cell, for the travel along a route; undefined for open land. */
+function groundOf(
+  cells: RawCells,
+  biomes: Map<number, WorldBiome>,
+  cell: number,
+  x: number,
+  y: number
+): RouteGround | undefined {
+  const height = cells.height(cell) ?? cells.at?.(x, y).height;
+  if (height !== undefined && height >= MOUNTAIN_HEIGHT) return 'mountain';
+  const id = cells.biome(cell);
+  const biome = id === undefined ? '' : (biomes.get(id)?.name.toLowerCase() ?? '');
+  if (biome.includes('wetland')) return 'swamp';
+  if (biome.includes('desert')) return 'desert';
+  if (biome === 'tundra' || biome === 'glacier') return 'cold';
+  if (biome.includes('forest') || biome === 'taiga') return 'forest';
+  return undefined;
+}
+
 /**
- * The roads, trails and sea routes, each as the cells of its points (`[x, y, cell]`). A route
- * with no group or fewer than two points cannot link anything and is left out.
+ * The roads, trails and sea routes, each as the cells of its points (`[x, y, cell]`), with their
+ * positions and the land under them. A route with no group or fewer than two points cannot link
+ * anything and is left out.
  */
-function routes(items: unknown[]): WorldRoute[] {
+function routes(items: unknown[], raw: Raw, biomes: WorldBiome[]): WorldRoute[] {
   const out: WorldRoute[] = [];
+  const biomeById = lookup(biomes);
   items.forEach((item, index) => {
     if (!isObject(item)) return;
     const group = str(item, 'group');
-    const cells = list(item, 'points').flatMap((point) => {
-      const cell = Array.isArray(point) ? point[2] : undefined;
-      return typeof cell === 'number' && Number.isInteger(cell) && cell >= 0 ? [cell] : [];
-    });
+    const cells: number[] = [];
+    const points: [number, number][] = [];
+    for (const point of list(item, 'points')) {
+      if (!Array.isArray(point)) continue;
+      const [x, y, cell] = point as unknown[];
+      if (typeof cell !== 'number' || !Number.isInteger(cell) || cell < 0) continue;
+      cells.push(cell);
+      points.push([typeof x === 'number' ? x : NaN, typeof y === 'number' ? y : NaN]);
+    }
     if (group === undefined || cells.length < 2) return;
-    out.push({ id: num(item, 'i') ?? index, group, cells });
+    const ground = cells.map((cell, i) =>
+      raw.cells === undefined
+        ? undefined
+        : groundOf(raw.cells, biomeById, cell, points[i][0], points[i][1])
+    );
+    out.push({
+      id: num(item, 'i') ?? index,
+      group,
+      cells,
+      points,
+      ...(ground.some((g) => g !== undefined) && { ground }),
+    });
   });
   return out;
 }
@@ -1106,7 +1147,7 @@ function buildWorld(raw: Raw): World {
     biomes: tables.biomes,
     markers: markers(raw.markers, legacy),
     events: events(raw.events),
-    routes: routes(raw.routes),
+    routes: routes(raw.routes, raw, tables.biomes),
     hasCells: raw.cells !== undefined,
     hasGeometry: raw.cells?.hasGeometry === true,
     warnings: notices.map((entry) => entry.text),

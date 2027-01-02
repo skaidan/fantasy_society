@@ -424,6 +424,38 @@ tags: [settlement, fortification]
   - Stakes, weirs and drying racks, with a shed where the gear is kept. A tally board shows whose turn it is.
   - Danger: safe. The usual knocks of honest work.
 
+## TRAVEL
+
+- Ad Ostia
+  - 98.2 km by trail, crossing a border.
+  - On foot: 4 days. On horse: 2 days.
+  - Cost: beds and stabling for a rider, 18 wicks.
+  - Boundary stones are the only company for long stretches.
+  - Money changers wait just inside Blesia, with rates that favour themselves.
+- Vigdiszar
+  - 154 km by trail.
+  - On foot: 6 and a half days. On horse: 3 and a half days.
+  - Cost: beds and stabling for a rider, 5 candles and 5 wicks.
+  - Drovers use it more than anyone, and it shows underfoot.
+- Lal'raz
+  - 303 km by road and trail, crossing a border.
+  - On foot: 11 days. On horse: 5 and a half days.
+  - Cost: beds and stabling for a rider, 9 candles.
+  - The road runs broad and rutted between fields, with a milestone every so often.
+  - Bales bound for Shas'nek are opened and prodded at the line.
+- Zassen
+  - 413 km by road and trail, crossing a border.
+  - On foot: 14 and a half days. On horse: 7 and a half days.
+  - Cost: beds and stabling for a rider, 1 lamp and 3 candles.
+  - Poplars mark the way, and the dust hangs long behind every rider.
+  - The first inn past the line serves the dishes of Blesia, not those of home.
+- Deepdean
+  - 730 km by trail and sea, crossing a border.
+  - On foot: 8 days. On horse: 6 days. Of that, by ship: 4 days.
+  - Cost: passage, 7 candles; beds and stabling for a rider, 18 wicks.
+  - The ship calls at fishing coves where bread and gossip come aboard.
+  - Sealed letters of safe passage spare a long wait at the edge of Thornland.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** By every sign this will be a wet year.

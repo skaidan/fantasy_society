@@ -451,6 +451,38 @@ tags: [settlement, villa]
   - Una hondonada de barro revuelto y árboles tronchados; al jabalí que la hizo no le gustan las visitas. Los pastores cuentan el rebaño dos veces después de pasar.
   - Peligro: precaución. Caza al atardecer; a mediodía el sitio está tranquilo.
 
+## VIAJES
+
+- Castrum Decimum
+  - 154 km por senda.
+  - A pie: 6 días y medio. A caballo: 3 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 7 velas.
+  - La usan sobre todo los pastores, y se nota al pisar.
+- Ad Ostia
+  - 252 km por senda, cruzando una frontera.
+  - A pie: 10 días y medio. A caballo: 5 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 1 lámpara y 2 velas.
+  - La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas.
+  - Un poste pintado indica dónde empieza la ley de Blesia.
+- Lal'raz
+  - 457 km por camino y senda, cruzando una frontera.
+  - A pie: 17 días y medio. A caballo: 9 días.
+  - Coste: cama y cuadra para quien va a caballo, 1 lámpara y 9 velas.
+  - La senda serpentea entre pastos y hay que cerrar las cancelas al pasar.
+  - La primera venta pasada la raya sirve los platos de Shas'nek, no los de casa.
+- Zassen
+  - 567 km por camino y senda, cruzando una frontera.
+  - A pie: 21 días. A caballo: 11 días.
+  - Coste: cama y cuadra para quien va a caballo, 2 lámparas y 4 velas.
+  - Los carros se cruzan aquí todo el día y siempre alguien tiene que salirse a la cuneta.
+  - Los fardos con destino a tierras de Blesia se abren y se tantean en la raya.
+- Deepdean
+  - 884 km por senda y mar, cruzando una frontera.
+  - A pie: 14 días y medio. A caballo: 9 días y medio. De ello, en barco: 4 días.
+  - Coste: cama y cuadra para quien va a caballo, 1 lámpara y 2 velas.
+  - La bodega huele a brea, a lana y a la pesca de ayer.
+  - Más allá de la linde la moneda forastera se mira y se pesa. En invierno la niebla y la marejada convierten la fecha de zarpar en una adivinanza.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Nada anuncia un año lluvioso ni uno seco.

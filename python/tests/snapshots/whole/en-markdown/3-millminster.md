@@ -689,6 +689,14 @@ tags: [settlement, capital]
   - Shallow squares that whiten in the sun, raked by families in turn. A tally board shows whose turn it is.
   - Danger: safe. The usual knocks of honest work.
 
+## TRAVEL
+
+- Hamon's Tor
+  - 336 km by trail.
+  - On foot: 14 days. On horse: 7 and a half days.
+  - Cost: beds and stabling for a rider, 2 towers and 7 bridges.
+  - The path is clear enough in grass until two sheep tracks cross it.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** By every sign this will be a dry year.

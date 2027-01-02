@@ -24,6 +24,7 @@ shops = ['Weaponsmith']
 size = 'Medium'
 specialty = 'Strategic garrison'
 support_features = ['Supply Store']
+travel = []
 visitor_flow = 'Very Low - Restricted access'
 wealth = 'Poor - Basic supplies only'
 worship_places = ['Chapel', 'Shrine']

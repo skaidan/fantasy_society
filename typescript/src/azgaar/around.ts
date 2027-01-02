@@ -19,7 +19,7 @@ export const MAX_AROUND = 10;
 export const MAX_AROUND_NOTE = 200;
 
 /** The kilometres in one of each unit of distance of the app; other units cannot be measured. */
-const KM: Record<string, number> = {
+export const KM_PER_UNIT: Record<string, number> = {
   km: 1,
   mi: 1.609,
   lg: 4.828,
@@ -112,7 +112,7 @@ export function aroundSpots(world: World, burg: WorldBurg): AroundSpot[] {
   const { distance } = world.settings;
   const unit = cleanText(distance?.unit);
   if (distance === undefined || unit === undefined) return [];
-  const km = KM[unit.toLowerCase()];
+  const km = KM_PER_UNIT[unit.toLowerCase()];
   if (km === undefined || !(distance.scale > 0)) return [];
 
   return [...markerCandidates(world), ...battleCandidates(world)]

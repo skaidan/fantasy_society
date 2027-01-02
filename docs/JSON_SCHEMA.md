@@ -465,6 +465,14 @@ place), `distance`, `unit` and `marker` (a place of the map), `tie` (`notice`, `
 no `note` and no `secret`. A notice may carry `place`, the name of the place it leads to. The
 `world.around` of a profile is read but not repeated in `world`. See [AROUND.md](AROUND.md).
 
+### Travel
+
+`travel` (only for a burg of a world with routes) is a list of at most 8 journeys, nearest first:
+`id`, `name`, `distance`, `unit`, `by` (`road`, `trail`, `sea`), `border`, `foot_days` and
+`horse_days` (by land), `ship_days`, `state` and `inn` when there are, `passage` and `lodging`
+(`{en, es}` prices, when there are) and `lines` (`{en, es}` colour). The `world.travel` and
+`world.hubs` of a profile are read but not repeated in `world`. See [TRAVEL.md](TRAVEL.md).
+
 ### Weather through the year
 
 `weather` has `year_key` (`wet`, `dry` or `ordinary`), `year`, `seasons` (four, spring to winter) and,

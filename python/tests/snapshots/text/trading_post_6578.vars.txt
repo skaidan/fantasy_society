@@ -17,6 +17,7 @@ settlement_type = 'TRADING_POST'
 shops = ['Tavern', 'Butcher', 'Healer', 'Weaver', 'Carpenter', "Mage's Tower", 'Bank', 'Scribe', 'Armor Smith', 'Mason', 'Jeweler', 'Leatherworker']
 size = 'Medium'
 specialty = 'Information hub'
+travel = []
 visitor_flow = 'Groups - Few visitors'
 wealth = 'Impoverished'
 worship_places = ['Cult Location', 'Temple']

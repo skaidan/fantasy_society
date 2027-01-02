@@ -19,6 +19,7 @@ settlement_type = 'VILLAGE'
 shops = ['Blacksmith', 'Scribe', 'Weaver', 'Alchemist', 'Healer', 'Tinker', 'Potter', 'Carpenter', 'Baker', 'Mason', 'Tailor', 'Leatherworker']
 size = 'Large'
 specialty = 'Agriculture - Grain and crops'
+travel = []
 visitor_flow = 'Very Low - Remote isolation'
 wealth = 'Average'
 worship_places = ['Temple', 'Sacred Grove']

@@ -10,6 +10,10 @@ Every pull request adds its line here.
 
 ## Unreleased
 
+### Travel (phase 17)
+
+- Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, with the price and the road's colour, in each burg's page; a table of the capitals in the world index and the neighbouring capitals on the state pages ([docs/TRAVEL.md](docs/TRAVEL.md)) (#124)
+
 ### Project health (phase 20)
 
 - `scripts/update_goldens.py` regenerates every golden of the Python tests at once (and the jest snapshots with `--typescript`), so a change in the lore no longer leaves one behind; the contributor guide asks for the full suite once, at the end of a change (#120)

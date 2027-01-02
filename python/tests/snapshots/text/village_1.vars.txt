@@ -19,6 +19,7 @@ settlement_type = 'VILLAGE'
 shops = ['Tinker', 'Baker', 'Scribe', 'Leatherworker', 'Healer', 'Tailor', 'Weaver', 'Carpenter', 'Mason', 'Alchemist', 'Potter']
 size = 'Large'
 specialty = 'Mining - Extracting minerals'
+travel = []
 visitor_flow = 'Moderate - Some travelers'
 wealth = 'Impoverished'
 worship_places = ['Altar']

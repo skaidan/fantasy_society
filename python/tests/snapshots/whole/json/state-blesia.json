@@ -28,6 +28,16 @@
     "Blesia doubles the guard on the side that faces Vicia.",
     "There is goodwill between Blesia and Flubuz, so far."
   ],
+  "travel": [
+    {
+      "to": 1,
+      "name": "Lal'raz",
+      "distance": "204 km",
+      "onFoot": "7 days",
+      "onHorse": "3 and a half days",
+      "byShip": "-"
+    }
+  ],
   "hooks": [
     "A messenger of Blesia was found alive and remembering nothing.",
     "Refugees from Rhaesh Mahrisi fill the roads of Blesia, and one of them is not what they seem."

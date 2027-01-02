@@ -11,6 +11,7 @@ import { calendarOf, carriesChronicle, chronicleOf, historyOf } from './history'
 import { aroundOf } from './around';
 import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
+import { hubsOf, travelOf } from './travel';
 import { cleanText } from './text';
 import type { World, WorldBurg, WorldState, WorldTradeFlow } from './types';
 
@@ -193,5 +194,9 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   }
   const around = aroundOf(world, burg);
   if (around.length > 0) block.around = around;
+  const travel = travelOf(world, burg);
+  if (travel.length > 0) block.travel = travel;
+  const hubs = hubsOf(world, burg);
+  if (hubs.length > 0) block.hubs = hubs;
   return block as CityProfileWorld;
 }

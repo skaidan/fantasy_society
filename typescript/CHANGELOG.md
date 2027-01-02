@@ -4,6 +4,7 @@
 
 Added:
 
+- The `world` block of a burg gains `travel` (the at most 8 burgs nearest along the map's routes, with distance, legs by kind of route and land, border and inn) and, for state capitals, `hubs`; new `travelOf` and `hubsOf` (`azgaar/travel.ts`), `WorldRoute.points` and `ground` (#124)
 - The `world` block of one burg per state (the capital, else the first) gains `chronicle`: the year the state was founded, when an independence act says, and every Chronicle event that names it, with `result` and `near`; new `chronicleOf` and `carriesChronicle` (`azgaar/history.ts`), `WorldEvent.winner` (#123)
 - The `world` block of a burg gains `precipitation` (the yearly precipitation of its cell as Azgaar keeps it, from the grid of a Full JSON or a `.map`); `WorldBurg.precipitation` is new (#117)
 - The `world` block of a burg gains `around`: at most 10 markers and Chronicle battles within a day's travel (48 km), nearest first, with type, name, the first sentence of the note, direction, distance, unit and route; new `aroundOf` and `aroundSpots` (`azgaar/around.ts`), `WorldMarker.x`/`y` and `WorldEvent.parent` (#116)

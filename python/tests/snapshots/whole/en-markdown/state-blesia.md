@@ -25,6 +25,12 @@ Blesia doubles the guard on the side that faces Vicia.
 
 There is goodwill between Blesia and Flubuz, so far.
 
+## Ways to the neighbouring capitals
+
+| To | Distance | On foot | On horse | Of that, by ship |
+| --- | --- | --- | --- | --- |
+| [Lal'raz](1-lal-raz.md) | 204 km | 7 days | 3 and a half days | - |
+
 ## Hooks for the game master
 
 - A messenger of Blesia was found alive and remembering nothing.

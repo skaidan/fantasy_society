@@ -17,6 +17,7 @@ settlement_type = 'VILLA'
 shops = ['Stables', 'Armor Smith', 'Tailor', 'Jeweler', 'Potter', 'Scribe', 'Blacksmith', 'Leatherworker']
 size = 'Small'
 specialty = 'Craft - Artisan production'
+travel = []
 visitor_flow = 'High - Constant stream'
 wealth = 'Wealthy'
 worship_places = ['Temple']

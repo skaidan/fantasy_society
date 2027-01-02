@@ -648,6 +648,39 @@ ALREDEDORES
       Un manantial limpio con cintas atadas encima por quienes piden hijos o lluvia. Nadie de la zona se lleva una moneda dejada allí.
       Peligro: seguro. Por vieja costumbre, allí no se molesta a nadie.
 
+VIAJES
+------------------------------------------------------------------------------------------
+    - Zassen
+      110 km por camino, cruzando una frontera.
+      A pie: 3 días y medio. A caballo: 2 días.
+      Coste: cama y cuadra para quien va a caballo, 4 cetros.
+      El viejo empedrado asoma a trozos, pulido y resbaladizo cuando llueve.
+      Un poste pintado indica dónde empieza la ley de Blesia.
+    - Ad Ostia
+      204 km por camino, cruzando una frontera.
+      A pie: 7 días. A caballo: 3 días y medio.
+      Coste: cama y cuadra para quien va a caballo, 1 trono y 1 cetro.
+      El camino avanza ancho y lleno de rodadas entre campos, con un mojón cada cierto trecho.
+      Hace falta una cédula sellada del escribano de la frontera para vender en tierras de Blesia.
+    - Castrum Decimum
+      303 km por camino y senda, cruzando una frontera.
+      A pie: 11 días. A caballo: 5 días y medio.
+      Coste: cama y cuadra para quien va a caballo, 1 trono y 9 cetros.
+      Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete.
+      El trayecto sale del reino, y con él queda atrás el amparo de sus alguaciles.
+    - Vigdiszar
+      457 km por camino y senda, cruzando una frontera.
+      A pie: 17 días y medio. A caballo: 9 días.
+      Coste: cama y cuadra para quien va a caballo, 3 tronos.
+      La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas.
+      Las patrullas de Vicia recorren el último tramo y gustan de ver papeles.
+    - Deepdean
+      836 km por camino y mar, cruzando una frontera.
+      A pie: 11 días. A caballo: 7 días y medio. De ello, en barco: 4 días.
+      Coste: pasaje, 8 cetros; cama y cuadra para quien va a caballo, 1 trono y 1 cetro.
+      Los aduaneros salen en bote a contar cabezas antes de que nadie desembarque.
+      Los guardias de Thornland preguntan a cada viajero qué le trae al cruzar.
+
 EL TIEMPO DEL AÑO
 ------------------------------------------------------------------------------------------
   El año:                    Nada anuncia un año lluvioso ni uno seco.

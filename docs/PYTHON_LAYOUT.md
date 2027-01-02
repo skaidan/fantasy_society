@@ -32,8 +32,9 @@ In most packages `build.py` makes the choices and the report section, and `piece
 | `prose/` | `en`, `es` phrases for the generators; `variants` more phrases per label |
 | `society/` | `build` key characters; `family`, `names`; `roles` roles and professions; `work`; `traits`, `wants`, `secrets`; `factions` which factions and who is in them; `faction_kinds` the newer kinds; `relations`; `notables`; `census`, `census_lore`; `constraints`; `lore` the sections |
 | `trade/` | `build`; `goods`; `texts`; `prices` market and prices; `items`; `coins` |
+| `travel/` | `build` the days, the price and the section; `pieces` |
 | `weather/` | `build`; `pieces` |
-| `world/` | the Azgaar world: `info`, `economy`, `history`, `around`, `sheet` read the profile; `rules`, `tables` apply it; `lore`, `wordings`, `sheet_lore` tell it; `run`, `pages`, `state_pages`, `export` whole-world runs; `ties`, `ties_text`, `ties_report` ties between towns |
+| `world/` | the Azgaar world: `info`, `economy`, `history`, `around`, `sheet` read the profile; `rules`, `tables` apply it; `lore`, `wordings`, `sheet_lore` tell it; `travel` the journeys of the profile; `run`, `pages`, `state_pages`, `travel_pages`, `export` whole-world runs; `ties`, `ties_text`, `ties_report` ties between towns |
 | `generators/` | one generator for each settlement type |
 
 ## Top level

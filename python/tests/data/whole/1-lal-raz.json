@@ -126,6 +126,218 @@
           "meadow"
         ]
       }
-    }
+    },
+    "travel": [
+      {
+        "id": 16,
+        "name": "Zassen",
+        "distance": 110.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 55.1
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 55.1
+          }
+        ],
+        "border": true,
+        "state": "Blesia"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "distance": 204.4,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          }
+        ],
+        "border": true,
+        "state": "Blesia",
+        "capital": true
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "distance": 302.6,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "trail",
+            "distance": 49.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 49.1
+          }
+        ],
+        "border": true,
+        "state": "Vicia"
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "distance": 456.6,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "trail",
+            "distance": 126.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 126.1
+          }
+        ],
+        "border": true,
+        "state": "Vicia"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "distance": 836.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Thornland"
+      }
+    ],
+    "hubs": [
+      {
+        "id": 16,
+        "name": "Zassen",
+        "distance": 110.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 55.1
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 55.1
+          }
+        ],
+        "border": true,
+        "state": "Blesia"
+      },
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "distance": 204.4,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          }
+        ],
+        "border": true,
+        "state": "Blesia",
+        "capital": true
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "distance": 456.6,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "trail",
+            "distance": 126.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 126.1
+          }
+        ],
+        "border": true,
+        "state": "Vicia"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "distance": 836.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Thornland"
+      }
+    ]
   }
 }

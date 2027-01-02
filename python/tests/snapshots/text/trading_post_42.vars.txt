@@ -17,6 +17,7 @@ settlement_type = 'TRADING_POST'
 shops = ['Butcher', 'Alchemist', 'Jeweler', 'Leatherworker', 'Blacksmith', 'Tailor']
 size = 'Small'
 specialty = 'Unscrupulous contractors - Mercenaries'
+travel = []
 visitor_flow = 'Clusters - Regular visitors'
 wealth = 'No resources'
 worship_places = ['Cult Location', 'Temple']

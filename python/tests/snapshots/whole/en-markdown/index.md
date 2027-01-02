@@ -8,6 +8,21 @@
 - [Thornland (1)](#s4)
 - [Vicia (2)](#s5)
 
+## Travel between the main towns
+
+| From | To | Distance | On foot | On horse | Of that, by ship |
+| --- | --- | --- | --- | --- | --- |
+| [Ad Ostia](2-ad-ostia.md) | [Lal'raz](1-lal-raz.md) | 204 km | 7 days | 3 and a half days | - |
+| [Ad Ostia](2-ad-ostia.md) | [Zassen](16-zassen.md) | 314 km | 10 and a half days | 5 days | - |
+| [Ad Ostia](2-ad-ostia.md) | [Vigdiszar](69-vigdiszar.md) | 252 km | 10 and a half days | 5 and a half days | - |
+| [Ad Ostia](2-ad-ostia.md) | [Deepdean](30-deepdean.md) | 632 km | - | - | 4 days |
+| [Lal'raz](1-lal-raz.md) | [Zassen](16-zassen.md) | 110 km | 3 and a half days | 2 days | - |
+| [Lal'raz](1-lal-raz.md) | [Vigdiszar](69-vigdiszar.md) | 457 km | 17 and a half days | 9 days | - |
+| [Lal'raz](1-lal-raz.md) | [Deepdean](30-deepdean.md) | 836 km | 11 days | 7 and a half days | 4 days |
+| [Zassen](16-zassen.md) | [Vigdiszar](69-vigdiszar.md) | 567 km | 21 days | 11 days | - |
+| [Zassen](16-zassen.md) | [Deepdean](30-deepdean.md) | 946 km | 14 and a half days | 9 days | 4 days |
+| [Vigdiszar](69-vigdiszar.md) | [Deepdean](30-deepdean.md) | 884 km | 14 and a half days | 9 and a half days | 4 days |
+
 <a id="s1"></a>
 
 ## Blesia

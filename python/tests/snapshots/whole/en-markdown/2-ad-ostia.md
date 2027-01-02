@@ -672,6 +672,39 @@ tags: [settlement, capital]
   - A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## TRAVEL
+
+- Castrum Decimum
+  - 98.2 km by trail, crossing a border.
+  - On foot: 4 days. On horse: 2 days.
+  - Cost: beds and stabling for a rider, 3 bridges and 5 bricks.
+  - Boundary stones are the only company for long stretches.
+  - A painted post shows where the law of Vicia begins.
+- Lal'raz
+  - 204 km by road, crossing a border.
+  - On foot: 7 days. On horse: 3 and a half days.
+  - Cost: beds and stabling for a rider, 1 tower and 1 bridge.
+  - Old paving shows through the earth in places, worn smooth and slippery when wet.
+  - The first inn past the line serves the dishes of Shas'nek, not those of home.
+- Vigdiszar
+  - 252 km by trail, crossing a border.
+  - On foot: 10 and a half days. On horse: 5 and a half days.
+  - Cost: beds and stabling for a rider, 1 tower and 8 bridges.
+  - Drovers use it more than anyone, and it shows underfoot.
+  - Bales bound for Vicia are opened and prodded at the line.
+- Zassen
+  - 314 km by road, crossing a border.
+  - On foot: 10 and a half days. On horse: 5 days.
+  - Cost: beds and stabling for a rider, 1 tower and 5 bridges.
+  - Poplars mark the way, and the dust hangs long behind every rider.
+  - Families on both sides of the line are cousins and do not care who rules.
+- Deepdean
+  - 632 km by sea, crossing a border.
+  - By ship: 4 days.
+  - Cost: passage, 7 bridges and 5 bricks.
+  - Coasting boats hug the shore and put in whenever the sky looks doubtful.
+  - Patrols of Thornland ride the last stretch and like to see papers.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** By every sign this will be a wet year.

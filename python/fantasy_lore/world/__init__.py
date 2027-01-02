@@ -36,12 +36,14 @@ if TYPE_CHECKING:
     from .sheet import Arms, ArmsCharge, ArmsPart, Meaning
     from .sheet_lore import NOTES_NOTE, world_notes_block
     from .ties_report import ties_report_section
+    from .travel import TravelLeg, WorldTravel
     from .wordings import say
 else:
     __getattr__ = lazy_exports(
         __name__,
         {
             "around": ("WorldPlace",),
+            "travel": ("TravelLeg", "WorldTravel"),
             "economy": ("WorldFlow",),
             "export": (
                 "Step",
@@ -112,6 +114,8 @@ __all__ = [
     "WorldNearby",
     "WorldNeighbour",
     "WorldPlace",
+    "TravelLeg",
+    "WorldTravel",
     "add_faith",
     "apply_world",
     "burg_id_of",

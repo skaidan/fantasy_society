@@ -424,6 +424,38 @@ tags: [settlement, fortification]
   - Estacas, azudes y secaderos, con un cobertizo para los aparejos. Una tabla de muescas dice a quién le toca.
   - Peligro: seguro. Los golpes corrientes del oficio.
 
+## VIAJES
+
+- Ad Ostia
+  - 98,2 km por senda, cruzando una frontera.
+  - A pie: 4 días. A caballo: 2 días.
+  - Coste: cama y cuadra para quien va a caballo, 18 mechas.
+  - Durante largos tramos no hay más compañía que las piedras de deslinde.
+  - Nada más entrar en tierras de Blesia esperan los cambistas, con un cambio que les favorece.
+- Vigdiszar
+  - 154 km por senda.
+  - A pie: 6 días y medio. A caballo: 3 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 5 velas y 5 mechas.
+  - La usan sobre todo los pastores, y se nota al pisar.
+- Lal'raz
+  - 303 km por camino y senda, cruzando una frontera.
+  - A pie: 11 días. A caballo: 5 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 9 velas.
+  - El camino avanza ancho y lleno de rodadas entre campos, con un mojón cada cierto trecho.
+  - Los fardos con destino a tierras de Shas'nek se abren y se tantean en la raya.
+- Zassen
+  - 413 km por camino y senda, cruzando una frontera.
+  - A pie: 14 días y medio. A caballo: 7 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 1 lámpara y 3 velas.
+  - Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete.
+  - La primera venta pasada la raya sirve los platos de Blesia, no los de casa.
+- Deepdean
+  - 730 km por senda y mar, cruzando una frontera.
+  - A pie: 8 días. A caballo: 6 días. De ello, en barco: 4 días.
+  - Coste: pasaje, 7 velas; cama y cuadra para quien va a caballo, 18 mechas.
+  - La nave toca en calas de pescadores donde suben pan y chismes.
+  - Un salvoconducto sellado ahorra una larga espera en la linde de Thornland.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Todo apunta a un año lluvioso.

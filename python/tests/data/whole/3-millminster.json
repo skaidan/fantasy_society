@@ -136,6 +136,27 @@
           "city"
         ]
       }
-    }
+    },
+    "travel": [
+      {
+        "id": 20,
+        "name": "Hamon's Tor",
+        "distance": 336.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 168.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 168.1
+          }
+        ],
+        "border": false,
+        "state": "Launland"
+      }
+    ]
   }
 }

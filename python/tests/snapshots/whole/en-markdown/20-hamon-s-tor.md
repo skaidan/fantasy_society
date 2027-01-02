@@ -359,6 +359,15 @@ tags: [settlement, village]
   - A tree so wide that the whole of a wedding party has sheltered under it. Lovers and tax dodgers both know the way.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## TRAVEL
+
+- Millminster
+  - 336 km by trail.
+  - On foot: 14 days. On horse: 7 and a half days.
+  - Cost: beds and stabling for a rider, 1 tower and 1 bridge.
+  - The path is clear enough in grass until two sheep tracks cross it.
+  - Floods take the fords in autumn and parties wait on the bank.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** By every sign this will be a wet year.

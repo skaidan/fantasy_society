@@ -4790,6 +4790,32 @@
       "hours": 2
     }
   ],
+  "travel": [
+    {
+      "id": 20,
+      "name": "Hamon's Tor",
+      "distance": 336.2,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": false,
+      "foot_days": 14.0,
+      "horse_days": 7.5,
+      "ship_days": 0.0,
+      "state": "Launland",
+      "lodging": {
+        "en": "2 towers and 7 bridges",
+        "es": "2 torres y 7 puentes"
+      },
+      "lines": [
+        {
+          "en": "The path is clear enough in grass until two sheep tracks cross it.",
+          "es": "La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas."
+        }
+      ]
+    }
+  ],
   "weather": {
     "year_key": "dry",
     "year": {

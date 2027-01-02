@@ -30,6 +30,7 @@ from ..places import HEADING, choose_places, districts_with_places, place_paragr
 from ..profile_rules import apply_profile
 from ..society import add_factions, build_census, build_society, census_section, people_section
 from ..trade import build_prices, build_trade
+from ..travel import build_travel
 from ..weather import build_weather
 from ..world import add_faith, world_paragraph, world_towns
 from .labels import label
@@ -154,6 +155,7 @@ class SettlementGenerator(ABC):
         self.settlement.notices = build_notices(self.settlement)
         self.settlement.around = build_around(self.settlement)
         self.settlement.weather = build_weather(self.settlement)
+        self.settlement.travel = build_travel(self.settlement)
         self.settlement.faith = build_faith(self.settlement)
         self.settlement.encounters = build_encounters(self.settlement)
         if after:

@@ -5014,6 +5014,155 @@
       }
     }
   ],
+  "travel": [
+    {
+      "id": 16,
+      "name": "Zassen",
+      "distance": 110.2,
+      "unit": "km",
+      "by": [
+        "road"
+      ],
+      "border": true,
+      "foot_days": 3.5,
+      "horse_days": 2.0,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "4 sceptres",
+        "es": "4 cetros"
+      },
+      "lines": [
+        {
+          "en": "Old paving shows through the earth in places, worn smooth and slippery when wet.",
+          "es": "El viejo empedrado asoma a trozos, pulido y resbaladizo cuando llueve."
+        },
+        {
+          "en": "A painted post shows where the law of Blesia begins.",
+          "es": "Un poste pintado indica dónde empieza la ley de Blesia."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ad Ostia",
+      "distance": 204.4,
+      "unit": "km",
+      "by": [
+        "road"
+      ],
+      "border": true,
+      "foot_days": 7.0,
+      "horse_days": 3.5,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "1 throne and 1 sceptre",
+        "es": "1 trono y 1 cetro"
+      },
+      "lines": [
+        {
+          "en": "The road runs broad and rutted between fields, with a milestone every so often.",
+          "es": "El camino avanza ancho y lleno de rodadas entre campos, con un mojón cada cierto trecho."
+        },
+        {
+          "en": "A stamped chit from the border clerk is needed to sell anything in Blesia.",
+          "es": "Hace falta una cédula sellada del escribano de la frontera para vender en tierras de Blesia."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Castrum Decimum",
+      "distance": 302.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 11.0,
+      "horse_days": 5.5,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "1 throne and 9 sceptres",
+        "es": "1 trono y 9 cetros"
+      },
+      "lines": [
+        {
+          "en": "Poplars mark the way, and the dust hangs long behind every rider.",
+          "es": "Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete."
+        },
+        {
+          "en": "The way leaves the realm, and with it the protection of its sheriffs.",
+          "es": "El trayecto sale del reino, y con él queda atrás el amparo de sus alguaciles."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Vigdiszar",
+      "distance": 456.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 17.5,
+      "horse_days": 9.0,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "3 thrones",
+        "es": "3 tronos"
+      },
+      "lines": [
+        {
+          "en": "The path is clear enough in grass until two sheep tracks cross it.",
+          "es": "La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas."
+        },
+        {
+          "en": "Patrols of Vicia ride the last stretch and like to see papers.",
+          "es": "Las patrullas de Vicia recorren el último tramo y gustan de ver papeles."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "distance": 836.2,
+      "unit": "km",
+      "by": [
+        "road",
+        "sea"
+      ],
+      "border": true,
+      "foot_days": 7.0,
+      "horse_days": 3.5,
+      "ship_days": 4.0,
+      "state": "Thornland",
+      "passage": {
+        "en": "8 sceptres",
+        "es": "8 cetros"
+      },
+      "lodging": {
+        "en": "1 throne and 1 sceptre",
+        "es": "1 trono y 1 cetro"
+      },
+      "lines": [
+        {
+          "en": "Customs men row out to count heads before anyone may land.",
+          "es": "Los aduaneros salen en bote a contar cabezas antes de que nadie desembarque."
+        },
+        {
+          "en": "Guards of Thornland ask every traveller's business at the crossing.",
+          "es": "Los guardias de Thornland preguntan a cada viajero qué le trae al cruzar."
+        }
+      ]
+    }
+  ],
   "weather": {
     "year_key": "ordinary",
     "year": {

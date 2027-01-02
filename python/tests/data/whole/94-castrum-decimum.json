@@ -122,6 +122,127 @@
           }
         ]
       }
-    }
+    },
+    "travel": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "distance": 98.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 49.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 49.1
+          }
+        ],
+        "border": true,
+        "state": "Blesia",
+        "capital": true
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "distance": 154,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 77
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 77
+          }
+        ],
+        "border": false,
+        "state": "Vicia"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "distance": 302.6,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "trail",
+            "distance": 49.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 49.1
+          }
+        ],
+        "border": true,
+        "state": "Shas'nek",
+        "capital": true
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "distance": 412.6,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 157.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 157.2
+          },
+          {
+            "by": "trail",
+            "distance": 49.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 49.1
+          }
+        ],
+        "border": true,
+        "state": "Blesia"
+      },
+      {
+        "id": 30,
+        "name": "Deepdean",
+        "distance": 730,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 49.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 49.1
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Thornland"
+      }
+    ]
   }
 }

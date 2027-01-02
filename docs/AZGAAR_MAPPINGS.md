@@ -276,6 +276,14 @@ Names are cleaned as everywhere; notes are not read. Checked against Azgaar 1.16
 pages tell them only when the user tags an event `form` (or `government`, `reform`) or `dynasty`
 (or `succession`).
 
+## Travel (`world.travel`, `world.hubs`)
+
+From `pack.routes` (`{i, group, feature, points: [[x, y, cell]]}`, `routes-generator.ts` of Azgaar
+1.163), the distance unit and scale, each cell's biome and height, the port burgs and the `inns`
+markers. `travel` is the at most 8 burgs nearest by route; `hubs` is only on a state capital (or a
+big burg when there are few states). The graph, the legs and the rules are in
+[TRAVEL.md](TRAVEL.md). Nothing is written without routes, unit or scale.
+
 ## The places around (`world.around`)
 
 At most 10 markers of the map and battles of its Chronicle within a day's travel of the burg
