@@ -67,7 +67,7 @@ rebellion_held || {name} was a humiliation for {state}, which could not bring {f
 rising_won || {state} rose against {foe} in {name} and had its way. || {state} se alzó contra {foe} en {name} y se salió con la suya.
 rising_won || The revolt of {state} against {foe}, {name}, succeeded against all advice. || La revuelta {de_state} contra {foe}, {name}, triunfó contra todo pronóstico.
 rising_won || With {name}, {state} shook off the hand of {foe}. || Con {name}, {state} se quitó de encima la mano {de_foe}.
-rising_lost || {state} rose against {foe} in {name} and was put down. || {state} se alzó contra {foe} en {name} y no salió bien parado.
+rising_lost || {state} rose against {foe} in {name} and was put down. || {state} se alzó contra {foe} en {name}, y le salió mal.
 rising_lost || The revolt known as {name} ended badly for {state}, and {foe} remembered who had joined it. || La revuelta llamada {name} acabó mal para {state}, y {foe} recordó quién había participado.
 rising_lost || {foe} broke the rising of {state} in {name}. || {foe} quebró el alzamiento {de_state} en {name}.
 rebellion || Rebellion broke out between {state} and {foe}: {name}. || Estalló la rebelión entre {state} y {foe}: {name}.
@@ -112,7 +112,7 @@ OUTCOMES = """
 won || {state} came out on top of {foe}, and by {end} it was over. || {state} salió ganando frente a {foe}, y en {end} todo había terminado.
 won || Victory over {foe} was proclaimed in {state} in {end}. || La victoria sobre {foe} se pregonó en {state} en {end}.
 won || {foe} sued for peace in {end}, on terms that {state} wrote. || {foe} pidió la paz en {end}, con condiciones que dictó {state}.
-won || The peace of {end} left {state} the winner over {foe}. || La paz de {end} dejó {a_state} como vencedor de {foe}.
+won || The peace of {end} left {state} the winner over {foe}. || La paz de {end} dio la victoria {a_state} sobre {foe}.
 lost || {state} had the worst of it, and in {end} accepted the terms of {foe}. || {state} llevó la peor parte y en {end} aceptó las condiciones {de_foe}.
 lost || Defeat by {foe} was sealed in {end} at a cost {state} still recalls. || La derrota ante {foe} se selló en {end} a un precio que {state} aún recuerda.
 lost || In {end} {state} had to ask {foe} for peace. || En {end}, {state} tuvo que pedir la paz {a_foe}.
