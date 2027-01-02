@@ -451,6 +451,38 @@ tags: [settlement, villa]
   - A churned hollow of mud and broken saplings; the big boar that made it does not like company. Shepherds count their flocks twice after passing.
   - Danger: be wary. It hunts at dusk; by noon the place is quiet.
 
+## TRAVEL
+
+- Castrum Decimum
+  - 154 km by trail.
+  - On foot: 6 and a half days. On horse: 3 and a half days.
+  - Cost: beds and stabling for a rider, 7 candles.
+  - Drovers use it more than anyone, and it shows underfoot.
+- Ad Ostia
+  - 252 km by trail, crossing a border.
+  - On foot: 10 and a half days. On horse: 5 and a half days.
+  - Cost: beds and stabling for a rider, 1 lamp and 2 candles.
+  - The path is clear enough in grass until two sheep tracks cross it.
+  - A painted post shows where the law of Blesia begins.
+- Lal'raz
+  - 457 km by road and trail, crossing a border.
+  - On foot: 17 and a half days. On horse: 9 days.
+  - Cost: beds and stabling for a rider, 1 lamp and 9 candles.
+  - The trail wanders across pasture, and gates must be shut behind you.
+  - The first inn past the line serves the dishes of Shas'nek, not those of home.
+- Zassen
+  - 567 km by road and trail, crossing a border.
+  - On foot: 21 days. On horse: 11 days.
+  - Cost: beds and stabling for a rider, 2 lamps and 4 candles.
+  - Carts meet here all day and someone has to pull onto the verge.
+  - Bales bound for Blesia are opened and prodded at the line.
+- Deepdean
+  - 884 km by trail and sea, crossing a border.
+  - On foot: 14 and a half days. On horse: 9 and a half days. Of that, by ship: 4 days.
+  - Cost: beds and stabling for a rider, 1 lamp and 2 candles.
+  - The hold smells of tar, wool and yesterday's catch.
+  - Foreign coin is eyed and weighed past the boundary. In winter fog and heavy seas make sailing dates a guess.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** Nothing points to a wet year or a dry one.

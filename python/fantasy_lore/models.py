@@ -686,6 +686,29 @@ class AroundPlace:
 
 
 @dataclass
+class Journey:
+    """A way to another burg along the routes of the map (see ``travel``): the days on foot and on
+    horse by land (``foot_days``, ``horse_days``), the days aboard (``ship_days``), the price of
+    the passage and of the nights on the road, and ``lines`` of colour. ``id`` is the burg's id
+    in the world."""
+
+    id: int
+    name: str
+    distance: float
+    unit: str
+    by: list[str]
+    border: bool
+    foot_days: float
+    horse_days: float
+    ship_days: float
+    state: str = ""
+    inn: str = ""
+    passage: LocalizedText = field(default_factory=LocalizedText)
+    lodging: LocalizedText = field(default_factory=LocalizedText)
+    lines: list[LocalizedText] = field(default_factory=list)
+
+
+@dataclass
 class WeatherSeason:
     """What one season brings (see ``weather``): ``sky`` is what the sky and the land do, ``hazard``
     the kind of danger of the season (empty for none) and ``tie`` what of the lore it belongs to
@@ -896,6 +919,8 @@ class Settlement:
     notices: NoticeBoard | None = None
     # The dangers and places within a day's travel
     around: list[AroundPlace] = field(default_factory=list)
+    # The ways to the burgs nearest along the routes of the map (only in a world)
+    travel: list[Journey] = field(default_factory=list)
     # What each season brings and what people do about it
     weather: Weather | None = None
     # Its gods, holy days, clergy and how the people take them

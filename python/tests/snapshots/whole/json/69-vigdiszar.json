@@ -2913,6 +2913,147 @@
       "hours": 4
     }
   ],
+  "travel": [
+    {
+      "id": 94,
+      "name": "Castrum Decimum",
+      "distance": 154,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": false,
+      "foot_days": 6.5,
+      "horse_days": 3.5,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "7 candles",
+        "es": "7 velas"
+      },
+      "lines": [
+        {
+          "en": "Drovers use it more than anyone, and it shows underfoot.",
+          "es": "La usan sobre todo los pastores, y se nota al pisar."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ad Ostia",
+      "distance": 252.2,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 10.5,
+      "horse_days": 5.5,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "1 lamp and 2 candles",
+        "es": "1 lámpara y 2 velas"
+      },
+      "lines": [
+        {
+          "en": "The path is clear enough in grass until two sheep tracks cross it.",
+          "es": "La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas."
+        },
+        {
+          "en": "A painted post shows where the law of Blesia begins.",
+          "es": "Un poste pintado indica dónde empieza la ley de Blesia."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Lal'raz",
+      "distance": 456.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 17.5,
+      "horse_days": 9.0,
+      "ship_days": 0.0,
+      "state": "Shas'nek",
+      "lodging": {
+        "en": "1 lamp and 9 candles",
+        "es": "1 lámpara y 9 velas"
+      },
+      "lines": [
+        {
+          "en": "The trail wanders across pasture, and gates must be shut behind you.",
+          "es": "La senda serpentea entre pastos y hay que cerrar las cancelas al pasar."
+        },
+        {
+          "en": "The first inn past the line serves the dishes of Shas'nek, not those of home.",
+          "es": "La primera venta pasada la raya sirve los platos de Shas'nek, no los de casa."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Zassen",
+      "distance": 566.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 21.0,
+      "horse_days": 11.0,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "2 lamps and 4 candles",
+        "es": "2 lámparas y 4 velas"
+      },
+      "lines": [
+        {
+          "en": "Carts meet here all day and someone has to pull onto the verge.",
+          "es": "Los carros se cruzan aquí todo el día y siempre alguien tiene que salirse a la cuneta."
+        },
+        {
+          "en": "Bales bound for Blesia are opened and prodded at the line.",
+          "es": "Los fardos con destino a tierras de Blesia se abren y se tantean en la raya."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "distance": 884,
+      "unit": "km",
+      "by": [
+        "trail",
+        "sea"
+      ],
+      "border": true,
+      "foot_days": 10.5,
+      "horse_days": 5.5,
+      "ship_days": 4.0,
+      "state": "Thornland",
+      "lodging": {
+        "en": "1 lamp and 2 candles",
+        "es": "1 lámpara y 2 velas"
+      },
+      "lines": [
+        {
+          "en": "The hold smells of tar, wool and yesterday's catch.",
+          "es": "La bodega huele a brea, a lana y a la pesca de ayer."
+        },
+        {
+          "en": "Foreign coin is eyed and weighed past the boundary. In winter fog and heavy seas make sailing dates a guess.",
+          "es": "Más allá de la linde la moneda forastera se mira y se pesa. En invierno la niebla y la marejada convierten la fecha de zarpar en una adivinanza."
+        }
+      ]
+    }
+  ],
   "weather": {
     "year_key": "ordinary",
     "year": {

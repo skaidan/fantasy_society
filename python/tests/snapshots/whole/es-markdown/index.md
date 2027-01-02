@@ -8,6 +8,21 @@
 - [Thornland (1)](#s4)
 - [Vicia (2)](#s5)
 
+## Viajes entre las principales poblaciones
+
+| De | A | Distancia | A pie | A caballo | De ello, en barco |
+| --- | --- | --- | --- | --- | --- |
+| [Ad Ostia](2-ad-ostia.md) | [Lal'raz](1-lal-raz.md) | 204 km | 7 días | 3 días y medio | - |
+| [Ad Ostia](2-ad-ostia.md) | [Zassen](16-zassen.md) | 314 km | 10 días y medio | 5 días | - |
+| [Ad Ostia](2-ad-ostia.md) | [Vigdiszar](69-vigdiszar.md) | 252 km | 10 días y medio | 5 días y medio | - |
+| [Ad Ostia](2-ad-ostia.md) | [Deepdean](30-deepdean.md) | 632 km | - | - | 4 días |
+| [Lal'raz](1-lal-raz.md) | [Zassen](16-zassen.md) | 110 km | 3 días y medio | 2 días | - |
+| [Lal'raz](1-lal-raz.md) | [Vigdiszar](69-vigdiszar.md) | 457 km | 17 días y medio | 9 días | - |
+| [Lal'raz](1-lal-raz.md) | [Deepdean](30-deepdean.md) | 836 km | 11 días | 7 días y medio | 4 días |
+| [Zassen](16-zassen.md) | [Vigdiszar](69-vigdiszar.md) | 567 km | 21 días | 11 días | - |
+| [Zassen](16-zassen.md) | [Deepdean](30-deepdean.md) | 946 km | 14 días y medio | 9 días | 4 días |
+| [Vigdiszar](69-vigdiszar.md) | [Deepdean](30-deepdean.md) | 884 km | 14 días y medio | 9 días y medio | 4 días |
+
 <a id="s1"></a>
 
 ## Blesia

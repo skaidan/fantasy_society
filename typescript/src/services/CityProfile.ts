@@ -227,6 +227,32 @@ export interface CityProfileChronicle {
   events: CityProfileChronicleEvent[];
 }
 
+/** A stretch of a journey of one kind of route over one kind of land, in the map's unit. */
+export interface CityProfileTravelLeg {
+  by: 'road' | 'trail' | 'sea';
+  /** Absent for open land and at sea. */
+  ground?: 'forest' | 'mountain' | 'swamp' | 'desert' | 'cold';
+  distance: number;
+}
+
+/** A burg reached along the routes of the map, by the shortest way. */
+export interface CityProfileTravel {
+  id: number;
+  name: string;
+  /** Along the routes, in the map's unit: the sum of the legs. */
+  distance: number;
+  unit: string;
+  legs: CityProfileTravelLeg[];
+  /** The way ends in, or passes a burg of, another state. */
+  border: boolean;
+  /** The state of the destination. */
+  state?: string;
+  /** The destination is the capital of its state. */
+  capital?: boolean;
+  /** An inn of the map on the way. */
+  inn?: string;
+}
+
 /**
  * The world around a burg, from an Azgaar export (`fantasy-city world`). A field the export does
  * not carry is left out. Every text is the user's own: at most 120 characters, no control
@@ -291,6 +317,10 @@ export interface CityProfileWorld {
   chronicle?: CityProfileChronicle;
   /** At most 10: the markers and battles within a day's travel, nearest first. */
   around?: CityProfileAround[];
+  /** At most 8: the burgs nearest along the routes of the map, nearest first. */
+  travel?: CityProfileTravel[];
+  /** Only for a state capital (or a big burg when there are few states): the others it reaches. */
+  hubs?: CityProfileTravel[];
 }
 
 export interface CityProfile {

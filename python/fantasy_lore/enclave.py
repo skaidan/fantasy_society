@@ -42,6 +42,7 @@ def settlement_to_dict(settlement: Settlement, *, players: bool = False) -> dict
     _tidy_notices(data, players)
     _tidy_around(data, players)
     _tidy_weather(data, players)
+    _tidy_travel(data)
     _tidy_faith(data, players)
     _tidy_encounters(data, players)
     _tidy_glances(data, players)
@@ -113,7 +114,7 @@ def _tidy_world(data: dict[str, Any], players: bool) -> None:
         return
     data["world"] = _without_none(data["world"])
     # carried from the profile; nothing is generated from the economy yet
-    for key in ("goods", "market", "trade", "calendar", "history", "around"):
+    for key in ("goods", "market", "trade", "calendar", "history", "around", "travel", "hubs"):
         data["world"].pop(key, None)
     if not data["world"]["nearby"]:
         del data["world"]["nearby"]
@@ -283,6 +284,20 @@ def _tidy_around(data: dict[str, Any], players: bool) -> None:
         if players:
             place.pop("secret", None)
             place.pop("note", None)
+
+
+def _tidy_travel(data: dict[str, Any]) -> None:
+    """Without a way to tell there is no ``travel``; empty fields of a journey are left out."""
+    if not data["travel"]:
+        del data["travel"]
+        return
+    for journey in data["travel"]:
+        for key in ("state", "inn"):
+            if not journey[key]:
+                del journey[key]
+        for key in ("passage", "lodging"):
+            if not journey[key]["en"]:
+                del journey[key]
 
 
 def _tidy_weather(data: dict[str, Any], players: bool) -> None:

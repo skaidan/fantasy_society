@@ -477,6 +477,39 @@ tags: [settlement, villa]
   - A fall loud enough to drown talk, with a dry ledge behind it. Lovers and tax dodgers both know the way.
   - Danger: safe. Nothing worse than a turned ankle.
 
+## TRAVEL
+
+- Lal'raz
+  - 110 km by road, crossing a border.
+  - On foot: 3 and a half days. On horse: 2 days.
+  - Cost: beds and stabling for a rider, 19 bricks.
+  - Old paving shows through the earth in places, worn smooth and slippery when wet.
+  - The border stone has been moved more than once, depending on who is asked.
+- Ad Ostia
+  - 314 km by road, crossing a border.
+  - On foot: 10 and a half days. On horse: 5 days.
+  - Cost: beds and stabling for a rider, 7 bridges and 5 bricks.
+  - Poplars mark the way, and the dust hangs long behind every rider.
+  - Somewhere on the way a boundary is crossed, marked by a cairn and a bored sentry.
+- Castrum Decimum
+  - 413 km by road and trail, crossing a border.
+  - On foot: 14 and a half days. On horse: 7 and a half days.
+  - Cost: beds and stabling for a rider, 1 tower and 3 bridges.
+  - The road runs broad and rutted between fields, with a milestone every so often.
+  - Sealed letters of safe passage spare a long wait at the edge of Vicia.
+- Vigdiszar
+  - 567 km by road and trail, crossing a border.
+  - On foot: 21 days. On horse: 11 days.
+  - Cost: beds and stabling for a rider, 1 tower and 9 bridges.
+  - Carts meet here all day and someone has to pull onto the verge.
+  - Expect a toll at the boundary, and a second one if the first clerk is out.
+- Deepdean
+  - 946 km by road and sea, crossing a border.
+  - On foot: 14 and a half days. On horse: 9 days. Of that, by ship: 4 days.
+  - Cost: passage, 5 bridges; beds and stabling for a rider, 7 bridges and 5 bricks.
+  - The hold smells of tar, wool and yesterday's catch.
+  - A painted post shows where the law of Thornland begins.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** Nothing points to a wet year or a dry one.

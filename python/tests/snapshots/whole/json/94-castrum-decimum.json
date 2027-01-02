@@ -2550,6 +2550,151 @@
       "hours": 4
     }
   ],
+  "travel": [
+    {
+      "id": 2,
+      "name": "Ad Ostia",
+      "distance": 98.2,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 4.0,
+      "horse_days": 2.0,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "18 wicks",
+        "es": "18 mechas"
+      },
+      "lines": [
+        {
+          "en": "Boundary stones are the only company for long stretches.",
+          "es": "Durante largos tramos no hay más compañía que las piedras de deslinde."
+        },
+        {
+          "en": "Money changers wait just inside Blesia, with rates that favour themselves.",
+          "es": "Nada más entrar en tierras de Blesia esperan los cambistas, con un cambio que les favorece."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Vigdiszar",
+      "distance": 154,
+      "unit": "km",
+      "by": [
+        "trail"
+      ],
+      "border": false,
+      "foot_days": 6.5,
+      "horse_days": 3.5,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "5 candles and 5 wicks",
+        "es": "5 velas y 5 mechas"
+      },
+      "lines": [
+        {
+          "en": "Drovers use it more than anyone, and it shows underfoot.",
+          "es": "La usan sobre todo los pastores, y se nota al pisar."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Lal'raz",
+      "distance": 302.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 11.0,
+      "horse_days": 5.5,
+      "ship_days": 0.0,
+      "state": "Shas'nek",
+      "lodging": {
+        "en": "9 candles",
+        "es": "9 velas"
+      },
+      "lines": [
+        {
+          "en": "The road runs broad and rutted between fields, with a milestone every so often.",
+          "es": "El camino avanza ancho y lleno de rodadas entre campos, con un mojón cada cierto trecho."
+        },
+        {
+          "en": "Bales bound for Shas'nek are opened and prodded at the line.",
+          "es": "Los fardos con destino a tierras de Shas'nek se abren y se tantean en la raya."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Zassen",
+      "distance": 412.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 14.5,
+      "horse_days": 7.5,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "1 lamp and 3 candles",
+        "es": "1 lámpara y 3 velas"
+      },
+      "lines": [
+        {
+          "en": "Poplars mark the way, and the dust hangs long behind every rider.",
+          "es": "Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete."
+        },
+        {
+          "en": "The first inn past the line serves the dishes of Blesia, not those of home.",
+          "es": "La primera venta pasada la raya sirve los platos de Blesia, no los de casa."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "distance": 730,
+      "unit": "km",
+      "by": [
+        "trail",
+        "sea"
+      ],
+      "border": true,
+      "foot_days": 4.0,
+      "horse_days": 2.0,
+      "ship_days": 4.0,
+      "state": "Thornland",
+      "passage": {
+        "en": "7 candles",
+        "es": "7 velas"
+      },
+      "lodging": {
+        "en": "18 wicks",
+        "es": "18 mechas"
+      },
+      "lines": [
+        {
+          "en": "The ship calls at fishing coves where bread and gossip come aboard.",
+          "es": "La nave toca en calas de pescadores donde suben pan y chismes."
+        },
+        {
+          "en": "Sealed letters of safe passage spare a long wait at the edge of Thornland.",
+          "es": "Un salvoconducto sellado ahorra una larga espera en la linde de Thornland."
+        }
+      ]
+    }
+  ],
   "weather": {
     "year_key": "wet",
     "year": {

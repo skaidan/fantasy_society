@@ -224,5 +224,97 @@
         }
       ]
     }
+  ],
+  "travel": [
+    {
+      "from": 2,
+      "to": 1,
+      "name": "Lal'raz",
+      "distance": "204 km",
+      "onFoot": "7 days",
+      "onHorse": "3 and a half days",
+      "byShip": "-"
+    },
+    {
+      "from": 2,
+      "to": 16,
+      "name": "Zassen",
+      "distance": "314 km",
+      "onFoot": "10 and a half days",
+      "onHorse": "5 days",
+      "byShip": "-"
+    },
+    {
+      "from": 2,
+      "to": 69,
+      "name": "Vigdiszar",
+      "distance": "252 km",
+      "onFoot": "10 and a half days",
+      "onHorse": "5 and a half days",
+      "byShip": "-"
+    },
+    {
+      "from": 2,
+      "to": 30,
+      "name": "Deepdean",
+      "distance": "632 km",
+      "onFoot": "-",
+      "onHorse": "-",
+      "byShip": "4 days"
+    },
+    {
+      "from": 1,
+      "to": 16,
+      "name": "Zassen",
+      "distance": "110 km",
+      "onFoot": "3 and a half days",
+      "onHorse": "2 days",
+      "byShip": "-"
+    },
+    {
+      "from": 1,
+      "to": 69,
+      "name": "Vigdiszar",
+      "distance": "457 km",
+      "onFoot": "17 and a half days",
+      "onHorse": "9 days",
+      "byShip": "-"
+    },
+    {
+      "from": 1,
+      "to": 30,
+      "name": "Deepdean",
+      "distance": "836 km",
+      "onFoot": "11 days",
+      "onHorse": "7 and a half days",
+      "byShip": "4 days"
+    },
+    {
+      "from": 16,
+      "to": 69,
+      "name": "Vigdiszar",
+      "distance": "567 km",
+      "onFoot": "21 days",
+      "onHorse": "11 days",
+      "byShip": "-"
+    },
+    {
+      "from": 16,
+      "to": 30,
+      "name": "Deepdean",
+      "distance": "946 km",
+      "onFoot": "14 and a half days",
+      "onHorse": "9 days",
+      "byShip": "4 days"
+    },
+    {
+      "from": 69,
+      "to": 30,
+      "name": "Deepdean",
+      "distance": "884 km",
+      "onFoot": "14 and a half days",
+      "onHorse": "9 and a half days",
+      "byShip": "4 days"
+    }
   ]
 }

@@ -689,6 +689,14 @@ tags: [settlement, capital]
   - Balsas cuadradas que blanquean al sol, rastrilladas por familias por turnos. Una tabla de muescas dice a quién le toca.
   - Peligro: seguro. Los golpes corrientes del oficio.
 
+## VIAJES
+
+- Hamon's Tor
+  - 336 km por senda.
+  - A pie: 14 días. A caballo: 7 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 2 torres y 7 puentes.
+  - La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Todo apunta a un año seco.

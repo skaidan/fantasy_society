@@ -477,6 +477,39 @@ tags: [settlement, villa]
   - Un salto de agua que ahoga las voces, con una repisa seca detrás. Se saben el camino los enamorados y los que no pagan tributo.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## VIAJES
+
+- Lal'raz
+  - 110 km por camino, cruzando una frontera.
+  - A pie: 3 días y medio. A caballo: 2 días.
+  - Coste: cama y cuadra para quien va a caballo, 19 ladrillos.
+  - El viejo empedrado asoma a trozos, pulido y resbaladizo cuando llueve.
+  - La piedra de la frontera se ha movido más de una vez, según a quién se pregunte.
+- Ad Ostia
+  - 314 km por camino, cruzando una frontera.
+  - A pie: 10 días y medio. A caballo: 5 días.
+  - Coste: cama y cuadra para quien va a caballo, 7 puentes y 5 ladrillos.
+  - Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete.
+  - En algún punto se cruza una frontera, señalada por un montón de piedras y un centinela aburrido.
+- Castrum Decimum
+  - 413 km por camino y senda, cruzando una frontera.
+  - A pie: 14 días y medio. A caballo: 7 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 1 torre y 3 puentes.
+  - El camino avanza ancho y lleno de rodadas entre campos, con un mojón cada cierto trecho.
+  - Un salvoconducto sellado ahorra una larga espera en la linde de Vicia.
+- Vigdiszar
+  - 567 km por camino y senda, cruzando una frontera.
+  - A pie: 21 días. A caballo: 11 días.
+  - Coste: cama y cuadra para quien va a caballo, 1 torre y 9 puentes.
+  - Los carros se cruzan aquí todo el día y siempre alguien tiene que salirse a la cuneta.
+  - Conviene contar con un peaje en la linde, y con otro si el primer cobrador no está.
+- Deepdean
+  - 946 km por camino y mar, cruzando una frontera.
+  - A pie: 14 días y medio. A caballo: 9 días. De ello, en barco: 4 días.
+  - Coste: pasaje, 5 puentes; cama y cuadra para quien va a caballo, 7 puentes y 5 ladrillos.
+  - La bodega huele a brea, a lana y a la pesca de ayer.
+  - Un poste pintado indica dónde empieza la ley de Thornland.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Nada anuncia un año lluvioso ni uno seco.

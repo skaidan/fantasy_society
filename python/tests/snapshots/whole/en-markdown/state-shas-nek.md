@@ -16,6 +16,12 @@ The clergy hold the keys of Shas'nek, the granaries included. What Shas'nek lack
 
 Shas'nek looks on Blesia with suspicion.
 
+## Ways to the neighbouring capitals
+
+| To | Distance | On foot | On horse | Of that, by ship |
+| --- | --- | --- | --- | --- |
+| [Ad Ostia](2-ad-ostia.md) | 204 km | 7 days | 3 and a half days | - |
+
 ## Hooks for the game master
 
 - An envoy from Blesia disappeared on the soil of Shas'nek.

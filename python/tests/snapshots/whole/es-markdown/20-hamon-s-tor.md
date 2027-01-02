@@ -359,6 +359,15 @@ tags: [settlement, village]
   - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## VIAJES
+
+- Millminster
+  - 336 km por senda.
+  - A pie: 14 días. A caballo: 7 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 1 torre y 1 puente.
+  - La senda se distingue bien en la hierba hasta que la cruzan dos veredas de ovejas.
+  - En otoño las riadas se llevan los vados y las partidas esperan en la orilla.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Todo apunta a un año lluvioso.

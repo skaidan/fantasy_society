@@ -16,6 +16,12 @@ Hoy Shas'nek se gobierna desde [Lal'raz](1-lal-raz.md).
 
 Shas'nek mira a Blesia con recelo.
 
+## Caminos a las capitales vecinas
+
+| A | Distancia | A pie | A caballo | De ello, en barco |
+| --- | --- | --- | --- | --- |
+| [Ad Ostia](2-ad-ostia.md) | 204 km | 7 días | 3 días y medio | - |
+
 ## Ganchos para quien dirige
 
 - Un enviado de Blesia desapareció en suelo de Shas'nek.

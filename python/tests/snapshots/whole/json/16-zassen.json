@@ -3156,6 +3156,155 @@
       "hours": 4
     }
   ],
+  "travel": [
+    {
+      "id": 1,
+      "name": "Lal'raz",
+      "distance": 110.2,
+      "unit": "km",
+      "by": [
+        "road"
+      ],
+      "border": true,
+      "foot_days": 3.5,
+      "horse_days": 2.0,
+      "ship_days": 0.0,
+      "state": "Shas'nek",
+      "lodging": {
+        "en": "19 bricks",
+        "es": "19 ladrillos"
+      },
+      "lines": [
+        {
+          "en": "Old paving shows through the earth in places, worn smooth and slippery when wet.",
+          "es": "El viejo empedrado asoma a trozos, pulido y resbaladizo cuando llueve."
+        },
+        {
+          "en": "The border stone has been moved more than once, depending on who is asked.",
+          "es": "La piedra de la frontera se ha movido más de una vez, según a quién se pregunte."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ad Ostia",
+      "distance": 314.4,
+      "unit": "km",
+      "by": [
+        "road"
+      ],
+      "border": true,
+      "foot_days": 10.5,
+      "horse_days": 5.0,
+      "ship_days": 0.0,
+      "state": "Blesia",
+      "lodging": {
+        "en": "7 bridges and 5 bricks",
+        "es": "7 puentes y 5 ladrillos"
+      },
+      "lines": [
+        {
+          "en": "Poplars mark the way, and the dust hangs long behind every rider.",
+          "es": "Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete."
+        },
+        {
+          "en": "Somewhere on the way a boundary is crossed, marked by a cairn and a bored sentry.",
+          "es": "En algún punto se cruza una frontera, señalada por un montón de piedras y un centinela aburrido."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Castrum Decimum",
+      "distance": 412.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 14.5,
+      "horse_days": 7.5,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "1 tower and 3 bridges",
+        "es": "1 torre y 3 puentes"
+      },
+      "lines": [
+        {
+          "en": "The road runs broad and rutted between fields, with a milestone every so often.",
+          "es": "El camino avanza ancho y lleno de rodadas entre campos, con un mojón cada cierto trecho."
+        },
+        {
+          "en": "Sealed letters of safe passage spare a long wait at the edge of Vicia.",
+          "es": "Un salvoconducto sellado ahorra una larga espera en la linde de Vicia."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Vigdiszar",
+      "distance": 566.6,
+      "unit": "km",
+      "by": [
+        "road",
+        "trail"
+      ],
+      "border": true,
+      "foot_days": 21.0,
+      "horse_days": 11.0,
+      "ship_days": 0.0,
+      "state": "Vicia",
+      "lodging": {
+        "en": "1 tower and 9 bridges",
+        "es": "1 torre y 9 puentes"
+      },
+      "lines": [
+        {
+          "en": "Carts meet here all day and someone has to pull onto the verge.",
+          "es": "Los carros se cruzan aquí todo el día y siempre alguien tiene que salirse a la cuneta."
+        },
+        {
+          "en": "Expect a toll at the boundary, and a second one if the first clerk is out.",
+          "es": "Conviene contar con un peaje en la linde, y con otro si el primer cobrador no está."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Deepdean",
+      "distance": 946.2,
+      "unit": "km",
+      "by": [
+        "road",
+        "sea"
+      ],
+      "border": true,
+      "foot_days": 10.5,
+      "horse_days": 5.0,
+      "ship_days": 4.0,
+      "state": "Thornland",
+      "passage": {
+        "en": "5 bridges",
+        "es": "5 puentes"
+      },
+      "lodging": {
+        "en": "7 bridges and 5 bricks",
+        "es": "7 puentes y 5 ladrillos"
+      },
+      "lines": [
+        {
+          "en": "The hold smells of tar, wool and yesterday's catch.",
+          "es": "La bodega huele a brea, a lana y a la pesca de ayer."
+        },
+        {
+          "en": "A painted post shows where the law of Thornland begins.",
+          "es": "Un poste pintado indica dónde empieza la ley de Thornland."
+        }
+      ]
+    }
+  ],
   "weather": {
     "year_key": "ordinary",
     "year": {

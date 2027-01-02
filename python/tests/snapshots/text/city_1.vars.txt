@@ -19,6 +19,7 @@ settlement_type = 'CITY'
 shops = ['Armor Smith', 'Tavern', 'Inn', 'Stables', 'Tailor', 'Jeweler', 'Blacksmith', 'Carpenter', 'Scribe', 'Library', 'Mason', 'Tinker', 'Butcher', 'Alchemist', 'Leatherworker', 'Weaver', 'Herbalist', 'Potter', 'Baker', 'Bank']
 size = 'Large'
 specialty = 'Trade Hub - Major commerce'
+travel = []
 visitor_flow = 'Very High - Major destination'
 wealth = 'Poor'
 worship_places = ['Sacred Sites', 'Altars', 'Shrines', 'Cathedral', 'Great Temple']

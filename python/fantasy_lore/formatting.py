@@ -20,6 +20,7 @@ from .notices import notices_report_section
 from .report import PAD, Block, Fields, Item, Items, Lore, Report, Section, render_text
 from .society import census_report_section, people_report_sections
 from .trade import prices_report_section, trade_report_section
+from .travel import travel_report_section
 from .weather import weather_report_section
 from .world import ties_report_section, world_report_section
 
@@ -326,6 +327,7 @@ def settlement_report(
         history_report_section(s, language),
         notices_report_section(s, language),
         around_report_section(s, language, players=players),
+        travel_report_section(s, language),
         weather_report_section(s, language),
         faith_report_section(s, language),
         encounters_report_section(s, language, players=players),

@@ -17,6 +17,7 @@ from ..i18n import Language, upper_first
 from ..report import Report
 from .info import ProfileWorld
 from .lore import form_name, nearby_where, relations_clauses, title_name
+from .travel_pages import COLUMNS, Way, hub_ways
 
 INDEX_STEM = "index"
 
@@ -57,6 +58,8 @@ PAGE_STYLE = (
     STYLE
     + """\
 nav.top, nav.nearby { font-size: .95rem; margin: .8rem 0; }
+table.travel { border-collapse: collapse; }
+table.travel th, table.travel td { border: 1px solid #bbb; padding: .2rem .5rem; text-align: left; }
 nav.contents ul, ul.index { list-style: none; padding-left: 0; }
 nav.contents li { display: inline-block; margin-right: 1.2rem; }
 ul.index li { margin: .15rem 0; }
@@ -301,6 +304,68 @@ def _document(title: str, language: Language, body: str) -> str:
     )
 
 
+# -- the tables of travel --------------------------------------------------------------------------
+
+
+def _cells(way: Way) -> tuple[str, ...]:
+    return way.distance, way.foot, way.horse, way.ship
+
+
+def html_ways(
+    heading: str, rows: list[Way], records: Mapping[int, Record], language: Language, start: bool
+) -> str:
+    """A table of ways; with ``start`` the first column says where each one leaves from. A burg
+    that is not in ``records`` is named without a link."""
+
+    def burg(ident: int, name: str) -> str:
+        record = records.get(ident)
+        if record is None:
+            return esc(name)
+        return f'<a href="{file_name(record.stem, "html")}">{esc(record.name)}</a>'
+
+    columns = COLUMNS[language][0 if start else 1 :]
+    out = [f"<h2>{esc(heading)}</h2>", '<table class="travel">']
+    out.append("<tr>" + "".join(f"<th>{esc(c)}</th>" for c in columns) + "</tr>")
+    for way in rows:
+        cells = [burg(way.start, "")] if start else []
+        cells += [burg(way.end, way.end_name), *(esc(c) for c in _cells(way))]
+        out.append("<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>")
+    return "\n".join([*out, "</table>"])
+
+
+def markdown_ways(
+    heading: str, rows: list[Way], records: Mapping[int, Record], language: Language, start: bool
+) -> list[str]:
+    def burg(ident: int, name: str) -> str:
+        record = records.get(ident)
+        if record is None:
+            return escape(name)
+        return f"[{escape(record.name)}]({file_name(record.stem, 'markdown')})"
+
+    columns = COLUMNS[language][0 if start else 1 :]
+    out = [f"## {escape(heading)}", "", f"| {' | '.join(columns)} |", "|" + " --- |" * len(columns)]
+    for way in rows:
+        cells = [burg(way.start, "")] if start else []
+        cells += [burg(way.end, way.end_name), *(escape(c) for c in _cells(way))]
+        out.append(f"| {' | '.join(cells)} |")
+    return [*out, ""]
+
+
+def json_ways(rows: list[Way], start: bool) -> list[dict]:
+    return [
+        {
+            **({"from": way.start} if start else {}),
+            "to": way.end,
+            "name": way.end_name,
+            "distance": way.distance,
+            "onFoot": way.foot,
+            "onHorse": way.horse,
+            "byShip": way.ship,
+        }
+        for way in rows
+    ]
+
+
 # -- the index -------------------------------------------------------------------------------------
 
 
@@ -327,6 +392,9 @@ def html_index(
             for i, g in enumerate(groups, 1)
         )
         body.append(f'<nav class="contents"><h2>{esc(text["contents"])}</h2><ul>{items}</ul></nav>')
+    heading, ways, records = hub_ways(groups, language)
+    if ways:
+        body.append(html_ways(heading, ways, records, language, True))
     for i, group in enumerate(groups, 1):
         body.append(f'<section id="s{i}">')
         body.append(f"<h2>{esc(_state_heading(group, language))}</h2>")
@@ -372,6 +440,9 @@ def markdown_index(
             f"- [{escape(_contents_label(g, language))}](#s{i})" for i, g in enumerate(groups, 1)
         ]
         out.append("")
+    heading, ways, records = hub_ways(groups, language)
+    if ways:
+        out += markdown_ways(heading, ways, records, language, True)
     for i, group in enumerate(groups, 1):
         out += [f'<a id="s{i}"></a>', "", f"## {escape(_state_heading(group, language))}", ""]
         form, relations = state_lines(group, language)
@@ -436,4 +507,7 @@ def json_index(
         ]
         states.append(item)
     data = {"title": title_of(language, state), "language": language.value, "states": states}
+    ways = hub_ways(groups, language)[1]
+    if ways:
+        data["travel"] = json_ways(ways, True)
     return json.dumps(data, indent=2, ensure_ascii=False) + "\n"

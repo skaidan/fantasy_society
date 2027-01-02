@@ -132,6 +132,28 @@
           }
         ]
       }
-    }
+    },
+    "travel": [
+      {
+        "id": 3,
+        "name": "Millminster",
+        "distance": 336.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 168.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 168.1
+          }
+        ],
+        "border": false,
+        "state": "Launland",
+        "capital": true
+      }
+    ]
   }
 }

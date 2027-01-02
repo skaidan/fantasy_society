@@ -396,6 +396,39 @@ tags: [settlement, village]
   - A bell is heard under the water before bad weather. Children are told not to go, and go.
   - Danger: be wary. Those who sleep there dream the same dream for a week.
 
+## TRAVEL
+
+- Ad Ostia
+  - 632 km by sea, crossing a border.
+  - By ship: 4 days.
+  - Cost: passage, 5 bridges.
+  - Gulls follow the wake most of the way.
+  - The first inn past the line serves the dishes of Blesia, not those of home. No prudent master books passengers firmly for summer.
+- Castrum Decimum
+  - 730 km by trail and sea, crossing a border.
+  - On foot: 8 days. On horse: 6 days. Of that, by ship: 4 days.
+  - Cost: passage, 5 bridges; beds and stabling for a rider, 18 bricks.
+  - The hold smells of tar, wool and yesterday's catch.
+  - Sealed letters of safe passage spare a long wait at the edge of Vicia.
+- Lal'raz
+  - 836 km by road and sea, crossing a border.
+  - On foot: 11 days. On horse: 7 and a half days. Of that, by ship: 4 days.
+  - Cost: passage, 5 bridges; beds and stabling for a rider, 5 bridges and 5 bricks.
+  - Reefs lie off the shortest line, so ships take the long way round.
+  - Bales bound for Shas'nek are opened and prodded at the line. Gales keep the ships in harbour through much of summer.
+- Vigdiszar
+  - 884 km by trail and sea, crossing a border.
+  - On foot: 14 and a half days. On horse: 9 and a half days. Of that, by ship: 4 days.
+  - Cost: passage, 5 bridges; beds and stabling for a rider, 9 bridges.
+  - Dolphins sometimes run beside the bow, and everyone calls it luck.
+  - Guards of Vicia ask every traveller's business at the crossing.
+- Zassen
+  - 946 km by road and sea, crossing a border.
+  - On foot: 14 and a half days. On horse: 9 days. Of that, by ship: 4 days.
+  - Cost: passage, 5 bridges; beds and stabling for a rider, 7 bridges.
+  - Beasts travel in slings and complain from the first swell.
+  - Patrols of Blesia ride the last stretch and like to see papers. In summer fog and heavy seas make sailing dates a guess.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** By every sign this will be a wet year.

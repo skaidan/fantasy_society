@@ -24,6 +24,7 @@ shops = ['Blacksmith']
 size = 'Massive'
 specialty = 'Strategic garrison'
 support_features = ['Chapel']
+travel = []
 visitor_flow = 'Moderate - Regulated flow'
 wealth = 'Excellent - Abundant resources'
 worship_places = ['Chapel', 'Shrine']

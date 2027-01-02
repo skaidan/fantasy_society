@@ -25,6 +25,12 @@ Blesia dobla la guardia en el lado que mira a Vicia.
 
 Entre Blesia y Flubuz hay buena voluntad, por ahora.
 
+## Caminos a las capitales vecinas
+
+| A | Distancia | A pie | A caballo | De ello, en barco |
+| --- | --- | --- | --- | --- |
+| [Lal'raz](1-lal-raz.md) | 204 km | 7 días | 3 días y medio | - |
+
 ## Ganchos para quien dirige
 
 - Hallaron vivo a un correo de Blesia que no recuerda nada.

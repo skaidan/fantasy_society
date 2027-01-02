@@ -24,6 +24,7 @@ shops = ['Herbalist']
 size = 'Small'
 specialty = 'Trade checkpoint'
 support_features = ['Chapel', 'Infirmary', 'Kitchen', 'Command Center']
+travel = []
 visitor_flow = 'High - Open to merchants/officials'
 wealth = 'Poor - Basic supplies only'
 worship_places = ['Chapel', 'Shrine']

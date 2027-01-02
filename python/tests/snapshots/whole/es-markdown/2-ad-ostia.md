@@ -672,6 +672,39 @@ tags: [settlement, capital]
   - Un árbol tan ancho que una boda entera se ha refugiado debajo. Se saben el camino los enamorados y los que no pagan tributo.
   - Peligro: seguro. Nada peor que un tobillo torcido.
 
+## VIAJES
+
+- Castrum Decimum
+  - 98,2 km por senda, cruzando una frontera.
+  - A pie: 4 días. A caballo: 2 días.
+  - Coste: cama y cuadra para quien va a caballo, 3 puentes y 5 ladrillos.
+  - Durante largos tramos no hay más compañía que las piedras de deslinde.
+  - Un poste pintado indica dónde empieza la ley de Vicia.
+- Lal'raz
+  - 204 km por camino, cruzando una frontera.
+  - A pie: 7 días. A caballo: 3 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 1 torre y 1 puente.
+  - El viejo empedrado asoma a trozos, pulido y resbaladizo cuando llueve.
+  - La primera venta pasada la raya sirve los platos de Shas'nek, no los de casa.
+- Vigdiszar
+  - 252 km por senda, cruzando una frontera.
+  - A pie: 10 días y medio. A caballo: 5 días y medio.
+  - Coste: cama y cuadra para quien va a caballo, 1 torre y 8 puentes.
+  - La usan sobre todo los pastores, y se nota al pisar.
+  - Los fardos con destino a tierras de Vicia se abren y se tantean en la raya.
+- Zassen
+  - 314 km por camino, cruzando una frontera.
+  - A pie: 10 días y medio. A caballo: 5 días.
+  - Coste: cama y cuadra para quien va a caballo, 1 torre y 5 puentes.
+  - Los chopos marcan el trazado y el polvo tarda en posarse detrás de cada jinete.
+  - Las familias de un lado y otro de la raya son parientes y les da igual quién mande.
+- Deepdean
+  - 632 km por mar, cruzando una frontera.
+  - En barco: 4 días.
+  - Coste: pasaje, 7 puentes y 5 ladrillos.
+  - Los barcos de cabotaje no pierden de vista la costa y atracan en cuanto el cielo se tuerce.
+  - Las patrullas de Thornland recorren el último tramo y gustan de ver papeles.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Todo apunta a un año lluvioso.

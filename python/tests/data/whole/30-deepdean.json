@@ -120,6 +120,203 @@
           "hollow"
         ]
       }
-    }
+    },
+    "travel": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "distance": 631.8,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Blesia",
+        "capital": true
+      },
+      {
+        "id": 94,
+        "name": "Castrum Decimum",
+        "distance": 730,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 49.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 49.1
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Vicia"
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "distance": 836.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Shas'nek",
+        "capital": true
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "distance": 884,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 126.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 126.1
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Vicia"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "distance": 946.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 157.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 157.2
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Blesia"
+      }
+    ],
+    "hubs": [
+      {
+        "id": 2,
+        "name": "Ad Ostia",
+        "distance": 631.8,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Blesia",
+        "capital": true
+      },
+      {
+        "id": 1,
+        "name": "Lal'raz",
+        "distance": 836.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 102.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 102.2
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Shas'nek",
+        "capital": true
+      },
+      {
+        "id": 69,
+        "name": "Vigdiszar",
+        "distance": 884,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "trail",
+            "distance": 126.1
+          },
+          {
+            "by": "trail",
+            "ground": "forest",
+            "distance": 126.1
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Vicia"
+      },
+      {
+        "id": 16,
+        "name": "Zassen",
+        "distance": 946.2,
+        "unit": "km",
+        "legs": [
+          {
+            "by": "road",
+            "distance": 157.2
+          },
+          {
+            "by": "road",
+            "ground": "forest",
+            "distance": 157.2
+          },
+          {
+            "by": "sea",
+            "distance": 631.8
+          }
+        ],
+        "border": true,
+        "state": "Blesia"
+      }
+    ]
   }
 }

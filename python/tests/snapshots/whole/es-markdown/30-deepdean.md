@@ -396,6 +396,39 @@ tags: [settlement, village]
   - Se oye una campana bajo el agua antes del mal tiempo. A los niños se les prohíbe ir, y van.
   - Peligro: precaución. Quien duerme allí sueña lo mismo toda la semana.
 
+## VIAJES
+
+- Ad Ostia
+  - 632 km por mar, cruzando una frontera.
+  - En barco: 4 días.
+  - Coste: pasaje, 5 puentes.
+  - Las gaviotas siguen la estela casi todo el camino.
+  - La primera venta pasada la raya sirve los platos de Blesia, no los de casa. Ningún patrón prudente compromete pasaje en firme para el verano.
+- Castrum Decimum
+  - 730 km por senda y mar, cruzando una frontera.
+  - A pie: 8 días. A caballo: 6 días. De ello, en barco: 4 días.
+  - Coste: pasaje, 5 puentes; cama y cuadra para quien va a caballo, 18 ladrillos.
+  - La bodega huele a brea, a lana y a la pesca de ayer.
+  - Un salvoconducto sellado ahorra una larga espera en la linde de Vicia.
+- Lal'raz
+  - 836 km por camino y mar, cruzando una frontera.
+  - A pie: 11 días. A caballo: 7 días y medio. De ello, en barco: 4 días.
+  - Coste: pasaje, 5 puentes; cama y cuadra para quien va a caballo, 5 puentes y 5 ladrillos.
+  - Los arrecifes cierran el rumbo más corto y los barcos dan un rodeo.
+  - Los fardos con destino a tierras de Shas'nek se abren y se tantean en la raya. En verano los temporales tienen los barcos amarrados buena parte del tiempo.
+- Vigdiszar
+  - 884 km por senda y mar, cruzando una frontera.
+  - A pie: 14 días y medio. A caballo: 9 días y medio. De ello, en barco: 4 días.
+  - Coste: pasaje, 5 puentes; cama y cuadra para quien va a caballo, 9 puentes.
+  - A veces los delfines corren junto a la proa y todos lo llaman buena suerte.
+  - Los guardias de Vicia preguntan a cada viajero qué le trae al cruzar.
+- Zassen
+  - 946 km por camino y mar, cruzando una frontera.
+  - A pie: 14 días y medio. A caballo: 9 días. De ello, en barco: 4 días.
+  - Coste: pasaje, 5 puentes; cama y cuadra para quien va a caballo, 7 puentes.
+  - Las bestias viajan en cinchas y protestan desde la primera ola.
+  - Las patrullas de Blesia recorren el último tramo y gustan de ver papeles. En verano la niebla y la marejada convierten la fecha de zarpar en una adivinanza.
+
 ## EL TIEMPO DEL AÑO
 
 - **El año:** Todo apunta a un año lluvioso.

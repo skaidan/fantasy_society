@@ -712,6 +712,39 @@ tags: [settlement, capital]
   - A long green mound with a stone door half sunk in the turf. Someone has been digging by the north corner.
   - Danger: be wary. A wall comes down every winter, and not always an empty corner.
 
+## TRAVEL
+
+- Zassen
+  - 110 km by road, crossing a border.
+  - On foot: 3 and a half days. On horse: 2 days.
+  - Cost: beds and stabling for a rider, 4 sceptres.
+  - Old paving shows through the earth in places, worn smooth and slippery when wet.
+  - A painted post shows where the law of Blesia begins.
+- Ad Ostia
+  - 204 km by road, crossing a border.
+  - On foot: 7 days. On horse: 3 and a half days.
+  - Cost: beds and stabling for a rider, 1 throne and 1 sceptre.
+  - The road runs broad and rutted between fields, with a milestone every so often.
+  - A stamped chit from the border clerk is needed to sell anything in Blesia.
+- Castrum Decimum
+  - 303 km by road and trail, crossing a border.
+  - On foot: 11 days. On horse: 5 and a half days.
+  - Cost: beds and stabling for a rider, 1 throne and 9 sceptres.
+  - Poplars mark the way, and the dust hangs long behind every rider.
+  - The way leaves the realm, and with it the protection of its sheriffs.
+- Vigdiszar
+  - 457 km by road and trail, crossing a border.
+  - On foot: 17 and a half days. On horse: 9 days.
+  - Cost: beds and stabling for a rider, 3 thrones.
+  - The path is clear enough in grass until two sheep tracks cross it.
+  - Patrols of Vicia ride the last stretch and like to see papers.
+- Deepdean
+  - 836 km by road and sea, crossing a border.
+  - On foot: 11 days. On horse: 7 and a half days. Of that, by ship: 4 days.
+  - Cost: passage, 8 sceptres; beds and stabling for a rider, 1 throne and 1 sceptre.
+  - Customs men row out to count heads before anyone may land.
+  - Guards of Thornland ask every traveller's business at the crossing.
+
 ## WEATHER THROUGH THE YEAR
 
 - **The year:** Nothing points to a wet year or a dry one.

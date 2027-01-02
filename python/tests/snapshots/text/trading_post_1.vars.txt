@@ -17,6 +17,7 @@ settlement_type = 'TRADING_POST'
 shops = ['Weaver', 'Blacksmith', 'Tavern', 'Tailor', 'Jeweler', 'Armor Smith', 'Baker', 'Herbalist', 'Potter', 'Bank', 'Artist', 'Leatherworker', 'Mason', 'Carpenter', "Mage's Tower", 'Scribe']
 size = 'Large'
 specialty = 'Hospitality - Quality inn'
+travel = []
 visitor_flow = 'Groups - Few visitors'
 wealth = 'Prosperous'
 worship_places = ['Shrine', 'Altar']

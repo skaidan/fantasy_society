@@ -17,6 +17,7 @@ settlement_type = 'VILLA'
 shops = ['Armor Smith', 'Bank', 'Healer', 'Inn', 'Jeweler', 'Leatherworker', 'Alchemist', 'Tailor']
 size = 'Medium'
 specialty = 'Mixed - Balanced economy'
+travel = []
 visitor_flow = 'Low - Occasional visitors'
 wealth = 'Wealthy'
 worship_places = ['Shrine', 'Sacred Site']

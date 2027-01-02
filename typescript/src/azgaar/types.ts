@@ -42,7 +42,14 @@ export interface WorldRoute {
   group: string;
   /** The cell of each point of the route, in order. */
   cells: number[];
+  /** The map position of each point, when the file has it (travel distances need it). */
+  points?: [number, number][];
+  /** The kind of land of the cell of each point, when the file says and it is not open land. */
+  ground?: (RouteGround | undefined)[];
 }
+
+/** The land a route crosses, where it changes the pace or the look of the road. */
+export type RouteGround = 'forest' | 'mountain' | 'swamp' | 'desert' | 'cold';
 
 export interface WorldState {
   id: number;
@@ -307,7 +314,7 @@ export interface World {
   markers: WorldMarker[];
   /** The events of the Chronicle that have a type and a start year. */
   events: WorldEvent[];
-  /** The roads, trails and sea routes (every format has them; only the cells of the points are kept). */
+  /** The roads, trails and sea routes (every format has them). */
   routes: WorldRoute[];
   /** The file has the cell data (religion, biome, river of each burg's cell). */
   hasCells: boolean;

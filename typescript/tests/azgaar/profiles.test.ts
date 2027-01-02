@@ -341,6 +341,9 @@ describe('the world block', () => {
         arms: { field: 'azure', charges: [{ charge: 'drakkar', tincture: 'or', count: 1 }] },
         meaning: { pattern: 'modifier-generic', tokens: ['red', 'meadow'] },
       },
+      // told in travel.test.ts
+      travel: expect.any(Array),
+      hubs: expect.any(Array),
     });
   });
 
@@ -368,6 +371,8 @@ describe('the world block', () => {
       'neighbours',
       'nearby',
       'sheet',
+      'travel',
+      'hubs',
     ]);
   });
 
@@ -530,6 +535,8 @@ describe('the profiles the Python tests read', () => {
       // nor the id and the nearby burgs, which came with the whole-world run (see below)
       delete profile.world?.id;
       delete profile.world?.nearby;
+      delete profile.world?.travel;
+      delete profile.world?.hubs;
       // nor what the prices read (the people, the buildings, the temperature, the economy...)
       for (const key of ['currency', 'people', 'features', 'temperature', 'economy'] as const) {
         delete profile.world?.[key];

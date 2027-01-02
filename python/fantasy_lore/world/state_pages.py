@@ -17,8 +17,12 @@ from .pages import (
     StateGroup,
     _document,
     file_name,
+    html_ways,
+    json_ways,
+    markdown_ways,
     state_lines,
 )
+from .travel_pages import NEIGHBOURS, Way, neighbour_ways
 
 LABELS = {
     Language.EN: {
@@ -42,6 +46,9 @@ class StateView:
     stem: str
     form: str
     records: dict[int, Record]
+    # the ways from its capital to those of its neighbours, and every record of the run
+    ways: list[Way]
+    everyone: dict[int, Record]
 
 
 def chronicles(entries: Sequence) -> dict[str, WorldChronicle]:
@@ -64,6 +71,7 @@ def state_views(
     histories = chronicles(entries)
     views: dict[str, StateView] = {}
     taken: set[str] = set()
+    everyone = {r.id: r for g in groups for p in g.provinces for r in p.records}
     for group in groups:
         if group.name is None:
             continue
@@ -88,7 +96,14 @@ def state_views(
             stem = f"state-{_slug(group.name)}-{n}"
         taken.add(stem)
         form = upper_first(state_lines(group, language)[0])
-        views[group.name] = StateView(page, stem, form, {r.id: r for r in records})
+        views[group.name] = StateView(
+            page,
+            stem,
+            form,
+            {r.id: r for r in records},
+            neighbour_ways(group, language),
+            everyone,
+        )
     return views
 
 
@@ -171,6 +186,8 @@ def _html_page(view: StateView, language: Language, players: bool) -> str:
     body.append("</ul>")
     body.append(f"<h2>{esc(text['today'])}</h2>")
     body += [f"<p>{_html(s, view)}</p>" for s in page.now]
+    if view.ways:
+        body.append(html_ways(NEIGHBOURS[language], view.ways, view.everyone, language, False))
     if not players:
         body.append(f"<h2>{esc(text['hooks'])}</h2><ul>")
         body += [f"<li>{_html(s, view)}</li>" for s in page.hooks]
@@ -204,6 +221,8 @@ def _markdown_page(view: StateView, language: Language, players: bool) -> str:
     out += ["", f"## {escape(text['today'])}", ""]
     for sentence in page.now:
         out += [_markdown(sentence, view), ""]
+    if view.ways:
+        out += markdown_ways(NEIGHBOURS[language], view.ways, view.everyone, language, False)
     if not players:
         out += [f"## {escape(text['hooks'])}", ""]
         out += [f"- {_markdown(s, view)}" for s in page.hooks]
@@ -236,6 +255,8 @@ def _json_page(view: StateView, language: Language, players: bool) -> str:
         for t in page.towns
     ]
     data["today"] = [_plain(s, view) for s in page.now]
+    if view.ways:
+        data["travel"] = json_ways(view.ways, False)
     if not players:
         data["hooks"] = [_plain(s, view) for s in page.hooks]
     data["links"] = {"index": file_name(INDEX_STEM, "json")}
@@ -273,6 +294,17 @@ def note_blocks(view: StateView, language: Language, players: bool) -> list[Bloc
         lines = tuple(text_line(f"{m.when}: ", *parts(m.sentences)) for m in moments)
         blocks.append(Block(f"{text['history']}. {heading}", lines))
     blocks.append(Block(text["today"], tuple(para([s]) for s in page.now)))
+    if view.ways:
+        en = language is Language.EN
+        rows = []
+        for way in view.ways:
+            end = Ref(f"burg:{way.end}") if way.end in view.everyone else way.end_name
+            days = f"{'on foot' if en else 'a pie'} {way.foot}, "
+            days += f"{'on horse' if en else 'a caballo'} {way.horse}"
+            if way.foot == "-":
+                days = f"{'by ship' if en else 'en barco'} {way.ship}"
+            rows.append(text_line(end, f": {way.distance}; {days}"))
+        blocks.append(Block(NEIGHBOURS[language], tuple(rows)))
     if not players:
         lines = tuple(text_line(*parts([s])) for s in page.hooks)
         blocks.append(Block(text["hooks"], lines, secret=True))
