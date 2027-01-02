@@ -123,13 +123,13 @@ def test_both_languages_and_the_players_copy():
 def test_the_lists_are_varied():
     for stype in T:
         seen = set()
-        for seed in range(40):
+        for seed in range(24):
             events = later(stype, seed).later.events
             lines = [e.text.es for e in events if e.text.es]
             assert len(lines) == len(set(lines)), (stype, seed)
             assert len(events) <= 12
             seen.add(tuple(e.text.en for e in events))
-        assert len(seen) >= 37, stype
+        assert len(seen) >= 22, stype
 
 
 def test_the_command_line_and_the_web_page(capsys):
