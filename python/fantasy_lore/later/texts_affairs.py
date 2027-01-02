@@ -160,5 +160,5 @@ Readers crowd around a fresh notice, “{title}”. || Se forma corro ante un pa
 “{title}” is posted and talked about by evening. || Cuelgan «{title}» y por la tarde ya se comenta.
 Somebody nails up “{title}” before dawn. || Alguien clava «{title}» antes del amanecer.
 There is work or trouble to be had: “{title}”. || Hay trabajo, o lío, a la vista: «{title}».
-The latest news asking for hands: “{title}”. || Lo último que pide manos: «{title}».
+A new notice asks for hands: “{title}”. || Un anuncio nuevo pide manos: «{title}».
 """

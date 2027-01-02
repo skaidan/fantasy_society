@@ -12,6 +12,7 @@ from ..models import Family, FamilyMember, Household, Person, Resident
 from ..society.build import agree_pair
 from ..society.factions import crime_level
 from ..society.family import MAX_MEMBERS, slug
+from ..society.notables import NOTABLES
 from ..society.roles import professions
 from ..society.secrets import SECRETS
 from ..society.traits import TRAITS
@@ -69,7 +70,8 @@ def can_go(state: State, family: Family, member: FamilyMember) -> bool:
 def _profession(person: Person, gender: str) -> LocalizedText:
     if gender == person.gender:
         return person.profession
-    for prof in professions():
+    # The notables of the larger settlements keep their professions in their own table.
+    for prof in (*professions(), *(notable.prof for notable in NOTABLES)):
         if prof.text(person.gender) == person.profession:
             return prof.text(gender)
     return person.profession
