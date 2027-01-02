@@ -12,7 +12,7 @@ Every pull request adds its line here.
 
 ### Travel (phase 17)
 
-- Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, with the price and the road's colour, in each burg's page; a table of the capitals in the world index and the neighbouring capitals on the state pages ([docs/TRAVEL.md](docs/TRAVEL.md)) (#?)
+- Travel between burgs: days on foot, on horse and by ship along Azgaar's routes, with the price and the road's colour, in each burg's page; a table of the capitals in the world index and the neighbouring capitals on the state pages ([docs/TRAVEL.md](docs/TRAVEL.md)) (#124)
 
 ### Project health (phase 20)
 
