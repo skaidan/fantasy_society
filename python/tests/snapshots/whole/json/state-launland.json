@@ -1,0 +1,37 @@
+{
+  "name": "Launland",
+  "language": "en",
+  "form": "Monarchy (Kingdom)",
+  "introduction": [
+    "Launland answers to a throne, and the throne answers to few.",
+    "The whole of Launland can be crossed before the news gets old.",
+    "The faith of Faith of the God of Time is the one most heard in Launland."
+  ],
+  "history": [],
+  "towns": [
+    {
+      "id": 3,
+      "name": "Millminster",
+      "file": "3-millminster.json"
+    },
+    {
+      "id": 20,
+      "name": "Hamon's Tor",
+      "file": "20-hamon-s-tor.json"
+    }
+  ],
+  "today": [
+    "The banner of Launland flies over Millminster.",
+    "The protection of Launland covers Jimarhaesh, at a price.",
+    "Oxshire sends Launland its tribute and its complaints.",
+    "Rivalry with Rhaesh Titi shapes half the decisions of Launland."
+  ],
+  "hooks": [
+    "A bounty has been posted by Launland on a man who was declared dead last year.",
+    "The same mercenary company is taking money from Launland and from Oxshire.",
+    "The heraldry of Launland is being changed, and someone does not want it finished."
+  ],
+  "links": {
+    "index": "index.json"
+  }
+}

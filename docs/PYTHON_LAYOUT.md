@@ -21,7 +21,7 @@ In most packages `build.py` makes the choices and the report section, and `piece
 | `food/` | `build` the choice and the section; `dishes`; `drinks` drinks, taverns and customs |
 | `glance/` | `build` look, voice and habit of each person; `pieces` |
 | `heraldry/` | `arms` blazons; `tables`; `charges` |
-| `history/` | `build`; `pieces`; `world_pieces` texts for the events of a world |
+| `history/` | `build`; `pieces`; `world_pieces` texts for the events of a world; `state` the page of a state, `state_pieces` its texts |
 | `hooks/` | `build` all rumours of a settlement; `templates` what a template is; `growth` variants added as text; `general`, `people`, `places`, `notable`, `world`, `diplomacy` rumours by topic; `society_rumours` the engine of the rumours about people, with `society_catalog`, `society_blocks`, `society_people`, `society_factions` |
 | `later/` | `--after`: `timeline` moves a settlement on; `people`, `affairs`, `place` the events; `state`, `lines`; `section` what it tells; texts in `texts_people`, `texts_affairs`, `texts_place` |
 | `laws/` | `build`; `pieces` laws; `courts` courts, crimes and penalties |
@@ -33,7 +33,7 @@ In most packages `build.py` makes the choices and the report section, and `piece
 | `society/` | `build` key characters; `family`, `names`; `roles` roles and professions; `work`; `traits`, `wants`, `secrets`; `factions` which factions and who is in them; `faction_kinds` the newer kinds; `relations`; `notables`; `census`, `census_lore`; `constraints`; `lore` the sections |
 | `trade/` | `build`; `goods`; `texts`; `prices` market and prices; `items`; `coins` |
 | `weather/` | `build`; `pieces` |
-| `world/` | the Azgaar world: `info`, `economy`, `history`, `around`, `sheet` read the profile; `rules`, `tables` apply it; `lore`, `wordings`, `sheet_lore` tell it; `run`, `pages`, `export` whole-world runs; `ties`, `ties_text`, `ties_report` ties between towns |
+| `world/` | the Azgaar world: `info`, `economy`, `history`, `around`, `sheet` read the profile; `rules`, `tables` apply it; `lore`, `wordings`, `sheet_lore` tell it; `run`, `pages`, `state_pages`, `export` whole-world runs; `ties`, `ties_text`, `ties_report` ties between towns |
 | `generators/` | one generator for each settlement type |
 
 ## Top level

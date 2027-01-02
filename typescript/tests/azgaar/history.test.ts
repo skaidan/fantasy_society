@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { historyOf, MAX_HISTORY } from '../../src/azgaar/history';
+import { chronicleOf, historyOf, MAX_HISTORY } from '../../src/azgaar/history';
 import { readWorld } from '../../src/azgaar/read';
 import type { World, WorldEvent } from '../../src/azgaar/types';
 import { worldBlock } from '../../src/azgaar/worldBlock';
@@ -94,5 +94,46 @@ describe('the calendar and the history of a burg', () => {
     expect(history.map((e) => e.year).slice(1)).toEqual(
       Array.from({ length: 11 }, (_, i) => 109 + i)
     );
+  });
+});
+
+describe('the chronicle of a state', () => {
+  it('keeps every event of the state, in order, on the profile of its capital only', () => {
+    const w = world();
+    const chronicle = worldBlock(w, w.burgs[0]).chronicle;
+    expect(chronicle?.founded).toBe(900);
+    expect(chronicle?.events.map((e) => [e.year, e.type, e.role])).toEqual([
+      [900, 'custom', 'first'],
+      [1027, 'war', 'defender'],
+      [1027, 'battle', 'defender'],
+      [1132, 'vassalage', 'suzerain'],
+    ]);
+    expect(chronicle?.events[2].near).toContain(w.burgs[0].id);
+    expect(chronicle?.events[1].result).toBe('won'); // the battle of the war was won
+    expect(worldBlock(w, w.burgs[1]).chronicle).toBeUndefined();
+  });
+
+  it('says how a war ended from its battles or the vassalage that followed, never else', () => {
+    const w = world();
+    const war = event({ id: 1, year: 100, end: 101, attackers: [1], defenders: [2] });
+    const result = () => chronicleOf(w, 1)?.events[0].result;
+    w.events = [war];
+    expect(result()).toBeUndefined();
+    w.events = [war, event({ id: 2, type: 'vassalage', year: 101, suzerain: 1, vassal: 2 })];
+    expect(result()).toBe('won');
+    w.events = [
+      war,
+      event({
+        id: 3,
+        type: 'battle',
+        year: 100,
+        parent: 1,
+        attackers: [1],
+        defenders: [2],
+        winner: 'defenders',
+      }),
+    ];
+    expect(result()).toBe('lost');
+    expect(chronicleOf(w, 3)).toBeUndefined();
   });
 });

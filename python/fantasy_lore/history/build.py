@@ -200,6 +200,24 @@ def tags_of(s: Settlement) -> frozenset[str]:
     return frozenset(tags)
 
 
+def year_words(year: int, era: str | None, language: Language) -> str:
+    """ "412 of the Orrun Era" / "412 de la Era de Orrun"; a year before the era says so."""
+    before = year <= 0
+    number = 1 - year if before else year
+    if era is None:
+        if not before:
+            return f"{number}"
+        return f"{number} " + ("before the era" if language is Language.EN else "antes de la era")
+    name, _, kind = era.rpartition(" ")
+    if language is Language.EN:
+        return f"{number} {'before' if before else 'of'} the {era}"
+    if name and kind in ("Era", "Age"):
+        full = f"la {'Era' if kind == 'Era' else 'Edad'} de {name}"
+    else:
+        full = f"la era «{era}»"
+    return f"{number} {'antes de' if before else 'de'} {full}"
+
+
 @dataclass
 class _Told:
     """An event before it is written: how long ago, its theme, its line and its name."""
@@ -266,24 +284,8 @@ class _Teller:
         return LocalizedText(self.write(en, Language.EN), self.write(es, Language.ES))
 
     def year_words(self, year: int, language: Language) -> str:
-        """ "412 of the Orrun Era" / "412 de la Era de Orrun"; a year before the era says so."""
         era = self.calendar.era if self.calendar is not None else None
-        before = year <= 0
-        number = 1 - year if before else year
-        if era is None:
-            if not before:
-                return f"{number}"
-            return f"{number} " + (
-                "before the era" if language is Language.EN else "antes de la era"
-            )
-        name, _, kind = era.rpartition(" ")
-        if language is Language.EN:
-            return f"{number} {'before' if before else 'of'} the {era}"
-        if name and kind in ("Era", "Age"):
-            full = f"la {'Era' if kind == 'Era' else 'Edad'} de {name}"
-        else:
-            full = f"la era «{era}»"
-        return f"{number} {'antes de' if before else 'de'} {full}"
+        return year_words(year, era, language)
 
     def when(self, ago: int, language: Language, *, inside: bool = False) -> str:
         """When something happened, ``ago`` years ago: at the head of a line, or ``inside`` one."""

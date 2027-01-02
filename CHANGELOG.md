@@ -15,6 +15,10 @@ Every pull request adds its line here.
 - `scripts/update_goldens.py` regenerates every golden of the Python tests at once (and the jest snapshots with `--typescript`), so a change in the lore no longer leaves one behind; the contributor guide asks for the full suite once, at the end of a change (#120)
 - The Python package is organised by subject: one package each for legends, hooks, society, factions, places, world and the rest, instead of about 165 flat modules and their numbered fragments; no output changes ([docs/PYTHON_LAYOUT.md](docs/PYTHON_LAYOUT.md)) (#118)
 
+### More of the world (phase 17)
+
+- Each state of a world has a page of its own, linked from the index: its history from the map's Chronicle by century (also before its towns were founded), its towns, how it stands today and hooks for the game master; the capital's profile carries it in `world.chronicle` ([docs/HISTORY.md](docs/HISTORY.md#the-pages-of-the-states)) (#123)
+
 ### Deeper lore (phase 16)
 
 - Time passes: `fantasy-lore generate --after N` gives the same settlement N seasons later, with births, deaths, marriages, factions, rumours and notices that moved on and a section "Since then" ([docs/TIME_PASSES.md](docs/TIME_PASSES.md)) (#122)

@@ -212,6 +212,21 @@ export interface CityProfileEvent {
   tags?: string[];
 }
 
+/** An event of a state's chronicle: how it ended for the state and the burgs it happened by. */
+export interface CityProfileChronicleEvent extends CityProfileEvent {
+  result?: 'won' | 'lost';
+  /** At most 3 ids of burgs of the state. */
+  near?: number[];
+}
+
+/** The history of a state (`world.chronicle`). */
+export interface CityProfileChronicle {
+  /** The year of the independence that made the state, when the Chronicle has it. */
+  founded?: number;
+  /** At most 200 events that name the state, by year. */
+  events: CityProfileChronicleEvent[];
+}
+
 /**
  * The world around a burg, from an Azgaar export (`fantasy-city world`). A field the export does
  * not carry is left out. Every text is the user's own: at most 120 characters, no control
@@ -272,6 +287,8 @@ export interface CityProfileWorld {
   calendar?: { year: number; era?: string; eraShort?: string };
   /** At most 12 events that touch the burg, by year, the newest last. */
   history?: CityProfileEvent[];
+  /** The chronicle of the burg's state; only the capital's profile (else the first) has it. */
+  chronicle?: CityProfileChronicle;
   /** At most 10: the markers and battles within a day's travel, nearest first. */
   around?: CityProfileAround[];
 }

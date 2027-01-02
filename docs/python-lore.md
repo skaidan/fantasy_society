@@ -118,7 +118,8 @@ fantasy-lore world DIR --output OUT [--format html|markdown|json|obsidian|foundr
                    [--state NAME] [--players] [--coherent] [--force]
 ```
 
-`DIR` holds the profiles `fantasy-city world --profiles` wrote. One file per burg and an index
+`DIR` holds the profiles `fantasy-city world --profiles` wrote. One file per burg, one per state
+(`state-<name>`, [its history](HISTORY.md#the-pages-of-the-states)) and an index
 (`index.html`, `index.md` or `index.json`) go to `OUT`, which must be empty (or `--force`, which
 never deletes). The pages tell the nearest burgs (`world.nearby`) with links, and each pair of
 neighbouring towns gets ties between their people and factions. Modules: `world.run` (the run),
@@ -262,7 +263,7 @@ fantasy-lore world DIR --output journal --format foundry
 ```
 
 - **obsidian**: `Index.md` (the states, and the towns of each), `<State>/<State>.md` (form of
-  government, relations, its towns by province), and for each town `<State>/<Town>/<Town>.md` with
+  government, relations, its history, today and hooks, its towns by province), and for each town `<State>/<Town>/<Town>.md` with
   `People/`, `Factions/`, `Places/` under it. Towns with no state go under "Towns with no state".
   Every link is written with its path from the vault root (`[[Blesia/Ad Ostia/People/Ilmar
   Tannor|Ilmar Tannor]]`), so two people with the same name in two towns never clash; two towns of

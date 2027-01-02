@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added: a page for each state in `world` runs (`history.state`, `history.state_pieces`, `world.state_pages`, docs/HISTORY.md), linked from the index, and the same in the state notes of Obsidian and Foundry; the profile's `world` block may carry `chronicle` (`world.history.WorldChronicle`), and `history.year_words` is new (#123)
 - Added: time passes (`later`, docs/TIME_PASSES.md): `generate --after N`, `after=` in `generate_settlement`, `generate_multiple`, `web.render` and `web.export_files`; `Settlement.later` (`models.Later`), a JSON field `later`, a section "Since then" after the basic information and "SINCE THEN, BEHIND IT" in the game master's part; without the option the output does not change (#122)
 - Added: encounter tables (`encounters`, docs/ENCOUNTERS.md): `Settlement.encounters` (`models.Encounters`), a JSON field `encounters`, a section after the faith in every format and one note in Obsidian and Foundry; the players' copy has none. The text of the reports changes (#121)
 - Added: religion in depth (`faith`, docs/FAITH.md): `Settlement.faith` (`models.Faith`), a JSON field `faith`, a section after the weather in every format, one note in Obsidian and Foundry and a secret and a hook in the game master's part only. The text of the reports changes (#119)

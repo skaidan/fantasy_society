@@ -7,7 +7,7 @@
  */
 
 import type { CityProfileFlow, CityProfileWorld, WorldRelation } from '../services/CityProfile';
-import { calendarOf, historyOf } from './history';
+import { calendarOf, carriesChronicle, chronicleOf, historyOf } from './history';
 import { aroundOf } from './around';
 import { nearbyBurgs } from './nearby';
 import { sheetOf } from './sheet';
@@ -187,6 +187,10 @@ export function worldBlock(world: World, burg: WorldBurg): CityProfileWorld {
   if (calendar !== undefined) block.calendar = calendar;
   const history = historyOf(world, burg);
   if (history.length > 0) block.history = history;
+  if (burg.state && carriesChronicle(world, burg)) {
+    const chronicle = chronicleOf(world, burg.state.id);
+    if (chronicle !== undefined) block.chronicle = chronicle;
+  }
   const around = aroundOf(world, burg);
   if (around.length > 0) block.around = around;
   return block as CityProfileWorld;

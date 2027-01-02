@@ -9,7 +9,13 @@
  * user's own file and is cleaned.
  */
 
-import type { CityProfileEvent, CityProfileWorld, HistoryRole } from '../services/CityProfile';
+import type {
+  CityProfileChronicle,
+  CityProfileChronicleEvent,
+  CityProfileEvent,
+  CityProfileWorld,
+  HistoryRole,
+} from '../services/CityProfile';
 import { MAX_NEARBY } from './nearby';
 import { cleanText } from './text';
 import type { World, WorldBurg, WorldEvent } from './types';
@@ -18,6 +24,9 @@ import type { World, WorldBurg, WorldEvent } from './types';
 export const MAX_HISTORY = 12;
 const MAX_STATES = 6;
 const MAX_TAGS = 6;
+/** The most events of a state's chronicle and of the burgs one of them happened by. */
+export const MAX_CHRONICLE = 200;
+const MAX_NEAR = 3;
 
 /** A plain word, for a type of event or a tag. */
 const TERM = /^[a-z][a-z-]{0,29}$/;
@@ -42,6 +51,13 @@ function reachOf(world: World, burg: WorldBurg): number {
     .filter(Number.isFinite)
     .sort((a, b) => a - b);
   return squared.slice(0, MAX_NEARBY).pop() ?? 0;
+}
+
+/** The event happened on the burg's cell or, for a battle, within its reach. */
+function happenedBy(event: WorldEvent, burg: WorldBurg, reach: number): boolean {
+  if (burg.cell >= 0 && event.cell === burg.cell) return true;
+  if (event.type !== 'battle' || event.x === undefined || event.y === undefined) return false;
+  return (event.x - burg.x) ** 2 + (event.y - burg.y) ** 2 <= reach;
 }
 
 interface Part {
@@ -86,6 +102,133 @@ function partOf(event: WorldEvent, state: number, near: boolean): Part | undefin
   }
 }
 
+/** An event as the profile carries it, or `undefined` when it cannot be told. */
+function entryOf(
+  event: WorldEvent,
+  part: Part,
+  names: Map<number, string | undefined>,
+  now: number | undefined
+): CityProfileEvent | undefined {
+  const name = cleanText(event.name);
+  if (name === undefined || !TERM.test(event.type)) return undefined;
+  if (now !== undefined && event.year > now) return undefined;
+  const named = (ids: number[] | undefined): string[] =>
+    (ids ?? []).flatMap((id) => names.get(id) ?? []).slice(0, MAX_STATES);
+  const states = named(part.states);
+  const allies = named(part.allies);
+  const tags = event.tags.filter((tag) => TERM.test(tag)).slice(0, MAX_TAGS);
+  const end = event.end !== undefined && event.end >= event.year ? event.end : undefined;
+  return {
+    type: event.type,
+    name,
+    year: event.year,
+    ...(end !== undefined && (now === undefined || end <= now) && { end }),
+    ...(part.role !== undefined && { role: part.role }),
+    ...(states.length > 0 && { states }),
+    ...(allies.length > 0 && { allies }),
+    ...(tags.length > 0 && { tags }),
+  };
+}
+
+const stateNames = (world: World): Map<number, string | undefined> =>
+  new Map(world.states.map((s) => [s.id, cleanText(s.name)]));
+
+/** The side of the state in a war or a battle. */
+function sideOf(event: WorldEvent, state: number): 'attackers' | 'defenders' | undefined {
+  if (event.attackers.includes(state)) return 'attackers';
+  return event.defenders.includes(state) ? 'defenders' : undefined;
+}
+
+/**
+ * How a war or a battle ended for the state, only from what the file says: the winner of a battle,
+ * the side that won more of a war's battles, or else a vassalage between the two sides begun as the
+ * war ended.
+ */
+function resultOf(world: World, event: WorldEvent, state: number): 'won' | 'lost' | undefined {
+  const side = sideOf(event, state);
+  if (side === undefined) return undefined;
+  if (event.type === 'battle') {
+    if (event.winner === undefined) return undefined;
+    return event.winner === side ? 'won' : 'lost';
+  }
+  if (event.type !== 'war' || event.end === undefined) return undefined;
+  let score = 0;
+  for (const battle of world.events) {
+    if (battle.type !== 'battle' || battle.parent !== event.id || !battle.winner) continue;
+    const mine = sideOf(battle, state);
+    if (mine !== undefined) score += battle.winner === mine ? 1 : -1;
+  }
+  if (score !== 0) return score > 0 ? 'won' : 'lost';
+  const foes = side === 'attackers' ? event.defenders : event.attackers;
+  const end = event.end;
+  for (const bond of world.events) {
+    if (bond.type !== 'vassalage' || bond.year < end || bond.year > end + 1) continue;
+    const { suzerain = 0, vassal = 0 } = bond;
+    if (suzerain === state && foes.includes(vassal)) return 'won';
+    if (vassal === state && foes.includes(suzerain)) return 'lost';
+  }
+  return undefined;
+}
+
+/**
+ * The chronicle of a state, for its page: every event that names it, at any year up to the present,
+ * with how a war or a battle ended for it and which of its burgs an event happened by; and the year
+ * it was founded, which is that of the independence that made it, when the Chronicle has one.
+ * `undefined` when the file says neither.
+ */
+export function chronicleOf(world: World, state: number): CityProfileChronicle | undefined {
+  if (state <= 0) return undefined;
+  const now = world.settings.calendar?.year;
+  const names = stateNames(world);
+  const burgs = world.burgs
+    .filter((burg) => burg.state?.id === state)
+    .map((burg) => ({ burg, reach: reachOf(world, burg) }));
+
+  const found: { entry: CityProfileChronicleEvent; id: number }[] = [];
+  let founded: number | undefined;
+  for (const event of world.events) {
+    // partOf drops a far battle, so each one is asked as near; with no role the state is not in it
+    const own = partOf(event, state, event.type === 'battle');
+    if (own?.role === undefined) continue;
+    const entry = entryOf(event, own, names, now);
+    if (entry === undefined) continue;
+    const near = burgs
+      .filter(({ burg, reach }) => happenedBy(event, burg, reach))
+      .map(({ burg }) => burg.id)
+      .slice(0, MAX_NEAR);
+    const result = resultOf(world, event, state);
+    if (event.tags.includes('independence') && own.role === 'first') {
+      founded = Math.min(founded ?? entry.year, entry.year);
+    }
+    found.push({
+      id: event.id,
+      entry: { ...entry, ...(result && { result }), ...(near.length > 0 && { near }) },
+    });
+  }
+  // when there are too many, the battles go first and then the oldest
+  const events = found
+    .sort(
+      (a, b) =>
+        Number(a.entry.type === 'battle') - Number(b.entry.type === 'battle') ||
+        b.entry.year - a.entry.year ||
+        b.id - a.id
+    )
+    .slice(0, MAX_CHRONICLE)
+    .sort((a, b) => a.entry.year - b.entry.year || a.id - b.id)
+    .map(({ entry }) => entry);
+  if (events.length === 0 && founded === undefined) return undefined;
+  return { ...(founded !== undefined && { founded }), events };
+}
+
+/** The burg whose profile carries the chronicle of its state: the capital, else the first one. */
+export function carriesChronicle(world: World, burg: WorldBurg): boolean {
+  const state = burg.state?.id ?? 0;
+  if (state <= 0) return false;
+  const own = world.burgs.filter((other) => other.state?.id === state);
+  const carrier = own.find((other) => other.capital) ?? own[0];
+  return carrier?.id === burg.id;
+}
+
 /**
  * The events that touch the burg, at most 12, by year (the newest last). When there are more,
  * those still going on stay, then the newest ones. An event after the current year is left out.
@@ -94,43 +237,17 @@ export function historyOf(world: World, burg: WorldBurg): CityProfileEvent[] {
   const state = burg.state?.id ?? 0;
   const reach = reachOf(world, burg);
   const now = world.settings.calendar?.year;
-  const names = new Map(world.states.map((s) => [s.id, cleanText(s.name)]));
-  const named = (ids: number[] | undefined): string[] =>
-    (ids ?? []).flatMap((id) => names.get(id) ?? []).slice(0, MAX_STATES);
+  const names = stateNames(world);
 
   const found: { entry: CityProfileEvent; id: number; open: boolean }[] = [];
   for (const event of world.events) {
-    const name = cleanText(event.name);
-    if (name === undefined || !TERM.test(event.type)) continue;
-    if (now !== undefined && event.year > now) continue;
-    const battle = event.type === 'battle';
-    const near =
-      (burg.cell >= 0 && event.cell === burg.cell) ||
-      (battle &&
-        event.x !== undefined &&
-        event.y !== undefined &&
-        (event.x - burg.x) ** 2 + (event.y - burg.y) ** 2 <= reach);
-    const part = partOf(event, state, near);
+    const part = partOf(event, state, happenedBy(event, burg, reach));
     if (part === undefined) continue;
-    const states = named(part.states);
-    const allies = named(part.allies);
-    const tags = event.tags.filter((tag) => TERM.test(tag)).slice(0, MAX_TAGS);
+    const entry = entryOf(event, part, names, now);
+    if (entry === undefined) continue;
     const lasting = ['war', 'alliance', 'vassalage'].includes(event.type);
-    const end = event.end !== undefined && event.end >= event.year ? event.end : undefined;
-    found.push({
-      id: event.id,
-      open: lasting && end === undefined,
-      entry: {
-        type: event.type,
-        name,
-        year: event.year,
-        ...(end !== undefined && (now === undefined || end <= now) && { end }),
-        ...(part.role !== undefined && { role: part.role }),
-        ...(states.length > 0 && { states }),
-        ...(allies.length > 0 && { allies }),
-        ...(tags.length > 0 && { tags }),
-      },
-    });
+    const over = event.end !== undefined && event.end >= event.year;
+    found.push({ id: event.id, open: lasting && !over, entry });
   }
   return found
     .sort((a, b) => Number(b.open) - Number(a.open) || b.entry.year - a.entry.year || b.id - a.id)
